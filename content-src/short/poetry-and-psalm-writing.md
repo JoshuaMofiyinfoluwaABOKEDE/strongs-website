@@ -1,6 +1,6 @@
 @slug poetry-and-psalm-writing
 @title Poetry and Psalm Writing
-@category writing
+@category creative-writing
 @level Beginner
 @effort 2–3 hours a week
 @summary Learn the craft of poetry from the Psalms and the great tradition, and write poems of praise, lament and witness.

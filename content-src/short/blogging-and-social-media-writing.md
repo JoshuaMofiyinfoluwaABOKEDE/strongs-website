@@ -1,6 +1,6 @@
 @slug blogging-and-social-media-writing
 @title Blogging and Social Media Writing
-@category writing
+@category content-writing
 @level Beginner
 @effort 2 hours a week
 @summary Write blog posts and social media content that inform, encourage and point people to Christ, with consistency and integrity.

@@ -1,6 +1,6 @@
 @slug journalism-and-news-reporting
 @title Journalism and News Reporting
-@category writing
+@category content-writing
 @level Intermediate
 @effort 3 hours a week
 @summary Learn to report news accurately and fairly: gathering facts, interviewing, writing news and feature stories, and the ethics of truth-telling.

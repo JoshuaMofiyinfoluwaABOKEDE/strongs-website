@@ -1,6 +1,6 @@
 @slug copywriting-for-ministry-and-business
 @title Copywriting for Ministry and Business
-@category writing
+@category copywriting
 @level Beginner
 @effort 2–3 hours a week
 @summary Write honest, persuasive words for flyers, adverts, websites, emails and campaigns that get people to act.

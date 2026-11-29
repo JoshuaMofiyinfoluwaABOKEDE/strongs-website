@@ -1,0 +1,631 @@
+{
+ "slug": "email-marketing-copywriting",
+ "objectives": [
+  "Explain why email matters and how permission, list quality and deliverability affect results",
+  "Write subject lines, preview text and openings that earn opens without clickbait",
+  "Write email body copy and calls to action that earn clicks",
+  "Plan and write automated sequences: welcome, nurture, launch, cart, post-purchase and re-engagement",
+  "Write promotional campaigns and newsletters in a consistent voice",
+  "Measure, test, segment and personalise ethically and within data protection law"
+ ],
+ "modules": [
+  {
+   "title": "Email foundations",
+   "summary": "Why email matters, permission, deliverability and anatomy.",
+   "lessons": [
+    {
+     "title": "Why email still matters",
+     "body": "People have been predicting the death of email for twenty years. Yet billions of people still check their inbox every day, and email remains one of the most profitable marketing channels for many businesses. In Nigeria, WhatsApp is often the first channel people think of, but email still matters enormously: it is how professionals, students, job seekers, online shoppers, donors and course learners receive confirmations, receipts, updates and offers. Most successful organisations use both.\n\n### Owned, not rented\nThe biggest reason email matters is **ownership**. Your followers on Instagram, Facebook or TikTok belong to the platform. If the algorithm changes, your reach can fall overnight; if your account is suspended, your audience is gone. Your email list belongs to you (within data protection law). You decide when to send and what to say, and you can move it to another provider.\n\n### What email is good for\n- **Relationships over time**: regular, useful emails build trust.\n- **Education**: courses, tips, lessons and guides.\n- **Sales and launches**: email is often a leading driver of sales during product launches.\n- **Automation**: welcome emails, reminders and follow-ups sent automatically at the right moment.\n- **Longer messages**: email can carry more depth than a WhatsApp broadcast.\n- **Records**: receipts, confirmations and terms people can find later.\n\n### Email and WhatsApp together\nIn Nigeria and much of Africa, WhatsApp often gets faster attention, while email is better for detail, records and scale. A smart approach:\n\n| Use | Email | WhatsApp / SMS |\n|---|---|---|\n| Welcome and onboarding | Detailed welcome, login, resources | Short \"You're in!\" with a link |\n| Newsletters | Full content | A one-line alert with a link (if subscribers opted in) |\n| Launches | The full sales story | Reminders before deadlines |\n| Receipts and confirmations | Full record | Quick confirmation |\n| Urgent updates | Backup | Primary |\n\nAlways get consent for each channel.\n\n### What makes people open, read and act\nPeople open emails from **senders they recognise and trust**, with **subject lines that promise something relevant**. They read emails that are **useful, interesting and easy to scan**. They act when the email has **one clear, worthwhile next step**. Every lesson in this course builds on those three moments: open, read, act.\n\n### The email copywriter's mindset\nWrite emails as one person writing to another. An email arrives in a personal space, among messages from friends, family, colleagues and banks. Corporate announcements feel out of place there; a helpful note from a real person feels at home.\n\n**Corporate:**\n> \"Dear Valued Customer, We are pleased to inform you of our exciting new product range…\"\n\n**Personal:**\n> \"Hi Ngozi, quick one: the new school bags you asked about are in. The waterproof ones sold out in three days last time, so I wanted you to hear first.\"\n\n### Worked example\nA Lagos caterer relied only on Instagram for bookings. When her account was hacked and took two weeks to recover, bookings stopped. She then started collecting emails from every client and enquiry (with permission), offering a free \"Party Planning Checklist\". A year later her list had 1,800 subscribers. Her monthly email (\"This month's menu, plus one party tip\") regularly brought in bookings, and the list kept working even when Instagram reach dropped. (Illustrative example.)\n\n### Common mistakes\n- **Relying only on social media** and never building a list.\n- **Corporate, impersonal emails.**\n- **Sending only when you want to sell.**\n- **Treating email and WhatsApp as rivals** instead of partners.\n\n### Try it\nList every way your organisation (or one you know) could collect emails with permission: website forms, checkout, events, free resources, enquiries. Then write one 150-word personal email from the owner to subscribers, introducing what they will receive and how often.\n\n### Key takeaways\n- Email is an owned channel; social media reach is rented.\n- Email builds relationships, educates, sells and automates follow-up.\n- Use email and WhatsApp together, with consent for each.\n- Write like one person to another: open, read, act."
+    },
+    {
+     "title": "Permission, list building and deliverability",
+     "scripture": "Matthew 7:12",
+     "body": "The best email copy in the world is useless if it lands in spam or reaches people who never wanted it. **Deliverability** (getting into the inbox) depends heavily on how you build your list and how people respond to your emails. And the golden rule applies to every email you send: \"all things whatsoever ye would that men should do to you, do ye even so to them\" (Matthew 7:12). You don't want unwanted emails; neither do your readers.\n\n### Permission first\nOnly email people who have **clearly agreed** to receive marketing emails from you. In Nigeria, the **Nigeria Data Protection Act 2023** (enforced by the Nigeria Data Protection Commission) requires a lawful basis, such as consent, for processing personal data, and requires transparency about how data is used. Many other countries have similar laws (for example GDPR in the UK and EU, CAN-SPAM in the US). Good practice:\n\n- **Never buy email lists.** They contain people who never agreed, damage your sender reputation and may break the law.\n- **Don't add people just because they gave you a business card or bought once**, unless your terms clearly told them and the law permits it. When in doubt, ask.\n- **Make sign-up clear**: say what they'll get and how often. \"Get our weekly Bible study notes every Monday. Unsubscribe anytime.\"\n- **Don't pre-tick consent boxes.**\n- **Keep records** of when and how people subscribed.\n- **Make unsubscribing easy** in every email.\n\n### Lead magnets\nA lead magnet is a free, useful resource offered in exchange for an email address. Good lead magnets are specific, quick to use and related to what you sell:\n\n- A small business coach: \"The 1-Page Monthly Profit Tracker (free template)\".\n- A tutorial centre: \"WAEC Mathematics: The 25 Most Common Question Types\".\n- A church: \"21 Days of Prayer: A Daily Guide\" (for its fasting season).\n- A baker: \"How to Order a Wedding Cake: Questions to Ask\".\n\n### Sign-up form copy\n- **Headline**: the benefit. \"Get the free WAEC Maths question guide.\"\n- **Short description**: what and how often. \"Plus one revision tip every Tuesday until exams. No spam.\"\n- **Fields**: usually just first name and email.\n- **Button**: \"Send me the guide\".\n- **Privacy line**: \"We'll never share your email. Unsubscribe anytime.\"\n\n### Double opt-in\n**Double opt-in** means new subscribers must click a confirmation link before being added. It reduces fake and mistyped addresses and proves consent. The confirmation email needs good copy too:\n\n> **Subject:** Please confirm: your free WAEC guide is waiting\n> Hi Tunde, click the button below to confirm your email, and we'll send your guide straight away. [Yes, send my guide]\n> (If you didn't sign up, ignore this email and you won't hear from us.)\n\n### Deliverability basics\nInbox providers like Gmail, Yahoo and Outlook decide where your email goes based on your **sender reputation** and **engagement**. To protect deliverability:\n\n- **Authenticate your domain** with SPF, DKIM and DMARC records (your email provider will guide you). Since 2024, Gmail and Yahoo require bulk senders to authenticate their domains, offer easy one-click unsubscribing and keep spam complaint rates low (they have cited a threshold of 0.3%).\n- **Send from your own domain** (news@yourbusiness.com), not a free Gmail address, when sending bulk email.\n- **Keep your list clean**: remove addresses that bounce and people who haven't engaged for a long time.\n- **Send consistently**: sudden huge sends after months of silence look suspicious.\n- **Avoid spammy habits**: misleading subject lines, ALL CAPS, excessive exclamation marks, image-only emails, too many links.\n- **Make unsubscribing easy**; frustrated readers click \"Report spam\" instead.\n\n### Copy and deliverability\nCopy affects deliverability mainly through **engagement**. When people open, read, click and reply, inbox providers learn your emails are wanted. When they ignore, delete or mark as spam, your future emails suffer. Relevant, valuable copy is the best deliverability strategy.\n\n### Common mistakes\n- **Buying or scraping lists.**\n- **Adding contacts without consent.**\n- **Hiding the unsubscribe link.**\n- **Never cleaning the list.**\n- **Clickbait subject lines** that annoy readers.\n\n### Try it\nDesign a list-building plan for an organisation: one lead magnet idea, the sign-up form copy (headline, description, fields, button, privacy line), the double opt-in email and the first delivery email. Note how consent will be recorded.\n\n### Key takeaways\n- Email only people who clearly agreed; never buy lists.\n- Follow the Nigeria Data Protection Act 2023 and similar laws.\n- Use lead magnets, clear sign-up copy and double opt-in.\n- Protect deliverability with authentication, clean lists, easy unsubscribes and relevant copy."
+    },
+    {
+     "title": "The anatomy of a marketing email",
+     "body": "Before writing a single email, understand all the parts a reader sees, in the order they see them. Each part has a job, and each can be improved.\n\n### 1. The \"From\" name\nThe first thing people check is who it's from. Use a name they recognise and trust:\n\n- \"Ada from Simple Books\" (personal and branded)\n- \"Grace Model School\"\n- \"STRONGS Courses\"\n\nAvoid \"noreply\" addresses for marketing emails; they feel cold and stop people replying, and replies are a good engagement signal.\n\n### 2. The subject line\nThe subject line's job is to earn the open (Module 2 covers this in depth).\n\n### 3. The preview text (preheader)\nThe preview text is the short line shown after the subject in most inboxes. If you don't set it, the inbox shows the first words of the email, often \"View in browser\" or \"Having trouble viewing this email?\" Write it on purpose to extend the subject line.\n\n> **Subject:** Where did last month's profit go?\n> **Preview:** It probably isn't stolen. It leaks. Here's where.\n\n### 4. The opening\nThe first line inside the email decides whether people keep reading. Get to the point or start a story immediately.\n\n### 5. The body\nThe body delivers the value or makes the case. Keep it focused on one idea.\n\n### 6. The call to action (CTA)\nUsually a button or link. One main action per email works best.\n\n### 7. The sign-off\nA real name and, ideally, a face. \"Ada, founder of Simple Books.\"\n\n### 8. The P.S.\nOften read by people who skim. Restate the key point, deadline or bonus.\n\n### 9. The footer\nYour organisation's name and physical address or contact details, why the reader is receiving this email, an unsubscribe link and a link to manage preferences. Legally and ethically important.\n\n### Email formats\n- **Plain-text style**: looks like a personal email. Often feels more personal and can perform well for relationship and sales emails.\n- **Designed (HTML) emails**: images, colours, buttons and layouts. Good for newsletters, product showcases and brand-heavy communication.\n- **Hybrid**: mostly text with a logo, a button and one image.\n\nWhatever the format, ensure it reads well on a phone (most emails are opened on mobile), works even if images don't load (use descriptive alt text) and isn't one big image (which can trigger spam filters and is invisible to screen readers).\n\n### Email types\n| Type | Purpose | Example |\n|---|---|---|\n| Welcome | Greet, deliver, set expectations | \"Here's your guide, and what happens next\" |\n| Newsletter | Regular value and relationship | \"This week: three ways to cut fuel costs\" |\n| Promotional | Sell a specific offer | \"Enrolment closes Friday\" |\n| Automated sequence | Nurture, onboard, launch | Days 1–7 after sign-up |\n| Behaviour-triggered | Respond to actions | Abandoned cart, inactive user |\n| Transactional | Confirm actions | Receipts, password resets, booking confirmations |\n| Announcement | News | New branch, new course, event |\n\n### Worked example: a complete short email\n> **From:** Ada from Simple Books\n> **Subject:** The ₦38,000 Chioma didn't know she was losing\n> **Preview:** It wasn't theft. It was credit sales nobody wrote down.\n>\n> Hi Funmi,\n>\n> When Chioma started using a simple cash book in her provisions shop in Enugu, she expected to find a bit of waste. She found ₦38,000 a month in credit sales nobody had written down.\n>\n> Most of us don't lose money in big dramatic ways. We lose it in small, unrecorded ones.\n>\n> This week's 5-minute lesson shows the three columns that catch those leaks.\n>\n> **[Watch the 5-minute lesson]**\n>\n> Ada\n> Founder, Simple Books\n>\n> P.S. If you only do one thing this week, write down every credit sale. Just that.\n\n### Common mistakes\n- **\"noreply\" sender addresses.**\n- **Unset preview text** showing \"View in browser\".\n- **Several competing CTAs.**\n- **Image-only emails.**\n- **Missing or hidden unsubscribe and contact details.**\n\n### Try it\nOpen five marketing emails in your own inbox. For each, note the From name, subject, preview text, opening line, number of CTAs, sign-off, P.S. and footer. Score each part 0–2. Then rewrite the weakest email completely.\n\n### Key takeaways\n- Every part of an email has a job: From name, subject, preview, opening, body, CTA, sign-off, P.S. and footer.\n- Write the preview text on purpose.\n- One main CTA per email, readable on mobile and without images.\n- Choose plain-text, designed or hybrid formats to suit the purpose."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why is email called an \"owned\" channel?",
+     "options": [
+      "You control your list and when you send, unlike social media reach",
+      "Email providers give you free advertising",
+      "Emails cannot be deleted",
+      "Only owners of businesses can send emails"
+     ],
+     "answer": 0,
+     "why": "Social platforms control reach; your list is yours."
+    },
+    {
+     "q": "Which is the best way to build an email list?",
+     "options": [
+      "Offer something useful and get clear consent",
+      "Buy a list of 50,000 emails",
+      "Add everyone who sends you a WhatsApp message",
+      "Copy emails from a competitor's website"
+     ],
+     "answer": 0,
+     "why": "Permission-based lists perform better and respect the law."
+    },
+    {
+     "q": "What does double opt-in do?",
+     "options": [
+      "Requires new subscribers to confirm their email before being added",
+      "Sends every email twice",
+      "Doubles your list size automatically",
+      "Removes the need for an unsubscribe link"
+     ],
+     "answer": 0,
+     "why": "It reduces fake addresses and proves consent."
+    },
+    {
+     "q": "Which Nigerian law governs consent and personal data for email marketing?",
+     "options": [
+      "The Nigeria Data Protection Act 2023",
+      "The Land Use Act",
+      "The Electoral Act",
+      "The Companies Act only"
+     ],
+     "answer": 0,
+     "why": "The NDPA requires a lawful basis and transparency."
+    },
+    {
+     "q": "What did Gmail and Yahoo begin requiring of bulk senders in 2024?",
+     "options": [
+      "Domain authentication, easy one-click unsubscribe and low spam complaint rates",
+      "Only image emails",
+      "Sending from free Gmail addresses",
+      "Daily sending"
+     ],
+     "answer": 0,
+     "why": "These rules protect inboxes from unwanted mail."
+    },
+    {
+     "q": "What is preview text?",
+     "options": [
+      "The short line shown after the subject line in most inboxes",
+      "The email's footer",
+      "The sender's address",
+      "A legal disclaimer"
+     ],
+     "answer": 0,
+     "why": "Set it deliberately to extend the subject line."
+    },
+    {
+     "q": "Why avoid \"noreply\" sender addresses for marketing emails?",
+     "options": [
+      "They feel cold and discourage replies, which are good engagement signals",
+      "They are illegal",
+      "They are too long",
+      "They cannot be read on mobile"
+     ],
+     "answer": 0,
+     "why": "Replies build relationship and deliverability."
+    },
+    {
+     "q": "What must a marketing email footer include?",
+     "options": [
+      "Who you are, contact details, why they're receiving it and an unsubscribe link",
+      "Only the logo",
+      "The CEO's phone number",
+      "Nothing"
+     ],
+     "answer": 0,
+     "why": "The footer supports trust and legal compliance."
+    }
+   ]
+  },
+  {
+   "title": "Subject lines, body copy and calls to action",
+   "summary": "Earning the open, the read and the click.",
+   "lessons": [
+    {
+     "title": "Subject lines and preview text",
+     "body": "The subject line is the headline of an email. It decides whether all your other work is seen. In a crowded inbox, your subject line competes with messages from banks, friends, colleagues and dozens of other brands, and people decide in a moment.\n\n### What a subject line must do\n1. **Get the right people to open**, not everyone at any cost.\n2. **Accurately reflect what's inside.** Misleading subjects get opens once, then unsubscribes and spam complaints.\n3. **Fit the space**: many phones show only around 30–40 characters, so front-load the important words.\n\n### Proven subject line types\n- **Curiosity**: \"The mistake 9 out of 10 shop owners make\" (only if the email delivers the answer).\n- **Benefit**: \"Save 2 hours on payroll this month\"\n- **Specific number**: \"3 ways to cut your fuel bill this week\"\n- **Question**: \"Where did last month's profit go?\"\n- **News**: \"New: evening classes in Surulere\"\n- **Personal/plain**: \"Quick question, Tunde\"\n- **Story**: \"She was about to close the shop. Then…\"\n- **Deadline (real)**: \"Enrolment closes tonight at midnight\"\n- **How-to**: \"How to price your cakes so you actually make profit\"\n- **Social proof**: \"Why 1,200 nurses chose this NCLEX plan\"\n\n### Personalisation\nUsing the reader's first name can help, especially in plain, personal emails, but overuse makes it feel automated. Personalisation based on what readers did or care about is more powerful: \"Your Lagos delivery options\", \"The course you were looking at\".\n\n### Preview text partnership\nTreat subject and preview as one unit:\n\n| Subject | Preview |\n|---|---|\n| Where did last month's profit go? | It probably wasn't stolen. It leaked. |\n| Enrolment closes tonight | Last chance to join this term's group (₦15,000) |\n| Quick question, Tunde | Did you get the revision timetable? |\n\nThe preview can add the benefit, answer part of the curiosity or add urgency.\n\n### Avoiding spam signals and clickbait\n- Avoid ALL CAPS, multiple exclamation marks and \"FREE!!!\".\n- Don't fake replies or forwards (\"Re:\" or \"Fwd:\" when it isn't one). That's deceptive.\n- Don't promise what the email doesn't deliver.\n- Use emojis sparingly, if they fit your brand and audience.\n\n### Writing many subject lines\nAs with headlines, write many and choose. For an important email, write 20–30 subject lines, then score them:\n\n| Criterion | Question |\n|---|---|\n| Relevance | Does it matter to this audience now? |\n| Clarity or curiosity | Is it clear, or curious in a way that the email satisfies? |\n| Specificity | Is there a concrete detail? |\n| Honesty | Does it match the content exactly? |\n| Length | Do the key words appear in the first 30–40 characters? |\n| Voice | Does it sound like us? |\n\n### Worked example: from weak to strong\nEmail: a church's invitation to its 21-day fasting and prayer programme starting 1 September, with a daily prayer guide.\n\nWeak: \"September Programme Announcement\"\nBetter options:\n- \"21 days of prayer start Monday\"\n- \"Your daily prayer guide for 1–21 September\"\n- \"What would change if you prayed for 21 days?\"\n- \"Join us: 21 days, one guide, one family\"\n\nChosen: **Subject:** \"21 days of prayer start Monday\" · **Preview:** \"Here's your daily guide, and how to join the 6am prayer line.\"\n\n### Common mistakes\n- **Vague subjects**: \"Newsletter\", \"Update\", \"Important information\".\n- **Clickbait** that the email doesn't deliver.\n- **Burying key words** at the end.\n- **Fake \"Re:\" and \"Fwd:\".**\n- **Ignoring preview text.**\n\n### Try it\nFor one email (a launch, a newsletter or an event invitation), write 30 subject lines across at least six types, each with preview text. Score them on the six criteria and choose your top three to test.\n\n### Key takeaways\n- The subject line earns the open; it must be relevant, honest and front-loaded.\n- Use proven types: curiosity, benefit, number, question, news, personal, story, deadline, how-to and proof.\n- Write subject and preview text as one unit.\n- Write many, score them and avoid spammy or deceptive tricks."
+    },
+    {
+     "title": "Writing the email body",
+     "scripture": "Proverbs 25:11",
+     "body": "\"A word fitly spoken is like apples of gold in pictures of silver\" (Proverbs 25:11). An email body should be exactly that: the right words, briefly and well, at the right moment. Once someone opens your email, you have their attention for a few seconds. The body must reward the open and lead them to act.\n\n### One email, one idea\nThe most common email mistake is trying to say everything: the new product, the event, the blog post, the sale and the staff award. Each email should have **one main purpose**. If you have five things to say, either send five emails over time or use a newsletter format with clear sections (and still one main highlight).\n\n### Openings that hook\nThe first line appears in some inboxes as preview text, and it decides whether people read on. Strong openings:\n\n- **Start in the story**: \"Last Tuesday, a mother called us in tears.\"\n- **State the benefit**: \"This 5-minute lesson will show you where your money is leaking.\"\n- **Ask a question**: \"When did you last know your real monthly profit?\"\n- **Pick up the subject line**: Subject: \"Where did last month's profit go?\" Opening: \"It probably wasn't stolen.\"\n- **Be personal**: \"I almost didn't send this email.\"\n\nAvoid: \"I hope this email finds you well\", \"We are pleased to announce\", \"As you may know\".\n\n### Structures for email bodies\n**Story → lesson → CTA** (great for nurture and newsletters):\n> A short true story. The lesson from it. The link to learn more or act.\n\n**Problem → agitate → solve (PAS)** (good for sales emails):\n> Name the problem. Make it felt. Offer the solution and CTA.\n\n**Benefit → proof → CTA** (good for offers):\n> What they get. Why to believe it. What to do.\n\n**Before → after → bridge**:\n> Life now, life after, how to get there.\n\n**Simple announcement**:\n> What's new. Why it matters to them. What to do.\n\n### Length\nThere's no single right length. Short emails (50–150 words) work well for reminders, announcements and when the CTA leads to a page that does the selling. Longer emails (300–800 words) can work well for stories, education and sales emails to engaged audiences. The rule: **every sentence must earn its place**.\n\n### Readability on mobile\n- **Short paragraphs**: one to three sentences.\n- **Short sentences** and plain words.\n- **Subheadings or bold phrases** in longer emails.\n- **Bullets** for lists of benefits or steps.\n- **Generous spacing.**\n- **Avoid tiny fonts and wide images.**\n\n### Voice\nWrite as a real person. Use \"I\" and \"you\". Contractions are fine. Match the brand voice: a bank's emails will sound different from a bakery's, but both can be human.\n\n### Building relationship\nNot every email should sell. A widely used guideline is to give value most of the time and sell some of the time. Value emails (tips, stories, lessons, encouragement) build the trust that makes sales emails work. For ministries, this is natural: teaching, testimonies and encouragement, with occasional invitations to give, enrol or attend.\n\n### Worked example: sales email using PAS\n> **Subject:** Still guessing what to cook for the party?\n> **Preview:** Our December party menu is ready, with prices per head.\n>\n> Hi Bisola,\n>\n> Planning food for 80 guests is stressful. You don't know how much to order, whether the small chops will run out before the MC finishes, or whether the jollof will taste like party jollof or \"managed\" jollof.\n>\n> And in December, every caterer you call is already booked.\n>\n> Our December party menu is ready, priced per head so you know your total in one minute. Every package includes serving staff, and we taste-test with you before the big day.\n>\n> **[See the December menu and prices]**\n>\n> We're taking 12 events in December so every one gets our full attention. Six are already booked.\n>\n> Kemi\n> Kemi's Kitchen, Ibadan\n>\n> P.S. Book a tasting this month and get small chops for 10 extra guests free.\n\n### Common mistakes\n- **Too many ideas in one email.**\n- **Slow openings** (\"I hope this finds you well\").\n- **Walls of text** on mobile.\n- **Always selling**, never giving value.\n- **Corporate voice.**\n\n### Try it\nWrite three emails for the same organisation: a value email using story → lesson → CTA (300–400 words), a sales email using PAS (200–300 words) and a short announcement (under 120 words). Check each for one idea, a strong opening, mobile readability and voice.\n\n### Key takeaways\n- One email, one main idea.\n- Open with a hook that rewards the open.\n- Use clear structures: story–lesson–CTA, PAS, benefit–proof–CTA, before–after–bridge.\n- Write for mobile, sound human and give value often."
+    },
+    {
+     "title": "Calls to action, design and accessibility",
+     "body": "An email has succeeded only when the reader takes the next step. The **call to action** (CTA) turns attention into action, and its wording, placement and design can make a large difference. This lesson also covers the practical design and accessibility rules every email copywriter should know.\n\n### One primary CTA\nMost marketing emails should have **one primary call to action**. You may repeat it (a button in the middle and a link near the end), but it should point to the same place. Secondary links (social icons, other articles) should be visually quieter.\n\n### Writing CTA buttons and links\n- **Start with a verb**: \"Watch\", \"Book\", \"Download\", \"Enrol\", \"Reply\".\n- **Say what they get**: \"Watch the 5-minute lesson\", \"Get the December menu\", \"Reserve my seat\".\n- **Keep buttons short**: two to five words.\n- **Make links descriptive**: \"See the full timetable\" rather than \"click here\". This also helps screen-reader users.\n- **Match the destination**: if the button says \"See prices\", the page should show prices immediately.\n\n### Reply CTAs\nAsking people to **reply** builds relationship and engagement: \"Hit reply and tell me the one thing you're struggling with.\" Replies can also signal to inbox providers that your emails are wanted. Make sure someone reads and answers.\n\n### Placement\n- **Above the fold** (visible without scrolling) for short emails or highly aware readers.\n- **After the case is made** for longer persuasive emails.\n- **Repeated** in long emails, with the P.S. as a final reminder.\n\n### Design basics for copywriters\nEven if a designer builds the email, the copywriter should know:\n\n- **Single-column layouts** work best on phones.\n- **Buttons should be large enough to tap** with a thumb (many guidelines suggest at least about 44 pixels high).\n- **Use real text, not text inside images**, for important information; some inboxes block images by default.\n- **Write alt text** for images: \"Chocolate wedding cake with gold leaf\" rather than \"IMG_2034\".\n- **Use enough contrast** between text and background.\n- **Keep the most important message in the first screen.**\n- **Test on several devices and inboxes** before sending.\n\n### Accessibility\nAccessible emails reach more people, including those with visual impairments or reading difficulties:\n\n- Clear, simple language.\n- Sufficient font size (often 14–16px for body text).\n- Good colour contrast; don't rely on colour alone to convey meaning.\n- Descriptive links and alt text.\n- Logical heading structure in designed emails.\n- Avoid flashing animations.\n\n### Testing before sending\nAlways send a test to yourself and colleagues. Check:\n\n1. Subject and preview text display correctly.\n2. Personalisation works (no \"Hi {FIRST_NAME}\").\n3. All links work and go to the right pages.\n4. The email reads well on mobile and desktop, and with images off.\n5. Spelling, names, prices, dates and times are correct.\n6. The unsubscribe link works.\n\n### Worked example: CTA rewrite\n**Before:** \"To learn more about our programme, please click here or visit our website or call us on 0803 000 0000 or follow us on Instagram.\"\n\n**After:**\n> **[See the full programme and fees]**\n> *Prefer to talk? WhatsApp us on 0803 000 0000.*\n\n### Common mistakes\n- **Many competing CTAs.**\n- **\"Click here\" links.**\n- **Important text inside images.**\n- **Buttons too small to tap.**\n- **Sending without testing.**\n\n### Try it\nTake one of your emails from the previous lesson. Rewrite its CTA three ways and choose the best. Add a reply CTA in a P.S. Write alt text for any images. Then complete the pre-send checklist and note anything you had to fix.\n\n### Key takeaways\n- One primary CTA per email, repeated if needed.\n- CTAs start with a verb, say what the reader gets and match the destination.\n- Design for mobile, images off and accessibility.\n- Always test before sending."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "About how many characters of a subject line do many phones show?",
+     "options": [
+      "Around 30–40",
+      "Around 5",
+      "Around 150",
+      "All of it, always"
+     ],
+     "answer": 0,
+     "why": "Front-load the key words."
+    },
+    {
+     "q": "Which subject line is most deceptive?",
+     "options": [
+      "\"Re: your order\" when there was no previous conversation",
+      "\"21 days of prayer start Monday\"",
+      "\"Where did last month's profit go?\"",
+      "\"New: evening classes in Surulere\""
+     ],
+     "answer": 0,
+     "why": "Fake replies mislead readers."
+    },
+    {
+     "q": "Why write subject line and preview text together?",
+     "options": [
+      "They are seen together and should work as one message",
+      "Preview text is never shown",
+      "The subject is hidden on mobile",
+      "Inbox providers require identical text"
+     ],
+     "answer": 0,
+     "why": "The preview extends and supports the subject."
+    },
+    {
+     "q": "What is the most common email body mistake?",
+     "options": [
+      "Trying to say too many things in one email",
+      "Using short paragraphs",
+      "Having a CTA",
+      "Using the reader's name"
+     ],
+     "answer": 0,
+     "why": "One email, one main idea."
+    },
+    {
+     "q": "Which opening line is weakest?",
+     "options": [
+      "\"I hope this email finds you well.\"",
+      "\"Last Tuesday, a mother called us in tears.\"",
+      "\"When did you last know your real monthly profit?\"",
+      "\"It probably wasn't stolen.\""
+     ],
+     "answer": 0,
+     "why": "Generic openings waste the first moment of attention."
+    },
+    {
+     "q": "Why should not every email sell?",
+     "options": [
+      "Value emails build the trust that makes sales emails work",
+      "Selling by email is illegal",
+      "Readers never buy from emails",
+      "Sales emails cannot have CTAs"
+     ],
+     "answer": 0,
+     "why": "Give value often and sell some of the time."
+    },
+    {
+     "q": "Which CTA is best?",
+     "options": [
+      "\"Watch the 5-minute lesson\"",
+      "\"Click here\"",
+      "\"Submit\"",
+      "\"Learn more about our many offerings\""
+     ],
+     "answer": 0,
+     "why": "Strong CTAs say what the reader gets."
+    },
+    {
+     "q": "Why avoid putting important information inside images?",
+     "options": [
+      "Some inboxes block images, and screen readers can't read text in images",
+      "Images make emails illegal",
+      "Images are always too small",
+      "Text is never read"
+     ],
+     "answer": 0,
+     "why": "Real text keeps the message visible and accessible."
+    }
+   ]
+  },
+  {
+   "title": "Sequences and automation",
+   "summary": "Welcome, nurture, launch, cart, post-purchase and win-back.",
+   "lessons": [
+    {
+     "title": "The welcome sequence",
+     "body": "The moment someone subscribes is the moment they are most interested in you. Welcome emails are often among the most opened and clicked emails an organisation sends. A **welcome sequence** (a series of automated emails sent over the first days or weeks) turns that interest into a relationship.\n\n### Goals of a welcome sequence\n1. **Deliver what was promised** (the lead magnet, the login, the first lesson).\n2. **Set expectations**: what they'll receive and how often.\n3. **Introduce who you are** and why you can help.\n4. **Give a quick win**: something useful they can do today.\n5. **Learn about them** (ask a question or let them choose interests).\n6. **Make a first offer**, gently, when appropriate.\n\n### A five-email welcome sequence\n**Email 1 (immediately): Deliver and welcome**\n> Subject: Here's your free cash book template\n> Deliver the resource. Thank them. Tell them what's coming: \"Every Tuesday I'll send one short lesson on managing your business money.\" Ask one simple question: \"Reply and tell me: what kind of business do you run?\"\n\n**Email 2 (day 1 or 2): Quick win**\n> Subject: Do this one thing tomorrow morning\n> A single, simple action that shows results fast: \"Write down yesterday's sales and expenses before you open the shop. It takes 5 minutes.\"\n\n**Email 3 (day 3 or 4): Your story**\n> Subject: Why I started Simple Books\n> The founder's origin story (Brand Storytelling course): the struggle, the turning point, the mission. Builds connection and authority.\n\n**Email 4 (day 5 or 6): Proof and deeper value**\n> Subject: The ₦38,000 Chioma found\n> A customer story plus a lesson. Introduces the paid course naturally: \"This is what we teach step by step in Simple Books for Small Business.\"\n\n**Email 5 (day 7 or 8): The offer**\n> Subject: Want me to walk you through it?\n> A clear, honest invitation to the paid product, with the guarantee and a reason to act (a real welcome discount or bonus, if offered).\n\n### Segmenting in the welcome sequence\nAsk subscribers a question early (by reply or by clicking a link) and use the answer to personalise later emails:\n\n> \"Which best describes you? [I run a shop] [I offer a service] [I'm planning to start a business]\"\n\nEach click tags the subscriber so future emails can be more relevant.\n\n### Welcome sequences for ministries and communities\nFor a church, ministry or course platform, a welcome sequence might:\n\n1. Welcome and tell them what to expect (\"Every Monday: one Bible study; every Sunday: training notes\").\n2. Share the ministry's story and mission.\n3. Give a first spiritual step (\"Read John 1 this week\").\n4. Invite them into community (a Bible Club meeting, a WhatsApp group, a course).\n5. Share a testimony and an invitation to serve or give, without pressure.\n\n### Writing tips\n- Write the sequence as a story with a beginning, middle and invitation.\n- Keep each email focused on one job.\n- Use the founder's or leader's name and voice.\n- Remind them why they joined.\n- Don't rush to sell in email 1; deliver value first.\n\n### Common mistakes\n- **No welcome email at all**, or one generic \"Thanks for subscribing.\"\n- **Selling hard immediately.**\n- **Never asking about the subscriber.**\n- **Forgetting to deliver** the promised resource clearly.\n\n### Try it\nWrite a complete five-email welcome sequence for an organisation: subject lines, preview text and full body copy for each, with send timing. Include one segmentation question and note how answers will change later emails.\n\n### Key takeaways\n- Welcome emails are among the most engaged; use the moment.\n- Deliver, set expectations, introduce yourself, give a quick win, learn about them and make a gentle offer.\n- Segment with an early question.\n- Write the sequence as a connected story."
+    },
+    {
+     "title": "Nurture and launch sequences",
+     "body": "Once subscribers are welcomed, two kinds of sequence do much of the work: **nurture sequences** that build trust and educate over time, and **launch sequences** that drive sales or registrations for a specific offer within a set period.\n\n### Nurture sequences\nA nurture sequence moves subscribers from interest to readiness. It's especially useful for higher-priced products, services and programmes that people need time to decide on.\n\nA typical nurture sequence (sent weekly or every few days) might include:\n\n1. **A problem deep-dive**: \"Why most small businesses run out of cash in their second year\".\n2. **A common myth**: \"You don't need an accountant to know your profit\".\n3. **A how-to lesson**: \"Set up your three money accounts in 20 minutes\".\n4. **A customer story**.\n5. **An objection answered**: \"Is bookkeeping really for small shops?\"\n6. **A behind-the-scenes email**.\n7. **An invitation** to the paid product or a consultation.\n\nEach email gives real value on its own, and together they build the case.\n\n### Launch sequences\nA launch sequence promotes a specific offer with a start and end date: a new course intake, a book release, a conference, a seasonal sale, a fundraising appeal. A common launch structure (adapted from approaches popularised by product launch marketers such as Jeff Walker):\n\n**Pre-launch (building anticipation):**\n1. **Problem and opportunity**: teach something valuable related to the offer.\n2. **Story and proof**: a transformation story.\n3. **Preview**: \"Next Tuesday, enrolment opens. Here's what's inside.\"\n\n**Open cart (selling):**\n4. **Doors open**: the full offer, price, bonuses, guarantee and deadline.\n5. **Proof and FAQ**: testimonials and answers to common objections.\n6. **Case study or story**: one person's journey.\n7. **Deadline approaching**: \"48 hours left\".\n8. **Last day**: \"Enrolment closes tonight at midnight.\"\n9. **Final hours** (optional): a short, direct reminder.\n\nThe final days often bring a large share of sales, because real deadlines prompt decisions. Only use deadlines that are real.\n\n### Writing launch emails\n- **Each email has one angle**: don't repeat the same pitch nine times.\n- **Answer different objections** in different emails.\n- **Vary length and format**: a long story, a short reminder, an FAQ, a video link.\n- **Be honest about scarcity**: if the course reopens next month, don't say \"never again\".\n- **Let people opt out of the launch** without unsubscribing: \"Not interested in this course? Click here and we won't email you about it again; you'll still get our weekly tips.\"\n\n### Fundraising and ministry launches\nFundraising appeals follow similar patterns: the need (with dignity), the story, the plan, the goal and progress, the deadline, the thank you. For example, a school library appeal could share a pupil's story, the goal (\"₦3 million for 2,000 books\"), progress updates (\"We're 60% there!\"), a final-week push and a thank-you email showing the impact.\n\n### Worked example: launch email 4 (doors open)\n> **Subject:** Enrolment is open: Simple Books (closes Friday)\n> **Preview:** 6 lessons, templates, live Q&A, ₦15,000. 14-day guarantee.\n>\n> Hi Funmi,\n>\n> It's open.\n>\n> Simple Books for Small Business is a 6-week programme that gives you a 15-minute daily money habit, so you always know what you made, what you spent and what's left.\n>\n> Here's what you get:\n> - 6 short video lessons (watch on your phone, any time)\n> - The printable Simple Books cash book and expense categories\n> - Weekly live Q&A with me for 6 weeks\n> - A private WhatsApp group with other business owners\n>\n> It's ₦15,000, or two payments of ₦8,000. And if you don't find it useful within 14 days, reply to any email and I'll refund you in full.\n>\n> Enrolment closes this Friday at midnight so we can start the group together on Monday.\n>\n> **[Join Simple Books]**\n>\n> Ada\n>\n> P.S. Not ready this time? That's fine. Click here and I won't send you any more emails about this course; you'll keep getting the Tuesday lessons.\n\n### Common mistakes\n- **Nurture emails that only sell.**\n- **Launch emails that repeat the same message.**\n- **Fake deadlines and \"last chance\" offers that return next week.**\n- **No way to opt out of the launch** without unsubscribing entirely.\n\n### Try it\nWrite a seven-email nurture sequence (subject, preview and a 100-word summary of each). Then write a nine-email launch sequence for a product, course, event or appeal: subject lines and preview text for all nine, and full copy for emails 3, 4 and 8.\n\n### Key takeaways\n- Nurture sequences build trust and readiness through real value.\n- Launch sequences have pre-launch, open-cart and deadline phases.\n- Give each email a different angle and answer different objections.\n- Use only real deadlines and let people opt out of launches."
+    },
+    {
+     "title": "Behaviour-triggered emails: cart, post-purchase and win-back",
+     "body": "Some of the most effective emails are sent not on a schedule but in response to what a person does: leaving items in a cart, buying something, not opening emails for months. These **behaviour-triggered emails** are timely and relevant by nature, which is why they often perform well.\n\n### Abandoned cart and browse emails\nWhen someone adds items to a cart (or starts enrolment) but doesn't finish, a short sequence can bring many back:\n\n**Email 1 (within an hour or a few hours): Helpful reminder**\n> Subject: You left something behind\n> \"Your teal Ankara gown (size 12) is still in your cart. We've saved it for you.\" Product image, price, button: \"Complete my order\". Reassurance: \"Pay on delivery available in Lagos.\"\n\n**Email 2 (about a day later): Answer objections**\n> Subject: Questions about sizing or delivery?\n> Address common worries: sizing guide, delivery times, returns policy, reviews. Offer help: \"Reply or WhatsApp us; we'll help you choose.\"\n\n**Email 3 (two to three days later, optional): Gentle incentive or last reminder**\n> Subject: Still thinking it over?\n> A reminder, and if the business chooses, a modest incentive (free delivery) or a note that stock is low (if true).\n\nDon't train customers to abandon carts for discounts; many brands send incentives only in the last email or only to first-time customers.\n\n### Post-purchase emails\nAfter a purchase, people want reassurance and help. Post-purchase emails:\n\n1. **Confirmation** (transactional): order details, total, delivery timeline.\n2. **Shipping/delivery updates.**\n3. **Getting started**: how to use the product or begin the course.\n4. **Check-in**: \"How's it going? Any questions?\"\n5. **Review request**: once they've had time to use it. \"Would you share a quick review? It helps other parents choose.\"\n6. **Cross-sell or next step**: a related product or the next course, when relevant.\n\nThese emails reduce refunds, build loyalty and generate reviews and repeat purchases.\n\n### Re-engagement (win-back) emails\nOver time, some subscribers stop opening. Keeping them on the list harms deliverability. A **re-engagement sequence** tries to win them back, then removes those who don't respond:\n\n**Email 1:** \"We miss you\" plus your best recent content or an offer.\n> Subject: Still want our Monday Bible notes, Tunde?\n\n**Email 2:** Ask what they want. \"Tell us what you'd like: [Weekly] [Monthly] [Only big announcements] [Unsubscribe me].\"\n\n**Email 3:** Final notice. \"We'll stop emailing you on 30 June unless you click below to stay. No hard feelings.\"\n> [Yes, keep me subscribed]\n\nThen remove (or suppress) those who don't engage. A smaller, engaged list is worth more than a large, silent one.\n\n### Other useful triggered emails\n- **Birthday or anniversary emails** (with consent to store dates).\n- **Milestone emails**: \"You've completed 5 lessons!\"\n- **Renewal reminders**: \"Your subscription renews in 7 days.\"\n- **Event reminders**: \"Tomorrow at 6pm: Bible Club. Here's the link.\"\n- **Price drop or back-in-stock alerts** (for people who asked).\n\n### Timing and frequency\nTriggered emails depend on timing. Too soon feels intrusive; too late is irrelevant. Start with common practice (cart email within a few hours, review request a week or two after delivery) and test.\n\n### Worked example: post-purchase check-in\n> **Subject:** How's your first week with the solar kit?\n> **Preview:** Three tips to get the most from your batteries.\n>\n> Hi Mr Adewale,\n>\n> It's been a week since our team installed your solar kit. I hope your freezer has stayed cold every evening!\n>\n> Three quick tips:\n> 1. Run heavy appliances in the afternoon when the sun is strongest.\n> 2. Keep the panels clean; wipe them with water every two weeks in harmattan.\n> 3. Check the inverter display: green means all is well.\n>\n> If anything seems wrong, WhatsApp our technician Femi on 0803 000 0000. He's in Ibadan and can usually visit within 24 hours.\n>\n> Thank you for trusting us.\n> Bola, BrightSun Solar\n\n### Common mistakes\n- **No abandoned cart emails** at all.\n- **Immediate discounts** that train customers to wait.\n- **Silent after purchase.**\n- **Keeping inactive subscribers forever.**\n- **Triggered emails without consent** for the data they rely on.\n\n### Try it\nWrite a three-email abandoned cart sequence, a four-email post-purchase sequence and a three-email re-engagement sequence for an organisation of your choice. Include subject lines, preview text, timing and full copy.\n\n### Key takeaways\n- Triggered emails respond to behaviour, so they're timely and relevant.\n- Abandoned cart sequences remind, reassure and occasionally incentivise.\n- Post-purchase emails confirm, help, check in and request reviews.\n- Re-engagement sequences win back or remove inactive subscribers to protect deliverability."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why are welcome emails so valuable?",
+     "options": [
+      "Subscribers are most interested at the moment they sign up",
+      "They are legally required",
+      "They are always the longest emails",
+      "They never get opened"
+     ],
+     "answer": 0,
+     "why": "Welcome emails are often among the most engaged."
+    },
+    {
+     "q": "What should the first welcome email do?",
+     "options": [
+      "Deliver what was promised and set expectations",
+      "Sell the most expensive product immediately",
+      "Ask for a donation",
+      "Say nothing about what comes next"
+     ],
+     "answer": 0,
+     "why": "Deliver value first and tell people what to expect."
+    },
+    {
+     "q": "What is the main purpose of a nurture sequence?",
+     "options": [
+      "To build trust and readiness through real value over time",
+      "To send the same sales pitch repeatedly",
+      "To clean the list",
+      "To collect payments"
+     ],
+     "answer": 0,
+     "why": "Nurture sequences educate and build the case."
+    },
+    {
+     "q": "What are the three phases of a launch sequence?",
+     "options": [
+      "Pre-launch, open cart and deadline",
+      "Design, print and post",
+      "Morning, afternoon and evening",
+      "Welcome, goodbye and unsubscribe"
+     ],
+     "answer": 0,
+     "why": "Launches build anticipation, sell and close."
+    },
+    {
+     "q": "Why let people opt out of a launch without unsubscribing?",
+     "options": [
+      "It respects them and keeps them on the list for other emails",
+      "To reduce sales",
+      "It is required for every email",
+      "To hide the offer"
+     ],
+     "answer": 0,
+     "why": "Respectful opt-outs reduce unsubscribes and complaints."
+    },
+    {
+     "q": "When should the first abandoned cart email usually be sent?",
+     "options": [
+      "Within a few hours",
+      "After three months",
+      "Before they add anything to the cart",
+      "Never"
+     ],
+     "answer": 0,
+     "why": "Timely reminders catch people while interest is fresh."
+    },
+    {
+     "q": "What is a re-engagement sequence for?",
+     "options": [
+      "To win back inactive subscribers or remove them to protect deliverability",
+      "To send more emails to everyone",
+      "To change the company logo",
+      "To collect birthdays"
+     ],
+     "answer": 0,
+     "why": "Smaller, engaged lists perform better."
+    },
+    {
+     "q": "What should a post-purchase sequence include?",
+     "options": [
+      "Confirmation, help getting started, a check-in and a review request",
+      "Only an unsubscribe link",
+      "Daily sales offers",
+      "Nothing; the sale is done"
+     ],
+     "answer": 0,
+     "why": "Post-purchase emails build loyalty and reduce refunds."
+    }
+   ]
+  },
+  {
+   "title": "Campaigns, measurement and relationship",
+   "summary": "Newsletters, metrics, testing, segmentation and ethics.",
+   "lessons": [
+    {
+     "title": "Promotional campaigns and newsletters",
+     "body": "Beyond automated sequences, most email programmes send two regular kinds of email: **promotional campaigns** (one-off emails about a sale, event or offer) and **newsletters** (regular emails that deliver ongoing value). Both need a plan, a consistent voice and a reason for the reader to care.\n\n### Planning an email calendar\nAn email calendar keeps sending consistent and avoids last-minute panic. Map:\n\n- **Regular sends**: the weekly or monthly newsletter.\n- **Seasonal moments**: back-to-school (September and January), Christmas, Easter, Valentine's, Mothers' and Fathers' Day, Black Friday (now common in Nigerian e-commerce), Ramadan and Sallah for some audiences, harmattan and rainy-season needs, end-of-year giving.\n- **Organisation moments**: launches, anniversaries, events, new branches, results.\n- **Ministry seasons**: fasting and prayer periods, conferences, crusades, Children's Day.\n\nPlan the mix so readers receive value more often than offers.\n\n### Promotional emails\nA promotional email should:\n\n1. **Lead with the offer or benefit** in the subject and first lines.\n2. **Explain clearly**: what's on offer, for whom, the price or discount, and the end date.\n3. **Show the product** (an image with alt text).\n4. **Give one or two reasons to believe**: a testimonial, a key fact.\n5. **Make the CTA obvious.**\n6. **Include important terms plainly**, not hidden.\n\n### Example promotional email\n> **Subject:** Back-to-school bags: 20% off until Sunday\n> **Preview:** Waterproof, double-stitched, built to last a full term.\n>\n> Hi Mrs Okeke,\n>\n> New term, new bags. Our waterproof school bags (the ones with the padded backs) are 20% off until Sunday night.\n>\n> - Waterproof base for rainy-season puddles\n> - Double-stitched straps that survive the playground\n> - Fits a 2-litre bottle and a lunch box\n>\n> \"My son's bag lasted the whole year. That's a first.\" — Ngozi, Enugu\n>\n> **[Shop school bags]**\n>\n> Offer ends Sunday 11:59pm. Free delivery in Lagos on orders over ₦25,000.\n\n### Newsletters\nNewsletters keep the relationship alive between offers. A good newsletter:\n\n- **Has a clear promise**: \"Every Monday: one Bible study and one prayer point.\" \"Every month: our new menu and one party-planning tip.\"\n- **Is consistent**: same day, same format, same voice.\n- **Leads with one main piece of value**, followed by shorter items.\n- **Has a recognisable structure** readers come to expect.\n- **Includes a light offer or invitation** sometimes, not always.\n\n(The STRONGS course **Newsletter Writing** covers newsletters in much more depth.)\n\n### A simple newsletter structure\n1. **A personal opening** (two or three sentences).\n2. **The main feature**: an article, lesson, story or guide.\n3. **Quick items**: news, upcoming events, a resource.\n4. **One invitation or offer.**\n5. **A friendly sign-off and P.S.**\n\n### Frequency\nHow often should you email? Often enough to stay remembered, but not so often that people feel spammed. Weekly works for many; monthly for others; daily only for audiences who chose daily content (such as a devotional). Whatever you choose, tell subscribers upfront and keep the promise. During launches, frequency can increase temporarily, with an opt-out option.\n\n### Common mistakes\n- **No plan**, so emails appear randomly or not at all.\n- **Promotions with hidden terms.**\n- **Newsletters with no clear promise or structure.**\n- **Only sending when you want something.**\n- **Frequency surprises**: monthly emails suddenly become daily.\n\n### Try it\nCreate a three-month email calendar for an organisation, including regular newsletters, seasonal campaigns and organisation moments. Then write one full promotional email and one full newsletter using the structures above.\n\n### Key takeaways\n- Plan an email calendar that mixes value and offers.\n- Promotional emails lead with the offer, explain clearly and state terms plainly.\n- Newsletters need a promise, a consistent structure and a reliable schedule.\n- Choose a frequency, tell subscribers and keep to it."
+    },
+    {
+     "title": "Metrics, testing and improving",
+     "body": "Email is one of the most measurable forms of marketing. Every send produces data. But some numbers are more meaningful than others, and some have become less reliable. This lesson shows which metrics to watch, how to test and how to use results to write better emails.\n\n### The key metrics\n- **Delivery rate**: emails that reached an inbox (not bounced).\n- **Bounce rate**: emails that couldn't be delivered. \"Hard bounces\" (invalid addresses) should be removed immediately.\n- **Open rate**: the percentage of delivered emails that were opened.\n- **Click-through rate (CTR)**: the percentage of delivered emails in which someone clicked a link.\n- **Click-to-open rate (CTOR)**: clicks as a percentage of opens; useful for judging body copy.\n- **Conversion rate**: the percentage who completed the goal (bought, enrolled, registered).\n- **Revenue per email or per subscriber**: for selling emails.\n- **Unsubscribe rate**: how many left after this email.\n- **Spam complaint rate**: how many reported it as spam. Keep this very low.\n- **Replies**: a strong sign of engagement for relationship emails.\n\n### Why open rates are less reliable now\nSince 2021, Apple's Mail Privacy Protection (MPP) has loaded email content automatically for many Apple Mail users, which can register an \"open\" even if the person never read the email. Some other privacy tools have similar effects. As a result, open rates can be inflated and are less useful for judging subject lines than they once were. Many email marketers now give more weight to **clicks, conversions and replies**, and use open rates only as a rough guide.\n\n### Diagnosing problems\n| Symptom | Likely cause | Copy-related fix |\n|---|---|---|\n| High bounce rate | Poor list quality | Clean the list, use double opt-in |\n| Low opens (reliable segments) | Weak subject/preview, unknown sender, spam folder | Better subjects, clear From name, check deliverability |\n| Good opens, low clicks | Weak body, unclear or buried CTA | Sharper opening, one CTA, better structure |\n| Good clicks, low conversions | Page doesn't match email, weak offer | Message match, landing page fixes |\n| High unsubscribes | Irrelevant content, too frequent | Segment, adjust frequency, revisit promise |\n| Spam complaints | No clear consent, misleading content | Consent, honesty, easy unsubscribe |\n\n### A/B testing emails\nMost email tools let you test two versions with part of your list, then send the winner to the rest. You can test:\n\n- **Subject lines** (judge by clicks or conversions where possible, given open-rate issues).\n- **From name** (\"Ada from Simple Books\" vs \"Simple Books\").\n- **Opening line or story.**\n- **CTA wording and placement.**\n- **Length**: short vs long.\n- **Format**: plain-text style vs designed.\n- **Send time and day.**\n\nRules: change one thing; use a large enough sample; decide the winning metric before sending; record results.\n\n### Benchmarks with caution\nIndustry benchmarks (average open and click rates) vary widely by sector, country, list size and provider, and are affected by privacy changes. Use them only as rough references. Your own past performance is the most useful benchmark: aim to beat your previous results.\n\n### Learning from replies and feedback\nNumbers aren't the only data. Read replies, note questions and complaints, and ask subscribers occasionally: \"What would you like more of?\" These insights often produce your best future emails.\n\n### Worked example\nA Christian bookshop's monthly newsletter had a 2% click rate. The team noticed the email listed ten new books with equal prominence. They tested a version featuring one \"Book of the Month\" with a short personal review from the shop's owner, followed by three smaller picks. The featured version produced a noticeably higher click rate and more sales of the featured book. They adopted the new format and kept testing review length. (Illustrative example.)\n\n### Common mistakes\n- **Judging everything by open rate.**\n- **Testing tiny samples.**\n- **Ignoring unsubscribes and complaints.**\n- **Comparing yourself to unrelated benchmarks.**\n- **Not reading replies.**\n\n### Try it\nUsing real data if you have it (or a realistic invented report), calculate delivery, open, click, click-to-open, conversion and unsubscribe rates for three emails. Diagnose the weakest email with the table above and write a test plan for improving it.\n\n### Key takeaways\n- Watch delivery, clicks, conversions, unsubscribes, complaints and replies.\n- Open rates are less reliable since Apple's Mail Privacy Protection; give more weight to clicks and conversions.\n- Diagnose problems at each stage and fix the right part of the email.\n- A/B test one thing at a time, and use your own history as the main benchmark."
+    },
+    {
+     "title": "Segmentation, personalisation and ethical email",
+     "scripture": "Romans 13:10",
+     "body": "\"Love worketh no ill to his neighbour\" (Romans 13:10). Email gives you a direct line into people's personal space. Used well, it serves them with relevant, timely, useful messages. Used badly, it floods them with irrelevant offers, misuses their data and wastes their time. This lesson covers how to make emails more relevant through segmentation and personalisation, and how to keep email marketing ethical and lawful.\n\n### Segmentation\n**Segmentation** means dividing your list into groups and sending each group more relevant emails. Common segments:\n\n- **By interest**: what they signed up for or clicked (children's books vs devotionals; Lagos vs Abuja events).\n- **By stage**: new subscribers, engaged readers, customers, repeat customers, inactive subscribers.\n- **By behaviour**: opened the last three emails, clicked a product, attended an event, abandoned a cart.\n- **By role or type**: parents vs students; shop owners vs service businesses; members vs visitors.\n- **By location**: relevant for delivery areas, events and time zones.\n\nEven simple segmentation (customers vs non-customers) usually improves relevance.\n\n### Personalisation\nPersonalisation goes beyond \"Hi {FirstName}\":\n\n- **Content**: show the products, courses or articles related to their interests.\n- **Timing**: send based on their actions or time zone.\n- **Offers**: different offers for new vs loyal customers.\n- **Language**: where you have consent and information, communicate in their preferred language.\n- **Name and details**: used naturally, not in every sentence.\n\nAlways have a **fallback**: if a first name is missing, \"Hi there\" rather than \"Hi ,\".\n\n### Preference centres\nLet subscribers choose what and how often they receive: \"Weekly tips\", \"Monthly newsletter\", \"Product launches\", \"Event reminders\". A preference centre reduces unsubscribes and makes segmentation easier.\n\n### The ethics of email\nEthical email marketing means:\n\n1. **Consent**: only email people who agreed.\n2. **Honesty**: truthful subject lines, offers and claims.\n3. **Transparency**: clear about who you are and why you're emailing.\n4. **Easy exit**: a clear unsubscribe in every marketing email, honoured promptly.\n5. **Data care**: collect only what you need, keep it secure, don't share or sell without consent.\n6. **Respect for frequency and attention.**\n7. **Care with sensitive topics**: health, finances, grief, faith. Don't exploit fears or vulnerabilities.\n\n### Data protection essentials (Nigeria)\nThis is not legal advice, but under the Nigeria Data Protection Act 2023:\n\n- You need a **lawful basis** for processing personal data (consent is common for marketing).\n- You must be **transparent** about what you collect and why (a clear privacy notice).\n- People have **rights**, such as to access their data, to correct it and to object or withdraw consent.\n- You must keep data **secure** and report certain breaches.\n- Organisations processing large amounts of data may have additional obligations (for example, registration with the Nigeria Data Protection Commission or appointing a data protection officer). Check current NDPC guidance.\n\nIf you email subscribers in other countries, their laws may apply too (such as GDPR for people in the EU or UK).\n\n### Sensitive messages\nBe especially careful with:\n\n- **Health and medical products**: no false claims; respect NAFDAC rules.\n- **Financial products**: clear terms, no guaranteed returns.\n- **Religious appeals**: no manipulation, no promises of blessing in exchange for giving. Invite generosity truthfully, explaining how gifts are used.\n- **Children**: don't target marketing at children; be careful with data about minors.\n- **Grief or crisis**: pause promotional emails during national tragedies or when your audience is suffering; adjust tone.\n\n### Worked example: segmentation in practice\nA ministry with 6,000 subscribers sent everyone the same weekly email about all programmes. Unsubscribes were rising. It added a preference centre: Bible studies, children's ministry, evangelism training, events and giving updates. Subscribers chose their interests. Parents received children's ministry updates; workers received training materials. Clicks rose and unsubscribes fell, and the ministry sent fewer, more relevant emails to each person. (Illustrative example.)\n\n### Common mistakes\n- **One email to everyone, always.**\n- **Broken personalisation** (\"Hi {FIRST_NAME}\").\n- **Over-personalisation** that feels creepy (\"We noticed you looked at this at 2:14am\").\n- **Ignoring data protection.**\n- **Exploiting fear or faith** to drive clicks or donations.\n\n### Try it\nDesign a segmentation plan for an organisation with at least five segments, and write a preference centre (options and short descriptions). Then take one email and write three personalised versions for three segments. Finally, write a short email privacy notice and check it against the ethics list.\n\n### Key takeaways\n- Segment by interest, stage, behaviour, role and location to make emails relevant.\n- Personalise content, timing and offers, with fallbacks for missing data.\n- Offer a preference centre.\n- Email ethically and lawfully: consent, honesty, transparency, easy exit and data care."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What should a promotional email lead with?",
+     "options": [
+      "The offer or benefit, clearly",
+      "The company history",
+      "A long legal disclaimer",
+      "A list of every product"
+     ],
+     "answer": 0,
+     "why": "Readers need to see quickly what's on offer."
+    },
+    {
+     "q": "What makes a newsletter work over time?",
+     "options": [
+      "A clear promise, consistent structure and a reliable schedule",
+      "Random timing",
+      "Only sales offers",
+      "A different format every time"
+     ],
+     "answer": 0,
+     "why": "Consistency builds the reading habit."
+    },
+    {
+     "q": "Why are open rates less reliable than they once were?",
+     "options": [
+      "Apple's Mail Privacy Protection can register opens that didn't happen",
+      "Emails can no longer be opened",
+      "Open rates are illegal to measure",
+      "Email tools stopped reporting them"
+     ],
+     "answer": 0,
+     "why": "Give more weight to clicks, conversions and replies."
+    },
+    {
+     "q": "An email has good opens but very few clicks. What should you fix first?",
+     "options": [
+      "The body copy and CTA",
+      "The From name",
+      "The list size",
+      "The domain authentication"
+     ],
+     "answer": 0,
+     "why": "People opened but weren't moved to act."
+    },
+    {
+     "q": "What is the most useful benchmark for your emails?",
+     "options": [
+      "Your own past performance",
+      "Any industry average you can find",
+      "A competitor's claims",
+      "A random number"
+     ],
+     "answer": 0,
+     "why": "Aim to beat your previous results."
+    },
+    {
+     "q": "What is segmentation?",
+     "options": [
+      "Dividing your list into groups to send more relevant emails",
+      "Splitting an email into paragraphs",
+      "Removing all subscribers",
+      "Sending emails at midnight"
+     ],
+     "answer": 0,
+     "why": "Segmentation increases relevance."
+    },
+    {
+     "q": "What is a sensible fallback for missing first names?",
+     "options": [
+      "\"Hi there\"",
+      "\"Hi ,\"",
+      "\"Hi {FIRST_NAME}\"",
+      "\"Hi customer number 4471\""
+     ],
+     "answer": 0,
+     "why": "Fallbacks prevent broken personalisation."
+    },
+    {
+     "q": "Which is an unethical religious fundraising email?",
+     "options": [
+      "One promising blessings in exchange for giving",
+      "One explaining clearly how gifts will be used",
+      "One sharing a testimony with consent",
+      "One thanking donors for their support"
+     ],
+     "answer": 0,
+     "why": "Invite generosity truthfully; never sell blessings."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Why should an organisation build an email list rather than rely only on social media?",
+   "options": [
+    "An email list is owned; social media reach can change or disappear",
+    "Social media is illegal for businesses",
+    "Email is always free to send",
+    "Email has no rules"
+   ],
+   "answer": 0,
+   "why": "Owned channels protect your relationship with your audience."
+  },
+  {
+   "q": "Which is the best practice for building a list?",
+   "options": [
+    "Offering a useful lead magnet with clear consent",
+    "Buying a list of addresses",
+    "Adding every phone contact",
+    "Copying emails from LinkedIn"
+   ],
+   "answer": 0,
+   "why": "Permission-based lists are lawful and perform better."
+  },
+  {
+   "q": "What does the Nigeria Data Protection Act 2023 require for email marketing?",
+   "options": [
+    "A lawful basis such as consent, and transparency about data use",
+    "Nothing",
+    "Only that emails are short",
+    "That all emails are sent at night"
+   ],
+   "answer": 0,
+   "why": "Data protection law governs marketing data."
+  },
+  {
+   "q": "What helps protect deliverability?",
+   "options": [
+    "Domain authentication, clean lists, easy unsubscribes and relevant content",
+    "Sending from a free Gmail account to thousands",
+    "Image-only emails",
+    "Hiding the unsubscribe link"
+   ],
+   "answer": 0,
+   "why": "Inbox providers reward wanted, authenticated mail."
+  },
+  {
+   "q": "What is preview text used for?",
+   "options": [
+    "Extending the subject line with a second line seen in the inbox",
+    "Storing the email's legal terms",
+    "Showing the sender's phone number",
+    "Listing all links"
+   ],
+   "answer": 0,
+   "why": "Write it deliberately."
+  },
+  {
+   "q": "Which subject line is strongest for a prayer programme?",
+   "options": [
+    "\"21 days of prayer start Monday\"",
+    "\"September Programme Announcement\"",
+    "\"IMPORTANT!!! READ NOW!!!\"",
+    "\"Re: our last conversation\" (when there wasn't one)"
+   ],
+   "answer": 0,
+   "why": "Clear, relevant and honest subject lines work best."
+  },
+  {
+   "q": "How many main ideas should a marketing email usually carry?",
+   "options": [
+    "One",
+    "Five",
+    "As many as possible",
+    "None"
+   ],
+   "answer": 0,
+   "why": "One email, one main idea."
+  },
+  {
+   "q": "Which CTA is best?",
+   "options": [
+    "\"See the December menu and prices\"",
+    "\"Click here\"",
+    "\"Submit\"",
+    "\"More\""
+   ],
+   "answer": 0,
+   "why": "Descriptive CTAs tell readers what they'll get."
+  },
+  {
+   "q": "What is the first job of a welcome sequence?",
+   "options": [
+    "Deliver what was promised and set expectations",
+    "Sell the highest-priced product",
+    "Ask for a review",
+    "Remove inactive subscribers"
+   ],
+   "answer": 0,
+   "why": "Start with value and clarity."
+  },
+  {
+   "q": "What makes launch emails effective?",
+   "options": [
+    "Each email has a different angle and the deadline is real",
+    "Every email repeats the same pitch",
+    "Deadlines are extended every week",
+    "No CTA is included"
+   ],
+   "answer": 0,
+   "why": "Variety and honesty move people to decide."
+  },
+  {
+   "q": "What should the first abandoned cart email do?",
+   "options": [
+    "Remind helpfully and reassure, within a few hours",
+    "Offer a huge discount immediately every time",
+    "Wait three months",
+    "Threaten to cancel the account"
+   ],
+   "answer": 0,
+   "why": "Timely, helpful reminders bring many buyers back."
+  },
+  {
+   "q": "Why run re-engagement sequences?",
+   "options": [
+    "To win back or remove inactive subscribers and protect deliverability",
+    "To increase spam complaints",
+    "To send more emails to everyone",
+    "To replace the welcome sequence"
+   ],
+   "answer": 0,
+   "why": "Engaged lists perform better."
+  },
+  {
+   "q": "An email gets good clicks but few purchases. What is the likely problem?",
+   "options": [
+    "The landing page or offer doesn't match or convince",
+    "The subject line",
+    "The From name",
+    "The list was too clean"
+   ],
+   "answer": 0,
+   "why": "Look beyond the email to the page."
+  },
+  {
+   "q": "What is a preference centre?",
+   "options": [
+    "A page where subscribers choose what and how often they receive emails",
+    "A department in a bank",
+    "A list of competitors",
+    "A design template"
+   ],
+   "answer": 0,
+   "why": "Preference centres reduce unsubscribes and improve relevance."
+  }
+ ],
+ "title": "Email Marketing Copywriting",
+ "category": "copywriting",
+ "level": "Intermediate",
+ "effort": "3–4 hours a week",
+ "summary": "Write marketing emails people open, read and act on: permission and deliverability, subject lines, body copy, calls to action, welcome, launch, cart and re-engagement sequences, newsletters, metrics and testing.",
+ "about": "Email is one of the few marketing channels a business, school or ministry truly owns. Social media platforms change their rules and reach overnight; an email list stays yours. Done well, email builds relationships, educates, sells and brings people back for years. Done badly, it ends up in spam or gets people to unsubscribe. This course teaches the full craft of email marketing copywriting: building a permission-based list, staying out of the spam folder, writing subject lines and preview text that earn opens, writing body copy and calls to action that earn clicks, and planning automated sequences (welcome, nurture, launch, abandoned cart, post-purchase and re-engagement). You will also learn promotional campaigns and newsletters, how to read email metrics now that open rates are less reliable, how to test, segment and personalise, and how to write emails that respect readers and the law. Examples come from Nigerian businesses, course creators, churches and NGOs as well as international practice, and the course also shows how email works alongside WhatsApp and SMS.",
+ "audience": "Copywriters, marketers, founders, course creators, online sellers, church and ministry communicators, NGO staff and anyone responsible for an email list.",
+ "prerequisites": "Fundamentals of Copywriting is recommended.",
+ "outcomes": [
+  "Write a five-email welcome sequence",
+  "Write a seven-email product or programme launch sequence",
+  "Write abandoned-cart, post-purchase and re-engagement emails",
+  "Produce 30 subject lines with preview text and choose the strongest by clear criteria",
+  "Build an email testing and measurement plan"
+ ],
+ "assignment": {
+  "title": "Capstone project: a complete email marketing programme",
+  "body": "Choose a real business, course, school, church, ministry or NGO. Create a complete email programme:\n\n1. **List-building plan**: a lead magnet, sign-up form copy, double opt-in email and privacy line, with how consent is recorded.\n2. **Welcome sequence**: five emails with subject lines, preview text, timing and full copy, including one segmentation question.\n3. **Nurture sequence**: seven emails (subjects, previews and 100-word summaries), with two written in full.\n4. **Launch sequence**: nine emails for a specific offer, event or appeal (subjects and previews for all; full copy for at least four, including doors-open and last-day emails).\n5. **Behaviour-triggered emails**: a three-email abandoned cart or abandoned enrolment sequence, a four-email post-purchase sequence and a three-email re-engagement sequence.\n6. **Newsletter**: one full issue using a consistent structure, and a three-month email calendar.\n7. **Subject line bank**: 30 subject lines with preview text, scored on the six criteria.\n8. **Measurement and testing plan**: metrics to track, how to diagnose problems and three A/B tests.\n9. **Segmentation and ethics**: at least five segments, a preference centre and a short privacy notice.\n\nSubmit everything as one document."
+ },
+ "reading": [
+  "Chad S. White, Email Marketing Rules",
+  "Val Geisler and others, articles on email onboarding and sequences",
+  "Ann Handley, Everybody Writes",
+  "Jeff Walker, Launch",
+  "Litmus, email marketing guides and the State of Email reports (litmus.com)",
+  "Nigeria Data Protection Commission, the Nigeria Data Protection Act 2023 and guidance (ndpc.gov.ng)"
+ ]
+}

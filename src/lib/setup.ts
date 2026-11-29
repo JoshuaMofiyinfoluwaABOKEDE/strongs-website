@@ -19,7 +19,7 @@ const globalForSetup = globalThis as unknown as { strongsReady?: Promise<void> }
 export function ensureReady(): Promise<void> {
   if (!hasDatabase) return Promise.reject(new Error("The courses database is not connected yet."));
   if (!globalForSetup.strongsReady) {
-    globalForSetup.strongsReady = setup().then(syncTheology).then(syncShortCourses).catch((e) => {
+    globalForSetup.strongsReady = setup().then(syncTheology).then(syncSubjects).then(syncShortCourses).catch((e) => {
       globalForSetup.strongsReady = undefined;
       throw e;
     });
@@ -144,6 +144,23 @@ async function syncTheology() {
   } finally {
     client.release();
   }
+}
+
+/**
+ * Adds any subject listed in src/content/courses.ts that the database does not have yet
+ * (for example the writing sub-subjects), and gives "Writing" its new name unless an admin
+ * has already renamed it. Subjects an admin has edited are otherwise left alone.
+ */
+async function syncSubjects() {
+  const checksum = createHash("sha1").update(JSON.stringify(courseCategories)).digest("hex");
+  const seen = (await q<{ value: string }>(`SELECT value FROM lms_meta WHERE key = 'subjects'`))[0]?.value;
+  if (seen === checksum) return;
+  for (const [i, c] of courseCategories.entries()) {
+    await q(`INSERT INTO lms_category (id, name, blurb, position) VALUES ($1, $2, $3, $4) ON CONFLICT (id) DO NOTHING`, [c.id, c.name, c.blurb, i]);
+  }
+  const writing = courseCategories.find((c) => c.id === "writing")!;
+  await q(`UPDATE lms_category SET name = $1 WHERE id = 'writing' AND name = 'Writing'`, [writing.name]);
+  await q(`INSERT INTO lms_meta (key, value) VALUES ('subjects', $1) ON CONFLICT (key) DO UPDATE SET value = EXCLUDED.value`, [checksum]);
 }
 
 /* ───────────── STRONGS short courses written as content files ───────────── */

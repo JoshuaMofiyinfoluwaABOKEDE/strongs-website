@@ -10,7 +10,7 @@ const dir = path.resolve("src/content/short");
 const only = process.argv.slice(2);
 const files = fs.readdirSync(dir).filter((f) => f.endsWith(".json") && (!only.length || only.includes(f.replace(".json", ""))));
 const original = new Set(fs.readFileSync("src/content/courses.ts", "utf8").match(/slug: "([^"]+)"/g).map((s) => s.slice(7, -1)));
-const categories = ["bible", "theology", "living", "history", "evangelism", "writing", "music", "media", "leadership", "health", "skills"];
+const categories = ["bible", "theology", "living", "history", "evangelism", "writing", "copywriting", "business-writing", "content-writing", "creative-writing", "academic-writing", "specialist-writing", "music", "media", "leadership", "health", "skills"];
 let problems = 0;
 const say = (f, m) => { problems++; console.log(`✗ ${f}: ${m}`); };
 const words = (s) => s.split(/\s+/).filter(Boolean).length;

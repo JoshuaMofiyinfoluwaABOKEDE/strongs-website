@@ -1,6 +1,6 @@
 @slug academic-and-research-writing
 @title Academic and Research Writing
-@category writing
+@category academic-writing
 @level Intermediate
 @effort 3–4 hours a week
 @summary Write strong essays, project reports and research papers: clear arguments, honest sources and correct academic style.

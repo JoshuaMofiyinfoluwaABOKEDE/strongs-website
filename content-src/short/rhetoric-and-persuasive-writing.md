@@ -1,6 +1,6 @@
 @slug rhetoric-and-persuasive-writing
 @title Rhetoric and Persuasive Writing
-@category writing
+@category copywriting
 @level Intermediate
 @effort 3 hours a week
 @summary Learn the classical art of persuasion and use it honestly to argue, defend the faith and move people to action.

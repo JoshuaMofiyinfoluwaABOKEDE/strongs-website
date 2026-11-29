@@ -1,6 +1,6 @@
 @slug scriptwriting-for-stage-and-screen
 @title Scriptwriting for Stage and Screen
-@category writing
+@category creative-writing
 @level Intermediate
 @effort 3 hours a week
 @summary Write scripts for stage plays, short films and web series that tell true stories and carry the gospel with craft.

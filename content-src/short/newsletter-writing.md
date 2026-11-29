@@ -1,6 +1,6 @@
 @slug newsletter-writing
 @title Newsletter Writing
-@category writing
+@category content-writing
 @level Beginner
 @effort 2 hours a week
 @summary Write ministry, church and organisation newsletters that people actually open, read and act on.

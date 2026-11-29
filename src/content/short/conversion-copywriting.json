@@ -1,0 +1,633 @@
+{
+ "slug": "conversion-copywriting",
+ "objectives": [
+  "Explain what conversion copywriting is and how it differs from other copywriting",
+  "Conduct customer research and message mining to find the words that convert",
+  "Match copy to visitor intent, awareness and traffic source",
+  "Write value propositions, headlines and microcopy that reduce friction and anxiety",
+  "Analyse funnels and improve sign-up, pricing, checkout and onboarding copy",
+  "Plan, run and report tests honestly, and avoid manipulative dark patterns"
+ ],
+ "modules": [
+  {
+   "title": "The conversion mindset",
+   "summary": "Goals, research and the moment of decision.",
+   "lessons": [
+    {
+     "title": "What conversion copywriting is",
+     "body": "A **conversion** is any action you want a visitor to take: buying, signing up, booking a call, downloading a guide, starting a trial, donating, enrolling. The **conversion rate** is the percentage of visitors who take that action. If 2,000 people visit a course enrolment page and 60 enrol, the conversion rate is 3%.\n\nConversion copywriting is writing focused on increasing that number, for the right people, without deception. It is practised by writers who think like researchers and test like scientists.\n\n### How it differs from other copywriting\n| | Traditional copywriting | Conversion copywriting |\n|---|---|---|\n| Starting point | The brief and the writer's creativity | Customer research and data |\n| Where the words come from | The writer's imagination | Largely from customers' own language |\n| Main question | \"What's a great way to say this?\" | \"What does the visitor need to know, feel and believe to act here?\" |\n| How success is judged | Approval, awards, general results | Measured conversions on a specific page or step |\n| After launch | Often finished | Tested and improved continually |\n\nConversion copywriters still need creativity. But it serves evidence rather than replacing it.\n\n### One page, one goal\nConversion pages work best when they have **one primary goal**. A sign-up page should get sign-ups; it shouldn't also try to sell three products, show the company history and invite people to follow on Instagram. Every extra option competes for attention. Before writing, always state the goal in one sentence:\n\n> \"This page exists to get first-time visitors from our Instagram ad to start a free 7-day trial.\"\n\n### The visitor's questions\nAt the moment of conversion, visitors silently ask:\n\n1. **Am I in the right place?** (Does this match what I clicked?)\n2. **What is this, exactly?**\n3. **What's in it for me?**\n4. **Why should I believe it?**\n5. **What do I have to do, and what will it cost me (money, time, data, risk)?**\n6. **Why now?**\n7. **What happens after I click?**\n\nConversion copy answers these questions in the order and depth the visitor needs. When copy fails, it's usually because one of these questions was left unanswered.\n\n### Clarity beats persuasion\nA large share of conversion problems are not about weak persuasion but about **confusion**. Visitors don't understand what the product is, who it's for or what happens next. Before trying to be more persuasive, make the page clearer. Many teams find that a plainer headline describing exactly what the product does outperforms a clever one.\n\n### The conversion copywriter's process\nA typical process looks like this:\n\n1. **Understand the goal and the metric**: what counts as a conversion?\n2. **Research**: customers, visitors, competitors and data.\n3. **Find the message**: the value proposition and key messages, in customers' language.\n4. **Write**: wireframe the page or flow with copy first.\n5. **Review**: check against research and the visitor's questions.\n6. **Launch and measure.**\n7. **Test and iterate.**\n\nJoanna Wiebe of Copyhackers, who helped popularise the term \"conversion copywriting\", stresses that the best conversion copy is often found in research, not written from scratch.\n\n### Worked example\nA Nigerian savings app's sign-up page headline read: \"Financial freedom starts here.\" Conversion rate from ad to sign-up: about 4%. Customer interviews revealed that users chose the app mainly because they could lock money away so they wouldn't spend it, and because withdrawals reached their bank account the same day. The new headline: \"Lock your savings away from yourself. Withdraw to your bank the same day when the time comes.\" The plainer, research-based message lifted sign-ups noticeably in a split test. (Illustrative example.)\n\n### Common mistakes\n- **Pages with many goals.**\n- **Clever but unclear headlines.**\n- **Writing without research.**\n- **Treating launch as the end.**\n\n### Try it\nChoose three web pages that ask for an action (a sign-up, an enrolment, a donation, a purchase). For each, write the page's single goal in one sentence. Then score how well it answers the seven visitor questions (0–2 each). Which question is most often left unanswered?\n\n### Key takeaways\n- Conversion copywriting aims to increase measured actions, for the right people, honestly.\n- It is research-led and tested.\n- One page, one goal.\n- Answer the visitor's seven questions, and make clarity the first priority."
+    },
+    {
+     "title": "Customer research and message mining",
+     "scripture": "Proverbs 18:13; James 1:19",
+     "body": "\"He that answereth a matter before he heareth it, it is folly and shame unto him\" (Proverbs 18:13). James adds: \"let every man be swift to hear, slow to speak\" (James 1:19). Conversion copywriting begins with hearing. The words that convert most strongly are often not the writer's best phrases but the customer's own: the exact way they describe their pain, their goal and their doubts. This lesson teaches you to find those words.\n\n### Message mining\n**Message mining** means collecting what customers and prospects say in their own words, then organising it to find patterns. Sources include:\n\n- **Reviews**: of your product, competitors' products and related products (Google reviews, app store reviews, Jumia reviews, Amazon reviews for international products).\n- **Social media comments**: under your posts, competitors' posts and relevant discussions.\n- **Forums and communities**: Nairaland threads, Facebook groups, Reddit, WhatsApp communities (with permission).\n- **Customer support**: emails, WhatsApp chats, call notes.\n- **Sales conversations**: questions people ask before buying.\n- **Surveys and interviews**: your own direct research.\n\n### What to look for\nAs you read, copy exact phrases into a spreadsheet and tag them:\n\n| Phrase (exact) | Source | Tag |\n|---|---|---|\n| \"I always end up spending the money I said I'd save\" | App review | Pain |\n| \"I want something that just takes it before I see it\" | Survey | Desire |\n| \"Is my money safe if the company closes?\" | WhatsApp support | Objection |\n| \"Withdrawal hit my GTB account the same afternoon\" | Review | Proof / delight |\n| \"I tried keeping cash with my mum but I still collected it\" | Interview | Failed alternative |\n\nCommon tags: **pain**, **desire / outcome**, **objection / anxiety**, **trigger** (what made them look for a solution now), **failed alternatives**, **delight** (what they love), and **words for the product** (what they call it).\n\n### Look for \"sticky\" phrases\nSome phrases jump out because they're vivid, specific and emotional: \"my salary disappears in two weeks\", \"I'm tired of begging for school fees\". These often become headlines, subheads or button copy almost unchanged.\n\n### Review mining tips\n- **Three-star reviews are gold.** Five-star reviews are often vague; one-star reviews are often angry. Three-star reviews tend to explain what people wanted and didn't get.\n- **Read competitors' reviews** to find unmet needs your product can meet.\n- **Count frequency**: if 30 out of 100 reviews mention speed of withdrawal, speed matters.\n\n### Surveys\nShort, focused surveys work best. Useful questions (adapted from established conversion research practice):\n\nFor **new customers** (shortly after buying):\n1. What was going on in your life that made you look for something like this?\n2. What nearly stopped you from signing up?\n3. What did you hope it would do for you?\n4. Which other options did you consider?\n\nFor **visitors who didn't convert** (on-site poll):\n- \"What's stopping you from signing up today?\"\n- \"Is there anything you're looking for that you can't find on this page?\"\n\nOpen questions give you language; multiple-choice questions give you numbers. Use both.\n\n### Interviews\nCustomer interviews (20–40 minutes) give the deepest insight. Talk to recent buyers who remember their decision. Ask about the timeline: the first thought, the search, the alternatives, the moment of decision, the first use. The \"jobs to be done\" interviewing approach (Bob Moesta and others) focuses on these moments of struggle and switching.\n\n### Respect and privacy\nCollect only what you need, ask permission before quoting people, anonymise personal details, and handle personal data in line with the Nigeria Data Protection Act 2023. Never publish customers' private messages without consent.\n\n### From research to messaging\nAfter mining, summarise:\n\n1. **The top three pains**, in customer words.\n2. **The top three desired outcomes.**\n3. **The top five objections.**\n4. **The main triggers.**\n5. **The words customers use** for the problem and product.\n\nThis summary becomes the foundation of every page you write.\n\n### Worked example\nAn online tutorial platform mined 120 reviews and 40 survey answers. The most common pain phrase was not \"poor grades\" (which the website emphasised) but \"I don't know where to start revising.\" The most common objection: \"Will it work offline? Data is expensive.\" The new page headline became \"Know exactly what to revise for WAEC, topic by topic,\" with a prominent line: \"Download lessons once, study offline.\" (Illustrative example.)\n\n### Common mistakes\n- **Paraphrasing customers** into marketing language, losing the power of their words.\n- **Only reading five-star reviews.**\n- **Asking leading survey questions** (\"How much did you love our product?\").\n- **Collecting data without permission.**\n\n### Try it\nCollect at least 50 customer comments about a product or its competitors from reviews, social media and support messages. Paste them into a message-mining sheet with tags. Then write the five-part research summary, and highlight five \"sticky\" phrases you could use in copy.\n\n### Key takeaways\n- Hear before you write: message mining finds the words that convert.\n- Mine reviews (especially three-star ones), comments, support chats, surveys and interviews.\n- Tag pains, desires, objections, triggers, failed alternatives and delight.\n- Summarise research into a messaging foundation, and respect privacy."
+    },
+    {
+     "title": "Intent, awareness and message match",
+     "body": "The same product needs different copy depending on **who** arrives on the page, **why** and **from where**. A visitor who searched \"best savings app Nigeria\" is in a different state of mind from one who saw an Instagram ad while scrolling memes, and both differ from an existing customer who clicked a link in an email. Conversion copy must meet each visitor where they are.\n\n### Traffic sources and intent\n| Source | Typical intent | What the page must do |\n|---|---|---|\n| Search (high-intent keywords) | Actively looking for a solution | Confirm quickly, differentiate, make action easy |\n| Social ads | Interrupted, curious, low intent | Hook, explain, build desire and trust |\n| Email to subscribers | Familiar with you, warm | Focus on the specific offer, less explanation |\n| Referral from a friend | Trusts the friend | Confirm what the friend promised, reassure |\n| Direct / brand search | Already knows you | Get out of the way; let them act |\n| Retargeting ads | Visited before, didn't act | Address the likely objection, remind, add urgency if real |\n\n### Awareness stages\nEugene Schwartz described five stages of awareness (covered in Fundamentals of Copywriting): unaware, problem-aware, solution-aware, product-aware and most aware. In conversion work, they guide **how much the page must explain before asking**:\n\n- **Most aware**: short page, offer and CTA near the top.\n- **Product-aware**: focus on differentiation and proof.\n- **Solution-aware**: explain why your solution is better than alternatives.\n- **Problem-aware**: start with the problem, then introduce the solution.\n- **Unaware**: start with a story or insight that reveals the problem.\n\nA long page is not \"better\" than a short one. It is right for less-aware visitors and wrong for highly aware ones.\n\n### Message match\n**Message match** means the page repeats the promise that brought the visitor there. If the ad says \"Get ₦1,000 off your first ride\", the landing page should say the same thing, prominently, in similar words and visuals. Poor message match makes visitors feel lost (\"Am I in the right place?\") and they leave.\n\nCheck message match for:\n\n- **Words**: the headline echoes the ad or link.\n- **Offer**: the same discount, bonus or price.\n- **Visuals**: the same image, colours or person.\n- **Audience**: the same group (an ad for nurses should lead to a page for nurses).\n\n### Segmenting pages\nWhere traffic is varied, create separate pages or variations for different segments:\n\n- Separate landing pages for different ad audiences (\"for teachers\", \"for parents\").\n- Different headlines for different search keyword groups.\n- Personalised content for returning visitors or logged-in users.\n\n### The moment of conversion\nBeyond intent, think about the visitor's **context**:\n\n- **Device**: most Nigerian web traffic is on mobile phones. Copy must be short, scannable and thumb-friendly.\n- **Data and connection**: visitors may be on expensive or slow data; heavy pages and videos may not load. Say \"Download size: 2MB\" or offer lighter options.\n- **Payment habits**: many prefer bank transfer, USSD or pay on delivery; card-only checkouts lose buyers.\n- **Trust**: show registration, address, phone and real people near the action.\n- **Time**: visitors at work at 11am behave differently from those relaxing at 9pm.\n\n### Worked example: message match fix\nAd (Instagram): \"Learn Excel in 14 days, ₦9,900. Certificate included.\"\nLanding page (before): \"Welcome to SkillUp Academy, Africa's leading online learning platform. Explore 200+ courses.\" (No mention of Excel, 14 days, ₦9,900 or certificate.)\nLanding page (after): \"Learn Excel in 14 days. ₦9,900, certificate included.\" Followed by what's covered, who it's for, a preview lesson and an \"Enrol for ₦9,900\" button.\n\n### Common mistakes\n- **Sending all traffic to the home page.**\n- **Poor message match** between ad and page.\n- **One length for all visitors.**\n- **Ignoring mobile, data and payment realities.**\n\n### Try it\nFind three ads (social or search) and follow each to its landing page. Score message match for words, offer, visuals and audience (0–2 each). For the weakest, rewrite the first screen of the landing page to match the ad.\n\n### Key takeaways\n- Intent and traffic source shape what a page must say.\n- Awareness level decides how much the page must explain before asking.\n- Message match tells visitors they're in the right place.\n- Consider device, data, payment habits and trust at the moment of conversion."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A page had 2,000 visitors and 60 conversions. What is its conversion rate?",
+     "options": [
+      "3%",
+      "6%",
+      "30%",
+      "60%"
+     ],
+     "answer": 0,
+     "why": "60 ÷ 2,000 = 0.03, or 3%."
+    },
+    {
+     "q": "What is the main difference between conversion copywriting and traditional copywriting?",
+     "options": [
+      "Conversion copy starts from research and is measured and tested",
+      "Conversion copy is always longer",
+      "Conversion copy never uses emotion",
+      "Conversion copy is only for print"
+     ],
+     "answer": 0,
+     "why": "Conversion copywriting is research-led and measured."
+    },
+    {
+     "q": "Why should a conversion page have one goal?",
+     "options": [
+      "Extra options compete for attention and reduce the main action",
+      "Search engines require it",
+      "It makes the page shorter",
+      "Designers prefer it"
+     ],
+     "answer": 0,
+     "why": "Focus increases the chance of the main action."
+    },
+    {
+     "q": "Why are three-star reviews especially useful for message mining?",
+     "options": [
+      "They often explain what people wanted and didn't get",
+      "They are always the longest",
+      "They are the most positive",
+      "They are the easiest to find"
+     ],
+     "answer": 0,
+     "why": "Balanced reviews reveal needs and gaps."
+    },
+    {
+     "q": "What is the best way to use a vivid customer phrase like \"my salary disappears in two weeks\"?",
+     "options": [
+      "Use it closely, as a headline or subhead, because it is the customer's own language",
+      "Rewrite it into formal marketing language",
+      "Ignore it",
+      "Use it only in the footer"
+     ],
+     "answer": 0,
+     "why": "Customers' words often convert better than writers' paraphrases."
+    },
+    {
+     "q": "Which visitor usually needs the shortest page?",
+     "options": [
+      "A most-aware visitor who already wants the product",
+      "An unaware visitor",
+      "A problem-aware visitor",
+      "A visitor from a cold social ad"
+     ],
+     "answer": 0,
+     "why": "Highly aware visitors need the offer and a clear CTA."
+    },
+    {
+     "q": "What is message match?",
+     "options": [
+      "The landing page repeating the promise that brought the visitor there",
+      "Matching the font to the logo",
+      "Using the same page for all ads",
+      "Answering every message on WhatsApp"
+     ],
+     "answer": 0,
+     "why": "Message match tells visitors they're in the right place."
+    },
+    {
+     "q": "Which context factor is especially important for Nigerian web visitors?",
+     "options": [
+      "Most traffic is on mobile, often with costly data",
+      "Most visitors use desktop computers only",
+      "Payment is always by card",
+      "Visitors never compare options"
+     ],
+     "answer": 0,
+     "why": "Copy and pages must suit mobile, data and local payment habits."
+    }
+   ]
+  },
+  {
+   "title": "Writing for conversion",
+   "summary": "Value propositions, microcopy and ethical persuasion.",
+   "lessons": [
+    {
+     "title": "Value propositions and conversion headlines",
+     "body": "The **value proposition** is the core reason a visitor should choose you: what you offer, for whom, and why it's better than the alternatives. On a conversion page it usually appears in the headline and sub-headline, the first things visitors read. If the value proposition is unclear or weak, nothing else on the page can fully rescue it.\n\n### What a strong value proposition does\nPeep Laja of CXL, a well-known conversion optimisation educator, describes a strong value proposition as explaining:\n\n1. **Relevance**: how the product solves the visitor's problem or improves their situation.\n2. **Quantified value**: specific benefits.\n3. **Differentiation**: why choose this over the competition.\n\nAnd it must be **instantly clear**: visitors should understand it in about five seconds.\n\n### The headline formula\nA simple structure for conversion headlines:\n\n- **Headline**: what you get or achieve (the outcome).\n- **Sub-headline**: how, for whom, or the key difference (one or two sentences).\n- **Supporting bullets** (optional): three key benefits or features.\n- **Visual**: the product, the outcome or the person.\n\n**Example: a payroll app for small businesses:**\n> **Headline:** \"Pay your staff on time, every month, in 10 minutes.\"\n> **Sub-headline:** \"Upload your staff list once. On payday, we calculate salaries, deductions and pension, and pay everyone's bank account in one go.\"\n> **Bullets:** Works with all Nigerian banks · PAYE and pension handled · Payslips sent by WhatsApp\n\n### Clarity versus cleverness\nCompare:\n\n- Clever: \"Payday, reimagined.\"\n- Clear: \"Pay your staff on time, every month, in 10 minutes.\"\n\nClever headlines can work for well-known brands with highly aware visitors. For most conversion pages, especially for new or complex products, clear wins.\n\n### Writing value propositions from research\nUse the message-mining summary:\n\n1. Take the top pain and the top desired outcome.\n2. Write the outcome in the customer's words.\n3. Add the main differentiator from the competitor analysis.\n4. Add proof if it fits (\"Used by 3,000 Nigerian businesses\").\n\n### Generating and judging options\nWrite at least 10–20 value proposition options. Judge each:\n\n| Test | Question |\n|---|---|\n| Clarity | Would a stranger understand it in five seconds? |\n| Relevance | Does it speak to the top pain or desire from research? |\n| Specificity | Is there a concrete outcome, number or detail? |\n| Differentiation | Could a competitor use the same words? |\n| Credibility | Is it believable, and can we prove it? |\n| Customer language | Does it sound like customers talk? |\n\n### The five-second test\nShow the top of the page to someone unfamiliar with it for five seconds, then hide it. Ask: \"What does this company offer? Who is it for? What would you do next?\" If they can't answer, the value proposition isn't clear. You can do this informally with friends or with online testing tools.\n\n### Specific headline patterns that often convert\n- **Outcome + timeframe**: \"Speak confidently in meetings in 30 days.\"\n- **Outcome without pain**: \"Get paid by clients without chasing them.\"\n- **For [audience]**: \"Accounting for Nigerian freelancers.\"\n- **The customer's quoted pain**: \"'My salary disappears in two weeks.' Not any more.\"\n- **Question that matches intent**: \"Looking for a reliable solar installer in Ibadan?\"\n- **Specific proof**: \"Join 12,400 nurses preparing for NCLEX with us.\"\n\n### Worked example\nA Christian online bookshop's page: \"Welcome to Living Word Books: your number one Christian bookstore.\"\n\nResearch showed: customers struggled to find good children's Bible books in Nigeria, worried about delivery, and wanted books checked for sound teaching.\n\nNew value proposition:\n> **\"Sound Christian books for your family, delivered anywhere in Nigeria.\"**\n> \"Every book is read and approved by our pastoral team before we stock it. Order by 2pm for dispatch the same day; delivery in 1–4 days.\"\n\n### Common mistakes\n- **Vague promises**: \"Solutions for your needs.\"\n- **Writing about the company** instead of the visitor's outcome.\n- **Clever over clear.**\n- **Unprovable superlatives**: \"Number one\", \"best\".\n\n### Try it\nFor one product, write 15 value proposition options (headline + sub-headline). Score each on the six tests. Run a five-second test on your top three with at least three people. Record what they understood and choose a winner.\n\n### Key takeaways\n- The value proposition is the core reason to choose you; it lives in the headline and sub-headline.\n- It must be relevant, specific, differentiated and clear in five seconds.\n- Build it from research, in customer language.\n- Generate many options and test for clarity."
+    },
+    {
+     "title": "Microcopy that removes friction",
+     "body": "**Microcopy** is the small text that guides people through an action: button labels, form field labels, placeholder text, error messages, hints, tooltips, confirmation messages and the reassurance lines near buttons. It's small, but it sits exactly at the moment of conversion, so a few words can make a large difference.\n\n### Friction and anxiety\nTwo forces stop people at the point of action:\n\n- **Friction**: effort or confusion. Long forms, unclear fields, too many steps, unknown requirements.\n- **Anxiety**: fear. \"Will I be charged?\" \"Will they spam me?\" \"Is my data safe?\" \"What happens if I make a mistake?\"\n\nMicrocopy reduces both.\n\n### Buttons\nButton copy (the CTA) should say what the user gets or does next:\n\n- Weak: \"Submit\", \"Continue\", \"Click here\".\n- Better: \"Create my account\", \"Get my free guide\", \"Start my 7-day trial\", \"Pay ₦9,900 securely\".\n\nMany conversion copywriters use the \"I want to…\" test: the button should complete the sentence \"I want to ___.\" (\"I want to start my free trial.\")\n\n### Reassurance near the button\nAdd a short line beside or under the button that answers the most common anxiety:\n\n- \"No card required.\"\n- \"Cancel anytime in two taps.\"\n- \"We'll never share your number.\"\n- \"You'll get a WhatsApp confirmation in 2 minutes.\"\n- \"Secure payment by card, transfer or USSD.\"\n\n### Forms\nEvery field is a small cost to the user. To improve forms:\n\n- **Ask only what you need now.** Do you need date of birth at sign-up? Address before they've bought anything?\n- **Explain unusual requests**: \"Phone number (for delivery updates only).\"\n- **Label fields clearly** above the field; don't rely on placeholder text that disappears.\n- **Show format examples**: \"e.g. 0803 123 4567\".\n- **Group and order logically.**\n- **Mark optional fields** rather than every required one, if most are required.\n- **Show progress** in multi-step forms: \"Step 2 of 3\".\n\n### Error messages\nError messages are moments of frustration. Good ones:\n\n1. Say what went wrong, plainly.\n2. Say how to fix it.\n3. Don't blame the user.\n4. Appear next to the problem field.\n\n- Bad: \"Invalid input.\"\n- Good: \"That phone number has 10 digits. Nigerian mobile numbers have 11, starting with 0 (e.g. 0803…).\"\n\n- Bad: \"Transaction declined.\"\n- Good: \"Your bank didn't approve this payment. You haven't been charged. Try another card, or pay by transfer instead.\"\n\n### Empty states and confirmations\n- **Empty states** (an empty cart, no courses yet): guide the next action. \"You haven't enrolled in a course yet. Browse free courses →\"\n- **Confirmations**: confirm clearly and set expectations. \"You're in! Check your email for your login link. It usually arrives within 2 minutes; check spam if you can't see it.\"\n\n### Trust signals near the action\nPlace trust signals where anxiety peaks:\n\n- Payment logos and security notes at checkout.\n- A short testimonial near the sign-up button.\n- Registration numbers or regulatory approvals for financial products (state them accurately).\n- Contact options: \"Questions? Chat with us on WhatsApp.\"\n\n### Worked example: sign-up form rewrite\n**Before:**\n> Name* / Email* / Phone* / Date of Birth* / Address* / How did you hear about us?* / [Submit]\n\n**After:**\n> **Start learning in 1 minute**\n> Full name\n> Email (we'll send your login here)\n> Phone, optional (for class reminders on WhatsApp)\n> [Create my free account]\n> *Free forever plan. No card needed. We never share your details.*\n\n### Common mistakes\n- **Generic buttons.**\n- **Too many fields.**\n- **Unhelpful, blaming error messages.**\n- **No reassurance** where anxiety peaks.\n\n### Try it\nPick a sign-up or checkout flow on any website. Screenshot each step. Rewrite every piece of microcopy: buttons, labels, hints, errors (create two likely errors), reassurance lines and the confirmation message. Explain which friction or anxiety each change addresses.\n\n### Key takeaways\n- Microcopy sits at the moment of conversion and can make a big difference.\n- Reduce friction (effort, confusion) and anxiety (fear).\n- Buttons say what the user gets; reassurance lines answer fears.\n- Ask only what you need, and write helpful, blame-free errors."
+    },
+    {
+     "title": "Persuasion principles and cognitive load",
+     "scripture": "2 Corinthians 4:2",
+     "body": "Psychologists have studied why people say yes for decades. Conversion copywriters use these findings to make pages clearer and more convincing. But the same principles can be used to manipulate. Paul set the standard: \"not walking in craftiness, nor handling the word of God deceitfully; but by manifestation of the truth commending ourselves to every man's conscience\" (2 Corinthians 4:2). This lesson covers the main principles and how to use them truthfully.\n\n### Cialdini's principles of influence\nRobert Cialdini's book *Influence* describes principles that consistently affect decisions. Applied honestly:\n\n1. **Reciprocity**: people want to return favours. Give genuine value first: a free guide, a free lesson, a useful tool.\n2. **Commitment and consistency**: people like to act consistently with earlier small commitments. A short quiz or a free account can lead naturally to a paid plan. Don't trap people.\n3. **Social proof**: people follow others like them. Real numbers, reviews and testimonials from similar people.\n4. **Authority**: people trust credible experts. Show genuine credentials, registrations and endorsements.\n5. **Liking**: people say yes to those they like and relate to. Real faces, friendly voice, shared values.\n6. **Scarcity**: people value what is limited. Only real limits.\n7. **Unity** (added in later editions): people say yes to those they see as \"one of us\". Shared identity, community, mission.\n\n### Cognitive load\n**Cognitive load** is the mental effort a page demands. High load causes people to delay or leave. Reduce it by:\n\n- **One idea per section.**\n- **Short sentences and plain words.**\n- **Visual hierarchy**: clear headings, bullets, white space.\n- **Fewer choices**: research on choice overload (such as Sheena Iyengar's well-known jam study) suggests that too many options can reduce decisions. Offer two or three plans, not seven.\n- **Defaults**: pre-select the most popular plan or option (honestly labelled).\n- **Chunking**: break long forms into steps.\n\n### Specificity and concreteness\nConcrete, specific copy is easier to process and more believable. \"Delivery in 1–3 days within Lagos\" is easier to trust than \"fast delivery\".\n\n### Loss aversion and framing\nPeople often feel losses more than equivalent gains. Framing can help visitors understand what they stand to lose by not acting: \"Without a plan, most students revise topics that rarely appear.\" Keep it truthful and avoid fearmongering.\n\n### The anchoring effect\nThe first number people see influences how they judge later numbers. On pricing pages, showing a higher plan first or comparing to a real alternative's cost can frame the price fairly. Fake \"original\" prices are deceptive.\n\n### Ethical lines\nAsk of every technique: **Am I helping the visitor make a good decision, or tricking them into a decision they wouldn't make if they understood?** Examples of crossing the line:\n\n- Fake social proof (\"2,341 people are viewing this now\" when they aren't).\n- False scarcity.\n- Pre-ticked boxes for add-ons or marketing consent.\n- \"Confirmshaming\": decline buttons like \"No thanks, I don't want to be successful\".\n- Hiding the cancel option.\n\nThese are often called **dark patterns**, and regulators worldwide, including consumer protection authorities, increasingly act against them.\n\n### Worked example: applying principles honestly\nA ministry's online Bible school enrolment page:\n\n- **Reciprocity**: a free first lesson with no sign-up.\n- **Social proof**: \"1,240 students from 14 states have completed a course this year.\" (True figure.)\n- **Authority**: brief bios of the teachers, their training and years of ministry.\n- **Unity**: \"Join believers across Nigeria who want to know the Word deeply.\"\n- **Low cognitive load**: three course levels, clearly described; the most popular highlighted.\n- **Honest scarcity**: \"Live Q&A groups are limited to 30 students so everyone can ask questions. Next group starts 6 January.\"\n\n### Common mistakes\n- **Using principles as tricks** rather than ways to communicate real value.\n- **Too much at once**: every principle crammed into one page.\n- **Ignoring cognitive load**: dense, cluttered pages.\n- **Dark patterns.**\n\n### Try it\nAudit a conversion page against Cialdini's seven principles. For each, note whether it's used, used well, missing or abused. Then identify three ways to reduce cognitive load. Rewrite the page's first two screens accordingly.\n\n### Key takeaways\n- Cialdini's principles describe real influences on decisions; use them to communicate real value.\n- Reduce cognitive load with clarity, fewer choices, defaults and steps.\n- Specific, concrete copy is easier to believe.\n- Avoid dark patterns; help visitors make good decisions."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "According to CXL's description, what three things should a value proposition explain?",
+     "options": [
+      "Relevance, quantified value and differentiation",
+      "Price, colour and font",
+      "History, team and awards",
+      "Location, hours and phone number"
+     ],
+     "answer": 0,
+     "why": "A strong value proposition is relevant, specific and differentiated."
+    },
+    {
+     "q": "What does a five-second test check?",
+     "options": [
+      "Whether visitors quickly understand what's offered, for whom and what to do next",
+      "How fast the page loads",
+      "How many words are on the page",
+      "Whether the logo is visible"
+     ],
+     "answer": 0,
+     "why": "If people can't answer after five seconds, the message isn't clear."
+    },
+    {
+     "q": "Which button label is strongest?",
+     "options": [
+      "\"Start my 7-day trial\"",
+      "\"Submit\"",
+      "\"Continue\"",
+      "\"Click here\""
+     ],
+     "answer": 0,
+     "why": "Buttons should say what the user gets."
+    },
+    {
+     "q": "What is the purpose of a reassurance line near a button?",
+     "options": [
+      "To answer the most common anxiety at the moment of action",
+      "To repeat the headline",
+      "To add a legal disclaimer only",
+      "To advertise another product"
+     ],
+     "answer": 0,
+     "why": "Reassurance reduces anxiety where it peaks."
+    },
+    {
+     "q": "Which is the best error message?",
+     "options": [
+      "\"That phone number has 10 digits. Nigerian mobile numbers have 11, starting with 0.\"",
+      "\"Invalid input.\"",
+      "\"Error 400.\"",
+      "\"You entered it wrong.\""
+     ],
+     "answer": 0,
+     "why": "Good errors explain the problem and the fix without blame."
+    },
+    {
+     "q": "What does cognitive load refer to?",
+     "options": [
+      "The mental effort a page demands",
+      "The page's file size",
+      "The number of images",
+      "The server's processing power"
+     ],
+     "answer": 0,
+     "why": "High cognitive load makes people delay or leave."
+    },
+    {
+     "q": "Which is an honest use of social proof?",
+     "options": [
+      "Real numbers and reviews from similar customers",
+      "\"2,341 people are viewing this now\" when they aren't",
+      "Fake testimonials",
+      "Stock photos with invented names"
+     ],
+     "answer": 0,
+     "why": "Social proof must be true."
+    },
+    {
+     "q": "Which is a dark pattern?",
+     "options": [
+      "A decline button that says \"No thanks, I don't want to be successful\"",
+      "A clear \"Cancel anytime\" note",
+      "A free first lesson",
+      "A highlighted most-popular plan, honestly labelled"
+     ],
+     "answer": 0,
+     "why": "Confirmshaming manipulates through guilt."
+    }
+   ]
+  },
+  {
+   "title": "Optimising the funnel",
+   "summary": "Finding leaks and fixing sign-up, pricing, checkout and onboarding.",
+   "lessons": [
+    {
+     "title": "Mapping the funnel and finding the leaks",
+     "body": "A **funnel** is the series of steps visitors take towards a conversion: see an ad, land on a page, click \"Sign up\", fill a form, verify their email, make a first purchase. At every step, some people drop out. Conversion copywriters find the step where most people are lost (the biggest leak) and fix the copy there first. Rewriting a page that already performs well while ignoring a broken step wastes effort.\n\n### Drawing the funnel\nStart by listing every step, with the number of people at each:\n\n| Step | People | Continue to next step |\n|---|---|---|\n| Saw the Instagram ad | 50,000 | 1.6% clicked |\n| Landed on the course page | 800 | 25% clicked \"Enrol\" |\n| Started the enrolment form | 200 | 60% completed |\n| Reached payment | 120 | 40% paid |\n| Paid | 48 | — |\n\nThe biggest relative drop here is at payment: 120 reached it but only 48 paid. That's where to look first. Perhaps the payment page only accepts cards, doesn't explain what happens next, or feels untrustworthy.\n\n### Quantitative data: what is happening\nCommon tools and measures:\n\n- **Web analytics** (for example Google Analytics): visitors, sources, pages, conversion events, drop-offs.\n- **Funnel reports**: step-by-step completion.\n- **Device and source breakdown**: does mobile convert much worse than desktop? Does Facebook traffic behave differently from search?\n- **Form analytics**: which fields people abandon.\n- **Payment gateway reports**: failed payments, reasons.\n\n### Qualitative data: why it's happening\nNumbers tell you where people leave; they rarely tell you why. For that, use:\n\n- **Heatmaps and scroll maps**: where people click and how far they scroll (tools such as Microsoft Clarity offer these free).\n- **Session recordings**: anonymised recordings of real visits. Watch for hesitation, rage-clicks and confusion.\n- **On-page polls**: \"What's stopping you from enrolling today?\"\n- **Customer support logs**: what people ask or complain about.\n- **User tests**: watch someone try to complete the task while thinking aloud (see Module 4).\n\n### Common leaks and copy fixes\n| Leak | Likely copy cause | Copy fix |\n|---|---|---|\n| Ad → page (high bounce) | Poor message match | Repeat the ad's promise in the headline |\n| Page → CTA click | Unclear value, weak proof, unanswered objections | Clearer value proposition, proof near CTA, FAQ |\n| Form start → completion | Too many fields, unclear requests | Remove fields, explain why, show progress |\n| Form → payment | Surprise costs, unclear total | Show full price early, explain fees |\n| Payment → paid | Anxiety, limited payment options, failures | Reassurance, more methods, clear error recovery |\n| Sign-up → first use | Unclear next step | Onboarding copy, welcome emails |\n\n### Prioritising what to fix\nNot every leak is worth the same effort. A simple prioritisation method many teams use is **PIE**: score each idea from 1 to 10 for **Potential** (how much improvement is possible), **Importance** (how much traffic or value passes through this step) and **Ease** (how easy it is to change). Fix the highest scores first.\n\n### Worked example\nA Lagos online fashion store found that 70% of mobile visitors who added items to the cart never reached checkout. Session recordings showed many visitors scrolling up and down the cart page, then leaving. An on-page poll asked \"Anything stopping you from checking out?\" The most common answer: \"I don't know the delivery fee.\" Delivery cost was only revealed on the final payment step. The fix: show an estimated delivery fee by location on the cart page, plus \"Pay on delivery available in Lagos.\" Cart-to-checkout progression improved. (Illustrative example.)\n\n### Common mistakes\n- **Rewriting the home page first** without checking where the real leak is.\n- **Using only numbers** and never finding out why.\n- **Fixing everything at once**, so you don't know what helped.\n- **Ignoring mobile**, where most traffic is.\n\n### Try it\nDraw the funnel for a website you have access to (or a realistic invented one). Record numbers at each step and calculate drop-off. Identify the biggest leak, list three possible copy causes, and score three fixes with PIE.\n\n### Key takeaways\n- Funnels lose people at every step; find the biggest leak first.\n- Quantitative data shows where; qualitative research shows why.\n- Many leaks have copy causes: message match, clarity, forms, surprise costs, anxiety.\n- Prioritise fixes by potential, importance and ease."
+    },
+    {
+     "title": "Sign-up, pricing and checkout copy",
+     "scripture": "Luke 14:28",
+     "body": "Three pages carry an outsized share of conversions: the **sign-up** page, the **pricing** page and the **checkout**. They are where visitors commit time, data and money. Jesus told those who would follow Him to count the cost first (Luke 14:28). Good copy on these pages helps people count the cost clearly and confidently.\n\n### Sign-up pages\nVisitors arriving at sign-up have decided to try, but they still hesitate. Sign-up copy should:\n\n1. **Restate the value** briefly: \"Create your free account and start your first lesson today.\"\n2. **Remove fears**: \"Free forever plan. No card needed.\"\n3. **Keep the form short.**\n4. **Offer easy options**: \"Continue with Google\" if appropriate.\n5. **Show what happens next**: \"You'll be in your first lesson in under a minute.\"\n\n### Pricing pages\nPricing pages are among the most visited and most anxiety-producing pages on many sites. Strong pricing copy:\n\n- **Names plans by who they're for**: \"Starter: for individuals\", \"Team: for small businesses up to 10 staff\", rather than \"Bronze, Silver, Gold\" with no explanation.\n- **Leads each plan with its main benefit**, then features.\n- **Highlights the plan most people choose** (\"Most popular\"), if true.\n- **Shows the full price clearly**, including VAT and billing period. \"₦4,500 per month, billed monthly. Or ₦45,000 a year (save ₦9,000).\"\n- **Explains the differences** in plain language, not jargon.\n- **Answers pricing questions in an FAQ**: \"Can I change plans?\" \"What payment methods do you accept?\" \"Can I cancel?\" \"Is there a refund?\"\n- **Includes reassurance**: free trial, guarantee, cancel anytime.\n- **Gives a path for uncertain visitors**: \"Not sure which plan? Chat with us.\"\n\n### Checkout\nCheckout is where the money moves and anxiety peaks. Copy should:\n\n- **Summarise the order clearly**: items, quantities, price, delivery fee, total.\n- **Avoid surprise costs**: show delivery and fees as early as possible in the journey.\n- **List payment methods** relevant to the audience: card, bank transfer, USSD, pay on delivery, wallets.\n- **Reassure on security**: \"Payments processed securely by [gateway]. We never see or store your card details.\" (Only say what's true of your setup.)\n- **Explain delivery**: \"Delivered in Lagos in 1–2 working days; elsewhere in 2–5.\"\n- **State the returns policy** briefly with a link.\n- **Make the final button specific**: \"Pay ₦18,500\" rather than \"Proceed\".\n- **Handle failures kindly**: \"Your payment didn't go through, and you haven't been charged. Try again, or choose bank transfer.\"\n\n### After payment\nThe confirmation page is copy too. It should confirm the purchase, show the order number, explain what happens next and when, and give support contacts. This reduces \"Did my payment go through?\" messages and refund requests.\n\n### Worked example: pricing page plan card\n**Before:**\n> **Gold** · ₦12,000 · 10 users · 50GB · API access · Priority support · [Buy]\n\n**After:**\n> **Growing Business** · *Most popular*\n> For shops and offices with up to 10 staff\n> **₦12,000/month** (or ₦120,000/year, 2 months free)\n> - Everyone on your team can record sales from their own phone\n> - 50GB storage for receipts and invoices\n> - WhatsApp support, answered within 1 working hour\n> [Start 14-day free trial] · No card needed\n\n### Common mistakes\n- **Unexplained plan names and jargon** on pricing pages.\n- **Hidden fees** revealed at the last step.\n- **Card-only checkouts** for audiences who prefer transfers or USSD.\n- **Generic final buttons.**\n- **Weak confirmation pages.**\n\n### Try it\nRewrite a pricing page (real or invented) with three plans: name each by audience, lead with benefits, show full prices and billing terms, highlight the most popular honestly, and write a six-question pricing FAQ. Then write the checkout summary, payment section, final button, a failed-payment message and the confirmation page.\n\n### Key takeaways\n- Sign-up, pricing and checkout pages are where visitors commit time, data and money.\n- Name plans by audience, lead with benefits and show full, clear prices.\n- Remove surprise costs, offer local payment methods and reassure on security.\n- Write specific final buttons, kind failure messages and helpful confirmations."
+    },
+    {
+     "title": "Onboarding and activation copy",
+     "body": "A sign-up is not the finish line. Many products lose most new users in the first few days because they never reach the moment where the product proves its value. Product teams call this moment **activation** (sometimes the \"aha moment\"): the first time a user experiences the core benefit. For a savings app, it might be the first automatic deposit. For an online course, finishing the first lesson. For an invoicing tool, sending the first invoice. Onboarding copy guides users to that moment.\n\n### The goal of onboarding\nOnboarding copy should:\n\n1. **Welcome** the user and confirm they're in the right place.\n2. **Point to one first action** that leads to value quickly.\n3. **Remove obstacles** to that action.\n4. **Celebrate progress.**\n5. **Bring users back** if they drift away.\n\n### Welcome screens\nA first screen after sign-up might say:\n\n> **Welcome, Ada! Let's send your first invoice.**\n> It takes about two minutes. You'll need your client's name and what you're charging for.\n> [Create my first invoice] · *Skip for now*\n\nAvoid overwhelming new users with a tour of every feature. Focus on the one action that delivers value.\n\n### Empty states\nWhen a user first opens a section with nothing in it, use the space to guide them:\n\n> \"No students yet. Share your class link on WhatsApp and students can join in one tap. [Copy class link]\"\n\n### Checklists and progress\nA short checklist can motivate completion:\n\n> **Get set up (2 of 4 done)**\n> ✓ Create your account\n> ✓ Add your business name\n> ☐ Add your first product\n> ☐ Share your shop link\n\n### Tooltips and hints\nUse short hints exactly where users might get stuck: \"Tip: add a photo; listings with photos get more orders.\" Don't cover the screen with pop-ups.\n\n### Celebrating milestones\nRecognise progress, briefly and warmly:\n\n> \"Your first invoice is on its way! 🎉 Most clients pay faster when you send a WhatsApp reminder two days before the due date. Want us to remind them automatically?\"\n\n### Onboarding emails and messages\nEmails, SMS or WhatsApp messages (sent with consent) can bring users back:\n\n- **Day 0**: welcome, login link, the one first action.\n- **Day 1**: a tip that makes the first action easier.\n- **Day 3** (if not activated): address a likely obstacle. \"Not sure what to sell first? Here's how three shop owners chose.\"\n- **Day 7**: a success story or a feature that adds value.\n- **Behaviour-triggered messages**: \"You started your first lesson but didn't finish. It's only 6 minutes left.\"\n\nEach message should have one purpose and one call to action. (For more depth, see the Email Marketing Copywriting course.)\n\n### Writing for learners and members\nFor course platforms, churches and communities, onboarding is about belonging as well as using:\n\n> \"Welcome to the STRONGS Bible Club, Tunde. Here's what happens next: every Monday at 6pm we study one passage together. Before your first meeting, read John 1:1–14 and write down one question.\"\n\nClear expectations and a first small step help new members stay.\n\n### Measuring activation\nWork with the product team to define the activation event and measure:\n\n- What percentage of new sign-ups reach activation?\n- How long does it take?\n- Where do people stop?\n\nThen test onboarding copy changes against that number, not just sign-ups.\n\n### Common mistakes\n- **Feature tours** instead of one first action.\n- **Empty states with no guidance.**\n- **Too many pop-ups and tooltips.**\n- **Messages with no clear purpose.**\n- **Measuring sign-ups only**, ignoring activation.\n\n### Try it\nChoose an app, platform or membership programme. Define its activation moment. Write the welcome screen, two empty states, a four-step checklist, two tooltips, a milestone message and a five-message onboarding sequence (Day 0, 1, 3, 7 and one behaviour-triggered message).\n\n### Key takeaways\n- Sign-up is the start; activation is when users first experience the core value.\n- Onboarding copy points to one first action and removes obstacles.\n- Use welcome screens, empty states, checklists, hints and celebrations carefully.\n- Onboarding messages bring users back; measure activation, not just sign-ups."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the \"biggest leak\" in a funnel?",
+     "options": [
+      "The step where the largest share of people drop out",
+      "The page with the most words",
+      "The most expensive advert",
+      "The last page of the website"
+     ],
+     "answer": 0,
+     "why": "Fix the biggest leak first for the greatest impact."
+    },
+    {
+     "q": "What do quantitative data and qualitative research each tell you?",
+     "options": [
+      "Quantitative shows where people leave; qualitative shows why",
+      "Both show only colours",
+      "Quantitative shows why; qualitative shows how many",
+      "Neither is useful for copy"
+     ],
+     "answer": 0,
+     "why": "Use numbers to locate problems and research to understand them."
+    },
+    {
+     "q": "In PIE prioritisation, what do the letters stand for?",
+     "options": [
+      "Potential, Importance and Ease",
+      "Price, Income and Expense",
+      "Page, Image and Email",
+      "Promise, Interest and Excitement"
+     ],
+     "answer": 0,
+     "why": "PIE scores help decide which fixes to try first."
+    },
+    {
+     "q": "What is the best way to name pricing plans?",
+     "options": [
+      "By who they are for, with the main benefit",
+      "With metal names and no explanation",
+      "With internal code names",
+      "With numbers only"
+     ],
+     "answer": 0,
+     "why": "Visitors should recognise which plan fits them."
+    },
+    {
+     "q": "Why show delivery fees early?",
+     "options": [
+      "Surprise costs at the last step cause many people to abandon",
+      "It is required in every country",
+      "It makes the page longer",
+      "Delivery fees are always free"
+     ],
+     "answer": 0,
+     "why": "Clear totals reduce checkout abandonment."
+    },
+    {
+     "q": "Which final checkout button is strongest?",
+     "options": [
+      "\"Pay ₦18,500\"",
+      "\"Proceed\"",
+      "\"Next\"",
+      "\"OK\""
+     ],
+     "answer": 0,
+     "why": "Specific buttons confirm exactly what will happen."
+    },
+    {
+     "q": "What is \"activation\"?",
+     "options": [
+      "The moment a new user first experiences the product's core value",
+      "Clicking the sign-up button",
+      "Opening the website",
+      "Paying for an advert"
+     ],
+     "answer": 0,
+     "why": "Onboarding guides users to activation."
+    },
+    {
+     "q": "What should a welcome screen focus on?",
+     "options": [
+      "One first action that leads to value quickly",
+      "A tour of every feature",
+      "The company history",
+      "Legal terms"
+     ],
+     "answer": 0,
+     "why": "One clear first step beats an overwhelming tour."
+    }
+   ]
+  },
+  {
+   "title": "Testing and the conversion practice",
+   "summary": "Hypotheses, experiments, qualitative tests and ethics.",
+   "lessons": [
+    {
+     "title": "Hypotheses and A/B testing done properly",
+     "body": "Many teams say they \"test\", but run experiments that can't produce reliable answers: tests stopped after two days, tests with too few visitors, tests changing ten things at once. A conversion copywriter should understand enough about testing to design sound experiments and to read results honestly.\n\n### Start with a hypothesis\nA **hypothesis** is a clear, testable statement of what you'll change, what you expect and why. A useful format:\n\n> \"Because we saw [research finding], we believe that changing [element] to [new version] for [audience] will [increase/decrease] [metric]. We'll know it worked when [result].\"\n\n**Example:**\n> \"Because 40% of poll responses said 'I don't know the delivery fee', we believe that showing estimated delivery fees on the cart page for mobile visitors will increase cart-to-checkout progression. We'll know it worked if progression rises with enough data to be confident.\"\n\nA hypothesis grounded in research is far more likely to win than a random idea, and even when it loses, you learn something.\n\n### A/B testing basics\nIn an **A/B test**, visitors are randomly split between the current version (A, the **control**) and a new version (B, the **variant**). After enough visitors, you compare conversion rates.\n\nKey principles:\n\n- **Random assignment**: each visitor has the same chance of seeing either version.\n- **Run versions at the same time**, so outside factors (paydays, holidays, news) affect both equally.\n- **Change one meaningful thing** (or one coherent set of changes tied to one hypothesis).\n- **Decide your metric in advance**: sign-ups? purchases? revenue per visitor?\n- **Decide how long to run before you start**, based on traffic.\n\n### Sample size and significance\nSmall numbers can mislead. If version A gets 5 sign-ups and B gets 9, that might be chance. Testing tools calculate **statistical significance**: roughly, how confident you can be that the difference is real and not random. Many teams aim for at least 95% confidence. You'll also need a minimum number of conversions; many practitioners suggest at least a few hundred conversions per variation for reliable results on typical sites, though the exact number depends on your baseline rate and the size of the change you're looking for. Online sample size calculators can estimate this before you start.\n\nImportant rules:\n\n- **Don't stop a test early** just because it looks like it's winning. Early results swing wildly.\n- **Run for full weeks** (at least one or two business cycles), because behaviour differs on weekdays and weekends, and around paydays.\n- **Beware of testing many variants** with little traffic; each one needs enough data.\n\n### What if you don't have enough traffic?\nMany Nigerian small businesses and ministries don't have the traffic for reliable A/B tests. Alternatives:\n\n- **Test bigger changes** (a completely new value proposition) where differences are likely to be larger and easier to detect.\n- **Test in ads first**: ad platforms can test headlines and angles with smaller budgets, and the winning message can then inform the page.\n- **Use qualitative methods** (next lesson) to make better decisions without statistics.\n- **Before-and-after comparisons**, with care: compare similar periods and note other changes.\n\n### Reading results\n- **Look at the main metric first**, then secondary ones (revenue, refunds, activation).\n- **Segment carefully**: results may differ by device or traffic source, but slicing data too many ways produces false \"wins\".\n- **Record everything** in a test log: hypothesis, versions, dates, traffic, results, confidence, what you learned, next step.\n- **Treat losses as learning.** A losing test that disproves an assumption is valuable.\n\n### Worked example: a test log entry\n| Field | Entry |\n|---|---|\n| Test | Course page headline |\n| Hypothesis | Because survey answers often mention \"not knowing where to start\", a headline promising a clear revision plan will increase enrolments |\n| A (control) | \"Pass WAEC with Confidence\" |\n| B (variant) | \"Know Exactly What to Revise for WAEC, Topic by Topic\" |\n| Dates | 3–24 March (3 full weeks) |\n| Visitors | 9,820 split evenly |\n| Result | B converted higher, at over 95% confidence (tool calculated) |\n| Learning | Specific plans beat general confidence promises for this audience |\n| Next | Test a \"revision plan\" visual near the CTA |\n\n(Illustrative example.)\n\n### Common mistakes\n- **No hypothesis**: testing random ideas.\n- **Stopping early.**\n- **Too little traffic** for the test design.\n- **Changing several unrelated things** at once.\n- **Not recording results.**\n\n### Try it\nWrite three hypotheses for a page you know, each based on a research finding. For one, design a full A/B test: versions, metric, audience, duration, how you'll judge the result. Use an online sample size calculator to estimate how many visitors you'd need.\n\n### Key takeaways\n- Start every test with a research-based hypothesis.\n- Randomise, run versions at the same time, choose the metric and duration in advance.\n- Don't stop early; small samples mislead.\n- Use alternatives when traffic is low, and record every result."
+    },
+    {
+     "title": "Qualitative testing and user research",
+     "body": "You don't always need thousands of visitors to improve conversion copy. Watching and asking a handful of real people can reveal problems that numbers never would: confusing words, missing information, hidden fears. Jakob Nielsen of the Nielsen Norman Group famously argued that testing with about five users can uncover many of the most common usability problems in a design. Copy is part of that design.\n\n### Methods for testing copy\n**1. Five-second tests**\nShow the page (or its first screen) for five seconds. Ask: What does this offer? Who is it for? What would you do next? Great for value propositions.\n\n**2. Think-aloud user tests**\nGive someone a realistic task (\"You want to enrol your son in the JSS1 entrance exam preparation course. Go ahead.\") and ask them to speak their thoughts aloud as they go. Don't help. Note where they hesitate, misread, scroll back or ask questions. Five to eight people per round often reveal the main problems.\n\n**3. Comprehension tests**\nAfter reading the page, ask questions: \"How much does it cost? What happens after you pay? Can you get a refund?\" Wrong answers show where copy is unclear.\n\n**4. Preference tests**\nShow two versions of a headline or page and ask which is clearer, more trustworthy or more appealing, and why. Use with caution: what people say they prefer doesn't always match what they do. Use these to explore, not to decide final winners.\n\n**5. Highlighter tests**\nGive people a printed or digital copy and ask them to highlight in green what makes them more likely to act and in red what makes them less likely or confuses them. Simple and revealing.\n\n**6. On-page polls and exit surveys**\nAsk one question at a key moment: \"What's stopping you from signing up today?\" or \"What almost stopped you from buying?\" (after purchase).\n\n**7. Customer interviews** (covered in Module 1).\n\n### Recruiting participants\nTest with people who resemble your real audience. For a course aimed at nurses, test with nurses, not your web designer. You can recruit from your email list, customers, social media followers or community groups, offering a small thank-you (airtime, a discount, a free course).\n\n### Running a session well\n- **Explain that you're testing the page, not them.** There are no wrong answers.\n- **Ask open questions**: \"What are you thinking now?\" not \"Do you like this?\"\n- **Don't lead or explain.** If you have to explain, the copy has failed.\n- **Record** (with permission) or take careful notes.\n- **Watch behaviour** more than opinions.\n\n### Turning findings into fixes\nAfter a round of tests:\n\n1. List every problem observed.\n2. Count how many participants hit each one.\n3. Rate severity: does it stop conversion, slow it or just annoy?\n4. Write fixes for the most frequent and severe.\n5. Test again.\n\n### Worked example\nA church's online giving page was tested with six members. Four of six hesitated at the field labelled \"Narration\" (copied from banking language). Three asked whether giving would be \"for tithe or offering\". Two worried about entering card details. Fixes: \"Narration\" became \"What is this gift for? (e.g. tithe, offering, building fund)\"; a dropdown of giving types was added; a line under the button read \"Secure payment. You'll receive a receipt by email.\" In the next round, all six completed the task without hesitation.\n\n### Common mistakes\n- **Testing with the wrong people.**\n- **Asking leading questions.**\n- **Helping participants** when they get stuck.\n- **Trusting preferences** over behaviour.\n- **Not retesting** after changes.\n\n### Try it\nRun a five-second test with three people and a think-aloud test with three different people on one page (real or a mock-up). Record every problem, count frequency, rate severity and write the top five copy fixes.\n\n### Key takeaways\n- Small qualitative tests reveal problems numbers can't.\n- Use five-second, think-aloud, comprehension, highlighter and poll methods.\n- Test with real audience members, ask open questions and don't help.\n- Prioritise fixes by frequency and severity, then retest."
+    },
+    {
+     "title": "Ethical conversion and building your practice",
+     "scripture": "Proverbs 20:23; Micah 6:8",
+     "body": "Conversion copywriters work at the exact moment people decide to give their money, time or data. That makes ethics unavoidable. \"Divers weights are an abomination unto the LORD; and a false balance is not good\" (Proverbs 20:23). The Lord requires us \"to do justly, and to love mercy, and to walk humbly\" (Micah 6:8). This final lesson covers ethical conversion practice and how to work professionally with clients.\n\n### What ethical conversion looks like\nEthical conversion work:\n\n- **Increases conversions by increasing understanding**, not confusion.\n- **Attracts the right people**, so they're happy after converting (low refunds, good reviews).\n- **Respects choice**: easy to say no, easy to leave, easy to cancel.\n- **Tells the truth** about price, terms, results and risks.\n- **Protects data**, collecting only what's needed with clear consent.\n\n### Dark patterns to refuse\n- **Sneaking**: adding items to a cart or pre-ticking add-ons.\n- **Hidden costs**: fees revealed only at the end.\n- **Forced continuity**: free trials that silently become paid subscriptions without clear notice.\n- **Roach motel**: easy to sign up, very hard to cancel.\n- **Confirmshaming**: guilt-tripping decline buttons.\n- **Fake urgency and social proof.**\n- **Disguised ads**: ads made to look like content or system messages.\n- **Trick questions**: confusing double negatives in consent boxes.\n- **Pre-ticked marketing consent**.\n\nConsumer protection regulators worldwide increasingly take action against these. In Nigeria, the FCCPC enforces the Federal Competition and Consumer Protection Act 2018, and the Nigeria Data Protection Commission enforces the Nigeria Data Protection Act 2023, which requires lawful, transparent processing of personal data. Beyond the law, these patterns are simply dishonest.\n\n### The \"right people\" principle\nA conversion increase that brings the wrong customers is not a win. If a page converts 30% more sign-ups but those users never activate or ask for refunds, the business is worse off. Measure quality as well as quantity: activation, retention, refunds, reviews, lifetime value.\n\n### Working with clients\n**Scoping**: Agree the goal, the metric, the pages or flows in scope, the research you'll do, whether you'll test, and timelines.\n\n**Access**: Ask for analytics, past test results, customer support logs, reviews and customer contacts for interviews (with appropriate consent).\n\n**Deliverables**: Commonly a research summary, a messaging document, page or flow copy (often in a wireframe or document showing layout), test plans and a results report.\n\n**Setting expectations**: Explain that not every test wins, that some improvements take time, and that copy depends on the offer, the product and the traffic too.\n\n### Reporting results\nA good results report:\n\n1. **Summarises the goal and what was done.**\n2. **Shows the data clearly**, with confidence levels where relevant.\n3. **Explains what was learned**, including from losing tests.\n4. **Recommends next steps.**\n5. **Is honest**: no cherry-picked or exaggerated figures.\n\n### Building a conversion copywriting portfolio\n- **Before-and-after examples** with your reasoning (research → hypothesis → copy).\n- **Results**, with client permission (or anonymised).\n- **Research artefacts**: a sample message-mining sheet, a messaging document.\n- **Teardowns**: public analyses of well-known pages showing how you'd improve them, written respectfully.\n- **Volunteer or small-business projects**: churches, NGOs and local businesses often welcome help, and results are real.\n\n### Common mistakes\n- **Chasing conversion rate at any cost.**\n- **Promising clients guaranteed uplifts.**\n- **Cherry-picking results.**\n- **Using dark patterns because \"everyone does\".**\n\n### Try it\n1. Audit a sign-up or checkout flow for dark patterns using the list above. Write a short report with recommended fixes.\n2. Write a one-page scope for a conversion project with a small business, church or NGO: goal, metric, scope, research, deliverables, timeline and how results will be reported.\n\n### Key takeaways\n- Ethical conversion increases understanding and attracts the right people.\n- Refuse dark patterns; they're dishonest and increasingly illegal.\n- Measure quality as well as quantity.\n- Scope clearly, set honest expectations and report results truthfully."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What should every test begin with?",
+     "options": [
+      "A research-based hypothesis",
+      "A random idea",
+      "A new logo",
+      "A discount"
+     ],
+     "answer": 0,
+     "why": "Hypotheses grounded in research win more often and teach more."
+    },
+    {
+     "q": "Why run A and B at the same time?",
+     "options": [
+      "So outside factors affect both versions equally",
+      "To save electricity",
+      "Because tools require it",
+      "To confuse competitors"
+     ],
+     "answer": 0,
+     "why": "Simultaneous testing controls for paydays, holidays and news."
+    },
+    {
+     "q": "What is the danger of stopping a test early because B is ahead?",
+     "options": [
+      "Early results often swing by chance and can be misleading",
+      "There is no danger",
+      "The page will break",
+      "Competitors will copy it"
+     ],
+     "answer": 0,
+     "why": "Run tests for the planned duration and sample size."
+    },
+    {
+     "q": "What can you do when traffic is too low for reliable A/B tests?",
+     "options": [
+      "Test bigger changes, test messages in ads, and use qualitative research",
+      "Stop improving the page",
+      "Test ten variants at once",
+      "Guess and declare a winner"
+     ],
+     "answer": 0,
+     "why": "Low-traffic sites can still learn with the right methods."
+    },
+    {
+     "q": "What does a think-aloud test involve?",
+     "options": [
+      "Watching a user attempt a task while speaking their thoughts aloud",
+      "Reading the page aloud to a client",
+      "Recording a radio advert",
+      "Asking users to rate colours"
+     ],
+     "answer": 0,
+     "why": "Think-aloud tests reveal confusion and hesitation."
+    },
+    {
+     "q": "What should you do if a participant gets stuck during a user test?",
+     "options": [
+      "Observe and note it without helping",
+      "Explain the page to them",
+      "End the session",
+      "Tell them the answer"
+     ],
+     "answer": 0,
+     "why": "If copy needs explaining, it has failed."
+    },
+    {
+     "q": "Which is a \"roach motel\" dark pattern?",
+     "options": [
+      "Easy to sign up but very hard to cancel",
+      "A clear cancel button",
+      "A free trial with reminders before billing",
+      "A short sign-up form"
+     ],
+     "answer": 0,
+     "why": "Making cancellation difficult traps users."
+    },
+    {
+     "q": "Why is a conversion increase that brings unhappy customers not a real win?",
+     "options": [
+      "Refunds, poor reviews and low retention can make the business worse off",
+      "Conversion rate is all that matters",
+      "Unhappy customers never complain",
+      "It is always a win"
+     ],
+     "answer": 0,
+     "why": "Measure quality as well as quantity."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "What is conversion copywriting primarily focused on?",
+   "options": [
+    "Increasing measured actions by the right visitors, honestly",
+    "Winning creative awards",
+    "Writing the longest possible pages",
+    "Designing logos"
+   ],
+   "answer": 0,
+   "why": "It is research-led, measured and ethical."
+  },
+  {
+   "q": "Which of the visitor's questions comes first at the moment of conversion?",
+   "options": [
+    "Am I in the right place?",
+    "What is the CEO's name?",
+    "How old is the company?",
+    "What fonts are used?"
+   ],
+   "answer": 0,
+   "why": "Visitors first check that the page matches what they expected."
+  },
+  {
+   "q": "What is message mining?",
+   "options": [
+    "Collecting and tagging customers' own words to find patterns for copy",
+    "Searching for hidden messages in adverts",
+    "Sending bulk messages",
+    "Mining data from competitors' servers"
+   ],
+   "answer": 0,
+   "why": "It finds the language that converts."
+  },
+  {
+   "q": "Which source often gives the most balanced insight in review mining?",
+   "options": [
+    "Three-star reviews",
+    "Only five-star reviews",
+    "Only one-star reviews",
+    "Reviews you write yourself"
+   ],
+   "answer": 0,
+   "why": "Three-star reviews explain both value and gaps."
+  },
+  {
+   "q": "A visitor arrives from a search for \"solar installer Ibadan\". What is their likely intent?",
+   "options": [
+    "High: actively looking for a solution",
+    "None",
+    "Only curious about the weather",
+    "Wanting to work for the company"
+   ],
+   "answer": 0,
+   "why": "Search visitors are often ready to act."
+  },
+  {
+   "q": "What should a value proposition be, above all?",
+   "options": [
+    "Clear within about five seconds",
+    "Clever and mysterious",
+    "Very long",
+    "Full of jargon"
+   ],
+   "answer": 0,
+   "why": "Clarity comes first."
+  },
+  {
+   "q": "What does good microcopy reduce?",
+   "options": [
+    "Friction and anxiety at the moment of action",
+    "The number of products",
+    "The website's speed",
+    "The company's costs"
+   ],
+   "answer": 0,
+   "why": "Small words at key moments remove effort and fear."
+  },
+  {
+   "q": "What is cognitive load?",
+   "options": [
+    "The mental effort a page demands",
+    "The weight of a laptop",
+    "The number of visitors",
+    "The page's file size"
+   ],
+   "answer": 0,
+   "why": "Reducing it helps people decide."
+  },
+  {
+   "q": "Where should you start optimising a funnel?",
+   "options": [
+    "At the biggest leak",
+    "At the home page every time",
+    "At the footer",
+    "Wherever is easiest"
+   ],
+   "answer": 0,
+   "why": "Fixing the biggest drop-off yields the largest gain."
+  },
+  {
+   "q": "What is a common cause of checkout abandonment?",
+   "options": [
+    "Surprise costs revealed at the last step",
+    "Clear delivery information",
+    "Multiple payment options",
+    "A specific \"Pay\" button"
+   ],
+   "answer": 0,
+   "why": "Show full costs early."
+  },
+  {
+   "q": "What is the activation moment?",
+   "options": [
+    "When a new user first experiences the product's core value",
+    "When the website goes live",
+    "When an advert is approved",
+    "When a password is reset"
+   ],
+   "answer": 0,
+   "why": "Onboarding copy guides users to activation."
+  },
+  {
+   "q": "Which hypothesis is best?",
+   "options": [
+    "\"Because poll answers show uncertainty about delivery fees, showing fees on the cart page will increase checkout progression.\"",
+    "\"Let's try a green button.\"",
+    "\"Change everything and see.\"",
+    "\"Our CEO prefers a new headline.\""
+   ],
+   "answer": 0,
+   "why": "Good hypotheses link a research finding to a change and an expected result."
+  },
+  {
+   "q": "Why should you not test many variants on a low-traffic page?",
+   "options": [
+    "Each variant needs enough data, so results would be unreliable",
+    "It is illegal",
+    "Testing tools charge per variant",
+    "Visitors dislike variety"
+   ],
+   "answer": 0,
+   "why": "Spread too thin, no variant gets enough data."
+  },
+  {
+   "q": "Which is an ethical conversion practice?",
+   "options": [
+    "Making it as easy to cancel as to sign up",
+    "Pre-ticking marketing consent",
+    "Hiding delivery fees until payment",
+    "Fake countdown timers"
+   ],
+   "answer": 0,
+   "why": "Ethical practice respects choice and tells the truth."
+  }
+ ],
+ "title": "Conversion Copywriting",
+ "category": "copywriting",
+ "level": "Advanced",
+ "effort": "4–5 hours a week",
+ "summary": "Write and improve the words on websites, apps and funnels so more of the right visitors sign up, buy or enquire: research-led messaging, value propositions, microcopy, funnel analysis, checkout and onboarding copy, and proper testing.",
+ "about": "Conversion copywriting is copywriting with a scoreboard. It focuses on the words that turn visitors into leads, customers and active users at a specific moment: a sign-up form, a pricing page, a checkout, a free trial screen, an app's first-run experience. Conversion copywriters do not guess. They research what customers actually think and say, write copy that answers those thoughts in the visitor's own language, and then measure and test to find out what really works. In this course you will learn the conversion mindset, how to mine customer messages from reviews, surveys and interviews, how intent and traffic source shape what a page must say, how to write value propositions and microcopy that remove friction, how to apply persuasion principles ethically, how to find leaks in a funnel, how to write sign-up, pricing, checkout and onboarding copy, and how to run sound tests and report results. Examples come from Nigerian fintechs, e-commerce stores, schools, ministries and service businesses as well as international practice.",
+ "audience": "Copywriters, digital marketers, product and growth teams, founders of online businesses, web designers and anyone responsible for a website's results.",
+ "prerequisites": "Fundamentals of Copywriting or equivalent experience. Some familiarity with websites and social media advertising is helpful.",
+ "outcomes": [
+  "Produce a message-mining sheet from at least 50 customer comments",
+  "Write and test-score three value propositions for one product",
+  "Rewrite the microcopy of a sign-up flow and a checkout",
+  "Map a funnel, identify its biggest leak and write a hypothesis to fix it",
+  "Write a full test plan and a client-ready results report"
+ ],
+ "assignment": {
+  "title": "Capstone project: a full conversion optimisation project",
+  "body": "Choose a real website, app flow or online form (a business, school, church, NGO or your own project). Complete a conversion project:\n\n1. **Goal and funnel**: state the conversion goal and metric, and map the funnel with numbers (real or carefully estimated) and drop-off at each step.\n2. **Research**: a message-mining sheet with at least 50 tagged customer comments, plus at least three customer interviews or ten survey responses, summarised into pains, desires, objections, triggers and customer words.\n3. **Qualitative test**: run five-second tests and think-aloud tests with at least five people in total; list problems with frequency and severity.\n4. **Value proposition**: 15 options scored on the six tests, with your chosen headline and sub-headline.\n5. **Rewritten copy**: the full key page (or flow), including microcopy for buttons, forms, errors, reassurance lines and confirmation, and pricing or checkout copy if relevant.\n6. **Onboarding**: a welcome screen and a three-message onboarding sequence.\n7. **Test plan**: three hypotheses and one fully designed A/B test (versions, metric, duration, sample size estimate).\n8. **Ethics audit**: check the flow for dark patterns and data protection issues and list fixes.\n9. **Client report** (one to two pages) summarising findings, changes and recommended next steps.\n\nSubmit everything as one document."
+ },
+ "reading": [
+  "Joanna Wiebe and Copyhackers, articles and tutorials on conversion copywriting (copyhackers.com)",
+  "Robert Cialdini, Influence: The Psychology of Persuasion (new and expanded edition)",
+  "Steve Krug, Don't Make Me Think",
+  "Bob Moesta, Demand-Side Sales 101",
+  "Peep Laja and CXL, articles on conversion research and value propositions (cxl.com)",
+  "Talia Wolf, writing on emotional targeting and conversion",
+  "Nielsen Norman Group, articles on usability testing (nngroup.com)"
+ ]
+}

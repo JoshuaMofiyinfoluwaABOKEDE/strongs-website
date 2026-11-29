@@ -1,0 +1,641 @@
+{
+ "slug": "landing-page-copywriting",
+ "objectives": [
+  "Explain what landing pages are, how they differ from websites and the main types",
+  "Plan a page from its goal, audience, traffic source and message match",
+  "Write every section of a landing page in a clear, persuasive order",
+  "Choose and write the right structure for lead generation, event, sales, admissions and fundraising pages",
+  "Produce copy-first wireframes, forms and thank-you pages that work on mobile",
+  "Launch, measure and improve landing pages through testing"
+ ],
+ "modules": [
+  {
+   "title": "Landing page foundations",
+   "summary": "What landing pages are, planning and structure.",
+   "lessons": [
+    {
+     "title": "What a landing page is",
+     "body": "When someone clicks an advert, an email link or a \"Register now\" button, they land somewhere. If they land on a busy home page with menus, news, ten programmes and a gallery, they have to search for what they came for, and many give up. A **landing page** is a page designed specifically for that visitor and that click, with **one goal** and everything on the page serving it.\n\n### Landing pages versus websites\n| | Website (home page) | Landing page |\n|---|---|---|\n| Purpose | Introduce the whole organisation | Get one specific action |\n| Audience | Everyone | Visitors from a specific campaign or source |\n| Navigation | Full menus, many links | Few or no other links |\n| Content | Broad | Focused on one offer |\n| Measured by | General engagement | Conversion rate for one goal |\n\nA website is like a shopping mall: many shops, many paths. A landing page is like a single, well-staffed shop counter where the visitor is served one thing well.\n\n### Types of landing pages\n1. **Lead generation pages**: collect contact details in exchange for something valuable (a free guide, a free class, an assessment, a consultation).\n2. **Event registration pages**: register for a conference, crusade, webinar, workshop, concert or open day.\n3. **Sales pages**: sell a product or programme directly (short or long).\n4. **Click-through pages**: warm up visitors and send them to a checkout or app store.\n5. **Admissions or application pages**: for schools, training programmes and scholarships.\n6. **Donation and fundraising pages**: for appeals, projects and regular giving.\n7. **Waitlist and launch pages**: collect interest before something is available.\n8. **Thank-you pages**: shown after the action, with confirmation and next steps (often overlooked, but important).\n\n### The attention ratio\nOli Gardner of Unbounce popularised the idea of the **attention ratio**: the number of things a visitor can click on a page compared with the number of goals. A home page might have 40 links and one goal (ratio 40:1). A focused landing page aims for 1:1: one goal, one main action. Removing distractions (menus, unrelated links, social media icons) often helps visitors complete the action.\n\n### Why landing pages matter\n- **Advertising money**: every naira spent on ads that send people to the wrong page is wasted.\n- **Message match**: the page can repeat exactly what the ad promised.\n- **Measurement**: one page, one goal, one number to improve.\n- **Speed**: a landing page can be built and changed quickly for each campaign.\n\n### A landing page is a conversation\nThink of a landing page as a conversation with one visitor who has just walked up and said, \"I saw your advert.\" You would:\n\n1. Confirm they're in the right place.\n2. Tell them clearly what you offer and why it's good for them.\n3. Answer their questions and doubts.\n4. Show that others like them have benefited.\n5. Tell them exactly how to get it.\n\nEvery section of a landing page follows this conversation.\n\n### Worked example\nA church advertised its annual youth conference on Instagram: \"Ignite 2026: three days of worship, Word and workshops for young adults. Free registration.\" The ad linked to the church's home page, where the conference wasn't mentioned until the fourth slide of a banner carousel. Few registered online.\n\nThe media team built a landing page: a headline repeating the ad (\"Ignite 2026: Three Days That Could Change Your Year\"), dates and venue, speakers and workshops, testimonies from last year, an FAQ (accommodation, cost, age range) and a short registration form. No menu, one button: \"Register free.\" Online registrations increased many times over. (Illustrative example.)\n\n### Common mistakes\n- **Sending ad traffic to the home page.**\n- **Too many goals** on one page.\n- **Full navigation menus** that lead visitors away.\n- **Forgetting the thank-you page.**\n\n### Try it\nFind three adverts that link to a page. For each, note: what the ad promised, where it led, how many clickable links the page has, and how many goals. Calculate a rough attention ratio. Choose the weakest and list everything you would remove or add.\n\n### Key takeaways\n- A landing page has one goal and serves visitors from a specific campaign.\n- There are several types: lead generation, event, sales, click-through, admissions, donation, waitlist and thank-you pages.\n- Aim for a 1:1 attention ratio.\n- Write the page as a conversation with one visitor."
+    },
+    {
+     "title": "Planning the page: the brief",
+     "body": "The quality of a landing page is mostly decided before anyone writes the headline. A clear **landing page brief** answers the questions that shape every section. Without it, writers guess, designers decorate and pages fail.\n\n### The landing page brief\n1. **Goal**: the one action, stated precisely. \"Register for the free WAEC placement test on Saturday 14 March.\"\n2. **Conversion metric**: how success is counted. \"Completed registration forms.\"\n3. **Audience**: who they are, what they want, what worries them. Include customer language from research.\n4. **Traffic sources**: where visitors come from (Facebook ad, Google search, email, WhatsApp broadcast, QR code on a flyer). Different sources may need different versions.\n5. **Awareness level**: how much they already know about the problem, solution and you.\n6. **The offer**: exactly what they get, the price or cost, terms, deadlines and bonuses.\n7. **The main promise** (value proposition).\n8. **Proof available**: testimonials, numbers, logos, photos, videos, credentials.\n9. **Objections**: the top five reasons someone might not act.\n10. **Mandatories**: legal text, brand rules, privacy, regulatory information.\n11. **Form fields**: what information is truly needed.\n12. **After the action**: thank-you page, confirmation email or WhatsApp, next steps.\n13. **Deadline and timeline.**\n\n### Message match\nThe landing page must match the message that brought people there (see the Conversion Copywriting course). If the advert says \"Free placement test, Saturday 14 March\", the headline should say it too, in the same words, with the same visual if possible.\n\nWhere several ads point to one page, either keep them consistent or create variations of the page for each.\n\n### Understanding the visitor's state of mind\nConsider:\n\n- **Where were they just now?** Scrolling Instagram? Reading an email from your church? Searching on Google?\n- **What did they expect to see?**\n- **How much time and attention do they have?**\n- **What device are they on?** (Usually a phone.)\n- **What would make them leave?**\n\n### Choosing page length\n| Situation | Page length |\n|---|---|\n| Free, simple offer; warm audience (e.g. your email list) | Short |\n| Free but requires commitment (attend an event, book a call) | Medium |\n| Paid, low price, familiar product | Short to medium |\n| Paid, higher price or new kind of product | Long |\n| Cold audience from social ads | Medium to long |\n| Donation for a well-known cause, existing donors | Short to medium |\n| Donation from new supporters | Medium to long |\n\n### Interviewing the client\nIf you're writing for a client, a 30–60-minute interview usually fills the brief. Useful questions:\n\n- \"If this page works perfectly, what happens?\"\n- \"Who exactly is this for? Who is it not for?\"\n- \"What do people usually ask before they sign up?\"\n- \"Why do some people say no?\"\n- \"What proof do we have?\"\n- \"What happens immediately after someone registers?\"\n\n### Worked example: a brief summary\n- **Goal**: Book a free 20-minute website consultation.\n- **Metric**: Completed bookings.\n- **Audience**: Owners of small Nigerian businesses (bakeries, salons, boutiques) who sell on Instagram and WhatsApp and are considering a website. Worries: cost, technical difficulty, whether a website is worth it.\n- **Traffic**: Instagram ads and the agency's WhatsApp status.\n- **Awareness**: Problem-aware (they know they need a better online presence) but unsure about websites.\n- **Offer**: Free 20-minute video call with a recommendation and price estimate; websites from ₦150,000.\n- **Promise**: \"A website that brings you orders, not just likes.\"\n- **Proof**: Five client sites, three testimonials, before-and-after order numbers for two clients.\n- **Objections**: Cost, \"I'm not technical\", \"Instagram is enough\", time, trust.\n- **Form**: Name, business name, WhatsApp number, best time.\n- **After**: Thank-you page with what to prepare; WhatsApp confirmation within an hour.\n\n### Common mistakes\n- **Starting with design** before the brief.\n- **Vague goals**: \"Tell people about our services.\"\n- **No traffic source thinking.**\n- **Asking for too much information** in forms.\n- **Forgetting what happens after.**\n\n### Try it\nInterview someone who runs a business, school, church or NGO (or role-play with a friend) and write a complete 13-part landing page brief for a real campaign. Then decide the page length and explain why.\n\n### Key takeaways\n- The brief decides most of a page's success: write it first.\n- State one precise goal and metric.\n- Plan for the audience, traffic source, awareness, offer, proof, objections and what happens after.\n- Choose page length by price, commitment, awareness and audience warmth."
+    },
+    {
+     "title": "Structure, hierarchy and the mobile screen",
+     "body": "Visitors don't read landing pages from top to bottom like a book. They glance at the top, scroll quickly, stop at what interests them, and decide. The structure and visual hierarchy of the page must work with that behaviour, especially on small phone screens, where most Nigerian visitors will see your page.\n\n### A proven landing page structure\nMost effective landing pages follow a structure close to this:\n\n1. **Hero section**: headline, sub-headline, visual, main call to action (and a trust signal).\n2. **Problem or context**: show you understand the visitor's situation.\n3. **Solution and benefits**: what they get and how it helps.\n4. **How it works**: simple steps.\n5. **Proof**: testimonials, numbers, logos, case studies.\n6. **Details**: what's included, dates, venue, speakers, specifications.\n7. **Objection handling and FAQ.**\n8. **Offer summary and final CTA**: repeat the main action with a reason to act now.\n9. **Footer**: minimal (contact, privacy, legal).\n\nShort pages compress this into three or four sections; long pages expand each.\n\n### The first screen\nThe first screen (what visitors see before scrolling, sometimes called \"above the fold\") must answer:\n\n- **What is this?**\n- **Is it for me?**\n- **What should I do?**\n\nOn a phone, the first screen is small: perhaps a headline, a short sub-headline, a button and part of an image. Write the headline and sub-headline so they make sense without anything else.\n\n### Visual hierarchy\nHierarchy tells the eye what matters most:\n\n- **One dominant headline.**\n- **Clear subheadings** for each section that tell the story on their own.\n- **Short paragraphs** (one to three sentences on mobile).\n- **Bullets** for benefits and lists.\n- **Bold** for key phrases, sparingly.\n- **Buttons that stand out** through colour and space.\n- **White space** around important elements.\n\nA useful test: read only the headline, subheadings and buttons. Do they tell the whole story? If yes, scanners will understand the page.\n\n### Repeating the call to action\nOn longer pages, repeat the CTA after key sections (after benefits, after proof, at the end). Some visitors are ready early; others need the whole page. Keep the button wording consistent. On mobile, a **sticky button** (a button that stays visible at the bottom of the screen) can help, if it doesn't cover content.\n\n### Writing for mobile\n- **Shorter headlines** (they wrap onto many lines on narrow screens).\n- **Front-load** key words in every line.\n- **Avoid wide tables**; use stacked cards or lists.\n- **Large tap targets** for buttons and form fields.\n- **Click-to-call and click-to-WhatsApp** buttons where these are the response mechanism.\n- **Light pages**: compressed images, few heavy videos, because data is costly and connections can be slow.\n- **Test on real phones**, including mid-range Android devices common in Nigeria.\n\n### Copy-first wireframes\nA **wireframe** is a simple layout showing where each element goes. Writing a **copy-first wireframe** (the real copy in a simple layout) helps designers build pages around the message rather than filling a design with placeholder text. You can make one in a document:\n\n> **[HERO]**\n> H1: Know exactly what to revise for WAEC\n> Sub: Free placement test this Saturday, then a topic-by-topic revision plan for your child.\n> Button: Book my child's free test\n> Trust line: 1,200 students tested since 2022 · Surulere, Lagos\n> Image: student smiling with a marked test paper\n>\n> **[HOW IT WORKS]**\n> 1. Book a free test slot (2 minutes)\n> 2. Your child sits a 90-minute test on Saturday\n> 3. Get a personal revision plan on WhatsApp by Monday\n\n### Common mistakes\n- **Crowded first screens** with sliders, menus and pop-ups.\n- **Headlines that only make sense with the image.**\n- **Long, unbroken paragraphs** on mobile.\n- **One CTA at the very bottom only.**\n- **Heavy pages** that load slowly on mobile data.\n\n### Try it\nTake a landing page brief (from the last lesson). Write a copy-first wireframe for a mobile page using the nine-part structure, with real headlines, subheads, button text and short body copy for each section. Then read only the headlines, subheads and buttons, and check they tell the whole story.\n\n### Key takeaways\n- Most effective pages follow a hero → problem → benefits → how it works → proof → details → FAQ → final CTA structure.\n- The first screen must say what it is, who it's for and what to do.\n- Use hierarchy so headings and buttons tell the story to scanners.\n- Write mobile-first and build copy-first wireframes."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the main difference between a landing page and a home page?",
+     "options": [
+      "A landing page has one goal for visitors from a specific campaign",
+      "A landing page has more menus",
+      "A home page has no text",
+      "There is no difference"
+     ],
+     "answer": 0,
+     "why": "Landing pages focus on one action."
+    },
+    {
+     "q": "What is a 1:1 attention ratio?",
+     "options": [
+      "One clickable goal for one conversion goal",
+      "One image for every paragraph",
+      "One visitor for every advert",
+      "One page per website"
+     ],
+     "answer": 0,
+     "why": "Fewer distractions help visitors act."
+    },
+    {
+     "q": "Which page type collects contact details in exchange for something valuable?",
+     "options": [
+      "A lead generation page",
+      "A thank-you page",
+      "A sales checkout",
+      "A privacy policy"
+     ],
+     "answer": 0,
+     "why": "Lead pages trade value for contact details."
+    },
+    {
+     "q": "What should a landing page brief state first?",
+     "options": [
+      "The one precise goal",
+      "The colour scheme",
+      "The designer's name",
+      "The page's word count"
+     ],
+     "answer": 0,
+     "why": "Everything else serves the goal."
+    },
+    {
+     "q": "Which visitor usually needs a longer landing page?",
+     "options": [
+      "A cold visitor from a social ad considering a higher-priced, new kind of product",
+      "A subscriber registering for a free event they already know about",
+      "A loyal donor giving to a familiar cause",
+      "A customer reordering a familiar product"
+     ],
+     "answer": 0,
+     "why": "Length depends on price, novelty and awareness."
+    },
+    {
+     "q": "What must the first screen of a landing page answer?",
+     "options": [
+      "What is this, is it for me, and what should I do?",
+      "Who designed the page?",
+      "When was the company founded?",
+      "What are the terms and conditions?"
+     ],
+     "answer": 0,
+     "why": "The first screen orients and directs the visitor."
+    },
+    {
+     "q": "What is a useful test of a page's hierarchy?",
+     "options": [
+      "Read only the headline, subheadings and buttons to see if they tell the whole story",
+      "Count the images",
+      "Check the font name",
+      "Measure the page in centimetres"
+     ],
+     "answer": 0,
+     "why": "Scanners rely on headings and buttons."
+    },
+    {
+     "q": "What is a copy-first wireframe?",
+     "options": [
+      "A simple layout containing the real copy, so design is built around the message",
+      "A finished design with placeholder text",
+      "A printed brochure",
+      "A list of colours"
+     ],
+     "answer": 0,
+     "why": "Copy-first wireframes keep the message central."
+    }
+   ]
+  },
+  {
+   "title": "Writing the page",
+   "summary": "The hero, benefits, how it works, proof, objections and the close.",
+   "lessons": [
+    {
+     "title": "The hero section",
+     "body": "The hero section (the top of the page) is the most important part of any landing page. Many visitors will never scroll past it. In a few seconds, it must confirm that the visitor is in the right place, communicate the value and invite the action.\n\n### The elements of a hero section\n1. **Headline**: the main promise or what the visitor gets.\n2. **Sub-headline**: expands the headline: how, for whom, or the key detail.\n3. **Visual**: an image or short video that shows the offer, the outcome or the people.\n4. **Primary call to action**: the button.\n5. **Trust signal** (optional but powerful): a short line of proof, a rating, logos, a number.\n6. **Key details** for events or offers: date, location, price, \"free\".\n\n### Writing the headline\nThe headline should usually be:\n\n- **Matched** to the ad or link.\n- **Clear** about what the visitor gets.\n- **Specific**: numbers, timeframes, places.\n- **Benefit-led**: the outcome, not just the product name.\n\nPatterns that work well on landing pages:\n\n- **Outcome**: \"Run your shop all evening without fuel.\"\n- **Offer**: \"Free WAEC placement test this Saturday.\"\n- **Outcome + timeframe**: \"Speak confidently in meetings in 6 weeks.\"\n- **For [audience]**: \"Bookkeeping made simple for small shop owners.\"\n- **Event name + promise**: \"Ignite 2026: Three Days That Could Change Your Year.\"\n- **Question matching intent**: \"Looking for a reliable solar installer in Ibadan?\"\n\n### Writing the sub-headline\nThe sub-headline does what the headline can't fit:\n\n> **Headline:** \"Free WAEC placement test this Saturday.\"\n> **Sub-headline:** \"Find out exactly where your child stands in Maths, English and their science subjects, and get a topic-by-topic revision plan on WhatsApp by Monday.\"\n\n### Choosing the visual\nThe visual should support the message, not decorate:\n\n- **The product** clearly shown.\n- **The outcome**: a happy customer, a lit-up shop at night, a student with results.\n- **Real people**: your actual team, customers or event attendees (with permission), not generic stock photos that feel fake.\n- **A short video** (if light enough for mobile data), with captions.\n\n### The button\n- **Specific and benefit-led**: \"Book my child's free test\", \"Register free for Ignite\", \"Get my free guide\", \"Donate to the library appeal\".\n- **Visually prominent.**\n- **One primary button** in the hero (perhaps a quieter secondary link for \"See how it works\").\n\n### The trust line\nA single line under the button can reduce anxiety:\n\n- \"1,200 students tested since 2022.\"\n- \"Rated 4.8 by 300+ parents on Google.\" (Only if accurate.)\n- \"No card needed · Takes 2 minutes.\"\n- \"CAC registered · Surulere, Lagos.\"\n\n### Hero examples\n**Lead generation (consultation):**\n> **H1:** A website that brings you orders, not just likes.\n> **Sub:** Book a free 20-minute call. We'll look at your business, tell you honestly whether a website will help, and give you a clear price.\n> **Button:** Book my free call\n> **Trust:** 40+ Nigerian small businesses served · Websites from ₦150,000\n\n**Event registration:**\n> **H1:** Ignite 2026: Three Days That Could Change Your Year\n> **Sub:** Worship, Bible teaching and practical workshops for young adults. 14–16 August, Ibadan. Free registration.\n> **Button:** Register free\n> **Trust:** 1,800 young people attended last year\n\n**Donation:**\n> **H1:** Give 2,000 village pupils their first school library\n> **Sub:** ₦15,000 buys 10 books. Help us reach ₦3 million by 30 September.\n> **Button:** Give to the library appeal\n> **Trust:** 62% raised · Registered charity · Every gift receipted\n\n### Common mistakes\n- **\"Welcome to our website\"** headlines.\n- **Clever headlines** that don't say what's offered.\n- **Sliders and carousels** with rotating messages.\n- **Generic stock photos.**\n- **No button** visible on the first mobile screen.\n\n### Try it\nWrite five different hero sections (headline, sub-headline, visual description, button and trust line) for the same offer, using five different headline patterns. Score each for clarity, match, specificity and benefit. Run a five-second test with three people on your top two.\n\n### Key takeaways\n- The hero confirms, communicates value and invites action in seconds.\n- Write matched, clear, specific, benefit-led headlines with supportive sub-headlines.\n- Use real, relevant visuals and one prominent, specific button.\n- Add a trust line to reduce anxiety."
+    },
+    {
+     "title": "Benefits, features and \"how it works\"",
+     "body": "After the hero, visitors who keep scrolling want to understand the offer: what exactly they get, how it will help and what the process looks like. This middle section turns interest into understanding and desire.\n\n### Leading with benefits\nFeatures describe what something is or has; benefits describe what it does for the visitor. On landing pages, lead with benefits and support them with features.\n\n| Feature | Benefit |\n|---|---|\n| 90-minute placement test | \"Find out exactly where your child stands, subject by subject\" |\n| WhatsApp delivery of results | \"Get the revision plan on your phone, no need to come back\" |\n| Small groups of 15 | \"Your child gets noticed, asked and helped\" |\n| Lessons recorded | \"Never miss a lesson because of traffic or power cuts\" |\n\n### Benefit blocks\nA common layout is three to six **benefit blocks**, each with:\n\n- An icon or small image.\n- A short benefit headline (three to seven words).\n- One or two sentences of explanation.\n\n> **Know exactly what to revise**\n> Our test pinpoints the topics your child is missing, so revision time isn't wasted.\n>\n> **Plans that fit your week**\n> We build the plan around school hours, lessons and church activities.\n>\n> **Progress you can see**\n> Every Friday, you get a short WhatsApp report on what your child covered.\n\n### Speak to the visitor's situation\nBefore or alongside benefits, a short **problem section** shows understanding:\n\n> \"Your child is studying hard, but you're not sure it's the right things. Lesson teachers cover the textbook. Past questions pile up unanswered. And with 12 weeks to go, every week matters.\"\n\nKeep it brief and empathetic; don't lecture.\n\n### \"How it works\"\nA simple three- or four-step section removes uncertainty and makes the action feel easy:\n\n> **How it works**\n> 1. **Book a slot**: choose a Saturday time (2 minutes).\n> 2. **Take the test**: 90 minutes at our Surulere centre.\n> 3. **Get the plan**: a personal revision plan on WhatsApp by Monday.\n> 4. **Decide**: join our 12-week programme, or use the plan on your own. No pressure.\n\nEach step: a number, a short title, a short description. If possible, show time or effort (\"2 minutes\").\n\n### What's included\nFor paid offers, events and programmes, list exactly what's included:\n\n- For a course: number of lessons, format, length, templates, support, certificate.\n- For an event: sessions, speakers, meals, materials, accommodation, transport.\n- For a product: what's in the box, sizes, warranty.\n\nBe complete and concrete. Vague lists (\"lots of resources\") breed doubt.\n\n### Who it's for\nA short \"This is for you if…\" section helps visitors recognise themselves:\n\n> **This is for you if…**\n> - Your child is in SS2 or SS3 and writing WAEC in 2026\n> - You want to know where they really stand, not guess\n> - You'd like a plan you can follow at home, with or without us\n\n### Features and details\nAfter benefits, include features and details for visitors who want specifics: technical specifications, timetables, curriculum outlines, speaker bios, venue maps. Use expandable sections (\"accordions\") on mobile so the page stays manageable.\n\n### Common mistakes\n- **Feature lists without benefits.**\n- **Too many benefit blocks** (ten or twelve dilute attention).\n- **Vague \"how it works\"** sections, or none.\n- **Missing details** visitors need to decide.\n\n### Try it\nFor your landing page, write: a 60–100-word problem section, four benefit blocks, a four-step \"how it works\", a \"what's included\" list and a \"This is for you if…\" section.\n\n### Key takeaways\n- Lead with benefits, support with features.\n- Use a short, empathetic problem section and three to six benefit blocks.\n- \"How it works\" in three or four simple steps makes action feel easy.\n- List exactly what's included and who it's for."
+    },
+    {
+     "title": "Proof, objections and the final call to action",
+     "scripture": "Acts 1:3",
+     "body": "After the resurrection, Jesus \"shewed himself alive after his passion by many infallible proofs\" (Acts 1:3). Visitors to a landing page want proofs too: that the offer is real, that it works and that it is safe to act. They also carry silent objections that must be answered before they will click. This lesson covers the persuasive heart of the page and the close.\n\n### Proof on landing pages\nTypes of proof, roughly from most to least powerful for most pages:\n\n- **Video testimonials** from real customers or attendees.\n- **Written testimonials** with name, photo, role or location (with permission).\n- **Case studies or results**: \"Chidi's shop sales grew after…\"\n- **Numbers**: students taught, events held, customers served, money raised.\n- **Logos** of clients, partners or media (with permission).\n- **Ratings and reviews** from trusted platforms.\n- **Credentials and registrations**: CAC registration, regulatory approvals, accreditations, professional qualifications.\n- **Photos** of real events, people and premises.\n- **Demonstrations**: screenshots, product videos, sample lessons.\n\nPlace proof **near the claims it supports** and **near calls to action**, where anxiety is highest.\n\n### Writing testimonials for the page\nChoose testimonials that:\n\n- **Address specific objections** (\"I thought it would be expensive…\").\n- **Describe specific results.**\n- **Come from people like the target visitor.**\n- **Are short enough to scan**, with the key line bolded.\n\n> **\"I finally know where every naira goes.\"** I'd tried keeping records before and always gave up after a week. The 15-minute routine actually stuck. — Amaka, boutique owner, Enugu\n\n### Handling objections\nUse the objections from your brief. For each major objection, decide where to answer it:\n\n| Objection | Where to answer |\n|---|---|\n| \"Is it really free?\" | Hero sub-headline and near the button |\n| \"Will it work for my child?\" | Benefits and testimonials from similar parents |\n| \"I'm not technical.\" | How it works (\"If you can use WhatsApp, you can do this\") |\n| \"Can I trust you?\" | Proof section, registrations, real photos and contact details |\n| \"What happens after?\" | How it works and the FAQ |\n| \"Is my data safe?\" | Near the form |\n\n### The FAQ\nThe FAQ answers remaining questions clearly and briefly. Write questions in the visitor's words, and give honest, specific answers:\n\n> **Is the test really free?** Yes. There's no charge and no obligation to join the programme.\n> **How long does it take?** 90 minutes, plus 10 minutes to register on the day.\n> **What should my child bring?** A pen, a pencil, a calculator and a bottle of water.\n> **What if we can't come on Saturday?** Choose another Saturday when you book; we run tests every week until April.\n\nSix to ten questions is typical. Use expandable sections on mobile.\n\n### Risk reversal\nIf there's a cost or commitment, reduce the risk: a money-back guarantee, a free trial, \"cancel anytime\", \"no obligation\", \"pay after delivery\". State it clearly near the final CTA.\n\n### The final call to action section\nEnd the page with a strong close:\n\n1. **A summary headline** restating the main benefit.\n2. **A short recap** of what they get.\n3. **A reason to act now**, if real (limited seats, a closing date, a price change).\n4. **The button**, same wording as the hero.\n5. **Reassurance** (risk reversal, privacy, what happens next).\n\n> **Find out where your child stands, before it's too late to fix**\n> Free 90-minute test · Personal revision plan by Monday · No obligation\n> Saturday slots fill quickly: only 40 places each week.\n> [Book my child's free test]\n> *We'll confirm your slot on WhatsApp within an hour.*\n\n### Common mistakes\n- **Proof that's vague or unattributed.**\n- **Testimonials that don't address objections.**\n- **FAQs written in company language.**\n- **No final CTA**, or a final section with new information instead of a close.\n- **Fake urgency.**\n\n### Try it\nFor your page, write: a proof section with at least four types of proof (use real proof or clearly mark placeholders you must collect), an objection map with placement, an eight-question FAQ and a final CTA section.\n\n### Key takeaways\n- Use many kinds of real proof, placed near claims and CTAs.\n- Map objections and answer each where it arises.\n- Write FAQs in the visitor's words with honest answers.\n- Close with a summary, recap, real urgency, the button and reassurance."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why is the hero section so important?",
+     "options": [
+      "Many visitors never scroll past it",
+      "It is where the legal text goes",
+      "It contains the footer",
+      "Search engines read only the hero"
+     ],
+     "answer": 0,
+     "why": "The hero must confirm, communicate value and invite action."
+    },
+    {
+     "q": "Which hero headline is strongest?",
+     "options": [
+      "\"Free WAEC placement test this Saturday.\"",
+      "\"Welcome to our website.\"",
+      "\"Excellence in education.\"",
+      "\"Click below.\""
+     ],
+     "answer": 0,
+     "why": "Clear, matched, specific headlines work best."
+    },
+    {
+     "q": "What should the visual in a hero section do?",
+     "options": [
+      "Support the message by showing the offer, outcome or real people",
+      "Decorate the page with random stock photos",
+      "Replace the headline",
+      "Rotate through ten messages"
+     ],
+     "answer": 0,
+     "why": "Visuals should reinforce the promise."
+    },
+    {
+     "q": "What does a \"How it works\" section do?",
+     "options": [
+      "Removes uncertainty by showing simple steps",
+      "Lists company directors",
+      "Explains the website's code",
+      "Shows the privacy policy"
+     ],
+     "answer": 0,
+     "why": "Clear steps make action feel easy."
+    },
+    {
+     "q": "What is the purpose of a \"This is for you if…\" section?",
+     "options": [
+      "To help the right visitors recognise themselves",
+      "To exclude everyone",
+      "To list prices",
+      "To show the company history"
+     ],
+     "answer": 0,
+     "why": "Visitors act when they see the offer fits them."
+    },
+    {
+     "q": "Where should proof be placed?",
+     "options": [
+      "Near the claims it supports and near calls to action",
+      "Only at the very bottom",
+      "On a separate page",
+      "Nowhere; it distracts"
+     ],
+     "answer": 0,
+     "why": "Proof works best where doubt arises."
+    },
+    {
+     "q": "How should FAQ questions be written?",
+     "options": [
+      "In the visitor's own words, with honest, specific answers",
+      "In legal language",
+      "As long paragraphs without questions",
+      "Only about the company's history"
+     ],
+     "answer": 0,
+     "why": "FAQs answer real questions clearly."
+    },
+    {
+     "q": "What should the final CTA section include?",
+     "options": [
+      "A benefit summary, recap, real reason to act, the button and reassurance",
+      "New, unrelated information",
+      "Only the company address",
+      "Several different buttons for different goals"
+     ],
+     "answer": 0,
+     "why": "The close removes final doubts and invites action."
+    }
+   ]
+  },
+  {
+   "title": "Landing pages for different goals",
+   "summary": "Lead generation, events, sales, admissions, giving and thank-you pages.",
+   "lessons": [
+    {
+     "title": "Lead generation and event registration pages",
+     "body": "Lead generation and event registration pages are the most common landing pages for small businesses, schools, churches and NGOs. Both ask for something small (contact details or a registration), and both depend on making that small step feel worthwhile and safe.\n\n### Lead generation pages\nA lead generation page offers something valuable in exchange for contact details. Its structure is often short to medium:\n\n1. **Hero**: headline naming the lead offer and benefit, sub-headline with details, image of the resource or outcome, and the form or a button to it.\n2. **What you'll get**: three to five bullet points on what's inside or what they'll learn.\n3. **Who it's for.**\n4. **Proof**: a testimonial or number.\n5. **About the author or organisation** (brief credibility).\n6. **Form and reassurance.**\n\n### Writing the lead offer\nMake the lead offer concrete:\n\n- Weak: \"Download our free e-book.\"\n- Strong: \"Free guide: The 25 WAEC Maths question types that appear every year, with worked answers.\"\n\nUse specific bullet points (\"fascinations\") to build desire:\n\n> **Inside the guide:**\n> - The 5 topics that appear in almost every paper, and how to spot them fast\n> - A one-page formula sheet your child can stick on the wall\n> - Three time-saving tricks for the objective section\n> - A 4-week revision timetable you can print\n\n### Consultation and assessment pages\nFor services (consultations, assessments, quotes), the page should explain exactly what happens in the free session and what the visitor will leave with:\n\n> \"In 20 minutes, we'll look at your current Instagram and WhatsApp sales, tell you honestly whether a website would help, and give you a clear price. If it isn't right for you, we'll say so.\"\n\n### Event registration pages\nEvent pages must answer the practical questions quickly while building excitement:\n\n1. **Hero**: event name, the promise, date, time, location (or \"online\"), cost (\"Free\"), and a \"Register\" button.\n2. **Why attend**: the benefits or the experience.\n3. **Programme or schedule**: sessions, times, highlights.\n4. **Speakers or ministers**: photos and short bios (focused on why they're worth hearing).\n5. **Proof**: photos and testimonies from previous events, attendance numbers.\n6. **Practical details**: venue with map, directions, parking, accommodation, what to bring, accessibility, children's arrangements.\n7. **FAQ.**\n8. **Final CTA**: \"Register free\" with any real deadline or capacity limit.\n\n### Event copy tips\n- **Lead with what attendees gain**, not just the theme. A theme like \"Arise and Shine\" means little until explained: \"Three days to rediscover God's purpose for your career, relationships and calling.\"\n- **Make dates and times impossible to miss.**\n- **Give practical details generously**: many people don't attend because of uncertainty about logistics.\n- **Use last year's real photos and testimonies.**\n- **Write the confirmation and reminder messages** (email, SMS, WhatsApp) as part of the page project.\n\n### Crusades and outreach events\nFor gospel crusades and outreaches, the landing page often serves partners, volunteers and attendees. Separate the audiences clearly: \"Attend\", \"Volunteer\", \"Partner with us\". Keep the message centred on Christ, invite people warmly and give practical information. Avoid promising specific miracles or outcomes in promotional copy; proclaim the gospel and invite people to come and hear it.\n\n### Forms for leads and registrations\n- Ask only what's needed: often name, phone/WhatsApp and email. For events, perhaps number of attendees and any special needs.\n- Explain why you ask for phone numbers: \"For a reminder the day before.\"\n- Use clear consent wording: \"Send me updates about future events\" as an **unticked** option.\n- Make the button specific: \"Register me for Ignite 2026\".\n\n### Worked example: event page hero and schedule\n> **H1:** Ignite 2026: Three Days That Could Change Your Year\n> **Sub:** Worship, Bible teaching and practical workshops for young adults aged 18–35. 14–16 August · City Hall, Ibadan · Free.\n> [Register free] · *1,800 attended last year*\n>\n> **The programme**\n> **Friday 14 Aug, 5pm:** Opening worship and keynote: \"Called for a Purpose\"\n> **Saturday 15 Aug, 9am–4pm:** Workshops: career and calling; relationships God's way; digital skills for kingdom impact\n> **Saturday 15 Aug, 6pm:** Evening of prayer\n> **Sunday 16 Aug, 3pm:** Closing service and commissioning\n\n(Illustrative example.)\n\n### Common mistakes\n- **Vague lead offers.**\n- **Event pages that bury the date and venue.**\n- **Theme-only copy** with no explanation of benefits.\n- **Missing logistics.**\n- **Pre-ticked marketing consent.**\n\n### Try it\nWrite a complete lead generation page (hero, what you'll get, who it's for, proof, about, form and reassurance) and a complete event registration page (all eight sections) for real or realistic offers.\n\n### Key takeaways\n- Lead pages make a concrete offer and build desire with specific bullets.\n- Consultation pages explain exactly what happens and what visitors gain.\n- Event pages lead with benefits, make dates unmissable and give generous logistics.\n- Keep forms short with clear, unticked consent options."
+    },
+    {
+     "title": "Sales pages: short and long",
+     "body": "Sales landing pages ask for payment. They range from short pages for low-priced, familiar products to long pages for higher-priced or unfamiliar offers. The Sales Copywriting course covers persuasion in depth; this lesson focuses on structuring and writing the page itself.\n\n### Short sales pages\nUse a short sales page when the product is low-priced, familiar or the audience is warm. Structure:\n\n1. **Hero**: product, main benefit, price, button.\n2. **Three to five benefits.**\n3. **What's included or product details.**\n4. **Proof**: two or three testimonials, ratings.\n5. **Guarantee and delivery information.**\n6. **FAQ** (short).\n7. **Final CTA.**\n\n> **Hero (short page for a book):**\n> **H1:** Peace for anxious days\n> **Sub:** A 21-day devotional for believers who struggle with worry. Paperback ₦6,500, delivered anywhere in Nigeria in 2–5 days.\n> [Order my copy]\n> *Pay by transfer, card or on delivery in Lagos and Ibadan.*\n\n### Long sales pages\nUse a long sales page for higher-priced offers, cold audiences or new kinds of products. Structure (expanded):\n\n1. **Pre-head** naming the audience.\n2. **Hero**: big promise, sub-headline, visual or video, CTA.\n3. **Problem and agitation.**\n4. **Failed solutions** and why they didn't work.\n5. **The solution and mechanism.**\n6. **Benefits** (often as a long list of specific bullets).\n7. **How it works.**\n8. **What's included**, module by module or item by item.\n9. **Proof**: many testimonials, case studies, results.\n10. **About the creator or organisation.**\n11. **Who it's for and not for.**\n12. **Offer and price** with value framing and payment options.\n13. **Bonuses.**\n14. **Guarantee.**\n15. **Urgency** (if real).\n16. **FAQ.**\n17. **Final CTA and P.S.-style summary.**\n\n### Price presentation on the page\n- **Show the price clearly** once the value is established. Don't hide it entirely.\n- **Offer options** if appropriate: tiers, instalments.\n- **Explain what's included at each price.**\n- **Show payment methods** familiar to your audience: card, transfer, USSD, pay on delivery.\n- **State any recurring charges** plainly.\n\n### Video on sales pages\nA short video (or a video sales letter) can increase understanding and trust. On mobile and in data-sensitive markets:\n\n- Keep the key message in text too; don't rely on video alone.\n- Add captions.\n- Keep file sizes small or host on platforms optimised for mobile.\n- Place the CTA near the video, not only after it.\n\n### Checkout connection\nThe sales page's button usually leads to checkout. Make the transition smooth:\n\n- The checkout should show the same product name, price and image.\n- Keep the checkout short and reassuring (see Conversion Copywriting).\n- After payment, the thank-you page should confirm and explain next steps.\n\n### Worked example: long page section headings\nFor an online course \"Simple Books for Small Business\":\n\n1. *For shop owners who are busy every day but never sure where the money goes*\n2. **Know your real profit in 15 minutes a day**\n3. \"Busy shop, empty account?\"\n4. \"Why notebooks and memory don't work\"\n5. \"The Simple Books method: three columns, one habit\"\n6. \"What you'll be able to do after 6 weeks\"\n7. \"How the course works\"\n8. \"Everything included\"\n9. \"What students say\"\n10. \"Meet Ada, your teacher\"\n11. \"This is for you if… / This isn't for you if…\"\n12. \"Your investment: ₦15,000 (or two payments of ₦8,000)\"\n13. \"Bonuses when you join this week\"\n14. \"The 14-day Love It or Leave It Promise\"\n15. \"Enrolment closes Friday\"\n16. \"Questions\"\n17. \"Ready to know where your money goes?\"\n\nReading the headings alone tells the whole story.\n\n### Common mistakes\n- **A long page for a simple, cheap product**, or a short page for a complex, expensive one.\n- **Hidden prices.**\n- **Video-only pages** with no text.\n- **A mismatch between page and checkout.**\n\n### Try it\nWrite a short sales page for a low-priced product and the section headings plus full hero, offer, guarantee and FAQ sections for a long sales page for a higher-priced product.\n\n### Key takeaways\n- Choose short or long sales pages based on price, familiarity and audience warmth.\n- Long pages follow a full sales structure; headings alone should tell the story.\n- Present prices clearly with options and local payment methods.\n- Support video with text and connect smoothly to checkout."
+    },
+    {
+     "title": "Admissions, giving and thank-you pages",
+     "scripture": "2 Corinthians 9:7; 2 Corinthians 8:21",
+     "body": "Schools, churches, ministries and NGOs use landing pages for some of their most important work: admissions, programme applications, fundraising appeals and regular giving. These pages require persuasive copy and special care, because they involve families, faith and trust. Paul's standard for handling gifts applies to every giving page: \"Providing for honest things, not only in the sight of the Lord, but also in the sight of men\" (2 Corinthians 8:21). And giving should be cheerful, not pressured: \"not grudgingly, or of necessity: for God loveth a cheerful giver\" (2 Corinthians 9:7).\n\n### Admissions and application pages\nParents and applicants want to know:\n\n1. **Is this the right school or programme for us?**\n2. **What will my child gain?**\n3. **What does it cost, exactly?**\n4. **What's the process, and what are the dates?**\n5. **Can I trust you?**\n\nStructure:\n\n- **Hero**: a promise that reflects the school's values, admission year, a key date and a CTA (\"Book a school visit\", \"Apply for JSS1 2026/2027\").\n- **Why families choose us**: three to five benefits with proof (results, class sizes, facilities, values).\n- **What a day looks like**: helps parents picture it.\n- **Results and testimonials**: real figures you're proud to publish; parent and student testimonies (with consent).\n- **Fees**: clearly stated, with what's included and payment options. Many schools hesitate to publish fees, but uncertainty loses applicants; at least give ranges and offer a full fee schedule.\n- **Admission process**: numbered steps with dates (application, entrance exam, interview, offer, acceptance).\n- **Requirements**: documents, age, previous results.\n- **FAQ**: transport, boarding, uniforms, religious life, special needs.\n- **Final CTA.**\n\n### Fundraising and donation pages\nA good donation page:\n\n1. **Hero**: the specific need and the impact of giving (\"Give 2,000 village pupils their first school library\"), the goal and progress, and the \"Give\" button.\n2. **The story**: one person or community, told with dignity (see the Brand Storytelling course).\n3. **What your gift does**: concrete amounts and outcomes (\"₦5,000 buys 3 books; ₦15,000 buys 10; ₦50,000 furnishes a reading corner\").\n4. **The plan**: how the project will be delivered and by when.\n5. **Trust**: registration, leadership, accountability (\"Every gift receipted; we'll send you photos of the finished library\").\n6. **Progress**: a progress bar or updates, honestly reported.\n7. **Ways to give**: transfer details, card, USSD, regular giving options.\n8. **FAQ**: receipts, tax (where relevant), how funds are used if the target is exceeded or missed.\n9. **Final CTA.**\n\n### Giving pages for churches and ministries\nFor general giving (tithes, offerings, partnership), the page should be simple and trustworthy:\n\n- Clear categories (tithe, offering, building fund, missions).\n- Accurate account details, with the account name clearly shown (to reduce fraud fears).\n- Online payment options.\n- A short Scripture-based encouragement, without pressure or promises of material reward.\n- How gifts are used and how to get a receipt.\n- Contact for questions.\n\n### Ethics for admissions and giving pages\n- **Publish only true results**, with context (which year, how many students).\n- **Don't overstate impact**: if ₦15,000 contributes to books rather than buying a whole library, say so.\n- **Report progress honestly**, and explain what happens to extra funds.\n- **Protect children's privacy** in photos and stories.\n- **Never promise blessings or miracles in exchange for gifts.**\n\n### Thank-you pages\nEvery landing page needs a thank-you page (or confirmation screen). It's seen by people at their most engaged moment, yet it's often a blank \"Thank you for submitting.\" A good thank-you page:\n\n1. **Confirms clearly**: \"You're registered for Ignite 2026!\" or \"Thank you for your gift of ₦15,000.\"\n2. **Explains next steps**: \"Check your WhatsApp for a confirmation. We'll send a reminder on 13 August.\"\n3. **Sets expectations**: when emails arrive, what to bring, how to access the resource.\n4. **Offers one next action**: add to calendar, join the WhatsApp community, share with a friend, download the guide, follow-up giving or volunteering.\n5. **Thanks warmly and personally.**\n\n> **You're in! See you at Ignite 2026.**\n> We've sent your confirmation to your WhatsApp and email. Please bring it (on your phone is fine) on Friday 14 August.\n> **One more thing:** Ignite is better with friends. Share this link with someone who needs a fresh start this year.\n> [Share on WhatsApp] [Add to my calendar]\n\n### Common mistakes\n- **Admissions pages without fees or dates.**\n- **Donation pages without specific impact or accountability.**\n- **Pressure or prosperity promises** on giving pages.\n- **Blank thank-you pages.**\n\n### Try it\nWrite either a complete admissions page or a complete donation page (all sections). Then write thank-you pages for three of the landing pages you've created in this course.\n\n### Key takeaways\n- Admissions pages answer fit, gains, costs, process and trust, with clear fees and dates.\n- Donation pages show the specific need, concrete impact, plan, trust and honest progress.\n- Giving pages should be simple, accurate and free of pressure or promised rewards.\n- Every landing page needs a thank-you page that confirms, explains next steps and offers one next action."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which lead offer description is strongest?",
+     "options": [
+      "\"Free guide: The 25 WAEC Maths question types that appear every year, with worked answers\"",
+      "\"Download our free e-book\"",
+      "\"Get resources\"",
+      "\"Click for information\""
+     ],
+     "answer": 0,
+     "why": "Specific lead offers attract more and better leads."
+    },
+    {
+     "q": "What should an event page make impossible to miss?",
+     "options": [
+      "The date, time and venue",
+      "The web designer's name",
+      "The sponsor's full history",
+      "The event's budget"
+     ],
+     "answer": 0,
+     "why": "Practical details drive attendance."
+    },
+    {
+     "q": "Why should event pages give generous logistical details?",
+     "options": [
+      "Many people don't attend because of uncertainty about logistics",
+      "To make the page longer",
+      "Because search engines require it",
+      "To replace the programme"
+     ],
+     "answer": 0,
+     "why": "Answer practical questions to reduce no-shows."
+    },
+    {
+     "q": "When should you use a long sales page?",
+     "options": [
+      "For higher-priced or unfamiliar offers, especially for cold audiences",
+      "For every product",
+      "For a ₦500 snack",
+      "Only for events"
+     ],
+     "answer": 0,
+     "why": "Length should match the decision."
+    },
+    {
+     "q": "What should happen when a sales page relies on video?",
+     "options": [
+      "The key message should also appear in text, with captions on the video",
+      "No text is needed",
+      "The video should be very long and heavy",
+      "The price should only be in the video"
+     ],
+     "answer": 0,
+     "why": "Many visitors can't or won't watch video."
+    },
+    {
+     "q": "What should an admissions page include that schools often hide?",
+     "options": [
+      "Clear fees (or at least ranges) and key dates",
+      "The proprietor's home address",
+      "Staff salaries",
+      "Nothing about cost"
+     ],
+     "answer": 0,
+     "why": "Uncertainty about cost and dates loses applicants."
+    },
+    {
+     "q": "Which is an unethical giving page practice?",
+     "options": [
+      "Promising material blessings in exchange for gifts",
+      "Showing accurate account details",
+      "Explaining how gifts are used",
+      "Offering receipts"
+     ],
+     "answer": 0,
+     "why": "Giving must be cheerful, informed and free of manipulation."
+    },
+    {
+     "q": "What should a thank-you page do?",
+     "options": [
+      "Confirm, explain next steps, set expectations and offer one next action",
+      "Say only \"Submitted\"",
+      "Redirect to the home page immediately",
+      "Ask for the same information again"
+     ],
+     "answer": 0,
+     "why": "Thank-you pages reach people at their most engaged moment."
+    }
+   ]
+  },
+  {
+   "title": "Building, launching and improving",
+   "summary": "Wireframes, forms, speed, accessibility and testing.",
+   "lessons": [
+    {
+     "title": "From copy to page: wireframes, forms and working with builders",
+     "body": "A landing page copywriter's words must become a working page. Whether you build it yourself in a page builder or hand it to a designer and developer, your copy should be delivered in a form that makes building easy and protects the message.\n\n### The copy deck\nMany copywriters deliver a **copy deck**: a document containing all the page copy, organised by section, with notes. A good copy deck includes:\n\n- **Page goal and audience** (a one-line reminder).\n- **Section labels** (Hero, Benefits, How it works, etc.).\n- **Exact copy** for every headline, subhead, paragraph, button, form label, error message and footer link.\n- **Notes for design**: \"Image: student with marked test, smiling\", \"Show progress bar at 62%\".\n- **Character limits** where relevant (for mobile headlines or buttons).\n- **Variations** for testing.\n- **Mandatory text**: legal lines, privacy statements, registration numbers.\n- **SEO elements**: page title and meta description (if the page will be found through search).\n\n### Working with designers\n- **Share the brief and research**, not just the copy.\n- **Agree the structure first** (the wireframe) before visual design.\n- **Explain the hierarchy**: what must stand out most.\n- **Review designs on mobile** for copy problems: headlines wrapping badly, buttons too small, text over busy images.\n- **Be flexible on wording to fit layouts**, but protect the core message.\n\n### Page builders\nMany small organisations build landing pages themselves using tools such as WordPress page builders, Webflow, Wix, Carrd, Systeme.io, Mailchimp or ConvertKit landing pages, Google Sites or Notion-based pages. Whatever the tool:\n\n- Start from a simple, mobile-friendly template.\n- Remove unnecessary navigation and links.\n- Replace all template text; leftover \"Lorem ipsum\" or \"Your headline here\" destroys credibility.\n- Check form connections (where do submissions go?).\n- Connect tracking (analytics, ad pixels) correctly and lawfully.\n\n### Writing forms\nForms are where visitors commit. Copy for forms:\n\n- **Form headline**: \"Book your free test slot\".\n- **Field labels** above fields: \"Parent's full name\", \"WhatsApp number\", \"Child's class (SS1, SS2 or SS3)\".\n- **Helper text**: \"We'll only use this to confirm your slot.\"\n- **Format hints**: \"e.g. 0803 123 4567\".\n- **Optional fields marked** \"(optional)\".\n- **Error messages** that explain and help: \"Please enter an 11-digit Nigerian phone number starting with 0.\"\n- **Button**: \"Book my child's free test\".\n- **Privacy line** under the button: \"We never share your details. See our privacy notice.\"\n- **Consent checkboxes** (unticked) for marketing.\n\n### Multi-step forms\nFor longer forms (applications, consultations), splitting into steps can feel easier:\n\n> Step 1 of 3: About you → Step 2 of 3: About your business → Step 3 of 3: Choose a time\n\nStart with the easiest questions. Show progress. Allow going back.\n\n### WhatsApp and call buttons as forms\nIn Nigeria, many visitors prefer to message rather than fill a form. A \"Chat with us on WhatsApp\" button (opening a pre-filled message such as \"Hi, I'd like to book a free WAEC test for my child\") can be the main CTA. Make sure someone responds quickly, and track WhatsApp clicks.\n\n### Common mistakes\n- **Delivering copy as an unstructured block of text.**\n- **Leftover template text.**\n- **Forms that send submissions nowhere.**\n- **Long single-page forms** for complex applications.\n- **WhatsApp buttons with nobody answering.**\n\n### Try it\nProduce a complete copy deck for one of your landing pages, including design notes, all form copy (labels, helper text, errors, button, privacy line and consent), a page title and meta description, and one test variation of the hero.\n\n### Key takeaways\n- Deliver copy in a structured copy deck with design notes and all microcopy.\n- Agree structure before design, and review designs on mobile.\n- In page builders, remove distractions, replace all template text and check forms and tracking.\n- Write helpful form copy; consider multi-step forms and WhatsApp buttons."
+    },
+    {
+     "title": "Speed, accessibility, search and legal basics",
+     "body": "A brilliant landing page fails if it loads slowly, can't be used by people with disabilities, can't be found, or breaks the law. Copywriters don't need to be developers, but they should understand these basics and write in ways that support them.\n\n### Speed\nMany visitors leave pages that load slowly, especially on mobile data. Google's research has long shown that the probability of visitors bouncing rises as mobile load time increases. Copywriters can help speed by:\n\n- **Avoiding unnecessary images and videos**; every one adds weight.\n- **Asking for compressed images** and modern formats.\n- **Keeping the hero simple**: a headline, sub-headline, button and one image.\n- **Avoiding heavy sliders, animations and pop-ups.**\n- **Putting key text in real text**, not in images.\n\nTest pages with free tools such as Google PageSpeed Insights, and on real phones using mobile data.\n\n### Accessibility\nAccessible pages can be used by people with visual, hearing, motor or cognitive disabilities, and they're usually clearer for everyone. Copy-related accessibility:\n\n- **Plain, clear language** and short sentences.\n- **Descriptive headings** in a logical order.\n- **Descriptive link and button text** (\"Download the revision guide\", not \"Click here\").\n- **Alt text for images**: describe what matters (\"Parents and students at last year's open day in the school hall\").\n- **Captions and transcripts** for video and audio.\n- **Sufficient colour contrast**; never rely on colour alone (\"fields in red are required\").\n- **Form labels** that remain visible (not just placeholder text).\n- **Readable font sizes.**\n\nThe Web Content Accessibility Guidelines (WCAG), published by the W3C, are the international reference for accessibility.\n\n### Search (SEO) for landing pages\nMany landing pages receive paid or direct traffic and don't need to rank in search. But pages for ongoing programmes, admissions, events or services can benefit from search visibility:\n\n- **Page title** (shown in search results and browser tabs): include the main keyword and benefit, roughly 50–60 characters. \"WAEC Tutorial Centre in Surulere | Free Placement Test\".\n- **Meta description**: a 150–160-character summary that encourages clicks. \"Book a free WAEC placement test for your child in Surulere, Lagos, and get a topic-by-topic revision plan by Monday.\"\n- **One main H1 headline** that includes the topic.\n- **Descriptive subheadings.**\n- **Relevant, useful content** that answers searchers' questions.\n- **A readable URL**: yoursite.com/waec-placement-test.\n\n(The SEO Content Writing course covers search in depth.)\n\n### Legal and trust basics\nThis is not legal advice, but landing pages commonly need:\n\n- **A privacy notice** explaining what data you collect and why, in line with the Nigeria Data Protection Act 2023.\n- **Clear consent** for marketing messages (unticked boxes).\n- **Accurate claims**, substantiated where necessary, in line with consumer protection law (FCCPC) and the Nigerian Code of Advertising Practice.\n- **Clear terms** for offers: prices, refunds, guarantees, deadlines and subscription terms.\n- **Organisation details**: name, address or contact, registration where relevant.\n- **Regulatory details** for regulated products (for example, NAFDAC registration numbers where required).\n- **Cookie notices** where tracking cookies are used and the law requires them.\n\n### Common mistakes\n- **Heavy, slow pages.**\n- **Text inside images.**\n- **\"Click here\" buttons and missing alt text.**\n- **No page title or meta description** on pages meant to be found.\n- **No privacy notice**, or pre-ticked consent.\n\n### Try it\nAudit one of your landing pages (or a public one) for speed (run PageSpeed Insights), accessibility (use the copy checklist above), search basics and legal basics. List every issue and write the fixes, including alt text, a page title and a meta description.\n\n### Key takeaways\n- Fast pages keep visitors; keep heroes simple and images light.\n- Write for accessibility: plain language, descriptive headings and links, alt text, captions and visible labels.\n- Give ongoing pages a strong page title, meta description, H1 and readable URL.\n- Include privacy notices, clear consent, accurate claims and clear terms."
+    },
+    {
+     "title": "Testing, improving and the launch checklist",
+     "body": "A landing page is never finished. Once it's live, real visitors show you what works and what doesn't. Professional landing page copywriters launch carefully, measure, learn and improve. The Conversion Copywriting course covers testing in depth; this lesson gives a practical approach for landing pages, especially for organisations with modest traffic.\n\n### Before launch: the checklist\n1. **Goal**: Is the one action clear, and is everything on the page serving it?\n2. **Message match**: Does the hero match every ad, email or link pointing here?\n3. **First screen**: On a phone, does it say what it is, who it's for and what to do?\n4. **Copy**: Proofread every word, name, date, time, price and phone number. Read it aloud.\n5. **Links and buttons**: Do they all work and go to the right places?\n6. **Forms**: Do submissions arrive? Do error messages work? Is consent unticked?\n7. **Thank-you page**: Does it appear, and do confirmation emails or WhatsApp messages send?\n8. **Mobile**: Tested on at least two real phones (including a mid-range Android) and on mobile data?\n9. **Speed**: Acceptable load time?\n10. **Accessibility**: Alt text, contrast, labels, descriptive links?\n11. **Tracking**: Analytics and conversion tracking working (and disclosed in the privacy notice)?\n12. **Legal**: Privacy notice, terms, claims checked?\n13. **Search** (if relevant): Page title, meta description, URL?\n14. **People**: Is someone ready to respond to enquiries, WhatsApp messages and registrations?\n\n### After launch: measure\nWatch:\n\n- **Visitors** by source.\n- **Conversion rate**: completed actions ÷ visitors.\n- **Conversion rate by source and device.**\n- **Form starts versus completions.**\n- **Scroll depth and clicks** (with heatmap tools such as Microsoft Clarity, used lawfully).\n- **Quality**: do leads become customers? Do registrants attend? Do donors give again?\n\n### Finding improvements\n- **Watch session recordings**: where do people hesitate or leave?\n- **Ask visitors**: a one-question poll (\"What's stopping you from registering today?\").\n- **Ask those who converted**: \"What almost stopped you?\"\n- **Check enquiries**: what questions keep coming in? Answer them on the page.\n- **Five-second tests** with people from your audience.\n\n### What to test on landing pages\nRoughly in order of potential impact:\n\n1. **The offer** (free test vs discounted first lesson; e-book vs checklist).\n2. **The headline and sub-headline.**\n3. **Page length** (short vs long).\n4. **The hero visual** (product vs people vs outcome).\n5. **Proof placement and type.**\n6. **CTA wording.**\n7. **Form length.**\n8. **Response mechanism** (form vs WhatsApp button).\n\n### Testing with low traffic\nIf the page gets a few hundred visitors a month, formal A/B tests may take too long. Instead:\n\n- **Make bigger, research-based changes**, then compare similar periods carefully.\n- **Test headlines and offers in ads first** (cheaper and faster), then use the winner on the page.\n- **Use qualitative tests** to fix obvious problems.\n- **Keep a change log**: what changed, when, and results before and after.\n\n### Iterate\nImprovement is a cycle: research → hypothesis → change → measure → learn. Many of the best landing pages reached their performance through many small, careful improvements, not one brilliant first draft.\n\n### Worked example: change log\n| Date | Change | Reason | Result (next 2 weeks vs previous 2) |\n|---|---|---|---|\n| 3 Mar | Headline changed from \"Excellence in WAEC Preparation\" to \"Free WAEC placement test this Saturday\" | Message match with ads | Bookings rose clearly |\n| 17 Mar | Removed \"Date of birth\" and \"Address\" fields | Form analytics showed drop-off | Form completion improved |\n| 31 Mar | Added WhatsApp button as alternative CTA | Parents asked to message instead | Total bookings rose; many via WhatsApp |\n\n(Illustrative example.)\n\n### Common mistakes\n- **Launching without testing forms and thank-you pages.**\n- **Not checking on real phones.**\n- **Never looking at results.**\n- **Changing many things at once** without recording them.\n- **Measuring only clicks**, not lead quality.\n\n### Try it\nCreate a launch checklist for one of your landing pages and complete it (fix every issue). Then write a measurement plan and three improvement hypotheses based on likely visitor questions or drop-off points. Start a change log.\n\n### Key takeaways\n- Launch with a thorough checklist: goal, message match, mobile, copy, forms, thank-you, speed, accessibility, tracking, legal and people.\n- Measure conversion by source and device, and lead quality.\n- Find improvements through recordings, polls, enquiries and five-second tests.\n- Test offers and headlines first; with low traffic, test in ads and keep a change log."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is a copy deck?",
+     "options": [
+      "A structured document with all page copy, design notes and microcopy",
+      "A deck of playing cards for brainstorming",
+      "A slide presentation for investors",
+      "The page's code"
+     ],
+     "answer": 0,
+     "why": "Copy decks make pages easier to build correctly."
+    },
+    {
+     "q": "What should you always check in a page builder before launch?",
+     "options": [
+      "That all template text is replaced and forms send submissions somewhere",
+      "That the template's sample text remains",
+      "That the navigation menu has many links",
+      "That there is no thank-you page"
+     ],
+     "answer": 0,
+     "why": "Leftover template text and broken forms destroy results."
+    },
+    {
+     "q": "Why offer a WhatsApp button on Nigerian landing pages?",
+     "options": [
+      "Many visitors prefer to message rather than fill a form",
+      "WhatsApp buttons are required by law",
+      "Forms are not allowed",
+      "It removes the need for anyone to respond"
+     ],
+     "answer": 0,
+     "why": "Offer the response method your audience prefers, and respond quickly."
+    },
+    {
+     "q": "Which helps page speed?",
+     "options": [
+      "Keeping the hero simple and images compressed",
+      "Adding sliders and autoplay videos",
+      "Putting all text inside images",
+      "Using many pop-ups"
+     ],
+     "answer": 0,
+     "why": "Light pages keep mobile visitors."
+    },
+    {
+     "q": "Which is accessible button text?",
+     "options": [
+      "\"Download the revision guide\"",
+      "\"Click here\"",
+      "\"Go\"",
+      "\"More\""
+     ],
+     "answer": 0,
+     "why": "Descriptive text helps everyone, including screen-reader users."
+    },
+    {
+     "q": "What is a meta description?",
+     "options": [
+      "A short summary shown in search results that encourages clicks",
+      "The page's hidden password",
+      "The copyright notice",
+      "A description of the designer"
+     ],
+     "answer": 0,
+     "why": "It supports search visibility for ongoing pages."
+    },
+    {
+     "q": "What should you test first on a landing page, if possible?",
+     "options": [
+      "The offer and the headline",
+      "The footer font",
+      "The colour of a single icon",
+      "The copyright year"
+     ],
+     "answer": 0,
+     "why": "Offers and headlines usually have the biggest impact."
+    },
+    {
+     "q": "What is a good approach when a page has little traffic?",
+     "options": [
+      "Make research-based changes, test headlines in ads first and keep a change log",
+      "Never change anything",
+      "Run ten-variant A/B tests",
+      "Guess and stop measuring"
+     ],
+     "answer": 0,
+     "why": "Low-traffic pages can still improve steadily."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "What is a landing page?",
+   "options": [
+    "A page designed for visitors from a specific campaign, with one goal",
+    "The first page of every website",
+    "A page about airports",
+    "A page with many menus"
+   ],
+   "answer": 0,
+   "why": "Landing pages focus on one action."
+  },
+  {
+   "q": "Why send ad traffic to a landing page rather than the home page?",
+   "options": [
+    "The landing page matches the ad and focuses on one action",
+    "Home pages are illegal to advertise",
+    "Landing pages never need copy",
+    "Home pages load faster"
+   ],
+   "answer": 0,
+   "why": "Focus and message match improve conversion."
+  },
+  {
+   "q": "What does the attention ratio compare?",
+   "options": [
+    "The number of clickable things to the number of goals",
+    "Visitors to sales",
+    "Words to images",
+    "Ad spend to revenue"
+   ],
+   "answer": 0,
+   "why": "Aim for one main action per goal."
+  },
+  {
+   "q": "What should a landing page brief begin with?",
+   "options": [
+    "The one precise goal and how it will be measured",
+    "The colour palette",
+    "The page's word count",
+    "The designer's portfolio"
+   ],
+   "answer": 0,
+   "why": "Everything flows from the goal."
+  },
+  {
+   "q": "On a phone, what must the first screen tell visitors?",
+   "options": [
+    "What it is, whether it's for them and what to do",
+    "The company's history",
+    "The privacy policy",
+    "All the testimonials"
+   ],
+   "answer": 0,
+   "why": "Orientation and action come first."
+  },
+  {
+   "q": "Which headline best matches an ad saying \"Free placement test this Saturday\"?",
+   "options": [
+    "\"Free WAEC placement test this Saturday\"",
+    "\"Welcome to Brightfield\"",
+    "\"Excellence in learning since 1998\"",
+    "\"Our services\""
+   ],
+   "answer": 0,
+   "why": "Message match tells visitors they're in the right place."
+  },
+  {
+   "q": "Which button text is strongest?",
+   "options": [
+    "\"Book my child's free test\"",
+    "\"Submit\"",
+    "\"Send\"",
+    "\"Click here\""
+   ],
+   "answer": 0,
+   "why": "Specific buttons say what the visitor gets."
+  },
+  {
+   "q": "Why include a \"How it works\" section?",
+   "options": [
+    "To show simple steps so the action feels easy and certain",
+    "To display the website's code",
+    "To list staff salaries",
+    "To replace the headline"
+   ],
+   "answer": 0,
+   "why": "Clear steps reduce uncertainty."
+  },
+  {
+   "q": "Where should testimonials be placed?",
+   "options": [
+    "Near the claims they support and near calls to action",
+    "Only on a separate page",
+    "Hidden in the footer",
+    "Before the headline"
+   ],
+   "answer": 0,
+   "why": "Proof works best where doubt arises."
+  },
+  {
+   "q": "What must an event page make clear?",
+   "options": [
+    "Benefits of attending, date, time, venue and practical details",
+    "Only the theme",
+    "Only speaker photos",
+    "The organisers' bank balance"
+   ],
+   "answer": 0,
+   "why": "Practical details and benefits drive registration and attendance."
+  },
+  {
+   "q": "What makes a donation page trustworthy?",
+   "options": [
+    "Specific impact, a clear plan, accountability and honest progress",
+    "Promises of blessing in return for gifts",
+    "Vague descriptions of the need",
+    "Hidden account names"
+   ],
+   "answer": 0,
+   "why": "Honest, specific, accountable pages earn gifts."
+  },
+  {
+   "q": "Why does every landing page need a thank-you page?",
+   "options": [
+    "It confirms the action, explains next steps and offers one next action",
+    "It is only for legal reasons",
+    "It replaces the confirmation email",
+    "It is not needed"
+   ],
+   "answer": 0,
+   "why": "Visitors are most engaged right after acting."
+  },
+  {
+   "q": "Which supports accessibility?",
+   "options": [
+    "Alt text, descriptive links, visible labels and good contrast",
+    "Text inside images",
+    "\"Click here\" links",
+    "Light grey text on white"
+   ],
+   "answer": 0,
+   "why": "Accessible pages work for everyone."
+  },
+  {
+   "q": "Which is required for a page that collects personal data for marketing?",
+   "options": [
+    "A privacy notice and clear, unticked consent options",
+    "A pre-ticked consent box",
+    "No mention of data use",
+    "A hidden form"
+   ],
+   "answer": 0,
+   "why": "Data protection law requires transparency and lawful consent."
+  },
+  {
+   "q": "With low traffic, how can you still improve a landing page?",
+   "options": [
+    "Make research-based changes, test headlines in ads and keep a change log",
+    "Never change the page",
+    "Run many A/B tests at once",
+    "Stop measuring"
+   ],
+   "answer": 0,
+   "why": "Steady, recorded improvements work without huge traffic."
+  }
+ ],
+ "title": "Landing Page Copywriting",
+ "category": "copywriting",
+ "level": "Intermediate",
+ "effort": "3–4 hours a week",
+ "summary": "Plan, write and improve landing pages that turn visitors into leads, registrations, donors and customers: page types, message match, hero sections, benefits, proof, objections, forms, thank-you pages, mobile-first layout and testing.",
+ "about": "A landing page is a single web page built for one purpose: to get visitors who arrive from an advert, email, social post or link to take one specific action. It might collect registrations for a conference, sign-ups for a free class, enquiries for a solar installation, donations for a school library or orders for a new book. Because it has one job, every word on it can be planned, written and tested for that job. This course teaches you to plan landing pages from the goal and the traffic source, write every section (hero, benefits, how it works, proof, objections, FAQ, call to action and thank-you page), choose the right structure for lead generation, event registration, sales, admissions and fundraising pages, write copy-first wireframes that designers and page builders can use, write for mobile, speed and accessibility, and launch and improve pages through testing. Examples come from Nigerian businesses, schools, churches, ministries and NGOs, so you can build pages that work for real audiences on real phones.",
+ "audience": "Copywriters, marketers, small business owners, web designers, church and ministry media teams, event organisers, school administrators and NGO communicators.",
+ "prerequisites": "Fundamentals of Copywriting is recommended.",
+ "outcomes": [
+  "Write a landing page brief from a client conversation",
+  "Write a complete lead generation page and its thank-you page",
+  "Write an event registration page and a fundraising or admissions page",
+  "Produce a mobile copy-first wireframe a designer can build from",
+  "Create a launch checklist and a three-test improvement plan"
+ ],
+ "assignment": {
+  "title": "Capstone project: a complete landing page campaign",
+  "body": "Choose a real campaign for a business, school, church, ministry or NGO (a lead offer, event, product, admission or appeal). Produce:\n\n1. **Landing page brief** with all 13 parts, based on an interview with the organisation.\n2. **Copy-first mobile wireframe** following the nine-part structure (or the appropriate structure for the page type), with real copy throughout.\n3. **Full copy deck**: every headline, subhead, paragraph, benefit block, \"how it works\" step, proof element (real or clearly marked placeholders to collect), objection answers, FAQ (at least eight questions), final CTA section, form copy (labels, helper text, errors, button, privacy line, unticked consent), design notes, page title and meta description.\n4. **Five hero variations** using different headline patterns, with your recommended choice and a five-second test summary from at least three people.\n5. **Thank-you page** and the confirmation message (email or WhatsApp).\n6. **A second landing page** of a different type (for example, if your main page is an event page, write a donation, admissions, lead generation or sales page).\n7. **Launch checklist** completed for your main page.\n8. **Measurement and improvement plan**: metrics, three hypotheses and a change log template.\n\nSubmit everything as one document (with links or screenshots if you built the pages)."
+ },
+ "reading": [
+  "Oli Gardner and Unbounce, landing page guides and articles (unbounce.com)",
+  "Steve Krug, Don't Make Me Think",
+  "Joanna Wiebe and Copyhackers, articles on landing page copy (copyhackers.com)",
+  "Donald Miller, Building a StoryBrand",
+  "W3C, Web Content Accessibility Guidelines (WCAG) overview (w3.org/WAI)",
+  "Ann Handley, Everybody Writes"
+ ]
+}

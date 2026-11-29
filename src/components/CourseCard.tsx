@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Course, CourseCategory } from "@/content/courses";
 import { categoryName } from "@/content/courses";
-import { Book, Briefcase, Calendar, Flame, Heart, Chat, Clock, People, Pen, Play, Plus, Music } from "@/components/icons";
+import { Book, Briefcase, Calendar, Cap, Flame, Heart, Chat, Clock, Lightbulb, Megaphone, Mic, Monitor, People, Pen, Play, Plus, Music } from "@/components/icons";
 
 const coverStyle: Record<CourseCategory, { bg: string; Icon: (p: { size?: number }) => React.JSX.Element }> = {
   bible: { bg: "from-navy via-navy-2 to-royal", Icon: Book },
@@ -10,6 +10,12 @@ const coverStyle: Record<CourseCategory, { bg: string; Icon: (p: { size?: number
   history: { bg: "from-navy via-royal to-navy", Icon: Calendar },
   evangelism: { bg: "from-royal via-navy-2 to-navy", Icon: Chat },
   writing: { bg: "from-navy-2 via-royal to-navy", Icon: Pen },
+  copywriting: { bg: "from-royal via-navy to-navy-2", Icon: Megaphone },
+  "business-writing": { bg: "from-navy to-navy-2", Icon: Briefcase },
+  "content-writing": { bg: "from-navy-2 via-navy to-royal", Icon: Monitor },
+  "creative-writing": { bg: "from-royal via-navy-2 to-navy", Icon: Lightbulb },
+  "academic-writing": { bg: "from-navy via-navy-2 to-royal", Icon: Cap },
+  "specialist-writing": { bg: "from-navy-2 to-royal", Icon: Mic },
   music: { bg: "from-royal to-navy", Icon: Music },
   media: { bg: "from-navy via-royal to-navy-2", Icon: Play },
   leadership: { bg: "from-navy-2 to-royal", Icon: People },

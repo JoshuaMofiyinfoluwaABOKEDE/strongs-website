@@ -11,6 +11,12 @@ export type CourseCategory =
   | "history"
   | "evangelism"
   | "writing"
+  | "copywriting"
+  | "business-writing"
+  | "content-writing"
+  | "creative-writing"
+  | "academic-writing"
+  | "specialist-writing"
   | "music"
   | "media"
   | "leadership"
@@ -23,7 +29,13 @@ export const courseCategories: { id: CourseCategory; name: string; blurb: string
   { id: "living", name: "Christian living and ethics", blurb: "Prayer, growth, ethics, family, money and society." },
   { id: "history", name: "Church history", blurb: "The story of the church, from the apostles to Africa today." },
   { id: "evangelism", name: "Evangelism and discipleship", blurb: "Win souls and keep them." },
-  { id: "writing", name: "Writing", blurb: "Write for God with clarity and craft." },
+  { id: "writing", name: "Christian writing and publishing", blurb: "Write for God with clarity and craft." },
+  { id: "copywriting", name: "Copywriting and persuasive writing", blurb: "Words that sell, invite and move people to act, honestly." },
+  { id: "business-writing", name: "Professional and business writing", blurb: "Emails, reports, proposals and documents that get work done." },
+  { id: "content-writing", name: "Content writing and digital publishing", blurb: "Blogs, websites, social media, SEO and newsletters." },
+  { id: "creative-writing", name: "Creative and literary writing", blurb: "Fiction, poetry, scripts, speeches, memoir and story." },
+  { id: "academic-writing", name: "Academic and research writing", blurb: "Proposals, reviews, theses, journal articles and referencing." },
+  { id: "specialist-writing", name: "Specialist writing and communication", blurb: "UX, documentation, grants, policy, PR, sermons and publishing." },
   { id: "music", name: "Music and singing", blurb: "Sing and play to the glory of God." },
   { id: "media", name: "Drama, design and media", blurb: "Tell the gospel story on stage and screen." },
   { id: "leadership", name: "Leadership and ministry", blurb: "Lead, speak and serve well." },

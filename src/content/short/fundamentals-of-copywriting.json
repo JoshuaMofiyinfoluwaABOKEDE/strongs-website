@@ -1,0 +1,696 @@
+{
+ "slug": "fundamentals-of-copywriting",
+ "objectives": [
+  "Explain what copywriting is, where it is used and how it differs from other kinds of writing",
+  "Research an audience and a product deeply before writing a word",
+  "Write headlines, hooks and openings that earn attention",
+  "Structure persuasive copy with AIDA, PAS, BAB, FAB and the 4Ps",
+  "Use proof, offers, guarantees and calls to action that convert honestly",
+  "Edit copy for clarity, rhythm and impact, and build a beginner portfolio"
+ ],
+ "modules": [
+  {
+   "title": "What copywriting is and how it works",
+   "summary": "The job, the reader's mind and the professional process.",
+   "lessons": [
+    {
+     "title": "What copywriting really is",
+     "body": "Pick up your phone and scroll for one minute. In that minute you will probably see a dozen pieces of copy: an advert between two videos, a \"Shop now\" button, a bank's push notification, a WhatsApp status from a caterer, a pop-up on a news site offering 20% off your first order. Every one of those words was written by someone whose job was to make you do one thing. That person was a copywriter, whether or not they called themselves one.\n\n**Copywriting is writing whose purpose is action.** The action might be buying, registering, downloading, donating, calling, booking, voting, attending or simply clicking to read more. If the words exist mainly to inform, entertain or record, it is some other kind of writing. If they exist to move the reader to a decision, it is copy.\n\n### Copy versus content\nPeople often confuse copywriting with content writing. They overlap, but they are not the same.\n\n| | Copywriting | Content writing |\n|---|---|---|\n| Main purpose | Persuade the reader to take an action now | Inform, educate or entertain, building trust over time |\n| Typical length | Often short (a headline, an ad, a button), sometimes very long (a sales letter) | Usually medium to long (articles, guides, newsletters) |\n| How success is measured | Sales, sign-ups, clicks, calls, donations | Readers, time on page, shares, subscribers, search ranking |\n| Examples | Adverts, product pages, landing pages, sales emails, flyers, scripts for radio ads | Blog posts, how-to guides, case studies, newsletters, e-books |\n\nIn practice, most professional writers do both, and the best content still contains copy: a strong headline, a reason to keep reading and a clear next step at the end.\n\n### Where copy lives\nCopywriting is everywhere money, attention or commitment changes hands:\n\n- **Advertising**: billboards on the Lagos–Ibadan Expressway, radio jingles, TV commercials, Instagram and Facebook ads, YouTube pre-rolls.\n- **Digital marketing**: websites, landing pages, product descriptions on Jumia or Konga, email campaigns, push notifications, SMS blasts.\n- **Sales**: sales letters, brochures, pitch decks, proposals, scripts for sales calls.\n- **Brand**: slogans, taglines, About pages, packaging, the words on a bag of bread or a bottle of zobo.\n- **Product and app**: button labels, onboarding screens, error messages (this is often called UX writing, and has its own course on STRONGS).\n- **Non-profit and ministry**: fundraising appeals, event flyers, crusade posters, volunteer recruitment, programme registration pages.\n\n### Why copywriting matters so much\nA business can have an excellent product and still fail because nobody understands why they should choose it. Words are the bridge between what you offer and what the reader needs. Change the words and you change the result.\n\nImagine two flyers for the same weekend coding bootcamp in Ibadan:\n\n> **Flyer A:** \"XYZ Tech Hub presents Coding Bootcamp 2026. Venue: Ring Road. Fee: ₦45,000.\"\n\n> **Flyer B:** \"Build your first website in one weekend, even if you've never written a line of code. Saturday–Sunday, 10am–4pm, Ring Road, Ibadan. ₦45,000, laptop provided. Only 20 seats so every learner gets help. WhatsApp 0803 000 0000 to reserve yours.\"\n\nSame event, same price. Flyer B tells the reader what they will get (a website), removes their biggest fear (no experience needed), removes an obstacle (laptop provided), explains the limit honestly (small class so you get help) and tells them exactly what to do. That is copywriting.\n\n### What a copywriter actually does\nThe writing is perhaps a third of the job. A working copywriter spends most of their time:\n\n1. **Understanding the goal**: what does the client need to happen, and how will we know it worked?\n2. **Researching**: the reader, the product, the competitors and the market.\n3. **Finding the angle**: the one idea that will make this offer matter to this reader.\n4. **Writing**: many versions, not one.\n5. **Editing**: cutting, sharpening, checking every claim.\n6. **Testing and improving**: looking at results and rewriting.\n\n### A word about honesty\nBecause copy moves people to act, it carries real responsibility. A false promise can cost a family its savings; a fake testimonial can lead someone to buy a useless \"cure\". The Bible's standard is simple: \"Lying lips are abomination to the LORD: but they that deal truly are his delight\" (Proverbs 12:22). This course treats honesty not as a limit on good copy but as its foundation. Over time, truthful copy wins, because trust is the most valuable thing a brand owns.\n\n### Common mistakes beginners make\n- **Writing about yourself instead of the reader.** \"We are a leading provider of…\" is about the company. The reader is asking, \"What's in it for me?\"\n- **Trying to sound clever.** Puns and wordplay that confuse the reader lose sales. Clear beats clever.\n- **Asking for too many actions.** Call us, follow us, visit us, like our page and share with friends: the reader does none of them.\n- **Skipping research.** Most weak copy is not badly written; it is badly informed.\n\n### Try it\nCollect five pieces of copy you see today: one advert, one WhatsApp business message, one product description, one email and one poster or flyer. For each one, write down:\n\n1. What single action does it want from you?\n2. Who do you think it was written for?\n3. One thing it does well and one thing you would change.\n\nKeep this \"swipe file\". Professional copywriters keep collections of copy that worked on them, and study them for years.\n\n### Key takeaways\n- Copywriting is writing whose purpose is action.\n- Copy differs from content mainly in purpose and in how success is measured.\n- Most of a copywriter's work is research, thinking and editing, not just writing.\n- Honest copy is not weaker copy; it builds the trust that makes future selling easier."
+    },
+    {
+     "title": "How readers really decide",
+     "scripture": "Proverbs 16:23; Colossians 4:6",
+     "body": "Before you can write words that move people, you need to understand how people are moved. Readers are not machines that weigh facts and then act. They are busy, distracted, hopeful, worried human beings who make most decisions quickly and then look for reasons to feel good about them.\n\n### Readers do not read; they scan\nStudies of how people read on screens have shown, again and again, that most people do not read web pages word for word. They scan. Their eyes jump to headlines, bold words, the first words of paragraphs, numbers, prices and buttons. On a phone, they decide within a few seconds whether something is worth their time.\n\nThat means your copy has two audiences in the same person:\n\n1. **The scanner**, who will only see the headline, sub-headlines, bold phrases, bullet points, images and the button.\n2. **The reader**, who becomes interested and reads every word to decide.\n\nGood copy satisfies both. The scanner should understand the offer and the action from the big words alone. The reader should find every question answered in the detail.\n\n### Emotion decides, logic justifies\nPeople buy for emotional reasons and defend the purchase with logical ones. A mother does not really buy a generator for its 3.5kVA rating; she buys the relief of her children doing homework under light, the end of the noise from the neighbour's old machine, the pride of being prepared. The kVA rating matters, but as proof that her hope will be met.\n\nThe core emotional drivers you will meet again and again are:\n\n- **Gain**: more money, more time, more status, more health, more love, more peace.\n- **Avoiding loss**: fear of missing out, fear of embarrassment, fear of wasting money, fear of being left behind.\n- **Belonging**: being part of a group, a community, a movement.\n- **Identity**: \"This is the kind of person I am\" (a serious student, a good parent, a faithful believer, a smart buyer).\n- **Relief**: an end to a frustration, a pain, a worry.\n\nResearch in behavioural economics suggests that people often feel losses more strongly than equal gains. \"Stop losing ₦20,000 a month on fuel\" may move a reader more than \"Save ₦20,000 a month\", although both say the same thing. Use this carefully and honestly.\n\n### The question every reader asks\nEvery reader, at every moment, is silently asking: **\"What's in it for me?\"** Marketers abbreviate this as WIIFM. If your sentence does not answer that question or lead towards the answer, the reader's attention drifts.\n\nCompare:\n\n> \"Our bank has 47 years of experience and branches in 30 states.\"\n\n> \"Open your account from your phone in 5 minutes, and walk into any of our branches in 30 states if you ever need help.\"\n\nThe second still uses the fact about branches, but it turns it into something the reader gets.\n\n### Trust comes before persuasion\nA reader who does not trust you will not believe your benefits, however well written. In Nigeria and many other markets, where people have been burned by scams and broken promises, trust is often the biggest barrier. Readers look for signals such as:\n\n- **Specifics** rather than vague claims (\"delivered in 48 hours within Lagos\" rather than \"fast delivery\").\n- **Real people**: names, faces, testimonials, reviews.\n- **Proof of existence**: a physical address, a CAC registration number, a working phone line.\n- **Transparency**: clear prices, clear terms, no hidden charges.\n- **Consistency**: the copy matches the product when it arrives.\n\n### Thinking fast and thinking slow\nPsychologists describe two modes of thinking. The fast mode is automatic, emotional and quick; it decides whether to stop scrolling. The slow mode is careful and logical; it compares prices and reads the small print. Short-form copy (ads, headlines, social posts) speaks mostly to the fast mode. Long-form copy (sales pages, proposals, brochures) must also satisfy the slow mode with detail, proof and answers to objections.\n\n### Persuasion with grace\nScripture gives a helpful picture of persuasive speech: \"The heart of the wise teacheth his mouth, and addeth learning to his lips\" (Proverbs 16:23), and \"Let your speech be alway with grace, seasoned with salt, that ye may know how ye ought to answer every man\" (Colossians 4:6). Wise persuasion starts in understanding the hearer, speaks with grace, has flavour (salt) and answers real questions. That is a fine description of good copy.\n\n### Worked example: rewriting for the reader's mind\n**Before** (a real-style example from a small solar installer):\n\n> \"SunTech Solutions is a reputable company offering solar installation services. We use quality panels and batteries. Contact us today.\"\n\n**Problems**: it is about the company, the benefits are vague, there is no proof, and \"Contact us today\" is weak.\n\n**After**:\n\n> **No more NEPA wahala. No more fuel queues.**\n> Power your home day and night with a solar system sized for your actual needs.\n> - Free home assessment in Abuja: we tell you exactly what you need, nothing more\n> - Run fridge, fans, TV and lights without a generator\n> - Pay in 3 instalments\n> - 230 homes installed since 2021; see real customer videos on our page\n>\n> **Book your free assessment on WhatsApp: 0809 000 0000**\n\nThe scanner sees the headline, the bullets and the button. The reader sees specific benefits, a payment option and proof. The emotion (relief from frustration) leads; the logic (sizing, instalments, track record) justifies.\n\n### Common mistakes\n- Assuming readers will read everything. They won't unless you earn it.\n- Listing facts without saying why they matter.\n- Using fear dishonestly or exaggerating dangers to frighten people into buying.\n- Forgetting trust signals, especially for a new or unknown brand.\n\n### Try it\nTake a product you know well (your church's event, a friend's business, a phone you own). Write down:\n\n1. Three emotional reasons someone would want it.\n2. Three logical facts that would justify the decision.\n3. Two things that might make a reader distrust the seller, and how copy could answer each.\n\n### Key takeaways\n- Readers scan first and read only when interested; write for both.\n- Emotion usually drives decisions; logic justifies them.\n- Every sentence must answer \"What's in it for me?\"\n- Without trust, persuasion fails, so build trust signals into your copy."
+    },
+    {
+     "title": "The copywriter's process",
+     "body": "Professional copywriters rarely sit down and simply \"write an ad\". They follow a process that makes good results repeatable. Once you learn it, you will never again stare at a blank page wondering where to start.\n\n### Step 1: The brief\nEvery job starts with a **brief**: a short document that defines the task. Sometimes a client gives you one; often you must create it by asking good questions. A strong brief answers:\n\n- **Objective**: what must happen? (\"Get 200 registrations for the youth conference by 15 March.\")\n- **Audience**: who exactly are we talking to? (\"Christian undergraduates aged 18–25 in Ibadan, mostly UI and Poly students.\")\n- **The one action**: what will they do? (\"Fill the Google form linked in the post.\")\n- **Key message**: the single most important idea. (\"This conference will help you discover your calling before you graduate.\")\n- **Proof**: why should they believe it? (Speakers, past attendee stories, numbers.)\n- **Channels**: where will the copy appear? (Instagram, WhatsApp groups, campus posters.)\n- **Tone**: how should it sound? (Warm, energetic, not churchy-stiff.)\n- **Mandatories**: things that must appear (logo, date, venue, sponsor names).\n- **Deadline and approval**: who signs off and by when?\n\nIf you cannot fill in the brief, you are not ready to write.\n\n### Step 2: Research\nResearch is where great copy is born. You will learn detailed research methods in Module 2. For now, know the three areas:\n\n1. **The reader**: their problems, desires, fears, objections and the words they use.\n2. **The product**: every feature, how it works, what makes it different, every piece of proof.\n3. **The market**: what competitors say, what readers have already heard, what is overused.\n\n### Step 3: Find the big idea (the angle)\nFrom your research, look for the one angle that connects this offer to this reader in a fresh way. The same product can be sold many ways:\n\nA bag of locally milled ofada rice could be sold as:\n- **Health**: \"Unpolished, so it keeps the fibre your body needs.\"\n- **Heritage**: \"The rice your grandmother cooked, now cleaned and stone-free.\"\n- **Convenience**: \"Pre-washed, no stones, ready in 25 minutes.\"\n- **Pride**: \"Proudly Nigerian, grown by farmers in Ogun State.\"\n\nEach angle suits a different reader. Your brief and research tell you which one to lead with.\n\n### Step 4: Write many versions\nBeginners write one headline and fall in love with it. Professionals write 20 or more, then choose. The first ideas are usually the obvious ones that every competitor already uses. The best ideas often come after the tenth attempt, when you are forced to think differently.\n\nA useful practice is to **write fast, then judge slowly**. Do not edit while drafting. Get ideas down, then step away.\n\n### Step 5: Edit ruthlessly\nYour first draft is raw material. In editing you:\n\n- Cut every word that does not earn its place.\n- Replace vague words with specific ones.\n- Check that each section moves the reader towards the action.\n- Read the copy aloud to catch clumsy rhythm.\n- Check every claim for truth and every number for accuracy.\n\n### Step 6: Review against the brief\nBefore sending, check your copy against the brief point by point. Does it speak to the right reader? Does it ask for the one action? Does it include the mandatories? Is the tone right?\n\n### Step 7: Test and learn\nOnce copy goes live, results tell you the truth. Did people click? Did they register? Which version of the headline won? Copywriting is never really \"finished\"; it is improved.\n\n### A simple process checklist\n1. Brief written and agreed\n2. Reader research done (with notes in their own words)\n3. Product facts and proof listed\n4. Competitors reviewed\n5. Angle chosen\n6. 20+ headlines written\n7. Draft written using a structure\n8. Edited, read aloud, claims checked\n9. Reviewed against brief\n10. Launched with a way to measure results\n\n### Worked example: from client chat to brief\nA client sends you this message: *\"Please I need something for my bakery page. We do cakes, small chops, bread. Make it nice.\"*\n\nThat is not a brief. A professional replies with questions:\n\n1. What do you most want more of right now: cake orders, bread customers or event catering?\n2. Who orders most often: mothers, offices, event planners?\n3. What do customers say they love about you?\n4. What makes you different from the three nearest bakeries?\n5. How do people order, and how quickly can you deliver?\n6. Any reviews, photos or numbers we can use?\n\nFrom the answers, you write: *\"Objective: increase birthday cake orders by 30% in the next two months. Audience: working mothers in Lekki and Ajah planning children's birthdays. Action: send a WhatsApp message to order. Key message: a beautiful custom cake delivered on time, so the party stress is one less thing. Proof: 4.8-star Google rating from 150 reviews; photos of 40 recent cakes. Tone: warm, cheerful, reliable.\"*\n\nNow you can write.\n\n### Common mistakes\n- Starting to write before the goal is clear.\n- Accepting \"make it nice\" as a brief.\n- Writing one version and defending it.\n- Never checking whether the copy worked.\n\n### Try it\nWrite a full brief for a real or imagined project: a church event, a friend's small business, or a product you like. Use every heading in Step 1. Keep it to one page. You will use this brief throughout the course.\n\n### Key takeaways\n- Great copy follows a repeatable process: brief, research, angle, drafts, edit, review, test.\n- A clear brief is the foundation; ask questions until you have one.\n- The angle is the idea that connects this offer to this reader.\n- Write many versions, edit hard, and let results guide improvement."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the main purpose of copywriting?",
+     "options": [
+      "To move the reader to take an action",
+      "To record events accurately",
+      "To entertain readers with no goal",
+      "To use as many words as possible"
+     ],
+     "answer": 0,
+     "why": "Copy exists to bring about a decision or action, such as buying, registering or giving."
+    },
+    {
+     "q": "How is copywriting usually measured, compared with content writing?",
+     "options": [
+      "By actions such as sales, sign-ups and clicks",
+      "By the number of long words used",
+      "By how many pages it fills",
+      "By the writer's personal satisfaction"
+     ],
+     "answer": 0,
+     "why": "Copy succeeds when readers act; content is often measured by reach, readership and trust over time."
+    },
+    {
+     "q": "Why did Flyer B for the coding bootcamp work better than Flyer A?",
+     "options": [
+      "It explained the benefit, removed fears and obstacles, and gave one clear action",
+      "It used more capital letters",
+      "It left out the price",
+      "It was shorter"
+     ],
+     "answer": 0,
+     "why": "Flyer B told readers what they would get, said no experience was needed, offered a laptop and said exactly how to book."
+    },
+    {
+     "q": "What does WIIFM stand for?",
+     "options": [
+      "What's in it for me?",
+      "Why is it fun, mate?",
+      "When is it finished, manager?",
+      "Write it in five minutes"
+     ],
+     "answer": 0,
+     "why": "Every reader silently asks this question, and good copy answers it in every line."
+    },
+    {
+     "q": "Which statement best describes how emotion and logic work in decisions?",
+     "options": [
+      "Emotion usually drives the decision, and logic justifies it",
+      "Logic decides everything and emotion plays no part",
+      "Emotion only matters for children's products",
+      "Logic should be left out of copy entirely"
+     ],
+     "answer": 0,
+     "why": "People often decide for emotional reasons and then use facts to feel confident in the choice."
+    },
+    {
+     "q": "What should a copywriter do when a client says \"Make it nice\"?",
+     "options": [
+      "Ask questions until a clear brief can be written",
+      "Start writing immediately in a fun style",
+      "Refuse the job",
+      "Copy a competitor's advert"
+     ],
+     "answer": 0,
+     "why": "Without a clear objective, audience, action and message, the copy cannot be judged or succeed."
+    },
+    {
+     "q": "Why do professional copywriters write 20 or more headlines?",
+     "options": [
+      "The first ideas are usually obvious; better ideas come with more attempts",
+      "Clients pay by the headline",
+      "To fill the page",
+      "Because one headline is never allowed"
+     ],
+     "answer": 0,
+     "why": "Pushing past the obvious ideas forces fresh thinking and produces stronger options."
+    }
+   ]
+  },
+  {
+   "title": "Research: the copywriter's secret weapon",
+   "summary": "Knowing the reader, the product and the market better than anyone.",
+   "lessons": [
+    {
+     "title": "Knowing your reader deeply",
+     "body": "The great advertising writers of the twentieth century agreed on one thing: research comes first. You cannot persuade someone you do not understand. The more precisely you know your reader, the more your copy will feel as if it was written just for them, because it was.\n\n### From \"everyone\" to one person\nWhen a client says their product is \"for everyone\", that is a warning sign. Copy written for everyone speaks to no one. Even products used by millions, such as bread or data bundles, are sold with different messages to different groups.\n\nStart by describing your reader as one specific person. This is often called a **reader profile** or **persona**:\n\n> **Chiamaka, 29.** Accountant in Port Harcourt. Married, one toddler. Leaves home at 6:30am, gets back after 7pm. Feels guilty she does not cook proper meals on weekdays. Orders food twice a week but worries it's expensive and not healthy. Scrolls Instagram on the evening commute. Trusts recommendations from other mums in her WhatsApp group.\n\nIf you are selling a meal-prep service, notice how much this tells you. Your headline might speak to her guilt and her time (\"Home-cooked meals for your family, without the 2-hour cooking after work\"). Your channel might be Instagram and mothers' WhatsApp groups. Your proof might be other mothers' testimonials.\n\n### The four things you must know\nFor every reader, find out:\n\n1. **Pains**: what frustrates, worries or hurts them? (Time pressure, money worries, embarrassment, health fears.)\n2. **Desires**: what do they hope for? (Peace, success, recognition, security, freedom.)\n3. **Objections**: why might they say no? (\"Too expensive.\" \"I've been scammed before.\" \"I don't have time.\" \"It won't work for me.\")\n4. **Language**: what exact words do they use to describe the problem and the result they want?\n\nThe fourth is the one beginners miss, and it may be the most valuable.\n\n### Voice-of-customer research\n**Voice of customer (VOC)** means collecting the actual words customers use. When your copy uses their language, readers feel understood. Where to find it:\n\n- **Reviews**: Google reviews, Jumia reviews, app store reviews, Amazon reviews for similar products (read 3-star reviews especially; they show what people wanted and did not get).\n- **Social media comments**: the comments under competitors' posts, Nairaland threads, Twitter (X) replies, TikTok comments.\n- **WhatsApp and DM conversations**: with permission, read what customers ask before buying.\n- **Customer interviews**: a 15-minute call with five real customers is worth more than days of guessing.\n- **Sales staff and customer service**: they hear objections every day.\n- **Surveys**: ask \"What almost stopped you from buying?\" and \"What would you tell a friend about us?\"\n\nKeep a **VOC sheet**: a document where you paste exact phrases, grouped by pains, desires and objections. When you write, you will lift whole phrases from it.\n\n### Example: what VOC research reveals\nA tutorial centre preparing students for JAMB assumes parents want \"high scores\". After reading 60 Facebook comments from parents, the copywriter finds the phrases that repeat most often:\n\n- \"I don't want to waste another year.\"\n- \"My son is intelligent but he can't concentrate at home.\"\n- \"Is it a place where they actually monitor the children?\"\n\nThe real pains are the fear of a wasted year, worry about discipline and a need for supervision. The new headline writes itself: **\"Don't let your child lose another year. Supervised JAMB preparation with weekly progress reports to parents.\"**\n\n### Interviewing a customer\nWhen you can talk to customers, use open questions:\n\n1. What was going on in your life when you started looking for something like this?\n2. What else did you try first? What happened?\n3. What nearly stopped you from buying?\n4. What made you finally decide?\n5. What has changed since?\n6. How would you describe it to a friend?\n\nListen for emotion, specific details and memorable phrases. Write them down word for word.\n\n### Respect and privacy\nUse people's words, but protect their identities. Never publish a private conversation, name or photo without permission. Treat what customers tell you as a trust.\n\n### Common mistakes\n- Writing for \"everyone\".\n- Guessing at what readers want instead of finding out.\n- Using the company's jargon instead of the customer's language.\n- Ignoring objections, which are the reasons people do not buy.\n\n### Try it\nFor the brief you wrote in Module 1:\n\n1. Write a one-paragraph reader profile of one specific person.\n2. Find at least 15 real phrases from reviews, comments or conversations about this kind of product. Group them under Pains, Desires and Objections.\n3. Circle the three phrases that feel most emotionally charged. You will use them in your headlines.\n\n### Key takeaways\n- Copy written for everyone persuades no one; write for one clear reader.\n- Know their pains, desires, objections and language.\n- Voice-of-customer research gives you the exact words that make readers feel understood.\n- Treat customers' words and stories with respect and permission."
+    },
+    {
+     "title": "Knowing your product: features, benefits and proof",
+     "body": "Once you know the reader, you must know the product thoroughly, more thoroughly than many people who sell it. Copywriters have been known to spend days in factories, test every function or interview engineers, because one overlooked detail can become the winning angle.\n\n### Make a feature inventory\nList every fact about the product or service. Do not judge yet; just collect. For a smartphone, a training programme or a church conference, the list might run to 40 items. Include:\n\n- What it is made of, how it works, how big, how long, how fast.\n- What comes with it (support, warranty, extras, bonuses).\n- Who made it, their credentials and history.\n- Price, payment options, delivery, guarantees.\n- What results customers have had.\n\n### From features to benefits\nA **feature** is what the product is or has. A **benefit** is what that feature does for the reader's life. Between them sits the **advantage**: why the feature is better than the alternative. Together this is called the **FAB** method.\n\n| Feature | Advantage | Benefit |\n|---|---|---|\n| 5,000mAh battery | Lasts longer than most phones | Get through a full day of work and WhatsApp without hunting for a socket |\n| Classes recorded and uploaded | You can watch any time | Never miss a lesson because of traffic, work or NEPA |\n| Delivery within 24 hours in Abuja | Faster than ordering from Lagos | Have the gift in hand before the birthday, not after |\n| Staff trained in first aid | Better prepared than most crèches | Go to work knowing your child is in safe hands |\n\nA quick way to find benefits is the **\"So what?\" test**. Read a feature and ask, \"So what?\" Answer it. Ask again. Keep going until you reach something the reader genuinely cares about.\n\n> \"The water purifier has a 7-stage filter.\" *So what?* \"It removes more impurities than ordinary filters.\" *So what?* \"Your family drinks water that is safer than sachet water.\" *So what?* \"You stop worrying about typhoid every time your children drink.\" That last line is the benefit.\n\n### The deeper benefit\nSome copywriters distinguish between the **direct benefit** (save time) and the **deeper benefit** (spend those evenings with your children). The deeper benefit is usually about identity, relationships or peace. Use both: the direct benefit makes it believable; the deeper benefit makes it meaningful.\n\n### The unique selling proposition\nReaders have choices. Your copy must answer, \"Why this one, and not the others?\" That answer is often called the **unique selling proposition (USP)**: a clear benefit that competitors do not offer or do not claim.\n\nTo find it, list what competitors say. Then look for:\n\n- A feature they have but have not talked about (claiming it first can make it yours).\n- A real difference in method, ingredient, service, guarantee, speed or specialisation.\n- A specific audience you serve better than anyone else.\n\nExamples:\n\n- \"The only JAMB prep centre in Ilorin that sends parents a weekly progress report.\"\n- \"Hand-tailored native wear delivered in 7 days, or your tailoring fee back.\"\n- \"Accounting software built for Nigerian SMEs, with VAT and PAYE built in.\"\n\nA USP must be **true** and **provable**. If you cannot prove it, do not claim it.\n\n### Build a proof inventory\nReaders believe evidence more than adjectives. Gather every piece of proof you can:\n\n- **Testimonials and reviews** (with permission and real names where possible).\n- **Numbers**: customers served, years in operation, results achieved.\n- **Credentials**: certifications, awards, partnerships, regulatory approvals (NAFDAC numbers, for example).\n- **Demonstrations**: videos, before-and-after photos, free samples, trial periods.\n- **Media mentions** and recognisable clients.\n- **Guarantees**: refund policies, warranties.\n\nYou will learn to use these in Module 4. For now, collect them.\n\n### Worked example\nProduct: an online Excel course for Nigerian office workers.\n\n**Weak copy**: \"Our course has 40 videos, covers formulas and pivot tables, and comes with a certificate.\"\n\n**Using FAB and proof**: \"Stop spending your evenings fixing spreadsheets by hand. In 40 short videos you'll learn the formulas and pivot tables that turn a 3-hour report into 20 minutes, so you leave work on time and become the person your boss relies on. Over 2,300 Nigerian professionals have completed it; most finish in three weeks, watching on their phones during lunch break.\"\n\n### Common mistakes\n- Listing features and assuming readers will work out the benefits.\n- Claiming a USP that every competitor also claims (\"quality service\").\n- Inventing proof. Never invent a testimonial, number or award.\n- Forgetting to ask what makes the product genuinely different.\n\n### Try it\nFor your brief product:\n\n1. Write a feature inventory of at least 20 items.\n2. Turn the 8 most important features into a FAB table.\n3. Write three possible USPs and mark which one is most true, most provable and most wanted by your reader.\n4. List every piece of proof available, and note any you need to request from the client.\n\n### Key takeaways\n- Know every fact about the product; the winning angle often hides in a detail.\n- Features tell; benefits sell. Use the FAB method and the \"So what?\" test.\n- A USP answers \"Why this one?\" and must be true and provable.\n- Proof beats adjectives; collect it before you write."
+    },
+    {
+     "title": "Awareness and sophistication: meeting readers where they are",
+     "body": "Two readers can need the same product but be at completely different places in their thinking. One has never realised she has a problem. Another has compared five brands and only wants to know your price. If you write the same opening for both, you will lose at least one of them. Understanding **awareness** is one of the most powerful ideas in copywriting.\n\n### The five stages of awareness\nThe copywriter Eugene Schwartz described readers in five stages. The stage your reader is in should shape how your copy opens.\n\n| Stage | What the reader knows | How copy should open |\n|---|---|---|\n| 1. Unaware | Does not know they have a problem | Start with a story, a surprising fact or their identity, not the product |\n| 2. Problem-aware | Knows the problem, not the solutions | Name the problem in their words and show you understand it |\n| 3. Solution-aware | Knows solutions exist, not yours | Show why your type of solution or method is the right one |\n| 4. Product-aware | Knows your product but has not bought | Give proof, answer objections, sharpen the offer |\n| 5. Most aware | Ready to buy, needs a reason to act now | Lead with the offer, price or deal |\n\n### Examples across the stages\nProduct: a blood pressure monitor for home use.\n\n- **Unaware**: \"Many adults with high blood pressure feel perfectly fine. That's what makes it dangerous.\" (A story or fact that makes them realise the risk.)\n- **Problem-aware**: \"Worried about your blood pressure but can't keep going to the clinic to check it?\"\n- **Solution-aware**: \"Why checking at home, at the same time each day, gives your doctor a truer picture than one clinic reading.\"\n- **Product-aware**: \"Over 3,000 families use the BPCare monitor. Here's why doctors recommend it, and what our 2-year warranty covers.\"\n- **Most aware**: \"BPCare monitor: ₦28,500, free delivery this week only.\"\n\nNotice how the copy gets more direct as awareness grows. Showing the price to an unaware reader would mean nothing to them. Telling a long story to someone ready to buy wastes their time.\n\n### How to tell which stage your reader is in\n- **Where they meet the copy**: someone who searched \"best blood pressure monitor price in Nigeria\" is product- or most-aware. Someone scrolling Instagram is often unaware or problem-aware.\n- **What they have already seen**: returning visitors, email subscribers and people who clicked a previous ad are further along.\n- **The product's newness**: brand-new categories (when mobile money first appeared, for example) meet mostly unaware readers.\n\n### Market sophistication\nSchwartz also described **market sophistication**: how many similar claims readers have already heard. When a market is new, a simple, direct claim works (\"Lose weight\"). When a market is crowded, readers have heard every claim, so you need to:\n\n1. **Enlarge or specify the claim**: \"Lose 5kg in 8 weeks without giving up rice.\"\n2. **Introduce a new mechanism**: explain *how* yours works differently (\"based on portion timing, not starvation\").\n3. **Lead with identity**: stop competing on claims and connect with who the reader is (\"Built for busy Nigerian women who refuse to give up their culture's food\").\n\nFor honest marketers, this is a reminder to look for real differences, not to invent bigger promises.\n\n### Matching length to awareness\nAs a rule:\n\n- **Less aware readers need more copy**, because you must take them from not knowing to wanting.\n- **More aware readers need less copy**, because they already want it; they just need the offer and the push.\n\nThis is why a retargeting ad (shown to someone who visited your website) can be one line, while a page for a new type of product may run for thousands of words.\n\n### Worked example\nA STRONGS-style example: a church wants more people to attend a free financial literacy seminar.\n\n- For **unaware** young workers on Instagram: \"You got your first salary three months ago. Where did it go?\" (Then the story of how small leaks drain income, then the seminar.)\n- For **problem-aware** readers in a WhatsApp group already discussing money worries: \"Tired of being broke two weeks after payday? Come and learn a simple plan that works on any income.\"\n- For **most aware** people who registered last year: \"Registration is open for Money Matters 2026. Same venue, new sessions on investing. Reserve your free seat.\"\n\n### Common mistakes\n- Opening every ad with the product name and price, regardless of who is reading.\n- Writing long explanations to readers who are already convinced.\n- Making ever-bigger claims in a crowded market instead of finding a real difference.\n\n### Try it\nFor your brief, decide which awareness stage your main reader is in, and why. Then write an opening sentence for the same product at each of the five stages. Notice how differently each one begins.\n\n### Key takeaways\n- Readers move through five stages: unaware, problem-aware, solution-aware, product-aware, most aware.\n- Your opening must meet the reader at their stage.\n- Less aware readers need more copy; more aware readers need less.\n- In crowded markets, look for genuine specifics, mechanisms and identity, not bigger promises."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why is \"Our product is for everyone\" a warning sign for a copywriter?",
+     "options": [
+      "Copy written for everyone speaks to no one in particular",
+      "Products should only be sold to rich people",
+      "It means the product is illegal",
+      "It means the copy must be very short"
+     ],
+     "answer": 0,
+     "why": "Specific readers need specific messages; a clear reader profile makes copy feel personal and relevant."
+    },
+    {
+     "q": "What is voice-of-customer research?",
+     "options": [
+      "Collecting the exact words customers use about their problems and desires",
+      "Recording a voice-over for an advert",
+      "Asking the company owner what customers think",
+      "Reading the product manual aloud"
+     ],
+     "answer": 0,
+     "why": "Using customers' own language helps readers feel understood and makes copy more convincing."
+    },
+    {
+     "q": "In the FAB method, what is a benefit?",
+     "options": [
+      "What the feature does for the reader's life",
+      "The technical specification",
+      "The product's colour",
+      "The price of the product"
+     ],
+     "answer": 0,
+     "why": "Feature is what it has, advantage is why it is better, and benefit is what it means for the reader."
+    },
+    {
+     "q": "Which is the best example of a USP?",
+     "options": [
+      "The only JAMB prep centre in Ilorin that sends parents a weekly progress report",
+      "Quality service at affordable prices",
+      "We are the best",
+      "Customer satisfaction is our priority"
+     ],
+     "answer": 0,
+     "why": "A USP must be specific, true and different from what competitors offer or claim."
+    },
+    {
+     "q": "A reader has searched online for \"BPCare monitor price\". Which awareness stage are they most likely in?",
+     "options": [
+      "Most aware or product-aware",
+      "Unaware",
+      "Problem-aware only",
+      "None of the stages"
+     ],
+     "answer": 0,
+     "why": "Searching for a specific product and its price shows they already know it and are close to buying."
+    },
+    {
+     "q": "How should copy open for an unaware reader?",
+     "options": [
+      "With a story, surprising fact or identity hook, not the product and price",
+      "With the price in large letters",
+      "With a list of technical features",
+      "With a discount code"
+     ],
+     "answer": 0,
+     "why": "An unaware reader does not yet feel the problem, so copy must first help them recognise it."
+    },
+    {
+     "q": "In a crowded market where readers have heard every claim, what should honest copy do?",
+     "options": [
+      "Find real specifics, a different mechanism or an identity connection",
+      "Make bigger and bigger promises",
+      "Copy the market leader's slogan",
+      "Remove all benefits"
+     ],
+     "answer": 0,
+     "why": "Sophisticated markets reward specific, provable differences rather than inflated claims."
+    }
+   ]
+  },
+  {
+   "title": "Headlines, hooks and openings",
+   "summary": "Earning attention in the first few words.",
+   "lessons": [
+    {
+     "title": "Why headlines matter and how to write them",
+     "body": "For most readers, the headline is the only part of your copy they will ever see. If the headline fails, the rest of your work is never read. An old saying in advertising is that when you have written your headline, you have spent a large share of your client's money. Whether the ratio is exactly right or not, the principle stands: the headline carries most of the weight.\n\n### The four jobs of a headline\nA good headline does one or more of these:\n\n1. **Grabs attention**: it stops the scroll or the walking eye.\n2. **Selects the reader**: it signals \"this is for you\" to the right person (and lets the wrong person move on).\n3. **Delivers or promises a benefit**: it gives the reader a reason to care.\n4. **Pulls them into the next line**: it creates enough interest or curiosity to keep reading.\n\n### The 4 U's test\nA popular checklist for headlines is the **4 U's**. A strong headline is usually:\n\n- **Useful**: it offers a benefit.\n- **Urgent**: it gives a reason to read now.\n- **Unique**: it says something the reader has not heard a hundred times.\n- **Ultra-specific**: it uses concrete details, not vague promises.\n\nRate each headline from 1 to 4 on each U. You rarely get 4 on all four, but strong headlines score high on at least three.\n\n> Weak: \"Improve Your Business\" (Useful 2, Urgent 1, Unique 1, Specific 1)\n> Strong: \"How 12 Ibadan Shop Owners Doubled Their WhatsApp Sales Before Christmas\" (Useful 4, Urgent 3, Unique 3, Specific 4)\n\n### Ten proven headline types\nThese patterns have worked for decades because they speak to how people think. Use them as starting points, not templates to copy blindly.\n\n1. **Direct benefit**: \"Speak Confidently in Public in 6 Weeks\"\n2. **How to**: \"How to Start a Poultry Farm With Less Than ₦300,000\"\n3. **Question**: \"Is Your Generator Costing You More Than Your Rent?\"\n4. **Number or list**: \"7 Mistakes That Make Customers Ignore Your WhatsApp Status\"\n5. **News**: \"New: Pay Your Child's School Fees in 3 Instalments\"\n6. **Testimonial**: \"'I Passed My ICAN Exams on the First Attempt.' Here's How Tolu Did It\"\n7. **Command**: \"Stop Throwing Away Leftover Rice. Turn It Into Tomorrow's Breakfast\"\n8. **Curiosity**: \"The One Thing Successful Freelancers Do Before Every Client Call\"\n9. **Warning**: \"Don't Sign Any Land Agreement in Lagos Until You Check These 5 Documents\"\n10. **Reason why**: \"Why Smart Parents Are Choosing Saturday Coding Classes\"\n\n### Specificity sells\nSpecific details make headlines more believable and more interesting. Compare:\n\n- \"Save money on data\" → \"Cut your monthly data bill from ₦15,000 to ₦6,000\"\n- \"Fast delivery\" → \"Order by 12 noon, receive it by 6pm in Lagos\"\n- \"Popular course\" → \"Join 4,200 students who completed this course\"\n\nEvery number must be true. Specific lies are still lies, and readers who discover them never trust you again.\n\n### Clarity before cleverness\nBeginners often write clever headlines with puns. Sometimes wit works, especially in brand advertising with a big budget and many repetitions. But for most copy, a clear headline beats a clever one. If the reader has to work out what you mean, many will not bother.\n\n> Clever but unclear: \"Bake Your Way to the Top\"\n> Clear: \"Birthday Cakes Delivered On Time in Abuja, or Your Delivery Is Free\"\n\nA good test: if someone saw only the headline, would they know what you are offering and who it is for?\n\n### Headlines and honesty\nClickbait headlines promise what the copy does not deliver: \"You won't believe what happened next\". They may win a click but lose trust. Every headline is a promise; the copy below must keep it. \"Let your yea be yea; and your nay, nay\" (Matthew 5:37) is a good rule for headlines too.\n\n### Common mistakes\n- Using the company name or product name as the headline (\"Mama Tee's Kitchen\").\n- Being vague: \"Quality Products for You\".\n- Being too clever to understand.\n- Promising what the copy cannot deliver.\n\n### Try it\nFor your brief, write 10 headlines, one for each of the ten types above. Then score each on the 4 U's. Keep the top three.\n\n### Key takeaways\n- The headline is the most-read part of your copy; give it the most effort.\n- Good headlines grab attention, select the reader, promise a benefit and pull into the next line.\n- Use the 4 U's and proven headline types as tools.\n- Be specific, clear and honest: every headline is a promise."
+    },
+    {
+     "title": "The headline workshop: drafting, choosing and testing",
+     "body": "Knowing headline types is only the start. In this lesson you will learn the working method professionals use to produce strong headlines reliably, and how to choose and test between them.\n\n### Write 25, keep 3\nMany experienced copywriters write 25 or more headlines for every important piece of copy. This sounds like a lot until you try it. The first five are usually obvious. Numbers 6 to 15 begin to explore new angles. Somewhere between 15 and 25, you often find the fresh idea that none of your competitors would think of.\n\nTo make it easier, vary one thing at a time:\n\n- **Vary the benefit**: save time, save money, look better, feel safer.\n- **Vary the reader**: mothers, students, business owners, pastors.\n- **Vary the type**: question, how-to, number, testimonial.\n- **Vary the emotion**: hope, fear of loss, pride, curiosity, relief.\n- **Vary the specifics**: numbers, places, names, time frames.\n\n### A worked headline session\nBrief: a 6-week online public speaking course for young professionals in Nigeria.\n\n1. Become a Confident Public Speaker\n2. Public Speaking Course for Young Professionals\n3. Speak Confidently in 6 Weeks\n4. How to Stop Shaking Before Every Presentation\n5. Are You Losing Promotions Because You Can't Present?\n6. 5 Speaking Habits That Make Bosses Notice You\n7. From Shaking Hands to Standing Ovation in 6 Weeks\n8. The Presentation Skills Nobody Taught You at University\n9. \"I Used to Freeze in Meetings. Last Month I Led the Board Presentation.\"\n10. Speak Up in Meetings Without Your Voice Shaking\n11. Why Your Ideas Get Ignored (and How to Fix It in One Meeting)\n12. Learn to Present Like the Best Speaker in Your Office, From Your Phone\n13. Your Next Promotion Might Depend on Your Next Presentation\n14. The 6-Week Course That Turns Nervous Speakers Into Confident Presenters\n15. Stop Rehearsing in Your Head All Night Before a Meeting\n…and so on to 25.\n\nLooking at the list, numbers 5, 10, 11 and 15 speak to real, emotional pains in specific language. Number 9 uses a testimonial story. These are stronger than the generic 1 and 2.\n\n### Choosing the winner\nShortlist three and judge them against:\n\n1. **The brief**: does it speak to the right reader at the right awareness stage?\n2. **The 4 U's**: useful, urgent, unique, ultra-specific.\n3. **Clarity**: would a stranger understand it in two seconds?\n4. **Truth**: can the copy fully deliver on it?\n5. **The \"so what?\" reaction**: would the reader care?\n\nThen read your shortlist to two or three people from the target audience and ask which one they would click and why.\n\n### Sub-headlines and deck copy\nA **sub-headline** (or \"subhead\" or \"deck\") sits under the headline and expands it. The headline grabs; the subhead explains and adds detail or proof.\n\n> **Headline:** Speak Up in Meetings Without Your Voice Shaking\n> **Subhead:** A 6-week online course for young Nigerian professionals. 20 minutes a day on your phone, with live practice sessions every Saturday.\n\nWithin longer copy, **cross-heads** (headings that break up the text) should work like mini-headlines. Someone who reads only the cross-heads should still understand the main argument.\n\n### Testing headlines\nWhen you can, let real readers decide. Common ways to test:\n\n- **A/B testing on ads**: run two versions of an ad with different headlines to the same audience and compare click-through rates.\n- **Email subject lines**: send version A to 10% of the list, version B to another 10%, and the winner to the rest.\n- **Landing pages**: tools can split visitors between two page versions.\n- **Low-tech tests**: post two versions in different WhatsApp groups or on different days and compare responses.\n\nTest one thing at a time. If you change the headline and the image together, you will not know which change made the difference. And wait for enough responses before deciding; 10 clicks against 7 means very little.\n\n### Common mistakes\n- Stopping at the first acceptable headline.\n- Choosing the headline you like rather than the one readers respond to.\n- Changing several things at once in a test.\n- Forgetting the subhead, which carries the detail.\n\n### Try it\nWrite 25 headlines for your brief using the variation method. Shortlist three using the five criteria above. Write a subhead for each. Then ask three people who match your reader profile which one they would click, and record their reasons.\n\n### Key takeaways\n- Write many headlines; the best ideas usually come late.\n- Vary benefit, reader, type, emotion and specifics to generate options.\n- Choose by brief, 4 U's, clarity, truth and reader reaction, then test where possible.\n- Subheads and cross-heads support the headline and carry the scanner through."
+    },
+    {
+     "title": "Hooks, leads and the first lines",
+     "body": "The headline earns a glance. The opening lines (copywriters call them the **lead**) decide whether the reader stays. In social media, the first line or first two seconds (the **hook**) do the job of both. This lesson shows you how to open strongly in any format.\n\n### The slippery slide\nA useful way to think about copy is as a slippery slide: each sentence should make the reader want to read the next. The first sentence is the most important, because it is the first step onto the slide. Short, intriguing first sentences work well:\n\n- \"It happened on a Tuesday.\"\n- \"Most small businesses in Nigeria don't fail because of bad products.\"\n- \"Your phone is probably costing you two hours a day.\"\n\nEach one creates a small question in the reader's mind that only the next sentence can answer.\n\n### Six classic types of lead\n1. **The problem lead**: open by naming the reader's pain.\n   > \"You've sent out 40 CVs this month and heard back from two. It's not because you're not qualified.\"\n2. **The promise lead**: open with the big benefit.\n   > \"In the next 6 weeks, you can go from avoiding presentations to volunteering for them.\"\n3. **The story lead**: open with a short, real narrative.\n   > \"When Amaka opened her provisions shop in Enugu in 2022, she was selling ₦8,000 a day. Today it's ₦65,000. The change wasn't more stock.\"\n4. **The question lead**: open with a question the reader answers \"yes\" to.\n   > \"Do you ever lie awake rehearsing tomorrow's meeting?\"\n5. **The surprising fact lead**: open with something unexpected and true.\n   > \"Most adults with high blood pressure have no symptoms at all.\"\n6. **The offer lead**: open with the deal, for readers who are ready to buy.\n   > \"This week only: get the full course for ₦15,000 instead of ₦25,000.\"\n\nChoose your lead by awareness stage: story and fact leads suit less aware readers; offer leads suit the most aware.\n\n### Hooks for social media and video\nOn TikTok, Reels, YouTube Shorts and WhatsApp status, you have about two seconds. Hooks that work:\n\n- **Call out the viewer**: \"If you sell on WhatsApp, watch this.\"\n- **Show the result first**: \"This ₦3,000 change doubled my orders.\"\n- **Interrupt a belief**: \"Stop posting every day. Here's why.\"\n- **Start mid-action**: begin in the middle of the story or demonstration, not with \"Hello everyone, welcome to my page\".\n- **Ask a sharp question**: \"Why are your customers leaving you on 'read'?\"\n\nThen deliver on the hook quickly. A hook that is not paid off feels like a trick.\n\n### Writing the first paragraph\nAfter the first sentence, the first paragraph should:\n\n- Confirm the reader is in the right place (\"This is for you if…\").\n- Deepen the problem or the promise.\n- Hint at the solution without giving everything away.\n\nExample (for a bookkeeping service):\n\n> \"You started your business to bake, sew, design or teach, not to sit up at midnight with a calculator and a pile of receipts. But every month the same thing happens: you don't know exactly how much you made, you can't find last month's invoices, and tax season fills you with dread. There's a simpler way, and it costs less than you think.\"\n\n### Openings to avoid\n- **Throat-clearing**: \"In today's fast-paced world…\", \"We are pleased to announce…\"\n- **Company history first**: \"Founded in 1998, we have grown to…\"\n- **Dictionary definitions**: \"Webster's defines success as…\"\n- **Greetings that waste space**: \"Hello, dear valued customer, we hope you are doing well.\"\n\nOften the best first sentence of your draft is hiding in the third paragraph. Try deleting your first one or two paragraphs and see if the copy gets stronger. It usually does.\n\n### Worked example: fixing a lead\n**Before**:\n\n> \"Greetings! Grace Academy is a citadel of learning established in 2009 with the aim of providing qualitative education. We are pleased to inform the general public that admission is ongoing for the 2026/2027 session.\"\n\n**After**:\n\n> \"Your child deserves a school where teachers know their name, and their weak subjects. At Grace Academy, classes are capped at 20 so every child is seen. Admission for the 2026/2027 session is now open, and our entrance assessment dates fill quickly.\"\n\nThe second version opens with the parent's desire, gives a specific reason (20 per class) and creates a gentle, truthful urgency.\n\n### Common mistakes\n- Warming up for three paragraphs before saying anything useful.\n- Using a hook that the content never pays off.\n- Choosing a lead that does not match the reader's awareness.\n\n### Try it\nWrite six different leads for your brief, one of each type above. Then write three social media hooks. Choose the strongest lead and write a full first paragraph after it.\n\n### Key takeaways\n- Every sentence should pull the reader into the next one.\n- Choose a lead type (problem, promise, story, question, fact, offer) that matches awareness.\n- On social media, the hook must work in two seconds and be paid off quickly.\n- Cut throat-clearing; the real start is often in your third paragraph."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What are the 4 U's of a headline?",
+     "options": [
+      "Useful, Urgent, Unique, Ultra-specific",
+      "Unusual, Upbeat, Uppercase, Underlined",
+      "Understandable, Universal, Unbiased, Updated",
+      "Unknown, Untold, Unfinished, Unclear"
+     ],
+     "answer": 0,
+     "why": "These four qualities help you judge whether a headline is strong."
+    },
+    {
+     "q": "Why is \"Mama Tee's Kitchen\" a weak headline for an advert?",
+     "options": [
+      "It is just a name and gives the reader no benefit or reason to care",
+      "It is too long",
+      "Names are illegal in headlines",
+      "It uses an apostrophe"
+     ],
+     "answer": 0,
+     "why": "A headline should select the reader and promise a benefit, not simply state the business name."
+    },
+    {
+     "q": "Why do professionals write around 25 headlines?",
+     "options": [
+      "The fresh, strongest ideas usually appear after the obvious ones are used up",
+      "Because headlines are cheap to print",
+      "To confuse the client",
+      "Because every advert needs 25 headlines"
+     ],
+     "answer": 0,
+     "why": "Generating many options pushes you beyond the first, predictable ideas."
+    },
+    {
+     "q": "What is the main job of a sub-headline?",
+     "options": [
+      "To expand the headline with detail or proof",
+      "To repeat the headline exactly",
+      "To list the company's history",
+      "To hide the price"
+     ],
+     "answer": 0,
+     "why": "The headline grabs; the subhead explains and supports."
+    },
+    {
+     "q": "When A/B testing headlines, why should you change only one thing at a time?",
+     "options": [
+      "So you know which change caused the difference in results",
+      "Because tools only allow one change",
+      "Because readers dislike change",
+      "To make the test finish faster"
+     ],
+     "answer": 0,
+     "why": "If several things change together, you cannot tell which one made the difference."
+    },
+    {
+     "q": "Which opening is an example of throat-clearing?",
+     "options": [
+      "\"In today's fast-paced world, businesses face many challenges.\"",
+      "\"You've sent out 40 CVs this month and heard back from two.\"",
+      "\"Most adults with high blood pressure have no symptoms at all.\"",
+      "\"This week only: get the full course for ₦15,000.\""
+     ],
+     "answer": 0,
+     "why": "Throat-clearing wastes the reader's attention with general statements before saying anything useful."
+    },
+    {
+     "q": "Which lead type best suits a reader who is ready to buy?",
+     "options": [
+      "The offer lead",
+      "The surprising fact lead",
+      "The long story lead",
+      "The dictionary definition"
+     ],
+     "answer": 0,
+     "why": "Most aware readers already want the product; they need the deal and the reason to act now."
+    }
+   ]
+  },
+  {
+   "title": "Body copy that persuades",
+   "summary": "Structures, proof, offers and calls to action.",
+   "lessons": [
+    {
+     "title": "Proven structures: AIDA, PAS, BAB, FAB and the 4Ps",
+     "body": "Once you have the reader's attention, you need a path that leads them from interest to action. Copywriters use a handful of tested structures. They are not rigid formulas; think of them as maps. Knowing several lets you choose the right route for the reader and the format.\n\n### AIDA: Attention, Interest, Desire, Action\nThe oldest and most widely used structure.\n\n- **Attention**: a headline, hook or image that stops the reader.\n- **Interest**: facts, a story or a question that make them want to know more.\n- **Desire**: benefits, proof and a picture of life with the product.\n- **Action**: a clear, specific call to act.\n\n**Example (event flyer copy for a career fair):**\n\n> **[Attention]** Graduated but still waiting for \"the call\"?\n> **[Interest]** On Saturday 14 March, 40 employers, from banks to tech start-ups, will be hiring at the Ibadan Career Fair, and many roles need no experience.\n> **[Desire]** Bring your CV, meet recruiters face to face, and get it reviewed free by HR professionals. Last year, 160 attendees received interview invitations within a month.\n> **[Action]** Register free at the link below. Doors open 9am, Kakanfo Inn.\n\n### PAS: Problem, Agitate, Solution\nExcellent for problem-aware readers and short copy.\n\n- **Problem**: name a problem the reader recognises.\n- **Agitate**: deepen it: what does it cost them, how does it feel, what happens if nothing changes?\n- **Solution**: present your offer as the answer, then call to action.\n\n**Example (bookkeeping app):**\n\n> **[Problem]** Do you know exactly how much profit your shop made last month?\n> **[Agitate]** If you're like most small traders, the honest answer is \"not really\". The money comes in, the money goes out, and at the end of the month you're not sure whether you're growing or just busy. You can't plan stock, you can't apply for a loan, and you can't stop the leaks you can't see.\n> **[Solution]** LedgerLite records every sale and expense from your phone in seconds and shows your real profit every evening. Try it free for 30 days.\n\nAgitation must be **honest**. You are helping the reader feel the real weight of a real problem, not inventing fears.\n\n### BAB: Before, After, Bridge\nA simple story structure, great for social media and email.\n\n- **Before**: the reader's world now, with the problem.\n- **After**: their world once the problem is solved.\n- **Bridge**: how your product gets them from before to after.\n\n**Example (fitness programme):**\n\n> **Before**: You climb the stairs at work and arrive out of breath. Your favourite trousers don't close any more.\n> **After**: Imagine taking those stairs two at a time, with energy left at the end of the day for your kids.\n> **Bridge**: Our 12-week home workout plan takes 25 minutes a day, needs no equipment and fits the food you already eat.\n\n### FAB: Features, Advantages, Benefits\nYou met FAB in Module 2 as a research tool. It also works as a structure for product descriptions:\n\n> **This rechargeable fan [feature]** runs 12 hours on one charge, longer than most rechargeable fans [advantage], **so your family sleeps cool all night, even when light goes at midnight [benefit].**\n\n### The 4Ps: Picture, Promise, Prove, Push\nPopular for longer sales copy.\n\n- **Picture**: paint a vivid image of the desire or the problem.\n- **Promise**: say clearly what your product will do.\n- **Prove**: give evidence: testimonials, data, demonstrations.\n- **Push**: ask for action, with a reason to act now.\n\n### Choosing the right structure\n| Situation | Good structure |\n|---|---|\n| Short ad, problem-aware reader | PAS |\n| Event or general promotion | AIDA |\n| Social post or email story | BAB |\n| Product description | FAB |\n| Long sales page or letter | 4Ps or AIDA extended with proof sections |\n\nYou can combine them. A sales page might open with PAS, use FAB in its product section, and end with the \"Push\" of the 4Ps.\n\n### Writing for flow\nWithin any structure, keep the reader moving:\n\n- **Short paragraphs**: one to three sentences, especially on mobile.\n- **Transitions**: \"But here's the thing.\" \"That's why.\" \"So what does this mean for you?\" \"Here's how it works.\"\n- **One idea per paragraph.**\n- **Bullets for lists of benefits**, so scanners can absorb them.\n\n### Common mistakes\n- Following a formula so mechanically that the copy sounds robotic.\n- Spending all the space on Attention and Interest, with weak Desire and no clear Action.\n- Agitating fears that are not real or are exaggerated.\n- Using a long structure where the reader only needed the offer.\n\n### Try it\nWrite three short versions of copy for your brief: one using AIDA, one using PAS and one using BAB. Each should be 80–150 words. Label each section. Then decide which works best for your reader and why.\n\n### Key takeaways\n- Structures are maps that guide the reader from attention to action.\n- AIDA, PAS, BAB, FAB and the 4Ps each suit different situations.\n- Combine structures for longer pieces, and keep the copy flowing with short paragraphs and transitions.\n- Agitation and emotion must stay truthful."
+    },
+    {
+     "title": "Proof, credibility and answering objections",
+     "scripture": "2 Corinthians 8:20-21",
+     "body": "A reader can love your promise and still not buy, because they are not sure it is true. Proof is what turns \"That sounds nice\" into \"I believe this will work for me.\" In markets where scams are common, proof is often what decides the sale.\n\n### Types of proof\n1. **Testimonials and reviews**: words from real customers. The best are specific (\"I went from 3 orders a week to 15\"), name a real person (with permission) and describe the before and after.\n2. **Case studies**: a fuller story of one customer's problem, solution and result.\n3. **Numbers and data**: \"4,200 graduates\", \"delivered to 36 states\", \"98% of orders arrive on time\" (only if measured).\n4. **Credentials and authority**: qualifications, years of experience, professional memberships, regulatory approvals (NAFDAC, SON, CAC), awards.\n5. **Social proof**: popularity and recognition: \"Used by 300 schools\", logos of known clients, media mentions.\n6. **Demonstration**: show it working: videos, screenshots, before-and-after photos, live demos, free samples.\n7. **Guarantees**: a promise that removes the reader's risk.\n\n### Making testimonials work harder\nA weak testimonial: *\"Great service, I recommend them. – Customer\"*\n\nA strong testimonial: *\"I was scared to buy a laptop online after being scammed in 2023. KoboTech sent me a video of my exact laptop before dispatch, and it arrived in Kano in two days, sealed. I've bought two more since. – Hauwa M., Kano\"*\n\nThe strong version names the fear (scam), describes what reassured her, gives specifics (video, two days, sealed) and shows ongoing trust (bought two more). When you collect testimonials, ask customers:\n\n- What were you worried about before buying?\n- What happened?\n- What result have you seen?\n- Would you recommend it, and to whom?\n\nNever edit a testimonial so that it says something the customer did not mean. Never invent one. Never pay for fake reviews.\n\n### Specifics create belief\nVague claims sound like advertising. Specific claims sound like facts.\n\n- \"Many happy customers\" → \"1,148 orders delivered since January\"\n- \"Experienced trainers\" → \"Trainers with at least 8 years in hospital nursing\"\n- \"Fast\" → \"Most installs completed within 3 working days\"\n\n### Answering objections\nEvery reader has reasons not to buy. Great copy answers them before they are raised. List the common objections from your research and answer each one in the copy.\n\n| Objection | How copy can answer it |\n|---|---|\n| \"It's too expensive.\" | Compare the cost with the cost of the problem; break the price down per day; offer instalments |\n| \"I don't have time.\" | Show how little time it takes; show how it saves time |\n| \"It won't work for me.\" | Testimonials from people like the reader; explain why it works |\n| \"I've been scammed before.\" | Guarantees, verifiable contact details, pay-on-delivery, videos of real products |\n| \"I'll do it later.\" | Honest reasons to act now (real deadlines, seasonal need, the cost of waiting) |\n\nAn FAQ section on a website or sales page is one of the easiest ways to answer objections.\n\n### Guarantees and risk reversal\nBuying always feels risky. A **guarantee** shifts that risk from the buyer to the seller. Types include:\n\n- **Money-back**: \"Not satisfied within 14 days? Full refund.\"\n- **Results-based**: \"If your child's grades don't improve after a term, the next term is free.\" (Only if you can honour it.)\n- **Service guarantees**: \"Delivery in 48 hours or delivery is free.\"\n- **Try before you buy**: free trials, samples, a free first lesson.\n\nGuarantees work only if they are real and easy to claim. Hiding conditions in small print destroys trust.\n\n### Integrity in proof\nPaul, handling money given by churches, wrote that he wanted to avoid any blame, \"providing for honest things, not only in the sight of the Lord, but also in the sight of men\" (2 Corinthians 8:21). Proof in copy should meet the same standard: honest before God and verifiable by people. In Nigeria, the Advertising Regulatory Council of Nigeria (ARCON) regulates advertising, and adverts must not mislead. Health, financial and educational claims need particular care.\n\n### Worked example\n**Before**:\n\n> \"Our tutorial centre is the best in town. Our teachers are experienced and our students do well. Enrol now.\"\n\n**After**:\n\n> \"Last year, 41 of our 52 WAEC candidates scored credits in both English and Mathematics. Our teachers average 11 years in the classroom, and every class has at most 15 students.\n>\n> *'Tobi failed Maths twice before he came here. In May he got a B3. The weekly reports meant I always knew how he was doing.' – Mrs Adeyemi, Bodija*\n>\n> **Worried about the cost?** Pay in three instalments across the term.\n> **Not sure it's right for your child?** Bring them for a free assessment class first.\"\n\n### Common mistakes\n- Claiming \"the best\" without evidence.\n- Using anonymous, generic testimonials.\n- Ignoring the objections everybody has.\n- Offering guarantees you can't honour, or hiding the conditions.\n\n### Try it\nFor your brief:\n\n1. Write the five most likely objections your reader will have.\n2. Write a sentence or short paragraph that answers each one.\n3. Draft (or request) two strong testimonials using the four questions above.\n4. Decide what guarantee or risk reversal the client could honestly offer.\n\n### Key takeaways\n- Proof turns interest into belief: testimonials, numbers, credentials, demonstrations and guarantees.\n- Specific claims are more believable than vague ones.\n- Answer objections in the copy before the reader raises them.\n- Every claim and guarantee must be true and honoured."
+    },
+    {
+     "title": "Offers and calls to action",
+     "body": "You can attract attention, build desire and prove your case, and still lose the sale at the last step. The final part of persuasive copy is the **offer** (what exactly the reader gets, for what, and on what terms) and the **call to action** (what exactly they should do now).\n\n### What makes an offer\nAn offer is more than a price. It is the full package the reader is deciding on:\n\n- **The core product or service**\n- **The price and payment options**\n- **Bonuses or extras**\n- **The guarantee**\n- **Delivery or access details**\n- **Any deadline or limit**\n\nTwo businesses can sell the same thing at the same price and get different results because one has a clearer, more attractive offer.\n\n> **Weak offer**: \"Photography course: ₦30,000.\"\n> **Strong offer**: \"The Phone Photography Course: 8 video lessons, 4 live Saturday critiques, and a certificate. ₦30,000, or 2 payments of ₦15,000. Bonus: our editing presets pack (worth ₦5,000). Full refund within 7 days if it's not for you.\"\n\n### Building value\nHelp the reader see what they get compared with what they pay.\n\n- **Compare with the cost of the problem**: \"A single rewired socket costs ₦8,000 in repairs. This surge protector costs ₦6,500 and protects everything plugged into it.\"\n- **Break the price down**: \"Less than ₦170 a day, less than a bottle of water.\"\n- **Stack the value**: list everything included.\n- **Compare with alternatives**: \"Private tutoring costs ₦20,000 a month. This full course costs ₦15,000 once.\"\n\nBe careful with \"worth ₦X\" claims. Only use a value figure if the item has genuinely been sold at that price or has a clear market value.\n\n### Honest urgency and scarcity\nUrgency gives a reason to act now rather than later. Later usually means never. But urgency must be **true**.\n\nHonest urgency:\n- A real deadline: \"Registration closes Friday 28 February.\"\n- A real limit: \"We take 20 learners per class so everyone gets feedback.\"\n- A seasonal reason: \"Order by 15 December for delivery before Christmas.\"\n- The cost of waiting: \"Every month without a budget is another month of money you can't account for.\"\n\nDishonest urgency:\n- Countdown timers that restart when you refresh.\n- \"Only 3 left!\" when there are hundreds.\n- \"Price goes up tomorrow\" when it never does.\n\nDishonest urgency may win one sale and lose a customer for life. It also breaks advertising rules.\n\n### Writing calls to action\nA call to action (CTA) tells the reader exactly what to do. Good CTAs are:\n\n1. **Clear**: \"Register now\", \"Book your free class\", \"Order on WhatsApp\".\n2. **Specific**: include the method and details: \"WhatsApp 0803 000 0000\", \"Click the green button below\".\n3. **Benefit-led where possible**: \"Get my free checklist\" beats \"Submit\".\n4. **Low-friction**: tell the reader how easy it is: \"Takes 2 minutes\", \"No card needed\".\n5. **Single**: one main action per piece of copy.\n\n**Button text** matters more than most people think. Compare:\n\n| Weak | Stronger |\n|---|---|\n| Submit | Send me the free guide |\n| Click here | Reserve my seat |\n| Buy | Get the course for ₦15,000 |\n| Learn more | See how it works |\n| Contact us | Chat with us on WhatsApp |\n\nFirst-person button text (\"Reserve **my** seat\") often feels more personal. Test it.\n\n### Repeat the call to action\nIn long copy, repeat the CTA several times: after the first strong benefit section, after the proof, and at the end. Readers decide at different points. Do not make them scroll back up.\n\n### The P.S.\nIn letters and emails, the P.S. (postscript) is one of the most-read parts. Use it to restate the main benefit, the deadline or the guarantee:\n\n> \"P.S. Remember, if the course isn't right for you, you'll get a full refund within 7 days. You've got nothing to lose except the fear of speaking.\"\n\n### Common mistakes\n- Hiding the price or the terms until the very end.\n- Weak, vague CTAs: \"Contact us for more information.\"\n- Several competing CTAs.\n- False urgency and scarcity.\n\n### Try it\nFor your brief:\n\n1. Write the full offer: product, price, payment options, bonuses, guarantee, delivery, deadline.\n2. Write five versions of the main CTA and choose the strongest.\n3. Write one honest urgency line.\n4. Write a P.S. that summarises the offer.\n\n### Key takeaways\n- The offer is the whole package: product, price, extras, guarantee, terms.\n- Build value by comparison, breakdown and clear listing of what is included.\n- Urgency and scarcity must be true.\n- CTAs should be clear, specific, low-friction and repeated in long copy."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which structure is especially good for short copy aimed at problem-aware readers?",
+     "options": [
+      "PAS (Problem, Agitate, Solution)",
+      "FAB",
+      "A dictionary definition",
+      "A company history"
+     ],
+     "answer": 0,
+     "why": "PAS names a known problem, deepens it honestly and presents the solution."
+    },
+    {
+     "q": "What does BAB stand for?",
+     "options": [
+      "Before, After, Bridge",
+      "Buy, Ask, Benefit",
+      "Brand, Audience, Budget",
+      "Begin, Argue, Bless"
+     ],
+     "answer": 0,
+     "why": "BAB shows life before, life after and how the product bridges the two."
+    },
+    {
+     "q": "Which testimonial is most persuasive?",
+     "options": [
+      "A specific story naming the fear, what reassured the customer and the result",
+      "\"Great service. – Customer\"",
+      "\"They are the best!\"",
+      "A testimonial written by the company's owner"
+     ],
+     "answer": 0,
+     "why": "Specific, real stories with names (used with permission) build belief."
+    },
+    {
+     "q": "What is a guarantee's main job in copy?",
+     "options": [
+      "To reduce the buyer's risk",
+      "To make the price higher",
+      "To fill space",
+      "To hide the terms"
+     ],
+     "answer": 0,
+     "why": "Risk reversal moves the risk from the buyer to the seller and makes deciding easier."
+    },
+    {
+     "q": "Which is an example of dishonest urgency?",
+     "options": [
+      "A countdown timer that restarts when the page is refreshed",
+      "A real registration deadline",
+      "A class limited to 20 for quality reasons",
+      "Ordering by a date to receive before Christmas"
+     ],
+     "answer": 0,
+     "why": "Urgency must be true; fake timers and false scarcity deceive readers."
+    },
+    {
+     "q": "Which button text is strongest?",
+     "options": [
+      "Reserve my seat",
+      "Submit",
+      "Click here",
+      "Whatever"
+     ],
+     "answer": 0,
+     "why": "Specific, benefit-led and personal button text tells the reader exactly what they get."
+    },
+    {
+     "q": "Why repeat the call to action in long copy?",
+     "options": [
+      "Readers decide at different points and should not have to scroll back to act",
+      "To make the page longer",
+      "Because the first one might be wrong",
+      "To confuse the reader"
+     ],
+     "answer": 0,
+     "why": "Placing CTAs after key sections lets readers act as soon as they are convinced."
+    }
+   ]
+  },
+  {
+   "title": "Style, editing and ethics",
+   "summary": "Clear voice, sharp editing and an honest career.",
+   "lessons": [
+    {
+     "title": "Voice, clarity and rhythm",
+     "body": "Two pieces of copy can say exactly the same thing and get very different results, simply because one is easier and more pleasant to read. Style is not decoration; it is how your message reaches the reader without friction.\n\n### Write the way people talk\nGood copy sounds like one person talking to another. Read your copy aloud: if it sounds like a government circular or a legal contract, rewrite it.\n\n> **Stiff**: \"Customers are hereby advised that the utilisation of our mobile application facilitates the expeditious processing of transactions.\"\n> **Conversational**: \"Use our app and your payments go through in seconds.\"\n\nConversational does not mean careless. It means natural, warm and clear. Contractions (\"you'll\", \"don't\") usually help. Slang and pidgin can work for some audiences and brands, but only if they fit the reader and the brand, and only if you use them correctly.\n\n### Use \"you\" more than \"we\"\nCount how often your copy says \"we\", \"our\" and \"us\" compared with \"you\" and \"your\". If \"we\" wins, the copy is probably about the company, not the reader. Turn statements around:\n\n- \"We offer flexible payment plans\" → \"You can pay in instalments.\"\n- \"We have 20 years of experience\" → \"You get the benefit of 20 years of experience.\"\n\n### Plain words beat big words\nChoose the simple word whenever it does the job:\n\n| Instead of | Try |\n|---|---|\n| utilise | use |\n| commence | start |\n| facilitate | help |\n| endeavour | try |\n| in order to | to |\n| at this point in time | now |\n| purchase | buy |\n\nAim for copy that a 12 to 14-year-old could understand. This is not because readers are not intelligent, but because busy, distracted readers of every education level prefer easy reading. Tools such as the Hemingway Editor and readability scores can help you check.\n\n### Concrete beats abstract\nAbstract words (quality, excellence, solutions, innovative) slide off the reader's mind. Concrete words create pictures.\n\n- \"Quality bread\" → \"Bread that's still soft on day four\"\n- \"Innovative solutions\" → \"An app that reminds your customers to pay, so you don't have to\"\n- \"Excellent customer service\" → \"A real person answers your WhatsApp within 10 minutes, 7am to 10pm\"\n\n### Rhythm and sentence length\nVary your sentence length. Short sentences hit hard. Longer sentences, when they flow well, carry the reader along, add detail and build a picture before the next short line lands. Like this.\n\nLong blocks of long sentences tire readers. Endless short sentences sound choppy. Mix them.\n\nParagraphs on mobile should usually be one to three sentences. White space is your friend; it makes copy look easy to read, so people start reading.\n\n### Active voice\nActive voice is usually clearer and more direct.\n\n- Passive: \"Your order will be delivered by our team within 48 hours.\"\n- Active: \"We'll deliver your order within 48 hours.\"\n\n### Brand voice\nEvery brand should sound consistent. A children's party company might be playful and colourful; a law firm calm and precise; a ministry warm, hopeful and reverent. A simple **voice guide** lists three to four voice qualities, each with \"we are / we are not\":\n\n- **Warm**, not gushing\n- **Confident**, not arrogant\n- **Simple**, not childish\n- **Hopeful**, not unrealistic\n\nYou will learn more about voice in the Brand Storytelling course.\n\n### Common mistakes\n- Writing to impress instead of to communicate.\n- Using jargon the reader does not know.\n- Long paragraphs that look like hard work on a phone screen.\n- An inconsistent voice that sounds like a different company on every channel.\n\n### Try it\nTake the PAS draft you wrote in Module 4. Rewrite it so that:\n\n1. \"You\" appears at least twice as often as \"we\".\n2. Every abstract word is replaced with a concrete detail.\n3. No paragraph is longer than three sentences.\n4. At least one sentence is very short and at least one is longer and flowing.\n\nRead both versions aloud and note the difference.\n\n### Key takeaways\n- Write the way a clear, warm person talks.\n- Focus on \"you\", use plain and concrete words, and prefer the active voice.\n- Vary sentence length and keep paragraphs short for mobile readers.\n- Keep a consistent brand voice across every channel."
+    },
+    {
+     "title": "Editing your copy like a professional",
+     "body": "Most good copy is not written; it is rewritten. Professional copywriters often spend as much time editing as drafting. This lesson gives you a complete editing method you can use on every piece.\n\n### Step away first\nAfter drafting, leave the copy for at least an hour, ideally overnight. Fresh eyes see what tired eyes miss. If deadlines do not allow that, at least take a walk, do something else for 20 minutes, then return.\n\n### The four editing passes\nEdit in passes, looking for one kind of problem at a time.\n\n**Pass 1: Strategy.** Does the copy do its job?\n- Is it clearly for the reader in the brief?\n- Does the opening match their awareness stage?\n- Is there one main action?\n- Is the main benefit obvious within the first few seconds?\n\n**Pass 2: Structure.** Does it flow?\n- Does every section lead to the next?\n- Could a scanner understand the offer from the headlines, bold text and bullets alone?\n- Are objections answered? Is proof placed where doubt arises?\n- Is the CTA repeated in long copy?\n\n**Pass 3: Sentences.** Is every line sharp?\n- Cut needless words. \"In order to\" becomes \"to\". \"Very unique\" becomes \"unique\".\n- Replace weak verbs with strong ones (\"make a decision\" → \"decide\").\n- Replace abstract words with concrete ones.\n- Check rhythm by reading aloud.\n\n**Pass 4: Accuracy.** Is everything correct and true?\n- Prices, dates, phone numbers, addresses, links.\n- Every claim backed by evidence.\n- Names and spellings of people, places and products.\n- Grammar, spelling and punctuation.\n\n### Cutting\nA useful target for a first edit is to cut 20–30% of the words without losing meaning. You will be surprised how much stronger the copy becomes.\n\n> **Before (52 words)**: \"At this point in time, we would like to take this opportunity to inform all of our valued customers that we are now able to offer a brand-new delivery service which will make it possible for you to receive your orders at your doorstep much faster than before.\"\n> **After (14 words)**: \"New: get your orders delivered to your door, twice as fast as before.\"\n\n(Check that \"twice as fast\" is true before you write it.)\n\n### Formatting for scanners\n- Use descriptive sub-headings.\n- Bold the key phrases, not whole paragraphs.\n- Use bullet points for lists of benefits or features.\n- Put the most important information first in each paragraph.\n- Make buttons and phone numbers stand out.\n\n### Getting feedback\nShow your copy to:\n\n- **Someone in the target audience**: ask, \"What is this offering? What would you do next? What, if anything, is confusing or unbelievable?\"\n- **A colleague or fellow writer**: ask for honest critique of clarity and flow.\n- **The client**: but guide them to give feedback against the brief, not personal taste. A good question to ask clients is, \"Does this speak to the customer we agreed on, and is everything accurate?\"\n\nWhen feedback conflicts, return to the brief and to real reader responses.\n\n### A final checklist\nBefore sending, confirm:\n\n- [ ] The headline promises a clear benefit to a specific reader\n- [ ] The first line pulls the reader in\n- [ ] Benefits lead; features support\n- [ ] Proof appears where doubt arises\n- [ ] Objections are answered\n- [ ] The offer is clear and complete\n- [ ] One main CTA, specific and easy\n- [ ] Every claim is true and every detail checked\n- [ ] It reads smoothly aloud\n- [ ] It looks easy to read on a phone\n\n### Common mistakes\n- Editing everything at once instead of in passes.\n- Being too attached to your words to cut them.\n- Asking for feedback with \"Do you like it?\" instead of specific questions.\n- Skipping the accuracy pass; one wrong phone number can waste an entire campaign budget.\n\n### Try it\nTake your strongest draft from this course. Run all four editing passes. Cut at least 20% of the words. Format it for scanners. Then ask one person from your target audience the three feedback questions and revise once more. Keep both the original and final versions to compare.\n\n### Key takeaways\n- Good copy is rewritten; leave time to edit.\n- Edit in four passes: strategy, structure, sentences, accuracy.\n- Cut ruthlessly and format for scanners.\n- Seek specific feedback from real readers, and judge it against the brief."
+    },
+    {
+     "title": "Honest persuasion and your copywriting career",
+     "scripture": "Proverbs 22:29; Colossians 3:23",
+     "body": "You now have the foundations of the craft. This final lesson covers two things that will shape your future as a copywriter: the ethics that keep your work trustworthy, and the practical steps to start getting paid for it.\n\n### The ethics of persuasion\nPersuasion is a powerful tool. It can help a struggling business survive, fill a crusade ground with people who need hope, or raise funds that feed children. It can also manipulate, deceive and exploit. The difference lies in the writer's choices.\n\nA practical code for honest copy:\n\n1. **Tell the truth.** Every claim, number, testimonial and comparison must be accurate.\n2. **Don't hide what matters.** Prices, conditions, risks and side effects should be clear, not buried.\n3. **Don't exploit fear or vulnerability.** You can name real problems; you must not invent dangers or prey on desperation.\n4. **Respect dignity.** Especially in fundraising, avoid images and words that humiliate the people you are helping.\n5. **Don't promise what can't be guaranteed.** Be very careful with health, financial, legal, spiritual and educational outcomes.\n6. **Respect privacy.** Use customer stories only with permission.\n7. **Follow the rules.** In Nigeria, ARCON regulates advertising and requires certain adverts to be vetted before they run. Other countries have their own bodies (for example, the Advertising Standards Authority in the UK and the Federal Trade Commission in the US).\n8. **Be willing to say no.** If a client asks you to write something false, misleading or harmful, decline, even if the money is good.\n\n### The products you choose to write for\nSome copywriters decide not to write for certain products: gambling, predatory loans, fake cures or anything that harms people. As a Christian writer, ask whether your words will serve your reader's good. \"Whatsoever ye do, do it heartily, as to the Lord, and not unto men\" (Colossians 3:23).\n\n### Building your skills\nThe craft grows with practice. Habits that build skill:\n\n- **Keep a swipe file**: save copy that works on you, with notes on why.\n- **Write every day**: even 20 minutes of headline practice builds speed and range.\n- **Rewrite real copy**: take an existing advert, product page or flyer and improve it. (Keep these as practice; do not publish them as if the brand had hired you.)\n- **Read widely**: classic books on copywriting and advertising, good journalism, fiction, Scripture. Writers who read well write well.\n- **Learn the channels**: email platforms, landing page builders, social media ad tools.\n\n### Building a portfolio\nClients hire on evidence. Your portfolio should show **range** and **results**.\n\n- **Start with spec work**: create copy for real or imagined businesses. Label it honestly as \"spec\" (speculative) work.\n- **Offer to help** a church, NGO or small business for free or at a low rate in exchange for a testimonial and permission to show the work.\n- **Show before and after**: include the original copy, your rewrite and an explanation of your thinking.\n- **Show results** wherever you have them: \"This email increased registrations by 40%.\"\n- **Variety**: include at least a headline set, a product description, an email, a social ad and a landing page or sales page.\n\nA simple website, a Behance page, a Notion page or even a well-organised Google Drive folder can host your portfolio.\n\n### Finding clients\n- **Your network**: tell people what you do; many first clients come from friends, church members and former classmates.\n- **Local businesses**: many small businesses in Nigeria have products worth more than their words. Show them a free sample rewrite of their WhatsApp catalogue or Instagram bio.\n- **Agencies**: advertising and digital agencies hire junior copywriters and interns.\n- **Freelance platforms**: Upwork, Fiverr, LinkedIn and job boards; compete on quality and specialisation.\n- **Specialise**: \"copywriter for schools\", \"copywriter for fintech\", \"copywriter for churches and NGOs\". Specialists can charge more and are easier to remember.\n\n### Pricing and professional practice\nBeginners often charge per word or per hour; experienced copywriters increasingly charge per project or by the value of the work. Whatever you charge:\n\n- **Agree the scope in writing**: what you will deliver, how many revisions, the deadline and the fee.\n- **Ask for a deposit** (often 50%) before starting, especially with new clients.\n- **Meet deadlines**; reliability is as valuable as talent.\n- **Keep learning**; markets, platforms and readers change.\n\n\"Seest thou a man diligent in his business? he shall stand before kings\" (Proverbs 22:29). Diligence, skill and integrity together make a copywriter people trust and recommend.\n\n### Common mistakes\n- Waiting for a \"real\" client before building a portfolio.\n- Showing only one type of work.\n- Starting projects without written agreement on scope and fees.\n- Accepting work that requires dishonesty.\n\n### Try it\n1. Write your personal copywriting code of ethics in 5–8 lines.\n2. Choose a possible specialisation and write a one-sentence description of yourself (\"I write ___ for ___ so that ___\").\n3. List three businesses or organisations you could offer a sample rewrite to this month.\n\n### Key takeaways\n- Honest persuasion tells the truth, hides nothing important, respects dignity and follows the rules.\n- Build skill with daily practice, a swipe file and wide reading.\n- Build a portfolio with spec work, pro bono projects and before-and-after samples.\n- Specialise, agree scope in writing and work with diligence and integrity."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does reading your copy aloud help you check?",
+     "options": [
+      "Whether it sounds natural and flows",
+      "Whether the font is right",
+      "Whether the price is too low",
+      "Whether the logo is visible"
+     ],
+     "answer": 0,
+     "why": "Reading aloud reveals stiff, clumsy or confusing sentences."
+    },
+    {
+     "q": "Which rewrite uses a concrete detail?",
+     "options": [
+      "\"A real person answers your WhatsApp within 10 minutes, 7am to 10pm\"",
+      "\"Excellent customer service\"",
+      "\"World-class solutions\"",
+      "\"Quality you can trust\""
+     ],
+     "answer": 0,
+     "why": "Concrete details create pictures and are easier to believe than abstract praise."
+    },
+    {
+     "q": "What are the four editing passes?",
+     "options": [
+      "Strategy, structure, sentences, accuracy",
+      "Font, colour, size, layout",
+      "Price, place, product, promotion",
+      "Start, middle, end, signature"
+     ],
+     "answer": 0,
+     "why": "Editing in passes lets you focus on one kind of problem at a time."
+    },
+    {
+     "q": "What is a good target for cutting in a first edit?",
+     "options": [
+      "About 20–30% of the words, without losing meaning",
+      "None; first drafts are perfect",
+      "90% of the words",
+      "Only the headline"
+     ],
+     "answer": 0,
+     "why": "Cutting needless words usually makes copy clearer and stronger."
+    },
+    {
+     "q": "What should you do if a client asks you to write a false claim?",
+     "options": [
+      "Decline to write it, even if the pay is good",
+      "Write it but make it small",
+      "Write it and blame the client later",
+      "Write it in very persuasive language"
+     ],
+     "answer": 0,
+     "why": "Honest copywriters refuse to deceive readers."
+    },
+    {
+     "q": "What is \"spec work\" in a portfolio?",
+     "options": [
+      "Sample copy created for a real or imagined business without being hired, labelled as such",
+      "Work copied from another writer",
+      "Work done only with special effects",
+      "Secret work that cannot be shown"
+     ],
+     "answer": 0,
+     "why": "Spec work demonstrates skill before you have paying clients, and must be labelled honestly."
+    },
+    {
+     "q": "Why is it useful to agree scope in writing before starting a project?",
+     "options": [
+      "It sets clear expectations on deliverables, revisions, deadlines and fees",
+      "It makes the work look longer",
+      "It replaces the brief",
+      "It is only needed for very large clients"
+     ],
+     "answer": 0,
+     "why": "A written agreement prevents misunderstandings and protects both writer and client."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "What makes a piece of writing \"copy\"?",
+   "options": [
+    "Its main purpose is to move the reader to act",
+    "It is printed in colour",
+    "It is longer than 1,000 words",
+    "It is written by an agency"
+   ],
+   "answer": 0,
+   "why": "Copywriting is defined by its goal: action."
+  },
+  {
+   "q": "Which element of a brief states the one thing the reader should do?",
+   "options": [
+    "The one action (call to action)",
+    "The mandatories",
+    "The tone",
+    "The deadline"
+   ],
+   "answer": 0,
+   "why": "A clear brief defines a single main action so the copy has one clear goal."
+  },
+  {
+   "q": "What is the purpose of a voice-of-customer sheet?",
+   "options": [
+    "To collect customers' exact words about their pains, desires and objections",
+    "To record the company's mission statement",
+    "To store the client's invoices",
+    "To list the designer's colour choices"
+   ],
+   "answer": 0,
+   "why": "Real customer language makes copy feel understood and specific."
+  },
+  {
+   "q": "Turn this feature into a benefit: \"Classes are recorded.\"",
+   "options": [
+    "Never miss a lesson because of traffic, work or a power cut",
+    "Classes are filmed with a camera",
+    "The videos are in HD",
+    "Recording started in 2024"
+   ],
+   "answer": 0,
+   "why": "A benefit says what the feature does for the reader's life."
+  },
+  {
+   "q": "Which awareness stage describes a reader who knows the problem but not the solutions?",
+   "options": [
+    "Problem-aware",
+    "Unaware",
+    "Product-aware",
+    "Most aware"
+   ],
+   "answer": 0,
+   "why": "Problem-aware readers feel the pain but have not yet found a solution."
+  },
+  {
+   "q": "What should you do with a crowded, sophisticated market?",
+   "options": [
+    "Find genuine specifics, a different mechanism or an identity connection",
+    "Shout louder with bigger promises",
+    "Copy the leading brand",
+    "Stop advertising entirely"
+   ],
+   "answer": 0,
+   "why": "Readers in crowded markets respond to real differences, not inflated claims."
+  },
+  {
+   "q": "Which headline is most specific?",
+   "options": [
+    "Cut Your Monthly Data Bill From ₦15,000 to ₦6,000",
+    "Save Money on Data",
+    "The Best Data Deals",
+    "Data for Everyone"
+   ],
+   "answer": 0,
+   "why": "Specific numbers make a promise concrete and believable, as long as they are true."
+  },
+  {
+   "q": "What is the main job of the lead (opening lines)?",
+   "options": [
+    "To keep the reader reading after the headline",
+    "To list every product feature",
+    "To tell the company's full history",
+    "To show the logo"
+   ],
+   "answer": 0,
+   "why": "The lead turns a glance into real reading."
+  },
+  {
+   "q": "In PAS, what does \"Agitate\" mean?",
+   "options": [
+    "Honestly deepen the problem by showing its cost and consequences",
+    "Make the reader angry at competitors",
+    "Invent new problems",
+    "Repeat the headline"
+   ],
+   "answer": 0,
+   "why": "Agitation helps the reader feel the real weight of a real problem."
+  },
+  {
+   "q": "Which is the strongest kind of testimonial?",
+   "options": [
+    "A specific before-and-after story from a named, real customer used with permission",
+    "\"Nice!\" from an anonymous user",
+    "A review written by the company",
+    "A paid fake review"
+   ],
+   "answer": 0,
+   "why": "Specific, genuine stories build belief and trust."
+  },
+  {
+   "q": "What is risk reversal?",
+   "options": [
+    "Using a guarantee or trial so the buyer carries less risk",
+    "Making the product riskier",
+    "Raising the price",
+    "Removing the call to action"
+   ],
+   "answer": 0,
+   "why": "Guarantees and trials make it safer for the reader to say yes."
+  },
+  {
+   "q": "Which urgency line is honest?",
+   "options": [
+    "Registration closes Friday 28 February (and it really does)",
+    "A countdown timer that restarts on refresh",
+    "\"Only 3 left!\" when there are hundreds",
+    "\"Price rises tomorrow\" when it never does"
+   ],
+   "answer": 0,
+   "why": "Urgency must reflect a real deadline or limit."
+  },
+  {
+   "q": "Which is the best call to action for a free guide?",
+   "options": [
+    "Send me the free guide",
+    "Submit",
+    "Click",
+    "Okay"
+   ],
+   "answer": 0,
+   "why": "Specific, benefit-led button text tells readers exactly what they get."
+  },
+  {
+   "q": "Which sentence is in the active voice?",
+   "options": [
+    "We'll deliver your order within 48 hours",
+    "Your order will be delivered by our team within 48 hours",
+    "Delivery will be done",
+    "The order is being processed by us"
+   ],
+   "answer": 0,
+   "why": "Active voice puts the doer first and is usually clearer."
+  },
+  {
+   "q": "Which body regulates advertising in Nigeria?",
+   "options": [
+    "The Advertising Regulatory Council of Nigeria (ARCON)",
+    "JAMB",
+    "NAFDAC alone",
+    "The Nigerian Bar Association"
+   ],
+   "answer": 0,
+   "why": "ARCON sets and enforces advertising standards in Nigeria."
+  }
+ ],
+ "title": "Fundamentals of Copywriting",
+ "category": "copywriting",
+ "level": "Beginner",
+ "effort": "3–4 hours a week",
+ "featured": true,
+ "summary": "Learn the complete craft of copywriting from the ground up: research, headlines, structure, proof, offers, calls to action and editing, with honest persuasion at the centre.",
+ "about": "Copywriting is the skill of writing words that make people act: buy, register, call, give, sign up or simply keep reading. It sits behind every advert, product page, flyer, fundraising letter, sales email and app screen you have ever responded to. This course teaches the full foundation that professional copywriters use: how readers really decide, how to research an audience until you know their words better than they do, how to turn features into benefits, how to write headlines and openings that stop people, how to structure persuasive body copy with AIDA, PAS and other proven frameworks, how to build proof and offers, and how to edit copy until it is clear and sharp. Every lesson has worked examples from Nigerian and international markets, before-and-after rewrites, common mistakes, a practical exercise and key takeaways. Throughout, you will learn to persuade without deceiving, because good copy and honest copy are the same thing.",
+ "audience": "Complete beginners, small business owners, church and ministry media teams, marketers, freelancers and anyone who wants a career in copywriting.",
+ "prerequisites": "None. You only need to be able to read and write comfortably in English.",
+ "outcomes": [
+  "Write a complete creative brief from a client conversation",
+  "Turn any product's features into a page of reader benefits",
+  "Write a bank of 25 headlines and choose the strongest by a clear test",
+  "Draft a full piece of sales copy using a named framework and edit it to a professional standard",
+  "Assemble three portfolio samples that show your range"
+ ],
+ "assignment": {
+  "title": "Capstone project: a complete copy campaign",
+  "body": "Choose a real product, service, event or cause (a small business, a church or STRONGS programme, an NGO or your own idea). Then produce a complete copy pack:\n\n1. **Creative brief** (one page) covering objective, audience, one action, key message, proof, channels, tone and mandatories.\n2. **Research summary**: a reader profile, at least 15 voice-of-customer phrases grouped into pains, desires and objections, a FAB table of at least 8 features, and your chosen USP.\n3. **Headline bank**: 25 headlines, with your top three scored on the 4 U's and a short explanation of your final choice.\n4. **Main piece of copy** (400–800 words): a sales page, sales email or landing page using a named structure (label the sections), with proof, objection handling, a complete offer and a clear CTA.\n5. **Two short pieces** for different channels (for example a WhatsApp broadcast, a social media ad, a flyer or a radio script).\n6. **Editing record**: your first draft and final draft of the main piece, with a note of what you changed in each of the four editing passes.\n7. **Ethics note** (150–250 words) confirming that every claim is true and explaining how results would be measured.\n\nSubmit everything as one document."
+ },
+ "reading": [
+  "Robert W. Bly, The Copywriter's Handbook",
+  "Joseph Sugarman, The Adweek Copywriting Handbook",
+  "Eugene Schwartz, Breakthrough Advertising",
+  "David Ogilvy, Ogilvy on Advertising",
+  "Ann Handley, Everybody Writes",
+  "Joanna Wiebe, Copyhackers (copyhackers.com) articles and tutorials"
+ ]
+}
