@@ -1,6 +1,6 @@
 @slug book-writing-and-self-publishing
 @title Book Writing and Self-Publishing
-@category writing
+@category editing-publishing
 @level Intermediate
 @effort 3–4 hours a week
 @summary Take a book from idea to published copy: planning, writing a full draft, editing, design, ISBN, printing, ebooks and getting it to readers.

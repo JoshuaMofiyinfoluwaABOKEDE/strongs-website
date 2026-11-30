@@ -1,6 +1,6 @@
 @slug speechwriting
 @title Speechwriting
-@category creative-writing
+@category speech-sermon
 @level Intermediate
 @effort 2–3 hours a week
 @summary Write speeches that sound natural, hold attention and move listeners, for yourself or for someone else to deliver.

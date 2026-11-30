@@ -10,18 +10,44 @@ export type CourseCategory =
   | "living"
   | "history"
   | "evangelism"
-  | "writing"
+  | "foundations"
+  | "rhetoric"
   | "copywriting"
-  | "business-writing"
   | "content-writing"
-  | "creative-writing"
+  | "journalism"
+  | "business-writing"
+  | "governance-writing"
+  | "technical-writing"
   | "academic-writing"
-  | "specialist-writing"
+  | "legal-writing"
+  | "health-writing"
+  | "policy-grant-writing"
+  | "pr-communication"
+  | "fiction"
+  | "creative-nonfiction"
+  | "poetry"
+  | "scriptwriting"
+  | "songwriting"
+  | "children-writing"
+  | "personal-writing"
+  | "speech-sermon"
+  | "writing"
+  | "editing-publishing"
+  | "nigerian-languages"
+  | "sector-writing"
+  | "professions-writing"
+  | "everyday-writing"
+  | "education-writing"
   | "music"
   | "media"
   | "leadership"
   | "health"
-  | "skills";
+  | "skills"
+  | "creative-writing"
+  | "specialist-writing";
+
+/** Subjects retired from the list but kept in the type for old database rows: creative-writing, specialist-writing. */
+export const writingDepartments: CourseCategory[] = ["foundations", "rhetoric", "copywriting", "content-writing", "journalism", "business-writing", "governance-writing", "technical-writing", "academic-writing", "legal-writing", "health-writing", "policy-grant-writing", "pr-communication", "fiction", "creative-nonfiction", "poetry", "scriptwriting", "songwriting", "children-writing", "personal-writing", "speech-sermon", "writing", "editing-publishing", "nigerian-languages", "sector-writing", "professions-writing", "everyday-writing", "education-writing"];
 
 export const courseCategories: { id: CourseCategory; name: string; blurb: string }[] = [
   { id: "bible", name: "Bible and doctrine", blurb: "Read, understand and live the Scriptures." },
@@ -29,13 +55,34 @@ export const courseCategories: { id: CourseCategory; name: string; blurb: string
   { id: "living", name: "Christian living and ethics", blurb: "Prayer, growth, ethics, family, money and society." },
   { id: "history", name: "Church history", blurb: "The story of the church, from the apostles to Africa today." },
   { id: "evangelism", name: "Evangelism and discipleship", blurb: "Win souls and keep them." },
+  { id: "foundations", name: "Foundations of writing", blurb: "Grammar, sentences, paragraphs, essays and the writing process." },
+  { id: "rhetoric", name: "Rhetoric, argument and persuasion", blurb: "Argue, persuade and reason well, in public and in print." },
+  { id: "copywriting", name: "Copywriting and marketing writing", blurb: "Words that sell, invite and move people to act, honestly." },
+  { id: "content-writing", name: "Content and digital writing", blurb: "Blogs, websites, social media, SEO and newsletters." },
+  { id: "journalism", name: "Journalism and media", blurb: "Report and write the news truthfully." },
+  { id: "business-writing", name: "Business and professional writing", blurb: "Emails, letters, reports, proposals and documents that get work done." },
+  { id: "governance-writing", name: "Administrative and governance writing", blurb: "Minutes, notices, board papers and official correspondence." },
+  { id: "technical-writing", name: "Technical, scientific and UX writing", blurb: "Manuals, documentation, science and product writing." },
+  { id: "academic-writing", name: "Academic and research writing", blurb: "Essays, proposals, reviews, theses, articles and referencing." },
+  { id: "legal-writing", name: "Legal writing", blurb: "Clear letters, contracts, pleadings and legal documents." },
+  { id: "health-writing", name: "Health and medical writing", blurb: "Accurate, responsible writing about health." },
+  { id: "policy-grant-writing", name: "Policy, development and grant writing", blurb: "Proposals, reports and policy that win support." },
+  { id: "pr-communication", name: "PR and strategic communication", blurb: "Press, reputation and stakeholder communication." },
+  { id: "fiction", name: "Fiction and novel writing", blurb: "Stories, novels and the craft of fiction." },
+  { id: "creative-nonfiction", name: "Creative nonfiction, memoir and essay", blurb: "True stories, memoir, biography and the essay." },
+  { id: "poetry", name: "Poetry", blurb: "Poems, forms and collections." },
+  { id: "scriptwriting", name: "Scriptwriting for screen, stage and audio", blurb: "Film, television, Nollywood, theatre, radio and games." },
+  { id: "songwriting", name: "Songwriting, lyric and hymn writing", blurb: "Lyrics, worship songs and hymns." },
+  { id: "children-writing", name: "Writing for children and young people", blurb: "Books and materials for every age." },
+  { id: "personal-writing", name: "Personal and reflective writing", blurb: "Journals, letters, testimonies and reflection." },
+  { id: "speech-sermon", name: "Speech, sermon and spoken word", blurb: "Speeches, sermons and words for the ear." },
   { id: "writing", name: "Christian writing and publishing", blurb: "Write for God with clarity and craft." },
-  { id: "copywriting", name: "Copywriting and persuasive writing", blurb: "Words that sell, invite and move people to act, honestly." },
-  { id: "business-writing", name: "Professional and business writing", blurb: "Emails, reports, proposals and documents that get work done." },
-  { id: "content-writing", name: "Content writing and digital publishing", blurb: "Blogs, websites, social media, SEO and newsletters." },
-  { id: "creative-writing", name: "Creative and literary writing", blurb: "Fiction, poetry, scripts, speeches, memoir and story." },
-  { id: "academic-writing", name: "Academic and research writing", blurb: "Proposals, reviews, theses, journal articles and referencing." },
-  { id: "specialist-writing", name: "Specialist writing and communication", blurb: "UX, documentation, grants, policy, PR, sermons and publishing." },
+  { id: "editing-publishing", name: "Editing, publishing and the writing business", blurb: "Editing, publishing and writing as a career." },
+  { id: "nigerian-languages", name: "Writing in Nigerian and African languages", blurb: "Write in Yoruba, Igbo, Hausa, Pidgin and more." },
+  { id: "sector-writing", name: "Sector and industry writing", blurb: "The documents of banking, energy, agriculture and other industries." },
+  { id: "professions-writing", name: "Writing for professions", blurb: "The everyday writing of 25 professions." },
+  { id: "everyday-writing", name: "Everyday and life writing", blurb: "Letters, forms and messages for daily life." },
+  { id: "education-writing", name: "Education and teaching writing", blurb: "Lesson notes, exams, curriculum and teaching writing." },
   { id: "music", name: "Music and singing", blurb: "Sing and play to the glory of God." },
   { id: "media", name: "Drama, design and media", blurb: "Tell the gospel story on stage and screen." },
   { id: "leadership", name: "Leadership and ministry", blurb: "Lead, speak and serve well." },
@@ -288,7 +335,7 @@ export const courses: Course[] = [
   {
     slug: "editing-and-proofreading",
     title: "Editing and Proofreading",
-    category: "writing",
+    category: "editing-publishing",
     level: "All levels",
     weeks: 3,
     effort: "2 hours a week",

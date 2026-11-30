@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Course, CourseCategory } from "@/content/courses";
 import { categoryName } from "@/content/courses";
-import { Book, Briefcase, Calendar, Cap, Flame, Heart, Chat, Clock, Lightbulb, Megaphone, Mic, Monitor, People, Pen, Play, Plus, Music } from "@/components/icons";
+import { Book, Briefcase, Calendar, Cap, Chat, Clock, Flame, Globe, Handshake, Heart, Lightbulb, Mail, Megaphone, Mic, Monitor, Music, Pen, People, Play, Plus, Shield, Sun } from "@/components/icons";
 
 const coverStyle: Record<CourseCategory, { bg: string; Icon: (p: { size?: number }) => React.JSX.Element }> = {
   bible: { bg: "from-navy via-navy-2 to-royal", Icon: Book },
@@ -16,6 +16,29 @@ const coverStyle: Record<CourseCategory, { bg: string; Icon: (p: { size?: number
   "creative-writing": { bg: "from-royal via-navy-2 to-navy", Icon: Lightbulb },
   "academic-writing": { bg: "from-navy via-navy-2 to-royal", Icon: Cap },
   "specialist-writing": { bg: "from-navy-2 to-royal", Icon: Mic },
+  "foundations": { bg: "from-navy via-navy-2 to-royal", Icon: Pen },
+  "rhetoric": { bg: "from-royal via-navy to-navy-2", Icon: Chat },
+  "journalism": { bg: "from-navy-2 via-royal to-navy", Icon: Globe },
+  "governance-writing": { bg: "from-navy to-navy-2", Icon: Shield },
+  "technical-writing": { bg: "from-royal via-navy-2 to-navy", Icon: Monitor },
+  "legal-writing": { bg: "from-navy-2 to-royal", Icon: Shield },
+  "health-writing": { bg: "from-navy via-navy-2 to-royal", Icon: Plus },
+  "policy-grant-writing": { bg: "from-royal via-navy to-navy-2", Icon: Handshake },
+  "pr-communication": { bg: "from-navy-2 via-royal to-navy", Icon: Megaphone },
+  "fiction": { bg: "from-navy to-navy-2", Icon: Book },
+  "creative-nonfiction": { bg: "from-royal via-navy-2 to-navy", Icon: Lightbulb },
+  "poetry": { bg: "from-navy-2 to-royal", Icon: Pen },
+  "scriptwriting": { bg: "from-navy via-navy-2 to-royal", Icon: Play },
+  "songwriting": { bg: "from-royal via-navy to-navy-2", Icon: Music },
+  "children-writing": { bg: "from-navy-2 via-royal to-navy", Icon: Sun },
+  "personal-writing": { bg: "from-navy to-navy-2", Icon: Heart },
+  "speech-sermon": { bg: "from-royal via-navy-2 to-navy", Icon: Mic },
+  "editing-publishing": { bg: "from-navy-2 to-royal", Icon: Book },
+  "nigerian-languages": { bg: "from-navy via-navy-2 to-royal", Icon: Globe },
+  "sector-writing": { bg: "from-royal via-navy to-navy-2", Icon: Briefcase },
+  "professions-writing": { bg: "from-navy-2 via-royal to-navy", Icon: People },
+  "everyday-writing": { bg: "from-navy to-navy-2", Icon: Mail },
+  "education-writing": { bg: "from-royal via-navy-2 to-navy", Icon: Cap },
   music: { bg: "from-royal to-navy", Icon: Music },
   media: { bg: "from-navy via-royal to-navy-2", Icon: Play },
   leadership: { bg: "from-navy-2 to-royal", Icon: People },

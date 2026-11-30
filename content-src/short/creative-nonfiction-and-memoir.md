@@ -1,6 +1,6 @@
 @slug creative-nonfiction-and-memoir
 @title Creative Nonfiction and Memoir
-@category creative-writing
+@category creative-nonfiction
 @level Intermediate
 @effort 3 hours a week
 @summary Write true stories from life, including memoir, personal essays and testimonies, with the craft of fiction and the honesty of fact.

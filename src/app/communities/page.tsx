@@ -9,7 +9,7 @@ import { communityIcons } from "@/content/community-icons";
 
 /** Which course subject each community's "Take a course" button opens. */
 const communityCourses: Record<string, { subject: string; label: string }> = {
-  Writers: { subject: "writing&subject=copywriting&subject=business-writing&subject=content-writing&subject=creative-writing&subject=academic-writing&subject=specialist-writing", label: "writing" },
+  Writers: { subject: "foundations&subject=rhetoric&subject=copywriting&subject=content-writing&subject=journalism&subject=business-writing&subject=governance-writing&subject=technical-writing&subject=academic-writing&subject=legal-writing&subject=health-writing&subject=policy-grant-writing&subject=pr-communication&subject=fiction&subject=creative-nonfiction&subject=poetry&subject=scriptwriting&subject=songwriting&subject=children-writing&subject=personal-writing&subject=speech-sermon&subject=writing&subject=editing-publishing&subject=nigerian-languages&subject=sector-writing&subject=professions-writing&subject=everyday-writing&subject=education-writing", label: "writing" },
   Musicians: { subject: "music", label: "music" },
   Creatives: { subject: "media", label: "media and design" },
   Speakers: { subject: "leadership", label: "leadership and speaking" },

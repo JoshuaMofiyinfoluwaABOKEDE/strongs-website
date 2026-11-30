@@ -158,8 +158,19 @@ async function syncSubjects() {
   for (const [i, c] of courseCategories.entries()) {
     await q(`INSERT INTO lms_category (id, name, blurb, position) VALUES ($1, $2, $3, $4) ON CONFLICT (id) DO NOTHING`, [c.id, c.name, c.blurb, i]);
   }
-  const writing = courseCategories.find((c) => c.id === "writing")!;
-  await q(`UPDATE lms_category SET name = $1 WHERE id = 'writing' AND name = 'Writing'`, [writing.name]);
+  // Subjects renamed for the School of Writing: update only those an admin has not renamed.
+  const earlierNames: Record<string, string[]> = {
+    writing: ["Writing"],
+    copywriting: ["Copywriting and persuasive writing"],
+    "business-writing": ["Professional and business writing"],
+    "content-writing": ["Content writing and digital publishing"],
+  };
+  for (const [id, olds] of Object.entries(earlierNames)) {
+    const c = courseCategories.find((x) => x.id === id)!;
+    await q(`UPDATE lms_category SET name = $1, blurb = $2 WHERE id = $3 AND name = ANY($4)`, [c.name, c.blurb, id, olds]);
+  }
+  // Keep subjects in the order of the list, so the writing departments sit together.
+  for (const [i, c] of courseCategories.entries()) await q(`UPDATE lms_category SET position = $1 WHERE id = $2`, [i, c.id]);
   await q(`INSERT INTO lms_meta (key, value) VALUES ('subjects', $1) ON CONFLICT (key) DO UPDATE SET value = EXCLUDED.value`, [checksum]);
 }
 

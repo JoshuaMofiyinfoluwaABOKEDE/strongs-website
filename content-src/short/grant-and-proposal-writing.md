@@ -1,6 +1,6 @@
 @slug grant-and-proposal-writing
 @title Grant and Proposal Writing
-@category specialist-writing
+@category policy-grant-writing
 @level Intermediate
 @effort 3 hours a week
 @summary Write clear, convincing proposals and grant applications for ministry projects, NGOs, schools and community initiatives.

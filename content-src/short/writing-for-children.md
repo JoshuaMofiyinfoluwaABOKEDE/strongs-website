@@ -1,6 +1,6 @@
 @slug writing-for-children
 @title Writing for Children
-@category creative-writing
+@category children-writing
 @level Beginner
 @effort 2–3 hours a week
 @summary Write picture books, Bible stories and early readers that delight children and plant truth in young hearts.

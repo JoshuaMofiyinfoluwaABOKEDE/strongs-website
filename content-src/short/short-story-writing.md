@@ -1,6 +1,6 @@
 @slug short-story-writing
 @title Short Story Writing
-@category creative-writing
+@category fiction
 @level Intermediate
 @effort 3 hours a week
 @summary Write short fiction with strong characters, tight plots and stories that carry truth without preaching.

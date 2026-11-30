@@ -1,4 +1,5 @@
 @slug editing-and-proofreading
+@category editing-publishing
 @objectives
 - Apply the grammar and punctuation rules most writers get wrong
 - Line-edit a draft for clarity, flow and consistency
