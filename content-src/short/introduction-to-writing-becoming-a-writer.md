@@ -99,7 +99,7 @@ The STRONGS School of Writing has departments for nearly every family: foundatio
 ### Worked example: one event, four purposes
 A secondary school in Abeokuta holds a science fair.
 
-- **Inform:** "The annual science fair held on 12 March in the school hall. Forty projects were displayed by students of JSS 3 to SS 2."
+- **Inform:** "The annual science fair was held on 12 March in the school hall. Forty projects were displayed by students of JSS 3 to SS 2."
 - **Persuade:** "Parents, come and see what your children have built. Their projects deserve an audience."
 - **Express:** "I had never felt so proud as when my small solar oven finally boiled water in front of the judges."
 - **Tell a story:** "Kemi stared at the dead circuit board. Ten minutes until the judges arrived, and her robot would not move." (Illustrative example.)
@@ -486,7 +486,7 @@ A sentence works best when it carries one main idea. When you pack three ideas i
 
 > **Before:** "The meeting which was supposed to hold last week but was postponed because the chairman travelled to Abuja for an emergency that came up will now hold on Thursday at the secretariat by 4pm."
 
-> **After:** "Last week's meeting was postponed because the chairman had to travel to Abuja. It will now hold on Thursday at 4pm at the secretariat."
+> **After:** "Last week's meeting was postponed because the chairman had to travel to Abuja. It will now take place on Thursday at 4pm at the secretariat."
 
 ### Put the doer first
 Readers understand a sentence fastest when it tells them who did what. "The committee approved the budget" is clearer than "The budget was approved by the committee," and much clearer than "Approval of the budget was given." Use the doer-first pattern unless you have a good reason not to (for example, when the doer is unknown or unimportant).
