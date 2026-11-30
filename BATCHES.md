@@ -18,7 +18,7 @@ Department(s): foundations
 | 3 | English Grammar II: The Sentence | `english-grammar-ii-the-sentence` | written |
 | 4 | English Grammar III: Tense and Time | `english-grammar-iii-tense-and-time` | written |
 | 5 | Punctuation I: Full Stops, Commas and Capitals | `punctuation-i-full-stops-commas-and-capitals` | written |
-| 6 | The Paragraph: Unity, Coherence and Flow | `the-paragraph-unity-coherence-and-flow` | planned |
+| 6 | The Paragraph: Unity, Coherence and Flow | `the-paragraph-unity-coherence-and-flow` | written |
 
 ## Batch 2: Foundations II
 Department(s): foundations
