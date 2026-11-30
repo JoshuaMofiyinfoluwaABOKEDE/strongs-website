@@ -579,7 +579,7 @@ Some commas follow fixed conventions rather than grammar. They appear in every i
 ### Numbers
 - Use commas to separate thousands in numbers of four or more digits: 1,500; 25,000; ₦1,250,000; 3,400,000 people. Some styles omit the comma in four-digit numbers (1500); be consistent.
 - Never use commas in years (2026), page numbers (page 1250), house numbers (No. 1250), telephone numbers or account numbers.
-- Decimals take a full stop: ₦2,500.50; 3.75 metres. (Some countries reverse commas and full stops; Nigeria follows the British pattern.)
+- Decimals take a full stop: ₦2,500.50; 3.75 metres.
 
 ### Dates
 | Style | Example | Comma? |
