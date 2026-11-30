@@ -13,24 +13,24 @@ Department(s): foundations
 
 | # | Course | Slug | Status |
 | --- | --- | --- | --- |
-| 1 | Introduction to Writing: Becoming a Writer | `introduction-to-writing-becoming-a-writer` | written |
-| 2 | English Grammar I: Parts of Speech | `english-grammar-i-parts-of-speech` | written |
-| 3 | English Grammar II: The Sentence | `english-grammar-ii-the-sentence` | written |
-| 4 | English Grammar III: Tense and Time | `english-grammar-iii-tense-and-time` | written |
-| 5 | Punctuation I: Full Stops, Commas and Capitals | `punctuation-i-full-stops-commas-and-capitals` | written |
-| 6 | The Paragraph: Unity, Coherence and Flow | `the-paragraph-unity-coherence-and-flow` | written |
+| 1 | Introduction to Writing: Becoming a Writer | `introduction-to-writing-becoming-a-writer` | live |
+| 2 | English Grammar I: Parts of Speech | `english-grammar-i-parts-of-speech` | live |
+| 3 | English Grammar II: The Sentence | `english-grammar-ii-the-sentence` | live |
+| 4 | English Grammar III: Tense and Time | `english-grammar-iii-tense-and-time` | live |
+| 5 | Punctuation I: Full Stops, Commas and Capitals | `punctuation-i-full-stops-commas-and-capitals` | live |
+| 6 | The Paragraph: Unity, Coherence and Flow | `the-paragraph-unity-coherence-and-flow` | live |
 
 ## Batch 2: Foundations II
 Department(s): foundations
 
 | # | Course | Slug | Status |
 | --- | --- | --- | --- |
-| 1 | Common Errors in Nigerian English | `common-errors-in-nigerian-english` | written |
-| 2 | The Writing Process: Plan, Draft, Revise | `the-writing-process-plan-draft-revise` | written |
-| 3 | Self-Editing for Writers | `self-editing-for-writers` | written |
-| 4 | Essay Writing I: Narrative and Descriptive Essays | `essay-writing-i-narrative-and-descriptive-essays` | written |
-| 5 | English Grammar and Advanced Composition | `english-grammar-and-advanced-composition` | written |
-| 6 | Plain English and Clear Writing | `plain-english-and-clear-writing` | written |
+| 1 | Common Errors in Nigerian English | `common-errors-in-nigerian-english` | live |
+| 2 | The Writing Process: Plan, Draft, Revise | `the-writing-process-plan-draft-revise` | live |
+| 3 | Self-Editing for Writers | `self-editing-for-writers` | live |
+| 4 | Essay Writing I: Narrative and Descriptive Essays | `essay-writing-i-narrative-and-descriptive-essays` | live |
+| 5 | English Grammar and Advanced Composition | `english-grammar-and-advanced-composition` | live |
+| 6 | Plain English and Clear Writing | `plain-english-and-clear-writing` | live |
 
 ## Batch 3: Everyday and business I
 Department(s): everyday-writing / business-writing
