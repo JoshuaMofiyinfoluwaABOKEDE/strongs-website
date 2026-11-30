@@ -14,7 +14,7 @@ Department(s): foundations
 | # | Course | Slug | Status |
 | --- | --- | --- | --- |
 | 1 | Introduction to Writing: Becoming a Writer | `introduction-to-writing-becoming-a-writer` | written |
-| 2 | English Grammar I: Parts of Speech | `english-grammar-i-parts-of-speech` | planned |
+| 2 | English Grammar I: Parts of Speech | `english-grammar-i-parts-of-speech` | written |
 | 3 | English Grammar II: The Sentence | `english-grammar-ii-the-sentence` | planned |
 | 4 | English Grammar III: Tense and Time | `english-grammar-iii-tense-and-time` | planned |
 | 5 | Punctuation I: Full Stops, Commas and Capitals | `punctuation-i-full-stops-commas-and-capitals` | planned |
