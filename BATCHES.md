@@ -27,7 +27,7 @@ Department(s): foundations
 | --- | --- | --- | --- |
 | 1 | Common Errors in Nigerian English | `common-errors-in-nigerian-english` | written |
 | 2 | The Writing Process: Plan, Draft, Revise | `the-writing-process-plan-draft-revise` | written |
-| 3 | Self-Editing for Writers | `self-editing-for-writers` | planned |
+| 3 | Self-Editing for Writers | `self-editing-for-writers` | written |
 | 4 | Essay Writing I: Narrative and Descriptive Essays | `essay-writing-i-narrative-and-descriptive-essays` | planned |
 | 5 | English Grammar and Advanced Composition | `english-grammar-and-advanced-composition` | planned |
 | 6 | Plain English and Clear Writing | `plain-english-and-clear-writing` | planned |
