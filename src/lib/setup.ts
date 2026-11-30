@@ -192,7 +192,7 @@ async function syncShortCourses() {
   const skip = new Set((process.env.SHORT_COURSES_SKIP ?? "").split(",").filter(Boolean));
   for (const [i, c] of shortCourses.entries()) {
     if (skip.has(c.slug)) continue;
-    const checksum = createHash("sha1").update(JSON.stringify(c)).digest("hex");
+    const checksum = createHash("sha1").update(SHORT_SYNC_VERSION + JSON.stringify(c)).digest("hex");
     if (seen.get(c.slug) === checksum) continue;
     const client = await pool().connect();
     try {
@@ -257,23 +257,28 @@ async function syncOne(client: import("pg").PoolClient, c: ShortCourse, index: n
   await syncQuiz(client, row.id, null, "final", "Final assessment", c.final, 99);
 }
 
+/** Pass mark for short-course quizzes and final assessments, matching the School of Theology quizzes. */
+const SHORT_PASS_MARK = 80;
+/** Bump to re-sync every short course file (for example after a rule change such as the pass mark). */
+const SHORT_SYNC_VERSION = "2";
+
 async function syncQuiz(client: import("pg").PoolClient, courseId: number, moduleId: number | null, kind: "quiz" | "final", title: string, questions: ShortQuestion[], position: number) {
   const instructions =
     kind === "final"
-      ? "Questions on the whole course. You need 70% to pass, and you may try again."
-      : "A short check on this module. You need 70% to pass, and you may try again. The next module opens when you pass.";
+      ? `Questions on the whole course. You need ${SHORT_PASS_MARK}% to pass, and you may try again.`
+      : `A short check on this module. You need ${SHORT_PASS_MARK}% to pass, and you may try again. The next module opens when you pass.`;
   let a = (
     await client.query<{ id: number }>(
       moduleId === null ? `SELECT id FROM lms_assessment WHERE course_id = $1 AND module_id IS NULL AND kind = 'final' LIMIT 1` : `SELECT id FROM lms_assessment WHERE course_id = $1 AND module_id = $2 LIMIT 1`,
       moduleId === null ? [courseId] : [courseId, moduleId],
     )
   ).rows[0];
-  if (a) await client.query(`UPDATE lms_assessment SET title=$2, instructions=$3, published=true, position=$4 WHERE id=$1`, [a.id, title, instructions, position]);
+  if (a) await client.query(`UPDATE lms_assessment SET title=$2, instructions=$3, published=true, position=$4, pass_mark=$5 WHERE id=$1`, [a.id, title, instructions, position, SHORT_PASS_MARK]);
   else
     a = (
       await client.query<{ id: number }>(
-        `INSERT INTO lms_assessment (course_id, module_id, kind, title, instructions, pass_mark, published, position) VALUES ($1,$2,$3,$4,$5,70,true,$6) RETURNING id`,
-        [courseId, moduleId, kind, title, instructions, position],
+        `INSERT INTO lms_assessment (course_id, module_id, kind, title, instructions, pass_mark, published, position) VALUES ($1,$2,$3,$4,$5,$7,true,$6) RETURNING id`,
+        [courseId, moduleId, kind, title, instructions, position, SHORT_PASS_MARK],
       )
     ).rows[0];
   const have = (await client.query<{ id: number }>(`SELECT id FROM lms_question WHERE assessment_id = $1 ORDER BY position, id`, [a.id])).rows;

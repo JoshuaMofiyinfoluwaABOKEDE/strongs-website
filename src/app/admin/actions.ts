@@ -292,7 +292,7 @@ export async function saveAssessment(form: FormData) {
       str(form, "title", 200),
       valid && moduleId ? moduleId : null,
       valid && moduleId ? "quiz" : "final",
-      Math.max(0, Math.min(100, int(form, "pass_mark", 70))),
+      Math.max(0, Math.min(100, int(form, "pass_mark", 80))),
       str(form, "instructions", 5000),
       publish && (count?.n ?? 0) > 0,
       int(form, "position"),

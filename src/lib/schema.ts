@@ -76,7 +76,7 @@ CREATE TABLE IF NOT EXISTS lms_assessment (
   kind TEXT NOT NULL DEFAULT 'quiz' CHECK (kind IN ('quiz', 'final')),
   title TEXT NOT NULL,
   instructions TEXT NOT NULL DEFAULT '',
-  pass_mark INT NOT NULL DEFAULT 70 CHECK (pass_mark BETWEEN 0 AND 100),
+  pass_mark INT NOT NULL DEFAULT 80 CHECK (pass_mark BETWEEN 0 AND 100),
   published BOOLEAN NOT NULL DEFAULT false,
   position INT NOT NULL DEFAULT 0
 );
