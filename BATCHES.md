@@ -29,7 +29,7 @@ Department(s): foundations
 | 2 | The Writing Process: Plan, Draft, Revise | `the-writing-process-plan-draft-revise` | written |
 | 3 | Self-Editing for Writers | `self-editing-for-writers` | written |
 | 4 | Essay Writing I: Narrative and Descriptive Essays | `essay-writing-i-narrative-and-descriptive-essays` | written |
-| 5 | English Grammar and Advanced Composition | `english-grammar-and-advanced-composition` | planned |
+| 5 | English Grammar and Advanced Composition | `english-grammar-and-advanced-composition` | written |
 | 6 | Plain English and Clear Writing | `plain-english-and-clear-writing` | planned |
 
 ## Batch 3: Everyday and business I

@@ -1,0 +1,634 @@
+{
+ "slug": "english-grammar-and-advanced-composition",
+ "objectives": [
+  "Use coordination, subordination and varied phrases to show the relationships between ideas",
+  "Control emphasis through information structure, cleft sentences, inversion and parallelism",
+  "Use mood, modal verbs and hedging to express certainty, possibility and obligation precisely",
+  "Handle difficult agreement, reference and punctuation choices with confidence",
+  "Develop, connect and adapt longer compositions for different purposes and readers",
+  "Summarise, synthesise and integrate sources accurately and honestly in polished prose"
+ ],
+ "modules": [
+  {
+   "title": "Grammar for style",
+   "summary": "Coordination, subordination, rich phrases and emphasis.",
+   "lessons": [
+    {
+     "title": "Coordination and subordination",
+     "body": "Grammar II: The Sentence taught you to recognise simple, compound and complex sentences. This lesson asks a different question: **which structure best expresses the relationship between your ideas?** When two ideas are joined, the grammar tells the reader how they relate and which matters more. Choosing well is one of the clearest marks of a mature writer.\n\n### Coordination: equal ideas\n**Coordination** joins ideas of equal weight with a coordinating conjunction (*and, but, or, so, yet, for, nor*) or a semicolon.\n\n> \"The rains came early, and the farmers planted at once.\"\n\nBoth clauses matter equally. Coordination is right when you want balance. Overused, it produces a flat chain: \"We arrived and we registered and we sat down and the programme started and it was long.\"\n\n### Subordination: main and supporting ideas\n**Subordination** makes one idea the main clause and the other a dependent (subordinate) clause, introduced by a subordinator. The main clause carries the weight; the subordinate clause supplies a condition, reason, time, contrast or other relationship.\n\n| Relationship | Subordinators | Example |\n|---|---|---|\n| Time | when, while, after, before, until, as soon as | \"When the bell rang, the hall fell silent.\" |\n| Reason | because, since, as | \"Because the road was flooded, the clinic closed early.\" |\n| Contrast / concession | although, though, even though, whereas, while | \"Although the fees rose, enrolment increased.\" |\n| Condition | if, unless, provided that, as long as | \"Unless funds arrive, the project will stop in May.\" |\n| Purpose | so that, in order that | \"We started at six so that the elderly could leave before dark.\" |\n| Result | so … that, such … that | \"The queue was so long that some voters left.\" |\n\n### Choosing the main clause\nPut your **main point** in the main clause. Compare:\n\n> \"Although enrolment increased, the fees rose.\" (The writer stresses the fee rise.)\n> \"Although the fees rose, enrolment increased.\" (The writer stresses the growth in enrolment.)\n\nSame facts, different emphasis. Ask: \"What do I want the reader to remember?\" Put that in the main clause, usually at the end of the sentence.\n\n### Avoid doubled connectors\nA common error in Nigerian and learner English is to use a subordinator and a coordinator for the same relationship:\n\n| ✗ Doubled | ✓ Correct |\n|---|---|\n| \"Although he was tired, but he continued.\" | \"Although he was tired, he continued.\" / \"He was tired, but he continued.\" |\n| \"Because it rained, so we stayed indoors.\" | \"Because it rained, we stayed indoors.\" / \"It rained, so we stayed indoors.\" |\n| \"Even though she studied hard, yet she failed.\" | \"Even though she studied hard, she failed.\" |\n\nChoose one connector for one relationship.\n\n### Precision in connectors\nChoose the subordinator that states the exact relationship:\n\n- **while** can mean time (\"while we waited\") or contrast (\"while some agreed, others refused\"); make sure the meaning is clear.\n- **since** can mean time or reason; \"Since the pastor arrived, attendance has grown\" may be ambiguous.\n- **whereas** marks a direct contrast between two facts: \"Kano is dry in January, whereas Calabar is humid.\"\n- **as** for reason (\"As it was late, we left\") is common in British English but can confuse; *because* is clearer in formal writing.\n\n### Sentence combining\n**Sentence combining** is a well-tested way to develop a varied style: you take short sentences and join them into longer ones in different ways, choosing which ideas to subordinate.\n\n> **Short sentences:** \"The borehole was completed in March. It broke down in June. No one had been trained to repair it. The community went back to the stream.\" (Illustrative example.)\n\n> **Version 1 (coordination):** \"The borehole was completed in March but broke down in June, and the community went back to the stream.\"\n> **Version 2 (subordination stressing cause):** \"Because no one had been trained to repair it, the borehole that was completed in March had broken down by June, and the community went back to the stream.\"\n> **Version 3 (two sentences, stressing the outcome):** \"The borehole was completed in March and broke down in June. With no one trained to repair it, the community went back to the stream.\"\n\nAll are correct. Each puts the weight in a different place.\n\n### Common mistakes\n- Joining every idea with *and*.\n- Putting the main point in the subordinate clause.\n- Using *although … but* or *because … so* together.\n- Using *since* or *while* where the meaning is unclear.\n\n### Try it\nCombine each set into one or two sentences in two different ways, and explain which idea each version stresses: (1) \"The workshop was free. Few people attended. It was not advertised.\" (2) \"The church grew quickly. The hall became too small. Services were moved outdoors.\" (3) \"Prices rose. Traders kept their old customers. They offered credit.\"\n\n### Key takeaways\n- Coordinate equal ideas; subordinate supporting ideas to the main one.\n- Put the point you most want remembered in the main clause, often at the end.\n- Use one connector per relationship; avoid *although … but*.\n- Choose subordinators that state the exact relationship."
+    },
+    {
+     "title": "Phrases that add richness",
+     "body": "Long sentences are not automatically sophisticated, and short ones are not automatically simple. What gives prose texture is the skilful use of **phrases** and **non-essential clauses** that add information economically. This lesson teaches four structures that professional writers use constantly: appositives, participle phrases, absolute phrases and relative clauses.\n\n### Appositives\nAn **appositive** is a noun phrase placed beside another noun to rename or explain it.\n\n> \"Dr Hauwa Bello, **the district's only paediatrician**, sees more than sixty children a day.\" (Illustrative example.)\n> \"We visited Badagry, **a coastal town with a long and painful history**.\"\n\nAppositives replace a whole sentence (\"Dr Bello is the district's only paediatrician\") with a phrase, tightening the prose. Non-essential appositives are set off by commas (or dashes for emphasis).\n\n### Participle phrases\nA **participle phrase** begins with a present participle (*-ing*) or past participle (*-ed, -en*) and describes a noun.\n\n> \"**Holding the letter tightly**, she knocked on the principal's door.\"\n> \"**Founded in 1952**, the school has educated three generations of the town.\"\n\nThe phrase must describe the subject of the main clause; otherwise it dangles (see Self-Editing for Writers). Participle phrases are excellent for showing simultaneous action and background.\n\n### Absolute phrases\nAn **absolute phrase** is a noun plus a participle (or other modifier). It describes the whole sentence rather than one word, and it is a hallmark of vivid narrative and descriptive prose.\n\n> \"The choir filed out, **their white robes glowing in the evening light**.\"\n> \"**His hands shaking**, the young preacher opened his Bible.\"\n\nAbsolute phrases let you zoom in on a detail without starting a new sentence.\n\n### Relative clauses: essential and non-essential\nA **relative clause** begins with *who, whom, whose, which, that* (or *where, when*).\n\n| Kind | Function | Punctuation | Example |\n|---|---|---|---|\n| Essential (restrictive) | identifies which one | no commas | \"The students **who passed** will proceed to SS3.\" (only those students) |\n| Non-essential (non-restrictive) | adds extra information | commas | \"The students, **who passed**, will proceed to SS3.\" (all the students passed) |\n\nIn British English, *which* is acceptable in essential clauses, but many editors prefer *that* for essential clauses and *which* for non-essential ones, for clarity. Choose a policy and apply it consistently.\n\n### Noun clauses\nA **noun clause** acts as a noun: subject, object or complement.\n\n> \"**What the community needs** is a functioning clinic.\" (subject)\n> \"The report shows **that attendance has doubled**.\" (object)\n> \"The question is **whether donors will continue**.\" (complement)\n\nNoun clauses let you make an idea itself the subject of your sentence, which is useful in analytical writing.\n\n### Using these structures with control\nThese structures add information economically, but too many in one sentence create a tangle. A practical guide:\n\n- Use **one or two** additions in a sentence, not five.\n- Keep the **main clause** clear and close to the start or the end.\n- Read long sentences aloud; if you run out of breath, split them.\n\n### Worked example: from choppy to textured\n> **Before:** \"Mrs Adaeze Nwosu is a retired headmistress. She runs a reading club. The club meets every Saturday. It meets in her garage in Owerri. Children come from three streets. They sit on mats. They read aloud to each other.\" (Illustrative example.)\n\n> **After:** \"Every Saturday, Mrs Adaeze Nwosu, **a retired headmistress**, opens her garage in Owerri to a reading club **that draws children from three streets**. They sit on mats in a circle, **books open on their knees**, **taking turns to read aloud**.\"\n\nThe revision uses an appositive, an essential relative clause, an absolute phrase and a participle phrase, and turns seven sentences into two without losing any information.\n\n### Common mistakes\n- Dangling participle phrases.\n- Using commas with essential relative clauses, or omitting them with non-essential ones.\n- Stacking too many phrases in one sentence.\n- Using appositives without commas, so the reader stumbles.\n\n### Try it\nWrite two sentences of your own using each structure: appositive, participle phrase, absolute phrase, essential relative clause, non-essential relative clause and noun clause. Then rewrite a choppy paragraph of 6–8 short sentences from your own writing into two or three textured sentences.\n\n### Key takeaways\n- Appositives rename a noun economically.\n- Participle and absolute phrases add action and detail without new sentences.\n- Essential relative clauses take no commas; non-essential ones do.\n- Use these structures in moderation, keeping the main clause clear."
+    },
+    {
+     "title": "Emphasis and information structure",
+     "scripture": "Philippians 4:8",
+     "body": "\"Whatsoever things are true, whatsoever things are honest, whatsoever things are just, whatsoever things are pure… think on these things\" (Philippians 4:8). Paul's repetition of *whatsoever things* drives each quality home, and the instruction comes at the end, where it lands with full force. Good writers arrange sentences so that the most important words fall where readers notice them. This is called **information structure**.\n\n### End focus and known-to-new\nEnglish sentences naturally put **known** information first and **new** or important information last. The end of a sentence is the position of greatest emphasis.\n\n> \"In 2019 the clinic treated 4,000 patients. **That number has now doubled.**\" (Illustrative example.)\n\nThe second sentence begins with \"That number\" (known) and ends with \"doubled\" (new and important). The Paragraph: Unity, Coherence and Flow introduced this principle for linking sentences; here we use it for emphasis.\n\n**Weak ending:** \"The committee approved the budget after a long debate, in the end.\" **Strong ending:** \"After a long debate, the committee approved the budget.\"\n\n### Cleft sentences\nA **cleft sentence** splits a simple sentence into two parts to focus on one element.\n\n| Type | Pattern | Example |\n|---|---|---|\n| *It*-cleft | It was/is X that/who… | \"It was **the youth** who organised the outreach, not the elders.\" |\n| *Wh*-cleft (pseudo-cleft) | What … is/was X | \"What the village needs is **a bridge**.\" |\n| Reversed *wh*-cleft | X is what… | \"**A bridge** is what the village needs.\" |\n\nUse clefts to correct a misunderstanding or to highlight a key point. Overused, they sound laboured.\n\n### Inversion for emphasis\nIn formal and rhetorical writing, placing a negative or limiting expression first and inverting subject and auxiliary creates strong emphasis:\n\n> \"**Never have we seen** such generosity.\"\n> \"**Not only did** the volunteers repair the roof, **but they also** painted the classrooms.\"\n> \"**Only after the audit did** the board realise the scale of the loss.\"\n> \"**Rarely does** a single policy change so many lives.\"\n\nUse inversion sparingly, in speeches, sermons, formal essays and conclusions. In everyday writing, it can sound grand.\n\nNote the common error: ✗ \"Not only the volunteers repaired the roof but…\" ✓ \"Not only did the volunteers repair the roof, but they also…\" or \"The volunteers not only repaired the roof but also…\"\n\n### Parallelism and balance\n**Parallelism** puts equal ideas in equal grammatical forms. Beyond correctness, it creates rhythm and memorability:\n\n> \"We came to listen, to learn and to serve.\"\n> John F. Kennedy's 1961 inaugural address balanced \"ask not what your country can do for you\" with its mirror image, asking what citizens could do for their country.\n\n**Antithesis** sets contrasting ideas in parallel form: \"Pride goeth before destruction, and an haughty spirit before a fall\" (Proverbs 16:18).\n\n**Anaphora** repeats words at the start of successive clauses, as in Philippians 4:8 above. Used once at a climax, it is powerful; used throughout, it becomes tiring.\n\n### The rule of three\nLists of three often feel complete and rhythmic (\"faith, hope, charity\", 1 Corinthians 13:13). In persuasive and ceremonial writing, a triad can give a conclusion force. Do not force every list into three items, but notice the effect when three is natural.\n\n### Worked example: shifting emphasis\n> **Flat:** \"There were many problems with the project, and one of them was that the community was not consulted, which caused the protest that happened in July.\" (Illustrative example.)\n\n> **Revised with end focus:** \"The project faced many problems. The most serious was that no one consulted the community, and in July the community protested.\"\n\n> **Revised with a cleft:** \"It was the failure to consult the community, more than any other problem, that led to the July protest.\"\n\n> **Revised with parallelism for a conclusion:** \"Consult before you build, listen before you decide, and the community will stand with you.\"\n\n### Common mistakes\n- Ending sentences with weak words (\"in the end\", \"as well\", \"as at that time\").\n- Overusing clefts and inversion until the writing sounds artificial.\n- Faulty \"not only … but also\" constructions.\n- Parallel structures with mismatched forms.\n\n### Try it\nTake a paragraph from your own formal writing. (1) Revise three sentences so the most important words fall at the end. (2) Rewrite one sentence as an *it*-cleft and one as a *wh*-cleft. (3) Write a concluding sentence using either inversion or parallelism.\n\n### Key takeaways\n- Put known information first and important new information last.\n- Use cleft sentences to highlight or correct.\n- Use inversion and anaphora sparingly for formal emphasis.\n- Parallelism gives rhythm and memorability as well as correctness."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does subordination do?",
+     "options": [
+      "Joins two ideas of exactly equal weight",
+      "Makes one idea the main clause and another a supporting clause",
+      "Removes all conjunctions",
+      "Splits every sentence in two"
+     ],
+     "answer": 1,
+     "why": "Subordination shows which idea matters most and how they relate."
+    },
+    {
+     "q": "Which sentence is correct?",
+     "options": [
+      "Even though she was tired, yet she continued",
+      "Although the hall was full, but more people came",
+      "Because it rained, so the match was cancelled",
+      "Although the hall was full, more people came"
+     ],
+     "answer": 3,
+     "why": "Use one connector for one relationship."
+    },
+    {
+     "q": "\"Although enrolment increased, the fees rose.\" What does the writer stress?",
+     "options": [
+      "That the fees rose",
+      "That both are equally important",
+      "Neither idea",
+      "That enrolment increased"
+     ],
+     "answer": 0,
+     "why": "The main clause, at the end, carries the emphasis."
+    },
+    {
+     "q": "Which is an appositive?",
+     "options": [
+      "Holding the letter tightly",
+      "Their robes glowing in the light",
+      "The district's only paediatrician",
+      "Whether donors will continue"
+     ],
+     "answer": 2,
+     "why": "An appositive is a noun phrase that renames another noun."
+    },
+    {
+     "q": "Which sentence contains an absolute phrase?",
+     "options": [
+      "The students who passed will proceed",
+      "What we need is a bridge",
+      "His hands shaking, the preacher opened his Bible",
+      "Dr Bello, the paediatrician, arrived"
+     ],
+     "answer": 2,
+     "why": "An absolute phrase is a noun plus a participle that modifies the whole sentence."
+    },
+    {
+     "q": "\"The students, who passed, will proceed to SS3.\" What does this mean?",
+     "options": [
+      "All the students passed and will proceed",
+      "Only some students passed",
+      "No students passed",
+      "The sentence has no meaning"
+     ],
+     "answer": 0,
+     "why": "Commas make the clause non-essential: it adds information about all the students."
+    },
+    {
+     "q": "Which sentence correctly uses inversion?",
+     "options": [
+      "Only after the audit the board realised",
+      "Not only the volunteers repaired the roof but also painted",
+      "Never we have seen such generosity",
+      "Rarely does a single policy change so many lives"
+     ],
+     "answer": 3,
+     "why": "After a negative or limiting opening, the auxiliary comes before the subject."
+    },
+    {
+     "q": "Where is the position of greatest emphasis in an English sentence?",
+     "options": [
+      "The middle",
+      "The end",
+      "The punctuation",
+      "The first word"
+     ],
+     "answer": 1,
+     "why": "End focus places important new information last."
+    }
+   ]
+  },
+  {
+   "title": "Precision in grammar",
+   "summary": "Mood and modality, difficult agreement and advanced punctuation.",
+   "lessons": [
+    {
+     "title": "Mood, modality and hedging",
+     "scripture": "1 Corinthians 14:8",
+     "body": "\"For if the trumpet give an uncertain sound, who shall prepare himself to the battle?\" (1 Corinthians 14:8). Writing must sound exactly as certain as the situation requires: no more, no less. Overstating damages credibility; understating leaves readers unsure what to do. English expresses degrees of certainty, possibility and obligation through **mood**, **modal verbs** and **hedging**. This lesson teaches you to use them precisely.\n\n### Mood\n| Mood | Use | Example |\n|---|---|---|\n| Indicative | statements and questions of fact | \"The clinic opens at eight.\" |\n| Imperative | commands and instructions | \"Submit the form by Friday.\" |\n| Subjunctive | wishes, unreal conditions, formal demands | \"If I were the chairman, I would resign.\" / \"We recommend that the committee meet monthly.\" |\n\n### The subjunctive in modern English\nThe subjunctive survives in a few important patterns:\n\n1. **Unreal conditions with *were*:** \"If I **were** you…\", \"If the road **were** repaired…\". In informal speech many people say \"If I was\", but in formal writing *were* is preferred for unreal situations.\n2. **Mandative subjunctive** after verbs and adjectives of demand, recommendation or importance: \"The board **insists that he attend**.\" \"It is essential **that every member be** informed.\" British English often uses *should* instead: \"It is essential that every member **should be** informed.\" Both are correct; American English prefers the bare form.\n3. **Fixed expressions:** \"God **save** the King\", \"**Be** that as it may\", \"**Come** what may\", \"Thy kingdom **come**\" (Matthew 6:10).\n\n### Modal verbs: certainty\nModal verbs express how sure you are:\n\n| Certainty | Modal | Example |\n|---|---|---|\n| Almost certain | will, must (deduction), cannot | \"The results **must** be in by now.\" / \"That **cannot** be the right figure.\" |\n| Probable | should, ought to | \"The funds **should** arrive next week.\" |\n| Possible | may, might, could | \"The meeting **may** be postponed.\" |\n| Less likely | might, could (with doubt) | \"It **might** rain, but the sky is clear.\" |\n\n### Modal verbs: obligation and permission\n| Meaning | Modal | Example |\n|---|---|---|\n| Strong obligation | must, have to | \"Applicants **must** submit original certificates.\" |\n| Advice, weaker obligation | should, ought to | \"Applicants **should** arrive early.\" |\n| No obligation | need not, do not have to | \"You **need not** bring a passport photograph.\" |\n| Prohibition | must not | \"You **must not** share your password.\" |\n| Permission | may, can | \"Members **may** bring one guest.\" |\n\nNote the difference: \"You **must not** go\" (prohibited) versus \"You **need not** go\" (not required). In rules and policies, this difference is critical.\n\nAlso avoid \"shall\" in everyday writing except in legal and formal documents, where it traditionally marks obligation (\"The treasurer shall present accounts annually\").\n\n### Hedging\n**Hedging** means qualifying a claim to match the strength of the evidence. It is essential in academic, research, professional and journalistic writing.\n\n| Over-claimed | Hedged appropriately |\n|---|---|\n| \"This proves that the programme works.\" | \"These results suggest that the programme is effective.\" |\n| \"All farmers prefer the new seed.\" | \"Most farmers interviewed preferred the new seed.\" |\n| \"The flooding was caused by poor drainage.\" | \"Poor drainage appears to have been a major cause of the flooding.\" |\n\nHedging devices include modal verbs (*may, might, could*), verbs (*suggest, indicate, appear, seem*), adverbs (*probably, possibly, generally, largely*), and quantifiers (*most, many, some, in many cases*).\n\nDo not over-hedge: \"It might possibly be suggested that the programme could perhaps have had some effect\" says almost nothing. One hedge per claim is usually enough.\n\n### Worked example\n> **Before (report):** \"The new policy will definitely reduce absenteeism. Teachers must not be absent without permission and they have to inform the head. If the head was informed earlier, many problems would have been solved.\" (Illustrative example.)\n\n> **After:** \"The new policy is likely to reduce absenteeism. Teachers must not be absent without permission and should inform the head teacher as early as possible. If the head teacher had been informed earlier, many of these problems could have been avoided.\"\n\nChanges: claim hedged to match the evidence; \"have to\" softened to \"should\" for advice; unreal past condition corrected (\"had been informed … could have been avoided\").\n\n### Common mistakes\n- Using \"was\" for unreal conditions in formal writing (\"If I was the governor\").\n- Confusing *must not* (prohibition) with *need not* (no obligation).\n- Over-claiming with *prove*, *definitely*, *all*.\n- Hedging so heavily that the claim disappears.\n\n### Try it\nWrite a short set of rules (6–8 lines) for a library, youth camp or office, using *must*, *must not*, *should*, *need not* and *may* correctly. Then take three strong claims from an article or report you have written and hedge each one appropriately.\n\n### Key takeaways\n- Use *were* for unreal conditions and the subjunctive or *should* after demands and recommendations.\n- Choose modal verbs that express exactly the right degree of certainty or obligation.\n- *Must not* prohibits; *need not* removes obligation.\n- Hedge claims to match the evidence, but do not over-hedge."
+    },
+    {
+     "title": "Difficult agreement and reference",
+     "body": "Grammar II covered the core rules of subject–verb agreement. Advanced writers meet harder cases: collective nouns, quantities, *either … or*, *one of those who*, and pronouns whose reference or gender is uncertain. Getting them right marks careful, educated writing, especially in reports, minutes and formal documents.\n\n### Collective nouns\nNouns such as *committee, government, team, staff, family, choir, congregation* name groups.\n\n- **British English** allows singular or plural verbs depending on meaning: \"The committee **has** decided\" (as one body); \"The committee **have** different views\" (as individuals).\n- **American English** usually uses the singular.\n- **Be consistent within a document**, and keep pronouns consistent with the verb: ✗ \"The committee **has** met and **they** have agreed.\" ✓ \"The committee has met and **it** has agreed.\" or \"The committee have met and they have agreed.\"\n\n### Quantities and amounts\n| Pattern | Rule | Example |\n|---|---|---|\n| a number of + plural | plural verb | \"A number of members **have** paid.\" |\n| the number of + plural | singular verb | \"The number of members **has** grown.\" |\n| amounts of money, time, distance as a unit | singular | \"Five thousand naira **is** too much for a textbook.\" \"Ten kilometres **is** a long walk.\" |\n| percentages and fractions | agree with the noun after *of* | \"Sixty per cent of the budget **was** spent.\" / \"Sixty per cent of the members **were** present.\" |\n| the majority of | agree with the noun after *of* | \"The majority of the votes **were** counted.\" |\n\n### *Either … or*, *neither … nor* and *none*\n- With *either … or* and *neither … nor*, the verb agrees with the **nearer** subject: \"Neither the pastor nor the elders **were** informed.\" \"Neither the elders nor the pastor **was** informed.\" (The first sounds more natural; put the plural last.)\n- **None** can take a singular or plural verb: \"None of the reports **was** ready\" (formal, stressing *not one*); \"None of the reports **were** ready\" (common in British English). In formal writing, the singular is the safer choice when you mean *not one*.\n\n### \"One of those who…\"\nIn \"She is one of those leaders who **listen** before they speak\", the relative clause describes *leaders*, so the verb is plural. Compare \"She is the only one of the leaders who **listens**\", where the clause describes *the only one*.\n\n### Pronoun reference and gender\n- **Make every pronoun refer clearly** to one noun (see Self-Editing for Writers).\n- **Singular *they***: when the person's sex is unknown or irrelevant, many style guides now accept *they*: \"Each applicant should bring **their** certificate.\" Alternatives include rephrasing in the plural (\"All applicants should bring their certificates\") or using *he or she* sparingly. Avoid using *he* alone for everyone, which excludes half your readers.\n- **Who and whom**: in formal writing, use *who* for subjects and *whom* for objects. Test with *he/him*: \"the man **whom** we met\" (we met *him*); \"the man **who** met us\" (*he* met us). In everyday writing, *who* is increasingly used for both, but formal documents and examinations still expect *whom* after prepositions: \"to **whom** it may concern\".\n\n### Agreement across long sentences\nLong sentences separate subject and verb, and writers agree the verb with the nearest noun instead of the true subject:\n\n> ✗ \"The **list** of the names of all the candidates who sat the examinations **were** published.\"\n> ✓ \"The **list** … **was** published.\"\n\nFind the head noun of the subject and check the verb against it.\n\n### Worked example\n> **Before (minutes):** \"The committee have met and it agreed that a number of member has not paid. Neither the treasurer nor the secretaries was present. Each member should bring his receipt. 60% of the funds have been spent. The list of defaulters are attached.\" (Illustrative example.)\n\n> **After:** \"The committee has met and agreed that a number of members have not paid. Neither the treasurer nor the secretaries were present. Each member should bring their receipt (or: All members should bring their receipts). Sixty per cent of the funds has been spent. The list of defaulters is attached.\"\n\n(*Funds* is plural, so \"60 per cent of the funds **have** been spent\" is also correct in British usage; choose and record in the style sheet.)\n\n### Common mistakes\n- Mixing singular verbs and plural pronouns for the same collective noun.\n- \"The number of members have…\"\n- Agreeing with the nearest noun instead of the head noun.\n- Using *he* for everyone.\n- \"To who it may concern.\"\n\n### Try it\nCorrect these sentences and explain each rule: (1) \"The congregation has voted and they are happy.\" (2) \"A number of student was absent.\" (3) \"Neither the drivers nor the manager were told.\" (4) \"She is one of those teachers who never gives up.\" (5) \"The cost of the repairs to the three classroom blocks are high.\"\n\n### Key takeaways\n- With collective nouns, choose singular or plural and keep verb and pronoun consistent.\n- \"A number of\" is plural; \"the number of\" is singular.\n- With *either/neither … or/nor*, agree with the nearer subject.\n- Check the head noun in long subjects, and use inclusive pronouns."
+    },
+    {
+     "title": "Advanced punctuation for composition",
+     "body": "Punctuation I taught full stops, commas and capitals. Composition at an advanced level also needs the semicolon, colon, dash, parentheses, brackets and ellipsis, together with the hyphen in compound modifiers. These marks let you show subtle relationships between ideas, but each has specific rules. Used well, they make prose precise and graceful; misused, they confuse.\n\n### The semicolon\nUse a semicolon:\n\n1. **To join two closely related independent clauses** without a conjunction: \"The rains failed in 2023; the harvest was the poorest in a decade.\"\n2. **Before a connective adverb** joining two clauses: \"The bridge was repaired; however, the road remains closed.\" (Note the comma after *however*.)\n3. **To separate items in a complex list** that already contains commas: \"The team included Mrs Okoro, a nurse; Mr Danjuma, a pharmacist; and Miss Eke, a counsellor.\"\n\nDo not use a semicolon where a comma or colon is needed: ✗ \"We need three things; food, water and shelter.\"\n\n### The colon\nUse a colon after a **complete clause** to introduce:\n\n- a list: \"We need three things: food, water and shelter.\"\n- an explanation or result: \"The reason was simple: no one had paid the contractor.\"\n- a quotation or example: \"The school's motto says it all: 'Service before self'.\" (Illustrative example.)\n\nDo not place a colon between a verb and its object: ✗ \"We need: food, water and shelter.\"\n\n### The dash\nA dash (an en dash with spaces – or an em dash without spaces —, depending on house style) marks a strong break:\n\n- to set off an interruption or emphasis: \"The new clinic – the first in the district – opened on Monday.\"\n- to introduce a dramatic conclusion: \"After three years of waiting, the answer came – no.\"\n\nDashes are more emphatic than commas and less formal than colons. Use one or two in a page, not ten.\n\n### Parentheses and brackets\n- **Parentheses ( )** enclose extra information the reader could skip: \"The survey (see Appendix B) covered 300 households.\"\n- **Square brackets [ ]** show your own insertions in a quotation: \"He said that 'they [the elders] had approved the plan'.\" Use *[sic]* to show an error was in the original.\n\n### Ellipsis\nAn ellipsis (…) shows that words have been **omitted from a quotation**: \"Whatsoever things are true … think on these things.\" Never omit words in a way that changes the author's meaning. Avoid using ellipses to show hesitation in formal writing.\n\n### Hyphens in compound modifiers\nWhen two or more words act together as one adjective **before** a noun, hyphenate them:\n\n| Before the noun (hyphen) | After the noun (usually no hyphen) |\n|---|---|\n| a well-known author | the author is well known |\n| a two-day workshop | the workshop lasted two days |\n| a 20-year-old student | the student is 20 years old |\n| up-to-date records | the records are up to date |\n\nDo not hyphenate an *-ly* adverb and the adjective after it: \"a **highly qualified** teacher\", not \"highly-qualified\".\n\n### Choosing between marks\n| To join two related sentences | Use |\n|---|---|\n| with equal weight, closely linked | semicolon |\n| where the second explains the first | colon |\n| with dramatic emphasis | dash |\n| with a conjunction | comma + conjunction |\n| when they are separate ideas | full stop |\n\n### Worked example\n> **Before:** \"The report highlighted three issues, poor record-keeping, late payments and absenteeism, the board has asked for a well planned response, however no date has been set... The chairman said 'we [sic] will act soon'.\" (Illustrative example.)\n\n> **After:** \"The report highlighted three issues: poor record-keeping, late payments and absenteeism. The board has asked for a well-planned response; however, no date has been set. The chairman said, 'We will act soon.'\"\n\nChanges: colon introduces the list; full stop ends a comma splice; semicolon and comma around *however*; hyphen in *well-planned*; the ellipsis removed; *[sic]* removed because there was no error in the original.\n\n### Common mistakes\n- Using a semicolon to introduce a list.\n- Placing a colon after an incomplete clause.\n- Overusing dashes.\n- Changing a quotation's meaning with an ellipsis.\n- Hyphenating *-ly* adverbs.\n\n### Try it\nWrite one sentence for each use of the semicolon (three), each use of the colon (three), and one sentence each with a dash, parentheses, square brackets in a quotation and an ellipsis in a quotation. Then write three sentences using compound modifiers before and after the noun.\n\n### Key takeaways\n- Semicolons join related clauses and separate complex list items.\n- Colons follow a complete clause to introduce a list, explanation or quotation.\n- Dashes emphasise; parentheses de-emphasise; brackets mark insertions in quotations.\n- Hyphenate compound modifiers before a noun, but not after *-ly* adverbs."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which sentence uses the subjunctive correctly in formal writing?",
+     "options": [
+      "If I am the governor, I would fix the roads",
+      "If I will be the governor, I fix the roads",
+      "If I was the governor, I would fix the roads",
+      "If I were the governor, I would fix the roads"
+     ],
+     "answer": 3,
+     "why": "Formal writing uses \"were\" for unreal conditions."
+    },
+    {
+     "q": "What is the difference between \"You must not go\" and \"You need not go\"?",
+     "options": [
+      "The first is optional; the second is prohibited",
+      "The first prohibits going; the second says going is not required",
+      "The first is past; the second is future",
+      "They mean the same thing"
+     ],
+     "answer": 1,
+     "why": "\"Must not\" prohibits; \"need not\" removes the obligation."
+    },
+    {
+     "q": "Which sentence is hedged appropriately?",
+     "options": [
+      "This proves beyond doubt that the programme works",
+      "It might possibly perhaps be that it could have had some effect",
+      "These results suggest that the programme is effective",
+      "The programme works for everyone everywhere"
+     ],
+     "answer": 2,
+     "why": "One suitable hedge matches the claim to the evidence."
+    },
+    {
+     "q": "Which is correct?",
+     "options": [
+      "The number of members has grown",
+      "A number of members has paid",
+      "A number of member have paid",
+      "The number of members have grown"
+     ],
+     "answer": 0,
+     "why": "\"The number of\" takes a singular verb; \"a number of\" takes a plural one."
+    },
+    {
+     "q": "\"Neither the treasurer nor the secretaries ___ present.\" Which verb fits?",
+     "options": [
+      "Were",
+      "Is",
+      "Has been",
+      "Was"
+     ],
+     "answer": 0,
+     "why": "The verb agrees with the nearer subject, \"secretaries\"."
+    },
+    {
+     "q": "Which sentence uses \"whom\" correctly?",
+     "options": [
+      "Whom met us at the gate?",
+      "The man whom met us was kind",
+      "The man whom we met was kind",
+      "Whom is coming to the meeting?"
+     ],
+     "answer": 2,
+     "why": "\"Whom\" is the object: we met him."
+    },
+    {
+     "q": "Which sentence uses the colon correctly?",
+     "options": [
+      "We need: food, water and shelter",
+      "We need three things: food, water and shelter",
+      "The reason was: simple",
+      "Because: no one paid"
+     ],
+     "answer": 1,
+     "why": "A colon follows a complete clause."
+    },
+    {
+     "q": "Which phrase is correctly hyphenated?",
+     "options": [
+      "The records are up-to-date",
+      "A highly-qualified teacher",
+      "The teacher is well-known",
+      "A two-day workshop"
+     ],
+     "answer": 3,
+     "why": "Compound modifiers before a noun take hyphens; -ly adverbs do not."
+    }
+   ]
+  },
+  {
+   "title": "Developing and connecting ideas",
+   "summary": "Methods of development, whole-text cohesion and register.",
+   "lessons": [
+    {
+     "title": "Methods of development",
+     "body": "Once you know your main point, you must develop it: explain it, illustrate it, prove it, make it vivid. Classical rhetoric and modern composition teaching describe a set of **methods of development** (sometimes called rhetorical modes). Each answers a different question a reader might ask. Advanced writers combine them freely within one composition, choosing the method each paragraph needs.\n\n### The main methods\n| Method | Reader's question | Signal words |\n|---|---|---|\n| Definition | What exactly is it? | is defined as, means, refers to, is a kind of |\n| Exemplification | Can you give an example? | for example, for instance, such as, in particular |\n| Classification | What kinds are there? | types, kinds, categories, falls into |\n| Comparison and contrast | How is it like or unlike something else? | similarly, likewise, whereas, in contrast, unlike |\n| Cause and effect | Why did it happen? What follows? | because, as a result, leads to, consequently |\n| Process | How does it work? How is it done? | first, next, then, finally, once |\n| Analogy | What is it like that I already know? | just as, in the same way, is like |\n| Narration and description | What happened? What is it like? | (see Essay Writing I) |\n\n### Definition\nFormal definitions follow a pattern: **term + class + distinguishing features**.\n\n> \"A cooperative **is** a business (class) **owned and controlled by its members, who share its profits** (distinguishing features).\"\n\nExtended definitions go further: give examples, contrast with what the term is not, explain its origin, or show how its meaning is used in a particular setting. Define any key term your argument depends on, especially if readers might understand it differently (\"By 'youth' this essay means people aged 15 to 35\").\n\n### Classification\nClassification sorts items into categories using **one consistent principle**.\n\n> \"Churches in the town can be classified by size: house fellowships of under 30 members, congregations of 30 to 300, and large churches of more than 300.\" (Illustrative example.)\n\nMixing principles (\"large churches, Pentecostal churches and churches near the market\") makes classification illogical.\n\n### Comparison and contrast\nTwo common structures:\n\n| Block (subject by subject) | Point by point |\n|---|---|\n| All about A, then all about B | Point 1: A and B; Point 2: A and B; Point 3: A and B |\n| Clear for short pieces | Clearer for longer pieces and many points |\n\nChoose points of comparison that matter to your purpose, and say what the comparison shows.\n\n### Cause and effect\n- Distinguish **immediate** causes from **underlying** causes: a fire's immediate cause may be a faulty wire; the underlying cause may be the lack of safety inspections.\n- Do not confuse sequence with cause: the fact that one thing followed another does not prove the first caused the second.\n- Show **chains** where relevant: poor roads → higher transport costs → higher food prices.\n\n### Analogy\nAn analogy explains something unfamiliar through something familiar. Jesus constantly used analogy: the kingdom of heaven is like a mustard seed, leaven, treasure hid in a field (Matthew 13:31-44). Analogies illuminate but do not prove; check that the two things are alike in the way that matters.\n\n### Combining methods\nA single composition on \"Youth unemployment in Nigeria\" might **define** youth unemployment, **classify** the young unemployed (graduates, school leavers, artisans), explain **causes and effects**, **compare** two approaches to training, and describe the **process** of a successful apprenticeship scheme, with **examples** throughout. Let each paragraph use the method its point requires.\n\n### Worked example: one topic, three methods\nTopic: microfinance for market women. (Illustrative examples.)\n\n- **Definition:** \"Microfinance means providing small loans, savings accounts and other financial services to people who cannot use ordinary banks, often because they lack collateral.\"\n- **Comparison:** \"Unlike a commercial bank loan, which may require land or a salary account as security, a microfinance loan is often secured by the guarantee of a small group of borrowers.\"\n- **Cause and effect:** \"Because members of the group guarantee each other's repayments, they encourage one another to repay on time, and repayment rates in such groups are often high.\"\n\n### Common mistakes\n- Developing every paragraph with the same method.\n- Circular definitions (\"Leadership is the act of leading\").\n- Classifications that mix principles.\n- Assuming that sequence proves cause.\n- Using an analogy as if it were proof.\n\n### Try it\nChoose a topic you know well. Write one paragraph (120–160 words) using each of three different methods of development: definition, comparison and contrast, and cause and effect. Label the method and underline the signal words.\n\n### Key takeaways\n- Each method of development answers a reader's question.\n- Definitions give a class and distinguishing features; classifications use one principle.\n- Choose block or point-by-point comparison to suit the length.\n- Distinguish immediate and underlying causes, and never confuse sequence with cause."
+    },
+    {
+     "title": "Holding a long text together",
+     "body": "Short pieces can be held together by good paragraphs. Longer compositions, such as essays of 1,000 words or more, reports, articles and chapters, need **whole-text cohesion**: a structure the reader can see, signposts that show where they are, and links that carry them from section to section. The Paragraph: Unity, Coherence and Flow taught cohesion within and between paragraphs; this lesson works at the level of the whole text.\n\n### A visible macro-structure\nReaders of long texts need to know the overall shape. Provide it through:\n\n- **an introduction that previews the structure** (\"This essay first examines the causes of the problem, then compares two solutions, and finally recommends a course of action\"),\n- **headings and subheadings** where the form allows (reports, articles, guides),\n- **topic sentences** that, read alone, summarise the argument.\n\nA quick test: read only the introduction, the first sentence of every paragraph and the conclusion. Does that sequence make sense on its own? If not, the macro-structure needs work.\n\n### Signposting and metadiscourse\n**Metadiscourse** is writing about the writing itself: words that guide the reader through the text.\n\n| Function | Examples |\n|---|---|\n| Preview | \"This section explains…\", \"Three factors are considered below.\" |\n| Sequence | \"First…\", \"The second factor…\", \"Finally…\" |\n| Return | \"As noted above…\", \"To return to the question of cost…\" |\n| Summarise | \"In short…\", \"To sum up this section…\" |\n| Turn | \"However, the picture is more complex…\", \"There is, though, another view.\" |\n\nUse enough signposts to keep the reader oriented, but not so many that the text sounds like a list of announcements. In a 1,000-word essay, a preview, clear section openings and a short summary before the conclusion are usually enough.\n\n### Bridging between sections\nAt each major turn, use a **bridge sentence** that looks back and forward:\n\n> \"If poor drainage is the main cause of flooding in the market, the solution must begin with the drains themselves. Two approaches have been tried in other Nigerian cities.\" (Illustrative example.)\n\nThe first sentence closes the section on causes; the second opens the section on solutions.\n\n### Lexical chains and key terms\nCohesion also comes from vocabulary. Keep **key terms consistent**: if you define \"youth\" as 15–35 at the start, do not switch to \"young adults\" and \"teenagers\" as if they were the same. Build **lexical chains**, groups of related words that run through a section (*drainage, gutters, culverts, run-off, flooding*), so the reader feels the topic holding together.\n\n### Consistency of viewpoint and voice\nIn a long text, keep consistent:\n\n- **person** (we / one / the writer),\n- **tense** (especially in reports and reviews),\n- **register** (see the next lesson), and\n- **terminology** for people, places and concepts.\n\n### Beginnings and endings of long texts\n- **Introductions** to long compositions usually do four things: engage the reader, give context, state the main point, and preview the structure.\n- **Conclusions** usually restate the main point in new words, draw the strands together, and show significance or recommend action. They do not introduce new evidence.\n\n### Worked example: a cohesion skeleton\n> **Introduction (preview):** \"Flooding in Ariaria market costs traders weeks of business every rainy season. This essay examines its causes, compares two possible solutions and argues for a combined approach.\"\n> **Section 1 opening:** \"The most immediate cause of the flooding is blocked drainage.\"\n> **Section 1 close and bridge:** \"Blocked drains, however, are only the visible symptom of a deeper problem: the lack of a regular waste-collection system.\"\n> **Section 2 opening:** \"Two solutions have been proposed: enforcement by the market authority and a traders' collection cooperative.\"\n> **Summary before conclusion:** \"In short, enforcement alone has failed before, and a cooperative alone lacks authority.\"\n> **Conclusion:** \"A combined approach, in which the authority enforces and the traders organise, offers the best hope of a dry market.\" (Illustrative example.)\n\nRead in sequence, these sentences alone tell the reader the whole argument.\n\n### Common mistakes\n- Long texts with no preview, headings or signposts.\n- Too much metadiscourse, so that the text keeps announcing itself.\n- Abrupt jumps between sections.\n- Changing key terms without explanation.\n- Conclusions that add new evidence.\n\n### Try it\nTake a long piece you have written (or are planning) of at least 800 words. Write its cohesion skeleton: the preview sentence, the first sentence of every section, every bridge sentence and the conclusion's opening. Read the skeleton alone and revise until it tells the whole argument.\n\n### Key takeaways\n- Long texts need a visible macro-structure: preview, headings, topic sentences.\n- Use metadiscourse to guide readers, in moderation.\n- Bridge sections with sentences that look back and forward.\n- Keep key terms, person, tense and register consistent."
+    },
+    {
+     "title": "Register and audience adaptation",
+     "scripture": "Proverbs 16:23-24",
+     "body": "\"The heart of the wise teacheth his mouth, and addeth learning to his lips. Pleasant words are as an honeycomb, sweet to the soul\" (Proverbs 16:23-24). Wisdom shapes not only what we say but how we say it. **Register** is the level and style of language suited to a particular reader, purpose and setting. An advanced writer can present the same content in several registers, each right for its audience.\n\n### The dimensions of register\n| Dimension | One end | Other end |\n|---|---|---|\n| Formality | formal (\"We regret to inform you\") | informal (\"Sorry, but…\") |\n| Technicality | technical (\"hypertension\") | everyday (\"high blood pressure\") |\n| Distance | impersonal (\"It is recommended that…\") | personal (\"I recommend…\", \"you\") |\n| Style | nominal, noun-heavy (\"the implementation of the policy\") | verbal, verb-centred (\"when we implement the policy\") |\n| Tone | neutral, reserved | warm, enthusiastic |\n\nNo position is right in itself; the right position depends on the reader and purpose.\n\n### Typical registers\n| Setting | Typical register |\n|---|---|\n| Academic essay, research article | formal, often impersonal, technical where needed, hedged |\n| Government or legal document | formal, impersonal, precise; increasingly encouraged to be plain |\n| Business report | formal but direct; active voice; headings |\n| Newspaper feature | semi-formal, vivid, personal touches |\n| Church bulletin, community newsletter | warm, personal, plain |\n| Text message or WhatsApp | informal, brief |\n\n### Adapting content for different readers\nWhen adapting, change:\n\n1. **Vocabulary**: technical terms explained or replaced for lay readers.\n2. **Sentence structure**: shorter, more verbal sentences for general readers; more complex structures acceptable for specialist readers.\n3. **Level of detail**: specialists may want methods and figures; the public wants meaning and action.\n4. **Person and voice**: \"you\" and \"we\" bring readers closer; impersonal forms create distance.\n5. **Structure**: the public needs the key message first; academic readers may expect context and method first.\n\n### Avoiding register errors\n- **Inflation**: using grand words to sound educated (\"commence\", \"utilise\", \"endeavour\", \"pertaining to\") where plain words serve better. Plain English and Clear Writing covers this in depth.\n- **Mixing**: a formal report that suddenly uses slang, or a friendly newsletter that suddenly sounds like a contract.\n- **Condescension**: oversimplifying so much that readers feel patronised.\n\n### Worked example: one content, three registers\nContent: a study found that many children in a district are not vaccinated because parents live far from clinics. (Illustrative example.)\n\n> **Academic:** \"The findings indicate that distance from health facilities is a significant barrier to childhood immunisation in the district. Households located more than five kilometres from a primary health centre were substantially less likely to report complete vaccination.\"\n\n> **Report to the state ministry:** \"Distance is a major reason why children in the district are not fully vaccinated. Families living more than five kilometres from a clinic were much less likely to complete their children's vaccinations. We recommend monthly mobile vaccination days in the most distant communities.\"\n\n> **Community radio announcement:** \"Is your clinic far away? Don't let distance keep your child from being protected. From next month, health workers will come to your village on the first Tuesday of every month to vaccinate children. Bring your child's card, and tell your neighbours.\"\n\nThe facts are the same; vocabulary, sentence length, person, detail and structure all change. Notice too that the radio version leads with the action listeners must take, while the academic version leads with the finding.\n\n### Common mistakes\n- Using one register for every reader.\n- Inflated vocabulary in the belief that it sounds educated.\n- Shifting register within a document.\n- Oversimplifying for general readers until it sounds patronising.\n\n### Try it\nChoose a piece of information from your work, studies or church (a new policy, a research finding, an event). Write it in three registers: for a specialist or senior reader (120–150 words), for a general adult reader (100–130 words), and for a short spoken announcement or social media post (50–80 words). Note what you changed each time.\n\n### Key takeaways\n- Register varies in formality, technicality, distance, style and tone.\n- Choose the register that suits the reader, purpose and setting.\n- Adapt vocabulary, sentence structure, detail, person and order.\n- Avoid inflation, mixing and condescension."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which reader's question does classification answer?",
+     "options": [
+      "What exactly is it?",
+      "What kinds are there?",
+      "Why did it happen?",
+      "How is it done?"
+     ],
+     "answer": 1,
+     "why": "Classification sorts items into categories."
+    },
+    {
+     "q": "Which is the best formal definition?",
+     "options": [
+      "A cooperative is when people cooperate",
+      "Leadership is the act of leading",
+      "A cooperative is good for traders",
+      "A cooperative is a business owned and controlled by its members, who share its profits"
+     ],
+     "answer": 3,
+     "why": "A definition gives a class and distinguishing features without circularity."
+    },
+    {
+     "q": "Which classification is logical?",
+     "options": [
+      "House fellowships, mid-sized congregations and large churches",
+      "Old churches, Anglican churches and churches with choirs",
+      "Churches with buses and Catholic churches",
+      "Large churches, Pentecostal churches and churches near the market"
+     ],
+     "answer": 0,
+     "why": "A sound classification uses one consistent principle, here size."
+    },
+    {
+     "q": "\"The rain began after the meeting, so the meeting caused the rain.\" What is the error?",
+     "options": [
+      "A circular definition",
+      "Mixing classification principles",
+      "Assuming that sequence proves cause",
+      "Using point-by-point comparison"
+     ],
+     "answer": 2,
+     "why": "One event following another does not prove it was caused by it."
+    },
+    {
+     "q": "What is metadiscourse?",
+     "options": [
+      "A summary of the conclusion",
+      "A type of definition",
+      "Writing that guides the reader through the text",
+      "A grammatical error"
+     ],
+     "answer": 2,
+     "why": "Previews, signposts and summaries are metadiscourse."
+    },
+    {
+     "q": "What does a bridge sentence do?",
+     "options": [
+      "Looks back at one section and forward to the next",
+      "Repeats the title",
+      "Ends the composition",
+      "Introduces a new topic with no link"
+     ],
+     "answer": 0,
+     "why": "Bridges carry readers smoothly between sections."
+    },
+    {
+     "q": "Which word is an example of register inflation in plain writing?",
+     "options": [
+      "Start",
+      "Use",
+      "Try",
+      "Utilise"
+     ],
+     "answer": 3,
+     "why": "\"Use\" serves where \"utilise\" only sounds grand."
+    },
+    {
+     "q": "Which version suits a community radio announcement?",
+     "options": [
+      "It is recommended that mobile immunisation services be instituted",
+      "Is your clinic far away? Health workers will come to your village every month",
+      "Households beyond five kilometres reported lower vaccination completion",
+      "The findings indicate that distance is a significant barrier to immunisation"
+     ],
+     "answer": 1,
+     "why": "Spoken public messages are personal, plain and action-focused."
+    }
+   ]
+  },
+  {
+   "title": "Composition in practice",
+   "summary": "Summary and précis, writing from sources and the polished composition.",
+   "lessons": [
+    {
+     "title": "Summary and précis writing",
+     "body": "A **summary** restates the main ideas of a text in fewer words. A **précis** is a stricter kind of summary: it keeps the original's order and emphasis, uses your own words and meets an exact word limit. Both are among the most demanding and useful skills a writer can have. Nigerian English examinations include summary questions; universities, offices and churches need summaries of reports, meetings, books and sermons every day.\n\n### What a summary must do\n- Capture **all the main ideas** and **only** the main ideas.\n- Leave out examples, illustrations, repetition and minor detail (unless an example is essential to the meaning).\n- Use **your own words**, apart from key terms that cannot be changed.\n- Be **accurate**: never add your own opinion or new information.\n- Be **concise**: usually one-quarter to one-third of the original, or the exact length required.\n\n### A method in six steps\n1. **Read the whole text** once for general sense.\n2. **Read again closely**, identifying the main point of each paragraph. Underline topic sentences.\n3. **List the main points** in note form, in your own words.\n4. **Check the list**: remove repetition and examples; make sure nothing essential is missing.\n5. **Write the summary** in connected prose, using transitions so it reads smoothly.\n6. **Check** length, accuracy and correctness against the original.\n\n### Generalising\nSummaries often replace lists with general terms:\n\n> \"Traders sell tomatoes, peppers, onions, okra and garden eggs\" → \"Traders sell vegetables.\"\n> \"She worked in Lagos, then Abuja, then Kaduna, then Jos\" → \"She worked in several cities.\"\n\n### Examination summary questions\nNigerian examination summary questions often ask for a specific number of points, sometimes in one sentence each. Read the instruction exactly. Typical requirements:\n\n- answer **only** what is asked (\"Summarise **the reasons** the writer gives for…\"),\n- write the required number of points in complete sentences,\n- do not copy whole sentences from the passage,\n- avoid adding examples or your own views.\n\n### Précis\nA précis adds stricter rules:\n\n- keep the **order** of ideas in the original,\n- keep the **proportion**: the most developed ideas in the original remain the most developed,\n- write in **continuous prose** with a title if required,\n- meet the **word limit** exactly or within a small margin (state the word count at the end if asked).\n\n### Worked example\n> **Original (150 words):** \"Many young people in our towns leave school with certificates but without skills that employers need. Employers complain that graduates cannot write a clear report, manage their time or work in a team. Some blame the schools, saying that teaching focuses on memorising notes for examinations rather than on practical tasks. Others blame the shortage of internships, which would allow students to learn in real workplaces. Parents, too, sometimes push their children towards courses that seem prestigious rather than courses that match their abilities or the job market. The result is a generation of frustrated graduates and employers who cannot find the staff they need. If this gap is to close, schools, businesses and families must work together: schools by teaching practical skills, businesses by offering internships, and families by encouraging realistic choices.\" (Illustrative passage.)\n\n> **Summary (about 50 words):** \"Many school leavers lack the practical skills employers want, such as writing, time management and teamwork. Exam-focused teaching, few internships and parents' preference for prestigious courses all contribute. To close the gap, schools should teach practical skills, businesses should offer internships and families should encourage realistic choices.\"\n\n### Common mistakes\n- Including examples and minor details.\n- Copying sentences from the original.\n- Adding your own opinion or new information.\n- Ignoring the exact question or word limit.\n- Writing disconnected notes when prose is required.\n\n### Try it\nChoose a newspaper article, report section or sermon outline of 300–400 words. Write (1) a list of its main points in your own words, (2) a summary of about one-third of the original length, and (3) a précis of exactly 80 words that keeps the original order and proportion.\n\n### Key takeaways\n- A summary keeps all and only the main ideas, in your own words.\n- Follow the six steps: read, read closely, list, check, write, check.\n- Generalise lists and leave out examples and repetition.\n- A précis also keeps order, proportion and an exact word limit."
+    },
+    {
+     "title": "Writing from sources",
+     "scripture": "Acts 17:11",
+     "body": "The Bereans \"received the word with all readiness of mind, and searched the scriptures daily, whether those things were so\" (Acts 17:11). They listened eagerly but checked carefully. Advanced composition often requires you to draw on what others have written: research, reports, books, articles, interviews. Writing from sources well means reading critically, combining ideas from several sources, reporting them accurately and keeping your own argument in control.\n\n### From summary to synthesis\n- **Summary** reports one source.\n- **Synthesis** combines several sources around **your** point, showing where they agree, differ or add to one another.\n\n> **Source-by-source (weak):** \"Okafor says that rural roads are poor. Musa says that transport costs are rising. Bello says that farmers are leaving the land.\"\n\n> **Synthesis (strong):** \"Several studies link the decline of farming in the region to transport. Okafor and Musa both document worsening rural roads and rising transport costs, while Bello traces the effect on farmers, many of whom are abandoning their land for city work.\" (Illustrative example; invented authors.)\n\nSynthesis is organised by **ideas**, not by sources.\n\n### A synthesis grid\nBefore writing, make a grid:\n\n| Theme | Source A | Source B | Source C | My view |\n|---|---|---|---|---|\n| Cause of the problem | poor roads | rising costs | — | agree with both |\n| Effect on farmers | — | lower profits | migration to cities | effects are linked |\n| Proposed solution | road repair | subsidies | cooperatives | combined approach |\n\nThe grid shows where sources agree, where they differ and where your contribution lies.\n\n### Reporting verbs\nThe verb you use to introduce a source shows how you view it. Choose carefully:\n\n| Neutral | Stronger agreement | Distance or doubt |\n|---|---|---|\n| states, notes, reports, describes, explains | shows, demonstrates, establishes, confirms | claims, asserts, alleges, suggests |\n\n\"Ade **shows** that…\" implies you accept the point; \"Ade **claims** that…\" signals doubt. Do not use *claims* if you mean to agree.\n\n### Integrating quotations smoothly\n- **Introduce** every quotation; never drop it into the text alone.\n- **Blend** short quotations into your sentence grammatically: The report describes the clinic as \"overstretched and under-equipped\".\n- **Explain** what the quotation shows.\n- Keep quotations **short**; paraphrase most material.\n- Use square brackets and ellipses correctly (see the lesson on advanced punctuation).\n\n### Critical reading\nBefore using a source, ask:\n\n1. **Who** wrote it, and what are their qualifications or interests?\n2. **When** was it written? Is it still current?\n3. **What evidence** does it use?\n4. **Is it fair?** Does it acknowledge other views?\n5. **Can it be checked** against other reliable sources?\n\nBe especially careful with social media posts, anonymous websites and forwarded messages. Do not cite a source you have not read; check the original where possible.\n\n### Honesty with sources\nCredit every source you quote, paraphrase or summarise, and every idea that is not your own or common knowledge. Presenting someone else's words or ideas as your own is plagiarism, and it is a form of dishonesty (Exodus 20:15). Referencing systems such as APA and Harvard are taught in the academic writing department; for any composition, at least name the author and work clearly.\n\n### Worked example: synthesis with reporting verbs\n> \"Nigerian commentators broadly agree that the cost of data limits online learning. A 2023 university survey **reports** that most students in the sample relied on mobile phones rather than laptops, and the education columnist Ifeoma Ade **argues** that data costs, not device ownership, are the greater barrier. However, one telecommunications executive **claims** that prices are already among the lowest in the region, a view the survey's figures do not support.\" (Illustrative example; invented sources.)\n\n### Common mistakes\n- Writing source-by-source summaries instead of a synthesis.\n- Using reporting verbs that misrepresent your stance.\n- Dropping quotations into the text without introduction or explanation.\n- Using sources without checking their reliability.\n- Failing to credit ideas and paraphrases.\n\n### Try it\nChoose a topic and find three reliable sources (articles, reports, books). Make a synthesis grid with at least three themes. Then write a 200–250-word synthesis paragraph organised by ideas, using at least three different reporting verbs and one blended quotation.\n\n### Key takeaways\n- Synthesis organises sources around your ideas, not one by one.\n- Use a grid to see agreement, difference and your contribution.\n- Choose reporting verbs that show your stance accurately.\n- Read critically, integrate quotations smoothly and credit every source."
+    },
+    {
+     "title": "The polished composition",
+     "scripture": "Proverbs 25:11",
+     "body": "\"A word fitly spoken is like apples of gold in pictures of silver\" (Proverbs 25:11). The final mark of an advanced writer is fitness: every word, sentence and paragraph suited to its place. This lesson brings the course together in the finished composition: what an excellent piece of advanced prose looks like, and a final checklist to get your own work there.\n\n### Qualities of an excellent composition\n| Quality | What it looks like |\n|---|---|\n| Purpose | The reader knows within the first paragraph what the piece is for. |\n| Development | Each point is explained, illustrated and supported with suitable methods. |\n| Structure | The macro-structure is visible; sections are bridged; the conclusion draws strands together. |\n| Style | Sentences vary; subordination shows relationships; emphasis falls where it should. |\n| Precision | Words, modals and hedges say exactly what is meant. |\n| Register | Language suits the reader throughout. |\n| Accuracy | Grammar, agreement and punctuation are correct; sources are credited. |\n\n### A plain, educated style\nThe best advanced writing is rarely the most elaborate. It is clear, exact and confident. William Zinsser, in *On Writing Well*, called clutter \"the disease of American writing\"; the same is true elsewhere. Aim for a style that an educated reader finds effortless: precise words, varied but controlled sentences, and no ornament that does not earn its place.\n\n### Revising for style: a sequence\nAfter revising for content and structure (see The Writing Process: Plan, Draft, Revise):\n\n1. **Main clauses:** does each sentence put its key idea in the main clause?\n2. **End focus:** do important words fall at the end of sentences and paragraphs?\n3. **Variety:** do sentence lengths and openings vary?\n4. **Phrases:** could appositives or participle phrases replace choppy sentences?\n5. **Precision:** are modals and hedges accurate? Are key terms consistent?\n6. **Register:** does any sentence fall out of tone?\n7. **Punctuation:** are semicolons, colons and dashes used correctly and sparingly?\n\nThen edit and proofread (see Self-Editing for Writers).\n\n### An annotated model extract\n> \"**Flooding in Ariaria market is not a natural disaster; it is a management failure.** [Main point stated with antithesis and a semicolon.] Each rainy season, drains choked with nylon and food waste overflow within minutes, **and traders who have paid their levies watch their goods float away**. [Coordination; end focus on the human cost.] **Although** the market authority has issued regulations, enforcement has been irregular, **whereas** the traders' associations, which know every lane, have had no formal role. [Concession and contrast; non-essential relative clause.] **What the market needs is not another regulation but a partnership**: the authority setting standards and the traders organising collection. [Wh-cleft for emphasis; colon introducing explanation; parallel structure.] Such partnerships **appear to have** reduced flooding in some other markets, **though** the evidence is still limited. [Appropriate hedging.]\" (Illustrative example.)\n\n### Final checklist\nBefore submitting any advanced composition, confirm that:\n\n- the main point is clear and stated early;\n- every section develops it with suitable methods and evidence;\n- the structure is visible and bridged;\n- sentences vary and put key ideas in main clauses and end positions;\n- modality, hedging and agreement are precise;\n- punctuation choices are correct and purposeful;\n- register is consistent and suited to the reader;\n- sources are synthesised and credited;\n- the conclusion draws strands together without new evidence;\n- the piece has been edited and proofread in its final form.\n\n### Continuing to grow\nAdvanced composition is a lifelong craft. Read widely in good prose (essays, quality journalism, well-written books), notice how skilled writers build sentences, and imitate structures you admire in your own practice writing. Courses in rhetoric, academic writing and creative nonfiction in the School of Writing build on this foundation.\n\n### Common mistakes\n- Equating advanced writing with long words and long sentences.\n- Revising style before content and structure are sound.\n- Applying techniques mechanically (a cleft in every paragraph).\n- Ending with a summary that only repeats the introduction.\n\n### Try it\nChoose 300 words of your own best formal writing. Annotate it as the model above is annotated, labelling at least six techniques from this course. Then revise it using the seven-step style sequence, and compare the two versions.\n\n### Key takeaways\n- Excellent composition combines purpose, development, structure, style, precision, register and accuracy.\n- Aim for a plain, educated style: clear, exact and confident.\n- Revise for style in a sequence after content and structure.\n- Keep reading and imitating good prose to keep growing."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the main difference between a summary and a précis?",
+     "options": [
+      "There is no difference",
+      "A précis may include the writer's opinions",
+      "A summary must be longer than the original",
+      "A précis keeps the original order and proportion and meets an exact word limit"
+     ],
+     "answer": 3,
+     "why": "A précis is a stricter kind of summary."
+    },
+    {
+     "q": "Which should usually be left out of a summary?",
+     "options": [
+      "Key terms that cannot be changed",
+      "Examples and repetition",
+      "The writer's central argument",
+      "The main ideas"
+     ],
+     "answer": 1,
+     "why": "Summaries keep only the main ideas."
+    },
+    {
+     "q": "How should a synthesis be organised?",
+     "options": [
+      "By the date of each source",
+      "One source at a time",
+      "Around ideas, showing how sources agree, differ or add to one another",
+      "In alphabetical order of authors"
+     ],
+     "answer": 2,
+     "why": "Synthesis puts the writer's ideas in control."
+    },
+    {
+     "q": "Which reporting verb signals doubt about a source?",
+     "options": [
+      "Claims",
+      "Shows",
+      "Demonstrates",
+      "Confirms"
+     ],
+     "answer": 0,
+     "why": "\"Claims\" suggests the writer is not fully persuaded."
+    },
+    {
+     "q": "What should you do with every quotation?",
+     "options": [
+      "Introduce it, blend it into your sentence and explain it",
+      "Make it as long as possible",
+      "Change its wording to suit your argument",
+      "Place it alone between paragraphs"
+     ],
+     "answer": 0,
+     "why": "Quotations need introduction and explanation."
+    },
+    {
+     "q": "Which question is part of reading a source critically?",
+     "options": [
+      "How long is it?",
+      "Is the font attractive?",
+      "What evidence does it use?",
+      "Does it agree with me?"
+     ],
+     "answer": 2,
+     "why": "Critical readers examine evidence, authorship, date and fairness."
+    },
+    {
+     "q": "What does a plain, educated style aim for?",
+     "options": [
+      "Very short sentences only",
+      "Clear, exact and confident prose without needless ornament",
+      "Constant use of inversion and clefts",
+      "As many long words as possible"
+     ],
+     "answer": 1,
+     "why": "The best advanced prose is precise and effortless to read."
+    },
+    {
+     "q": "When should you revise for style?",
+     "options": [
+      "Only during proofreading",
+      "Never",
+      "Before planning",
+      "After content and structure are sound"
+     ],
+     "answer": 3,
+     "why": "Style revision follows structural revision."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Which sentence puts the main point in the main clause, stressing the success of a fundraiser?",
+   "options": [
+    "Although the fundraiser raised ₦2 million, attendance was low",
+    "Although attendance was low, the fundraiser raised ₦2 million",
+    "The fundraiser had low attendance and raised money",
+    "Attendance was low, the fundraiser raised money"
+   ],
+   "answer": 1,
+   "why": "The main clause at the end carries the emphasis."
+  },
+  {
+   "q": "Which sentence is correct?",
+   "options": [
+    "Even though she was ill, yet she came",
+    "Although it was late, but we continued",
+    "Because the bridge collapsed, so traffic was diverted",
+    "Because the bridge collapsed, traffic was diverted"
+   ],
+   "answer": 3,
+   "why": "One connector expresses one relationship."
+  },
+  {
+   "q": "\"Their faces lit by candles, the congregation sang the final hymn.\" What is the opening phrase?",
+   "options": [
+    "An absolute phrase",
+    "An essential relative clause",
+    "An appositive",
+    "A noun clause"
+   ],
+   "answer": 0,
+   "why": "A noun plus a participle modifying the whole sentence is an absolute phrase."
+  },
+  {
+   "q": "Which is an it-cleft?",
+   "options": [
+    "The youth organised the outreach",
+    "What we need is patience",
+    "It was the youth who organised the outreach",
+    "Never have we seen such generosity"
+   ],
+   "answer": 2,
+   "why": "An it-cleft follows the pattern \"It was X who/that…\"."
+  },
+  {
+   "q": "Which sentence correctly uses the mandative subjunctive?",
+   "options": [
+    "The board insists that he attends every meeting",
+    "The board insists that he will attend every meeting",
+    "The board insists that he attend every meeting",
+    "The board insists that he attending every meeting"
+   ],
+   "answer": 2,
+   "why": "After verbs of demand, the bare form (or \"should\" + verb in British English) is used."
+  },
+  {
+   "q": "Which is the best hedged claim?",
+   "options": [
+    "The evidence suggests the programme reduced poverty among participants",
+    "It might possibly perhaps have helped",
+    "The programme definitely worked everywhere",
+    "This proves the programme ended poverty"
+   ],
+   "answer": 0,
+   "why": "One suitable hedge matches claim and evidence."
+  },
+  {
+   "q": "Which sentence has correct agreement?",
+   "options": [
+    "Neither the elders nor the pastor were informed",
+    "The list of names were published",
+    "A number of students was absent",
+    "The number of complaints has fallen"
+   ],
+   "answer": 3,
+   "why": "\"The number of\" takes a singular verb."
+  },
+  {
+   "q": "Which sentence uses the semicolon correctly?",
+   "options": [
+    "We need three things; pens, paper and ink",
+    "The rains failed; the harvest was poor",
+    "The rains; failed and the harvest was poor",
+    "Because the rains failed; the harvest was poor"
+   ],
+   "answer": 1,
+   "why": "A semicolon joins two closely related independent clauses."
+  },
+  {
+   "q": "Which method of development answers \"What is it like that I already know?\"",
+   "options": [
+    "Definition",
+    "Classification",
+    "Process",
+    "Analogy"
+   ],
+   "answer": 3,
+   "why": "Analogy explains the unfamiliar through the familiar."
+  },
+  {
+   "q": "What is the quickest test of a long composition's macro-structure?",
+   "options": [
+    "Count its words",
+    "Read only the introduction, the first sentence of each paragraph and the conclusion",
+    "Check its spelling",
+    "Read it backwards"
+   ],
+   "answer": 1,
+   "why": "If the sequence makes sense alone, the structure is visible."
+  },
+  {
+   "q": "Which change moves a sentence towards a more formal, impersonal register?",
+   "options": [
+    "\"I recommend\" to \"Let's do this\"",
+    "\"We found\" to \"We discovered loads\"",
+    "\"We recommend\" to \"It is recommended that\"",
+    "\"Please note\" to \"FYI\""
+   ],
+   "answer": 2,
+   "why": "Impersonal constructions increase distance and formality."
+  },
+  {
+   "q": "What should a summary never include?",
+   "options": [
+    "Your own opinion or new information",
+    "Connected prose",
+    "The main ideas of the original",
+    "Your own words"
+   ],
+   "answer": 0,
+   "why": "A summary must report the original accurately."
+  },
+  {
+   "q": "What distinguishes synthesis from summary?",
+   "options": [
+    "Synthesis combines several sources around the writer's own ideas",
+    "Synthesis copies sources word for word",
+    "Synthesis reports only one source",
+    "Synthesis uses no sources"
+   ],
+   "answer": 0,
+   "why": "Synthesis is organised by ideas across sources."
+  },
+  {
+   "q": "What does a plain, educated style avoid?",
+   "options": [
+    "Precise vocabulary",
+    "Varied sentences",
+    "Ornament that does not earn its place",
+    "Clear structure"
+   ],
+   "answer": 2,
+   "why": "Clarity and exactness matter more than display."
+  }
+ ],
+ "title": "English Grammar and Advanced Composition",
+ "category": "foundations",
+ "level": "Intermediate",
+ "effort": "3–4 hours a week",
+ "hours": "20–25 hours",
+ "summary": "Move beyond correct English to skilful English: use advanced grammar for style, emphasis and precision, and compose longer pieces that are well developed, cohesive, suited to their readers and supported by sources.",
+ "about": "Correct grammar is the floor, not the ceiling. Skilled writers use grammar as a set of tools: subordination to show which idea matters most, phrases that add richness without clutter, emphasis that puts key words where readers notice them, and mood and modality that say exactly how certain or how obliged something is. This course takes learners who already know the basics and teaches them to write with that control. You will study coordination and subordination, appositives and absolute phrases, cleft sentences, inversion and parallel structure; the subjunctive, modal verbs and hedging; difficult cases of agreement and reference; and the semicolon, colon, dash and other marks of advanced composition. You will then apply these tools to longer writing: developing ideas through definition, comparison, cause and effect and other methods; holding a long text together; adapting register to different readers; writing summaries and précis; synthesising sources honestly; and polishing a finished composition. Examples are drawn from Nigerian and international settings throughout.",
+ "audience": "Senior secondary and university students, graduates preparing for professional examinations, teachers of English, civil servants, managers, editors, church and NGO writers, and anyone who writes correctly but wants to write with greater power and precision.",
+ "prerequisites": "Recommended: English Grammar I, II and III, Punctuation I and The Paragraph: Unity, Coherence and Flow, or equivalent knowledge of basic grammar and paragraphing.",
+ "outcomes": [
+  "Combine simple sentences into varied, well-subordinated prose and explain each choice",
+  "Rewrite a passage to shift emphasis using end focus, clefts and parallel structure",
+  "Edit a document for agreement, reference, modality and advanced punctuation",
+  "Write a précis of a passage to a set length",
+  "Produce a polished composition of 1,000–1,200 words that synthesises sources for a defined reader"
+ ],
+ "assignment": {
+  "title": "Capstone project: an advanced composition with summary and register adaptation",
+  "body": "Write a polished composition that draws on sources, then summarise and adapt it. Choose a topic of genuine public interest in your community, state or country (for example access to clean water, youth skills, road safety, digital learning, waste management, or care for the elderly). Submit everything as one document.\n\n1. **Source synthesis grid**: at least three reliable sources (named and credited) and at least three themes, with your view.\n2. **Cohesion skeleton**: preview sentence, the opening sentence of each section, bridge sentences and the opening of the conclusion.\n3. **Composition** (1,000–1,200 words) for an educated general reader (for example a newspaper's opinion page or a professional magazine). It should use at least three methods of development, synthesise your sources with accurate reporting verbs and credited quotations or paraphrases, and show controlled subordination, emphasis and hedging.\n4. **Précis** of your composition in exactly 150 words (state the count).\n5. **Register adaptation**: the composition's key message rewritten as (a) a 150-word memo to a senior official and (b) an 80-word spoken announcement or social media post.\n6. **Annotation**: one 200-word extract of your composition annotated with at least eight techniques from this course.\n7. **Reflection** (150–200 words): which grammar-for-style techniques most improved your writing, and what you will practise next.\n\nAll work must be your own; do not use AI tools to write, summarise, adapt or annotate any part. Credit every source; use no invented statistics or quotations.\n\n**Marking guide:** purpose and audience (15%): the composition and adaptations suit their readers and purposes; content (20%): ideas are well developed, sources are synthesised accurately and evidence is credible; structure (20%): the macro-structure is visible, sections are bridged and the conclusion draws strands together; style and language (30%): subordination, emphasis, phrases, modality, hedging and register are controlled and effective; accuracy and presentation (15%): grammar, agreement, punctuation and referencing are correct, and the précis meets its word limit.\n\n**Model extract:** \"Road crashes on the Lagos–Ibadan expressway are often described as accidents, as if no one were responsible. Yet most of the factors involved, such as speed, overloading and poorly lit breakdowns, are within human control. What the corridor needs is not only better roads but consistent enforcement, and it is here that the record is weakest.\" (Illustrative example.)"
+ },
+ "reading": [
+  "Joseph M. Williams and Joseph Bizup, Style: Lessons in Clarity and Grace",
+  "Martha Kolln and Loretta Gray, Rhetorical Grammar",
+  "Michael Swan, Practical English Usage",
+  "Randolph Quirk and Sidney Greenbaum, A University Grammar of English",
+  "William Zinsser, On Writing Well",
+  "Gerald Graff and Cathy Birkenstein, They Say / I Say"
+ ]
+}
