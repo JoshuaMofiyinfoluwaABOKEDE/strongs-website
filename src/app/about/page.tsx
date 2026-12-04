@@ -67,13 +67,13 @@ export default function AboutPage() {
           <SectionHeading id="vision-title" eyebrow="Why we exist" title="Vision and mission" />
           <div className="grid gap-6 md:grid-cols-2">
             <article className="flex flex-col gap-3.5 rounded-3xl bg-navy p-10 text-white">
-              <p className="eyebrow-dark">Vision</p>
+              <p className="eyebrow-dark text-xs">Vision</p>
               <p className="text-[clamp(1.2rem,1.9vw,1.45rem)] font-medium leading-relaxed">
                 To raise a generation of believers who are deeply grounded in God&apos;s Word, intellectually sound in the truth of Scripture, and actively engaged in fulfilling the Great Commission.
               </p>
             </article>
             <article className="flex flex-col gap-3.5 rounded-3xl bg-white p-10">
-              <p className="eyebrow">Mission</p>
+              <p className="eyebrow text-xs">Mission</p>
               <p className="text-[clamp(1.2rem,1.9vw,1.45rem)] font-medium leading-relaxed text-navy">
                 To make biblical truth accessible, clear, and practical through sound teaching, discipleship resources, and evangelistic content that helps believers grow in faith, understand Scripture accurately, and become effective witnesses of Christ.
               </p>
@@ -81,10 +81,10 @@ export default function AboutPage() {
           </div>
           <div className="flex flex-col gap-4 pt-2">
             <p className="eyebrow">Our convictions</p>
-            <ul className="grid grid-cols-2 gap-x-8 gap-y-6 lg:grid-cols-4">
+            <ul className="grid grid-cols-2 gap-4 lg:grid-cols-4">
               {convictions.map(({ icon: Icon, title }) => (
-                <li key={title} className="flex items-center gap-3 border-t-2 border-navy pt-4">
-                  <span className="flex-none text-gold"><Icon size={24} /></span>
+                <li key={title} className="flex flex-col items-center gap-3 rounded-2xl bg-white px-4 py-6 text-center">
+                  <span className="grid h-14 w-14 place-items-center rounded-full bg-navy text-gold"><Icon size={26} /></span>
                   <h3 className="text-lg font-semibold leading-snug text-navy">{title}</h3>
                 </li>
               ))}

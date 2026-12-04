@@ -84,7 +84,7 @@ export default function MeetingsPage() {
               </div>
 
               <aside className="flex flex-col gap-5 rounded-3xl bg-navy p-[clamp(1.75rem,3.5vw,2.5rem)] text-white" aria-label={`When and where: ${m.name}`}>
-                <p className="eyebrow-dark">Join us</p>
+                <p className="eyebrow-dark text-xs">Join us</p>
                 <p className="flex items-center gap-3 text-[clamp(1.44rem,2.132vw,1.64rem)] font-extrabold leading-tight">
                   <span className="text-gold"><Calendar size={26} /></span>{m.day}, {m.time}
                 </p>

@@ -19,7 +19,7 @@ export function Footer() {
           </div>
 
           <nav aria-label="Footer" className="flex flex-col gap-2.5">
-            <p className="eyebrow-dark">The mission</p>
+            <p className="eyebrow-dark text-xs">The mission</p>
             {footerNav.map((item) => (
               <Link key={item.href} href={item.href} className="text-white no-underline hover:text-gold">
                 {item.label}
@@ -28,7 +28,7 @@ export function Footer() {
           </nav>
 
           <div className="flex flex-col gap-2.5">
-            <p className="eyebrow-dark">Contact</p>
+            <p className="eyebrow-dark text-xs">Contact</p>
             <a href={`mailto:${site.email}`} className="text-white no-underline hover:text-gold">
               {site.email}
             </a>
@@ -39,7 +39,7 @@ export function Footer() {
           </div>
 
           <div className="flex flex-col gap-2.5">
-            <p className="eyebrow-dark">Follow</p>
+            <p className="eyebrow-dark text-xs">Follow</p>
             {site.facebook.href ? (
               <a href={site.facebook.href} className="text-white no-underline hover:text-gold" rel="noopener">
                 {site.facebook.label}

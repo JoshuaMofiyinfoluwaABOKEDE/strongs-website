@@ -43,16 +43,17 @@ export default function GetInvolvedPage() {
       <section aria-labelledby="ways-title" className="bg-white">
         <div className="container-site flex flex-col gap-8 pb-[clamp(3rem,6vw,4.5rem)] pt-[clamp(4rem,8vw,6.5rem)]">
           <SectionHeading id="ways-title" title="Four ways to stand with the mission" />
-          <ul className="grid grid-cols-2 gap-x-8 gap-y-8 lg:grid-cols-4">
+          <ul className="grid grid-cols-2 gap-4 lg:grid-cols-4">
             {ways.map(({ icon: Icon, title, text }) => (
-              <li key={title} className="flex flex-col gap-2 border-t-2 border-navy pt-5">
-                <h3 className="flex items-center gap-2.5 text-xl font-bold text-navy"><span className="text-gold"><Icon size={22} /></span>{title}</h3>
-                <p className="text-[0.9375rem] text-muted">{text}</p>
+              <li key={title} className="flex flex-col items-center gap-2.5 rounded-3xl bg-mist px-4 py-7 text-center">
+                <span className="grid h-16 w-16 place-items-center rounded-full bg-navy text-gold"><Icon size={30} /></span>
+                <h3 className="text-lg font-bold text-navy">{title}</h3>
+                <p className="text-sm text-muted">{text}</p>
               </li>
             ))}
           </ul>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2.5 rounded-3xl border-[1.5px] border-line px-7 py-5">
-            <p className="eyebrow">Every student outreach needs</p>
+            <p className="eyebrow text-xs">Every student outreach needs</p>
             <p className="font-semibold text-navy">Prayer · Bibles and study materials · Transport · Feeding</p>
           </div>
         </div>

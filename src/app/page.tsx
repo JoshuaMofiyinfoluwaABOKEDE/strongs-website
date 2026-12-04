@@ -70,7 +70,13 @@ const fields = [
 
 export default function HomePage() {
   const crusade = upcoming.find((e) => e.kind === "Crusade");
-  const latest = articles.slice(0, 5);
+  const latest = articles.slice(0, 8);
+  /** Writers whose portraits are on the site; others show their initials. */
+  const authorPhotos: Record<string, string> = {
+    "Ruth Oduola": "/images/people/oduola.webp",
+    "Godwin Ayorinde Olaewe": "/images/people/olaewe.webp",
+    "Joshua Mofiyinfoluwa ABOKEDE": "/images/people/abokede.webp",
+  };
   const fieldReports = [...upcoming.filter((e) => e !== crusade), ...past.filter((e) => e.image)].slice(0, 12);
 
   return (
@@ -96,8 +102,8 @@ export default function HomePage() {
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgba(11,31,58,0.72)_0%,rgba(11,31,58,0.66)_40%,rgba(11,31,58,0.78)_75%,rgba(11,31,58,0.95)_100%)]" />
 
         <div className="mx-auto flex w-full max-w-4xl flex-col items-center px-4 py-14 sm:px-6 sm:py-16">
-          <p className="hero-rise whitespace-nowrap font-serif-accent text-[1.0625rem] font-semibold italic text-gold-light sm:text-xl" style={{ animationDelay: "0.1s" }}>
-            “Preach the gospel to every creature.” <span className="font-sans text-xs font-medium not-italic text-pale sm:text-sm">Mark 16:15</span>
+          <p className="hero-rise whitespace-nowrap font-display text-[0.75rem] font-bold uppercase tracking-[0.22em] text-gold-light min-[400px]:text-[0.8125rem] sm:text-sm sm:tracking-[0.3em]" style={{ animationDelay: "0.1s" }}>
+            The gospel to every creature
           </p>
           <h1 id="hero-title" className="mt-5 text-[clamp(1.875rem,8.4vw,4.5rem)] font-extrabold leading-[1.06] tracking-[-0.03em] text-white sm:mt-6">
             <span className="hero-rise block whitespace-nowrap" style={{ animationDelay: "0.25s" }}>Win the lost.</span>
@@ -121,7 +127,7 @@ export default function HomePage() {
 
           <div className="hero-rise mt-8 flex w-full flex-col items-center gap-3.5 sm:w-auto sm:flex-row sm:justify-center" style={{ animationDelay: "1.05s" }}>
             <Link href="/meetings/" className="btn btn-gold min-w-[15rem] text-base">
-              Come to Bible Teaching <ArrowRight size={18} />
+              Join Bible Teaching &amp; Training <ArrowRight size={18} />
             </Link>
             <Link href="/get-involved/" className="btn btn-line-light min-w-[15rem] text-base">
               Partner with the mission
@@ -193,7 +199,7 @@ export default function HomePage() {
           <div className="container-site section-pad flex flex-col gap-12 lg:flex-row">
             <div className="flex flex-col justify-between gap-8 rounded-3xl bg-navy p-10 text-white lg:w-[24rem]">
               <div className="flex flex-col gap-2">
-                <p className="eyebrow-dark">Gospel crusade</p>
+                <p className="eyebrow-dark text-xs">Gospel crusade</p>
                 <p className="text-[clamp(3.78rem,6.29vw,5.18rem)] font-extrabold leading-none tracking-[-0.04em]">9–13</p>
                 <p className="text-2xl font-semibold">December 2026</p>
                 <div className="my-3 h-[3px] w-18 bg-gold" />
@@ -372,9 +378,8 @@ export default function HomePage() {
       <section aria-labelledby="college-title" className="bg-navy text-white">
         <div className="container-site section-pad flex flex-col items-center gap-12 lg:flex-row">
           <div className="flex flex-1 flex-col gap-5">
-            <p className="eyebrow-dark">The next school · Educational Mission</p>
+            <p className="eyebrow-dark">A vision · Not yet open · Educational Mission</p>
             <h2 id="college-title" className="h2">STRONGS High School</h2>
-            <p className="max-w-lg text-pale">A faith-based mission secondary school, JSS1 to SS3. Not open yet: we are praying and planning.</p>
             <p className="text-[clamp(1.188rem,1.8vw,1.35rem)] font-medium italic text-gold">Raising disciples towards distinctive leadership</p>
             <ul className="flex flex-wrap gap-2.5">
               {[
@@ -391,7 +396,7 @@ export default function HomePage() {
             </div>
           </div>
           <div className="w-full flex-1 rounded-3xl bg-navy-2 p-[clamp(1.5rem,3vw,2.25rem)]">
-            <p className="eyebrow-dark mb-5">Where we are</p>
+            <p className="eyebrow-dark mb-5 text-xs">Where we are</p>
             <ol className="flex flex-col gap-3.5">
               {journey.map((j, i) => (
                 <li key={j.step} className="flex items-center gap-3.5">
@@ -428,16 +433,13 @@ export default function HomePage() {
               <Link href="/communities/#join" className="btn btn-line">Register interest</Link>
             </div>
           </div>
-          <ul className="grid w-full flex-1 gap-x-8 sm:grid-cols-2">
+          <ul className="grid w-full flex-1 grid-cols-2 gap-3">
             {communities.map((c) => {
               const Icon = communityIcons[c.short] ?? People;
               return (
-                <li key={c.short} className="flex gap-3 border-t border-steel/50 py-3.5">
-                  <span className="mt-0.5 flex-none text-royal"><Icon size={20} /></span>
-                  <span className="flex flex-col">
-                    <span className="font-semibold leading-tight text-navy">{c.short}</span>
-                    <span className="text-sm leading-snug text-muted">{c.focus}</span>
-                  </span>
+                <li key={c.short} className="flex flex-col items-center gap-2 rounded-2xl bg-white px-2 py-4 text-center text-[0.9375rem] font-semibold leading-tight text-navy sm:flex-row sm:gap-3 sm:px-4 sm:text-left">
+                  <span className="grid h-10 w-10 flex-none place-items-center rounded-full bg-mist text-royal"><Icon size={20} /></span>
+                  {c.short}
                 </li>
               );
             })}
@@ -452,9 +454,8 @@ export default function HomePage() {
             <SectionHeading
               dark
               id="courses-title"
-              eyebrow="STRONGS Open College · Free to study"
-              title="Study to shew thyself approved."
-              intro="Free courses in the Bible, ministry, writing, music and life skills, with certificates. 2 Timothy 2:15"
+              eyebrow="STRONGS Open College · Learning and innovation"
+              title="Sharpen your mind. Build your future."
             />
             <Link href="/courses/" className="inline-flex min-h-11 items-center gap-2 font-semibold text-gold no-underline hover:text-white">All courses <ArrowRight size={18} /></Link>
           </div>
@@ -476,28 +477,50 @@ export default function HomePage() {
             <SectionHeading id="articles-title" eyebrow="Sound words" title="Latest articles" intro="Short, searching words to stir your walk with God." />
             <TextLink href="/resources/">All articles</TextLink>
           </div>
-          <div className="grid gap-10 lg:grid-cols-[1.35fr_1fr]">
-            {latest[0] && (
-              <article className="flex flex-col gap-4 border-t-[3px] border-navy pt-6">
-                <p className="font-serif-accent text-lg italic text-royal">{latest[0].theme}</p>
-                <h3 className="text-[clamp(1.75rem,3.2vw,2.5rem)] font-bold leading-[1.1] tracking-[-0.02em] text-navy">
-                  <Link href={`/resources/${latest[0].slug}/`} className="text-navy no-underline hover:text-royal">{latest[0].title}</Link>
-                </h3>
-                <p className="lead max-w-2xl text-muted">{latest[0].excerpt}</p>
-                <p className="text-sm text-muted"><span className="font-semibold text-navy">{latest[0].author}</span> · {latest[0].minutes} min read</p>
-                <Link href={`/resources/${latest[0].slug}/`} className="inline-flex items-center gap-2 self-start font-semibold">Read the article <ArrowRight size={18} /></Link>
-              </article>
-            )}
-            <ul className="flex flex-col">
-              {latest.slice(1, 5).map((a) => (
-                <li key={a.slug} className="flex flex-col gap-1 border-t border-line py-4 first:border-t-[3px] first:border-navy first:pt-6">
-                  <p className="font-serif-accent text-[0.9375rem] italic text-royal">{a.theme}</p>
-                  <Link href={`/resources/${a.slug}/`} className="text-lg font-semibold leading-snug text-navy no-underline hover:text-royal">{a.title}</Link>
-                  <p className="text-sm text-muted">{a.author} · {a.minutes} min read</p>
-                </li>
-              ))}
-            </ul>
-          </div>
+          <Slideshow
+            label="Latest articles"
+            arrows="overlay"
+            dark={false}
+            interval={7000}
+            slides={latest.map((a, i) => {
+              const photo = authorPhotos[a.author];
+              const initials = a.author.split(" ").filter(Boolean).slice(0, 2).map((w) => w[0]).join("");
+              const opening = (a.body.find((p) => p.trim().length > 40) ?? a.excerpt).trim();
+              return (
+                <article key={a.slug} className="relative isolate grid h-full min-h-[30rem] overflow-hidden rounded-3xl bg-gradient-to-br from-navy via-navy to-royal text-white md:grid-cols-[1.15fr_1fr]">
+                  <span aria-hidden="true" className="absolute -left-3 -top-16 -z-10 select-none text-[16rem] font-extrabold leading-none text-white/[0.04]">{String(i + 1).padStart(2, "0")}</span>
+                  <div className="flex flex-col justify-center gap-4 px-7 pb-9 pt-12 md:py-14 md:pl-16 md:pr-8">
+                    <span className="self-start rounded-full bg-gold px-3.5 py-1 text-xs font-bold uppercase tracking-[0.12em] text-navy">{a.theme}</span>
+                    <h3 className="max-w-xl text-[clamp(1.6rem,3vw,2.35rem)] font-bold leading-[1.12]">{a.title}</h3>
+                    <p className="line-clamp-3 max-w-xl text-pale">{a.excerpt}</p>
+                    <div className="flex items-center gap-3 pt-1">
+                      {photo ? (
+                        // eslint-disable-next-line @next/next/no-img-element
+                        <img src={photo} alt="" loading="lazy" className="h-11 w-11 rounded-full border-2 border-gold object-cover object-top" />
+                      ) : (
+                        <span aria-hidden="true" className="grid h-11 w-11 place-items-center rounded-full border-2 border-gold bg-navy-2 text-sm font-bold text-gold">{initials}</span>
+                      )}
+                      <span className="flex flex-col leading-tight">
+                        <span className="font-semibold">{a.author}</span>
+                        <span className="text-sm text-gold-light">{a.form === "poem" ? "Poem" : `${a.minutes} min read`}</span>
+                      </span>
+                    </div>
+                    <Link href={`/resources/${a.slug}/`} className="mt-1 inline-flex min-h-12 items-center gap-2 self-start rounded-xl bg-white px-5 font-semibold text-navy no-underline hover:bg-gold hover:text-navy">
+                      Read the {a.form === "poem" ? "poem" : "article"} <ArrowRight size={18} />
+                    </Link>
+                  </div>
+                  <div aria-hidden="true" className="hidden items-center justify-center p-10 md:flex">
+                    <div className="relative w-full max-w-sm rotate-[1.5deg] rounded-2xl bg-white p-8 text-ink shadow-[0_30px_60px_rgba(0,0,0,0.35)]">
+                      <div className="absolute inset-x-0 top-0 h-1.5 rounded-t-2xl bg-gold" />
+                      <p className="text-xs font-bold uppercase tracking-[0.16em] text-royal">STRONGS · Sound words</p>
+                      <p className={`mt-4 line-clamp-[8] text-[0.9375rem] leading-relaxed text-muted ${a.form === "poem" || !/^[A-Za-z]/.test(opening) ? "whitespace-pre-line italic" : "first-letter:float-left first-letter:mr-2 first-letter:font-display first-letter:text-5xl first-letter:font-extrabold first-letter:leading-[0.85] first-letter:text-navy"}`}>{opening}</p>
+                      <p className="mt-5 border-t border-line pt-3 text-sm font-semibold text-navy">{a.author}</p>
+                    </div>
+                  </div>
+                </article>
+              );
+            })}
+          />
         </div>
       </section>
 
@@ -509,18 +532,17 @@ export default function HomePage() {
             eyebrow="Get involved"
             title="Go with us. Pray for us. Hold the ropes."
                       />
-          <ul className="grid grid-cols-1 gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
+          <ul className="grid grid-cols-2 gap-4 lg:grid-cols-4">
             {[
-              { Icon: PrayingHands, t: "Pray", d: "Stand with the teams before and during every outreach.", href: "/get-involved/#contact" },
-              { Icon: Globe, t: "Go", d: "Join a crusade, school or campus team in person.", href: "/get-involved/#contact" },
-              { Icon: Package, t: "Give in kind", d: "Bibles, tracts, transport, sound equipment or supplies.", href: "/get-involved/#contact" },
-              { Icon: Heart, t: "Give", d: "Fund the next crusade, conference or school outreach.", href: "/get-involved/#give" },
-            ].map(({ Icon, t, d, href }) => (
+              { Icon: PrayingHands, t: "Pray", href: "/get-involved/#contact" },
+              { Icon: Globe, t: "Go", href: "/get-involved/#contact" },
+              { Icon: Package, t: "Give in kind", href: "/get-involved/#contact" },
+              { Icon: Heart, t: "Give", href: "/get-involved/#give" },
+            ].map(({ Icon, t, href }) => (
               <li key={t} className="flex">
-                <Link href={href} className="group flex w-full flex-col gap-2 border-t-2 border-navy bg-transparent pt-5 no-underline">
-                  <span className="flex items-center gap-2.5 text-xl font-bold text-navy"><span className="text-gold"><Icon size={22} /></span>{t}</span>
-                  <span className="text-[0.9375rem] text-muted">{d}</span>
-                  <span className="mt-auto pt-1 text-sm font-semibold text-royal group-hover:text-navy">Find out how →</span>
+                <Link href={href} className="flex w-full flex-col items-center gap-3 rounded-2xl bg-white p-7 text-center no-underline hover:shadow-[0_0_0_2px_var(--color-royal)]">
+                  <span className="grid h-16 w-16 place-items-center rounded-full bg-navy text-gold"><Icon size={30} /></span>
+                  <span className="text-lg font-bold text-navy">{t}</span>
                 </Link>
               </li>
             ))}

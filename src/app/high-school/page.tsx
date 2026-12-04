@@ -66,7 +66,7 @@ export default function HighSchoolPage() {
           </div>
 
           <div id="journey" className="rounded-3xl bg-navy-2 p-[clamp(1.5rem,3vw,2.25rem)]">
-            <p className="eyebrow-dark mb-5">The journey so far</p>
+            <p className="eyebrow-dark mb-5 text-xs">The journey so far</p>
             <ol className="flex flex-col">
               {journey.map((j, i) => {
                 const done = i < now;
@@ -106,11 +106,11 @@ export default function HighSchoolPage() {
           />
           <div className="grid gap-6 md:grid-cols-2">
             <article className="flex flex-col gap-3.5 rounded-3xl bg-navy p-10 text-white">
-              <p className="eyebrow-dark">Vision</p>
+              <p className="eyebrow-dark text-xs">Vision</p>
               <p className="text-[clamp(1.1rem,1.7vw,1.3rem)] font-medium leading-relaxed">{college.vision}</p>
             </article>
             <article className="flex flex-col gap-3.5 rounded-3xl bg-mist p-10">
-              <p className="eyebrow">Mission</p>
+              <p className="eyebrow text-xs">Mission</p>
               <p className="text-[clamp(1.1rem,1.7vw,1.3rem)] font-medium leading-relaxed text-navy">{college.mission}</p>
             </article>
           </div>
@@ -134,7 +134,7 @@ export default function HighSchoolPage() {
           <ol className="grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
             {institutions.map((s, i) => (
               <li key={s.name} className={`flex flex-col gap-1 p-5 ${i === institutions.length - 1 ? "sm:col-span-2" : ""} ${s.name === "STRONGS High School" ? "bg-navy text-white" : "bg-white"}`}>
-                <span className={`font-serif-accent text-lg italic ${s.name === "STRONGS High School" ? "text-gold" : "text-royal"}`}>{String(i + 1).padStart(2, "0")}</span>
+                <span className={`text-lg font-extrabold ${s.name === "STRONGS High School" ? "text-gold" : "text-royal"}`}>{String(i + 1).padStart(2, "0")}</span>
                 <span className={`font-semibold leading-snug ${s.name === "STRONGS High School" ? "text-white" : "text-navy"}`}>{s.name}</span>
                 <span className={`text-sm ${s.name === "STRONGS High School" ? "text-gold-light" : "text-muted"}`}>{s.status}</span>
               </li>

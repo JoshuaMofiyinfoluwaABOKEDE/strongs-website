@@ -81,7 +81,7 @@ export default function CrusadesPage() {
             </blockquote>
           </div>
           <div className="flex flex-col gap-4 rounded-3xl bg-mist p-[clamp(1.75rem,3.5vw,2.5rem)]">
-            <p className="eyebrow">Objectives</p>
+            <p className="eyebrow text-xs">Objectives</p>
             <ul className="flex flex-col gap-3">
               {crusadeArm.objectives.map((o) => <li key={o} className="tick">{o}</li>)}
             </ul>
@@ -112,7 +112,7 @@ export default function CrusadesPage() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={d.photo} alt={`Portrait of ${d.name}`} className="min-h-[22rem] flex-[1_1_20rem] bg-navy object-cover object-top" />
             <div className="flex flex-[1.4_1_28rem] flex-col justify-center gap-3.5 p-[clamp(1.75rem,4vw,3rem)]">
-              <p className="eyebrow">{d.role}</p>
+              <p className="eyebrow text-xs">{d.role}</p>
               <h3 className="text-[clamp(1.44rem,2.296vw,1.722rem)] font-bold leading-tight text-navy">{d.name}</h3>
               <p className="lead text-muted">{d.profile}</p>
             </div>
@@ -126,7 +126,7 @@ export default function CrusadesPage() {
           {next && (
             <article className="flex flex-wrap items-center gap-x-10 gap-y-6 rounded-3xl bg-navy p-[clamp(1.75rem,4vw,2.75rem)] text-white">
               <div className="flex flex-col">
-                <p className="eyebrow-dark">Upcoming</p>
+                <p className="eyebrow-dark text-xs">Upcoming</p>
                 <p className="text-[clamp(1.71rem,2.46vw,1.968rem)] font-extrabold leading-tight">{next.dateLabel}</p>
               </div>
               <div className="flex min-w-0 flex-[1_1_22rem] flex-col gap-2">
@@ -146,7 +146,7 @@ export default function CrusadesPage() {
                       <article className="flex flex-col gap-2">
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img src={c.image} alt={c.imageAlt ?? `Flyer: ${c.title}`} loading="lazy" className="aspect-[4/5] w-full rounded-2xl border border-line bg-mist object-cover" />
-                        <p className="eyebrow mt-1">Upcoming · {c.dateLabel}</p>
+                        <p className="eyebrow mt-1 text-xs">Upcoming · {c.dateLabel}</p>
                         <h4 className="text-lg font-semibold leading-snug text-navy">{c.title}</h4>
                         <p className="text-sm text-muted">{c.place}</p>
                       </article>
@@ -160,7 +160,7 @@ export default function CrusadesPage() {
           )}
           <div className="grid gap-5 md:grid-cols-3">
             <article className="flex flex-col gap-2.5 rounded-3xl bg-mist p-7">
-              <p className="eyebrow">Ongoing</p>
+              <p className="eyebrow text-xs">Ongoing</p>
               <h3 className="text-xl font-semibold text-navy">{crusadeArm.ongoing.title}</h3>
               <p className="text-[0.9375rem] text-muted">{crusadeArm.ongoing.text}</p>
             </article>
@@ -170,7 +170,7 @@ export default function CrusadesPage() {
                   // eslint-disable-next-line @next/next/no-img-element
                   <img src={c.image} alt={c.imageAlt ?? `Flyer: ${c.title}`} loading="lazy" className="h-48 w-full rounded-xl bg-mist object-cover object-top" />
                 )}
-                <p className="eyebrow">Previous · {c.dateLabel}</p>
+                <p className="eyebrow text-xs">Previous · {c.dateLabel}</p>
                 <h3 className="text-xl font-semibold text-navy">{c.title}</h3>
                 <p className="text-[0.9375rem] text-muted">{c.summary}</p>
               </article>

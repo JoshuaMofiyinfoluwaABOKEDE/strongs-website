@@ -26,7 +26,7 @@ export default async function CoursesPage() {
       <section aria-labelledby="co-title" className="bg-navy text-white">
         <div className="container-site grid items-center gap-8 py-[clamp(2.25rem,6vw,5rem)] lg:grid-cols-[1.25fr_1fr] lg:gap-12">
           <div className="flex flex-col gap-4 sm:gap-6">
-            <p className="eyebrow-dark">STRONGS Open College · Free courses online</p>
+            <p className="eyebrow-dark">STRONGS Open College · Learning and innovation</p>
             <h1 id="co-title" className="text-[clamp(1.68rem,4.144vw,3.33rem)] font-black leading-[1.04] tracking-[-0.015em]">
               Sharpen your mind. <span className="text-gold">Build your future.</span>
             </h1>

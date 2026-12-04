@@ -59,7 +59,7 @@ export default function ResourcesPage() {
                   <h3 className="text-[clamp(1.44rem,2.46vw,1.886rem)] font-bold leading-tight text-navy">{b.title}</h3>
                   <p className="lead text-muted">{b.summary}</p>
                   <div>
-                    <p className="eyebrow mb-2">Chapters</p>
+                    <p className="eyebrow mb-2 text-xs">Chapters</p>
                     <ol className="grid gap-1.5 sm:grid-cols-2">
                       {b.chapters.map((c, i) => <li key={c} className="text-[0.9375rem]"><span className="font-semibold text-royal">{i + 1}.</span> {c}</li>)}
                     </ol>
@@ -70,7 +70,7 @@ export default function ResourcesPage() {
                   </div>
                   {excerpts.length > 0 && (
                     <div className="border-t border-line pt-4">
-                      <p className="eyebrow mb-2">Excerpts on this site</p>
+                      <p className="eyebrow mb-2 text-xs">Excerpts on this site</p>
                       <ul className="flex flex-wrap gap-x-5 gap-y-2">
                         {excerpts.map((e) => <li key={e.slug}><Link href={`/resources/${e.slug}/`} className="font-semibold">{e.title}</Link></li>)}
                       </ul>

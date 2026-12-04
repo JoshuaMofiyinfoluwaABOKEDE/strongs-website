@@ -55,7 +55,7 @@ export function PhotoSlot({
       <span className={dark ? "text-gold" : "text-royal"}>{video ? <Play size={24} /> : <Camera size={24} />}</span>
       <figcaption className="flex max-w-xs flex-col gap-0.5">
         <span className={`font-semibold leading-snug ${dark ? "text-white" : "text-navy"}`}>{label}</span>
-        <span className="font-serif-accent text-sm italic">{note ?? (video ? "Videos coming soon" : "Photos coming soon")}</span>
+        <span className="text-xs font-medium uppercase tracking-[0.16em]">{note ?? (video ? "Videos coming soon" : "Photos coming soon")}</span>
       </figcaption>
     </figure>
   );
@@ -167,7 +167,7 @@ export function Scripture({ text, reference, dark = false }: { text: string; ref
   return (
     <section aria-label="Scripture" className={dark ? "bg-navy text-white" : "bg-mist"}>
       <div className="container-site flex flex-col items-center gap-5 py-[clamp(3.5rem,7vw,6rem)] text-center">
-        <blockquote className={`max-w-4xl font-serif-accent text-[clamp(1.45rem,2.6vw,2.05rem)] font-semibold italic leading-snug ${dark ? "" : "text-navy"}`}>
+        <blockquote className={`max-w-4xl text-[clamp(1.35rem,2.378vw,1.845rem)] font-medium italic leading-snug ${dark ? "" : "text-navy"}`}>
           “{text}”
         </blockquote>
         <div className="h-[3px] w-16 bg-gold" />
@@ -196,14 +196,14 @@ export function EventNotice({
 }) {
   return (
     <figure className={`flex flex-col justify-between gap-6 rounded-2xl border-t-[6px] border-gold bg-white p-6 text-left text-navy shadow-[0_0_0_1px_var(--color-line)] ${className}`}>
-      <p className="font-serif-accent text-[0.9375rem] italic text-royal">STRONGS · {kind}</p>
+      <p className="eyebrow text-xs">STRONGS · {kind}</p>
       <div className="flex flex-col gap-2">
         <p className="text-[1.75rem] font-extrabold leading-[1.05] tracking-[-0.02em]">{title}</p>
         <p className="text-[0.9375rem] text-muted">{place}</p>
       </div>
       <div className="flex flex-col gap-1 border-t border-line pt-4">
         <p className="text-sm font-semibold">{dateLabel}</p>
-        <p className="font-serif-accent text-[0.9375rem] italic text-gold">Pray with us for this outreach.</p>
+        <p className="text-[0.9375rem] font-medium italic text-royal">Pray with us for this outreach.</p>
       </div>
     </figure>
   );
