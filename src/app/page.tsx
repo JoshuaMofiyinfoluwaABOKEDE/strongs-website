@@ -9,7 +9,7 @@ import { journey, journeyNow } from "@/content/college";
 import { CourseCard } from "@/components/CourseCard";
 import { Carousel } from "@/components/Carousel";
 import { Slideshow } from "@/components/Slideshow";
-import { Scripture, SectionHeading, TextLink } from "@/components/ui";
+import { EventNotice, Scripture, SectionHeading, TextLink } from "@/components/ui";
 import { StrongsForm } from "@/components/Form";
 import { ArrowRight, Book, Cap, Flame, Globe, Heart, Lightbulb, Megaphone, Music, Package, People, Pin, Plus, PrayingHands, Shield, Sun } from "@/components/icons";
 import { communityIcons } from "@/content/community-icons";
@@ -70,7 +70,7 @@ const fields = [
 
 export default function HomePage() {
   const crusade = upcoming.find((e) => e.kind === "Crusade");
-  const latest = articles.slice(0, 8);
+  const latest = articles.slice(0, 5);
   const fieldReports = [...upcoming.filter((e) => e !== crusade), ...past.filter((e) => e.image)].slice(0, 12);
 
   return (
@@ -308,7 +308,7 @@ export default function HomePage() {
             dark={false}
             interval={6500}
             slides={fieldReports.map((e, i) => (
-              <article key={e.title} className="relative isolate flex h-full min-h-[36rem] overflow-hidden rounded-3xl bg-navy text-white md:min-h-[27rem]">
+              <article key={`${e.title}-${e.sortDate}`} className="relative isolate flex h-full min-h-[36rem] overflow-hidden rounded-3xl bg-navy text-white md:min-h-[27rem]">
                 {e.image && (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img src={e.image} alt="" aria-hidden="true" loading={i === 0 ? "eager" : "lazy"} className="absolute inset-0 -z-10 h-full w-full scale-125 object-cover opacity-45 blur-2xl" />
@@ -326,9 +326,11 @@ export default function HomePage() {
                       Read more <ArrowRight size={18} />
                     </Link>
                   </div>
-                  {e.image && (
+                  {e.image ? (
                     // eslint-disable-next-line @next/next/no-img-element
                     <img src={e.image} alt={e.imageAlt ?? `Flyer: ${e.title}`} loading={i === 0 ? "eager" : "lazy"} className="mx-auto h-60 w-auto max-w-full shrink-0 rounded-2xl object-contain shadow-[0_20px_50px_rgba(0,0,0,0.45)] md:mx-0 md:h-[21rem]" />
+                  ) : (
+                    <EventNotice title={e.title} kind={e.kind} place={e.place} dateLabel={e.dateLabel} className="mx-auto w-full max-w-[17rem] shrink-0 -rotate-1 md:mx-0 md:min-h-[19rem]" />
                   )}
                 </div>
               </article>
@@ -421,7 +423,6 @@ export default function HomePage() {
               Writers, speakers, thinkers and musicians meeting in person on campuses and in towns. Anyone can come to the
               community; the committed join its club and lead. Every place also has a free Bible Club.
             </p>
-            <p className="text-sm font-semibold text-royal">First chapters: LAUTECH · University of Ibadan · Osun State University</p>
             <div className="flex flex-wrap gap-3.5 pt-1.5">
               <Link href="/communities/" className="btn btn-navy">How communities work</Link>
               <Link href="/communities/#join" className="btn btn-line">Register interest</Link>
@@ -451,7 +452,7 @@ export default function HomePage() {
             <SectionHeading
               dark
               id="courses-title"
-              eyebrow="STRONGS Courses · Free to study"
+              eyebrow="STRONGS Open College · Free to study"
               title="Study to shew thyself approved."
               intro="Free courses in the Bible, ministry, writing, music and life skills, with certificates. 2 Timothy 2:15"
             />
@@ -475,24 +476,28 @@ export default function HomePage() {
             <SectionHeading id="articles-title" eyebrow="Sound words" title="Latest articles" intro="Short, searching words to stir your walk with God." />
             <TextLink href="/resources/">All articles</TextLink>
           </div>
-          <Slideshow
-            label="Latest articles"
-            arrows="overlay"
-            dark={false}
-            interval={7000}
-            slides={latest.map((a) => (
-              <article key={a.slug} className="clean-slot relative isolate flex h-full min-h-[26rem] flex-col justify-end gap-3.5 overflow-hidden rounded-3xl px-7 pb-9 pt-20 text-white md:px-16 md:pb-12">
-                <span aria-hidden="true" className="absolute -top-6 right-8 -z-10 font-serif text-[14rem] font-bold leading-none text-gold/20">“</span>
-                <span className="self-start rounded-full bg-royal px-3.5 py-1 text-xs font-bold uppercase tracking-[0.12em] text-white">{a.theme}</span>
-                <h3 className="max-w-3xl text-[clamp(1.53rem,2.788vw,2.132rem)] font-bold leading-tight">{a.title}</h3>
-                <p className="line-clamp-3 max-w-2xl text-pale">{a.excerpt}</p>
-                <p className="text-sm text-gold-light">{a.author} · {a.minutes} min read</p>
-                <Link href={`/resources/${a.slug}/`} className="mt-1 inline-flex min-h-12 items-center gap-2 self-start rounded-xl border border-white/30 bg-white/10 px-5 font-semibold text-white no-underline backdrop-blur-sm hover:bg-white/20 hover:text-white">
-                  Read more <ArrowRight size={18} />
-                </Link>
+          <div className="grid gap-10 lg:grid-cols-[1.35fr_1fr]">
+            {latest[0] && (
+              <article className="flex flex-col gap-4 border-t-[3px] border-navy pt-6">
+                <p className="font-serif-accent text-lg italic text-royal">{latest[0].theme}</p>
+                <h3 className="text-[clamp(1.75rem,3.2vw,2.5rem)] font-bold leading-[1.1] tracking-[-0.02em] text-navy">
+                  <Link href={`/resources/${latest[0].slug}/`} className="text-navy no-underline hover:text-royal">{latest[0].title}</Link>
+                </h3>
+                <p className="lead max-w-2xl text-muted">{latest[0].excerpt}</p>
+                <p className="text-sm text-muted"><span className="font-semibold text-navy">{latest[0].author}</span> · {latest[0].minutes} min read</p>
+                <Link href={`/resources/${latest[0].slug}/`} className="inline-flex items-center gap-2 self-start font-semibold">Read the article <ArrowRight size={18} /></Link>
               </article>
-            ))}
-          />
+            )}
+            <ul className="flex flex-col">
+              {latest.slice(1, 5).map((a) => (
+                <li key={a.slug} className="flex flex-col gap-1 border-t border-line py-4 first:border-t-[3px] first:border-navy first:pt-6">
+                  <p className="font-serif-accent text-[0.9375rem] italic text-royal">{a.theme}</p>
+                  <Link href={`/resources/${a.slug}/`} className="text-lg font-semibold leading-snug text-navy no-underline hover:text-royal">{a.title}</Link>
+                  <p className="text-sm text-muted">{a.author} · {a.minutes} min read</p>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </section>
 

@@ -19,7 +19,7 @@ const secret =
     .digest("base64");
 
 export const authOptions = {
-  appName: "STRONGS Courses",
+  appName: "STRONGS Open College",
   secret,
   baseURL: process.env.BETTER_AUTH_URL || {
     allowedHosts: ["strongs-website.vercel.app", "*.vercel.app", "strongsimpact.org", "www.strongsimpact.org", "localhost:3000", "localhost:3100"],

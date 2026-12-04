@@ -126,11 +126,10 @@ export const rhythm = [
   { when: "Yearly", name: "Project", who: "Produced by the club", text: "One finished work from each chapter: an anthology, a recording, a film, a journal." },
 ];
 
-/** The first places STRONGS Communities will open, in stages. */
-export const firstChapters = [
-  { place: "LAUTECH, Ogbomoso", kind: "University" },
-  { place: "University of Ibadan", kind: "University" },
-  { place: "Osun State University", kind: "University" },
-  { place: "Ogbomoso", kind: "Town" },
-  { place: "An Ogbomoso secondary school", kind: "School" },
+/** How a chapter grows in a new place. */
+export const chapterPath = [
+  { step: "Outreach", text: "A crusade, campus or school outreach reaches people." },
+  { step: "Bible Club", text: "Free small groups follow them up in the Word." },
+  { step: "Community", text: "An interest community opens when people gather regularly." },
+  { step: "Club", text: "The committed core is admitted, carded and leads." },
 ];

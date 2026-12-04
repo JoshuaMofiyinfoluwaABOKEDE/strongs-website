@@ -85,7 +85,7 @@ export default function MissionsPage() {
                       <img src={m.leader.photo} alt={`Portrait of ${m.leader.name}`} loading="lazy" className="absolute inset-0 h-full w-full object-cover object-top" />
                     </div>
                   ) : (
-                    <div className="clean-slot grid min-h-56 flex-[0_0_11rem] place-items-center">
+                    <div className="grid min-h-56 flex-[0_0_11rem] place-items-center bg-navy">
                       <span className="text-5xl font-extrabold tracking-[-0.02em] text-gold" aria-hidden="true">
                         {m.leader.name.split(" ").filter((w) => /^[A-Z]/.test(w)).slice(0, 2).map((w) => w[0]).join("")}
                       </span>

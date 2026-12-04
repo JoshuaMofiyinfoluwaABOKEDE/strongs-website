@@ -14,7 +14,7 @@ export default function VerifyPage() {
     <>
       <section className="bg-mist">
         <div className="container-site flex max-w-2xl flex-col gap-5 py-[clamp(3rem,7vw,5rem)]">
-          <p className="eyebrow">STRONGS Courses</p>
+          <p className="eyebrow">STRONGS Open College</p>
           <h1 className="h2 text-navy">Verify a certificate</h1>
           <p className="lead text-muted">Enter the certificate number printed at the bottom of a STRONGS certificate, for example STR-ABCD-2345.</p>
           <form action={lookUp} className="flex flex-wrap gap-3">

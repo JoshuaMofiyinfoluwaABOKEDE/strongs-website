@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { crusadeArm } from "@/content/crusades";
 import { crusades, events, past, upcoming } from "@/content/events";
-import { Photo, PhotoSlot, SectionHeading } from "@/components/ui";
+import { EventNotice, Photo, SectionHeading } from "@/components/ui";
 import { StrongsForm } from "@/components/Form";
 import { Carousel } from "@/components/Carousel";
 
@@ -142,15 +142,17 @@ export default function CrusadesPage() {
               <Carousel label="More upcoming crusades">
                 {moreUpcoming.map((c) => (
                   <li key={c.title} className="w-[15rem]">
-                    <article className="flex flex-col gap-2">
-                      {c.image && (
-                        // eslint-disable-next-line @next/next/no-img-element
+                    {c.image ? (
+                      <article className="flex flex-col gap-2">
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img src={c.image} alt={c.imageAlt ?? `Flyer: ${c.title}`} loading="lazy" className="aspect-[4/5] w-full rounded-2xl border border-line bg-mist object-cover" />
-                      )}
-                      <p className="eyebrow mt-1">Upcoming · {c.dateLabel}</p>
-                      <h4 className="text-lg font-semibold leading-snug text-navy">{c.title}</h4>
-                      <p className="text-sm text-muted">{c.place}</p>
-                    </article>
+                        <p className="eyebrow mt-1">Upcoming · {c.dateLabel}</p>
+                        <h4 className="text-lg font-semibold leading-snug text-navy">{c.title}</h4>
+                        <p className="text-sm text-muted">{c.place}</p>
+                      </article>
+                    ) : (
+                      <EventNotice title={c.title} kind={c.kind} place={c.place} dateLabel={c.dateLabel} className="h-full" />
+                    )}
                   </li>
                 ))}
               </Carousel>
@@ -164,11 +166,9 @@ export default function CrusadesPage() {
             </article>
             {previous.map((c) => (
               <article key={c.title} className="flex flex-col gap-2.5 rounded-3xl border border-line p-7">
-                {c.image ? (
+                {c.image && (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img src={c.image} alt={c.imageAlt ?? `Flyer: ${c.title}`} loading="lazy" className="h-48 w-full rounded-xl bg-mist object-cover object-top" />
-                ) : (
-                  <PhotoSlot label="Crusade photo" className="h-36 rounded-xl p-3" />
                 )}
                 <p className="eyebrow">Previous · {c.dateLabel}</p>
                 <h3 className="text-xl font-semibold text-navy">{c.title}</h3>
@@ -242,7 +242,7 @@ export default function CrusadesPage() {
           <SectionHeading id="gal-title" eyebrow="From the field" title="Flyers from our outreaches" />
           <Carousel label="Flyers and photos from the field">
             {flyers.map((e) => (
-              <li key={e.title} className="w-[14rem]">
+              <li key={`${e.title}-${e.sortDate}`} className="w-[14rem]">
                 <a href={e.image} target="_blank" rel="noopener" className="group flex flex-col gap-2 no-underline">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={e.image} alt={e.imageAlt ?? `Flyer: ${e.title}`} loading="lazy" className="aspect-[4/5] w-full rounded-2xl border border-line bg-mist object-cover object-top transition group-hover:opacity-90" />

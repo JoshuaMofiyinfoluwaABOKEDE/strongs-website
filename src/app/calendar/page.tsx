@@ -105,7 +105,7 @@ export default function CalendarPage() {
         <div className="container-site flex flex-col gap-6 pt-[clamp(4rem,8vw,6.5rem)]">
           <SectionHeading id="upcoming-title" title="Coming up" />
           <ul className="border-t border-line">
-            {rest.map((e) => <EventRow key={e.title} e={e} />)}
+            {rest.map((e) => <EventRow key={`${e.title}-${e.sortDate}`} e={e} />)}
           </ul>
         </div>
       </section>
@@ -114,7 +114,7 @@ export default function CalendarPage() {
         <div className="container-site section-pad flex flex-col gap-6">
           <SectionHeading id="past-title" eyebrow="Past events" title="Past outreaches" />
           <ul className="border-t border-line">
-            {past.map((e) => <EventRow key={e.title} e={e} />)}
+            {past.map((e) => <EventRow key={`${e.title}-${e.sortDate}`} e={e} />)}
           </ul>
         </div>
       </section>

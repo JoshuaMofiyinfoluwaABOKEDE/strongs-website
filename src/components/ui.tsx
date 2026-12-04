@@ -30,8 +30,8 @@ export function SectionHeading({
 }
 
 /**
- * A clean branded picture, used wherever a real photo or video has not been supplied yet.
- * Navy with a gold sunrise, an icon and a label.
+ * A plain space for a photo or video that has not been supplied yet: a dashed frame and a label,
+ * so it never pretends to be a picture.
  */
 export function PhotoSlot({
   label,
@@ -48,16 +48,14 @@ export function PhotoSlot({
 }) {
   return (
     <figure
-      className={`clean-slot relative isolate flex flex-col items-center justify-center gap-2.5 overflow-hidden rounded-3xl p-6 text-center text-white ${
-        dark ? "clean-slot-dark" : ""
+      className={`flex flex-col items-center justify-center gap-2 rounded-3xl border-[1.5px] border-dashed p-6 text-center ${
+        dark ? "border-navy-line bg-navy-2 text-pale" : "border-steel bg-mist text-muted"
       } ${className}`}
     >
-      <span className="relative z-10 grid h-14 w-14 place-items-center rounded-full border border-gold/60 bg-navy/60 text-gold">
-        {video ? <Play size={26} /> : <Camera size={26} />}
-      </span>
-      <figcaption className="relative z-10 flex max-w-xs flex-col gap-0.5">
-        <span className="font-semibold leading-snug">{label}</span>
-        <span className="text-xs font-medium uppercase tracking-[0.16em] text-gold-light">{note ?? (video ? "Videos coming soon" : "Photos coming soon")}</span>
+      <span className={dark ? "text-gold" : "text-royal"}>{video ? <Play size={24} /> : <Camera size={24} />}</span>
+      <figcaption className="flex max-w-xs flex-col gap-0.5">
+        <span className={`font-semibold leading-snug ${dark ? "text-white" : "text-navy"}`}>{label}</span>
+        <span className="font-serif-accent text-sm italic">{note ?? (video ? "Videos coming soon" : "Photos coming soon")}</span>
       </figcaption>
     </figure>
   );
@@ -176,5 +174,37 @@ export function Scripture({ text, reference, dark = false }: { text: string; ref
         <p className={`font-semibold ${dark ? "text-gold" : "text-royal"}`}>{reference} · KJV</p>
       </div>
     </section>
+  );
+}
+
+/**
+ * An event that has no flyer yet, set as a plain printed notice: the name, the place and the date,
+ * with a line asking people to pray. Never a made-up picture.
+ */
+export function EventNotice({
+  title,
+  kind,
+  place,
+  dateLabel,
+  className = "",
+}: {
+  title: string;
+  kind: string;
+  place: string;
+  dateLabel: string;
+  className?: string;
+}) {
+  return (
+    <figure className={`flex flex-col justify-between gap-6 rounded-2xl border-t-[6px] border-gold bg-white p-6 text-left text-navy shadow-[0_0_0_1px_var(--color-line)] ${className}`}>
+      <p className="font-serif-accent text-[0.9375rem] italic text-royal">STRONGS · {kind}</p>
+      <div className="flex flex-col gap-2">
+        <p className="text-[1.75rem] font-extrabold leading-[1.05] tracking-[-0.02em]">{title}</p>
+        <p className="text-[0.9375rem] text-muted">{place}</p>
+      </div>
+      <div className="flex flex-col gap-1 border-t border-line pt-4">
+        <p className="text-sm font-semibold">{dateLabel}</p>
+        <p className="font-serif-accent text-[0.9375rem] italic text-gold">Pray with us for this outreach.</p>
+      </div>
+    </figure>
   );
 }

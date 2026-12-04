@@ -29,7 +29,7 @@ export default async function AdminHome() {
   ];
   return (
     <>
-      <AdminTitle title="Overview" intro="The STRONGS Courses platform at a glance." />
+      <AdminTitle title="Overview" intro="The STRONGS Open College platform at a glance." />
       <ul className="grid grid-cols-2 gap-3 md:grid-cols-4">
         {stats.map(([label, n, href]) => (
           <li key={label}>

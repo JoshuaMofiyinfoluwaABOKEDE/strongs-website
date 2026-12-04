@@ -202,8 +202,6 @@ export const events: StrongsEvent[] = [
     place: "Oni-Kainkain, beyond Iseyin, Oyo State",
     summary: "The gospel preached in the village, with a medical outreach and health talks by the Medical Mission, and counselling and welfare.",
     status: "upcoming",
-    image: "/images/flyers/upcoming-oni-kainkain.webp",
-    imageAlt: "Oni-Kainkain Gospel Outreach: upcoming, date to be announced",
   },
   {
     title: "Medical outreach",
@@ -268,8 +266,6 @@ export const events: StrongsEvent[] = [
     place: "Ilero, Oyo State",
     summary: "A gospel crusade in Ilero.",
     status: "upcoming",
-    image: "/images/flyers/upcoming-ilero.webp",
-    imageAlt: "Ilero Gospel Crusade: upcoming, date to be announced",
   },
   {
     title: "SMC '25: The Call of God",
@@ -302,8 +298,6 @@ export const events: StrongsEvent[] = [
     place: "Irele, Ondo State",
     summary: "A gospel crusade in Irele.",
     status: "upcoming",
-    image: "/images/flyers/upcoming-irele.webp",
-    imageAlt: "Irele Gospel Crusade: upcoming, date to be announced",
   },
   {
     title: "60 Days of Fasting and Prayer",
@@ -346,8 +340,6 @@ export const events: StrongsEvent[] = [
     place: "Ahoro Dada, Oyo State",
     summary: "A gospel crusade in the village of Ahoro Dada.",
     status: "upcoming",
-    image: "/images/flyers/upcoming-ahoro-dada.webp",
-    imageAlt: "Ahoro Dada Gospel Crusade: upcoming, date to be announced",
   },
   {
     title: "Agbonle Gospel Crusade",
@@ -358,8 +350,6 @@ export const events: StrongsEvent[] = [
     summary: "The gospel of the cross preached in Agbonle.",
     status: "past",
     theme: "The Crucified Christ",
-    image: "https://images.unsplash.com/photo-1444664361762-afba083a4d77?auto=format&fit=crop&w=1200&q=75",
-    imageAlt: "A crowd with hands raised at an open-air gospel meeting (illustrative photo)",
   },
 ];
 

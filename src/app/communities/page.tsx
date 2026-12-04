@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { communities, firstChapters, rhythm } from "@/content/communities";
+import { chapterPath, communities, rhythm } from "@/content/communities";
 import { events } from "@/content/events";
 import { SectionHeading } from "@/components/ui";
 import { StrongsForm } from "@/components/Form";
@@ -77,16 +77,19 @@ export default function CommunitiesPage() {
             </div>
           </div>
           <div className="flex flex-col gap-4 border-l-2 border-gold pl-6">
-            <p className="font-serif-accent text-lg italic text-gold-light">Opening first</p>
-            <ul className="flex flex-col gap-2.5">
-              {firstChapters.map((c) => (
-                <li key={c.place} className="flex items-baseline justify-between gap-4 border-b border-navy-line pb-2.5">
-                  <span className="font-semibold">{c.place}</span>
-                  <span className="text-sm text-pale">{c.kind}</span>
+            <p className="font-serif-accent text-lg italic text-gold-light">How a chapter begins</p>
+            <ol className="flex flex-col gap-2.5">
+              {chapterPath.map((c, i) => (
+                <li key={c.step} className="grid grid-cols-[1.75rem_1fr] gap-x-3 border-b border-navy-line pb-2.5">
+                  <span className="font-serif-accent text-lg italic text-gold">{i + 1}</span>
+                  <span className="flex flex-col">
+                    <span className="font-semibold">{c.step}</span>
+                    <span className="text-sm text-pale">{c.text}</span>
+                  </span>
                 </li>
               ))}
-            </ul>
-            <p className="text-sm text-pale">Chapters open in stages. Each is named for its place, for example <em>STRONGS Writers&apos; Community, University of Ibadan</em>.</p>
+            </ol>
+            <p className="text-sm text-pale">Chapters open in stages, and each carries the name of its campus, town or school.</p>
           </div>
         </div>
       </section>
@@ -97,7 +100,7 @@ export default function CommunitiesPage() {
             id="tiers-title"
             eyebrow="Two ways to belong"
             title="Open to all, led by its club"
-            intro="Every chapter has an open community and a committed club. You do not need to study with STRONGS to belong, and studying with STRONGS does not make you join."
+            intro="Every chapter has an open community and a committed club. You do not need to study at STRONGS Open College to belong, and studying there does not make you join."
           />
           <div className="grid gap-px overflow-hidden rounded-3xl border border-line bg-line md:grid-cols-2">
             {tiers.map((t, i) => (
@@ -273,7 +276,7 @@ export default function CommunitiesPage() {
             ))}
           </ul>
           <div className="flex flex-col gap-2 border-l-2 border-gold pl-5">
-            <p className="font-semibold text-navy">Studying with STRONGS?</p>
+            <p className="font-semibold text-navy">Studying at STRONGS Open College?</p>
             <p className="max-w-3xl text-[0.9375rem] text-muted">
               Certificate students are welcomed into the matching community. Diploma students show what they have learnt at an Open
               House: a reading, a speech, a performance or a presentation. Students far from a chapter present at the Symposium.
