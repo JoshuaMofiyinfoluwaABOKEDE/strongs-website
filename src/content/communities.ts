@@ -26,10 +26,10 @@ export const communities: Community[] = [
   {
     name: "Writers' Community",
     short: "Writers",
-    focus: "Writers who write well, write for God and publish.",
+    focus: "Writing well, for God, and publishing.",
     flagship: "Writers' Symposium",
     areas: ["Creative writing", "Fiction and nonfiction", "Christian literature", "Poetry and spoken word", "Copywriting", "Content writing", "Academic and research writing", "Scriptwriting", "Editing and proofreading", "Publishing and authorship", "Journalism and storytelling"],
-    clubMeeting: "Members read their drafts aloud and receive structured critique.",
+    clubMeeting: "Drafts read aloud and critiqued.",
     openHouse: "Public readings, author conversations and book launches",
     masterclass: "Craft, editing, publishing, writing for pay, academic writing",
     challenge: "A monthly prompt, and a 30-day writing streak once a year",
@@ -38,9 +38,9 @@ export const communities: Community[] = [
   {
     name: "Speakers' Community",
     short: "Speakers",
-    focus: "Confident, skilled speakers, teachers and preachers.",
+    focus: "Confident speakers, teachers and preachers.",
     areas: ["Public speaking", "Persuasive communication", "Speech writing", "Debate", "Presentation skills", "Preaching", "Teaching", "Storytelling", "Leadership communication"],
-    clubMeeting: "Prepared and impromptu speeches, each one evaluated.",
+    clubMeeting: "Speeches given and evaluated.",
     openHouse: "Speech contests and open practice debates",
     masterclass: "Voice, storytelling, preaching, presentations",
     challenge: "A speech on a set theme; a no-notes challenge",
@@ -51,8 +51,8 @@ export const communities: Community[] = [
     short: "Intellectuals",
     focus: "Testing ideas and defending the faith with reason.",
     areas: ["Philosophy", "Christian apologetics", "Science and faith", "Logic and critical thinking", "Theology", "History", "Psychology", "Politics and society", "Research and scholarship", "Contemporary issues", "Debate"],
-    clubMeeting: "One member presents a paper, another responds, then the floor discusses.",
-    openHouse: "Formal debates where the audience votes before and after, and a monthly one-hour public lecture on a researcher's work",
+    clubMeeting: "Papers presented and discussed.",
+    openHouse: "Public debates and lectures",
     masterclass: "Logic, apologetics, research methods",
     challenge: "A monthly question, answered in writing",
     project: "A journal of the year's best papers",
@@ -60,7 +60,7 @@ export const communities: Community[] = [
   {
     name: "Musicians' Community",
     short: "Musicians",
-    focus: "Singers, players, writers and producers growing in skill and in worship.",
+    focus: "Singers, players and producers growing in skill and worship.",
     flagship: "Musicians' Symposium",
     areas: ["Vocal development", "Instrumental music", "Music theory", "Songwriting and composition", "Music production", "Choral music", "Worship leadership", "Sound engineering", "Music arrangement", "Music technology"],
     clubMeeting: "Rehearsal, peer feedback, theory and sight-singing drills.",
@@ -72,7 +72,7 @@ export const communities: Community[] = [
   {
     name: "Creatives' Community",
     short: "Creatives",
-    focus: "Designers, photographers and filmmakers telling the story well.",
+    focus: "Designers, photographers and filmmakers.",
     areas: ["Graphic design", "UI/UX design", "Photography", "Videography", "Filmmaking", "Animation", "Motion graphics", "Illustration", "Branding", "Creative direction", "Digital art"],
     clubMeeting: "Critique of work in progress.",
     openHouse: "Exhibitions, film screenings and portfolio nights",
@@ -83,7 +83,7 @@ export const communities: Community[] = [
   {
     name: "Readers' Community",
     short: "Readers",
-    focus: "A reading culture built on good books, discussion and accountability.",
+    focus: "Good books, read and discussed together.",
     areas: ["Christian literature", "Personal development", "Philosophy", "History", "Science", "Fiction", "Biography", "Leadership", "Theology"],
     clubMeeting: "Discussion of the month's book.",
     openHouse: "Book forums, author conversations and book swaps",
@@ -94,7 +94,7 @@ export const communities: Community[] = [
   {
     name: "Young Professionals' Community",
     short: "Young Professionals",
-    focus: "Careers, businesses and a faithful witness at work.",
+    focus: "Careers, business and witness at work.",
     areas: ["Career development", "Professional ethics", "Entrepreneurship", "Business development", "Financial literacy", "Networking", "Leadership", "Remote work and freelancing", "Personal branding"],
     clubMeeting: "CV and portfolio reviews, case studies and accountability.",
     openHouse: "Career panels and business pitch nights",
@@ -105,10 +105,10 @@ export const communities: Community[] = [
   {
     name: "Teenagers' Community",
     short: "Teenagers",
-    focus: "Every secondary-school student, JSS1 to SS3, growing in faith, mind, character and purpose.",
+    focus: "Secondary-school students growing in faith, character and purpose.",
     flagship: "Teenagers' Symposium",
     areas: ["Christian faith and spiritual growth", "Identity and purpose", "Character development", "Academic excellence", "Critical thinking", "Communication", "Leadership", "Relationships and peer pressure", "Digital literacy and safety", "Career discovery"],
-    clubMeeting: "Interest circles in the school club period: writing, speaking, music, reading.",
+    clubMeeting: "Writing, speaking, music and reading circles.",
     openHouse: "Talent exhibitions, quiz and debate days, career days",
     masterclass: "Study skills, leadership, careers, digital safety",
     challenge: "A reading or talent challenge",
@@ -118,18 +118,18 @@ export const communities: Community[] = [
 
 /** The rhythm every chapter follows. Club members lead; the community takes part. */
 export const rhythm = [
-  { when: "Weekly", name: "Club Meeting", who: "Club members", text: "Prayer, a main item, feedback and a check-in. Roles rotate, so everyone hosts, presents and evaluates in turn." },
-  { when: "Monthly", name: "Open House", who: "Everyone", text: "The club's public event: a debate, a reading, a recital or an exhibition. Early evening on campuses, weekend afternoons in towns." },
-  { when: "Monthly", name: "Masterclass", who: "Club first, open seats", text: "A tutor, guest or experienced member teaches one skill." },
-  { when: "Monthly", name: "Challenge", who: "Everyone", text: "Put the skill to work. The best entries are shown at the Open House." },
-  { when: "Yearly", name: "Symposium", who: "Everyone", text: "Every chapter of a community meets online for keynotes, panels and the year's recognitions." },
-  { when: "Yearly", name: "Project", who: "Produced by the club", text: "One finished work from each chapter: an anthology, a recording, a film, a journal." },
+  { when: "Weekly", name: "Club Meeting", who: "Club members", text: "Prayer, practice and feedback. Everyone takes a turn." },
+  { when: "Monthly", name: "Open House", who: "Everyone", text: "A public debate, reading, recital or exhibition." },
+  { when: "Monthly", name: "Masterclass", who: "Club first, open seats", text: "One skill, taught well." },
+  { when: "Monthly", name: "Challenge", who: "Everyone", text: "Put the skill to work." },
+  { when: "Yearly", name: "Symposium", who: "Everyone", text: "All chapters meet online." },
+  { when: "Yearly", name: "Project", who: "Produced by the club", text: "One finished work each year." },
 ];
 
 /** How a chapter grows in a new place. */
 export const chapterPath = [
-  { step: "Outreach", text: "A crusade, campus or school outreach reaches people." },
-  { step: "Bible Club", text: "Free small groups follow them up in the Word." },
-  { step: "Community", text: "An interest community opens when people gather regularly." },
-  { step: "Club", text: "The committed core is admitted, carded and leads." },
+  { step: "Outreach", text: "People are reached." },
+  { step: "Bible Club", text: "They grow in the Word." },
+  { step: "Community", text: "Interests gather them." },
+  { step: "Club", text: "The committed lead." },
 ];

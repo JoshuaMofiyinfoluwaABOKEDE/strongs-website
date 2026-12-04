@@ -22,7 +22,7 @@ const communityCourses: Record<string, { subject: string; label: string }> = {
 export const metadata: Metadata = {
   title: "STRONGS Communities",
   description:
-    "Communities of writers, speakers, intellectuals, musicians, creatives, readers, young professionals and teenagers, meeting in person on campuses, in towns and in schools. Open to all, led by their clubs, with a free Bible Club in every place.",
+    "Eight communities for writers, speakers, thinkers, musicians, creatives, readers, young professionals and teenagers. Free and open to all.",
 };
 
 const tiers = [
@@ -30,30 +30,30 @@ const tiers = [
     name: "The Community",
     tag: "Open to everyone · Free",
     points: [
-      "Come to the Open House, the Challenges and the yearly Symposium",
-      "Take an open seat at Masterclasses",
-      "No card, no dues: register your interest and come",
-      "Christian or not, beginner or experienced, you are welcome",
+      "Open Houses, Challenges and the Symposium",
+      "Open seats at Masterclasses",
+      "No card, no dues",
+      "Everyone welcome",
     ],
   },
   {
     name: "The Club",
     tag: "For the committed · Card and dues",
     points: [
-      "Weekly Club Meetings, mentoring and first seats at Masterclasses",
-      "First right to present, publish or exhibit",
-      "Vote, and in time stand for office",
-      "Asked of you: regular attendance, a role each term, a Challenge each term, and dues",
+      "Weekly meetings and mentoring",
+      "First to present, publish and exhibit",
+      "Vote and stand for office",
+      "Regular attendance and dues",
     ],
   },
 ];
 
 const joinSteps = [
-  { t: "Come", d: "Attend three Community activities in a term." },
-  { t: "Apply", d: "A short form and a sample of your work, endorsed by a club member." },
-  { t: "Meet", d: "A short conversation with the club's officers." },
-  { t: "Orientation", d: "STRONGS Foundations: our faith, values and standards." },
-  { t: "Induction", d: "Agree to the club's constitution and receive your card." },
+  { t: "Come", d: "Attend three activities." },
+  { t: "Apply", d: "Form and work sample." },
+  { t: "Meet", d: "Talk with the officers." },
+  { t: "Orientation", d: "Our faith and values." },
+  { t: "Induction", d: "Receive your card." },
 ];
 
 export default function CommunitiesPage() {
@@ -68,8 +68,7 @@ export default function CommunitiesPage() {
               Gather with people who share your gift, <span className="text-gold">and grow it for God.</span>
             </h1>
             <p className="lead max-w-xl text-pale">
-              Writers, speakers, thinkers, musicians, creatives, readers, young professionals and teenagers meeting in person, week by
-              week, on campuses, in towns and in schools. Anyone can come. The committed join the club and lead.
+              Eight communities on campuses, in towns and in schools. Anyone can come; the committed lead.
             </p>
             <div className="flex flex-wrap gap-3.5">
               <a href="#join" className="btn btn-gold">Register interest</a>
@@ -89,7 +88,6 @@ export default function CommunitiesPage() {
                 </li>
               ))}
             </ol>
-            <p className="text-sm text-pale">Chapters open in stages, and each carries the name of its campus, town or school.</p>
           </div>
         </div>
       </section>
@@ -100,7 +98,6 @@ export default function CommunitiesPage() {
             id="tiers-title"
             eyebrow="Two ways to belong"
             title="Open to all, led by its club"
-            intro="Every chapter has an open community and a committed club. You do not need to study at STRONGS Open College to belong, and studying there does not make you join."
           />
           <div className="grid gap-6 md:grid-cols-2">
             {tiers.map((t, i) => (
@@ -124,14 +121,13 @@ export default function CommunitiesPage() {
                 </li>
               ))}
             </ol>
-            <p className="text-sm text-muted">Club officers are committed Christians, appointed in a chapter&apos;s first year and elected by the members after that. Mentors are appointed in person by the club.</p>
           </div>
         </div>
       </section>
 
       <section aria-labelledby="rhythm-title" className="bg-navy text-white">
         <div className="container-site section-pad flex flex-col gap-10">
-          <SectionHeading dark id="rhythm-title" eyebrow="How every community works" title="One rhythm in every chapter" intro="A member of one community knows how all of them work. Club members lead; the community takes part." />
+          <SectionHeading dark id="rhythm-title" eyebrow="How every community works" title="One rhythm in every chapter" />
           <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {rhythm.map((r, i) => (
               <li key={r.name} className="flex flex-col gap-2 rounded-2xl bg-navy-2 p-6">
@@ -142,7 +138,7 @@ export default function CommunitiesPage() {
               </li>
             ))}
           </ol>
-          <p className="border-t border-navy-line pt-6 text-sm text-pale">During the three seasons of fasting and prayer (1–21 January, March–April and 1–21 September) clubs meet to pray instead, and hold no Open Houses or competitions.</p>
+          <p className="border-t border-navy-line pt-6 text-sm text-pale">In the three fasting seasons, clubs meet to pray instead.</p>
         </div>
       </section>
 
@@ -199,15 +195,15 @@ export default function CommunitiesPage() {
           <div className="flex flex-col gap-4">
             <p className="eyebrow-dark">In every place</p>
             <h2 id="bc-title" className="h2">The Bible Club</h2>
-            <p className="lead text-pale">One free Bible Club wherever STRONGS Communities meets, shared by members of every community. Small groups read and discuss the Scriptures together, week by week.</p>
+            <p className="lead text-pale">Free weekly small groups reading the Scriptures together, in every place.</p>
             <p className="text-lg font-medium italic">“Thy word is a lamp unto my feet, and a light unto my path.” <span className="whitespace-nowrap text-sm font-semibold not-italic text-gold">Psalm 119:105</span></p>
           </div>
           <ul className="grid gap-4 sm:grid-cols-2">
             {[
-              { t: "Free", d: "No card and no dues. A simple register is kept." },
-              { t: "Small", d: "Groups of 8 to 12, each with a leader and an assistant. A group that grows past 12 becomes two." },
-              { t: "Weekly", d: "At a set time and place, and once a term all the groups in a place meet together." },
-              { t: "For all", d: "Open to members of every community, and to anyone who wants to read the Bible with others." },
+              { t: "Free", d: "No card, no dues." },
+              { t: "Small", d: "8 to 12 per group." },
+              { t: "Weekly", d: "A set time and place." },
+              { t: "For all", d: "Anyone may come." },
             ].map((x) => (
               <li key={x.t} className="flex flex-col gap-1.5 rounded-2xl bg-navy-2 p-6">
                 <span className="text-lg font-bold text-gold">{x.t}</span>
@@ -216,7 +212,7 @@ export default function CommunitiesPage() {
             ))}
           </ul>
           <p className="text-sm text-pale lg:col-span-2">
-            Looking for the Monday teaching in Ogbomoso? That is <Link href="/meetings/" className="font-semibold text-gold-light hover:text-white">Bible Teaching</Link>, led by the General Coordinator.
+            Looking for the Monday teaching in Ogbomoso? See <Link href="/meetings/" className="font-semibold text-gold-light hover:text-white">Bible Teaching</Link>.
           </p>
         </div>
       </section>
@@ -227,13 +223,13 @@ export default function CommunitiesPage() {
             id="teens-title"
             eyebrow="In secondary schools"
             title="The Teenagers' Community"
-            intro="One chapter in each school, for every student from JSS1 to SS3, opened with the principal's approval and a teacher as patron."
+            intro="For every student, JSS1 to SS3."
           />
           <div className="grid gap-5 lg:grid-cols-3">
             {[
-              { Icon: Book, t: "Teen Bible Club", d: "Free small groups, the heart of every school chapter. Juniors (JSS1–3) and seniors (SS1–3) meet in separate groups." },
-              { Icon: People, t: "Teenagers' Club", d: "The committed members, with a free card. Writing, speaking, music and reading run as circles inside the club." },
-              { Icon: Shield, t: "Kept safe", d: "Parents' consent, two screened adults at every meeting, no private messages between adults and teenagers, and a named safeguarding lead." },
+              { Icon: Book, t: "Teen Bible Club", d: "Free small groups, juniors and seniors apart." },
+              { Icon: People, t: "Teenagers' Club", d: "Writing, speaking, music and reading circles." },
+              { Icon: Shield, t: "Kept safe", d: "Parents' consent and screened adults at every meeting." },
             ].map(({ Icon, t, d }) => (
               <article key={t} className="flex flex-col gap-3 rounded-3xl bg-mist p-7">
                 <span className="grid h-12 w-12 place-items-center rounded-full bg-navy text-gold"><Icon size={22} /></span>
@@ -242,7 +238,6 @@ export default function CommunitiesPage() {
               </article>
             ))}
           </div>
-          <p className="text-[0.9375rem] text-muted">After SS3, students move straight into the matching community on their campus or in their town.</p>
 
           <article aria-labelledby="cap-title" className="grid items-center gap-8 rounded-3xl bg-mist p-[clamp(1.5rem,3.5vw,2.5rem)] lg:grid-cols-[1fr_1.4fr]">
             <div className="flex flex-col gap-3">
@@ -250,7 +245,7 @@ export default function CommunitiesPage() {
               <h3 id="cap-title" className="text-[clamp(1.35rem,2.132vw,1.64rem)] font-bold leading-tight text-navy">Teenagers&apos; Capacity Building</h3>
               <p className="text-sm font-semibold uppercase tracking-[0.12em] text-royal">18–19 September 2026 · CGAC, Oke Taasi, Sepeteri</p>
               <p className="text-lg font-medium italic text-navy">Building Capacity for the Future</p>
-              <p className="text-muted">Two days for teenagers on public speaking, agriculture and agribusiness, digital skills, entrepreneurship, leadership, and education and scholarships.</p>
+              <p className="text-muted">Public speaking, agribusiness, digital skills, leadership and scholarships.</p>
               <p className="text-sm text-muted">Hosted by Enoch Oluwatobiloba Oladosu. Facilitated by Fulfillment Omorinsola Folahan.</p>
             </div>
             <div className="grid grid-cols-2 gap-3">
@@ -267,7 +262,7 @@ export default function CommunitiesPage() {
 
       <section aria-labelledby="sym-title" className="bg-mist">
         <div className="container-site section-pad flex flex-col gap-8">
-          <SectionHeading id="sym-title" eyebrow="This year's Symposiums" title="Where every chapter meets online" intro="Held on Google Meet, so members of every chapter, and anyone else, can join from anywhere." />
+          <SectionHeading id="sym-title" eyebrow="This year's Symposiums" title="Where every chapter meets online" intro="On Google Meet, open to all." />
           <ul className="grid grid-cols-1 gap-6 sm:grid-cols-3">
             {symposiums.map((e) => (
               <li key={e.title} className="flex flex-col gap-2">
@@ -283,10 +278,7 @@ export default function CommunitiesPage() {
           </ul>
           <div className="flex flex-col gap-2 rounded-2xl bg-white px-6 py-5">
             <p className="font-semibold text-navy">Studying at STRONGS Open College?</p>
-            <p className="max-w-3xl text-[0.9375rem] text-muted">
-              Certificate students are welcomed into the matching community. Diploma students show what they have learnt at an Open
-              House: a reading, a speech, a performance or a presentation. Students far from a chapter present at the Symposium.
-            </p>
+            <p className="max-w-3xl text-[0.9375rem] text-muted">Join the matching community and present your work at an Open House or the Symposium.</p>
           </div>
         </div>
       </section>
@@ -294,8 +286,8 @@ export default function CommunitiesPage() {
       <section id="join" aria-labelledby="join-title" className="bg-white">
         <div className="container-site section-pad grid items-start gap-12 lg:grid-cols-[1fr_1.3fr]">
           <div className="flex flex-col gap-4">
-            <SectionHeading id="join-title" eyebrow="Join" title="Register your interest" intro="Tell us your community and where you are. We will tell you when a chapter opens near you, or help you start one." />
-            <p className="text-[0.9375rem] text-muted">Under 18? A parent or guardian must give consent before you join the Teenagers&apos; Community.</p>
+            <SectionHeading id="join-title" eyebrow="Join" title="Register your interest" intro="We will tell you when a chapter opens near you." />
+            <p className="text-[0.9375rem] text-muted">Under 18? A parent or guardian must consent.</p>
           </div>
           <div className="rounded-3xl bg-mist p-[clamp(1.75rem,3.5vw,2.5rem)]">
             <StrongsForm
