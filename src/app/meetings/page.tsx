@@ -7,9 +7,9 @@ import { Carousel } from "@/components/Carousel";
 import { Book, Calendar, Monitor, Pin, People } from "@/components/icons";
 
 export const metadata: Metadata = {
-  title: "Bible Club and Evangelism Training",
+  title: "Bible Teaching and Evangelism Training",
   description:
-    "The two weekly meetings where STRONGS trains and equips believers to serve: the Bible Club every Monday at 6pm, and Evangelism and Follow-up Training every Sunday at 7pm.",
+    "The two weekly meetings where STRONGS trains and equips believers to serve: Bible Teaching every Monday at 6pm, and Evangelism and Follow-up Training every Sunday at 7pm.",
 };
 
 const whatsapp = (text: string) => `https://wa.me/${site.phoneHref.replace(/\D/g, "")}?text=${encodeURIComponent(text)}`;
@@ -25,7 +25,7 @@ export default function MeetingsPage() {
               Where believers are <span className="text-gold">trained and equipped</span> to serve
             </h1>
             <p className="lead max-w-3xl text-pale">
-              Crusades gather the harvest; these two meetings raise the labourers. Every week believers are grounded in the Word at the Bible Club and trained to win souls and keep them at Evangelism Training.
+              Crusades gather the harvest; these two meetings raise the labourers. Every week believers are grounded in the Word at Bible Teaching and trained to win souls and keep them at Evangelism Training.
             </p>
           </div>
 
@@ -46,7 +46,7 @@ export default function MeetingsPage() {
                   <span className="mt-0.5 text-gold">{m.online ? <Monitor size={20} /> : <Pin size={20} />}</span>
                   <span><strong className="font-semibold text-white">{m.whereNote}:</strong> {m.where}</span>
                 </p>
-                <span className="mt-auto text-sm font-semibold text-gold group-hover:underline">More about the {m.short} ↓</span>
+                <span className="mt-auto text-sm font-semibold text-gold group-hover:underline">More about {m.id === "bible-teaching" ? "" : "the "}{m.short} ↓</span>
               </a>
             ))}
           </div>
@@ -84,7 +84,7 @@ export default function MeetingsPage() {
               </div>
 
               <aside className="flex flex-col gap-5 rounded-3xl bg-navy p-[clamp(1.75rem,3.5vw,2.5rem)] text-white" aria-label={`When and where: ${m.name}`}>
-                <p className="eyebrow-dark text-xs">Join us</p>
+                <p className="eyebrow-dark">Join us</p>
                 <p className="flex items-center gap-3 text-[clamp(1.44rem,2.132vw,1.64rem)] font-extrabold leading-tight">
                   <span className="text-gold"><Calendar size={26} /></span>{m.day}, {m.time}
                 </p>
@@ -105,7 +105,7 @@ export default function MeetingsPage() {
               </aside>
             </div>
 
-            {m.id === "bible-club" ? (
+            {m.id === "bible-teaching" ? (
               <div id="archive" className="flex flex-col gap-10">
                 <div className="flex flex-col gap-2">
                   <p className="eyebrow">The study archive</p>
@@ -202,7 +202,7 @@ export default function MeetingsPage() {
         <div className="container-site flex flex-wrap items-center justify-between gap-6 py-18">
           <div className="flex max-w-2xl flex-col gap-3">
             <h2 id="mt-cta" className="text-[clamp(1.44rem,2.46vw,1.968rem)] font-bold leading-tight text-navy">Come and be equipped</h2>
-            <p className="lead text-muted">No one is too new and no one is too old. Come to the Bible Club on Monday and the training on Sunday, and grow into a labourer in the harvest.</p>
+            <p className="lead text-muted">No one is too new and no one is too old. Come to Bible Teaching on Monday and the training on Sunday, and grow into a labourer in the harvest.</p>
           </div>
           <div className="flex flex-wrap gap-3.5">
             <Link href="/resources/" className="btn btn-navy"><Book size={18} /> Read our articles</Link>

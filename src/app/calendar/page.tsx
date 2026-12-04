@@ -77,7 +77,7 @@ export default function CalendarPage() {
             <p className="text-[0.9375rem] text-ink">
               <strong className="font-semibold text-navy">Every year, fasting and prayer:</strong> 1–21 January · 1 March – 30 April · 1–21 September
             </p>
-            <Link href="/meetings/" className="self-start text-sm font-semibold">About the Bible Club, Evangelism Training and prayer seasons →</Link>
+            <Link href="/meetings/" className="self-start text-sm font-semibold">About Bible Teaching, Evangelism Training and prayer seasons →</Link>
           </div>
         </div>
       </section>

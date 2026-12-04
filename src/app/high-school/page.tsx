@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { college, journey, journeyNow as now } from "@/content/college";
+import { college, institutions, journey, journeyNow as now } from "@/content/college";
 import { SectionHeading } from "@/components/ui";
 import { StrongsForm } from "@/components/Form";
 import { Book, Cap, Heart, People, Sun } from "@/components/icons";
 
 export const metadata: Metadata = {
-  title: "STRONGS College: the vision",
-  description: `STRONGS College is a plan of the STRONGS Educational Mission: a faith-based mission school. ${college.motto}.`,
+  title: "STRONGS High School: the vision",
+  description: `STRONGS High School is the next school STRONGS is planning: a faith-based mission secondary school. ${college.motto}.`,
 };
 
 
@@ -16,8 +16,8 @@ const school = [
     Icon: Book,
     title: "Learning",
     points: [
-      "Nigerian and British curricula, from primary to senior secondary",
-      ...college.exams.map((e) => `${e.level}: ${e.exam}`),
+      "Nigerian and British curricula, from JSS1 to SS3",
+      ...college.exams.filter((e) => !e.level.startsWith("Primary")).map((e) => `${e.level}: ${e.exam}`),
       "Science and technology, humanities and business",
     ],
   },
@@ -37,7 +37,7 @@ const school = [
   },
 ];
 
-export default function CollegePage() {
+export default function HighSchoolPage() {
   return (
     <>
       <section aria-labelledby="college-title" className="bg-navy text-white">
@@ -47,17 +47,17 @@ export default function CollegePage() {
               <Link href="/missions/" className="text-pale hover:text-white">STRONGS Missions</Link>
               <span aria-hidden="true"> › </span>
               <Link href="/missions/#educational" className="text-pale hover:text-white">Educational Mission</Link>
-              <span aria-hidden="true"> › </span>STRONGS College
+              <span aria-hidden="true"> › </span>STRONGS High School
             </nav>
             <p className="inline-flex w-fit items-center gap-2 rounded-full border border-gold px-4 py-1.5 text-xs font-bold uppercase tracking-[0.18em] text-gold">
               A vision · Not yet open
             </p>
-            <h1 id="college-title" className="text-[clamp(2.31rem,4.144vw,3.33rem)] font-extrabold leading-[1.04] tracking-[-0.03em]">STRONGS College</h1>
+            <h1 id="college-title" className="text-[clamp(2.31rem,4.144vw,3.33rem)] font-extrabold leading-[1.04] tracking-[-0.03em]">STRONGS High School</h1>
             <p className="text-[clamp(1.188rem,1.98vw,1.575rem)] font-medium italic leading-snug text-gold">{college.motto}</p>
             <p className="lead max-w-xl text-pale">
-              STRONGS College is a plan the Lord has laid on our hearts: a faith-based, co-educational mission school for primary and
-              secondary students. It is not open yet. This page shares what we are praying and planning towards, and how you can
-              be part of it from the start.
+              STRONGS High School is a plan the Lord has laid on our hearts: a faith-based, co-educational mission secondary
+              school, JSS1 to SS3. It is the next school we are working towards. It is not open yet. This page shares what we are
+              praying and planning towards, and how you can be part of it from the start.
             </p>
             <div className="flex flex-wrap gap-3.5">
               <a href="#join" className="btn btn-gold">Pray and partner with us</a>
@@ -66,7 +66,7 @@ export default function CollegePage() {
           </div>
 
           <div id="journey" className="rounded-3xl bg-navy-2 p-[clamp(1.5rem,3vw,2.25rem)]">
-            <p className="eyebrow-dark mb-5 text-xs">The journey so far</p>
+            <p className="eyebrow-dark mb-5">The journey so far</p>
             <ol className="flex flex-col">
               {journey.map((j, i) => {
                 const done = i < now;
@@ -102,15 +102,15 @@ export default function CollegePage() {
             id="vm-title"
             eyebrow="The vision"
             title="Education that raises disciples"
-            intro="We believe education should help young people think, solve problems and serve. The college we see will nurture students academically, morally and spiritually, with Christ at the centre."
+            intro="We believe education should help young people think, solve problems and serve. The school we see will nurture students academically, morally and spiritually, with Christ at the centre."
           />
           <div className="grid gap-6 md:grid-cols-2">
             <article className="flex flex-col gap-3.5 rounded-3xl bg-navy p-10 text-white">
-              <p className="eyebrow-dark text-xs">Vision</p>
+              <p className="eyebrow-dark">Vision</p>
               <p className="text-[clamp(1.1rem,1.7vw,1.3rem)] font-medium leading-relaxed">{college.vision}</p>
             </article>
             <article className="flex flex-col gap-3.5 rounded-3xl bg-mist p-10">
-              <p className="eyebrow text-xs">Mission</p>
+              <p className="eyebrow">Mission</p>
               <p className="text-[clamp(1.1rem,1.7vw,1.3rem)] font-medium leading-relaxed text-navy">{college.mission}</p>
             </article>
           </div>
@@ -122,6 +122,24 @@ export default function CollegePage() {
               </li>
             ))}
           </ul>
+        </div>
+      </section>
+
+      <section aria-labelledby="family-title" className="border-t border-line bg-white">
+        <div className="container-site flex flex-col gap-6 pb-[clamp(3.25rem,6.5vw,5.5rem)]">
+          <div className="flex max-w-3xl flex-col gap-2">
+            <h2 id="family-title" className="text-xl font-bold text-navy">One of seven STRONGS institutions</h2>
+            <p className="text-muted">STRONGS High School is the secondary school. The other institutions will follow in God&apos;s time.</p>
+          </div>
+          <ol className="grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
+            {institutions.map((s, i) => (
+              <li key={s.name} className={`flex flex-col gap-1 p-5 ${i === institutions.length - 1 ? "sm:col-span-2" : ""} ${s.name === "STRONGS High School" ? "bg-navy text-white" : "bg-white"}`}>
+                <span className={`font-serif-accent text-lg italic ${s.name === "STRONGS High School" ? "text-gold" : "text-royal"}`}>{String(i + 1).padStart(2, "0")}</span>
+                <span className={`font-semibold leading-snug ${s.name === "STRONGS High School" ? "text-white" : "text-navy"}`}>{s.name}</span>
+                <span className={`text-sm ${s.name === "STRONGS High School" ? "text-gold-light" : "text-muted"}`}>{s.status}</span>
+              </li>
+            ))}
+          </ol>
         </div>
       </section>
 
@@ -179,7 +197,7 @@ export default function CollegePage() {
             <SectionHeading dark id="join-title" eyebrow="Be part of it from the start" title="How you can help now" />
             <ul className="flex flex-col gap-4">
               {[
-                { Icon: Heart, t: "Pray", d: "For wisdom, provision and the right people for the college." },
+                { Icon: Heart, t: "Pray", d: "For wisdom, provision and the right people for the school." },
                 { Icon: People, t: "Partner", d: "Give, or help us find land, materials and expertise." },
                 { Icon: Cap, t: "Teachers and parents", d: "If you see yourself in this vision, let us know. We will keep you informed." },
               ].map(({ Icon, t, d }) => (
@@ -202,7 +220,7 @@ export default function CollegePage() {
                 { name: "name", label: "Full name", type: "text", required: true },
                 { name: "phone", label: "Phone number", type: "tel", required: true },
                 { name: "email", label: "Email", type: "email", wide: true },
-                { name: "interest", label: "I would like to", type: "select", options: ["Pray for the college", "Partner or give", "Teach there one day", "Hear when admission opens", "Just stay informed"] },
+                { name: "interest", label: "I would like to", type: "select", options: ["Pray for the school", "Partner or give", "Teach there one day", "Hear when admission opens", "Just stay informed"] },
               ]}
             />
           </div>

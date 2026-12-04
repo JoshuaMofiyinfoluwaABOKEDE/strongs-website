@@ -23,7 +23,7 @@ export const site = {
 /** `short` is the label used in the desktop bar, where space is tight; the phone menu uses `label`. */
 export const mainNav: { href: string; label: string; short?: string }[] = [
   { href: "/about/", label: "Who we are" },
-  { href: "/meetings/", label: "Bible Club & Training", short: "Bible Club" },
+  { href: "/meetings/", label: "Bible Teaching & Training", short: "Bible Teaching" },
   { href: "/crusades/", label: "Crusades" },
   { href: "/missions/", label: "Missions" },
   { href: "/communities/", label: "Communities" },
@@ -35,10 +35,10 @@ export const mainNav: { href: string; label: string; short?: string }[] = [
 
 export const footerNav = [
   { href: "/about/", label: "Who we are" },
-  { href: "/meetings/", label: "Bible Club and Evangelism Training" },
+  { href: "/meetings/", label: "Bible Teaching and Evangelism Training" },
   { href: "/crusades/", label: "STRONGS Crusades" },
   { href: "/missions/", label: "STRONGS Missions" },
-  { href: "/college/", label: "STRONGS College" },
+  { href: "/high-school/", label: "STRONGS High School" },
   { href: "/communities/", label: "STRONGS Communities" },
   { href: "/courses/", label: "Courses" },
   { href: "/calendar/", label: "Calendar" },
@@ -56,7 +56,7 @@ export const leaders: { name: string; role: string; bio: string; initials: strin
   {
     name: "Joshua Mofiyinfoluwa ABOKEDE",
     role: "General Coordinator",
-    bio: "A Bible expositor who personally leads the weekly Bible Club and Evangelism Training, and is committed to preaching to and leading secondary-school students.",
+    bio: "A Bible expositor who personally leads the weekly Bible Teaching and Evangelism Training, and is committed to preaching to and leading secondary-school students.",
     initials: "JA",
     photo: "/images/people/abokede.webp",
   },

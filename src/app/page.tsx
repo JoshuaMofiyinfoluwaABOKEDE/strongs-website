@@ -96,8 +96,8 @@ export default function HomePage() {
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgba(11,31,58,0.72)_0%,rgba(11,31,58,0.66)_40%,rgba(11,31,58,0.78)_75%,rgba(11,31,58,0.95)_100%)]" />
 
         <div className="mx-auto flex w-full max-w-4xl flex-col items-center px-4 py-14 sm:px-6 sm:py-16">
-          <p className="hero-rise whitespace-nowrap font-display text-[0.75rem] font-bold uppercase tracking-[0.22em] text-gold-light min-[400px]:text-[0.8125rem] sm:text-sm sm:tracking-[0.3em]" style={{ animationDelay: "0.1s" }}>
-            The gospel to every creature
+          <p className="hero-rise whitespace-nowrap font-serif-accent text-[1.0625rem] font-semibold italic text-gold-light sm:text-xl" style={{ animationDelay: "0.1s" }}>
+            “Preach the gospel to every creature.” <span className="font-sans text-xs font-medium not-italic text-pale sm:text-sm">Mark 16:15</span>
           </p>
           <h1 id="hero-title" className="mt-5 text-[clamp(1.875rem,8.4vw,4.5rem)] font-extrabold leading-[1.06] tracking-[-0.03em] text-white sm:mt-6">
             <span className="hero-rise block whitespace-nowrap" style={{ animationDelay: "0.25s" }}>Win the lost.</span>
@@ -121,7 +121,7 @@ export default function HomePage() {
 
           <div className="hero-rise mt-8 flex w-full flex-col items-center gap-3.5 sm:w-auto sm:flex-row sm:justify-center" style={{ animationDelay: "1.05s" }}>
             <Link href="/meetings/" className="btn btn-gold min-w-[15rem] text-base">
-              Join Bible Club &amp; Training <ArrowRight size={18} />
+              Come to Bible Teaching <ArrowRight size={18} />
             </Link>
             <Link href="/get-involved/" className="btn btn-line-light min-w-[15rem] text-base">
               Partner with the mission
@@ -193,7 +193,7 @@ export default function HomePage() {
           <div className="container-site section-pad flex flex-col gap-12 lg:flex-row">
             <div className="flex flex-col justify-between gap-8 rounded-3xl bg-navy p-10 text-white lg:w-[24rem]">
               <div className="flex flex-col gap-2">
-                <p className="eyebrow-dark text-xs">Gospel crusade</p>
+                <p className="eyebrow-dark">Gospel crusade</p>
                 <p className="text-[clamp(3.78rem,6.29vw,5.18rem)] font-extrabold leading-none tracking-[-0.04em]">9–13</p>
                 <p className="text-2xl font-semibold">December 2026</p>
                 <div className="my-3 h-[3px] w-18 bg-gold" />
@@ -370,8 +370,9 @@ export default function HomePage() {
       <section aria-labelledby="college-title" className="bg-navy text-white">
         <div className="container-site section-pad flex flex-col items-center gap-12 lg:flex-row">
           <div className="flex flex-1 flex-col gap-5">
-            <p className="eyebrow-dark">A vision · Not yet open · Educational Mission</p>
-            <h2 id="college-title" className="h2">STRONGS College</h2>
+            <p className="eyebrow-dark">The next school · Educational Mission</p>
+            <h2 id="college-title" className="h2">STRONGS High School</h2>
+            <p className="max-w-lg text-pale">A faith-based mission secondary school, JSS1 to SS3. Not open yet: we are praying and planning.</p>
             <p className="text-[clamp(1.188rem,1.8vw,1.35rem)] font-medium italic text-gold">Raising disciples towards distinctive leadership</p>
             <ul className="flex flex-wrap gap-2.5">
               {[
@@ -383,12 +384,12 @@ export default function HomePage() {
               ))}
             </ul>
             <div className="flex flex-wrap gap-3.5 pt-1.5">
-              <Link href="/college/" className="btn btn-gold">See the vision</Link>
-              <Link href="/college/#join" className="btn btn-line-light">Pray and partner</Link>
+              <Link href="/high-school/" className="btn btn-gold">See the vision</Link>
+              <Link href="/high-school/#join" className="btn btn-line-light">Pray and partner</Link>
             </div>
           </div>
           <div className="w-full flex-1 rounded-3xl bg-navy-2 p-[clamp(1.5rem,3vw,2.25rem)]">
-            <p className="eyebrow-dark mb-5 text-xs">Where we are</p>
+            <p className="eyebrow-dark mb-5">Where we are</p>
             <ol className="flex flex-col gap-3.5">
               {journey.map((j, i) => (
                 <li key={j.step} className="flex items-center gap-3.5">
@@ -416,18 +417,26 @@ export default function HomePage() {
           <div className="flex flex-1 flex-col gap-5">
             <p className="eyebrow">STRONGS Communities</p>
             <h2 id="communities-title" className="h2 text-navy">Every gift has a place in the Kingdom</h2>
+            <p className="lead max-w-lg text-muted">
+              Writers, speakers, thinkers and musicians meeting in person on campuses and in towns. Anyone can come to the
+              community; the committed join its club and lead. Every place also has a free Bible Club.
+            </p>
+            <p className="text-sm font-semibold text-royal">First chapters: LAUTECH · University of Ibadan · Osun State University</p>
             <div className="flex flex-wrap gap-3.5 pt-1.5">
-              <Link href="/communities/" className="btn btn-navy">Explore the communities</Link>
-              <Link href="/communities/#join" className="btn btn-line">Join one</Link>
+              <Link href="/communities/" className="btn btn-navy">How communities work</Link>
+              <Link href="/communities/#join" className="btn btn-line">Register interest</Link>
             </div>
           </div>
-          <ul className="grid w-full flex-1 grid-cols-2 gap-3">
+          <ul className="grid w-full flex-1 gap-x-8 sm:grid-cols-2">
             {communities.map((c) => {
               const Icon = communityIcons[c.short] ?? People;
               return (
-                <li key={c.short} className="flex flex-col items-center gap-2 rounded-2xl bg-white px-2 py-4 text-center text-[0.9375rem] font-semibold leading-tight text-navy sm:flex-row sm:gap-3 sm:px-4 sm:text-left">
-                  <span className="grid h-10 w-10 flex-none place-items-center rounded-full bg-mist text-royal"><Icon size={20} /></span>
-                  {c.short}
+                <li key={c.short} className="flex gap-3 border-t border-steel/50 py-3.5">
+                  <span className="mt-0.5 flex-none text-royal"><Icon size={20} /></span>
+                  <span className="flex flex-col">
+                    <span className="font-semibold leading-tight text-navy">{c.short}</span>
+                    <span className="text-sm leading-snug text-muted">{c.focus}</span>
+                  </span>
                 </li>
               );
             })}
@@ -442,8 +451,9 @@ export default function HomePage() {
             <SectionHeading
               dark
               id="courses-title"
-              eyebrow="STRONGS Courses · Learning and innovation"
-              title="Sharpen your mind. Build your future."
+              eyebrow="STRONGS Courses · Free to study"
+              title="Study to shew thyself approved."
+              intro="Free courses in the Bible, ministry, writing, music and life skills, with certificates. 2 Timothy 2:15"
             />
             <Link href="/courses/" className="inline-flex min-h-11 items-center gap-2 font-semibold text-gold no-underline hover:text-white">All courses <ArrowRight size={18} /></Link>
           </div>
@@ -494,17 +504,18 @@ export default function HomePage() {
             eyebrow="Get involved"
             title="Go with us. Pray for us. Hold the ropes."
                       />
-          <ul className="grid grid-cols-2 gap-4 lg:grid-cols-4">
+          <ul className="grid grid-cols-1 gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              { Icon: PrayingHands, t: "Pray", href: "/get-involved/#contact" },
-              { Icon: Globe, t: "Go", href: "/get-involved/#contact" },
-              { Icon: Package, t: "Give in kind", href: "/get-involved/#contact" },
-              { Icon: Heart, t: "Give", href: "/get-involved/#give" },
-            ].map(({ Icon, t, href }) => (
+              { Icon: PrayingHands, t: "Pray", d: "Stand with the teams before and during every outreach.", href: "/get-involved/#contact" },
+              { Icon: Globe, t: "Go", d: "Join a crusade, school or campus team in person.", href: "/get-involved/#contact" },
+              { Icon: Package, t: "Give in kind", d: "Bibles, tracts, transport, sound equipment or supplies.", href: "/get-involved/#contact" },
+              { Icon: Heart, t: "Give", d: "Fund the next crusade, conference or school outreach.", href: "/get-involved/#give" },
+            ].map(({ Icon, t, d, href }) => (
               <li key={t} className="flex">
-                <Link href={href} className="flex w-full flex-col items-center gap-3 rounded-2xl bg-white p-7 text-center no-underline hover:shadow-[0_0_0_2px_var(--color-royal)]">
-                  <span className="grid h-16 w-16 place-items-center rounded-full bg-navy text-gold"><Icon size={30} /></span>
-                  <span className="text-lg font-bold text-navy">{t}</span>
+                <Link href={href} className="group flex w-full flex-col gap-2 border-t-2 border-navy bg-transparent pt-5 no-underline">
+                  <span className="flex items-center gap-2.5 text-xl font-bold text-navy"><span className="text-gold"><Icon size={22} /></span>{t}</span>
+                  <span className="text-[0.9375rem] text-muted">{d}</span>
+                  <span className="mt-auto pt-1 text-sm font-semibold text-royal group-hover:text-navy">Find out how →</span>
                 </Link>
               </li>
             ))}

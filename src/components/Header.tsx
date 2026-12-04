@@ -8,7 +8,7 @@ import { inCourseArea } from "@/components/LearnTabs";
 
 /** True when the current page belongs to this menu item (e.g. /crusades/this-same-jesus/ → Crusades). */
 function isActive(pathname: string, href: string) {
-  if (href === "/missions/" && pathname.startsWith("/college")) return true;
+  if (href === "/missions/" && pathname.startsWith("/high-school")) return true;
   if (href === "/") return pathname === "/";
   return pathname === href || pathname.startsWith(href);
 }

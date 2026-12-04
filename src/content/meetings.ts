@@ -29,9 +29,9 @@ export const meetingsLeader = {
 
 export const meetings: Meeting[] = [
   {
-    id: "bible-club",
-    name: "STRONGS Bible Club",
-    short: "Bible Club",
+    id: "bible-teaching",
+    name: "STRONGS Bible Teaching",
+    short: "Bible Teaching",
     day: "Every Monday",
     time: "6:00pm",
     where: "Agbeke Hostel Conference Hall, opposite Nurudeen Grammar School, Under-G, Ogbomoso",
@@ -66,7 +66,7 @@ export const meetings: Meeting[] = [
         image: "/images/flyers/bible-club-1cor.webp",
       },
     ],
-    history: "Until 2026 the Bible Club met online every Sunday at 6:30pm as the Sunday Bible Club. It now meets in person every Monday at 6pm.",
+    history: "Until 2026 this meeting was the Sunday Bible Club, held online at 6:30pm. It now meets in person every Monday at 6pm as Bible Teaching. The name Bible Club now belongs to the small Bible reading groups of STRONGS Communities.",
     scripture: {
       text: "Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.",
       reference: "2 Timothy 2:15",
@@ -78,7 +78,7 @@ export const meetings: Meeting[] = [
     short: "Evangelism Training",
     day: "Every Sunday",
     time: "7:00pm",
-    where: "The STRONGS Bible Club WhatsApp group",
+    where: "The STRONGS WhatsApp group",
     whereNote: "Online",
     online: true,
     purpose: "Equipping believers to win souls and keep them",
@@ -125,7 +125,7 @@ export const meetings: Meeting[] = [
 
 export type Study = { title: string; passage: string; date: string; image?: string };
 
-/** Every Bible Club study we have a record of, grouped by series. Newest series first. */
+/** Every Bible Teaching study we have a record of, grouped by series. Newest series first. */
 export const studyArchive: { series: string; note: string; studies: Study[] }[] = [
   {
     series: "The Epistle of James",

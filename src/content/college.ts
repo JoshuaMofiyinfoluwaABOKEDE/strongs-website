@@ -1,12 +1,13 @@
 /**
- * STRONGS College, from "STRONGS College: Our Purpose, Vision, Mission, Goals and Objectives"
- * (STRONGS Educational Mission). The college is a future plan.
+ * STRONGS High School, from "STRONGS College: Our Purpose, Vision, Mission, Goals and Objectives"
+ * (STRONGS Educational Mission). That plan now belongs to STRONGS High School, the secondary school;
+ * STRONGS College is a separate, later institution. The school is a future plan.
  */
 
 export const college = {
   motto: "Raising disciples towards distinctive leadership",
   summary:
-    "A faith-based mission school, co-educational, for primary and secondary students. Committed to raising resolute, resilient and relentless young people who will discover, explore and maximise their potential and live lives of trans-generational impact.",
+    "A faith-based mission secondary school, co-educational, JSS1 to SS3. Committed to raising resolute, resilient and relentless young people who will discover, explore and maximise their potential and live lives of trans-generational impact.",
   vision:
     "To be a mission co-educational school committed to raising resolute, resilient and relentless young people who will live purposeful and fulfilled lives, discover, explore and maximise their potential in order to live a life of trans-generational impact.",
   mission:
@@ -44,6 +45,17 @@ export const college = {
     { role: "Principal", name: "Janet AYANDARE" },
   ],
 };
+
+/** The STRONGS family of institutions, in order. Only Open College runs today. */
+export const institutions = [
+  { name: "STRONGS Basic School", status: "Planned" },
+  { name: "STRONGS High School", status: "Next priority" },
+  { name: "STRONGS Open College", status: "Learning online now" },
+  { name: "STRONGS College", status: "Planned" },
+  { name: "STRONGS Technical College", status: "Planned" },
+  { name: "STRONGS Institute", status: "Planned" },
+  { name: "STRONGS University", status: "Planned" },
+];
 
 /** Where the plan stands. Move `now` forward as the work progresses. */
 export const journey = [

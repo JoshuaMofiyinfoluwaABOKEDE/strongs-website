@@ -44,7 +44,7 @@ export const events: StrongsEvent[] = [
     sortDate: "2026-11-28",
     place: "Emmanuel Home of Praise, behind School of Science, Iragbiji, Osun State",
     summary: "A Fire Conference for students and teenagers, with outreach to the secondary schools of Iragbiji. Ministering: J. Mofiyinfoluwa ABOKEDE.",
-    status: "upcoming",
+    status: "past",
     theme: "The Crucified Christ",
     image: "/images/flyers/iragbiji-fire-conference-26.webp",
   },

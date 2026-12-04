@@ -105,7 +105,7 @@ export const missions: Mission[] = [
       "Secondary-school visits and assemblies, with talks on faith, character, health and careers",
       "Campus aFlame campus evangelism",
       "Students Mission Conference and Fire Conference",
-      "The Teenagers' Community",
+      "Opening doors in schools for the Teenagers' Community",
     ],
   },
   {
@@ -143,15 +143,15 @@ export const missions: Mission[] = [
     short: "Educational Mission",
     focus: "Educational support, academic development, learning opportunities and educational outreach.",
     intro:
-      "Raising spiritual intellectuals includes opening doors to learning. The Educational Mission supports students, especially the disadvantaged, and carries the vision for STRONGS College, a mission school we are planning.",
+      "Raising spiritual intellectuals includes opening doors to learning. The Educational Mission supports students, especially the disadvantaged, and carries the vision for STRONGS High School, the mission secondary school we are planning next.",
     leader: {
       name: "Fulfillment FOLAHAN",
       role: "Head of Educational Mission",
-      bio: "Serves as General Secretary of STRONGS, coordinating the affairs of the team, and leads the planning for STRONGS College.",
+      bio: "Serves as General Secretary of STRONGS, coordinating the affairs of the team, and leads the planning for STRONGS High School.",
       photo: "/images/people/folahan.webp",
     },
     responsibilities: [
-      "Carry forward the plan for STRONGS College, in line with the STRONGS vision",
+      "Carry forward the plan for STRONGS High School, in line with the STRONGS vision",
       "Lead educational outreaches and seminars",
       "Develop scholarship and learning-support initiatives",
       "Coordinate reading, literacy and career guidance programmes",

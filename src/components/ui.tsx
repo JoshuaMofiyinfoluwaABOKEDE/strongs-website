@@ -169,7 +169,7 @@ export function Scripture({ text, reference, dark = false }: { text: string; ref
   return (
     <section aria-label="Scripture" className={dark ? "bg-navy text-white" : "bg-mist"}>
       <div className="container-site flex flex-col items-center gap-5 py-[clamp(3.5rem,7vw,6rem)] text-center">
-        <blockquote className={`max-w-4xl text-[clamp(1.35rem,2.378vw,1.845rem)] font-medium italic leading-snug ${dark ? "" : "text-navy"}`}>
+        <blockquote className={`max-w-4xl font-serif-accent text-[clamp(1.45rem,2.6vw,2.05rem)] font-semibold italic leading-snug ${dark ? "" : "text-navy"}`}>
           “{text}”
         </blockquote>
         <div className="h-[3px] w-16 bg-gold" />

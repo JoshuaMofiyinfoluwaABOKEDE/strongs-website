@@ -127,9 +127,9 @@ export const courses: Course[] = [
     effort: "2–3 hours a week",
     format: "Online, WhatsApp group",
     featured: true,
-    summary: "Learn the systematic and expository method we use at the Bible Club: observe, interpret, apply.",
+    summary: "Learn the systematic and expository method we use at Bible Teaching: observe, interpret, apply.",
     about:
-      "Many believers love the Bible but do not know how to study it. This course teaches the method behind the STRONGS Bible Club: reading a book of the Bible from start to finish, passage by passage, and letting the text say what God meant it to say.",
+      "Many believers love the Bible but do not know how to study it. This course teaches the method behind STRONGS Bible Teaching: reading a book of the Bible from start to finish, passage by passage, and letting the text say what God meant it to say.",
     outcomes: [
       "Read a passage carefully and see what it actually says",
       "Interpret Scripture by its context, and Scripture by Scripture",
@@ -142,7 +142,7 @@ export const courses: Course[] = [
       { title: "Interpretation", text: "Context, words and the flow of the argument." },
       { title: "Application and teaching", text: "From the page to life, and to others." },
     ],
-    audience: "Every believer, especially new believers and Bible Club members.",
+    audience: "Every believer, especially new believers and those who attend Bible Teaching.",
     prerequisites: "A Bible and a notebook. No experience needed.",
   },
   {

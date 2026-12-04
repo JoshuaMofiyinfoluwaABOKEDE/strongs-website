@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { communities, communityBenefits, rhythm } from "@/content/communities";
+import { communities, firstChapters, rhythm } from "@/content/communities";
 import { events } from "@/content/events";
 import { SectionHeading } from "@/components/ui";
 import { StrongsForm } from "@/components/Form";
-import { Shield, People } from "@/components/icons";
+import { Book, People, Shield } from "@/components/icons";
 import { communityIcons } from "@/content/community-icons";
 
-/** Which course subject each community's "Take a course" button opens. */
+/** Which course subject each community's "Take a course" link opens. */
 const communityCourses: Record<string, { subject: string; label: string }> = {
   Writers: { subject: "foundations&subject=rhetoric&subject=copywriting&subject=content-writing&subject=journalism&subject=business-writing&subject=governance-writing&subject=technical-writing&subject=academic-writing&subject=legal-writing&subject=health-writing&subject=policy-grant-writing&subject=pr-communication&subject=fiction&subject=creative-nonfiction&subject=poetry&subject=scriptwriting&subject=songwriting&subject=children-writing&subject=personal-writing&subject=speech-sermon&subject=writing&subject=editing-publishing&subject=nigerian-languages&subject=sector-writing&subject=professions-writing&subject=everyday-writing&subject=education-writing", label: "writing" },
   Musicians: { subject: "music", label: "music" },
@@ -22,94 +22,225 @@ const communityCourses: Record<string, { subject: string; label: string }> = {
 export const metadata: Metadata = {
   title: "STRONGS Communities",
   description:
-    "Interest-based communities for writers, musicians, teenagers, intellectuals, creatives, speakers, young professionals and readers.",
+    "Communities of writers, speakers, intellectuals, musicians, creatives, readers, young professionals and teenagers, meeting in person on campuses, in towns and in schools. Open to all, led by their clubs, with a free Bible Club in every place.",
 };
+
+const tiers = [
+  {
+    name: "The Community",
+    tag: "Open to everyone · Free",
+    points: [
+      "Come to the Open House, the Challenges and the yearly Symposium",
+      "Take an open seat at Masterclasses",
+      "No card, no dues: register your interest and come",
+      "Christian or not, beginner or experienced, you are welcome",
+    ],
+  },
+  {
+    name: "The Club",
+    tag: "For the committed · Card and dues",
+    points: [
+      "Weekly Club Meetings, mentoring and first seats at Masterclasses",
+      "First right to present, publish or exhibit",
+      "Vote, and in time stand for office",
+      "Asked of you: regular attendance, a role each term, a Challenge each term, and dues",
+    ],
+  },
+];
+
+const joinSteps = [
+  { t: "Come", d: "Attend three Community activities in a term." },
+  { t: "Apply", d: "A short form and a sample of your work, endorsed by a club member." },
+  { t: "Meet", d: "A short conversation with the club's officers." },
+  { t: "Orientation", d: "STRONGS Foundations: our faith, values and standards." },
+  { t: "Induction", d: "Agree to the club's constitution and receive your card." },
+];
 
 export default function CommunitiesPage() {
   const symposiums = events.filter((e) => e.kind === "Symposium" && e.image).sort((a, b) => a.sortDate.localeCompare(b.sortDate));
   return (
     <>
       <section aria-labelledby="comm-title" className="bg-navy text-white">
-        <div className="container-site grid items-center gap-14 py-[clamp(3.5rem,8vw,6.5rem)] lg:grid-cols-[1.3fr_1fr]">
+        <div className="container-site grid items-end gap-12 py-[clamp(3.5rem,8vw,6.5rem)] lg:grid-cols-[1.35fr_1fr]">
           <div className="flex flex-col gap-6">
             <p className="eyebrow-dark">STRONGS Communities</p>
-            <h1 id="comm-title" className="text-[clamp(2.016rem,3.552vw,2.886rem)] font-bold leading-[1.08] tracking-[-0.02em]">
-              Connecting people. Developing potential. <span className="text-gold">Building purposeful communities.</span>
+            <h1 id="comm-title" className="text-[clamp(2.016rem,3.8vw,3.1rem)] font-bold leading-[1.08] tracking-[-0.02em]">
+              Gather with people who share your gift, <span className="font-serif-accent font-semibold italic text-gold-light">and grow it for God.</span>
             </h1>
-            <ul className="flex flex-wrap gap-2.5">
-              {communities.map((c) => {
-                const Icon = communityIcons[c.short] ?? People;
-                return (
-                  <li key={c.short} title={c.short} className="grid h-12 w-12 place-items-center rounded-full bg-navy-2 text-gold">
-                    <Icon size={22} />
-                    <span className="sr-only">{c.short}</span>
-                  </li>
-                );
-              })}
-            </ul>
+            <p className="lead max-w-xl text-pale">
+              Writers, speakers, thinkers, musicians, creatives, readers, young professionals and teenagers meeting in person, week by
+              week, on campuses, in towns and in schools. Anyone can come. The committed join the club and lead.
+            </p>
             <div className="flex flex-wrap gap-3.5">
-              <a href="#join" className="btn btn-gold">Join a community</a>
-              <a href="#communities" className="btn btn-line-light">See the eight communities</a>
+              <a href="#join" className="btn btn-gold">Register interest</a>
+              <a href="#how" className="btn btn-line-light">How it works</a>
             </div>
           </div>
-          <div className="flex flex-col gap-3.5 rounded-3xl bg-navy-2 p-8">
-            <p className="eyebrow-dark text-xs">Where STRONGS began</p>
-            <p className="text-lg font-medium leading-relaxed">
-              STRONGS started with symposiums for writers, musicians and teenagers. Those gatherings now grow into communities with a rhythm of their own.
-            </p>
-            <p className="text-[0.9375rem] text-pale">Open to everyone: the person just discovering an interest sits alongside the one with years of experience.</p>
+          <div className="flex flex-col gap-4 border-l-2 border-gold pl-6">
+            <p className="font-serif-accent text-lg italic text-gold-light">Opening first</p>
+            <ul className="flex flex-col gap-2.5">
+              {firstChapters.map((c) => (
+                <li key={c.place} className="flex items-baseline justify-between gap-4 border-b border-navy-line pb-2.5">
+                  <span className="font-semibold">{c.place}</span>
+                  <span className="text-sm text-pale">{c.kind}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="text-sm text-pale">Chapters open in stages. Each is named for its place, for example <em>STRONGS Writers&apos; Community, University of Ibadan</em>.</p>
           </div>
         </div>
       </section>
 
-      <section aria-labelledby="why-title" className="bg-white">
-        <div className="container-site section-pad flex flex-col gap-9">
-          <SectionHeading id="why-title" eyebrow="Why join" title="Every gift has a place in the Kingdom" />
-          <ul className="grid gap-x-8 sm:grid-cols-2 lg:grid-cols-4">
-            {communityBenefits.map((b) => <li key={b} className="border-t border-line py-4 font-medium text-navy">{b}</li>)}
-          </ul>
-        </div>
-      </section>
-
-      <section id="communities" aria-labelledby="eight-title" className="bg-mist">
-        <div className="container-site section-pad flex flex-col gap-9">
-          <SectionHeading id="eight-title" eyebrow="The communities" title="Eight communities, one purpose" intro="Communities open in stages, not all at once. Register your interest and we will tell you when yours begins." />
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {communities.map((c) => (
-              <details key={c.name} className="group flex flex-col gap-3 rounded-3xl border border-line bg-white p-7">
-                <summary className="flex cursor-pointer list-none flex-col gap-3">
-                  <span className="flex items-center justify-between gap-2">
-                    {(() => { const Icon = communityIcons[c.short] ?? People; return <span className="grid h-12 w-12 place-items-center rounded-2xl bg-mist text-royal"><Icon size={26} /></span>; })()}
-                    {c.flagship && <span className="rounded-full bg-gold px-3 py-0.5 text-[0.6875rem] font-bold uppercase tracking-[0.12em] text-navy">{c.flagship}</span>}
-                  </span>
-                  <h3 className="text-xl font-bold leading-snug text-navy">{c.name}</h3>
-                  <p className="text-[0.9375rem] text-muted">{c.focus}</p>
-                  <span className="text-sm font-semibold text-royal group-open:hidden">Areas and activities +</span>
-                  <span className="hidden text-sm font-semibold text-royal group-open:inline">Show less −</span>
-                </summary>
-                <div className="flex flex-col gap-3 pt-3">
-                  <p className="text-xs font-semibold uppercase tracking-[0.15em] text-royal">Areas of interest</p>
-                  <div className="flex flex-wrap gap-2">
-                    {c.areas.map((a) => <span key={a} className="rounded-full bg-mist px-3 py-1 text-[0.8125rem] font-medium text-royal">{a}</span>)}
-                  </div>
-                  <p className="pt-1 text-xs font-semibold uppercase tracking-[0.15em] text-royal">Activities</p>
-                  <ul className="flex flex-col gap-1">
-                    {c.activities.map((a) => <li key={a} className="tick text-[0.9375rem]">{a}</li>)}
-                  </ul>
-                  {c.note && <p className="rounded-xl bg-mist p-3 text-sm text-ink">{c.note}</p>}
-                  {communityCourses[c.short] && (
-                    <Link href={`/courses/search/?subject=${communityCourses[c.short].subject}`} className="btn btn-navy min-h-10 self-start px-5 text-sm">Take a {communityCourses[c.short].label} course →</Link>
-                  )}
-                </div>
-              </details>
+      <section id="how" aria-labelledby="tiers-title" className="bg-white">
+        <div className="container-site section-pad flex flex-col gap-10">
+          <SectionHeading
+            id="tiers-title"
+            eyebrow="Two ways to belong"
+            title="Open to all, led by its club"
+            intro="Every chapter has an open community and a committed club. You do not need to study with STRONGS to belong, and studying with STRONGS does not make you join."
+          />
+          <div className="grid gap-px overflow-hidden rounded-3xl border border-line bg-line md:grid-cols-2">
+            {tiers.map((t, i) => (
+              <article key={t.name} className={`flex flex-col gap-4 p-[clamp(1.5rem,3.5vw,2.5rem)] ${i === 1 ? "bg-navy text-white" : "bg-white"}`}>
+                <h3 className={`text-2xl font-bold ${i === 1 ? "text-white" : "text-navy"}`}>{t.name}</h3>
+                <p className={`font-serif-accent italic ${i === 1 ? "text-gold-light" : "text-royal"}`}>{t.tag}</p>
+                <ul className="flex flex-col gap-2.5">
+                  {t.points.map((p) => <li key={p} className={`tick text-[0.9375rem] ${i === 1 ? "text-pale" : ""}`}>{p}</li>)}
+                </ul>
+              </article>
             ))}
           </div>
-          <article aria-labelledby="teens-title" className="grid items-center gap-8 rounded-3xl bg-white p-[clamp(1.5rem,3.5vw,2.5rem)] lg:grid-cols-[1fr_1.4fr]">
+          <div className="flex flex-col gap-4">
+            <h3 className="text-xl font-bold text-navy">Joining a club</h3>
+            <ol className="grid gap-x-6 gap-y-4 sm:grid-cols-2 lg:grid-cols-5">
+              {joinSteps.map((s, i) => (
+                <li key={s.t} className="flex flex-col gap-1 border-t-2 border-navy pt-3">
+                  <span className="font-serif-accent text-lg italic text-gold">{i + 1}</span>
+                  <span className="font-semibold text-navy">{s.t}</span>
+                  <span className="text-sm text-muted">{s.d}</span>
+                </li>
+              ))}
+            </ol>
+            <p className="text-sm text-muted">Club officers are committed Christians, appointed in a chapter&apos;s first year and elected by the members after that. Mentors are appointed in person by the club.</p>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="rhythm-title" className="bg-mist">
+        <div className="container-site section-pad flex flex-col gap-9">
+          <SectionHeading id="rhythm-title" eyebrow="What happens" title="One rhythm in every chapter" intro="A member of one community knows how all of them work. Club members lead; the community takes part." />
+          <ol className="flex flex-col">
+            {rhythm.map((r) => (
+              <li key={r.name} className="grid gap-x-8 gap-y-1 border-t border-line py-5 sm:grid-cols-[7rem_12rem_1fr]">
+                <span className="font-serif-accent italic text-royal">{r.when}</span>
+                <span className="flex flex-col">
+                  <span className="text-lg font-bold text-navy">{r.name}</span>
+                  <span className="text-sm text-muted">{r.who}</span>
+                </span>
+                <span className="text-[0.9375rem]">{r.text}</span>
+              </li>
+            ))}
+          </ol>
+          <p className="text-sm text-muted">During the three seasons of fasting and prayer (1–21 January, March–April and 1–21 September) clubs meet to pray instead, and hold no Open Houses or competitions.</p>
+        </div>
+      </section>
+
+      <section id="communities" aria-labelledby="eight-title" className="bg-white">
+        <div className="container-site section-pad flex flex-col gap-9">
+          <SectionHeading id="eight-title" eyebrow="The communities" title="Eight communities, each with its own work" />
+          <div className="flex flex-col">
+            {communities.map((c) => {
+              const Icon = communityIcons[c.short] ?? People;
+              return (
+                <details key={c.name} className="group border-t border-line last:border-b">
+                  <summary className="grid cursor-pointer list-none items-center gap-x-5 gap-y-1 py-5 sm:grid-cols-[2.5rem_16rem_1fr_auto]">
+                    <span className="hidden text-royal sm:block"><Icon size={26} /></span>
+                    <span className="flex flex-wrap items-center gap-2 text-xl font-bold text-navy">
+                      {c.name}
+                    </span>
+                    <span className="text-[0.9375rem] text-muted">{c.focus}</span>
+                    <span className="text-sm font-semibold text-royal group-open:hidden">More +</span>
+                    <span className="hidden text-sm font-semibold text-royal group-open:inline">Less −</span>
+                  </summary>
+                  <div className="grid gap-6 pb-8 sm:pl-[3.75rem] lg:grid-cols-[1.4fr_1fr]">
+                    <dl className="grid gap-x-6 gap-y-3 sm:grid-cols-[9rem_1fr]">
+                      <dt className="font-semibold text-navy">Club Meeting</dt><dd className="text-[0.9375rem]">{c.clubMeeting}</dd>
+                      <dt className="font-semibold text-navy">Open House</dt><dd className="text-[0.9375rem]">{c.openHouse}</dd>
+                      <dt className="font-semibold text-navy">Masterclasses</dt><dd className="text-[0.9375rem]">{c.masterclass}</dd>
+                      <dt className="font-semibold text-navy">Challenge</dt><dd className="text-[0.9375rem]">{c.challenge}</dd>
+                      <dt className="font-semibold text-navy">Yearly project</dt><dd className="text-[0.9375rem]">{c.project}</dd>
+                      {c.flagship && (<><dt className="font-semibold text-navy">Flagship</dt><dd className="text-[0.9375rem]">{c.flagship}</dd></>)}
+                    </dl>
+                    <div className="flex flex-col gap-3">
+                      <p className="font-serif-accent italic text-royal">Areas of interest</p>
+                      <p className="text-[0.9375rem] text-muted">{c.areas.join(" · ")}</p>
+                      {communityCourses[c.short] && (
+                        <Link href={`/courses/search/?subject=${communityCourses[c.short].subject}`} className="self-start text-sm font-semibold">Take a free {communityCourses[c.short].label} course →</Link>
+                      )}
+                    </div>
+                  </div>
+                </details>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      <section id="bible-club" aria-labelledby="bc-title" className="bg-navy text-white">
+        <div className="container-site section-pad grid items-start gap-10 lg:grid-cols-[1fr_1.2fr]">
+          <div className="flex flex-col gap-4">
+            <p className="eyebrow-dark">In every place</p>
+            <h2 id="bc-title" className="h2">The Bible Club</h2>
+            <p className="lead text-pale">One free Bible Club wherever STRONGS Communities meets, shared by members of every community. Small groups read and discuss the Scriptures together, week by week.</p>
+            <p className="font-serif-accent text-lg italic text-gold-light">“Thy word is a lamp unto my feet, and a light unto my path.” <span className="font-sans text-sm not-italic text-pale">Psalm 119:105</span></p>
+          </div>
+          <ul className="grid gap-px overflow-hidden rounded-2xl bg-navy-line sm:grid-cols-2">
+            {[
+              { t: "Free", d: "No card and no dues. A simple register is kept." },
+              { t: "Small", d: "Groups of 8 to 12, each with a leader and an assistant. A group that grows past 12 becomes two." },
+              { t: "Weekly", d: "At a set time and place, and once a term all the groups in a place meet together." },
+              { t: "For all", d: "Open to members of every community, and to anyone who wants to read the Bible with others." },
+            ].map((x) => (
+              <li key={x.t} className="flex flex-col gap-1.5 bg-navy-2 p-6">
+                <span className="text-lg font-bold text-gold">{x.t}</span>
+                <span className="text-[0.9375rem] text-pale">{x.d}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="text-sm text-pale lg:col-span-2">
+            Looking for the Monday teaching in Ogbomoso? That is <Link href="/meetings/" className="font-semibold text-gold-light hover:text-white">Bible Teaching</Link>, led by the General Coordinator.
+          </p>
+        </div>
+      </section>
+
+      <section id="teenagers" aria-labelledby="teens-title" className="bg-mist">
+        <div className="container-site section-pad flex flex-col gap-10">
+          <SectionHeading
+            id="teens-title"
+            eyebrow="In secondary schools"
+            title="The Teenagers' Community"
+            intro="One chapter in each school, for every student from JSS1 to SS3, opened with the principal's approval and a teacher as patron."
+          />
+          <div className="grid gap-5 lg:grid-cols-3">
+            {[
+              { Icon: Book, t: "Teen Bible Club", d: "Free small groups, the heart of every school chapter. Juniors (JSS1–3) and seniors (SS1–3) meet in separate groups." },
+              { Icon: People, t: "Teenagers' Club", d: "The committed members, with a free card. Writing, speaking, music and reading run as circles inside the club." },
+              { Icon: Shield, t: "Kept safe", d: "Parents' consent, two screened adults at every meeting, no private messages between adults and teenagers, and a named safeguarding lead." },
+            ].map(({ Icon, t, d }) => (
+              <article key={t} className="flex flex-col gap-2.5 border-t-2 border-navy pt-5">
+                <span className="flex items-center gap-2.5 text-xl font-bold text-navy"><span className="text-royal"><Icon size={22} /></span>{t}</span>
+                <p className="text-[0.9375rem]">{d}</p>
+              </article>
+            ))}
+          </div>
+          <p className="text-[0.9375rem] text-muted">After SS3, students move straight into the matching community on their campus or in their town.</p>
+
+          <article aria-labelledby="cap-title" className="grid items-center gap-8 rounded-3xl bg-white p-[clamp(1.5rem,3.5vw,2.5rem)] lg:grid-cols-[1fr_1.4fr]">
             <div className="flex flex-col gap-3">
-              <p className="eyebrow text-xs">From the Teenagers&apos; Community</p>
-              <h3 id="teens-title" className="text-[clamp(1.35rem,2.132vw,1.64rem)] font-bold leading-tight text-navy">Teenagers&apos; Capacity Building</h3>
-              <p className="text-sm font-semibold uppercase tracking-[0.12em] text-royal">18–19 September 2026 · CGAC, Oke Taasi, Sepeteri</p>
-              <p className="text-lg font-medium italic text-navy">Building Capacity for the Future</p>
+              <p className="eyebrow">From the Teenagers&apos; Community</p>
+              <h3 id="cap-title" className="text-[clamp(1.35rem,2.132vw,1.64rem)] font-bold leading-tight text-navy">Teenagers&apos; Capacity Building</h3>
+              <p className="text-sm font-semibold text-royal">18–19 September 2026 · CGAC, Oke Taasi, Sepeteri</p>
+              <p className="font-serif-accent text-lg italic text-navy">Building Capacity for the Future</p>
               <p className="text-muted">Two days for teenagers on public speaking, agriculture and agribusiness, digital skills, entrepreneurship, leadership, and education and scholarships.</p>
               <p className="text-sm text-muted">Hosted by Enoch Oluwatobiloba Oladosu. Facilitated by Fulfillment Omorinsola Folahan.</p>
             </div>
@@ -122,60 +253,42 @@ export default function CommunitiesPage() {
               <img src="/images/photos/teens-capacity-3.webp" alt="A young man standing among teenagers during a session" loading="lazy" className="aspect-[4/3] w-full rounded-2xl object-cover" />
             </div>
           </article>
-          <div className="flex flex-col gap-5 rounded-3xl bg-white p-[clamp(1.5rem,3.5vw,2.5rem)]">
-            <div className="flex flex-col gap-2">
-              <p className="eyebrow text-xs">From the Writers&apos; and Musicians&apos; Communities</p>
-              <h3 className="text-[clamp(1.35rem,2.132vw,1.64rem)] font-bold leading-tight text-navy">Symposiums this year</h3>
-              <p className="text-muted">Held online on Google Meet, so anyone can join from anywhere.</p>
-            </div>
-            <ul className="grid grid-cols-1 gap-5 sm:grid-cols-3">
-              {symposiums.map((e) => (
-                <li key={e.title} className="flex flex-col gap-2">
-                  <a href={e.image} target="_blank" rel="noopener" aria-label={`Open the flyer: ${e.title}`}>
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={e.image} alt="" loading="lazy" className="aspect-[4/5] w-full rounded-2xl border border-line object-cover object-top" />
-                  </a>
-                  <p className="text-xs font-semibold uppercase tracking-[0.12em] text-royal">{e.dateLabel}</p>
-                  <h4 className="font-semibold leading-snug text-navy">{e.title}</h4>
-                  <p className="text-sm text-muted">{e.summary}</p>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div className="flex items-start gap-3.5 rounded-2xl bg-white px-6 py-5">
-            <span className="mt-0.5 flex-none text-royal"><Shield size={24} /></span>
-            <p className="text-[0.9375rem]">
-              <strong className="font-semibold text-navy">Keeping teenagers safe.</strong> The Teenagers&apos; Community runs with parental consent, adult supervision, a safeguarding policy and carefully moderated communication channels.
+        </div>
+      </section>
+
+      <section aria-labelledby="sym-title" className="bg-white">
+        <div className="container-site section-pad flex flex-col gap-8">
+          <SectionHeading id="sym-title" eyebrow="This year's Symposiums" title="Where every chapter meets online" intro="Held on Google Meet, so members of every chapter, and anyone else, can join from anywhere." />
+          <ul className="grid grid-cols-1 gap-6 sm:grid-cols-3">
+            {symposiums.map((e) => (
+              <li key={e.title} className="flex flex-col gap-2">
+                <a href={e.image} target="_blank" rel="noopener" aria-label={`Open the flyer: ${e.title}`}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={e.image} alt="" loading="lazy" className="aspect-[4/5] w-full rounded-2xl border border-line object-cover object-top" />
+                </a>
+                <p className="text-sm font-semibold text-royal">{e.dateLabel}</p>
+                <h3 className="font-semibold leading-snug text-navy">{e.title}</h3>
+                <p className="text-sm text-muted">{e.summary}</p>
+              </li>
+            ))}
+          </ul>
+          <div className="flex flex-col gap-2 border-l-2 border-gold pl-5">
+            <p className="font-semibold text-navy">Studying with STRONGS?</p>
+            <p className="max-w-3xl text-[0.9375rem] text-muted">
+              Certificate students are welcomed into the matching community. Diploma students show what they have learnt at an Open
+              House: a reading, a speech, a performance or a presentation. Students far from a chapter present at the Symposium.
             </p>
           </div>
         </div>
       </section>
 
-      <section aria-labelledby="rhythm-title" className="bg-navy text-white">
-        <div className="container-site section-pad flex flex-col gap-10">
-          <SectionHeading dark id="rhythm-title" eyebrow="How every community works" title="A steady rhythm, not random meetings" />
-          <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
-            {rhythm.map((r, i) => (
-              <li key={r.name} className="flex flex-col gap-2 rounded-2xl bg-navy-2 p-6">
-                <p className="text-3xl font-extrabold leading-none text-gold">{i + 1}</p>
-                <h3 className="text-xl font-semibold">{r.name}</h3>
-                <p className="text-xs font-semibold uppercase tracking-[0.15em] text-gold">{r.purpose}</p>
-              </li>
-            ))}
-          </ol>
-          <p className="max-w-4xl border-t border-navy-line pt-6 text-[clamp(1.188rem,1.98vw,1.44rem)] font-semibold leading-snug">
-            Our communities don&apos;t only consume information. <span className="text-gold">They produce meaningful work.</span>
-          </p>
-        </div>
-      </section>
-
-      <section id="join" aria-labelledby="join-title" className="bg-white">
+      <section id="join" aria-labelledby="join-title" className="bg-mist">
         <div className="container-site section-pad grid items-start gap-12 lg:grid-cols-[1fr_1.3fr]">
           <div className="flex flex-col gap-4">
-            <SectionHeading id="join-title" eyebrow="Join" title="Find your community" intro="Tell us where your gifts lie and how far along you are. Beginners are as welcome as the experienced, and experienced members are invited to mentor." />
+            <SectionHeading id="join-title" eyebrow="Join" title="Register your interest" intro="Tell us your community and where you are. We will tell you when a chapter opens near you, or help you start one." />
             <p className="text-[0.9375rem] text-muted">Under 18? A parent or guardian must give consent before you join the Teenagers&apos; Community.</p>
           </div>
-          <div className="rounded-3xl bg-mist p-[clamp(1.75rem,3.5vw,2.5rem)]">
+          <div className="rounded-3xl bg-white p-[clamp(1.75rem,3.5vw,2.5rem)]">
             <StrongsForm
               formName="community-interest"
               labelledBy="join-title"
@@ -184,8 +297,10 @@ export default function CommunitiesPage() {
                 { name: "name", label: "Full name", type: "text", required: true },
                 { name: "phone", label: "Phone number", type: "tel", required: true },
                 { name: "email", label: "Email", type: "email", wide: true },
-                { name: "community", label: "Community", type: "select", options: communities.map((c) => c.short) },
-                { name: "stage", label: "Where you are", type: "select", options: ["Just discovering this interest", "Growing in it", "Experienced, and willing to mentor"] },
+                { name: "community", label: "Community", type: "select", options: [...communities.map((c) => c.short), "Bible Club only"] },
+                { name: "place", label: "Your campus, school or town", type: "text", required: true },
+                { name: "stage", label: "Where you are", type: "select", options: ["Just discovering this interest", "Growing in it", "Experienced in it"] },
+                { name: "interest", label: "I would like to", type: "select", options: ["Come to the community", "Join the club when it opens", "Help start a chapter where I am"] },
               ]}
             />
           </div>

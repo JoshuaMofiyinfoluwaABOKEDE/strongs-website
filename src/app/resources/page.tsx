@@ -31,7 +31,7 @@ export default function ResourcesPage() {
             { href: "#articles", Icon: Pen, t: "Articles", d: `${prose.length} articles by ${writers.length} writers` },
             { href: "#poems", Icon: Sun, t: "Poems", d: `${poems.length} poems of devotion and consecration` },
             { href: "#books", Icon: Book, t: "Books", d: books.map((b) => b.title).join(", ") },
-            { href: "#weekly", Icon: People, t: "Weekly teaching", d: "Bible Club and Evangelism Training" },
+            { href: "#weekly", Icon: People, t: "Weekly teaching", d: "Bible Teaching and Evangelism Training" },
           ].map(({ href, Icon, t, d }) => (
             <a key={href} href={href} className="group flex items-start gap-4 rounded-2xl border border-line bg-white p-5 text-ink no-underline shadow-[0_0_0_0_transparent] transition hover:border-royal hover:shadow-[0_8px_24px_rgba(11,31,58,0.12)] hover:text-ink">
               <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-navy text-gold"><Icon size={20} /></span>
@@ -59,7 +59,7 @@ export default function ResourcesPage() {
                   <h3 className="text-[clamp(1.44rem,2.46vw,1.886rem)] font-bold leading-tight text-navy">{b.title}</h3>
                   <p className="lead text-muted">{b.summary}</p>
                   <div>
-                    <p className="eyebrow mb-2 text-xs">Chapters</p>
+                    <p className="eyebrow mb-2">Chapters</p>
                     <ol className="grid gap-1.5 sm:grid-cols-2">
                       {b.chapters.map((c, i) => <li key={c} className="text-[0.9375rem]"><span className="font-semibold text-royal">{i + 1}.</span> {c}</li>)}
                     </ol>
@@ -70,7 +70,7 @@ export default function ResourcesPage() {
                   </div>
                   {excerpts.length > 0 && (
                     <div className="border-t border-line pt-4">
-                      <p className="eyebrow mb-2 text-xs">Excerpts on this site</p>
+                      <p className="eyebrow mb-2">Excerpts on this site</p>
                       <ul className="flex flex-wrap gap-x-5 gap-y-2">
                         {excerpts.map((e) => <li key={e.slug}><Link href={`/resources/${e.slug}/`} className="font-semibold">{e.title}</Link></li>)}
                       </ul>
@@ -117,7 +117,7 @@ export default function ResourcesPage() {
               dark
               id="club-title"
               eyebrow="Every week"
-              title="Bible Club and Evangelism Training"
+              title="Bible Teaching and Evangelism Training"
               intro="Reading is good; being taught is better. Come to our two weekly meetings, where believers are grounded in the Word and trained to win souls."
             />
             <ul className="flex flex-col gap-2 text-pale">
@@ -131,7 +131,7 @@ export default function ResourcesPage() {
           </div>
           <div className="grid grid-cols-2 gap-3.5">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/images/flyers/bible-club-james-humility.webp" alt="Bible Club flyer: The grave humiliation in the costly neglect of humility, James 4:6–10" loading="lazy" className="w-full rounded-2xl" />
+            <img src="/images/flyers/bible-club-james-humility.webp" alt="Bible Teaching flyer: The grave humiliation in the costly neglect of humility, James 4:6–10" loading="lazy" className="w-full rounded-2xl" />
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/images/flyers/training-singularity-gospel.webp" alt="Evangelism and Follow-up Training flyer: The Singularity of the Gospel, 1 Corinthians 15:1–4" loading="lazy" className="w-full rounded-2xl" />
           </div>

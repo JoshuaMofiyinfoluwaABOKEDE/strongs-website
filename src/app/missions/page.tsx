@@ -11,7 +11,7 @@ const missionIcons: Record<string, typeof Book> = { medical: Plus, school: Cap, 
 export const metadata: Metadata = {
   title: "STRONGS Missions",
   description:
-    "Six specialised missions of STRONGS: Medical, School, Drama, Educational (with STRONGS College), Media and Children.",
+    "Six specialised missions of STRONGS: Medical, School, Drama, Educational (with STRONGS High School), Media and Children.",
 };
 
 export default function MissionsPage() {
@@ -56,7 +56,7 @@ export default function MissionsPage() {
               <h2 id={`${m.id}-title`} className="h2 text-navy">{m.name}</h2>
               <p className="text-[1.0625rem] font-semibold text-navy">{m.focus}</p>
               <p className="lead text-muted">{m.intro}</p>
-              <p className="eyebrow pt-2 text-xs">{m.activitiesTitle}</p>
+              <p className="eyebrow pt-2">{m.activitiesTitle}</p>
               <ul className="flex flex-col gap-2">
                 {m.activities.map((a) => <li key={a} className="tick">{a}</li>)}
               </ul>
@@ -67,11 +67,11 @@ export default function MissionsPage() {
                 <p className="text-[0.9375rem]"><Link href="/communities/" className="font-semibold">Creatives and media people: join the Creatives&apos; Community</Link></p>
               )}
               {m.id === "educational" && (
-                <Link href="/college/" className="flex flex-col gap-1.5 rounded-3xl bg-navy p-6 text-white no-underline hover:bg-navy-2 hover:text-white">
-                  <span className="eyebrow-dark text-xs">A vision of the Educational Mission · Not yet open</span>
-                  <span className="text-2xl font-bold">STRONGS College</span>
+                <Link href="/high-school/" className="flex flex-col gap-1.5 rounded-3xl bg-navy p-6 text-white no-underline hover:bg-navy-2 hover:text-white">
+                  <span className="eyebrow-dark">A vision of the Educational Mission · Not yet open</span>
+                  <span className="text-2xl font-bold">STRONGS High School</span>
                   <span className="font-medium italic text-gold">{college.motto}</span>
-                  <span className="text-[0.9375rem] text-pale">A plan for a faith-based mission school for primary and secondary students. See the vision and where we are →</span>
+                  <span className="text-[0.9375rem] text-pale">A plan for a faith-based mission secondary school, the next of the STRONGS schools. See the vision and where we are →</span>
                 </Link>
               )}
             </div>
@@ -92,14 +92,14 @@ export default function MissionsPage() {
                     </div>
                   )}
                   <div className="flex min-w-0 flex-[1_1_16rem] flex-col gap-2 p-6">
-                    <p className="eyebrow text-xs">{m.leader.role}</p>
+                    <p className="eyebrow">{m.leader.role}</p>
                     <h3 className="text-xl font-bold leading-snug text-navy">{m.leader.name}</h3>
                     <p className="text-[0.9375rem] text-muted">{m.leader.bio}</p>
                   </div>
                 </div>
               ) : (
                 <div className="flex flex-col gap-2 rounded-3xl border-[1.5px] border-dashed border-steel bg-white p-7">
-                  <p className="eyebrow text-xs">Mission Leader</p>
+                  <p className="eyebrow">Mission Leader</p>
                   <p className="text-xl font-semibold text-navy">To be announced</p>
                   <p className="text-[0.9375rem] text-muted">
                     Gifted in media and called to serve? <Link href="/get-involved/#contact" className="font-semibold">Tell us.</Link>
