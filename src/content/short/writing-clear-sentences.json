@@ -1,0 +1,529 @@
+{
+ "slug": "writing-clear-sentences",
+ "objectives": [
+  "Write sentences that carry one main idea each",
+  "Place a clear subject and a strong verb near the start of the sentence",
+  "Manage sentence length and split overloaded sentences",
+  "Recognise and correct fragments, run-on sentences and comma splices",
+  "Place modifiers and pronouns so that their meaning is clear",
+  "Use parallel structure and positive, direct statements, and revise sentences step by step"
+ ],
+ "modules": [
+  {
+   "title": "The core of a clear sentence",
+   "summary": "One idea, a clear subject and verb, and sensible length.",
+   "lessons": [
+    {
+     "title": "One main idea per sentence",
+     "scripture": "Habakkuk 2:2",
+     "body": "\"Write the vision, and make it plain upon tables, that he may run that readeth it\" (Habakkuk 2:2). A reader runs easily through sentences that each carry one main idea. A reader stumbles through sentences that carry three or four ideas tangled together. The first habit of clear writing is to decide what each sentence is mainly about.\n\n### What \"one main idea\" means\nA sentence may contain several pieces of information, but they should serve one main point. \"The choir will rehearse on Friday at 5 p.m. in the church hall\" contains a time, a day and a place, but one main idea: when and where the choir rehearses. Problems begin when a sentence also tries to explain why the time changed, who complained, and what members should bring.\n\n### The overloaded sentence\nHere is a typical overloaded sentence from a meeting notice (Illustrative example):\n\n\"Following the decision of the executive committee at its last meeting which was held on 12 March and attended by most members, it was agreed that because of the increase in the cost of transport and the fact that many members have complained about the distance, the monthly meeting, which has been held at the secretariat since 2019, will now be moved to the community hall beginning from next month, and members are reminded to come with their dues.\"\n\nIt has at least five ideas: the committee met; transport costs rose; members complained; the meeting is moving; members should bring dues. The reader must hold all of them at once.\n\n### Splitting by idea\nWrite down the ideas, decide which matter, and give each important idea its own sentence.\n\n\"From April, the monthly meeting will be held at the community hall instead of the secretariat. The executive committee made this change on 12 March because transport costs have risen and many members found the secretariat too far. Please bring your dues to the April meeting.\"\n\nThree sentences, three ideas, in order of importance. Nothing important has been lost; the unimportant detail (how many attended the committee meeting) has been dropped.\n\n### Main idea first\nWithin a sentence, put the main point in the **main clause**, not in a side clause. Compare:\n\n- Weak: \"Although the clinic will close on Friday, it is because the nurses are attending training.\"\n- Clear: \"The clinic will close on Friday because the nurses are attending training.\"\n\nThe main news (the clinic will close) belongs in the main clause, and the reason follows.\n\n### Linking related ideas\nOne idea per sentence does not mean every sentence must be short and separate. Closely linked ideas can share a sentence with \"and\", \"but\", \"because\" or \"so\": \"The rain stopped, so the crusade continued.\" The test is whether a reader can take in the sentence at one reading.\n\n### Worked example\nA student's essay sentence (Illustrative example): \"Education is important in Nigeria because it helps people get jobs and also because it helps the country develop and there are many children who are not in school especially in the north and the government should do something about it.\"\n\nRevised: \"Education helps Nigerians find work and helps the country develop. Yet many children, especially in the north, are not in school. The government should act to change this.\" The ideas are separated, ordered from general to specific, and each sentence can be read in one breath.\n\n### Common mistakes\n- Packing several ideas into one sentence because they are all on your mind.\n- Putting the main news in a side clause.\n- Splitting closely linked ideas into choppy fragments.\n- Keeping unimportant details that crowd the main idea.\n\n### Try it\nFind the longest sentence in a document you wrote recently. List every idea in it. Decide which ideas matter, then rewrite it as two to four sentences, each with one main idea, in order of importance.\n\n### Key takeaways\n- Give each sentence one main idea; supporting details serve that idea.\n- Split overloaded sentences by listing their ideas and ordering them.\n- Put the main point in the main clause.\n- Link closely related ideas, but keep each sentence readable in one pass."
+    },
+    {
+     "title": "Subject and verb: who does what",
+     "scripture": "Genesis 1:1",
+     "body": "\"In the beginning God created the heaven and the earth\" (Genesis 1:1). The first sentence of the Bible shows the clearest pattern in English: a subject (God), a strong verb (created) and what was done (the heaven and the earth). Readers understand a sentence most easily when they quickly find out **who** is doing **what**. This lesson teaches you to give every sentence a clear subject and a strong verb, close together and near the start.\n\n### Actors and actions\nThe writing teacher Joseph M. Williams, in *Style: Lessons in Clarity and Grace*, advised writers to make the main characters (the actors) the subjects of sentences and to express their actions as verbs. Compare:\n\n- Unclear: \"There was a decision by the board for the approval of the budget.\"\n- Clear: \"The board approved the budget.\"\n\nIn the first sentence, the actor (the board) is hidden in a phrase and the action (approve) is hidden in a noun (approval). In the second, the actor is the subject and the action is the verb.\n\n### Keep subject and verb close\nWhen many words come between the subject and the verb, the reader must hold the subject in mind while waiting.\n\n- Hard: \"The **committee**, which was set up last year by the council after complaints from traders about the state of the drains in the main market, **has** finally **submitted** its report.\"\n- Clearer: \"The **committee has** finally **submitted** its report. The council set it up last year after traders complained about the drains in the main market.\"\n\n### Get to the subject quickly\nLong introductions before the subject delay the reader.\n\n- Slow: \"In view of the various challenges that have been experienced in recent months in relation to the supply of electricity to the hostel, **management** has decided...\"\n- Quick: \"Because of frequent power cuts in the hostel, **management** has decided...\"\n\nA short introductory phrase (\"Because of frequent power cuts,\") is fine; a long one is not.\n\n### Prefer people and things you can picture as subjects\nAbstract subjects (\"the implementation\", \"the consideration\", \"the utilisation\") make sentences vague. Concrete subjects (people, organisations, things) make them clear.\n\n- Vague: \"Implementation of the vaccination programme will commence in May.\"\n- Clear: \"Health workers will start vaccinating children in May.\"\n\n### Active voice by default\nIn the **active voice**, the subject does the action: \"The usher **closed** the door.\" In the **passive voice**, the subject receives it: \"The door **was closed** by the usher.\" Use the active voice by default because it shows who acted. The passive is useful when the actor is unknown or unimportant (\"The church **was built** in 1952\"). The course *English Grammar: Clauses, Voice and Mood* treats voice in depth.\n\n### Finding the actor\nIf you are not sure who the actor is, ask \"Who did this?\" or \"Who must do this?\" In \"Mistakes were made in the accounts\", the answer might be \"the bursar\" or \"the auditors\". Naming the actor often makes the sentence clearer and more honest: \"The bursar made mistakes in the accounts.\"\n\n### Worked example\nA health notice (Illustrative example): \"Notification is hereby given that the commencement of the distribution of mosquito nets to households will be effected by the primary health care department at the community centre on Saturday.\"\n\nRevised: \"The primary health care department will give out mosquito nets to households at the community centre on Saturday.\" The actor (the department) is now the subject, the action (give out) is a verb, and the sentence is half as long.\n\n### Common mistakes\n- Hiding the actor in a phrase and the action in a noun.\n- Separating the subject from its verb with long clauses.\n- Delaying the subject with long introductions.\n- Using the passive voice when the actor matters.\n\n### Try it\nTake five sentences from an official letter, notice or report. For each, ask: Who is doing what? Rewrite the sentence so that the actor is the subject and the action is the verb, with subject and verb close together near the start.\n\n### Key takeaways\n- Make the actor the subject and the action the verb.\n- Keep the subject and the verb close together.\n- Reach the subject quickly; keep introductions short.\n- Prefer concrete subjects and the active voice unless there is a good reason."
+    },
+    {
+     "title": "Sentence length",
+     "scripture": "Proverbs 10:19",
+     "body": "\"In the multitude of words there wanteth not sin: but he that refraineth his lips is wise\" (Proverbs 10:19). Long sentences are not wrong, but the longer a sentence grows, the more likely it is to lose its reader. Clear writers control length deliberately. This lesson shows you how.\n\n### How long is too long?\nThere is no fixed rule, but many plain-language guides suggest that an **average** of about 15 to 20 words per sentence suits most readers, with variety above and below. A sentence of 40 or 50 words is hard work for almost anyone; for readers using English as an additional language, or reading on a phone, it may be impossible to follow.\n\n| Length | Effect |\n|---|---|\n| Under 10 words | punchy, emphatic; too many in a row feel choppy |\n| 10–20 words | easy to read; the core of clear writing |\n| 20–30 words | fine if well built, with a clear subject and verb |\n| Over 30 words | risky; check whether it should be split |\n\n### Measuring your own sentences\nYou do not need to count every sentence. Spot-check: choose a paragraph, count the words in each sentence, and work out the average. Many word processors also show readability statistics, including average sentence length. Use them as a guide, not a rule.\n\n### How to shorten a long sentence\n1. **Split at \"and\", \"but\", \"which\" and \"because\"** where a new idea begins.\n2. **Cut wordy phrases**: \"due to the fact that\" becomes \"because\". The course *Word Choice: Precision, Concision and Connotation* lists many.\n3. **Turn lists into bullet points** when a sentence contains several items with details.\n4. **Move background detail** to its own sentence or remove it.\n\n### Do not overcorrect\nA page of five-word sentences reads like a child's reader and loses the connections between ideas. \"The rain fell. The road flooded. The bus stopped. We walked.\" is clear but jerky. Joining some sentences restores flow: \"The rain fell so heavily that the road flooded. When the bus stopped, we walked.\" Aim for a mixture. The course *Sentence Style: Variety, Rhythm, Emphasis and Elegance* develops this further.\n\n### Length and readers\n| Readers | Advice |\n|---|---|\n| General public, notices, health information | keep most sentences short; average 15 words or fewer |\n| Officials and professionals | average 15–20 words; longer sentences when well built |\n| Academic readers | longer sentences are normal, but clarity still matters |\n| Children and new readers | short sentences, simple structures |\n| International readers | short to medium sentences; avoid long chains of clauses |\n\n### Worked example\nA paragraph from a school report (Illustrative example), one sentence of 61 words:\n\n\"The school has been facing a number of problems in the area of staffing because some teachers have left for other schools that pay more and the remaining teachers are overloaded with periods which affects the quality of teaching and as a result the performance of students in external examinations has declined over the last two years.\"\n\nRevised (four sentences, average 13 words): \"The school is short of teachers. Several have left for schools that pay more. The remaining teachers now carry too many periods, and teaching quality has suffered. As a result, students' results in external examinations have fallen over the last two years.\"\n\n### Common mistakes\n- Letting sentences run to 40 words or more without noticing.\n- Joining every idea with \"and\".\n- Overcorrecting into a string of very short sentences.\n- Ignoring the needs of particular readers.\n\n### Try it\nChoose a page of your own writing. Count the words in ten sentences and work out the average. Split every sentence over 30 words, then join two or three very short sentences that belong together. Read the page aloud before and after.\n\n### Key takeaways\n- Aim for an average of about 15–20 words, with variety.\n- Sentences over 30 words need checking; split them at new ideas.\n- Shorten by splitting, cutting wordy phrases, using lists and moving background detail.\n- Avoid choppy strings of very short sentences; match length to your readers."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the first habit of clear sentence writing in this course?",
+     "options": [
+      "Giving each sentence one main idea",
+      "Using as many long words as possible",
+      "Starting every sentence with \"There is\"",
+      "Writing every sentence in the passive voice"
+     ],
+     "answer": 0,
+     "why": "Each sentence should be mainly about one thing."
+    },
+    {
+     "q": "Which sentence puts the main news in the main clause?",
+     "options": [
+      "Although the clinic will close on Friday, it is because the nurses are attending training",
+      "Because the nurses are attending training is why the clinic will close on Friday",
+      "The nurses attending training, the clinic closing on Friday",
+      "The clinic will close on Friday because the nurses are attending training"
+     ],
+     "answer": 3,
+     "why": "The main news should be in the main clause."
+    },
+    {
+     "q": "What should you do first when splitting an overloaded sentence?",
+     "options": [
+      "Delete the whole sentence",
+      "Add more commas",
+      "List the ideas it contains and decide which matter",
+      "Make it into a question"
+     ],
+     "answer": 2,
+     "why": "Listing ideas shows how to split and order them."
+    },
+    {
+     "q": "Which sentence makes the actor the subject and the action the verb?",
+     "options": [
+      "There was a decision by the board for the approval of the budget",
+      "The board approved the budget",
+      "Approval of the budget was given",
+      "The approval of the budget by the board occurred"
+     ],
+     "answer": 1,
+     "why": "The board (actor) approved (action)."
+    },
+    {
+     "q": "What problem does this sentence have: \"The committee, which was set up last year after complaints from traders about the drains, has submitted its report\"?",
+     "options": [
+      "It has no verb",
+      "Too many words separate the subject from its verb",
+      "It is a question",
+      "It uses the wrong tense"
+     ],
+     "answer": 1,
+     "why": "Keep subject and verb close together."
+    },
+    {
+     "q": "When is the passive voice a sensible choice?",
+     "options": [
+      "When the actor is unknown or unimportant",
+      "Whenever you want to sound formal",
+      "In every sentence of a notice",
+      "When you want to hide who made a mistake"
+     ],
+     "answer": 0,
+     "why": "\"The church was built in 1952\" needs no actor."
+    },
+    {
+     "q": "What average sentence length do many plain-language guides suggest?",
+     "options": [
+      "About 50 to 60 words",
+      "About 3 to 5 words",
+      "There should be no full stops",
+      "About 15 to 20 words"
+     ],
+     "answer": 3,
+     "why": "An average of 15–20 words suits most readers."
+    },
+    {
+     "q": "What is the risk of writing only very short sentences?",
+     "options": [
+      "The writing becomes too long",
+      "Readers cannot find the verbs",
+      "The writing becomes choppy and loses the connections between ideas",
+      "It breaks a grammar rule"
+     ],
+     "answer": 2,
+     "why": "Aim for a mixture of lengths."
+    }
+   ]
+  },
+  {
+   "title": "Sentence boundaries, modifiers and pronouns",
+   "summary": "Where sentences end, and where words point.",
+   "lessons": [
+    {
+     "title": "Fragments, run-ons and comma splices",
+     "scripture": "1 Corinthians 14:33",
+     "body": "\"God is not the author of confusion, but of peace\" (1 Corinthians 14:33). A clear sentence begins and ends in the right places. Three boundary errors confuse readers: the fragment (a piece of a sentence punctuated as a whole), the run-on (two sentences jammed together) and the comma splice (two sentences joined only by a comma). This lesson covers the basics; *English Grammar: Clauses, Voice and Mood* treats sentence boundaries more fully.\n\n### What a complete sentence needs\nA complete sentence has a **subject** and a **finite verb** (a verb that shows tense) and expresses a complete thought. \"The pastor prayed.\" \"Please sit down.\" (The subject \"you\" is understood in commands.)\n\n### Fragments\nA **fragment** is missing a subject, a finite verb or a complete thought.\n\n| Fragment | Problem | Fixed |\n|---|---|---|\n| Because the bus broke down. | dependent clause alone | We arrived late because the bus broke down. |\n| Hoping to see you on Sunday. | no subject or finite verb | We hope to see you on Sunday. |\n| The new hall, which seats 500 people. | no main verb | The new hall seats 500 people. |\n| For example, the youth fellowship. | no verb | The youth fellowship, for example, raised ₦200,000. |\n\nFragments are common in letters ending \"Hoping to hear from you.\" In formal writing, write \"I hope to hear from you.\"\n\nWriters sometimes use fragments deliberately for effect: \"He promised to come. He never did. Not once.\" This is a style choice in stories and speeches, not in reports.\n\n### Run-on sentences\nA **run-on** (or fused sentence) joins two complete sentences with no punctuation or linking word.\n\n- Run-on: \"The service ended late we missed the bus.\"\n- Fixed: \"The service ended late. We missed the bus.\" Or: \"The service ended late, so we missed the bus.\" Or: \"Because the service ended late, we missed the bus.\"\n\n### Comma splices\nA **comma splice** joins two complete sentences with only a comma. It is one of the commonest errors in Nigerian and international writing.\n\n- Splice: \"The meeting has been postponed, members will be informed of the new date.\"\n- Fixed with a full stop: \"The meeting has been postponed. Members will be informed of the new date.\"\n- Fixed with a linking word: \"The meeting has been postponed, **and** members will be informed of the new date.\"\n- Fixed with a semicolon: \"The meeting has been postponed; members will be informed of the new date.\"\n\nWords such as \"however\", \"therefore\" and \"moreover\" do not join sentences on their own. \"The fees have increased, however the school has added a library\" is still a comma splice. Write: \"The fees have increased; however, the school has added a library.\" Or: \"The fees have increased. However, the school has added a library.\"\n\n### Four ways to join or separate two sentences\n| Method | Example |\n|---|---|\n| Full stop | It rained. The match continued. |\n| Comma + and, but, or, so, yet, for, nor | It rained, but the match continued. |\n| Semicolon | It rained; the match continued. |\n| Subordinating word (because, although, when, if) | Although it rained, the match continued. |\n\n### Worked example\nAn email (Illustrative example): \"Thank you for your letter, we received it on Monday. The documents are complete however the passport photograph is missing. Please send it before Friday. Hoping to hear from you soon.\"\n\nCorrected: \"Thank you for your letter. We received it on Monday. The documents are complete; however, the passport photograph is missing. Please send it before Friday. I hope to hear from you soon.\"\n\n### Common mistakes\n- Ending letters with fragments such as \"Hoping to hear from you.\"\n- Comma splices, especially before \"however\" and \"therefore\".\n- Run-ons in quick messages and notes.\n- Treating a \"because\" clause as a complete sentence.\n\n### Try it\nLook through your last five emails or messages. Find every sentence that ends a letter with \"Hoping...\" or \"Looking forward...\", every \"however\" in the middle of a sentence, and every pair of sentences joined only by a comma. Correct each one using one of the four methods.\n\n### Key takeaways\n- A complete sentence has a subject, a finite verb and a complete thought.\n- A fragment is a piece of a sentence; a run-on and a comma splice join sentences wrongly.\n- Join sentences with a full stop, a comma plus a joining word, a semicolon or a subordinating word.\n- \"However\" and \"therefore\" cannot join sentences with only a comma."
+    },
+    {
+     "title": "Putting modifiers in the right place",
+     "scripture": "Proverbs 25:11",
+     "body": "\"A word fitly spoken is like apples of gold in pictures of silver\" (Proverbs 25:11). A fitly placed word sits in the right setting. Modifiers (words and phrases that describe or limit other words) must sit next to what they describe. When they are in the wrong place, sentences say something absurd or ambiguous.\n\n### Misplaced modifiers\nA **misplaced modifier** is next to the wrong word.\n\n- \"We sold the goat to the trader **with a long beard**.\" (Who has the beard?)\n- Clear: \"We sold the goat **with a long beard** to the trader.\" Or: \"We sold the goat to the trader, **who had a long beard**.\"\n\n- \"The pastor announced the wedding of Grace and Peter **on Sunday**.\" (Was the announcement or the wedding on Sunday?)\n- Clear: \"**On Sunday**, the pastor announced the wedding of Grace and Peter.\" Or: \"The pastor announced that Grace and Peter **will marry on Sunday**.\"\n\n### Dangling modifiers\nA **dangling modifier** describes something that is not named in the sentence at all. It usually appears at the start, as an \"-ing\" or \"-ed\" phrase.\n\n- \"**Walking to the market**, the rain began to fall.\" (The rain was not walking.)\n- Clear: \"**As we walked to the market**, the rain began to fall.\" Or: \"**Walking to the market**, we were caught in the rain.\"\n\n- \"**Having finished the exam**, the papers were collected.\" (The papers did not finish the exam.)\n- Clear: \"**When the candidates had finished the exam**, the invigilator collected the papers.\"\n\nThe rule: an introductory \"-ing\" or \"-ed\" phrase must describe the **subject** that comes right after the comma.\n\n### Limiting words: only, just, even, almost\nSmall limiting words change the meaning depending on where they sit.\n\n| Sentence | Meaning |\n|---|---|\n| **Only** Ada paid her dues. | No one else paid. |\n| Ada **only** paid her dues. | She did nothing else (informal), or she paid and nothing more. |\n| Ada paid **only** her dues. | She paid her dues and nothing else (no levy). |\n| Ada paid her dues **only** on Friday. | She waited until Friday. |\n\nPlace \"only\", \"just\", \"even\" and \"almost\" immediately before the word they limit. \"We **almost** lost all our members\" (we did not lose them) is different from \"We lost **almost** all our members\" (we lost most of them).\n\n### Squinting modifiers\nA **squinting** modifier sits between two words and could describe either.\n\n- \"Members who attend meetings **regularly** receive the newsletter.\" (Do regular attenders receive it, or do attenders receive it regularly?)\n- Clear: \"Members who **regularly** attend meetings receive the newsletter.\" Or: \"Members who attend meetings receive the newsletter **every month**.\"\n\n### Reading for absurd meanings\nModifier problems are easy to miss because you know what you meant. Read each sentence as a stranger would, taking every word literally. If the literal meaning is funny or impossible (\"the trader with a long beard\" when you meant the goat), a modifier is out of place.\n\n### Worked example\nA newsletter paragraph (Illustrative example): \"Having arrived late, the programme had already started. The youth leader nearly read all the announcements before the choir sang. We gave the award to the volunteer in a blue envelope who worked hardest.\"\n\nRevised: \"When we arrived, the programme had already started. The youth leader read **nearly** all the announcements before the choir sang. We gave the award, in a blue envelope, to the volunteer who worked hardest.\" Each modifier now points to the right word.\n\n### Common mistakes\n- Opening with an \"-ing\" phrase that does not describe the subject.\n- Putting a describing phrase next to the wrong noun.\n- Placing \"only\", \"almost\" and \"even\" carelessly.\n- Leaving a modifier between two words it could describe.\n\n### Try it\nWrite five sentences that begin with an \"-ing\" phrase, about things you did this week. Check that the subject after the comma is the person who did the action. Then write four sentences using \"only\" in different positions, and explain the difference in meaning.\n\n### Key takeaways\n- Put modifiers next to the words they describe.\n- An introductory \"-ing\" or \"-ed\" phrase must describe the subject that follows.\n- Place \"only\", \"just\", \"even\" and \"almost\" immediately before the word they limit.\n- Move squinting modifiers so they can describe only one word."
+    },
+    {
+     "title": "Pronouns and agreement for clarity",
+     "scripture": "Matthew 5:37",
+     "body": "\"Let your communication be, Yea, yea; Nay, nay\" (Matthew 5:37). Clear communication leaves no doubt about who or what is meant. Pronouns (he, she, it, they, this, which) save repetition, but only when the reader knows exactly what they refer to. And verbs must agree with their subjects, or the reader loses track of who is doing what.\n\n### Unclear pronoun reference\nA pronoun must point clearly to one noun (its **antecedent**).\n\n- \"When Mrs Eze met Mrs Bello, **she** told her about the contract.\" (Who told whom?)\n- Clear: \"When Mrs Eze met Mrs Bello, **Mrs Eze** told her about the contract.\" Or use direct speech: \"Mrs Eze said to Mrs Bello, 'I have the contract.'\"\n\n- \"The council repaired the road and the gutter, but **it** is already broken.\" (Which?)\n- Clear: \"...but **the gutter** is already broken.\"\n\n### \"This\", \"that\" and \"which\" referring to whole ideas\nA lone \"this\" or \"which\" referring to a whole previous sentence is often vague.\n\n- Vague: \"Attendance has fallen and dues are unpaid. **This** is worrying.\"\n- Clear: \"Attendance has fallen and dues are unpaid. **This decline** is worrying.\" Add a noun after \"this\".\n\n- Vague: \"The bus broke down, **which** made us late, **which** annoyed the pastor.\"\n- Clear: \"The bus broke down and made us late. The delay annoyed the pastor.\"\n\n### Pronouns too far from their nouns\nIf several sentences pass since a person or thing was named, repeat the noun. Clarity matters more than avoiding repetition.\n\n### Subject–verb agreement\nA verb must agree with its subject in number. Errors usually happen when words come between them.\n\n| Incorrect | Correct | Why |\n|---|---|---|\n| The list of names **are** on the board. | The list of names **is** on the board. | The subject is \"list\" |\n| One of the members **were** absent. | One of the members **was** absent. | The subject is \"one\" |\n| Each of the boys **have** a uniform. | Each of the boys **has** a uniform. | \"Each\" is singular |\n| The pastor, with his elders, **are** coming. | The pastor, with his elders, **is** coming. | \"with his elders\" does not change the subject |\n| There **is** many reasons. | There **are** many reasons. | The real subject is \"reasons\" |\n\n### Consistent person and tense\nDo not switch between \"you\", \"one\" and \"we\", or between past and present, without reason.\n\n- Inconsistent: \"When a member arrives late, **you** should sign the register, and **they** **paid** a fine.\"\n- Consistent: \"Members who arrive late should sign the register and pay a fine.\"\n\n### Collective nouns\nWords such as \"committee\", \"choir\", \"staff\" and \"government\" may take a singular or plural verb in British English, depending on whether you mean the group as a unit or its members as individuals. Choose one and keep it, with matching pronouns: \"The committee **has** made **its** decision\", not \"The committee has made their decision\".\n\n### Worked example\nA letter to parents (Illustrative example): \"The principal and the PTA chairman met with the contractor and he said it would be ready by June. This means the students can use it. Each of the classrooms have new desks and the list of items are attached. When a parent visits, you should report to the gate.\"\n\nRevised: \"The principal and the PTA chairman met the contractor, who said the new laboratory would be ready by June. Students will then be able to use the laboratory for their practical examinations. Each classroom has new desks, and the list of items is attached. Parents who visit should report to the gate.\"\n\n### Common mistakes\n- Pronouns with two possible antecedents.\n- A lone \"this\" or \"which\" for a whole idea.\n- Verbs agreeing with a nearby noun instead of the subject.\n- Switching between \"you\", \"one\" and \"they\", or between tenses.\n\n### Try it\nTake a paragraph from a report or letter. Circle every pronoun and draw an arrow to the noun it refers to. If any arrow could point to two nouns, rewrite. Then underline every subject and verb and check that they agree.\n\n### Key takeaways\n- Every pronoun must point clearly to one noun.\n- Add a noun after a lone \"this\"; repeat a noun when clarity requires.\n- Make the verb agree with the real subject, not a nearby noun.\n- Keep person and tense consistent."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which is a fragment?",
+     "options": [
+      "The bus broke down.",
+      "We arrived late because the bus broke down.",
+      "Because the bus broke down.",
+      "The bus broke down, so we arrived late."
+     ],
+     "answer": 2,
+     "why": "A \"because\" clause cannot stand alone."
+    },
+    {
+     "q": "Which sentence contains a comma splice?",
+     "options": [
+      "The meeting has been postponed. Members will be informed",
+      "The meeting has been postponed, members will be informed",
+      "The meeting has been postponed, and members will be informed",
+      "The meeting has been postponed; members will be informed"
+     ],
+     "answer": 1,
+     "why": "Two sentences joined only by a comma form a splice."
+    },
+    {
+     "q": "Which is the correct way to use \"however\" between two sentences?",
+     "options": [
+      "The fees have increased; however, the school has added a library",
+      "The fees have increased, however the school has added a library",
+      "The fees have increased however the school has added a library",
+      "The fees have increased, however, the school has added a library"
+     ],
+     "answer": 0,
+     "why": "\"However\" needs a semicolon or full stop before it."
+    },
+    {
+     "q": "What is wrong with \"Walking to the market, the rain began to fall\"?",
+     "options": [
+      "It has no verb",
+      "It is a comma splice",
+      "\"Market\" should have a capital letter",
+      "It is a dangling modifier: the rain was not walking"
+     ],
+     "answer": 3,
+     "why": "The phrase must describe the subject after the comma."
+    },
+    {
+     "q": "Which sentence means most members were lost?",
+     "options": [
+      "We almost lost all our members",
+      "Almost we lost all our members",
+      "We lost all our almost members",
+      "We lost almost all our members"
+     ],
+     "answer": 3,
+     "why": "\"Almost\" limits \"all\"."
+    },
+    {
+     "q": "What is the best fix for \"Attendance has fallen. This is worrying\"?",
+     "options": [
+      "Attendance has fallen. It this is worrying",
+      "Attendance has fallen, this is worrying",
+      "Attendance has fallen. This decline is worrying",
+      "Attendance has fallen. Which is worrying"
+     ],
+     "answer": 2,
+     "why": "Add a noun after a lone \"this\"."
+    },
+    {
+     "q": "Which sentence is correct?",
+     "options": [
+      "The list of names are on the board",
+      "The list of names is on the board",
+      "The list of names were on the board",
+      "The lists of names is on the board"
+     ],
+     "answer": 1,
+     "why": "The subject is \"list\", which is singular."
+    },
+    {
+     "q": "Which sentence is correct?",
+     "options": [
+      "One of the members was absent",
+      "One of the members were absent",
+      "One of the members are absent",
+      "One of the member were absent"
+     ],
+     "answer": 0,
+     "why": "The subject is \"one\"."
+    }
+   ]
+  },
+  {
+   "title": "Building and revising clear sentences",
+   "summary": "Parallel structure, positive statements and a revision method.",
+   "lessons": [
+    {
+     "title": "Parallel structure",
+     "scripture": "Galatians 5:22-23",
+     "body": "\"The fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith, meekness, temperance\" (Galatians 5:22-23). Paul's list is a row of nouns, each the same kind of word. That sameness is **parallel structure**: putting similar ideas in similar grammatical forms. Parallel sentences are easier to read, easier to remember and more convincing.\n\n### Parallel lists\nItems in a list should have the same grammatical form.\n\n- Not parallel: \"Volunteers should be honest, punctual and **have a sense of humour**.\"\n- Parallel: \"Volunteers should be honest, punctual and **good-humoured**.\" (three adjectives)\n\n- Not parallel: \"The course covers **writing** letters, **how to take minutes** and **report preparation**.\"\n- Parallel: \"The course covers **writing letters**, **taking minutes** and **preparing reports**.\" (three \"-ing\" phrases)\n\n### Parallel bullet points\nBullet lists need parallel structure too. Start each bullet with the same kind of word.\n\nNot parallel:\n- Registration of new members\n- We will collect dues\n- To plan the anniversary\n\nParallel:\n- Register new members.\n- Collect dues.\n- Plan the anniversary.\n\n### Pairs joined by \"both... and\", \"either... or\", \"not only... but also\"\nThe words after each part of a pair should match.\n\n- Not parallel: \"She is **not only** a teacher **but also** sings in the choir.\"\n- Parallel: \"She **not only** teaches **but also** sings in the choir.\" Or: \"She is **not only** a teacher **but also** a chorister.\"\n\n- Not parallel: \"You can **either** pay in cash **or** by transfer.\"\n- Parallel: \"You can pay **either** in cash **or** by transfer.\"\n\n### Parallel comparisons\nCompare like with like.\n\n- Not parallel: \"The rainfall in Enugu is higher than Kano.\" (rainfall compared with a city)\n- Parallel: \"The rainfall in Enugu is higher than **the rainfall in** Kano.\" Or: \"...higher than **that of** Kano.\"\n\n### Parallelism for emphasis\nBeyond correctness, parallel structure gives writing rhythm and force: \"We will **feed** the hungry, **clothe** the naked and **visit** the sick.\" The course *Sentence Style: Variety, Rhythm, Emphasis and Elegance* explores this rhetorical use.\n\n### Parallel headings and outlines\nHeadings in a report or programme should be parallel too. A set such as \"Introduction\", \"What we did\", \"Findings of the survey\" and \"Recommend next steps\" mixes a noun, a clause, a noun phrase and a command. Choose one pattern and keep it: \"Introduction\", \"Activities\", \"Findings\", \"Recommendations\"; or, for a how-to guide, \"Plan the event\", \"Book the hall\", \"Invite the guests\", \"Follow up\". Parallel headings help readers see the structure at a glance.\n\n### Repeating small words for clarity\nIn long parallel lists, repeating a small word such as \"to\", \"that\" or \"by\" can make the structure clearer: \"We want **to** train teachers, **to** equip classrooms and **to** support parents.\" \"The committee agreed **that** fees would stay the same, **that** the bus would be repaired and **that** a new bursar would be appointed.\" Without the repeated \"that\", the reader may lose track of where each item begins.\n\n### Checking parallelism quickly\nTo check a list, read the lead-in words with each item separately: \"Volunteers should be... honest\", \"...be punctual\", \"...be have a sense of humour\". The item that sounds wrong is the one that breaks the pattern.\n\n### Worked example\nA job advertisement (Illustrative example): \"The ideal candidate will have a degree, experience in accounting, be computer literate and must be willing to travel. Duties include preparing budgets, the supervision of junior staff and to liaise with donors.\"\n\nRevised: \"The ideal candidate will **have** a degree, **have** experience in accounting, **be** computer literate and **be** willing to travel. Duties include **preparing** budgets, **supervising** junior staff and **liaising** with donors.\" Or more neatly: \"Requirements: a degree; accounting experience; computer skills; willingness to travel.\"\n\n### Common mistakes\n- Mixing nouns, \"-ing\" forms and clauses in one list.\n- Bullet points that start in different ways.\n- Unbalanced pairs with \"not only... but also\" and \"either... or\".\n- Comparing unlike things.\n\n### Try it\nFind a list in a notice, job advert or report. Rewrite it so that every item has the same grammatical form. Then write three sentences using \"both... and\", \"either... or\" and \"not only... but also\" correctly.\n\n### Key takeaways\n- Put similar ideas in similar grammatical forms.\n- Make bullet points start with the same kind of word.\n- Balance the two halves of paired constructions.\n- Compare like with like."
+    },
+    {
+     "title": "Positive and direct statements",
+     "scripture": "James 5:12",
+     "body": "\"Let your yea be yea; and your nay, nay\" (James 5:12). Direct statements are easier to understand than indirect ones, and positive statements are easier than negative ones. Readers must work harder to decode \"not\", \"un-\", \"no\" and especially two negatives together. This lesson shows how to say things positively and directly.\n\n### Say what is, not what is not\n- Negative: \"Do not forget to bring your ID card.\"\n- Positive: \"Remember to bring your ID card.\"\n\n- Negative: \"The office will not be open until 9 a.m.\"\n- Positive: \"The office opens at 9 a.m.\"\n\nNegatives are necessary for warnings and prohibitions (\"Do not drink this water\"), but in most sentences a positive form is clearer.\n\n### Avoid double negatives\nTwo negatives in one statement force readers to calculate.\n\n| Double negative | Positive |\n|---|---|\n| It is not uncommon for members to arrive late. | Members often arrive late. |\n| The proposal is not without merit. | The proposal has some merit. |\n| You cannot not attend the meeting. | You must attend the meeting. |\n| No application will be considered unless it is not late. | We will consider only applications that arrive on time. |\n\nIn informal speech in some varieties, \"I don't have no money\" is used for emphasis; in standard written English, write \"I have no money\" or \"I don't have any money\".\n\n### Make instructions direct\nIndirect instructions hide what the reader should do.\n\n- Indirect: \"It is expected that all members will ensure that their dues are paid before the end of the month.\"\n- Direct: \"Please pay your dues by 30 June.\"\n\n- Indirect: \"Candidates are advised that it would be advisable to arrive early.\"\n- Direct: \"Arrive by 8 a.m.\"\n\n### Say who must do what\nDirectness also means naming the person responsible. \"The forms should be submitted\" leaves readers unsure who submits them to whom. \"Each class teacher should give the forms to the vice-principal by Friday\" leaves no doubt.\n\n### Direct but courteous\nDirectness is not rudeness. \"Please\", \"thank you\" and a brief reason keep direct writing warm: \"Please arrive by 8 a.m. so that we can start on time. Thank you.\" The course *Word Choice: Precision, Concision and Connotation* discusses balancing concision and courtesy.\n\n### Hidden negatives\nSome words are negative in meaning even without \"not\": \"fail\", \"deny\", \"lack\", \"absent\", \"unless\", \"except\", \"refuse\", \"prevent\". Several of them in one sentence create the same puzzle as double negatives. \"Members who fail to show that they have not been absent will be denied entry\" takes several readings. \"Members must show their attendance card to enter\" says it at once.\n\n### Questions and requests\nDirectness also helps with requests. Say exactly what you need and by when: \"Could you send the signed form by Wednesday?\" is clearer than \"We would appreciate it if you could look into the possibility of sending the form at your earliest convenience.\"\n\n### Worked example\nA hostel rule sheet (Illustrative example): \"It is not permitted for residents not to sign out when leaving. Residents should not fail to ensure that lights are not left on. No resident is allowed to cook in the rooms unless it is not after 10 p.m.\"\n\nRevised: \"Please sign out whenever you leave the hostel. Switch off your lights when you leave your room. You may cook in the kitchen until 10 p.m.; cooking in bedrooms is not allowed.\" The rules are now clear, positive where possible, and the one necessary prohibition is stated plainly.\n\n### Common mistakes\n- Negative wording where a positive form is clearer.\n- Double negatives such as \"not uncommon\" and \"not without\".\n- Indirect instructions (\"It is expected that...\").\n- Passive instructions that do not say who must act.\n\n### Try it\nFind five instructions or rules in your workplace, school or church (notices, forms, emails). Rewrite each as a positive, direct instruction that names who must do what, and keep it courteous.\n\n### Key takeaways\n- Prefer positive statements; keep negatives for warnings and prohibitions.\n- Replace double negatives with simple positive statements.\n- Give instructions directly, saying who must do what.\n- Directness and courtesy go together."
+    },
+    {
+     "title": "Revising sentences step by step",
+     "scripture": "2 Corinthians 13:5",
+     "body": "\"Examine yourselves\" (2 Corinthians 13:5). Clear sentences are rarely written in the first draft. They are made in revision, by examining each sentence honestly. This lesson brings the course together in a step-by-step method you can use on any document.\n\n### Draft first, revise later\nDo not try to write perfect sentences while drafting; you will lose your ideas. Write freely first. Then revise, ideally after a break. The course *The Writing Process: Plan, Draft, Revise* explains this rhythm.\n\n### The clear-sentence checklist\nAsk these questions of each important sentence.\n\n| Question | If not... |\n|---|---|\n| 1. Does it have one main idea? | Split it. |\n| 2. Is the actor the subject and the action the verb? | Rewrite with \"who does what\". |\n| 3. Are the subject and verb close together and near the start? | Move or shorten the material between them. |\n| 4. Is it a reasonable length (usually under 30 words)? | Split or cut. |\n| 5. Is it a complete sentence, correctly joined to its neighbours? | Fix fragments, run-ons and splices. |\n| 6. Do modifiers sit next to what they describe? | Move them. |\n| 7. Does every pronoun point clearly to one noun, and does the verb agree with its subject? | Repeat the noun; fix agreement. |\n| 8. Are lists and pairs parallel? | Match their forms. |\n| 9. Is it positive and direct? | Remove double negatives; say who must do what. |\n\n### Read aloud\nReading aloud is the single most useful revision habit. Your ear catches what your eye misses: a sentence that leaves you out of breath is too long; one that makes you stumble has a problem with structure or punctuation; one you have to read twice to understand will confuse your reader.\n\n### Test with a reader\nFor important documents, ask someone from your intended audience to read and tell you, in their own words, what each key sentence means. Wherever their version differs from yours, revise.\n\n### Prioritise\nYou do not need to revise every sentence equally. Focus on:\n- the first and last sentences of a document;\n- instructions, deadlines, amounts and decisions;\n- any sentence over 30 words;\n- any sentence you yourself had to read twice.\n\n### Revising other people's sentences\nWhen you revise for a colleague, keep their meaning and voice. Suggest changes rather than rewriting everything, and explain the reason briefly (\"split for length\", \"actor as subject\"). People learn more from explained suggestions than from silent corrections.\n\n### Worked example\nOne sentence from a circular, revised step by step (Illustrative example):\n\nOriginal (52 words): \"It has been observed with concern by the management that there is a lack of compliance by some staff members, which has resulted in delays, with regard to the submission of the monthly reports that are required to be submitted not later than the fifth day of every month to the admin office.\"\n\n1. One idea? Mostly: reports are late. Keep the deadline as the key fact.\n2. Actor and action: management has noticed; staff must submit.\n3. Subject near the start: start with the people who must act.\n4. Length: split.\n9. Positive and direct: say what to do.\n\nRevised (28 words in two sentences): \"Some staff members have submitted their monthly reports late, which has caused delays. Please submit your report to the admin office by the fifth of each month.\"\n\n### Common mistakes\n- Trying to perfect sentences while drafting.\n- Revising only for spelling and missing structural problems.\n- Never reading aloud.\n- Spending equal time on every sentence instead of the important ones.\n\n### Try it\nTake a one-page document you have written (a letter, report, notice or essay). Apply the nine-question checklist to every sentence over 20 words and to every instruction. Read the revised version aloud, then ask someone to tell you what it says.\n\n### Key takeaways\n- Draft freely, then revise with a clear checklist.\n- Check idea, actor and action, length, boundaries, modifiers, pronouns, parallelism and directness.\n- Read aloud and test important documents with a real reader.\n- Focus revision on key sentences: openings, endings, instructions and long sentences."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which list is parallel?",
+     "options": [
+      "writing letters, taking minutes and preparing reports",
+      "writing letters, how to take minutes and report preparation",
+      "to write letters, taking minutes and reports",
+      "letters writing, take minutes and preparing of reports"
+     ],
+     "answer": 0,
+     "why": "All three items are \"-ing\" phrases."
+    },
+    {
+     "q": "Which sentence is correctly balanced?",
+     "options": [
+      "She is not only a teacher but also sings in the choir",
+      "She not only is a teacher but also singing",
+      "Not only she teaches but also the choir sings",
+      "She not only teaches but also sings in the choir"
+     ],
+     "answer": 3,
+     "why": "The words after each part of the pair match."
+    },
+    {
+     "q": "Which comparison is parallel?",
+     "options": [
+      "The rainfall in Enugu is higher than Kano",
+      "Enugu's rainfall is higher than Kano city",
+      "The rainfall in Enugu is higher than that of Kano",
+      "The rainfall in Enugu is more higher than Kano"
+     ],
+     "answer": 2,
+     "why": "Compare rainfall with rainfall."
+    },
+    {
+     "q": "Which is the clearest version of \"It is not uncommon for members to arrive late\"?",
+     "options": [
+      "It is not common for members not to arrive late",
+      "Members often arrive late",
+      "Members do not uncommonly arrive late",
+      "It is uncommon for members not to arrive late"
+     ],
+     "answer": 1,
+     "why": "Replace the double negative with a positive."
+    },
+    {
+     "q": "Which instruction is most direct?",
+     "options": [
+      "It is expected that all members will ensure that their dues are paid",
+      "Please pay your dues by 30 June",
+      "Dues are expected to be paid by members at some point",
+      "It would be advisable for dues to be considered for payment"
+     ],
+     "answer": 1,
+     "why": "It says who must do what, and by when."
+    },
+    {
+     "q": "What is the single most useful revision habit named in this course?",
+     "options": [
+      "Reading aloud",
+      "Using a bigger font",
+      "Adding more adjectives",
+      "Writing longer sentences"
+     ],
+     "answer": 0,
+     "why": "The ear catches problems the eye misses."
+    },
+    {
+     "q": "Which sentences deserve the most revision attention?",
+     "options": [
+      "Only the title",
+      "Only sentences with names in them",
+      "Every sentence exactly equally",
+      "Openings, endings, instructions, deadlines and very long sentences"
+     ],
+     "answer": 3,
+     "why": "Focus where clarity matters most."
+    },
+    {
+     "q": "When should you try to perfect your sentences?",
+     "options": [
+      "While writing the first draft",
+      "Never; first drafts are final",
+      "During revision, after drafting freely",
+      "Only after the document has been sent"
+     ],
+     "answer": 2,
+     "why": "Draft first, revise later."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "What should a clear sentence usually carry?",
+   "options": [
+    "Every idea in the paragraph",
+    "At least three ideas",
+    "One main idea",
+    "No ideas, only facts"
+   ],
+   "answer": 2,
+   "why": "Supporting details serve one main idea."
+  },
+  {
+   "q": "Which revision of \"There was a decision by the council for the closure of the market\" is clearest?",
+   "options": [
+    "A decision for closure was made by the council",
+    "The council decided to close the market",
+    "The closure of the market was decided upon",
+    "It was decided that closure would be effected"
+   ],
+   "answer": 1,
+   "why": "Actor as subject, action as verb."
+  },
+  {
+   "q": "Why is a long introduction before the subject a problem?",
+   "options": [
+    "It delays the reader from finding out who is doing what",
+    "It is always a grammar error",
+    "It makes the sentence a question",
+    "It removes the verb"
+   ],
+   "answer": 0,
+   "why": "Reach the subject quickly."
+  },
+  {
+   "q": "What is a sensible response to a 55-word sentence?",
+   "options": [
+    "Add more commas",
+    "Leave it, because long sentences sound formal",
+    "Make it bold",
+    "Split it at new ideas and cut wordy phrases"
+   ],
+   "answer": 3,
+   "why": "Sentences over 30 words need checking."
+  },
+  {
+   "q": "Which is a run-on sentence?",
+   "options": [
+    "The service ended late, so we missed the bus",
+    "Because the service ended late, we missed the bus",
+    "The service ended late. We missed the bus",
+    "The service ended late we missed the bus"
+   ],
+   "answer": 3,
+   "why": "Two sentences are joined with no punctuation."
+  },
+  {
+   "q": "How should a formal letter end instead of \"Hoping to hear from you\"?",
+   "options": [
+    "Hoping to hear from you soon sir",
+    "Hope hearing from you",
+    "I hope to hear from you",
+    "To hear from you hoping"
+   ],
+   "answer": 2,
+   "why": "\"Hoping to hear from you\" is a fragment."
+  },
+  {
+   "q": "Which sentence has a misplaced modifier?",
+   "options": [
+    "We sold the goat with a long beard to the trader",
+    "We sold the goat to the trader with a long beard",
+    "We sold the bearded goat to the trader",
+    "We sold the goat to the trader, who had a long beard"
+   ],
+   "answer": 1,
+   "why": "The phrase could describe the trader rather than the goat."
+  },
+  {
+   "q": "Which sentence correctly uses an introductory \"-ing\" phrase?",
+   "options": [
+    "Walking to the market, we were caught in the rain",
+    "Walking to the market, the rain began to fall",
+    "Walking to the market, it rained",
+    "Walking to the market, the umbrella was opened"
+   ],
+   "answer": 0,
+   "why": "The subject after the comma is the one walking."
+  },
+  {
+   "q": "Which sentence is correct?",
+   "options": [
+    "Each of the boys has a uniform",
+    "Each of the boys have a uniform",
+    "Each of the boy have a uniform",
+    "Each of the boys having a uniform"
+   ],
+   "answer": 0,
+   "why": "\"Each\" is singular."
+  },
+  {
+   "q": "What is the problem in \"When Mrs Eze met Mrs Bello, she told her the news\"?",
+   "options": [
+    "There is no verb",
+    "It is a comma splice",
+    "\"Met\" should be \"meeted\"",
+    "The pronouns could refer to either woman"
+   ],
+   "answer": 3,
+   "why": "Each pronoun must point clearly to one noun."
+  },
+  {
+   "q": "Which bullet list is parallel?",
+   "options": [
+    "Registration of new members. We will collect dues. To plan the anniversary.",
+    "Registering members. Dues collection. We plan the anniversary.",
+    "Register new members. Collect dues. Plan the anniversary.",
+    "New members registration. Collect dues. Planning of anniversary."
+   ],
+   "answer": 2,
+   "why": "Each bullet starts with a verb."
+  },
+  {
+   "q": "Which statement is positive and direct?",
+   "options": [
+    "The office will not be open until 9 a.m.",
+    "The office opens at 9 a.m.",
+    "The office is not closed after 9 a.m.",
+    "The office is not unopened from 9 a.m."
+   ],
+   "answer": 1,
+   "why": "Say what is, not what is not."
+  },
+  {
+   "q": "What should you do after revising an important document?",
+   "options": [
+    "Send it at once without reading",
+    "Read it aloud and ask a real reader to say what it means",
+    "Add more long words",
+    "Change the font only"
+   ],
+   "answer": 1,
+   "why": "Reading aloud and testing with a reader catch remaining problems."
+  },
+  {
+   "q": "Which question is not part of the clear-sentence checklist?",
+   "options": [
+    "Does the sentence contain at least one rare word?",
+    "Does it have one main idea?",
+    "Do modifiers sit next to what they describe?",
+    "Is it positive and direct?"
+   ],
+   "answer": 0,
+   "why": "Rare words do not make a sentence clear."
+  }
+ ],
+ "title": "Writing Clear Sentences",
+ "category": "foundations",
+ "level": "Foundation",
+ "effort": "2–3 hours a week",
+ "hours": "10–12 hours",
+ "summary": "Write sentences readers understand the first time: one main idea each, a clear subject and a strong verb near the start, sensible length, complete sentence boundaries, modifiers and pronouns in the right place, parallel lists and positive, direct statements, with a step-by-step method for revising any sentence.",
+ "about": "The sentence is the basic unit of meaning in writing. When sentences are clear, readers move through a letter, report or story without effort; when they are not, readers stop, reread, guess and sometimes misunderstand. Most unclear sentences fail for a small number of reasons: they try to say too much, they hide the main action, they run on without proper boundaries, they place words where they point to the wrong thing, or they bury a simple statement under negatives. This course teaches you to recognise and fix each of these problems. You will learn to give each sentence one main idea; to put a clear subject and a strong verb near the start; to manage sentence length; to mark sentence boundaries correctly; to place modifiers and pronouns so that they point where you intend; to build parallel lists; and to state things positively and directly. The final lesson gives you a step-by-step method for revising any sentence. Every lesson uses short, practical examples from Nigerian schools, churches, offices, markets and newsrooms.",
+ "audience": "Students, secretaries, administrators, church and organisation workers, young professionals, job seekers and anyone who wants their everyday and professional writing to be understood the first time.",
+ "prerequisites": "None: open to everyone. Builds on: English Grammar: Parts of Speech and Sentence Structure. Leads to: Sentence Style: Variety, Rhythm, Emphasis and Elegance.",
+ "outcomes": [
+  "Split and rewrite overloaded sentences from real documents",
+  "Correct sentence-boundary, modifier and pronoun errors in a passage",
+  "Rewrite lists and pairs in parallel form",
+  "Turn negative and indirect sentences into positive, direct ones",
+  "Revise a one-page document sentence by sentence using a checklist"
+ ],
+ "assignment": {
+  "title": "Capstone project: a clear-sentence makeover of a real document",
+  "body": "Show that you can diagnose and fix unclear sentences in real writing. Submit everything as one document.\n\n1. **Original document** (500–800 words): a real letter, notice, circular, report or essay from your workplace, school, church or community (remove private details), or one of your own earlier pieces.\n2. **Diagnosis table** (at least 20 sentences): each problem sentence, the main problem (overloaded, hidden actor, distant subject and verb, length, fragment, run-on or splice, modifier, pronoun or agreement, parallelism, negative or indirect) and a one-line explanation.\n3. **Revised document**: the full text revised for clear sentences, keeping all necessary facts.\n4. **Statistics**: average sentence length and the number of sentences over 30 words, before and after.\n5. **Reader test** (150–250 words): ask one person from the intended audience to read both versions and summarise what they must know or do; report what they said and what you changed as a result.\n6. **Reflection** (150–250 words): the three sentence problems you will watch for most in your own writing.\n\nAll work must be your own; do not use AI tools to revise the document.\n\n**Marking guide:** purpose and audience (20%): the revised document serves its readers better; content (20%): no necessary facts are lost; structure (15%): every part is present and organised; style and language (30%): sentences are clear, correctly bounded, well ordered, parallel and direct; accuracy and presentation (15%): grammar, statistics and diagnosis are accurate.\n\n**Model diagnosis extract:**\n\n| Sentence | Problem | Explanation |\n|---|---|---|\n| \"Having arrived late, the programme had started.\" | Dangling modifier | The programme did not arrive late |\n| \"The meeting is postponed, members will be told.\" | Comma splice | Two sentences joined only by a comma |\n| \"It is not uncommon for staff to arrive late.\" | Negative | Double negative; write \"Staff often arrive late\" |\n\n(Illustrative example.)"
+ },
+ "reading": [
+  "Joseph M. Williams and Joseph Bizup, Style: Lessons in Clarity and Grace",
+  "Sir Ernest Gowers, The Complete Plain Words",
+  "Martin Cutts, Oxford Guide to Plain English",
+  "Michael Swan, Practical English Usage",
+  "Lynne Truss, Eats, Shoots and Leaves"
+ ]
+}

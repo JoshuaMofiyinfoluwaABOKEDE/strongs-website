@@ -46,7 +46,7 @@ Department id: `foundations`
 | 13 | Confusing Words and Common Usage Errors | Foundation | Essential | `confusing-words-and-common-usage-errors` | written |
 | 14 | Nigerian English: Usage, Variation and International Communication (**Revised**) | Foundation | Essential | `common-errors-in-nigerian-english` | written |
 | 15 | World Englishes and International Style Consistency | Intermediate | Essential | `world-englishes-and-international-style-consistency` | written |
-| 16 | Writing Clear Sentences | Foundation | Essential | `writing-clear-sentences` | planned |
+| 16 | Writing Clear Sentences | Foundation | Essential | `writing-clear-sentences` | written |
 | 17 | Sentence Style: Variety, Rhythm, Emphasis and Elegance | Intermediate | Comprehensive | `sentence-style-variety-rhythm-emphasis-and-elegance` | planned |
 | 18 | The Paragraph: Unity, Coherence and Flow | Foundation | Comprehensive | `the-paragraph-unity-coherence-and-flow` | live |
 
