@@ -225,7 +225,7 @@ export default function HomePage() {
                 {crusade.title}
               </h2>
               <p className="lead max-w-2xl text-muted">
-                Come, and bring someone who isn&apos;t saved. Can&apos;t come? Pray for Sepeteri.
+                Come, and bring someone who needs Christ. If you cannot attend, pray for Sepeteri.
               </p>
               <ul className="grid grid-cols-2 gap-3 lg:grid-cols-4">
                 {[
@@ -252,8 +252,8 @@ export default function HomePage() {
             dark
             id="heritage-title"
             eyebrow="Our heritage"
-            title="Others carried it first"
-            intro="We only picked up their burden."
+            title="A great cloud of witnesses"
+            intro="We carry the burden they carried."
           />
           <Slideshow
             label="Voices from our heritage"
@@ -454,7 +454,7 @@ export default function HomePage() {
               dark
               id="courses-title"
               eyebrow="STRONGS Open College · Learning and innovation"
-              title="Come and learn. It's free."
+              title="Free learning for spiritual intellectuals"
             />
             <Link href="/courses/" className="inline-flex min-h-11 items-center gap-2 font-semibold text-gold no-underline hover:text-white">All courses <ArrowRight size={18} /></Link>
           </div>
@@ -473,7 +473,7 @@ export default function HomePage() {
       <section aria-labelledby="articles-title" className="bg-white">
         <div className="container-site section-pad flex flex-col gap-10">
           <div className="flex flex-wrap items-end justify-between gap-6">
-            <SectionHeading id="articles-title" eyebrow="Sound words" title="Latest articles" intro="Short pieces. Read one slowly." />
+            <SectionHeading id="articles-title" eyebrow="Sound words" title="Latest articles" intro="Teaching from STRONGS writers." />
             <TextLink href="/resources/">All articles</TextLink>
           </div>
           <Slideshow

@@ -32,7 +32,7 @@ export default function GetInvolvedPage() {
       <PageHero
         eyebrow="Get involved"
         title={<>Hold the <span className="text-gold">ropes</span></>}
-        intro="Carey went down into the mine because friends at home held the ropes. Some of us go. You can hold on."
+        intro="William Carey went to India because friends at home held the ropes. Some go; others pray and give. Both are needed."
       >
         <div className="flex flex-wrap gap-3.5 pt-1">
           <a href="#contact" className="btn btn-gold">Join the mission</a>
@@ -42,7 +42,7 @@ export default function GetInvolvedPage() {
 
       <section aria-labelledby="ways-title" className="bg-white">
         <div className="container-site flex flex-col gap-8 pb-[clamp(3rem,6vw,4.5rem)] pt-[clamp(4rem,8vw,6.5rem)]">
-          <SectionHeading id="ways-title" title="Four ways in" />
+          <SectionHeading id="ways-title" title="Four ways to serve" />
           <ul className="grid grid-cols-2 gap-4 lg:grid-cols-4">
             {ways.map(({ icon: Icon, title, text }) => (
               <li key={title} className="flex flex-col items-center gap-2.5 rounded-3xl bg-mist px-4 py-7 text-center">
@@ -116,7 +116,7 @@ export default function GetInvolvedPage() {
       <section id="contact" aria-labelledby="contact-title" className="bg-mist">
         <div className="container-site section-pad grid items-start gap-12 lg:grid-cols-[1fr_1.3fr]">
           <div className="flex flex-col gap-5">
-            <SectionHeading id="contact-title" eyebrow="Contact" title="Write to us" intro="Tell us how you'd like to help. We'll reply." />
+            <SectionHeading id="contact-title" eyebrow="Contact" title="Write to us" intro="Tell us how you would like to serve. Our team will respond." />
             <ul className="flex flex-col gap-4 pt-2">
               <li className="flex items-center gap-3.5"><span className="text-royal"><Mail size={22} /></span><a href={`mailto:${site.email}`} className="font-semibold">{site.email}</a></li>
               <li className="flex items-center gap-3.5"><span className="text-royal"><Phone size={22} /></span><a href={site.phoneHref} className="font-semibold">{site.phone}</a></li>

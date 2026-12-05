@@ -22,7 +22,7 @@ export default function MeetingsPage() {
           <div className="flex max-w-4xl flex-col gap-5">
             <p className="eyebrow-dark">Every week · The heart of STRONGS</p>
             <h1 id="mt-title" className="text-[clamp(2.1rem,3.848vw,3.145rem)] font-bold leading-[1.08] tracking-[-0.02em]">
-              Crusades reap. <span className="text-gold">Here we raise the reapers.</span>
+              Training labourers <span className="text-gold">for the harvest</span>
             </h1>
             <p className="lead max-w-3xl text-pale">
               Monday, the Word. Sunday, soul winning.
