@@ -54,7 +54,7 @@ Department id: `foundations`
 
 | # | Course | Level | Size | Slug | Status |
 | --- | --- | --- | --- | --- | --- |
-| 19 | Openings and Closings | Intermediate | Essential | `openings-and-closings` | planned |
+| 19 | Openings and Closings | Intermediate | Essential | `openings-and-closings` | written |
 | 20 | The Writing Process: Plan, Draft, Revise | Foundation | Comprehensive | `the-writing-process-plan-draft-revise` | live |
 | 21 | Outlining and Structuring Longer Pieces | Intermediate | Essential | `outlining-and-structuring-longer-pieces` | planned |
 | 22 | Self-Editing for Writers | Intermediate | Essential | `self-editing-for-writers` | live |
