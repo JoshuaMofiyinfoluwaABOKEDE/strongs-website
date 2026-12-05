@@ -8,7 +8,7 @@ Rules from the Draft 3 decisions (December 2026):
 - Course titles carry no Roman numerals and no level; the level is in `@level`.
 - Open enrolment: no course has a required prerequisite. `@prerequisites` starts "None: open to everyone." and names the course it builds on and the one it leads to (the Builds on / Leads to columns of the sheet).
 - Lessons are written in British English.
-- Course size sets the length: Microcourse 2–5 hours (2–3 modules); Essential 6–12 hours (4 modules, about 6,000–9,000 lesson words); Comprehensive 12–25 hours (4–6 modules, about 9,000–14,000 words); Specialist 25–40 hours (5–6 modules); Extended workshop 40–120 hours (6 modules plus a long project).
+- Course size sets the length: Microcourse 2–5 hours (2–3 modules); Essential 6–12 hours (3–4 modules, about 6,000–9,000 lesson words); Comprehensive 12–25 hours (4–6 modules, about 9,000–14,000 words); Specialist 25–40 hours (5–6 modules); Extended workshop 40–120 hours (6 modules plus a long project).
 - Where a row says **Deepen**, rewrite the existing course file of that slug at full depth under the new title, keeping its slug so enrolled learners keep their progress. Where a row says **Revised**, the live course has already been renamed or merged under Draft 3.
 - Merged courses are retired with `@retired` (hidden, closed to new learners; enrolled learners keep access). Retired so far: `english-grammar-ii-the-sentence` (merged into Parts of Speech and Sentence Structure), `english-grammar-and-advanced-composition` (removed as a duplicate).
 
@@ -32,7 +32,7 @@ Department id: `foundations`
 
 | # | Course | Level | Size | Slug | Status |
 | --- | --- | --- | --- | --- | --- |
-| 7 | Punctuation for Possession, Quotation and Compound Words | Foundation | Essential | `punctuation-for-possession-quotation-and-compound-words` | planned |
+| 7 | Punctuation for Possession, Quotation and Compound Words | Foundation | Essential | `punctuation-for-possession-quotation-and-compound-words` | written |
 | 8 | Advanced Punctuation: Colons, Semicolons, Dashes and Brackets | Intermediate | Essential | `advanced-punctuation-colons-semicolons-dashes-and-brackets` | planned |
 | 9 | Spelling for Writers: Rules, Patterns and Problem Words | Foundation | Essential | `spelling-for-writers-rules-patterns-and-problem-words` | planned |
 | 10 | Vocabulary Building for Writers | Foundation | Essential | `vocabulary-building-for-writers` | planned |
