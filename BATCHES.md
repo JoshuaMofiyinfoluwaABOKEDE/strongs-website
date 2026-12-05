@@ -37,7 +37,7 @@ Department id: `foundations`
 | 9 | Spelling for Writers: Rules, Patterns and Problem Words | Foundation | Essential | `spelling-for-writers-rules-patterns-and-problem-words` | written |
 | 10 | Vocabulary Building for Writers | Foundation | Essential | `vocabulary-building-for-writers` | written |
 | 11 | Word Choice: Precision, Concision and Connotation | Intermediate | Essential | `word-choice-precision-concision-and-connotation` | written |
-| 12 | Idioms, Phrasal Verbs and Collocations | Intermediate | Essential | `idioms-phrasal-verbs-and-collocations` | planned |
+| 12 | Idioms, Phrasal Verbs and Collocations | Intermediate | Essential | `idioms-phrasal-verbs-and-collocations` | written |
 
 ### Batch 3
 
