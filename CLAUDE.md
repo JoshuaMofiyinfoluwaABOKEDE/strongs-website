@@ -23,7 +23,7 @@ Courses are written in batches listed in `BATCHES.md`. When the user says "Write
 
 Keep writing sessions focused on writing; planning and reviews happen in separate sessions. Apply reviewer corrections the user sends, mark the row `reviewed`, and add any repeated correction to the "Lessons from review" list at the end of this file.
 
-Reference documents (claude.ai Docs; read only if needed): Course Catalogue Draft 2 (https://claude.ai/artifact/Q48bHgocC4JVkp42uUqd8h), Academic Framework (https://claude.ai/artifact/FHDnufp5qFW9aKxpPNWPGQ), Course Writing Brief (https://claude.ai/artifact/SqbfEXmnmw7jjv1cE2sM3D).
+Reference documents (claude.ai Docs; read only if needed): Draft 3 Curriculum Audit Sheet, the approved catalogue of 1,078 courses (https://claude.ai/artifact/AjnU2SskWoAi7EQbPYvopj; replaces Course Catalogue Draft 2), Academic Framework (https://claude.ai/artifact/FHDnufp5qFW9aKxpPNWPGQ), Course Writing Brief (https://claude.ai/artifact/SqbfEXmnmw7jjv1cE2sM3D).
 
 ## Course quality standard
 
@@ -37,7 +37,10 @@ Reference documents (claude.ai Docs; read only if needed): Course Catalogue Draf
 - Scripture (KJV) where it fits naturally, in lesson headings after `|` and in a short faithful application. Do not force it.
 - 8 quiz questions per module; 12–15 final questions; 4 options each, one correct, plausible wrong options, a one-sentence explanation; vary the position of the correct answer.
 - One capstone assignment that produces real finished writing, with numbered deliverables, word counts, a marking guide (purpose and audience, content, structure, style and language, accuracy and presentation, with weights) and a short model answer or extract.
-- Do not repeat neighbouring courses; refer learners to them instead. Required prerequisites only for numbered sequences (I, II, III) and Advanced or Professional courses.
+- Do not repeat neighbouring courses; refer learners to them instead.
+- Open enrolment: no required prerequisites. Write `@prerequisites None: open to everyone.` and name the course it builds on and the one it leads to. No Roman numerals or levels in titles.
+- Write lessons in British English (organise, programme, colour).
+- A merged or removed course gets `@retired` under its title: it leaves the catalogue and closes to new learners, and enrolled learners keep access.
 
 ## STRONGS content standard (Philippians 4:8)
 
