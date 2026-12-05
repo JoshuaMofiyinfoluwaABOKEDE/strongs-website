@@ -22,44 +22,44 @@ Department id: `foundations`
 | # | Course | Level | Size | Slug | Status |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Introduction to Writing: Becoming a Writer | Foundation | Essential | `introduction-to-writing-becoming-a-writer` | live |
-| 2 | English Grammar: Parts of Speech and Sentence Structure (**Revised**) | Foundation | Comprehensive | `english-grammar-i-parts-of-speech` | written |
-| 3 | English Grammar: Tense, Agreement and Reference (**Revised**) | Foundation | Comprehensive | `english-grammar-iii-tense-and-time` | written |
-| 4 | English Grammar: Clauses, Voice and Mood | Intermediate | Comprehensive | `english-grammar-clauses-voice-and-mood` | written |
-| 5 | Advanced English Usage and Style | Advanced | Comprehensive | `advanced-english-usage-and-style` | written |
-| 6 | Punctuation Essentials: Full Stops, Commas and Capitals (**Revised**) | Foundation | Essential | `punctuation-i-full-stops-commas-and-capitals` | written |
+| 2 | English Grammar: Parts of Speech and Sentence Structure (**Revised**) | Foundation | Comprehensive | `english-grammar-i-parts-of-speech` | live |
+| 3 | English Grammar: Tense, Agreement and Reference (**Revised**) | Foundation | Comprehensive | `english-grammar-iii-tense-and-time` | live |
+| 4 | English Grammar: Clauses, Voice and Mood | Intermediate | Comprehensive | `english-grammar-clauses-voice-and-mood` | live |
+| 5 | Advanced English Usage and Style | Advanced | Comprehensive | `advanced-english-usage-and-style` | live |
+| 6 | Punctuation Essentials: Full Stops, Commas and Capitals (**Revised**) | Foundation | Essential | `punctuation-i-full-stops-commas-and-capitals` | live |
 
 ### Batch 2
 
 | # | Course | Level | Size | Slug | Status |
 | --- | --- | --- | --- | --- | --- |
-| 7 | Punctuation for Possession, Quotation and Compound Words | Foundation | Essential | `punctuation-for-possession-quotation-and-compound-words` | written |
-| 8 | Advanced Punctuation: Colons, Semicolons, Dashes and Brackets | Intermediate | Essential | `advanced-punctuation-colons-semicolons-dashes-and-brackets` | written |
-| 9 | Spelling for Writers: Rules, Patterns and Problem Words | Foundation | Essential | `spelling-for-writers-rules-patterns-and-problem-words` | written |
-| 10 | Vocabulary Building for Writers | Foundation | Essential | `vocabulary-building-for-writers` | written |
-| 11 | Word Choice: Precision, Concision and Connotation | Intermediate | Essential | `word-choice-precision-concision-and-connotation` | written |
-| 12 | Idioms, Phrasal Verbs and Collocations | Intermediate | Essential | `idioms-phrasal-verbs-and-collocations` | written |
+| 7 | Punctuation for Possession, Quotation and Compound Words | Foundation | Essential | `punctuation-for-possession-quotation-and-compound-words` | live |
+| 8 | Advanced Punctuation: Colons, Semicolons, Dashes and Brackets | Intermediate | Essential | `advanced-punctuation-colons-semicolons-dashes-and-brackets` | live |
+| 9 | Spelling for Writers: Rules, Patterns and Problem Words | Foundation | Essential | `spelling-for-writers-rules-patterns-and-problem-words` | live |
+| 10 | Vocabulary Building for Writers | Foundation | Essential | `vocabulary-building-for-writers` | live |
+| 11 | Word Choice: Precision, Concision and Connotation | Intermediate | Essential | `word-choice-precision-concision-and-connotation` | live |
+| 12 | Idioms, Phrasal Verbs and Collocations | Intermediate | Essential | `idioms-phrasal-verbs-and-collocations` | live |
 
 ### Batch 3
 
 | # | Course | Level | Size | Slug | Status |
 | --- | --- | --- | --- | --- | --- |
-| 13 | Confusing Words and Common Usage Errors | Foundation | Essential | `confusing-words-and-common-usage-errors` | written |
-| 14 | Nigerian English: Usage, Variation and International Communication (**Revised**) | Foundation | Essential | `common-errors-in-nigerian-english` | written |
-| 15 | World Englishes and International Style Consistency | Intermediate | Essential | `world-englishes-and-international-style-consistency` | written |
-| 16 | Writing Clear Sentences | Foundation | Essential | `writing-clear-sentences` | written |
-| 17 | Sentence Style: Variety, Rhythm, Emphasis and Elegance | Intermediate | Comprehensive | `sentence-style-variety-rhythm-emphasis-and-elegance` | written |
+| 13 | Confusing Words and Common Usage Errors | Foundation | Essential | `confusing-words-and-common-usage-errors` | live |
+| 14 | Nigerian English: Usage, Variation and International Communication (**Revised**) | Foundation | Essential | `common-errors-in-nigerian-english` | live |
+| 15 | World Englishes and International Style Consistency | Intermediate | Essential | `world-englishes-and-international-style-consistency` | live |
+| 16 | Writing Clear Sentences | Foundation | Essential | `writing-clear-sentences` | live |
+| 17 | Sentence Style: Variety, Rhythm, Emphasis and Elegance | Intermediate | Comprehensive | `sentence-style-variety-rhythm-emphasis-and-elegance` | live |
 | 18 | The Paragraph: Unity, Coherence and Flow | Foundation | Comprehensive | `the-paragraph-unity-coherence-and-flow` | live |
 
 ### Batch 4
 
 | # | Course | Level | Size | Slug | Status |
 | --- | --- | --- | --- | --- | --- |
-| 19 | Openings and Closings | Intermediate | Essential | `openings-and-closings` | written |
+| 19 | Openings and Closings | Intermediate | Essential | `openings-and-closings` | live |
 | 20 | The Writing Process: Plan, Draft, Revise | Foundation | Comprehensive | `the-writing-process-plan-draft-revise` | live |
-| 21 | Outlining and Structuring Longer Pieces | Intermediate | Essential | `outlining-and-structuring-longer-pieces` | written |
+| 21 | Outlining and Structuring Longer Pieces | Intermediate | Essential | `outlining-and-structuring-longer-pieces` | live |
 | 22 | Self-Editing for Writers | Intermediate | Essential | `self-editing-for-writers` | live |
-| 23 | Revising for Structure and Argument | Advanced | Comprehensive | `revising-for-structure-and-argument` | written |
-| 24 | Narrative and Descriptive Writing (**Revised**) | Foundation | Comprehensive | `essay-writing-i-narrative-and-descriptive-essays` | written |
+| 23 | Revising for Structure and Argument | Advanced | Comprehensive | `revising-for-structure-and-argument` | live |
+| 24 | Narrative and Descriptive Writing (**Revised**) | Foundation | Comprehensive | `essay-writing-i-narrative-and-descriptive-essays` | live |
 
 ### Batch 5
 
@@ -81,7 +81,7 @@ Department id: `foundations`
 | 33 | Note-Taking for Writers | Foundation | Microcourse | `note-taking-for-writers` | planned |
 | 34 | Reading Critically as a Writer | Intermediate | Essential | `reading-critically-as-a-writer` | planned |
 | 35 | Writing from Sources | Intermediate | Essential | `writing-from-sources` | planned |
-| 36 | Plain English and Concise Writing (**Revised**) | Intermediate | Comprehensive | `plain-english-and-clear-writing` | written |
+| 36 | Plain English and Concise Writing (**Revised**) | Intermediate | Comprehensive | `plain-english-and-clear-writing` | live |
 
 ### Batch 7
 
