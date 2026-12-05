@@ -34,7 +34,7 @@ Department id: `foundations`
 | --- | --- | --- | --- | --- | --- |
 | 7 | Punctuation for Possession, Quotation and Compound Words | Foundation | Essential | `punctuation-for-possession-quotation-and-compound-words` | written |
 | 8 | Advanced Punctuation: Colons, Semicolons, Dashes and Brackets | Intermediate | Essential | `advanced-punctuation-colons-semicolons-dashes-and-brackets` | written |
-| 9 | Spelling for Writers: Rules, Patterns and Problem Words | Foundation | Essential | `spelling-for-writers-rules-patterns-and-problem-words` | planned |
+| 9 | Spelling for Writers: Rules, Patterns and Problem Words | Foundation | Essential | `spelling-for-writers-rules-patterns-and-problem-words` | written |
 | 10 | Vocabulary Building for Writers | Foundation | Essential | `vocabulary-building-for-writers` | planned |
 | 11 | Word Choice: Precision, Concision and Connotation | Intermediate | Essential | `word-choice-precision-concision-and-connotation` | planned |
 | 12 | Idioms, Phrasal Verbs and Collocations | Intermediate | Essential | `idioms-phrasal-verbs-and-collocations` | planned |
