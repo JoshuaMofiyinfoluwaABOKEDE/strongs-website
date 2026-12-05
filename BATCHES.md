@@ -43,7 +43,7 @@ Department id: `foundations`
 
 | # | Course | Level | Size | Slug | Status |
 | --- | --- | --- | --- | --- | --- |
-| 13 | Confusing Words and Common Usage Errors | Foundation | Essential | `confusing-words-and-common-usage-errors` | planned |
+| 13 | Confusing Words and Common Usage Errors | Foundation | Essential | `confusing-words-and-common-usage-errors` | written |
 | 14 | Nigerian English: Usage, Variation and International Communication (**Revised**) | Foundation | Essential | `common-errors-in-nigerian-english` | written |
 | 15 | World Englishes and International Style Consistency | Intermediate | Essential | `world-englishes-and-international-style-consistency` | planned |
 | 16 | Writing Clear Sentences | Foundation | Essential | `writing-clear-sentences` | planned |
