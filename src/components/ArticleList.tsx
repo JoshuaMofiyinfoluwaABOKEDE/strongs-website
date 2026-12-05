@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { ArrowRight } from "@/components/icons";
 import { useMemo, useState } from "react";
-import type { Article } from "@/content/articles";
+import { type Article, writerInitials, writerPhotos } from "@/content/articles";
 import { Search } from "@/components/icons";
 
 /** Searchable, filterable list of articles. Without JavaScript every article is still listed. */
@@ -75,7 +75,15 @@ export function ArticleList({ articles, themes, writers }: { articles: Article[]
               <Link href={`/resources/${a.slug}/`} className="text-navy no-underline after:absolute after:inset-0 after:rounded-3xl after:content-[''] group-hover:text-royal">{a.title}</Link>
             </h3>
             <p className="line-clamp-4 text-[0.9375rem] text-muted">{a.excerpt}</p>
-            <p className="text-sm text-muted">{a.author} · {a.minutes} min read</p>
+            <p className="flex items-center gap-2.5 text-sm text-muted">
+              {writerPhotos[a.author] ? (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img src={writerPhotos[a.author]} alt="" loading="lazy" className="h-8 w-8 shrink-0 rounded-full object-cover object-top" />
+              ) : (
+                <span aria-hidden="true" className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-navy text-xs font-bold text-gold">{writerInitials(a.author)}</span>
+              )}
+              <span>{a.author} · {a.minutes} min read</span>
+            </p>
             <span aria-hidden="true" className="mt-auto inline-flex min-h-10 items-center gap-2 self-start rounded-full bg-navy px-4 pt-0 font-display text-sm font-semibold text-white group-hover:bg-royal">
               Read more <ArrowRight size={16} />
             </span>

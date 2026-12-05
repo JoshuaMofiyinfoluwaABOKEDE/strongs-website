@@ -39,6 +39,19 @@ export const prose = articles.filter((a) => a.form !== "poem");
 export const poems = articles.filter((a) => a.form === "poem");
 export const writers = Array.from(new Set(articles.map((a) => a.author)));
 
+/** Writers whose portraits are on the site; others show their initials. */
+export const writerPhotos: Record<string, string> = {
+  "Agboola Abigail": "/images/people/agboola.webp",
+  "Precious Oluwadamilola Oluwasegun": "/images/people/oluwasegun.webp",
+  "Ruth Oduola": "/images/people/oduola.webp",
+  "Godwin Ayorinde Olaewe": "/images/people/olaewe.webp",
+  "Joshua Mofiyinfoluwa ABOKEDE": "/images/people/abokede.webp",
+};
+
+export function writerInitials(name: string) {
+  return name.split(" ").filter(Boolean).slice(0, 2).map((w) => w[0]).join("");
+}
+
 export const themes = Array.from(new Set(prose.map((a) => a.theme))).sort();
 
 export function getArticle(slug: string) {

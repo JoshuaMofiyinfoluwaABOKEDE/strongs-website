@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { books } from "@/content/books";
 import { notFound } from "next/navigation";
-import { articles, getArticle } from "@/content/articles";
+import { articles, getArticle, writerInitials, writerPhotos } from "@/content/articles";
 import { ArticleComments } from "@/components/comments/ArticleComments";
 import { ArrowRight } from "@/components/icons";
 
@@ -38,9 +38,17 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               <Link href="/resources/">Resources</Link> <span aria-hidden="true">›</span> {a.form === "poem" ? <Link href="/resources/#poems">Poems</Link> : <Link href="/resources/#articles">Articles</Link>} <span aria-hidden="true">›</span> {a.theme}
             </nav>
             <h1 id="a-title" className="text-[clamp(1.848rem,3.33vw,2.516rem)] font-bold leading-[1.1] tracking-[-0.02em] text-navy">{a.title}</h1>
-            <p className="text-[0.9375rem] text-muted">
-              By <span className="font-semibold text-navy">{a.author}</span> · {a.minutes} min read
-            </p>
+            <div className="flex items-center gap-3">
+              {writerPhotos[a.author] ? (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img src={writerPhotos[a.author]} alt="" className="h-12 w-12 rounded-full border-2 border-gold object-cover object-top" />
+              ) : (
+                <span aria-hidden="true" className="grid h-12 w-12 place-items-center rounded-full border-2 border-gold bg-navy text-sm font-bold text-gold">{writerInitials(a.author)}</span>
+              )}
+              <p className="text-[0.9375rem] text-muted">
+                By <span className="font-semibold text-navy">{a.author}</span> · {a.minutes} min read
+              </p>
+            </div>
             {book && (
               <p className="text-[0.9375rem] text-muted">
                 An excerpt from <Link href="/resources/#books" className="font-semibold">{book.title}</Link>

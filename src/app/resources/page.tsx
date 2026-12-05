@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { articles, poems, prose, themes, writers } from "@/content/articles";
+import { articles, poems, prose, themes, writers, writerPhotos } from "@/content/articles";
 import { Carousel } from "@/components/Carousel";
 import { ArrowRight, Book, Pen, People, Sun } from "@/components/icons";
 import { PageHero, SectionHeading } from "@/components/ui";
@@ -94,7 +94,13 @@ export default function ResourcesPage() {
                   <p className="text-xs font-semibold uppercase tracking-[0.15em] text-gold">{p.theme}</p>
                   <h3 className="text-xl font-semibold leading-snug">{p.title}</h3>
                   <p className="line-clamp-6 whitespace-pre-line text-[0.9375rem] italic text-pale">{p.body[0]}</p>
-                  <p className="text-sm text-gold-light">{p.author}</p>
+                  <p className="flex items-center gap-2.5 text-sm text-gold-light">
+                    {writerPhotos[p.author] && (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img src={writerPhotos[p.author]} alt="" loading="lazy" className="h-8 w-8 rounded-full border border-gold object-cover object-top" />
+                    )}
+                    {p.author}
+                  </p>
                   <span className="mt-auto inline-flex min-h-10 items-center gap-2 self-start rounded-full bg-gold px-4 font-display text-sm font-semibold text-navy">Read more →</span>
                 </Link>
               </li>

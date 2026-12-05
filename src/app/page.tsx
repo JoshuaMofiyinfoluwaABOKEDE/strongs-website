@@ -2,7 +2,7 @@ import Link from "next/link";
 import { site } from "@/content/site";
 import { past, upcoming } from "@/content/events";
 import { communities } from "@/content/communities";
-import { articles } from "@/content/articles";
+import { articles, writerInitials, writerPhotos } from "@/content/articles";
 import { childrenClub, meetings, meetingsLeader } from "@/content/meetings";
 import { courses } from "@/content/courses";
 import { journey, journeyNow } from "@/content/college";
@@ -71,12 +71,6 @@ const fields = [
 export default function HomePage() {
   const crusade = upcoming.find((e) => e.kind === "Crusade");
   const latest = articles.slice(0, 8);
-  /** Writers whose portraits are on the site; others show their initials. */
-  const authorPhotos: Record<string, string> = {
-    "Ruth Oduola": "/images/people/oduola.webp",
-    "Godwin Ayorinde Olaewe": "/images/people/olaewe.webp",
-    "Joshua Mofiyinfoluwa ABOKEDE": "/images/people/abokede.webp",
-  };
   const fieldReports = [...upcoming.filter((e) => e !== crusade), ...past.filter((e) => e.image)].slice(0, 12);
 
   return (
@@ -482,8 +476,8 @@ export default function HomePage() {
             dark={false}
             interval={7000}
             slides={latest.map((a, i) => {
-              const photo = authorPhotos[a.author];
-              const initials = a.author.split(" ").filter(Boolean).slice(0, 2).map((w) => w[0]).join("");
+              const photo = writerPhotos[a.author];
+              const initials = writerInitials(a.author);
               const opening = (a.body.find((p) => p.trim().length > 40) ?? a.excerpt).trim();
               return (
                 <article key={a.slug} className="relative isolate grid h-full min-h-[30rem] overflow-hidden rounded-3xl bg-gradient-to-br from-navy via-navy to-royal text-white md:grid-cols-[1.15fr_1fr]">
