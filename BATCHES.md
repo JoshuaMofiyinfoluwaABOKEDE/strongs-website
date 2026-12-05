@@ -25,7 +25,7 @@ Department id: `foundations`
 | 2 | English Grammar: Parts of Speech and Sentence Structure (**Revised**) | Foundation | Comprehensive | `english-grammar-i-parts-of-speech` | written |
 | 3 | English Grammar: Tense, Agreement and Reference (**Revised**) | Foundation | Comprehensive | `english-grammar-iii-tense-and-time` | written |
 | 4 | English Grammar: Clauses, Voice and Mood | Intermediate | Comprehensive | `english-grammar-clauses-voice-and-mood` | written |
-| 5 | Advanced English Usage and Style | Advanced | Comprehensive | `advanced-english-usage-and-style` | planned |
+| 5 | Advanced English Usage and Style | Advanced | Comprehensive | `advanced-english-usage-and-style` | written |
 | 6 | Punctuation Essentials: Full Stops, Commas and Capitals (**Revised**) | Foundation | Essential | `punctuation-i-full-stops-commas-and-capitals` | written |
 
 ### Batch 2

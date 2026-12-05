@@ -1,0 +1,653 @@
+{
+ "slug": "advanced-english-usage-and-style",
+ "objectives": [
+  "Distinguish genuine rules of standard English from myths and matters of style",
+  "Make reasoned decisions on disputed usage and record them consistently",
+  "Order information within sentences for clarity, emphasis and flow",
+  "Balance noun-based and verb-based styles and manage dense noun phrases",
+  "Adapt grammar and vocabulary to register and genre conventions",
+  "Edit others' writing with sound judgement while respecting the author's voice"
+ ],
+ "modules": [
+  {
+   "title": "Usage and authority",
+   "summary": "Who decides what is correct, and how to judge disputed usage.",
+   "lessons": [
+    {
+     "title": "Prescriptive and descriptive: who decides what is correct?",
+     "scripture": "Judges 12:5-6",
+     "body": "At the fords of Jordan, a single sound decided a man's fate: \"Shibboleth\" or \"Sibboleth\" (Judges 12:5-6). Language has always been used to sort insiders from outsiders. In English, there is no academy that sets the rules, as the Académie française does for French. Instead, correctness is shaped by dictionaries, grammars, style guides, editors, examiners and the habits of educated writers. An advanced writer must understand how this works, so as to follow the rules that matter and ignore the ones that do not.\n\n### Two approaches to grammar\n- **Prescriptive** grammar tells people how they *ought* to write: \"Do not split infinitives.\" It is concerned with standards and correctness.\n- **Descriptive** grammar records how people *actually* use the language: \"Many educated writers split infinitives when it improves clarity.\" It is concerned with evidence.\n\nModern reference grammars, such as those by Quirk and colleagues and by Huddleston and Pullum, are largely descriptive: they base their statements on large collections of real texts. Style guides, such as *The Economist Style Guide*, the *Chicago Manual of Style* and *New Hart's Rules*, are prescriptive for their own publications: they choose one option so that everything in a publication is consistent.\n\n### Standard English\n**Standard English** is the variety used in formal writing, education, law, government and publishing across the English-speaking world. It is defined mainly by grammar and vocabulary, not accent. Standard English has national forms (British, American, Nigerian, Indian and others) that differ in spelling, some vocabulary and a few grammatical patterns, but share a common core. The STRONGS School of Writing uses British conventions in its own materials and accepts any recognised standard variety from learners, provided it is used consistently.\n\n### Levels of judgement\nWhen you meet a usage question, place it in one of four categories:\n\n| Category | Example | What to do |\n|---|---|---|\n| Error in all standard varieties | \"He don't know\"; \"between you and I\" in formal writing | Correct it |\n| Variety difference | \"programme\" / \"program\"; \"in hospital\" / \"in the hospital\" | Follow the chosen variety consistently |\n| Disputed usage | \"data is\"; singular \"they\"; \"hopefully\" as a sentence adverb | Decide by context, audience and house style |\n| Myth | \"Never end a sentence with a preposition\" | Ignore as a rule; use judgement for style |\n\nThe skill of an advanced writer or editor lies in telling these apart.\n\n### Where to look things up\n1. A good **dictionary** with usage notes (for example the *Oxford*, *Cambridge*, *Collins* or *Merriam-Webster* dictionaries).\n2. A **usage guide**: Michael Swan's *Practical English Usage*, *Fowler's Dictionary of Modern English Usage* (the latest edition, edited by Jeremy Butterfield), or *Garner's Modern English Usage* for American practice.\n3. Your **house style guide**, if you write for an organisation.\n4. **Corpus evidence**: searching how a phrase is used in published writing can show whether it is common in formal prose.\n\nWhere these sources disagree, the house style wins for that publication; otherwise, choose the option that will distract your particular readers least.\n\n### Standards in Nigerian education and examinations\nNigerian schools, the West African Examinations Council and most universities teach and examine in British-based Standard English. Examiners reward accuracy and consistency, and they tend to be conservative: forms that usage guides now accept, such as singular \"they\" or a sentence-initial \"hopefully\", may still be marked down by some examiners. This does not make the examiner's preference a law of English, but it does make it a fact about the audience. A wise candidate writes for the reader who will mark the script. A wise teacher explains the difference: \"This is acceptable in much published writing, but in this examination the safer choice is...\" The same principle applies to job applications, court documents and submissions to government: know who will read, and what that reader expects.\n\n### Worked example\nA newspaper sub-editor in Port Harcourt must decide on three items in a reporter's copy (Illustrative example):\n\n1. \"The governor's aides was present.\" → **Error**: correct to \"were.\"\n2. \"The data shows a rise in admissions.\" → **Disputed**: the paper's style guide treats \"data\" as singular in general news, so leave it.\n3. \"This is the issue we must talk about.\" → **Myth**: the final preposition is natural; leave it.\n\n### Common mistakes\n- Treating every rule you were taught at school as equally important.\n- \"Correcting\" variety differences, such as American spellings in an American author's text.\n- Defending a real error by saying \"language changes.\"\n- Relying on memory instead of checking a reliable reference.\n\n### Try it\nList ten usage rules you were taught at school (for example, \"never begin a sentence with 'because'\"). For each, decide whether it is an error rule, a variety difference, a disputed usage or a myth, and check at least three in a usage guide.\n\n### Key takeaways\n- English has no central academy; correctness comes from shared standards and evidence.\n- Distinguish errors, variety differences, disputed usages and myths.\n- Use dictionaries, usage guides, house style and corpus evidence, in that order of habit.\n- Where authorities differ, follow house style or the choice least likely to distract your reader."
+    },
+    {
+     "title": "Myths and half-truths: rules you may break",
+     "scripture": "Mark 2:27",
+     "body": "\"The sabbath was made for man, and not man for the sabbath\" (Mark 2:27). Rules of writing exist to serve readers. Some rules taught in schools were never rules of English at all; they were preferences that hardened into commandments. Others contain a sensible warning wrapped in an absolute \"never.\" This lesson examines the best-known myths, explains where they came from and shows how to decide case by case.\n\n### Ending a sentence with a preposition\nThe idea that a sentence must not end with a preposition was popularised in the seventeenth and eighteenth centuries, partly by analogy with Latin, where such endings are impossible. English has always allowed them. Compare:\n\n- Natural: \"Who did you speak **to**?\" \"This is the house we lived **in**.\"\n- Stiff: \"To whom did you speak?\" \"This is the house in which we lived.\"\n\nBoth are correct. The stiffer form suits very formal documents; the natural form suits most writing. What you should avoid is a **redundant** final preposition: \"Where is the office **at**?\" \"Where are you going **to**?\"\n\n### Splitting infinitives\nA split infinitive places a word between \"to\" and the verb: \"to **boldly** go.\" Many usage authorities, including Fowler's guide, regard it as acceptable when splitting is clearer. Compare:\n\n- \"We aim **to more than double** enrolment.\" (Clear.)\n- \"We aim **more than to double** enrolment.\" (Confusing.)\n\nAvoid long splits (\"to carefully, prayerfully and patiently consider\"), but do not twist a sentence to avoid a natural short one. Some conservative readers still object; in examinations and very formal settings, you may choose to avoid splits where it costs nothing.\n\n### Beginning a sentence with And, But or Because\nThe King James Bible begins thousands of verses with \"And.\" Respected writers have always begun sentences with \"But\" and \"And\" for emphasis. Starting with \"Because\" is perfectly correct if the sentence is complete: \"**Because** the road was closed, we went by canoe.\" The rule probably began as a warning to children not to write fragments (\"Because I was tired.\"). Keep the warning; drop the rule.\n\n### Other half-truths\n| Taught rule | The truth |\n|---|---|\n| \"Never use the passive.\" | Prefer the active, but the passive has valid uses. |\n| \"Never use 'I' in formal writing.\" | Many academic fields accept \"I\" or \"we\" for the writer's actions; follow the field and the guidelines. |\n| \"Never repeat a word.\" | Repeat key terms for clarity, especially in technical, legal and academic writing; vary only incidental words. |\n| \"A paragraph must have at least five sentences.\" | Paragraph length depends on purpose and medium; one-sentence paragraphs can be effective. |\n| \"Never use contractions.\" | Avoid them in formal documents; use them freely in letters, emails, speeches and web copy where a warmer tone fits. |\n\n### Real errors that are often defended\nSome errors are defended as \"just style.\" They are not:\n- \"Between you and **I**\" (object position needs \"me\").\n- \"Could **of**,\" \"should **of**\" for \"could have,\" \"should have.\"\n- \"**Their** going to the market\" for \"They're.\"\n- \"Irregardless\" in formal writing (use \"regardless\").\n\n### Who and whom, shall and will: formality choices\nSome traditional distinctions are fading in everyday English but remain alive in formal writing. \"Whom\" is now rare in conversation (\"Who did you invite?\"), yet it is still expected after a preposition in formal prose (\"the officer to whom I wrote\"). Similarly, the old rule that \"shall\" is used with \"I\" and \"we\" for the simple future (\"I shall return\") is now mainly British and formal; most writers use \"will\" for all persons, while legal documents keep \"shall\" or \"must\" for obligations. These are not myths in the sense of false rules; they are **formality choices**. The advanced writer knows both forms and chooses by register: \"Who did you speak to?\" in an email to a colleague, \"To whom did you address the complaint?\" in a formal inquiry.\n\n### Worked example\n> **Original (from a student's essay):** \"It is my intention to, in this essay, carefully and systematically examine the causes of flooding in Lagos, and the effects of which we are all familiar with.\"\n\n> **Revision:** \"This essay examines the causes of flooding in Lagos and its effects, which are familiar to us all.\" (Illustrative example.)\n\nThe problem was not the split infinitive or the final preposition in themselves, but a long, clumsy split and a doubled preposition (\"of which ... with\").\n\n### Common mistakes\n- Twisting sentences to avoid a natural final preposition.\n- Starting with \"Because\" and producing a fragment.\n- Repeating \"I\" or \"we\" where the field expects an impersonal style.\n- Defending real errors as matters of taste.\n\n### Try it\nFind a paragraph of your own that obeys every school rule rigidly. Rewrite it for clarity and natural rhythm, breaking any myth that makes it worse. Then write three sentences that show genuine errors which must always be corrected.\n\n### Key takeaways\n- Ending with a preposition, splitting infinitives and beginning with \"And\" or \"But\" are acceptable when they help.\n- Many school rules are warnings against real problems; keep the warning and drop the absolute.\n- Some errors, such as \"between you and I,\" remain errors in formal writing.\n- The test is always the reader: clarity, naturalness and the expectations of the setting."
+    },
+    {
+     "title": "Disputed usage and language change",
+     "scripture": "Ecclesiastes 1:9-10",
+     "body": "\"Is there any thing whereof it may be said, See, this is new? it hath been already of old time\" (Ecclesiastes 1:9-10). Complaints about language change are not new either. Words shift in meaning, grammar loosens and tightens, and yesterday's error becomes today's standard. An advanced writer neither resists every change nor accepts every novelty, but asks: how will *these* readers, in *this* setting, receive this usage? This lesson examines some of the most disputed usages today.\n\n### Singular or plural: data, media, criteria, agenda\n- **Data:** originally the Latin plural of \"datum.\" In general writing, \"data\" is now widely treated as a mass noun (\"the data **is**\"). Many scientific journals still prefer the plural (\"the data **are**\"). Follow your field.\n- **Media:** \"the media **is**\" (as an institution) is common; \"the media **are**\" stresses many outlets. Both are found in standard English.\n- **Criteria / criterion, phenomena / phenomenon:** these remain distinct in formal writing: \"one **criterion**,\" \"several **criteria**.\" \"A criteria\" is an error in formal writing.\n- **Agenda:** fully singular in English (\"the agenda **is**\"); the plural is \"agendas.\"\n\n### Singular \"they\"\n\"They\" referring to one person of unknown or unspecified sex (\"Someone left **their** umbrella\") has been used in English for centuries. Major dictionaries and style guides now accept it, and many organisations require it for inclusive writing. Some examination bodies and traditional readers still prefer \"he or she\" or a plural rewrite. Choose according to house style and audience, and be consistent.\n\n### Words whose meanings are shifting\n| Word | Traditional sense | Newer sense | Advice |\n|---|---|---|---|\n| hopefully | \"in a hopeful manner\" | \"it is hoped that\" | Widely accepted; avoid in very formal writing if your readers object |\n| decimate | destroy one in ten | destroy a large part | The newer sense dominates; avoid ambiguity in historical writing |\n| literally | actually, without metaphor | as an intensifier (\"literally dying\") | Avoid the intensifier in formal writing |\n| enormity | great wickedness | great size | Use \"enormousness\" or \"magnitude\" for size in formal writing |\n| fewer / less | fewer with countables | \"less\" with countables (\"less people\") | Keep the distinction in formal writing; \"less than ten items\" is accepted for amounts |\n\n### Nigerian English usages\nSome words have distinct meanings in Nigerian English: \"**flash**\" (to call and hang up), \"**go-slow**\" (traffic jam), \"**to off**\" the light, \"**ember months**\", \"**send-forth**\", \"**chop**\". Some, like \"go-slow,\" are well established and appear in international dictionaries. In writing for Nigerian readers, they may be the most natural choice. In writing for an international audience, choose the more widely understood form or explain it. The course Nigerian English: Usage, Variation and International Communication treats this fully.\n\n### A method for deciding\nWhen a usage is disputed, ask:\n\n1. **What do current authorities say?** Check two or three.\n2. **Who are my readers?** Examiners, lawyers, scientists, church members, young online readers?\n3. **What does the house style require?**\n4. **Will the usage distract?** If a significant number of readers would stop to object, choose an undisputed alternative.\n5. **Is there a clear alternative?** Often you can avoid the dispute: \"the figures show\" instead of choosing between \"data is\" and \"data are.\"\n\n### Change in Scripture and liturgy\nChurch writers meet language change in a special form. The King James Version keeps forms such as \"thee\", \"thou\", \"hath\" and \"wherefore\", and many Nigerian congregations love its cadence. When you quote the KJV, quote it exactly. When you write your own prose, however, do not imitate its grammar: \"Thou shalt find that the meeting hath been moved\" is not a reverent style but a confusing one. Write modern English around faithful quotations, and explain older words where readers may not know them (\"'conversation' in the KJV often means conduct, or way of life\").\n\n### Worked example\nAn NGO in Kano is preparing a funding report for an international donor. The draft says: \"Hopefully, the data shows that less children are out of school. Each beneficiary received their kit.\"\n\nThe editor's decisions (Illustrative example):\n- \"Hopefully\" → \"We expect\" (the report is formal, and the claim should be precise).\n- \"the data shows\" → kept, because the donor's style guide treats data as singular.\n- \"less children\" → \"fewer children\" (a countable noun in formal writing).\n- \"their kit\" → kept: the donor's guidelines ask for inclusive singular \"they\".\n\n### Common mistakes\n- Treating every new usage as wrong.\n- Treating every usage found online as acceptable in formal writing.\n- Mixing choices within one document (\"data is\" on one page, \"data are\" on another).\n- Using Nigerian forms unexplained for international readers.\n\n### Try it\nChoose five disputed usages from this lesson. For each, write one sentence for an academic journal, one for a church newsletter and one for a social media post, adjusting the usage to each audience. Explain your choices in a short table.\n\n### Key takeaways\n- Usage changes over time; authorities increasingly accept some newer forms.\n- Decide disputed usages by authority, audience, house style and distraction.\n- Avoid disputes by choosing undisputed alternatives where possible.\n- Whatever you decide, be consistent throughout a document."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the main difference between prescriptive and descriptive grammar?",
+     "options": [
+      "Prescriptive grammar is modern; descriptive grammar is old",
+      "Prescriptive grammar says how people ought to write; descriptive grammar records how they actually write",
+      "Descriptive grammar is used only for speech",
+      "There is no difference"
+     ],
+     "answer": 1,
+     "why": "One sets standards; the other describes real usage from evidence."
+    },
+    {
+     "q": "Which of these is a genuine error in formal standard English?",
+     "options": [
+      "Ending a sentence with \"about\"",
+      "Beginning a sentence with \"But\"",
+      "\"Between you and I\"",
+      "A short split infinitive"
+     ],
+     "answer": 2,
+     "why": "After a preposition, the object form \"me\" is required."
+    },
+    {
+     "q": "A Nigerian author's manuscript uses \"program\" throughout, following American spelling. What should an editor do?",
+     "options": [
+      "Change every instance to \"programme\"",
+      "Leave it if the publisher accepts American spelling and it is consistent",
+      "Mix the two spellings",
+      "Delete the word"
+     ],
+     "answer": 1,
+     "why": "This is a variety difference, not an error."
+    },
+    {
+     "q": "Which sentence has a redundant final preposition?",
+     "options": [
+      "Who did you speak to?",
+      "This is the house we lived in",
+      "Where is the office at?",
+      "What are you looking for?"
+     ],
+     "answer": 2,
+     "why": "\"At\" adds nothing to \"where.\""
+    },
+    {
+     "q": "Why might a writer split the infinitive in \"We aim to more than double enrolment\"?",
+     "options": [
+      "Because avoiding the split would make the sentence unclear",
+      "Because splits are required in formal writing",
+      "Because \"double\" cannot follow \"to\"",
+      "Because it makes the sentence longer"
+     ],
+     "answer": 0,
+     "why": "Moving \"more than\" elsewhere would confuse the meaning."
+    },
+    {
+     "q": "Which is correct in formal writing?",
+     "options": [
+      "A key criteria for selection is honesty",
+      "A key criterion for selection is honesty",
+      "A key criterias for selection is honesty",
+      "A key criterion for selection are honesty"
+     ],
+     "answer": 1,
+     "why": "\"Criterion\" is singular; \"criteria\" is plural."
+    },
+    {
+     "q": "Which is the best way to avoid the \"data is / data are\" dispute in a general report?",
+     "options": [
+      "Use both forms in different paragraphs",
+      "Never mention data",
+      "Rephrase with an undisputed noun such as \"the figures show\"",
+      "Use \"datas\""
+     ],
+     "answer": 2,
+     "why": "An undisputed alternative avoids distracting either group of readers."
+    },
+    {
+     "q": "According to this course, how should disputed usages be decided?",
+     "options": [
+      "Always by the oldest rule",
+      "Always by the most recent internet usage",
+      "By authorities, audience, house style and whether the usage would distract",
+      "By the writer's personal taste alone"
+     ],
+     "answer": 2,
+     "why": "Judgement weighs several factors, and consistency follows."
+    }
+   ]
+  },
+  {
+   "title": "Information structure",
+   "summary": "Ordering what you say so that it lands.",
+   "lessons": [
+    {
+     "title": "Given before new: the principle of end focus",
+     "scripture": "Isaiah 28:10",
+     "body": "\"For precept must be upon precept... line upon line; here a little, and there a little\" (Isaiah 28:10). Readers understand best when each sentence builds on what they already know and then adds something new. Linguists call this the **given–new** principle. English places the newest, most important information at the **end** of a clause, where it receives natural stress: this is **end focus**. Writers who ignore it produce sentences that are correct but hard to follow. This lesson shows you how to order information within and between sentences.\n\n### Topic and comment\nMost English sentences have a **topic** (what the sentence is about, usually the subject) and a **comment** (what is said about it). The topic is usually **given**: already mentioned or easy to infer. The comment carries the **new** information.\n\n> \"The new clinic opened in March. **Its first patient** was a farmer from Iseyin.\"\n\n\"Its first patient\" links back to the clinic (given); \"a farmer from Iseyin\" is new and sits at the end. (Illustrative example.)\n\n### End focus\nIn speech, we stress the most important word in a clause, normally near the end. In writing, readers expect the same. Compare:\n\n- \"A farmer from Iseyin was the first patient of the new clinic, which opened in March.\" (The new information comes first; the reader must hold it until the topic appears.)\n- \"The new clinic opened in March, and its first patient was a farmer from Iseyin.\" (Given first, new last.)\n\n### Linking sentences: the chain\nGood paragraphs form a chain: the new information at the end of one sentence becomes the given topic at the start of the next.\n\n> \"The council approved a **new market**. **The market** will have 400 **stalls**. **Each stall** will be allocated by **ballot**. **The ballot** will take place in June.\" (Illustrative example.)\n\nThis is a simple chain; real writing varies it, but the principle holds. If a sentence opens with something completely unexpected, readers feel a jolt.\n\n### Using end focus for emphasis\nBecause the end of a sentence carries weight, place what you most want remembered there.\n\n- \"The committee approved the proposal **after a long debate**.\" (Stresses the debate.)\n- \"After a long debate, the committee **approved the proposal**.\" (Stresses the approval.)\n\nMany writers waste the end of a sentence on minor details: \"The proposal was approved, **as was mentioned earlier in this report**.\" Move such phrases to the middle or remove them.\n\n### Paragraph openings\nThe given–new principle applies to paragraphs as well as sentences. The first sentence of a paragraph should connect to what the reader already knows (the previous paragraph, the heading or the purpose of the document) before introducing the paragraph's new point. Compare a report paragraph that opens \"Three hundred applicants were interviewed\" with one that opens \"To test these complaints, we interviewed three hundred applicants.\" The second links the new paragraph to the previous one (\"these complaints\") and then delivers the new information. In long reports, a short linking phrase at the start of each paragraph (\"By contrast,\" \"As a result,\" \"The second problem\") lets readers move through the argument without rereading.\n\n### Worked example\n> **Before:** \"Corruption in the issuing of land documents is the main problem identified by this study. Three hundred applicants across five local governments were interviewed. Delays of up to two years were reported by most of them. Inadequate staffing, and not only corruption, may cause these delays, the officials said.\"\n\n> **After:** \"This study identified one main problem: corruption in the issuing of land documents. We interviewed three hundred applicants across five local governments, and most reported delays of up to two years. Officials, however, said the delays may also be caused by inadequate staffing.\" (Illustrative example.)\n\nEach sentence now starts from what the reader knows and ends with what is new.\n\n### Common mistakes\n- Opening with long, new information and ending with a weak, known detail.\n- Ending sentences with filler: \"as stated above,\" \"in this regard,\" \"at the end of the day.\"\n- Starting each sentence with an unrelated topic, so the paragraph feels disjointed.\n- Putting the main point in the middle, where it receives least attention.\n\n### Try it\nTake a paragraph from a report or essay you have written. Underline the given and new information in each sentence. Reorder sentences or parts of sentences so that each one begins with given information and ends with the new point. Compare the two versions aloud.\n\n### Key takeaways\n- Begin sentences with given information and end with new information.\n- The end of a sentence carries natural emphasis; use it for what matters.\n- Link sentences into chains, with yesterday's new becoming today's given.\n- Do not waste the end of a sentence on filler phrases."
+    },
+    {
+     "title": "End weight: managing long subjects and heavy phrases",
+     "scripture": "Proverbs 18:4",
+     "body": "\"The words of a man's mouth are as deep waters\" (Proverbs 18:4). Deep water is best entered gradually. Closely related to end focus is **end weight**: readers find sentences easier when long, heavy elements come at the end rather than the beginning. A sentence that opens with a forty-word subject forces the reader to wait for the verb. English offers several tools to move weight to the end. This lesson teaches them.\n\n### The problem of the heavy subject\n> \"The decision of the federal government to increase the tariff on imported rice in order to encourage local production and save foreign exchange **has been criticised**.\"\n\nThe reader carries 27 words before reaching the verb. Revisions:\n\n- \"The federal government **has been criticised** for increasing the tariff on imported rice, which it did to encourage local production and save foreign exchange.\"\n- \"Critics **have attacked** the federal government's decision to raise the tariff on imported rice. The government says the measure will encourage local production and save foreign exchange.\" (Illustrative example.)\n\nRule of thumb: keep the subject short and reach the main verb quickly.\n\n### Extraposition with \"it\"\nWhen the subject is a clause, move it to the end and put \"it\" in its place.\n\n- Heavy: \"That the contractor abandoned the site without notice is unacceptable.\"\n- Better: \"**It is unacceptable that** the contractor abandoned the site without notice.\"\n- Heavy: \"To complete the project before the rains is essential.\"\n- Better: \"**It is essential to** complete the project before the rains.\"\n\n### Existential \"there\"\n\"There\" lets you introduce new, heavy subjects at the end:\n\n- \"Three reasons for the decline in attendance exist.\" → \"**There are three reasons** for the decline in attendance.\"\n\nUse it to introduce new information, but do not overuse it: \"There are many people who believe...\" is wordier than \"Many people believe...\"\n\n### Moving long objects and complements\nWhere a verb has a short element and a long one, put the long one last:\n\n- \"We gave **the scholarship** to a student whose parents had both lost their jobs.\" (Better than \"We gave a student whose parents had both lost their jobs the scholarship.\")\n- With phrasal verbs: \"Please **fill in the form**\" (short object can go either way), but \"Please **fill in** all the forms that the registrar distributed at the meeting\" (long object goes after the particle).\n\n### Lists and series\nPlace the longest item last in a list: \"The programme includes prayer, worship and **a teaching session on financial stewardship led by a visiting minister**.\" Readers can then absorb the short items quickly.\n\n### Worked example\n> **Before:** \"The failure of the water board to maintain the pipes that serve the eastern districts of the city, many of which were laid in the 1970s, is the cause of the outbreak.\"\n\n> **After:** \"The outbreak was caused by the water board's failure to maintain the pipes that serve the eastern districts, many of which were laid in the 1970s.\" (Illustrative example.)\n\n### Common mistakes\n- Opening with a long noun phrase or clause as the subject.\n- Separating the subject and verb with a long interruption.\n- Overusing \"there is/are\" where a direct subject would be shorter.\n- Putting the longest list item first.\n\n### Try it\nFind five sentences with heavy subjects in a newspaper, a university handbook or your own work. Revise each using extraposition, \"there,\" restructuring or splitting into two sentences. Count the words before the main verb in each version.\n\n### Key takeaways\n- Keep subjects short and reach the main verb quickly.\n- Move clause subjects to the end with \"it is ... that / to.\"\n- Use \"there is/are\" to introduce new, heavy subjects, but sparingly.\n- Put long objects, complements and list items last."
+    },
+    {
+     "title": "Clefts, fronting and inversion: emphasis by structure",
+     "scripture": "Joshua 24:15",
+     "body": "\"As for me and my house, we will serve the LORD\" (Joshua 24:15). Joshua moves \"as for me and my house\" to the front, setting his household apart from the choice he has just put to Israel. English normally follows a fixed order (subject, verb, object), but skilled writers sometimes rearrange it to shift emphasis. Used rarely and deliberately, these structures give prose force and precision. Overused, they sound theatrical. This lesson covers the main options.\n\n### It-clefts\nAn **it-cleft** splits a sentence to spotlight one element: **It is/was + focus + that/who + rest**.\n\n- Plain: \"The treasurer discovered the error.\"\n- Cleft: \"**It was the treasurer who** discovered the error.\" (Not the auditor.)\n- Cleft: \"**It was in 2019 that** the school first entered the competition.\"\n\nIt-clefts are useful for correcting a misunderstanding or contrasting one item with another.\n\n### Wh-clefts (pseudo-clefts)\nA **wh-cleft** builds suspense and puts the focus at the end: **What + clause + is/was + focus**.\n\n- \"**What the village needs is** a functioning borehole.\"\n- \"**What surprised the inspectors was** the cleanliness of the wards.\"\n\nThese suit speeches, editorials and sermons, where a writer wants to prepare the listener for the key point. In reports, use them sparingly.\n\n### Fronting\n**Fronting** moves an element that normally comes later to the start of the clause for emphasis or contrast:\n\n- \"**This** we cannot accept.\" (Instead of \"We cannot accept this.\")\n- \"**Silver and gold** have I none\" (Acts 3:6, KJV word order).\n- \"**Most of the money** they spent on books; **the rest** they gave away.\"\n\nFronting suits contrast and rhetoric. In plain technical writing, keep normal order.\n\n### Inversion after negative and limiting words\nWhen a sentence opens with a negative or limiting expression, the subject and auxiliary invert, as in questions:\n\n- \"**Never have** we seen such a turnout.\"\n- \"**Not only did** the team finish early, but it also stayed within budget.\"\n- \"**Only after the audit did** the board approve the accounts.\"\n- \"**Under no circumstances should** candidates leave the hall.\"\n- \"**Hardly had** the service begun **when** the rain started.\"\n\nThese are formal and emphatic. The commonest error is forgetting the inversion: \"Not only **the team finished** early...\" or \"Only after the audit **the board approved**...\"\n\n### Choosing when to use them\n| Structure | Best for | Risk |\n|---|---|---|\n| It-cleft | contrast, correction | wordiness if overused |\n| Wh-cleft | building to a key point | sounding like a speech |\n| Fronting | contrast, rhetoric | sounding archaic |\n| Negative inversion | formal emphasis | stiffness, grammatical slips |\n\nAs a rule, use one emphatic structure where it counts, not in every paragraph.\n\n### Emphasis in writing meant to be heard\nSermons, speeches and radio scripts rely on emphatic structures more than reports do, because listeners cannot reread. A preacher may say: \"It is not by might, nor by power. It is by the Spirit of God that this work will stand.\" The it-cleft and the repetition help the hearer catch the contrast (compare Zechariah 4:6). Wh-clefts work the same way: \"What this city needs is not another programme but a revival.\" When you write for the ear, allow yourself more clefts, fronting and repetition than you would in print; when you edit such a script into an article, reduce them, or the printed version will sound like shouting.\n\n### Worked example\n> **Before:** \"Not only the pastor visited the flood victims, but he also brought relief materials. We need volunteers more than money. The secretary, not the chairman, signed the letter.\"\n\n> **After:** \"Not only did the pastor visit the flood victims, but he also brought relief materials. What we need most is volunteers, not money. It was the secretary, not the chairman, who signed the letter.\" (Illustrative example.)\n\n### Common mistakes\n- Forgetting inversion after \"not only,\" \"only after,\" \"never\" and \"hardly.\"\n- Using a cleft in every paragraph, so nothing stands out.\n- Fronting in technical instructions, where readers expect plain order.\n- Mismatching \"hardly ... than\" (use \"hardly ... when\" or \"no sooner ... than\").\n\n### Try it\nWrite a 200-word editorial on a local issue. Use one it-cleft, one wh-cleft, one fronted element and one negative inversion, each where it genuinely adds emphasis. Then write the same piece without them and compare the effect.\n\n### Key takeaways\n- It-clefts spotlight one element; wh-clefts build towards a key point.\n- Fronting and inversion add emphasis and formality.\n- After an opening negative or limiting expression, invert subject and auxiliary.\n- Use emphatic structures sparingly, where they serve the meaning."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "According to the given–new principle, where does new information usually go?",
+     "options": [
+      "At the start of the sentence",
+      "At the end of the clause",
+      "In brackets",
+      "In a separate paragraph"
+     ],
+     "answer": 1,
+     "why": "English places new and important information at the end, where it receives focus."
+    },
+    {
+     "q": "Which sentence best respects end focus if the approval is the key point?",
+     "options": [
+      "The committee approved the proposal after a long debate",
+      "After a long debate, the committee approved the proposal",
+      "The proposal, after a long debate, the committee approved",
+      "Approved after a long debate was the proposal by the committee"
+     ],
+     "answer": 1,
+     "why": "The key point sits at the end."
+    },
+    {
+     "q": "What is extraposition?",
+     "options": [
+      "Moving the object to the start",
+      "Moving a clause subject to the end and putting \"it\" in its place",
+      "Removing the subject completely",
+      "Repeating the subject at the end"
+     ],
+     "answer": 1,
+     "why": "\"It is essential to complete the project\" extraposes the infinitive clause."
+    },
+    {
+     "q": "Which revision best reduces a heavy subject?",
+     "options": [
+      "The decision of the government to raise the tariff in order to protect farmers has been criticised",
+      "Critics have attacked the government's decision to raise the tariff",
+      "The government's decision, which was to raise the tariff in order to protect farmers, has been criticised",
+      "That the government decided to raise the tariff to protect farmers has been criticised"
+     ],
+     "answer": 1,
+     "why": "The subject is short and the verb comes early."
+    },
+    {
+     "q": "Which list order follows the principle of end weight?",
+     "options": [
+      "A teaching session on stewardship led by a visiting minister, prayer and worship",
+      "Prayer, a teaching session on stewardship led by a visiting minister, and worship",
+      "Prayer, worship and a teaching session on stewardship led by a visiting minister",
+      "Worship, a teaching session on stewardship led by a visiting minister, prayer"
+     ],
+     "answer": 2,
+     "why": "The longest item comes last."
+    },
+    {
+     "q": "Which sentence is an it-cleft?",
+     "options": [
+      "It rained all day",
+      "It was the treasurer who discovered the error",
+      "It is a good plan",
+      "It seems that the treasurer left"
+     ],
+     "answer": 1,
+     "why": "It-clefts take the form \"It is/was + focus + who/that ...\""
+    },
+    {
+     "q": "Which sentence is correct?",
+     "options": [
+      "Not only the team finished early, but it also saved money",
+      "Not only did the team finish early, but it also saved money",
+      "Not only the team did finish early, but it also saved money",
+      "Not only finished the team early, but it also saved money"
+     ],
+     "answer": 1,
+     "why": "After an opening \"not only,\" the auxiliary comes before the subject."
+    },
+    {
+     "q": "Which sentence is correct?",
+     "options": [
+      "Hardly had the service begun than the rain started",
+      "Hardly had the service begun when the rain started",
+      "Hardly the service had begun when the rain started",
+      "Hardly did the service had begun when the rain started"
+     ],
+     "answer": 1,
+     "why": "\"Hardly\" pairs with \"when\"; \"no sooner\" pairs with \"than.\""
+    }
+   ]
+  },
+  {
+   "title": "Density, economy and register",
+   "summary": "How much to pack into a sentence, and in what voice.",
+   "lessons": [
+    {
+     "title": "Nouns or verbs? Nominalisation and its uses",
+     "scripture": "Matthew 5:37",
+     "body": "\"But let your communication be, Yea, yea; Nay, nay\" (Matthew 5:37). Plain speech names actions plainly. **Nominalisation** turns verbs and adjectives into nouns: \"decide\" becomes \"decision,\" \"implement\" becomes \"implementation,\" \"available\" becomes \"availability.\" Academic, legal and official writing relies on nominalisations, and they are useful. But a style built entirely from them hides who did what and drains the life from prose. This lesson teaches you when to use them and when to turn them back into verbs.\n\n### What nominalisation does\n| Verb-based | Noun-based |\n|---|---|\n| \"The council **decided** to **close** the market.\" | \"The council's **decision** on the **closure** of the market...\" |\n| \"If we **fail to maintain** the pipes, they will **burst**.\" | \"**Failure** in pipe **maintenance** results in **bursts**.\" |\n| \"The ministry **will review** how it **allocates** funds.\" | \"A **review** of fund **allocation** will be undertaken.\" |\n\nThe noun-based versions are more compact and abstract. They can be precise, but they often remove the actors and replace strong verbs with weak ones (\"undertake,\" \"carry out,\" \"effect,\" \"make\").\n\n### When nominalisation helps\n1. **To refer back to a previous idea:** \"The board raised fees. **This decision** angered parents.\" (A summary noun links sentences.)\n2. **To name a concept:** \"**Inflation**,\" \"**urbanisation**\" and \"**desertification**\" are clearer than long verb phrases.\n3. **In titles and headings:** \"**Allocation** of Hostel Spaces.\"\n4. **In academic writing**, where abstract concepts are the subject of discussion: \"The **expansion** of mobile banking has changed rural trade.\"\n\n### When to turn nouns back into verbs\nTurn nominalisations back into verbs when:\n- the noun follows a weak verb: \"**make a decision**\" → \"**decide**\"; \"**carry out an investigation**\" → \"**investigate**\"; \"**give consideration to**\" → \"**consider**\";\n- the actor has disappeared: \"**Implementation** of the policy commenced\" → \"**The ministry began implementing** the policy\";\n- there is a chain of \"of\" phrases: \"the **improvement of** the **quality of** the **delivery of** services\" → \"**improving** how services are **delivered**.\"\n\nJoseph Williams's book *Style: Lessons in Clarity and Grace* develops this principle in detail: make the main characters subjects and their actions verbs.\n\n### Nigerian officialese\nFormal writing in Nigerian offices often favours heavy nominal style: \"the **actualisation** of the **realisation** of our **objectives**,\" \"the **commencement** of the **renovation** exercise.\" Some of these words (\"actualise\", \"commencement\") are legitimate but used to excess. Prefer: \"achieving our objectives,\" \"when renovation begins.\"\n\n### Nominalisation in academic and legal writing\nAcademic and legal writing cannot avoid nominalisation, because their subject matter is often abstract: \"liability\", \"jurisdiction\", \"urbanisation\", \"acquisition\". The goal is control, not elimination. A useful pattern in academic prose is to use a nominalisation as the topic and a strong verb in the comment: \"**Urbanisation** has **pushed** rents beyond the reach of most junior civil servants.\" The noun names the concept the reader already knows (given), and the verb shows what it does (new). In legal drafting, defined terms such as \"the Agreement\" or \"the Premises\" are nominal by design; keep them, but let actions in operative clauses be expressed by verbs: \"The Tenant must pay the rent,\" not \"Payment of rent shall be effected by the Tenant.\"\n\n### Worked example\n> **Before:** \"The implementation of the recommendations of the committee will be subject to the availability of funds, and a determination on the prioritisation of projects will be made by the board.\"\n\n> **After:** \"The board will decide which projects come first, and will carry out the committee's recommendations if funds are available.\" (Illustrative example.)\n\n### Common mistakes\n- Pairing nominalisations with empty verbs: \"conduct an assessment,\" \"effect payment.\"\n- Writing chains of \"of\" phrases.\n- Removing every actor from a report.\n- Turning necessary technical terms into long verb phrases.\n\n### Try it\nFind a paragraph of official or academic writing (from a circular, a project report or a journal). Underline the nominalisations. Rewrite the paragraph with characters as subjects and actions as verbs. Then note two nominalisations you kept and why.\n\n### Key takeaways\n- Nominalisations turn actions into nouns; they are compact but abstract.\n- Use them for summary nouns, concepts, headings and academic discussion.\n- Turn them back into verbs after weak verbs, where actors vanish and in \"of\" chains.\n- Make the main characters subjects and their actions verbs."
+    },
+    {
+     "title": "Long noun phrases, ellipsis and apposition",
+     "scripture": "Proverbs 10:19",
+     "body": "\"In the multitude of words there wanteth not sin: but he that refraineth his lips is wise\" (Proverbs 10:19). Economy is not only about cutting words; it is about packing information so that readers can unpack it easily. Three tools help or hinder this: **long noun phrases**, which can compress or confuse; **ellipsis**, which omits words the reader can supply; and **apposition**, which places two descriptions side by side. This lesson shows how to use each well.\n\n### Noun stacks\nEnglish lets you place nouns before nouns as modifiers: \"school fees,\" \"health insurance scheme.\" But long stacks become puzzles:\n\n- \"Federal government secondary school teacher recruitment exercise guidelines review committee\"\n\nReaders must work backwards to find the main noun (\"committee\"). Unpack stacks of more than three nouns with prepositions and clauses:\n\n- \"The committee reviewing the guidelines for recruiting teachers into federal government secondary schools.\"\n\nHyphens help with compound modifiers: \"a **two-day** workshop,\" \"**faith-based** organisations,\" \"a **well-known** author\" (but \"the author is **well known**\").\n\n### Pre- and post-modification\nLong noun phrases can carry information before the noun (pre-modification) or after it (post-modification). Post-modification is usually easier to read when the description is long:\n\n- Hard: \"the recently renovated, government-owned, two-storey Ilorin children's hospital\"\n- Easier: \"the children's hospital in Ilorin, a two-storey government building renovated last year\"\n\n### Ellipsis: leaving out what the reader can supply\n**Ellipsis** omits repeated words:\n\n- \"Ngozi studied law, and her brother (studied) medicine.\"\n- \"The team can finish the work this week, but I don't think it will (finish the work).\"\n- \"Some members paid in cash; others (paid) by transfer.\"\n\nEllipsis makes writing tighter. It fails when the omitted words are not grammatically identical:\n\n- **Wrong:** \"The rooms were cleaned and the bed made.\" (Needs \"was\": \"the bed **was** made.\")\n- **Wrong:** \"She has never and will never support the plan.\" (\"Has never **supported**\".)\n\n### Apposition\nAn **appositive** is a noun phrase that renames the noun beside it:\n\n- \"Mrs Adeleke, **the head teacher**, opened the meeting.\"\n- \"Our guest speaker, **a retired judge from Owerri**, urged honesty.\"\n\nAppositives pack identification into one sentence. Non-essential appositives take commas on both sides; essential ones take none: \"the novelist **Chinua Achebe**\" (identifying which novelist) versus \"Chinua Achebe, **the novelist**,\" (adding information).\n\nAvoid stacking appositives (\"Dr Bello, the chairman, a former minister, an alumnus of the school, ...\"); readers lose the main noun.\n\n### Worked example\n> **Before:** \"The state ministry of health malaria prevention programme bed net distribution exercise evaluation report, which was a report that was written by consultants who were from Ibadan, has been released, and it recommends more nets should be distributed and the volunteers to be trained.\"\n\n> **After:** \"Consultants from Ibadan have released their evaluation of the state ministry of health's bed-net distribution, part of its malaria prevention programme. The report recommends distributing more nets and training more volunteers.\" (Illustrative example.)\n\n### Common mistakes\n- Stacking four or more nouns before the main noun.\n- Omitting a verb that does not match the one stated earlier.\n- Forgetting the second comma after a non-essential appositive.\n- Missing hyphens in compound modifiers before a noun.\n\n### Try it\nFind three long noun stacks in news headlines, project titles or official letters. Unpack each into a clear phrase. Then write a paragraph about a public figure in your community (no private details) using two appositives and two examples of correct ellipsis.\n\n### Key takeaways\n- Unpack noun stacks of more than three nouns with prepositions or clauses.\n- Put long descriptions after the noun rather than before it.\n- Use ellipsis only when the omitted words exactly match those stated.\n- Set off non-essential appositives with a pair of commas."
+    },
+    {
+     "title": "Register and inflated style",
+     "scripture": "Ecclesiastes 12:10",
+     "body": "\"The preacher sought to find out acceptable words: and that which was written was upright, even words of truth\" (Ecclesiastes 12:10). Acceptable words fit the occasion. **Register** is the level of formality and the kind of language suited to a situation: a court judgement, a WhatsApp message, a sermon and a funding proposal each have their own. Advanced writers move between registers with control. The most common failure among educated writers is not slang in formal writing but the opposite: **inflated style**, in which writers use grand words and old formulas to sound important. This lesson teaches register control.\n\n### The formality scale\n| Register | Features | Example |\n|---|---|---|\n| Frozen | fixed, ritual wording | wedding vows, oaths, legal formulas |\n| Formal | full forms, precise vocabulary, impersonal | journal articles, official letters |\n| Consultative | clear, polite, some personal pronouns | professional emails, reports for managers |\n| Casual | contractions, everyday words | messages to colleagues and friends |\n| Intimate | private shorthand | family chats |\n\nMost professional writing sits in the **formal** or **consultative** range. The skill is to be formal without being stiff.\n\n### Latinate and everyday vocabulary\nEnglish has many pairs of words with similar meaning: an everyday word, often from Old English, and a more formal word, often from Latin or French.\n\n| Everyday | Formal |\n|---|---|\n| begin | commence |\n| help | assist |\n| buy | purchase |\n| end | terminate |\n| ask | enquire |\n| use | utilise |\n\nFormal words are not wrong, but piling them up produces stiffness. Use the formal word where precision or ceremony requires it; otherwise prefer the everyday word.\n\n### Inflated formulas to retire\nMany letters in Nigeria and elsewhere still use formulas inherited from older colonial and commercial correspondence. Some are harmless; many are wordy or odd:\n\n| Inflated | Plain |\n|---|---|\n| \"I wish to humbly apply for the post of...\" | \"I am applying for the post of...\" |\n| \"Please find attached herewith...\" | \"I attach...\" / \"Attached is...\" |\n| \"I am writing to bring to your notice the fact that...\" | \"I am writing to tell you that...\" |\n| \"Kindly do the needful.\" | State the action: \"Please approve my request.\" |\n| \"In view of the foregoing...\" | \"For these reasons...\" |\n| \"at this point in time\" | \"now\" |\n\nKeep formulas your organisation requires (for example, certain civil service correspondence conventions); otherwise, choose the plain version.\n\n### Mixed register\nRegister errors also occur when writers mix levels in one document:\n\n- \"The committee **reckons** the proposal is **a no-brainer**.\" (Casual words in a formal report.)\n- \"Hey guys, **pursuant to** our discussion, **kindly** revert.\" (Formal words in a casual message.)\n\nReaders notice a sudden shift. Keep a document within one register, adjusting only for deliberate effect.\n\n### Register in digital communication\nEmail, WhatsApp and workplace messaging have created a middle ground between letters and conversation. A message to a senior officer on WhatsApp is still professional communication: greet properly, state the purpose in the first line, avoid slang and voice-note-style rambling, and sign off with your name if the recipient may not have saved your number. Conversely, a formal letter pasted into a chat window looks stiff and is hard to read on a phone. Adapt the register to the channel and the relationship together. A useful test: would you be comfortable if the message were forwarded to the recipient's superior? If not, adjust it.\n\n### Worked example\n> **Before:** \"Sequel to your esteemed letter, I wish to humbly bring to your kind notice the fact that the commencement of the programme has been rescheduled. Please find attached herewith the revised timetable. Kindly revert at your earliest convenience. Thanks a bunch.\"\n\n> **After:** \"Thank you for your letter of 12 May. The programme will now begin on 2 June, not 26 May. I attach the revised timetable. Please confirm by Friday whether the new date suits you.\" (Illustrative example.)\n\n### Common mistakes\n- Using \"commence,\" \"utilise\" and \"endeavour\" where \"begin,\" \"use\" and \"try\" would do.\n- Keeping old formulas such as \"herewith\" and \"the needful.\"\n- Mixing casual phrases into formal documents, or the reverse.\n- Confusing formality with length.\n\n### Try it\nCollect three formal letters or circulars you have received. Mark every inflated formula and every register shift. Rewrite one letter in a clear, formal, consultative register, keeping any formula your organisation requires.\n\n### Key takeaways\n- Match register to the reader and the occasion; most professional writing is formal or consultative.\n- Prefer everyday words unless precision or ceremony needs the formal one.\n- Retire inflated formulas such as \"herewith\" and \"do the needful.\"\n- Keep one register within a document."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is nominalisation?",
+     "options": [
+      "Turning nouns into verbs",
+      "Turning verbs or adjectives into nouns",
+      "Removing all nouns from a sentence",
+      "Using proper nouns"
+     ],
+     "answer": 1,
+     "why": "\"Decide\" becomes \"decision\"; \"available\" becomes \"availability.\""
+    },
+    {
+     "q": "Which revision removes an empty verb + nominalisation?",
+     "options": [
+      "Make a decision → reach a decision",
+      "Make a decision → decide",
+      "Carry out an investigation → conduct an investigation",
+      "Give consideration to → provide consideration to"
+     ],
+     "answer": 1,
+     "why": "A strong verb replaces the weak verb and noun."
+    },
+    {
+     "q": "When is nominalisation most useful?",
+     "options": [
+      "In every sentence of a report",
+      "In instructions to children",
+      "For summary nouns that refer back to an idea, such as \"this decision\"",
+      "When you want to hide who acted"
+     ],
+     "answer": 2,
+     "why": "Summary nouns link sentences clearly."
+    },
+    {
+     "q": "Which is the clearest version?",
+     "options": [
+      "The teacher recruitment exercise guidelines review committee met",
+      "The committee reviewing the guidelines for recruiting teachers met",
+      "The guidelines review teacher recruitment exercise committee met",
+      "The committee of the review of the guidelines of the recruitment of teachers met"
+     ],
+     "answer": 1,
+     "why": "Unpacking the noun stack shows the main noun early."
+    },
+    {
+     "q": "Which sentence uses ellipsis correctly?",
+     "options": [
+      "The rooms were cleaned and the bed made",
+      "She has never and will never support the plan",
+      "Some members paid in cash; others by transfer",
+      "He can and has completed the task"
+     ],
+     "answer": 2,
+     "why": "The omitted \"paid\" exactly matches the stated verb."
+    },
+    {
+     "q": "Which sentence punctuates a non-essential appositive correctly?",
+     "options": [
+      "Mrs Adeleke the head teacher, opened the meeting",
+      "Mrs Adeleke, the head teacher, opened the meeting",
+      "Mrs Adeleke, the head teacher opened the meeting",
+      "Mrs Adeleke the head teacher opened, the meeting"
+     ],
+     "answer": 1,
+     "why": "A non-essential appositive takes a comma on each side."
+    },
+    {
+     "q": "Which is the plainest replacement for \"Please find attached herewith\"?",
+     "options": [
+      "Kindly find attached herewith",
+      "Please find enclosed hereunder",
+      "I attach",
+      "Please find herewith attached"
+     ],
+     "answer": 2,
+     "why": "The plain form says the same thing in fewer words."
+    },
+    {
+     "q": "What is the problem with \"The committee reckons the proposal is a no-brainer\" in a formal report?",
+     "options": [
+      "It is in the passive voice",
+      "It mixes casual words into a formal register",
+      "It has a dangling modifier",
+      "It uses a nominalisation"
+     ],
+     "answer": 1,
+     "why": "\"Reckons\" and \"no-brainer\" are casual, unsuited to a formal report."
+    }
+   ]
+  },
+  {
+   "title": "Editorial judgement",
+   "summary": "Style sheets, editing others and justifying decisions.",
+   "lessons": [
+    {
+     "title": "House style and the style sheet",
+     "scripture": "1 Corinthians 14:40",
+     "body": "\"Let all things be done decently and in order\" (1 Corinthians 14:40). In publishing, order means consistency. A reader who sees \"programme\" on one page and \"program\" on the next, \"Dr.\" in one paragraph and \"Dr\" in another, notices the inconsistency even if both forms are correct. **House style** is an organisation's set of choices on such matters. A **style sheet** records the choices for one document or project. Building and using them is a core skill for editors and senior writers.\n\n### What a house style covers\nA house style guide typically decides:\n\n1. **Spelling variety:** British, American or another standard; \"-ise\" or \"-ize.\"\n2. **Capitalisation:** job titles (\"the Principal\" or \"the principal\"), religious terms (\"He\" for God or \"he\"), headings.\n3. **Numbers:** words or figures; dates (5 March 2027 or March 5, 2027); currency (₦5,000 or N5,000 or NGN 5,000).\n4. **Abbreviations:** with or without full stops (Dr, Mr, e.g., etc.); when to spell out.\n5. **Punctuation:** single or double quotation marks; serial (Oxford) comma; dashes.\n6. **Names and titles:** how to refer to officials, clergy and organisations on first and later mention.\n7. **Bias-free and respectful language.**\n8. **Reference style** for academic or research publications.\n\nMajor published guides include *New Hart's Rules* (Oxford), *The Chicago Manual of Style*, *The Economist Style Guide* and the *Guardian and Observer Style Guide*. Many Nigerian newspapers, universities and churches have their own.\n\n### The style sheet\nA **style sheet** is a working record for one book, report or project. Editors start one on the first page and add every decision as they go:\n\n| Category | Decision | Example |\n|---|---|---|\n| Spelling | British, -ise | organise, programme |\n| Names | Full name and title first, surname after | \"Revd Dr Emeka Obi\"; then \"Dr Obi\" |\n| Numbers | One to nine in words; 10 and above in figures | \"three wards\"; \"14 nurses\" |\n| Currency | ₦ with figures, no space | ₦25,000 |\n| Terms | \"COVID-19\" (all caps) | |\n| Quotations | Single quotation marks; double inside | 'He said \"wait\".' |\n\n(Illustrative example.) The style sheet travels with the manuscript to proofreaders and designers, so everyone applies the same choices.\n\n### When there is no house style\nIf you write for an organisation with no guide, choose a published one as the base (for example *New Hart's Rules* for British practice) and record your local decisions on a short sheet. Even a one-page guide for a church bulletin or a small business saves time and arguments.\n\n### Consistency within flexibility\nSome choices should vary with context. A house style may allow contractions in blog posts but not in annual reports, or use \"we\" in letters but not in policy documents. Good guides say when each choice applies.\n\n### Keeping the style guide alive\nA house style is never finished. New terms appear (\"livestream\", \"e-naira\"), organisations rename themselves, and readers' expectations shift. Assign one person to maintain the guide, record the date of each change and tell writers when a rule changes. Review the guide once a year. A short, current guide that people actually use is worth more than a long one that sits unopened in a shared folder.\n\n### Worked example\nA Christian publisher in Ibadan receives a manuscript in which the author writes \"Holy Spirit,\" \"holy spirit,\" and \"Holy Ghost\"; \"Pastor\" and \"pastor\"; \"N2000,\" \"₦2,000\" and \"two thousand naira.\" The editor (Illustrative example):\n\n1. Consults the publisher's house style: capitalise names of God and divine titles; lower-case job titles unless before a name; use ₦ with figures and commas.\n2. Records author-specific decisions on a style sheet: the author prefers \"Holy Spirit\" in teaching and \"Holy Ghost\" only in KJV quotations.\n3. Applies the decisions consistently and sends the sheet to the proofreader.\n\n### Common mistakes\n- Making decisions page by page without recording them.\n- \"Correcting\" one acceptable form to another without a house-style reason.\n- Forgetting to share the style sheet with others on the project.\n- Writing a house style so rigid that it cannot handle different genres.\n\n### Try it\nCreate a one-page house style guide for a real organisation you belong to (a church, school, business or association). Cover at least eight categories from this lesson, with an example for each.\n\n### Key takeaways\n- House style records an organisation's choices; a style sheet records decisions for one project.\n- Cover spelling, capitals, numbers, abbreviations, punctuation, names and references.\n- Base local choices on a published guide and record every decision.\n- Share the style sheet with everyone who works on the text."
+    },
+    {
+     "title": "Editing others: improving the text without erasing the voice",
+     "scripture": "Galatians 6:1",
+     "body": "\"Brethren, if a man be overtaken in a fault, ye which are spiritual, restore such an one in the spirit of meekness\" (Galatians 6:1). Editors correct faults, but they serve the author and the reader, not their own taste. The worst editors rewrite everything into their own style; the best make the author sound like the best version of themselves. This lesson sets out how to decide what to change, what to query and what to leave.\n\n### Three levels of editing\n| Level | Focus | Examples |\n|---|---|---|\n| Structural (developmental) | overall shape, argument, order, completeness | moving a chapter, cutting a section, asking for missing evidence |\n| Line (stylistic) | sentences and paragraphs | improving flow, clarity, emphasis, register |\n| Copy-editing and proofreading | accuracy and consistency | grammar, spelling, punctuation, style sheet, typographical errors |\n\nAgree in advance which level the author or client wants. An author who asked for proofreading will not welcome a rewritten chapter.\n\n### Change, query or leave\nFor every possible edit, decide:\n\n1. **Change** silently: clear errors (spelling, agreement, punctuation) and house-style matters.\n2. **Query**: anything that might alter meaning, facts, tone or the author's deliberate choices. Write a short, respectful note: \"Do you mean the 2019 report or the 2021 one? The figures differ.\"\n3. **Leave**: acceptable choices you would have made differently. Preference is not a reason to edit.\n\nThe test for every change: does it make the text clearer, more accurate or more consistent for the intended reader?\n\n### Respecting voice\nVoice is the personality of a piece of writing: its rhythm, vocabulary and tone. A preacher's book will use repetition and direct address; a scientist's article will not. Do not \"correct\" a sermon into a report, or a Yoruba author's proverbs into flat English. Preserve:\n- deliberate repetition and parallelism;\n- dialect or Nigerian English in dialogue or where it suits the readers;\n- characteristic phrases, provided they are clear.\n\n### Writing queries\nGood queries are:\n- **specific:** point to the exact word or passage;\n- **reasoned:** explain the problem briefly;\n- **helpful:** offer a suggestion the author can accept or reject;\n- **courteous:** \"Consider...\" or \"Would you like to...?\" rather than \"This is wrong.\"\n\nExample: \"p. 14, para 2: 'the Bishop' and 'the bishop' both appear. House style lower-cases titles without a name. Change to 'the bishop' throughout? (Suggested.)\"\n\n### Tracking changes\nIn professional editing, use the review or track-changes tools in Word or Google Docs so the author can see, accept or reject every change. Never return a silently rewritten file. Keep a list of global changes (for example, \"all instances of 'program' changed to 'programme'\") to save the author from checking each one.\n\n### Editing across cultures and languages\nMany Nigerian authors write in English while thinking partly in Yoruba, Igbo, Hausa or another language. Their prose may carry proverbs, forms of address and rhythms from that language. An editor should distinguish features that enrich the text (a well-placed proverb, a respectful greeting formula in dialogue) from features that will confuse the intended readers (a literal translation whose meaning is unclear in English). Query rather than delete: \"This proverb may puzzle readers outside the South-West. Would you like to add a short gloss?\" When editing for international publishers, explain local terms the first time they appear rather than removing them. The aim is a text that is clear to its readers and still recognisably the author's own.\n\n### Worked example\nAn author's devotional reads: \"Beloved, are you tired? Are you weary? Are you fed up? God has not forgotten you. He has not forgotten you. He will never forget you.\"\n\nA heavy-handed editor cuts it to: \"If you are tired, remember that God has not forgotten you.\"\n\nA skilled editor leaves the repetition (it is deliberate and suits a devotional), changes nothing, and queries only the next paragraph's unclear reference. (Illustrative example.)\n\n### Common mistakes\n- Rewriting to personal taste rather than for the reader.\n- Changing facts or meaning without querying.\n- Writing curt or condescending queries.\n- Returning edits without tracked changes.\n\n### Try it\nEdit 500 words of someone else's writing (with their permission) at the line-editing level. Use tracked changes, make no more than necessary, and write at least five queries. Afterwards, ask the author which edits and queries helped and which felt intrusive.\n\n### Key takeaways\n- Agree the level of editing before you start.\n- Change clear errors, query anything affecting meaning, and leave acceptable choices.\n- Preserve the author's voice, including deliberate repetition and dialect.\n- Use tracked changes and write specific, courteous queries."
+    },
+    {
+     "title": "Usage notes: explaining and defending your decisions",
+     "scripture": "1 Peter 3:15",
+     "body": "\"Be ready always to give an answer to every man that asketh you a reason of the hope that is in you with meekness and fear\" (1 Peter 3:15). Editors and senior writers are often asked, \"Why did you change this?\" A good answer is brief, reasoned and kind. Written down, such answers become **usage notes**: short explanations that justify a decision by reference to grammar, authority, house style and the reader. This lesson teaches you to write them, and closes the course by bringing its skills together.\n\n### What a usage note contains\n1. **The issue:** the word, construction or choice in question.\n2. **The options:** the forms available.\n3. **The evidence:** what reference grammars, dictionaries, usage guides or the house style say.\n4. **The decision:** what you chose.\n5. **The reason:** why this choice best serves these readers in this context.\n\n### A model usage note\n> **Issue:** \"data is\" or \"data are\" in the annual report.\n> **Options:** singular (mass noun) or plural.\n> **Evidence:** current dictionaries record both uses; many scientific journals prefer the plural; general publications widely use the singular.\n> **Decision:** singular in the narrative sections; plural in the technical appendix, which follows the journal conventions of our research partners.\n> **Reason:** the main report is for donors and the public, who expect the singular; the appendix will be read by researchers. Each section is internally consistent. (Illustrative example.)\n\n### Tone in explaining decisions\nWhen explaining to an author or client:\n- lead with the reader's benefit, not the rule: \"Readers will follow this more easily if...\";\n- acknowledge choices: \"Both forms are correct; we chose X for consistency\";\n- avoid jargon unless the author uses it;\n- never mock or belittle a writer's English, including Nigerian English forms. Explain the difference between varieties and the needs of the audience.\n\n### Bringing the course together\nMost editorial decisions draw on several ideas at once. Faced with a weak sentence, ask:\n\n| Question | Lesson |\n|---|---|\n| Is anything genuinely wrong? | Usage and authority |\n| Is the new information at the end? Is the subject light? | Information structure |\n| Are actors and actions clear, or buried in nouns? | Nominalisation |\n| Are the noun phrases readable? | Long noun phrases |\n| Is the register right and consistent? | Register |\n| Does the change respect house style and the author's voice? | Editorial judgement |\n\n### When the author disagrees\nSometimes an author rejects a well-founded edit. If the issue is an error that would embarrass the author or mislead readers (a wrong date, a misquotation, a defamatory claim), explain the risk clearly and, if necessary, refer it to the publisher. If the issue is a matter of style or a disputed usage, the author's choice usually stands, provided it is consistent. Record the decision on the style sheet so that proofreaders do not \"correct\" it later.\n\n### Worked example\n> **Original (from a board paper):** \"The non-availability of adequate funds for the actualisation of the hostel renovation project has necessitated the postponement of same until the next fiscal year.\"\n\n> **Edit:** \"Because funds are not available, the hostel renovation will be postponed until the next financial year.\"\n\n> **Usage note:** \"I turned the nominalisations ('non-availability', 'actualisation', 'postponement') back into verbs and clauses so readers can see the cause and the action at once. 'Same' as a pronoun is legal jargon and unclear here; I replaced it by repeating the subject. 'Financial year' is the term in our house style; 'fiscal year' is the American equivalent.\" (Illustrative example.)\n\n### Common mistakes\n- Explaining decisions by \"it sounds better\" without reasons.\n- Citing rules that are myths.\n- Writing long lectures when one sentence would do.\n- Forgetting the reader in the reasoning.\n\n### Try it\nChoose five editorial decisions you have made (or would make) in a real document. Write a usage note for each, using the five-part structure. Keep each note under 100 words.\n\n### Key takeaways\n- A usage note states the issue, options, evidence, decision and reason.\n- Base reasons on grammar, authority, house style and the reader, not taste.\n- Explain decisions courteously, with the reader's benefit first.\n- Combine the course's tools when judging any sentence."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What does a style sheet record?",
+     "options": [
+      "The author's biography",
+      "Editorial decisions for one document or project",
+      "The publisher's prices",
+      "The book's sales figures"
+     ],
+     "answer": 1,
+     "why": "It keeps decisions consistent across the whole text."
+    },
+    {
+     "q": "Which item would a house style normally decide?",
+     "options": [
+      "The author's main argument",
+      "Whether to use single or double quotation marks",
+      "The book's plot",
+      "The length of each chapter"
+     ],
+     "answer": 1,
+     "why": "Punctuation conventions are typical house-style choices."
+    },
+    {
+     "q": "An author writes \"programme\" in one chapter and \"program\" in another. What should the editor do?",
+     "options": [
+      "Leave both",
+      "Make them consistent according to house style or the style sheet",
+      "Delete the word",
+      "Query every instance separately without changing any"
+     ],
+     "answer": 1,
+     "why": "Consistency is the editor's job; the house style sets the form."
+    },
+    {
+     "q": "Which edit should usually be queried rather than changed silently?",
+     "options": [
+      "A spelling error",
+      "A missing full stop",
+      "A figure that may be wrong",
+      "A house-style capitalisation"
+     ],
+     "answer": 2,
+     "why": "Changes affecting facts or meaning need the author's confirmation."
+    },
+    {
+     "q": "Which is the best reason for leaving an author's repetition unchanged?",
+     "options": [
+      "Editors never change repetition",
+      "The repetition is deliberate and suits the genre and voice",
+      "It saves time",
+      "Repetition is always good style"
+     ],
+     "answer": 1,
+     "why": "Voice and genre matter; preference is not a reason to edit."
+    },
+    {
+     "q": "Which level of editing deals with overall structure and argument?",
+     "options": [
+      "Structural editing",
+      "Proofreading",
+      "Copy-editing",
+      "Typesetting"
+     ],
+     "answer": 0,
+     "why": "Structural editing addresses the shape of the whole work."
+    },
+    {
+     "q": "What are the five parts of a usage note in this course?",
+     "options": [
+      "Title, author, date, page, signature",
+      "Issue, options, evidence, decision, reason",
+      "Error, correction, rule, example, test",
+      "Grammar, spelling, punctuation, style, format"
+     ],
+     "answer": 1,
+     "why": "These parts justify a decision clearly."
+    },
+    {
+     "q": "Which explanation to an author is most appropriate?",
+     "options": [
+      "\"This is wrong, as everyone knows.\"",
+      "\"It sounds better my way.\"",
+      "\"Both forms are correct; we chose this one for consistency with the rest of the book.\"",
+      "\"Nigerian English is incorrect.\""
+     ],
+     "answer": 2,
+     "why": "It is respectful, reasoned and focused on consistency."
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "q": "Which category best describes \"Never end a sentence with a preposition\"?",
+   "options": [
+    "An error rule in all standard varieties",
+    "A variety difference",
+    "A disputed usage",
+    "A myth"
+   ],
+   "answer": 3,
+   "why": "English has always allowed final prepositions; the issue is style, not grammar."
+  },
+  {
+   "q": "Which is a variety difference rather than an error?",
+   "options": [
+    "\"He don't know\"",
+    "\"programme\" versus \"program\"",
+    "\"between you and I\"",
+    "\"could of\""
+   ],
+   "answer": 1,
+   "why": "British and American spelling differ; both are standard."
+  },
+  {
+   "q": "Which choice best avoids a disputed usage in a formal report?",
+   "options": [
+    "Hopefully, the data shows improvement",
+    "We expect the figures to show improvement",
+    "Hopefully, the data are showing improvement",
+    "Hopefully the datas show improvement"
+   ],
+   "answer": 1,
+   "why": "It avoids both \"hopefully\" and the \"data\" dispute."
+  },
+  {
+   "q": "Which sentence follows the given–new principle best, after a paragraph about a new clinic?",
+   "options": [
+    "A farmer from Iseyin was the clinic's first patient",
+    "The clinic's first patient was a farmer from Iseyin",
+    "A farmer from Iseyin, the first patient, the clinic had",
+    "First patient a farmer from Iseyin the clinic had"
+   ],
+   "answer": 1,
+   "why": "It starts with the known topic and ends with the new detail."
+  },
+  {
+   "q": "Which sentence moves a heavy clause subject to the end?",
+   "options": [
+    "That the contractor left without notice is unacceptable",
+    "It is unacceptable that the contractor left without notice",
+    "The contractor's leaving without notice unacceptable is",
+    "Unacceptable is that the contractor left without notice"
+   ],
+   "answer": 1,
+   "why": "Extraposition with \"it\" puts the heavy clause last."
+  },
+  {
+   "q": "Which is correct?",
+   "options": [
+    "Only after the audit the board approved the accounts",
+    "Only after the audit did the board approve the accounts",
+    "Only after the audit the board did approve the accounts",
+    "Only after the audit approved the board the accounts"
+   ],
+   "answer": 1,
+   "why": "\"Only after\" at the start requires inversion."
+  },
+  {
+   "q": "Which revision best reduces nominalisation?",
+   "options": [
+    "The implementation of the policy commenced",
+    "An implementation of the policy was effected",
+    "The ministry began implementing the policy",
+    "Commencement of policy implementation occurred"
+   ],
+   "answer": 2,
+   "why": "It names the actor and uses verbs."
+  },
+  {
+   "q": "Which sentence uses ellipsis incorrectly?",
+   "options": [
+    "Ngozi studied law, and her brother medicine",
+    "Some paid in cash; others by transfer",
+    "The rooms were cleaned and the bed made",
+    "I can help, and Ade can too"
+   ],
+   "answer": 2,
+   "why": "The singular \"bed\" needs \"was,\" which is not the same as the omitted \"were.\""
+  },
+  {
+   "q": "Which version of the noun stack is clearest?",
+   "options": [
+    "Federal secondary school teacher recruitment guidelines committee",
+    "The committee on guidelines for recruiting teachers to federal secondary schools",
+    "The federal secondary teacher school recruitment guidelines committee",
+    "Committee guidelines recruitment teacher federal school"
+   ],
+   "answer": 1,
+   "why": "Unpacking with prepositions shows the main noun first."
+  },
+  {
+   "q": "Which phrase is inflated and best replaced?",
+   "options": [
+    "Kindly do the needful",
+    "Please approve my leave",
+    "I attach the timetable",
+    "Thank you for your letter"
+   ],
+   "answer": 0,
+   "why": "It does not say what action is needed."
+  },
+  {
+   "q": "What is the main purpose of a style sheet?",
+   "options": [
+    "To record the author's biography",
+    "To keep editorial decisions consistent across a project",
+    "To list the printer's prices",
+    "To replace the dictionary"
+   ],
+   "answer": 1,
+   "why": "It records every decision so all contributors apply it."
+  },
+  {
+   "q": "What should an editor do with a sentence they would simply have written differently?",
+   "options": [
+    "Rewrite it in their own style",
+    "Leave it if it is clear and correct",
+    "Delete it",
+    "Query it as an error"
+   ],
+   "answer": 1,
+   "why": "Preference alone is not a reason to edit."
+  },
+  {
+   "q": "Which query is best written?",
+   "options": [
+    "\"Wrong. Fix this.\"",
+    "\"Bad sentence.\"",
+    "\"p. 6: 'the Bishop' and 'the bishop' both appear. House style lower-cases titles without a name. Change throughout?\"",
+    "\"Why did you write this?\""
+   ],
+   "answer": 2,
+   "why": "It is specific, reasoned, helpful and courteous."
+  },
+  {
+   "q": "Which element is NOT part of a usage note in this course?",
+   "options": [
+    "The options",
+    "The evidence",
+    "The decision",
+    "The editor's fee"
+   ],
+   "answer": 3,
+   "why": "A usage note covers issue, options, evidence, decision and reason."
+  },
+  {
+   "q": "Which explanation respects an author who uses Nigerian English?",
+   "options": [
+    "\"Nigerian English is wrong.\"",
+    "\"This form is common in Nigerian English; for international readers, I suggest the more widely understood form.\"",
+    "\"Never use Nigerian words.\"",
+    "\"Your English is poor.\""
+   ],
+   "answer": 1,
+   "why": "It explains the audience's needs without belittling the variety."
+  }
+ ],
+ "title": "Advanced English Usage and Style",
+ "category": "foundations",
+ "level": "Advanced",
+ "effort": "3–4 hours a week",
+ "hours": "18–24 hours",
+ "summary": "Move from correct to masterful English: weigh disputed usage with sound judgement, control emphasis through information structure, balance density and economy, match grammar to register and genre, and make editorial decisions you can defend.",
+ "about": "Writers at the advanced level face questions that grammar books answer differently. May a sentence end with a preposition? Is \"data\" singular or plural? Should a formal report say \"the implementation of the policy\" or \"implementing the policy\"? Is \"I wish to humbly request\" polite or pompous? This course gives you the knowledge and judgement to answer such questions for yourself. You will learn how usage authorities work and which traditional rules are myths; how English orders information so that sentences land with force; how to choose between noun-heavy and verb-based styles, use ellipsis and apposition, and untangle long noun phrases; how grammar changes across registers and genres, from academic papers to legal documents and sermons; and how to build a style sheet, edit other people's writing without erasing their voice, and write short usage notes that justify your choices. Examples come from Nigerian newsrooms, ministries, universities, churches and businesses, alongside international practice. The course suits editors, senior writers, teachers and anyone preparing for professional writing work.",
+ "audience": "Editors, proofreaders, senior writers, communications officers, lecturers, English teachers, postgraduate students and ministers who already write accurately and want mastery and editorial judgement.",
+ "prerequisites": "None: open to everyone. Builds on English Grammar: Clauses, Voice and Mood. Related: Sentence Style: Variety, Rhythm, Emphasis and Elegance, and Word Choice: Precision, Concision and Connotation.",
+ "outcomes": [
+  "Explain, with reasons, whether a disputed usage is acceptable in a given context",
+  "Revise sentences using end focus, end weight, clefts and fronting",
+  "Convert stiff, nominalised prose into clear verb-based prose, and the reverse where needed",
+  "Produce a house style sheet for a real organisation or publication",
+  "Write usage notes that justify editorial decisions to an author or client"
+ ],
+ "assignment": {
+  "title": "Capstone project: an editor's dossier",
+  "body": "Show advanced judgement in usage, style and editing by preparing a complete editorial dossier for a real or realistic document. Submit everything as one document.\n\n1. **Source text** (800–1,000 words): choose a document that needs editing, such as a board paper, a church magazine article, an NGO report section or a chapter of a book (with the author's permission, and with names and private details changed). If you cannot find one, write a deliberately flawed draft.\n2. **Style sheet** (one page): record at least 12 decisions for the document across spelling, capitals, numbers, abbreviations, punctuation, names and terms.\n3. **Edited text**: edit at line and copy-editing level using tracked changes (or show the original and edited versions side by side). Apply information structure, nominalisation, noun-phrase and register principles where they help.\n4. **Queries** (at least eight): specific, courteous queries to the author on matters affecting meaning, facts or voice.\n5. **Usage notes** (five notes, each under 100 words): justify five significant decisions, including at least two on disputed usage and one on register.\n6. **Editor's letter** (300–400 words): a letter to the author summarising the edit, explaining your approach and respecting the author's voice.\n7. **Reflection** (200–250 words): what this course changed in your own writing and editing.\n\nAll work must be your own; do not use AI tools to edit, rewrite or write any part.\n\n**Marking guide:** purpose and audience (15%): the edit and letter serve the document's readers and the author; content (25%): decisions are sound, well evidenced and correctly classified as error, variety, dispute or myth; structure (15%): the dossier is complete and well organised; style and language (25%): edits improve clarity, emphasis and register while preserving voice, and queries and notes are courteous and concise; accuracy and presentation (20%): the edited text and style sheet are accurate and consistent, and the dossier is neatly presented.\n\n**Model extract (query and usage note):**\n\n> **Query, para 4:** \"'The pastor and his team was received by the governor.' Should this be 'were'? Two subjects joined by 'and' normally take a plural verb.\"\n> **Usage note:** \"Issue: 'hopefully' as a sentence adverb. Options: keep, or replace with 'We hope that'. Evidence: current dictionaries accept the sentence-adverb use; some formal readers object. Decision: replaced in the board paper, kept in the newsletter. Reason: the board paper's readers expect a conservative formal register.\" (Illustrative example.)"
+ },
+ "reading": [
+  "Michael Swan, Practical English Usage",
+  "Jeremy Butterfield (ed.), Fowler's Dictionary of Modern English Usage",
+  "Rodney Huddleston and Geoffrey K. Pullum, A Student's Introduction to English Grammar",
+  "Joseph M. Williams and Joseph Bizup, Style: Lessons in Clarity and Grace",
+  "Steven Pinker, The Sense of Style",
+  "New Hart's Rules: The Oxford Style Guide",
+  "Carol Fisher Saller, The Subversive Copy Editor"
+ ]
+}
