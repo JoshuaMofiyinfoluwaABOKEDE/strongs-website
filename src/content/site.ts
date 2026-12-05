@@ -7,7 +7,7 @@ export const site = {
   fullName: "STRONGS · The Spiritual Intellectuals",
   tagline: "The Spiritual Intellectuals",
   description:
-    "STRONGS is a Christian, non-denominational gospel mission. We carry the gospel to campuses, schools, towns and villages, ground believers in sound biblical teaching, and send them out as soul winners.",
+    "STRONGS is a non-denominational gospel mission in Nigeria. We preach Christ on campuses and in schools, towns and villages, teach the Bible verse by verse, and train believers to win souls.",
   url: "https://www.strongsimpact.org",
   watchword: "Turning sinners to saints, equipping them, and saints to soul winners.",
   motto: ["Resolute.", "Resilient.", "Relentless."],
@@ -56,7 +56,7 @@ export const leaders: { name: string; role: string; bio: string; initials: strin
   {
     name: "Joshua Mofiyinfoluwa ABOKEDE",
     role: "General Coordinator",
-    bio: "A Bible expositor who personally leads the weekly Bible Teaching and Evangelism Training, and is committed to preaching to and leading secondary-school students.",
+    bio: "A Bible expositor. He leads the Monday teaching and the Sunday training himself, and his heart is still with secondary-school students, where the work began.",
     initials: "JA",
     photo: "/images/people/abokede.webp",
   },
@@ -77,7 +77,7 @@ export const leaders: { name: string; role: string; bio: string; initials: strin
   {
     name: "Ev. Fulfillment Omorinsola FOLAHAN",
     role: "General Secretary",
-    bio: "Serves faithfully in coordinating the affairs of the STRONGS team.",
+    bio: "Keeps the affairs of the STRONGS team in order.",
     initials: "FF",
     photo: "/images/people/folahan.webp",
   },

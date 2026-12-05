@@ -53,7 +53,7 @@ export default function CalendarPage() {
             Crusades, missions and conferences by date
           </h1>
           <p className="lead max-w-3xl text-muted">
-            Every STRONGS crusade, conference and outreach in one place. Come and hear, come and serve, or bring STRONGS to your town, school or church.
+            Everything we&apos;ve done and everything coming up, in date order. Want us in your town, school or church? There&apos;s a button at the bottom.
           </p>
         </div>
       </section>
@@ -123,7 +123,7 @@ export default function CalendarPage() {
         <div className="container-site flex flex-wrap items-center justify-between gap-6 py-18">
           <div className="flex max-w-2xl flex-col gap-3">
             <h2 id="invite-title" className="text-[clamp(1.44rem,2.46vw,1.968rem)] font-bold leading-tight">Open a door for the gospel in your town, school or church</h2>
-            <p className="lead text-pale">We co-host crusades, conferences and student outreaches with churches, schools and campuses.</p>
+            <p className="lead text-pale">Churches, schools and campuses co-host our crusades, conferences and student outreaches. Yours could be next.</p>
           </div>
           <Link href="/get-involved/#contact" className="btn btn-gold">Invite STRONGS</Link>
         </div>

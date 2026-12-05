@@ -44,7 +44,7 @@ export default function CrusadesPage() {
           <div className="flex flex-col gap-6">
             <p className="eyebrow-dark">STRONGS Crusades · Achieving heaven&apos;s goal</p>
             <h1 id="cr-title" className="text-[clamp(2.184rem,3.996vw,3.33rem)] font-extrabold leading-[1.04] tracking-[-0.03em]">
-              Preaching Christ to <span className="text-gold">whole communities</span>
+              We take the gospel <span className="text-gold">to the whole town</span>
             </h1>
             <p className="lead max-w-xl text-pale">{crusadeArm.intro}</p>
             <div className="flex flex-wrap gap-3.5">
@@ -74,7 +74,7 @@ export default function CrusadesPage() {
       <section id="vision" aria-labelledby="vision-title" className="bg-white">
         <div className="container-site section-pad grid items-start gap-12 lg:grid-cols-2">
           <div className="flex flex-col gap-5">
-            <SectionHeading id="vision-title" eyebrow="Vision" title="Towns and villages that have heard, believed and stood firm" intro={crusadeArm.vision} />
+            <SectionHeading id="vision-title" eyebrow="Vision" title="Nobody in the town left without hearing" intro={crusadeArm.vision} />
             <blockquote className="border-t border-line pt-5 text-lg font-medium italic leading-relaxed text-navy">
               “Go out quickly into the streets and lanes of the city, and bring in hither the poor, and the maimed, and the halt, and the blind.”
               <span className="mt-1.5 block text-sm font-semibold not-italic text-royal">Luke 14:21 · KJV</span>
@@ -91,7 +91,7 @@ export default function CrusadesPage() {
 
       <section id="how" aria-labelledby="how-title" className="bg-navy text-white">
         <div className="container-site section-pad flex flex-col gap-9">
-          <SectionHeading dark id="how-title" eyebrow="How a STRONGS crusade runs" title="Prayed through, preached plainly, followed up" intro="Every crusade follows the same pattern, so that the fruit remains." />
+          <SectionHeading dark id="how-title" eyebrow="How a STRONGS crusade runs" title="The same order, every time" intro="A crusade without follow-up can leave a town with nothing but memories. So we do it the same way each time." />
           <ol className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {crusadeArm.howItRuns.map((h, i) => (
               <li key={h.title} className="flex flex-col gap-2 rounded-2xl bg-navy-2 p-7">
@@ -185,7 +185,7 @@ export default function CrusadesPage() {
             id="rep-title"
             eyebrow="Themes and reports"
             title="What God has done"
-            intro="Every crusade, conference and outreach so far, year by year, with the message preached at each one."
+            intro="Every crusade, conference and outreach so far, year by year, and the message we preached at each."
           />
           {doneByYear.map(([year, list]) => (
             <div key={year} className="grid gap-5 lg:grid-cols-[8rem_1fr]">
@@ -210,7 +210,7 @@ export default function CrusadesPage() {
               </ul>
             </div>
           ))}
-          <p className="text-sm text-muted">We publish only verified outcomes in our reports.</p>
+          <p className="text-sm text-muted">We only print numbers we can check.</p>
         </div>
       </section>
 
@@ -221,7 +221,7 @@ export default function CrusadesPage() {
             id="test-title"
             eyebrow="Testimonies"
             title="Lives changed by the gospel"
-            intro="Has God saved, healed or delivered you at a STRONGS crusade? Your story can strengthen someone else's faith. Send it to us, and we will share it here with your permission."
+            intro="Did you meet Christ at one of our crusades? Did God heal or deliver you there? Write and tell us. With your permission, we'll put it here for someone else to read."
           />
           {crusadeArm.testimonies.length > 0 && (
           <div className="grid gap-5 md:grid-cols-3">
@@ -258,7 +258,7 @@ export default function CrusadesPage() {
 
       <section id="partners" aria-labelledby="part-title" className="bg-mist">
         <div className="container-site section-pad flex flex-col gap-8">
-          <SectionHeading id="part-title" eyebrow="Crusade partnerships" title="No crusade is won alone" intro="Every crusade is carried with local churches, ministries and partners who open the door and care for the converts afterwards." />
+          <SectionHeading id="part-title" eyebrow="Crusade partnerships" title="We never go into a town alone" intro="Local churches open the door before we arrive, and they look after the converts long after we've gone home." />
           <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {crusadeArm.partners.map((p) => (
               <li key={p.title} className="flex flex-col gap-2 rounded-3xl bg-white p-7">
@@ -273,7 +273,7 @@ export default function CrusadesPage() {
       <section id="support" aria-labelledby="sup-title" className="bg-white">
         <div className="container-site grid items-center gap-10 pb-[clamp(3rem,6vw,4.5rem)] pt-[clamp(4rem,8vw,6.5rem)] lg:grid-cols-2">
           <div className="flex flex-col gap-5">
-            <SectionHeading id="sup-title" eyebrow="Support a crusade" title="Hold the ropes for the next crusade" intro="Your prayer and giving put the gospel before a whole town." />
+            <SectionHeading id="sup-title" eyebrow="Support a crusade" title="Help put the next crusade on the ground" intro="Sound, transport, Bibles, food for the workers. It all costs money, and we take no offering on the field." />
             <div className="flex flex-wrap gap-3.5">
               <Link href="/get-involved/#give" className="btn btn-navy">Give to a crusade</Link>
               <Link href="/get-involved/#contact" className="btn btn-line">Partner with us</Link>
@@ -287,7 +287,7 @@ export default function CrusadesPage() {
 
       <section id="volunteer" aria-labelledby="vol-title" className="bg-white">
         <div className="container-site grid items-start gap-10 pb-[clamp(4rem,8vw,6.5rem)] lg:grid-cols-[1fr_1.3fr]">
-          <SectionHeading id="vol-title" eyebrow="Volunteer" title="Serve on the crusade team" intro="Join a unit and labour in the harvest field with us." />
+          <SectionHeading id="vol-title" eyebrow="Volunteer" title="Serve on the crusade team" intro="Pick a unit, and we'll be in touch before the next crusade." />
           <div className="rounded-3xl bg-mist p-[clamp(1.75rem,3.5vw,2.5rem)]">
             <StrongsForm
               formName="crusade-volunteer"

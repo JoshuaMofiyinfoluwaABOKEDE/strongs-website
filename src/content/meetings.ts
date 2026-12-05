@@ -39,12 +39,12 @@ export const meetings: Meeting[] = [
     online: false,
     purpose: "Grounding believers in the Word",
     description:
-      "A systematic and expository study of the Scriptures. Week by week we open one book of the Bible and work through it verse by verse, so that believers know what they believe, why they believe it, and how it must be lived.",
+      "We take one book of the Bible and work through it verse by verse, week after week. It is slow on purpose. A believer who knows what the text says, and why it says it, is hard to blow about with every new wind of doctrine.",
     whatHappens: [
       "One book of the Bible taken passage by passage",
-      "Plain explanation of the text, then its application",
-      "Questions, discussion and prayer",
-      "Open to believers of every church",
+      "The text explained plainly, then applied",
+      "Time for questions, and prayer",
+      "Whatever church you attend, you're welcome",
     ],
     recent: [
       {
@@ -66,7 +66,7 @@ export const meetings: Meeting[] = [
         image: "/images/flyers/bible-club-1cor.webp",
       },
     ],
-    history: "Until 2026 this meeting was the Sunday Bible Club, held online at 6:30pm. It now meets in person every Monday at 6pm as Bible Teaching. The name Bible Club now belongs to the small Bible reading groups of STRONGS Communities.",
+    history: "Until 2026 this was the Sunday Bible Club, held online at 6:30pm. It now meets in person, Mondays at 6pm, as Bible Teaching. The name Bible Club has passed to the small reading groups in STRONGS Communities.",
     scripture: {
       text: "Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.",
       reference: "2 Timothy 2:15",
@@ -81,14 +81,14 @@ export const meetings: Meeting[] = [
     where: "The STRONGS WhatsApp group",
     whereNote: "Online",
     online: true,
-    purpose: "Equipping believers to win souls and keep them",
+    purpose: "Learning to win souls, and to keep them",
     description:
-      "Every week believers are trained to share the gospel clearly, to lead a seeking soul to Christ from the Bible, and to follow up new converts until they stand. This is where the crusade, school and campus labourers of STRONGS are made.",
+      "Here we learn the work itself: how to take a seeking person through the Bible to Christ, and how to stay with a new convert until he can stand. The people who counsel at our crusades and preach in our school outreaches were trained here.",
     whatHappens: [
-      "Teaching on the message we preach",
-      "Practical soul-winning: how to present Christ and answer questions",
-      "Follow-up: caring for new converts until they are rooted in a church",
-      "Preparation for crusades and outreaches",
+      "What the gospel is, and how to say it plainly",
+      "Soul winning in practice: presenting Christ and handling hard questions",
+      "Follow-up: staying with new converts until they are settled in a church",
+      "Getting ready for the next crusade or outreach",
     ],
     recent: [
       {
@@ -178,7 +178,7 @@ export const prayerSeasons = [
   {
     title: "60 Days of Fasting and Prayer",
     when: "1 March – 30 April",
-    text: "Two months of seeking God for the harvest and the labourers.",
+    text: "Two months on our faces before God, for the harvest and for the labourers.",
     past: [
       { year: "2026", theme: "Anointed for the End-Time Harvest", note: "6pm–9pm daily, Lico Field, LAUTECH, Ogbomoso, and other locations", image: "/images/flyers/fasting-60-days-anointed.webp" },
       { year: "2025", theme: "That I May Know Him", note: "5:30am–6:30am and 10pm–11pm every day", image: "/images/flyers/fasting-60-days-25.webp" },
@@ -187,7 +187,7 @@ export const prayerSeasons = [
   {
     title: "21 Days of Fasting and Prayer",
     when: "1–21 September",
-    text: "Prayer for the last quarter of the year: the crusades, conferences and outreaches ahead.",
+    text: "Before the busiest months of the year, we pray over every crusade and outreach still ahead.",
     past: [] as { year: string; theme: string; note: string; image: string }[],
   },
 ];

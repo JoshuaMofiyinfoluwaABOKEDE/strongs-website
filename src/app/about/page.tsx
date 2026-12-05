@@ -28,8 +28,8 @@ export default function AboutPage() {
     <>
       <PageHero
         eyebrow="Who we are"
-        title="A gospel mission raising spiritual intellectuals"
-        intro="A Christian, non-denominational mission: we preach Christ, teach the Word and equip a generation to serve."
+        title="A gospel mission that takes the Bible seriously"
+        intro="STRONGS belongs to no denomination. We preach Christ in the open air and teach the Bible verse by verse, and we expect the people we teach to go and do the same."
       />
 
       <section aria-labelledby="story-title" className="bg-white">
@@ -42,21 +42,21 @@ export default function AboutPage() {
             imgClassName="aspect-[5/4]"
           />
           <div className="flex flex-col gap-5">
-            <SectionHeading id="story-title" eyebrow="Our story" title="Born of a burden for souls and for the Word" />
+            <SectionHeading id="story-title" eyebrow="Our story" title="It started with secondary-school students" />
             <p className="text-lg font-medium text-navy">
-              STRONGS began with a divine call in {site.founded}: a burden laid on {site.coordinator}, our General Coordinator, to reach secondary-school students with the gospel.
+              In {site.founded} the Lord laid a burden on {site.coordinator}, our General Coordinator. It was a plain one. Secondary-school students needed the gospel, and somebody had to take it to them.
             </p>
             <p className="lead text-muted">
-              Two burdens have driven the work ever since: to see sinners turned to saints and saints turned to soul winners, and to raise believers who handle the Word of God rightly. A company of Bible students and young believers saw how many people longed to understand Scripture but could not find teaching that was sound, practical and plain.
+              Two things have driven us since. We want sinners turned to saints, and saints turned to soul winners. And we want believers who can actually handle the Word of God. A few Bible students and young believers kept meeting people who were hungry for Scripture but could not find teaching that was sound and simple enough to follow.
             </p>
             <p className="lead text-muted">
-              We began with symposiums for writers, musicians and teenagers, and with articles that opened up the Scriptures in clear, simple language. The burden grew. Today our teams preach in crusades and open-air meetings, on campuses and in secondary schools, in towns and in villages, and gather believers for Bible study, prayer and mission conferences.
+              So we started small, with symposiums for writers, musicians and teenagers, and articles that explained the Scriptures in ordinary language. Then the work spread. Our teams now preach at crusades and in the open air, on campuses and in secondary schools, in towns and in villages. We gather believers for Bible study, for prayer, and for mission conferences.
             </p>
             <blockquote className="border-l-[3px] border-gold pl-5 text-lg font-medium italic leading-relaxed text-navy">
               Every generation needs its preacher; this generation needs Elijahs.
             </blockquote>
             <p className="lead text-muted">
-              Our dream was shaped by a line from Nigeria&apos;s former national anthem, “Help our youth the truth to know”. We labour to reveal Jesus, who is the Way, the Truth and the Life, to the young, and through them to every age.
+              One line from Nigeria&apos;s old national anthem has stayed with us: “Help our youth the truth to know.” Jesus is the Truth. We want the young to know Him, and through them, everyone else.
             </p>
           </div>
         </div>
@@ -97,7 +97,7 @@ export default function AboutPage() {
 
       <section aria-labelledby="team-title" className="bg-white">
         <div className="container-site section-pad flex flex-col gap-10">
-          <SectionHeading id="team-title" eyebrow="Leadership" title="Labourers who lead" />
+          <SectionHeading id="team-title" eyebrow="Leadership" title="Who leads STRONGS" />
           <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {leaders.map((l) => (
               <li key={l.name} className="flex flex-col gap-2 rounded-3xl bg-mist p-7">
@@ -109,7 +109,7 @@ export default function AboutPage() {
             ))}
           </ul>
           <p className="text-[0.9375rem] text-muted">
-            Each arm of the work has its own leadership: see <Link href="/crusades/">STRONGS Crusades</Link> and <Link href="/missions/">STRONGS Missions</Link>.
+            Each arm of the work has its own leaders. You&apos;ll find them on <Link href="/crusades/">STRONGS Crusades</Link> and <Link href="/missions/">STRONGS Missions</Link>.
           </p>
         </div>
       </section>
@@ -119,8 +119,8 @@ export default function AboutPage() {
           <div className="flex flex-col gap-5">
             <SectionHeading
               id="serve-title"
-              eyebrow="Mercy alongside the message"
-              title="Faith expressed through responsible service"
+              eyebrow="Mercy with the message"
+              title="We bring nurses as well as preachers"
             />
             <blockquote className="border-t border-pale pt-5 text-xl font-medium italic leading-relaxed text-navy">
               “As we have therefore opportunity, let us do good unto all men.”
@@ -141,7 +141,7 @@ export default function AboutPage() {
       <section aria-labelledby="about-cta" className="bg-white">
         <div className="container-site flex flex-wrap items-center justify-between gap-6 py-18">
           <h2 id="about-cta" className="max-w-2xl text-[clamp(1.44rem,2.46vw,1.968rem)] font-bold leading-tight text-navy">
-            The harvest is waiting. Will you go, pray or give?
+            The fields are white already. What will you do about it?
           </h2>
           <div className="flex flex-wrap gap-3.5">
             <Link href="/get-involved/" className="btn btn-navy">Join the mission</Link>

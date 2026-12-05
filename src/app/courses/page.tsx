@@ -28,7 +28,7 @@ export default async function CoursesPage() {
           <div className="flex flex-col gap-4 sm:gap-6">
             <p className="eyebrow-dark">STRONGS Open College · Learning and innovation</p>
             <h1 id="co-title" className="text-[clamp(1.68rem,4.144vw,3.33rem)] font-black leading-[1.04] tracking-[-0.015em]">
-              Sharpen your mind. <span className="text-gold">Build your future.</span>
+              Come and learn. <span className="text-gold">It costs nothing.</span>
             </h1>
             <form action="/courses/search/" role="search" className="flex max-w-xl items-center gap-2 rounded-full bg-white p-1.5 pl-5 text-ink shadow-lg">
               <label htmlFor="course-q" className="sr-only">Search courses</label>
@@ -107,7 +107,7 @@ export default async function CoursesPage() {
 
       <section aria-labelledby="how-title" className="bg-navy text-white">
         <div className="container-site section-pad grid items-start gap-12 lg:grid-cols-2">
-          <SectionHeading dark id="how-title" eyebrow="How it works" title="Short, practical and self-paced" />
+          <SectionHeading dark id="how-title" eyebrow="How it works" title="Free, and at your own pace" />
           <ol className="grid grid-cols-2 gap-3 sm:gap-4">
             {[
               { Icon: User, t: "Join free" },
@@ -129,7 +129,7 @@ export default async function CoursesPage() {
         <div className="container-site flex flex-wrap items-center justify-between gap-6 py-18">
           <div className="flex max-w-2xl flex-col gap-3">
             <h2 id="teach-title" className="text-[clamp(1.44rem,2.46vw,1.968rem)] font-bold leading-tight text-navy">Teach a course with us</h2>
-            <p className="lead text-muted">Are you gifted in one of these areas, or another we have not listed? We would love to hear from you.</p>
+            <p className="lead text-muted">Know a subject well enough to teach it? Even one that isn&apos;t listed here? Write to us.</p>
           </div>
           <div className="flex flex-wrap gap-3.5">
             <a href="mailto:strongsimpact@gmail.com?subject=Teaching%20a%20STRONGS%20course" className="btn btn-navy">Offer to teach</a>

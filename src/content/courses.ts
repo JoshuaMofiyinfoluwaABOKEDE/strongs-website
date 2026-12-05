@@ -57,7 +57,7 @@ export const courseCategories: { id: CourseCategory; name: string; blurb: string
   { id: "evangelism", name: "Evangelism and discipleship", blurb: "Win souls and keep them." },
   { id: "foundations", name: "Foundations of writing", blurb: "Grammar, sentences, paragraphs, essays and the writing process." },
   { id: "rhetoric", name: "Rhetoric, argument and persuasion", blurb: "Argue, persuade and reason well, in public and in print." },
-  { id: "copywriting", name: "Copywriting and marketing writing", blurb: "Words that sell, invite and move people to act, honestly." },
+  { id: "copywriting", name: "Copywriting and marketing writing", blurb: "Writing that sells and persuades, without lying." },
   { id: "content-writing", name: "Content and digital writing", blurb: "Blogs, websites, social media, SEO and newsletters." },
   { id: "journalism", name: "Journalism and media", blurb: "Report and write the news truthfully." },
   { id: "business-writing", name: "Business and professional writing", blurb: "Emails, letters, reports, proposals and documents that get work done." },
@@ -76,7 +76,7 @@ export const courseCategories: { id: CourseCategory; name: string; blurb: string
   { id: "children-writing", name: "Writing for children and young people", blurb: "Books and materials for every age." },
   { id: "personal-writing", name: "Personal and reflective writing", blurb: "Journals, letters, testimonies and reflection." },
   { id: "speech-sermon", name: "Speech, sermon and spoken word", blurb: "Speeches, sermons and words for the ear." },
-  { id: "writing", name: "Christian writing and publishing", blurb: "Write for God with clarity and craft." },
+  { id: "writing", name: "Christian writing and publishing", blurb: "Writing for God, done properly." },
   { id: "editing-publishing", name: "Editing, publishing and the writing business", blurb: "Editing, publishing and writing as a career." },
   { id: "nigerian-languages", name: "Writing in Nigerian and African languages", blurb: "Write in Yoruba, Igbo, Hausa, Pidgin and more." },
   { id: "sector-writing", name: "Sector and industry writing", blurb: "The documents of banking, energy, agriculture and other industries." },
@@ -87,7 +87,7 @@ export const courseCategories: { id: CourseCategory; name: string; blurb: string
   { id: "media", name: "Drama, design and media", blurb: "Tell the gospel story on stage and screen." },
   { id: "leadership", name: "Leadership and ministry", blurb: "Lead, speak and serve well." },
   { id: "health", name: "Health and care", blurb: "Care for the body God gave you, and for others." },
-  { id: "skills", name: "Life and career skills", blurb: "Excel in your studies, work and calling." },
+  { id: "skills", name: "Life and career skills", blurb: "Study, work, and the calling God gave you." },
 ];
 
 export type Course = {

@@ -19,8 +19,8 @@ export default function ResourcesPage() {
     <>
       <PageHero
         eyebrow="Resources"
-        title="Sound words for every believer"
-        intro="Articles, poems, books and weekly teaching from the STRONGS family, to help you understand Scripture accurately, grow in grace and win souls."
+        title="Sound words"
+        intro="Articles, poems, a book and the weekly teaching, all from people inside STRONGS. Written to help you read your Bible right, and then go and win somebody."
       >
         <p className="font-medium italic text-gold">“Hold fast the form of sound words.” · 2 Timothy 1:13</p>
       </PageHero>
@@ -47,7 +47,7 @@ export default function ResourcesPage() {
 
       <section id="books" aria-labelledby="books-title" className="bg-mist">
         <div className="container-site section-pad flex flex-col gap-10">
-          <SectionHeading id="books-title" eyebrow="Books" title="Books from the STRONGS family" intro="Longer writing to read, keep and share." />
+          <SectionHeading id="books-title" eyebrow="Books" title="Books from the STRONGS family" intro="For when an article isn't enough." />
           {books.map((b) => {
             const excerpts = articles.filter((a) => a.book === b.slug);
             return (
@@ -86,7 +86,7 @@ export default function ResourcesPage() {
 
       <section id="poems" aria-labelledby="poems-title" className="bg-navy text-white">
         <div className="container-site section-pad flex flex-col gap-8">
-          <SectionHeading dark id="poems-title" eyebrow="Poems" title="Words to pray and sing" intro="Poems of devotion, surrender and holy fire from the STRONGS family." />
+          <SectionHeading dark id="poems-title" eyebrow="Poems" title="Words to pray and sing" intro="Some of these read best on your knees." />
           <Carousel dark label="Poems">
             {poems.map((p) => (
               <li key={p.slug} className="flex w-[19rem]">
@@ -105,7 +105,7 @@ export default function ResourcesPage() {
 
       <section id="articles" aria-labelledby="art-title" className="bg-white">
         <div className="container-site section-pad flex flex-col gap-8">
-          <SectionHeading id="art-title" eyebrow="Articles" title="Short, searching words" intro="Writing by STRONGS commentators and authors to stir your walk with God. Choose a writer or a theme, or search." />
+          <SectionHeading id="art-title" eyebrow="Articles" title="Short, searching words" intro="From STRONGS commentators and authors. Pick a writer or a theme, or search." />
           <ArticleList articles={prose} themes={themes} writers={writers} />
         </div>
       </section>
@@ -118,7 +118,7 @@ export default function ResourcesPage() {
               id="club-title"
               eyebrow="Every week"
               title="Bible Teaching and Evangelism Training"
-              intro="Reading is good; being taught is better. Come to our two weekly meetings, where believers are grounded in the Word and trained to win souls."
+              intro="Reading is good. Sitting under the Word with other believers is better. Come on Monday, and on Sunday night."
             />
             <ul className="flex flex-col gap-2 text-pale">
               {meetings.map((m) => (
@@ -143,7 +143,7 @@ export default function ResourcesPage() {
         <div className="container-site flex flex-wrap items-center justify-between gap-6 py-18">
           <div className="flex max-w-2xl flex-col gap-3">
             <h2 id="write-title" className="text-[clamp(1.35rem,2.296vw,1.722rem)] font-bold leading-tight text-navy">Write, sing or teach with STRONGS</h2>
-            <p className="lead text-muted">STRONGS began with symposiums for writers, musicians and teenagers. If God has given you a gift for opening up His Word, we would love to hear from you.</p>
+            <p className="lead text-muted">STRONGS started with writers, musicians and teenagers. If you can open up the Bible in writing or in song, write to us.</p>
           </div>
           <a href={`mailto:${site.email}?subject=Contributor`} className="btn btn-navy">Get in touch</a>
         </div>

@@ -25,10 +25,10 @@ export default function TheologySchool() {
             <nav aria-label="Breadcrumb" className="text-sm text-pale"><Link href="/courses/" className="text-pale hover:text-white">Courses</Link> <span aria-hidden="true">›</span> Programmes <span aria-hidden="true">›</span> School of Theology</nav>
             <p className="eyebrow-dark">Programme · STRONGS School of Theology</p>
             <h1 id="th-title" className="text-[clamp(1.575rem,3.848vw,3.145rem)] font-bold leading-[1.08] tracking-[-0.02em]">
-              Know what you believe. <span className="text-gold">Know why.</span>
+              Know what you believe, <span className="text-gold">and why you believe it</span>
             </h1>
             <p className="lead max-w-xl text-pale">
-              {count} self-paced courses in plain English, from the Bible and its doctrines to church history, Christian living and ministry. Written for believers who are not theologians, and grounded in the King James Bible.
+              {count} self-paced courses in plain English, from the Bible and its doctrines to church history, Christian living and ministry. Written for ordinary believers, not theologians, and taught from the King James Bible.
             </p>
           </div>
           <ul className="grid grid-cols-2 gap-2.5 sm:gap-4">
@@ -78,7 +78,7 @@ export default function TheologySchool() {
             dark
             id="how-th"
             eyebrow="How it works"
-            title="Study at your pace. Earn your certificate."
+            title="How a course runs"
             intro="Each course runs over four to six weeks, one module a week. Every module has short lessons with King James Bible references, key terms, a summary and a quiz. Where Bible-believing Christians differ on a doctrine, the course sets out each view fairly, with its Scriptures."
           />
           <div className="flex flex-col gap-4">

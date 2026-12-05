@@ -60,7 +60,7 @@ export default async function CrusadePage({ params }: { params: Promise<{ slug: 
         <div className="container-site grid items-start gap-12 pb-[clamp(3rem,6vw,4.5rem)] pt-[clamp(4rem,8vw,6.5rem)] lg:grid-cols-2">
           <div className="flex flex-col gap-5">
             <SectionHeading id="about-c" eyebrow="About the crusade" title="Lifting up Christ" intro={c.summary} />
-            <p className="font-semibold text-royal">Pray for the town. Pray that many will be saved.</p>
+            <p className="font-semibold text-royal">Pray for the town, and for whoever will hear the gospel there for the first time.</p>
             {c.flyers && (
               <div className="grid grid-cols-2 gap-3.5 pt-2">
                 {c.flyers.map((f) => (
@@ -117,7 +117,7 @@ export default async function CrusadePage({ params }: { params: Promise<{ slug: 
       <section id="register" aria-labelledby="reg-title" className="bg-navy text-white">
         <div className="container-site section-pad grid items-start gap-12 lg:grid-cols-[1fr_1.3fr]">
           <div className="flex flex-col gap-4">
-            <SectionHeading dark id="reg-title" eyebrow="Registration" title="Come to the crusade" intro="Register to attend or to serve, and we'll send you venue details and prayer points." />
+            <SectionHeading dark id="reg-title" eyebrow="Registration" title="Come to the crusade" intro="Tell us you're coming, or that you want to serve. We'll send you directions and prayer points." />
             <p className="text-[0.9375rem] text-pale">
               Questions? <a href={`mailto:${site.email}?subject=${encodeURIComponent(c.title)}`} className="font-semibold text-white">{site.email}</a> ·{" "}
               <a href={site.phoneHref} className="font-semibold text-white">{site.phone}</a>

@@ -44,7 +44,7 @@ const heroSlides: { src: string; pos?: string; mobile: string }[] = [
 
 /** Lines that slide in and out under the headline. */
 const heroLines = [
-  "A non-denominational gospel mission to campuses, schools, towns and villages.",
+  "No denomination. We go to campuses, schools, towns and villages.",
   "The whole gospel to the whole man.",
   "Achieving heaven’s goal.",
   "Your spiritual welfare is our greatest concern.",
@@ -60,12 +60,12 @@ function heroKeyframes(n: number) {
 }
 
 const fields = [
-  { icon: Globe, title: "Crusades and open-air preaching", text: "The gospel in streets, markets and towns and villages few others visit.", href: "/crusades/" },
-  { icon: Flame, title: "Campus and school missions", text: "Campus aFlame, and gospel outreaches to universities and secondary schools.", href: "/missions/#school" },
+  { icon: Globe, title: "Crusades and open-air preaching", text: "Streets, markets, and villages that rarely get a preacher.", href: "/crusades/" },
+  { icon: Flame, title: "Campus and school missions", text: "Campus aFlame in the universities, and outreaches into secondary schools.", href: "/missions/#school" },
   { icon: Cap, title: "Children and teens", text: "Children for Christ every year, and the Teenagers’ Community.", href: "/missions/#children" },
   { icon: Sun, title: "Prayer and intercession", text: "Three seasons of fasting and prayer every year: January, March to April, and September.", href: "/meetings/#prayer" },
   { icon: Music, title: "Drama, music and the arts", text: "Drama evangelism and communities for writers and musicians.", href: "/missions/#drama" },
-  { icon: Plus, title: "Medical mission and care", text: "Faith expressed in practical care for the communities we reach.", href: "/missions/#medical" },
+  { icon: Plus, title: "Medical mission and care", text: "Nurses and health workers caring for the sick in the towns where we preach.", href: "/missions/#medical" },
 ];
 
 export default function HomePage() {
@@ -106,10 +106,10 @@ export default function HomePage() {
             The gospel to every creature
           </p>
           <h1 id="hero-title" className="mt-5 text-[clamp(1.875rem,8.4vw,4.5rem)] font-extrabold leading-[1.06] tracking-[-0.03em] text-white sm:mt-6">
-            <span className="hero-rise block whitespace-nowrap" style={{ animationDelay: "0.25s" }}>Win the lost.</span>
-            <span className="hero-rise block whitespace-nowrap" style={{ animationDelay: "0.45s" }}>Ground the saved.</span>
+            <span className="hero-rise block whitespace-nowrap" style={{ animationDelay: "0.25s" }}>Win the lost,</span>
+            <span className="hero-rise block whitespace-nowrap" style={{ animationDelay: "0.45s" }}>then teach them</span>
             <span className="hero-rise block pt-1" style={{ animationDelay: "0.65s" }}>
-              <em className="hero-shine font-serif-accent text-[1.06em] font-semibold italic tracking-[-0.01em]">Send out soul winners.</em>
+              <em className="hero-shine font-serif-accent text-[1.06em] font-semibold italic tracking-[-0.01em]">to go and win others.</em>
             </span>
           </h1>
 
@@ -148,8 +148,8 @@ export default function HomePage() {
             <SectionHeading
               id="weekly-title"
               eyebrow="Every week"
-              title="Trained and equipped to serve"
-              intro="Our two core meetings: one to ground believers in the Word, one to send them out as soul winners."
+              title="The two meetings that hold the rest up"
+              intro="Monday is the Word, one passage at a time. Sunday night is soul winning: how to lead someone to Christ, and how not to lose them afterwards."
             />
             <TextLink href="/meetings/">About the meetings</TextLink>
           </div>
@@ -182,7 +182,7 @@ export default function HomePage() {
           <p className="flex items-center gap-3 text-[0.9375rem] text-muted">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={meetingsLeader.photo} alt="" className="h-10 w-10 rounded-full object-cover object-top" />
-            <span>Both led personally by <strong className="font-semibold text-navy">{meetingsLeader.name}</strong>, {meetingsLeader.role}.</span>
+            <span><strong className="font-semibold text-navy">{meetingsLeader.name}</strong>, {meetingsLeader.role}, leads both himself.</span>
           </p>
           <Link href={childrenClub.href} className="flex flex-wrap items-center gap-x-4 gap-y-1 rounded-2xl bg-white px-6 py-4 text-ink no-underline shadow-[0_0_0_1px_var(--color-line)] hover:text-ink hover:shadow-[0_0_0_2px_var(--color-royal)]">
             <span className="text-xs font-bold uppercase tracking-[0.18em] text-royal">For children</span>
@@ -225,7 +225,7 @@ export default function HomePage() {
                 {crusade.title}
               </h2>
               <p className="lead max-w-2xl text-muted">
-                Five days of lifting up Christ in Sepeteri. Come and hear, come and serve, and pray that many will be saved.
+                Five afternoons in Sepeteri, 4pm each day. Come, and bring somebody who doesn&apos;t know Christ yet. If you can&apos;t be there, pray for the town by name.
               </p>
               <ul className="grid grid-cols-2 gap-3 lg:grid-cols-4">
                 {[
@@ -252,8 +252,8 @@ export default function HomePage() {
             dark
             id="heritage-title"
             eyebrow="Our heritage"
-            title="We stand in a great line of witnesses"
-            intro="STRONGS did not invent its burden. We carry what others carried before us."
+            title="Others carried it before us"
+            intro="None of this started with us. Baxter and Wesley carried the same burden, and Bonnke carried it across Africa in our own lifetime. We have only picked it up."
           />
           <Slideshow
             label="Voices from our heritage"
@@ -351,8 +351,8 @@ export default function HomePage() {
           <SectionHeading
             id="mandate-title"
             eyebrow="Why “The Spiritual Intellectuals”"
-            title="We preach for decisions and teach for depth"
-            intro="A convert must become a disciple, and a disciple a labourer."
+            title="A decision is only the beginning"
+            intro="Someone raises a hand at a crusade. Thank God. Now he has to be taught, or that decision may not see the end of the year."
           />
           <ol className="border-t-2 border-navy">
             {[
@@ -423,10 +423,11 @@ export default function HomePage() {
         <div className="container-site section-pad flex flex-col items-center gap-12 lg:flex-row">
           <div className="flex flex-1 flex-col gap-5">
             <p className="eyebrow">STRONGS Communities</p>
-            <h2 id="communities-title" className="h2 text-navy">Every gift has a place in the Kingdom</h2>
+            <h2 id="communities-title" className="h2 text-navy">There&apos;s room here for your gift</h2>
             <p className="lead max-w-lg text-muted">
-              Writers, speakers, thinkers and musicians meeting in person on campuses and in towns. Anyone can come to the
-              community; the committed join its club and lead. Every place also has a free Bible Club.
+              Writers, speakers, musicians, people who love to argue ideas. They meet in person, on campuses and in towns.
+              Anyone can come. Those who mean business join the club and take the lead. And wherever there&apos;s a
+              community, there&apos;s a free Bible Club too.
             </p>
             <div className="flex flex-wrap gap-3.5 pt-1.5">
               <Link href="/communities/" className="btn btn-navy">How communities work</Link>
@@ -455,7 +456,7 @@ export default function HomePage() {
               dark
               id="courses-title"
               eyebrow="STRONGS Open College · Learning and innovation"
-              title="Sharpen your mind. Build your future."
+              title="Come and learn. It costs nothing."
             />
             <Link href="/courses/" className="inline-flex min-h-11 items-center gap-2 font-semibold text-gold no-underline hover:text-white">All courses <ArrowRight size={18} /></Link>
           </div>
@@ -474,7 +475,7 @@ export default function HomePage() {
       <section aria-labelledby="articles-title" className="bg-white">
         <div className="container-site section-pad flex flex-col gap-10">
           <div className="flex flex-wrap items-end justify-between gap-6">
-            <SectionHeading id="articles-title" eyebrow="Sound words" title="Latest articles" intro="Short, searching words to stir your walk with God." />
+            <SectionHeading id="articles-title" eyebrow="Sound words" title="Latest articles" intro="Short pieces from our writers. Read one slowly." />
             <TextLink href="/resources/">All articles</TextLink>
           </div>
           <Slideshow
@@ -530,8 +531,9 @@ export default function HomePage() {
           <SectionHeading
             id="involved-title"
             eyebrow="Get involved"
-            title="Go with us. Pray for us. Hold the ropes."
-                      />
+            title="Somebody has to hold the ropes"
+            intro="Some of us go out to the field. None of us goes without people at home who pray and give."
+          />
           <ul className="grid grid-cols-2 gap-4 lg:grid-cols-4">
             {[
               { Icon: PrayingHands, t: "Pray", href: "/get-involved/#contact" },
@@ -559,7 +561,7 @@ export default function HomePage() {
         <div className="container-site flex flex-col gap-8 py-16 lg:flex-row lg:items-center lg:justify-between">
           <div className="flex flex-col gap-2 lg:max-w-md">
             <h2 id="newsletter-title" className="text-[1.75rem] font-bold leading-tight text-navy">Field reports and prayer points</h2>
-            <p className="text-muted">News from the mission field and what to pray for before each outreach.</p>
+            <p className="text-muted">We&apos;ll write after each outreach with what happened, and before the next one with what to pray for.</p>
           </div>
           <StrongsForm
             formName="Newsletter"

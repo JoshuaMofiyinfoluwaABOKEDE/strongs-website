@@ -27,7 +27,7 @@ export const missions: Mission[] = [
     short: "Medical Mission",
     focus: "Medical outreach, healthcare assistance and community health awareness.",
     intro:
-      "Faith expressed in practical care. The Medical Mission brings qualified health professionals to the communities we reach, so that the gospel is preached and the sick are cared for.",
+      "Where we preach, the Medical Mission often comes too, with qualified nurses and health workers. People are tested, treated and counselled. Our Lord preached, and He healed the sick. We try to do both.",
     leader: {
       name: "Nurse Ruth O. ODUOLA",
       role: "Mission Leader",
@@ -38,7 +38,7 @@ export const missions: Mission[] = [
       "Plan and lead medical outreaches at crusades and as standalone missions",
       "Recruit and coordinate licensed health professionals",
       "Run community health-awareness sessions",
-      "Make sure every patient is served with dignity and consent",
+      "See that every patient is treated with dignity, and only with consent",
     ],
     activitiesTitle: "Where the mission has served",
     activities: [
@@ -73,7 +73,7 @@ export const missions: Mission[] = [
     focus:
       "Reaching students and educational institutions with the gospel, alongside moral, spiritual and developmental programmes.",
     intro:
-      "Schools and campuses are mission fields. The School Mission preaches Christ to students and walks with them in character, purpose and faith.",
+      "A school assembly is a congregation nobody had to invite. The School Mission goes into secondary schools and onto campuses, preaches Christ there, and stays with the students who respond.",
     leader: {
       name: "Evng. Enoch OLADOSU",
       role: "Mission Leader",
@@ -115,7 +115,7 @@ export const missions: Mission[] = [
     short: "Drama Mission",
     focus: "Using Christian drama, theatre and creative performance to communicate the gospel.",
     intro:
-      "Some will hear the gospel through a story before they hear it from a pulpit. The Drama Mission carries the message through stage plays, chants and performance at crusades, schools and churches.",
+      "Some people will sit through a play who would never sit through a sermon. The Drama Mission takes the gospel to crusades, schools and churches in stage plays, chants and performance.",
     leader: {
       name: "Ev. Godwin Ayorinde OLAEWE",
       role: "Mission Leader",
@@ -143,7 +143,7 @@ export const missions: Mission[] = [
     short: "Educational Mission",
     focus: "Educational support, academic development, learning opportunities and educational outreach.",
     intro:
-      "Raising spiritual intellectuals includes opening doors to learning. The Educational Mission supports students, especially the disadvantaged, and carries the vision for STRONGS High School, the mission secondary school we are planning next.",
+      "We call ourselves spiritual intellectuals, so we can't look away from a child who can't afford to learn. The Educational Mission helps students, the poor ones first, and carries the plan for STRONGS High School, the mission secondary school we are working towards.",
     leader: {
       name: "Fulfillment FOLAHAN",
       role: "Head of Educational Mission",
@@ -175,7 +175,7 @@ export const missions: Mission[] = [
     focus:
       "Using media, digital communication and creative production to advance the gospel and support STRONGS' activities.",
     intro:
-      "The message must travel further than the crusade ground. The Media Mission records, produces and shares the work of STRONGS so the gospel reaches people online and on screen.",
+      "A crusade ends on Sunday night. A good recording of it can go on preaching for years. The Media Mission records, edits and shares the work of STRONGS so the gospel reaches people on their phones and screens.",
     leader: {
       name: "Segun DANIEL",
       role: "Head of Media Mission",
@@ -205,7 +205,7 @@ export const missions: Mission[] = [
     short: "Children Mission",
     focus: "Teaching children the Word of God and raising them to know, love and follow Jesus.",
     intro:
-      "Children are not too young for the gospel. The Children Mission gathers children every Saturday for the STRONGS Children's Bible Club, and every year holds Children for Christ, a special day for children.",
+      "A child can be saved, and can start following Jesus now instead of waiting to grow up. The Children Mission gathers children every Saturday for the STRONGS Children's Bible Club, and once a year holds Children for Christ, a day that is all theirs.",
     leader: {
       name: "Favour Abigail AYANDARE",
       role: "Mission Leader",

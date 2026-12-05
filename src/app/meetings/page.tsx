@@ -22,10 +22,10 @@ export default function MeetingsPage() {
           <div className="flex max-w-4xl flex-col gap-5">
             <p className="eyebrow-dark">Every week · The heart of STRONGS</p>
             <h1 id="mt-title" className="text-[clamp(2.1rem,3.848vw,3.145rem)] font-bold leading-[1.08] tracking-[-0.02em]">
-              Where believers are <span className="text-gold">trained and equipped</span> to serve
+              Crusades bring in the harvest. <span className="text-gold">These two meetings make the labourers.</span>
             </h1>
             <p className="lead max-w-3xl text-pale">
-              Crusades gather the harvest; these two meetings raise the labourers. Every week believers are grounded in the Word at Bible Teaching and trained to win souls and keep them at Evangelism Training.
+              Monday is for the Word, one book at a time. Sunday night is for learning to win souls and keep them. Come to both if you can.
             </p>
           </div>
 
@@ -55,7 +55,7 @@ export default function MeetingsPage() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={meetingsLeader.photo} alt={`Portrait of ${meetingsLeader.name}`} className="h-16 w-16 rounded-full object-cover object-top" />
             <p className="text-pale">
-              Both meetings are led personally by <strong className="font-semibold text-white">{meetingsLeader.name}</strong>, {meetingsLeader.role}.
+              <strong className="font-semibold text-white">{meetingsLeader.name}</strong>, {meetingsLeader.role}, leads both meetings himself.
             </p>
           </div>
           <Link href={childrenClub.href} className="flex flex-wrap items-center gap-x-4 gap-y-1 rounded-2xl border border-navy-line bg-navy-2 px-6 py-4 text-white no-underline hover:border-gold hover:text-white">
@@ -110,7 +110,7 @@ export default function MeetingsPage() {
                 <div className="flex flex-col gap-2">
                   <p className="eyebrow">The study archive</p>
                   <h3 className="text-[clamp(1.35rem,2.132vw,1.64rem)] font-bold leading-tight text-navy">Book by book, passage by passage</h3>
-                  <p className="max-w-2xl text-muted">Every study we have a record of, newest first. Tap a flyer to see it in full.</p>
+                  <p className="max-w-2xl text-muted">Every study we kept a record of, newest first. Tap a flyer to open it.</p>
                 </div>
                 {studyArchive.map((group) => (
                   <div key={group.series} className="flex flex-col gap-4">
@@ -167,7 +167,7 @@ export default function MeetingsPage() {
             id="prayer-title"
             eyebrow="Every year · Fasting and prayer"
             title="In prayer we rise or fall"
-            intro="Three times every year the whole family of STRONGS sets itself apart to fast and pray for the work, the workers and the harvest. Join us wherever you are."
+            intro="Three times a year all of STRONGS stops to fast and pray. Nothing we do on the field is stronger than what was done on our knees first. You can join from wherever you are."
           />
           <ol className="grid gap-5 md:grid-cols-3">
             {prayerSeasons.map((p, i) => (
@@ -201,8 +201,8 @@ export default function MeetingsPage() {
       <section aria-labelledby="mt-cta" className="bg-white">
         <div className="container-site flex flex-wrap items-center justify-between gap-6 py-18">
           <div className="flex max-w-2xl flex-col gap-3">
-            <h2 id="mt-cta" className="text-[clamp(1.44rem,2.46vw,1.968rem)] font-bold leading-tight text-navy">Come and be equipped</h2>
-            <p className="lead text-muted">No one is too new and no one is too old. Come to Bible Teaching on Monday and the training on Sunday, and grow into a labourer in the harvest.</p>
+            <h2 id="mt-cta" className="text-[clamp(1.44rem,2.46vw,1.968rem)] font-bold leading-tight text-navy">Come this week</h2>
+            <p className="lead text-muted">Saved last month? Come. Saved forty years ago? Come anyway. Monday for the Word, Sunday night for the training.</p>
           </div>
           <div className="flex flex-wrap gap-3.5">
             <Link href="/resources/" className="btn btn-navy"><Book size={18} /> Read our articles</Link>
