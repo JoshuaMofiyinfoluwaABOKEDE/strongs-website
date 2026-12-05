@@ -1,25 +1,25 @@
 @slug english-grammar-iii-tense-and-time
-@title English Grammar III: Tense and Time
+@title English Grammar: Tense, Agreement and Reference
 @category foundations
 @level Foundation
 @effort 2–3 hours a week
-@hours 12–15 hours
-@summary Master how English verbs express time: the present, past and perfect forms, continuous aspects, the many ways to talk about the future, reported speech, conditionals and consistent tense in real writing.
-@about Tense errors are some of the most noticeable mistakes in written English: "I have seen him yesterday," "She is knowing the answer," "If I would have known." This third course in the STRONGS English Grammar sequence explains how English expresses time, clearly and completely. You will learn the difference between tense and aspect, and use every major verb form correctly: the present simple and continuous, the past simple and continuous, the present perfect and its contrast with the past simple, the perfect continuous forms, the past perfect, and the main ways of talking about the future. You will then apply tense in real writing: reporting what people said, building conditional sentences, and keeping tense consistent in stories, reports, minutes and academic work. Each lesson gives simple rules, timelines in words, examples from Nigerian homes, schools, offices and churches, corrections of common errors, practice and key takeaways. By the end you will choose verb forms with confidence instead of guesswork.
+@hours 18–24 hours
+@summary Master how English verbs express time, how subjects, verbs and pronouns agree, and how pronouns point clearly to their nouns: tense and aspect, the future, reported speech, conditionals, agreement and clear reference in real writing.
+@about Tense, agreement and reference errors are some of the most noticeable mistakes in written English: "I have seen him yesterday," "Everyone in the choir know the song," "Mr Bello told Mr Eze that he had been promoted." This course explains how verbs express time, how the parts of a sentence agree, and how pronouns point to the right nouns. You will learn the difference between tense and aspect, and use every major verb form correctly: the present simple and continuous, the past simple and continuous, the present perfect and its contrast with the past simple, the perfect continuous forms, the past perfect, and the main ways of talking about the future. You will apply tense in reported speech, conditional sentences and consistent narratives, reports and minutes. Then you will master subject–verb and pronoun–antecedent agreement, choose relative pronouns correctly, and keep reference clear across a whole text. Each lesson gives simple rules, examples from Nigerian homes, schools, offices and churches, corrections of common errors, practice and key takeaways.
 @audience Students, graduates, workers, writers, editors, teachers and anyone who wants to use English verb tenses accurately and confidently.
-@prerequisites English Grammar I: Parts of Speech and English Grammar II: The Sentence (or a confident knowledge of verb forms, subjects and clauses).
+@prerequisites None: open to everyone. Builds on English Grammar: Parts of Speech and Sentence Structure. Recommended next: English Grammar: Clauses, Voice and Mood.
 @objectives
 - Explain the difference between time, tense and aspect in English
 - Use the present simple and continuous, past simple and continuous correctly
 - Choose correctly between the present perfect and the past simple
-- Use the perfect continuous forms, the past perfect and the main future forms
-- Report speech and build zero, first, second and third conditionals accurately
-- Keep tense consistent and appropriate in narratives, reports, minutes and academic writing
+- Use the perfect, perfect continuous and future forms, reported speech and conditionals accurately
+- Make subjects agree with verbs and pronouns agree with their antecedents
+- Keep tense, person and reference clear and consistent across a whole text
 @outcomes
 - Choose the correct verb form for any time reference in everyday and formal writing
 - Correct a passage containing common tense errors and explain each correction
-- Rewrite direct speech as reported speech with correct tense changes
 - Write accurate conditional sentences for real and imagined situations
+- Revise a passage so that every verb agrees and every pronoun has one clear antecedent
 - Edit a report or story for consistent, appropriate tense
 
 # How English shows time | Tense, aspect and the present forms.
@@ -279,7 +279,7 @@ The man born blind said, "One thing I know, that, whereas I was blind, now I see
 
 ### Form
 - Regular verbs: base + **-ed**: work, worked; pray, prayed; carry, carried; stop, stopped.
-- Irregular verbs: learned forms: go, went; see, saw; write, wrote; bring, brought (see the table in English Grammar I).
+- Irregular verbs: learned forms: go, went; see, saw; write, wrote; bring, brought (see the table in English Grammar: Parts of Speech and Sentence Structure).
 - Questions and negatives use **did** + base form: "**Did** you **see** him?" "She **did not** (didn't) **come**."
 - "Be" has two past forms: **was** (I, he, she, it) and **were** (you, we, they).
 
@@ -990,6 +990,501 @@ Choose a piece of your own writing of at least 300 words (a story, report, essay
 - The hall had been cleaned
 > In the passive, "has been" keeps the present perfect.
 
+# Agreement | Subject–verb agreement and pronoun–antecedent agreement.
+## Subject–verb agreement: the core rules | Amos 3:3
+"Can two walk together, except they be agreed?" (Amos 3:3). In a sentence, the subject and verb must walk together: a singular subject takes a singular verb, and a plural subject takes a plural verb. This is called **agreement**. Agreement errors are among the most noticed mistakes in writing, and they are easy to fix once you know the rules.
+
+### The basic rule
+Agreement matters mostly in the **present tense** and with the verb **be**.
+
+| Subject | Verb "be" (present) | Verb "be" (past) | Other verbs (present) |
+|---|---|---|---|
+| I | am | was | sell |
+| you | are | were | sell |
+| he / she / it / singular noun | is | was | sells |
+| we / they / plural noun | are | were | sell |
+
+So: "The trader **sells** tomatoes." "The traders **sell** tomatoes." "She **is** ready." "They **are** ready." "She **was** late." "They **were** late."
+
+Note the surprising pattern: the singular verb ends in **-s** ("sells"), while the plural noun ends in -s ("traders"). One -s usually goes on the noun or on the verb, rarely both.
+
+### Helping verbs agree too
+With helping verbs, only the first one agrees with the subject:
+
+- "She **has** finished." "They **have** finished."
+- "He **does** not eat meat." "They **do** not eat meat."
+- "The result **is** being checked." "The results **are** being checked."
+
+After "does," "did" and modal verbs, the main verb stays in the base form: "He does not **eat**," not "He does not eats."
+
+### Find the true subject
+Agreement goes wrong when the writer agrees the verb with the wrong word. Always find the head of the subject.
+
+- "The **price** of the new textbooks **is** high." (head: price)
+- "One **of** the students **has** been absent." (head: one)
+- "The **leader**, together with his assistants, **is** coming." (head: leader; "together with," "as well as," "along with" and "including" do not change the subject)
+
+### "There is" and "there are"
+In "there" sentences, the verb agrees with the noun that follows.
+
+- "There **is** a problem with the pump."
+- "There **are** two problems with the pump."
+- "There **is** a chair and a table in the office." (In formal writing, some prefer "are" here; many writers agree with the nearest noun. Rewriting avoids the doubt: "The office has a chair and a table.")
+
+Avoid the informal "There's two problems" in formal writing.
+
+### Agreement in questions
+In questions, the subject comes after the helping verb, which makes agreement errors easy to miss. Turn the question into a statement to check it. "Where **is** the keys?" becomes "The keys **is**…", which is clearly wrong; correct it to "Where **are** the keys?" Likewise, "**Has** any of the parents arrived?" is correct in formal writing, because the subject is "any" used in a singular sense; "Have any of the parents arrived?" is also widely accepted.
+
+### Worked example
+> **Before:** "The list of candidates are on the notice board. Each of the candidates have to bring their certificate. The chairman, as well as the committee members, are attending. There is many questions to answer. He don't know if the results was released."
+
+> **After:** "The list of candidates is on the notice board. Each of the candidates has to bring a certificate. The chairman, as well as the committee members, is attending. There are many questions to answer. He doesn't know whether the results were released."
+
+### Common mistakes
+- Agreeing with the nearest noun rather than the subject: "The quality of the roads are poor."
+- "He don't" instead of "he doesn't."
+- Adding -s after "does" or a modal: "Does she knows?"
+- Letting "as well as" or "together with" make a singular subject plural.
+
+### Try it
+Write ten sentences in which a phrase comes between the subject and the verb ("The box of tools…," "The members of the committee…," "One of my friends…"). Make each verb agree with the head of the subject. Then correct: "He don't like rice," "There's many reasons," "My sister, with her two children, are visiting."
+
+### Key takeaways
+- Singular subjects take singular verbs; plural subjects take plural verbs.
+- Only the first helping verb agrees; after does, did and modals, use the base form.
+- Find the head of the subject; ignore phrases such as "of the students" and "as well as."
+- In "there is/are" sentences, the verb agrees with the noun that follows.
+
+## Agreement in harder cases
+The basic rule is simple, but several kinds of subjects cause trouble even for experienced writers. This lesson covers each one with a clear guideline.
+
+### Compound subjects
+- Subjects joined by **and** are usually plural: "Tolu **and** Kemi **are** cousins."
+- When the two parts name one person or thing, use singular: "My friend and adviser **is** here." "Rice and beans **is** my favourite meal."
+- **Each** or **every** before a compound subject makes it singular: "Every boy and girl **has** a seat."
+
+### Either/or, neither/nor, or
+With **or**, **either … or** and **neither … nor**, the verb agrees with the **nearer** subject.
+
+- "Neither the pastor **nor the elders were** informed."
+- "Neither the elders **nor the pastor was** informed."
+- "Either the students or **the teacher has** the key."
+
+For a smoother sentence, put the plural subject last.
+
+### Indefinite pronouns
+| Always singular | Always plural | Singular or plural (depends on what follows) |
+|---|---|---|
+| each, every, everyone, everybody, everything, someone, somebody, something, anyone, anybody, anything, no one, nobody, nothing, one, either, neither | both, few, many, several, others | some, any, none, all, most, more, half |
+
+- "**Everyone** in the choir **knows** the song."
+- "**Both** of them **are** coming."
+- "**Some** of the rice **is** spoilt." (rice: uncountable, singular) / "**Some** of the bags **are** torn." (bags: plural)
+- "**None** of the money **was** lost." / "**None** of the members **has** (or **have**) paid." Both are accepted for countable nouns; "has" is more formal.
+
+### Collective nouns
+As English Grammar: Parts of Speech and Sentence Structure explained, collective nouns (team, family, committee, congregation, government) take a singular verb when the group acts as one, and may take a plural verb in British English when members act individually. "The committee **has** decided." "The committee **are** divided on the issue." Choose one approach and keep it consistent within a piece. Note also that "police" and "people" are always plural: "The police **are** investigating." "People **are** waiting."
+
+### Nouns that look plural but are singular
+- Subjects of study and some diseases: mathematics, physics, economics, news, measles. "Mathematics **is** my best subject." "The news **is** good."
+- Amounts treated as one sum: "Five thousand naira **is** too much for that bag." "Ten kilometres **is** a long walk."
+- Titles of books and organisations: "*Things Fall Apart* **is** a classic." "The United Nations **has** issued a statement."
+
+### "One of those who" and "a number of"
+- "She is one of those students **who work** hard." (The relative clause describes "students," so the verb is plural.) But "She is **the only one** of the students **who works** hard."
+- "**A number of** members **are** absent" (plural: many members). "**The number of** members **is** growing" (singular: the figure).
+
+### Pronouns agree too
+Pronouns must also agree with the nouns they replace: "The committee has submitted **its** report," not "their" if the committee is one unit. The next lesson covers pronoun agreement in full.
+
+### Worked example
+> **Before:** "Neither the drivers nor the owner were present. Everybody in the park have heard the news. Mathematics are difficult for many of them. A number of passengers is stranded and the number of complaints are rising. Every driver and conductor need a permit."
+
+> **After:** "Neither the drivers nor the owner was present. Everybody in the park has heard the news. Mathematics is difficult for many of them. A number of passengers are stranded, and the number of complaints is rising. Every driver and conductor needs a permit."
+
+### Common mistakes
+- "Everyone have," "each of them are," "neither of them are."
+- Treating "news," "mathematics" and "economics" as plural.
+- Mixing singular and plural for the same collective noun in one paragraph.
+- Confusing "a number of" (plural) with "the number of" (singular).
+
+### Try it
+Write two sentences for each heading in this lesson. Then correct: "The news are not good," "Each of the girls have a phone," "Neither my brothers nor my father know," "The number of accidents have reduced," "Physics are hard."
+
+### Key takeaways
+- "And" usually makes a plural subject; "each" or "every" makes it singular.
+- With or, either/or and neither/nor, agree with the nearer subject.
+- Everyone, each, either, neither and similar pronouns are singular.
+- News, mathematics and sums of money take singular verbs; "a number of" takes a plural verb.
+
+## Pronoun–antecedent agreement | Ruth 1:16
+A pronoun is a promise to the reader. When you write "she," "it" or "their," you are promising that the reader can find the noun it stands for and that the two will match. Ruth's words to Naomi show agreement at its best: "thy people shall be my people, and thy God my God" (Ruth 1:16). Every "thy" points to Naomi and every "my" to Ruth; nobody is left guessing. When a pronoun does not match its noun, the reader stumbles, and in reports, minutes and letters a mismatch can change the meaning. This lesson teaches you to make pronouns agree with the nouns they replace.
+
+### Antecedents
+The noun a pronoun replaces is called its **antecedent** (from Latin, "going before"). In "Mrs Okafor locked her shop," the antecedent of "her" is "Mrs Okafor." Usually the antecedent comes first, but it can also follow: "Before **she** left, **Mrs Okafor** locked the shop." Either way, the pronoun must match its antecedent in three things:
+
+| Feature | Choices | Example |
+|---|---|---|
+| Number | singular or plural | "The **tailor** lost **his** tape." / "The **tailors** lost **their** tapes." |
+| Person | first, second or third | "**We** must bring **our** forms," not "**We** must bring **your** forms." |
+| Gender (third person singular) | he, she, it | "The **hospital** opened **its** new ward." |
+
+The most common error is in number: a singular antecedent with a plural pronoun, or the reverse.
+
+### Singular words that look plural
+Some words feel like a crowd but are grammatically singular: **each, every, either, neither, anyone, anybody, everyone, everybody, someone, somebody, no one, nobody**. In formal writing, a pronoun that refers back to them has traditionally been singular:
+
+- "**Each** of the boys must bring **his** own cutlass."
+- "**Neither** of the companies has paid **its** levy."
+
+With mixed groups of people, the traditional choice was "his or her": "**Every** applicant must sign **his or her** form." This is correct but clumsy if repeated. Three better options:
+
+1. **Make the antecedent plural:** "**All** applicants must sign **their** forms." This is usually the neatest solution.
+2. **Remove the pronoun:** "Every applicant must sign **the** form."
+3. **Use singular "they":** "**Every applicant** must sign **their** form." Many modern dictionaries and style guides, including the Cambridge and Oxford dictionaries, accept this after words such as "everyone" and "each person". Some examination bodies and older organisations still prefer the traditional form, so check the style you are writing for.
+
+Whatever you choose, be consistent within one document.
+
+### Collective nouns and organisations
+A collective noun names a group: committee, family, team, choir, government, board, congregation. You may treat it as one unit or as individual members, but the pronoun and verb must agree with the choice you make.
+
+- One unit: "**The board** has published **its** decision."
+- Individual members: "**The board** have taken **their** seats." (More common in British English.)
+
+The error is mixing the two: "The board **has** published **their** decision." Organisations and companies are normally treated as singular in formal writing: "**Amako Cement** has announced **its** results," "**The ministry** has extended **its** deadline."
+
+### Compound antecedents
+- Joined by **and**, two antecedents usually take a plural pronoun: "**Chidi and Bola** submitted **their** reports."
+- Joined by **or** or **nor**, the pronoun agrees with the nearer antecedent: "Neither the teachers nor **the principal** gave **her** consent." If this sounds awkward, put the plural noun last: "Neither the principal nor **the teachers** gave **their** consent."
+- When "each" or "every" comes before the compound, it is singular: "**Every** father and son brought **his** own Bible."
+
+### Keep person consistent
+Do not switch between "one," "you," "we" and "they" for the same people.
+
+- **Wrong:** "When **a student** studies daily, **you** pass easily."
+- **Right:** "When **students** study daily, **they** pass easily."
+- **Wrong:** "**One** should guard **your** tongue."
+- **Right:** "**One** should guard **one's** tongue," or, more naturally, "**We** should guard **our** tongues."
+
+"One" is formal and can sound stiff in Nigerian and international writing alike. Use it sparingly, and never mix it with "you."
+
+### Worked example
+> **Before:** "Every member of the association should pay their dues before the AGM, and you must bring your receipt. The committee have released its report, and neither the chairman nor the secretaries has signed it. Each of the branches have sent their delegates."
+
+> **After:** "All members of the association should pay their dues before the AGM and bring their receipts. The committee has released its report, but neither the chairman nor the secretaries have signed it. Each of the branches has sent its delegates."
+
+The revision makes the first antecedent plural, removes the switch to "you", treats the committee as one unit throughout, makes the verb agree with the nearer subject ("secretaries"), and matches "each" with "has" and "its". (Illustrative example.)
+
+### Common mistakes
+- Writing "it's" for the possessive: the possessive pronoun is **its**, without an apostrophe.
+- Treating a company as plural in one sentence and singular in the next.
+- Switching from "a person" or "one" to "you" in the middle of a sentence.
+- Using "his" alone for mixed groups in formal writing, which can exclude half the readers.
+
+### Try it
+Correct these sentences, giving two correct versions of the first: "Every pupil should bring their mat," "The church have opened its new hall," "Neither the drivers nor the owner paid their fine," "When one works hard, you get results," "The company announced their profits and it's plans."
+
+### Key takeaways
+- A pronoun must match its antecedent in number, person and gender.
+- For mixed groups after "every" or "each," a plural rewrite is usually neatest; singular "they" is widely accepted but check the house style.
+- Treat a collective noun or organisation as one unit or as many, and keep to your choice.
+- Never switch between "one," "you" and "they" for the same people.
+
+### Quiz
+? Which sentence shows correct subject–verb agreement?
+- The price of the books are high
+- The prices of the book is high
+* The price of the books is high
+- The price of the books were high
+> The head of the subject is "price," which is singular.
+? Which sentence is correct?
+* He doesn't like rice
+- He don't like rice
+- He doesn't likes rice
+- He do not like rice
+> After "does," use the base form; "he" takes "doesn't."
+? "Neither the elders nor the pastor ___ informed." Which verb fits?
+- were
+- are
+- have been
+* was
+> With neither/nor, agree with the nearer subject, "the pastor."
+? Which sentence is correct?
+- Everyone in the choir know the song
+* Everyone in the choir knows the song
+- Everyone in the choir are knowing the song
+- Everyone in the choir have known the song
+> "Everyone" is singular.
+? Which sentence is correct?
+* Five thousand naira is too much for that bag
+- The news are encouraging
+- Mathematics are my best subject
+- The police is investigating
+> A sum of money is treated as one amount; "news" and "mathematics" are singular, and "police" is plural.
+? What is the difference between "a number of" and "the number of"?
+- There is no difference
+- "A number of" takes a singular verb; "the number of" takes a plural verb
+* "A number of" takes a plural verb; "the number of" takes a singular verb
+- Both always take singular verbs
+> "A number of members are absent"; "the number of members is growing."
+? Which sentence is best for a formal notice to a mixed group?
+- Every applicant must sign his form
+- Every applicant must sign your form
+* All applicants must sign their forms
+- Every applicants must sign their form
+> A plural antecedent with "their" is clear, inclusive and correct.
+? Which sentence keeps pronoun agreement correct?
+- The ministry has extended their deadline
+* The ministry has extended its deadline
+- The ministry have extended its deadline
+- The ministry has extended it's deadline
+> An organisation treated as one unit takes "has" and "its"; "it's" means "it is".
+
+# Pronouns and reference | Making every pronoun point clearly to one noun.
+## Clear pronoun reference | 1 Corinthians 14:8
+"For if the trumpet give an uncertain sound, who shall prepare himself to the battle?" (1 Corinthians 14:8). A pronoun with an unclear antecedent is an uncertain sound. The grammar may be correct, yet the reader cannot tell who did what. In a police statement, a medical note, a contract or the minutes of a church meeting, that confusion can cost money, trust or even safety. This lesson shows you how to spot pronouns that point two ways, or nowhere, and how to fix them.
+
+### Ambiguous reference: two possible antecedents
+A pronoun is **ambiguous** when two nouns could be its antecedent.
+
+- "Mr Bello told Mr Eze that **he** had been promoted." (Who was promoted?)
+- "When the lorry hit the bus, **it** overturned." (Which vehicle overturned?)
+
+There are three ways to fix this:
+
+1. **Repeat the noun:** "Mr Bello told Mr Eze that **Mr Eze** had been promoted."
+2. **Rebuild the sentence:** "Mr Bello said to Mr Eze, 'You have been promoted.'"
+3. **Change the order:** "The bus overturned when the lorry hit **it**."
+
+Repeating a noun may feel heavy, but clarity matters more than elegance. Good writers repeat a noun rather than leave the reader guessing.
+
+### Remote reference: the antecedent is too far away
+A pronoun should sit close to its antecedent, usually in the same sentence or the one before. If several sentences and other nouns come between them, the reader loses the thread.
+
+> "The new **borehole** was commissioned in March. The ward councillor, the village head and two officials from the water board attended the ceremony, and the women's wing provided refreshments for the guests. **It** now serves about four hundred households."
+
+By the time the reader meets "it," the last singular noun is "the water board" or "the women's wing". Write "**The borehole** now serves..." (Illustrative example.)
+
+### Vague reference: this, that, which and it with no clear noun
+Writers often use **this**, **that**, **which** or **it** to refer to a whole idea rather than a noun. Sometimes this works, but often the reader cannot tell which idea is meant.
+
+- **Vague:** "The school raised fees, reduced staff and cancelled the inter-house sports. **This** angered parents." (Which of the three?)
+- **Clear:** "The school raised fees, reduced staff and cancelled the inter-house sports. **These decisions** angered parents." or "**The fee increase** angered parents."
+
+The simple fix is to add a summary noun after "this": this **decision**, this **delay**, this **problem**, this **approach**. A "this" followed by a noun is almost always clearer than a "this" standing alone.
+
+"Which" causes the same trouble: "She failed the test, **which** surprised everyone." Was it her failing, or the test, that surprised everyone? Write "Her failure surprised everyone" or "She failed the test, **a result that** surprised everyone."
+
+### Missing reference: a pronoun with no antecedent at all
+Sometimes the noun the pronoun needs is not in the text.
+
+- "In the newspaper, **they** said the road would be finished in May." (Who are "they"?) Better: "**The newspaper** reported that..."
+- "At the bank, **they** don't care about customers." Better: "**The bank's staff** do not..."
+- "He is a doctor, but **it** does not interest me." (There is no noun "medicine".) Better: "He is a doctor, but **medicine** does not interest me."
+
+Also avoid possessive nouns as antecedents: "In **Ngozi's** report, **she** argues..." is better as "In **her** report, **Ngozi** argues..."
+
+### Worked example
+> **Before:** "The pastor met the youth president after the service. He told him that his proposal was too costly. They say the hall rent has doubled. This means the retreat may be moved, which worries the parents."
+
+> **After:** "After the service, the pastor told the youth president that the president's retreat proposal was too costly. According to the hall's managers, the rent has doubled. The higher rent means the retreat may move to a cheaper venue, a change that worries the parents."
+
+Every pronoun in the "after" version points to one noun, and every vague "this" or "which" has been given a noun. (Illustrative example.)
+
+### Common mistakes
+- Letting "he" or "she" refer to either of two people of the same sex.
+- Using "they" for an unnamed authority: "they say," "they have increased fuel price."
+- Starting a sentence with a bare "This" that could point to several ideas.
+- Using a pronoun so far from its antecedent that another noun comes in between.
+
+### Try it
+Find five pronouns in an old letter, report or essay of yours. Draw an arrow from each to its antecedent. Rewrite any pronoun that could point to two nouns, points too far back or points to nothing. Then fix: "When the teacher spoke to the pupil, she cried," "They said on the radio that schools will resume," "The tank leaked into the well, so it must be repaired."
+
+### Key takeaways
+- Every pronoun should point clearly to one noun, close by.
+- When two nouns could be meant, repeat the noun or rebuild the sentence.
+- Follow "this," "that" and "these" with a summary noun.
+- Replace "they" with no antecedent by the real actor.
+
+## Relative pronouns: who, whom, whose, which and that | Acts 8:30-31
+When Philip asked the Ethiopian official whether he understood what he was reading, the man answered, "How can I, except some man should guide me?" (Acts 8:31). Relative pronouns are guides of that kind. They introduce a clause that tells the reader which person or thing you mean, or adds something about it. Choosing the right relative pronoun, and punctuating its clause correctly, is part of clear reference. This lesson gathers the rules in one place.
+
+### The relative pronouns
+A **relative clause** describes a noun and begins with a relative pronoun: **who**, **whom**, **whose**, **which** or **that** (sometimes **where** or **when**).
+
+| Pronoun | Use | Example |
+|---|---|---|
+| who | people, as subject | "The nurse **who** treated me was kind." |
+| whom | people, as object (formal) | "The nurse **whom** I thanked was kind." |
+| whose | possession (people or things) | "The pupil **whose** bag was lost is crying." |
+| which | things and animals | "The car, **which** is ten years old, still runs well." |
+| that | people or things, in defining clauses | "The car **that** I bought is blue." |
+| where / when | places and times | "The town **where** I grew up." "The day **when** we met." |
+
+### Who or whom?
+Use **who** when the pronoun is the subject of its own clause, and **whom** when it is the object. A quick test: answer the question the clause asks with "he" or "him".
+
+- "The man ___ called you is my uncle." (*He* called you → **who**.)
+- "The man ___ you called is my uncle." (You called *him* → **whom**.)
+- "The candidate to ___ we gave the scholarship." (We gave it to *him* → **whom**.)
+
+In everyday writing many people use "who" for both, and in conversation that is normal. In formal letters, legal documents and examinations, use "whom" where it belongs, especially after a preposition: "to whom," "for whom," "with whom."
+
+### Defining and non-defining clauses
+This distinction changes both meaning and punctuation.
+
+- A **defining** clause identifies which one is meant. It is essential, takes **no commas** and may use "that": "The students **who passed** will receive certificates." (Only those who passed.)
+- A **non-defining** clause adds extra information about something already identified. It takes **commas** and does not use "that": "The students, **who passed**, will receive certificates." (All the students passed.)
+
+Compare:
+- "My brother **who lives in Kano** is a doctor." (I have more than one brother; this one is the doctor.)
+- "My brother, **who lives in Kano**, is a doctor." (I have one brother; he lives in Kano.)
+
+In British English, "which" is sometimes used in defining clauses ("the car which I bought"), but in non-defining clauses always use "which" for things, never "that".
+
+### Agreement inside relative clauses
+The verb in a relative clause agrees with the pronoun's antecedent.
+
+- "She is one of the **students who work** hard." ("Who" refers to "students", so the verb is plural.)
+- "She is **the only one** of the students **who works** hard." ("Who" refers to "one".)
+- "The **list** of names, **which is** on the notice board, is final." ("Which" refers to "list".)
+
+### Common Nigerian forms to avoid
+Two patterns are common in Nigerian speech but are not standard in formal written English:
+
+- **Resumptive pronouns:** "The man **that I met him** at the bank" should be "The man **(whom/that) I met** at the bank." The relative pronoun already stands for "him".
+- **"That his" for "whose":** "The boy **that his father** is a pastor" should be "The boy **whose father** is a pastor."
+
+### Worked example
+> **Before:** "The contractor that his company built the clinic, have promised to return. The clinic which was opened last year is already leaking. The nurse who the ministry posted there says the roof that she reported it is getting worse."
+
+> **After:** "The contractor whose company built the clinic has promised to return. The clinic, which was opened last year, is already leaking. The nurse whom the ministry posted there says the roof she reported is getting worse." (Illustrative example.)
+
+### Common mistakes
+- Using commas around defining clauses, or leaving them out around non-defining ones.
+- Using "that" in a non-defining clause: "My father, that is a farmer, ..."
+- Adding an extra pronoun inside the clause: "the house that we live in it."
+- Using "which" for people: "the doctor which treated me."
+
+### Try it
+Write five pairs of sentences showing the difference between defining and non-defining clauses. Then correct: "The boy that his father is a pastor sang," "The lady which sells akara is my aunt," "The book that I borrowed it is lost," "To who should I address the letter?"
+
+### Key takeaways
+- Use who for people as subjects, whom for people as objects, whose for possession, and which for things.
+- Defining clauses take no commas; non-defining clauses take commas and never "that".
+- The verb in a relative clause agrees with the pronoun's antecedent.
+- Never repeat the noun as a pronoun inside the clause.
+
+## Reference across a whole text | Nehemiah 8:8
+Ezra's helpers "read in the book in the law of God distinctly, and gave the sense, and caused them to understand the reading" (Nehemiah 8:8). Giving the sense means helping the reader follow the thread from one sentence to the next. In a paragraph, a report or a chapter, pronouns and other pointing words are the threads that tie sentences together. If they are used well, the reader glides; if not, the reader keeps going back. This lesson moves beyond single sentences to reference across a whole text.
+
+### Reference chains
+When you write about the same person or thing through a passage, you create a **reference chain**: a noun, then pronouns and other expressions that point back to it.
+
+> "**Mrs Adewale** opened a provision shop in 2019. **She** started with one shelf of goods. Two years later, **the shop** filled a room, and **its owner** had hired two assistants. **The businesswoman** now supplies three schools in Ibadan." (Illustrative example.)
+
+The chain uses a full noun, a pronoun, a related noun ("the shop", "its owner") and a fresh description ("the businesswoman"). Varying the links keeps the writing from becoming repetitive, but every link must point unmistakably to the same person.
+
+### Restart the chain at boundaries
+Reintroduce the full noun:
+
+- at the start of a new paragraph;
+- after another person or thing of the same kind has been mentioned;
+- at the start of a new section of a report or a new item in minutes.
+
+Readers often scan rather than read every line. A paragraph that begins "She also argued..." forces them to search backwards. "**The treasurer** also argued..." does not.
+
+### Pointing words: this, that, these, those, such, the former and the latter
+- **This / these** point to something just mentioned or near: "**This** proposal will be discussed on Friday."
+- **That / those** point to something more distant in time or text: "In **those** days there was no tarred road."
+- **Such** points to a kind: "**Such** delays are common in the rainy season."
+- **The former / the latter** refer to the first and second of two items only: "We considered Abuja and Jos; **the latter** was cheaper." With three or more items, name the item instead.
+
+### Keep the point of view steady
+A text should keep the same grammatical person for the same people from start to finish.
+
+| Person | Pronouns | Typical use |
+|---|---|---|
+| First | I, we | personal essays, testimonies, reflective writing, some reports |
+| Second | you | instructions, guides, letters to one reader |
+| Third | he, she, it, they, one | reports, news, academic writing, minutes |
+
+A guidance booklet that begins "Students should register early" and then says "you must pay before Friday" and "we advise them to keep receipts" leaves the reader unsure who is speaking to whom. Choose one person for the reader and keep it.
+
+### Consistent names and titles
+Reference includes how you name people. Decide on the first full mention, then keep the short form steady: "Dr Amina Yusuf (first mention) ... Dr Yusuf ... she." Do not switch between "Dr Yusuf", "Amina", "the doctor" and "Mrs Yusuf" without reason. In minutes and official letters, use titles and surnames consistently, as your organisation's style requires.
+
+### Worked example
+> **Before:** "The youth fellowship and the women's guild both asked for the hall on Saturday. They said it was booked months ago. The former has two hundred members, the latter has eighty and the choir has fifty. She said this is unfair. You should apply early to avoid this."
+
+> **After:** "The youth fellowship and the women's guild both asked for the hall on Saturday. The fellowship says it booked the hall months ago. The fellowship has two hundred members and the guild eighty. The guild's leader, Mrs Ndukwe, called the double booking unfair. To avoid such clashes, groups should apply early." (Illustrative example.)
+
+### Common mistakes
+- Opening a new paragraph with a pronoun.
+- Using "the former" and "the latter" with three or more items.
+- Switching from third person to "you" or "we" in a report.
+- Calling the same person by several different names without reason.
+
+### Try it
+Take a report, essay or set of minutes you have written (at least 300 words). Highlight every reference chain in a different colour. Restart chains with full nouns at paragraph breaks, add summary nouns after bare "this", and make the point of view consistent. Compare the two versions.
+
+### Key takeaways
+- Pronouns and pointing words form chains that hold a text together.
+- Restart a chain with the full noun at paragraph and section boundaries.
+- Use "the former" and "the latter" for two items only.
+- Keep the same grammatical person and the same names throughout a text.
+
+### Quiz
+? Which sentence has an ambiguous pronoun?
+- When the bus hit the kerb, the bus overturned
+* Mr Bello told Mr Eze that he had been promoted
+- The nurse said that she would return at noon
+- After Ada passed, her mother thanked God
+> "He" could refer to either Mr Bello or Mr Eze.
+? What is the best way to fix a vague "This" at the start of a sentence?
+- Replace it with "It"
+- Delete the sentence
+* Add a summary noun, such as "This decision"
+- Move it to the end of the paragraph
+> A summary noun tells the reader exactly what "this" points to.
+? Which sentence uses "whom" correctly?
+- Whom is coming to the meeting?
+* The officer to whom I spoke was helpful
+- The man whom called you is my uncle
+- Whom told you the news?
+> "Whom" is the object of the preposition "to."
+? Which sentence is correctly punctuated?
+- My mother, that is a teacher, lives in Akure
+- My mother who is a teacher, lives in Akure
+* My mother, who is a teacher, lives in Akure
+- My mother who, is a teacher lives in Akure
+> A non-defining clause takes commas on both sides and uses "who", not "that".
+? Which sentence is correct in formal written English?
+- The boy that his father is a pastor sang
+- The house that we live in it is old
+- The doctor which treated me was kind
+* The trader whose shop burned has reopened
+> "Whose" shows possession; the other sentences add or misuse pronouns.
+? "She is one of the volunteers who ___ every Saturday." Which verb fits?
+- serves
+- has served
+* serve
+- is serving
+> "Who" refers to "volunteers," which is plural.
+? When should you use "the former" and "the latter"?
+- With any list of items
+* Only when referring to the first and second of two items
+- Only at the start of a paragraph
+- Only in informal writing
+> With three or more items, name the item instead.
+? Which revision keeps the point of view consistent?
+- Students should register early, and you must pay by Friday
+- Students should register early; we advise them to pay by Friday and you should keep receipts
+* Students should register early, pay by Friday and keep their receipts
+- You should register early, and students must pay by Friday
+> The revision keeps one grammatical person for the reader throughout.
+
 @assignment Capstone project: a tense-accurate writing portfolio
 Show that you can choose and control English verb forms across real kinds of writing. Submit everything as one document.
 
@@ -998,12 +1493,12 @@ Show that you can choose and control English verb forms across real kinds of wri
 3. **Plan** (200–300 words): a plan for a real or realistic future event, using at least five different future forms and three future time clauses.
 4. **Mock minutes** (200–300 words): report what at least four people said at a meeting, in reported speech, including one reported question and one reported command.
 5. **Conditionals** (8 sentences): two of each type (zero, first, second, third) about real issues in your community.
-6. **Error correction** (200–300 words): a passage you find or write containing at least 15 tense errors from this course, followed by the corrected passage and an error log (error, correction, rule in one sentence).
-7. **Reflection** (150–200 words): which tense errors you made most often before this course and how you now check for them.
+6. **Error correction** (250–350 words): a passage you find or write containing at least 20 errors from this course (at least 10 tense errors and at least 6 agreement or pronoun-reference errors), followed by the corrected passage and an error log (error, correction, rule in one sentence).
+7. **Reflection** (150–200 words): which tense, agreement or reference errors you made most often before this course and how you now check for them.
 
 All work must be your own; do not use AI tools to write or correct any part of it. Change names and private details in real stories.
 
-**Marking guide:** purpose and audience (15%): each piece suits its stated kind of writing and reader; content (20%): pieces are specific, accurate and meet the required verb forms; structure (15%): each piece is well organised with a clear base tense; style and language (20%): verb forms are well chosen, tense shifts are justified and sentences are clear; accuracy and presentation (30%): verb forms, reported speech, conditionals and corrections are accurate, and work is neatly presented.
+**Marking guide:** purpose and audience (15%): each piece suits its stated kind of writing and reader; content (20%): pieces are specific, accurate and meet the required verb forms; structure (15%): each piece is well organised with a clear base tense; style and language (20%): verb forms are well chosen, tense shifts are justified and sentences are clear; accuracy and presentation (30%): verb forms, agreement, pronoun reference, reported speech, conditionals and corrections are accurate, and work is neatly presented.
 
 **Model extract (mock minutes):** "The Secretary reported that the hall had been booked for the harvest thanksgiving. Mr Bassey asked whether the canopies had been paid for. The Treasurer explained that half the payment had been made and that the balance would be paid by Friday. The Chairman asked all members to submit their pledges before the next meeting." (Illustrative example.)
 
@@ -1092,6 +1587,12 @@ All work must be your own; do not use AI tools to write or correct any part of i
 * The thieves broke in, took the money and escaped
 - The thieves broke in, have taken the money and escape
 > A past narrative should stay in the past unless the time changes.
+? "Neither the elders nor the pastor ___ informed." Which verb fits?
+- were
+- are
+- have been
+* was
+> With neither/nor, the verb agrees with the nearer subject, "the pastor."
 
 @reading
 - Raymond Murphy, English Grammar in Use

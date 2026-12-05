@@ -1,5 +1,6 @@
 @slug english-grammar-ii-the-sentence
 @title English Grammar II: The Sentence
+@retired
 @category foundations
 @level Foundation
 @effort 2–3 hours a week

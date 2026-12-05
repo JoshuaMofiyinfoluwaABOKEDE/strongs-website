@@ -263,9 +263,19 @@ async function syncOne(client: import("pg").PoolClient, c: ShortCourse, index: n
       if (have[li]) await client.query(`UPDATE lms_lesson SET title=$2, body=$3, scripture=$4, kind=$5, minutes=$6, position=$7, published=true, updated_at=now() WHERE id=$1`, [have[li].id, ...vals]);
       else await client.query(`INSERT INTO lms_lesson (module_id, title, body, scripture, kind, minutes, position, published) VALUES ($1,$2,$3,$4,$5,$6,$7,true)`, [modId, ...vals]);
     }
+    // A course that was restructured may have fewer lessons here now: hide the rest (progress on them is kept).
+    await client.query(`UPDATE lms_lesson SET published=false WHERE module_id=$1 AND position >= $2`, [modId, lessons.length]);
     await syncQuiz(client, row.id, modId, "quiz", `Module ${mi + 1} quiz: ${m.title}`, m.quiz, mi);
   }
   await syncQuiz(client, row.id, null, "final", "Final assessment", c.final, 99);
+  // Modules left over from an earlier version of the file are hidden with their lessons and quizzes.
+  const extra = mods.slice(c.modules.length).map((m) => m.id);
+  if (extra.length) {
+    await client.query(`UPDATE lms_lesson SET published=false WHERE module_id = ANY($1)`, [extra]);
+    await client.query(`UPDATE lms_assessment SET published=false WHERE module_id = ANY($1)`, [extra]);
+  }
+  // Merged or removed courses leave the catalogue and close to new learners; those enrolled keep access.
+  if (c.retired) await client.query(`UPDATE lms_course SET listed=false, enrolment_open=false, updated_at=now() WHERE id=$1`, [row.id]);
 }
 
 /** Pass mark for short-course quizzes and final assessments, matching the School of Theology quizzes. */
@@ -299,4 +309,6 @@ async function syncQuiz(client: import("pg").PoolClient, courseId: number, modul
     if (have[qi]) await client.query(`UPDATE lms_question SET prompt=$2, options=$3, correct=$4, explanation=$5, position=$6, kind='single' WHERE id=$1`, [have[qi].id, ...vals]);
     else await client.query(`INSERT INTO lms_question (assessment_id, prompt, options, correct, explanation, position, kind) VALUES ($1,$2,$3,$4,$5,$6,'single')`, [a.id, ...vals]);
   }
+  // A shorter question list replaces a longer one: remove the questions left over.
+  await client.query(`DELETE FROM lms_question WHERE assessment_id=$1 AND position >= $2`, [a.id, questions.length]);
 }

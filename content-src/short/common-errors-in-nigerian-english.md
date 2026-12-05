@@ -1,5 +1,5 @@
 @slug common-errors-in-nigerian-english
-@title Common Errors in Nigerian English
+@title Nigerian English: Usage, Variation and International Communication
 @category foundations
 @level Foundation
 @effort 2–3 hours a week
@@ -7,7 +7,7 @@
 @summary Find and fix the grammar, preposition, vocabulary, spelling and style errors that most often weaken formal writing in Nigeria, while respecting Nigerian English as a living variety.
 @about Nigerian English is a real and respected variety of English, rich in its own words and expressions. But in examinations, job applications, official letters, reports and writing for international readers, certain everyday Nigerian forms are marked as errors, and they can cost a writer marks, opportunities and credibility. This course helps you tell the difference and write Standard English with confidence when the situation calls for it. You will learn where common errors come from: mother-tongue transfer, direct translation, overgeneralised rules and spelling by sound. You will then work through the most frequent problem areas: verbs and tenses, nouns that cannot be counted, pronouns, prepositions and phrasal verbs, words with local meanings, confusable words, redundant expressions, spelling, letter conventions and formal tone. Every lesson explains the standard form and why it is preferred, gives Nigerian examples with before-and-after rewrites, and helps you build a personal error log so the corrections stay with you.
 @audience Students preparing for WAEC, NECO, JAMB and university work; job seekers; civil servants, teachers, church and NGO workers; and anyone in Nigeria or the diaspora who writes formal English and wants it to be correct and confident.
-@prerequisites None. English Grammar I, II and III and Punctuation I are helpful companions for learners who want the full rules behind each correction.
+@prerequisites None: open to everyone. The English Grammar courses and Punctuation Essentials are helpful companions for learners who want the full rules behind each correction.
 @objectives
 - Explain the difference between Nigerian English as a variety and errors in formal Standard English
 - Identify the main sources of common errors, including mother-tongue transfer and direct translation
@@ -239,7 +239,7 @@ Start your error log today. Enter at least eight items from your own recent writ
 
 # Grammar errors | Verbs, nouns, pronouns, determiners, prepositions and phrasal verbs.
 ## Verb and tense errors | James 5:12
-James teaches, "let your yea be yea; and your nay, nay" (James 5:12). Plain, exact speech is a virtue, and verbs are where exactness begins. A wrong verb or tense can change the time of an event, confuse the reader or make a sentence sound uneducated. This lesson covers the verb errors examiners and editors see most often in Nigerian writing. For the full grammar of tenses, see English Grammar III: Tense and Time.
+James teaches, "let your yea be yea; and your nay, nay" (James 5:12). Plain, exact speech is a virtue, and verbs are where exactness begins. A wrong verb or tense can change the time of an event, confuse the reader or make a sentence sound uneducated. This lesson covers the verb errors examiners and editors see most often in Nigerian writing. For the full grammar of tenses, see English Grammar: Tense, Agreement and Reference.
 
 ### "Hold" without an object
 In Nigerian English, "The meeting will hold on Friday" is very common. In Standard English, *hold* in this sense needs an object: someone holds the meeting.
@@ -832,7 +832,7 @@ Ask a friend to dictate the twenty-four words in this lesson's first two tables 
 - Never rely only on the spell checker.
 
 ## Letter and email conventions
-Letters and emails are where most adults do their formal writing, and they are where Nigerian conventions and international conventions differ most visibly. Some Nigerian letter habits come from older British models that Britain itself has since dropped. This lesson shows the modern standard so that your letters look current and confident. Full punctuation and capitalisation rules are taught in Punctuation I.
+Letters and emails are where most adults do their formal writing, and they are where Nigerian conventions and international conventions differ most visibly. Some Nigerian letter habits come from older British models that Britain itself has since dropped. This lesson shows the modern standard so that your letters look current and confident. Full punctuation and capitalisation rules are taught in Punctuation Essentials.
 
 ### Salutations and closings
 | Situation | Opening | Closing |

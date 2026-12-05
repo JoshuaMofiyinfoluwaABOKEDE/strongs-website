@@ -1,6 +1,6 @@
 // Turns the plain-text course sources in content-src/short/*.md into src/content/short/*.json.
 // Format:
-//   @slug x  @title x  @category x  @level x  @effort x  @featured  @summary x  @audience x  @prerequisites x
+//   @slug x  @title x  @category x  @level x  @effort x  @featured  @retired  @summary x  @audience x  @prerequisites x
 //   @about            (paragraph lines follow)
 //   @objectives / @outcomes / @reading   ("- item" lines follow)
 //   # Module title | module summary
@@ -32,6 +32,7 @@ for (const file of fs.readdirSync(src).filter((f) => f.endsWith(".md"))) {
       else if (k === "final") { mode = "quiz"; qs = c.final; }
       else if (k === "assignment") { mode = "assignment"; c.assignment = { title: v, body: "" }; }
       else if (k === "featured") c.featured = true;
+      else if (k === "retired") c.retired = true;
       else { c[k] = v; mode = null; }
       continue;
     }

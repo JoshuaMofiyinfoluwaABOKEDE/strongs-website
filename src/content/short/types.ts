@@ -16,6 +16,8 @@ export type ShortCourse = {
   level?: string;
   effort?: string;
   featured?: boolean;
+  /** Merged into another course or removed: hidden from the catalogue and closed to new learners; enrolled learners keep access. */
+  retired?: boolean;
   summary?: string;
   about?: string;
   audience?: string;

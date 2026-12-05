@@ -1,13 +1,13 @@
 @slug punctuation-i-full-stops-commas-and-capitals
-@title Punctuation I: Full Stops, Commas and Capitals
+@title Punctuation Essentials: Full Stops, Commas and Capitals
 @category foundations
 @level Foundation
 @effort 2–3 hours a week
 @hours 12–15 hours
 @summary Learn to punctuate with confidence: full stops, question and exclamation marks, every main use of the comma, when not to use a comma, and the rules for capital letters in Nigerian and international writing.
-@about Punctuation is the set of signals that tells a reader where to pause, where to stop and how words group together. A missing comma can change who is being addressed; a misplaced full stop can cut a sentence in half; a stray capital letter can make a letter look careless. This first punctuation course in the STRONGS School of Writing covers the three marks you use most: the full stop (with its partners, the question mark and exclamation mark), the comma and the capital letter. You will learn exactly when each is required, when each is optional and when each is wrong. You will punctuate lists, joined clauses, introductory words, extra information, numbers, dates, addresses and letters, and avoid the comma errors that most often appear in Nigerian school, office and church writing. You will also master capital letters for names, titles, institutions, religious terms, headings and more, and learn to proofread your work for punctuation. Punctuation II continues with semicolons, colons, apostrophes, quotation marks and other marks.
+@about Punctuation is the set of signals that tells a reader where to pause, where to stop and how words group together. A missing comma can change who is being addressed; a misplaced full stop can cut a sentence in half; a stray capital letter can make a letter look careless. This first punctuation course in the STRONGS School of Writing covers the three marks you use most: the full stop (with its partners, the question mark and exclamation mark), the comma and the capital letter. You will learn exactly when each is required, when each is optional and when each is wrong. You will punctuate lists, joined clauses, introductory words, extra information, numbers, dates, addresses and letters, and avoid the comma errors that most often appear in Nigerian school, office and church writing. You will also master capital letters for names, titles, institutions, religious terms, headings and more, and learn to proofread your work for punctuation. Punctuation for Possession, Quotation and Compound Words and Advanced Punctuation: Colons, Semicolons, Dashes and Brackets continue with apostrophes, quotation marks, semicolons, colons and other marks.
 @audience Students, job seekers, workers, church and ministry secretaries, media teams, writers and anyone who wants to punctuate clearly and correctly.
-@prerequisites None. English Grammar II: The Sentence is helpful, because many punctuation rules depend on clauses and phrases.
+@prerequisites None: open to everyone. English Grammar: Parts of Speech and Sentence Structure is helpful, because many punctuation rules depend on clauses and phrases. Recommended next: Punctuation for Possession, Quotation and Compound Words.
 @objectives
 - Explain how punctuation guides meaning and reading
 - Use full stops, question marks and exclamation marks correctly, including in abbreviations
@@ -50,7 +50,7 @@ The same words can mean very different things with different punctuation.
 These examples are famous because they show that punctuation is not decoration. It carries meaning.
 
 ### Punctuation and grammar
-Most punctuation rules follow the structure of the sentence, not just where you would pause in speech. A comma does not simply mark "a breath"; it marks a particular grammatical boundary. That is why English Grammar II is so helpful: once you can recognise clauses, phrases and extra information, the rules in this course become logical rather than mysterious.
+Most punctuation rules follow the structure of the sentence, not just where you would pause in speech. A comma does not simply mark "a breath"; it marks a particular grammatical boundary. That is why English Grammar: Parts of Speech and Sentence Structure is so helpful: once you can recognise clauses, phrases and extra information, the rules in this course become logical rather than mysterious.
 
 ### Standards and styles
 Punctuation has firm rules (a sentence ends with a full stop, question mark or exclamation mark) and areas of choice (whether to put a comma before "and" in a list). Where there is choice, organisations follow a **style**. Nigerian schools and most Nigerian publications follow British conventions; many international and online publications follow American ones. This course teaches the British conventions as standard and notes the main American differences. Whatever you choose, be consistent within a document.
@@ -175,7 +175,7 @@ In a tag question, a comma separates the statement from the tag, and the questio
 
 ### Question marks in series and inside sentences
 - A series of short questions may each take a question mark: "Who will lead the prayer? the reading? the announcements?"
-- When a direct question is quoted within a sentence, the question mark goes with the question: "The visitor asked, 'Where is the toilet?'" (Punctuation II covers quotation marks.)
+- When a direct question is quoted within a sentence, the question mark goes with the question: "The visitor asked, 'Where is the toilet?'" (Punctuation for Possession, Quotation and Compound Words covers quotation marks.)
 
 ### The exclamation mark
 Use an exclamation mark after:
@@ -274,7 +274,7 @@ Use commas to separate three or more items in a series:
 - "She swept the hall, arranged the chairs and set up the microphones."
 - "The programme will include prayers, songs, a drama and a short sermon."
 
-The items may be single words, phrases or clauses, but they should be parallel (in the same grammatical form), as English Grammar II explained.
+The items may be single words, phrases or clauses, but they should be parallel (in the same grammatical form), as English Grammar: Parts of Speech and Sentence Structure explained.
 
 ### The serial (Oxford) comma
 The **serial comma** (also called the Oxford comma) is a comma before "and" or "or" at the end of a list: "rice, beans, palm oil, and pepper."
@@ -311,7 +311,7 @@ If the adjectives are **cumulative** (each builds on the next, often following t
 When items are set out as bullet points, you do not need commas at the end of each line. Keep the style consistent: either no punctuation at the ends of short items, or full sentences with full stops.
 
 ### Long and complicated lists
-When list items are long or already contain commas, commas alone can become confusing: "The visitors came from Enugu, Enugu State, Aba, Abia State, and Owerri, Imo State." In such lists, a semicolon separates the main items: "from Enugu, Enugu State; Aba, Abia State; and Owerri, Imo State." Punctuation II teaches the semicolon fully. Alternatively, set long items out as a bulleted list.
+When list items are long or already contain commas, commas alone can become confusing: "The visitors came from Enugu, Enugu State, Aba, Abia State, and Owerri, Imo State." In such lists, a semicolon separates the main items: "from Enugu, Enugu State; Aba, Abia State; and Owerri, Imo State." Advanced Punctuation: Colons, Semicolons, Dashes and Brackets teaches the semicolon fully. Alternatively, set long items out as a bulleted list.
 
 ### Worked example
 > **Before:** "The youth fellowship needs volunteers for drama, music evangelism and ushering. We also need a reliable, hard-working, treasurer, two, young secretaries, and a creative graphic, designer."
@@ -360,7 +360,7 @@ If there is only **one subject** with two verbs, there is only one clause, so no
 This is one of the commonest comma errors: putting a comma before "and" when the second part has no subject of its own.
 
 ### The comma splice (again)
-A comma **alone** cannot join two independent clauses. That error is the **comma splice**, introduced in English Grammar II:
+A comma **alone** cannot join two independent clauses. That error is the **comma splice**, introduced in English Grammar: Parts of Speech and Sentence Structure:
 
 - **Wrong:** "The rain stopped, the children ran outside."
 - **Right:** "The rain stopped, and the children ran outside." / "The rain stopped. The children ran outside." / "When the rain stopped, the children ran outside."
@@ -536,7 +536,7 @@ Read the sentence without the words. If the meaning that matters remains, and th
 | "My sister **Ngozi** is a nurse." (I have more than one sister; this one) | "My sister, **Ngozi**, is a nurse." (I have only one sister) |
 | "The book **that you lent me** was excellent." | "*Things Fall Apart*, **which you lent me**, was excellent." |
 
-As English Grammar II taught, "that" introduces essential clauses and takes no commas; "which" introduces extra clauses about things and takes commas.
+As English Grammar: Parts of Speech and Sentence Structure taught, "that" introduces essential clauses and takes no commas; "which" introduces extra clauses about things and takes commas.
 
 ### Kinds of extra information
 1. **Non-defining relative clauses:** "Abuja, **which became the capital in 1991**, is a planned city."
@@ -546,7 +546,7 @@ As English Grammar II taught, "that" introduces essential clauses and takes no c
 5. **Phrases describing the subject**, placed after it: "The pastor, **tired but smiling**, greeted every visitor."
 
 ### Brackets and dashes as alternatives
-Brackets make extra information quieter ("The meeting (the third this month) ended early"); dashes make it louder. Punctuation II covers both. For now, use commas in most cases.
+Brackets make extra information quieter ("The meeting (the third this month) ended early"); dashes make it louder. Advanced Punctuation: Colons, Semicolons, Dashes and Brackets covers both. For now, use commas in most cases.
 
 ### Extra information about one-of-a-kind people and places
 When a noun already names one particular person or place, a clause or phrase that follows it is almost always extra and takes commas: "**Abuja**, which is in the centre of the country," "**my mother**, who is a teacher," "**the Governor of Ogun State**, who opened the road." There is only one Abuja and only one mother, so the clause cannot be identifying which one. This shortcut solves many cases quickly.
@@ -611,7 +611,7 @@ Separate a town from its state or country with a comma, and in the middle of a s
 - **Greetings in emails:** "Hello, Tunde," (direct address comma) or the common "Hello Tunde," (accepted in informal email). In formal emails, "Dear Tunde," is safer.
 
 ### Direct speech and names with titles
-- Direct speech: "The doctor said, 'Rest for a week.'" "'Rest for a week,' the doctor said." (Punctuation II covers this fully.)
+- Direct speech: "The doctor said, 'Rest for a week.'" "'Rest for a week,' the doctor said." (Punctuation for Possession, Quotation and Compound Words covers this fully.)
 - Degrees and titles after names: "Funmi Ade, PhD, will speak." Many modern styles drop these commas; "Chief Okafor Jr" usually needs none.
 
 ### Worked example: a letter's opening

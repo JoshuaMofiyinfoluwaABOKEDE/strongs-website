@@ -1,7 +1,7 @@
 @slug plain-english-and-clear-writing
-@title Plain English and Clear Writing
+@title Plain English and Concise Writing
 @category foundations
-@level Foundation
+@level Intermediate
 @effort 2–3 hours a week
 @hours 12–15 hours
 @summary Write letters, notices, instructions, forms and public information that readers can find, understand and act on the first time, using the principles of plain English.

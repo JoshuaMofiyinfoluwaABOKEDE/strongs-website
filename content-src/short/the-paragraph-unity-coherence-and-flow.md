@@ -7,7 +7,7 @@
 @summary Learn to build strong paragraphs: clear topic sentences, solid support, one main idea, logical order, smooth transitions and natural flow, in stories, explanations, arguments, reports and essays.
 @about Sentences carry ideas; paragraphs organise them. A well-built paragraph takes one main idea, states it clearly, supports it with evidence and examples, and leads the reader smoothly to the next. A poorly built one wanders, repeats itself and leaves the reader lost. This course teaches you to write paragraphs that work. You will learn what a paragraph is for and how long it should be in print, on screen and in academic writing; how to write topic sentences with a clear controlling idea; how to develop support with examples, facts, reasons and stories; and how to keep every sentence on the point. You will then learn coherence: arranging ideas in logical order, using transitions without overusing them, and linking sentences through reference, repetition and the known-to-new principle. Finally, you will write narrative, descriptive, expository and persuasive paragraphs, and introductions, body paragraphs and conclusions for longer pieces. Every lesson includes Nigerian examples, before-and-after rewrites, common mistakes, an exercise and key takeaways.
 @audience Secondary and university students, job seekers, workers who write reports and emails, church and ministry writers, bloggers and anyone who wants their writing to be organised and easy to follow.
-@prerequisites None. English Grammar II: The Sentence and Punctuation I are helpful companions.
+@prerequisites None. English Grammar: Parts of Speech and Sentence Structure and Punctuation Essentials are helpful companions.
 @objectives
 - Explain the purpose, structure and suitable length of a paragraph in different settings
 - Write topic sentences with a clear controlling idea
@@ -593,7 +593,7 @@ A paragraph in which every sentence begins with "Moreover," "Furthermore," "Addi
 A useful guide: in a paragraph of six sentences, two or three transitions are usually enough.
 
 ### Punctuating transitions
-As Punctuation I explained, transitional adverbs (however, therefore, moreover) at the start of a sentence are followed by a comma; when they join two clauses, they need a semicolon before them:
+As Punctuation Essentials explained, transitional adverbs (however, therefore, moreover) at the start of a sentence are followed by a comma; when they join two clauses, they need a semicolon before them:
 
 - "**However**, the plan failed."
 - "The plan was good; **however**, the funds ran out."
@@ -747,7 +747,7 @@ A paragraph of sentences all the same length becomes monotonous. Mix them:
 The short sentences in the middle create rhythm and build towards the final one.
 
 ### Vary sentence openings
-If every sentence starts with the subject ("The… The… The… She… She…"), the paragraph sounds like a list. Begin some sentences with a time phrase, a dependent clause, a participle phrase or a transition, as English Grammar II showed. But do not force variety; clarity comes first.
+If every sentence starts with the subject ("The… The… The… She… She…"), the paragraph sounds like a list. Begin some sentences with a time phrase, a dependent clause, a participle phrase or a transition, as English Grammar: Parts of Speech and Sentence Structure showed. But do not force variety; clarity comes first.
 
 ### Place emphasis at the end
 The end of a sentence, and the end of a paragraph, is the most emphatic position. Put key words and ideas there:

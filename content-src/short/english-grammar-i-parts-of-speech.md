@@ -1,26 +1,26 @@
 @slug english-grammar-i-parts-of-speech
-@title English Grammar I: Parts of Speech
+@title English Grammar: Parts of Speech and Sentence Structure
 @category foundations
 @level Foundation
 @effort 2–3 hours a week
-@hours 12–15 hours
-@summary Master the building blocks of English: nouns, pronouns, verbs, adjectives, adverbs, determiners, prepositions and conjunctions, with clear rules, Nigerian examples and practice that sticks.
-@about Every sentence you will ever write is built from words doing particular jobs. Grammar names those jobs so that you can use them with confidence. This first course in the STRONGS English Grammar sequence takes you through the parts of speech one by one: nouns and how they form plurals and possessives; pronouns and how to choose between I and me, who and whom; verbs and their forms, including the irregular verbs that trouble many writers; modal and phrasal verbs; adjectives and adverbs and how they compare; articles and other determiners; prepositions and the fixed pairings English expects; and conjunctions that join ideas. Each lesson explains the rule simply, shows it in sentences from Nigerian homes, schools, markets, churches and offices, corrects the errors writers most often make, and ends with practice. By the end you will be able to identify any word's job in a sentence and choose the correct form. English Grammar II (The Sentence) and English Grammar III (Tense and Time) build on this course.
+@hours 18–24 hours
+@summary Master the building blocks of English and how they fit together: the parts of speech, subjects and predicates, sentence patterns, phrases, clauses and the four sentence structures, with clear rules, Nigerian examples and practice that sticks.
+@about Every sentence you will ever write is built from words doing particular jobs, arranged in patterns that English readers expect. This course teaches both. First it takes you through the parts of speech one by one: nouns and how they form plurals and possessives; pronouns and how to choose between I and me, who and whom; verbs and their forms, including the irregular verbs that trouble many writers; modal and phrasal verbs; adjectives and adverbs; articles and other determiners; prepositions and the fixed pairings English expects; and conjunctions that join ideas. Then it shows how those words become sentences: subject and predicate, the five basic sentence patterns, phrases, independent and dependent clauses, and simple, compound, complex and compound-complex sentences. Each lesson explains the rule simply, shows it in sentences from Nigerian homes, schools, markets, churches and offices, corrects the errors writers most often make, and ends with practice. By the end you will be able to name any word's job, take any sentence apart and build sound sentences of your own.
 @audience Secondary school students and leavers, university students, workers, writers and anyone who wants a firm, practical understanding of English grammar.
-@prerequisites None. Introduction to Writing: Becoming a Writer is a helpful companion but not required.
+@prerequisites None: open to everyone. Recommended next: English Grammar: Tense, Agreement and Reference.
 @objectives
 - Explain what the parts of speech are and why a word's class depends on its use
 - Use nouns and pronouns correctly, including plurals, possessives and pronoun case
 - Identify kinds of verbs and use regular, irregular, modal and phrasal verbs correctly
-- Use adjectives, adverbs, articles and determiners accurately
-- Choose the correct prepositions and conjunctions to connect words and ideas
-- Analyse the word classes in any sentence and correct common errors
+- Use adjectives, adverbs, determiners, prepositions and conjunctions accurately
+- Identify subjects, predicates, objects, complements, phrases and clauses
+- Build and punctuate simple, compound, complex and compound-complex sentences
 @outcomes
 - Label every word in a passage with its part of speech
-- Form the plural and possessive of any common noun correctly
 - Choose correct pronoun forms in subject, object and possessive positions
 - Write the past and past participle of the common irregular verbs from memory
 - Correct a passage containing errors in determiners, prepositions and modifiers
+- Analyse any sentence by its subject, finite verb, pattern and structure
 
 # Words and their jobs | The parts of speech, nouns and pronouns.
 ## Why grammar matters and the eight parts of speech | Proverbs 15:23
@@ -109,7 +109,7 @@ This distinction matters greatly for correct English.
 - **Countable nouns** can be counted and have plurals: one chair, two chairs; a book, many books.
 - **Uncountable nouns** cannot be counted as separate items and normally have no plural: water, rice, information, advice, furniture, luggage, equipment, news.
 
-Several words that are countable in other languages, or in everyday Nigerian speech, are uncountable in Standard English. So we write "some advice," not "an advice"; "a piece of information," not "an information"; "pieces of furniture," not "furnitures"; "my luggage," not "my luggages." The course Common Errors in Nigerian English treats many more of these.
+Several words that are countable in other languages, or in everyday Nigerian speech, are uncountable in Standard English. So we write "some advice," not "an advice"; "a piece of information," not "an information"; "pieces of furniture," not "furnitures"; "my luggage," not "my luggages." The course Nigerian English: Usage, Variation and International Communication treats many more of these.
 
 ### Forming plurals
 1. Most nouns add **-s**: book, books; market, markets.
@@ -137,7 +137,7 @@ In British English, a collective noun can take a singular verb when the group ac
 
 > **After:** "All parents are advised that furniture and equipment for the children's classroom will be donated by the alumni association. Further information will follow."
 
-Corrections: "parents" is a plain plural (no apostrophe); "furniture," "equipment" and "information" are uncountable; "children's" takes 's because "children" does not end in -s; "alumni association" needs no possessive (the noun "alumni" describes the association). The verb "advised" is also corrected; English Grammar III covers verb forms in time.
+Corrections: "parents" is a plain plural (no apostrophe); "furniture," "equipment" and "information" are uncountable; "children's" takes 's because "children" does not end in -s; "alumni association" needs no possessive (the noun "alumni" describes the association). The verb "advised" is also corrected; English Grammar: Tense, Agreement and Reference covers verb forms in time.
 
 ### Common mistakes
 - Adding -s to uncountable nouns: "advices," "furnitures," "luggages."
@@ -301,7 +301,7 @@ Learners and dictionaries often mark verbs with "T" (transitive) or "I" (intrans
 To find the verb in a sentence, ask what the subject does or is. Then check whether there are helping verbs in front of it. In "The new students **have been waiting** since morning," the full verb is "have been waiting": two helpers and a main verb.
 
 ### Verbs in Nigerian usage
-Some verbs are used differently in everyday Nigerian speech and Standard English. "I am having a car" should be "I have a car," because "have" meaning possession does not usually take the -ing form. "She is knowing the answer" should be "She knows the answer." State verbs such as know, believe, own, belong, understand, love and want are rarely used in the continuous form. English Grammar III explains this fully.
+Some verbs are used differently in everyday Nigerian speech and Standard English. "I am having a car" should be "I have a car," because "have" meaning possession does not usually take the -ing form. "She is knowing the answer" should be "She knows the answer." State verbs such as know, believe, own, belong, understand, love and want are rarely used in the continuous form. English Grammar: Tense, Agreement and Reference explains this fully.
 
 ### Worked example: identifying verbs
 "The choir **has rehearsed** every evening, and the new song **sounds** wonderful. Tomorrow they **will perform** it in Kaduna."
@@ -635,7 +635,7 @@ Strong verbs often make adverbs unnecessary. "He ran quickly" can be "He sprinte
 Adverbs compare much like adjectives. Short adverbs without -ly add -er and -est: fast, faster, fastest; hard, harder, hardest; soon, sooner, soonest. Adverbs ending in -ly use more and most: carefully, more carefully, most carefully. A few are irregular: well, better, best; badly, worse, worst; far, farther or further, farthest or furthest; little, less, least; much, more, most. So we write "She sang **better** than last week," not "more better," and "He drove **more carefully** after the accident," not "carefullier."
 
 ### Sentence adverbs and connectors
-Some adverbs comment on a whole sentence or link it to the one before: however, therefore, moreover, consequently, nevertheless, meanwhile, fortunately, honestly. They are useful in essays and reports, but they are not conjunctions: they cannot join two sentences with only a comma. Write "The road was bad; **however**, we arrived on time" or "The road was bad. **However**, we arrived on time," not "The road was bad, however we arrived on time." Punctuation I explains this fully.
+Some adverbs comment on a whole sentence or link it to the one before: however, therefore, moreover, consequently, nevertheless, meanwhile, fortunately, honestly. They are useful in essays and reports, but they are not conjunctions: they cannot join two sentences with only a comma. Write "The road was bad; **however**, we arrived on time" or "The road was bad. **However**, we arrived on time," not "The road was bad, however we arrived on time." Punctuation Essentials explains this fully.
 
 ### Worked example
 > **Before:** "The children behaved very good and sang real nice. They hardly worked on the project and finished it quick. We only want to thank the parents."
@@ -855,7 +855,7 @@ Coordinating conjunctions join words, phrases or clauses of equal importance. Th
 | yet | unexpected contrast | "It was late, **yet** the hall was full." |
 | so | result | "The road was flooded, **so** we went back." |
 
-When a coordinating conjunction joins two complete sentences (independent clauses), a comma usually comes before it: "The road was flooded, so we went back." Punctuation I covers this rule in detail.
+When a coordinating conjunction joins two complete sentences (independent clauses), a comma usually comes before it: "The road was flooded, so we went back." Punctuation Essentials covers this rule in detail.
 
 ### Subordinating conjunctions
 Subordinating conjunctions introduce a dependent idea that cannot stand alone and attach it to a main idea.
@@ -868,7 +868,7 @@ Subordinating conjunctions introduce a dependent idea that cannot stand alone an
 | Contrast | although, though, even though, whereas |
 | Purpose | so that, in order that |
 
-"**Although** the generator failed, the programme continued." "We will start **as soon as** the pastor arrives." English Grammar II explains how these build complex sentences.
+"**Although** the generator failed, the programme continued." "We will start **as soon as** the pastor arrives." Module 6 of this course explains how these build complex sentences.
 
 ### Correlative conjunctions
 These work in pairs: **both … and**, **either … or**, **neither … nor**, **not only … but also**, **whether … or**. Keep the parts balanced: "She is **not only** a nurse **but also** a choir leader," not "She not only is a nurse but also a choir leader" (the parts should match in form).
@@ -941,7 +941,7 @@ When you analyse, always ask what job the word is doing here.
 | Conjunction | "although … but" | although (alone) |
 
 ### Where this leads
-English Grammar II: The Sentence shows how these parts combine into phrases, clauses and sentences, and how subjects and verbs agree. English Grammar III: Tense and Time explains how verbs express past, present and future. Together, the three courses give you a complete working grammar of English, and the analysis method in this lesson works at every level.
+The next two modules of this course show how these parts combine into phrases, clauses and sentences. English Grammar: Tense, Agreement and Reference then explains how verbs express past, present and future, how subjects and verbs agree, and how pronouns point clearly to their nouns. Together, the two courses give you a complete working grammar of English, and the analysis method in this lesson works at every level.
 
 ### Using grammar to explain, not only to correct
 When you edit for others or receive edits, grammar gives you language to explain. Instead of "this sounds wrong," you can say, "'Informations' should be 'information' because it is uncountable." Explanations help writers learn instead of repeating the same error. Editors, teachers and team leaders who can explain corrections earn trust.
@@ -1025,19 +1025,524 @@ Find a paragraph of about 100 words from a notice, flyer, WhatsApp broadcast or 
 - To make documents longer
 > Explanations help writers learn and build trust.
 
+# What makes a sentence | Subject and predicate, sentence patterns and phrases.
+## Subject and predicate | John 11:35
+The shortest verse in the King James Bible is a complete sentence: "Jesus wept" (John 11:35). It has only two words, yet it is complete, because it has the two things every English sentence needs: someone or something it is about, and something said about them. Grammar calls these the **subject** and the **predicate**. Once you can find them in any sentence, you can build, check and repair sentences with confidence.
+
+### What a sentence is
+A sentence is a group of words that:
+
+1. has a **subject** (who or what the sentence is about),
+2. has a **finite verb** (a verb showing tense, such as "wept," "sells," "will come," "has finished"), and
+3. expresses a **complete thought** that can stand on its own.
+
+In writing, a sentence begins with a capital letter and ends with a full stop, question mark or exclamation mark.
+
+### Finding the subject
+To find the subject, find the verb first, then ask "Who or what?" before it.
+
+- "The new bus **broke down** near Ogbomoso." Who or what broke down? **The new bus.**
+- "Every member of the choir **has received** a uniform." Who or what has received? **Every member of the choir.**
+
+The **simple subject** is the key noun or pronoun (bus, member). The **complete subject** includes all the words that go with it (the new bus; every member of the choir).
+
+### Finding the predicate
+The **predicate** is everything the sentence says about the subject: the verb and all the words that complete it.
+
+| Subject | Predicate |
+|---|---|
+| The market women | arrived before dawn. |
+| My younger brother in Jos | is studying engineering at the university. |
+| Faith | cometh by hearing. (Romans 10:17) |
+
+### Subjects in unusual places
+The subject usually comes before the verb, but not always.
+
+- **Questions:** "**Has the pastor** arrived?" (subject "the pastor" comes after the helping verb.)
+- **"There" sentences:** "There **are three students** outside." "There" is a placeholder; the real subject is "three students."
+- **Commands:** "Close the gate." The subject "you" is understood but not written. This is still a complete sentence.
+- **Inverted sentences** in literary or formal writing: "Blessed are **the pure in heart**" (Matthew 5:8).
+
+### Why this matters in practice
+Most sentence errors, from wrong agreement to fragments, begin with failing to find the true subject and verb. Editors check these two first because everything else hangs on them. Make it a habit: whenever a sentence feels wrong, locate its subject and finite verb before changing anything else.
+
+### Four purposes of sentences
+| Type | Purpose | Ends with | Example |
+|---|---|---|---|
+| Declarative | makes a statement | full stop | "The meeting starts at noon." |
+| Interrogative | asks a question | question mark | "When does the meeting start?" |
+| Imperative | gives a command or request | full stop (or exclamation mark) | "Please arrive early." |
+| Exclamatory | expresses strong feeling | exclamation mark | "What a wonderful service that was!" |
+
+### Worked example: finding subject and verb
+"After the long rains, the road to the farm settlement near Abakaliki became impassable."
+
+1. Verb: **became**.
+2. Who or what became? **the road to the farm settlement near Abakaliki** (complete subject); simple subject **road**.
+3. Predicate: **became impassable**.
+4. "After the long rains" is extra information about time; it is not the subject, even though it comes first.
+
+### Common mistakes
+- Taking the first noun in the sentence as the subject ("After the long rains" is not the subject).
+- Treating "there" as the subject in "there is/are" sentences.
+- Thinking a command without "you" is incomplete.
+- Mistaking an -ing word or "to" verb for a finite verb ("The students waiting" has no finite verb).
+
+### Try it
+Copy ten sentences from a newspaper or textbook. For each, underline the finite verb, circle the simple subject and bracket the complete predicate. Include at least one question, one command and one "there is/are" sentence.
+
+### Key takeaways
+- A sentence needs a subject, a finite verb and a complete thought.
+- Find the verb first, then ask "who or what?" to find the subject.
+- The subject may follow the verb in questions, "there" sentences and inversions, and is understood in commands.
+- Sentences make statements, ask questions, give commands or exclaim.
+
+## Sentence patterns: objects and complements
+Although English can produce endless sentences, almost all of them are built on a handful of basic patterns. Knowing these patterns helps you understand why a sentence feels incomplete, choose the right pronoun case and spot errors such as missing objects.
+
+### The building blocks
+| Part | Symbol | What it is | Example |
+|---|---|---|---|
+| Subject | S | who or what the sentence is about | **The farmer** sold yams. |
+| Verb | V | the finite verb | The farmer **sold** yams. |
+| Direct object | O | person or thing receiving the action | The farmer sold **yams**. |
+| Indirect object | IO | person or thing to whom or for whom it is done | The farmer sold **me** yams. |
+| Subject complement | C | describes or renames the subject after a linking verb | The farmer is **generous**. |
+| Object complement | OC | describes or renames the object | They elected him **chairman**. |
+| Adverbial | A | tells how, when, where or why | The farmer lives **in Benue**. |
+
+### The seven basic patterns
+1. **S V**: "The baby slept." "Jesus wept."
+2. **S V O**: "Amina bought a phone."
+3. **S V C**: "The soup is hot." "Mr Danladi became principal."
+4. **S V A**: "The pastor is in his office." "They live near the stadium."
+5. **S V IO O**: "The bank gave her a loan."
+6. **S V O C**: "The members made the meeting lively." "They named the baby Oluwaseun."
+7. **S V O A**: "She put the files on the desk."
+
+Every longer sentence is one of these patterns with extra words added.
+
+### Objects and pronoun case
+Objects take the object form of pronouns (me, him, her, us, them). Complements after "be" traditionally take the subject form in very formal English ("It is I"), but "It is me" is normal in everyday English. For formal writing, rephrase to avoid the problem: "I am the one who called."
+
+### Why patterns matter: missing parts
+Some verbs require a particular pattern. If you leave out a needed part, the sentence is incomplete.
+
+- "put" needs an object and an adverbial: "She put **the book** **on the shelf**." ("She put the book" is incomplete.)
+- "enjoy" needs an object: "We enjoyed **the concert**." ("We enjoyed" is incomplete.)
+- "give" in most uses needs at least a direct object: "He gave **a donation**."
+
+### Indirect objects and "to/for"
+The indirect object can move after "to" or "for":
+
+- "The secretary sent **the members** a reminder." = "The secretary sent a reminder **to the members**."
+- "My mother cooked **us** jollof rice." = "My mother cooked jollof rice **for us**."
+
+Use the second form when the indirect object is long: "She sent a reminder to all the members who had not paid their dues."
+
+### Using patterns to simplify
+When a sentence becomes confusing, strip it back to its basic pattern. "The decision, which many members had opposed at the last general meeting because of the cost, was finally reversed by the board on Tuesday" reduces to S V: "The decision was reversed." Once you see the core, you can decide which extra information to keep, which to move and which to put in a separate sentence.
+
+### Worked example: identifying patterns
+| Sentence | Pattern |
+|---|---|
+| "The committee appointed Mrs Ogu treasurer." | S V O C |
+| "The youth fellowship meets on Fridays." | S V A |
+| "Grandmother told the children a story." | S V IO O |
+| "The hall looked beautiful." | S V C |
+| "The ushers arranged the chairs neatly." | S V O A |
+
+### Common mistakes
+- Leaving out required objects: "I enjoyed at the party," "She put on the table."
+- Using adverbs as subject complements: "The food smells nicely."
+- Confusing indirect objects and adverbials when choosing pronouns: "Give it to he."
+- Overloading one sentence with many adverbials until the pattern is lost.
+
+### Try it
+Write two sentences of your own for each of the seven patterns, using Nigerian settings. Label each part (S, V, O, IO, C, OC, A). Then fix these: "We enjoyed during the holiday," "She laid on the bed the baby carefully," "The music sounds well."
+
+### Key takeaways
+- Sentences are built from subjects, verbs, objects, complements and adverbials.
+- Nearly every sentence follows one of seven basic patterns.
+- Some verbs require particular parts; leaving them out makes the sentence incomplete.
+- After linking verbs, use complements (adjectives or nouns), not adverbs.
+
+## Phrases: groups of words without a full clause
+Not every group of words is a sentence. "In the morning," "the tall man in the blue agbada," and "to finish the project" all carry meaning, but none can stand alone. These are **phrases**: groups of words that work together as a single part of speech but do not contain both a subject and a finite verb. Understanding phrases helps you build richer sentences and avoid using phrases as if they were sentences.
+
+### Phrase or clause?
+| | Phrase | Clause |
+|---|---|---|
+| Has a subject and a finite verb? | No | Yes |
+| Example | "after the service" | "after the service ended" |
+| Can it stand alone? | Never | Only if it is an independent clause |
+
+### Kinds of phrases
+1. **Noun phrase**: a noun with its modifiers, doing the job of a noun. "**The old wooden bench by the gate** needs repair." "She bought **a bag of rice**."
+2. **Verb phrase**: a main verb with its helpers. "The results **will have been released** by Friday."
+3. **Prepositional phrase**: a preposition and its object. "The keys are **in the drawer**." "We met **after the crusade**."
+4. **Adjective phrase**: a group describing a noun. "The hall, **full of eager youths**, erupted in praise." "She is **very proud of her son**."
+5. **Adverb phrase**: a group telling how, when, where or why. "He spoke **very confidently**." "They arrived **early in the morning**."
+6. **Infinitive phrase**: "to" + verb + its words. "**To win the scholarship**, she studied every night."
+7. **Participle phrase**: an -ing or -ed form with its words, describing a noun. "**Waiting at the bus stop**, Musa read his Bible." "**Tired from the journey**, the guests slept early."
+8. **Gerund phrase**: an -ing form used as a noun. "**Selling pure water** pays her school fees."
+
+### The noun phrase and its head
+In a noun phrase, the key noun is called the **head**. Everything else modifies it. In "the three newly elected members of the board," the head is **members**. This matters for agreement: "The list of names **is** long" (head: list), not "are long." Module 3 returns to this.
+
+### Phrases add detail and variety
+Phrases let you pack information into a sentence smoothly.
+
+- Separate: "Mrs Adeyemi is the headmistress. She has served for twenty years. She retired yesterday."
+- With phrases: "**After twenty years of service**, Mrs Adeyemi, **the headmistress**, retired yesterday."
+
+The second version uses a prepositional phrase and an appositive (a noun phrase renaming another noun) to combine three sentences into one clear one.
+
+### Appositives
+An **appositive** is a noun phrase placed beside another noun to rename or explain it: "Kunle, **my cousin**, is a pilot." "The speaker, **a retired judge from Owerri**, urged honesty." Non-essential appositives are set off with commas; Punctuation Essentials explains when.
+
+### Worked example: building with phrases
+Start: "The choir sang."
+
+1. Add a noun phrase to the subject: "**The forty-member youth** choir sang."
+2. Add an object: "…sang **a new hymn**."
+3. Add a prepositional phrase: "…**at the thanksgiving service**."
+4. Add a participle phrase: "**Dressed in white**, the forty-member youth choir sang a new hymn at the thanksgiving service."
+
+The pattern is still S V O A, but the sentence now carries five times the information without confusion.
+
+### Common mistakes
+- Treating a phrase as a sentence: "After the long meeting in the hall." (A fragment: a phrase is not a sentence.)
+- Losing the head of a long noun phrase and making the verb agree with the wrong word.
+- Starting with a participle phrase that does not describe the subject (a dangling modifier, explained in English Grammar: Clauses, Voice and Mood).
+- Stacking so many phrases that the reader loses the main point.
+
+### Try it
+Write one example of each of the eight kinds of phrases. Then take a simple sentence ("The trader opened her shop") and expand it step by step, as in the worked example, to at least 20 words, labelling each phrase you add.
+
+### Key takeaways
+- A phrase is a group of words without both a subject and a finite verb.
+- Phrases act as nouns, verbs, adjectives or adverbs inside sentences.
+- The head of a noun phrase controls agreement.
+- Use phrases to combine ideas smoothly, but keep the main point clear.
+### Quiz
+? Which of these is a complete sentence?
+- After the long rains in Abakaliki
+* Jesus wept
+- The students waiting outside the hall
+- To finish the project on time
+> "Jesus wept" has a subject, a finite verb and a complete thought.
+? In "Every member of the choir has received a uniform," what is the simple subject?
+- Choir
+- Uniform
+- Every
+* Member
+> Find the verb ("has received") and ask who received: every member.
+? What is the subject of the command "Close the gate"?
+* An understood "you"
+- Gate
+- Close
+- There is no subject, so it is not a sentence
+> Commands have an understood subject, "you."
+? Which pattern is "The bank gave her a loan"?
+- S V O
+- S V C
+* S V IO O
+- S V O C
+> "Her" is the indirect object; "a loan" is the direct object.
+? Which sentence correctly uses a subject complement?
+- The food smells nicely
+- The food smells deliciously
+* The food smells delicious
+- The food smell delicious
+> After the linking verb "smells," use an adjective.
+? What is the difference between a phrase and a clause?
+* A clause has a subject and a finite verb; a phrase does not
+- A phrase is always longer than a clause
+- A clause never contains a verb
+- There is no difference
+> "After the service" is a phrase; "after the service ended" is a clause.
+? In "The list of names is long," why is "is" correct?
+- Because "names" is plural
+- Because "long" is an adjective
+- Because "of" is a preposition
+* Because the head of the subject is "list," which is singular
+> The verb agrees with the head noun of the subject phrase.
+? What is "my cousin" in "Kunle, my cousin, is a pilot"?
+- A verb phrase
+* An appositive
+- An adverb phrase
+- A participle phrase
+> An appositive is a noun phrase that renames the noun beside it.
+
+# Clauses and sentence structures | Simple, compound, complex and compound-complex sentences.
+## Independent and dependent clauses
+A **clause** is a group of words with a subject and a finite verb. That is what separates it from a phrase. But not every clause can stand alone. Understanding the two kinds of clauses is the key to building strong sentences and avoiding fragments.
+
+### Independent clauses
+An **independent clause** (also called a main clause) has a subject, a finite verb and a complete thought. It can stand alone as a sentence.
+
+- "The rain stopped."
+- "The traders returned to the market."
+
+### Dependent clauses
+A **dependent clause** (also called a subordinate clause) has a subject and a finite verb, but it begins with a word that makes it incomplete on its own. It depends on an independent clause.
+
+- "**When** the rain stopped" (…what happened?)
+- "**because** the traders returned" (…what was the result?)
+- "**who** sells akara at the junction" (…who is this?)
+
+Join a dependent clause to an independent one and you have a complete sentence: "When the rain stopped, **the traders returned to the market**."
+
+### Words that begin dependent clauses
+| Type | Words | Example |
+|---|---|---|
+| Subordinating conjunctions | when, while, before, after, until, because, since, as, if, unless, although, though, whereas, so that | "**Although** the fare increased, we travelled." |
+| Relative pronouns | who, whom, whose, which, that | "The man **who** fixed the generator has left." |
+| Question words used as linkers | what, where, why, how, whether | "I don't know **where** she lives." |
+
+### Three jobs of dependent clauses
+Dependent clauses do the work of a single part of speech.
+
+1. **Adverb clauses** tell when, why, how, where or on what condition: "**If you register early**, you will get a seat."
+2. **Adjective (relative) clauses** describe a noun: "The book **that you lent me** was excellent."
+3. **Noun clauses** act as a subject, object or complement: "**What you said** encouraged me." "I believe **that God answers prayer**."
+
+### The test for a dependent clause
+Read the clause alone. If it leaves you asking "…and then?" or "…who?" it is dependent. "Since the principal resigned" leaves you waiting. "The principal resigned" does not.
+
+### The same words, different clauses
+Some words can begin either kind of clause depending on use. "**Since** January, sales have risen" uses "since" as a preposition (a phrase). "**Since** the price fell, sales have risen" uses it as a subordinating conjunction (a dependent clause). Always look for a subject and finite verb after the word before deciding.
+
+### Main ideas belong in main clauses
+Grammar can show what matters most. Put your main point in the independent clause and supporting detail in the dependent one. Compare: "Although the project cost ₦2 million, it saved the community from flooding" (the main point is the benefit) with "Although it saved the community from flooding, the project cost ₦2 million" (the main point is the cost). Both are correct; they mean different things to a reader. (Illustrative example.)
+
+### Worked example: finding clauses
+"Although the hall was small, everyone who came found a seat because the ushers worked hard."
+
+| Clause | Type | Job |
+|---|---|---|
+| "everyone found a seat" | independent | main idea |
+| "Although the hall was small" | dependent | adverb clause (contrast) |
+| "who came" | dependent | adjective clause describing "everyone" |
+| "because the ushers worked hard" | dependent | adverb clause (reason) |
+
+One sentence, four clauses, one main idea.
+
+### Common mistakes
+- Writing a dependent clause alone as a sentence: "Because the road was bad."
+- Thinking a long clause must be independent; length does not decide it.
+- Forgetting that "that" can be left out of noun and relative clauses: "I know (that) she is right." "The book (that) you lent me."
+- Burying the main idea in a dependent clause while giving a minor detail the main clause.
+
+### Try it
+Write ten sentences, each with one independent and one dependent clause. Use at least five different subordinating words. Then underline the independent clause twice and the dependent clause once, and state the job of each dependent clause (adverb, adjective or noun).
+
+### Key takeaways
+- A clause has a subject and a finite verb.
+- Independent clauses can stand alone; dependent clauses cannot.
+- Dependent clauses begin with subordinating conjunctions, relative pronouns or question words.
+- Dependent clauses work as adverbs, adjectives or nouns.
+
+## Simple and compound sentences | Proverbs 15:1
+Sentences are classified by structure according to how many clauses they contain and of what kind. This lesson covers the first two structures, simple and compound. Mastering them gives you control over rhythm, emphasis and clarity.
+
+### Simple sentences
+A **simple sentence** has one independent clause. It may be short or long, because it can contain many phrases.
+
+- "The bus left."
+- "The crowded bus to Onitsha left the park at dawn with a broken headlight." (Still one clause: subject "bus," verb "left.")
+
+A simple sentence may have a **compound subject** or a **compound verb** and still be simple:
+
+- "**Chika and Emeka** passed the examination." (two subjects, one verb)
+- "The students **sang and danced**." (one subject, two verbs)
+
+Simple sentences are clear and strong. They are ideal for important points, instructions and emphasis.
+
+### Compound sentences
+A **compound sentence** has two or more independent clauses, joined in one of three ways:
+
+1. **Comma + coordinating conjunction** (for, and, nor, but, or, yet, so): "The fuel price rose, **but** the drivers kept their fares."
+2. **Semicolon** (when the clauses are closely related): "The choir rehearsed for weeks; the performance was flawless."
+3. **Semicolon + conjunctive adverb + comma** (however, therefore, moreover, consequently, nevertheless): "The road was flooded; **therefore**, the outreach was postponed."
+
+Hebrew poetry in Proverbs often uses this structure to set two ideas side by side: "A soft answer turneth away wrath: but grievous words stir up anger" (Proverbs 15:1). The two halves balance and contrast.
+
+### Choosing the right conjunction
+The conjunction shows how the ideas relate.
+
+| Relationship | Conjunction | Example |
+|---|---|---|
+| addition | and | "The lights went off, and the fans stopped." |
+| contrast | but, yet | "She was tired, yet she kept typing." |
+| choice | or | "Pay in cash, or use a bank transfer." |
+| result | so | "The road was blocked, so we took a detour." |
+| reason | for (formal) | "They rejoiced, for the harvest was good." |
+| negative addition | nor | "He did not call, nor did he send a message." |
+
+Do not use "and" for every link. "The generator broke and we had no light and the programme ended early and people went home" hides the cause-and-effect chain. Better: "The generator broke, so we had no light. The programme ended early, and people went home."
+
+### When to use compound sentences
+Use them when two ideas are equal in importance and closely linked. If one idea is more important, or one causes the other in a way you want to stress, a complex sentence (next lesson) is often better.
+
+### Short sentences for emphasis
+Professional writers often place a short simple sentence after one or two longer ones to give it force. "For three months the drivers waited, petitioned and marched outside the secretariat. Nothing happened. Then, on a quiet Monday morning, the new road opened." The short middle sentence lands with weight precisely because of what surrounds it. (Illustrative example.)
+
+### Worked example: combining sentences
+> **Before:** "The church needed a new roof. The members contributed money. The work began in March. It was finished in May."
+
+> **After:** "The church needed a new roof, so the members contributed money. The work began in March and was finished in May."
+
+The first sentence is now compound (two clauses joined by "so," showing result). The second is simple with a compound verb ("began … and was finished").
+
+### Common mistakes
+- Joining two independent clauses with only a comma (a comma splice): "The rain stopped, we went out."
+- Using "however" like "but": "It rained, however we went." (Use a semicolon before "however.")
+- Overusing "and" so that the relationship between ideas is lost.
+- Putting a comma between a compound verb: "The students sang, and danced." (No comma needed for two verbs sharing one subject.)
+
+### Try it
+Write five simple sentences, including one with a compound subject and one with a compound verb. Then write six compound sentences, one for each FANBOYS conjunction except "for," and two using a semicolon (one with "however" or "therefore").
+
+### Key takeaways
+- A simple sentence has one independent clause, though it may be long.
+- A compound sentence joins two or more independent clauses.
+- Join them with comma + conjunction, a semicolon, or semicolon + conjunctive adverb + comma.
+- Choose the conjunction that shows the real relationship between the ideas.
+
+## Complex and compound-complex sentences
+When ideas are not equal, when one explains, limits or depends on another, you need a sentence that shows that relationship. **Complex** and **compound-complex** sentences let you express cause, condition, time, contrast and description in a single, controlled unit. They are the mark of mature, thoughtful writing.
+
+### Complex sentences
+A **complex sentence** has one independent clause and at least one dependent clause.
+
+- "**When the bell rang**, the students rushed out." (adverb clause first)
+- "The students rushed out **when the bell rang**." (adverb clause last)
+- "The student **who won the quiz** is from Bauchi." (adjective clause in the middle)
+- "**What the doctor advised** surprised us." (noun clause as subject)
+
+### Placing the dependent clause
+- **At the start:** follow it with a comma. "If it rains, the outreach will move indoors."
+- **At the end:** usually no comma. "The outreach will move indoors if it rains." (Exception: contrast clauses with "although" or "whereas" often take a comma.)
+- **In the middle:** use commas only if the clause adds extra, non-essential information (Punctuation Essentials explains these commas).
+
+Putting the dependent clause first builds suspense or sets the scene; putting it last gives the main idea first. Choose by emphasis.
+
+### Compound-complex sentences
+A **compound-complex sentence** has at least two independent clauses and at least one dependent clause.
+
+- "**Although the journey was long**, the team arrived safely, **and** the programme began on time."
+  - Dependent: "Although the journey was long"
+  - Independent 1: "the team arrived safely"
+  - Independent 2: "the programme began on time"
+
+Compound-complex sentences are useful for summarising related events or arguments, but they become hard to follow if overused or overloaded. In most writing, one or two per paragraph is plenty.
+
+### The four structures compared
+| Structure | Clauses | Example |
+|---|---|---|
+| Simple | 1 independent | "The pastor preached." |
+| Compound | 2+ independent | "The pastor preached, and the choir sang." |
+| Complex | 1 independent + 1+ dependent | "When the pastor preached, many people wept." |
+| Compound-complex | 2+ independent + 1+ dependent | "When the pastor preached, many people wept, and several came forward for prayer." |
+
+### Choosing the right structure
+- Use **simple** sentences for key points, instructions and emphasis.
+- Use **compound** sentences for equal, linked ideas.
+- Use **complex** sentences to show cause, condition, time, contrast or description.
+- Use **compound-complex** sentences sparingly, to draw several related ideas together.
+
+Good writing mixes all four. A page of only simple sentences sounds childish; a page of only complex ones is exhausting.
+
+### Reading complex sentences aloud
+Long complex sentences should still be easy to read aloud in one breath per clause. If you stumble, find the main clause and check that the reader meets it early enough. Readers grow impatient when a sentence opens with three dependent clauses before they learn what it is about.
+
+### Worked example: from choppy to controlled
+> **Before:** "The borehole broke down. The women walked to the stream. The stream was far. They complained to the local government. The council sent an engineer. He repaired it in two days."
+
+> **After:** "When the borehole broke down, the women had to walk to the distant stream. They complained to the local government, which sent an engineer, and he repaired the borehole in two days." (Illustrative example.)
+
+The first sentence is complex (time clause); the second is compound-complex (relative clause "which sent an engineer" plus two independent clauses).
+
+### Common mistakes
+- Forgetting the comma after an introductory dependent clause: "When the bell rang the students rushed out" (acceptable when short, but clearer with a comma).
+- Writing long chains of dependent clauses with no clear main clause.
+- Using a complex sentence to hide the main point.
+- Using only one structure throughout a piece.
+
+### Try it
+Take a paragraph of short, choppy sentences (from your own writing or a passage of eight simple sentences you write yourself). Rewrite it using at least two complex sentences and one compound-complex sentence. Label the structure of each new sentence.
+
+### Key takeaways
+- A complex sentence has one independent clause and at least one dependent clause.
+- A compound-complex sentence has at least two independent clauses and a dependent clause.
+- Put a comma after a dependent clause that begins the sentence.
+- Mix all four structures, choosing each for its emphasis and clarity.
+### Quiz
+? Which group of words is a dependent clause?
+* Because the traders returned
+- The traders returned
+- After the long journey
+- To return to the market
+> It has a subject and verb but begins with "because," so it cannot stand alone.
+? In "The book that you lent me was excellent," what job does "that you lent me" do?
+- Noun clause
+- Adverb clause
+* Adjective (relative) clause
+- Independent clause
+> It describes the noun "book."
+? Which is a simple sentence?
+- The rain stopped, and we went out
+* Chika and Emeka passed the examination
+- When the rain stopped, we went out
+- The rain stopped; we went out
+> One independent clause, even with a compound subject.
+? Which sentence correctly joins two independent clauses?
+- The road was flooded, we turned back
+- The road was flooded however we turned back
+- The road was flooded, however, we turned back
+* The road was flooded, so we turned back
+> Use a comma plus a coordinating conjunction, or a semicolon.
+? Which conjunction best shows result?
+- But
+* So
+- Or
+- Nor
+> "So" shows that the second idea follows from the first.
+? What punctuation usually follows a dependent clause at the start of a sentence?
+- A semicolon
+- A full stop
+- A colon
+* A comma
+> "If it rains, the outreach will move indoors."
+? Which is a compound-complex sentence?
+* When the pastor preached, many people wept, and several came forward
+- When the pastor preached, many people wept
+- The pastor preached, and the choir sang
+- The pastor preached powerfully
+> It has two independent clauses and one dependent clause.
+? Why should main ideas usually go in the independent clause?
+- Because dependent clauses are always wrong
+- Because independent clauses must be short
+* Because the independent clause carries the sentence's main emphasis
+- Because readers skip dependent clauses
+> Grammar signals importance; the main clause carries the main point.
+
 @assignment Capstone project: grammar editor's report
 Act as the grammar editor for a real or realistic document. Submit everything as one document.
 
 1. **Source text** (300–500 words): choose a piece that contains errors, such as a church bulletin, a school notice, an old essay of your own, a business flyer or a WhatsApp broadcast. Remove names and private details. If you cannot find one, write a passage of your own containing at least 20 errors drawn from this course.
 2. **Labelled extract**: take any 60 consecutive words from the text and label every word with its part of speech in a table.
-3. **Error log**: a table listing at least 20 errors, with columns for the error, the part of speech involved, the correction and a one-sentence explanation of the rule.
-4. **Corrected text**: the full passage with all errors corrected.
-5. **Practice sheet** (for another learner): ten exercises of your own on the parts of speech you found most often in errors, with an answer key.
-6. **Reflection** (150–250 words): which part of speech you found hardest, which errors you now notice most in daily life, and how you will keep improving.
+3. **Sentence analysis** (8 sentences from the text): for each, identify the simple subject, the finite verb and the sentence pattern (S V, S V O, S V C, S V O O or S V O C), and state its structure (simple, compound, complex or compound-complex).
+4. **Error log**: a table listing at least 20 errors, with columns for the error, the part of speech involved, the correction and a one-sentence explanation of the rule.
+5. **Corrected text**: the full passage with all errors corrected.
+6. **Practice sheet** (for another learner): ten exercises of your own on the parts of speech you found most often in errors, with an answer key.
+7. **Reflection** (150–250 words): which part of speech you found hardest, which errors you now notice most in daily life, and how you will keep improving.
 
 All work must be your own; do not use AI tools to find or correct the errors.
 
-**Marking guide:** purpose and audience (15%): the report would genuinely help the document's writer and the practice sheet suits a learner; content (30%): errors are correctly identified, with accurate corrections and explanations; structure (15%): tables and sections are complete and easy to follow; style and language (15%): explanations are short, clear and correct; accuracy and presentation (25%): labelling and corrected text are accurate and neatly presented.
+**Marking guide:** purpose and audience (15%): the report would genuinely help the document's writer and the practice sheet suits a learner; content (30%): errors and sentence structures are correctly identified, with accurate corrections and explanations; structure (15%): tables and sections are complete and easy to follow; style and language (15%): explanations are short, clear and correct; accuracy and presentation (25%): labelling and corrected text are accurate and neatly presented.
 
 **Model error log extract:**
 
@@ -1134,6 +1639,19 @@ All work must be your own; do not use AI tools to find or correct the errors.
 * The team has discussed its plans
 - The team has discuss its plans
 > No preposition after "discuss," "its" without an apostrophe, and the past participle after "has."
+
+? Which sentence follows the pattern S V O C?
+- The farmer sold yams
+* They elected her treasurer
+- The hall is in the church
+- She gave him a gift
+> "Her" is the object and "treasurer" renames it.
+? What is "Although the hall was small, everyone found a seat"?
+- Simple
+* Complex
+- Compound
+- Compound-complex
+> It has one independent clause and one dependent clause.
 
 @reading
 - Michael Swan, Practical English Usage

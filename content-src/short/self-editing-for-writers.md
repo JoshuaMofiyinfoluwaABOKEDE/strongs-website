@@ -1,7 +1,7 @@
 @slug self-editing-for-writers
 @title Self-Editing for Writers
 @category foundations
-@level Foundation
+@level Intermediate
 @effort 2–3 hours a week
 @hours 12–15 hours
 @summary Learn to edit your own writing like a professional: tighten sentences, choose precise words, keep tone and style consistent, check facts and figures, and proofread until the work is clean.
@@ -155,7 +155,7 @@ Take a piece you have already "checked". Edit it again using three new technique
 ### A personal editing checklist
 A general checklist is useful, but a **personal** checklist is better, because it targets the mistakes *you* make. Build it from three sources:
 
-1. **Your error log**, if you keep one (see Common Errors in Nigerian English).
+1. **Your error log**, if you keep one (see Nigerian English: Usage, Variation and International Communication).
 2. **Feedback** from teachers, supervisors, editors and readers.
 3. **Your own discoveries** while editing.
 
@@ -279,7 +279,7 @@ Create (1) a one-page personal editing checklist with at least twelve items grou
 | Over-hedging | "It may possibly perhaps be that…" | "It may be that…" |
 | Announcing | "In this paragraph, I will discuss…" | cut; just discuss |
 
-Common Errors in Nigerian English covers many redundant forms common in Nigeria; here we focus on the editing habit of cutting.
+Nigerian English: Usage, Variation and International Communication covers many redundant forms common in Nigeria; here we focus on the editing habit of cutting.
 
 ### Strong words replace weak pairs
 "Very" often signals that a stronger word exists:
@@ -334,7 +334,7 @@ Take 300–400 words of your own writing. Do a clutter pass using the table and 
 - Keep words that carry courtesy, accuracy, rhythm or needed explanation.
 
 ## Strengthening sentences
-A sentence is strongest when the reader can see quickly **who does what**. Many weak sentences hide the action in nouns, bury the doer in a passive construction, or separate the subject from its verb with a long detour. This lesson shows you how to find and fix these patterns when you edit. Plain English and Clear Writing applies them to public documents; here we focus on the editing moves.
+A sentence is strongest when the reader can see quickly **who does what**. Many weak sentences hide the action in nouns, bury the doer in a passive construction, or separate the subject from its verb with a long detour. This lesson shows you how to find and fix these patterns when you edit. Plain English and Concise Writing applies them to public documents; here we focus on the editing moves.
 
 ### Find the doer and the action
 For any sentence that feels heavy, ask:
@@ -409,7 +409,7 @@ Find five heavy sentences in your own writing (reports and formal letters are go
 - Keep subject and verb close, and limit "there is" and "it is" openings.
 
 ## Sentence length, rhythm and clarity
-Even well-built sentences can tire readers if they are all too long, or bore them if they are all the same. And a sentence can be grammatical but still unclear, because a pronoun points two ways or a phrase attaches to the wrong word. This lesson covers the line editor's checks for length, rhythm and clarity. English Grammar II: The Sentence teaches the underlying grammar.
+Even well-built sentences can tire readers if they are all too long, or bore them if they are all the same. And a sentence can be grammatical but still unclear, because a pronoun points two ways or a phrase attaches to the wrong word. This lesson covers the line editor's checks for length, rhythm and clarity. English Grammar: Parts of Speech and Sentence Structure teaches the underlying grammar.
 
 ### Control sentence length
 There is no perfect length, but a useful guide for most practical writing is an **average** of about 15–20 words per sentence, with very few over 35. Long sentences are not wrong, but every extra clause asks more of the reader.
@@ -612,7 +612,7 @@ Choose a main tense and change it only for a reason.
 
 ✗ "The team arrives at the village at 8am. They set up the tents and began screening." ✓ "The team arrived at the village at 8am. They set up the tents and began screening."
 
-English Grammar III: Tense and Time covers this in detail.
+English Grammar: Tense, Agreement and Reference covers this in detail.
 
 ### Keep register consistent
 A formal report should not suddenly become chatty ("The donors were like, wow!"), and a warm newsletter should not suddenly sound like a legal contract ("Members are hereby notified that…"). Read each paragraph and ask: does this sound like the rest?
@@ -788,11 +788,11 @@ Most writers make the same few grammar errors repeatedly. Check especially for:
 
 | Area | What to check | Course for the full rules |
 |---|---|---|
-| Subject–verb agreement | "The list of names *is*", "Each of the members *has*" | English Grammar II |
-| Tense consistency and forms | past simple vs present perfect; irregular forms | English Grammar III |
-| Fragments and run-ons | complete sentences; no comma splices | English Grammar II |
-| Pronouns | clear reference; *I/me*; *who/whom* where formal | English Grammar I |
-| Common Nigerian forms | "the meeting will hold", "discuss about" | Common Errors in Nigerian English |
+| Subject–verb agreement | "The list of names *is*", "Each of the members *has*" | English Grammar: Parts of Speech and Sentence Structure |
+| Tense consistency and forms | past simple vs present perfect; irregular forms | English Grammar: Tense, Agreement and Reference |
+| Fragments and run-ons | complete sentences; no comma splices | English Grammar: Parts of Speech and Sentence Structure |
+| Pronouns | clear reference; *I/me*; *who/whom* where formal | English Grammar: Parts of Speech and Sentence Structure |
+| Common Nigerian forms | "the meeting will hold", "discuss about" | Nigerian English: Usage, Variation and International Communication |
 
 ### Punctuation checks
 - **Commas**: after introductory elements, around extra information, not between subject and verb, no comma splices.
@@ -801,7 +801,7 @@ Most writers make the same few grammar errors repeatedly. Check especially for:
 - **Colons and semicolons**: a colon introduces; a semicolon joins two closely related sentences.
 - **Hyphens and dashes**: a hyphen joins words (*well-known writer*, *two-day training*); a dash (– or —) marks a break. Use one dash style consistently.
 
-Punctuation I: Full Stops, Commas and Capitals covers the first set of these in depth.
+Punctuation Essentials: Full Stops, Commas and Capitals covers the first set of these in depth.
 
 ### Consistency checks
 Use your style sheet and the **Find** function to check:

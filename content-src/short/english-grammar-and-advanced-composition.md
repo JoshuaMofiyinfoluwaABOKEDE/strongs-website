@@ -1,5 +1,6 @@
 @slug english-grammar-and-advanced-composition
 @title English Grammar and Advanced Composition
+@retired
 @category foundations
 @level Intermediate
 @effort 3–4 hours a week

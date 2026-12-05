@@ -1,5 +1,5 @@
 @slug essay-writing-i-narrative-and-descriptive-essays
-@title Essay Writing I: Narrative and Descriptive Essays
+@title Narrative and Descriptive Writing
 @category foundations
 @level Foundation
 @effort 2–3 hours a week
@@ -7,7 +7,7 @@
 @summary Learn to write vivid, well-structured narrative and descriptive essays: tell a true or imagined story with shape and meaning, describe people and places so readers can see them, and succeed in examination essays.
 @about Narrative and descriptive essays are often the first essays students write, and they remain among the most common choices in Nigerian examinations. Done well, they show everything a good writer needs: control of structure, vivid and precise language, good paragraphing and correct English. This course teaches you to write both kinds with confidence. You will learn what an essay is, how narrative and descriptive essays differ, and how to read and choose a topic. You will then learn to build a story with characters, setting, conflict and a turning point; to open strongly, control pace, write and punctuate dialogue, and end with meaning. For description, you will learn to observe with all five senses, create a dominant impression, organise details logically and use figurative language without overdoing it. Finally, you will learn examination technique, from planning and timing to checking your work against the marking criteria, with annotated model essays from Nigerian settings throughout.
 @audience Secondary school students preparing for WASSCE, NECO and similar examinations; university students and adult learners improving their writing; teachers who want fresh approaches for the classroom; and anyone who wants to tell stories and describe experiences well.
-@prerequisites None. The Paragraph: Unity, Coherence and Flow and The Writing Process: Plan, Draft, Revise are helpful companions.
+@prerequisites None: open to everyone. The Paragraph: Unity, Coherence and Flow and The Writing Process: Plan, Draft, Revise are helpful companions. Recommended next: Expository Writing.
 @objectives
 - Explain the purpose, features and structure of narrative and descriptive essays
 - Read essay topics accurately and choose a topic you can develop well
@@ -43,7 +43,7 @@ Most essays share these features:
 | Expository | to explain or inform | "How to prepare for an examination" |
 | Argumentative | to take and defend a position | "Should students use phones in school?" |
 
-This course covers narrative and descriptive essays. Expository and argumentative essays are taught in Essay Writing II.
+This course covers narrative and descriptive essays. Expository essays are taught in Expository Writing, and argumentative essays in Argumentative and Persuasive Essays.
 
 ### Essays in Nigerian examinations
 Secondary school English examinations in Nigeria, such as the WASSCE and NECO's SSCE, include a continuous writing section. The options usually include letters, speeches and articles as well as narrative, descriptive and argumentative essays. The WASSCE English Language paper has typically required an answer of at least 450 words; always check the current instructions on the question paper.
@@ -813,7 +813,7 @@ A string of sentences with the same length and pattern reads like a list. Vary:
 
 - **length:** mix short, medium and longer sentences; use a very short sentence for impact;
 - **openings:** not every sentence should begin with "I" or "Then"; start some with a time phrase ("By noon,"), a place ("Under the bridge,"), or an *-ing* phrase that fits the subject ("Clutching the envelope, I…");
-- **structure:** combine simple, compound and complex sentences (see English Grammar II: The Sentence).
+- **structure:** combine simple, compound and complex sentences (see English Grammar: Parts of Speech and Sentence Structure).
 
 > **Before:** "I went to the market. I bought tomatoes. I saw my friend. She was buying pepper. We talked for a while. Then I went home."
 > **After:** "At the market, after buying tomatoes, I spotted my friend haggling over a basin of pepper. We talked until the trader lost patience with us both, and then I hurried home." (Illustrative example.)
@@ -844,7 +844,7 @@ The errors examiners see most often in these essays include:
 | Spelling | "The begining of the journey" | "The beginning of the journey" |
 | Wrong word | "I could not loose hope." | "I could not lose hope." |
 
-Keep your own error log (see Common Errors in Nigerian English) and check for your personal errors in every essay.
+Keep your own error log (see Nigerian English: Usage, Variation and International Communication) and check for your personal errors in every essay.
 
 ### Register and tone
 Narrative and descriptive essays can be warm, humorous or serious, but they should remain respectful and suitable for the reader. In school and examination essays, avoid crude humour, violence for its own sake and anything that mocks others.

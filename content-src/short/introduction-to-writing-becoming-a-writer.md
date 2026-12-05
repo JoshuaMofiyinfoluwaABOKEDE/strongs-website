@@ -479,7 +479,7 @@ Take the topic you narrowed in the previous module. Write its main point in one 
 - A first draft only needs to exist; quality comes in revision.
 
 ## Clear sentences: a first look
-A writer's ideas reach the reader one sentence at a time. If the sentences are tangled, the ideas are lost no matter how good they are. This lesson gives you a short set of habits for clear sentences. Later courses in the Foundations department (English Grammar I, II and III, Punctuation I and Plain English and Clear Writing) teach the grammar behind them in depth.
+A writer's ideas reach the reader one sentence at a time. If the sentences are tangled, the ideas are lost no matter how good they are. This lesson gives you a short set of habits for clear sentences. Later courses in the Foundations department (English Grammar: Parts of Speech and Sentence Structure; English Grammar: Tense, Agreement and Reference; Punctuation Essentials; and Plain English and Concise Writing) teach the grammar behind them in depth.
 
 ### One main idea per sentence
 A sentence works best when it carries one main idea. When you pack three ideas into one sentence, the reader must untangle them.
@@ -741,7 +741,7 @@ Writing skill grows slowly, and comparing yourself with experienced writers can 
 ### Planning your path
 The STRONGS School of Writing offers a wide range of short courses, grouped into departments. A sensible path for a new writer:
 
-1. **Foundations first:** English Grammar I, II and III; Punctuation I; The Paragraph; The Writing Process; Self-Editing for Writers; Plain English and Clear Writing.
+1. **Foundations first:** English Grammar: Parts of Speech and Sentence Structure; English Grammar: Tense, Agreement and Reference; Punctuation Essentials; The Paragraph; The Writing Process; Self-Editing for Writers; Plain English and Concise Writing.
 2. **Then choose a direction:** business and professional writing, academic writing, journalism and media, copywriting and content, creative writing, Christian writing and publishing, speech and sermon, or songwriting.
 3. **Build a portfolio:** keep your best finished pieces in a folder, with the date and purpose of each.
 4. **Keep reading and keep your habit:** courses teach skills; daily practice makes them yours.
