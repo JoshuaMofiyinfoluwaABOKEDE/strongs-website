@@ -44,7 +44,7 @@ const heroSlides: { src: string; pos?: string; mobile: string }[] = [
 
 /** Lines that slide in and out under the headline. */
 const heroLines = [
-  "No denomination. We go to campuses, schools, towns and villages.",
+  "A non-denominational gospel mission to campuses, schools, towns and villages.",
   "The whole gospel to the whole man.",
   "Achieving heaven’s goal.",
   "Your spiritual welfare is our greatest concern.",
@@ -106,10 +106,10 @@ export default function HomePage() {
             The gospel to every creature
           </p>
           <h1 id="hero-title" className="mt-5 text-[clamp(1.875rem,8.4vw,4.5rem)] font-extrabold leading-[1.06] tracking-[-0.03em] text-white sm:mt-6">
-            <span className="hero-rise block whitespace-nowrap" style={{ animationDelay: "0.25s" }}>Win the lost,</span>
-            <span className="hero-rise block whitespace-nowrap" style={{ animationDelay: "0.45s" }}>then teach them</span>
+            <span className="hero-rise block whitespace-nowrap" style={{ animationDelay: "0.25s" }}>Win the lost.</span>
+            <span className="hero-rise block whitespace-nowrap" style={{ animationDelay: "0.45s" }}>Ground the saved.</span>
             <span className="hero-rise block pt-1" style={{ animationDelay: "0.65s" }}>
-              <em className="hero-shine font-serif-accent text-[1.06em] font-semibold italic tracking-[-0.01em]">to go and win others.</em>
+              <em className="hero-shine font-serif-accent text-[1.06em] font-semibold italic tracking-[-0.01em]">Send out soul winners.</em>
             </span>
           </h1>
 
@@ -148,8 +148,8 @@ export default function HomePage() {
             <SectionHeading
               id="weekly-title"
               eyebrow="Every week"
-              title="The two meetings that hold the rest up"
-              intro="Monday is the Word, one passage at a time. Sunday night is soul winning: how to lead someone to Christ, and how not to lose them afterwards."
+              title="Where labourers are made"
+              intro="Monday, the Word. Sunday, soul winning."
             />
             <TextLink href="/meetings/">About the meetings</TextLink>
           </div>
@@ -225,7 +225,7 @@ export default function HomePage() {
                 {crusade.title}
               </h2>
               <p className="lead max-w-2xl text-muted">
-                Five afternoons in Sepeteri, 4pm each day. Come, and bring somebody who doesn&apos;t know Christ yet. If you can&apos;t be there, pray for the town by name.
+                Come, and bring someone who isn&apos;t saved. Can&apos;t come? Pray for Sepeteri.
               </p>
               <ul className="grid grid-cols-2 gap-3 lg:grid-cols-4">
                 {[
@@ -252,8 +252,8 @@ export default function HomePage() {
             dark
             id="heritage-title"
             eyebrow="Our heritage"
-            title="Others carried it before us"
-            intro="None of this started with us. Baxter and Wesley carried the same burden, and Bonnke carried it across Africa in our own lifetime. We have only picked it up."
+            title="Others carried it first"
+            intro="We only picked up their burden."
           />
           <Slideshow
             label="Voices from our heritage"
@@ -352,7 +352,7 @@ export default function HomePage() {
             id="mandate-title"
             eyebrow="Why “The Spiritual Intellectuals”"
             title="A decision is only the beginning"
-            intro="Someone raises a hand at a crusade. Thank God. Now he has to be taught, or that decision may not see the end of the year."
+            intro="A convert who is never taught rarely lasts."
           />
           <ol className="border-t-2 border-navy">
             {[
@@ -423,11 +423,9 @@ export default function HomePage() {
         <div className="container-site section-pad flex flex-col items-center gap-12 lg:flex-row">
           <div className="flex flex-1 flex-col gap-5">
             <p className="eyebrow">STRONGS Communities</p>
-            <h2 id="communities-title" className="h2 text-navy">There&apos;s room here for your gift</h2>
+            <h2 id="communities-title" className="h2 text-navy">Bring your gift</h2>
             <p className="lead max-w-lg text-muted">
-              Writers, speakers, musicians, people who love to argue ideas. They meet in person, on campuses and in towns.
-              Anyone can come. Those who mean business join the club and take the lead. And wherever there&apos;s a
-              community, there&apos;s a free Bible Club too.
+              Writers, speakers, musicians and thinkers, meeting on campuses and in towns. Anyone can come. The committed lead.
             </p>
             <div className="flex flex-wrap gap-3.5 pt-1.5">
               <Link href="/communities/" className="btn btn-navy">How communities work</Link>
@@ -456,7 +454,7 @@ export default function HomePage() {
               dark
               id="courses-title"
               eyebrow="STRONGS Open College · Learning and innovation"
-              title="Come and learn. It costs nothing."
+              title="Come and learn. It's free."
             />
             <Link href="/courses/" className="inline-flex min-h-11 items-center gap-2 font-semibold text-gold no-underline hover:text-white">All courses <ArrowRight size={18} /></Link>
           </div>
@@ -475,7 +473,7 @@ export default function HomePage() {
       <section aria-labelledby="articles-title" className="bg-white">
         <div className="container-site section-pad flex flex-col gap-10">
           <div className="flex flex-wrap items-end justify-between gap-6">
-            <SectionHeading id="articles-title" eyebrow="Sound words" title="Latest articles" intro="Short pieces from our writers. Read one slowly." />
+            <SectionHeading id="articles-title" eyebrow="Sound words" title="Latest articles" intro="Short pieces. Read one slowly." />
             <TextLink href="/resources/">All articles</TextLink>
           </div>
           <Slideshow
@@ -531,8 +529,8 @@ export default function HomePage() {
           <SectionHeading
             id="involved-title"
             eyebrow="Get involved"
-            title="Somebody has to hold the ropes"
-            intro="Some of us go out to the field. None of us goes without people at home who pray and give."
+            title="Hold the ropes"
+            intro="Some go. Others pray and give."
           />
           <ul className="grid grid-cols-2 gap-4 lg:grid-cols-4">
             {[
@@ -561,7 +559,7 @@ export default function HomePage() {
         <div className="container-site flex flex-col gap-8 py-16 lg:flex-row lg:items-center lg:justify-between">
           <div className="flex flex-col gap-2 lg:max-w-md">
             <h2 id="newsletter-title" className="text-[1.75rem] font-bold leading-tight text-navy">Field reports and prayer points</h2>
-            <p className="text-muted">We&apos;ll write after each outreach with what happened, and before the next one with what to pray for.</p>
+            <p className="text-muted">What God did, and what to pray for next.</p>
           </div>
           <StrongsForm
             formName="Newsletter"

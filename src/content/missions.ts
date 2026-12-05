@@ -27,7 +27,7 @@ export const missions: Mission[] = [
     short: "Medical Mission",
     focus: "Medical outreach, healthcare assistance and community health awareness.",
     intro:
-      "Where we preach, the Medical Mission often comes too, with qualified nurses and health workers. People are tested, treated and counselled. Our Lord preached, and He healed the sick. We try to do both.",
+      "Qualified nurses and health workers go where we preach, to test, treat and counsel. Our Lord preached and healed; we follow Him in both.",
     leader: {
       name: "Nurse Ruth O. ODUOLA",
       role: "Mission Leader",
@@ -38,7 +38,7 @@ export const missions: Mission[] = [
       "Plan and lead medical outreaches at crusades and as standalone missions",
       "Recruit and coordinate licensed health professionals",
       "Run community health-awareness sessions",
-      "See that every patient is treated with dignity, and only with consent",
+      "Treat every patient with dignity and consent",
     ],
     activitiesTitle: "Where the mission has served",
     activities: [
@@ -73,7 +73,7 @@ export const missions: Mission[] = [
     focus:
       "Reaching students and educational institutions with the gospel, alongside moral, spiritual and developmental programmes.",
     intro:
-      "A school assembly is a congregation nobody had to invite. The School Mission goes into secondary schools and onto campuses, preaches Christ there, and stays with the students who respond.",
+      "A school assembly is a congregation nobody had to invite. We preach Christ in schools and on campuses, and stay with those who respond.",
     leader: {
       name: "Evng. Enoch OLADOSU",
       role: "Mission Leader",
@@ -115,7 +115,7 @@ export const missions: Mission[] = [
     short: "Drama Mission",
     focus: "Using Christian drama, theatre and creative performance to communicate the gospel.",
     intro:
-      "Some people will sit through a play who would never sit through a sermon. The Drama Mission takes the gospel to crusades, schools and churches in stage plays, chants and performance.",
+      "Some will watch a play who would never sit through a sermon. We preach through drama, chants and stage plays.",
     leader: {
       name: "Ev. Godwin Ayorinde OLAEWE",
       role: "Mission Leader",
@@ -143,7 +143,7 @@ export const missions: Mission[] = [
     short: "Educational Mission",
     focus: "Educational support, academic development, learning opportunities and educational outreach.",
     intro:
-      "We call ourselves spiritual intellectuals, so we can't look away from a child who can't afford to learn. The Educational Mission helps students, the poor ones first, and carries the plan for STRONGS High School, the mission secondary school we are working towards.",
+      "Helping students learn, the poor first, and carrying the plan for STRONGS High School.",
     leader: {
       name: "Fulfillment FOLAHAN",
       role: "Head of Educational Mission",
@@ -175,7 +175,7 @@ export const missions: Mission[] = [
     focus:
       "Using media, digital communication and creative production to advance the gospel and support STRONGS' activities.",
     intro:
-      "A crusade ends on Sunday night. A good recording of it can go on preaching for years. The Media Mission records, edits and shares the work of STRONGS so the gospel reaches people on their phones and screens.",
+      "A crusade ends on Sunday. A recording keeps preaching. We record, edit and share the work online.",
     leader: {
       name: "Segun DANIEL",
       role: "Head of Media Mission",
@@ -205,7 +205,7 @@ export const missions: Mission[] = [
     short: "Children Mission",
     focus: "Teaching children the Word of God and raising them to know, love and follow Jesus.",
     intro:
-      "A child can be saved, and can start following Jesus now instead of waiting to grow up. The Children Mission gathers children every Saturday for the STRONGS Children's Bible Club, and once a year holds Children for Christ, a day that is all theirs.",
+      "Children can follow Jesus now. We gather them every Saturday for the Children's Bible Club, and once a year for Children for Christ.",
     leader: {
       name: "Favour Abigail AYANDARE",
       role: "Mission Leader",

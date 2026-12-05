@@ -22,9 +22,9 @@ export default function MissionsPage() {
           <div className="flex max-w-4xl flex-col gap-5">
             <p className="eyebrow-dark">STRONGS Missions</p>
             <h1 id="mis-title" className="text-[clamp(2.184rem,3.996vw,3.33rem)] font-extrabold leading-[1.04] tracking-[-0.03em]">
-              Six missions, <span className="text-gold">and the same Christ in all of them</span>
+              Six missions. <span className="text-gold">One Christ.</span>
             </h1>
-            <p className="lead text-pale">A nurse, an actor, a teacher, a filmmaker. There is work on the field for each of them.</p>
+            <p className="lead text-pale">Every gift has work on the field.</p>
           </div>
           <ul className="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
             {missions.map((m) => {
@@ -71,7 +71,7 @@ export default function MissionsPage() {
                   <span className="eyebrow-dark text-xs">A vision of the Educational Mission · Not yet open</span>
                   <span className="text-2xl font-bold">STRONGS High School</span>
                   <span className="font-medium italic text-gold">{college.motto}</span>
-                  <span className="text-[0.9375rem] text-pale">A mission secondary school we are praying and planning for. See how far we&apos;ve come →</span>
+                  <span className="text-[0.9375rem] text-pale">A mission secondary school in planning. See where we are →</span>
                 </Link>
               )}
             </div>
@@ -128,7 +128,7 @@ export default function MissionsPage() {
 
       <section aria-labelledby="mis-cta" className="bg-navy text-white">
         <div className="container-site flex flex-wrap items-center justify-between gap-6 py-18">
-          <h2 id="mis-cta" className="max-w-2xl text-[clamp(1.44rem,2.46vw,1.968rem)] font-bold leading-tight">Has one of these missions stayed on your mind? Talk to us.</h2>
+          <h2 id="mis-cta" className="max-w-2xl text-[clamp(1.44rem,2.46vw,1.968rem)] font-bold leading-tight">Is one of these yours? Talk to us.</h2>
           <div className="flex flex-wrap gap-3.5">
             <Link href="/get-involved/#contact" className="btn btn-gold">Join a mission</Link>
             <Link href="/get-involved/#give" className="btn btn-line-light">Support the missions</Link>

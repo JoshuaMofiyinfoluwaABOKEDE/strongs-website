@@ -39,12 +39,12 @@ export const meetings: Meeting[] = [
     online: false,
     purpose: "Grounding believers in the Word",
     description:
-      "We take one book of the Bible and work through it verse by verse, week after week. It is slow on purpose. A believer who knows what the text says, and why it says it, is hard to blow about with every new wind of doctrine.",
+      "One book of the Bible, verse by verse, week after week. Slow on purpose. A believer who knows the text is hard to shake.",
     whatHappens: [
       "One book of the Bible taken passage by passage",
       "The text explained plainly, then applied",
       "Time for questions, and prayer",
-      "Whatever church you attend, you're welcome",
+      "Open to every church",
     ],
     recent: [
       {
@@ -66,7 +66,7 @@ export const meetings: Meeting[] = [
         image: "/images/flyers/bible-club-1cor.webp",
       },
     ],
-    history: "Until 2026 this was the Sunday Bible Club, held online at 6:30pm. It now meets in person, Mondays at 6pm, as Bible Teaching. The name Bible Club has passed to the small reading groups in STRONGS Communities.",
+    history: "Formerly the Sunday Bible Club, online at 6:30pm. The name Bible Club now belongs to STRONGS Communities.",
     scripture: {
       text: "Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.",
       reference: "2 Timothy 2:15",
@@ -83,12 +83,12 @@ export const meetings: Meeting[] = [
     online: true,
     purpose: "Learning to win souls, and to keep them",
     description:
-      "Here we learn the work itself: how to take a seeking person through the Bible to Christ, and how to stay with a new convert until he can stand. The people who counsel at our crusades and preach in our school outreaches were trained here.",
+      "How to lead a seeker to Christ from the Bible, and stay with the convert until he stands. Our crusade counsellors and school preachers learn it here.",
     whatHappens: [
-      "What the gospel is, and how to say it plainly",
-      "Soul winning in practice: presenting Christ and handling hard questions",
-      "Follow-up: staying with new converts until they are settled in a church",
-      "Getting ready for the next crusade or outreach",
+      "The gospel, said plainly",
+      "Presenting Christ and answering hard questions",
+      "Follow-up until converts are settled in a church",
+      "Preparing for the next outreach",
     ],
     recent: [
       {
@@ -178,7 +178,7 @@ export const prayerSeasons = [
   {
     title: "60 Days of Fasting and Prayer",
     when: "1 March – 30 April",
-    text: "Two months on our faces before God, for the harvest and for the labourers.",
+    text: "Two months seeking God for the harvest.",
     past: [
       { year: "2026", theme: "Anointed for the End-Time Harvest", note: "6pm–9pm daily, Lico Field, LAUTECH, Ogbomoso, and other locations", image: "/images/flyers/fasting-60-days-anointed.webp" },
       { year: "2025", theme: "That I May Know Him", note: "5:30am–6:30am and 10pm–11pm every day", image: "/images/flyers/fasting-60-days-25.webp" },
@@ -187,7 +187,7 @@ export const prayerSeasons = [
   {
     title: "21 Days of Fasting and Prayer",
     when: "1–21 September",
-    text: "Before the busiest months of the year, we pray over every crusade and outreach still ahead.",
+    text: "For the crusades and outreaches ahead.",
     past: [] as { year: string; theme: string; note: string; image: string }[],
   },
 ];

@@ -22,10 +22,10 @@ export default function MeetingsPage() {
           <div className="flex max-w-4xl flex-col gap-5">
             <p className="eyebrow-dark">Every week · The heart of STRONGS</p>
             <h1 id="mt-title" className="text-[clamp(2.1rem,3.848vw,3.145rem)] font-bold leading-[1.08] tracking-[-0.02em]">
-              Crusades bring in the harvest. <span className="text-gold">These two meetings make the labourers.</span>
+              Crusades reap. <span className="text-gold">Here we raise the reapers.</span>
             </h1>
             <p className="lead max-w-3xl text-pale">
-              Monday is for the Word, one book at a time. Sunday night is for learning to win souls and keep them. Come to both if you can.
+              Monday, the Word. Sunday, soul winning.
             </p>
           </div>
 
@@ -167,7 +167,7 @@ export default function MeetingsPage() {
             id="prayer-title"
             eyebrow="Every year · Fasting and prayer"
             title="In prayer we rise or fall"
-            intro="Three times a year all of STRONGS stops to fast and pray. Nothing we do on the field is stronger than what was done on our knees first. You can join from wherever you are."
+            intro="Three times a year, all of STRONGS stops to fast and pray. Join us wherever you are."
           />
           <ol className="grid gap-5 md:grid-cols-3">
             {prayerSeasons.map((p, i) => (
@@ -202,7 +202,7 @@ export default function MeetingsPage() {
         <div className="container-site flex flex-wrap items-center justify-between gap-6 py-18">
           <div className="flex max-w-2xl flex-col gap-3">
             <h2 id="mt-cta" className="text-[clamp(1.44rem,2.46vw,1.968rem)] font-bold leading-tight text-navy">Come this week</h2>
-            <p className="lead text-muted">Saved last month? Come. Saved forty years ago? Come anyway. Monday for the Word, Sunday night for the training.</p>
+            <p className="lead text-muted">New in the faith or old in it, come.</p>
           </div>
           <div className="flex flex-wrap gap-3.5">
             <Link href="/resources/" className="btn btn-navy"><Book size={18} /> Read our articles</Link>

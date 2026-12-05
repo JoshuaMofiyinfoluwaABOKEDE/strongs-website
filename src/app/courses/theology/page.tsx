@@ -28,7 +28,7 @@ export default function TheologySchool() {
               Know what you believe, <span className="text-gold">and why you believe it</span>
             </h1>
             <p className="lead max-w-xl text-pale">
-              {count} self-paced courses in plain English, from the Bible and its doctrines to church history, Christian living and ministry. Written for ordinary believers, not theologians, and taught from the King James Bible.
+              {count} self-paced courses in plain English, from the Bible and its doctrines to church history, Christian living and ministry. Written for ordinary believers, grounded in the King James Bible.
             </p>
           </div>
           <ul className="grid grid-cols-2 gap-2.5 sm:gap-4">

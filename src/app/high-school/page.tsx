@@ -55,9 +55,8 @@ export default function HighSchoolPage() {
             <h1 id="college-title" className="text-[clamp(2.31rem,4.144vw,3.33rem)] font-extrabold leading-[1.04] tracking-[-0.03em]">STRONGS High School</h1>
             <p className="text-[clamp(1.188rem,1.98vw,1.575rem)] font-medium italic leading-snug text-gold">{college.motto}</p>
             <p className="lead max-w-xl text-pale">
-              The Lord has put it on our hearts to build a mission secondary school: co-educational, JSS1 to SS3, with Christ
-              at the centre of the timetable. It isn&apos;t open. We don&apos;t have land yet. What we have is the plan, and
-              we&apos;d like you in it from the beginning.
+              A co-educational mission secondary school, JSS1 to SS3, with Christ at the centre. Not open yet. Join us from
+              the start.
             </p>
             <div className="flex flex-wrap gap-3.5">
               <a href="#join" className="btn btn-gold">Pray and partner with us</a>
@@ -102,7 +101,7 @@ export default function HighSchoolPage() {
             id="vm-title"
             eyebrow="The vision"
             title="Education that raises disciples"
-            intro="A school can turn out bright students who have no fear of God. We don't want to add to that number. This school will teach young people to think hard, and to keep their hands clean while they do it."
+            intro="Sharp minds that fear God."
           />
           <div className="grid gap-6 md:grid-cols-2">
             <article className="flex flex-col gap-3.5 rounded-3xl bg-navy p-10 text-white">
@@ -129,7 +128,7 @@ export default function HighSchoolPage() {
         <div className="container-site flex flex-col gap-6 pb-[clamp(3.25rem,6.5vw,5.5rem)]">
           <div className="flex max-w-3xl flex-col gap-2">
             <h2 id="family-title" className="text-xl font-bold text-navy">One of seven STRONGS institutions</h2>
-            <p className="text-muted">The High School comes next. The rest will follow in God&apos;s time.</p>
+            <p className="text-muted">The High School comes next. The rest, in God&apos;s time.</p>
           </div>
           <ol className="grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
             {institutions.map((s, i) => (
@@ -149,7 +148,7 @@ export default function HighSchoolPage() {
             id="see-title"
             eyebrow="The plan"
             title="The school we see"
-            intro="This is the plan as it stands today. Expect it to change as we pray and build."
+            intro="The plan so far. It will grow as we pray and build."
           />
           <div className="grid gap-5 lg:grid-cols-3">
             {school.map(({ Icon, title, points }) => (
@@ -199,7 +198,7 @@ export default function HighSchoolPage() {
               {[
                 { Icon: Heart, t: "Pray", d: "For wisdom, provision and the right people for the school." },
                 { Icon: People, t: "Partner", d: "Give, or help us find land, materials and expertise." },
-                { Icon: Cap, t: "Teachers and parents", d: "Can you picture yourself teaching here, or sending a child here? Tell us, and we'll keep you posted." },
+                { Icon: Cap, t: "Teachers and parents", d: "Want to teach here, or send a child? Tell us." },
               ].map(({ Icon, t, d }) => (
                 <li key={t} className="flex gap-4">
                   <span className="mt-0.5 grid h-10 w-10 shrink-0 place-items-center rounded-full bg-navy-2 text-gold"><Icon size={20} /></span>

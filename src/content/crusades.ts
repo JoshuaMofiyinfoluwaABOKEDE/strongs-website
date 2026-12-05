@@ -5,61 +5,61 @@
 
 export const crusadeArm = {
   intro:
-    "This is where STRONGS goes out. We go into a town, preach Christ in the open air for several days, and make sure the people who believe are followed up into a church.",
+    "Open-air crusades that preach Christ to a whole town and follow every convert into a church.",
   vision:
-    "We want every soul in a town to hear the gospel at least once. Those who believe should not be left on their own afterwards. They belong in a church where the Bible is taught.",
+    "Every soul in the town should hear the gospel at least once, and every convert should be in a Bible-teaching church.",
   objectives: [
-    "Preach the gospel in the open air, where anyone can stand and listen.",
-    "Call sinners to repent and believe on the Lord Jesus Christ.",
-    "Follow up every convert until he is in a local church.",
-    "Strengthen the town's own ministers and workers at a crusade conference.",
-    "Care for the sick through the Medical Mission while we are there.",
+    "Preach the gospel in the open air.",
+    "Call sinners to repentance and faith in Christ.",
+    "Follow up every convert into a local church.",
+    "Strengthen local ministers and workers.",
+    "Care for the sick through the Medical Mission.",
   ],
   director: {
     name: "Prophet Wasiu Olawale OYERINDE",
     role: "Crusade Director",
     photo: "/images/people/oyerinde.webp",
     profile:
-      "Prophet Oyerinde, Prophet Bolu to many, directs the crusades. Long before the first meeting, he is getting the town ready: the prayer, the publicity, the training of counsellors. He has stood beside the General Coordinator in town and village crusades.",
+      "Prophet Oyerinde, Prophet Bolu to many, directs the crusades. He readies each town through prayer, publicity and counsellor training, and has served beside the General Coordinator in town and village crusades.",
     responsibilities:
       "He works with each host church and local crusade director on prayer, publicity, counsellors, music, welfare and the crusade budget, and he sees that every convert is followed up and joined to a local church.",
   },
   howItRuns: [
     {
       title: "Prayer first",
-      text: "Thirty evenings of prayer before every crusade, then a prayer chain through the night, then a day of fasting on the Sunday before. We don't walk into a town we haven't prayed over.",
+      text: "Thirty evenings of prayer, a night prayer chain, and a day of fasting. We enter no town unprayed for.",
     },
     {
       title: "Publicity six weeks ahead",
-      text: "Posters, banners, flyers, radio, social media. Still, nothing fills a crusade ground like a believer who brings a friend.",
+      text: "Posters, radio and social media. But the best invitation is a believer bringing a friend.",
     },
     {
       title: "Counsellors trained",
-      text: "Counsellors start training at least four weeks out. They learn to lead an enquirer to Christ from the Bible, and to write down every decision.",
+      text: "Trained four weeks ahead to lead enquirers to Christ and record every decision.",
     },
     {
       title: "Wednesday to Sunday",
-      text: "We open on Wednesday evening and close on Sunday evening. Saturday morning belongs to the Fire Conference.",
+      text: "Wednesday evening to Sunday evening. Saturday morning is the Fire Conference.",
     },
     {
       title: "No offerings taken",
-      text: "We take no offering at our crusades. We trust God to move His own people to carry the cost.",
+      text: "None taken. God moves His people to carry the cost.",
     },
     {
       title: "Converts kept",
-      text: "A hand raised on the field is only the start. Every convert is followed up and invited to the converts' rally. We get each one into a local church, and into a Bible club where we can.",
+      text: "Followed up, gathered at the converts' rally, and settled in a local church.",
     },
   ],
   ongoing: {
     title: "Preparing for Sepeteri",
-    text: "We are praying, mobilising and meeting partners for This Same Jesus now. You can pray, give, or come and serve as a counsellor, usher or medical volunteer.",
+    text: "Prayer and mobilisation are under way. Pray, give, or serve as a counsellor, usher or medical volunteer.",
   },
   testimonies: [] as { text: string; who: string }[],
   partners: [
-    { title: "Host churches", text: "Co-host with us, send workers, and take the new believers in." },
-    { title: "Partner ministries", text: "Come and preach and pray on the field with us." },
-    { title: "Community leaders", text: "Open the town to us, and help us do things properly." },
-    { title: "Values-aligned sponsors", text: "Fund or supply a crusade. You get no say in what we preach." },
+    { title: "Host churches", text: "Co-host, send workers, receive converts." },
+    { title: "Partner ministries", text: "Preach and pray with us on the field." },
+    { title: "Community leaders", text: "Open the town to the gospel." },
+    { title: "Values-aligned sponsors", text: "Fund a crusade. No say in doctrine." },
   ],
   needs: [
     "Prayer cover",
@@ -111,7 +111,7 @@ export const crusadePages: CrusadePage[] = [
     endsAt: "2026-12-13T21:00:00+01:00",
     venue: "Isere Baptist Primary School field, Ladojuko, and First Baptist Church, Isale Igbagbo, Sepeteri, Oyo State",
     summary:
-      "Five days in Sepeteri, with the Christian Association of Nigeria, Sepeteri, as co-host. We preach to the town at 4pm every day. On the Saturday morning the town's ministers and workers meet for the Fire Conference, and the Medical Mission will be there for the sick.",
+      "Five days of the gospel in Sepeteri with CAN Sepeteri: gospel meetings at 4pm daily, a Fire Conference for ministers and workers on Saturday, and care for the sick.",
     flyers: [
       { src: "/images/flyers/this-same-jesus-26.webp", alt: "Crusade flyer: Isoji Aragbayamuyamu ti Sepeteri, theme Jesu Yi Kan Na, 9–13 December 2026, 4pm daily" },
       { src: "/images/flyers/ministers-fire-conference-26.webp", alt: "Flyer: Ministers and Workers Fire Conference, Saturday 12 December 2026, 9am, Oke-Agoro Baptist Church" },
@@ -139,6 +139,6 @@ export const crusadePages: CrusadePage[] = [
       { name: "Blessing AJAYI", role: "Music minister", photo: "/images/people/ajayi.webp" },
       { name: "Temiloluwa ADEYEMO", role: "Music minister", photo: "/images/people/adeyemo.webp" },
     ],
-    afterwards: "When it's over, the photos, video and report will go up here. If you prayed or gave, you should see what God did with it.",
+    afterwards: "Photos, video and the report will be posted here after the crusade.",
   },
 ];

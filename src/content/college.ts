@@ -32,7 +32,7 @@ export const college = {
     { title: "Mission trips and crusades", text: "Annual mission trips, crusades and leadership training for students who are willing to go." },
   ],
   missionShare:
-    "of every school fee will go to STRONGS missions. A parent paying fees will also be paying for someone, somewhere, to hear the gospel.",
+    "of every school fee will fund STRONGS missions.",
   beliefs: [
     "The Bible is the ultimate authority on spiritual and moral matters.",
     "We confess the historic creeds of the Church: the Apostles', Nicene, Athanasian and Chalcedonian creeds.",
@@ -60,7 +60,7 @@ export const institutions = [
 /** Where the plan stands. Move `now` forward as the work progresses. */
 export const journey = [
   { step: "The vision", text: "The burden for a mission school, written down and shared with the leadership." },
-  { step: "Prayer and planning", text: "Praying, counting the cost, and working out the plan with the Educational Mission." },
+  { step: "Prayer and planning", text: "Praying, counting the cost and shaping the plan." },
   { step: "Land and partners", text: "Finding a site, and the people and churches who will build with us." },
   { step: "Building", text: "Classrooms, chapel and the first facilities." },
   { step: "Opening the doors", text: "The first pupils and students, by God's grace." },

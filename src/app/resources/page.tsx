@@ -20,7 +20,7 @@ export default function ResourcesPage() {
       <PageHero
         eyebrow="Resources"
         title="Sound words"
-        intro="Articles, poems, a book and the weekly teaching, all from people inside STRONGS. Written to help you read your Bible right, and then go and win somebody."
+        intro="Articles, poems, books and weekly teaching, to help you know the Word and win souls."
       >
         <p className="font-medium italic text-gold">“Hold fast the form of sound words.” · 2 Timothy 1:13</p>
       </PageHero>
@@ -118,7 +118,7 @@ export default function ResourcesPage() {
               id="club-title"
               eyebrow="Every week"
               title="Bible Teaching and Evangelism Training"
-              intro="Reading is good. Sitting under the Word with other believers is better. Come on Monday, and on Sunday night."
+              intro="Reading is good. Being taught is better."
             />
             <ul className="flex flex-col gap-2 text-pale">
               {meetings.map((m) => (
@@ -143,7 +143,7 @@ export default function ResourcesPage() {
         <div className="container-site flex flex-wrap items-center justify-between gap-6 py-18">
           <div className="flex max-w-2xl flex-col gap-3">
             <h2 id="write-title" className="text-[clamp(1.35rem,2.296vw,1.722rem)] font-bold leading-tight text-navy">Write, sing or teach with STRONGS</h2>
-            <p className="lead text-muted">STRONGS started with writers, musicians and teenagers. If you can open up the Bible in writing or in song, write to us.</p>
+            <p className="lead text-muted">Gifted in writing or song? Write to us.</p>
           </div>
           <a href={`mailto:${site.email}?subject=Contributor`} className="btn btn-navy">Get in touch</a>
         </div>

@@ -31,8 +31,8 @@ export default function GetInvolvedPage() {
     <>
       <PageHero
         eyebrow="Get involved"
-        title={<>Somebody has to <span className="text-gold">hold the ropes</span></>}
-        intro="Before William Carey sailed for India, he told his friends he would go down into the mine if they would hold the ropes. Some of us go down. The rest hold on. Either way, there's work for you."
+        title={<>Hold the <span className="text-gold">ropes</span></>}
+        intro="Carey went down into the mine because friends at home held the ropes. Some of us go. You can hold on."
       >
         <div className="flex flex-wrap gap-3.5 pt-1">
           <a href="#contact" className="btn btn-gold">Join the mission</a>
@@ -42,7 +42,7 @@ export default function GetInvolvedPage() {
 
       <section aria-labelledby="ways-title" className="bg-white">
         <div className="container-site flex flex-col gap-8 pb-[clamp(3rem,6vw,4.5rem)] pt-[clamp(4rem,8vw,6.5rem)]">
-          <SectionHeading id="ways-title" title="Where you can start" />
+          <SectionHeading id="ways-title" title="Four ways in" />
           <ul className="grid grid-cols-2 gap-4 lg:grid-cols-4">
             {ways.map(({ icon: Icon, title, text }) => (
               <li key={title} className="flex flex-col items-center gap-2.5 rounded-3xl bg-mist px-4 py-7 text-center">
@@ -67,7 +67,7 @@ export default function GetInvolvedPage() {
 
       <section aria-labelledby="paths-title" className="bg-mist">
         <div className="container-site section-pad flex flex-col gap-8">
-          <SectionHeading id="paths-title" eyebrow="Partnership" title="If you're a church, a school or a ministry" />
+          <SectionHeading id="paths-title" eyebrow="Partnership" title="Partner with us" />
           <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {pathways.map(({ icon: Icon, title, text }) => (
               <li key={title} className="flex items-center gap-4 rounded-3xl bg-white p-5">
@@ -105,8 +105,8 @@ export default function GetInvolvedPage() {
               <span className="text-gold"><Shield size={32} /></span>
               <h3 className="text-2xl font-bold text-gold">Give safely</h3>
               <p className="text-pale">
-                Give only through the account above or one named in official STRONGS messages. Not sure? Email{" "}
-                <a href={`mailto:${site.email}`} className="font-semibold text-white">{site.email}</a> and check before you send anything.
+                Give only through official STRONGS channels. Unsure? Email{" "}
+                <a href={`mailto:${site.email}`} className="font-semibold text-white">{site.email}</a> first.
               </p>
             </div>
           </div>
@@ -116,7 +116,7 @@ export default function GetInvolvedPage() {
       <section id="contact" aria-labelledby="contact-title" className="bg-mist">
         <div className="container-site section-pad grid items-start gap-12 lg:grid-cols-[1fr_1.3fr]">
           <div className="flex flex-col gap-5">
-            <SectionHeading id="contact-title" eyebrow="Contact" title="Write to us" intro="Tell us what you have in mind, and someone from the team will get back to you." />
+            <SectionHeading id="contact-title" eyebrow="Contact" title="Write to us" intro="Tell us how you'd like to help. We'll reply." />
             <ul className="flex flex-col gap-4 pt-2">
               <li className="flex items-center gap-3.5"><span className="text-royal"><Mail size={22} /></span><a href={`mailto:${site.email}`} className="font-semibold">{site.email}</a></li>
               <li className="flex items-center gap-3.5"><span className="text-royal"><Phone size={22} /></span><a href={site.phoneHref} className="font-semibold">{site.phone}</a></li>
