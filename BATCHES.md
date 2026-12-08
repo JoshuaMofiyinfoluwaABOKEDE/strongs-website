@@ -218,3 +218,57 @@ Each division gets its batches here, from the Draft 3 sheet, when Division 1 is 
 | 10. Songwriting, Lyric and Hymn Writing | Songwriting, Lyric and Hymn Writing (33) | 33 |
 
 Already live in later divisions (to be revised when their department is reached): the eight copywriting courses (Fundamentals, Sales, Advertising, Brand Storytelling, Conversion, Email Marketing, Direct Response, Landing Page) and the earlier writing courses (poetry, scriptwriting, newsletters, memoir, short stories, children's writing, blogging, journalism, academic writing, book publishing, grants, Christian writing, devotionals, Bible study materials, testimony, worship songwriting, editing).
+
+# Deepening the earlier writing courses (from 8 December 2026)
+
+The earlier writing courses were written before the course quality standard in `CLAUDE.md` and have only 600–1,200 lesson words each. Each is rewritten at full depth under its existing slug (enrolled learners keep their progress), with the full header, 4–5 modules of 3 lessons, 8-question module quizzes, a 12–15-question final and a capstone with a marking guide. Targets: Foundation 6,000–9,000 lesson words; Intermediate and Advanced 9,000–13,000. Titles stay as they are for now; any Draft 3 rename is applied when the course's department is scheduled. Persuasive Writing and Rhetoric and Speechwriting are deepened in Batches 11 and 16 above, not here.
+
+### Deepening batch D1: Christian writing
+
+| # | Course | Level | Slug | Status |
+| --- | --- | --- | --- | --- |
+| D1.1 | Christian Writing Foundations | Foundation | `christian-writing-foundations` | planned |
+| D1.2 | Storytelling and Testimony Writing | Foundation | `storytelling-and-testimony-writing` | planned |
+| D1.3 | Writing Devotionals and Articles | Intermediate | `writing-devotionals-and-articles` | planned |
+| D1.4 | Writing Bible Study and Teaching Materials | Intermediate | `writing-bible-study-and-teaching-materials` | planned |
+
+### Deepening batch D2: editing, publishing and digital writing
+
+| # | Course | Level | Slug | Status |
+| --- | --- | --- | --- | --- |
+| D2.1 | Editing and Proofreading | Intermediate | `editing-and-proofreading` | planned |
+| D2.2 | Book Writing and Self-Publishing | Intermediate | `book-writing-and-self-publishing` | planned |
+| D2.3 | Blogging and Social Media Writing | Foundation | `blogging-and-social-media-writing` | planned |
+| D2.4 | Newsletter Writing | Foundation | `newsletter-writing` | planned |
+
+### Deepening batch D3: professional and public writing
+
+| # | Course | Level | Slug | Status |
+| --- | --- | --- | --- | --- |
+| D3.1 | Academic and Research Writing | Intermediate | `academic-and-research-writing` | planned |
+| D3.2 | Journalism and News Reporting | Intermediate | `journalism-and-news-reporting` | planned |
+| D3.3 | Grant and Proposal Writing | Intermediate | `grant-and-proposal-writing` | planned |
+| D3.4 | Copywriting for Ministry and Business | Foundation | `copywriting-for-ministry-and-business` | planned |
+
+### Deepening batch D4: creative writing
+
+| # | Course | Level | Slug | Status |
+| --- | --- | --- | --- | --- |
+| D4.1 | Short Story Writing | Intermediate | `short-story-writing` | planned |
+| D4.2 | Creative Nonfiction and Memoir | Intermediate | `creative-nonfiction-and-memoir` | planned |
+| D4.3 | Poetry and Psalm Writing | Foundation | `poetry-and-psalm-writing` | planned |
+| D4.4 | Scriptwriting for Stage and Screen | Intermediate | `scriptwriting-for-stage-and-screen` | planned |
+| D4.5 | Writing for Children | Foundation | `writing-for-children` | planned |
+
+### Deepening batch D5: small top-ups to near-standard courses
+
+Courses a few hundred words under their target: add depth to the thinnest lessons.
+
+| # | Course | Lesson words now | Target | Slug | Status |
+| --- | --- | --- | --- | --- | --- |
+| D5.1 | Advanced Punctuation: Colons, Semicolons, Dashes and Brackets | 5,996 | 6,000+ | `advanced-punctuation-colons-semicolons-dashes-and-brackets` | planned |
+| D5.2 | Brand Storytelling | 8,855 | 9,000+ | `brand-storytelling` | planned |
+| D5.3 | Conversion Copywriting | 8,683 | 9,000+ | `conversion-copywriting` | planned |
+| D5.4 | Direct Response Copywriting | 8,923 | 9,000+ | `direct-response-copywriting` | planned |
+| D5.5 | Email Marketing Copywriting | 8,632 | 9,000+ | `email-marketing-copywriting` | planned |
+| D5.6 | Landing Page Copywriting | 8,683 | 9,000+ | `landing-page-copywriting` | planned |
