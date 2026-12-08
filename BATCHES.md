@@ -230,7 +230,7 @@ The earlier writing courses were written before the course quality standard in `
 | D1.1 | Christian Writing Foundations | Foundation | `christian-writing-foundations` | written |
 | D1.2 | Storytelling and Testimony Writing | Foundation | `storytelling-and-testimony-writing` | written |
 | D1.3 | Writing Devotionals and Articles | Intermediate | `writing-devotionals-and-articles` | written |
-| D1.4 | Writing Bible Study and Teaching Materials | Intermediate | `writing-bible-study-and-teaching-materials` | planned |
+| D1.4 | Writing Bible Study and Teaching Materials | Intermediate | `writing-bible-study-and-teaching-materials` | written |
 
 ### Deepening batch D2: editing, publishing and digital writing
 
