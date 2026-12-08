@@ -245,9 +245,10 @@ async function syncOne(client: import("pg").PoolClient, c: ShortCourse, index: n
   await client.query(
     `UPDATE lms_course SET objectives = $2, weeks = $3, enrolment_open = true,
        title = COALESCE($4, title), category_id = COALESCE($5, category_id), level = COALESCE($6, level), summary = COALESCE($7, summary),
-       about = COALESCE($8, about), outcomes = CASE WHEN $9::jsonb = '[]'::jsonb THEN outcomes ELSE $9::jsonb END, updated_at = now()
+       about = COALESCE($8, about), outcomes = CASE WHEN $9::jsonb = '[]'::jsonb THEN outcomes ELSE $9::jsonb END,
+       audience = COALESCE($10, audience), prerequisites = COALESCE($11, prerequisites), effort = COALESCE($12, effort), updated_at = now()
      WHERE id = $1`,
-    [row.id, JSON.stringify(c.objectives), c.modules.length, c.title ?? null, c.category ?? null, c.level ?? null, c.summary ?? null, about, JSON.stringify(c.outcomes ?? [])],
+    [row.id, JSON.stringify(c.objectives), c.modules.length, c.title ?? null, c.category ?? null, c.level ?? null, c.summary ?? null, about, JSON.stringify(c.outcomes ?? []), c.audience ?? null, c.prerequisites ?? null, c.effort ?? null],
   );
 
   const mods = (await client.query<{ id: number; position: number }>(`SELECT id, position FROM lms_module WHERE course_id = $1 ORDER BY position, id`, [row.id])).rows;
@@ -281,7 +282,7 @@ async function syncOne(client: import("pg").PoolClient, c: ShortCourse, index: n
 /** Pass mark for short-course quizzes and final assessments, matching the School of Theology quizzes. */
 const SHORT_PASS_MARK = 80;
 /** Bump to re-sync every short course file (for example after a rule change such as the pass mark). */
-const SHORT_SYNC_VERSION = "2";
+const SHORT_SYNC_VERSION = "3";
 
 async function syncQuiz(client: import("pg").PoolClient, courseId: number, moduleId: number | null, kind: "quiz" | "final", title: string, questions: ShortQuestion[], position: number) {
   const instructions =
