@@ -239,7 +239,7 @@ The earlier writing courses were written before the course quality standard in `
 | D2.1 | Editing and Proofreading | Intermediate | `editing-and-proofreading` | written |
 | D2.2 | Book Writing and Self-Publishing | Intermediate | `book-writing-and-self-publishing` | written |
 | D2.3 | Blogging and Social Media Writing | Foundation | `blogging-and-social-media-writing` | written |
-| D2.4 | Newsletter Writing | Foundation | `newsletter-writing` | planned |
+| D2.4 | Newsletter Writing | Foundation | `newsletter-writing` | written |
 
 ### Deepening batch D3: professional and public writing
 
