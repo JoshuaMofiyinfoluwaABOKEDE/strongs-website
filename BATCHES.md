@@ -236,7 +236,7 @@ The earlier writing courses were written before the course quality standard in `
 
 | # | Course | Level | Slug | Status |
 | --- | --- | --- | --- | --- |
-| D2.1 | Editing and Proofreading | Intermediate | `editing-and-proofreading` | planned |
+| D2.1 | Editing and Proofreading | Intermediate | `editing-and-proofreading` | written |
 | D2.2 | Book Writing and Self-Publishing | Intermediate | `book-writing-and-self-publishing` | planned |
 | D2.3 | Blogging and Social Media Writing | Foundation | `blogging-and-social-media-writing` | planned |
 | D2.4 | Newsletter Writing | Foundation | `newsletter-writing` | planned |
