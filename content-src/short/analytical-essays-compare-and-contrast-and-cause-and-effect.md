@@ -402,6 +402,9 @@ For a committee deciding between sites, the point-by-point version is easier to 
 ### Paragraphing a point-by-point essay
 In a point-by-point essay, give each basis its own paragraph. Open with a topic sentence that states the comparison on that basis ("On cost, the two sites differ sharply"), then present each subject, then analyse what the difference means. Do not split one basis across several paragraphs, and do not cram several bases into one; either makes the comparison hard to follow.
 
+### Signalling the arrangement
+Tell the reader early which arrangement you are using. In a block essay, a sentence such as "This essay considers each site in turn before weighing them" prepares the reader to hold the first subject in mind. In a point-by-point essay, naming the bases in the introduction gives the reader a map of what is coming.
+
 ### Common mistakes
 - Writing a block essay in which the second block never mentions the first.
 - Using different bases or a different order in each block.
