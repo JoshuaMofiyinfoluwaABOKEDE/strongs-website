@@ -80,7 +80,7 @@ Department id: `foundations`
 | 32 | Paraphrasing Without Plagiarism | Foundation | Essential | `paraphrasing-without-plagiarism` | written |
 | 33 | Note-Taking for Writers | Foundation | Microcourse | `note-taking-for-writers` | written |
 | 34 | Reading Critically as a Writer | Intermediate | Essential | `reading-critically-as-a-writer` | written |
-| 35 | Writing from Sources | Intermediate | Essential | `writing-from-sources` | planned |
+| 35 | Writing from Sources | Intermediate | Essential | `writing-from-sources` | written |
 | 36 | Plain English and Concise Writing (**Revised**) | Intermediate | Comprehensive | `plain-english-and-clear-writing` | live |
 
 ### Batch 7
