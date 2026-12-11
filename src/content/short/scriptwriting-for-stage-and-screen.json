@@ -1,309 +1,752 @@
 {
  "slug": "scriptwriting-for-stage-and-screen",
  "objectives": [
-  "Develop a premise and characters with clear desires and conflict",
-  "Structure a story in acts and build effective scenes",
-  "Write natural dialogue and use correct stage and screen formats",
-  "Revise a script and prepare it for a reading or production"
+  "Explain how scripts differ from prose and how drama works on an audience",
+  "Develop premises and loglines, and characters whose wants drive the action",
+  "Structure scripts in acts, sequences, scenes and beats, using outlines and treatments",
+  "Write dialogue for performance and visual action that shows rather than tells",
+  "Format screenplays, stage plays and radio scripts professionally",
+  "Revise through table reads and collaborate ethically with directors, actors and producers"
  ],
  "modules": [
   {
-   "title": "Story and character",
-   "summary": "The foundations of every script.",
+   "title": "Foundations of drama",
+   "summary": "How scripts work, premises and characters.",
    "lessons": [
     {
+     "title": "What a script is",
+     "scripture": "2 Samuel 12:1-7; Ezekiel 4:1-3; Jeremiah 13:1-11",
+     "body": "God sometimes told His prophets to act out His message. Ezekiel drew Jerusalem on a tile and laid siege to it in miniature (Ezekiel 4:1-3). Jeremiah buried a linen girdle and dug it up ruined, a picture of Judah's pride (Jeremiah 13:1-11). Nathan told a story so vivid that David reacted as if it were happening before him (2 Samuel 12:1-7). Drama, showing a story through action and speech, has always been a powerful way of reaching people.\n\n### A script is a blueprint\nA **script** is not the final work. It is a blueprint for a performance that others will create: directors, actors, designers, camera operators, sound engineers and editors. This changes how you write:\n\n| Prose fiction | Script |\n|---|---|\n| Read by individuals | Performed for an audience |\n| Can describe thoughts directly | Must show thoughts through action, speech and image |\n| The writer controls the whole experience | The writer collaborates with many others |\n| Length measured in words | Length measured in pages and running time |\n| Detailed description welcome | Description brief and functional |\n\n### Kinds of scripts\n- **Stage plays:** performed live in theatres, halls and churches.\n- **Screenplays:** for feature films and short films.\n- **Television and web series:** episodes, often with continuing characters.\n- **Radio and audio drama:** told entirely through sound.\n- **Church and ministry drama:** skits, plays for Christmas and Easter, evangelistic dramas, children's dramas.\n- **Educational and campaign drama:** plays and films on health, safety and social issues.\n\n### Why drama matters\n- It shows rather than tells, letting audiences experience a story.\n- It reaches people who would never read a book.\n- It works across literacy levels and, with translation, across languages.\n- It gathers communities: people watch together, react together and talk afterwards.\n\n### Nigerian drama\nNigeria has a rich dramatic heritage: traditional performance, Yoruba travelling theatre, university theatre, playwrights such as Wole Soyinka (Nobel Prize in Literature, 1986), and the large and influential film industry known as Nollywood. Churches have long used drama in evangelism and teaching. As a scriptwriter, you join this tradition.\n\n### Drama and the content standard\nSTRONGS courses follow Philippians 4:8. Drama can show sin, conflict and suffering, as the Bible does, but must show consequences, avoid glamourising evil, avoid sexual content and profanity, never present the occult as good or harmless, and avoid mocking any group. Within these limits, drama can be gripping, funny, moving and true.\n\n### Worked example: telling versus showing on stage\nProse: \"Mama Bisi was worried about her son, who had not come home.\"\n\nScript:\n\"MAMA BISI stands at the window, a plate of food covered with a cloth on the table behind her. She checks her phone. No messages. She lifts the cloth, looks at the cold food, covers it again. Outside, an okada passes. She leans forward. It does not stop.\" (Illustrative example.)\n\nThe audience understands her worry through action, objects and sound, without anyone stating it.\n\n### Reading scripts\nWriters learn scriptwriting by reading scripts as well as watching productions. Many published plays are available in libraries and bookshops, and some film scripts are published in book form. Public-domain plays, such as Shakespeare's, show how dialogue and stage directions carry drama. As you read, imagine the performance: what would the audience see and hear?\n\n### Common mistakes\n- Writing scripts like novels, with thoughts the audience cannot see.\n- Long description that directors and actors will ignore.\n- Forgetting the audience is watching, not reading.\n- Assuming the writer controls every detail of production.\n- Treating Christian drama as an excuse for weak craft.\n\n### Try it\nTake a short paragraph from a story or memoir that describes a character's feelings. Rewrite it as 100–150 words of script action that shows those feelings through behaviour, objects and sound only.\n\n### Key takeaways\n- Drama shows stories through action and speech; Scripture itself uses enacted messages.\n- A script is a blueprint for a performance created by many collaborators.\n- Scripts include stage plays, screenplays, series, audio drama, church drama and educational drama.\n- Drama can show struggle and sin with consequences, within the Philippians 4:8 standard."
+    },
+    {
      "title": "Premise and logline",
-     "scripture": "2 Samuel 12:1-7; Luke 10:25-37",
-     "body": "When a lawyer asked, \"Who is my neighbour?\", Jesus told a story: a man attacked on the road, a priest and a Levite who passed by, and a Samaritan who stopped (Luke 10:30-37). The story's **premise** was simple and strong: a despised outsider shows true love.\n\nEvery script needs a premise you can state in a **logline**: one sentence naming the main character, their goal, and the obstacle.\n\n- \"A proud university student who mocks his Christian roommate must depend on him when a flood traps them in their hostel.\"\n- \"A market woman who has cheated customers for years must choose between her business and her new faith when her daughter starts selling with her.\"\n\nA good logline suggests **conflict** and **change**. If you can't write one, the story isn't clear yet.\n\nNathan's parable to David (2 Samuel 12) shows the power of a well-chosen premise: it made the king judge himself."
+     "scripture": "Luke 10:25-37; Habakkuk 2:2; Proverbs 25:11",
+     "body": "When a lawyer asked, \"Who is my neighbour?\", Jesus answered with a story whose core can be told in one sentence: a man is beaten and left for dead, and the one who helps him is the despised outsider (Luke 10:30-37). Strong dramas have a core that can be stated simply. Before writing scenes, a scriptwriter defines the **premise** and writes a **logline**.\n\n### The premise\nThe **premise** is the basic situation and question of the story: who wants what, what stands in the way, and what is at stake. It answers \"What is this story about?\" at the level of action.\n\n### The logline\nA **logline** is a one- or two-sentence summary used to pitch a script. A useful pattern:\n\n\"When [inciting incident], a [specific character] must [goal] before [deadline or stakes], but [obstacle].\"\n\nExamples (illustrative):\n- \"When his church's roof collapses a week before Christmas, a shy choir director must stage the nativity play in the town square, but the local council and his own fear of crowds stand in the way.\"\n- \"When a teenage girl in Kano wins a place at a science competition in Lagos, she must convince her grandfather to let her travel, while hiding that she has never left the city.\"\n\n### What makes a strong logline\n| Element | Question |\n|---|---|\n| Character | Is the protagonist specific and interesting? |\n| Goal | Is there a clear, visible goal? |\n| Obstacle | Is there a strong opposing force? |\n| Stakes | What is lost if they fail? |\n| Hook | What makes it fresh or surprising? |\n| Clarity | Can someone understand it on one hearing? |\n\n### Theme in the premise\nBehind the premise lies a **theme**: what the story is ultimately about (forgiveness, courage, faithfulness, the cost of honesty). Theme should emerge from the drama, not be preached. In the Good Samaritan story, the theme of neighbour-love emerges from the action.\n\n### Testing the premise\nBefore writing pages, test the premise:\n\n1. Tell the logline to three people. Do they want to know more?\n2. Can you imagine the key scenes: the beginning, the turning point, the climax?\n3. Is it the right size for the format (a ten-minute church skit, a 90-minute film, a series)?\n4. Can it be produced with realistic resources?\n\n### Thinking about production early\nScriptwriters must consider what can be produced. A church drama team with a small stage and ten volunteers cannot stage a battle with horses. A short film with a small budget should use few locations and few actors. Good premises fit their production reality.\n\n### Worked example: from idea to logline\nIdea: \"A play about forgiveness in a family.\"\nPremise: A widow and her estranged son meet again at the reading of his late father's will.\nLogline: \"When a dying man's will leaves the family house to the son who walked out ten years ago, his widow must decide whether to fight her own child in court or open the door she locked behind him.\" (Illustrative example.)\n\n### The \"what if\" question\nMany premises begin with a \"what if\" question: What if a pastor's son discovered his father's debts? What if a village's only bridge collapsed on election day? Ask several \"what if\" questions about a situation you know, and develop the most dramatic into a logline.\n\n### Common mistakes\n- Starting to write without a clear premise.\n- Loglines that describe a theme rather than action (\"a story about forgiveness\").\n- Vague protagonists (\"a man\", \"some young people\").\n- No obstacle or stakes.\n- Premises that cannot be produced with available resources.\n\n### Try it\nWrite five loglines for possible scripts: one church skit, one stage play, one short film, one web series episode and one radio drama. Test them against the table and tell your best one to three people.\n\n### Key takeaways\n- A premise is the core situation: who wants what, what stands in the way and what is at stake.\n- A logline summarises it in one or two sentences for pitching.\n- Strong loglines have a specific character, goal, obstacle, stakes and hook.\n- Test premises with listeners and against realistic production resources."
     },
     {
      "title": "Characters who want something",
-     "scripture": "Genesis 32:24-30; Luke 19:1-10",
-     "body": "Drama comes from characters who **want** something and face **obstacles**. Jacob wrestled all night and would not let go: \"I will not let thee go, except thou bless me\" (Genesis 32:26). Zacchaeus wanted to see Jesus but \"could not for the press, because he was little of stature\", so he ran ahead and climbed a tree (Luke 19:3-4).\n\nFor each main character, write:\n\n- **Want**: what they consciously pursue (money, love, respect, escape).\n- **Need**: what they truly need (forgiveness, humility, God). Often the story moves them from want to need.\n- **Flaw**: what stands in their way from inside.\n- **Backstory**: what shaped them.\n- **Voice**: how they speak (vocabulary, language, rhythm).\n\nAvoid **cardboard characters**: perfect Christians and pure villains. Real people are mixed. Audiences believe characters who struggle, and they are moved when grace meets them."
+     "scripture": "Genesis 32:24-30; Luke 19:1-10; Mark 10:46-52",
+     "body": "Blind Bartimaeus heard that Jesus was passing and cried out. When people told him to be quiet, \"he cried the more a great deal\" (Mark 10:48). Zacchaeus climbed a tree to see Jesus (Luke 19:4). Jacob wrestled all night and would not let go (Genesis 32:26). In drama, characters are defined by what they want and what they do to get it. Audiences watch to see whether they succeed.\n\n### Want and need\n| Term | Meaning | Example |\n|---|---|---|\n| Want (goal) | What the character consciously pursues | Bartimaeus wants to reach Jesus |\n| Need | What the character truly lacks | Sight, and faith that Jesus will answer |\n| Obstacle | What stands in the way | The crowd telling him to be quiet |\n| Action | What they do to overcome it | He shouts louder |\n\nStrong dramatic characters have wants that lead to **visible action**: things the audience can see and hear.\n\n### Active protagonists\nThe **protagonist** is the main character. In drama, the protagonist must be **active**: making choices and taking actions that drive the story. Passive characters who only react to events make weak drama.\n\nWeak: \"Things keep happening to Tunde.\"\nStrong: \"Tunde keeps trying to fix things, and each attempt makes them worse until he must face the truth.\"\n\n### Antagonists and opposition\nThe **antagonist** opposes the protagonist. It may be a person, a group, an institution, nature or the protagonist's own weakness. Human antagonists should have understandable motives. In good drama, the antagonist believes they are right.\n\n### Characters revealed through action\nOn stage and screen, we cannot see inside characters' heads. We learn who they are through:\n\n- **What they do**, especially under pressure.\n- **What they say**, and what they avoid saying.\n- **How others treat them.**\n- **Their choices** between difficult options.\n- **Visual details:** clothing, objects, settings.\n\n### Ensemble and supporting characters\nChurch dramas often involve many cast members. Give supporting characters clear functions (helper, rival, comic relief, voice of conscience) and small but distinct traits. Avoid crowds of characters with nothing to do.\n\n### Arcs\nA **character arc** is the change a character undergoes: from fear to courage, from pride to humility, from bitterness to forgiveness. Plan the arc before writing: where does the character start, what pushes them, and where do they end?\n\n### Character and casting\nWrite characters that can be cast. In church and school productions, think about the ages, numbers and abilities of available performers. In film, consider how a role might attract a good actor: strong roles have clear wants, real choices and moments of emotional truth.\n\n### Worked example: from passive to active\nPassive: \"Chika is bullied at school. Her teacher notices. The bully is punished. Chika is happy.\"\n\nActive: \"Chika, bullied every day, secretly records the bully on her phone. When she plays it to the principal, the principal asks why she did not tell a teacher. Chika must admit that she did, months ago, and was ignored. Now she must decide whether to name the teacher too.\" (Illustrative example.)\n\n### Introducing characters\nIntroduce each major character in a moment that shows who they are. In screenplays, a character's name is usually written in capitals the first time they appear, with a brief, vivid description: \"MAMA NKEM (60s), sharp-eyed, her wrapper tied tight for work.\" Avoid long physical descriptions; give one or two details that suggest personality.\n\n### Common mistakes\n- Passive protagonists to whom things simply happen.\n- Wants that are internal and invisible (\"she wants to be happy\").\n- Villains with no understandable motive.\n- Too many characters with nothing to do.\n- Characters who end exactly as they began with nothing revealed.\n\n### Try it\nCreate a character profile for a protagonist: want, need, obstacle, flaw, strength and arc. Then write three visible actions the character could take to pursue the want. Create an antagonist with a motive that makes sense from their point of view.\n\n### Key takeaways\n- Characters are defined by what they want and what they do to get it.\n- Protagonists must be active, pursuing visible goals.\n- Antagonists need understandable motives.\n- Reveal character through action and plan arcs; write roles that can be cast."
     }
    ],
    "quiz": [
     {
+     "q": "Why is a script described as a blueprint?",
+     "options": [
+      "It is always printed in blue",
+      "It must be followed word for word by actors",
+      "It guides a performance that many collaborators will create",
+      "It describes the theatre building"
+     ],
+     "answer": 2,
+     "why": "Directors, actors and crew bring the script to life."
+    },
+    {
+     "q": "What can a script not do that prose can?",
+     "options": [
+      "Describe characters' thoughts directly to the audience",
+      "Use dialogue",
+      "Describe action",
+      "Have scenes"
+     ],
+     "answer": 0,
+     "why": "Scripts must show thoughts through action, speech and image."
+    },
+    {
      "q": "What is a logline?",
      "options": [
-      "One sentence naming the main character, their goal and the obstacle",
-      "The last line of a script",
-      "A list of actors",
-      "A camera instruction"
+      "The first line of dialogue",
+      "A list of the cast",
+      "A stage direction",
+      "A one- or two-sentence summary of the story used for pitching"
      ],
-     "answer": 0
+     "answer": 3,
+     "why": "Loglines summarise character, goal, obstacle and stakes."
     },
     {
-     "q": "What did Jesus' story of the Good Samaritan show?",
+     "q": "Which logline is strongest?",
      "options": [
-      "A despised outsider showing true love",
-      "That priests are always right",
-      "That travel is dangerous",
-      "That neighbours are only family"
+      "\"A story about forgiveness.\"",
+      "\"When a will leaves the family house to the son who left ten years ago, his widow must decide whether to fight him in court or open the door.\"",
+      "\"Some people have problems in a family.\"",
+      "\"A drama about life.\""
      ],
-     "answer": 0
+     "answer": 1,
+     "why": "It names specific characters, a goal, an obstacle and stakes."
     },
     {
-     "q": "What is the difference between a character's want and need?",
+     "q": "Why should a scriptwriter think about production early?",
      "options": [
-      "Want is what they pursue; need is what they truly need",
-      "They are always the same",
-      "Need is less important",
-      "Only villains have needs"
+      "Production is not the writer's concern",
+      "Scripts must be producible with the resources available",
+      "Directors prefer impossible scripts",
+      "It makes the script longer"
      ],
-     "answer": 0
+     "answer": 1,
+     "why": "Premises should fit the production reality."
     },
     {
-     "q": "Why avoid perfect Christian characters?",
+     "q": "What does it mean for a protagonist to be active?",
      "options": [
-      "Audiences believe characters who struggle",
-      "Christians should never be shown",
-      "Perfect characters are illegal",
-      "They are too expensive to cast"
+      "They move around the stage a lot",
+      "They speak the most lines",
+      "They are always happy",
+      "They make choices and take actions that drive the story"
      ],
-     "answer": 0
+     "answer": 3,
+     "why": "Active protagonists pursue goals through visible action."
+    },
+    {
+     "q": "How should a human antagonist be written?",
+     "options": [
+      "With understandable motives, believing they are right",
+      "As purely evil with no reasons",
+      "As a comic figure only",
+      "Without any dialogue"
+     ],
+     "answer": 0,
+     "why": "Understandable antagonists make drama stronger."
+    },
+    {
+     "q": "What is a character arc?",
+     "options": [
+      "The path an actor walks on stage",
+      "The curve of the stage",
+      "The change a character undergoes during the story",
+      "The order of scenes"
+     ],
+     "answer": 2,
+     "why": "Arcs show growth or revelation."
     }
    ]
   },
   {
-   "title": "Structure and scenes",
-   "summary": "Shaping the story.",
+   "title": "Structure",
+   "summary": "Acts, scenes, beats, outlines and treatments.",
    "lessons": [
     {
-     "title": "Three acts",
-     "scripture": "Genesis 37:1-36; Genesis 45:1-8",
-     "body": "Most stories follow a **three-act structure**:\n\n- **Act One (setup, about a quarter)**: introduce the world and characters; an **inciting incident** disrupts normal life; the character commits to a goal.\n- **Act Two (confrontation, about half)**: obstacles grow; the stakes rise; a **midpoint** twist changes things; often everything seems lost near the end.\n- **Act Three (resolution, about a quarter)**: the **climax**, where the main conflict is faced, and the **resolution**, showing the new normal.\n\nJoseph's story fits: dreams and a jealous family (setup), betrayal and slavery (inciting incident), rise and fall in Egypt (confrontation), the brothers before him (climax), and \"God did send me before you to preserve life\" (resolution, Genesis 45:5).\n\nOutline your story on cards or in a list: one line per scene. Move scenes around until the shape works before you write dialogue."
+     "title": "Three-act structure",
+     "scripture": "Genesis 37:1-36; Genesis 45:1-15; Esther 4:13-17",
+     "body": "Joseph's story falls naturally into movements: the dreams and his brothers' betrayal; his years of slavery, prison and rise to power; and the great confrontation and reconciliation with his brothers (Genesis 37–45). Many dramas follow a similar three-part shape. The Greek philosopher Aristotle, in his Poetics, described a whole action as having a beginning, a middle and an end. Modern screenwriting teachers, such as Syd Field, developed this into the widely taught **three-act structure**.\n\n### The three acts\n| Act | Function | Approximate share of a feature film |\n|---|---|---|\n| Act One: Set-up | Introduce the world, the protagonist and the problem; the inciting incident; the protagonist commits to the goal | About 25% |\n| Act Two: Confrontation | The protagonist pursues the goal; obstacles escalate; a midpoint shift; things get worse | About 50% |\n| Act Three: Resolution | The climax: the decisive confrontation or choice; the outcome; the new normal | About 25% |\n\n### Key turning points\n- **Inciting incident:** the event that disrupts normal life (Joseph's dreams provoke his brothers).\n- **End of Act One (first turning point):** the protagonist commits or is thrown into the main struggle (Joseph is sold into Egypt).\n- **Midpoint:** a major shift that raises the stakes or changes the direction (Joseph rises from prison to rule Egypt).\n- **End of Act Two (lowest point or crisis):** everything seems lost, or the protagonist faces the hardest choice (the brothers stand before him, and he must decide what to do).\n- **Climax:** the decisive moment (Joseph reveals himself).\n- **Resolution:** the consequences and new state (the family is reunited).\n\n### Structure for short forms\nShort films, skits and short plays also have beginnings, middles and ends, but compressed:\n\n- A **five-minute skit:** set-up in the first minute, escalation for three, climax and resolution in the last minute.\n- A **ten-to-fifteen-minute short film:** often a single situation with one turn.\n- A **television or web episode:** often several shorter acts, each ending with a hook.\n\n### Beyond three acts\nOther structures exist: five-act plays (common in classical theatre), episodic structures, and beat-sheet methods such as the one popularised by Blake Snyder in Save the Cat. Use structures as tools, not rules. The key is that each part of the story builds towards a meaningful climax.\n\n### Escalation\nAct Two is where many scripts sag. Keep it moving by:\n\n- Raising stakes.\n- Adding obstacles and complications.\n- Forcing the protagonist to try new approaches.\n- Revealing new information.\n- Tightening time.\n\n### Worked example: a three-act outline for a church drama\nTitle: \"The Last Bus\" (Illustrative example.)\n- Act One: Tola, a nurse, misses the last bus home after a long shift. A stranger, Ibrahim, offers her a lift. She refuses; he leaves. Then rain begins, and her phone dies. (Inciting incident and commitment: she must find another way home.)\n- Act Two: She walks; a street hawker helps her find shelter; she learns Ibrahim is the son of a patient she treated harshly that morning. Midpoint: she overhears that his mother has died. Low point: Ibrahim returns, soaked, and asks why she was cruel to his mother.\n- Act Three: Tola apologises and admits her exhaustion and bitterness. Ibrahim, grieving, still drives her home. Resolution: next morning she brings flowers to the family's house.\n\n### Structure and theme\nStructure also carries theme. The climax should test the protagonist on the story's central question: will Tola choose pride or humility? Will Joseph choose revenge or reconciliation?\n\n### Common mistakes\n- Long Act Ones before the story starts.\n- Sagging Act Twos with repetitive obstacles.\n- Climaxes resolved by coincidence or outside rescue.\n- No midpoint shift.\n- Treating structure as a rigid formula.\n\n### Try it\nOutline a script in three acts, identifying the inciting incident, first turning point, midpoint, low point, climax and resolution. Then compress it into a five-minute skit outline.\n\n### Key takeaways\n- Three-act structure divides a story into set-up, confrontation and resolution.\n- Key turning points include the inciting incident, act breaks, midpoint, crisis and climax.\n- Short forms compress the same shape; other structures can also serve.\n- Escalate in Act Two and let the climax come from the protagonist's choices."
     },
     {
-     "title": "Building a scene",
-     "scripture": "Ruth 3:1-18; John 21:15-17",
-     "body": "A **scene** is a unit of action in one place and time. Every scene should **change something**: a decision, a revelation, a shift in a relationship.\n\nAsk of each scene:\n\n- **Whose scene is it?** Who wants what?\n- **What's the conflict?** Something must resist.\n- **What changes** by the end?\n- **Where does it start and end?** Enter late, leave early: skip greetings and goodbyes unless they matter.\n\nJesus' conversation with Peter by the lake (John 21:15-17) is a powerful scene: three questions, Peter's grief, and a commission. A past failure (three denials) is healed by three affirmations, without a single wasted line.\n\nShow, don't tell. Instead of a character saying \"I am angry\", show him slamming the gate or refusing to eat. Let actions and silence speak."
+     "title": "Scenes and beats",
+     "scripture": "Ruth 3:1-18; John 21:15-17; Nehemiah 2:1-8",
+     "body": "Nehemiah's scene before King Artaxerxes is a masterpiece of tension. The king notices his sad face; Nehemiah is \"very sore afraid\"; he prays silently; he asks boldly; the king grants his request (Nehemiah 2:1-8). In a few verses, the situation turns completely. Every scene in a script should do something similar: move the story forward and change something.\n\n### What a scene is\nA **scene** is a unit of action in one place and time. In screenplays, a new scene begins whenever the location or time changes. On stage, scenes may be marked by lights, set changes or exits.\n\n### What a scene must do\n1. **Have a purpose** in the larger story.\n2. **Give a character a goal** within the scene.\n3. **Create conflict** or tension against that goal.\n4. **Turn:** end with something changed.\n5. **Reveal character** or advance theme.\n\nIf a scene does none of these, cut it.\n\n### Beats\nA **beat** is the smallest unit of change within a scene: an action and reaction, a shift in tactics, a new piece of information. Actors and directors think in beats; writers can too.\n\nNehemiah 2 in beats:\n1. The king notices Nehemiah's sadness. (Danger: sadness before the king was risky.)\n2. Nehemiah is afraid, but explains the ruin of Jerusalem.\n3. The king asks what he wants.\n4. Nehemiah prays silently.\n5. Nehemiah asks to go and rebuild.\n6. The king asks how long; Nehemiah gives a time.\n7. Nehemiah asks for letters and timber; the king grants them.\n\nEach beat shifts the situation, building to the turn.\n\n### Entering late, leaving early\nA useful principle is to **enter scenes late and leave early**: start as close to the important moment as possible, and end as soon as the turn has happened. Skip greetings and small talk unless they matter.\n\n### Subtext in scenes\nCharacters often do not say what they want directly. Tension grows when what is said differs from what is meant. In John 21:15-17, Jesus asks Peter three times, \"Lovest thou me?\" The repetition carries the weight of Peter's three denials without naming them.\n\n### Scene variety\nVary scenes in length, tone, location and number of characters. A long, quiet two-person scene can follow a busy crowd scene. Contrast keeps audiences engaged.\n\n### Worked example: a scene built on beats\nScene: Tola and Ibrahim in the car (from \"The Last Bus\").\nGoal: Tola wants to get home without facing what she did. Ibrahim wants an explanation.\nBeats: (1) Silence; wipers beating. (2) Ibrahim asks if she remembers his mother. (3) Tola says she sees many patients. (4) He describes his mother's blue headscarf. (5) Tola remembers; she looks away. (6) He asks why she shouted at her. (7) Tola begins an excuse, stops, and tells the truth about her exhaustion. (8) Ibrahim says nothing; then he turns the car towards her street. Turn: Tola has confessed; Ibrahim has chosen mercy. (Illustrative example.)\n\n### Scene transitions\nThink about how one scene leads into the next. A cut from a character's question to an answer in the next scene, or from one image to a similar image, creates flow. Contrast also works: a noisy market scene followed by a silent hospital room. On stage, plan transitions that are quick and practical so the audience does not wait in the dark while sets are moved.\n\n### Scene length\nOn screen, most scenes are short, often one to three pages. On stage, scenes may be longer. Vary length for rhythm.\n\n### Common mistakes\n- Scenes with no goal or conflict.\n- Scenes that end without change.\n- Long entrances and exits; small talk.\n- Characters stating feelings directly.\n- Every scene the same length and tone.\n\n### Try it\nChoose a scene from Scripture (Ruth 3, John 21:15-17 or Nehemiah 2) and break it into beats. Then write the beats for a scene of your own, identifying the goal, conflict and turn, before writing any dialogue.\n\n### Key takeaways\n- A scene is a unit of action that must have a purpose, goal, conflict and turn.\n- Beats are the smallest units of change within a scene.\n- Enter late, leave early, and use subtext.\n- Vary scenes in length, tone, location and cast."
+    },
+    {
+     "title": "Outlines, step outlines and treatments",
+     "scripture": "Luke 14:28-30; Proverbs 16:9; Habakkuk 2:2",
+     "body": "\"Which of you, intending to build a tower, sitteth not down first, and counteth the cost?\" (Luke 14:28). Before writing a full script, professionals plan. Outlines, step outlines and treatments save time, reveal problems early, and are often required by producers before they commission a script.\n\n### Planning documents\n| Document | What it is | Typical length |\n|---|---|---|\n| Logline | One or two sentences | 25–50 words |\n| Synopsis | A summary of the story from beginning to end | Half a page to two pages |\n| Step outline | A numbered list of every scene, with a sentence or two each | Several pages for a feature |\n| Treatment | A prose description of the story, scene by scene, in present tense, with some key dialogue | 5–20 pages for a feature; one to three pages for a short |\n| Beat sheet | Key structural moments (inciting incident, midpoint, climax) | One page |\n\n### The step outline\nA step outline lists each scene in order:\n\n1. INT. HOSPITAL WARD – EVENING. Tola, exhausted, snaps at an elderly patient in a blue headscarf.\n2. EXT. BUS STOP – NIGHT. Tola misses the last bus.\n3. EXT. ROADSIDE – NIGHT. Ibrahim offers a lift. She refuses.\n4. EXT. STREET – NIGHT. Rain; her phone dies.\n\n(Illustrative example.)\n\nReading the step outline shows whether the story flows, where it sags and what is missing. Moving, cutting and adding scenes is easy at this stage.\n\n### The treatment\nA treatment tells the story in readable prose, in the present tense, as the audience will see it:\n\n\"Night. Rain hammers the bus shelter. Tola, still in her nurse's uniform, presses her dead phone as if it might wake. A car slows. It is the man from the roadside. He leans across and opens the passenger door, saying nothing...\" (Illustrative example.)\n\nTreatments help producers and directors understand the story and tone.\n\n### The synopsis\nA synopsis summarises the whole story, including the ending. It is often requested for competitions, funding applications and pitches. Keep it clear and focused on the main line.\n\n### When to start writing pages\nSome writers outline in detail; others discover the story as they write. For scripts, especially those to be produced by teams, outlining is strongly recommended. Even if you discover new things in writing, the outline gives a map.\n\n### Using the outline in collaboration\nShare outlines with directors, producers or drama team leaders before writing the full script. It is much easier to change a page of outline than thirty pages of script.\n\n### Worked example: finding a problem in the outline\nA writer's step outline for a 15-minute church drama showed eight scenes, the first five of which introduced characters without conflict. The turning point came in scene seven. The writer merged scenes one to three, moved the inciting incident to scene two, and added a complication in scene five. The drama now started faster and built steadily. (Illustrative example.)\n\n### Index cards\nMany scriptwriters plan with index cards, one per scene, pinned to a wall or laid on a table. Cards make it easy to see the whole story, move scenes, spot gaps and colour-code characters or storylines. Digital tools offer the same function, but physical cards help many writers think more freely.\n\n### Planning series\nFor a series, plan both the overall season arc and each episode's own shape. Each episode should have its own goal, conflict and turn, while moving the larger story forward.\n\n### Keep it updated\nUpdate the outline as the script changes.\n\n### Common mistakes\n- Writing a full script with no plan.\n- Step outlines that list ideas rather than scenes.\n- Treatments that read like academic summaries rather than lively prose.\n- Synopses that hide the ending.\n- Not sharing outlines with collaborators early.\n\n### Try it\nWrite a step outline (8–15 scenes) and a one-page treatment for a short script. Then write a half-page synopsis including the ending.\n\n### Key takeaways\n- Plan with loglines, synopses, step outlines, treatments and beat sheets.\n- Step outlines reveal flow and gaps; treatments convey story and tone.\n- Outline before writing pages, especially for team productions.\n- Share outlines with collaborators early."
     }
    ],
    "quiz": [
     {
-     "q": "What happens in Act One?",
+     "q": "What is the main function of Act One?",
      "options": [
-      "The world and characters are introduced and an inciting incident disrupts normal life",
-      "The climax",
-      "The final resolution",
-      "Nothing important"
+      "To resolve the story",
+      "To introduce the climax",
+      "To show the credits",
+      "To set up the world, protagonist and problem, leading to commitment to the goal"
      ],
-     "answer": 0
+     "answer": 3,
+     "why": "Act One establishes the story and launches the main struggle."
     },
     {
      "q": "What is a midpoint?",
      "options": [
-      "A twist in Act Two that changes things",
-      "The first scene",
-      "The credits",
-      "The interval"
+      "The exact middle page of a script",
+      "The interval in a stage play",
+      "A major shift that raises stakes or changes direction in Act Two",
+      "The final scene"
      ],
-     "answer": 0
+     "answer": 2,
+     "why": "The midpoint keeps Act Two moving."
     },
     {
-     "q": "What does 'enter late, leave early' mean?",
+     "q": "How should the climax be driven?",
      "options": [
-      "Skip unnecessary openings and endings in a scene",
-      "Actors arrive late",
-      "Start rehearsals late",
-      "Leave the theatre early"
+      "By coincidence",
+      "By the protagonist's choices and actions",
+      "By an outside rescuer",
+      "By the antagonist alone"
      ],
-     "answer": 0
+     "answer": 1,
+     "why": "Climaxes are strongest when the protagonist decides."
     },
     {
-     "q": "What should every scene do?",
+     "q": "What must a scene do?",
      "options": [
-      "Change something",
-      "Repeat the previous scene",
-      "Introduce every character",
-      "Explain the theme in words"
+      "Have a purpose, a goal, conflict and a turn",
+      "Include at least five characters",
+      "Last exactly two minutes",
+      "End with a song"
      ],
-     "answer": 0
+     "answer": 0,
+     "why": "Scenes that change nothing should be cut."
+    },
+    {
+     "q": "What is a beat?",
+     "options": [
+      "A drum rhythm under dialogue",
+      "A pause in a stage play",
+      "The smallest unit of change within a scene",
+      "A scene heading"
+     ],
+     "answer": 2,
+     "why": "Beats are shifts in action, tactic or information."
+    },
+    {
+     "q": "What does \"enter late, leave early\" mean?",
+     "options": [
+      "Begin a scene close to the important moment and end soon after the turn",
+      "Actors should arrive late to rehearsal",
+      "Scenes should have long entrances",
+      "The audience should arrive late"
+     ],
+     "answer": 0,
+     "why": "It keeps scenes tight and focused."
+    },
+    {
+     "q": "What is a step outline?",
+     "options": [
+      "A dance routine",
+      "A list of props",
+      "A cast list",
+      "A numbered list of every scene with a brief description"
+     ],
+     "answer": 3,
+     "why": "Step outlines map the story scene by scene."
+    },
+    {
+     "q": "Why share an outline with collaborators before writing the script?",
+     "options": [
+      "To ask them to write it",
+      "Changes are much easier at outline stage than after pages are written",
+      "Because outlines are legally required",
+      "To avoid writing a script at all"
+     ],
+     "answer": 1,
+     "why": "Early feedback saves time and improves the story."
     }
    ]
   },
   {
-   "title": "Dialogue, format and revision",
-   "summary": "Writing pages that can be produced.",
+   "title": "Writing the page",
+   "summary": "Dialogue, visual action and formats.",
    "lessons": [
     {
-     "title": "Dialogue that lives",
+     "title": "Dialogue for performance",
      "scripture": "Proverbs 15:23; Colossians 4:6; Matthew 5:37",
-     "body": "\"A word spoken in due season, how good is it!\" (Proverbs 15:23).\n\nGood dialogue:\n\n- **Sounds natural but is shaped**: real speech has many \"ehn\" and \"you know\"; script dialogue keeps the flavour but cuts the waste.\n- **Reveals character**: a lecturer, a bus conductor and a grandmother speak differently.\n- **Carries subtext**: people often don't say exactly what they mean. \"Have you eaten?\" may mean \"I'm sorry.\"\n- **Uses language** truthfully: Pidgin, Yoruba, Igbo, Hausa and English mix in real Nigerian speech. Use subtitles or context for screen.\n- **Avoids sermons**: let the story carry the message. A short, true line at the right moment does more than a long speech.\n- **Is short**: long speeches are rare and must earn their place.\n\nRead dialogue aloud with others. If actors stumble, rewrite."
+     "body": "\"A word spoken in due season, how good is it!\" (Proverbs 15:23). In scripts, dialogue is spoken by actors and heard by audiences in real time. It must sound natural, reveal character, move the story and be speakable. Good dramatic dialogue is not real conversation; it is conversation shaped for performance.\n\n### What dialogue must do\n1. **Advance the story:** each exchange changes something.\n2. **Reveal character:** how people speak shows who they are.\n3. **Create conflict:** characters want different things.\n4. **Carry subtext:** what lies beneath the words.\n5. **Be speakable:** actors must be able to say it naturally.\n\n### Writing for the ear\n| Avoid | Prefer |\n|---|---|\n| Long speeches with complex sentences | Short, clear lines, broken by interruption and reaction |\n| Characters telling each other what they both know (\"As you know, our father died last year\") | Information revealed through conflict or need |\n| Characters stating feelings (\"I am very angry with you\") | Feelings shown through what they say and do |\n| Everyone sounding the same | Distinct voices by age, background and personality |\n\n### Distinct voices\nGive each character a recognisable way of speaking: vocabulary, rhythm, favourite expressions, level of formality, language mixing (English, Pidgin, Yoruba, Hausa, Igbo). Test this by covering character names: can you tell who is speaking?\n\n### Language and translation\nNigerian scripts often mix languages. Use the languages your characters would speak, but ensure the audience can follow. In film, subtitles can help. On stage and radio, context and repetition can clarify. Work with fluent speakers to make local-language dialogue accurate and natural.\n\n### Subtext\nSubtext lets audiences feel more than is said:\n\n\"MAMA: You're thin.\nSON: Lagos food.\nMAMA: There is food here.\nSON: I know, Mama.\"\n(Illustrative example.) Behind these lines lie years of absence, love and unspoken reproach.\n\n### Monologues and speeches\nMonologues, longer speeches by one character, can be powerful at key moments: a confession, a decision, a testimony. Use them sparingly, make them active (the character wants something from the listener), and keep them to the point.\n\n### Humour\nComedy is popular in Nigerian drama. Good comedy comes from character and situation, not from mocking tribes, disabilities, women or faiths. Timing matters: short lines, surprise, repetition and reaction.\n\n### Dialogue and the content standard\nNo profanity. Anger, conflict and wickedness can be shown through tone, action and consequences. A character can \"curse\" off-stage or be described in action lines as using foul language without the script quoting it.\n\n### Worked example: tightening dialogue\nBefore:\n\"TOLA: Good evening sir. How are you? I am fine. Thank you for stopping. I am very tired because I have been working at the hospital all day and I missed the last bus and now it is raining and my phone is dead.\"\n\nAfter:\n\"TOLA: (through the window) I missed the bus.\nIBRAHIM: I know. I saw.\n(Beat.)\nTOLA: My phone is dead.\nIBRAHIM: Get in.\"\n(Illustrative example.) The tightened version is quicker, tenser and more speakable.\n\n### Reading dialogue aloud\nRead every scene aloud, ideally with other people. Lines that look fine on the page often sound stiff, long or unnatural when spoken. Listen for tongue-twisters, accidental rhymes and places where actors would need to breathe. Adjust until each line feels natural in the mouth.\n\n### Interruptions and overlaps\nReal people interrupt and talk over each other. In scripts, a dash at the end of a line can show an interruption, and brief parentheticals can show overlapping speech. Use these sparingly to create energy and realism.\n\n### Common mistakes\n- Long, unspeakable lines.\n- \"As you know\" exposition.\n- Characters stating feelings directly.\n- All characters sounding alike.\n- Comedy that mocks groups; profanity.\n\n### Try it\nWrite a two-person scene of one to two pages in which two characters want different things and neither says it directly. Read it aloud with a partner, then cut every line that does not change something.\n\n### Key takeaways\n- Dramatic dialogue advances story, reveals character, creates conflict, carries subtext and is speakable.\n- Write short lines for the ear; avoid exposition and stated feelings.\n- Give characters distinct voices, using local languages accurately and accessibly.\n- Use monologues sparingly; keep humour kind and dialogue free of profanity."
     },
     {
-     "title": "Formats and revision",
-     "scripture": "Habakkuk 2:2; Proverbs 15:22",
-     "body": "**Stage format** (common style):\n\n```\nACT ONE, SCENE 1\nA hostel room. Night. Rain on the roof.\nTUNDE: (not looking up) You're praying again?\nDAYO: Every night. You could join.\n```\n\n**Screenplay format** (film/TV):\n\n```\nINT. HOSTEL ROOM - NIGHT\nRain drums on the roof. TUNDE (20) scrolls on his phone. DAYO (21) kneels by the bed.\n                    TUNDE\n          You're praying again?\n```\n\nScreenplays use scene headings (INT./EXT., place, time), action lines in present tense, and centred character names and dialogue. Free tools like **Celtx**, **WriterDuet** or **Trelby** format automatically. Roughly, one formatted page equals one minute of screen time.\n\n**Revision**:\n\n- Hold a **table read** with friends.\n- Cut scenes that don't change anything.\n- Check that the main character changes.\n- Get feedback from a director or experienced writer.\n\nRegister and date your script, and agree in writing on credits and rights with any producer."
+     "title": "Visual storytelling and action lines",
+     "scripture": "Jeremiah 18:1-6; Ezekiel 37:1-10; Mark 14:3-9",
+     "body": "God told Jeremiah to watch the potter at the wheel, reshaping a marred vessel (Jeremiah 18:3-4). Ezekiel saw a valley of dry bones come together and live (Ezekiel 37:1-10). The woman with the alabaster box broke it and poured the ointment on Jesus' head (Mark 14:3). These are visual moments: we see them, and they carry meaning without explanation. Scripts, especially for the screen, tell stories through images.\n\n### Show it, don't say it\nAudiences believe what they see more than what they are told. Wherever possible, show:\n\n| Telling through dialogue | Showing through action |\n|---|---|\n| \"I've been saving for months.\" | She lifts a loose floorboard and counts notes from a tin. |\n| \"He doesn't care about his family.\" | He scrolls on his phone while his daughter holds out her school report. |\n| \"She has forgiven him.\" | She sets a second plate on the table. |\n\n### Writing action lines\n**Action lines** (also called scene description or stage directions) describe what the audience sees and hears. They should be:\n\n- **Present tense:** \"Tola runs.\"\n- **Brief:** usually no more than three or four lines per paragraph.\n- **Visual and audible:** only what can be seen or heard.\n- **Specific:** \"a blue headscarf\", not \"some clothes\".\n- **Free of camera directions** (in spec screenplays) unless essential; leave shots to the director.\n- **Free of thoughts** the audience cannot see.\n\nBefore: \"Tola feels guilty and remembers the old woman she shouted at earlier, and she wonders whether she should apologise.\"\nAfter: \"Tola turns away from the window. In the glass, the reflection of a blue headscarf on the back seat.\" (Illustrative example.)\n\n### Images that carry meaning\nStrong scripts use **visual motifs**: images that recur and gather meaning. In \"The Last Bus\", the blue headscarf might appear in the hospital, in the car and at the family's house, tracing Tola's journey from callousness to repentance.\n\n### Sound\nOn screen and stage, sound tells stories too: rain, generators, a call to prayer, a phone ringing unanswered, a door closing. Include sounds that matter.\n\n### Visual storytelling on stage\nStage drama uses different visual tools: blocking (where actors move), props, lighting, costume and set. Playwrights indicate key visual elements but leave most decisions to directors. A single prop, such as an empty chair at a family table, can carry great meaning.\n\n### Worked example: a silent scene\n\"INT. TOLA'S KITCHEN – MORNING\nTola, still in yesterday's uniform, stands at the counter. She opens a drawer, takes out an envelope, writes a name on it. She hesitates. She takes out her purse and counts notes into the envelope. She looks at a small vase of hibiscus on the windowsill. She takes the flowers, wraps them in newspaper, and goes out.\"\n(Illustrative example.) Without a word, the scene shows decision, generosity and humility.\n\n### Setting as storytelling\nChoose settings that do work in the story: a crowded bus park for a scene about pressure, an empty church for a scene of loneliness, a rooftop at dawn for a scene of decision. In Nigerian productions, real locations such as markets, compounds, campuses and roadside stalls can give scripts authenticity and texture, often at little cost.\n\n### Visual openings\nOpen your script with an image that sets tone and theme. The first image often becomes the one audiences remember.\n\n### Objects that tell stories\nChoose props with meaning: a wedding photograph turned face down, a school uniform too small, an unopened letter. One well-chosen object can say what a page of dialogue cannot.\n\n### Common mistakes\n- Action lines describing thoughts or feelings.\n- Long paragraphs of description.\n- Directing the camera in a spec script.\n- Telling through dialogue what could be shown.\n- Ignoring sound.\n\n### Try it\nWrite a one-page scene with no dialogue at all, in which a character makes an important decision. Use only actions, objects and sounds. Then identify one visual motif you could carry through a whole script.\n\n### Key takeaways\n- Show stories through images: action, objects and sound.\n- Write action lines in the present tense, briefly, describing only what can be seen and heard.\n- Use visual motifs that gather meaning.\n- On stage, use props, movement and light; leave most directing to directors."
+    },
+    {
+     "title": "Script formats",
+     "scripture": "1 Corinthians 14:40; Habakkuk 2:2; Proverbs 22:29",
+     "body": "\"Let all things be done decently and in order\" (1 Corinthians 14:40). Scripts follow standard formats so that directors, actors, producers and crews can read them quickly and plan productions. A correctly formatted script looks professional and is taken seriously. \"Seest thou a man diligent in his business? he shall stand before kings\" (Proverbs 22:29).\n\n### Screenplay format\nThe industry-standard screenplay format uses:\n\n| Element | Description | Example |\n|---|---|---|\n| Scene heading (slugline) | INT. (interior) or EXT. (exterior), location, time of day, in capitals | INT. HOSPITAL WARD – NIGHT |\n| Action | Present-tense description of what is seen and heard | Tola checks a drip, then glances at the clock. |\n| Character name | In capitals, centred above dialogue | TOLA |\n| Dialogue | The words spoken, beneath the name | I'm going home. |\n| Parenthetical | A brief direction in brackets beneath the name, used sparingly | (quietly) |\n| Transition | Occasionally, such as CUT TO: (often omitted in modern spec scripts) | CUT TO: |\n\nScreenplays are usually written in 12-point Courier or a similar fixed-width font, which is why a page of properly formatted screenplay is often estimated at about one minute of screen time.\n\nExample (illustrative), described line by line:\nScene heading: EXT. BUS STOP – NIGHT\nAction: Rain. TOLA (30s, nurse's uniform) shelters under a broken roof. A car slows.\nCharacter: IBRAHIM (O.S.)\nDialogue: Get in.\n\n(O.S. means \"off screen\": the voice is heard but the speaker is not seen. V.O. means \"voice-over\".)\n\n### Stage play format\nStage plays use a different format. Common conventions include:\n\n- Character names in capitals, often centred or at the left margin, followed by dialogue.\n- Stage directions in italics or brackets, describing entrances, exits, movement and key actions.\n- Acts and scenes numbered.\n- A list of characters at the start.\n- A brief description of the setting at the start of each scene.\n\nExample (illustrative):\n\"Scene 2. A bus shelter at night. Rain.\n(TOLA enters, wet, and sits on the bench. She tries her phone. Nothing.)\nTOLA: Not tonight. Please, Lord, not tonight.\"\n\n### Radio and audio drama format\nRadio scripts include:\n\n- Sound effects (SFX) and music cues, clearly marked.\n- Character names and dialogue.\n- Numbered lines or cues for easy reference in the studio.\n\nExample (illustrative):\n\"1. SFX: Heavy rain on a bus shelter roof. A car approaches and stops.\n2. IBRAHIM: (calling) You'll catch cold there.\n3. TOLA: I'm fine.\n4. SFX: Thunder.\"\n\n### Software and templates\nScreenwriting software such as Final Draft, Fade In, and various free or low-cost alternatives formats scripts automatically. Templates are also available for word processors. Learn the format well enough to check that the software is doing it correctly.\n\n### Title pages\nA title page usually includes the title, \"Written by\" and the writer's name, and contact details. For competitions, follow their rules (some require anonymous scripts).\n\n### Page count and timing\nCheck page counts against the time available. A church drama slot of 15 minutes needs about 12–15 pages of stage script, depending on pace and music. Radio scripts are often timed by reading aloud rather than by page. Time every draft, because rehearsals and performances usually run longer than writers expect.\n\n### Consistency\nSpell character names the same way every time, keep scene headings consistent, and number pages. These small details make a big difference to the people who will produce your script.\n\n### Formatting for church productions\nChurch drama teams may not use professional formats. A clear, consistent layout with character names, dialogue and simple directions is enough, as long as everyone can follow it.\n\n### Common mistakes\n- Using prose formatting for scripts.\n- Inconsistent scene headings and character names.\n- Overusing parentheticals to direct actors.\n- Camera directions in spec screenplays.\n- Ignoring competition or producer format requirements.\n\n### Try it\nWrite the same short scene (one to two pages) in screenplay format, stage play format and radio format. Note what changes in each and why.\n\n### Key takeaways\n- Standard formats help everyone read and produce scripts.\n- Screenplays use scene headings, action, character names, dialogue and sparing parentheticals.\n- Stage plays and radio scripts have their own conventions, including stage directions and sound cues.\n- Use software or templates, but know the format yourself."
     }
    ],
    "quiz": [
     {
-     "q": "What is subtext?",
+     "q": "Which dialogue line is most speakable and dramatic?",
      "options": [
-      "Meaning beneath what characters actually say",
-      "Subtitles",
-      "Stage directions",
-      "The script's title"
+      "\"As you know, our father died last year and left us the house.\"",
+      "\"Get in.\"",
+      "\"I am very angry with you because of what you did.\"",
+      "\"Good evening, how are you, I am fine, thank you for stopping.\""
      ],
-     "answer": 0
+     "answer": 1,
+     "why": "Short, purposeful lines work best in performance."
     },
     {
-     "q": "Why avoid long sermons in dialogue?",
+     "q": "What is \"as you know\" exposition?",
      "options": [
-      "The story should carry the message; short true lines do more",
-      "Truth should never be spoken",
-      "Actors can't memorise",
-      "Audiences dislike speaking"
+      "A character's private thoughts",
+      "A stage direction",
+      "A monologue",
+      "Characters telling each other information they both already know, for the audience's benefit"
      ],
-     "answer": 0
+     "answer": 3,
+     "why": "It sounds false and should be avoided."
     },
     {
-     "q": "What does INT. mean in a screenplay scene heading?",
+     "q": "How should comedy be written in STRONGS drama?",
      "options": [
-      "Interior",
-      "Interval",
+      "From character and situation, without mocking groups",
+      "By mocking tribes or disabilities",
+      "With profanity",
+      "It should be avoided entirely"
+     ],
+     "answer": 0,
+     "why": "Kind humour from character and situation is welcome."
+    },
+    {
+     "q": "What should action lines describe?",
+     "options": [
+      "Characters' private thoughts",
+      "Camera angles in detail",
+      "Only what the audience can see and hear",
+      "The writer's opinions"
+     ],
+     "answer": 2,
+     "why": "Action lines describe the visible and audible."
+    },
+    {
+     "q": "What is a visual motif?",
+     "options": [
+      "A camera movement",
+      "The film's poster",
+      "A type of lighting",
+      "A recurring image that gathers meaning through the script"
+     ],
+     "answer": 3,
+     "why": "Motifs carry meaning without words."
+    },
+    {
+     "q": "What does INT. mean in a scene heading?",
+     "options": [
       "Introduction",
+      "Interval",
+      "Interior: the scene takes place indoors",
       "International"
      ],
-     "answer": 0
+     "answer": 2,
+     "why": "INT. and EXT. indicate interior and exterior scenes."
     },
     {
-     "q": "Roughly how much screen time does one screenplay page represent?",
+     "q": "Why is a screenplay page often estimated at about one minute?",
      "options": [
-      "About one minute",
-      "One second",
-      "Ten minutes",
-      "One hour"
+      "Because actors speak one page per minute by law",
+      "Because standard formatting in a fixed-width font produces a fairly consistent page-to-time ratio",
+      "Because directors require it",
+      "Because all films are 90 pages"
      ],
-     "answer": 0
+     "answer": 1,
+     "why": "Standard format makes length estimates possible."
+    },
+    {
+     "q": "What do radio scripts mark clearly that other formats may not need?",
+     "options": [
+      "Sound effects and music cues",
+      "Camera angles",
+      "Costume details",
+      "Lighting changes"
+     ],
+     "answer": 0,
+     "why": "Audio drama tells stories through sound."
+    }
+   ]
+  },
+  {
+   "title": "Forms and contexts",
+   "summary": "Stage and church drama, screen, and audio.",
+   "lessons": [
+    {
+     "title": "Writing for the stage and church",
+     "scripture": "Nehemiah 8:1-8; Psalm 96:3; 1 Corinthians 14:26",
+     "body": "When Ezra read the law, the people stood in the open square, and helpers \"gave the sense, and caused them to understand the reading\" (Nehemiah 8:8). Live performance gathers people in one place for a shared experience. Stage drama, from professional theatre to a church's Easter play, has unique strengths: real people, real presence, and an audience that responds together.\n\n### Strengths and limits of the stage\n| Strengths | Limits |\n|---|---|\n| Live presence and immediacy | Limited locations and scene changes |\n| Audience reaction shapes the experience | No close-ups; actions must be visible from a distance |\n| Imagination: simple sets suggest whole worlds | Effects and crowds can be expensive or impractical |\n| Dialogue and performance are central | Time passes in real time unless clearly signalled |\n\n### Writing for the stage\n- **Limit locations:** one or a few settings, or a flexible space that can become many places.\n- **Make actions visible:** large gestures and clear props; small details may be lost.\n- **Use exits and entrances** to move the drama.\n- **Use light and sound** for transitions.\n- **Consider the space:** proscenium stage, church platform, open-air field or classroom.\n- **Think about performers:** many church and school productions use volunteers with limited rehearsal time.\n\n### Church and ministry drama\nChurches use drama for:\n\n- **Evangelism:** outreach dramas presenting the gospel.\n- **Teaching:** dramas that illustrate a sermon or Bible story.\n- **Celebration:** Christmas, Easter, harvest, anniversaries.\n- **Children's ministry:** short, lively dramas and puppet shows.\n- **Social concerns:** dramas on family, health, integrity or community issues.\n\nGood church drama is:\n\n1. **True to Scripture** when portraying biblical events.\n2. **Good drama**, not a sermon in costume.\n3. **Appropriate** for the audience, including children and visitors.\n4. **Respectful** of other faiths and people.\n5. **Clear** in its message without being heavy-handed.\n6. **Producible** with available people, time and resources.\n\n### Retelling Bible stories on stage\nWhen dramatising Scripture:\n\n- Keep to what the text says; invented scenes and dialogue should be consistent with it and clearly imaginative, not presented as Scripture.\n- Avoid adding romance or sensationalism.\n- Present Jesus with reverence.\n- Use costume and setting that support understanding; modern-dress retellings can also work, if faithful in meaning.\n\n### Skits\n**Skits** are very short dramas, often three to ten minutes, used in services, youth meetings and outreach. They usually have:\n\n- One clear situation.\n- Few characters (two to five).\n- A quick turn or punchline.\n- Simple props.\n\n### Worked example: a skit outline\nTitle: \"The Queue\" (five minutes). Setting: a bank queue. Characters: an impatient businessman, an elderly woman, a young man, a bank guard. Situation: the businessman pushes ahead of the elderly woman. The young man gives up his place to her; the businessman complains. Turn: the bank manager walks out and greets the elderly woman as the bank's oldest customer and the young man as her grandson, who works there. Message (unstated): \"the last shall be first\" (Matthew 20:16). (Illustrative example.)\n\n### Children in church drama\nChildren's dramas should have simple, clear lines, active roles for many children, short scenes and plenty of movement. Rehearsal time is limited, so give younger children few lines and use narrators or songs to carry the story. Make sure parents know what children will do and wear, and supervise rehearsals safely.\n\n### Music and drama\nSongs and music can strengthen church dramas, especially at transitions and climaxes. Choose music that fits the story and check that you have permission to use it.\n\n### Common mistakes\n- Too many locations and scene changes.\n- Small actions that audiences cannot see.\n- Church dramas that preach instead of dramatise.\n- Inaccurate or irreverent biblical retellings.\n- Scripts that ignore available performers and rehearsal time.\n\n### Try it\nWrite a five-minute skit (three to five pages) for a church or youth meeting, with one location, two to five characters and a clear turn. Then list the props and rehearsal time it would need.\n\n### Key takeaways\n- The stage offers live presence and imagination, with limits on locations and visibility.\n- Write for the space, the performers and visible action.\n- Church drama should be scriptural, good drama, appropriate, respectful, clear and producible.\n- Skits need one situation, few characters and a quick turn."
+    },
+    {
+     "title": "Writing for film, television and web series",
+     "scripture": "Habakkuk 2:2; Proverbs 22:29; Matthew 13:34",
+     "body": "Jesus spoke in parables drawn from daily life: farmers sowing, women baking, merchants seeking pearls (Matthew 13). Film and video tell stories through images of daily life, reaching vast audiences in cinemas, on television and especially on phones. Nigeria's film and video industry produces many films each year, and web series on social media and streaming platforms have grown rapidly.\n\n### What the screen does well\n- **Close-ups:** faces, hands, objects, small details.\n- **Many locations:** cutting between places quickly.\n- **Visual storytelling:** images can carry meaning without words.\n- **Realism:** real streets, homes, markets and landscapes.\n- **Editing:** time can jump, scenes can intercut.\n\n### Screen forms\n| Form | Typical length | Notes |\n|---|---|---|\n| Feature film | About 80–120 minutes (roughly 80–120 pages) | Three-act structure common |\n| Short film | Often 5–20 minutes | One strong situation and turn |\n| Television episode | Varies by format | Act breaks for advertisements; continuing characters |\n| Web series episode | Often 5–20 minutes | Strong hooks; continuing story; phone viewing |\n| Online short | Often under 3 minutes | Immediate hook; one idea |\n\n### Writing for low budgets\nMany productions, including church films and independent short films, have small budgets. Write for what can be produced:\n\n- **Few locations**, ideally accessible and free (homes, churches, offices).\n- **Few characters**, with most scenes using two or three actors.\n- **Daytime scenes** where lighting is difficult.\n- **No expensive effects**, crowds, vehicles crashing or weather that must be created.\n- **Contained stories:** one night, one house, one journey.\n\nLimitations often produce creativity.\n\n### Web series and online video\nWeb series are watched on phones, often in short sessions. They need:\n\n- **Fast openings:** a hook in the first seconds.\n- **Clear sound and visuals** that work on small screens.\n- **Episode hooks:** each episode ends with a question or turn.\n- **Continuing characters** audiences care about.\n- **Subtitles** for accessibility and for viewers watching without sound.\n\n### Christian films\nChristian films have sometimes been criticised for weak storytelling and preachy scripts. The answer is not less faith but better craft: real characters, honest struggles, strong structure and visual storytelling. Faith should be integral to the story, not pasted on.\n\n### Worked example: a short film premise designed for a low budget\n\"Two Plates\": A widow cooks dinner for two every night, though she lives alone. One evening, a hungry teenage boy who sells sachet water at the junction knocks to ask for water. She invites him in. Over one dinner, in one kitchen, with two actors, we learn about her son, who left after a quarrel, and the boy's own absent mother. At the end, she wraps the second plate for him to take home, and sets only one plate the next night, then two again, as she picks up her phone to call her son. (Illustrative example.)\n\n### Writing for viewers on phones\nMany viewers watch on small screens, in noisy places, with poor data. Keep important images clear and close, ensure dialogue is audible and subtitled, and avoid relying on tiny details in wide shots. Strong sound often matters more than perfect images.\n\n### Television act breaks\nMany television formats break for advertisements. Writers structure episodes so that each act ends with a question or turn, encouraging viewers to stay through the break.\n\n### Representation\nShow the diversity of Nigerian life honestly: different regions, languages, faiths and classes, with dignity. Avoid stereotypes such as the comic villager or the corrupt official as default characters.\n\n### Common mistakes\n- Writing scenes that cannot be produced with the budget available.\n- Slow openings that lose viewers on phones.\n- Web series episodes without hooks.\n- Preachy Christian films with weak craft.\n- Ignoring subtitles and sound quality.\n\n### Try it\nWrite a one-page premise and step outline for a short film of 8–12 minutes that could be shot in one or two locations with two to four actors. Then write the first two pages in screenplay format.\n\n### Key takeaways\n- The screen excels at close-ups, locations, visual storytelling, realism and editing.\n- Forms include features, shorts, television, web series and online shorts.\n- Write for realistic budgets: few locations, few characters, no costly effects.\n- Christian films need strong craft with faith integral to the story."
+    },
+    {
+     "title": "Writing for radio and audio drama",
+     "scripture": "Romans 10:17; 1 Samuel 3:1-10; John 10:27",
+     "body": "\"Faith cometh by hearing\" (Romans 10:17). The boy Samuel heard a voice in the night and answered, \"Speak; for thy servant heareth\" (1 Samuel 3:10). Radio and audio drama tell stories entirely through sound: voices, effects, music and silence. In Nigeria, radio reaches millions, including people far from cinemas and without internet access. Radio dramas have long been used for education, health campaigns and evangelism, and podcasts and audio platforms have opened new opportunities.\n\n### Strengths of audio drama\n- **Imagination:** listeners create the pictures in their minds.\n- **Low cost:** no sets, costumes or locations.\n- **Reach:** radio and phones reach rural and urban audiences.\n- **Languages:** easily produced in Yoruba, Hausa, Igbo, Pidgin and other languages.\n- **Intimacy:** voices close to the listener's ear.\n\n### Challenges\n- Listeners cannot see who is speaking or where they are.\n- Too many characters confuse listeners.\n- Silence can sound like a technical fault if it lasts too long.\n- Action must be heard, not seen.\n\n### Techniques for audio\n1. **Establish location** quickly with sound: market noise, rain, a church bell, traffic.\n2. **Identify characters** by name early and often, and give them distinct voices and ways of speaking.\n3. **Limit characters** in each scene, usually two or three.\n4. **Signal entrances and exits** with sound and dialogue (\"Ah, Mama Tola, you've come!\").\n5. **Use sound effects** to show action: a door, footsteps, a car starting.\n6. **Use music** for transitions and mood, briefly.\n7. **Describe through dialogue** naturally, not artificially (\"Look at that bus. Full again.\").\n\n### Avoiding artificial description\nWeak: \"TOLA: Here I am, standing at the bus stop in the rain, holding my dead phone, wearing my nurse's uniform.\"\nBetter: \"SFX: Rain on a tin roof.\nTOLA: (to herself) Come on, come on... (shakes phone) Dead. Of course.\"\n(Illustrative example.)\n\n### Serial radio drama\nMany radio dramas are serials: weekly episodes with continuing characters, often designed to educate (on health, agriculture, civic life) while entertaining. They need:\n\n- Memorable, consistent characters.\n- Recaps at the start of episodes.\n- Cliffhangers at the end.\n- Messages woven naturally into the story, not lectures.\n\n### Podcasts and audio stories\nAudio drama on podcasts and messaging platforms can be shorter and more flexible. Keep episodes focused and sound quality good: listeners abandon poor audio quickly.\n\n### Worked example: an audio scene opening\n\"1. SFX: Busy market. Traders calling. A generator.\n2. MAMA RISI: (calling) Fresh tomatoes! Fresh tomatoes from Jos!\n3. CHIDI: (approaching) Mama Risi! Mama Risi, have you heard?\n4. MAMA RISI: Chidi, what is it? You're breathing like you ran from Onitsha.\n5. CHIDI: The council. They're closing the market. Next week.\"\n(Illustrative example.) Within seconds, the listener knows the place, the characters and the problem.\n\n### Writing for listeners in other languages\nMany radio dramas are produced in several languages. Write clear, simple scripts that translate well, avoid puns that will not survive translation, and work with skilled translators and native-speaker actors. Check that cultural references fit each audience.\n\n### Narrators\nA narrator can link scenes, summarise time jumps and introduce characters, especially in children's and educational dramas. Keep narration brief, let scenes carry the story, and give the narrator a warm, consistent voice.\n\n### Recording quality\nPoor sound quality ruins audio drama. Record in quiet rooms, use the best microphone available, keep actors at a steady distance, and record sound effects separately where possible. Listen back on a phone before releasing.\n\n### Silence as a tool\nShort, deliberate silences can create tension or emotion.\n\n### Common mistakes\n- Too many characters in a scene.\n- Characters describing what they see in unnatural ways.\n- Unclear transitions between scenes.\n- Long silences.\n- Lecturing in educational dramas.\n\n### Try it\nWrite a three-to-five minute radio drama scene with two or three characters, at least four sound effects and a clear turn. Read it aloud with friends and record it on a phone.\n\n### Key takeaways\n- Audio drama uses voices, effects, music and silence, sparking listeners' imagination.\n- Establish location and characters quickly, limit characters and signal entrances and exits.\n- Describe through natural dialogue and sound, not artificial narration.\n- Serials need consistent characters, recaps, hooks and messages woven into story."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is a strength of stage drama?",
+     "options": [
+      "Unlimited locations",
+      "Close-ups of small objects",
+      "Live presence and immediacy",
+      "Expensive special effects"
+     ],
+     "answer": 2,
+     "why": "The stage offers shared live experience."
+    },
+    {
+     "q": "What should church drama avoid?",
+     "options": [
+      "Preaching in costume instead of dramatising",
+      "Clear messages",
+      "Scriptural accuracy",
+      "Producible scripts"
+     ],
+     "answer": 0,
+     "why": "Good church drama dramatises; it does not just preach."
+    },
+    {
+     "q": "How should invented scenes in biblical dramas be handled?",
+     "options": [
+      "Presented as part of Scripture",
+      "Made romantic for interest",
+      "Avoided completely in all cases",
+      "Kept consistent with the text and clearly imaginative, not presented as Scripture"
+     ],
+     "answer": 3,
+     "why": "Faithfulness to Scripture is essential."
+    },
+    {
+     "q": "What does a skit usually need?",
+     "options": [
+      "Many locations",
+      "One situation, few characters and a quick turn",
+      "A full three-act structure of 90 minutes",
+      "Expensive costumes"
+     ],
+     "answer": 1,
+     "why": "Skits are short and focused."
+    },
+    {
+     "q": "Which is a sensible choice for a low-budget short film?",
+     "options": [
+      "A car chase through Lagos",
+      "One house and two or three actors",
+      "A crowd of 500 extras",
+      "A storm created with special effects"
+     ],
+     "answer": 1,
+     "why": "Contained stories suit small budgets."
+    },
+    {
+     "q": "What do web series episodes need at the end?",
+     "options": [
+      "A long credits sequence",
+      "A summary of the whole series",
+      "A sermon",
+      "A hook or turn that makes viewers want the next episode"
+     ],
+     "answer": 3,
+     "why": "Hooks keep audiences returning."
+    },
+    {
+     "q": "How can audio drama establish location quickly?",
+     "options": [
+      "With sound effects such as market noise or rain",
+      "With long descriptions by a narrator only",
+      "With visual sets",
+      "With subtitles"
+     ],
+     "answer": 0,
+     "why": "Sound creates place in the listener's mind."
+    },
+    {
+     "q": "Why should radio scenes limit the number of characters?",
+     "options": [
+      "Radio stations charge per character",
+      "Actors prefer small casts",
+      "Listeners can become confused about who is speaking",
+      "It makes scenes longer"
+     ],
+     "answer": 2,
+     "why": "Clarity is essential when the audience cannot see."
+    }
+   ]
+  },
+  {
+   "title": "Revision, collaboration and production",
+   "summary": "Rewriting, working with others, rights and pitching.",
+   "lessons": [
+    {
+     "title": "Table reads and rewriting",
+     "scripture": "Jeremiah 36:28-32; Proverbs 27:17; Proverbs 15:22",
+     "body": "\"Iron sharpeneth iron\" (Proverbs 27:17). Scripts are rewritten more than almost any other form, because they must work in performance. Hearing a script read aloud reveals problems no amount of silent reading will show. \"Without counsel purposes are disappointed: but in the multitude of counsellors they are established\" (Proverbs 15:22).\n\n### The table read\nA **table read** is a reading of the script aloud by actors or volunteers, seated around a table, before rehearsals or production. The writer listens. Table reads reveal:\n\n- Lines that are hard to say.\n- Jokes that do not land.\n- Scenes that drag.\n- Confusing moments.\n- Characters who sound alike.\n- Moments that work better than expected.\n\n### Running a table read\n1. Gather readers, ideally one per main character and one to read action lines.\n2. Give them the script in advance if possible.\n3. Read straight through without stopping.\n4. Time it.\n5. Ask for reactions afterwards: Where were you most engaged? Where did you lose interest? What confused you?\n6. Take notes; do not argue.\n\n### Rewriting in passes\n| Pass | Focus |\n|---|---|\n| Story | Is the premise clear? Does the protagonist drive the action? Is the climax earned? |\n| Structure | Do acts and turning points work? Does Act Two escalate? |\n| Scenes | Does each scene have a goal, conflict and turn? Can any be cut or combined? |\n| Character | Is each character distinct and consistent? Are arcs clear? |\n| Dialogue | Is it speakable, purposeful and full of subtext? |\n| Visuals | Are we showing rather than telling? |\n| Format and length | Is the format correct? Is the length right for the purpose? |\n| Production | Can it be produced with the resources available? |\n| Content standard | Does it meet Philippians 4:8? |\n\n### Cutting\nMost first drafts are too long. Cut scenes that repeat information, dialogue that explains what images show, and characters who do not serve the story. A tighter script plays better.\n\n### Feedback from collaborators\nDirectors, producers and drama team leaders will give notes. Listen for the problem behind the suggestion: \"Can she cry here?\" may mean \"I don't feel her emotion in this scene.\" You can solve the problem in your own way.\n\n### Worked example: what a table read revealed\nAt a table read of a 20-minute church drama, the team noticed that the opening scene took six minutes before the conflict appeared, that two sisters sounded identical, and that a comic scene in the middle drew big laughs but stopped the story. The writer cut the opening to two minutes, gave one sister a habit of quoting proverbs and the other of answering questions with questions, and moved the comic scene earlier, linking it to the main conflict. (Illustrative example.)\n\n### Rehearsal rewrites\nDuring rehearsals, actors may find lines that do not work. Be available to adjust them, but protect the story's structure and meaning. Keep a master copy of the script and circulate updated pages with clear dates so everyone uses the same version.\n\n### Knowing when to stop\nAt some point, the script must be locked so that production can proceed. Agree a date after which no major changes are made, and keep notes of ideas for a future version.\n\n### Learning from performances\nWatch performances with the audience. Note where they laugh, go quiet or lose interest. Each production teaches lessons for your next script.\n\n### Common mistakes\n- Never hearing the script aloud before production.\n- Arguing with readers' reactions.\n- Rewriting only dialogue, not story and structure.\n- Refusing to cut.\n- Ignoring production realities in revision.\n\n### Try it\nHold a table read of a script you have written, with at least three readers. Time it and record their reactions. Then make a rewrite plan using the passes in the table, and cut at least 10% of the pages.\n\n### Key takeaways\n- Scripts must be heard; table reads reveal problems silent reading misses.\n- Rewrite in passes: story, structure, scenes, character, dialogue, visuals, format, production and content.\n- Cut what does not serve the story.\n- Listen for the problem behind collaborators' notes."
+    },
+    {
+     "title": "Collaboration, rights and contracts",
+     "scripture": "Ecclesiastes 4:9-12; 1 Corinthians 12:12-27; Romans 13:7",
+     "body": "\"Two are better than one; because they have a good reward for their labour\" (Ecclesiastes 4:9). Paul compared the church to a body with many members, each needed (1 Corinthians 12:12-27). Drama is the most collaborative form of writing. The writer works with directors, producers, actors, designers, crew and sometimes co-writers. Healthy collaboration, clear agreements and respect for rights make good productions possible.\n\n### Roles in production\n| Role | Responsibility |\n|---|---|\n| Writer | Creates the script |\n| Producer | Finds funding, manages the production, makes business decisions |\n| Director | Interprets the script and leads performers and crew |\n| Actors | Perform the roles |\n| Designers | Create sets, costumes, lighting, sound |\n| Editor (screen) | Assembles footage into the final film |\n\nIn church and school productions, one person may play several roles.\n\n### The writer's place\nOnce a script enters production, the director usually leads the creative interpretation. Writers should:\n\n- **Respect** the director's and actors' contributions.\n- **Be available** for rewrites and questions.\n- **Defend** what is essential to the story and its truth.\n- **Accept** that some changes will improve the work.\n- **Raise concerns** respectfully if changes would undermine the content standard or the story's integrity.\n\n### Rights and copyright\nAs the writer, you own the copyright in your original script unless you agree otherwise (for example, if you wrote it as an employee or under a contract that assigns rights). Key points:\n\n- **Keep dated copies** of drafts.\n- **Agree in writing** who owns the script and the finished production, especially in paid work.\n- **Licences** allow others to perform or produce your work under agreed terms; for example, a church may be given permission to perform your play.\n- **Adaptations:** if you adapt someone else's book, story or play, you need the rights holder's permission unless the work is in the public domain.\n- **Music and images** used in productions must be licensed or permitted.\n\nIn Nigeria, the Copyright Act 2022 and the Nigerian Copyright Commission govern copyright; consider legal advice for significant contracts.\n\n### Contracts\nA simple writing agreement should state:\n\n1. What the writer will deliver (script, rewrites).\n2. Deadlines.\n3. Payment and when it is made.\n4. Who owns the rights and for which uses.\n5. How the writer will be credited.\n6. What happens if the project is cancelled.\n\nFor volunteer church work, a short written understanding about credit and permitted uses still helps.\n\n### Credit\nWriters should be credited appropriately (\"Written by...\"). Co-writers should agree credit order and shares in advance. Do not take credit for others' work or leave out those who contributed substantially.\n\n### Worked example: a clear agreement\nA writer agreed to write a 30-minute evangelistic drama for a church's annual outreach. Their written agreement stated: one script and two rounds of rewrites; delivery dates; a modest honorarium; the church may perform the play at its own events without further payment; the writer keeps copyright and may license it to other churches; and the writer is credited in programmes and recordings. (Illustrative example.)\n\n### Credits for church and volunteer productions\nEven in volunteer productions, give credit to writers, directors and performers in programmes, announcements and video descriptions. Recognition encourages people and honours their work.\n\n### Keeping records\nKeep copies of agreements, emails and permissions with each script. If questions arise later about rights or credit, clear records protect everyone.\n\n### Common mistakes\n- Treating the script as untouchable once written.\n- Working without agreements on rights and credit.\n- Adapting others' works without permission.\n- Using music and images without licences.\n- Failing to credit co-writers and contributors.\n\n### Try it\nDraft a one-page writing agreement for a script you might write for a church, school or production company. Then list the music and images a production of your script would need, and how you would obtain permission.\n\n### Key takeaways\n- Drama is collaborative: respect each role and the director's interpretation.\n- Writers usually own copyright in original scripts unless agreed otherwise; agree rights and credits in writing.\n- Adaptations, music and images need permission unless in the public domain.\n- Defend the story's truth and the content standard respectfully."
+    },
+    {
+     "title": "Pitching, festivals and faithful drama",
+     "scripture": "Philippians 4:8; Colossians 3:23; Matthew 5:16",
+     "body": "\"Whatsoever things are true... honest... just... pure... lovely... of good report... think on these things\" (Philippians 4:8). Getting a script produced requires persistence, skill in pitching, and knowledge of opportunities. It also requires holding fast to the values that make drama worth producing. \"Let your light so shine before men, that they may see your good works\" (Matthew 5:16).\n\n### Pitching\nA **pitch** presents your script to someone who could produce it. A short verbal pitch might include:\n\n1. The title and form (\"a 12-minute short film\").\n2. The logline.\n3. Why it matters now and who it is for.\n4. What makes it producible (locations, cast size, budget).\n5. Why you are the right writer.\n\nKeep it brief. Bring a one-page summary, a synopsis and the script if requested.\n\n### Opportunities\n- **Church and ministry productions:** annual events, outreaches, media ministries.\n- **Schools and universities:** drama clubs, theatre departments, competitions.\n- **Festivals:** film and theatre festivals accept submissions; check eligibility, fees and rules.\n- **Competitions and fellowships:** screenwriting competitions, writers' labs and training programmes.\n- **Production companies:** in Nigeria's film and television industry and elsewhere; build relationships and portfolios.\n- **Online platforms:** web series and short films you produce with collaborators.\n- **Radio stations and NGOs:** educational radio dramas and campaigns.\n\nResearch each opportunity carefully, and be cautious of competitions with high fees and little reputation.\n\n### Building a portfolio\n- Write regularly: short scripts build skill and samples.\n- Get scripts produced, even on a small scale; produced work teaches more than unproduced drafts.\n- Keep a portfolio of your best scripts, loglines and any recordings.\n- Collaborate with directors and actors who are also starting out.\n\n### Faithful drama\nDrama shapes imaginations. The STRONGS content standard asks writers to:\n\n- Show evil with consequences, never as entertainment.\n- Avoid sexual content, innuendo and profanity.\n- Never present the occult as good or harmless.\n- Avoid romance-centred, horror-centred and occult-centred stories.\n- Respect every tribe, sex, disability, class and faith.\n- Present Scripture accurately and reverently.\n\nThese boundaries do not make drama dull. Some of the most powerful drama shows temptation resisted, sin confessed, enemies reconciled, injustice confronted and grace received. Write such stories with skill.\n\n### When asked to compromise\nProducers or collaborators may ask for content that breaks your convictions. Respond graciously, offer alternatives that serve the story, and be prepared to decline work that requires you to compromise. Your integrity is part of your witness.\n\n### Worked example: a pitch\n\"'Two Plates' is a ten-minute short film set in one kitchen with two actors. A widow who cooks for her absent son every night invites a hungry water-seller in for dinner, and the meal changes them both. It speaks to family breakdown and hospitality, and could be shot in two days with a small crew. I have written three church dramas performed at our annual outreach, and one won our campus drama competition.\" (Illustrative example.)\n\n### Producing your own work\nMany writers start by producing their own short scripts with friends: a church drama, a phone-shot short film, a podcast drama. Producing your own work teaches you how scripts become performances, builds a portfolio and connects you with collaborators. Start small and finish projects.\n\n### Persistence\nMost scripts are rejected or never produced. Keep writing, keep learning, and keep sharing your work; each script makes the next one better.\n\n### Learning from feedback\nAsk festival juries or producers for feedback where possible, and use it in your next draft.\n\n### Common mistakes\n- Long, unfocused pitches.\n- Submitting to festivals without reading rules.\n- Waiting for big opportunities instead of producing small work.\n- Paying high fees to dubious competitions.\n- Compromising convictions to get produced.\n\n### Try it\nWrite a one-minute verbal pitch and a one-page pitch document for a script you have written. Find two opportunities (festival, competition, church event or radio station) and note their requirements.\n\n### Key takeaways\n- Pitch briefly: title, form, logline, relevance, producibility and why you.\n- Seek opportunities in churches, schools, festivals, competitions, companies, online and radio.\n- Build a portfolio by writing regularly and getting work produced.\n- Hold to the content standard and your convictions; faithful drama can be gripping and true."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is a table read?",
+     "options": [
+      "A list of props on a table",
+      "The final performance",
+      "A review in a newspaper",
+      "A reading of the script aloud by actors or volunteers before production"
+     ],
+     "answer": 3,
+     "why": "Table reads reveal how a script sounds."
+    },
+    {
+     "q": "What should a writer do during a table read?",
+     "options": [
+      "Interrupt readers to explain lines",
+      "Argue with reactions",
+      "Listen, time the reading and take notes",
+      "Leave the room"
+     ],
+     "answer": 2,
+     "why": "Listening reveals problems and strengths."
+    },
+    {
+     "q": "What might a director's note \"Can she cry here?\" really mean?",
+     "options": [
+      "The actor wants more lines",
+      "The director does not feel the character's emotion in the scene",
+      "The scene is too short",
+      "The director dislikes the character"
+     ],
+     "answer": 1,
+     "why": "Writers should look for the problem behind suggestions."
+    },
+    {
+     "q": "Who usually leads the creative interpretation once a script is in production?",
+     "options": [
+      "The director",
+      "The writer",
+      "The audience",
+      "The caterer"
+     ],
+     "answer": 0,
+     "why": "Directors interpret the script with actors and crew."
+    },
+    {
+     "q": "Who owns the copyright in an original script, unless agreed otherwise?",
+     "options": [
+      "The first theatre to perform it",
+      "The audience",
+      "The writer",
+      "The actors"
+     ],
+     "answer": 2,
+     "why": "Writers own original scripts unless rights are assigned."
+    },
+    {
+     "q": "What is needed to adapt a modern novel into a play?",
+     "options": [
+      "Permission from the rights holder, unless the work is in the public domain",
+      "Nothing; adaptation is free",
+      "Only credit in the programme",
+      "A change of title"
+     ],
+     "answer": 0,
+     "why": "Adaptations require rights unless the source is in the public domain."
+    },
+    {
+     "q": "What should a short pitch include?",
+     "options": [
+      "The full script read aloud",
+      "The writer's life story",
+      "The names of every character",
+      "Title, form, logline, relevance, producibility and why you"
+     ],
+     "answer": 3,
+     "why": "Brief, focused pitches work best."
+    },
+    {
+     "q": "How should a writer respond when asked to add content that breaks the content standard?",
+     "options": [
+      "Agree to secure the job",
+      "Respond graciously, offer alternatives and be prepared to decline",
+      "Add it secretly",
+      "Complain publicly"
+     ],
+     "answer": 1,
+     "why": "Integrity is part of the Christian writer's witness."
     }
    ]
   }
  ],
  "final": [
   {
-   "q": "What should a logline suggest?",
+   "q": "Why is a script called a blueprint?",
    "options": [
-    "Conflict and change",
-    "Only the setting",
-    "Only the title",
-    "The budget"
+    "It must be printed on blue paper",
+    "It guides a performance created by many collaborators",
+    "It is a legal document",
+    "It is read only by the writer"
    ],
-   "answer": 0
+   "answer": 1,
+   "why": "Scripts become performances through collaboration."
   },
   {
-   "q": "What made Nathan's parable to David powerful?",
+   "q": "What should a logline include?",
    "options": [
-    "Its premise led the king to judge himself",
-    "It was very long",
-    "It had many characters",
-    "It was funny"
+    "A list of actors",
+    "The full ending only",
+    "The theme stated as a moral",
+    "A specific character, goal, obstacle and stakes"
    ],
-   "answer": 0
+   "answer": 3,
+   "why": "Loglines summarise the dramatic core."
   },
   {
-   "q": "Which character trait makes drama?",
+   "q": "Why must a dramatic protagonist be active?",
    "options": [
-    "Wanting something and facing obstacles",
-    "Having no goals",
-    "Being perfect",
-    "Never changing"
+    "Because drama is driven by characters pursuing goals through visible action",
+    "To have more lines than others",
+    "Because passive characters cannot be cast",
+    "To move around the stage more"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "Active protagonists drive the story."
   },
   {
-   "q": "Which act is usually the longest?",
+   "q": "What happens at the end of Act One?",
    "options": [
-    "Act Two",
-    "Act One",
-    "Act Three",
-    "They are always equal"
+    "The story resolves",
+    "The credits roll",
+    "The protagonist commits to or is thrown into the main struggle",
+    "The antagonist wins"
    ],
-   "answer": 0
+   "answer": 2,
+   "why": "The first turning point launches Act Two."
   },
   {
-   "q": "Where is the climax of a three-act story?",
+   "q": "What is a beat in a scene?",
    "options": [
-    "Act Three",
-    "Act One",
-    "The title page",
-    "The opening scene"
+    "A musical rhythm",
+    "A stage direction",
+    "A camera move",
+    "The smallest unit of change within a scene"
    ],
-   "answer": 0
+   "answer": 3,
+   "why": "Beats build scenes towards their turn."
   },
   {
-   "q": "What does 'show, don't tell' mean in scripts?",
+   "q": "What is a treatment?",
    "options": [
-    "Let actions and silence reveal feelings rather than stating them",
-    "Use only narration",
-    "Tell the audience the theme directly",
-    "Avoid actions"
+    "A cast list",
+    "A budget",
+    "A prose description of the story in present tense, scene by scene",
+    "A contract"
    ],
-   "answer": 0
+   "answer": 2,
+   "why": "Treatments convey story and tone to collaborators."
   },
   {
-   "q": "Which is true of good dialogue?",
+   "q": "Which dialogue is most dramatic and speakable?",
    "options": [
-    "It reveals character and is usually short",
-    "It includes every 'ehn' and pause from real speech",
-    "It explains everything",
-    "It is always formal English"
+    "\"As you know, we are siblings and our mother died.\"",
+    "\"You're thin.\" / \"Lagos food.\" / \"There is food here.\"",
+    "\"I feel very sad and confused right now.\"",
+    "\"Good morning, how are you, I am fine, thank you.\""
    ],
-   "answer": 0
+   "answer": 1,
+   "why": "Short lines with subtext carry emotion."
   },
   {
-   "q": "In screenplays, action lines are written in:",
+   "q": "What should action lines avoid?",
    "options": [
+    "Describing thoughts the audience cannot see",
     "Present tense",
-    "Past tense",
-    "Future tense",
-    "Questions"
+    "Visible actions",
+    "Brevity"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "Action lines describe only what is seen and heard."
   },
   {
-   "q": "What is a table read?",
+   "q": "What does EXT. mean in a scene heading?",
    "options": [
-    "Reading the script aloud with others to test it",
-    "Reading at the dinner table alone",
-    "A list of tables needed",
-    "The final performance"
+    "Extra scene",
+    "Extended scene",
+    "Exterior: the scene takes place outdoors",
+    "Exit"
    ],
-   "answer": 0
+   "answer": 2,
+   "why": "INT. and EXT. mark interior and exterior locations."
   },
   {
-   "q": "What should you agree on in writing with a producer?",
+   "q": "Which is a strength of radio drama?",
    "options": [
-    "Credits and rights",
-    "Your favourite actor",
-    "The lunch menu",
+    "Listeners' imagination creates the pictures",
+    "Close-ups of faces",
+    "Unlimited visual effects",
+    "No need for sound"
+   ],
+   "answer": 0,
+   "why": "Audio drama works through the imagination."
+  },
+  {
+   "q": "How should church drama treat biblical stories?",
+   "options": [
+    "Add romance for interest",
+    "Change the outcomes for surprise",
+    "Avoid them entirely",
+    "Faithfully, with reverence, and with invented material consistent with Scripture and not presented as Scripture"
+   ],
+   "answer": 3,
+   "why": "Faithfulness and reverence are essential."
+  },
+  {
+   "q": "What does a table read reveal?",
+   "options": [
+    "Only spelling errors",
+    "Lines hard to say, scenes that drag, confusion and moments that work",
+    "The budget",
+    "The best camera angles"
+   ],
+   "answer": 1,
+   "why": "Hearing the script exposes its strengths and weaknesses."
+  },
+  {
+   "q": "Which is required before adapting someone else's modern book?",
+   "options": [
+    "A new title",
+    "Permission from the rights holder",
+    "Credit only",
     "Nothing"
    ],
-   "answer": 0
+   "answer": 1,
+   "why": "Adaptation rights are needed for works still in copyright."
+  },
+  {
+   "q": "What does the STRONGS content standard require for evil in drama?",
+   "options": [
+    "It must never appear",
+    "It may be shown as attractive",
+    "It must be explained in a narrator's sermon",
+    "It is shown with consequences, never for entertainment"
+   ],
+   "answer": 3,
+   "why": "Drama can show sin honestly without glamourising it."
   }
  ],
  "title": "Scriptwriting for Stage and Screen",
  "category": "scriptwriting",
  "level": "Intermediate",
- "effort": "3 hours a week",
- "summary": "Write scripts for stage plays, short films and web series that tell true stories and carry the gospel with craft.",
- "about": "Nigeria has one of the world's largest film industries, and stage drama remains a powerful tool for ministry. This course teaches how scripts work: premise, character, structure, scene and dialogue. You will learn the formats for stage and screen, write scenes, and finish with a short script for a play or film, with the honesty and excellence that Christian storytelling needs.",
- "audience": "Writers, drama ministers, aspiring filmmakers and anyone with a story to put on stage or screen.",
- "prerequisites": "Christian Writing Foundations or Drama for the Gospel is helpful but not required.",
+ "effort": "3–4 hours a week",
+ "hours": "32",
+ "summary": "Write scripts for stage, film, television, web series, radio and church drama: premises and loglines, characters who want something, three-act structure, scenes and beats, outlines and treatments, dialogue and visual action, professional formats, and revision, collaboration and production.",
+ "about": "Drama reaches people where they are: in theatres and churches, on cinema and phone screens, through radio in the market and the bus. Nigeria's film industry, often called Nollywood, is one of the largest in the world, and churches, schools and ministries across the country use drama to teach, evangelise and celebrate. This course teaches you to write scripts that can be performed and produced. You will learn how drama differs from prose, how to build a premise and logline, and how to create characters whose wants drive the action. You will structure stories in three acts, build scenes from beats, and write outlines, step outlines and treatments. You will practise dialogue for performance and visual storytelling, and learn the formats used for screenplays, stage plays and radio drama. Later modules explore writing for the stage and church, for film and web series, and for radio and audio. The final module covers table reads and rewriting, working with directors, actors and producers, rights and contracts, and the STRONGS content standard in drama. The capstone is a finished short script with an outline and logline.",
+ "audience": "Church and ministry drama teams, aspiring screenwriters and playwrights, students of theatre and film, radio producers, youth and children's ministers who write skits, and writers who want to move into script forms.",
+ "prerequisites": "None: open to everyone. It builds on Short Story Writing and Narrative and Descriptive Writing, and leads to the Scriptwriting for Screen, Stage and Audio department courses.",
  "outcomes": [
-  "Write a one-sentence logline for a story idea",
-  "Outline a story using a three-act structure",
-  "Format a stage script and a screenplay correctly",
-  "Complete and revise a short original script"
+  "Write a logline that states character, goal, obstacle and stakes in one sentence",
+  "Produce a step outline and a one-page treatment for a short script",
+  "Write a scene that turns, using beats, subtext and visual action",
+  "Format pages correctly for screen, stage and radio",
+  "Complete a revised short script of 10–20 pages with a production note"
  ],
  "assignment": {
-  "title": "Practical assignment: a short script",
-  "body": "Write an original short script: either a 10 to 15 minute stage play or a 10 to 12 page short film screenplay. Hand in:\n\n1. A logline and a one-paragraph synopsis.\n2. Character sketches (want, need, flaw) for the two or three main characters.\n3. A scene-by-scene outline.\n4. The full script in correct format.\n5. A 250 to 400 word reflection on a table read or feedback you received and the changes you made."
+  "title": "Capstone: a short script with outline and logline",
+  "body": "Write a complete, revised short script of 10–20 pages for stage, screen or radio, producible with realistic resources, following the STRONGS content standard.\n\n**Deliverables**\n1. **Logline and premise (100–150 words).**\n2. **Character profiles:** protagonist (want, need, obstacle, arc) and antagonist (motive), plus a list of other characters.\n3. **Step outline** of every scene, with a three-act or equivalent structure marked.\n4. **One-page treatment.**\n5. **Script (10–20 pages)** in correct format for your chosen medium, with scenes that turn, speakable dialogue with subtext, visual or audio storytelling, and a climax driven by the protagonist's choice.\n6. **Table read report (200–300 words):** who read, how long it ran, what you learned and what you changed.\n7. **Production note (200–300 words):** locations, cast size, props, sound and music needs, permissions required and rough rehearsal or shooting time.\n\n**Marking guide (100 marks)**\n- Purpose and audience (15): a clear premise suited to its audience and medium.\n- Content (25): active protagonist, meaningful conflict, honest theme, and faithful content within the standard.\n- Structure (20): clear acts or movements, turning scenes, escalation and an earned climax.\n- Style and language (25): speakable, distinct dialogue with subtext; strong visual or audio storytelling; brief, effective action lines or cues.\n- Accuracy and presentation (15): correct format, realistic production note, completed table read report.\n\n**Model extract (opening of a short film script)**\n\"INT. WIDOW'S KITCHEN – EVENING\nA small kitchen. A pot steams on a gas cooker. MAMA NKEM (60s) sets two plates on the table, then two spoons. She looks at the second chair. She covers the second plate with a cloth.\nA knock at the door. She freezes.\nBOY (O.S.)\nMama, please, do you have water?\nShe looks at the covered plate. She opens the door.\"\n(Illustrative example.)"
  },
  "reading": [
+  "Aristotle, Poetics (public-domain translations)",
   "Syd Field, Screenplay: The Foundations of Screenwriting",
-  "Lajos Egri, The Art of Dramatic Writing"
+  "Blake Snyder, Save the Cat!",
+  "Robert McKee, Story",
+  "David Edgar, How Plays Work",
+  "Tim Crook, Radio Drama: Theory and Practice"
  ]
 }
