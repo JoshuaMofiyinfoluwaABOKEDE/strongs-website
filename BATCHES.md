@@ -69,7 +69,7 @@ Department id: `foundations`
 | 26 | Argumentative and Persuasive Essays | Intermediate | Essential | `argumentative-and-persuasive-essays` | written |
 | 27 | Analytical Essays: Compare-and-Contrast and Cause-and-Effect | Intermediate | Essential | `analytical-essays-compare-and-contrast-and-cause-and-effect` | written |
 | 28 | The Advanced Essay | Advanced | Comprehensive | `the-advanced-essay` | written |
-| 29 | Composition for Secondary School Leavers (WAEC, NECO, JAMB) | Foundation | Essential | `composition-for-secondary-school-leavers-waec-neco-jamb` | planned |
+| 29 | Composition for Secondary School Leavers (WAEC, NECO, JAMB) | Foundation | Essential | `composition-for-secondary-school-leavers-waec-neco-jamb` | written |
 | 30 | Formal and Informal Letters | Foundation | Essential | `formal-and-informal-letters` | planned |
 
 ### Batch 6
