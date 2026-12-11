@@ -248,7 +248,7 @@ The earlier writing courses were written before the course quality standard in `
 | D3.1 | Academic and Research Writing | Intermediate | `academic-and-research-writing` | written |
 | D3.2 | Journalism and News Reporting | Intermediate | `journalism-and-news-reporting` | written |
 | D3.3 | Grant and Proposal Writing | Intermediate | `grant-and-proposal-writing` | written |
-| D3.4 | Copywriting for Ministry and Business | Foundation | `copywriting-for-ministry-and-business` | planned |
+| D3.4 | Copywriting for Ministry and Business | Foundation | `copywriting-for-ministry-and-business` | written |
 
 ### Deepening batch D4: creative writing
 
