@@ -66,7 +66,7 @@ Department id: `foundations`
 | # | Course | Level | Size | Slug | Status |
 | --- | --- | --- | --- | --- | --- |
 | 25 | Expository Writing | Foundation | Comprehensive | `expository-writing` | written |
-| 26 | Argumentative and Persuasive Essays | Intermediate | Essential | `argumentative-and-persuasive-essays` | planned |
+| 26 | Argumentative and Persuasive Essays | Intermediate | Essential | `argumentative-and-persuasive-essays` | written |
 | 27 | Analytical Essays: Compare-and-Contrast and Cause-and-Effect | Intermediate | Essential | `analytical-essays-compare-and-contrast-and-cause-and-effect` | planned |
 | 28 | The Advanced Essay | Advanced | Comprehensive | `the-advanced-essay` | planned |
 | 29 | Composition for Secondary School Leavers (WAEC, NECO, JAMB) | Foundation | Essential | `composition-for-secondary-school-leavers-waec-neco-jamb` | planned |
