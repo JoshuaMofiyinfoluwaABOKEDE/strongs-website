@@ -227,38 +227,38 @@ The earlier writing courses were written before the course quality standard in `
 
 | # | Course | Level | Slug | Status |
 | --- | --- | --- | --- | --- |
-| D1.1 | Christian Writing Foundations | Foundation | `christian-writing-foundations` | written |
-| D1.2 | Storytelling and Testimony Writing | Foundation | `storytelling-and-testimony-writing` | written |
-| D1.3 | Writing Devotionals and Articles | Intermediate | `writing-devotionals-and-articles` | written |
-| D1.4 | Writing Bible Study and Teaching Materials | Intermediate | `writing-bible-study-and-teaching-materials` | written |
+| D1.1 | Christian Writing Foundations | Foundation | `christian-writing-foundations` | live |
+| D1.2 | Storytelling and Testimony Writing | Foundation | `storytelling-and-testimony-writing` | live |
+| D1.3 | Writing Devotionals and Articles | Intermediate | `writing-devotionals-and-articles` | live |
+| D1.4 | Writing Bible Study and Teaching Materials | Intermediate | `writing-bible-study-and-teaching-materials` | live |
 
 ### Deepening batch D2: editing, publishing and digital writing
 
 | # | Course | Level | Slug | Status |
 | --- | --- | --- | --- | --- |
-| D2.1 | Editing and Proofreading | Intermediate | `editing-and-proofreading` | written |
-| D2.2 | Book Writing and Self-Publishing | Intermediate | `book-writing-and-self-publishing` | written |
-| D2.3 | Blogging and Social Media Writing | Foundation | `blogging-and-social-media-writing` | written |
-| D2.4 | Newsletter Writing | Foundation | `newsletter-writing` | written |
+| D2.1 | Editing and Proofreading | Intermediate | `editing-and-proofreading` | live |
+| D2.2 | Book Writing and Self-Publishing | Intermediate | `book-writing-and-self-publishing` | live |
+| D2.3 | Blogging and Social Media Writing | Foundation | `blogging-and-social-media-writing` | live |
+| D2.4 | Newsletter Writing | Foundation | `newsletter-writing` | live |
 
 ### Deepening batch D3: professional and public writing
 
 | # | Course | Level | Slug | Status |
 | --- | --- | --- | --- | --- |
-| D3.1 | Academic and Research Writing | Intermediate | `academic-and-research-writing` | written |
-| D3.2 | Journalism and News Reporting | Intermediate | `journalism-and-news-reporting` | written |
-| D3.3 | Grant and Proposal Writing | Intermediate | `grant-and-proposal-writing` | written |
-| D3.4 | Copywriting for Ministry and Business | Foundation | `copywriting-for-ministry-and-business` | written |
+| D3.1 | Academic and Research Writing | Intermediate | `academic-and-research-writing` | live |
+| D3.2 | Journalism and News Reporting | Intermediate | `journalism-and-news-reporting` | live |
+| D3.3 | Grant and Proposal Writing | Intermediate | `grant-and-proposal-writing` | live |
+| D3.4 | Copywriting for Ministry and Business | Foundation | `copywriting-for-ministry-and-business` | live |
 
 ### Deepening batch D4: creative writing
 
 | # | Course | Level | Slug | Status |
 | --- | --- | --- | --- | --- |
-| D4.1 | Short Story Writing | Intermediate | `short-story-writing` | written |
-| D4.2 | Creative Nonfiction and Memoir | Intermediate | `creative-nonfiction-and-memoir` | written |
-| D4.3 | Poetry and Psalm Writing | Foundation | `poetry-and-psalm-writing` | written |
-| D4.4 | Scriptwriting for Stage and Screen | Intermediate | `scriptwriting-for-stage-and-screen` | written |
-| D4.5 | Writing for Children | Foundation | `writing-for-children` | written |
+| D4.1 | Short Story Writing | Intermediate | `short-story-writing` | live |
+| D4.2 | Creative Nonfiction and Memoir | Intermediate | `creative-nonfiction-and-memoir` | live |
+| D4.3 | Poetry and Psalm Writing | Foundation | `poetry-and-psalm-writing` | live |
+| D4.4 | Scriptwriting for Stage and Screen | Intermediate | `scriptwriting-for-stage-and-screen` | live |
+| D4.5 | Writing for Children | Foundation | `writing-for-children` | live |
 
 ### Deepening batch D5: small top-ups to near-standard courses
 
@@ -266,9 +266,9 @@ Courses a few hundred words under their target: add depth to the thinnest lesson
 
 | # | Course | Lesson words now | Target | Slug | Status |
 | --- | --- | --- | --- | --- | --- |
-| D5.1 | Advanced Punctuation: Colons, Semicolons, Dashes and Brackets | 5,996 | 6,000+ | `advanced-punctuation-colons-semicolons-dashes-and-brackets` | written |
-| D5.2 | Brand Storytelling | 8,855 | 9,000+ | `brand-storytelling` | written |
-| D5.3 | Conversion Copywriting | 8,683 | 9,000+ | `conversion-copywriting` | written |
-| D5.4 | Direct Response Copywriting | 8,923 | 9,000+ | `direct-response-copywriting` | written |
-| D5.5 | Email Marketing Copywriting | 8,632 | 9,000+ | `email-marketing-copywriting` | written |
-| D5.6 | Landing Page Copywriting | 8,683 | 9,000+ | `landing-page-copywriting` | written |
+| D5.1 | Advanced Punctuation: Colons, Semicolons, Dashes and Brackets | 5,996 | 6,000+ | `advanced-punctuation-colons-semicolons-dashes-and-brackets` | live |
+| D5.2 | Brand Storytelling | 8,855 | 9,000+ | `brand-storytelling` | live |
+| D5.3 | Conversion Copywriting | 8,683 | 9,000+ | `conversion-copywriting` | live |
+| D5.4 | Direct Response Copywriting | 8,923 | 9,000+ | `direct-response-copywriting` | live |
+| D5.5 | Email Marketing Copywriting | 8,632 | 9,000+ | `email-marketing-copywriting` | live |
+| D5.6 | Landing Page Copywriting | 8,683 | 9,000+ | `landing-page-copywriting` | live |
