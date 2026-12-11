@@ -65,22 +65,22 @@ Department id: `foundations`
 
 | # | Course | Level | Size | Slug | Status |
 | --- | --- | --- | --- | --- | --- |
-| 25 | Expository Writing | Foundation | Comprehensive | `expository-writing` | written |
-| 26 | Argumentative and Persuasive Essays | Intermediate | Essential | `argumentative-and-persuasive-essays` | written |
-| 27 | Analytical Essays: Compare-and-Contrast and Cause-and-Effect | Intermediate | Essential | `analytical-essays-compare-and-contrast-and-cause-and-effect` | written |
-| 28 | The Advanced Essay | Advanced | Comprehensive | `the-advanced-essay` | written |
-| 29 | Composition for Secondary School Leavers (WAEC, NECO, JAMB) | Foundation | Essential | `composition-for-secondary-school-leavers-waec-neco-jamb` | written |
-| 30 | Formal and Informal Letters | Foundation | Essential | `formal-and-informal-letters` | written |
+| 25 | Expository Writing | Foundation | Comprehensive | `expository-writing` | live |
+| 26 | Argumentative and Persuasive Essays | Intermediate | Essential | `argumentative-and-persuasive-essays` | live |
+| 27 | Analytical Essays: Compare-and-Contrast and Cause-and-Effect | Intermediate | Essential | `analytical-essays-compare-and-contrast-and-cause-and-effect` | live |
+| 28 | The Advanced Essay | Advanced | Comprehensive | `the-advanced-essay` | live |
+| 29 | Composition for Secondary School Leavers (WAEC, NECO, JAMB) | Foundation | Essential | `composition-for-secondary-school-leavers-waec-neco-jamb` | live |
+| 30 | Formal and Informal Letters | Foundation | Essential | `formal-and-informal-letters` | live |
 
 ### Batch 6
 
 | # | Course | Level | Size | Slug | Status |
 | --- | --- | --- | --- | --- | --- |
-| 31 | Summary and Precis Writing | Foundation | Comprehensive | `summary-and-precis-writing` | written |
-| 32 | Paraphrasing Without Plagiarism | Foundation | Essential | `paraphrasing-without-plagiarism` | written |
-| 33 | Note-Taking for Writers | Foundation | Microcourse | `note-taking-for-writers` | written |
-| 34 | Reading Critically as a Writer | Intermediate | Essential | `reading-critically-as-a-writer` | written |
-| 35 | Writing from Sources | Intermediate | Essential | `writing-from-sources` | written |
+| 31 | Summary and Precis Writing | Foundation | Comprehensive | `summary-and-precis-writing` | live |
+| 32 | Paraphrasing Without Plagiarism | Foundation | Essential | `paraphrasing-without-plagiarism` | live |
+| 33 | Note-Taking for Writers | Foundation | Microcourse | `note-taking-for-writers` | live |
+| 34 | Reading Critically as a Writer | Intermediate | Essential | `reading-critically-as-a-writer` | live |
+| 35 | Writing from Sources | Intermediate | Essential | `writing-from-sources` | live |
 | 36 | Plain English and Concise Writing (**Revised**) | Intermediate | Comprehensive | `plain-english-and-clear-writing` | live |
 
 ### Batch 7
