@@ -1,309 +1,751 @@
 {
  "slug": "journalism-and-news-reporting",
  "objectives": [
-  "Identify news values and find stories in your community",
-  "Gather, verify and attribute information accurately",
-  "Write news stories in the inverted pyramid and engaging features",
-  "Apply journalistic ethics, including fairness, accuracy and care for the vulnerable"
+  "Explain the purpose of journalism and apply news values to judge what is newsworthy",
+  "Find stories, develop sources and plan reporting on a beat",
+  "Interview effectively and use documents, data and freedom of information requests",
+  "Verify claims, images and documents before publication",
+  "Write news stories, features and broadcast or online scripts with strong leads, clear structure and fair attribution",
+  "Apply ethics codes and understand defamation, privacy and safety in Nigerian journalism"
  ],
  "modules": [
   {
-   "title": "What is news?",
-   "summary": "News values and finding stories.",
+   "title": "News and the journalist's calling",
+   "summary": "Purpose, news values and finding stories.",
    "lessons": [
     {
      "title": "Truth-telling as a calling",
      "scripture": "Exodus 23:1-2; Proverbs 12:17; Zechariah 8:16",
-     "body": "\"Thou shalt not raise a false report... Thou shalt not follow a multitude to do evil\" (Exodus 23:1-2). \"He that speaketh truth sheweth forth righteousness: but a false witness deceit\" (Proverbs 12:17). \"Speak ye every man the truth to his neighbour\" (Zechariah 8:16).\n\nJournalism at its best is **truth-telling in public**: informing people so they can make decisions, holding power to account, and giving a voice to the voiceless. In an age of rumours and fake news, careful reporting is a service to God and neighbour.\n\n**News values**: what makes a story newsworthy?\n\n- **Timeliness**: it's new.\n- **Proximity**: it's close to your audience.\n- **Impact**: it affects many people or matters deeply.\n- **Prominence**: well-known people or institutions are involved.\n- **Conflict** or **controversy**.\n- **Human interest**: emotion, unusual stories.\n- **Novelty**: the unexpected."
+     "body": "On a Tuesday morning, two messages circulated in WhatsApp groups in a town in Ogun State. One claimed that a bridge had collapsed and dozens had died. The other, from a local radio reporter who had gone to the scene, said part of a culvert had given way, two cars were damaged, and no one had died. By noon, the first message had been forwarded thousands of times and families were calling the hospital in panic. The second had calmed only those who heard it. (Illustrative example.)\n\n\"Thou shalt not raise a false report... Thou shalt not follow a multitude to do evil\" (Exodus 23:1-2). \"Speak ye every man the truth to his neighbour\" (Zechariah 8:16). Journalism is the disciplined practice of finding out what is true and telling it to the public. In a world full of rumours, that work is a form of service to one's neighbour.\n\n### What journalism is for\nJournalism serves the public in several ways:\n\n| Role | What it means | Example |\n|---|---|---|\n| Informing | Telling people what is happening | Reporting a new school fee policy |\n| Verifying | Separating fact from rumour | Confirming what really happened at the bridge |\n| Holding power to account | Examining how those in authority use it | Tracking whether a promised road was built |\n| Giving voice | Reporting the experiences of people seldom heard | Farmers affected by flooding |\n| Building community | Sharing a community's life, achievements and concerns | Covering a town's development association |\n\nThe American journalists Bill Kovach and Tom Rosenstiel, in their book The Elements of Journalism, argue that journalism's first obligation is to the truth, and that its essence is a discipline of verification. That discipline is what this course teaches.\n\n### Journalism and other writing\n| Journalism | Public relations or advocacy | Opinion |\n|---|---|---|\n| Seeks to find and report what is true for the public | Promotes an organisation or cause | Argues the writer's view |\n| Independent of those it covers | Works for those it promotes | Labelled as the writer's view |\n| Verifies and attributes | Selects favourable facts | May interpret facts freely, but must not invent them |\n\nAll three can be honourable, but they must not be confused. A press release is not news until a journalist has checked it.\n\n### The Christian journalist\nChristians in journalism serve God by telling the truth, treating people with dignity, and refusing to be bought. Scripture speaks often of justice for the poor and accountability for the powerful (Proverbs 31:8-9; Micah 6:8). It also warns against gossip and slander (Proverbs 11:13; Leviticus 19:16). A Christian journalist holds both: courage to report what is true, and care not to harm people needlessly.\n\nChristian journalists work in secular media, church media and everywhere between. In each, the same standards of truth, fairness and care apply.\n\n### Verification as the heart of the craft\nThe difference between a journalist and a rumour-spreader is verification. Before reporting, a journalist asks:\n\n1. How do I know this?\n2. Who told me, and how do they know?\n3. Can I confirm it independently?\n4. What evidence would show I am wrong?\n\nModule 2 teaches the methods in detail.\n\n### Accuracy in small things\nTrust is built or lost in details: a misspelt name, a wrong age, a mistaken date. Readers who spot a small error in a story about their own street wonder what else is wrong. Check every detail as if it were the headline.\n\n### Common mistakes\n- Treating speed as more important than accuracy.\n- Publishing press releases or forwarded messages as news without checking.\n- Confusing opinion or promotion with reporting.\n- Using journalism to settle personal scores.\n- Believing that Christian journalism means avoiding hard truths.\n\n### Try it\nFind two reports of the same recent event: one from a professional news outlet and one forwarded on social media. Compare them: what is claimed, who is named as the source, what evidence is shown and what is missing. Write 200 words on which is more trustworthy and why.\n\n### Key takeaways\n- Journalism finds and tells the truth to the public, and verification is its heart.\n- It informs, verifies, holds power to account, gives voice and builds community.\n- News is distinct from public relations and opinion.\n- Christian journalists combine courage in truth-telling with care for people."
     },
     {
-     "title": "Finding stories",
-     "scripture": "Nehemiah 1:2-4; Proverbs 25:2",
-     "body": "When Nehemiah \"asked them concerning the Jews that had escaped... and concerning Jerusalem\", he learned that \"the wall of Jerusalem also is broken down\" (Nehemiah 1:2-3). Good reporters **ask questions** and **listen**.\n\nWhere stories come from:\n\n- **Your beat**: a regular area you cover (campus, health, local government, churches, sport).\n- **Events**: meetings, launches, protests, outreaches, results.\n- **Documents**: budgets, reports, court records, official announcements.\n- **People**: students, traders, officials, workers, elders. Ask, \"What's happening that people should know?\"\n- **Follow-ups**: what happened after the story everyone forgot?\n- **Data**: numbers that reveal a trend.\n\nKeep a notebook of story ideas and contacts. \"It is the glory of God to conceal a thing: but the honour of kings is to search out a matter\" (Proverbs 25:2)."
+     "title": "What makes news",
+     "scripture": "Nehemiah 1:2-4; Acts 17:21; Proverbs 25:25",
+     "body": "When travellers came from Judah, Nehemiah \"asked them concerning the Jews that had escaped... and concerning Jerusalem\" (Nehemiah 1:2). Their report of broken walls and burned gates moved him to weep, pray and act. News matters because it tells people what affects them and those they care about. But not everything that happens is news. Journalists use **news values** to judge what readers need to know.\n\n### Common news values\n| News value | Question | Example |\n|---|---|---|\n| Impact | How many people are affected, and how seriously? | A rise in transport fares across a state |\n| Timeliness | Is it new or newly known? | A decision taken this morning |\n| Proximity | Is it close to our readers, geographically or in interest? | A flood in our local government area |\n| Prominence | Does it involve well-known people or institutions? | A governor's statement |\n| Conflict | Is there disagreement, competition or struggle? | A dispute between traders and the council |\n| Human interest | Does it touch emotions or show ordinary lives? | A grandmother graduating from adult literacy class |\n| Novelty | Is it unusual or surprising? | A village that built its own solar mini-grid |\n| Relevance or usefulness | Does it help readers decide or act? | New dates for the voter registration exercise |\n\nStories with several news values are usually stronger.\n\n### Different outlets, different judgements\nA national newspaper, a campus magazine and a church bulletin apply news values differently. A fire in the university hostel is front-page news for the campus press; it may be a brief item nationally. Know your readers and what matters to them.\n\n### News values and truth\nNews values guide selection, but they can be misused. Conflict and novelty attract attention, so outlets may exaggerate them. \"The Athenians... spent their time in nothing else, but either to tell, or to hear some new thing\" (Acts 17:21). A responsible journalist does not inflate conflict, manufacture drama or ignore important but undramatic stories, such as slow changes in school results or health services.\n\n### Hard news and soft news\n- **Hard news:** timely reports on events and issues of public importance: politics, crime, economy, disasters, public services.\n- **Soft news:** human-interest stories, culture, lifestyle, profiles.\n\nBoth have a place. Features (Module 3) often turn hard-news issues into human stories.\n\n### The angle\nThe same event can be reported from different angles. A new market opening could be reported as:\n\n- Traders relocating from an unsafe roadside site (impact, usefulness).\n- A dispute over stall allocation (conflict).\n- A woman who has sold peppers on the roadside for 30 years moving indoors for the first time (human interest).\n\nChoose the angle that best serves your readers and is supported by the facts. Never choose an angle the facts do not support.\n\n### Worked example: judging news\nA campus reporter has three possible stories for this week's issue:\n\n1. The student union president gave a speech at a dinner. (Prominence, little else.)\n2. Hostel water supply has failed for nine days, and students are buying water at high prices. (Impact, proximity, timeliness, usefulness.)\n3. A final-year student built a low-cost incubator for the university's poultry farm. (Novelty, human interest.)\n\nThe reporter leads with story 2, runs story 3 as a feature, and mentions story 1 only if the speech contained news, such as a response to the water crisis. (Illustrative example.)\n\n### Common mistakes\n- Treating every event or press release as news.\n- Leading with prominence when impact is greater elsewhere.\n- Inflating conflict for attention.\n- Ignoring undramatic but important stories.\n- Choosing an angle the facts do not support.\n\n### Try it\nList ten things that happened in your community, campus or church this month. Score each against the eight news values. Choose the top three and write one sentence for each explaining its angle.\n\n### Key takeaways\n- News values help judge what readers need to know.\n- Impact, timeliness, proximity, prominence, conflict, human interest, novelty and usefulness are common values.\n- Different outlets weigh them differently according to their readers.\n- Choose angles the facts support; never inflate conflict or drama."
+    },
+    {
+     "title": "Finding stories and building a beat",
+     "scripture": "Proverbs 25:2; Proverbs 20:5; Nehemiah 2:12-15",
+     "body": "Before he announced his plan to rebuild Jerusalem's walls, Nehemiah \"went out by night... and viewed the walls\" (Nehemiah 2:13) to see the situation for himself. Good journalists do the same. Stories rarely arrive finished; they are found by people who go out, observe, ask questions and listen.\n\n### Sources of story ideas\n- **Observation:** what you see in markets, streets, schools, hospitals and churches.\n- **Conversations:** what people complain about, celebrate or worry over.\n- **Official sources:** government announcements, budgets, gazettes, court lists, council meetings.\n- **Documents and data:** reports, statistics, records.\n- **Follow-ups:** what happened after last month's story?\n- **Anniversaries:** a year since the flood; ten years since the school opened.\n- **Readers:** tips, letters and messages (verify all of them).\n- **Other media:** stories reported elsewhere that need a local angle.\n\n### Building a beat\nA **beat** is an area a reporter covers regularly: education, health, local government, agriculture, courts, religion. Regular coverage builds knowledge and contacts.\n\nTo build a beat:\n\n1. **Learn the basics:** key institutions, people, laws and issues.\n2. **Map your sources:** officials, workers, users, experts, critics.\n3. **Visit regularly:** schools, clinics, offices, markets.\n4. **Read everything:** reports, budgets, newsletters, notices.\n5. **Keep a contacts book** with names, roles and how to reach them.\n6. **Keep a story list** of ideas to develop.\n\n### Developing sources\nSources trust journalists who are fair, accurate and keep their word. Good practice:\n\n- Be clear that you are a journalist and what you are writing about.\n- Agree the terms of the conversation before it begins (see Module 2 on attribution).\n- Quote people accurately.\n- Protect sources who have been promised confidentiality.\n- Talk to people at all levels, not only officials: \"Counsel in the heart of man is like deep water; but a man of understanding will draw it out\" (Proverbs 20:5).\n\n### From idea to story plan\nFor each story, write a short plan:\n\n| Element | Example |\n|---|---|\n| Working headline | \"Hostel taps dry for nine days\" |\n| Key question | Why has the water failed, and when will it be fixed? |\n| Sources | Students (several hostels), hall wardens, Works Department, Dean of Students, water vendors |\n| Documents | Maintenance requests, any official notices |\n| Visuals | Photos of queues, empty tanks (with permission where people are shown) |\n| Deadline | Thursday 5 p.m. |\n\n(Illustrative example.)\n\n### Pitching a story\nIf you write for an editor, you will often **pitch** stories: a short message explaining the story, why it matters now, how you will report it and when you can deliver. Keep pitches brief and specific.\n\n\"Pitch: Hostel water failure enters ninth day. Students in three hostels are buying water at up to five times the usual price. I'll speak to students, wardens and the Works Department, and request the maintenance log. 500 words and photos by Thursday.\" (Illustrative example.)\n\n### Worked example: a beat in action\nA reporter covering health for a radio station in Enugu visits a different primary health centre each month. On one visit, a nurse mentions that vaccine fridges have been off for weeks because of fuel costs. The reporter checks with three other centres, requests the state's cold-chain report, interviews the health department, and produces a story that leads to repairs. The story came from a regular visit, not a press release. (Illustrative example.)\n\n### Following up\nMany of the best stories come from returning to earlier ones. Keep a follow-up diary: when a promise is made, a project launched or a court case adjourned, note the date to check back. Readers rarely hear whether the promised road was finished or the stolen funds recovered. The journalist who returns provides accountability others miss.\n\n### Common mistakes\n- Waiting for press releases instead of seeking stories.\n- Relying only on officials as sources.\n- Not keeping contacts and story lists.\n- Starting to report without a plan.\n- Vague pitches with no angle or deadline.\n\n### Try it\nChoose a beat relevant to your community or campus. Map 15 possible sources across officials, workers, users, experts and critics. Then write a story plan and a three-sentence pitch for one story.\n\n### Key takeaways\n- Stories are found by going out, observing, reading and listening.\n- A beat builds knowledge and trusted contacts over time.\n- Plan each story: question, sources, documents, visuals and deadline.\n- Pitch stories briefly, with angle, method and delivery date."
     }
    ],
    "quiz": [
     {
-     "q": "Which verse warns against raising a false report?",
+     "q": "According to Kovach and Rosenstiel, what is journalism's first obligation?",
      "options": [
-      "Exodus 23:1",
-      "Genesis 1:1",
-      "John 3:16",
-      "Psalm 23:1"
+      "To the advertisers",
+      "To the government",
+      "To the truth",
+      "To entertainment"
      ],
-     "answer": 0
+     "answer": 2,
+     "why": "They argue that journalism's first obligation is to the truth and its essence is verification."
     },
     {
-     "q": "Which is a news value?",
+     "q": "What distinguishes journalism from public relations?",
      "options": [
-      "Timeliness",
-      "Length",
-      "Font size",
-      "Personal opinion"
+      "Journalism is independent and verifies for the public; PR promotes an organisation",
+      "Journalism is always negative",
+      "PR never uses facts",
+      "There is no difference"
      ],
-     "answer": 0
+     "answer": 0,
+     "why": "PR serves its clients; journalism serves the public through independent verification."
+    },
+    {
+     "q": "Which news value asks how many people are affected and how seriously?",
+     "options": [
+      "Novelty",
+      "Prominence",
+      "Human interest",
+      "Impact"
+     ],
+     "answer": 3,
+     "why": "Impact measures the scale and seriousness of effects on people."
+    },
+    {
+     "q": "Why might a fire in a university hostel be front-page news for the campus press but a brief item nationally?",
+     "options": [
+      "National newspapers ignore fires",
+      "Proximity and relevance differ for different readers",
+      "Campus papers are less accurate",
+      "Fires are not news"
+     ],
+     "answer": 1,
+     "why": "News values depend on who the readers are."
+    },
+    {
+     "q": "What is the danger of inflating conflict in news?",
+     "options": [
+      "Stories become too short",
+      "It distorts reality and misleads readers",
+      "It makes stories less interesting",
+      "It is required by law"
+     ],
+     "answer": 1,
+     "why": "Exaggerated conflict misrepresents events to attract attention."
     },
     {
      "q": "What is a beat?",
      "options": [
-      "A regular area a reporter covers",
-      "A type of music",
-      "A police patrol only",
-      "A deadline"
+      "A deadline",
+      "A headline style",
+      "A type of interview",
+      "An area a reporter covers regularly"
      ],
-     "answer": 0
+     "answer": 3,
+     "why": "A beat lets reporters build knowledge and sources in one area."
     },
     {
-     "q": "How did Nehemiah learn about Jerusalem's walls?",
+     "q": "Which is the best source map for a story on hostel water failure?",
      "options": [
-      "He asked questions and listened",
-      "He guessed",
-      "He read a rumour online",
-      "He ignored the news"
+      "Students, wardens, the Works Department, the Dean of Students and water vendors",
+      "The student union president only",
+      "A press release only",
+      "Social media comments only"
      ],
-     "answer": 0
+     "answer": 0,
+     "why": "A good map includes those affected, those responsible and those with expertise."
+    },
+    {
+     "q": "What should a pitch include?",
+     "options": [
+      "The reporter's biography",
+      "The full story text",
+      "The angle, why it matters now, how it will be reported and when it will be delivered",
+      "Only a headline"
+     ],
+     "answer": 2,
+     "why": "A good pitch is brief and specific about story, method and deadline."
     }
    ]
   },
   {
    "title": "Gathering and verifying",
-   "summary": "Interviews, sources and facts.",
+   "summary": "Interviews, documents, data and verification.",
    "lessons": [
     {
-     "title": "Interviewing sources",
+     "title": "Interviewing",
      "scripture": "Proverbs 18:13; Proverbs 20:5; James 1:19",
-     "body": "\"He that answereth a matter before he heareth it, it is folly and shame unto him\" (Proverbs 18:13).\n\nInterviewing:\n\n- **Identify yourself** and your publication; explain the story.\n- **Prepare questions**, but listen and follow up.\n- Ask **open questions**: \"What happened?\", \"Why did you decide...?\", \"What happens next?\"\n- Ask for **specifics**: names, numbers, dates, places.\n- **Record accurately**: notes and, with permission, audio. Read back key quotes if unsure.\n- Clarify **terms**: on the record (can be quoted and named), on background (can use the information but not name the source), off the record (not to be published). Agree before the interview.\n- Interview **several sides**, especially in a dispute.\n- Thank them; get contact details for follow-up questions."
+     "body": "\"He that answereth a matter before he heareth it, it is folly and shame unto him\" (Proverbs 18:13). \"Let every man be swift to hear, slow to speak\" (James 1:19). Interviews are the journalist's main way of gathering information, perspectives and quotations. A good interview is prepared, focused, respectful and accurately recorded.\n\n### Preparing\n1. **Research** the person and the topic beforehand.\n2. **Know what you need:** facts, explanation, reaction, personal experience.\n3. **Write questions**, starting with the most important, but be ready to follow the conversation.\n4. **Agree the terms:** that you are a journalist, what the story is about, whether the interview is on the record, and whether you will record it.\n5. **Choose the setting:** face to face where possible, by phone or video when needed.\n\n### Kinds of questions\n| Type | Example | Use |\n|---|---|---|\n| Open | \"What happened when the water stopped?\" | To get stories and explanations |\n| Closed | \"Did the Works Department receive a request on 3 March?\" | To confirm specific facts |\n| Follow-up | \"You said 'a while'. How long exactly?\" | To get precision |\n| Clarifying | \"So do you mean the pump failed or the supply was cut?\" | To avoid misunderstanding |\n| Challenging (politely) | \"Students say they reported it nine days ago. Why the delay?\" | To hold sources to account |\n\nAvoid **leading questions** (\"Don't you think the management has failed?\"), which put words into people's mouths.\n\n### During the interview\n- Begin with easy questions to build trust.\n- **Listen** more than you speak; silence often brings more information.\n- Ask for **specifics**: names, dates, numbers, examples.\n- Note exact words for quotations, and **check spelling** of names and titles.\n- End with: \"Is there anything I haven't asked that I should know?\" and \"Who else should I speak to?\"\n\n### Recording and notes\nRecord interviews where the person agrees, and also take notes. Label recordings and notes with date, name and topic. Keep them safely; they are your evidence if a quotation is disputed.\n\n### Interviewing ordinary people and the vulnerable\nMany interviewees are not used to journalists. Explain clearly how their words will be used. Take extra care with:\n\n- **Children:** get consent from a parent or guardian, and consider whether the interview is in the child's interest.\n- **Victims of crime, violence or disaster:** be gentle, do not push, and respect their right to say no.\n- **People who may face retaliation:** think carefully about whether naming them could put them at risk.\n\n### Interviewing officials\nOfficials may give prepared statements or avoid questions. Prepare well, ask clear questions, and politely press for answers. If they decline to answer, you can report that: \"The Works Department did not respond to questions about the delay.\" Always give people a fair chance to respond to claims about them before publication.\n\n### Worked example: improving questions\nWeak: \"Can you tell me about the water issue?\" (Too broad.)\nBetter: \"When did the water supply to your hostel stop, and what have you done since then to get water?\"\n\nWeak: \"Don't you agree that the Works Department is incompetent?\" (Leading.)\nBetter: \"Students say they reported the fault nine days ago. When did the Works Department receive the report, and what has been done since?\" (Illustrative example.)\n\n### Interviewing in local languages\nMany interviews in Nigeria take place in Yoruba, Hausa, Igbo, Pidgin or another language. Where possible, interview people in the language they are most comfortable with, using an interpreter if needed. Translate quotations faithfully, keep the original recording, and check the translation with a fluent speaker before publication.\n\n### Common mistakes\n- Arriving unprepared.\n- Asking leading or vague questions.\n- Talking more than listening.\n- Misspelling names or titles.\n- Failing to give people a chance to respond to claims about them.\n\n### Try it\nPrepare ten questions for an interview on a local issue: three open, three closed, two follow-up, one clarifying and one polite challenge. Conduct a 15-minute practice interview with a friend or community member and write down three direct quotations accurately.\n\n### Key takeaways\n- Prepare: research, know what you need, write questions and agree terms.\n- Use open, closed, follow-up, clarifying and polite challenging questions; avoid leading ones.\n- Listen, seek specifics, record accurately and check names.\n- Take special care with vulnerable people, and always give a right of reply."
     },
     {
-     "title": "Verification and attribution",
-     "scripture": "Deuteronomy 19:15; Acts 17:11; Proverbs 14:15",
-     "body": "\"At the mouth of two witnesses, or at the mouth of three witnesses, shall the matter be established\" (Deuteronomy 19:15). Journalists apply the same principle.\n\n**Verification**:\n\n- Confirm important facts with **at least two independent sources**.\n- Check **documents** and official records.\n- Be sceptical of viral posts, screenshots and forwarded messages; trace them to the original source.\n- Check images with a **reverse image search** to see if they are old or from elsewhere.\n- Check names, titles, numbers and dates carefully.\n- If you can't verify something, **don't publish it** as fact.\n\n**Attribution**: tell readers where information came from.\n\n- \"said the Vice-Chancellor, Prof. Ada Okeke.\"\n- \"according to the state Ministry of Health's report released on Monday.\"\n- Use **\"said\"** as the neutral verb; avoid loaded verbs like \"admitted\" or \"claimed\" unless accurate.\n\nSeparate **fact** from **opinion**. News stories report; opinion pieces argue."
+     "title": "Documents, data and freedom of information",
+     "scripture": "Proverbs 25:2; Luke 1:3; Acts 17:11",
+     "body": "Luke had \"perfect understanding of all things from the very first\" (Luke 1:3); the Bereans \"searched\" to see \"whether those things were so\" (Acts 17:11). People's memories and claims can be wrong or self-serving. Documents and data give journalists a firmer foundation. They also reveal stories that no one will tell you.\n\n### Useful documents\n| Document | What it may show |\n|---|---|\n| Budgets and financial statements | How much was allocated or spent |\n| Contracts and procurement records | Who was paid, how much, for what |\n| Court records | Charges, judgments, cases |\n| Council and board minutes | Decisions and who made them |\n| Inspection and audit reports | Problems found in schools, clinics, roads |\n| Company registration records | Who owns or directs a company |\n| Official statistics | Trends in population, health, education, prices |\n\n### Freedom of information in Nigeria\nNigeria's Freedom of Information Act 2011 gives people a right to request information held by public institutions, subject to certain exemptions. Requests should be in writing, clearly describe the information wanted, and be addressed to the institution concerned. The Act sets time limits for responses. Practical tips:\n\n- Be specific: \"the 2025 maintenance log for the university water pumps\", not \"information about water\".\n- Keep copies of every request and response.\n- Follow up politely when deadlines pass.\n- Seek advice from media rights organisations if a request is refused.\n\nMany outlets and civil society groups in Nigeria use FOI requests to report on public spending and services. Check current procedures and any guidance from the institution you are writing to.\n\n### Working with numbers\nNumbers make stories concrete, but they are easy to misuse.\n\n- **Check the source** and how the figure was produced.\n- **Understand what is counted:** \"cases reported\" is different from \"cases\".\n- **Use the right comparison:** per person, per year, or as a percentage.\n- **Beware small numbers:** a rise from two to four is a \"100% increase\" but may mean little.\n- **Round sensibly** and do not suggest false precision.\n- **Show your workings** to an editor, and double-check calculations.\n\n### Reading a budget line\nA state budget allocates ₦500 million for \"rehabilitation of primary health centres\". Questions a journalist might ask:\n\n1. How many centres, and which ones?\n2. How much was released and spent?\n3. Who were the contractors?\n4. What work was done, and can it be seen?\n5. How does this compare with last year?\n\nEach question points to a document or a visit. (Illustrative example.)\n\n### Data journalism basics\nData journalism uses datasets to find and tell stories. Basic steps:\n\n1. **Find** a dataset (official statistics, survey results, records).\n2. **Clean** it: check for errors, duplicates and missing values.\n3. **Analyse** it with a spreadsheet: totals, averages, changes, rankings.\n4. **Interpret** what the patterns mean, and check with experts.\n5. **Visualise** simply and accurately.\n6. **Report** the human story behind the numbers.\n\n### Worked example: documents behind a story\nA reporter hears that a new borehole in a village was \"commissioned but never worked\". She requests the local government's contract record under the FOI Act, finds the contract sum and contractor, visits the site, photographs the borehole, interviews villagers and the contractor, and asks the local government for comment. The story rests on documents and observation, not rumour. (Illustrative example.)\n\n### Keeping documents safe\nStore copies of every document you rely on, with a note of where and when you obtained it. Scan or photograph paper records. If a story is challenged months later, these records are your evidence.\n\n### Common mistakes\n- Relying on what people say without checking records.\n- Vague FOI requests.\n- Misreading statistics or using the wrong comparison.\n- False precision (\"37.4826% of residents\").\n- Publishing data analysis without checking it with someone else.\n\n### Try it\nFind one public document or dataset relevant to your beat (a budget, a report, statistics). Write five story questions it raises. Draft a specific FOI request for one further document you would need.\n\n### Key takeaways\n- Documents and data provide a firmer foundation than claims alone.\n- Nigeria's Freedom of Information Act 2011 lets you request information from public institutions.\n- Handle numbers carefully: check sources, comparisons and calculations.\n- Data journalism finds, cleans, analyses, interprets, visualises and humanises data."
+    },
+    {
+     "title": "Verification and fact-checking",
+     "scripture": "Deuteronomy 19:15; Proverbs 14:15; 1 Thessalonians 5:21",
+     "body": "\"At the mouth of two witnesses, or at the mouth of three witnesses, shall the matter be established\" (Deuteronomy 19:15). \"The simple believeth every word: but the prudent man looketh well to his going\" (Proverbs 14:15). Verification is the journalist's protection against error and the public's protection against falsehood. It must be done before publication, every time.\n\n### Levels of confirmation\n| Level | Meaning | Example |\n|---|---|---|\n| Direct observation | The reporter saw it | \"Our reporter counted 40 people queuing for water.\" |\n| Documents | A record confirms it | \"The maintenance log shows a request dated 3 March.\" |\n| Multiple independent sources | Two or more people with direct knowledge, not relying on each other | Three wardens independently confirm the dates |\n| Single source | One person says it | Must be attributed clearly and, where serious, confirmed further |\n\nSerious or damaging claims need strong confirmation. If you cannot confirm a claim, do not publish it as fact.\n\n### Verifying claims\nAsk:\n1. **Who** is the source, and how do they know?\n2. **What** is the evidence?\n3. **Can it be confirmed** independently, by documents, observation or other sources?\n4. **What does the other side say?**\n5. **Does it make sense** alongside what is already known?\n\n### Verifying images and videos\nImages and videos are often old, edited or from elsewhere. Basic checks:\n\n- **Reverse image search** (using tools such as Google Images or TinEye) to see whether a picture appeared earlier or elsewhere.\n- **Look for clues:** signs, weather, clothing, landmarks, vehicles, languages.\n- **Contact the original uploader** and ask how and where they took it.\n- **Check the date** against events.\n\nThe Verification Handbook, published by the European Journalism Centre, explains these and more advanced techniques.\n\n### Fact-checking organisations\nOrganisations such as Africa Check and Dubawa (from the Premium Times Centre for Investigative Journalism) publish fact-checks of claims circulating in Nigeria and the region. Their methods and reports are useful models, and their published fact-checks can help you check viral claims.\n\n### Pre-publication checks\nBefore a story goes out, check:\n\n- Every **name**, title and spelling.\n- Every **number** and calculation.\n- Every **date**, place and time.\n- Every **quotation** against your recording or notes.\n- That every claim is **attributed**.\n- That people criticised have had a **chance to respond**.\n\n### Corrections\nDespite care, errors happen. Correct them promptly and openly: \"An earlier version of this story said the borehole cost ₦15 million. The contract sum was ₦5 million.\" Honest corrections build trust.\n\n### Worked example: a viral photograph\nA photograph of a collapsed bridge was shared widely as \"today's disaster in Abeokuta\". A reverse image search showed it had appeared online three years earlier in a report from another country. The reporter published a short fact-check explaining the photograph's origin and what had actually happened locally. (Illustrative example.)\n\n### Verifying documents\nLeaked or forwarded documents may be forged or altered. Check letterheads, signatures, reference numbers, dates and language against genuine documents from the same source. Ask the organisation that supposedly issued it to confirm or deny it, and look for other evidence that what the document describes actually happened. A document that cannot be verified should not be the basis of a story.\n\n### Verifying quotations attributed to public figures\nQuotations circulating online are often invented or misattributed. Look for the original speech, interview or statement, and confirm the exact words and context before you use them.\n\n### Common mistakes\n- Publishing first and checking later.\n- Treating two people repeating the same rumour as two sources.\n- Using images without checking their origin.\n- Skipping the final checks under deadline pressure.\n- Hiding or delaying corrections.\n\n### Try it\nChoose three claims circulating on social media this week: one statistic, one image and one quotation. Try to verify each using the methods above. Write up what you found and how confident you are, in 100 words each.\n\n### Key takeaways\n- Confirm by observation, documents or independent sources; do not publish unconfirmed claims as fact.\n- Ask who, what evidence, can it be confirmed, what the other side says, and does it make sense.\n- Verify images and videos by reverse search, clues and contact with uploaders.\n- Check names, numbers, dates, quotations, attribution and right of reply before publishing, and correct errors openly."
     }
    ],
    "quiz": [
     {
-     "q": "What does 'on the record' mean?",
+     "q": "Which is a leading question?",
      "options": [
-      "The source can be quoted and named",
-      "The source cannot be quoted",
-      "The interview was recorded on vinyl",
-      "The information is secret"
+      "\"When did the water supply stop?\"",
+      "\"What have you done since then?\"",
+      "\"Who else should I speak to?\"",
+      "\"Don't you think the management has failed?\""
      ],
-     "answer": 0
+     "answer": 3,
+     "why": "A leading question suggests the answer the reporter wants."
     },
     {
-     "q": "What principle does Deuteronomy 19:15 give that journalists also use?",
+     "q": "What should a journalist do before publishing claims about a person or organisation?",
      "options": [
-      "Establish matters by two or three witnesses",
-      "One source is always enough",
-      "Never ask witnesses",
-      "Believe rumours"
+      "Nothing, if the source is reliable",
+      "Publish first and ask later",
+      "Give them a fair chance to respond",
+      "Only ask if the claims are positive"
      ],
-     "answer": 0
+     "answer": 2,
+     "why": "Right of reply is a basic requirement of fairness."
     },
     {
-     "q": "What should you do if you cannot verify a claim?",
+     "q": "What extra care is needed when interviewing a child?",
      "options": [
-      "Not publish it as fact",
-      "Publish it anyway",
-      "Add more detail",
-      "Attribute it to 'sources'"
+      "None",
+      "Consent from a parent or guardian and consideration of the child's interests",
+      "Interview without adults present",
+      "Use the child's full name and school"
      ],
-     "answer": 0
+     "answer": 1,
+     "why": "Children need protection and adult consent."
     },
     {
-     "q": "Why use 'said' in attribution?",
+     "q": "What does Nigeria's Freedom of Information Act 2011 provide?",
      "options": [
-      "It is neutral, unlike loaded verbs such as 'admitted' or 'claimed'",
-      "It is shorter",
-      "It sounds dramatic",
-      "It is required by law"
+      "A right to request information held by public institutions, subject to exemptions",
+      "Free newspapers for all citizens",
+      "Protection from all lawsuits",
+      "Licences for journalists"
      ],
-     "answer": 0
+     "answer": 0,
+     "why": "The FOI Act gives a right of access to public information with some exceptions."
+    },
+    {
+     "q": "Which FOI request is best?",
+     "options": [
+      "\"Send me information about water.\"",
+      "\"Everything about your budget.\"",
+      "\"The 2025 maintenance log for the university water pumps.\"",
+      "\"Tell me what you are hiding.\""
+     ],
+     "answer": 2,
+     "why": "Specific requests are easier to answer and harder to refuse."
+    },
+    {
+     "q": "Why should journalists be careful with small numbers?",
+     "options": [
+      "Large percentage changes from small numbers may mean little",
+      "Small numbers are always false",
+      "Readers dislike numbers",
+      "Small numbers cannot be verified"
+     ],
+     "answer": 0,
+     "why": "A rise from two to four is 100% but may not be significant."
+    },
+    {
+     "q": "Two people repeat the same rumour they heard from a third person. How many independent sources is that?",
+     "options": [
+      "Two",
+      "Three",
+      "One documentary source",
+      "None that independently confirm the claim"
+     ],
+     "answer": 3,
+     "why": "They rely on the same person, so they do not independently confirm anything."
+    },
+    {
+     "q": "What is a reverse image search used for?",
+     "options": [
+      "Making images clearer",
+      "Finding whether an image appeared earlier or elsewhere",
+      "Adding captions",
+      "Removing watermarks"
+     ],
+     "answer": 1,
+     "why": "Reverse image search helps reveal an image's origin."
     }
    ]
   },
   {
-   "title": "Writing the story and ethics",
-   "summary": "News, features and responsibility.",
+   "title": "Writing the news",
+   "summary": "Leads, structure, attribution, balance and features.",
    "lessons": [
     {
-     "title": "The inverted pyramid and features",
-     "scripture": "Habakkuk 2:2; Luke 1:1-4",
-     "body": "**News stories** use the **inverted pyramid**: most important information first, less important details later. Readers can stop at any point and still have the key facts.\n\nThe **lead** (first sentence or two) answers as many of the **5 Ws and H** as possible: **who, what, when, where, why, how**.\n\n> The University of Ibadan will reopen its main library on Monday after a three-month renovation funded by alumni, the librarian, Dr Tunde Bello, said on Thursday.\n\nThen: key details, quotes, background, reactions, what happens next. Keep paragraphs short (one or two sentences).\n\n**Features** are longer, more narrative stories: profiles, in-depth reports, human-interest pieces. They can start with a scene or person (a **delayed lead**), use description and quotes, and explore context and meaning. Luke's careful research \"from the very first\" (Luke 1:3) is a model of patient, ordered reporting."
+     "title": "Leads and the inverted pyramid",
+     "scripture": "Habakkuk 2:2; Luke 1:1-4; Proverbs 25:11",
+     "body": "\"Write the vision, and make it plain upon tables, that he may run that readeth it\" (Habakkuk 2:2). News readers often skim. Many read only the headline and the first paragraph. News writing puts the most important information first, so that readers who stop early still know what happened.\n\n### The inverted pyramid\nThe **inverted pyramid** arranges a news story from most to least important:\n\n| Position | Content |\n|---|---|\n| Lead (first paragraph) | The most important facts: what happened, to whom, where, when |\n| Next paragraphs | Key details, why and how, main quotations |\n| Middle | Background, context, further reactions |\n| End | Less important details |\n\nThis structure lets editors cut from the bottom when space is short, and lets readers stop at any point with the essentials.\n\n### The five Ws and H\nA news story answers: **who, what, when, where, why and how**. The lead usually answers the most important of these; the rest follow quickly.\n\n### Writing the lead\nA good hard-news lead:\n\n- Is usually **one sentence**, often 25–35 words.\n- Puts the **most newsworthy** fact first.\n- Uses **active verbs** and concrete words.\n- Avoids starting with the date, time or a vague phrase.\n\n| Weak lead | Stronger lead |\n|---|---|\n| \"On Tuesday, 14 March, a meeting was held at the council secretariat where a number of issues were discussed.\" | \"Ikire traders will move to a new market on 1 May after the local council voted on Tuesday to close the roadside stalls along the expressway.\" |\n| \"There was an accident yesterday.\" | \"Two passengers were injured on Monday when a commercial bus overturned at the Ogere bend of the Lagos–Ibadan expressway, police said.\" |\n\n(Illustrative examples.)\n\n### Kinds of leads\n- **Summary lead:** the main facts (most hard news).\n- **Delayed or anecdotal lead:** begins with a person or scene, then moves to the news (often in features or softer news).\n- **Quotation lead:** begins with a striking quotation (use rarely; only if the words themselves are the news).\n\n### After the lead\nThe second paragraph usually adds the most important remaining facts or the source. The third often brings a strong quotation. Background comes later.\n\nExample structure:\n1. Lead: traders to move on 1 May after council vote.\n2. The vote and its reason: roadside trading had caused accidents; the new market has 400 stalls.\n3. Quotation from the council chairman.\n4. Quotation from traders' association: concerns about stall fees.\n5. Background: accidents on the stretch; history of the market plan.\n6. Details: fee amounts, registration dates.\n\n### News style\n- **Short paragraphs**, often one or two sentences.\n- **Plain words** and active voice.\n- **No opinion** from the reporter: facts and attributed views only.\n- **Precise** numbers, names and titles.\n- **Past tense** for events; present tense in headlines.\n\n### Headlines\nNews headlines are short, accurate and active: \"Council votes to move Ikire roadside traders\". They must reflect the story honestly; a misleading headline harms trust even if the story is accurate.\n\n### Writing short news items\nMany stories are brief: 100 to 200 words on an event, appointment or announcement. Even short items need a clear lead, attribution, and the essential facts in order. A well-written brief respects readers' time and is often all the story needs. Do not pad a small story to make it look important.\n\n### Updating developing stories\nWhen a story is still developing, publish what you have confirmed, say clearly what is not yet known, and update as facts emerge. Mark updates with the time, so readers can see what has changed.\n\n### Common mistakes\n- Burying the news under background or dates.\n- Leads that announce a meeting rather than its outcome.\n- Long paragraphs.\n- Reporter's opinion slipping into news copy.\n- Headlines that overstate the story.\n\n### Try it\nTake a recent event and write three leads: a summary lead, an anecdotal lead and a weak lead that starts with the date. Then write the first five paragraphs of the story using the inverted pyramid, and a headline of no more than eight words.\n\n### Key takeaways\n- The inverted pyramid puts the most important facts first.\n- Answer who, what, when, where, why and how quickly.\n- Write leads that state the news, not the meeting, in one clear sentence.\n- Keep paragraphs short, style plain and headlines accurate."
     },
     {
-     "title": "Ethics and care",
-     "scripture": "Matthew 7:12; Proverbs 31:8-9; Micah 6:8",
-     "body": "\"Open thy mouth for the dumb in the cause of all such as are appointed to destruction... plead the cause of the poor and needy\" (Proverbs 31:8-9). \"Do justly, and to love mercy, and to walk humbly with thy God\" (Micah 6:8).\n\nCore ethics (found in most journalism codes):\n\n- **Seek truth and report it**: accuracy, fairness, context.\n- **Minimise harm**: show compassion for victims, grieving families, children and vulnerable people. Don't publish names of minors involved in crimes or victims of sexual violence. Avoid graphic images that strip dignity.\n- **Act independently**: refuse bribes and \"brown envelopes\"; declare conflicts of interest.\n- **Be accountable**: correct mistakes promptly and openly.\n- **Give the right of reply**: anyone accused should have a chance to respond before publication.\n- **Avoid plagiarism**: credit others' reporting.\n- **Know the law**: defamation, privacy and contempt of court rules exist; check with an editor.\n\n\"All things whatsoever ye would that men should do to you, do ye even so to them\" (Matthew 7:12)."
+     "title": "Attribution, quotation and balance",
+     "scripture": "Deuteronomy 1:16-17; Proverbs 18:17; Matthew 7:12",
+     "body": "\"Judge righteously between every man and his brother... Ye shall not respect persons in judgment; but ye shall hear the small as well as the great\" (Deuteronomy 1:16-17). Fair reporting hears all sides, says clearly where information comes from, and quotes people accurately. Readers need to know not only what is claimed but who is claiming it.\n\n### Attribution\n**Attribution** tells readers the source of information. Attribute:\n\n- Facts not observed by the reporter or established by documents.\n- Opinions, claims and accusations.\n- Estimates and predictions.\n\n\"Police said...\" \"according to the council's budget...\" \"a resident, Mrs Fatima Bello, said...\" (Illustrative example.)\n\nCommon knowledge and facts the reporter observed directly need no attribution.\n\n### Said: the best attribution verb\n\"Said\" is neutral and clear. Verbs such as *claimed*, *admitted*, *insisted* or *alleged* carry judgements and can be unfair if misused. \"The chairman admitted the contract was late\" suggests wrongdoing; \"the chairman said the contract was late\" does not. Use loaded verbs only where accurate.\n\n### Terms of attribution\nAgree with sources before the interview:\n\n| Term | Meaning |\n|---|---|\n| On the record | You may quote and name the source |\n| On background (not for attribution) | You may use the information but describe the source generally (\"a council official\") |\n| Off the record | You may not publish the information; use it only to guide reporting |\n\nTerms vary between newsrooms, so make sure you and the source understand them the same way. Keep your promises. Use anonymous sources only when necessary, when the information is important and cannot be obtained otherwise, and explain to readers why the source is not named.\n\n### Quoting accurately\n- **Direct quotations** must be the person's exact words.\n- **Partial quotations** must not distort meaning.\n- **Paraphrase** long or unclear statements, with attribution.\n- **Do not** \"tidy up\" quotations so they say something different.\n- Translate carefully when the interview was in another language, and say so where it matters.\n\nChoose quotations that add something: emotion, opinion, personality or a vivid phrase. Facts are usually better paraphrased.\n\n### Balance and fairness\nFairness means:\n\n- Seeking the views of people and organisations affected by the story.\n- Giving those criticised a fair chance to respond, with enough time.\n- Reporting their response accurately and prominently.\n- Not presenting fringe views as equal to well-established evidence (\"false balance\").\n\nBalance does not mean every story is 50–50. It means the story is fair to the facts and to the people in it.\n\n### Worked example: improving fairness\nBefore: \"Corrupt contractor abandons village borehole after collecting ₦5 million, angry villagers say.\"\n\nAfter: \"A borehole commissioned in Oke-Ode village in January has not produced water, residents said. The local government contract record shows a payment of ₦5 million to Borewell Services Ltd. The company's managing director, Mr Tunde Ajayi, said the pump had failed after commissioning and that a replacement had been ordered. The local government did not respond to questions by the time of publication.\" (Illustrative example.)\n\nThe revision attributes each claim, removes the unproven accusation from the reporter's voice, and gives the company and council a chance to respond.\n\n### Representing several sides fairly\nMany issues have more than two sides. A market relocation affects traders, customers, transport workers, residents near the new site and the council. Map the parties affected and give each a fair hearing in proportion to their stake, not in proportion to how loudly they speak or how powerful they are.\n\n### Common mistakes\n- Unattributed claims and accusations.\n- Loaded attribution verbs.\n- Altering quotations.\n- Breaking promises to sources.\n- Calling one side and not the other.\n\n### Try it\nRewrite a short news story, real or invented, so that every claim is attributed, all attribution verbs are neutral unless accuracy requires otherwise, and each person criticised has a response. Add one well-chosen direct quotation.\n\n### Key takeaways\n- Attribute claims, opinions, estimates and accusations; \"said\" is usually best.\n- Agree and keep terms of attribution; use anonymous sources sparingly and explain why.\n- Quote exactly, choose quotations that add something, and paraphrase facts.\n- Be fair: seek affected views, give right of reply and avoid false balance."
+    },
+    {
+     "title": "Features and human-interest writing",
+     "scripture": "Luke 15:4-7; Mark 5:19; Ruth 1:16",
+     "body": "Jesus taught through stories: the lost sheep, the prodigal son, the Good Samaritan. Stories help people understand what statistics cannot. A **feature** is a longer story that explores people, places, trends or issues in depth. Features often take the facts of a news story and show what they mean in real lives.\n\n### News story and feature compared\n| News story | Feature |\n|---|---|\n| Timely; reports an event | Less tied to a single moment; explores a subject |\n| Inverted pyramid | Narrative or thematic structure |\n| Most important facts first | Often begins with a scene, person or question |\n| Usually short | Usually longer |\n| Mainly facts and attributed views | Facts plus description, character, context and analysis |\n\n### Kinds of features\n- **Profile:** a person or organisation.\n- **Human-interest story:** ordinary people in unusual situations.\n- **Trend or issue feature:** a development explained through people and data.\n- **Explainer:** what readers need to understand a complex topic.\n- **Place feature:** a community, market, institution or landmark.\n- **Follow-up:** what happened after a news event.\n\n### Structure of a feature\nA common shape:\n\n1. **Opening (lede):** a scene, person, moment or question that draws readers in.\n2. **Nut graf:** a paragraph explaining what the story is about and why it matters now.\n3. **Body:** sections that develop the story, mixing narrative, facts, quotations and context.\n4. **Ending:** often returns to the opening person or scene, or looks ahead.\n\n### Showing, not just telling\nFeatures use description and detail:\n\n- Tell: \"The market is busy.\"\n- Show: \"By 6 a.m., the first lorries from Jos have parked at the gate, and women balance baskets of tomatoes three high as they push through the crowd.\" (Illustrative example.)\n\nUse the senses, specific names and numbers, and people's actions and words. But every detail must be true. Do not invent scenes, composite characters or dialogue.\n\n### Dignity in human-interest stories\nHuman-interest stories often feature people in hardship. Write with respect:\n\n- Show people as agents with names, views and choices, not only as victims.\n- Get informed consent, especially for photographs and personal details.\n- Avoid images and language that degrade.\n- Consider whether naming someone could harm them.\n\n### Worked example: from news to feature\nNews: \"The state government has relocated 300 traders from the Ikire roadside to a new market.\"\n\nFeature opening: \"For 31 years, Mama Risikat has sold peppers from a wooden table beside the expressway, close enough to feel the wind of passing trailers. Last Monday, she carried her table into the new Ikire market for the first time. 'It is quiet here,' she said, looking at the empty aisles. 'I don't know yet if quiet is good for business.'\n\nNut graf: Mama Risikat is one of 300 traders moved off the roadside this month after a series of accidents. The move has made the road safer. Whether it will keep the traders' customers is another question.\" (Illustrative example.)\n\n### Research behind features\nGood features rest on research as solid as any news story. Read earlier reporting, check statistics, interview experts as well as the people at the centre of the story, and spend time observing. Time on location often provides the details that make a feature come alive: the routine of a market day, the sounds of a clinic waiting room, the conversations at a bus park.\n\n### Ending a feature\nEndings should feel earned. Return to the opening person or scene, show what has changed or is still uncertain, or end with a quotation that sums up the story's meaning. Avoid moralising or a sudden summary of facts.\n\n### Common mistakes\n- No nut graf, so readers do not know why the story matters.\n- Long descriptive openings that never reach the point.\n- Invented details or composite characters.\n- Treating people as objects of pity.\n- Features that are all quotations with no structure.\n\n### Try it\nChoose a recent news story in your community. Write a feature opening (150 words) with a scene or person, and a nut graf (60–80 words). Then outline the rest of the feature in five sections.\n\n### Key takeaways\n- Features explore people, places, trends and issues in depth.\n- A typical structure is opening, nut graf, body and ending.\n- Show with true, specific detail; never invent.\n- Write about people in hardship with dignity and consent."
     }
    ],
    "quiz": [
     {
      "q": "What is the inverted pyramid?",
      "options": [
-      "Putting the most important information first",
-      "Saving the main news for the end",
-      "A building shape",
-      "A kind of headline"
+      "A feature structure that saves the news for the end",
+      "A structure that places the most important information first",
+      "A type of headline",
+      "An interview technique"
      ],
-     "answer": 0
+     "answer": 1,
+     "why": "Readers and editors can stop or cut from the bottom without losing the essentials."
     },
     {
-     "q": "What do the 5 Ws and H stand for?",
+     "q": "Which lead is strongest?",
      "options": [
-      "Who, what, when, where, why and how",
-      "Work, wealth, worship, war, weather and health",
-      "Write, wait, watch, warn, win and hope",
-      "Nothing in particular"
+      "\"A meeting was held on Tuesday at the council secretariat.\"",
+      "\"On Tuesday, many things happened at the council.\"",
+      "\"It was a busy day at the council.\"",
+      "\"Ikire traders will move to a new market on 1 May after the council voted on Tuesday to close the roadside stalls.\""
      ],
-     "answer": 0
+     "answer": 3,
+     "why": "It states the news outcome clearly and concisely."
     },
     {
-     "q": "What is a delayed lead?",
+     "q": "Why is \"said\" usually the best attribution verb?",
      "options": [
-      "Starting a feature with a scene or person before the main point",
-      "A late story",
-      "A missed deadline",
-      "A correction"
+      "It is neutral and does not imply judgement",
+      "It is the shortest word",
+      "It is required by law",
+      "It sounds more formal"
      ],
-     "answer": 0
+     "answer": 0,
+     "why": "Loaded verbs like \"admitted\" or \"claimed\" can unfairly colour a report."
     },
     {
-     "q": "What should a reporter do if they make a mistake?",
+     "q": "What does \"off the record\" usually mean?",
      "options": [
-      "Correct it promptly and openly",
-      "Hide it",
-      "Delete the story silently",
-      "Blame the source"
+      "The source may be named",
+      "The information may be published without naming the source",
+      "The information may not be published",
+      "The interview is recorded"
      ],
-     "answer": 0
+     "answer": 2,
+     "why": "Off-the-record information guides reporting but is not published."
+    },
+    {
+     "q": "What is false balance?",
+     "options": [
+      "Ignoring all opposing views",
+      "Quoting only officials",
+      "Paraphrasing quotations",
+      "Presenting fringe views as equal to well-established evidence"
+     ],
+     "answer": 3,
+     "why": "Fairness means being true to the evidence, not splitting every story 50–50."
+    },
+    {
+     "q": "What is a nut graf?",
+     "options": [
+      "The headline",
+      "The last paragraph",
+      "A paragraph explaining what a feature is about and why it matters now",
+      "A list of sources"
+     ],
+     "answer": 2,
+     "why": "The nut graf tells readers why they are reading the feature."
+    },
+    {
+     "q": "Which detail is acceptable in a feature?",
+     "options": [
+      "A scene the reporter imagined",
+      "An accurately observed description of a market at dawn",
+      "A composite character made from several people",
+      "Invented dialogue that sounds realistic"
+     ],
+     "answer": 1,
+     "why": "Features may describe vividly, but every detail must be true."
+    },
+    {
+     "q": "How should a feature treat people in hardship?",
+     "options": [
+      "As people with names, views and choices, with consent and dignity",
+      "As examples of suffering only",
+      "Without asking permission, to keep the story authentic",
+      "Using the most distressing images available"
+     ],
+     "answer": 0,
+     "why": "Respect and consent are essential in human-interest writing."
+    }
+   ]
+  },
+  {
+   "title": "Broadcast, online and community journalism",
+   "summary": "Radio, television, digital and church media.",
+   "lessons": [
+    {
+     "title": "Writing for radio, television and online",
+     "scripture": "Romans 10:17; Proverbs 15:23; Habakkuk 2:2",
+     "body": "\"Faith cometh by hearing\" (Romans 10:17). In Nigeria, radio remains one of the most widely used sources of news, reaching people in towns and villages, in many languages. Television and online video reach millions more. Writing for the ear and the screen differs from writing for the page.\n\n### Writing for the ear\nListeners cannot reread. Broadcast writing must be understood the first time.\n\n| Print | Broadcast |\n|---|---|\n| Long sentences possible | Short sentences, one idea each |\n| Attribution at the end (\"..., police said.\") | Attribution first (\"Police say...\") |\n| Exact numbers (₦4,872,500) | Rounded numbers (\"nearly five million naira\") |\n| Abbreviations | Spelled out or explained |\n| Past tense (\"said\") | Often present or present perfect (\"says\", \"has said\") |\n| Readers can skip back | Key facts may be repeated |\n\n### A radio news script\n\"Traders on the Ikire roadside will move to a new market on the first of May. The local council voted on Tuesday to close the roadside stalls, after a series of accidents on the expressway. Council chairman, Alhaji Musa Lawal, says the new market has four hundred stalls. But the traders' association says stall fees are too high for many of its members. Our reporter, Bisi Adeyemi, has more...\" (Illustrative example.)\n\nNotice the short sentences, rounded numbers written in words, and attribution placed first.\n\n### Writing for television\nTelevision combines words and pictures. Write to the pictures, not against them: if viewers see a crowded market, your words should add information the picture does not show (how many traders, why they are moving), not describe what is already visible. Keep scripts brief and leave space for natural sound and interviews.\n\n### Writing for online news\nOnline readers skim on phones and arrive from searches and social media.\n\n- **Headlines** must be clear and specific, because they often appear alone.\n- **Short paragraphs** and subheadings for longer stories.\n- **Links** to sources, documents and earlier stories.\n- **Updates** clearly marked with times when stories develop.\n- **Accessible media:** captions on video, alt text on images.\n- **No clickbait:** the headline must match the story.\n\n### Social media and breaking news\nJournalists often share news on social media first. Apply the same verification standards. Make clear what is confirmed and what is not (\"Police confirm two injured; we are checking reports of further casualties\"). Correct errors publicly and quickly.\n\n### Local languages\nMuch Nigerian radio broadcasts in Yoruba, Hausa, Igbo, Pidgin and other languages. Translating news requires accuracy, cultural understanding and care with terms that have no direct equivalent. Check translations of names, numbers and quotations with fluent speakers.\n\n### Worked example: one story, three platforms\n- **Print or online:** 500 words with inverted pyramid, quotations, background and links to the council's statement.\n- **Radio:** 60-second script with rounded numbers, attribution first and a short clip from a trader.\n- **Social media:** a headline, a two-sentence summary, a photograph with alt text and a link.\n(Illustrative example.)\n\n### Podcasts and long-form audio\nPodcasts allow longer, more conversational journalism. They still need structure: a clear introduction, segments with a purpose, and a closing summary. Script your opening and key transitions even if the rest is conversation, and check facts as carefully as in print.\n\n### Pronunciation\nMark the pronunciation of difficult names and places in broadcast scripts, and check them with the people concerned. Mispronouncing a name on air is as damaging to trust as misspelling it in print.\n\n### Common mistakes\n- Reading print copy on air without rewriting.\n- Exact, complicated numbers in broadcast scripts.\n- Television scripts that repeat what the pictures show.\n- Online headlines that mislead.\n- Lower verification standards on social media.\n\n### Try it\nTake a news story you have written. Rewrite it as a 45–60 second radio script and as a social media post with a headline and a two-sentence summary. Read the script aloud and time it.\n\n### Key takeaways\n- Write for the ear: short sentences, attribution first, rounded numbers, explained terms.\n- On television, write to the pictures and add what they do not show.\n- Online, use clear headlines, short paragraphs, links, marked updates and accessible media.\n- Apply the same verification standards everywhere, including social media."
+    },
+    {
+     "title": "News, opinion and analysis",
+     "scripture": "Proverbs 18:17; Isaiah 1:18; Ephesians 4:15",
+     "body": "\"Come now, and let us reason together, saith the LORD\" (Isaiah 1:18). Newspapers and broadcasters publish not only news but also editorials, columns, analysis and reviews. Each has a place, but readers must be able to tell them apart. Mixing opinion into news without labelling it misleads readers and damages trust.\n\n### Kinds of content\n| Kind | Purpose | Voice |\n|---|---|---|\n| News | Report what happened | Neutral; facts and attributed views |\n| Analysis | Explain what it means | Informed interpretation, grounded in evidence |\n| Editorial | State the outlet's position | The institution's opinion |\n| Column or op-ed | Argue the writer's view | Personal opinion, clearly labelled |\n| Review | Evaluate a book, film, event or product | Personal judgement with reasons |\n| Letter to the editor | Readers' responses | The reader's opinion |\n\nOpinion Writing: Op-Eds and Letters to the Editor covers argument writing in depth.\n\n### Keeping news and opinion separate\nIn news copy, avoid:\n\n- **Evaluative adjectives:** \"disastrous policy\", \"brilliant speech\", \"shameful attack\".\n- **Loaded words:** \"regime\" for a government you dislike, \"terrorist\" without a recognised basis, \"so-called\".\n- **Unattributed judgements:** \"The move is likely to anger residents.\"\n\nReplace them with facts and attributed views: \"Residents interviewed by this newspaper said the move would raise their transport costs.\"\n\n### Writing analysis\nAnalysis explains causes, consequences and context. It should:\n\n- Be based on evidence and expert views.\n- Distinguish facts from interpretation.\n- Consider more than one explanation.\n- Be labelled as analysis.\n\n### Writing reviews\nA good review describes enough for readers to understand the work, evaluates it with reasons and examples, and helps readers decide. It should be fair: judge the work by what it attempts, not by what you wish it had been. Never review work you have not experienced fully, and declare conflicts of interest.\n\n### Opinion with integrity\nOpinion writers may argue strongly, but they must not invent facts, misquote opponents or attack persons rather than arguments. \"Speaking the truth in love\" (Ephesians 4:15) applies to columnists too.\n\n### Worked example: removing opinion from news\nBefore: \"In yet another display of insensitivity, the council has hiked market fees by a shocking 50 per cent, leaving struggling traders devastated.\"\n\nAfter: \"The council has raised market stall fees by 50 per cent, from ₦2,000 to ₦3,000 a month. Mrs Ngozi Okeke, chair of the traders' association, said many members would struggle to pay. The council said the increase would fund drainage repairs.\" (Illustrative example.)\n\n### Explainers\nAn explainer helps readers understand a complex issue: how a new tax works, what a court ruling means, why fuel prices have changed. Good explainers start with the question readers are asking, answer it plainly, use examples and simple comparisons, and link to sources. They avoid taking sides, but they do not hide well-established facts. Explainers are among the most useful forms of journalism, especially when rumours are spreading.\n\n### Letters and reader responses\nPublishing readers' letters and comments gives communities a voice. Edit letters only for length and clarity, check that writers are real, and do not publish defamatory or abusive content.\n\n### Labelling online content\nOnline, labels can disappear when stories are shared. Put \"Analysis\", \"Opinion\" or \"Review\" in the headline or at the top of the article, not only in the section menu.\n\n### Corrections to opinion pieces\nOpinion writers must correct factual errors just as reporters do. An argument built on a wrong fact must be corrected openly, even if the writer's view remains the same.\n\n### Common mistakes\n- Opinion adjectives in news stories.\n- Unlabelled analysis or opinion.\n- Reviews without reasons or examples.\n- Opinion pieces that invent or distort facts.\n- Personal attacks in columns.\n\n### Try it\nFind a news story that includes opinion. Rewrite three sentences to remove the reporter's judgement while keeping the facts and attributed views. Then write a 250-word labelled analysis of the same issue.\n\n### Key takeaways\n- News, analysis, editorials, columns, reviews and letters serve different purposes.\n- Keep opinion out of news copy; attribute views to named sources.\n- Base analysis on evidence and label it; give reasons in reviews.\n- Opinion writers may argue strongly but must not invent facts or attack persons."
+    },
+    {
+     "title": "Community, campus and church journalism",
+     "scripture": "Acts 14:27; Nehemiah 3:1-32; Philippians 4:8",
+     "body": "Nehemiah 3 records, by name and place, who rebuilt each section of Jerusalem's wall. It is a kind of community report: specific, local and accurate. Much valuable journalism happens at this level, in campus newspapers, community radio, church magazines, association newsletters and local news websites. It serves people whom national media rarely cover.\n\n### Why local journalism matters\n- It covers decisions that directly affect people: local councils, schools, markets, clinics.\n- It records community life, achievements and history.\n- It gives voice to people national media overlook.\n- It trains future journalists.\n\n### Campus journalism\nCampus journalists cover student life, university administration, academic matters and the wider community. They face particular pressures: reporting on people they live and study with, and on authorities who may control their studies. Good practice:\n\n- Apply professional standards of verification and fairness.\n- Seek comment from university authorities and student leaders.\n- Understand your institution's rules on student publications.\n- Separate personal relationships from reporting.\n- Seek support from journalism lecturers or press associations if threatened.\n\n### Church and ministry journalism\nChurch magazines, bulletins, websites and media teams report on church life, mission and the wider Christian community. They face their own tensions: they often work for the institution they cover. Honest practice:\n\n- Report events accurately; do not exaggerate attendance, healings or conversions.\n- Be clear about whether content is news, testimony, teaching or promotion.\n- Get consent for testimonies and photographs (see Storytelling and Testimony Writing).\n- Report difficult news, such as leadership changes or problems, truthfully and with care, in line with the church's leadership and processes.\n- Remember that \"whatsoever things are true... honest... just\" (Philippians 4:8) applies to church media.\n\n### Community and citizen journalism\nCommunity radio stations, local websites and citizen reporters cover towns and villages. Citizen journalists should:\n\n- Verify before posting.\n- Distinguish what they saw from what they heard.\n- Protect people in distressing situations.\n- Know the basics of defamation and privacy (Module 5).\n\n### Working with limited resources\nLocal outlets often have few staff and little money. Strategies:\n\n- Focus on a few beats your readers care most about.\n- Train volunteers in basic standards.\n- Use free tools for editing, verification and publishing.\n- Partner with other local outlets, NGOs or universities.\n- Publish regularly, even if briefly.\n\n### Worked example: a church magazine story\nA church magazine planned to report a crusade with the headline \"Thousands saved!\" The editor asked how many decision cards had been completed: 412. The published report said: \"More than 400 people completed decision cards at the three-day crusade in Ilorin, according to the follow-up team, which has begun visiting them.\" It also included a short testimony, shared with consent. Accurate numbers honoured both God and readers. (Illustrative example.)\n\n### Training volunteers\nCommunity and church outlets often depend on volunteers. A simple training session can cover the basics: news values, interviewing, attribution, checking names and numbers, consent for photographs, and what to do when unsure. Provide a one-page style sheet and a checklist. A short editing step, where an experienced person reads every story before publication, catches most problems.\n\n### Keeping records\nKeep an archive of past issues, with dates. Local publications are often the only written record of a community's events, and future historians, researchers and members will value them.\n\n### Independence within institutions\nWhere a campus or church outlet is funded by the institution it covers, agree in writing how editorial decisions are made, who approves stories, and how disagreements are resolved.\n\n### Common mistakes\n- Treating campus or church media as public relations only.\n- Exaggerating numbers and outcomes.\n- Avoiding all difficult news.\n- Citizen reporting without verification.\n- Ignoring consent for photographs and testimonies.\n\n### Try it\nPlan one issue of a campus, church or community newsletter: six stories with news values, sources and formats. Write one 300-word news story from the plan, applying all the standards of this course.\n\n### Key takeaways\n- Local, campus and church journalism serve people national media overlook.\n- Campus journalists need professional standards and an understanding of institutional rules.\n- Church media must report accurately, label content clearly and get consent.\n- Citizen and community journalists must verify and protect people, even with limited resources."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Where should attribution usually go in a radio script?",
+     "options": [
+      "At the end of the sentence",
+      "In a footnote",
+      "At the start of the sentence",
+      "It is not needed on radio"
+     ],
+     "answer": 2,
+     "why": "Listeners need to know who is speaking before they hear the claim."
+    },
+    {
+     "q": "How should ₦4,872,500 usually be written in a radio script?",
+     "options": [
+      "As \"nearly five million naira\"",
+      "Exactly as written",
+      "In Roman numerals",
+      "Left out"
+     ],
+     "answer": 0,
+     "why": "Rounded numbers in words are easier for listeners to grasp."
+    },
+    {
+     "q": "What does \"write to the pictures\" mean in television?",
+     "options": [
+      "Describe exactly what viewers can see",
+      "Write without any pictures",
+      "Write captions only",
+      "Add information the pictures do not show"
+     ],
+     "answer": 3,
+     "why": "Words should complement pictures rather than repeat them."
+    },
+    {
+     "q": "Which sentence belongs in a news story?",
+     "options": [
+      "\"In yet another display of insensitivity, the council hiked fees.\"",
+      "\"The council raised stall fees from ₦2,000 to ₦3,000 a month.\"",
+      "\"This shocking decision will devastate traders.\"",
+      "\"The so-called council has failed again.\""
+     ],
+     "answer": 1,
+     "why": "It states facts without the reporter's judgement."
+    },
+    {
+     "q": "What must a review include?",
+     "options": [
+      "Only the reviewer's feelings",
+      "Description, evaluation with reasons and examples, and fairness",
+      "A summary of the ending only",
+      "The reviewer's personal life"
+     ],
+     "answer": 1,
+     "why": "Reviews should help readers decide, with fair and reasoned judgement."
+    },
+    {
+     "q": "Why must campus journalists take special care?",
+     "options": [
+      "They are not real journalists",
+      "They should only write positive stories",
+      "They cannot interview officials",
+      "They report on people and authorities close to them and need professional standards"
+     ],
+     "answer": 3,
+     "why": "Proximity creates pressures that professional standards help manage."
+    },
+    {
+     "q": "How should a church magazine report crusade results?",
+     "options": [
+      "With accurate, sourced numbers and consented testimonies",
+      "With the largest possible estimate",
+      "Without any numbers",
+      "With numbers from another crusade"
+     ],
+     "answer": 0,
+     "why": "Accuracy honours God and readers."
+    },
+    {
+     "q": "What should citizen journalists do before posting?",
+     "options": [
+      "Post as quickly as possible",
+      "Add dramatic language",
+      "Verify and distinguish what they saw from what they heard",
+      "Share only photographs"
+     ],
+     "answer": 2,
+     "why": "Verification applies to everyone who reports news."
+    }
+   ]
+  },
+  {
+   "title": "Ethics, law and safety",
+   "summary": "Codes, harm, defamation, privacy and wellbeing.",
+   "lessons": [
+    {
+     "title": "Ethics codes and minimising harm",
+     "scripture": "Micah 6:8; Matthew 7:12; Proverbs 31:8-9",
+     "body": "\"What doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?\" (Micah 6:8). Journalism has great power: it can expose wrong, defend the weak and inform the public, but it can also destroy reputations, endanger people and spread falsehood. Ethics codes help journalists use that power justly and mercifully.\n\n### Ethics codes\nJournalists in many countries follow written codes. In Nigeria, the Code of Ethics for Nigerian Journalists, adopted by the Nigerian Press Organisation in 1998 and promoted by the Nigeria Union of Journalists and the Nigerian Press Council, sets out principles including accuracy and fairness, respect for privacy, protection of confidential sources, decency, avoiding discrimination, refusing bribes and gratification, care in reporting violence, protection of children, and social responsibility. Internationally, the US Society of Professional Journalists summarises its code in four principles: seek truth and report it; minimise harm; act independently; and be accountable and transparent. Read the full codes for yourself; this lesson highlights key themes.\n\n### Seeking truth\n- Verify before publishing.\n- Give context; do not distort by selection.\n- Never fabricate, plagiarise or misrepresent.\n- Distinguish news from opinion and advertising.\n\n### Minimising harm\n\"Whatsoever ye would that men should do to you, do ye even so to them\" (Matthew 7:12). Journalists should weigh the public interest of a story against the harm it may cause.\n\n| Situation | Care needed |\n|---|---|\n| Victims of crime, violence or abuse | Avoid identifying them without consent; do not publish distressing details for sensation |\n| Children | Protect identity, especially in crime, abuse or health stories |\n| Suspects | Report charges as allegations; remember the presumption of innocence |\n| Grieving families | Approach gently; respect refusals |\n| Suicide | Follow responsible reporting guidance: avoid method details and sensational headlines, and include sources of help |\n| Ethnic and religious conflict | Avoid inflammatory language and unverified claims that could provoke violence |\n\n### Acting independently\n- **Refuse gifts and payments** from people you cover. In Nigeria, the practice of journalists receiving cash at events (sometimes called \"brown envelopes\") is widely criticised for compromising independence.\n- **Declare conflicts of interest** to your editor: family links, business interests, church or political roles.\n- **Resist pressure** from advertisers, officials or owners to change or kill stories.\n\n### Being accountable\n- Correct errors promptly and openly.\n- Explain your methods where appropriate.\n- Respond to readers' complaints respectfully.\n\n### Speaking for the voiceless\n\"Open thy mouth for the dumb in the cause of all such as are appointed to destruction... and plead the cause of the poor and needy\" (Proverbs 31:8-9). Ethical journalism is not only about avoiding harm. It also means reporting on injustice, neglect and the lives of people who have little power, with accuracy and courage.\n\n### Worked example: an ethical decision\nA reporter learns the name of a 15-year-old girl who was assaulted in a market. Her family is angry and wants the attacker exposed. The reporter reports the incident, the arrest and the charges, but does not name or photograph the girl or give details that could identify her school or street. She checks the suspect's name against the police statement and reports it as an allegation, adding that he had not yet been tried. (Illustrative example.)\n\n### Reporting on faith communities\nJournalists, including Christians, should report on religious groups, their own and others, with the same fairness. Describe beliefs accurately, avoid mockery, and seek comment from the communities concerned.\n\n### Common mistakes\n- Treating \"the public is interested\" as the same as \"the public interest\".\n- Naming victims or children carelessly.\n- Accepting gifts or payments from sources.\n- Failing to declare conflicts of interest.\n- Reporting sensitive conflicts in inflammatory language.\n\n### Try it\nRead the Code of Ethics for Nigerian Journalists or another professional code. Choose three principles and, for each, describe a situation in your community where it would guide a reporter's decision.\n\n### Key takeaways\n- Ethics codes guide journalists to seek truth, minimise harm, act independently and be accountable.\n- Weigh public interest against harm, with special care for victims, children and suspects.\n- Refuse gifts and payments, declare conflicts and resist pressure.\n- Ethical journalism also speaks for those without a voice."
+    },
+    {
+     "title": "Defamation, privacy and the law",
+     "scripture": "Exodus 20:16; Leviticus 19:16; Romans 13:1-4",
+     "body": "\"Thou shalt not bear false witness against thy neighbour\" (Exodus 20:16). \"Thou shalt not go up and down as a talebearer\" (Leviticus 19:16). Law and Scripture agree that falsely damaging someone's reputation is wrong. Journalists need a working knowledge of the law so that they can report boldly without causing unjust harm or exposing themselves and their outlets to legal action. This lesson is general guidance, not legal advice; when in doubt, consult a lawyer.\n\n### Defamation\n**Defamation** is a false statement about an identifiable person or organisation that harms their reputation. Written or published defamation is often called **libel**; spoken, **slander**. In Nigeria, defamation can lead to civil claims for damages, and criminal provisions have also been used. Some provisions of the Cybercrimes Act 2015 have been used against journalists and bloggers, and press freedom organisations have criticised this.\n\nWords can be defamatory if they suggest someone is dishonest, corrupt, criminal, incompetent or immoral, for example \"fraudulent contractor\", \"corrupt official\" or \"fake pastor\".\n\n### Common defences\nLaws differ between countries, but common defences in Nigeria and many common-law jurisdictions include:\n\n| Defence | Meaning |\n|---|---|\n| Justification (truth) | The statement is substantially true and can be proved |\n| Fair comment | An honest opinion on a matter of public interest, based on true facts |\n| Privilege | Fair and accurate reports of certain proceedings, such as courts and parliament, are protected |\n\nThe key practical point: you must be able to **prove** what you publish. \"Everyone knows it\" is not proof.\n\n### Reducing defamation risk\n1. **Verify** every damaging claim with strong evidence.\n2. **Attribute** allegations and report them as allegations, not facts.\n3. **Seek and publish the response** of the person or organisation concerned.\n4. **Avoid loaded labels** (\"fraudster\", \"thief\") unless there is a conviction.\n5. **Keep records:** notes, recordings, documents and correspondence.\n6. **Ask your editor or a lawyer** to review high-risk stories.\n\n### Privacy\nSection 37 of the Constitution of the Federal Republic of Nigeria protects the privacy of citizens, their homes, correspondence, telephone conversations and telegraphic communications. The Nigeria Data Protection Act 2023 governs the handling of personal data. Journalists should:\n\n- Intrude on private life only where there is a genuine public interest.\n- Avoid publishing private information such as health, family matters or addresses without strong justification.\n- Take particular care with photographs of people in private places or vulnerable situations.\n\n### Courts and contempt\nReporting on court cases is important, but publishing material that could prejudice a fair trial, such as declaring a defendant guilty before judgment, may amount to contempt of court. Report what is said in court accurately, attribute it, and use \"alleged\" and \"accused\" correctly.\n\n### Other legal issues\n- **Copyright:** do not reuse others' articles, photographs or videos without permission or a lawful basis.\n- **Official secrets and national security:** some laws restrict publication of certain government information.\n- **Hate speech and incitement:** inflammatory reporting may break the law and endanger lives.\n\nMedia rights organisations in Nigeria, such as Media Rights Agenda and the International Press Centre, provide resources and support on press freedom and legal issues.\n\n### Worked example: removing defamation risk\nBefore: \"Fraudulent contractor Tunde Ajayi pocketed ₦5 million meant for the Oke-Ode borehole.\"\n\nAfter: \"Residents of Oke-Ode say a borehole paid for in January has never produced water. Local government records show a payment of ₦5 million to Borewell Services Ltd, whose managing director is Mr Tunde Ajayi. Mr Ajayi said the pump failed after installation and a replacement has been ordered.\" (Illustrative example.)\n\nThe revision states verifiable facts, attributes the residents' claim, removes the unproven label and includes the response.\n\n### Common mistakes\n- Publishing accusations as facts.\n- Using labels such as \"fraudster\" without a conviction.\n- Assuming social media posts are safe from defamation law.\n- Declaring suspects guilty before trial.\n- Publishing private information without public-interest justification.\n\n### Try it\nTake a draft story containing allegations. Mark every statement that could be defamatory. Rewrite each to reduce the risk using the six steps, and list the evidence you would need to publish it.\n\n### Key takeaways\n- Defamation is a false statement that harms an identifiable reputation; you must be able to prove what you publish.\n- Truth, fair comment and privilege are common defences.\n- Verify, attribute, seek responses, avoid labels, keep records and seek review.\n- Respect privacy, avoid prejudicing trials, and remember copyright and incitement laws."
+    },
+    {
+     "title": "Safety, trauma and a sustainable career",
+     "scripture": "Psalm 91:1-2; Proverbs 22:3; Matthew 11:28",
+     "body": "\"A prudent man foreseeth the evil, and hideth himself\" (Proverbs 22:3). Journalists may face physical danger, harassment, legal threats and the emotional weight of covering suffering. Courage is needed, but so is wisdom. Jesus invites the weary to come to Him for rest (Matthew 11:28). Journalists who care for their safety and wellbeing can serve longer and better.\n\n### Physical safety\nWhen covering protests, conflicts, disasters or crime:\n\n- **Plan:** know the area, exits and risks; tell your editor where you are going and when you will return.\n- **Travel with others** where possible.\n- **Carry identification** and emergency contacts.\n- **Assess risk constantly** and leave if danger rises. No story is worth your life.\n- **Avoid taking sides** visibly in tense situations.\n\nMany outlets and press organisations offer safety training; take it if you can.\n\n### Digital safety\n- Use strong passwords and two-step verification.\n- Protect sources' identities in your notes and devices.\n- Be careful with public location sharing.\n- Be aware that online harassment is common, especially for women journalists; document it and report it to your editor and the platform.\n\n### Legal threats\nJournalists sometimes receive threats of lawsuits or arrest. Keep careful records, inform your editor, seek legal advice, and contact press freedom organisations if needed. Good verification and fair reporting are your best protection.\n\n### Trauma and emotional wellbeing\nCovering accidents, violence, disasters and human suffering affects journalists. Signs of strain include trouble sleeping, irritability, numbness and intrusive memories. Helpful practices:\n\n- Talk with trusted colleagues, family or a pastor.\n- Take breaks and rest.\n- Limit exposure to distressing images when not working.\n- Seek professional help if symptoms persist.\n\nThe Dart Center for Journalism and Trauma, based at Columbia University, publishes guidance for journalists on reporting trauma and caring for themselves.\n\n### Sustaining a career\n- **Keep learning:** read widely, study good journalism, take courses.\n- **Build a portfolio** of your best work (see Building a Writer's Portfolio).\n- **Find mentors** and join professional associations.\n- **Specialise** in a beat while keeping general skills.\n- **Diversify skills:** writing, audio, video, data and verification.\n- **Guard integrity:** your reputation for honesty is your most valuable asset.\n\n### Faith and journalism\nMany Christian journalists find that their faith gives them courage to report truth, compassion for those they cover, and peace under pressure. \"He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty\" (Psalm 91:1). Prayer, fellowship and rest are not distractions from the work; they sustain it.\n\n### Worked example: a safety plan\nBefore covering a land dispute between two communities in which there had been violence, a reporter: told her editor her route and return time; travelled with a photographer and a driver who knew the area; arranged interviews with leaders of both communities in advance; agreed a code word for leaving immediately; and kept her phone charged with emergency numbers saved. When tension rose at the second village, they left early and completed the story by phone. (Illustrative example.)\n\n### Supporting colleagues\nEditors and senior journalists have a duty of care. Check in with colleagues after difficult assignments, rotate staff off distressing stories where possible, and make it normal to talk about stress. A newsroom culture that respects wellbeing helps journalists keep reporting faithfully for many years.\n\n### Knowing your limits\nDecline assignments you are not trained or equipped for, and say so honestly. Asking for support or training is professional, not weak.\n\n### Common mistakes\n- Taking unnecessary risks for a story.\n- Going to dangerous places alone without telling anyone.\n- Ignoring online harassment.\n- Ignoring the emotional effects of covering trauma.\n- Letting pressure or reward compromise integrity.\n\n### Try it\nWrite a one-page safety plan for covering a public protest or disaster in your area. Then list three habits you will adopt to protect your wellbeing as a writer or journalist.\n\n### Key takeaways\n- Plan for physical safety, travel with others and leave when danger rises.\n- Protect digital security and your sources, and document harassment.\n- Respond to legal threats with records, advice and support.\n- Care for your emotional wellbeing, keep learning and guard your integrity."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which is one of the four principles in the US Society of Professional Journalists' code?",
+     "options": [
+      "Maximise profit",
+      "Avoid all controversy",
+      "Report only positive news",
+      "Minimise harm"
+     ],
+     "answer": 3,
+     "why": "The code's principles are seek truth, minimise harm, act independently, and be accountable and transparent."
+    },
+    {
+     "q": "How should journalists treat the identity of a child victim of assault?",
+     "options": [
+      "Publish the name to expose the crime",
+      "Publish a photograph with the face blurred and the school named",
+      "Protect it, avoiding details that could identify the child",
+      "Ask the attacker for permission"
+     ],
+     "answer": 2,
+     "why": "Children and victims need strong protection from identification."
+    },
+    {
+     "q": "Why is accepting cash from people you cover a problem?",
+     "options": [
+      "It is too little money",
+      "It compromises the journalist's independence",
+      "It must be shared with the editor",
+      "It is only a problem if it is large"
+     ],
+     "answer": 1,
+     "why": "Payments from sources create obligations that undermine independent reporting."
+    },
+    {
+     "q": "What is defamation?",
+     "options": [
+      "A false statement that harms an identifiable person's or organisation's reputation",
+      "Any criticism of a public official",
+      "A true report of a court case",
+      "Any opinion piece"
+     ],
+     "answer": 0,
+     "why": "Defamation involves falsity, identification and harm to reputation."
+    },
+    {
+     "q": "Which is a common defence to a defamation claim?",
+     "options": [
+      "The writer was in a hurry",
+      "Everyone already believed it",
+      "The statement is substantially true and can be proved",
+      "The writer did not mean it"
+     ],
+     "answer": 2,
+     "why": "Justification (truth) is a standard defence if it can be proved."
+    },
+    {
+     "q": "Which section of the Nigerian Constitution protects privacy?",
+     "options": [
+      "Section 37",
+      "Section 1",
+      "Section 145",
+      "Section 300"
+     ],
+     "answer": 0,
+     "why": "Section 37 guarantees the privacy of citizens, their homes and communications."
+    },
+    {
+     "q": "What is the best response if danger rises while covering a story?",
+     "options": [
+      "Stay until the story is complete",
+      "Take sides to gain protection",
+      "Switch off your phone",
+      "Leave; no story is worth your life"
+     ],
+     "answer": 3,
+     "why": "Safety comes before any story."
+    },
+    {
+     "q": "Which is a sign that a journalist may be affected by covering trauma?",
+     "options": [
+      "Increased interest in the beat",
+      "Trouble sleeping, numbness or intrusive memories",
+      "Writing longer stories",
+      "Meeting more sources"
+     ],
+     "answer": 1,
+     "why": "These are common signs of strain that deserve attention and care."
     }
    ]
   }
  ],
  "final": [
   {
-   "q": "What is journalism at its best, according to this course?",
+   "q": "What is the heart of journalism, according to Kovach and Rosenstiel?",
    "options": [
-    "Truth-telling in public that serves the common good",
-    "Entertainment only",
-    "Spreading rumours quickly",
-    "Promoting yourself"
+    "Entertainment",
+    "A discipline of verification",
+    "Opinion",
+    "Speed above all"
    ],
-   "answer": 0
+   "answer": 1,
+   "why": "Verification is what distinguishes journalism from rumour."
   },
   {
-   "q": "Which news value refers to how close a story is to the audience?",
+   "q": "Which story has the strongest news values for a campus newspaper?",
    "options": [
-    "Proximity",
-    "Prominence",
-    "Novelty",
-    "Conflict"
+    "A dinner speech with no news content",
+    "A list of the student union's plans for next year",
+    "A press release about the union's new logo",
+    "A nine-day hostel water failure forcing students to buy water at high prices"
    ],
-   "answer": 0
+   "answer": 3,
+   "why": "It combines impact, proximity, timeliness and usefulness."
   },
   {
-   "q": "Where do stories often come from?",
+   "q": "What should a reporter do to build a beat?",
    "options": [
-    "Beats, events, documents, people and data",
-    "Only press releases",
-    "Only social media rumours",
-    "Only the reporter's opinions"
+    "Learn the basics, map sources, visit regularly, read documents and keep contacts",
+    "Wait for press releases",
+    "Interview only officials",
+    "Write only opinion pieces"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "Regular, informed coverage builds knowledge and trusted sources."
   },
   {
-   "q": "Which is an open interview question?",
+   "q": "Which interview question is best for getting a story?",
    "options": [
-    "What happened next?",
-    "Did you go?",
-    "Was it Tuesday?",
-    "Are you happy, yes or no?"
+    "\"Don't you agree the management failed?\"",
+    "\"Yes or no: was it bad?\"",
+    "\"When did the water stop, and what have you done since then?\"",
+    "\"Can you tell me everything?\""
    ],
-   "answer": 0
+   "answer": 2,
+   "why": "It is open, specific and invites a factual account."
   },
   {
-   "q": "Why interview several sides in a dispute?",
+   "q": "What is the main use of Nigeria's Freedom of Information Act 2011 for journalists?",
    "options": [
-    "For fairness and accuracy",
-    "To make the story longer",
-    "To create conflict",
-    "It isn't necessary"
+    "Obtaining press accreditation",
+    "Protecting journalists from all lawsuits",
+    "Licensing newspapers",
+    "Requesting information held by public institutions"
    ],
-   "answer": 0
+   "answer": 3,
+   "why": "It provides a right of access to public information, with exemptions."
   },
   {
-   "q": "How can you check whether a viral image is old or from elsewhere?",
+   "q": "Before publication, what should a reporter check?",
    "options": [
-    "A reverse image search",
-    "Trust the caption",
-    "Count the likes",
-    "Ask the person who forwarded it"
+    "Only the headline",
+    "Only the spelling of the reporter's name",
+    "Names, numbers, dates, quotations, attribution and right of reply",
+    "The number of words"
    ],
-   "answer": 0
+   "answer": 2,
+   "why": "Final checks prevent errors and unfairness."
   },
   {
-   "q": "What is the difference between news and opinion pieces?",
+   "q": "What does the inverted pyramid do?",
    "options": [
-    "News reports facts; opinion pieces argue a view",
-    "There is no difference",
-    "News is always longer",
-    "Opinion pieces need no facts"
+    "Saves the main point for the end",
+    "Puts the most important information first",
+    "Arranges facts alphabetically",
+    "Places quotations before facts"
    ],
-   "answer": 0
+   "answer": 1,
+   "why": "Readers who stop early still get the essentials."
   },
   {
-   "q": "What should a lead answer?",
+   "q": "Which attribution is most neutral?",
    "options": [
-    "As many of the 5 Ws and H as possible",
-    "Only the reporter's name",
-    "The weather",
-    "A joke"
+    "\"The chairman said the contract was late.\"",
+    "\"The chairman admitted the contract was late.\"",
+    "\"The chairman confessed the contract was late.\"",
+    "\"The chairman was forced to reveal the contract was late.\""
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "\"Said\" reports without implying guilt."
   },
   {
-   "q": "What is the right of reply?",
+   "q": "What makes a feature different from a news story?",
    "options": [
-    "Giving anyone accused a chance to respond before publication",
-    "Replying to readers' comments",
-    "The editor's veto",
-    "A legal fee"
+    "Features may invent details",
+    "Features never use quotations",
+    "Features explore a subject in depth with a narrative or thematic structure",
+    "Features are always shorter"
    ],
-   "answer": 0
+   "answer": 2,
+   "why": "Features go beyond the event to people, context and meaning."
   },
   {
-   "q": "What does minimising harm include?",
+   "q": "How should a radio script handle numbers?",
    "options": [
-    "Not naming minors involved in crimes or victims of sexual violence",
-    "Publishing every graphic image",
-    "Naming everyone involved",
-    "Ignoring grieving families"
+    "Round them and write them in words",
+    "Give exact figures with decimals",
+    "Use only percentages",
+    "Avoid all numbers"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "Listeners grasp rounded figures more easily."
+  },
+  {
+   "q": "Which sentence keeps opinion out of news?",
+   "options": [
+    "\"The disastrous policy shocked everyone.\"",
+    "\"This shameful decision will hurt traders.\"",
+    "\"The so-called reform has failed.\"",
+    "\"Traders interviewed said the new fees would be hard to pay.\""
+   ],
+   "answer": 3,
+   "why": "It reports attributed views rather than the reporter's judgement."
+  },
+  {
+   "q": "How should a suspect be described before trial?",
+   "options": [
+    "As guilty",
+    "As accused or alleged, with the charges reported accurately",
+    "As a criminal",
+    "Not at all"
+   ],
+   "answer": 1,
+   "why": "The presumption of innocence requires careful wording."
+  },
+  {
+   "q": "Which reduces defamation risk most?",
+   "options": [
+    "Using a strong label such as \"fraudster\"",
+    "Verifying claims, attributing allegations and publishing the response",
+    "Publishing quickly before the person can respond",
+    "Quoting anonymous social media posts"
+   ],
+   "answer": 1,
+   "why": "Evidence, attribution and right of reply are key protections."
+  },
+  {
+   "q": "What should a journalist do when covering a dangerous event?",
+   "options": [
+    "Go alone to avoid attracting attention",
+    "Take sides for protection",
+    "Ignore warnings to get the best pictures",
+    "Plan, tell the editor, travel with others and leave if danger rises"
+   ],
+   "answer": 3,
+   "why": "A safety plan protects the journalist and the story."
   }
  ],
  "title": "Journalism and News Reporting",
  "category": "journalism",
  "level": "Intermediate",
- "effort": "3 hours a week",
- "summary": "Learn to report news accurately and fairly: gathering facts, interviewing, writing news and feature stories, and the ethics of truth-telling.",
- "about": "Truthful reporting serves justice and the common good. This course teaches the basics of journalism: what makes news, gathering and verifying facts, interviewing sources, writing in the inverted pyramid, feature writing, and the ethics that guard accuracy, fairness and the vulnerable. It is useful for campus journalists, ministry media teams and community reporters.",
- "audience": "Campus press members, church and ministry media teams, aspiring journalists and community reporters.",
- "prerequisites": "Christian Writing Foundations is helpful.",
+ "effort": "3–4 hours a week",
+ "hours": "32",
+ "summary": "Report the news truthfully and well: news values, finding stories, interviewing, documents and data, verification, news leads and structure, attribution and balance, features, broadcast and online writing, ethics, media law and the journalist's safety.",
+ "about": "Journalism tells communities what is happening, holds power to account and gives voice to people who are seldom heard. In a time of rumours, propaganda and forwarded falsehoods, careful reporting matters more than ever. This course trains you to report truthfully and well, whether for a newspaper, radio station, news website, campus press, church magazine or community newsletter. You will learn what makes news, how to find stories and build a beat, and how to interview, use documents and data, and verify information before it is published. You will then write news stories with strong leads and clear structure, attribute and quote fairly, and write features that bring people and issues to life. Later modules cover writing for radio, television and online audiences, the difference between news and opinion, and community and church journalism. The final module covers ethics codes, the law of defamation and privacy in Nigeria, and the journalist's safety and wellbeing. The capstone is a verified news story and a feature on the same issue, with a source log.",
+ "audience": "Student and campus journalists, church and ministry media teams, community and citizen reporters, aspiring and early-career journalists, NGO communicators, and writers who want to report events accurately.",
+ "prerequisites": "None: open to everyone. It builds on Christian Writing Foundations and Writing Clear Sentences, and leads to Newsletter Writing and the Journalism and Media department courses.",
  "outcomes": [
-  "Write a lead answering who, what, when, where, why and how",
-  "Conduct and record an interview accurately",
-  "Verify a claim using at least two independent sources",
-  "Write a 400-word news story and an 800-word feature"
+  "Write news leads that answer the key questions in one or two clear sentences",
+  "Plan and conduct an interview, and quote and attribute accurately",
+  "Keep a source log and verify at least three kinds of claim before publication",
+  "Turn one set of facts into a news story, a feature and a short broadcast script",
+  "Identify and remove defamation and privacy risks from a draft story"
  ],
  "assignment": {
-  "title": "Practical assignment: a news story and a feature",
-  "body": "Report on something real in your campus, church or community.\n\n1. Write a 400-word news story in the inverted pyramid with a strong lead, at least two named sources, and accurate attribution.\n2. Write an 800-word feature (a profile or human-interest story) with a delayed lead, description and quotes.\n3. Hand in your interview notes, a list of how you verified three key facts, and a 150-word note on any ethical decisions you made (consent, privacy, right of reply)."
+  "title": "Capstone: a verified news story, a feature and a source log",
+  "body": "Report on a real issue in your community, campus or church using the methods of this course.\n\n**Deliverables**\n1. **Story plan (150–250 words):** the issue, news values, angle, sources, documents and deadline.\n2. **News story (500–700 words):** an inverted-pyramid story with a strong lead, attribution for all claims, at least three named sources (including someone affected and someone responsible), right of reply, and an accurate headline.\n3. **Feature (900–1,200 words):** on the same issue, with a scene or person opening, a nut graf, a developed body and a purposeful ending, written with dignity and consent.\n4. **Broadcast script (45–60 seconds)** of the news story, written for radio.\n5. **Source log:** a table listing every source, how you contacted them, the terms of attribution, and what you verified with documents or observation.\n6. **Ethics and law check (200–300 words):** how you minimised harm, protected anyone vulnerable, handled defamation risk and gave right of reply.\n\n**Marking guide (100 marks)**\n- Purpose and audience (15): newsworthy issue and angle suited to the readers or listeners.\n- Content (30): thorough, verified reporting with varied sources, documents or data, and fair representation of all sides.\n- Structure (20): a strong lead and inverted pyramid in the news story; a clear nut graf and shape in the feature; an effective broadcast script.\n- Style and language (15): plain, precise, neutral news style; vivid but truthful feature writing; writing for the ear in the script.\n- Accuracy and presentation (20): accurate names, numbers and quotations; complete source log; sound ethics and law check.\n\n**Model extract (news lead and second paragraph)**\n\"Students in three hostels at a federal university in the south-west have been without running water for nine days, forcing many to buy sachet water and jerrycans from vendors at up to five times the usual price.\n\nThe university's Works Department said on Wednesday that a burnt pump motor had been replaced and supply would resume by Friday. Hall wardens said they reported the fault on 3 March.\" (Illustrative example.)"
  },
  "reading": [
   "Bill Kovach and Tom Rosenstiel, The Elements of Journalism",
-  "Nigerian Union of Journalists, Code of Ethics for Nigerian Journalists"
+  "Tony Harcup, Journalism: Principles and Practice",
+  "Carole Rich, Writing and Reporting News",
+  "Craig Silverman (editor), Verification Handbook",
+  "Harold Evans, Essential English for Journalists, Editors and Writers"
  ]
 }

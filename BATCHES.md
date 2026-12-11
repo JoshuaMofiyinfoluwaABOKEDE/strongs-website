@@ -246,7 +246,7 @@ The earlier writing courses were written before the course quality standard in `
 | # | Course | Level | Slug | Status |
 | --- | --- | --- | --- | --- |
 | D3.1 | Academic and Research Writing | Intermediate | `academic-and-research-writing` | written |
-| D3.2 | Journalism and News Reporting | Intermediate | `journalism-and-news-reporting` | planned |
+| D3.2 | Journalism and News Reporting | Intermediate | `journalism-and-news-reporting` | written |
 | D3.3 | Grant and Proposal Writing | Intermediate | `grant-and-proposal-writing` | planned |
 | D3.4 | Copywriting for Ministry and Business | Foundation | `copywriting-for-ministry-and-business` | planned |
 
