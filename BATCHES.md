@@ -76,7 +76,7 @@ Department id: `foundations`
 
 | # | Course | Level | Size | Slug | Status |
 | --- | --- | --- | --- | --- | --- |
-| 31 | Summary and Precis Writing | Foundation | Comprehensive | `summary-and-precis-writing` | planned |
+| 31 | Summary and Precis Writing | Foundation | Comprehensive | `summary-and-precis-writing` | written |
 | 32 | Paraphrasing Without Plagiarism | Foundation | Essential | `paraphrasing-without-plagiarism` | planned |
 | 33 | Note-Taking for Writers | Foundation | Microcourse | `note-taking-for-writers` | planned |
 | 34 | Reading Critically as a Writer | Intermediate | Essential | `reading-critically-as-a-writer` | planned |
