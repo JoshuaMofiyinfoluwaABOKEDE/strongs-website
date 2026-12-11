@@ -70,7 +70,7 @@ Department id: `foundations`
 | 27 | Analytical Essays: Compare-and-Contrast and Cause-and-Effect | Intermediate | Essential | `analytical-essays-compare-and-contrast-and-cause-and-effect` | written |
 | 28 | The Advanced Essay | Advanced | Comprehensive | `the-advanced-essay` | written |
 | 29 | Composition for Secondary School Leavers (WAEC, NECO, JAMB) | Foundation | Essential | `composition-for-secondary-school-leavers-waec-neco-jamb` | written |
-| 30 | Formal and Informal Letters | Foundation | Essential | `formal-and-informal-letters` | planned |
+| 30 | Formal and Informal Letters | Foundation | Essential | `formal-and-informal-letters` | written |
 
 ### Batch 6
 
