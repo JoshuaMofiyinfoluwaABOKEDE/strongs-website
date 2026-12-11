@@ -258,7 +258,7 @@ The earlier writing courses were written before the course quality standard in `
 | D4.2 | Creative Nonfiction and Memoir | Intermediate | `creative-nonfiction-and-memoir` | written |
 | D4.3 | Poetry and Psalm Writing | Foundation | `poetry-and-psalm-writing` | written |
 | D4.4 | Scriptwriting for Stage and Screen | Intermediate | `scriptwriting-for-stage-and-screen` | written |
-| D4.5 | Writing for Children | Foundation | `writing-for-children` | planned |
+| D4.5 | Writing for Children | Foundation | `writing-for-children` | written |
 
 ### Deepening batch D5: small top-ups to near-standard courses
 
