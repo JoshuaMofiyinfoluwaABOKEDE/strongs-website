@@ -1,308 +1,762 @@
 {
  "slug": "grant-and-proposal-writing",
  "objectives": [
-  "Identify suitable funders and read calls for proposals carefully",
-  "Write a clear problem statement, goal and SMART objectives",
-  "Build a logical plan of activities, outputs, outcomes, budget and timeline",
-  "Write and submit a complete proposal, then report with integrity"
+  "Explain how grant funding works and identify funders whose priorities fit a project",
+  "Write concept notes and letters of inquiry that win invitations to apply",
+  "Build an evidence-based problem statement, SMART objectives and a theory of change",
+  "Plan activities, timelines, monitoring and evaluation, and a logical framework",
+  "Prepare a realistic budget and budget narrative and present organisational capacity and sustainability",
+  "Submit compliant proposals and manage grants with honest reporting and good relationships"
  ],
  "modules": [
   {
    "title": "Before you write",
-   "summary": "Funders, fit and the concept note.",
+   "summary": "Understanding funders, finding the right fit, and concept notes.",
    "lessons": [
+    {
+     "title": "How grant funding works",
+     "scripture": "Nehemiah 2:1-8; Philippians 4:14-19; Proverbs 3:27",
+     "body": "When Nehemiah went before King Artaxerxes, he did not simply ask for help. He had prayed, he knew exactly what he needed, and he asked clearly: letters for safe passage, timber from the king's forest, and a time frame (Nehemiah 2:5-8). The king granted his requests \"according to the good hand of my God upon me\" (Nehemiah 2:8). Grant writing follows the same pattern: prayerful preparation, a clear plan and a specific request to someone with the resources and interest to help.\n\n### What a grant is\nA **grant** is money given by a funder to an organisation or person to carry out agreed work, usually without repayment. It is not a gift with no strings: the recipient agrees to do the work described, spend the money as planned and report on results. A **proposal** is the document that asks for the grant.\n\n### Who funds\n| Funder type | Typical interests | Notes |\n|---|---|---|\n| International and private foundations | Health, education, governance, livelihoods, rights | Often fund through open calls or invitation |\n| Bilateral agencies and embassies | Development priorities of their governments | Some run small grants schemes for local groups |\n| Multilateral organisations | Large programmes, often via governments or major NGOs | Complex requirements |\n| Government agencies | National or state priorities; research funding | Strict eligibility and procedures |\n| Corporate foundations and CSR programmes | Communities where companies operate; education; health | Often prefer visible, local projects |\n| Churches, denominations and mission agencies | Ministry, relief, education, health | Relationships and shared values matter |\n| Diaspora groups and individuals | Home communities and causes they care about | Often informal; trust is key |\n\nEach has different priorities, processes and expectations. Learning them is the first step.\n\n### What funders want\nFunders are not just giving money away; they are trying to achieve their own goals through your work. Most want:\n\n1. **Fit** with their priorities and geography.\n2. **A real need**, shown with evidence.\n3. **A clear plan** likely to make a difference.\n4. **Value for money.**\n5. **A trustworthy organisation** able to deliver and account for funds.\n6. **Results** they can report to their own boards or supporters.\n\nA proposal succeeds when it shows how funding your project helps the funder achieve its goals.\n\n### Grants and integrity\n\"Withhold not good from them to whom it is due, when it is in the power of thine hand to do it\" (Proverbs 3:27). Funders have power to do good; applicants have responsibility to use funds faithfully. Paul thanked the Philippians for their gifts and assured them God would supply their needs (Philippians 4:14-19), but he also handled money with great care (2 Corinthians 8:20-21). Grant writing must never involve exaggeration, invented data, misleading budgets or promises you cannot keep.\n\n### Grants are not the only funding\nGrants work best as part of a mix: member contributions, local giving, earned income, partnerships and in-kind support. Organisations that depend entirely on one funder are vulnerable when that funder's priorities change.\n\n### Worked example: matching need and funder\nA community health association in Oyo State wanted to train volunteers to support pregnant women in rural areas. Instead of sending the same letter to fifty funders, it identified three whose published priorities included maternal health in Nigeria, read their guidelines, and wrote tailored concept notes to each. One invited a full proposal. (Illustrative example.)\n\n### Common mistakes\n- Treating grants as free money with no obligations.\n- Writing about the organisation's needs rather than the community's.\n- Ignoring the funder's priorities.\n- Depending on one funder.\n- Exaggerating needs or results to win funding.\n\n### Try it\nList five funders that might support work in your field and area. For each, note the funder type, its stated priorities, the geography it covers, and how it accepts applications. Use only information from the funder's own website or published materials.\n\n### Key takeaways\n- A grant funds agreed work; a proposal asks for it, and the recipient must deliver and report.\n- Funders range from foundations and agencies to churches, companies and individuals.\n- Funders want fit, need, a clear plan, value for money, trustworthy organisations and results.\n- Integrity matters from the first word, and grants should be one part of a funding mix."
+    },
     {
      "title": "Finding the right funder",
-     "scripture": "Nehemiah 2:1-8; Philippians 4:14-19",
-     "body": "When Nehemiah approached King Artaxerxes, he had prayed, he knew exactly what he needed (time, letters for safe passage, timber), and he asked clearly (Nehemiah 2:4-8). \"And the king granted me, according to the good hand of my God upon me\" (verse 8).\n\nFunders include:\n\n- **Churches and denominations**, mission agencies and Christian foundations.\n- **Local and international foundations** and NGOs.\n- **Government agencies** and development partners.\n- **Companies** through corporate social responsibility (CSR) programmes.\n- **Individual partners** and diaspora networks.\n\nFind a **fit**: read the funder's mission, priorities, eligible countries and organisations, grant sizes and past grants. Don't twist your project to chase money that doesn't fit your calling.\n\nRead the **call for proposals** (or guidelines) at least twice. Highlight requirements, deadlines, word limits, formats and scoring criteria. Many proposals are rejected for not following instructions."
+     "scripture": "Proverbs 15:22; Proverbs 24:6; Luke 14:28",
+     "body": "\"For by wise counsel thou shalt make thy war: and in multitude of counsellors there is safety\" (Proverbs 24:6). Many proposals fail before anyone reads them, because they were sent to the wrong funder. Careful research into funders saves time and makes success far more likely.\n\n### Where to find funders\n- **Funders' own websites:** priorities, guidelines, open calls, past grants.\n- **Funding databases and newsletters**, including free listings shared by NGO networks and development platforms.\n- **Annual reports** of foundations and of organisations similar to yours, which name their funders.\n- **Networks:** NGO forums, church networks, professional associations, universities.\n- **Embassies and agencies** with small grants schemes for local organisations.\n- **Research councils and agencies** for academic projects, such as the Tertiary Education Trust Fund (TETFund) for eligible Nigerian public tertiary institutions.\n\nBe cautious of unsolicited \"grant offers\" asking you to pay a fee first; these are often scams.\n\n### Reading a call for proposals\nWhen a funder publishes a **call for proposals** (or request for proposals), read it at least twice and note:\n\n| Item | Questions |\n|---|---|\n| Purpose and priorities | What does the funder want to achieve? |\n| Eligibility | Who can apply (type of organisation, registration, location, size)? |\n| Geographic focus | Which countries, states or communities? |\n| Grant size and duration | How much, for how long? |\n| Co-funding | Must you contribute funds of your own? |\n| Selection criteria | How will proposals be scored? |\n| Format | Required sections, page or word limits, templates |\n| Documents | Registration certificates, accounts, references |\n| Deadline | Date, time and time zone |\n\n### Assessing fit\nScore each funder honestly before applying:\n\n1. Does our project match their **priorities**?\n2. Are we **eligible**?\n3. Do we work in their **geography**?\n4. Is the **grant size** right for our project and our capacity to manage it?\n5. Can we meet their **requirements** (registration, audited accounts, reporting)?\n6. Do our **values** align?\n\nIf the answer to any of the first three is no, do not apply. Bending your project to fit a funder's priorities (\"mission drift\") can pull your organisation away from its calling.\n\n### Registration and readiness\nMany funders require proof that an organisation is properly constituted and accountable. In Nigeria, non-profit organisations commonly register as incorporated trustees with the Corporate Affairs Commission, and some also register with the Special Control Unit against Money Laundering (SCUML). Funders may also ask for a governing document, a board list, bank details in the organisation's name, recent financial statements or audited accounts, and policies such as safeguarding and anti-fraud. Prepare these before you need them.\n\n### Building relationships\nMany funders, especially foundations and church partners, prefer to know organisations before funding them. Attend information sessions, ask clarifying questions where funders invite them, share updates on your work, and invite funders to see it. Relationships do not replace good proposals, but they help.\n\n### Worked example: a fit assessment\n| Criterion | Funder A | Funder B | Funder C |\n|---|---|---|---|\n| Priorities match (maternal health) | Yes | Partly (general health) | No (education only) |\n| Eligible (registered NGO) | Yes | Yes | Yes |\n| Geography (Nigeria, south-west) | Yes | West Africa | Yes |\n| Grant size suits project | Yes | Too large | — |\n| Requirements met (audited accounts) | Yes | Not yet | — |\n| Decision | Apply | Build relationship; apply next year | Do not apply |\n\n(Illustrative example.)\n\n### Common mistakes\n- Applying to every funder found, regardless of fit.\n- Missing eligibility rules or required documents.\n- Paying \"processing fees\" for supposed grants.\n- Changing your mission to chase funding.\n- Leaving registration and documents until the deadline.\n\n### Try it\nFind one real call for proposals relevant to your work. Fill in the table of nine items from the call. Then complete a fit assessment and decide whether to apply, giving reasons.\n\n### Key takeaways\n- Research funders through their own materials, reports and networks; beware of fee scams.\n- Read calls carefully: priorities, eligibility, geography, size, co-funding, criteria, format, documents and deadline.\n- Assess fit honestly and avoid mission drift.\n- Prepare registration documents and build relationships before you need them."
     },
     {
-     "title": "The concept note",
-     "scripture": "Habakkuk 2:2; Proverbs 16:3",
-     "body": "\"Write the vision, and make it plain\" (Habakkuk 2:2). Many funders first ask for a **concept note** (one to three pages). Even if they don't, writing one clarifies your project.\n\nA concept note includes:\n\n- **Organisation**: who you are, your track record, legal status.\n- **Problem**: what need you address, with evidence.\n- **Solution**: what you will do, for whom, where.\n- **Results**: what will change.\n- **Budget**: total amount requested and other contributions.\n- **Timeframe**.\n- **Contact**.\n\nWrite it so a busy reader understands your project in two minutes. If you can't explain the project simply, it isn't ready.\n\n\"Commit thy works unto the LORD, and thy thoughts shall be established\" (Proverbs 16:3). Pray, plan, and seek counsel from people who have won grants before."
+     "title": "Concept notes and letters of inquiry",
+     "scripture": "Habakkuk 2:2; Proverbs 16:3; Proverbs 25:11",
+     "body": "\"Write the vision, and make it plain\" (Habakkuk 2:2). Many funders first ask for a short **concept note** or **letter of inquiry** before inviting a full proposal. In two or three pages, you must show that the need is real, the project is sound, your organisation is capable, and the project fits the funder. \"Commit thy works unto the LORD, and thy thoughts shall be established\" (Proverbs 16:3).\n\n### What a concept note contains\nA typical concept note (follow any template the funder provides):\n\n| Section | Content | Length guide |\n|---|---|---|\n| Title and summary | Project name; one-paragraph overview | 100–150 words |\n| Problem | The need, with key evidence | 200–300 words |\n| Project | Goal, main objectives, key activities, target group, location | 300–400 words |\n| Expected results | What will change, with indicative numbers | 100–150 words |\n| Organisation | Who you are and why you can deliver | 100–150 words |\n| Budget | Total requested, duration, main cost areas, other funding | 50–100 words |\n| Contact | Name, role, contact details | |\n\n### Writing the summary first and last\nDraft the summary first to clarify your thinking, then rewrite it at the end. The summary is often the only part a busy reviewer reads closely. It should answer: what problem, for whom, where, what you will do, what will change, how much, and for how long.\n\nExample summary (illustrative):\n\"Mothers in Ido and Akinyele LGAs of Oyo State often deliver without skilled care because they live far from facilities and lack information. The Safe Mothers Project will train 60 community volunteers to identify pregnant women, share health information and accompany them to antenatal care and delivery at primary health centres. Over 24 months, we expect at least 1,200 women to attend four or more antenatal visits and the proportion of facility births among participants to rise. We request ₦38 million over two years; the State Primary Health Care Board will provide training venues and supervision.\"\n\n### Letters of inquiry\nA **letter of inquiry** is a short letter, often two pages, introducing your organisation and project and asking whether the funder would welcome a proposal. It follows a similar pattern to a concept note but in letter form: opening paragraph with the request and its fit to the funder's priorities, the need, the project, your organisation, the budget and a courteous close.\n\n### Making it specific\nVague concept notes fail. Compare:\n\n| Vague | Specific |\n|---|---|\n| \"We want to empower youths.\" | \"We will train 150 unemployed young people aged 18–30 in Aba in tailoring and business skills over nine months.\" |\n| \"There is a big problem of poverty.\" | \"Household survey data for the target wards show many families living on very low daily incomes.\" (with the actual figure and source) |\n| \"We have done many projects.\" | \"Since 2019 we have run three skills programmes funded by two foundations, training 420 young people.\" |\n\n(Illustrative examples.)\n\n### Showing fit\nUse the funder's own language where it honestly describes your work: \"This project contributes to your priority of improving maternal and newborn health in underserved communities.\" Do not copy their words to describe work that does not match.\n\n### Worked example: revising an opening\nBefore: \"Greetings from Hope Foundation. We are a non-governmental organisation established to help the poor and needy in Nigeria. We are writing to request your kind assistance for our programmes.\"\n\nAfter: \"Hope Foundation requests ₦12 million over 12 months to provide catch-up literacy classes for 300 out-of-school girls aged 10–14 in two communities in Kano State, contributing to your priority of girls' education in northern Nigeria.\" (Illustrative example.)\n\n### Common mistakes\n- Long introductions about the organisation's history.\n- No clear request or amount.\n- Vague descriptions of problem and project.\n- Ignoring word or page limits.\n- Claiming fit that does not exist.\n\n### Try it\nWrite a two-page concept note for a real or planned project, using the table structure. Begin with a 120-word summary that answers all seven questions. Then write a one-paragraph opening for a letter of inquiry to a specific funder.\n\n### Key takeaways\n- Concept notes and letters of inquiry are short first steps towards a full proposal.\n- Cover problem, project, results, organisation and budget, following any template.\n- Write a summary that answers what, for whom, where, how, what changes, how much and how long.\n- Be specific, show honest fit and respect limits."
     }
    ],
    "quiz": [
     {
-     "q": "What did Nehemiah do before approaching the king?",
+     "q": "What is a grant?",
      "options": [
-      "He prayed and knew exactly what he needed",
-      "He guessed what to ask for",
-      "He sent a friend",
-      "He gave up"
+      "A loan to be repaid with interest",
+      "A gift with no obligations",
+      "Money given to carry out agreed work, which must be accounted for",
+      "A salary for the organisation's director"
      ],
-     "answer": 0
+     "answer": 2,
+     "why": "Grants fund agreed work and require delivery and reporting."
     },
     {
-     "q": "What does 'fit' mean when choosing a funder?",
+     "q": "What do most funders want from proposals?",
      "options": [
-      "The funder's priorities match your project and calling",
-      "The funder is the richest",
-      "The application is short",
-      "The funder is nearby"
+      "Fit with their priorities, real need, a clear plan, value for money, trustworthiness and results",
+      "The longest possible document",
+      "A request for as much money as possible",
+      "Photographs only"
      ],
-     "answer": 0
+     "answer": 0,
+     "why": "Funders seek to achieve their own goals through capable partners."
     },
     {
-     "q": "Why are many proposals rejected?",
+     "q": "What is mission drift?",
      "options": [
-      "They don't follow the instructions",
-      "They are too honest",
-      "They are too clear",
-      "They are submitted early"
+      "A change of office location",
+      "Sending proposals late",
+      "Reporting results honestly",
+      "Bending an organisation's work away from its calling to chase funding"
      ],
-     "answer": 0
+     "answer": 3,
+     "why": "Mission drift weakens organisations by pulling them from their purpose."
     },
     {
-     "q": "What is a concept note?",
+     "q": "An email offers a large grant if you pay a processing fee first. What is it likely to be?",
      "options": [
-      "A short summary of the project for funders",
-      "A music note",
-      "A receipt",
-      "A legal contract"
+      "A genuine opportunity",
+      "A scam",
+      "A government requirement",
+      "A normal foundation process"
      ],
-     "answer": 0
+     "answer": 1,
+     "why": "Genuine funders do not usually require applicants to pay fees to receive grants."
+    },
+    {
+     "q": "Which item should you note from a call for proposals?",
+     "options": [
+      "The funder's favourite colour",
+      "Eligibility rules and selection criteria",
+      "The names of other applicants",
+      "The reviewers' home addresses"
+     ],
+     "answer": 1,
+     "why": "Eligibility and criteria decide whether and how to apply."
+    },
+    {
+     "q": "If a project does not match a funder's priorities or geography, what should you do?",
+     "options": [
+      "Apply anyway",
+      "Change the project completely",
+      "Copy the funder's words into the proposal",
+      "Not apply to that funder"
+     ],
+     "answer": 3,
+     "why": "Poor fit wastes effort and risks mission drift."
+    },
+    {
+     "q": "Which concept note sentence is most specific?",
+     "options": [
+      "\"We will train 150 unemployed people aged 18–30 in Aba in tailoring over nine months.\"",
+      "\"We want to empower youths.\"",
+      "\"We have done many projects.\"",
+      "\"There is a big problem.\""
+     ],
+     "answer": 0,
+     "why": "It names who, how many, where, what and how long."
+    },
+    {
+     "q": "Which opening is best for a letter of inquiry?",
+     "options": [
+      "Greetings and a long history of the organisation",
+      "A request for \"kind assistance\" with no details",
+      "A specific request linking the project to the funder's priority",
+      "A list of the board members"
+     ],
+     "answer": 2,
+     "why": "Funders want to know immediately what is asked and why it fits them."
     }
    ]
   },
   {
-   "title": "Building the proposal",
-   "summary": "Problem, objectives, plan and budget.",
+   "title": "Building the case",
+   "summary": "Problem, objectives, theory of change and people.",
    "lessons": [
     {
-     "title": "Problem, goal and objectives",
-     "scripture": "Nehemiah 1:3-4; Luke 14:28-30",
-     "body": "Nehemiah's problem was concrete: \"the wall of Jerusalem also is broken down, and the gates thereof are burned with fire\" (Nehemiah 1:3).\n\n**Problem statement**:\n\n- Describe the need **specifically**, with **evidence**: statistics, surveys, reports, local observations, stories (with consent).\n- Explain **causes** and **effects**.\n- Show **who** is affected and **where**.\n- Explain why now and why your organisation.\n\n**Goal**: the long-term change you contribute to (\"Improved literacy among primary pupils in Ogbomoso North\").\n\n**Objectives**: specific results the project will achieve. Make them **SMART**:\n\n- **S**pecific\n- **M**easurable\n- **A**chievable\n- **R**elevant\n- **T**ime-bound\n\nExample: \"By July 2027, 200 Primary 4 pupils in five schools will improve their reading scores by at least 20%.\""
+     "title": "The problem statement",
+     "scripture": "Nehemiah 1:3-4; Nehemiah 2:17; Proverbs 18:13",
+     "body": "When Nehemiah heard that \"the wall of Jerusalem also is broken down, and the gates thereof are burned with fire\" (Nehemiah 1:3), he wept and prayed. Later he showed the leaders the problem plainly: \"Ye see the distress that we are in, how Jerusalem lieth waste\" (Nehemiah 2:17). A **problem statement** shows funders the need clearly and convincingly, with evidence, so they understand why the project matters.\n\n### What a strong problem statement does\n1. Describes a **specific problem** affecting a **specific group** in a **specific place**.\n2. Gives **evidence** of its scale and seriousness.\n3. Explains the **causes** that your project will address.\n4. Shows the **consequences** if nothing is done.\n5. Notes what **others are already doing** and what gap remains.\n\n### Kinds of evidence\n| Kind | Example |\n|---|---|\n| Official statistics | National or state survey data on school attendance or health |\n| Research studies | Published studies on the issue in the area or similar areas |\n| Your own data | Baseline survey, attendance records, needs assessment |\n| Community voices | Quotations from focus groups or interviews (with consent) |\n| Observation | Documented visits to schools, clinics, markets |\n\nCite sources accurately. Never invent figures. If local data is unavailable, say so honestly and use the best available evidence, explaining its limits.\n\n### Needs assessments\nA **needs assessment** gathers information from the community before designing a project. It may include surveys, interviews, focus groups and meetings with community leaders. It shows funders that the project responds to real, expressed needs rather than assumptions. It also helps you design better.\n\n### Problem trees\nA **problem tree** helps analyse causes and effects:\n\n- The **trunk** is the core problem.\n- The **roots** are its causes.\n- The **branches** are its effects.\n\nExample (illustrative):\n- Core problem: low antenatal care attendance among rural women in two LGAs.\n- Causes: distance to facilities; cost of transport; lack of information; cultural preferences for home birth; poor quality of some services.\n- Effects: complications not detected; unsafe deliveries; maternal and newborn illness and death.\n\nYour project should address some of the root causes. Be honest about which ones it does not address.\n\n### Writing with dignity\nDescribe problems without degrading the people affected. Avoid language such as \"helpless villagers\" or \"ignorant parents\". Describe conditions and barriers, and show people's own efforts and strengths: \"Despite long distances, many women walk to the clinic for their first visit; fewer return because of transport costs.\"\n\n### Worked example: strengthening a problem statement\nBefore: \"Many children in our community are not going to school. This is very bad for the future of our nation. Something must be done urgently.\"\n\nAfter: \"In Ward 4 of Gwale LGA, a household survey we conducted in March 2026 found that 214 of 600 children aged 6–14 (36%) were not enrolled in school. Parents cited fees for uniforms and books (61%), distance to the nearest school (24%) and the need for children to work (15%). Out-of-school children face lower lifetime earnings and greater risks of early marriage and exploitation. Two NGOs provide scholarships in neighbouring wards, but none operates in Ward 4.\" (Illustrative example; the survey and figures are invented for teaching.)\n\n### Linking the problem to your response\nEnd the problem statement by pointing towards your project: which causes you will address, and why your organisation is placed to address them. Reviewers should finish the section already sensing the logic of the solution. If your problem tree showed five causes and your project addresses two, say so plainly and explain why you chose those two, for example because others already work on the rest or because they are where your experience lies.\n\n### Common mistakes\n- General statements about national problems with no local evidence.\n- Invented or unsourced statistics.\n- Describing the organisation's lack of funds as the problem.\n- Degrading language about beneficiaries.\n- Ignoring what others are already doing.\n\n### Try it\nDraw a problem tree for an issue your organisation addresses. Then write a 300-word problem statement using the five elements and at least two kinds of evidence, citing sources.\n\n### Key takeaways\n- A problem statement shows a specific problem, group and place, with evidence, causes, consequences and the gap.\n- Use official data, research, your own data, community voices and observation; never invent figures.\n- Needs assessments and problem trees strengthen analysis and design.\n- Describe problems with dignity and respect for the people affected."
     },
     {
-     "title": "Activities, logframe and budget",
-     "scripture": "1 Chronicles 22:14-16; 2 Corinthians 8:20-21",
-     "body": "David prepared materials for the temple in detail: gold, silver, brass, iron, timber, stone, and workmen of every kind (1 Chronicles 22:14-15). A good plan is detailed.\n\n**Activities**: what you will do to achieve each objective (train 10 volunteer tutors; run twice-weekly reading clubs; provide 500 books).\n\nA **logical framework (logframe)** links:\n\n- **Inputs** (money, staff, materials) → **Activities** → **Outputs** (things produced: 40 sessions held, 500 books distributed) → **Outcomes** (changes: improved reading scores) → **Impact** (long-term goal).\n- For each level: **indicators**, **means of verification** (how you'll prove it), and **assumptions/risks**.\n\n**Budget**:\n\n- List every cost: personnel, materials, travel, venue, equipment, administration, monitoring and evaluation.\n- Show **unit cost × quantity**.\n- Include a **budget narrative** justifying major items.\n- Be **realistic**, neither inflated nor too low to deliver.\n- Show **other contributions** (your own, partners', in-kind).\n\n**Timeline**: a simple table or Gantt chart of activities by month."
+     "title": "Goals, objectives and theory of change",
+     "scripture": "Proverbs 16:9; Proverbs 29:18; Luke 14:28-30",
+     "body": "\"A man's heart deviseth his way: but the LORD directeth his steps\" (Proverbs 16:9). \"Where there is no vision, the people perish\" (Proverbs 29:18). Once the problem is clear, a proposal must show what the project aims to change and how. Goals, objectives and a theory of change set out the vision and the path.\n\n### Goal, outcomes and outputs\n| Level | Meaning | Example |\n|---|---|---|\n| Goal (impact) | The long-term change the project contributes to | Improved maternal and newborn health in Ido and Akinyele LGAs |\n| Outcome | The change the project itself aims to achieve | Increased use of antenatal care and facility delivery among women in target communities |\n| Output | What the project directly produces | 60 volunteers trained; 1,200 women reached with home visits |\n| Activities | What the project does | Recruit and train volunteers; conduct home visits; hold community meetings |\n\n(Illustrative example.) Funders use different terms (impact, purpose, results), but the logic is similar. Follow the funder's terminology.\n\n### SMART objectives\nObjectives should be **SMART**:\n\n- **Specific:** clear about what will change and for whom.\n- **Measurable:** with indicators and numbers.\n- **Achievable:** realistic with the resources and time.\n- **Relevant:** linked to the problem and goal.\n- **Time-bound:** with a deadline.\n\nWeak: \"To improve health in the community.\"\nSMART: \"By the end of month 24, at least 70% of pregnant women registered by project volunteers will have attended four or more antenatal visits.\"\n\n### Theory of change\nA **theory of change** explains how and why your activities will lead to the outcomes and goal. It makes your assumptions visible.\n\nA simple narrative form:\n\"If we train community volunteers to identify pregnant women early and accompany them to clinics, and if we work with health centres to make services welcoming, then more women will attend antenatal care and deliver in facilities, because the main barriers identified in our assessment were lack of information, fear of poor treatment and difficulty travelling alone. This will contribute to fewer complications and safer births, assuming that clinics remain staffed and supplied.\"\n\nMany funders also accept or request a diagram showing the pathway from activities to outputs, outcomes and goal.\n\n### Assumptions\nEvery theory of change rests on **assumptions**, conditions outside your control that must hold for success. Examples: clinics stay open, security allows travel, prices remain stable. Name them honestly. Funders respect applicants who understand risks.\n\n### Realistic ambition\n\"For which of you, intending to build a tower, sitteth not down first, and counteth the cost?\" (Luke 14:28). Promising too much damages credibility and sets you up to fail. Base targets on evidence, past performance and resources.\n\n### Worked example: from vague to SMART\nProject: skills training for young people in Aba.\nVague objective: \"To reduce youth unemployment.\"\nSMART objectives:\n1. Train 150 unemployed young people aged 18–30 in tailoring and business skills by month 9.\n2. Ensure at least 120 trainees complete the course and pass the practical assessment by month 10.\n3. Support at least 80 graduates to start or join a tailoring business within six months of graduating.\n(Illustrative example.) \"Reduce youth unemployment\" becomes the goal the project contributes to, not an objective it could achieve alone.\n\n### Testing the logic\nRead your theory of change aloud to someone outside the project and ask them to find the weakest link. Common weak links are assuming that training alone changes behaviour, that information alone changes decisions, or that one short intervention produces lasting change. Strengthen the weak link with additional activities or more modest claims.\n\n### Common mistakes\n- Objectives that are activities (\"to hold workshops\").\n- Unmeasurable objectives (\"to empower\", \"to sensitise\").\n- Unrealistic targets.\n- Theory of change missing or not explaining why activities will work.\n- Ignoring assumptions and risks.\n\n### Try it\nFor your project, write a goal, two outcomes, three outputs and SMART objectives for each outcome. Then write a theory of change of 150–200 words in \"if... then... because... assuming...\" form.\n\n### Key takeaways\n- Distinguish goal, outcomes, outputs and activities, using the funder's terms.\n- Write SMART objectives.\n- A theory of change explains how and why activities lead to change, and names assumptions.\n- Set realistic targets based on evidence and resources."
+    },
+    {
+     "title": "People, participation and safeguarding",
+     "scripture": "Proverbs 31:8-9; Matthew 25:40; Micah 6:8",
+     "body": "\"Inasmuch as ye have done it unto one of the least of these my brethren, ye have done it unto me\" (Matthew 25:40). Projects exist for people. The best proposals show that the people served are not passive recipients but participants, that the project includes those most often left out, and that it protects everyone from harm.\n\n### Describing the target group\nFunders want to know exactly who will benefit:\n\n- **Who:** age, sex, circumstances (for example, pregnant women; out-of-school girls aged 10–14).\n- **How many:** direct beneficiaries (those who receive services) and indirect beneficiaries (families and communities who benefit).\n- **Where:** communities, wards, LGAs, states.\n- **How selected:** clear, fair criteria.\n\nAvoid double-counting and inflated indirect numbers. \"Indirect beneficiaries: 50,000 (the whole LGA)\" is rarely credible.\n\n### Participation\nShow how the people you serve have shaped and will shape the project:\n\n- Involvement in the needs assessment.\n- Community advisory committees or feedback meetings.\n- Local volunteers and staff.\n- Ways for participants to give feedback and complain safely.\n\nProjects designed with communities are more likely to work and to last.\n\n### Inclusion\nAsk who might be left out, and how you will include them:\n\n| Group | Possible barriers | Possible responses |\n|---|---|---|\n| Women and girls | Time, mobility, cultural norms | Timing, women facilitators, childcare |\n| People with disabilities | Physical access, communication | Accessible venues, sign language, adapted materials |\n| Older people | Mobility, literacy | Home visits, oral formats |\n| Minority language speakers | Language | Local-language materials and facilitators |\n| The poorest households | Cost, stigma | Free services, discreet support |\n\n### Safeguarding and \"do no harm\"\n**Safeguarding** means protecting people, especially children and vulnerable adults, from abuse, exploitation and harm by staff, volunteers or anyone connected with the project. Many funders require:\n\n- A **safeguarding policy** and code of conduct.\n- **Safe recruitment** of staff and volunteers.\n- **Training** for everyone involved.\n- **Reporting mechanisms** that participants can use safely.\n- A clear **response process** when concerns are raised.\n\n\"Do no harm\" also means considering whether the project could cause unintended harm: creating conflict over who benefits, undermining local services, or exposing participants to risk.\n\n### Consent and data protection\nWhen collecting data or using stories and photographs of participants, obtain informed consent, protect personal data in line with the Nigeria Data Protection Act 2023 and funders' requirements, and never use images that degrade people.\n\n### Worked example: describing beneficiaries\n\"Direct beneficiaries: 1,200 pregnant women in 18 communities across Ido and Akinyele LGAs, identified by trained volunteers through household visits, with priority for first-time mothers and women living more than 5 km from a health centre. Indirect beneficiaries: their newborns and households (estimated 6,000 people). Women's groups and community leaders helped select the communities and will sit on a project advisory committee that meets each quarter.\" (Illustrative example.)\n\n### Worked example: an inclusion plan\nA vocational training project in Enugu noticed in its needs assessment that young people with hearing impairments were never enrolled. Its proposal budgeted for a sign-language interpreter for one class, added visual materials, partnered with a local association of deaf people to recruit and support trainees, and set a target that at least 10 of 150 trainees would be young people with disabilities. Reviewers singled out the inclusion plan as a strength. (Illustrative example.)\n\n### Feedback and complaints\nEvery project should give participants a safe way to raise concerns or complaints: a phone number answered by someone outside the delivery team, a suggestion box, or regular feedback meetings. Explain how complaints will be handled, kept confidential and used to improve the project.\n\n### Common mistakes\n- Vague target groups (\"the poor\", \"youths\").\n- Inflated indirect beneficiary numbers.\n- No evidence of community involvement.\n- Ignoring people with disabilities or other excluded groups.\n- No safeguarding policy or reporting mechanism.\n\n### Try it\nDescribe your project's target group using who, how many, where and how selected. List three groups who might be excluded and how you will include them. Draft a one-page summary of your safeguarding approach.\n\n### Key takeaways\n- Describe direct and indirect beneficiaries precisely and credibly.\n- Show how communities participate in design and delivery.\n- Plan for the inclusion of groups often left out.\n- Safeguard participants, do no harm, and protect consent and data."
     }
    ],
    "quiz": [
     {
-     "q": "Which is a SMART objective?",
+     "q": "What does a strong problem statement include?",
      "options": [
-      "By July 2027, 200 Primary 4 pupils in five schools will improve reading scores by at least 20%",
-      "Improve education",
-      "Help children read better someday",
-      "Do many good things"
+      "The organisation's need for funds",
+      "General statements about national problems",
+      "A list of the board members",
+      "A specific problem, group and place, with evidence, causes, consequences and the gap"
      ],
-     "answer": 0
+     "answer": 3,
+     "why": "Funders need a clear, evidenced picture of the need."
     },
     {
-     "q": "What is an output?",
+     "q": "What should you do if local data is unavailable?",
      "options": [
-      "Something the project produces, like 40 sessions held",
-      "The long-term goal",
-      "The budget",
-      "The funder's name"
+      "Invent plausible figures",
+      "Leave out all evidence",
+      "Say so honestly and use the best available evidence, explaining its limits",
+      "Use figures from another country without saying so"
      ],
-     "answer": 0
+     "answer": 2,
+     "why": "Honesty about evidence builds credibility."
     },
     {
-     "q": "What does a budget narrative do?",
+     "q": "In a problem tree, what are the roots?",
      "options": [
-      "Justifies major budget items",
-      "Tells a story about the founder",
-      "Replaces the budget",
-      "Lists the funder's rules"
+      "The effects of the problem",
+      "The causes of the problem",
+      "The project activities",
+      "The funder's priorities"
      ],
-     "answer": 0
+     "answer": 1,
+     "why": "Roots represent causes; branches represent effects."
     },
     {
-     "q": "How should a budget be prepared?",
+     "q": "Which is an output rather than an outcome?",
      "options": [
-      "Realistically, showing unit cost times quantity",
-      "Inflated to get more money",
-      "Without details",
-      "Guessed at the last minute"
+      "60 volunteers trained",
+      "Increased use of antenatal care",
+      "Improved maternal health",
+      "Fewer complications in pregnancy"
      ],
-     "answer": 0
+     "answer": 0,
+     "why": "Outputs are what the project directly produces."
+    },
+    {
+     "q": "Which objective is SMART?",
+     "options": [
+      "To improve health in the community",
+      "To sensitise people",
+      "By month 24, at least 70% of registered pregnant women will attend four or more antenatal visits",
+      "To empower women"
+     ],
+     "answer": 2,
+     "why": "It is specific, measurable, achievable, relevant and time-bound."
+    },
+    {
+     "q": "What does a theory of change explain?",
+     "options": [
+      "How and why activities will lead to the intended change, and the assumptions involved",
+      "The organisation's history",
+      "The budget lines",
+      "The reporting schedule"
+     ],
+     "answer": 0,
+     "why": "A theory of change makes the logic and assumptions of the project visible."
+    },
+    {
+     "q": "Which indirect beneficiary figure is most credible?",
+     "options": [
+      "The whole population of the state",
+      "50,000 people in the LGA",
+      "Everyone who hears about the project",
+      "The estimated households and newborns of the 1,200 women served"
+     ],
+     "answer": 3,
+     "why": "Indirect beneficiaries should be closely linked to direct beneficiaries."
+    },
+    {
+     "q": "What is safeguarding?",
+     "options": [
+      "Saving money for the project",
+      "Protecting people, especially children and vulnerable adults, from abuse, exploitation and harm",
+      "Locking the office",
+      "Backing up project files"
+     ],
+     "answer": 1,
+     "why": "Safeguarding protects participants from harm by anyone connected with the project."
     }
    ]
   },
   {
-   "title": "Writing, submitting and accountability",
-   "summary": "Finishing well and reporting honestly.",
+   "title": "Planning the work",
+   "summary": "Activities, logframes, monitoring and budgets.",
    "lessons": [
     {
-     "title": "Writing and submitting",
-     "scripture": "Proverbs 21:5; Ecclesiastes 9:10",
-     "body": "A typical full proposal:\n\n1. **Cover page** and **executive summary** (written last, one page).\n2. **Organisation background** and capacity.\n3. **Problem statement**.\n4. **Goal, objectives** and **target beneficiaries**.\n5. **Activities and methodology**.\n6. **Logframe** and **monitoring and evaluation (M&E) plan**: what you'll measure, how, when, and who.\n7. **Timeline**.\n8. **Budget** and narrative.\n9. **Sustainability**: how the work continues after funding ends.\n10. **Risks** and how you'll manage them.\n11. **Attachments**: registration certificate, accounts, CVs, letters of support.\n\nWriting tips:\n\n- Use the **funder's headings and words**.\n- **Short paragraphs**, clear headings, tables.\n- **Specific, evidence-based** claims.\n- **Stay within word limits**.\n- **Proofread** and have someone else review it against the guidelines.\n- **Submit early**; portals often crash near deadlines."
+     "title": "Activities, work plans and timelines",
+     "scripture": "Nehemiah 4:16-21; Nehemiah 3:1-2; 1 Corinthians 14:40",
+     "body": "Nehemiah organised the rebuilding of the wall in detail: each family took a section (Nehemiah 3), half the workers built while half stood guard (Nehemiah 4:16), and a trumpeter stood ready to gather them (Nehemiah 4:18-20). Within 52 days the wall was finished. A proposal's work plan shows funders that you have thought through who will do what, when, and how the work fits together.\n\n### Describing activities\nFor each activity, explain:\n\n1. **What** will be done.\n2. **Who** will do it (roles, not just names).\n3. **Where** and **for whom**.\n4. **How many** or how much (sessions, participants, materials).\n5. **When** and for how long.\n6. **How** it contributes to the objectives.\n\nGroup activities under the objectives or outputs they serve, so reviewers can see the logic.\n\nExample (illustrative):\n\"Activity 1.2: Training of community volunteers. The project nurse and two trainers from the State Primary Health Care Board will run a five-day training for 60 volunteers (30 per LGA) in month 3, covering danger signs in pregnancy, birth preparedness, communication and safeguarding. A two-day refresher will follow in month 12. Training will take place at the LGA health offices, provided free by the Board.\"\n\n### The work plan and timeline\nA **work plan** lists activities against time, often as a Gantt chart: activities in rows, months or quarters in columns, with shaded cells showing when each happens.\n\n| Activity | M1 | M2 | M3 | M4 | M5 | M6 | ... |\n|---|---|---|---|---|---|---|---|\n| 1.1 Recruit volunteers | X | X | | | | | |\n| 1.2 Train volunteers | | | X | | | | |\n| 2.1 Home visits | | | | X | X | X | ... |\n| 3.1 Quarterly review meetings | | | X | | | X | ... |\n\nShow dependencies: volunteers must be trained before home visits begin.\n\n### Staffing and roles\nExplain who will manage and deliver the project:\n\n- **Project manager:** overall responsibility.\n- **Technical staff:** trainers, nurses, teachers, engineers.\n- **Finance officer:** budgets, payments, financial reports.\n- **Monitoring and evaluation officer:** data and reporting.\n- **Volunteers and partners:** their roles and support.\n\nSummarise relevant experience for key roles. Attach CVs if requested.\n\n### Partnerships\nPartners can strengthen proposals: government agencies, other NGOs, churches, schools, community groups. Describe each partner's role and contribution, and attach letters of support or memoranda of understanding where available. Make sure partners have genuinely agreed.\n\n### Realism and contingency\nBuild in time for start-up (recruitment, procurement, approvals), seasonal factors (rainy season, harvest, examinations, Ramadan, festive periods), and closing (final evaluation, reports). Projects that plan to deliver everything in month one rarely do.\n\n### Worked example: from vague to clear\nBefore: \"Activity 3: Sensitisation of community members on the importance of education.\"\n\nAfter: \"Activity 3.1: Community education meetings. In months 2–4, project facilitators and local religious leaders will hold 12 evening meetings (six in each community) with parents of out-of-school girls, using short dramas and testimonies from former participants (with consent) to discuss the benefits of girls' education and the support available. Each meeting will reach about 40 parents. Attendance will be recorded, and a five-question feedback form will be completed orally.\" (Illustrative example.)\n\nThe revision states what, who, where, how many, when and how results will be recorded.\n\n### Procurement and logistics\nSome activities depend on buying goods or services: equipment, printing, transport. Show in the work plan when procurement happens, and allow time for quotations and delivery. Delays in procurement are a common reason projects fall behind.\n\n### Common mistakes\n- Activities described vaguely (\"sensitisation\", \"capacity building\") without details.\n- No link between activities and objectives.\n- Timelines that ignore start-up, seasons and reporting.\n- Unclear roles and responsibilities.\n- Listing partners who have not agreed.\n\n### Try it\nList all activities for your project under their objectives, describing each with the six elements. Draw a 12-month Gantt chart. Write a short staffing section naming roles and responsibilities.\n\n### Key takeaways\n- Describe each activity's what, who, where, how many, when and contribution.\n- Use a work plan or Gantt chart, showing timing and dependencies.\n- Explain roles and genuine partnerships.\n- Plan realistically for start-up, seasons and closing."
     },
     {
-     "title": "Integrity and reporting",
-     "scripture": "2 Corinthians 8:20-21; Luke 16:10-12; Proverbs 11:3",
-     "body": "Paul handled the collection for Jerusalem carefully, \"Avoiding this, that no man should blame us in this abundance which is administered by us: Providing for honest things, not only in the sight of the Lord, but also in the sight of men\" (2 Corinthians 8:20-21).\n\nIntegrity in grants:\n\n- **Honest claims**: don't exaggerate needs, capacity or results.\n- **No double-funding**: don't charge two funders for the same costs without disclosure.\n- **Use funds as agreed**; ask permission before changing the budget significantly.\n- **Keep records**: receipts, attendance lists, photos (with consent), reports.\n- **Separate accounts** for project funds where possible; two signatories.\n- **Report on time**, honestly, including **problems and lessons**. Funders respect honesty about challenges.\n- **Thank** funders and partners.\n\n\"He that is faithful in that which is least is faithful also in much\" (Luke 16:10). Faithful reporting builds trust for future partnership."
+     "title": "Logical frameworks and monitoring",
+     "scripture": "Luke 14:28-30; Proverbs 27:23; 2 Corinthians 13:5",
+     "body": "\"Be thou diligent to know the state of thy flocks\" (Proverbs 27:23). Funders want to know how you will tell whether the project is working. A **logical framework** (logframe) summarises the project's logic and how progress will be measured. A **monitoring and evaluation (M&E)** plan explains how data will be collected and used.\n\n### The logframe matrix\nMany funders use a logframe in a format like this:\n\n| Level | Narrative summary | Indicators | Means of verification | Assumptions |\n|---|---|---|---|---|\n| Goal | Improved maternal and newborn health in Ido and Akinyele LGAs | Maternal and newborn complications reported at PHCs | State health records | Health system remains functional |\n| Outcome | Increased antenatal care and facility births among target women | % of registered women attending 4+ ANC visits; % delivering in facility | Volunteer records; PHC registers | Clinics stay staffed and supplied |\n| Output 1 | Volunteers trained and active | No. of volunteers trained; no. active monthly | Training records; monthly reports | Volunteers remain motivated |\n| Output 2 | Women reached with information and accompaniment | No. of women registered; no. of home visits | Volunteer logbooks; spot checks | Security allows home visits |\n| Activities | Recruit, train, visit, meet | (Inputs and budget) | Financial records | Funds released on time |\n\n(Illustrative example.) Follow the funder's own template, which may differ.\n\n### Indicators\nAn **indicator** is a measurable sign of change. Good indicators are:\n\n- **Specific** to what you want to measure.\n- **Measurable** with data you can realistically collect.\n- **Attributable**, at least partly, to your project.\n- **Relevant** to the objective.\n- **Time-bound**, with targets.\n\nInclude **baseline** values (the situation before the project) and **targets** (what you aim to achieve). If no baseline exists, plan to collect it at the start.\n\n### Means of verification\nFor each indicator, say where the data will come from: registers, surveys, attendance sheets, observation, photographs, records. Make sure you can actually obtain them.\n\n### Monitoring and evaluation\n- **Monitoring** is continuous tracking of activities and outputs during the project: are we doing what we planned?\n- **Evaluation** assesses outcomes and impact, often at the middle and end: is it working, and why?\n\nA simple M&E plan states for each indicator: what data, from where, how collected, by whom, how often, and how it will be used to improve the project.\n\n### Learning and adapting\nGood M&E is not only for reporting. Use data to learn: if home visits are reaching fewer women than planned, find out why and adjust. Funders increasingly value honest learning, including from what did not work.\n\n### Worked example: improving indicators\nWeak indicator: \"Awareness raised.\"\nProblem: not measurable.\n\nBetter: \"% of women in target communities who can name at least three danger signs in pregnancy (baseline 22%, target 60% by month 24), measured by a short survey of 200 randomly selected women at baseline and end line.\" (Illustrative example.)\n\nThe improved indicator is specific, measurable, has a baseline and target, and names how it will be measured.\n\n### Qualitative information\nNumbers do not tell the whole story. Plan to collect qualitative information too, such as short interviews, focus groups and case studies, to understand why changes are or are not happening.\n\n### Data quality\nCheck data regularly: spot-check volunteer records, compare registers, and train staff to record accurately. Poor data weakens every report.\n\n### Common mistakes\n- Indicators that cannot be measured or do not match objectives.\n- No baseline or targets.\n- Means of verification you cannot actually access.\n- Confusing outputs (\"workshops held\") with outcomes (\"practices changed\").\n- M&E plans that collect data but never use it.\n\n### Try it\nBuild a logframe for your project with a goal, one or two outcomes, two or three outputs and activities. For each level, write indicators with baselines and targets, means of verification and assumptions. Then write a half-page M&E plan.\n\n### Key takeaways\n- A logframe summarises goal, outcomes, outputs and activities with indicators, verification and assumptions.\n- Indicators must be specific, measurable, attributable, relevant and time-bound, with baselines and targets.\n- Monitoring tracks activities and outputs; evaluation assesses outcomes and why.\n- Use M&E data to learn and adapt, not only to report."
+    },
+    {
+     "title": "Budgets and budget narratives",
+     "scripture": "1 Chronicles 22:14; Luke 14:28; 2 Corinthians 8:20-21",
+     "body": "David prepared carefully for the building of the temple, listing quantities of gold, silver, brass, iron, timber and stone (1 Chronicles 22:14). Paul took care with the collection for Jerusalem, \"avoiding this, that no man should blame us in this abundance which is administered by us\" (2 Corinthians 8:20). A grant budget shows funders exactly what the project will cost and why, and it becomes the basis for accountability.\n\n### Principles of a good budget\n- **Linked to activities:** every cost supports an activity in the work plan.\n- **Realistic:** based on actual quotations, rates and prices, not guesses.\n- **Complete:** includes all costs, so the project is not left short.\n- **Reasonable:** costs are fair and offer value for money.\n- **Compliant:** follows the funder's format, eligible costs and limits.\n- **Clear:** reviewers can see how each figure was calculated.\n\n### Common budget categories\n| Category | Examples |\n|---|---|\n| Personnel | Salaries or allowances for project staff (with % of time on the project) |\n| Activities | Training venues, materials, refreshments, transport for participants |\n| Travel | Staff transport, accommodation for field visits |\n| Equipment and supplies | Computers, medical kits, books (check whether equipment is allowed) |\n| Monitoring and evaluation | Surveys, data collection, evaluation |\n| Administration or indirect costs | Office rent, utilities, audit, bank charges (often limited to a percentage) |\n| Contingency | A small amount for unexpected costs (if allowed) |\n\n### Showing calculations\nEach line should show units, quantities and rates:\n\n| Item | Unit | Quantity | Unit cost (₦) | Total (₦) |\n|---|---|---|---|---|\n| Volunteer training venue | Day | 5 | 0 (provided by Board) | 0 |\n| Training materials | Volunteer | 60 | 6,500 | 390,000 |\n| Volunteer transport stipend | Volunteer-month | 60 × 18 | 8,000 | 8,640,000 |\n| Project nurse | Month | 24 | 250,000 | 6,000,000 |\n\n(Illustrative example; amounts are for teaching only. Use real quotations and current rates for your area.)\n\n### The budget narrative\nA **budget narrative** (or budget justification) explains each line: why it is needed, how the cost was calculated and how it links to activities. For example: \"Volunteer transport stipends of ₦8,000 per month cover the cost of motorcycle taxis for an average of eight home visits per month, based on local fares in March 2026.\"\n\n### Co-funding and in-kind contributions\nMany funders want to see other contributions: your own funds, other grants, or **in-kind** support such as free venues, volunteer time or donated materials. Show these honestly and value them reasonably. They demonstrate commitment and sustainability.\n\n### Matching budget and narrative\nReviewers check that the budget matches the proposal text. If the narrative says 60 volunteers, the budget must not cost 50. If the work plan has quarterly meetings, the budget must include them. Inconsistencies suggest poor planning or worse.\n\n### Integrity in budgeting\n- Do not **inflate** costs to cover unrelated expenses.\n- Do not **hide** costs in other lines.\n- Do not **double-charge** the same costs to two funders.\n- Keep quotations and records to justify every figure.\n\n\"He that is faithful in that which is least is faithful also in much\" (Luke 16:10).\n\n### Worked example: a budget mismatch caught\nDuring internal review of a proposal, a finance officer noticed that the narrative promised quarterly review meetings with community leaders, but the budget had no line for them. She also found that the training was described as five days in the narrative and three days in the budget. Both were corrected before submission. (Illustrative example.)\n\n### Common mistakes\n- Round guesses with no calculations.\n- Costs that do not match activities in the narrative.\n- Forgetting important costs such as audit, bank charges or evaluation.\n- Ignoring the funder's limits on indirect costs or equipment.\n- Inflating costs or double-charging.\n\n### Try it\nPrepare a line-item budget for your project using the funder's format or the table above, with units, quantities, unit costs and totals. Write a budget narrative explaining at least six lines. Check that every activity in your work plan appears in the budget.\n\n### Key takeaways\n- Budgets must be linked to activities, realistic, complete, reasonable, compliant and clear.\n- Show units, quantities and unit costs for every line.\n- Write a budget narrative that justifies each cost.\n- Show co-funding honestly, match budget and narrative, and never inflate or double-charge."
     }
    ],
    "quiz": [
     {
-     "q": "When should the executive summary be written?",
+     "q": "What should each activity description include?",
      "options": [
-      "Last",
-      "First",
-      "Never",
-      "After submission"
+      "Only the activity's title",
+      "What, who, where and for whom, how many, when and how it contributes",
+      "The names of the funder's staff",
+      "The total project budget"
      ],
-     "answer": 0
+     "answer": 1,
+     "why": "Detailed activity descriptions show careful planning."
     },
     {
-     "q": "What does sustainability explain?",
+     "q": "What does a Gantt chart show?",
      "options": [
-      "How the work continues after funding ends",
-      "How to spend money quickly",
-      "The funder's history",
-      "The office location"
+      "The budget categories",
+      "The organisation's board",
+      "The problem tree",
+      "Activities against time, with timing and dependencies"
      ],
-     "answer": 0
+     "answer": 3,
+     "why": "A Gantt chart presents the work plan visually."
     },
     {
-     "q": "Why submit early?",
+     "q": "Why should a work plan allow for start-up time?",
      "options": [
-      "Portals often crash near deadlines",
-      "Funders punish late reading",
-      "To skip proofreading",
-      "Early submissions get double money"
+      "Recruitment, procurement and approvals take time before activities begin",
+      "Funders require exactly three months",
+      "Staff need holidays",
+      "Start-up costs are not allowed"
      ],
-     "answer": 0
+     "answer": 0,
+     "why": "Realistic plans account for preparation before delivery."
     },
     {
-     "q": "How should challenges be reported to funders?",
+     "q": "In a logframe, what are means of verification?",
      "options": [
-      "Honestly, including problems and lessons",
-      "Hidden completely",
-      "Exaggerated",
-      "Blamed on beneficiaries"
+      "The project's activities",
+      "The funder's priorities",
+      "The sources of data that show whether indicators are achieved",
+      "The project's assumptions"
      ],
-     "answer": 0
+     "answer": 2,
+     "why": "Means of verification name where evidence for each indicator will come from."
+    },
+    {
+     "q": "What is a baseline?",
+     "options": [
+      "The final target",
+      "The project's budget",
+      "The funder's deadline",
+      "The situation before the project begins"
+     ],
+     "answer": 3,
+     "why": "Baselines allow change to be measured."
+    },
+    {
+     "q": "What is the difference between monitoring and evaluation?",
+     "options": [
+      "There is no difference",
+      "Evaluation happens daily; monitoring happens once",
+      "Monitoring tracks activities and outputs continuously; evaluation assesses outcomes and why",
+      "Monitoring is only financial"
+     ],
+     "answer": 2,
+     "why": "Both are needed, for different purposes."
+    },
+    {
+     "q": "What should a budget line show?",
+     "options": [
+      "Only a total figure",
+      "Units, quantities, unit costs and totals",
+      "A rough estimate",
+      "The names of suppliers' families"
+     ],
+     "answer": 1,
+     "why": "Clear calculations let reviewers check reasonableness."
+    },
+    {
+     "q": "Which practice breaks budget integrity?",
+     "options": [
+      "Charging the same costs to two different funders",
+      "Showing in-kind contributions honestly",
+      "Keeping quotations to justify costs",
+      "Writing a budget narrative"
+     ],
+     "answer": 0,
+     "why": "Double-charging misrepresents costs and is dishonest."
+    }
+   ]
+  },
+  {
+   "title": "Writing and submitting",
+   "summary": "Capacity, sustainability, persuasion and compliance.",
+   "lessons": [
+    {
+     "title": "Capacity, sustainability and risk",
+     "scripture": "Proverbs 24:3-4; Luke 14:28-30; Ecclesiastes 11:2",
+     "body": "\"Through wisdom is an house builded; and by understanding it is established\" (Proverbs 24:3). Funders ask three practical questions beyond the project itself: Can this organisation deliver? What will happen when the grant ends? What could go wrong, and how will it be handled? Clear answers build confidence.\n\n### Organisational capacity\nDescribe your organisation briefly and relevantly:\n\n- **Mission and history:** who you are and how long you have worked in this area.\n- **Track record:** similar projects, results achieved, funders worked with.\n- **Governance:** board, registration, policies (finance, safeguarding, anti-fraud, data protection).\n- **Financial management:** systems for budgeting, payments, record-keeping and audit.\n- **Staff and volunteers:** relevant skills and experience.\n- **Community relationships:** trust and presence in the target area.\n\nBe specific: \"Since 2019 we have delivered three maternal health projects in Oyo State, reaching 2,800 women, funded by two foundations and audited annually\" is better than \"We have vast experience.\"\n\n### If you are a new or small organisation\nNew organisations can still win funding. Show the experience of your leaders, small projects you have run (even unfunded), partnerships with established organisations, sound governance and a modest, realistic request. Some funders specifically support emerging organisations.\n\n### Sustainability\nFunders want lasting change, not just activity while money flows. Explain how benefits will continue after the grant:\n\n| Strategy | Example |\n|---|---|\n| Building local capacity | Volunteers and health workers trained will keep working |\n| Government ownership | The State Primary Health Care Board will integrate volunteers into its programme |\n| Community ownership | Community committees will manage the borehole and collect maintenance fees |\n| Other funding | Plans to diversify funding through local giving and other partners |\n| Low-cost models | Approaches that can continue without major funding |\n\nBe honest. Not everything can continue without funding; explain what will and how.\n\n### Risk management\n\"Give a portion to seven, and also to eight; for thou knowest not what evil shall be upon the earth\" (Ecclesiastes 11:2). Identify risks and plan responses:\n\n| Risk | Likelihood | Impact | Mitigation |\n|---|---|---|---|\n| Insecurity limits travel to some communities | Medium | High | Monitor security; use local volunteers; adjust schedules |\n| Volunteers drop out | Medium | Medium | Stipends, recognition, refresher training, recruit reserves |\n| Price inflation raises costs | High | Medium | Contingency line; prioritise core activities; inform funder early |\n| Clinics lack staff or supplies | Medium | High | Work with the State Board; document gaps; advocate |\n\n(Illustrative example.)\n\n### Worked example: a sustainability plan\nA borehole project in a Benue community planned sustainability in three ways: a water committee elected by the community, trained in basic maintenance and record-keeping; a small monthly fee per household, agreed in community meetings, to fund repairs; and an agreement with the local government's water department to provide technical support for major faults. The proposal stated honestly that major replacements after five years would need further funding. (Illustrative example.)\n\n### Showing learning from past projects\nIf previous projects faced difficulties, say so briefly and explain what you learned: \"In our first project, volunteer turnover was high. We now pay a modest transport stipend and hold monthly support meetings, which reduced dropouts in our second project.\" Funders value organisations that learn.\n\n### Policies to have ready\nMany funders ask to see written policies on finance, procurement, safeguarding, anti-fraud and anti-bribery, conflicts of interest and data protection. Short, practical policies that your board has approved and your staff actually follow are better than long documents nobody reads.\n\n### Common mistakes\n- Long histories of the organisation with little relevance.\n- Vague claims of \"vast experience\".\n- Sustainability sections that say only \"the community will continue\".\n- Ignoring obvious risks such as insecurity or inflation.\n- Hiding weaknesses instead of showing how they are being addressed.\n\n### Try it\nWrite a 250-word capacity statement for your organisation, a 200-word sustainability section and a risk table with at least four risks for your project.\n\n### Key takeaways\n- Show capacity through specific track record, governance, financial systems, people and relationships.\n- New organisations can show leaders' experience, partnerships and sound governance.\n- Explain honestly how benefits will last after the grant.\n- Identify risks with likelihood, impact and mitigation."
+    },
+    {
+     "title": "Writing persuasively for reviewers",
+     "scripture": "Ecclesiastes 12:10; Proverbs 16:21; Colossians 4:6",
+     "body": "\"The wise in heart shall be called prudent: and the sweetness of the lips increaseth learning\" (Proverbs 16:21). Grant reviewers often read many proposals in a short time, scoring each against set criteria. A clear, well-organised, honest proposal makes their work easy and your case strong. Persuasion in grant writing comes from clarity and evidence, not decoration.\n\n### Write to the criteria\nFunders usually publish selection criteria, sometimes with scores. Use them:\n\n1. Make a checklist of every criterion.\n2. Make sure each is clearly addressed, ideally under headings that match the funder's wording.\n3. Give more space to criteria worth more points.\n\nReviewers should never have to hunt for information.\n\n### Plain, specific writing\n| Weak | Stronger |\n|---|---|\n| \"We intend to embark upon comprehensive sensitisation activities to ameliorate the plight of vulnerable persons.\" | \"We will hold 36 community meetings to explain antenatal care to pregnant women and their families.\" |\n| \"The project will have a huge impact on the lives of thousands.\" | \"We expect at least 1,200 women to attend four or more antenatal visits.\" |\n| \"Our organisation is passionate and committed.\" | \"Our team has run three maternal health projects since 2019.\" |\n\nShort sentences, active verbs, concrete numbers and plain words help reviewers understand quickly.\n\n### Telling a story with evidence\nA short, true, consented story can help reviewers see the need: \"When Kemi, a first-time mother in Ido, began bleeding at seven months, a volunteer recognised the danger sign and took her to the clinic within an hour.\" Combine stories with data; stories alone are not enough.\n\n### Consistency\nCheck that:\n\n- Numbers match across the summary, objectives, work plan, logframe and budget.\n- Names of places, partners and the project are consistent.\n- Dates and durations agree.\n\nInconsistencies suggest carelessness and lose marks.\n\n### Formatting and readability\n- Follow the funder's template, page limits and font requirements exactly.\n- Use headings, numbered lists and tables.\n- Leave white space.\n- Define abbreviations at first use.\n\n### Tone\nBe confident but not boastful, respectful but not pleading. Avoid emotional pressure (\"children will die if you do not fund us\") and flattery. \"Let your speech be alway with grace\" (Colossians 4:6).\n\n### Getting a second reader\nAsk someone who does not know the project to read the proposal. Can they explain the problem, the plan and the expected results? Where do they get confused? Their questions show where reviewers will struggle.\n\n### Worked example: writing to a criterion\nCriterion: \"Evidence of community participation (15 points).\"\nWeak response: \"The community is fully involved.\"\nStrong response, under a heading matching the criterion: \"Community participation. Women's groups in all 18 communities took part in the needs assessment in February 2026. Six community leaders sit on the project advisory committee, which approved the volunteer selection criteria. Volunteers are recruited from the communities they serve, and quarterly feedback meetings will allow participants to shape the project.\" (Illustrative example.)\n\n### Editing for length\nIf you exceed the page limit, cut repetition, background that does not support the case, and adjectives. Do not shrink the font or margins below the funder's requirements; some funders reject non-compliant formatting.\n\n### Writing for reviewers who do not know your context\nReviewers may not know your town, culture or local terms. Explain local terms briefly (\"LGA: local government area\"), give distances and context where they matter, and avoid assumptions that every reader knows Nigeria well.\n\n### Visuals that help\nA simple map of project sites, a clear chart of baseline data or a one-page diagram of the theory of change can help reviewers understand quickly. Keep visuals relevant, labelled and within page limits.\n\n### Common mistakes\n- Ignoring the selection criteria.\n- Inflated, vague or jargon-filled language.\n- Inconsistent numbers between sections.\n- Exceeding page limits or ignoring templates.\n- Pleading, flattering or exaggerating.\n\n### Try it\nTake the selection criteria from a real call. Map each criterion to a section of your proposal and note any gaps. Rewrite three vague sentences from your draft to be plain and specific.\n\n### Key takeaways\n- Write to the funder's criteria, using their headings and weighting.\n- Use plain, specific language with concrete numbers.\n- Combine true, consented stories with evidence.\n- Keep everything consistent, follow formats, and use a fresh reader."
+    },
+    {
+     "title": "Compliance, submission and after",
+     "scripture": "Proverbs 21:5; Ecclesiastes 9:10; Galatians 6:9",
+     "body": "\"The thoughts of the diligent tend only to plenteousness; but of every one that is hasty only to want\" (Proverbs 21:5). Many strong proposals are rejected for simple reasons: a missing document, a late submission, a page limit exceeded. Careful compliance and timely submission protect all the work that went before.\n\n### The compliance checklist\nBefore submitting, check:\n\n1. **Eligibility:** organisation type, registration, location, size.\n2. **Format:** template used, page or word limits, font, file type and size.\n3. **Required sections:** every section the funder asked for, in the right order.\n4. **Attachments:** registration certificate, governing document, financial statements or audits, budget, logframe, CVs, letters of support, policies.\n5. **Signatures:** authorised signatories, stamps or declarations.\n6. **Budget:** correct currency, arithmetic checked, within the funder's limits.\n7. **Consistency:** numbers and names match throughout.\n8. **Deadline:** date, time and time zone.\n\n### Planning the timeline\nWork backwards from the deadline:\n\n| Weeks before deadline | Task |\n|---|---|\n| 6–8 | Read call; assess fit; gather documents; consult partners |\n| 4–6 | Draft concept and logic; problem, objectives, theory of change |\n| 3–4 | Full draft: activities, work plan, logframe, budget |\n| 2 | Internal review; partner letters; revise |\n| 1 | Final edit, proofread, compliance check |\n| 2–3 days | Submit (allow time for technical problems) |\n\nOnline submission systems often slow down near deadlines. Submit early.\n\n### Submitting\n- Keep a **copy** of everything submitted.\n- Keep the **confirmation** of submission.\n- Note any **reference number**.\n\n### After submission\n- **Wait patiently**; decisions can take months.\n- **Respond promptly** to any questions from the funder.\n- If **successful**, read the agreement carefully before signing (next module).\n- If **unsuccessful**, thank the funder, ask for feedback if they offer it, and learn from it.\n\n### Learning from rejection\nRejection is common, even for good proposals; funders often receive many more applications than they can fund. Review the feedback, improve the proposal, and consider other funders or the next round. \"Let us not be weary in well doing: for in due season we shall reap, if we faint not\" (Galatians 6:9).\n\n### Building a proposal library\nSave reusable material: organisational description, capacity statement, CVs, policies, past results, budgets and photographs (with consent). Update them regularly. Each proposal then becomes easier, though each must still be tailored to the funder.\n\n### Worked example: a near miss\nA school-feeding NGO prepared an excellent proposal but discovered, the day before the deadline, that the funder required audited accounts for the last two years; it had only unaudited statements for one. It could not apply. The next year, it arranged annual audits and built a compliance checklist into its proposal process. (Illustrative example.)\n\n### Internal approvals\nMany organisations require proposals to be approved by the director or board before submission, especially for large grants or new commitments. Build this into your timeline, and make sure the person signing understands what the organisation is promising.\n\n### Responding to funder questions\nAfter submission, funders may ask questions or request changes. Answer promptly, clearly and honestly, and check that any changes to activities are reflected in the budget and logframe. Treat each exchange as part of building a relationship.\n\n### Writing a final quality review\nAsk a colleague to read the final version against the funder's criteria and the compliance checklist, as if they were the reviewer. Fresh eyes catch missing attachments, contradictory numbers and unclear sentences that the writing team no longer sees. Allow time to correct what they find. A quality review of an hour or two can protect weeks of work.\n\n### Common mistakes\n- Discovering missing documents at the last minute.\n- Submitting minutes before the deadline.\n- Ignoring page limits or file format rules.\n- Not keeping copies or confirmations.\n- Giving up after one rejection.\n\n### Try it\nCreate a compliance checklist for a real call, and a backwards timeline from its deadline. Start a proposal library folder with at least five reusable documents.\n\n### Key takeaways\n- Check eligibility, format, sections, attachments, signatures, budget, consistency and deadline.\n- Plan backwards from the deadline and submit early.\n- Keep copies and confirmations, and respond promptly to funders.\n- Learn from rejection and build a reusable proposal library."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which statement shows capacity most convincingly?",
+     "options": [
+      "\"We have vast experience.\"",
+      "\"We are passionate and committed.\"",
+      "\"Since 2019 we have delivered three maternal health projects in Oyo State, audited annually.\"",
+      "\"We are the best organisation in Nigeria.\""
+     ],
+     "answer": 2,
+     "why": "Specific, verifiable track record builds confidence."
+    },
+    {
+     "q": "What does a sustainability section explain?",
+     "options": [
+      "How benefits will continue after the grant ends",
+      "How the organisation will spend the money quickly",
+      "How to find more funders for the same activities",
+      "The organisation's history"
+     ],
+     "answer": 0,
+     "why": "Funders want lasting change, not only activity during funding."
+    },
+    {
+     "q": "Which belongs in a risk table?",
+     "options": [
+      "The names of reviewers",
+      "The organisation's logo",
+      "The project's photographs",
+      "Likelihood, impact and mitigation for each risk"
+     ],
+     "answer": 3,
+     "why": "A risk table shows how risks will be managed."
+    },
+    {
+     "q": "How should a proposal address selection criteria?",
+     "options": [
+      "Ignore them and write freely",
+      "Address each clearly, ideally under headings matching the funder's wording",
+      "Mention them only in the conclusion",
+      "Copy them without answering"
+     ],
+     "answer": 1,
+     "why": "Reviewers score against criteria, so each must be easy to find."
+    },
+    {
+     "q": "Which sentence is plainest and most specific?",
+     "options": [
+      "\"We intend to embark upon comprehensive sensitisation activities.\"",
+      "\"We will hold 36 community meetings to explain antenatal care to pregnant women.\"",
+      "\"The project will have a huge impact on thousands.\"",
+      "\"We are passionate about change.\""
+     ],
+     "answer": 1,
+     "why": "It says exactly what will happen."
+    },
+    {
+     "q": "Why do inconsistencies between sections matter?",
+     "options": [
+      "They make proposals longer",
+      "They are required by funders",
+      "They make budgets easier",
+      "They suggest careless planning and lose marks"
+     ],
+     "answer": 3,
+     "why": "Reviewers check consistency across the proposal."
+    },
+    {
+     "q": "When should a proposal usually be submitted?",
+     "options": [
+      "A few days early, allowing for technical problems",
+      "In the last hour before the deadline",
+      "After the deadline, with an apology",
+      "Whenever the writer feels ready"
+     ],
+     "answer": 0,
+     "why": "Early submission avoids system problems and last-minute errors."
+    },
+    {
+     "q": "What is the best response to rejection?",
+     "options": [
+      "Never apply again",
+      "Complain publicly about the funder",
+      "Thank the funder, learn from any feedback and improve",
+      "Resubmit the same proposal immediately to the same call"
+     ],
+     "answer": 2,
+     "why": "Rejection is common and can lead to stronger proposals."
+    }
+   ]
+  },
+  {
+   "title": "Managing the grant",
+   "summary": "Agreements, reporting and relationships.",
+   "lessons": [
+    {
+     "title": "Grant agreements and compliance",
+     "scripture": "Luke 16:10-12; Romans 13:7-8; Matthew 5:37",
+     "body": "\"He that is faithful in that which is least is faithful also in much: and he that is unjust in the least is unjust also in much... If therefore ye have not been faithful in the unrighteous mammon, who will commit to your trust the true riches?\" (Luke 16:10-11). Winning a grant is the beginning of a responsibility. The grant agreement sets out what you have promised, and faithful compliance builds the trust on which future funding depends.\n\n### Reading the agreement\nBefore signing, read the whole agreement carefully, with your finance officer and, for large grants, a lawyer. Check:\n\n| Item | Questions |\n|---|---|\n| Scope | Does it match the proposal? Have any changes been made? |\n| Amount and payments | How much, in how many instalments, on what conditions? |\n| Duration | Start and end dates; any no-cost extension rules |\n| Eligible costs | What can and cannot be paid for? |\n| Budget flexibility | How much can lines change without approval? |\n| Reporting | What reports, when, in what format? |\n| Audit | Is an audit required? Who pays for it? |\n| Procurement | Rules for buying goods and services |\n| Branding | How the funder must be acknowledged |\n| Safeguarding and anti-fraud | Requirements and reporting duties |\n| Termination | When can either side end the grant? |\n\nIf anything is unclear or unworkable, ask before signing. \"Let your communication be, Yea, yea; Nay, nay\" (Matthew 5:37): do not sign promises you cannot keep.\n\n### Setting up for compliance\n- **Separate accounting:** track grant income and spending separately, often with a dedicated bank account or cost code.\n- **Procurement records:** quotations, purchase orders, invoices and receipts for every purchase.\n- **Approval processes:** who authorises spending.\n- **Asset register:** for equipment bought with grant funds.\n- **Filing:** organised physical and digital files for all records.\n- **Kick-off meeting:** brief all staff on the agreement's key requirements.\n\n### Managing changes\nProjects change. Prices rise, security shifts, partners leave. When changes are needed:\n\n1. Discuss them with the funder **early**.\n2. Explain the reason and the proposed solution.\n3. Get **written approval** before making significant changes to activities or budget.\n4. Record all approved changes.\n\nFunders generally prefer honest early communication to surprises in the final report.\n\n### Branding and acknowledgement\nAcknowledge funders as the agreement requires: on materials, signs, reports and publications. Some funders ask not to be named publicly; respect that too.\n\n### Fraud and misuse\n\"Render therefore to all their dues\" (Romans 13:7). Have clear policies against fraud, bribery and conflicts of interest. If funds are misused, report it to the funder promptly as the agreement requires. Covering up makes the harm far worse.\n\n### Worked example: a budget change\nSix months into a project, fuel prices rose sharply and the transport budget was nearly exhausted. The project manager wrote to the funder explaining the increase with evidence of fare changes, proposed moving funds from a training line where costs had come in lower, and showed the effect on activities. The funder approved the change in writing within two weeks. (Illustrative example.)\n\n### Record-keeping in practice\nKeep a simple file for each grant with the agreement, approved budget, all correspondence, approvals for changes, and copies of reports. Store receipts by month and budget line. Good records make reports easier and audits less stressful.\n\n### Audits\nIf an audit is required, choose a qualified auditor early, give them full access to records, and respond to their findings promptly.\n\n### Common mistakes\n- Signing without reading the agreement.\n- Mixing grant funds with other money.\n- Making major changes without approval.\n- Poor records of purchases and payments.\n- Hiding problems until the final report.\n\n### Try it\nRead a sample grant agreement or the terms of a funder you know. Fill in the table of eleven items. Then list the records and systems your organisation would need to comply.\n\n### Key takeaways\n- Read and understand the agreement before signing; ask about anything unclear.\n- Set up separate accounting, procurement records, approvals and filing.\n- Seek written approval early for significant changes.\n- Acknowledge funders properly and report any misuse promptly."
+    },
+    {
+     "title": "Honest reporting",
+     "scripture": "2 Corinthians 8:20-21; Acts 14:27; Proverbs 12:22",
+     "body": "When Paul and Barnabas returned, \"they rehearsed all that God had done with them\" (Acts 14:27). Paul also insisted on \"providing for honest things, not only in the sight of the Lord, but also in the sight of men\" (2 Corinthians 8:21). Grant reports tell funders what happened with their money: what was done, what changed, what was spent and what was learned. Honest, timely reports are the foundation of trust.\n\n### Kinds of reports\n- **Narrative reports:** activities, results, challenges, lessons.\n- **Financial reports:** income, expenditure against budget, explanations of variances.\n- **Interim and final reports:** at agreed intervals and at the end.\n- **Evaluation reports:** independent or internal assessments of outcomes.\n\nFollow the funder's templates and deadlines exactly.\n\n### A narrative report structure\n1. **Summary:** key achievements and challenges in a paragraph.\n2. **Progress against objectives:** for each objective, activities completed, outputs and outcomes, compared with targets.\n3. **Indicators table:** baseline, target, achieved, comments.\n4. **Stories:** one or two true, consented stories that show change.\n5. **Challenges and responses:** what went wrong and what you did.\n6. **Lessons learned.**\n7. **Plans for the next period.**\n8. **Financial summary** (or reference to the financial report).\n\n### Reporting results honestly\n| Do | Don't |\n|---|---|\n| Report actual numbers, even if below target | Round up or invent figures |\n| Explain shortfalls and what you are doing about them | Hide or blur failures |\n| Distinguish outputs from outcomes | Claim outcomes your data cannot show |\n| Credit partners and communities | Claim all success for your organisation |\n| Use consented stories and photographs | Use images that degrade people |\n\n\"Lying lips are abomination to the LORD: but they that deal truly are his delight\" (Proverbs 12:22).\n\n### Financial reports\n- Show **budget, actual spending and variance** for each line.\n- **Explain variances** above the threshold the funder sets.\n- Attach or keep **supporting documents** as required.\n- Make sure the financial and narrative reports **agree**: activities reported should match spending.\n\n### Indicators table example\n| Indicator | Baseline | Target (Year 1) | Achieved | Comment |\n|---|---|---|---|---|\n| Volunteers trained | 0 | 60 | 58 | Two withdrew; replacements trained in month 7 |\n| Women registered | 0 | 600 | 540 | Delays in one community due to flooding |\n| Women attending 4+ ANC visits | 38% | 55% | 52% | Close to target; transport remains a barrier |\n\n(Illustrative example.)\n\n### Learning from reports\nReports are not only for funders. Use them to review progress with staff, volunteers and communities, and to improve the project. Share key findings with participants in accessible ways.\n\n### Worked example: reporting a shortfall\n\"Target: 600 women registered by month 12. Achieved: 540 (90%). Flooding in August cut off two communities for five weeks, delaying registration. Volunteers have since held catch-up visits, and we expect to exceed the year-two target. No additional funds are requested.\" (Illustrative example.)\n\nThe report gives the actual number, explains the cause, describes the response and is clear about the implications.\n\n### Photographs and stories in reports\nUse photographs that show real activities and real people, with their consent, and caption them accurately with place and date. Never reuse photographs from other projects or present stock images as your own work.\n\n### Reporting to communities\nShare results with the people you serve as well as funders: at community meetings, in simple printed summaries, or through local radio. This honours their participation and invites their feedback.\n\n### Common mistakes\n- Late reports.\n- Lists of activities without results.\n- Exaggerated or unsupported figures.\n- Narrative and financial reports that do not agree.\n- Hiding challenges.\n\n### Try it\nWrite a two-page interim narrative report for an imagined or real project, including an indicators table with at least four indicators, one challenge and response, and one lesson learned. Then write a short explanation for a budget variance.\n\n### Key takeaways\n- Submit narrative and financial reports on time, in the funder's format.\n- Report progress against objectives with an indicators table and true stories.\n- Be honest about shortfalls and challenges, and credit partners.\n- Make narrative and financial reports agree, and use reports to learn."
+    },
+    {
+     "title": "Funder relationships and long-term sustainability",
+     "scripture": "Philippians 4:14-18; Proverbs 27:10; Ecclesiastes 4:9-10",
+     "body": "Paul's relationship with the Philippians lasted years. They supported him \"once and again\" (Philippians 4:16), and he thanked them warmly and reported faithfully. The best funding relationships are partnerships built on trust, communication and shared purpose. \"Two are better than one... For if they fall, the one will lift up his fellow\" (Ecclesiastes 4:9-10).\n\n### Communicating with funders\n- **Keep them informed** between formal reports: occasional short updates, photographs (with consent), invitations to visit.\n- **Tell them early** about problems.\n- **Thank them** sincerely and specifically.\n- **Respect their time:** keep communication purposeful and concise.\n\n### Inviting funders to see the work\nSite visits help funders understand your work. Plan visits carefully: meet participants (with their agreement), show both achievements and challenges, and let communities speak for themselves. Never stage events or exaggerate for visitors.\n\n### Diversifying funding\nDepending on a single funder is risky. Build a mix:\n\n| Source | Advantages | Challenges |\n|---|---|---|\n| Several grant funders | More stability | More reporting |\n| Local giving (churches, individuals, businesses) | Flexible; builds local ownership | Takes time to build |\n| Membership contributions | Commitment; independence | Often small amounts |\n| Earned income (services, products, fees) | Independence | Must not distract from mission |\n| Government partnerships | Scale and sustainability | Bureaucracy; payment delays |\n| In-kind support | Reduces costs | Needs management |\n\n### Integrity in relationships\n- Do not tell different funders different stories about the same project.\n- Do not apply for the same costs from two funders without disclosing it.\n- Keep promises, including small ones.\n- Be willing to decline funding that would compromise your mission or values.\n\n### Building organisational strength\nGrants can help build your organisation, not just deliver projects. Some funders support core costs, systems, training and governance. Use these opportunities to strengthen financial management, M&E, safeguarding and leadership, which make future funding more likely.\n\n### Stewardship before God\nUltimately, Christian organisations are stewards of resources entrusted by God through human partners. Paul described the Philippians' gift as \"an odour of a sweet smell, a sacrifice acceptable, wellpleasing to God\" (Philippians 4:18). Faithful use of grants honours the giver, serves the people helped and glorifies God.\n\n### Worked example: deepening a partnership\nAfter its first grant ended, a literacy NGO sent its funder a final report showing that 280 of 300 girls had completed the programme, along with an honest account of why 20 had dropped out and how the next phase would address it. It invited the funder's officer to a graduation ceremony, sent a thank-you letter signed by graduates (with parental consent), and shared a short plan for the next three years. The funder invited it to apply for a larger, three-year grant. (Illustrative example.)\n\n### When a funder relationship ends\nFunders change priorities, and grants end. When a relationship ends, thank the funder, send a final report on time, and ask whether they can recommend other funders. A good ending leaves the door open for the future.\n\n### Local fundraising alongside grants\nLocal giving builds ownership and resilience. Churches, businesses, alumni and diaspora members often give when they understand the work and see results. Regular, honest updates (see Newsletter Writing) turn one-time givers into long-term partners.\n\n### Learning together\nSome funders welcome honest conversations about what is and is not working. Share lessons openly, and invite their advice. Partnerships grow when both sides learn.\n\n### Recognising funders appropriately\nThank funders in ways they welcome: in reports, at events, or privately if they prefer not to be named.\n\n### Common mistakes\n- Contacting funders only when asking for money.\n- Staging or exaggerating during site visits.\n- Depending on one funder.\n- Telling different funders inconsistent stories.\n- Accepting funding that pulls the organisation away from its mission.\n\n### Try it\nWrite a one-page funder relationship plan for one funder: communication schedule, thank-you approach, visit plan and how you will handle problems. Then draw a simple funding mix chart for your organisation now and in three years' time.\n\n### Key takeaways\n- Treat funders as partners: inform, thank and communicate early about problems.\n- Plan honest site visits that let communities speak.\n- Diversify funding and use grants to strengthen the organisation.\n- Keep integrity in every relationship, as stewards before God."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What should an organisation do before signing a grant agreement?",
+     "options": [
+      "Sign quickly to secure the money",
+      "Change the budget without telling the funder",
+      "Ignore the reporting requirements",
+      "Read it fully and ask about anything unclear or unworkable"
+     ],
+     "answer": 3,
+     "why": "Signing commits the organisation to every term."
+    },
+    {
+     "q": "Why should grant funds be tracked separately?",
+     "options": [
+      "To hide spending",
+      "To avoid paying staff",
+      "To show clearly how the grant was spent and comply with the agreement",
+      "Because funders forbid bank accounts"
+     ],
+     "answer": 2,
+     "why": "Separate tracking makes accountability and reporting possible."
+    },
+    {
+     "q": "What should you do when significant budget changes are needed?",
+     "options": [
+      "Make them quietly",
+      "Discuss them early with the funder and get written approval",
+      "Wait until the final report",
+      "Stop the project"
+     ],
+     "answer": 1,
+     "why": "Honest early communication protects trust."
+    },
+    {
+     "q": "What should a narrative report include?",
+     "options": [
+      "Progress against objectives, indicators, stories, challenges and lessons",
+      "Only a list of activities",
+      "Only photographs",
+      "Only the budget"
+     ],
+     "answer": 0,
+     "why": "Narrative reports show what changed and what was learned."
+    },
+    {
+     "q": "A target was 600 women registered and 540 were registered. What should the report say?",
+     "options": [
+      "600",
+      "About 600",
+      "540, with an explanation of the shortfall",
+      "Nothing about numbers"
+     ],
+     "answer": 2,
+     "why": "Honest reporting gives actual figures and explains variances."
+    },
+    {
+     "q": "What must agree in a grant report?",
+     "options": [
+      "The narrative and financial reports",
+      "The font sizes",
+      "The number of photographs and pages",
+      "The funder's and organisation's logos"
+     ],
+     "answer": 0,
+     "why": "Reported activities should match reported spending."
+    },
+    {
+     "q": "Why should organisations diversify funding?",
+     "options": [
+      "To make reporting easier",
+      "Because one funder is always enough",
+      "To avoid all grants",
+      "Depending on a single funder is risky if its priorities change"
+     ],
+     "answer": 3,
+     "why": "A mix of sources gives stability."
+    },
+    {
+     "q": "Which practice keeps integrity in funder relationships?",
+     "options": [
+      "Telling different funders different stories",
+      "Being willing to decline funding that compromises the mission",
+      "Staging events for site visits",
+      "Applying twice for the same costs without disclosure"
+     ],
+     "answer": 1,
+     "why": "Integrity sometimes means saying no."
     }
    ]
   }
  ],
  "final": [
   {
-   "q": "What should come before writing a proposal?",
+   "q": "What is a proposal?",
    "options": [
-    "Prayer, research on the funder and reading the guidelines carefully",
-    "Asking for the maximum amount",
-    "Copying another proposal",
-    "Nothing"
+    "A receipt for funds received",
+    "The document that asks a funder for a grant to carry out agreed work",
+    "A thank-you letter",
+    "A legal registration document"
    ],
-   "answer": 0
+   "answer": 1,
+   "why": "A proposal presents the case and plan for funding."
   },
   {
-   "q": "Why not twist your project to chase money?",
+   "q": "Which funder is most suitable for a maternal health project in Oyo State?",
    "options": [
-    "It may lead you away from your calling and won't fit the funder well",
-    "Funders love twisted projects",
-    "It always works",
-    "It saves time"
+    "A funder focused only on secondary education in Kenya",
+    "A funder supporting arts in Europe",
+    "Any funder with money",
+    "A funder whose priorities include maternal health in Nigeria"
    ],
-   "answer": 0
+   "answer": 3,
+   "why": "Fit with priorities and geography is essential."
   },
   {
-   "q": "What should a problem statement include?",
+   "q": "What should a concept note summary answer?",
    "options": [
-    "Specific evidence, causes, effects and who is affected",
-    "Only emotions",
+    "What problem, for whom, where, what you will do, what will change, how much and how long",
     "Only the organisation's history",
-    "The budget"
+    "Only the budget total",
+    "The names of all staff"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "A strong summary covers every key question briefly."
   },
   {
-   "q": "What does the 'T' in SMART stand for?",
+   "q": "Which is the best evidence for a problem statement?",
    "options": [
-    "Time-bound",
-    "Thoughtful",
-    "Total",
-    "Tested"
+    "An invented percentage that sounds realistic",
+    "A general statement that \"everyone knows\"",
+    "Cited official data, research, your own survey and community voices",
+    "The organisation's need for funds"
    ],
-   "answer": 0
+   "answer": 2,
+   "why": "Real, cited evidence makes the problem credible."
   },
   {
-   "q": "What is an outcome in a logframe?",
+   "q": "Which is a SMART objective?",
    "options": [
-    "A change resulting from the project, like improved reading scores",
-    "A purchased item",
-    "A meeting held",
-    "The funder's logo"
+    "To empower youths",
+    "To reduce poverty in Nigeria",
+    "To sensitise the community",
+    "To train 150 unemployed people aged 18–30 in Aba in tailoring by month 9"
    ],
-   "answer": 0
+   "answer": 3,
+   "why": "It is specific, measurable, achievable, relevant and time-bound."
   },
   {
-   "q": "What are means of verification?",
+   "q": "What does a theory of change make visible?",
    "options": [
-    "How you will prove results were achieved",
-    "The bank account number",
-    "The funder's address",
-    "Your opinion"
+    "The funder's budget",
+    "The organisation's logo",
+    "The logic and assumptions linking activities to change",
+    "The reviewers' names"
    ],
-   "answer": 0
+   "answer": 2,
+   "why": "It explains how and why the project should work."
   },
   {
-   "q": "Which is part of an M&E plan?",
+   "q": "What must a safeguarding approach include?",
    "options": [
-    "What you'll measure, how, when and by whom",
-    "Only the budget",
-    "Staff birthdays",
-    "The office layout"
+    "Only a policy document filed away",
+    "A policy, safe recruitment, training, safe reporting and a response process",
+    "Locking all doors",
+    "Banning children from projects"
    ],
-   "answer": 0
+   "answer": 1,
+   "why": "Safeguarding protects people through practical systems."
   },
   {
-   "q": "What is double-funding?",
+   "q": "What is an indicator?",
    "options": [
-    "Charging two funders for the same costs without disclosure",
-    "Getting two grants for different projects",
-    "Matching funds disclosed openly",
-    "Saving money"
+    "A measurable sign of change",
+    "A project activity",
+    "A budget category",
+    "A risk"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "Indicators show whether objectives are being achieved."
   },
   {
-   "q": "How should project funds be handled?",
+   "q": "What should a budget narrative do?",
    "options": [
-    "In separate accounts where possible, with two signatories and records",
-    "In the leader's personal account",
-    "In cash without records",
-    "However is convenient"
+    "Repeat the budget table in words",
+    "List the funder's priorities",
+    "Explain why each cost is needed and how it was calculated",
+    "Replace the budget"
    ],
-   "answer": 0
+   "answer": 2,
+   "why": "Narratives justify and clarify costs."
   },
   {
-   "q": "What does 2 Corinthians 8:21 teach?",
+   "q": "Which is a credible sustainability strategy?",
    "options": [
-    "Provide for honest things in the sight of the Lord and of men",
-    "Hide finances",
-    "Honesty only before God matters",
-    "Avoid accountability"
+    "The State Primary Health Care Board will integrate trained volunteers into its programme",
+    "\"The community will continue the project.\"",
+    "\"We will find more money somewhere.\"",
+    "\"The project will last forever.\""
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "Specific ownership by a lasting institution is credible."
+  },
+  {
+   "q": "Why should reviewers never have to hunt for information?",
+   "options": [
+    "They are not allowed to read the whole proposal",
+    "Proposals should be very short",
+    "Information is optional",
+    "They score many proposals against criteria and need answers clearly placed"
+   ],
+   "answer": 3,
+   "why": "Clear organisation helps reviewers score fairly."
+  },
+  {
+   "q": "What is a common reason good proposals are rejected?",
+   "options": [
+    "They are too honest",
+    "Missing documents, late submission or ignored format rules",
+    "They include budgets",
+    "They mention risks"
+   ],
+   "answer": 1,
+   "why": "Compliance failures can undo excellent work."
+  },
+  {
+   "q": "A project's costs change during implementation. What should happen?",
+   "options": [
+    "Spend as needed and explain later",
+    "Seek the funder's written approval for significant changes",
+    "Stop reporting",
+    "Use another funder's money"
+   ],
+   "answer": 1,
+   "why": "Approved changes keep the grant compliant."
+  },
+  {
+   "q": "What should a grant report do with shortfalls?",
+   "options": [
+    "Hide them",
+    "Round them up",
+    "Blame the community",
+    "Report them honestly with explanations and responses"
+   ],
+   "answer": 3,
+   "why": "Honest reporting builds trust and supports learning."
+  },
+  {
+   "q": "What does faithful use of grants mean for Christian organisations?",
+   "options": [
+    "Stewardship of resources entrusted by God through human partners",
+    "Spending quickly to show activity",
+    "Using funds for any good cause",
+    "Keeping funds as reserves"
+   ],
+   "answer": 0,
+   "why": "Faithful stewardship honours God, partners and the people served."
   }
  ],
  "title": "Grant and Proposal Writing",
  "category": "policy-grant-writing",
  "level": "Intermediate",
- "effort": "3 hours a week",
- "summary": "Write clear, convincing proposals and grant applications for ministry projects, NGOs, schools and community initiatives.",
- "about": "Good projects often fail to get support because the proposal is unclear. This course teaches how to find funders, understand what they want, define a problem and a solution, build objectives, activities, a budget and a monitoring plan, and write a proposal that is honest, specific and easy to approve. It also covers accountability once funds are received.",
- "audience": "Ministry leaders, NGO staff, community organisers, school administrators, researchers and students applying for project funding.",
- "prerequisites": "Digital Skills for Students (spreadsheets) is helpful.",
+ "effort": "3–4 hours a week",
+ "hours": "32",
+ "summary": "Win and manage funding with integrity: understanding funders, finding the right fit, concept notes, problem statements, objectives and theories of change, work plans, logical frameworks, budgets, persuasive and compliant proposals, and honest reporting.",
+ "about": "Churches, schools, NGOs, community groups, researchers and social enterprises across Nigeria depend on grants and partnerships to serve people. Yet many good projects are never funded because their proposals are unclear, poorly matched to the funder, or weak in planning and budgeting. This course teaches you to write proposals that funders can trust and fund. You will learn how funding works, how to find funders whose priorities match your work, and how to write concept notes and letters of inquiry. You will build the core of a proposal: an evidence-based problem statement, clear goals and SMART objectives, a theory of change, and a plan that involves the people you serve. You will write work plans, logical frameworks with indicators, and budgets with clear narratives. Later modules cover organisational capacity, sustainability, risk, writing for reviewers, and submitting complete, compliant applications. The final module covers grant agreements, honest narrative and financial reporting, and building lasting relationships with funders. The capstone is a complete proposal for a real project, with a logframe and budget.",
+ "audience": "NGO and community organisation staff and volunteers, church and ministry administrators, school leaders, researchers seeking grants, social entrepreneurs, and anyone who writes funding proposals or manages grants.",
+ "prerequisites": "None: open to everyone. It builds on Academic and Research Writing and Business and Professional Writing courses, and leads to the Policy, Development and Grant Writing department courses.",
  "outcomes": [
-  "Write a one-page concept note",
-  "Build a logical framework and a monitoring and evaluation plan",
-  "Prepare a realistic, justified project budget",
-  "Complete a full proposal matching a funder's guidelines"
+  "Produce a funder fit assessment for a project",
+  "Write a two-page concept note",
+  "Write a problem statement supported by evidence and a theory of change diagram or narrative",
+  "Build a logframe with indicators, means of verification and assumptions",
+  "Prepare a line-item budget with a narrative that matches the activities"
  ],
  "assignment": {
-  "title": "Practical assignment: a complete proposal",
-  "body": "Develop a proposal for a real project (a ministry outreach, school programme, community health or literacy initiative, or STRONGS project). Hand in:\n\n1. A one-page concept note.\n2. A full proposal (2,000 to 3,500 words) with the sections listed in Module 3.\n3. A logframe table and an M&E plan.\n4. A budget spreadsheet with unit costs and a short budget narrative.\n5. A 150-word note on the funder you would approach and why the project fits them."
+  "title": "Capstone: a complete grant proposal",
+  "body": "Write a full proposal for a real or realistic project in your community, church, school or organisation, addressed to a real funder or a realistic funder profile.\n\n**Deliverables**\n1. **Funder fit assessment (200–300 words):** the funder's priorities, eligibility, geography, grant size and requirements, and why your project fits.\n2. **Concept note (two pages)** with a 120-word summary.\n3. **Full proposal (3,000–4,500 words)** with: summary; problem statement with cited evidence; goal, outcomes and SMART objectives; theory of change; target group, participation, inclusion and safeguarding; activities and work plan (with Gantt chart); M&E plan; organisational capacity; sustainability; risks and mitigation.\n4. **Logframe** with goal, outcomes, outputs and activities, indicators with baselines and targets, means of verification and assumptions.\n5. **Line-item budget and budget narrative**, consistent with the activities.\n6. **Compliance checklist** and submission timeline.\n7. **Integrity statement (100 words):** confirming that all data and claims are true or clearly labelled as estimates, and how you will report honestly.\n\n**Marking guide (100 marks)**\n- Purpose and audience (15): strong fit with the funder; clear focus on the people served.\n- Content (30): evidenced problem, SMART objectives, sound theory of change, realistic activities, credible M&E, sustainability and risk management.\n- Structure (20): follows the funder's or standard format; logframe, work plan and budget consistent with the narrative.\n- Style and language (15): plain, specific, persuasive writing addressed to the selection criteria.\n- Accuracy and presentation (20): accurate figures and calculations, cited evidence, complete compliance, honest representation.\n\n**Model extract (from a proposal summary)**\n\"Out-of-school girls in Ward 4 of Gwale LGA, Kano State, face early marriage and limited livelihoods because family costs and distance keep them from school. The Second Chance Literacy Project will provide nine-month catch-up classes for 300 girls aged 10–14 in two community learning centres, train 12 local women as facilitators, and support 200 graduates to enrol in formal school. We request ₦24 million over 18 months; the LGA Education Authority will provide classrooms and enrolment support.\" (Illustrative example.)"
  },
  "reading": [
-  "Mim Carlson and Tori O'Neal-McElrath, Winning Grants Step by Step"
+  "Mim Carlson and Tori O'Neal-McElrath, Winning Grants Step by Step",
+  "Cheryl A. Clarke, Storytelling for Grantseekers",
+  "Michael Quinn Patton, Utilization-Focused Evaluation",
+  "Henri Nouwen, A Spirituality of Fundraising",
+  "Mary Hall and Susan Howlett, Getting Funded"
  ]
 }
