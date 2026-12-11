@@ -1,309 +1,763 @@
 {
  "slug": "academic-and-research-writing",
  "objectives": [
-  "Plan and write a well-structured academic essay with a clear thesis",
-  "Find, evaluate and synthesise scholarly sources in a literature review",
-  "Write the main sections of a research project or paper",
-  "Cite sources correctly and maintain academic integrity"
+  "Explain the purposes, readers and conventions of academic writing across common genres",
+  "Write arguable theses and structure essays and paragraphs that develop an argument",
+  "Use a precise, appropriately cautious academic style and write critically rather than descriptively",
+  "Find, evaluate, quote, paraphrase and synthesise sources, and write a literature review that identifies a gap",
+  "Write research proposals and the main sections of a research report, presenting results honestly",
+  "Reference accurately and maintain academic integrity, including in the use of AI tools"
  ],
  "modules": [
   {
-   "title": "The academic essay",
-   "summary": "Thesis, structure and academic style.",
+   "title": "Academic writing and the essay",
+   "summary": "What academic writing is, theses, and essay structure.",
    "lessons": [
     {
-     "title": "Thesis and structure",
-     "scripture": "Proverbs 18:15; Daniel 1:17; Ecclesiastes 12:9",
-     "body": "\"The heart of the prudent getteth knowledge; and the ear of the wise seeketh knowledge\" (Proverbs 18:15). God gave Daniel's friends \"knowledge and skill in all learning and wisdom\" (Daniel 1:17). Scholarship can be worship.\n\nAn academic essay argues a **thesis**: a clear, specific, arguable claim answering the question.\n\n- Weak: \"Climate change is a problem.\"\n- Strong: \"Rising temperatures threaten cassava yields in south-west Nigeria, so state governments should fund drought-tolerant varieties.\"\n\nStructure:\n\n1. **Introduction**: context, the question, and the thesis (often the last sentence).\n2. **Body paragraphs**: each makes one point supporting the thesis. Use **PEEL**: **P**oint, **E**vidence, **E**xplanation, **L**ink back to the thesis.\n3. **Counter-argument** where appropriate, with a response.\n4. **Conclusion**: restate the thesis in light of the evidence, show significance, and note limitations or further questions. No new evidence.\n\n**Always answer the question asked.** Underline the command words: *discuss, compare, evaluate, analyse, explain*."
+     "title": "What academic writing is",
+     "scripture": "Proverbs 18:15; Daniel 1:17; Acts 17:11",
+     "body": "Chidinma, a 300-level sociology student in Nsukka, wrote her first term paper the way she had written school compositions: an introduction full of proverbs, long paragraphs of general information about \"the youth of today\", and a conclusion urging everyone to do better. Her lecturer returned it with a C and one comment: \"Where is your argument, and where is your evidence?\" She had written plenty. She had not yet written academically. (Illustrative example.)\n\n\"The heart of the prudent getteth knowledge; and the ear of the wise seeketh knowledge\" (Proverbs 18:15). God gave Daniel and his friends \"knowledge and skill in all learning and wisdom\" (Daniel 1:17). The Bereans \"searched the scriptures daily, whether those things were so\" (Acts 17:11). Academic writing is a disciplined way of seeking, testing and sharing knowledge. Learning its conventions is not about sounding clever; it is about joining a careful conversation in which claims must be supported and others' work must be honoured.\n\n### What makes writing academic\nAcademic writing differs from other writing in several ways:\n\n| Feature | What it means |\n|---|---|\n| Argument | It makes and defends a claim, not just reports information |\n| Evidence | Claims are supported by data, sources or reasoning that others can check |\n| Engagement with others | It shows awareness of what other scholars have said |\n| Precision | Terms are defined and used consistently |\n| Caution | Claims are no stronger than the evidence allows |\n| Transparency | Methods and sources are shown so readers can judge and repeat the work |\n| Formal conventions | Structure, referencing and style follow the discipline's norms |\n\n### Who reads academic writing\nYour reader is usually an informed, sceptical expert: a lecturer, examiner, supervisor or journal reviewer. They know the field, they read many papers, and they are looking for a clear argument and solid evidence. They are not impressed by long words or padding. They want to know quickly what you are claiming, why it matters, and whether you have proved it.\n\n### Common academic genres\n- **Essays and term papers:** argue a position on a question.\n- **Reports:** present the findings of an investigation, often in sections.\n- **Literature reviews:** survey and synthesise research on a topic.\n- **Research proposals:** plan a study and justify it.\n- **Projects, dissertations and theses:** extended research reports.\n- **Journal articles:** report original research for publication.\n- **Abstracts, posters and conference papers:** short forms that summarise research.\n\nEach genre has its own structure, but all share the features in the table above.\n\n### Disciplines differ\nWriting in history, nursing, engineering, law and theology all count as academic, but they differ. Sciences often use the IMRaD structure (Introduction, Methods, Results and Discussion), the passive voice in methods, and numbered or author-date references. Humanities tend to use continuous essays, more first-person argument, and footnotes or author-page references. Always look at good examples from your own discipline, read your department's guidelines, and follow them over any general rule.\n\n### Worked example: from general to academic\nBefore: \"Nowadays, social media is very bad for the youth. Everybody knows that young people waste time on their phones and this is affecting their studies negatively.\"\n\nAfter: \"This essay argues that heavy daily social media use is associated with lower self-reported study time among undergraduates, but that the relationship depends on how students use the platforms. Survey studies of university students, including several in Nigeria, report both distraction and academic benefits such as peer study groups.\"\n\nThe revision states a focused claim, limits its scope, signals evidence and acknowledges complexity. (When writing this for real, each claim about studies would carry a citation.)\n\n### Common mistakes\n- Writing general opinions without evidence.\n- Using proverbs, sermons or flowery language instead of argument.\n- Assuming the reader needs everything explained from the beginning.\n- Ignoring your department's guidelines and examples.\n- Mistaking long words for academic style.\n\n### Try it\nFind one good journal article and one good student essay in your discipline. For each, note: the main claim, the kinds of evidence used, how other scholars are mentioned, and how the piece is structured. Write a 150-word summary of what academic writing looks like in your field.\n\n### Key takeaways\n- Academic writing is a disciplined way of seeking, testing and sharing knowledge.\n- It argues, uses evidence, engages others, and is precise, cautious and transparent.\n- Its reader is an informed, sceptical expert.\n- Genres and disciplines differ; follow the conventions and examples of your field."
     },
     {
-     "title": "Academic style",
-     "scripture": "Ecclesiastes 12:10; Proverbs 17:27",
-     "body": "\"He that hath knowledge spareth his words\" (Proverbs 17:27). Academic style is **precise, formal and objective**, but it should still be clear.\n\n- **Formal tone**: avoid slang, contractions (*don't*) and exclamation marks.\n- **Precise words**: \"The data suggest...\" not \"It's obvious that...\"\n- **Hedging** where evidence is limited: *may, suggests, appears, is likely*.\n- **Third person** is common, though many fields now accept \"I\" or \"we\" for describing what you did. Follow your department's guidance.\n- **Define key terms** the first time you use them.\n- **Avoid long, tangled sentences**; clarity is a virtue.\n- **Paragraphs** of four to eight sentences, each with a topic sentence.\n- **Signposting**: \"This section examines...\", \"In contrast...\", \"Therefore...\"\n\nRead good articles in your field and notice how they sound."
+     "title": "Thesis and argument",
+     "scripture": "Ecclesiastes 12:9; Proverbs 18:17; 1 Peter 3:15",
+     "body": "\"He that is first in his own cause seemeth just; but his neighbour cometh and searcheth him\" (Proverbs 18:17). Every academic claim will be searched. A **thesis** is your answer to the question, stated clearly enough to be tested. The rest of the essay is the case for that answer. Peter urged believers to be ready \"to give an answer to every man that asketh you a reason\" (1 Peter 3:15); academic writing asks you to give reasons too.\n\n### From topic to question to thesis\nMany weak essays start with a topic and never reach a thesis.\n\n| Stage | Example |\n|---|---|\n| Topic | Youth unemployment in Nigeria |\n| Narrower topic | Graduate unemployment in south-west Nigeria |\n| Question | Why do many graduates in south-west Nigeria struggle to find work related to their degrees? |\n| Thesis | Graduate underemployment in south-west Nigeria reflects a mismatch between university curricula and employers' skill needs more than a simple shortage of jobs. |\n\n(Illustrative example.) A good thesis is an answer to a real question.\n\n### What makes a strong thesis\nA strong thesis is:\n\n1. **Arguable:** a reasonable person could disagree.\n2. **Specific:** it names what, where, who or when.\n3. **Supportable:** evidence exists or can be gathered.\n4. **Significant:** it matters to the discipline or to practice.\n5. **Clear:** it can be understood on first reading.\n\nWeak: \"Corruption is a big problem in Nigeria.\" (Not arguable; too broad.)\nStronger: \"Electronic payment of civil servants' salaries since the mid-2010s has reduced some forms of payroll fraud, but has not addressed corruption in procurement.\" (Arguable, specific, supportable; would need citations.)\n\n### Argument is more than opinion\nAn academic argument links claims, reasons and evidence:\n\n- **Claim:** what you assert.\n- **Reasons:** why it is true.\n- **Evidence:** data, sources or examples that support the reasons.\n- **Warrant:** why the evidence supports the claim (often unstated but must be sound).\n- **Counter-argument and response:** what others might say, and why your claim still stands or must be qualified.\n\nThis model draws on the work of the philosopher Stephen Toulmin, whose approach is taught more fully in Building Arguments: Toulmin, Rogerian and Counter-Argument.\n\n### Engaging counter-arguments\nStrong academic writing does not ignore opposing views. It states them fairly and answers them:\n\n\"Some scholars argue that graduate unemployment is caused mainly by slow economic growth. This explanation accounts for the overall shortage of jobs, but it does not explain why employers in the same region report difficulty filling skilled posts. A skills mismatch explains both patterns.\"\n\nAnswering counter-arguments makes your thesis more convincing, not less.\n\n### Where the thesis goes\nIn most essays, the thesis appears at the end of the introduction, often in one or two sentences. In longer works, it may be accompanied by a short outline of how the argument will proceed: \"The essay first examines..., then..., and finally...\". Some disciplines and lecturers prefer the thesis to appear very early. Follow their guidance.\n\n### Worked example: sharpening a thesis\nDraft: \"This essay will discuss the role of women in the early church.\"\nProblem: announces a topic, not a claim.\n\nRevision 1: \"Women played an important role in the early church.\"\nProblem: true but hardly arguable.\n\nRevision 2: \"Paul's greetings in Romans 16, which name several women as co-workers and leaders of house churches, suggest that women exercised significant practical ministry in the earliest Pauline congregations, even where questions about their formal roles remain debated.\"\nThis is specific, arguable, tied to evidence and honest about debate. (Illustrative example.)\n\n### Common mistakes\n- Announcing a topic (\"This essay will discuss...\") instead of stating a claim.\n- Writing a thesis that is a fact or too broad to defend.\n- Changing the thesis halfway through the essay.\n- Ignoring obvious counter-arguments.\n- Stating opinions as if they need no support.\n\n### Try it\nChoose a topic in your field. Move it through the four stages: topic, narrower topic, question and thesis. Test your thesis against the five qualities. Then write one counter-argument and a two-sentence response.\n\n### Key takeaways\n- A thesis is a clear, testable answer to a real question.\n- Strong theses are arguable, specific, supportable, significant and clear.\n- Arguments link claims, reasons, evidence and warrants, and answer counter-arguments.\n- Place the thesis where your discipline expects it, usually at the end of the introduction."
+    },
+    {
+     "title": "Structuring essays and paragraphs",
+     "scripture": "1 Corinthians 14:40; Luke 1:3; Isaiah 28:10",
+     "body": "Luke wrote \"in order\" (Luke 1:3) so that his reader could know the certainty of what he had been taught. Academic readers need order too. A clear structure lets them follow your argument \"line upon line\" (Isaiah 28:10) and see how each part supports the thesis.\n\n### The basic essay structure\n| Part | Function | Typical length in a 2,000-word essay |\n|---|---|---|\n| Introduction | Context, question, thesis, outline | 10–15% |\n| Body | Several sections or paragraphs, each developing one part of the argument | 70–80% |\n| Conclusion | Restates the thesis in light of the argument, notes implications and limits | 10% |\n\n### Writing the introduction\nA useful pattern, moving from general to specific:\n\n1. **Context:** why the topic matters, briefly.\n2. **Focus:** the specific issue or debate.\n3. **Question or gap:** what is unresolved.\n4. **Thesis:** your answer.\n5. **Outline:** how the essay will proceed (optional in short essays).\n\nAvoid opening with sweeping statements such as \"Since the beginning of time...\" or dictionary definitions of common words.\n\n### Analytical paragraphs\nEach body paragraph should develop one point. A widely taught pattern is **PEEL**:\n\n- **Point:** a topic sentence stating the paragraph's claim.\n- **Evidence:** data, quotation or example, with citation.\n- **Explanation:** how the evidence supports the point (the most important and most often missing part).\n- **Link:** connection back to the thesis or on to the next paragraph.\n\nExample:\n\"Curriculum content appears to lag behind industry needs. [Point] In the employer survey reported by the study, most respondents rated graduates' practical software skills as inadequate. [Evidence, with citation in real work] This suggests that the problem lies less in the number of graduates than in the skills they bring, since employers who struggle to fill posts are rejecting candidates rather than lacking applicants. [Explanation] This mismatch, rather than a shortage of jobs alone, is central to the argument developed in the next section. [Link]\" (Illustrative example.)\n\n### Signposting\nSignposts help readers follow the argument:\n\n- **Sequence:** first, second, finally.\n- **Addition:** furthermore, in addition.\n- **Contrast:** however, by contrast, nevertheless.\n- **Cause and effect:** therefore, as a result, consequently.\n- **Example:** for example, for instance.\n- **Summary:** in sum, overall.\n\nUse them where they genuinely show relationships, not as decoration at the start of every sentence.\n\n### The conclusion\nA good conclusion:\n\n- Restates the thesis in fresh words, showing what the argument has established.\n- Draws together the main points without repeating them in detail.\n- Notes **implications** (for practice, policy or theory) and **limitations**.\n- Suggests what further research is needed, where appropriate.\n\nIt should not introduce new evidence or end with an unsupported sermon.\n\n### Headings\nReports, dissertations and many longer essays use headings. Short essays in some disciplines do not. Follow your department's guidance. Where headings are used, they should be informative (\"Curriculum and employer needs\") rather than vague (\"Discussion 1\").\n\n### Worked example: restructuring an essay\nA student's 2,500-word essay on malaria prevention in Kano had a one-page introduction of general facts about malaria, five body paragraphs each listing information from one source, and a conclusion calling on government to act. The revision cut the introduction to a paragraph ending in a thesis, reorganised the body around three arguments (bed-net use, community health workers, and cost barriers) each drawing on several sources, and rewrote the conclusion to state implications and limits. The same research produced a far stronger essay. (Illustrative example.)\n\n### Common mistakes\n- Organising paragraphs by source (\"Smith says... Okafor says...\") rather than by argument.\n- Paragraphs with evidence but no explanation.\n- Overlong introductions full of background.\n- Signposts at the start of every sentence.\n- Conclusions that only repeat or introduce new material.\n\n### Try it\nOutline an essay on your thesis from the previous lesson: introduction (five elements), three body sections with topic sentences, and a conclusion. Then write one full PEEL paragraph of 150–200 words.\n\n### Key takeaways\n- Introduction, body and conclusion each have distinct jobs and proportions.\n- Organise body paragraphs by argument, using Point, Evidence, Explanation and Link.\n- Signpost relationships clearly but not mechanically.\n- Conclusions restate, draw together, note implications and limits, and add no new evidence."
     }
    ],
    "quiz": [
     {
-     "q": "Which is a strong thesis statement?",
+     "q": "Which feature most clearly distinguishes academic writing from general writing?",
      "options": [
-      "Rising temperatures threaten cassava yields in south-west Nigeria, so states should fund drought-tolerant varieties",
-      "Climate change is a problem",
-      "This essay is about climate",
-      "Many things happen in agriculture"
+      "It always uses long words",
+      "It begins with a proverb",
+      "It makes and defends claims with evidence others can check",
+      "It avoids any mention of other writers"
      ],
-     "answer": 0
+     "answer": 2,
+     "why": "Academic writing is built on supported argument and transparency."
     },
     {
-     "q": "What does PEEL stand for?",
+     "q": "Who is the typical reader of academic writing?",
      "options": [
-      "Point, Evidence, Explanation, Link",
-      "Plan, Edit, Explain, Leave",
-      "Paragraph, Example, Essay, Language",
-      "Present, Evaluate, End, List"
+      "An informed, sceptical expert",
+      "A beginner who needs everything explained",
+      "A child",
+      "A customer deciding whether to buy"
      ],
-     "answer": 0
+     "answer": 0,
+     "why": "Academic readers know the field and test the writer's claims."
     },
     {
-     "q": "What should a conclusion NOT include?",
+     "q": "Which structure is common in scientific reports?",
      "options": [
-      "New evidence",
-      "A restatement of the thesis",
-      "Significance",
-      "Limitations"
+      "Hook, story, moral",
+      "Problem, agitation, solution",
+      "Chronological narrative only",
+      "Introduction, Methods, Results and Discussion"
      ],
-     "answer": 0
+     "answer": 3,
+     "why": "IMRaD is a standard structure for scientific research reports."
+    },
+    {
+     "q": "Which is the strongest thesis?",
+     "options": [
+      "This essay will discuss corruption in Nigeria.",
+      "Electronic salary payment has reduced payroll fraud but not procurement corruption.",
+      "Corruption is a big problem.",
+      "Everybody knows corruption is bad."
+     ],
+     "answer": 1,
+     "why": "It is arguable, specific and supportable."
+    },
+    {
+     "q": "Why should academic writers engage counter-arguments?",
+     "options": [
+      "To fill space",
+      "Because answering them fairly makes the thesis more convincing",
+      "To show they are unsure of their thesis",
+      "Because lecturers require exactly two counter-arguments"
+     ],
+     "answer": 1,
+     "why": "Fair engagement with opposing views strengthens an argument."
+    },
+    {
+     "q": "In the PEEL pattern, which part is most often missing in student paragraphs?",
+     "options": [
+      "Point",
+      "Evidence",
+      "Link",
+      "Explanation"
+     ],
+     "answer": 3,
+     "why": "Students often present evidence without explaining how it supports the point."
+    },
+    {
+     "q": "How should body paragraphs usually be organised?",
+     "options": [
+      "By the points of the argument, drawing on several sources",
+      "One paragraph per source",
+      "Alphabetically by author",
+      "By date of publication"
+     ],
+     "answer": 0,
+     "why": "Organising by argument shows synthesis and keeps the thesis central."
+    },
+    {
+     "q": "What should a conclusion avoid?",
+     "options": [
+      "Restating the thesis in fresh words",
+      "Noting limitations",
+      "Introducing new evidence",
+      "Suggesting further research"
+     ],
+     "answer": 2,
+     "why": "New evidence belongs in the body, where it can be discussed."
+    }
+   ]
+  },
+  {
+   "title": "Academic style and critical thinking",
+   "summary": "Tone, caution, criticism and clarity.",
+   "lessons": [
+    {
+     "title": "Academic tone and caution",
+     "scripture": "Proverbs 17:27; Proverbs 29:20; James 3:2",
+     "body": "\"He that hath knowledge spareth his words\" (Proverbs 17:27). \"Seest thou a man that is hasty in his words? there is more hope of a fool than of him\" (Proverbs 29:20). Academic style values measured words. It states claims with the confidence the evidence supports, no more and no less, and it keeps personal feeling out of the way so the argument can be judged on its merits.\n\n### Formal but not inflated\nAcademic tone is **formal**: it avoids slang, contractions in most disciplines, and casual phrases. But formal does not mean inflated. Compare:\n\n| Inflated | Formal and clear |\n|---|---|\n| \"It is pertinent to note that the aforementioned phenomenon has been the subject of a plethora of scholarly investigations.\" | \"Many studies have examined this issue.\" |\n| \"Utilisation of the facility was effected by respondents.\" | \"Respondents used the facility.\" |\n| \"In the contemporary epoch...\" | \"Today...\" or \"Since 2015...\" |\n\nLong words do not make writing more academic; precision does.\n\n### Precision\n- **Define key terms** at first use, especially where they are contested (\"In this study, 'underemployment' refers to...\").\n- **Use terms consistently**; do not switch between \"learners\", \"students\" and \"pupils\" if you mean the same group.\n- **Quantify where possible:** \"most respondents (68%)\" rather than \"a lot of people\".\n- **Avoid vague words:** \"things\", \"stuff\", \"very\", \"a lot\", \"nice\".\n\n### Hedging: matching confidence to evidence\n**Hedging** means expressing claims with appropriate caution. It is not weakness; it is honesty.\n\n| Too strong | Appropriately hedged |\n|---|---|\n| \"This proves that bed nets eliminate malaria.\" | \"These findings suggest that consistent bed-net use is associated with fewer malaria cases.\" |\n| \"All students prefer online learning.\" | \"Most respondents in this sample preferred blended learning.\" |\n| \"Poverty causes crime.\" | \"Studies have reported associations between poverty and some forms of crime, although causal links are debated.\" |\n\nCommon hedging words: *suggests, indicates, appears, may, might, is associated with, tends to, in this sample, to some extent.*\n\nBut do not over-hedge: \"It might perhaps possibly be suggested that...\" Hedge once, in the right place.\n\n### Boosting where evidence is strong\nWhere evidence is strong and widely accepted, say so clearly: \"Randomised trials have consistently shown...\" or \"It is well established that...\" Under-claiming strong evidence is also inaccurate.\n\n### The first person\nCan you write \"I\"? It depends on the discipline and the lecturer. Many humanities and social science fields accept \"I argue\" or \"we found\"; some sciences prefer impersonal forms. Even where \"I\" is allowed, avoid personal feelings: \"I argue that...\" is fine; \"I feel very strongly that...\" is not academic.\n\n### Respectful disagreement\nAcademic writing often disagrees with other scholars. Do so respectfully, about ideas rather than persons: \"Adeyemi's account underestimates the role of...\" rather than \"Adeyemi clearly does not understand...\". \"In many things we offend all\" (James 3:2); scholars can be wrong without being foolish, and so can we.\n\n### Worked example: revising tone\nBefore: \"It's obvious that the government has totally failed in the education sector and anybody who says otherwise is just deceiving themselves. The figures speak for themselves!!!\"\n\nAfter: \"Several indicators suggest serious weaknesses in public education provision, including teacher shortages and low completion rates in some states. However, outcomes vary widely between states, and some reforms have reported improvements, which complicates a single judgement of 'failure'.\" (Illustrative example; real work would cite sources for each indicator.)\n\n### Tone in reflective and theological writing\nSome academic tasks, such as reflective journals in nursing or education, or ministry reflections in theology, invite personal experience. Even then, academic tone applies: describe experience precisely, connect it to theory or Scripture, and draw careful conclusions. \"I felt uncomfortable during the ward round\" becomes academic when followed by analysis: why, what a relevant model of reflection suggests, and what you will do differently.\n\n### Common mistakes\n- Inflated language that hides meaning.\n- Slang, contractions and exclamation marks.\n- Overclaiming: \"proves\", \"always\", \"everyone\".\n- Over-hedging until no claim remains.\n- Attacking scholars personally.\n\n### Try it\nTake 200 words of your own academic writing. Underline every claim. For each, decide whether it is overclaimed, appropriately hedged or over-hedged, and revise. Replace any inflated phrases with plain, precise ones.\n\n### Key takeaways\n- Academic tone is formal, precise and measured, not inflated.\n- Define terms, use them consistently and quantify where possible.\n- Hedge claims to match the evidence; boost where evidence is strong.\n- Disagree with ideas respectfully, never with persons."
+    },
+    {
+     "title": "Critical thinking in writing",
+     "scripture": "Acts 17:11; 1 Thessalonians 5:21; Proverbs 14:15",
+     "body": "\"Prove all things; hold fast that which is good\" (1 Thessalonians 5:21). \"The simple believeth every word: but the prudent man looketh well to his going\" (Proverbs 14:15). Lecturers often say a piece of work is \"too descriptive\" or \"not critical enough\". Critical writing does not mean criticising everything. It means weighing evidence and arguments, asking how strong they are, and showing your judgement.\n\n### Description versus analysis\n| Descriptive writing | Critical (analytical) writing |\n|---|---|\n| States what happened or what a source says | Asks why, how, so what and how reliable |\n| Lists findings | Compares, evaluates and draws conclusions from findings |\n| Summarises one source at a time | Synthesises several sources around an argument |\n| Accepts claims at face value | Questions evidence, methods and assumptions |\n\nDescription is necessary, but it should serve analysis. A useful rule: for every sentence of description, write at least one of analysis.\n\n### Questions that generate critical writing\nAsk of any source, argument or finding:\n\n1. **What is the claim?** Is it clear?\n2. **What is the evidence?** Is it sufficient, relevant and reliable?\n3. **How was it obtained?** Are the methods sound? How large and representative was the sample?\n4. **What assumptions lie underneath?**\n5. **What is left out?** Are other explanations possible?\n6. **Does it apply here?** Would a finding from another country, era or group hold in the Nigerian or local context?\n7. **How does it compare** with other sources?\n8. **So what?** What does it mean for your argument?\n\n### Evaluating evidence\nNot all evidence is equal. Consider:\n\n- **Type:** systematic reviews and well-designed studies usually carry more weight than single anecdotes or opinion pieces.\n- **Sample:** a survey of 40 students in one university cannot represent all Nigerian students.\n- **Recency:** older evidence may still be valid, but check whether things have changed.\n- **Source:** peer-reviewed journals, reputable publishers and official statistics are generally more reliable than blogs or unattributed online material.\n- **Interests:** who funded or published the work, and could that affect it?\n\n### Language for critical writing\n- \"This finding should be treated with caution because the sample was small.\"\n- \"While Okonkwo's study is widely cited, its reliance on self-reported data limits...\"\n- \"These studies differ in their definitions, which may explain the contrasting results.\"\n- \"The evidence supports the first part of the claim but not the second.\"\n\n### Critical thinking and faith\nChristian students sometimes fear that critical thinking threatens faith. The Bereans tested even Paul's teaching against Scripture and were called \"more noble\" for it (Acts 17:11). Testing claims carefully is part of loving truth. In theology and biblical studies, critical writing means weighing interpretations, evidence and arguments carefully and fairly, including those you disagree with, while writing with reverence.\n\n### Worked example: from description to analysis\nDescriptive: \"Bello (2019) studied 120 farmers in Kaduna State. He found that 70% used improved seeds. He recommended more extension services.\" (Illustrative example.)\n\nAnalytical: \"Bello's (2019) finding that most of the 120 Kaduna farmers surveyed used improved seeds suggests high adoption in that area. However, the sample was drawn from members of one cooperative, who may have better access to inputs than non-members, so the figure may overstate adoption across the state. This limitation matters for the present study, which focuses on farmers outside cooperatives.\" (Illustrative example.)\n\n### Critical reading of statistics\nNumbers can mislead. Ask what was counted, who was counted, over what period, and compared with what. A rise from 2 to 4 cases is a \"100% increase\" but may mean little. Check whether averages hide wide differences between groups, and whether percentages are based on very small numbers.\n\n### Common mistakes\n- Retelling sources one by one without comment.\n- Accepting every published claim as true.\n- Criticising without reasons.\n- Ignoring the limits of studies you agree with.\n- Treating critical thinking as disrespect.\n\n### Try it\nChoose one research article in your field. Write a 250-word critical summary: two sentences describing it, then analysis using at least four of the eight questions. End with one sentence on what it means for a project you might do.\n\n### Key takeaways\n- Critical writing weighs evidence and shows judgement; description should serve analysis.\n- Ask what is claimed, on what evidence, by what method, with what assumptions and gaps.\n- Evaluate evidence by type, sample, recency, source and interests.\n- Testing claims carefully is part of loving truth."
+    },
+    {
+     "title": "Clear academic prose",
+     "scripture": "Ecclesiastes 12:10; 1 Corinthians 14:9; Habakkuk 2:2",
+     "body": "\"The preacher sought to find out acceptable words: and that which was written was upright, even words of truth\" (Ecclesiastes 12:10). Many students believe that academic writing must be difficult to read. The best academic writers disagree: clarity lets readers spend their effort on your ideas rather than your sentences. Helen Sword's research on academic style, published in Stylish Academic Writing, argues that engaging, clear prose is possible in every discipline.\n\n### Common causes of unclear academic prose\n| Problem | Example | Clearer |\n|---|---|---|\n| Nominalisation (verbs turned into nouns) | \"The implementation of the policy resulted in the reduction of costs.\" | \"Implementing the policy reduced costs.\" |\n| Long noun strings | \"rural primary school teacher retention policy evaluation\" | \"an evaluation of policies to retain teachers in rural primary schools\" |\n| Distance between subject and verb | \"The study, which was conducted over two years in three states with funding from..., found...\" | \"The study found... It was conducted over two years in three states.\" |\n| Unnecessary passive | \"It was decided by the committee that...\" | \"The committee decided that...\" |\n| Empty openers | \"It is important to note that...\" | Delete; state the point |\n\n### When the passive is right\nThe passive voice is not wrong. It is useful when the doer is unknown, unimportant or obvious, and it is standard in many methods sections: \"Samples were collected in the morning.\" Use the passive deliberately, not by habit.\n\n### Sentence length\nAcademic sentences can be long, but variety helps. A long sentence that carries complex qualification can be followed by a short one that states the point: \"The effect disappeared after controlling for income. Income, not location, drove the difference.\"\n\n### Paragraph clarity\n- Start with a topic sentence that states the paragraph's point.\n- Keep one main idea per paragraph.\n- Use the **known-before-new** principle: begin sentences with information the reader already has, and end with new information.\n- Make the last sentence of a paragraph point towards the next.\n\n### Technical terms and jargon\nTechnical terms are necessary in every field; use them accurately. **Jargon** becomes a problem when it is used to impress, when simpler words would do, or when terms are not defined for readers who may not know them. Define each specialist term at first use, then use it consistently.\n\n### Reading aloud and reverse outlining\nTwo simple checks:\n\n1. **Read aloud.** If you run out of breath or lose the thread, the sentence is too long or tangled.\n2. **Reverse outline.** Write one line for each paragraph stating its point. If you cannot, the paragraph lacks focus. (The technique is taught in Revising for Structure and Argument.)\n\n### Worked example: revising a sentence\nBefore: \"The utilisation of mobile phone technology for the facilitation of agricultural information dissemination to smallholder farmers in rural communities has been the subject of increasing scholarly attention in recent years.\"\n\nAfter: \"Researchers are increasingly studying how mobile phones can deliver farming information to smallholder farmers in rural areas.\"\n\nThe revision halves the length, replaces nominalisations with verbs, and keeps every idea.\n\n### Writing for readers in a second language\nMany academic readers, including examiners and international reviewers, read English as an additional language. Clear prose serves them especially well. Prefer common words to rare ones where the meaning is the same, keep one main idea per sentence where possible, avoid idioms and local expressions that may not translate, and define abbreviations at first use. Clarity widens your readership without lowering your standards.\n\n### Common mistakes\n- Nominalisations and noun strings that bury the action.\n- Empty openers and filler phrases.\n- Passive voice used by habit rather than choice.\n- Undefined jargon.\n- Paragraphs without a clear point.\n\n### Try it\nTake a 250-word paragraph from your own writing or a textbook. Revise it for clarity using the table above, without losing any ideas. Count the words before and after, and read both versions aloud.\n\n### Key takeaways\n- Clarity serves the ideas; difficulty is not a mark of scholarship.\n- Turn nominalisations back into verbs, break noun strings and cut empty openers.\n- Use the passive deliberately, vary sentence length and keep one idea per paragraph.\n- Define technical terms and check clarity by reading aloud and reverse outlining."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which revision is formal and clear rather than inflated?",
+     "options": [
+      "\"It is pertinent to note that a plethora of investigations exist.\"",
+      "\"Lots of people have looked into this.\"",
+      "\"This thing has been studied a lot!\"",
+      "\"Many studies have examined this issue.\""
+     ],
+     "answer": 3,
+     "why": "It is formal and precise without inflated or casual language."
     },
     {
      "q": "What is hedging in academic writing?",
      "options": [
-      "Using words like 'may' or 'suggests' where evidence is limited",
-      "Avoiding the question",
-      "Using slang",
-      "Writing in capitals"
+      "Avoiding any claim",
+      "Using long words",
+      "Expressing claims with caution that matches the evidence",
+      "Repeating the thesis"
      ],
-     "answer": 0
+     "answer": 2,
+     "why": "Hedging is an honest match between the strength of claims and the strength of evidence."
+    },
+    {
+     "q": "Which sentence is appropriately hedged?",
+     "options": [
+      "\"This proves bed nets eliminate malaria.\"",
+      "\"These findings suggest consistent bed-net use is associated with fewer malaria cases.\"",
+      "\"It might perhaps possibly be suggested that bed nets may help.\"",
+      "\"Bed nets never fail.\""
+     ],
+     "answer": 1,
+     "why": "It is cautious without being excessively tentative."
+    },
+    {
+     "q": "What is the main difference between descriptive and critical writing?",
+     "options": [
+      "Critical writing weighs evidence and shows judgement; descriptive writing reports",
+      "Critical writing criticises every source",
+      "Descriptive writing uses more references",
+      "There is no difference"
+     ],
+     "answer": 0,
+     "why": "Critical writing evaluates and draws conclusions rather than only reporting."
+    },
+    {
+     "q": "A survey of 40 students in one university is used to describe all Nigerian students. What is the problem?",
+     "options": [
+      "The sample is too recent",
+      "Surveys are never valid",
+      "The sample is too small and narrow to represent the wider group",
+      "The study should have been a novel"
+     ],
+     "answer": 2,
+     "why": "Generalising from a small, narrow sample overstates the evidence."
+    },
+    {
+     "q": "According to Acts 17:11, what did the Bereans do?",
+     "options": [
+      "They searched the Scriptures to test whether things were so",
+      "They rejected Paul's teaching",
+      "They accepted everything without question",
+      "They wrote academic essays"
+     ],
+     "answer": 0,
+     "why": "Testing claims carefully was commended as noble."
+    },
+    {
+     "q": "What is nominalisation?",
+     "options": [
+      "Using the first person",
+      "Naming the author of a source",
+      "Writing a title",
+      "Turning verbs into nouns, which often buries the action"
+     ],
+     "answer": 3,
+     "why": "\"Implementation of the policy resulted in reduction\" is clearer as \"Implementing the policy reduced\"."
+    },
+    {
+     "q": "When is the passive voice appropriate?",
+     "options": [
+      "Never in academic writing",
+      "When the doer is unknown, unimportant or obvious, as often in methods",
+      "In every sentence",
+      "Only in conclusions"
+     ],
+     "answer": 1,
+     "why": "The passive is a deliberate choice for certain contexts, such as methods sections."
     }
    ]
   },
   {
-   "title": "Sources and literature review",
-   "summary": "Reading, using and synthesising scholarship.",
+   "title": "Working with sources",
+   "summary": "Finding, judging, using and synthesising scholarship.",
    "lessons": [
     {
-     "title": "Finding and using sources",
-     "scripture": "Acts 17:11; Luke 1:1-3; Proverbs 18:17",
-     "body": "The Bereans \"searched the scriptures daily, whether those things were so\" (Acts 17:11). Luke drew on eyewitness accounts and wrote \"having had perfect understanding of all things from the very first\" (Luke 1:3).\n\n**Scholarly sources**: peer-reviewed journal articles, academic books, theses, and official reports. Find them on Google Scholar, your library's databases, AJOL (African Journals Online), and repositories.\n\nUsing sources:\n\n- **Quote** sparingly: exact words in quotation marks with page number. Use when the wording itself matters.\n- **Paraphrase**: restate in your own words and structure, with a citation.\n- **Summarise**: give the main idea briefly, with a citation.\n- **Take good notes**: record full reference details and page numbers as you read.\n- Use a **reference manager** (Zotero, Mendeley) to store and cite sources.\n\nEvaluate each source: Who wrote it? Is it peer-reviewed? How recent? What evidence does it use?"
+     "title": "Finding and evaluating sources",
+     "scripture": "Proverbs 18:17; Luke 1:1-3; Proverbs 25:2",
+     "body": "Luke \"had perfect understanding of all things from the very first\" because he consulted those who \"from the beginning were eyewitnesses\" (Luke 1:2-3). Good academic writing rests on good sources. \"It is the glory of God to conceal a thing: but the honour of kings is to search out a matter\" (Proverbs 25:2). Searching well, and judging what you find, is a core academic skill.\n\n### Kinds of sources\n| Kind | Examples | Typical use |\n|---|---|---|\n| Primary | Original data, interviews, archival records, laws, the biblical text, historical documents | Direct evidence |\n| Secondary | Journal articles and books analysing primary material | Scholarly interpretation and findings |\n| Tertiary | Encyclopaedias, textbooks, handbooks | Background and orientation |\n| Grey literature | Government reports, NGO reports, theses, conference papers | Policy, practice and local data |\n\nMost academic work relies mainly on peer-reviewed secondary sources and appropriate primary sources. Tertiary sources help you start; they rarely belong at the centre of your argument.\n\n### Where to search\n- **Your university library** and its catalogue, including e-resources your institution subscribes to.\n- **Google Scholar** for a broad search across disciplines.\n- **Subject databases** relevant to your field (many are available through institutional access).\n- **African Journals Online (AJOL)**, which hosts many peer-reviewed journals published in Africa.\n- **Open-access sources** such as the Directory of Open Access Journals (DOAJ).\n- **Official statistics and reports** from bodies such as the National Bureau of Statistics, government ministries and international organisations.\n- **Reference lists** of good recent articles, which lead you to further sources.\n\n### Searching effectively\n1. List the **key concepts** in your question.\n2. For each, list **synonyms** and related terms (\"underemployment\", \"skills mismatch\", \"graduate employability\").\n3. Combine terms with **AND** (both), **OR** (either) and quotation marks for exact phrases.\n4. Use filters for date, document type and subject.\n5. Keep a **search log**: where you searched, what terms you used and what you found. This saves time and is required for systematic reviews.\n\n### Evaluating sources: the CRAAP test\nA widely used checklist, developed by librarians at California State University, Chico, asks:\n\n- **Currency:** when was it published? Is it recent enough for your topic?\n- **Relevance:** does it address your question?\n- **Authority:** who wrote and published it? What are their qualifications?\n- **Accuracy:** is it supported by evidence? Peer-reviewed? Consistent with other sources?\n- **Purpose:** why was it written: to inform, persuade, sell? Is there bias?\n\n### Predatory and low-quality publishers\nSome journals charge authors fees and publish almost anything without genuine peer review. Signs include promises of very fast publication, unsolicited emails inviting submissions, vague editorial boards and poor editing. Be cautious about relying on such articles, and avoid publishing in such journals yourself (see the final module).\n\n### Using AI tools and websites with care\nGeneral websites, blogs and AI chatbots may help you understand a topic, but they are not sources to cite for academic claims. AI tools in particular may produce plausible but non-existent references. Always find, read and cite the original source yourself.\n\n### Worked example: a search plan\nQuestion: \"How do community health workers affect childhood immunisation uptake in northern Nigeria?\"\nConcepts and synonyms: community health worker / CHW / village health worker; immunisation / vaccination / vaccine uptake; northern Nigeria / Kano / Kaduna / Sokoto.\nSearch: (\"community health worker*\" OR \"village health worker*\") AND (immunisation OR vaccination) AND Nigeria.\nFilters: last 15 years; peer-reviewed articles and official reports.\nLog: Google Scholar, AJOL, university library database; results noted with dates. (Illustrative example.)\n\n### Common mistakes\n- Relying on the first page of a general web search.\n- Citing textbooks or encyclopaedias for central claims.\n- Using only one search term.\n- Ignoring local and African research.\n- Citing references suggested by AI tools without checking they exist.\n\n### Try it\nWrite a search plan for a question in your field: concepts, synonyms, a search string and three places to search. Run the search, choose five sources and evaluate each with the CRAAP test in two or three sentences.\n\n### Key takeaways\n- Use primary and peer-reviewed secondary sources at the heart of your work.\n- Search systematically with concepts, synonyms, operators, filters and a log.\n- Evaluate sources for currency, relevance, authority, accuracy and purpose.\n- Beware predatory journals and unverified AI-generated references."
+    },
+    {
+     "title": "Quoting, paraphrasing and synthesising",
+     "scripture": "Romans 13:7; Proverbs 22:28; Luke 1:1-4",
+     "body": "\"Render therefore to all their dues\" (Romans 13:7). When you use others' work, you must give them credit and represent them fairly. You also need to do more than repeat them: you need to bring sources together to build your own argument. This is the difference between a collection of quotations and real scholarship.\n\n### Three ways to use a source\n| Method | What it is | When to use |\n|---|---|---|\n| Quotation | Exact words in quotation marks, with citation and page | When the exact wording matters (a definition, a striking claim, a legal text) |\n| Paraphrase | The source's idea in your own words and structure, with citation | Most of the time, to show understanding |\n| Summary | The main idea of a longer passage or work, briefly, with citation | To give an overview of a study or argument |\n\nAll three require a citation. Paraphrasing without citation is plagiarism.\n\n### Quoting well\n- Quote **sparingly**; most academic writing is mainly paraphrase and summary.\n- Keep quotations **short** and introduce them: \"As Achebe observes, ...\" or \"Okeke (2020, p. 45) defines underemployment as...\"\n- **Explain** the quotation; never leave it to speak for itself.\n- Use **ellipsis** (...) for omissions and square brackets for clarifying insertions, without changing the meaning.\n\n### Paraphrasing properly\nA real paraphrase changes both the **words** and the **sentence structure**, while keeping the **meaning**. Simply swapping a few words for synonyms (\"patchwriting\") is not acceptable.\n\nOriginal (illustrative): \"Rural clinics often lack the trained staff needed to provide reliable maternal care, which leads many women to deliver at home.\"\n\nPatchwriting (unacceptable): \"Countryside clinics frequently lack the skilled workers required to give dependable maternal care, which causes many women to give birth at home.\"\n\nAcceptable paraphrase: \"Because many rural clinics are short of trained staff, women often choose home births rather than rely on inconsistent maternal services (Author, Year).\"\n\nA practical method: read the passage, close it, write the idea from memory, then check against the original for accuracy and accidental copying. Paraphrasing Without Plagiarism teaches this in depth.\n\n### Synthesis: bringing sources together\n**Synthesis** means combining several sources to show patterns, agreements, disagreements and gaps. It is the heart of academic writing.\n\nNot synthesis: \"Ade (2018) found X. Bello (2020) found Y. Chukwu (2021) found Z.\"\n\nSynthesis: \"Studies in south-west Nigeria consistently report high awareness of the scheme (Ade, 2018; Bello, 2020), but uptake appears much lower in northern states (Chukwu, 2021), suggesting that awareness alone does not explain participation.\" (Illustrative example.)\n\n### A synthesis matrix\nA **synthesis matrix** is a table that helps you see connections. List sources in rows and themes or questions in columns.\n\n| Source | Setting and sample | Main finding | Method | Limitation | Theme |\n|---|---|---|---|---|---|\n| Ade 2018 | Lagos, 300 adults | High awareness | Survey | Urban only | Awareness |\n| Bello 2020 | Oyo, 150 women | High awareness, moderate uptake | Survey and interviews | Small sample | Awareness, cost |\n| Chukwu 2021 | Kano, 400 households | Low uptake | Household survey | Self-report | Access, cost |\n\n(Illustrative example.) Reading down a column shows how sources compare on one theme, which is what you write about.\n\n### Reporting verbs\nChoose verbs that reflect what the source does and how strongly:\n\n- Neutral: states, reports, notes, describes.\n- Arguing: argues, claims, contends, maintains.\n- Agreeing or showing: demonstrates, confirms, establishes.\n- Tentative: suggests, proposes, speculates.\n\n\"Okafor demonstrates\" implies you accept the claim; \"Okafor claims\" keeps some distance.\n\n### Common mistakes\n- Stringing quotations together without explanation.\n- Patchwriting instead of paraphrasing.\n- Summarising sources one by one instead of synthesising.\n- Using \"says\" for every source.\n- Misrepresenting a source to fit your argument.\n\n### Try it\nChoose three sources on the same topic. Build a synthesis matrix with at least four columns. Then write a 200-word paragraph that synthesises them around one theme, using varied reporting verbs and correct citations.\n\n### Key takeaways\n- Quote sparingly, paraphrase mostly, summarise for overviews, and cite every use.\n- A paraphrase changes words and structure while keeping meaning; patchwriting is not enough.\n- Synthesis shows patterns, agreements, disagreements and gaps across sources.\n- Use a synthesis matrix and choose reporting verbs carefully."
     },
     {
      "title": "Writing a literature review",
-     "scripture": "Proverbs 15:22; Ecclesiastes 1:9-10",
-     "body": "A **literature review** surveys what is already known about your topic and shows where your study fits. \"Is there any thing whereof it may be said, See, this is new? it hath been already of old time\" (Ecclesiastes 1:10): reviewing the literature stops us reinventing the wheel and shows us the real gap.\n\nA good literature review:\n\n- Is **organised by themes or debates**, not just a list of summaries (\"Smith says... Jones says...\").\n- **Synthesises**: shows where sources agree, disagree, and build on each other.\n- **Evaluates**: notes strengths and weaknesses of studies (sample size, method, context).\n- **Identifies the gap**: what is unknown, unclear or unstudied, especially in your context (e.g. Nigerian or West African settings).\n- **Leads to your research question**.\n\nUse a **synthesis matrix**: a table with sources in rows and themes in columns. It reveals patterns and helps you write by theme."
+     "scripture": "Ecclesiastes 1:9-10; Proverbs 15:22; Hebrews 12:1",
+     "body": "\"Is there any thing whereof it may be said, See, this is new? it hath been already of old time\" (Ecclesiastes 1:10). Most research builds on what others have done. A **literature review** surveys and evaluates existing research on a topic, showing what is known, what is debated and what is missing. It locates your work within that \"great cloud of witnesses\" (Hebrews 12:1) and shows why your study is needed.\n\n### Purposes of a literature review\n1. **Show understanding** of the field and its key debates.\n2. **Synthesise** findings, showing patterns and contradictions.\n3. **Evaluate** the quality and limits of existing research.\n4. **Identify a gap** your study will address.\n5. **Justify** your research question, theory and methods.\n\n### Kinds of reviews\n| Kind | Description |\n|---|---|\n| Review chapter in a project or thesis | Usually Chapter Two in Nigerian projects; leads to the study's gap |\n| Narrative review | A broad, expert overview of a topic |\n| Systematic review | Uses a defined, replicable method to find and assess all relevant studies; often follows PRISMA reporting guidelines |\n| Scoping review | Maps the extent and nature of research on a broad question |\n\nThis lesson focuses on the review chapter and narrative reviews. Systematic and scoping reviews follow published methodological guidance and are taught in the Academic and Research Writing department.\n\n### Organising the review\nOrganise by **themes**, not by source. Common patterns:\n\n- **Thematic:** sections on key themes or variables.\n- **Chronological:** how thinking has developed over time (useful when change itself is significant).\n- **Methodological:** grouping studies by method, to show how methods affect findings.\n- **Conceptual or theoretical:** concepts, then the theoretical framework, then empirical studies (common in Nigerian project chapters).\n\nA typical Chapter Two in a Nigerian undergraduate or master's project may include: conceptual review, theoretical framework, empirical review, and a summary of the review showing the gap. Follow your department's template.\n\n### Moving towards the gap\nA good review moves from what is known, through what is debated or uncertain, to what is missing. The linguist John Swales described how research introductions \"create a research space\" by establishing the territory, identifying a niche (a gap) and occupying it. Reviews often follow a similar logic.\n\nGaps may be:\n- **Geographical:** studied elsewhere but not in this context.\n- **Population:** studied in one group but not another.\n- **Methodological:** studied only with one method.\n- **Theoretical:** not examined through a particular theory.\n- **Temporal:** older studies; conditions have changed.\n- **Contradictory findings** that need resolution.\n\n### Writing the summary of the review\nEnd with a short section that draws the review together and states the gap clearly: \"Although studies in the south-west report high awareness of the scheme, few have examined uptake among rural households in the north, and none has used household interviews to explain the reasons for low participation. This study addresses that gap.\" (Illustrative example.)\n\n### Worked example: reorganising a review\nA master's student's review listed 34 studies one after another, each in a paragraph beginning \"In a study by...\". The revision grouped them under four themes (awareness, cost, access and trust), compared findings within each, noted where methods differed, evaluated the strongest and weakest studies, and ended with a one-page summary stating the gap. The word count fell by a fifth, and the supervisor's comment changed from \"too descriptive\" to \"well synthesised\". (Illustrative example.)\n\n### Common mistakes\n- Listing studies one by one.\n- Including everything ever written rather than what is relevant.\n- Describing without evaluating.\n- Failing to state a gap, or claiming \"no study has ever...\" without a thorough search.\n- Relying on very old sources without explanation.\n\n### Try it\nUsing your synthesis matrix, write an outline for a literature review with three or four themes. Then write the closing summary paragraph (150–200 words) stating the gap your study would fill.\n\n### Key takeaways\n- A literature review shows understanding, synthesises, evaluates, identifies a gap and justifies the study.\n- Organise by themes, methods, chronology or concepts, never source by source.\n- Move from what is known to what is missing, and state the gap clearly.\n- Claim gaps carefully, supported by a thorough search."
     }
    ],
    "quiz": [
     {
-     "q": "Which is a scholarly source?",
+     "q": "Which is a primary source?",
      "options": [
-      "A peer-reviewed journal article",
-      "A random blog post",
-      "A forwarded WhatsApp message",
-      "An advertisement"
+      "A textbook chapter",
+      "Original interview transcripts from a study",
+      "An encyclopaedia entry",
+      "A literature review"
      ],
-     "answer": 0
+     "answer": 1,
+     "why": "Primary sources provide direct evidence such as original data."
     },
     {
-     "q": "When should you quote directly?",
+     "q": "What does AJOL provide?",
      "options": [
-      "When the exact wording matters",
-      "Always, for every point",
-      "Never",
-      "Only for statistics"
+      "A referencing style",
+      "A plagiarism checker",
+      "A citation manager",
+      "Access to many peer-reviewed journals published in Africa"
      ],
-     "answer": 0
+     "answer": 3,
+     "why": "African Journals Online hosts many African peer-reviewed journals."
     },
     {
-     "q": "How should a literature review be organised?",
+     "q": "What does the \"A\" for Authority in the CRAAP test ask?",
      "options": [
-      "By themes or debates, synthesising sources",
-      "As a list of summaries one after another",
-      "Alphabetically by author",
-      "Randomly"
+      "Who wrote and published the source and their qualifications",
+      "Whether the source is recent",
+      "Whether it is relevant",
+      "Why it was written"
      ],
-     "answer": 0
+     "answer": 0,
+     "why": "Authority concerns the expertise and standing of the author and publisher."
     },
     {
-     "q": "What is the purpose of identifying a gap in the literature?",
+     "q": "Why must references suggested by AI tools be checked?",
      "options": [
-      "To show what is unknown and lead to your research question",
-      "To criticise other scholars",
-      "To make the review longer",
-      "To avoid citing sources"
+      "They are always in the wrong style",
+      "They are always too old",
+      "They may be plausible but non-existent",
+      "They are copyrighted"
      ],
-     "answer": 0
+     "answer": 2,
+     "why": "AI tools can produce references that do not exist."
+    },
+    {
+     "q": "What is patchwriting?",
+     "options": [
+      "Quoting with correct citation",
+      "Writing a summary of a whole book",
+      "Using a synthesis matrix",
+      "Swapping some words for synonyms while keeping the source's structure"
+     ],
+     "answer": 3,
+     "why": "Patchwriting is not acceptable paraphrase because it keeps too much of the original."
+    },
+    {
+     "q": "Which sentence shows synthesis?",
+     "options": [
+      "\"Ade found X. Bello found Y. Chukwu found Z.\"",
+      "\"Ade (2018) says awareness is high.\"",
+      "\"Studies in the south-west report high awareness, but uptake appears lower in northern states.\"",
+      "\"Many people have written about this.\""
+     ],
+     "answer": 2,
+     "why": "It combines several sources to show a pattern and a contrast."
+    },
+    {
+     "q": "How should a literature review usually be organised?",
+     "options": [
+      "One paragraph per source in alphabetical order",
+      "By themes, methods, concepts or chronology",
+      "By the length of each source",
+      "By the year the reviewer read each source"
+     ],
+     "answer": 1,
+     "why": "Organising by theme or concept enables synthesis."
+    },
+    {
+     "q": "Which is a methodological gap?",
+     "options": [
+      "A topic studied only through surveys, never through interviews",
+      "A topic studied in Lagos but not in Kano",
+      "A topic studied among men but not women",
+      "A topic studied before 2010 but not since"
+     ],
+     "answer": 0,
+     "why": "A methodological gap concerns the methods used to study a topic."
     }
    ]
   },
   {
-   "title": "Research reports and integrity",
-   "summary": "Project chapters, citation and honesty.",
+   "title": "Research reports",
+   "summary": "Questions, proposals, methods, results and discussion.",
    "lessons": [
     {
-     "title": "Writing a research report",
-     "scripture": "Luke 14:28-30; Proverbs 21:5",
-     "body": "Many research projects and papers follow the **IMRaD** structure:\n\n- **Introduction**: background, problem statement, aims, objectives and research questions, significance.\n- **Literature review** (often a separate chapter in projects and theses).\n- **Methods (Methodology)**: design, population and sample, instruments, procedure, data analysis and ethics. Write it so another researcher could repeat the study.\n- **Results**: what you found, using tables and figures, without interpretation.\n- **Discussion**: what the results mean, how they compare with previous studies, limitations, and implications.\n- **Conclusion and recommendations**.\n- **References** and **appendices** (questionnaires, consent forms).\n\nNigerian undergraduate projects often use five chapters (introduction, literature review, methodology, results, discussion/summary). Always follow your department's **guidelines and template**.\n\nWrite the **abstract** last: a 150 to 300 word summary of purpose, methods, key results and conclusion."
+     "title": "Research questions and proposals",
+     "scripture": "Luke 14:28-30; Proverbs 16:9; Proverbs 24:27",
+     "body": "\"For which of you, intending to build a tower, sitteth not down first, and counteth the cost?\" (Luke 14:28). A research proposal counts the cost of a study before it begins. It states what you will investigate, why, and how, so that a supervisor, committee or funder can judge whether the study is worth doing and likely to succeed.\n\n### From problem to research question\n1. **Problem:** a real issue or puzzle (\"Many smallholder farmers in Benue do not use available crop insurance\").\n2. **Aim:** what the study seeks to do overall (\"to explain low uptake of crop insurance among smallholder farmers in Benue State\").\n3. **Research questions:** specific, answerable questions:\n   - What proportion of smallholder farmers in selected Benue communities are aware of crop insurance?\n   - What factors do farmers report as reasons for using or not using it?\n   - How do these factors differ between male and female farmers?\n4. **Objectives:** often the questions restated as actions (\"To determine...\", \"To identify...\", \"To compare...\").\n5. **Hypotheses** (in some quantitative studies): testable predictions.\n\n(Illustrative example.)\n\n### What makes a good research question\n- **Clear and focused.**\n- **Answerable** with the time, money and access you have.\n- **Researchable:** data can be collected.\n- **Relevant** to the field and, ideally, to practice.\n- **Ethical:** it can be studied without harming participants.\n\nA common check is FINER: Feasible, Interesting, Novel, Ethical and Relevant, an approach widely used in health research.\n\n### The parts of a research proposal\n| Section | Content |\n|---|---|\n| Title | Specific and informative |\n| Background and problem | Context, the problem, evidence it matters |\n| Aim, objectives and research questions | What the study will do |\n| Brief literature review | What is known; the gap |\n| Theoretical or conceptual framework | The ideas guiding the study |\n| Methodology | Design, setting, population, sampling, data collection, analysis, ethics |\n| Significance | Who will benefit and how |\n| Scope and limitations | What is included and excluded |\n| Timeline and budget | Where required |\n| References | In the required style |\n\nFollow your institution's template exactly; many Nigerian universities provide their own.\n\n### Writing the methodology\nThe methods section explains **how** you will answer the questions, in enough detail for others to judge and, in principle, repeat it:\n\n- **Design:** survey, experiment, case study, ethnography, documentary analysis, mixed methods.\n- **Setting and population:** where and whom.\n- **Sampling:** how participants or cases will be chosen, and how many.\n- **Instruments:** questionnaires, interview guides, tests; how they will be checked for validity and reliability.\n- **Procedure:** what will happen, step by step.\n- **Analysis:** how data will be analysed (statistical tests, thematic analysis).\n- **Ethics:** consent, confidentiality, approval from an ethics committee where required.\n\n### Worked example: tightening objectives\nDraft objective: \"To look at the issue of crop insurance and farmers in Benue.\"\nRevised objectives:\n1. To determine the level of awareness of crop insurance among smallholder farmers in three local government areas of Benue State.\n2. To identify the factors farmers report as influencing their decision to take up crop insurance.\n3. To compare these factors between male and female farmers.\n(Illustrative example.) Each objective now names an action, a population and a setting, and can be answered with data.\n\n### Choosing a design that fits the question\nThe question decides the design. Questions about \"how many\" or \"how much\" usually need quantitative methods such as surveys. Questions about \"how\" and \"why\" people experience something often need qualitative methods such as interviews or focus groups. Questions that need both breadth and depth may call for mixed methods. Choose the design because it fits, not because it is familiar.\n\n### Common mistakes\n- Questions too broad to answer in the time available.\n- Objectives that do not match the research questions.\n- Methods that cannot answer the questions asked.\n- Ignoring ethics and approval requirements.\n- Not following the institution's template.\n\n### Try it\nWrite a problem statement (100–150 words), an aim, three research questions and matching objectives for a study in your field. Test each question against FINER.\n\n### Key takeaways\n- A proposal counts the cost of a study before it begins.\n- Move from problem to aim, research questions, objectives and, where suitable, hypotheses.\n- Good questions are clear, answerable, researchable, relevant and ethical.\n- The methodology must be able to answer the questions, and must address ethics."
     },
     {
-     "title": "Citation and academic integrity",
-     "scripture": "Exodus 20:15-16; Proverbs 11:1; Colossians 3:23",
-     "body": "Academic integrity is honesty in scholarship. Plagiarism, fabricated data and buying assignments are theft and lying (Exodus 20:15-16). \"A false balance is abomination to the LORD\" (Proverbs 11:1).\n\n**Citation styles**: APA (common in social sciences and education), Harvard, MLA (humanities), Chicago, Vancouver (medicine). Use the one your department requires, consistently.\n\nAPA 7 examples:\n\n- In text: (Adeyemi, 2021) or Adeyemi (2021) found...\n- Reference list: Adeyemi, T. (2021). *Youth unemployment in Nigeria*. University Press.\n- Journal article: Okafor, C., & Bello, A. (2020). Title of article. *Journal Name, 12*(3), 45–60. https://doi.org/...\n\nIntegrity rules:\n\n- Cite **every** source of words, ideas, data and images.\n- **Never fabricate** or alter data.\n- Get **ethical approval** and **informed consent** for research with people.\n- Follow your institution's rules on **AI tools**; disclose use when required; never submit AI-generated text as your own original work.\n- Run your work through **similarity checks** when available, and fix any problems honestly."
+     "title": "Results and discussion",
+     "scripture": "Proverbs 12:17; Proverbs 11:1; 2 Corinthians 4:2",
+     "body": "\"He that speaketh truth sheweth forth righteousness\" (Proverbs 12:17). Paul refused \"handling the word of God deceitfully\" (2 Corinthians 4:2). The results and discussion of a research report are where honesty is most tested. You must report what you found, including what you did not expect, and interpret it fairly.\n\n### Results: what you found\nThe results section reports findings without extended interpretation.\n\n- **Organise** results by research question or objective.\n- **Present** data in tables and figures where they help, each numbered, titled and referred to in the text.\n- **Describe** the main patterns in words; do not repeat every number in the table.\n- **Report** statistics correctly, with the test used, values and significance where relevant.\n- For qualitative research, present **themes** with representative quotations from participants (anonymised).\n\n### Tables and figures\n| Good practice | Poor practice |\n|---|---|\n| Numbered and titled (\"Table 3: Reasons for not taking up crop insurance, by sex\") | Untitled or vague titles (\"Table 3: Data\") |\n| Referred to in the text before it appears | Appearing without comment |\n| Units, sample size and source given | Missing units or totals |\n| Simple and readable | Crowded with unnecessary detail |\n| Charts chosen to suit the data (bar charts for categories, line graphs for trends) | Three-dimensional pie charts that distort proportions |\n\n### Discussion: what it means\nThe discussion interprets the results:\n\n1. **Restate** the main findings briefly.\n2. **Interpret** them: what do they mean?\n3. **Compare** them with previous studies: where do they agree or differ, and why might that be?\n4. **Explain** unexpected results.\n5. **Acknowledge limitations** honestly.\n6. **State implications** for practice, policy and theory.\n7. **Suggest** further research.\n\n### Reporting honestly\n- Report **all** relevant findings, including those that do not support your expectations.\n- Do not **fabricate** or **alter** data, or drop inconvenient cases without explanation.\n- Do not **overstate**: an association is not proof of cause; a small sample does not represent a nation.\n- Distinguish **statistical significance** from practical importance.\n- Keep your **raw data** safely; supervisors and examiners may ask to see it.\n\n### Worked example: a discussion paragraph\n\"Contrary to expectations, female farmers reported higher awareness of crop insurance than male farmers (Table 4). One possible explanation is that women's cooperative groups in the study area hosted information sessions by insurance agents, a pattern also noted in a study from a neighbouring state. However, higher awareness did not translate into higher uptake, as female farmers more often cited cost and lack of land title as barriers. This suggests that information campaigns alone are unlikely to raise uptake among women unless cost and land-tenure barriers are also addressed. Because the sample was drawn from three local government areas, these findings may not apply across the whole state.\" (Illustrative example.)\n\nThe paragraph restates, interprets, compares, explains, notes a limitation and draws an implication.\n\n### Presenting qualitative findings\nIn qualitative research, results are usually organised by **themes** that emerged from the data. For each theme, give a clear name, explain what it covers, and support it with short quotations from participants, identified only by codes such as \"Participant 7, female farmer\". Show variation within themes too: not every participant will agree. Avoid choosing only the most dramatic quotations; choose those that represent the theme fairly.\n\n### Keeping results and discussion distinct\nSome departments combine results and discussion in one chapter; others separate them. Either way, make clear which statements report findings and which interpret them, so examiners can judge both.\n\n### Common mistakes\n- Interpreting at length in the results section, or merely repeating results in the discussion.\n- Tables without titles, units or references in the text.\n- Hiding or ignoring unexpected findings.\n- Claiming cause from correlation.\n- No limitations, or limitations written as excuses.\n\n### Try it\nTake a set of findings, real or from a published study. Create one well-labelled table and write a 150-word results paragraph. Then write a 250-word discussion paragraph using the seven steps.\n\n### Key takeaways\n- Results report findings clearly, organised by question, with well-labelled tables and figures.\n- Discussion interprets, compares with other studies, explains surprises, notes limits and draws implications.\n- Report all relevant findings honestly; never fabricate, alter or overstate.\n- Keep raw data safe and distinguish association from causation."
+    },
+    {
+     "title": "Introductions, abstracts and the project report",
+     "scripture": "Habakkuk 2:2; Ecclesiastes 7:8; Proverbs 25:11",
+     "body": "\"Better is the end of a thing than the beginning thereof\" (Ecclesiastes 7:8). Many writers find it easiest to write the introduction and abstract last, once they know what the study found. These short sections are read first and most often: examiners, journal editors and readers decide from them whether to read on. \"Write the vision, and make it plain\" (Habakkuk 2:2).\n\n### The five-chapter project report\nMany Nigerian universities use a five-chapter format for undergraduate and master's projects. Departments vary, so always follow your own guidelines, but a common pattern is:\n\n| Chapter | Typical content |\n|---|---|\n| One: Introduction | Background, statement of the problem, objectives, research questions or hypotheses, significance, scope, definition of terms |\n| Two: Literature Review | Conceptual review, theoretical framework, empirical review, summary and gap |\n| Three: Methodology | Design, area of study, population, sample and sampling, instruments, validity and reliability, data collection, analysis |\n| Four: Results (Data Presentation and Analysis) | Findings by research question, tables, tests of hypotheses, discussion (in some departments) |\n| Five: Summary, Conclusion and Recommendations | Summary of findings, conclusions, recommendations, contributions, suggestions for further study |\n\nPreliminary pages (title page, certification, dedication, acknowledgements, abstract, table of contents) and references and appendices complete the report.\n\n### Writing the introduction\nThe introduction moves from the broad context to your specific study:\n\n1. Background: why the area matters, with evidence.\n2. The problem: what is wrong, unknown or unresolved.\n3. The gap: what previous research has not done.\n4. The study: aim, questions and, briefly, approach.\n5. Significance: who will benefit.\n\nA **statement of the problem** should describe a real problem with evidence, not a list of general complaints.\n\n### Writing the abstract\nAn abstract summarises the whole study in one paragraph, usually 150–300 words (check the limit). A structured pattern:\n\n1. **Background and aim** (one or two sentences).\n2. **Methods:** design, setting, sample, analysis.\n3. **Results:** the main findings, with key figures.\n4. **Conclusion:** what the findings mean and the main recommendation.\n\nAvoid citations, undefined abbreviations and vague phrases such as \"results are discussed\".\n\nExample (illustrative): \"Crop insurance could protect smallholder farmers from climate shocks, yet uptake in Nigeria remains low. This study examined awareness of and barriers to crop insurance among smallholder farmers in three local government areas of Benue State. A cross-sectional survey of 360 farmers, selected by multistage sampling, was analysed using descriptive statistics and chi-square tests, supported by 12 interviews. Most farmers (61%) were aware of crop insurance, but only 9% had taken it up. Cost, distrust of insurers and lack of land title were the most cited barriers; women more often cited land title. Awareness campaigns alone are unlikely to raise uptake; premium support and simpler land documentation should accompany them.\"\n\n### Conclusions and recommendations\n- **Conclusions** answer the research questions, based only on your findings.\n- **Recommendations** should follow from the findings, be specific and name who should act. \"Government should do more\" is weak; \"The state Ministry of Agriculture should pilot premium subsidies for farmers with under two hectares\" is stronger.\n\n### Titles\nA good title is specific: it names the topic, population and setting, and sometimes the method. \"Barriers to Crop Insurance Uptake among Smallholder Farmers in Benue State, Nigeria\" tells the reader far more than \"A Study of Insurance and Farmers\".\n\n### Preliminary pages\nPreliminary pages are small but often marked. Check the required wording of the certification or approval page, keep the dedication brief, write acknowledgements that thank people sincerely without exaggeration, and make sure the table of contents matches the headings and page numbers exactly. Lists of tables, figures and abbreviations should also match the text.\n\n### Common mistakes\n- Writing the abstract first and never updating it.\n- Abstracts that omit results.\n- Problem statements that are general complaints.\n- Recommendations not based on findings.\n- Ignoring the department's required format.\n\n### Try it\nWrite a 200–250 word structured abstract for a study you have done or plan. Then write a title, a problem statement (150 words) and three recommendations that name who should act.\n\n### Key takeaways\n- Follow your department's format; many Nigerian projects use five chapters.\n- Introductions move from context to problem, gap, study and significance.\n- Abstracts summarise background, methods, results and conclusion, including key figures.\n- Conclusions answer the questions; recommendations are specific, evidence-based and name who acts."
     }
    ],
    "quiz": [
     {
-     "q": "What does IMRaD stand for?",
+     "q": "What does the parable in Luke 14:28 suggest about research proposals?",
      "options": [
-      "Introduction, Methods, Results and Discussion",
-      "Ideas, Models, Reviews and Data",
-      "Introduction, Materials, References and Data",
-      "Information, Method, Reading and Drafting"
+      "Begin immediately without planning",
+      "Ask others to build for you",
+      "Plan and count the cost before beginning",
+      "Avoid ambitious projects"
      ],
-     "answer": 0
+     "answer": 2,
+     "why": "A proposal plans the study and tests whether it can be completed."
     },
     {
-     "q": "Where should results be interpreted?",
+     "q": "Which research question is best?",
      "options": [
-      "In the discussion",
-      "In the results section only",
+      "What factors do smallholder farmers in three Benue LGAs report as influencing crop insurance uptake?",
+      "What about farmers and insurance?",
+      "Is farming important?",
+      "Why is everything wrong with agriculture?"
+     ],
+     "answer": 0,
+     "why": "It is focused, answerable and specifies the population and setting."
+    },
+    {
+     "q": "What does the \"E\" for Ethical in FINER require?",
+     "options": [
+      "That the study is expensive",
+      "That the study is easy",
+      "That the study uses English only",
+      "That the study can be done without harming participants"
+     ],
+     "answer": 3,
+     "why": "Research questions must be answerable ethically."
+    },
+    {
+     "q": "Where should most interpretation of findings appear?",
+     "options": [
       "In the abstract only",
-      "Nowhere"
+      "In the discussion",
+      "In the results section",
+      "In the references"
      ],
-     "answer": 0
+     "answer": 1,
+     "why": "The results report findings; the discussion interprets them."
     },
     {
-     "q": "When should the abstract usually be written?",
+     "q": "Which table title is best?",
      "options": [
-      "Last",
-      "First",
-      "Never",
-      "Before the research starts"
+      "Table 3: Data",
+      "Table 3: Reasons for not taking up crop insurance, by sex",
+      "Table 3",
+      "Results"
      ],
-     "answer": 0
+     "answer": 1,
+     "why": "It tells the reader exactly what the table shows."
     },
     {
-     "q": "Which is a breach of academic integrity?",
+     "q": "A study finds an association between two variables. What should the writer avoid?",
      "options": [
-      "Fabricating data",
-      "Citing sources",
-      "Getting ethical approval",
-      "Using a reference manager"
+      "Reporting it",
+      "Comparing it with other studies",
+      "Mentioning the sample size",
+      "Claiming that one causes the other without further evidence"
      ],
-     "answer": 0
+     "answer": 3,
+     "why": "Association does not prove causation."
+    },
+    {
+     "q": "What should an abstract include?",
+     "options": [
+      "Background, methods, main results and conclusion",
+      "Only the background",
+      "Several citations",
+      "A list of acknowledgements"
+     ],
+     "answer": 0,
+     "why": "A structured abstract summarises the whole study."
+    },
+    {
+     "q": "Which recommendation is strongest?",
+     "options": [
+      "Government should do more.",
+      "Something should be done about insurance.",
+      "The state Ministry of Agriculture should pilot premium subsidies for farmers with under two hectares.",
+      "Farmers should be encouraged."
+     ],
+     "answer": 2,
+     "why": "It is specific, based on findings and names who should act."
+    }
+   ]
+  },
+  {
+   "title": "Integrity, referencing and publishing",
+   "summary": "Citation, honesty, ethics, supervision and journals.",
+   "lessons": [
+    {
+     "title": "Referencing styles and tools",
+     "scripture": "Romans 13:7; 1 Corinthians 14:40; Luke 16:10",
+     "body": "\"Render therefore to all their dues\" (Romans 13:7). Referencing gives credit to others, lets readers find your sources, and shows the evidence behind your claims. It is detailed work, and errors are common, but \"he that is faithful in that which is least is faithful also in much\" (Luke 16:10). Careful referencing is a sign of careful scholarship.\n\n### Why reference\n1. To **credit** the authors whose work you use.\n2. To let readers **check** and follow up your sources.\n3. To show the **evidence** behind your claims.\n4. To **distinguish** your ideas from others'.\n5. To **avoid plagiarism**.\n\n### Common referencing styles\n| Style | Common disciplines | In-text form (example) |\n|---|---|---|\n| APA (American Psychological Association), 7th edition | Psychology, education, social sciences, nursing | (Okafor, 2021) or Okafor (2021) |\n| Harvard (a family of author-date styles; versions vary by institution) | Many UK and Nigerian institutions across disciplines | (Okafor 2021, p. 12) |\n| MLA (Modern Language Association) | Literature and languages | (Okafor 12) |\n| Chicago (notes-bibliography or author-date) | History, theology, some humanities | Footnote or (Okafor 2021, 12) |\n| Vancouver (numbered) | Medicine and health sciences | [1] or superscript number |\n| OSCOLA | Law in the UK and some other jurisdictions | Footnotes |\n\n(The author name is illustrative.) Use the style your department or journal requires, and use **one** style consistently.\n\n### Two parts of every reference\n1. **In-text citation:** brief, in the text, pointing to the full reference.\n2. **Reference list or bibliography:** full details at the end, in the required order (alphabetical for author-date styles; numerical for Vancouver).\n\nEvery in-text citation must match an entry in the list, and every entry must be cited in the text.\n\n### What a reference contains\nA reference usually needs: author(s), year, title, source (journal name, volume, issue, pages, or publisher), and DOI or URL for online sources. The exact order, punctuation and use of italics depend on the style.\n\nExample in APA 7th edition style (illustrative): Okafor, C. A., & Bello, H. (2021). Barriers to crop insurance among smallholder farmers. *Journal of Agricultural Studies, 14*(2), 45–60. https://doi.org/...\n\n### Citing Scripture\nBible references are usually cited in the text (John 3:16, KJV) and, in many styles, need not appear in the reference list. Name the version on first use. Theology departments often have specific rules; follow them.\n\n### Reference management tools\nReference managers store your sources and format citations automatically:\n\n- **Zotero** (free and open-source).\n- **Mendeley** (free, owned by Elsevier).\n- **EndNote** (often available through institutions).\n- Built-in tools in Microsoft Word and Google Docs.\n\nThey save time, but they make mistakes, especially with capitalisation, missing details and sources imported from websites. Always check the final list against the style guide.\n\n### Secondary citation\nIf you read about Adeyemi's study only in Bello's article, you should normally cite it as secondary: \"(Adeyemi, 2015, as cited in Bello, 2020)\". Better still, find and read the original.\n\n### When to cite\nCite whenever you use a specific idea, finding, figure, quotation or argument from another source. You do not usually need to cite common knowledge, such as that Abuja is Nigeria's capital, or your own original analysis. When in doubt, cite: it is safer to over-credit than to under-credit. In a paragraph drawing repeatedly on one source, cite it at the first use and again wherever a reader might be unsure which source a claim comes from.\n\n### Common mistakes\n- Mixing styles in one document.\n- In-text citations without matching references, or the reverse.\n- Missing page numbers for direct quotations.\n- Trusting reference managers without checking.\n- Citing sources you have not read as if you had.\n\n### Try it\nChoose the style required in your department. Format five references of different types (journal article, book, chapter in an edited book, website, government report) correctly, with matching in-text citations. Set up a reference manager and import three sources.\n\n### Key takeaways\n- Referencing credits others, lets readers check sources and avoids plagiarism.\n- Use the style your department or journal requires, consistently.\n- Match every in-text citation to a reference-list entry.\n- Reference managers help, but always check their output."
+    },
+    {
+     "title": "Academic integrity and research ethics",
+     "scripture": "Exodus 20:15-16; Proverbs 11:1; Colossians 3:23",
+     "body": "\"Thou shalt not steal. Thou shalt not bear false witness\" (Exodus 20:15-16). Academic integrity applies these commandments to scholarship: do not take others' work as your own, and do not misrepresent what you did or found. \"A false balance is abomination to the LORD\" (Proverbs 11:1). For Christian students and researchers, integrity is not only a university rule; it is part of serving God \"heartily, as to the Lord\" (Colossians 3:23).\n\n### Forms of academic misconduct\n| Misconduct | What it is |\n|---|---|\n| Plagiarism | Presenting others' words or ideas as your own without proper credit |\n| Self-plagiarism | Reusing your own previously submitted or published work without permission or acknowledgement |\n| Collusion | Working with others on assessed work meant to be individual |\n| Contract cheating | Paying or asking someone else to write your work |\n| Fabrication | Inventing data, sources or results |\n| Falsification | Altering data or results to fit expectations |\n| Misuse of AI tools | Submitting AI-generated work as your own where this is not allowed, or citing AI-invented sources |\n\n### Avoiding plagiarism\n- Cite every quotation, paraphrase, summary, idea, table and image you use.\n- Paraphrase properly, changing words and structure (see Module 3).\n- Keep careful notes, marking clearly which words are copied and from where.\n- Allow enough time; plagiarism often happens under deadline pressure.\n- Use similarity-checking tools, where available, to check your own drafts, but remember that a low similarity score does not guarantee integrity.\n\n### AI tools and academic work\nRules on AI tools vary between institutions and courses, and they are changing. Good practice:\n\n1. **Check your institution's and lecturer's rules** before using any AI tool.\n2. **Never submit** AI-generated text as your own work where this is not permitted.\n3. **Never cite** sources an AI tool gives you without finding and reading them yourself.\n4. **Disclose** any permitted use as your institution requires.\n5. **Protect confidential data**: do not paste participants' data or unpublished work into public AI tools.\n\nThe course Writing Responsibly with AI Tools covers this in more depth. STRONGS assignments require the declaration \"No AI tools or plagiarism; this is my own work.\"\n\n### Research ethics\nResearch with people must protect them. Core principles include:\n\n- **Informed consent:** participants understand the study and agree freely; they may withdraw.\n- **Confidentiality and anonymity:** identities and data are protected.\n- **No harm:** physical, emotional, social or financial risks are minimised.\n- **Special care for vulnerable groups:** children, patients, prisoners and others.\n- **Ethical approval:** many institutions require approval from a research ethics committee before data collection, especially in health research.\n- **Honest reporting:** results are reported truthfully.\n\n### Worked example: a near miss\nA final-year student, two days from her deadline, copied three paragraphs from an online article into her literature review \"to paraphrase later\" and forgot. A similarity check flagged them. Because she had kept a notes file with sources, she found the original, paraphrased properly and cited it. She then changed her note-taking habit: copied text now goes in a different colour with the source attached. (Illustrative example.)\n\n### Authorship and acknowledgement\nIn research teams, authorship should reflect real contribution to designing the study, collecting or analysing data, and writing. People who helped in other ways, such as research assistants, translators or advisers, should be thanked in the acknowledgements. Adding names of people who did not contribute, or leaving out those who did, misrepresents the work.\n\n### Common mistakes\n- Copying \"temporarily\" into drafts without marking it.\n- Assuming that changing a few words is paraphrasing.\n- Collecting data without consent or approval.\n- Using AI tools without checking the rules.\n- Believing that integrity is only about not getting caught.\n\n### Try it\nRead your institution's academic integrity and AI policies. Write a 200-word personal integrity statement for your next project: how you will take notes, cite, use or avoid AI tools, protect participants and manage time.\n\n### Key takeaways\n- Integrity applies \"Thou shalt not steal\" and \"Thou shalt not bear false witness\" to scholarship.\n- Avoid plagiarism, collusion, contract cheating, fabrication, falsification and misuse of AI.\n- Follow your institution's AI rules, never cite unverified AI sources, and protect data.\n- Research with people requires consent, confidentiality, no harm and, often, ethical approval."
+    },
+    {
+     "title": "Supervision, feedback and publishing",
+     "scripture": "Proverbs 15:22; Proverbs 12:15; Galatians 6:9",
+     "body": "\"Without counsel purposes are disappointed: but in the multitude of counsellors they are established\" (Proverbs 15:22). Academic writing improves through feedback: from supervisors, lecturers, peers and reviewers. Learning to seek, receive and use feedback well, and to take your work towards publication, completes the academic writer's training.\n\n### Working with a supervisor\n- **Agree expectations** early: how often you will meet, how drafts are submitted, how long feedback takes.\n- **Submit drafts on time**, clearly labelled, with a short note on what you want feedback on.\n- **Keep a record** of feedback and of what you changed.\n- **Respond professionally** when you disagree: explain your reasoning with evidence, and be willing to change.\n- **Respect your supervisor's time**: proofread drafts before submitting them.\n\n### Using feedback\nWhen feedback arrives:\n\n1. Read it all once without reacting.\n2. Rest, then sort comments into **major** (argument, structure, method) and **minor** (style, referencing).\n3. Address major issues first.\n4. Make a **response table** listing each comment and what you did.\n\n| Comment | Response |\n|---|---|\n| \"Literature review is too descriptive.\" | Reorganised by four themes; added evaluation of each study's limits (pp. 12–20). |\n| \"Objective 3 is not answered.\" | Added Section 4.3 analysing differences by sex. |\n\n### Peer review among students\nReading each other's drafts is valuable. Give specific, kind feedback: what works, what is unclear, and one or two priorities. Giving and Receiving Feedback on Writing covers this in detail.\n\n### Publishing your research\nGood projects, dissertations and theses can often be turned into journal articles.\n\n1. **Choose a suitable journal:** one that publishes on your topic, for readers who would value your work. Check that it is genuinely peer-reviewed and reputable. Look for indexing in recognised databases and listing in the Directory of Open Access Journals for open-access titles.\n2. **Read the author guidelines** and follow them exactly: length, structure, referencing.\n3. **Rewrite, do not cut and paste:** an article is shorter and more focused than a thesis, usually reporting one main finding.\n4. **Write a cover letter** stating what the article contributes and why it suits the journal.\n5. **Expect peer review:** reviewers may ask for changes. Respond to every point politely in a response letter.\n6. **Accept rejection as normal:** revise and submit elsewhere.\n\n### Avoiding predatory journals\nBe wary of journals that:\n\n- Send flattering, unsolicited invitations.\n- Promise acceptance or publication within days.\n- Charge fees without clear peer review.\n- Have vague or fake editorial boards.\n- Publish on every subject in one journal.\n\nPublishing in such journals can harm your reputation and waste good research. Ask your supervisor or senior colleagues before submitting to an unfamiliar journal. Resources such as the Think. Check. Submit. initiative offer checklists for judging journals.\n\n### Worked example: from thesis to article\nA master's graduate turned her 18,000-word dissertation on crop insurance into a 6,000-word article. She kept one research question, shortened the literature review to the studies most relevant to her gap, condensed the methods, presented three key tables, and focused the discussion on the gender finding. After one round of peer review requesting more detail on sampling, the article was accepted by a journal her supervisor recommended. (Illustrative example.)\n\n### Presenting at conferences and seminars\nDepartmental seminars and academic conferences let you test your research before publication. Prepare a short, clear presentation focused on your question, method, main findings and significance. Welcome questions, note suggestions, and use them to improve your writing.\n\n### Common mistakes\n- Avoiding the supervisor until the deadline.\n- Responding to feedback defensively.\n- Addressing minor comments while ignoring major ones.\n- Submitting a thesis chapter unchanged as an article.\n- Publishing in predatory journals.\n\n### Try it\nTake feedback you have received on a piece of academic writing. Build a response table of at least six comments and your actions. Then choose one reputable journal in your field and list five points from its author guidelines.\n\n### Key takeaways\n- Agree expectations with supervisors and respond to feedback professionally.\n- Sort feedback, address major issues first and keep a response table.\n- Turn theses into focused articles for suitable, reputable journals.\n- Expect peer review and rejection, and avoid predatory journals."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why do academic writers reference sources?",
+     "options": [
+      "To make the essay longer",
+      "Because every sentence needs a citation",
+      "To impress the reader with names",
+      "To credit authors, let readers check sources and avoid plagiarism"
+     ],
+     "answer": 3,
+     "why": "Referencing gives credit, supports claims and allows checking."
+    },
+    {
+     "q": "Which style uses numbered citations and is common in medicine?",
+     "options": [
+      "MLA",
+      "APA",
+      "Vancouver",
+      "OSCOLA"
+     ],
+     "answer": 2,
+     "why": "Vancouver is a numbered style widely used in medicine and health sciences."
+    },
+    {
+     "q": "What must be true of in-text citations and the reference list?",
+     "options": [
+      "They should use different styles",
+      "Each citation must match an entry, and each entry must be cited",
+      "Only half need to match",
+      "The reference list is optional"
+     ],
+     "answer": 1,
+     "why": "Citations and references must correspond exactly."
+    },
+    {
+     "q": "What should you do with references formatted by a reference manager?",
+     "options": [
+      "Check them against the style guide",
+      "Trust them completely",
+      "Delete them",
+      "Convert them all to footnotes"
+     ],
+     "answer": 0,
+     "why": "Reference managers often make errors in capitalisation and missing details."
+    },
+    {
+     "q": "Which is fabrication?",
+     "options": [
+      "Citing a source correctly",
+      "Paraphrasing properly",
+      "Inventing data that was never collected",
+      "Reporting an unexpected result"
+     ],
+     "answer": 2,
+     "why": "Fabrication means inventing data, sources or results."
+    },
+    {
+     "q": "What should a student do before using an AI tool on an assessed project?",
+     "options": [
+      "Check the institution's and lecturer's rules",
+      "Use it freely, since everyone does",
+      "Submit its output as their own",
+      "Ask the AI whether it is allowed"
+     ],
+     "answer": 0,
+     "why": "Rules on AI vary, so students must check what is permitted."
+    },
+    {
+     "q": "What is the purpose of a response table after feedback?",
+     "options": [
+      "To list the supervisor's mistakes",
+      "To replace revising the draft",
+      "To count the number of comments",
+      "To record each comment and what was done about it"
+     ],
+     "answer": 3,
+     "why": "A response table shows that every comment has been considered and addressed."
+    },
+    {
+     "q": "Which is a warning sign of a predatory journal?",
+     "options": [
+      "Detailed author guidelines",
+      "A promise to publish within days after payment",
+      "Rigorous peer review",
+      "A known editorial board"
+     ],
+     "answer": 1,
+     "why": "Predatory journals often promise fast publication for a fee without real review."
     }
    ]
   }
  ],
  "final": [
   {
-   "q": "How can scholarship be worship?",
+   "q": "What does academic writing require that general opinion writing often lacks?",
    "options": [
-    "It uses God-given knowledge and skill with diligence and honesty",
-    "It replaces prayer",
-    "It is unrelated to God",
-    "Only theology can be worship"
+    "Long words and complex sentences",
+    "Claims supported by evidence that others can check",
+    "A personal story in every paragraph",
+    "A moral lesson at the end"
    ],
-   "answer": 0
+   "answer": 1,
+   "why": "Supported argument and transparency define academic writing."
   },
   {
-   "q": "What should you underline in an essay question?",
+   "q": "Which is an arguable thesis?",
    "options": [
-    "The command words, such as discuss or evaluate",
-    "Every word",
-    "Nothing",
-    "Only the date"
+    "Malaria is a disease.",
+    "This essay will discuss malaria.",
+    "Malaria exists in Nigeria.",
+    "Community health workers have done more than bed-net distribution to reduce child malaria deaths in rural Kano."
    ],
-   "answer": 0
+   "answer": 3,
+   "why": "It makes a specific claim that could be disputed and tested."
   },
   {
-   "q": "Which is appropriate academic style?",
+   "q": "In a PEEL paragraph, what does the Explanation do?",
    "options": [
-    "The data suggest that...",
-    "It's totally obvious that...",
-    "Everyone knows that...",
-    "Wow, this is amazing!"
+    "Shows how the evidence supports the point",
+    "States the topic",
+    "Gives the citation",
+    "Links to the next chapter only"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "The explanation connects evidence to claim, which is the heart of analysis."
   },
   {
-   "q": "What is paraphrasing?",
+   "q": "Which sentence overclaims?",
    "options": [
-    "Restating a source in your own words and structure, with a citation",
-    "Copying it exactly without quotation marks",
-    "Changing one or two words",
-    "Ignoring the source"
+    "\"These findings suggest an association.\"",
+    "\"Most respondents in this sample preferred blended learning.\"",
+    "\"This study proves that all Nigerian students prefer online learning.\"",
+    "\"The effect appears modest.\""
    ],
-   "answer": 0
+   "answer": 2,
+   "why": "It generalises far beyond the evidence and claims proof."
   },
   {
-   "q": "What is AJOL?",
+   "q": "What is critical writing?",
    "options": [
-    "African Journals Online",
-    "A citation style",
-    "A university",
-    "A grammar rule"
+    "Criticising every source harshly",
+    "Writing without sources",
+    "Summarising each source in turn",
+    "Weighing evidence and arguments and showing judgement"
    ],
-   "answer": 0
+   "answer": 3,
+   "why": "Critical writing evaluates and interprets rather than only describing."
   },
   {
-   "q": "What does a synthesis matrix help you do?",
+   "q": "Which revision removes a nominalisation?",
    "options": [
-    "See patterns across sources and write by theme",
-    "Calculate statistics",
-    "Replace reading",
-    "Format references"
+    "\"The implementation of the policy resulted in reduction of costs.\"",
+    "\"Cost reduction implementation resulted.\"",
+    "\"Implementing the policy reduced costs.\"",
+    "\"There was an implementation.\""
    ],
-   "answer": 0
+   "answer": 2,
+   "why": "Turning the nouns back into verbs makes the action clear."
   },
   {
-   "q": "What should the methods section allow?",
+   "q": "Which source is usually most suitable at the centre of an academic argument?",
    "options": [
-    "Another researcher to repeat the study",
-    "Readers to skip the study",
-    "The results to be hidden",
-    "The author to give opinions"
+    "An encyclopaedia entry",
+    "A peer-reviewed journal article",
+    "A blog post",
+    "An AI chatbot's answer"
    ],
-   "answer": 0
+   "answer": 1,
+   "why": "Peer-reviewed research is the main evidence base for academic work."
   },
   {
-   "q": "Which citation style is common in social sciences and education?",
+   "q": "What is a synthesis matrix used for?",
    "options": [
-    "APA",
-    "Vancouver",
-    "None",
-    "Bible style"
+    "Comparing sources across themes to see patterns and gaps",
+    "Calculating statistics",
+    "Formatting references",
+    "Recording interview audio"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "It helps writers combine sources around themes."
   },
   {
-   "q": "What is required for research with people?",
+   "q": "Which literature review structure is weakest?",
    "options": [
-    "Ethical approval and informed consent",
-    "Nothing",
-    "Payment only",
-    "A large sample always"
+    "Thematic",
+    "Methodological",
+    "One paragraph per source in the order they were read",
+    "Conceptual, theoretical, then empirical"
    ],
-   "answer": 0
+   "answer": 2,
+   "why": "Listing sources one by one prevents synthesis."
   },
   {
-   "q": "How should AI tools be used in academic work?",
+   "q": "What should a methods section allow readers to do?",
    "options": [
-    "According to your institution's rules, disclosed when required, never as your own original text",
-    "Freely, without disclosure",
-    "To fabricate sources",
-    "To write the whole thesis secretly"
+    "Judge and, in principle, repeat the study",
+    "Skip the results",
+    "Learn the researcher's biography",
+    "Avoid ethics questions"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "Methods should be transparent and detailed enough to be evaluated and replicated."
+  },
+  {
+   "q": "What should a discussion do with unexpected findings?",
+   "options": [
+    "Delete them",
+    "Ignore them",
+    "Change them to match expectations",
+    "Report and try to explain them"
+   ],
+   "answer": 3,
+   "why": "Honest reporting includes unexpected results and possible explanations."
+  },
+  {
+   "q": "Which belongs in an abstract?",
+   "options": [
+    "Long quotations from sources",
+    "The main results with key figures",
+    "The acknowledgements",
+    "Undefined abbreviations throughout"
+   ],
+   "answer": 1,
+   "why": "Abstracts must summarise results as well as background and methods."
+  },
+  {
+   "q": "Which is contract cheating?",
+   "options": [
+    "Asking a librarian for search help",
+    "Paying someone to write your project",
+    "Discussing ideas with classmates where allowed",
+    "Using a reference manager"
+   ],
+   "answer": 1,
+   "why": "Submitting work produced by someone else for payment is contract cheating."
+  },
+  {
+   "q": "What does informed consent mean in research?",
+   "options": [
+    "Participants are paid",
+    "Participants are anonymous only",
+    "The supervisor approves the questionnaire",
+    "Participants understand the study and freely agree, and may withdraw"
+   ],
+   "answer": 3,
+   "why": "Consent must be informed, voluntary and revocable."
+  },
+  {
+   "q": "What is the best response when a journal rejects an article?",
+   "options": [
+    "Use the feedback to revise and submit to another suitable journal",
+    "Publish it in the first journal that accepts payment",
+    "Abandon the research",
+    "Resubmit the same article to the same journal unchanged"
+   ],
+   "answer": 0,
+   "why": "Rejection is normal; revision and resubmission to a suitable journal is the usual path."
   }
  ],
  "title": "Academic and Research Writing",
  "category": "academic-writing",
  "level": "Intermediate",
  "effort": "3–4 hours a week",
- "summary": "Write strong essays, project reports and research papers: clear arguments, honest sources and correct academic style.",
- "about": "Many students struggle not with ideas but with academic writing: structuring an essay, reviewing literature, writing a project or thesis chapter, citing sources and avoiding plagiarism. This course teaches the conventions of academic writing step by step, with practical help for undergraduate and postgraduate students in Nigerian and international institutions.",
- "audience": "Secondary school leavers, undergraduates, postgraduate students and anyone writing reports or research.",
- "prerequisites": "Digital Skills for Students is helpful.",
+ "hours": "32",
+ "summary": "Write essays, literature reviews, research proposals and project reports that meet university standards: clear theses, critical argument, academic style, sound use of sources, honest reporting of results, correct referencing and full academic integrity.",
+ "about": "Academic writing is how knowledge is tested, shared and built upon. Students, researchers, lecturers and professionals all need to write it well, yet many are never taught how. This course takes you from the academic essay to the research report. You will learn what academic writing expects of you, how to build a thesis and an argument, and how to structure essays and paragraphs so readers can follow. You will develop an academic style that is precise, cautious where it should be, and still clear, and you will learn to think and write critically rather than merely describe. The middle modules teach you to find and judge sources, quote, paraphrase and synthesise them, and write a literature review that leads to a research gap. The later modules cover research questions, proposals, methods, results, discussion, abstracts and the five-chapter project format common in Nigerian universities. The final module covers referencing styles, reference managers, academic integrity in an age of AI tools, research ethics, supervision and publishing. The capstone is a research proposal with a short literature review.",
+ "audience": "Undergraduate and postgraduate students, final-year project students, lecturers and researchers, theological and Bible college students, and professionals who write reports or papers for academic readers.",
+ "prerequisites": "None: open to everyone. It builds on Revising for Structure and Argument, and leads to Grant and Proposal Writing.",
  "outcomes": [
-  "Write a thesis statement and an essay outline",
-  "Summarise, paraphrase and synthesise sources accurately",
-  "Draft introduction, methods, results and discussion sections",
-  "Format references in APA or Harvard style"
+  "Turn a broad topic into a focused research question and an arguable thesis",
+  "Write analytical paragraphs that make a claim, support it with evidence and explain its significance",
+  "Build a synthesis matrix from at least eight sources and turn it into a thematic literature review",
+  "Draft an abstract, introduction, methods section and discussion for a research project",
+  "Produce a reference list in a recognised style with consistent in-text citations"
  ],
  "assignment": {
-  "title": "Practical assignment: an essay and a mini literature review",
-  "body": "Choose a topic in your field of study.\n\n1. Write a 1,500 to 2,000 word argumentative essay with a clear thesis, PEEL paragraphs, a counter-argument, and at least six scholarly sources cited in APA or Harvard style.\n2. Write a 600 to 900 word mini literature review on the same topic, organised by themes, ending with a research gap and a possible research question.\n3. Attach your synthesis matrix and a 150-word note on how you ensured academic integrity."
+  "title": "Capstone: a research proposal with a literature review",
+  "body": "Write a research proposal of 3,000–4,500 words (excluding references) for a study you could realistically carry out in your field.\n\n**Deliverables**\n1. **Title:** specific, naming topic, population and setting.\n2. **Background and statement of the problem (400–600 words):** context with cited evidence and a clear problem.\n3. **Aim, research questions and objectives:** one aim, three or four research questions and matching objectives (and hypotheses if appropriate).\n4. **Literature review (1,200–1,800 words):** organised thematically, synthesising at least eight scholarly sources, evaluating them and ending with a clear statement of the gap.\n5. **Methodology (600–900 words):** design, setting, population, sampling, instruments, procedure, analysis and ethics, including how consent and confidentiality will be handled.\n6. **Significance, scope and limitations (200–300 words).**\n7. **Structured abstract (200–250 words)** for the proposal.\n8. **Reference list** in your department's required style, with consistent in-text citations.\n9. **Synthesis matrix** (appendix) for the sources in your review.\n10. **Integrity statement (100 words):** confirming your own work and stating any permitted use of tools.\n\n**Marking guide (100 marks)**\n- Purpose and audience (15): a focused, significant problem and questions suited to academic readers.\n- Content (30): a critical, synthesised literature review with a convincing gap; a feasible, ethical methodology that can answer the questions.\n- Structure (20): the required sections in logical order; objectives, questions and methods aligned.\n- Style and language (15): precise, appropriately hedged, clear academic prose.\n- Accuracy and presentation (20): correct, consistent referencing; accurate representation of sources; professional formatting.\n\n**Model extract (from a literature review summary)**\n\"Taken together, these studies show that awareness of crop insurance in Nigeria has grown since the mid-2010s, particularly where cooperatives and extension agents are active. They agree less on why uptake remains low: survey-based studies emphasise cost, while the few qualitative studies point to distrust of insurers. None of the studies reviewed examined differences between male and female farmers, and none was conducted in Benue State. The proposed study addresses both gaps.\" (Illustrative example.)"
  },
  "reading": [
-  "Wayne C. Booth, Gregory G. Colomb and Joseph M. Williams, The Craft of Research",
-  "Publication Manual of the American Psychological Association (7th edition)"
+  "Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams and others, The Craft of Research",
+  "Gerald Graff and Cathy Birkenstein, They Say / I Say",
+  "John M. Swales and Christine B. Feak, Academic Writing for Graduate Students",
+  "Helen Sword, Stylish Academic Writing",
+  "Wendy Laura Belcher, Writing Your Journal Article in Twelve Weeks",
+  "Stephen Bailey, Academic Writing: A Handbook for International Students"
  ]
 }
