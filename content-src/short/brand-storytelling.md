@@ -399,6 +399,9 @@ Stories can be told at any length:
 
 Practise telling the same story at all these lengths; you will need every one.
 
+### Choosing a shape for the occasion
+Match the shape to the purpose. A founding story often follows the hero's journey; a product launch may suit problem and solution; a thank-you to customers may suit a simple before-and-after. Using one shape well is better than mixing several in one piece.
+
 ### Common mistakes
 - **One shape for everything.**
 - **Rushing the struggle.** If the obstacle is solved in one sentence, there's no story.
@@ -881,6 +884,9 @@ Testimony is one of the oldest forms of storytelling in the church: "they overca
 > **How Grace Model School cut fee defaults in half**
 > Grace Model School (Ogbomoso, 640 pupils) was losing about a fifth of each term's fees to late or missed payments. Bursar Mrs Oke spent the first three weeks of every term chasing parents by phone. In 2025 the school adopted PayTerm, which lets parents pay in four instalments by bank transfer or USSD, with automatic reminders. In the first term, unpaid fees fell by about half, and Mrs Oke now spends a single morning on follow-ups. "I've got my September back," she says. *(Illustrative example.)*
 
+### Measuring results honestly
+A case study is only as strong as its evidence. Where you report results, such as more sales, fewer complaints or time saved, state what was measured, over what period and compared with what. If a result is the customer's own estimate, say so. Ask the customer to check the figures before publication, and never round numbers up to make the story more impressive.
+
 ### Common mistakes
 - **Vague results**: "They were very happy."
 - **The brand as hero**: "We implemented our world-class solution…"
@@ -953,6 +959,9 @@ Before publishing any story, check:
 - Is the customer the hero?
 - Is it true, with permissions in place?
 - Does it suit this channel's format?
+
+### Keeping one story consistent
+When a brand story appears on a website, WhatsApp status, radio advert and packaging, details can drift: dates change, a founder's story grows in the retelling, numbers are rounded up. Keep a one-page story sheet with the agreed facts, names, dates and key lines, and share it with everyone who writes for the brand. Consistency builds trust; contradictions undermine it.
 
 ### Common mistakes
 - **One story, copied everywhere unchanged.**

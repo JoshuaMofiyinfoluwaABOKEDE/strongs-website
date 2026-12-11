@@ -513,6 +513,12 @@ Always send a test to yourself and colleagues. Check:
 > **[See the full programme and fees]**
 > *Prefer to talk? WhatsApp us on 0803 000 0000.*
 
+### Accessible email checklist
+Before sending, check: text is at least 14 pixels on phones; colour contrast is strong; images have alt text; important information is in text, not only in images; buttons are large enough to tap; links describe where they go ("Register for the webinar" rather than "click here"); and the email still makes sense with images turned off. Accessible emails reach more people, including readers with visual impairments and those on slow connections that block images.
+
+### One primary action
+Even long emails should have one primary call to action, repeated if necessary, with any secondary links visually quieter.
+
 ### Common mistakes
 - **Many competing CTAs.**
 - **"Click here" links.**
@@ -634,6 +640,12 @@ For a church, ministry or course platform, a welcome sequence might:
 - Use the founder's or leader's name and voice.
 - Remind them why they joined.
 - Don't rush to sell in email 1; deliver value first.
+
+### Timing and length of a welcome sequence
+A welcome sequence often runs from three to five emails over one to two weeks. Send the first immediately after sign-up, when interest is highest. Space the rest a day or two apart, and keep each focused on one job: welcome and deliver what was promised, tell the story, show how to get value, share proof, and make a first gentle offer. Measure which emails readers open and click, and revise the weakest. Ask a question in one of the early emails and invite replies; replies help deliverability and tell you what new subscribers want.
+
+### Checking the promise
+Every welcome sequence must deliver exactly what the sign-up form promised, such as a free guide, a discount code or a weekly devotional, in the first email.
 
 ### Common mistakes
 - **No welcome email at all**, or one generic "Thanks for subscribing."
@@ -938,6 +950,15 @@ Newsletters keep the relationship alive between offers. A good newsletter:
 
 ### Frequency
 How often should you email? Often enough to stay remembered, but not so often that people feel spammed. Weekly works for many; monthly for others; daily only for audiences who chose daily content (such as a devotional). Whatever you choose, tell subscribers upfront and keep the promise. During launches, frequency can increase temporarily, with an opt-out option.
+
+### Balancing value and offers
+Subscribers stay when most emails help them. A common approach is to send several useful emails, such as tips, guides, stories and answers to questions, for every promotional one. Watch unsubscribe rates after promotions: if they rise sharply, you may be selling too often or to the wrong people. Plan the year's main promotions in advance around real seasons, such as back to school, Christmas, Easter and Sallah, so offers feel timely rather than constant. Newsletter Writing covers the non-promotional side of email in depth.
+
+### Writing for people who skim
+Most readers skim emails on phones. Put the main point and offer in the first two lines, use short paragraphs and clear subheadings, and repeat the call to action near the end for those who scroll.
+
+### After the promotion
+When a promotion ends, say so clearly and thank everyone who took part. Never extend a "final" deadline repeatedly; it teaches readers to ignore your deadlines.
 
 ### Common mistakes
 - **No plan**, so emails appear randomly or not at all.

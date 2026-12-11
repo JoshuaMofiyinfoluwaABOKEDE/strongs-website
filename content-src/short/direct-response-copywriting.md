@@ -328,6 +328,9 @@ A **deck** (a short paragraph under the headline) expands the promise and leads 
 > **Headline:** "Who Else Wants to Run Their Shop All Evening Without Buying a Single Litre of Fuel?"
 > **Deck:** "A Dugbe trader explains how a load-matched solar system now powers his freezer, lights and fans from 7am to 9pm, and how you can get a free assessment of your shop this week."
 
+### Testing headlines cheaply
+Direct-response writers have always tested headlines. Today you can do it cheaply: run two versions of a social media advert with the same image and budget, or send two subject lines to small parts of an email list. Change only the headline, and wait for enough responses before deciding.
+
 ### Common mistakes
 - **Clever headlines without self-interest.**
 - **Vague promises.**
@@ -473,6 +476,9 @@ Direct response always gives a reason to act now. Honest reasons:
 > *Only 20 assessments available each week in Ibadan.*
 
 The keyword "SOLAR" is used only on this flyer; radio uses "SUN" and Facebook uses a form. The company knows exactly which channel produced each lead.
+
+### Testing the response path
+Before a campaign goes out, test every response path yourself: call the number, send the WhatsApp message, fill in the form and make a small payment. Many campaigns fail because a phone is switched off or a link is broken.
 
 ### Common mistakes
 - **Too many ways to respond**, so people choose none.
@@ -943,6 +949,9 @@ Direct response legend Dan Kennedy and many others have taught that most busines
 
 ### Worked example
 An online course creator sold a ₦9,900 entry course (front-end). Advertising cost about ₦8,000 per student, so the first sale barely broke even. But the course's final lesson invited students to a ₦45,000 advanced programme, and about one in six enrolled. With follow-up emails, more joined later. The back-end made the business profitable and allowed the creator to spend more on ads than competitors. (Illustrative example.)
+
+### Honest follow-up
+Follow-up should serve the customer: confirming orders, helping them use what they bought, and offering genuinely related products. Make it easy to stop receiving messages, and respect that choice.
 
 ### Common mistakes
 - **Judging campaigns only on the first sale.**

@@ -368,6 +368,9 @@ New value proposition:
 > **"Sound Christian books for your family, delivered anywhere in Nigeria."**
 > "Every book is read and approved by our pastoral team before we stock it. Order by 2pm for dispatch the same day; delivery in 1–4 days."
 
+### Supporting the headline claim
+Put the strongest proof beside the headline claim most likely to be doubted: a specific figure, a named customer quotation (with permission) or a recognised credential. Proof placed far from the claim it supports does little work.
+
 ### Common mistakes
 - **Vague promises**: "Solutions for your needs."
 - **Writing about the company** instead of the visitor's outcome.
@@ -712,6 +715,12 @@ The confirmation page is copy too. It should confirm the purchase, show the orde
 > - WhatsApp support, answered within 1 working hour
 > [Start 14-day free trial] · No card needed
 
+### Reassurance at the point of payment
+Anxiety peaks when people are asked to pay. Short reassurance near the payment button helps: accepted payment methods, whether delivery costs are included, how refunds work, and who to contact if something goes wrong. In Nigeria, many buyers worry about failed transfers and fake sellers, so clear contact details, a physical address where possible and a confirmation message after payment are especially valuable. Keep reassurance true and specific; vague badges such as "100% secure" without explanation do little.
+
+### Error messages
+When a form rejects an entry, explain what went wrong and how to fix it in plain words: "Please enter an 11-digit phone number, starting with 0" works better than "Invalid input".
+
 ### Common mistakes
 - **Unexplained plan names and jargon** on pricing pages.
 - **Hidden fees** revealed at the last step.
@@ -989,6 +998,9 @@ After a round of tests:
 ### Worked example
 A church's online giving page was tested with six members. Four of six hesitated at the field labelled "Narration" (copied from banking language). Three asked whether giving would be "for tithe or offering". Two worried about entering card details. Fixes: "Narration" became "What is this gift for? (e.g. tithe, offering, building fund)"; a dropdown of giving types was added; a line under the button read "Secure payment. You'll receive a receipt by email." In the next round, all six completed the task without hesitation.
 
+### Running a five-person test
+A simple usability test with five people from the target audience often reveals the biggest problems on a page. Ask each person to complete a real task, such as finding the price or signing up, while thinking aloud. Do not help or explain. Note where they hesitate, misread or give up, and which words confuse them. Patterns that appear with two or three people are usually worth fixing. Record sessions only with consent, and thank participants for their time.
+
 ### Common mistakes
 - **Testing with the wrong people.**
 - **Asking leading questions.**
@@ -1057,6 +1069,12 @@ A good results report:
 - **Research artefacts**: a sample message-mining sheet, a messaging document.
 - **Teardowns**: public analyses of well-known pages showing how you'd improve them, written respectfully.
 - **Volunteer or small-business projects**: churches, NGOs and local businesses often welcome help, and results are real.
+
+### Dark patterns to refuse
+Some interface tricks raise conversions by misleading people. They are often called dark patterns. Examples include pre-ticked boxes that add extra items or subscriptions, "confirmshaming" buttons such as "No thanks, I don't care about my family's health", countdown timers that reset when the page reloads, and cancellation processes far harder than sign-up. These may lift short-term numbers, but they damage trust and may breach consumer protection law, such as Nigeria's Federal Competition and Consumer Protection Act 2018. Christian copywriters should refuse them and propose honest alternatives that respect the reader's freedom to say no.
+
+### Documenting your results
+Keep a simple record of each project: the page, the problem, what you changed, how it was tested and the result. Note honest failures as well as successes. Over time, this record becomes your best evidence of skill and your strongest portfolio.
 
 ### Common mistakes
 - **Chasing conversion rate at any cost.**

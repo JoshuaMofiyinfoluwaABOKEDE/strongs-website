@@ -187,6 +187,9 @@ Church and event programmes often list ministers with titles, roles and churches
 
 > **After:** "Speakers at the conference included Professor Ngozi Eze, a historian; Pastor Tunde Akanbi, from Lagos; Dr Hauwa Musa, a public health expert; and Mr Kola Ade." (Illustrative example; all names invented.)
 
+### Checking a complex list
+Before you finalise a sentence with a semicolon list, read each item on its own. Each should be complete and parallel in form: all place names with states, all names with titles, or all short clauses. If one item is much longer than the others, consider moving it to its own sentence or turning the whole list into bullet points. In formal documents such as minutes, programmes and reports, bullet points are often clearer than a long semicolon list.
+
 ### Common mistakes
 - Using commas between items that contain commas.
 - Mixing commas and semicolons between items in one list.
@@ -347,6 +350,9 @@ Numerical dates cause confusion between British and American readers: 03/04/2026
 > **After:** "Date: 14 March. Time: 9.30 a.m. – 1.00 p.m. Text: John 3:16. Theme: The Love of God: A Study." (Illustrative example; British time style.)
 
 The repeated colon in the theme line is acceptable here because the label "Theme:" is a form convention, separate from the title.
+
+### Checking conventions against house style
+Conventions for times, ratios, Bible references and titles vary between style guides. A church bulletin may write 10.30 a.m. while a school uses 10:30am. Choose one style, record it on a style sheet (see Editing and Proofreading), and apply it to every page.
 
 ### Common mistakes
 - Writing Bible references as "John 3 v 16" or "John 3vs16" in formal documents.
@@ -567,6 +573,9 @@ Contracts, cheques, receipts and financial reports in Nigeria often write sums i
 > **Before:** "The National Union of Teachers, (NUT) has called a strike (which will start on Monday (unless the government responds)). (Members are to stay at home)."
 
 > **After:** "The National Union of Teachers (NUT) has called a strike, which will start on Monday unless the government responds. Members are to stay at home." (Illustrative example.)
+
+### Brackets in Nigerian official writing
+Official letters and reports often use brackets to introduce abbreviations at first use, such as "the Nigerian Copyright Commission (NCC)", and then use the short form. Introduce each abbreviation once, then use it consistently. Avoid brackets inside brackets; if you need a further aside, use a dash or a new sentence instead.
 
 ### Common mistakes
 - Putting essential information in brackets.

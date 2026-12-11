@@ -459,6 +459,12 @@ A short "This is for you if…" section helps visitors recognise themselves:
 ### Features and details
 After benefits, include features and details for visitors who want specifics: technical specifications, timetables, curriculum outlines, speaker bios, venue maps. Use expandable sections ("accordions") on mobile so the page stays manageable.
 
+### Writing "how it works" for first-time buyers
+Many readers have never bought this kind of product or service online. A short "how it works" section in three or four numbered steps removes uncertainty: what they do, what happens next, how long it takes and what it costs. Use plain verbs ("Choose", "Pay", "Receive") and add a small reassurance at the step where people worry most, often payment or delivery. Test the steps with someone unfamiliar with the business; if they ask a question, the answer belongs on the page.
+
+### Matching benefits to readers
+Different readers value different benefits. A parent may care most about safety, a business owner about time saved. Research which benefit matters most to your main audience and lead with it.
+
 ### Common mistakes
 - **Feature lists without benefits.**
 - **Too many benefit blocks** (ten or twelve dilute attention).
@@ -987,6 +993,12 @@ Start with the easiest questions. Show progress. Allow going back.
 ### WhatsApp and call buttons as forms
 In Nigeria, many visitors prefer to message rather than fill a form. A "Chat with us on WhatsApp" button (opening a pre-filled message such as "Hi, I'd like to book a free WAEC test for my child") can be the main CTA. Make sure someone responds quickly, and track WhatsApp clicks.
 
+### Reviewing the built page
+When the designer or developer delivers the page, review it as a visitor would: on a phone first, then on a computer. Check that headings and copy appear in the agreed order, that nothing has been cut or reworded without discussion, that buttons say exactly what you wrote, and that forms work and confirm submissions. Read the page aloud once more. Send a single, numbered list of corrections rather than scattered messages, so nothing is missed.
+
+### Keeping a copy document
+Keep the approved copy in one shared document, separate from the page builder. It becomes the source for future edits, translations and tests.
+
 ### Common mistakes
 - **Delivering copy as an unstructured block of text.**
 - **Leftover template text.**
@@ -1053,6 +1065,9 @@ This is not legal advice, but landing pages commonly need:
 - **Organisation details**: name, address or contact, registration where relevant.
 - **Regulatory details** for regulated products (for example, NAFDAC registration numbers where required).
 - **Cookie notices** where tracking cookies are used and the law requires them.
+
+### A pre-launch checklist
+Before launch, check: the page loads quickly on mobile data; images are compressed and have alt text; headings are in logical order; colour contrast is strong; forms can be completed with a keyboard and screen reader; the page title and description are clear for search results; prices, terms and refund policies are accurate and easy to find; a privacy notice explains any data collected, in line with the Nigeria Data Protection Act 2023; and every claim can be supported. Ask one person who did not work on the page to complete the main task on their own phone and tell you where they hesitated.
 
 ### Common mistakes
 - **Heavy, slow pages.**

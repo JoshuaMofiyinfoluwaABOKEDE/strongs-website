@@ -266,9 +266,9 @@ Courses a few hundred words under their target: add depth to the thinnest lesson
 
 | # | Course | Lesson words now | Target | Slug | Status |
 | --- | --- | --- | --- | --- | --- |
-| D5.1 | Advanced Punctuation: Colons, Semicolons, Dashes and Brackets | 5,996 | 6,000+ | `advanced-punctuation-colons-semicolons-dashes-and-brackets` | planned |
-| D5.2 | Brand Storytelling | 8,855 | 9,000+ | `brand-storytelling` | planned |
-| D5.3 | Conversion Copywriting | 8,683 | 9,000+ | `conversion-copywriting` | planned |
-| D5.4 | Direct Response Copywriting | 8,923 | 9,000+ | `direct-response-copywriting` | planned |
-| D5.5 | Email Marketing Copywriting | 8,632 | 9,000+ | `email-marketing-copywriting` | planned |
-| D5.6 | Landing Page Copywriting | 8,683 | 9,000+ | `landing-page-copywriting` | planned |
+| D5.1 | Advanced Punctuation: Colons, Semicolons, Dashes and Brackets | 5,996 | 6,000+ | `advanced-punctuation-colons-semicolons-dashes-and-brackets` | written |
+| D5.2 | Brand Storytelling | 8,855 | 9,000+ | `brand-storytelling` | written |
+| D5.3 | Conversion Copywriting | 8,683 | 9,000+ | `conversion-copywriting` | written |
+| D5.4 | Direct Response Copywriting | 8,923 | 9,000+ | `direct-response-copywriting` | written |
+| D5.5 | Email Marketing Copywriting | 8,632 | 9,000+ | `email-marketing-copywriting` | written |
+| D5.6 | Landing Page Copywriting | 8,683 | 9,000+ | `landing-page-copywriting` | written |
