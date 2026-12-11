@@ -1,309 +1,752 @@
 {
  "slug": "short-story-writing",
  "objectives": [
-  "Develop story ideas into characters with desire and conflict",
-  "Choose point of view and build a tight plot with a turning point",
-  "Write setting, dialogue and description that serve the story",
-  "Express theme through story rather than sermon, and revise to submission standard"
+  "Explain what distinguishes a short story and why fiction can carry truth",
+  "Develop ideas into premises and create characters with clear desire, need and change",
+  "Choose and control point of view and voice",
+  "Build conflict, stakes and structure around a turning point, with strong openings and endings",
+  "Write vivid scenes, settings and dialogue, balancing scene and summary",
+  "Let theme emerge without preaching, revise with feedback and submit work professionally"
  ],
  "modules": [
   {
-   "title": "Idea and character",
-   "summary": "Where stories begin.",
+   "title": "The short story and the storyteller",
+   "summary": "Why fiction, what a short story is, and where ideas come from.",
    "lessons": [
     {
      "title": "Why Christians write fiction",
-     "scripture": "Matthew 13:34-35; Luke 15:1-32; 2 Samuel 12:1-7",
-     "body": "\"All these things spake Jesus unto the multitude in parables; and without a parable spake he not unto them\" (Matthew 13:34). The parables are short fiction: invented characters (a sower, a lost son, a rich fool) who reveal truth about God and people.\n\nFiction can:\n\n- Help readers **feel** truth they already know in their heads.\n- Let readers see **themselves** in a character and change, as David did in Nathan's story (2 Samuel 12).\n- Explore **hard questions** honestly: suffering, injustice, temptation, doubt.\n- Reach readers who would never open a theology book.\n\nChristian fiction doesn't need to be \"safe\" or preachy. It needs to be **true**: true to life, true to human nature, and ultimately true to the God who redeems. Flannery O'Connor and others showed that faith can shape fiction deeply without sermonising."
+     "scripture": "Matthew 13:34-35; 2 Samuel 12:1-7; Luke 15:11-32",
+     "body": "When King David sinned with Bathsheba and arranged Uriah's death, the prophet Nathan did not begin with an accusation. He told a story about a rich man who took a poor man's only lamb. David burned with anger: \"the man that hath done this thing shall surely die.\" Nathan replied, \"Thou art the man\" (2 Samuel 12:5, 7). The story went past David's defences and reached his conscience.\n\nJesus \"spake... unto the multitude in parables; and without a parable spake he not unto them\" (Matthew 13:34). The prodigal son, the Good Samaritan and the lost sheep are among the best-known stories ever told. They are short, vivid and full of meaning.\n\n### What fiction can do\nFiction is invented story, but it can tell the truth about people, sin, grace, suffering and hope.\n\n| Fiction can | Example |\n|---|---|\n| Let readers experience another life | A reader in Lagos understands a farmer's fear during a drought in Sokoto |\n| Show consequences | A story shows how a small lie grows until it destroys a friendship |\n| Build empathy | Readers feel what it is like to be the outsider in a new school |\n| Raise questions | A story makes readers ask what they would do in the character's place |\n| Carry hope | A story shows forgiveness breaking a cycle of revenge |\n\n### Fiction is not lying\nSome Christians worry that invented stories are untruthful. But a lie deceives; fiction does not pretend to be fact. Readers know a short story is invented. Jesus' parables did not need a real prodigal son to be true. The honesty rule for fiction is this: never present invented events as fact, and never present evil as good.\n\n### The STRONGS content standard\nSTRONGS courses follow Philippians 4:8: \"whatsoever things are true, whatsoever things are honest, whatsoever things are just, whatsoever things are pure, whatsoever things are lovely, whatsoever things are of good report.\" This does not mean every story must be cheerful or every character good. The Bible itself tells of murder, betrayal and war. It means:\n\n- Evil, crime and violence are shown with their consequences, never for entertainment.\n- No sexual content or innuendo; love, courtship and marriage are written with honour.\n- No profanity.\n- The occult is never presented as good or harmless.\n- No romance-centred, horror-centred or occult-centred stories.\n- No mockery of any tribe, sex, disability, class or faith.\n\nWithin these boundaries, there is room for the whole range of human experience: grief, courage, injustice, humour, temptation, repentance, friendship and faith.\n\n### Good stories before good messages\nA common mistake is to write a sermon disguised as a story. Readers sense it at once. Jesus' parables were first of all good stories: real characters, real stakes, surprising turns. The meaning arose from the story. This course will teach you to tell the story well and trust it to carry the truth.\n\n### Worked example: sermon or story\nBefore (a sermon in disguise): \"Tunde was a boy who did not obey his parents. One day he disobeyed and went to the river. He nearly drowned. He learnt that disobedience is bad and that children should always obey their parents, as the Bible says in Ephesians 6:1.\"\n\nAfter (the opening of a story): \"The river was louder than Tunde remembered. Mama had said, 'Not today. The rain has been falling in Oyo for three days.' But Kunle was already on the far bank, waving, and Tunde had never let Kunle cross first.\" (Illustrative example.)\n\nThe second version creates a character, a desire, a risk and a choice. The reader feels the pull of the river and the weight of Mama's words without being told what to think.\n\n### Common mistakes\n- Writing sermons disguised as stories.\n- Thinking Christian fiction must avoid all evil or struggle.\n- Showing evil attractively or without consequences.\n- Flat, perfect Christian characters with no real struggle.\n- Ignoring the craft because \"the message is what matters\".\n\n### Try it\nRead one of Jesus' parables (Luke 15:11-32 or Luke 10:25-37). In 200 words, note what makes it work as a story: characters, desire, conflict, surprise, ending. Then write a 150-word story opening that creates a character, a desire and a risk without stating a moral.\n\n### Key takeaways\n- Stories reach places arguments cannot; Scripture shows this through Nathan and the parables.\n- Fiction is not lying; it is invented story that can tell the truth.\n- The STRONGS standard allows struggle and evil with consequences, but not impurity, profanity or glamourised evil.\n- Tell a good story first and trust it to carry meaning."
     },
     {
-     "title": "Characters with desire",
-     "scripture": "Luke 15:11-24; 1 Samuel 18:6-9",
-     "body": "A story begins when a **character wants something** and something stands in the way.\n\nThe prodigal son wanted freedom and his inheritance. The obstacle was himself: his choices led to famine and pig pens. Saul wanted honour; when women sang that David had slain ten thousands, \"Saul was very wroth\" (1 Samuel 18:8), and jealousy destroyed him.\n\nBuilding a character:\n\n- **Desire**: what do they want most in this story?\n- **Fear or wound**: what are they afraid of? What hurt them?\n- **Contradiction**: real people are mixed (a generous man who lies; a strict mother who secretly laughs at herself).\n- **Specifics**: name, age, job, how they talk, what they carry in their bag.\n- **Change**: how will the story change them, or fail to?\n\nShort stories usually have **few characters** (two to four) and focus on **one main character**. Know them well, even details that never appear on the page."
+     "title": "What a short story is",
+     "scripture": "Ecclesiastes 3:1; Ecclesiastes 12:9-10; Proverbs 25:11",
+     "body": "\"To every thing there is a season\" (Ecclesiastes 3:1). Different stories need different lengths. A short story is not a novel cut short, nor an anecdote stretched out. It is a form of its own, with its own strengths and demands.\n\n### Defining the short story\nA short story is a work of fiction that can usually be read in one sitting. Lengths vary, but common ranges are:\n\n| Form | Typical length |\n|---|---|\n| Flash fiction | Under about 1,000 words |\n| Short story | About 1,000–7,500 words |\n| Long short story or novelette | About 7,500–17,500 words |\n| Novella | About 17,500–40,000 words |\n| Novel | About 40,000 words and above |\n\nMagazines and competitions set their own limits; always check them.\n\n### Unity of effect\nThe American writer Edgar Allan Poe argued in the nineteenth century that a short story should aim at a single unified effect, with every word contributing to it. Not every writer follows Poe, but the principle is useful: a short story has room for one main thread. Every character, scene and detail should serve it.\n\n| Novel | Short story |\n|---|---|\n| Many characters and subplots | Few characters, usually one main thread |\n| Long stretches of time | Often a short time, sometimes a single day or hour |\n| Room for background and digression | Every detail must earn its place |\n| Gradual development | Often begins close to the turning point |\n\n### Story or anecdote?\nAn **anecdote** reports something interesting that happened. A **story** shows a character who wants something, faces resistance, makes choices and is changed or revealed. \"My uncle once saw a snake in the market\" is an anecdote. A story would show what the uncle wanted that day, how the snake threatened it, what he did and what it revealed about him.\n\n### Kinds of short stories\n- **Realist stories:** ordinary life, closely observed.\n- **Stories of moral choice:** a character faces a decision with consequences.\n- **Historical stories:** set in a past time, researched carefully.\n- **Speculative stories:** imagined worlds or futures (in the STRONGS School of Writing, fantasy is offered only as Christian allegory).\n- **Mystery and crime stories:** permitted where they show consequences and justice and avoid glamourising evil.\n- **Humorous stories:** comedy that does not mock groups or people unkindly.\n- **Parables and allegories:** stories whose events stand for spiritual truths.\n\n### Reading short stories\nWriters learn by reading. Read widely, including stories from Africa and around the world. Public-domain classics, such as the stories of Anton Chekhov, O. Henry and Leo Tolstoy, are freely available. Many African writers, including Chinua Achebe, Ngũgĩ wa Thiong'o and contemporary authors, have published short story collections; read them in published editions. As you read, ask: Whose story is this? What do they want? Where does it turn? Why does it end where it does?\n\n### Worked example: turning an anecdote into a story\nAnecdote: \"A trader in Onitsha once found a large sum of money in a bag left in her shop and returned it.\"\n\nStory outline: Ngozi has owed her supplier for three months and will lose her shop on Friday. On Wednesday, a stranger leaves a bag of money under her table. She has two days. The story follows her choice, the pressure from her husband, and what happens when the owner returns. (Illustrative example.)\n\nThe outline adds desire (to keep the shop), pressure (the deadline and her husband), choice and consequence.\n\n### Common mistakes\n- Trying to fit a novel's worth of characters and time into a short story.\n- Writing an anecdote with no desire, conflict or change.\n- Including details that do not serve the main thread.\n- Ignoring the length limits of publications.\n- Reading little and writing much.\n\n### Try it\nRead two short stories in the public domain (for example, Chekhov's \"The Bet\" and O. Henry's \"The Gift of the Magi\"). For each, write one sentence on the main character's desire, one on the turning point and one on how the ending relates to the beginning. Then turn an anecdote from your own life into a five-line story outline.\n\n### Key takeaways\n- A short story can usually be read in one sitting and has room for one main thread.\n- Aim for unity: every detail should serve the story.\n- A story shows desire, resistance, choice and change; an anecdote only reports.\n- Read widely and learn from how other writers shape their stories."
+    },
+    {
+     "title": "Ideas and premises",
+     "scripture": "Proverbs 25:2; Ecclesiastes 1:9-10; Philippians 4:8",
+     "body": "\"It is the glory of God to conceal a thing: but the honour of kings is to search out a matter\" (Proverbs 25:2). Story ideas are everywhere, hidden in ordinary life. \"There is no new thing under the sun\" (Ecclesiastes 1:9), but every writer sees old things freshly. The task is to notice ideas, test them, and shape them into a **premise** strong enough to carry a story.\n\n### Where ideas come from\n- **Observation:** a man arguing with a bus conductor; a girl selling oranges outside an examination hall.\n- **Memory:** your own experiences, changed and fictionalised.\n- **News:** a short report that raises a human question (fictionalise it fully; never use real victims' stories without care).\n- **\"What if?\" questions:** What if a pastor's son discovered his father's secret debt? What if a village's only borehole dried up the week before Christmas?\n- **Scripture:** biblical situations retold in modern settings (with care not to distort Scripture).\n- **Objects:** a letter in an old Bible, a broken radio, a borrowed bicycle.\n- **Overheard dialogue:** a single line can suggest a whole story.\n\nKeep an **ideas notebook** and add to it every day.\n\n### From idea to premise\nAn **idea** is a starting point. A **premise** states the story's core: a character, a desire, an obstacle and the stakes. A useful pattern:\n\n\"When [situation], [character] must [goal] or else [stakes], but [obstacle].\"\n\nExample: \"When her father collapses during the harvest, 16-year-old Halima must bring the family's maize to market alone before prices fall, but the only lorry driver willing to take her demands half the money.\" (Illustrative example.)\n\n### Testing a premise\n| Question | Why it matters |\n|---|---|\n| Is there a character who wants something specific? | Desire drives story |\n| Is there a real obstacle? | Without resistance, there is no story |\n| Are the stakes clear? | Readers care when something can be lost |\n| Can it be told in a short story's length? | One main thread, few characters |\n| Does it interest you deeply? | You will live with it through many drafts |\n| Is it true to life and within the content standard? | Philippians 4:8 |\n\n### Making ideas fresh\nCommon ideas become fresh through:\n\n- **Specific setting:** not \"a village\" but a fishing village on the Niger Delta during a fuel scarcity.\n- **Unexpected character:** not the pastor but the church cleaner who notices everything.\n- **Surprising angle:** the story of the prodigal son told from the servant who opens the gate.\n- **Honest complexity:** no simple heroes and villains.\n\n### Writing from what you know, and beyond\n\"Write what you know\" is useful advice, but it does not limit you to your own life. It means drawing on emotions, places and details you understand, and researching what you do not. A Lagos writer can set a story in Maiduguri if she researches carefully and writes with respect.\n\n### Worked example: developing an idea\nIdea from the notebook: \"A boy who repairs phones in Computer Village.\"\nQuestions: What does he want? What stands in his way? What could he lose?\nPremise: \"When a customer leaves a stolen phone for repair, 14-year-old Emeka, who sends his earnings to his sick mother, must decide whether to report it, knowing that the thief is his employer's nephew.\" (Illustrative example.)\n\n### Ideas to avoid or handle with care\nSome ideas need special care: stories based on real crimes or tragedies in your community, stories about identifiable people, and stories touching the occult. Change names, places and details thoroughly; never exploit real suffering for drama.\n\n### Common mistakes\n- Starting to write with an idea but no premise.\n- Premises with no clear desire or obstacle.\n- Ideas too large for a short story.\n- Generic settings and characters.\n- Fictionalising real people's tragedies carelessly.\n\n### Try it\nFill a page of your ideas notebook with ten ideas from observation, memory, \"what if\" questions and objects. Choose three and develop each into a one-sentence premise using the pattern. Test the best one against the six questions.\n\n### Key takeaways\n- Ideas come from observation, memory, news, \"what if\" questions, Scripture, objects and dialogue.\n- A premise names a character, desire, obstacle and stakes.\n- Test premises for desire, obstacle, stakes, scale, interest and the content standard.\n- Make ideas fresh through specific settings, unexpected characters and honest complexity."
     }
    ],
    "quiz": [
     {
-     "q": "How did Jesus mostly teach the crowds, according to Matthew 13:34?",
+     "q": "Why did Nathan tell David a story instead of accusing him directly?",
      "options": [
-      "In parables",
-      "In lectures",
-      "In silence",
-      "In written letters"
+      "Stories are always easier to tell than accusations",
+      "Nathan was afraid to speak plainly",
+      "The story reached David's conscience past his defences",
+      "David preferred entertainment"
      ],
-     "answer": 0
+     "answer": 2,
+     "why": "David condemned the rich man before realising the story was about him."
     },
     {
-     "q": "What does fiction help readers do?",
+     "q": "Why is fiction not the same as lying?",
      "options": [
-      "Feel truth and see themselves in characters",
-      "Avoid truth",
-      "Forget hard questions",
-      "Replace the Bible"
+      "Because fiction does not pretend to be fact and can still tell the truth",
+      "Because fiction is always about good people",
+      "Because fiction never includes evil",
+      "Because readers never believe fiction"
      ],
-     "answer": 0
+     "answer": 0,
+     "why": "A lie deceives; readers know fiction is invented."
     },
     {
-     "q": "When does a story begin?",
+     "q": "How does the STRONGS content standard treat evil in stories?",
      "options": [
-      "When a character wants something and something stands in the way",
-      "When the setting is described",
-      "When the title is chosen",
-      "When the moral is stated"
+      "It forbids any mention of evil",
+      "It allows evil to be shown attractively",
+      "It requires every story to have a sermon",
+      "It allows evil to be shown with its consequences, never for entertainment"
      ],
-     "answer": 0
+     "answer": 3,
+     "why": "The standard permits honest struggle while refusing to glamourise evil."
     },
     {
-     "q": "How many main characters does a short story usually focus on?",
+     "q": "What is the main difference between an anecdote and a story?",
      "options": [
-      "One",
-      "Ten",
-      "None",
-      "As many as possible"
+      "An anecdote is longer",
+      "A story shows a character with desire facing resistance, making choices and being changed or revealed",
+      "A story must be true",
+      "An anecdote must have dialogue"
      ],
-     "answer": 0
+     "answer": 1,
+     "why": "Desire, conflict, choice and change turn reports into stories."
+    },
+    {
+     "q": "What did Poe mean by unity of effect?",
+     "options": [
+      "Every story must be under 1,000 words",
+      "Every word should contribute to a single unified effect",
+      "Every story must have one character",
+      "Every story must end happily"
+     ],
+     "answer": 1,
+     "why": "The principle encourages focus on one main thread."
+    },
+    {
+     "q": "Which length best describes flash fiction?",
+     "options": [
+      "About 10,000 words",
+      "About 50,000 words",
+      "Exactly 3,000 words",
+      "Under about 1,000 words"
+     ],
+     "answer": 3,
+     "why": "Flash fiction is very short, usually under about 1,000 words."
+    },
+    {
+     "q": "Which is a premise rather than an idea?",
+     "options": [
+      "When a customer leaves a stolen phone, Emeka must decide whether to report it, knowing the thief is his employer's nephew",
+      "A boy who repairs phones",
+      "Computer Village",
+      "Phones and stealing"
+     ],
+     "answer": 0,
+     "why": "A premise names character, desire, obstacle and stakes."
+    },
+    {
+     "q": "How can a common idea become fresh?",
+     "options": [
+      "By making all characters perfect",
+      "By setting it nowhere in particular",
+      "Through specific setting, unexpected characters and honest complexity",
+      "By removing all conflict"
+     ],
+     "answer": 2,
+     "why": "Specificity and complexity make familiar ideas new."
     }
    ]
   },
   {
-   "title": "Point of view and plot",
-   "summary": "Who tells the story, and what happens.",
+   "title": "Character and point of view",
+   "summary": "Desire, need, characterisation and voice.",
    "lessons": [
     {
-     "title": "Point of view",
-     "scripture": "Ruth 1:1-22; Nehemiah 1:1-4",
-     "body": "**Point of view (POV)** is whose eyes we see through.\n\n- **First person** (\"I\"): intimate, limited to what the narrator knows. Nehemiah writes, \"I sat down and wept\" (Nehemiah 1:4).\n- **Third person limited** (\"she\"): close to one character's thoughts and feelings. The book of Ruth stays close to Naomi and Ruth.\n- **Third person omniscient**: the narrator knows everything about everyone. Harder to do well in short stories.\n- **Second person** (\"you\"): rare, experimental.\n\nChoose the POV that gives readers the best access to the story's heart. Then **stay consistent**: don't jump into other characters' heads mid-scene (\"head-hopping\").\n\nDecide your **tense** (past or present) and keep it."
+     "title": "Characters with desire and need",
+     "scripture": "Luke 15:11-24; Genesis 32:24-28; 1 Samuel 18:6-9",
+     "body": "The younger son in Jesus' parable wanted his inheritance and his freedom. What he needed was his father's love and a home. The story follows the gap between want and need until he \"came to himself\" (Luke 15:17). Jacob wanted his brother's blessing and later wrestled all night saying, \"I will not let thee go, except thou bless me\" (Genesis 32:26). Strong characters want something badly, and that wanting drives the story.\n\n### Desire: what the character wants\nA character's **desire** (or goal) is what they consciously pursue in the story. It should be:\n\n- **Specific:** not \"happiness\" but \"to win the scholarship to study medicine\".\n- **Important to them:** something they care about deeply.\n- **Difficult:** something stands in the way.\n- **Visible:** the reader can see them pursuing it through actions.\n\n### Need: what the character truly lacks\nMany strong stories also have a **need**: a deeper lack the character may not recognise. The tension between desire and need creates meaning.\n\n| Character | Desire | Need |\n|---|---|---|\n| Prodigal son | Freedom and money | His father's love and a true home |\n| Emeka (phone repairer) | Keep his job and send money home | Courage to do right and trust God to provide |\n| Halima (maize trader) | Get the maize to market | To discover her own strength and ask for help |\n\n(The last two are illustrative examples.)\n\n### Flaws and strengths\nBelievable characters have both. A flaw creates obstacles from within: pride, fear, impatience, jealousy (as Saul's jealousy of David in 1 Samuel 18:8-9). A strength gives them a chance of success: courage, cleverness, kindness, faith. Christian characters should also have real struggles; perfect believers are neither believable nor helpful to readers.\n\n### Antagonists and opposition\nThe **antagonist** is whatever opposes the main character: another person, a group, nature, society, or the character's own weakness. Human antagonists should be understandable, with their own reasons. The lorry driver who demands half of Halima's money may be desperate himself.\n\n### Character change\nIn many stories, the main character changes: learns something, makes a moral choice, sees themselves differently. In others, the character does not change but is revealed more fully to the reader. Either way, the story should leave us knowing the character better than at the start.\n\n### A character profile\nBefore writing, sketch:\n\n1. Name, age, place, situation.\n2. What they want in this story.\n3. What they need (if different).\n4. Their main flaw and main strength.\n5. What they fear losing.\n6. One habit or detail that makes them individual.\n7. How they speak.\n\nYou will not use all of this in a short story, but knowing it makes the character feel real.\n\n### Worked example: from flat to living\nFlat: \"Mrs Adeyemi was a good Christian woman who loved her family.\"\n\nLiving: \"Mrs Adeyemi had prayed for her son every morning for nine years, always at 5 a.m., always kneeling on the same worn mat by the window. She had not spoken his name aloud since the day he left. When the phone rang on her birthday and the voice said 'Mummy?', she hung up.\" (Illustrative example.)\n\nThe second version shows desire (her son's return), fear (being hurt again), a habit (5 a.m. prayer) and a contradiction (she hangs up), which makes us want to read on.\n\n### Secondary characters\nSecondary characters, such as friends, parents and rivals, should each serve the story: helping, hindering or reflecting the main character. Give them a recognisable trait and a want of their own, but keep them few. In a short story, two or three well-drawn secondary characters are usually enough.\n\n### Common mistakes\n- Characters who want nothing specific.\n- Perfect heroes and purely evil villains.\n- Desires stated but never pursued through action.\n- Characters who are the same at the end with nothing revealed.\n- Too many characters for a short story.\n\n### Try it\nWrite a character profile using the seven points for the main character of a story you plan. Then write a 200-word scene in which the character takes one action towards their desire and meets an obstacle.\n\n### Key takeaways\n- Desire drives story; make it specific, important, difficult and visible.\n- Need is the deeper lack; the gap between desire and need creates meaning.\n- Give characters flaws and strengths, and opponents with their own reasons.\n- Characters change or are revealed; know them well before you write."
     },
     {
-     "title": "Plot and the turning point",
-     "scripture": "Esther 4:13-16; Esther 6:1-11",
-     "body": "A short story's plot is usually simple:\n\n1. **Opening**: start close to the trouble. Introduce the character and their desire quickly.\n2. **Rising complication**: obstacles, choices and consequences build.\n3. **Turning point (crisis)**: the character must choose or face a revelation.\n4. **Climax**: the decisive moment.\n5. **Resolution**: brief; we see what has changed.\n\nEsther's story has a classic turning point. Mordecai says, \"who knoweth whether thou art come to the kingdom for such a time as this?\", and she decides: \"if I perish, I perish\" (Esther 4:14-16). Later the sleepless king reads the records and the plot reverses (Esther 6).\n\nTips:\n\n- **Begin in the middle** of action (*in medias res*), then fill in background briefly.\n- **Cause and effect**: each event should lead to the next.\n- **Raise the stakes**: what does the character stand to lose?\n- **Earn the ending**: avoid sudden miracles or coincidences that solve everything (*deus ex machina*). In real life God often works through choices and process; let your plot respect that."
+     "title": "Showing character",
+     "scripture": "1 Samuel 16:7; Matthew 7:16-20; Luke 19:1-10",
+     "body": "\"Ye shall know them by their fruits\" (Matthew 7:16). In stories, as in life, character is shown most clearly by what people do. Zacchaeus ran ahead and climbed a sycamore tree to see Jesus (Luke 19:4); the action tells us more about his longing than any description could. This lesson teaches the ways writers reveal character, and why showing usually works better than telling.\n\n### Showing and telling\n| Telling | Showing |\n|---|---|\n| \"Bola was generous.\" | \"Bola gave the last of her bread to the boy at the gate, then told her mother she had already eaten.\" |\n| \"Mr Okoro was impatient.\" | \"Mr Okoro tapped his watch, then the counter, then the clerk's desk.\" |\n| \"The pastor was nervous.\" | \"The pastor read the same verse twice, lost his place, and laughed too loudly.\" |\n\nTelling is quicker and sometimes useful. Showing lets readers discover character for themselves, which is more convincing and memorable.\n\n### Six ways to reveal character\n1. **Action:** what they do, especially under pressure.\n2. **Speech:** what they say and how they say it.\n3. **Thought:** what they think (in close points of view).\n4. **Appearance and possessions:** chosen details that suggest something deeper (a polished but cracked pair of shoes).\n5. **Others' reactions:** how other characters treat them.\n6. **Choices:** the decisions they make, especially between two goods or two wrongs.\n\n### Choices under pressure\nThe most revealing moments are choices under pressure. Anyone can be honest when it costs nothing. When Emeka must choose between his job and the truth, we learn who he is. Build stories towards choices that cost something.\n\n### The telling detail\nA single well-chosen detail can reveal more than a paragraph of description:\n\n- A man who keeps his late wife's slippers by the door.\n- A student who writes her name on every page of her notebook.\n- A trader who counts change twice, aloud, for every customer.\n\nChoose details that are specific, surprising and connected to who the character is.\n\n### Contradiction and depth\nReal people are complex. A strict father who secretly keeps every drawing his daughter made. A proud chief who weeps at his granddaughter's baptism. Contradictions make characters feel alive and give readers something to discover.\n\n### Worked example: showing through choice\n\"The boy's phone was a new model, the kind that cost more than Emeka earned in six months. When he opened the back, he saw the sticker: a church's name and a phone number, half scratched away. He looked across the shop at Oga Chidi's nephew, who was laughing on a call. Emeka slid the phone into the drawer, closed it, opened it again, and took a photograph of the sticker.\" (Illustrative example.)\n\nWe learn Emeka's honesty, fear and caution through a sequence of small actions.\n\n### When telling is right\nTelling is not always wrong. Use it to move quickly past minor matters (\"Her brother was the quiet one\"), to summarise background, or when a narrator's voice makes the telling interesting in itself. The skill is knowing when a moment deserves showing: usually when it reveals something important about a character or moves the story forward.\n\n### Names that fit\nNames carry meaning, especially in Nigerian cultures where names often express faith, circumstances of birth or family history. Choose names that suit each character's age, region, faith background and family. A name like Oluwaseun or Chinedu tells readers something; use that thoughtfully, and research the meaning of names you choose. Avoid giving several characters names that sound alike, which confuses readers.\n\n### Common mistakes\n- Telling readers what to think about characters.\n- Long physical descriptions that reveal nothing about personality.\n- Characters who never face a costly choice.\n- Clichéd details (the \"evil smile\", the \"kind eyes\").\n- Characters without contradiction or depth.\n\n### Try it\nTake three telling sentences about characters (\"She was proud\", \"He was lazy\", \"They were kind\") and rewrite each as a short showing passage using action, speech or a telling detail. Then write a 250-word scene in which a character makes a choice under pressure.\n\n### Key takeaways\n- Show character mainly through action, speech, thought, details, others' reactions and choices.\n- Choices under pressure reveal character most clearly.\n- Use specific, telling details.\n- Contradiction gives characters depth."
+    },
+    {
+     "title": "Point of view and voice",
+     "scripture": "Ruth 1:16-17; Nehemiah 1:1-4; Luke 1:1-4",
+     "body": "The book of Nehemiah begins in the first person: \"And it came to pass... as I was in Shushan the palace\" (Nehemiah 1:1). We see events through his eyes and feel his grief. Ruth's story is told in the third person, yet we hear her voice clearly in her vow: \"whither thou goest, I will go\" (Ruth 1:16). **Point of view** decides whose eyes we see through; **voice** is how the story sounds. Both shape everything the reader experiences.\n\n### Common points of view\n| Point of view | Example | Strengths | Limits |\n|---|---|---|---|\n| First person | \"I saw the river rising.\" | Intimacy, strong voice | Only what the narrator knows |\n| Close third person | \"Halima saw the river rising. She should have left earlier.\" | Closeness with some flexibility | Usually limited to one character at a time |\n| Distant third person | \"The river rose over the village that night.\" | Wide view, authority | Less intimacy |\n| Omniscient | \"Halima did not know that her father, across the river, was watching too.\" | Access to many minds and facts | Can feel distant; harder to control |\n| Second person | \"You see the river rising.\" | Unusual, immediate | Can feel forced; rarely sustained |\n\n### Choosing a point of view\nAsk:\n1. Whose story is it? Who has the most at stake?\n2. Who changes most?\n3. What should the reader know, and when?\n4. How close do you want the reader to be?\n\nMost short stories work well in first person or close third person, staying with one character throughout.\n\n### Consistency\nOnce chosen, keep the point of view consistent. A common error is **head-hopping**: moving from one character's thoughts to another's within a scene. In close third person with Halima, we can know what she thinks but only guess what the lorry driver thinks from his words and actions.\n\n### The narrator's knowledge\nA first-person narrator telling a story years later knows how it ended; a narrator telling it as it happens does not. Decide which, and be consistent. An **unreliable narrator**, whose account the reader learns not to trust completely, can be powerful but requires skill.\n\n### Voice\nVoice is the personality of the writing: word choice, rhythm, tone and attitude. A story narrated by a 12-year-old in Kano should not sound like a university lecturer. Voice comes from:\n\n- **Vocabulary:** simple or complex, local or formal.\n- **Sentence rhythm:** short and urgent, or long and reflective.\n- **Attitude:** humorous, solemn, angry, tender.\n- **Details noticed:** what this narrator pays attention to.\n\n### Worked example: one moment, two points of view\nFirst person (Halima): \"My hands would not stop shaking. I told myself it was the cold, but the harmattan had ended a month ago.\"\n\nDistant third person: \"The girl stood at the edge of the market with three bags of maize and no buyer. Around her, traders were already packing up.\" (Illustrative example.)\n\nThe first draws us inside her fear; the second shows her situation from outside, more like a camera.\n\n### Tense\nMost stories are told in the past tense (\"Halima ran\"), which feels natural and allows reflection. The present tense (\"Halima runs\") can create immediacy but is harder to sustain. Choose one and keep it consistent, except where a deliberate shift (such as a flashback) is clearly signalled.\n\n### Common mistakes\n- Head-hopping between characters' thoughts.\n- Choosing a narrator who is not at the centre of the story.\n- Inconsistent knowledge (the narrator knows things they could not).\n- A voice that does not fit the character's age, background or situation.\n- Second person used without a clear reason.\n\n### Try it\nWrite the same 200-word moment twice: once in first person and once in distant third person. Then write 150 words explaining which works better for your story and why.\n\n### Key takeaways\n- Point of view decides whose eyes we see through; voice is how the story sounds.\n- First person and close third person suit most short stories.\n- Keep point of view consistent and avoid head-hopping.\n- Let voice fit the narrator's age, background and attitude."
     }
    ],
    "quiz": [
     {
-     "q": "What is first-person point of view?",
+     "q": "What is a character's desire?",
      "options": [
-      "The narrator says 'I' and knows only what they experience",
-      "The narrator knows everything about everyone",
-      "The reader is called 'you'",
-      "There is no narrator"
+      "The author's favourite theme",
+      "The setting of the story",
+      "A description of the character's appearance",
+      "What the character consciously pursues in the story"
      ],
-     "answer": 0
+     "answer": 3,
+     "why": "Desire drives the character's actions and the plot."
+    },
+    {
+     "q": "What is the difference between desire and need?",
+     "options": [
+      "They are always the same",
+      "Need is what the reader wants",
+      "Desire is what the character wants; need is the deeper lack they may not recognise",
+      "Desire is always bad"
+     ],
+     "answer": 2,
+     "why": "The tension between want and need creates meaning."
+    },
+    {
+     "q": "Why should Christian characters have real struggles?",
+     "options": [
+      "To make the story longer",
+      "Perfect characters are neither believable nor helpful to readers",
+      "To shock readers",
+      "Because the content standard requires sin in every story"
+     ],
+     "answer": 1,
+     "why": "Honest struggle makes characters real and their faith meaningful."
+    },
+    {
+     "q": "Which sentence shows rather than tells?",
+     "options": [
+      "\"Mr Okoro tapped his watch, then the counter, then the clerk's desk.\"",
+      "\"Bola was generous.\"",
+      "\"Mr Okoro was impatient.\"",
+      "\"The pastor was nervous.\""
+     ],
+     "answer": 0,
+     "why": "Actions let readers discover character for themselves."
+    },
+    {
+     "q": "What reveals character most clearly?",
+     "options": [
+      "A long physical description",
+      "The character's name",
+      "A choice made under pressure",
+      "The weather in the scene"
+     ],
+     "answer": 2,
+     "why": "Costly choices show who a person really is."
     },
     {
      "q": "What is head-hopping?",
      "options": [
-      "Jumping between characters' thoughts mid-scene",
-      "Starting in the middle of action",
-      "Using a strong ending",
-      "Changing tense deliberately"
+      "Moving from one character's thoughts to another's within a scene",
+      "Changing the setting suddenly",
+      "Writing in the first person",
+      "Jumping forward in time"
      ],
-     "answer": 0
+     "answer": 0,
+     "why": "Head-hopping breaks the consistency of point of view."
     },
     {
-     "q": "What is Esther's turning point?",
+     "q": "Which point of view gives the most intimacy with one character?",
      "options": [
-      "Her decision: 'if I perish, I perish'",
-      "Her coronation",
-      "The king's banquet",
-      "Haman's birth"
+      "Distant third person",
+      "Omniscient",
+      "None of these",
+      "First person or close third person"
      ],
-     "answer": 0
+     "answer": 3,
+     "why": "These points of view stay close to one character's thoughts and feelings."
     },
     {
-     "q": "What is deus ex machina?",
+     "q": "What contributes to a story's voice?",
      "options": [
-      "A sudden coincidence or intervention that solves everything without being earned",
-      "A strong climax",
-      "A type of point of view",
-      "A character sketch"
+      "Only the plot",
+      "Vocabulary, sentence rhythm, attitude and the details noticed",
+      "Only the setting",
+      "The number of characters"
      ],
-     "answer": 0
+     "answer": 1,
+     "why": "Voice is the personality of the writing."
     }
    ]
   },
   {
-   "title": "Setting, dialogue and theme",
-   "summary": "Bringing the story to life and to meaning.",
+   "title": "Conflict and structure",
+   "summary": "Stakes, shape, openings and endings.",
    "lessons": [
     {
-     "title": "Setting and description",
-     "scripture": "Genesis 28:10-17; Mark 4:35-41",
-     "body": "Setting is more than background. It creates mood and pressure. Jacob, alone at night with a stone for a pillow, dreams of a ladder to heaven (Genesis 28:11-12). The disciples' boat fills with water in \"a great storm of wind\" while Jesus sleeps \"on a pillow\" (Mark 4:37-38). Setting raises the stakes.\n\nDescription that works:\n\n- **Specific and sensory**: the smell of burning bush in harmattan, the rattle of a keke, a generator coughing to life.\n- **Selective**: a few telling details, not a full inventory.\n- **Filtered through the character**: a frightened character notices different things from a bored one.\n- **Woven into action**: describe while things happen, not in long blocks.\n\nNigerian and African settings are rich and under-told. Write the world you know with precision and love."
+     "title": "Conflict and stakes",
+     "scripture": "Esther 4:13-16; Genesis 37:18-28; James 1:2-4",
+     "body": "When Mordecai urged Esther to go to the king, she faced a deadly risk: anyone who approached the king uninvited could be put to death. Her reply, \"if I perish, I perish\" (Esther 4:16), shows conflict and stakes at their highest. Without conflict there is no story; without stakes, readers do not care.\n\n### What conflict is\n**Conflict** is the struggle between a character's desire and whatever opposes it. It need not be violent. It can be quiet: a daughter deciding whether to tell her father the truth, a student choosing between friendship and honesty.\n\n### Kinds of conflict\n| Kind | Example |\n|---|---|\n| Character against character | Emeka against his employer's nephew |\n| Character against society | A girl against a community that does not believe girls should study |\n| Character against nature | Halima against the flooded road |\n| Character against self | A man against his own pride or fear |\n| Character against circumstance | A family against sudden poverty |\n\nMost good stories combine outer conflict (what happens) with inner conflict (what the character struggles with inside).\n\n### Stakes\n**Stakes** are what the character could lose or gain. Readers care when stakes are:\n\n- **Clear:** we know what is at risk.\n- **Personal:** it matters to this character.\n- **Rising:** the risk grows as the story goes on.\n\nStakes need not be life and death. Losing a friend's trust, a scholarship or a father's respect can matter enormously in a short story.\n\n### Raising the stakes\nWays to raise stakes as the story progresses:\n\n1. **Add a deadline:** the shop will be closed on Friday.\n2. **Remove options:** the only other buyer leaves the market.\n3. **Make it personal:** the stolen phone belongs to a girl from the character's own church.\n4. **Increase the cost of the right choice:** telling the truth now means losing the job and the money for medicine.\n\n### Conflict without glamourising evil\nConflict often involves wrongdoing. The STRONGS standard asks that evil be shown with its consequences. This does not mean every wrong is punished in the last paragraph, which can feel false, but that the story does not invite readers to admire or enjoy evil. Show its real cost: broken trust, fear, damaged lives.\n\n### Worked example: adding stakes\nLow stakes: \"Ada wanted to win the school essay competition. She worked hard and won.\"\n\nHigher stakes: \"The essay prize was a scholarship to the federal government college her mother had dreamed of. Ada's draft was good, but not good enough. Then her best friend, Chioma, showed her the essay her older sister had written five years ago, which had won the same prize. No one would know, Chioma said. The deadline was Monday.\" (Illustrative example.)\n\nNow there is a clear prize, a tempting wrong path, a friendship involved and a deadline.\n\n### Inner conflict made visible\nInner conflict must show on the page. A character torn between loyalty and honesty might start a message and delete it, avoid a friend's eyes, pray and stop halfway, or snap at someone who has done nothing wrong. Readers cannot see inside a character's heart unless the writer gives them signs: actions, hesitations, words left unsaid. Make each sign specific and fitted to the character.\n\n### Moral complexity\nThe strongest conflicts are often between two goods (loyalty to family and honesty to strangers) or two wrongs. These choices test characters deeply and give readers something to think about long after the story ends.\n\n### Common mistakes\n- Stories with no real conflict.\n- Stakes that are vague or unimportant to the character.\n- Stakes that stay the same from start to finish.\n- Conflicts resolved too easily or by coincidence.\n- Making wrongdoing attractive or consequence-free.\n\n### Try it\nFor a story you are planning, name the outer and inner conflicts. List what the character could lose and gain. Then write three ways to raise the stakes as the story goes on.\n\n### Key takeaways\n- Conflict is the struggle between desire and opposition; it can be quiet.\n- Combine outer and inner conflict.\n- Make stakes clear, personal and rising.\n- Show wrongdoing with its real cost, not as entertainment."
     },
     {
-     "title": "Dialogue, theme and revision",
-     "scripture": "Proverbs 25:11; Matthew 13:9; Proverbs 27:17",
-     "body": "**Dialogue** should reveal character and move the story. Keep tags simple (\"she said\"), use action beats (\"He set down the cup.\"), and let people talk past each other sometimes, as they do in life.\n\n**Theme** is what the story means: grace, pride, forgiveness, faith in suffering. In good fiction, theme **emerges** from character and events rather than being announced. Jesus often ended parables without explanation: \"He that hath ears to hear, let him hear\" (Matthew 13:9). Trust readers.\n\nAvoid:\n\n- Characters who exist only to preach.\n- Conversions that happen too easily.\n- Villains with no humanity.\n\n**Revision checklist**:\n\n- Does the opening grab attention within the first paragraph?\n- Is the main character's desire clear?\n- Does every scene raise the stakes or change something?\n- Is the turning point earned?\n- Is POV and tense consistent?\n- Have I cut unnecessary words, scenes and adjectives?\n- Read aloud. Get feedback from two readers. Revise again."
+     "title": "Story structure and the turning point",
+     "scripture": "Genesis 37:1-36; Genesis 45:1-8; Esther 6:1-11",
+     "body": "Joseph's story begins with dreams and a coat, falls into a pit and a prison, and turns when Pharaoh needs an interpreter. Its climax comes when Joseph reveals himself to his brothers: \"I am Joseph your brother, whom ye sold into Egypt\" (Genesis 45:4). Esther's story turns on a sleepless night when the king reads the chronicles (Esther 6:1). Every story needs a shape: a beginning that sets things moving, a middle that builds, a turning point, and an end that resolves.\n\n### A basic shape\n| Part | What happens | In a 3,000-word story |\n|---|---|---|\n| Beginning | Character, situation and desire; something disturbs normal life (the inciting incident) | About 15–20% |\n| Middle | The character pursues the desire; obstacles grow; stakes rise | About 50–60% |\n| Turning point (climax) | The decisive moment: a choice, discovery or confrontation | Brief, but central |\n| Ending (resolution) | The consequences; the new situation; what has changed | About 10–15% |\n\nThis is a guide, not a formula. Many fine stories vary it.\n\n### The inciting incident\nThe **inciting incident** disturbs the character's normal life and sets the story moving: the stolen phone arrives at the shop; the father collapses; the scholarship is announced. In short stories, it often happens very early, sometimes in the first paragraph.\n\n### The middle: escalation\nThe middle is where many stories sag. Keep it moving:\n\n- Each scene should change something.\n- Obstacles should grow harder.\n- The character should try different approaches.\n- Reveal new information that complicates things.\n\n### The turning point\nThe **turning point** or **climax** is the moment the story has been building towards. It is often:\n\n- A **choice** (Emeka decides whether to report the phone).\n- A **discovery** (Ada learns the truth about Chioma's sister's essay).\n- A **confrontation** (Halima faces the driver).\n- A **reversal** (things suddenly turn the other way, as in Esther 6).\n\nThe turning point should come from the character's actions and choices, not from chance or rescue by an outsider.\n\n### Avoiding coincidence and easy rescue\nIf a problem is solved by luck, a sudden stranger, or an unexplained miracle, readers feel cheated. This does not mean God cannot act in stories; but in fiction, providence is most convincing when the character also acts, chooses and faces consequences. Let the turning point depend on what the character does.\n\n### Story structures to know\n- **Freytag's pyramid** (exposition, rising action, climax, falling action, resolution), named after the nineteenth-century German writer Gustav Freytag.\n- **In medias res:** beginning in the middle of the action, then filling in background.\n- **Frame story:** a story within a story.\n- **Circular structure:** ending where the story began, but changed.\n\n### Worked example: an outline\n1. Beginning: Emeka repairs phones in Computer Village to pay for his mother's medicine. A customer leaves a phone; he finds a church's name on the sticker. (Inciting incident.)\n2. Middle: he tries to find the owner; the nephew warns him to \"fix it and keep quiet\"; his employer praises the nephew; his mother's medicine runs out.\n3. Turning point: the owner, a girl from a church choir in Surulere, comes looking for her phone with a police officer. Emeka must choose what to say.\n4. Ending: he tells the truth; he loses his job; a week later the choir director offers him work repairing the church's sound equipment. He is poorer but free. (Illustrative example.)\n\n### Testing your structure\nSummarise each scene in one line and read the list. Does each scene follow from the one before? Does pressure grow? Is the turning point the highest point of tension?\n\n### Common mistakes\n- Long openings before anything happens.\n- Sagging middles where nothing changes.\n- Turning points caused by coincidence or rescue.\n- Endings that go on long after the climax.\n- Treating structure as a rigid formula.\n\n### Try it\nOutline a story in four parts: beginning (with inciting incident), middle (three escalating steps), turning point, and ending. Check that the turning point depends on the character's choice.\n\n### Key takeaways\n- Stories need a beginning, an escalating middle, a turning point and an ending.\n- The inciting incident disturbs normal life early.\n- Turning points should come from the character's choices, not coincidence.\n- Know common structures, but use them as guides, not formulas."
+    },
+    {
+     "title": "Openings and endings",
+     "scripture": "Ecclesiastes 7:8; Genesis 1:1; Revelation 22:20-21",
+     "body": "\"Better is the end of a thing than the beginning thereof\" (Ecclesiastes 7:8). Openings decide whether readers start; endings decide what they carry away. Both deserve special care. The Bible itself opens with a sentence that sets everything in motion: \"In the beginning God created the heaven and the earth\" (Genesis 1:1), and ends with a promise and a blessing (Revelation 22:20-21).\n\n### What an opening must do\nIn the first few lines, a short story usually:\n\n1. Introduces a character, often by name.\n2. Suggests a situation, place or problem.\n3. Establishes voice and tone.\n4. Raises a question that makes readers want to go on.\n\n### Kinds of openings\n| Type | Example |\n|---|---|\n| Action | \"The lorry was already moving when Halima threw the last bag on board.\" |\n| Voice | \"My grandmother said there are two kinds of people: those who count their change and those who lose it.\" |\n| Situation | \"On the morning of her father's surgery, Ada had ₦2,000 and a list of twelve things to buy.\" |\n| Image | \"The river had taken the bridge in the night, leaving only the two ends, pointing at each other.\" |\n| Dialogue | \"'Don't open it,' Oga Chidi said, and walked out of the shop.\" |\n\n(Illustrative examples.)\n\n### Openings to avoid\n- Waking up and describing the morning routine.\n- Weather descriptions with no connection to the story.\n- Long background before anything happens.\n- A character looking in a mirror to describe themselves.\n- A dream that turns out not to be real.\n\n### What an ending must do\nA good ending:\n\n- **Resolves** the main conflict, or makes clear it cannot be resolved.\n- **Shows** consequences of the turning point.\n- **Reveals** what has changed in the character or situation.\n- **Resonates:** it leaves readers thinking.\n\n### Kinds of endings\n- **Closed:** the conflict is fully resolved.\n- **Open:** some questions remain, but the story's main movement is complete.\n- **Twist:** a surprising but fair reversal (O. Henry was known for these).\n- **Echo:** the ending recalls an image or line from the opening, now changed in meaning.\n- **Quiet:** a small gesture or image that carries the story's meaning.\n\n### Endings to avoid\n- **Moralising:** a final paragraph explaining the lesson.\n- **\"It was all a dream.\"**\n- **Sudden rescue** unconnected to the character's actions.\n- **Trailing on** after the story has ended.\n- **Abrupt stops** that feel unfinished rather than deliberately open.\n\n### Worked example: revising an ending\nBefore: \"Emeka told the truth and lost his job, but he learnt that honesty is the best policy. God blessed him with a new job because he was faithful. We should all be honest like Emeka.\"\n\nAfter: \"On Sunday, the choir director handed him a box of tangled cables and a broken microphone. 'Can you fix these?' Emeka turned the microphone over. Someone had written a name on it in faded marker, half scratched away. He smiled, and reached for his screwdriver.\" (Illustrative example.)\n\nThe revised ending shows the new situation and echoes the scratched sticker on the stolen phone, without explaining the lesson.\n\n### Titles\nA title is the story's first line. Good titles are specific and intriguing: an object (\"The Label\"), a phrase from the story, a place, or a question. Avoid titles that give away the ending or state the moral (\"Honesty Pays\"). Try several titles before choosing, and test them on readers: which makes them want to read?\n\n### Revising the opening last\nMany writers rewrite their opening after finishing the story, once they know where it ends. The best first line often comes from a later draft.\n\n### Common mistakes\n- Slow openings that delay the story.\n- Clichéd openings such as waking up or mirrors.\n- Moralising endings.\n- Endings resolved by chance or rescue.\n- Endings that trail on or stop without purpose.\n\n### Try it\nWrite five different openings (one of each kind) for the same story, and choose the strongest. Then write two endings: one closed and one echo ending. Remove any moralising sentence.\n\n### Key takeaways\n- Openings introduce character, situation and voice, and raise a question.\n- Avoid clichéd and slow openings.\n- Endings resolve, show consequences, reveal change and resonate.\n- Avoid moralising, dreams, rescue and trailing on."
     }
    ],
    "quiz": [
     {
-     "q": "Why is setting important in a story?",
+     "q": "What is conflict in a story?",
      "options": [
-      "It creates mood and pressure and can raise the stakes",
-      "It is just background",
-      "It should be described in long blocks",
-      "It is not important"
+      "Any violent scene",
+      "The struggle between a character's desire and what opposes it",
+      "A disagreement between the author and reader",
+      "The setting"
      ],
-     "answer": 0
+     "answer": 1,
+     "why": "Conflict can be quiet or dramatic, outer or inner."
     },
     {
-     "q": "How should description be used?",
+     "q": "Which combination usually makes stories strongest?",
      "options": [
-      "Selectively, filtered through the character and woven into action",
-      "As a full inventory of everything",
-      "Only at the beginning",
+      "No conflict at all",
+      "Only outer conflict",
+      "Only conflict with nature",
+      "Outer conflict combined with inner conflict"
+     ],
+     "answer": 3,
+     "why": "Inner and outer struggles together give depth."
+    },
+    {
+     "q": "Which is a way to raise stakes?",
+     "options": [
+      "Adding a deadline or removing the character's options",
+      "Removing the deadline",
+      "Making the conflict easier",
+      "Giving the character everything they want early"
+     ],
+     "answer": 0,
+     "why": "Deadlines and fewer options increase pressure."
+    },
+    {
+     "q": "What is an inciting incident?",
+     "options": [
+      "The final scene",
+      "The author's reason for writing",
+      "The event that disturbs the character's normal life and sets the story moving",
+      "A description of the weather"
+     ],
+     "answer": 2,
+     "why": "It starts the story's main movement."
+    },
+    {
+     "q": "Why should turning points not depend on coincidence?",
+     "options": [
+      "Coincidences never happen in life",
+      "Readers dislike surprises",
+      "Coincidences are against the content standard",
+      "Readers feel cheated when problems are solved by luck rather than the character's choices"
+     ],
+     "answer": 3,
+     "why": "Turning points are strongest when driven by the character."
+    },
+    {
+     "q": "Which opening is weakest?",
+     "options": [
+      "\"The lorry was already moving when Halima threw the last bag on board.\"",
+      "\"'Don't open it,' Oga Chidi said.\"",
+      "\"Ada woke up, stretched, brushed her teeth and looked at the weather.\"",
+      "\"The river had taken the bridge in the night.\""
+     ],
+     "answer": 2,
+     "why": "Waking-up routines delay the story and rarely raise a question."
+    },
+    {
+     "q": "What is an echo ending?",
+     "options": [
+      "An ending that repeats the moral",
+      "An ending that recalls an image or line from the opening, now changed in meaning",
+      "An ending in which everything was a dream",
+      "An ending with a sudden rescue"
+     ],
+     "answer": 1,
+     "why": "Echo endings create resonance by connecting end and beginning."
+    },
+    {
+     "q": "Which ending should be avoided?",
+     "options": [
+      "A final paragraph explaining the moral to the reader",
+      "A quiet image that carries meaning",
+      "An open ending after the main movement is complete",
+      "A fair twist"
+     ],
+     "answer": 0,
+     "why": "Moralising endings tell readers what the story should have shown."
+    }
+   ]
+  },
+  {
+   "title": "Scene, setting and dialogue",
+   "summary": "Bringing the story to life.",
+   "lessons": [
+    {
+     "title": "Scene, summary and pacing",
+     "scripture": "Mark 4:35-41; Ruth 2:1-3; Ecclesiastes 3:1",
+     "body": "Mark tells the storm on the lake as a vivid scene: the wind, the waves filling the boat, Jesus asleep \"on a pillow\", the disciples' cry, and the sudden calm (Mark 4:35-41). Ruth's story moves quickly through months of harvest in a sentence or two (Ruth 2:23). Writers move between **scene**, where we watch events moment by moment, and **summary**, where time passes quickly. Managing the two controls the story's **pace**.\n\n### Scene and summary\n| Scene | Summary |\n|---|---|\n| Moment by moment | Compressed time |\n| Dialogue, action, detail | Brief narration |\n| Slows the pace; draws readers in | Speeds the pace; moves the story on |\n| Used for important moments | Used for transitions and background |\n\nExample of summary: \"For three weeks, Emeka repaired phones and said nothing.\"\nExample of scene: \"'You've been quiet,' Oga Chidi said, leaning on the counter. Emeka kept his eyes on the screen. 'Just busy, sir.'\"\n\nShort stories use mostly scenes, joined by brief summaries.\n\n### Building a scene\nA strong scene usually has:\n\n1. **A setting:** where and when, briefly established.\n2. **A character with a goal** in the scene.\n3. **Conflict or tension:** something resists the goal.\n4. **A turn:** something changes by the end of the scene (information, situation, relationship).\n5. **Detail:** concrete images and sensations.\n\nIf nothing changes in a scene, it may not be needed.\n\n### Pacing\nPace is how fast the story seems to move.\n\n- **Speed up** with summary, short sentences, short paragraphs and quick dialogue.\n- **Slow down** with scene, detail, longer sentences and inner thought, especially at key moments.\n\nSlow down at the turning point: let readers feel it. Speed up through transitions.\n\n### Time and transitions\nMake jumps in time clear: \"By Friday...\", \"Two years later...\", a line break between scenes. Avoid confusing flashbacks; if you use one, enter and leave it clearly and keep it short.\n\n### Worked example: summary to scene\nSummary: \"Halima argued with the driver about the price, and eventually he agreed to take her.\"\n\nScene: \"'Half,' the driver said, not looking at her. 'Half of what you sell.'\n'My father is in the hospital.'\n'Everybody's father is in the hospital.' He started the engine.\nHalima put her hand flat on the door. It was hot from the sun. 'Then you know what it is like,' she said.\nHe looked at her hand, then at her face, for a long moment. 'A quarter,' he said. 'And you load it yourself.'\" (Illustrative example.)\n\nThe scene shows character, tension and a turn that summary could only report.\n\n### Scene breaks\nA blank line (or a centred symbol such as ***) signals a break in time or place. Use scene breaks rather than long transitions, and begin each new scene by quickly orienting the reader: who, where and when.\n\n### Building tension within a scene\nTension rises when a character's goal meets growing resistance. Delay the answer to a question, let the other character refuse, interrupt with an obstacle, or reveal something unexpected. Each exchange should tighten the pressure until the scene's turn.\n\n### Checking the balance\nRead through your draft and mark each passage S (scene) or Su (summary). Are the most important moments scenes? Are transitions brief? Is any long stretch of summary hiding a moment that should be dramatised?\n\n### Endings of scenes\nEnd scenes on a turn or a question, not a summary. A scene that closes with a new problem pulls readers forward into the next.\n\n### Common mistakes\n- Telling important moments in summary.\n- Scenes where nothing changes.\n- Rushing the turning point.\n- Slowing down for unimportant moments.\n- Confusing time jumps and flashbacks.\n\n### Try it\nFind a moment in your story that you have summarised. Rewrite it as a full scene of 300–400 words with a setting, a goal, tension, a turn and concrete detail. Then mark where the scene slows down and where it speeds up.\n\n### Key takeaways\n- Use scene for important moments and summary for transitions.\n- A strong scene has setting, goal, tension, a turn and detail.\n- Control pace: slow down at key moments, speed up through transitions.\n- Make time jumps and flashbacks clear."
+    },
+    {
+     "title": "Setting and description",
+     "scripture": "Genesis 28:10-17; Psalm 104:10-24; Jeremiah 18:1-4",
+     "body": "Jacob slept with a stone for a pillow at a place he later named Bethel (Genesis 28:11, 19). Jeremiah went \"down to the potter's house\" and watched him at the wheel (Jeremiah 18:3). Setting in Scripture is often specific and meaningful. In fiction, **setting** is not just background; it shapes characters, creates mood and can become part of the conflict.\n\n### What setting includes\n- **Place:** country, city, village, street, building, room.\n- **Time:** era, season, time of day.\n- **Social world:** class, culture, customs, religion, language.\n- **Physical conditions:** weather, noise, light, smells.\n\n### Setting that works\n| Setting as | Example |\n|---|---|\n| Atmosphere | The dusty silence of a village during the harmattan |\n| Obstacle | A flooded road that cuts Halima off from the market |\n| Reflection of character | A shop crowded with broken phones, every one labelled in Emeka's careful handwriting |\n| Source of conflict | A community where girls are expected to leave school at 14 |\n\n(Illustrative examples.)\n\n### Writing Nigerian settings well\nNigerian settings are rich and varied: Lagos traffic, Kano markets, Enugu hills, creeks of the Niger Delta, Jos plateau cool, villages, campuses, churches, mosques, bus parks. Write them with:\n\n- **Specific detail:** not \"a market\" but the yam section of Bodija Market at 6 a.m.\n- **All the senses:** sound (generators, hawkers, call to prayer), smell (frying akara, diesel), touch (heat, harmattan dust), taste.\n- **Accuracy:** research places you do not know well.\n- **Respect:** avoid portraying any region, people or faith as backward or comic.\n\n### Description that serves the story\nDescription should do more than decorate. Choose details that:\n\n1. **Reveal character:** what this character notices.\n2. **Create mood.**\n3. **Move the story:** details that matter later.\n\nAvoid long passages of description that stop the story. A few precise details work better than many general ones.\n\n### Using the senses\nBefore: \"The market was busy and noisy.\"\nAfter: \"By six, the first lorries from Jos had parked at the gate, engines still ticking. Women shouted prices over the generators, and the smell of fried akara drifted from the corner stall.\" (Illustrative example.)\n\n### Figurative language\nSimiles and metaphors can make description vivid: \"The bridge's two ends pointed at each other like strangers who had stopped speaking.\" But avoid clichés (\"as busy as a bee\") and images that clash with the story's tone or setting. Choose images that fit the character's world: a farmer might think of rain and seed; a mechanic of engines.\n\n### Worked example: setting as obstacle\n\"The road to Ogbere had been tarred once, in an election year. Now the rain had washed out the middle, leaving a brown river where the lorries used to pass. Halima stood at the edge with her three bags of maize and watched an okada try to cross, wobble, and turn back.\" (Illustrative example.)\n\nThe setting creates mood, shows history and becomes the obstacle Halima must overcome.\n\n### Researching settings\nWhen writing about places or times you do not know well, research carefully. Read reliable sources, look at photographs, listen to recordings, and, where possible, talk to people who live there or visit yourself. Check details such as which bus routes run, what crops grow in which season, how people greet each other and what local markets sell. Small errors can break readers' trust, especially readers from that place.\n\n### Time of day and season\nTime shapes setting: a market at 6 a.m. differs from the same market at noon; the harmattan changes light, sound and mood; the rainy season changes roads and routines. Use time and season to deepen atmosphere and create obstacles.\n\n### Common mistakes\n- Generic settings that could be anywhere.\n- Long descriptions that stop the story.\n- Only visual description, ignoring other senses.\n- Inaccurate or stereotyped settings.\n- Clichéd or mismatched figurative language.\n\n### Try it\nWrite a 250-word description of a real place you know well, using at least four senses, for a story. Then rewrite it so that the setting becomes an obstacle or a reflection of a character.\n\n### Key takeaways\n- Setting includes place, time, social world and physical conditions.\n- Setting can create atmosphere, reveal character, form obstacles and cause conflict.\n- Write Nigerian and other settings specifically, accurately and respectfully, using all the senses.\n- Choose few, precise details that serve the story."
+    },
+    {
+     "title": "Dialogue",
+     "scripture": "Proverbs 25:11; Proverbs 15:1; Matthew 5:37",
+     "body": "\"A word fitly spoken is like apples of gold in pictures of silver\" (Proverbs 25:11). In fiction, dialogue brings characters to life, reveals their relationships, moves the story forward and creates tension. Good dialogue sounds natural but is shaped: it is real speech with the dull parts taken out.\n\n### What dialogue does\n1. **Reveals character:** how people speak shows who they are.\n2. **Moves the story:** each exchange changes something.\n3. **Creates tension:** what is said, and what is not.\n4. **Shows relationships:** status, warmth, conflict.\n5. **Varies pace:** quick exchanges speed the story.\n\n### Natural, not real\nReal conversation is full of greetings, repetition and small talk. Story dialogue cuts most of this.\n\nReal: \"Good morning sir.\" \"Good morning Emeka, how are you?\" \"I'm fine sir, how was your night?\" \"Fine, fine. And your mother?\" \"She's fine sir, thank you.\" \"Good. So, about that phone...\"\n\nStory: \"'About that phone,' Oga Chidi said, before Emeka had put down his bag.\"\n\n### Subtext\n**Subtext** is what lies beneath the words. People often avoid saying directly what they mean.\n\n\"'Your father would have liked the new church,' her mother said.\n'He liked the old one.'\n'Yes.' Her mother folded the wrapper again, though it was already folded.\" (Illustrative example.)\n\nGrief, disagreement and love are all present, but none is named.\n\n### Dialogue tags\n- **\"Said\"** is usually best; it is nearly invisible.\n- Avoid fancy tags (\"he ejaculated\", \"she opined\") and too many adverbs (\"he said angrily\").\n- Use **action beats** instead of tags where helpful: \"Halima put her hand on the door. 'Then you know what it is like.'\"\n- Make it clear who is speaking, especially in exchanges between more than two people.\n\n### Punctuation and layout\n- Start a new paragraph for each new speaker.\n- Put spoken words in quotation marks, consistently (single or double, as your house style requires; STRONGS courses use British conventions).\n- Place punctuation correctly: \"I'm coming,\" she said. / She said, \"I'm coming.\"\n\n### Language, dialect and Pidgin\nNigerian characters may speak Pidgin, Yoruba, Hausa, Igbo or mixtures with English. Represent this respectfully and readably:\n\n- Use local language and Pidgin where it is natural for the character, but keep it understandable from context, or give a brief gloss.\n- Do not use dialect to mock characters or suggest they are less intelligent.\n- Be consistent in how you spell Pidgin and local words.\n- Ask fluent speakers to check what you write.\n\nExample: \"'Abeg, no vex,' the driver said, softer now. 'Everybody dey hustle.'\" (Illustrative example.)\n\n### Dialogue and the content standard\nCharacters should not use profanity. Anger, insult and conflict can be shown through tone, action and restraint without swear words: \"He said a word his mother would not have allowed in the house\" conveys the moment without writing it.\n\n### Listening to real speech\nTrain your ear by listening to how people really talk: on buses, in markets, at family gatherings. Note rhythms, interruptions, favourite phrases and how people avoid difficult subjects. Write down overheard lines (without identifying anyone) in your ideas notebook.\n\n### Dialogue and character voice\nEach character should sound different. Age, education, region, personality and mood all shape speech. A grandmother, a schoolboy and a bank manager should not speak in the same way. Test this by covering the dialogue tags: can you still tell who is speaking?\n\n### Silence\nSometimes the most powerful reply is no reply at all.\n\n### Common mistakes\n- Small talk and greetings that slow the story.\n- Every character sounding the same.\n- Characters explaining things they both already know (\"As you know, our father died last year\").\n- Fancy tags and excessive adverbs.\n- Mocking dialect, or dialect readers cannot follow.\n\n### Try it\nWrite a 300-word dialogue scene between two characters who disagree but do not say so directly. Use \"said\" and action beats only, and include at least one line of Pidgin or another Nigerian language that readers can understand from context.\n\n### Key takeaways\n- Dialogue reveals character, moves the story, creates tension and shows relationships.\n- Make it natural but shaped: cut small talk and repetition.\n- Use subtext, \"said\" and action beats.\n- Represent Pidgin and local languages respectfully and readably, and avoid profanity."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the difference between scene and summary?",
+     "options": [
+      "Scene is always shorter",
+      "Summary always includes dialogue",
+      "Scene shows events moment by moment; summary compresses time",
+      "They are the same"
+     ],
+     "answer": 2,
+     "why": "Writers use scene for important moments and summary for transitions."
+    },
+    {
+     "q": "What should happen by the end of a strong scene?",
+     "options": [
+      "Something should change: information, situation or relationship",
+      "Nothing should change",
+      "The story should end",
+      "A new character must appear"
+     ],
+     "answer": 0,
+     "why": "If nothing changes, the scene may not be needed."
+    },
+    {
+     "q": "Where should pace usually slow down?",
+     "options": [
+      "In transitions between scenes",
+      "At the start of every paragraph",
+      "During background information",
+      "At the turning point and other key moments"
+     ],
+     "answer": 3,
+     "why": "Slowing down lets readers feel important moments."
+    },
+    {
+     "q": "Which description of a Nigerian market is strongest?",
+     "options": [
+      "\"The market was busy and noisy.\"",
+      "\"Women shouted prices over the generators, and the smell of fried akara drifted from the corner stall.\"",
+      "\"It was a typical African market.\"",
+      "\"The market was very, very crowded.\""
+     ],
+     "answer": 1,
+     "why": "Specific sensory details make the setting vivid and real."
+    },
+    {
+     "q": "How can setting function in a story beyond background?",
+     "options": [
+      "Only as decoration",
+      "As atmosphere, obstacle, reflection of character or source of conflict",
+      "Only to show the author's travels",
+      "Only at the start of the story"
+     ],
+     "answer": 1,
+     "why": "Setting can be active in the story."
+    },
+    {
+     "q": "What is subtext?",
+     "options": [
+      "The text below the title",
+      "A footnote",
+      "Dialogue in a foreign language",
+      "What lies beneath the spoken words"
+     ],
+     "answer": 3,
+     "why": "Characters often mean more than they say."
+    },
+    {
+     "q": "Which dialogue tag is usually best?",
+     "options": [
+      "\"said\"",
+      "\"he ejaculated\"",
+      "\"she opined angrily\"",
+      "\"he vociferated\""
+     ],
+     "answer": 0,
+     "why": "\"Said\" is clear and nearly invisible."
+    },
+    {
+     "q": "How should Pidgin or local languages be used in dialogue?",
+     "options": [
+      "To mock characters",
+      "In long passages readers cannot understand",
+      "Naturally, respectfully and understandably from context",
       "Never"
      ],
-     "answer": 0
+     "answer": 2,
+     "why": "Local speech adds authenticity when used with respect and clarity."
+    }
+   ]
+  },
+  {
+   "title": "Meaning, revision and publication",
+   "summary": "Theme, revising and sending stories out.",
+   "lessons": [
+    {
+     "title": "Theme without preaching",
+     "scripture": "Matthew 13:9; Mark 4:33-34; Ecclesiastes 12:9-10",
+     "body": "\"Who hath ears to hear, let him hear\" (Matthew 13:9). Jesus often told a parable and let it work in the hearer. Sometimes He explained it to His disciples privately (Mark 4:34), but He did not usually attach a lecture. **Theme** is what a story is about beneath its events: the truth or question it explores. In good fiction, theme emerges from the story; it is not pasted on.\n\n### Theme and moral\n| Theme | Moral |\n|---|---|\n| An idea or question the story explores | A lesson the story tells the reader |\n| Shown through character, choice and consequence | Often stated directly |\n| Allows readers to think and discover | Tells readers what to conclude |\n| Example: the cost and freedom of honesty | Example: \"Honesty is the best policy\" |\n\nStories may carry clear moral truth, as the parables do. The question is how: through the story itself, or through explanation attached to it.\n\n### How theme emerges\n- **Through choices:** what characters choose and what follows.\n- **Through change:** what the character learns or becomes.\n- **Through images and symbols:** a recurring object, such as the scratched label.\n- **Through contrast:** characters who choose differently.\n- **Through the ending:** the final image or moment.\n\n### Finding your theme\nMany writers discover their theme while writing or revising. Ask:\n\n1. What does my character learn or fail to learn?\n2. What does the turning point reveal?\n3. What question does the story leave with readers?\n4. What image keeps returning?\n\nThen revise so that every part of the story serves that theme, without stating it.\n\n### Faith in fiction\nChristian faith can appear in stories naturally: characters pray, attend church, struggle with doubt, receive grace. Show it honestly, with real struggle and without easy answers. Avoid:\n\n- **Instant conversions** that resolve every problem.\n- **Characters who exist only to preach.**\n- **Scripture used as a slogan** rather than part of a character's real life.\n- **Caricatures of unbelievers** or other faiths.\n\n### Symbols\nA **symbol** is an object, image or action that carries deeper meaning. Biblical stories are rich in them: the coat, the well, the bread, the lamb. Use symbols lightly. A single object that recurs and gathers meaning is more powerful than many forced ones.\n\n### Worked example: from moral to theme\nMoralising version: Ada refuses to copy the essay, loses the competition, and the narrator explains that integrity matters more than success.\n\nTheme through story: Ada refuses to copy, writes her own essay late into the night, and does not win. At the prize-giving, she watches Chioma's sister, now at university, clapping in the audience. Later, Ada's mother reads her essay aloud at dinner, slowly, twice. The story ends with Ada's essay pinned to the kitchen wall beside her father's old certificate. (Illustrative example.) The reader feels the cost and the worth of her choice without being told.\n\n### Trusting the reader\nReaders are intelligent. Leave room for them to think, feel and decide. A story that explains everything treats readers as children; a story that trusts them invites them into its meaning. If early readers understand your theme without being told, you have succeeded.\n\n### Hope in Christian fiction\nChristian stories need not end happily, but they can carry hope: the possibility of grace, forgiveness or new beginnings, even in loss. Hope that has passed through real struggle is more convincing than easy cheerfulness.\n\n### Ambiguity and clarity\nSome stories leave questions open; this can be powerful. But the story's central movement should still be clear. Readers should know what happened and why it matters, even if they are left wondering about the future.\n\n### Common mistakes\n- Stating the moral in the final paragraph.\n- Characters delivering sermons.\n- Forcing symbols.\n- Instant, tidy resolutions to spiritual struggles.\n- Caricatures of people who believe differently.\n\n### Try it\nWrite one sentence stating the theme of your story. Then list three places in the story where that theme is shown through choice, image or contrast. Remove any sentence that states the moral directly.\n\n### Key takeaways\n- Theme is the deeper idea or question a story explores; it emerges from the story.\n- Show theme through choices, change, images, contrast and endings.\n- Portray faith honestly, without sermons, slogans or caricatures.\n- Use symbols lightly and let readers discover meaning."
     },
     {
-     "q": "How should theme appear in good fiction?",
-     "options": [
-      "It emerges from character and events",
-      "It is announced in the first line",
-      "It is explained in a closing sermon",
-      "It is absent"
-     ],
-     "answer": 0
+     "title": "Revising your story",
+     "scripture": "Jeremiah 36:28-32; Proverbs 27:17; Proverbs 15:22",
+     "body": "After the king burned Jeremiah's scroll, the prophet wrote it again \"and there were added besides unto them many like words\" (Jeremiah 36:32). Every good story is rewritten. First drafts get the story down; revision finds the story that was trying to emerge. \"Iron sharpeneth iron\" (Proverbs 27:17): feedback from others sharpens it further.\n\n### Rest, then read as a reader\nPut the draft away for at least a few days. Then read it straight through, as a reader would, without stopping to fix sentences. Note where you were bored, confused or moved.\n\n### Revise in layers\n| Layer | Questions |\n|---|---|\n| Story | Is the premise clear? Does the main character want something specific? Is there real conflict? Does the turning point come from the character's choice? |\n| Structure | Does the story start close enough to the inciting incident? Does the middle escalate? Does the ending resonate? |\n| Character | Are characters shown, not told? Do they have depth and contradiction? |\n| Scene | Does each scene change something? Are key moments dramatised? |\n| Point of view | Is it consistent? Does the voice fit? |\n| Setting and detail | Is the setting specific and active? Are details precise? |\n| Dialogue | Is it natural, purposeful and clear? |\n| Theme | Does it emerge without preaching? |\n| Sentences | Are they clear, varied and free of clichés? |\n| Accuracy | Are names, facts, places and Scripture correct? Does it meet the content standard? |\n\nWork from the top: there is no point polishing sentences in a scene you may cut.\n\n### Cutting\nShort stories improve with cutting. Cut:\n\n- Openings that delay the story.\n- Scenes that change nothing.\n- Repeated information.\n- Unnecessary characters.\n- Explanations of what the reader already understands.\n\nMany writers find that cutting 10–20% of a first draft makes it stronger.\n\n### Getting feedback\nShare the revised story with two or three trusted readers: a writing group, a mentor, or readers who enjoy fiction. Ask specific questions:\n\n1. Where did you lose interest?\n2. Where were you confused?\n3. What did you feel at the ending?\n4. Which character felt most real, and which least?\n5. What do you think the story is about?\n\nListen without arguing. Look for patterns. Giving and Receiving Feedback on Writing covers this in depth.\n\n### Reading aloud\nRead the whole story aloud before finishing. Clumsy sentences, repeated words and unnatural dialogue become obvious when heard.\n\n### Worked example: a revision note\nAfter feedback, a writer noted: \"Three readers said the first page was slow. Two did not understand why Emeka didn't report the phone at once. One found the ending too neat.\" Revisions: cut the first 400 words and begin with the phone arriving; add a short scene showing Emeka's mother's unpaid hospital bill, so his hesitation makes sense; replace the job offer at the end with the quieter echo image of the scratched microphone. (Illustrative example.)\n\n### A revision checklist for the final draft\nBefore calling a story finished, check that the first line raises a question, the main character's desire is clear by the end of the first page, every scene changes something, the turning point comes from a choice, the ending does not explain the moral, names and details are consistent, dialogue is punctuated correctly, and the story meets the content standard. Tick each item honestly.\n\n### Knowing when to stop\nNo story is perfect. When revisions no longer improve it, and readers' main concerns are addressed, it is time to send it out and begin the next.\n\n### Common mistakes\n- Revising only sentences, never story and structure.\n- Refusing to cut.\n- Asking only friends who will praise.\n- Arguing with feedback instead of listening.\n- Skipping the final read-aloud.\n\n### Try it\nRevise a story draft using the layer table. Cut at least 10% of the words. Share it with two readers using the five questions, and write a revision note listing what you changed in response.\n\n### Key takeaways\n- Rest, then read as a reader before revising.\n- Revise from story and structure down to sentences and accuracy.\n- Cut what does not serve the story.\n- Seek specific feedback, look for patterns, and read aloud."
     },
     {
-     "q": "Which is a common weakness in Christian fiction?",
+     "title": "Sharing and submitting your stories",
+     "scripture": "Habakkuk 2:2; Ecclesiastes 11:1; Galatians 6:9",
+     "body": "\"Cast thy bread upon the waters: for thou shalt find it after many days\" (Ecclesiastes 11:1). A finished story is ready to find readers. Submitting work can feel daunting, and rejection is common, even for excellent writers. \"Let us not be weary in well doing\" (Galatians 6:9). Faithful, persistent sharing of good work is part of the writer's calling.\n\n### Where to share stories\n- **Literary magazines and journals,** print and online, in Nigeria, Africa and internationally.\n- **Christian magazines and anthologies** that publish fiction.\n- **Short story competitions,** such as the Commonwealth Short Story Prize, which is open to writers from Commonwealth countries including Nigeria, and the AKO Caine Prize for African Writing, which considers published short stories by African writers.\n- **Anthologies** from writing groups and publishers.\n- **Your own platforms:** blog, newsletter, reading events.\n- **Church and school publications.**\n\nCheck each publication's guidelines, eligibility and deadlines carefully, as they change.\n\n### Before you submit\n1. **Read the guidelines:** length, genre, formatting, simultaneous submissions, rights.\n2. **Read the publication:** does your story fit what they publish?\n3. **Format correctly:** usually a clean, readable font, double spacing, page numbers, your name and contact details as requested.\n4. **Proofread carefully.**\n5. **Keep records:** where you submitted, when, and the response.\n\n### The cover letter\nA short cover letter or email is usually enough:\n\n\"Dear [Editor's name],\nPlease consider my short story, 'The Label' (3,200 words), for [Magazine name]. It follows a teenage phone repairer in Lagos who must decide whether to report a stolen phone. My stories have appeared in [publications, if any]. Thank you for your time.\n[Name, contact details]\" (Illustrative example.)\n\nDo not summarise the whole plot, praise your own story, or explain its moral.\n\n### Rights and payment\nUnderstand what rights a publication asks for (often first publication rights for a period). Do not give away all rights permanently without understanding the terms. Be wary of competitions or publications that charge high fees with little evidence of real readership or prizes; research them before paying.\n\n### Handling rejection\nMost submissions are rejected, often for reasons that have nothing to do with quality: the editor may have accepted a similar story, or the issue may be full. When rejected:\n\n- Do not reply angrily.\n- Read any feedback carefully.\n- Revise if you see a way to improve.\n- Submit elsewhere.\n\n### Building a writing life\n- Write regularly, even when not inspired.\n- Read widely and deeply.\n- Join or start a writing group.\n- Keep a list of stories in progress and stories submitted.\n- Celebrate small successes.\n\n### Simultaneous submissions\nSome publications accept stories that are also being considered elsewhere (\"simultaneous submissions\"); others do not. Follow each publication's rules. If a story is accepted elsewhere, withdraw it promptly from other publications with a short, courteous message.\n\n### Reading your work in public\nReadings at churches, schools, libraries and writing events help you test stories and build an audience. Practise reading aloud, choose a passage of five to ten minutes that stands on its own, and introduce it briefly without explaining its meaning.\n\n### Protecting your work\nKeep copies of every draft and of every submission. Your story is protected by copyright as soon as it is written; you do not need to register it to own it. Read Copyright Basics for Every Writer for more.\n\n### Writing groups\nA writing group gives regular deadlines, honest feedback and encouragement. Meet monthly, share one piece each, and follow simple rules: read carefully, comment specifically, and keep each other's work confidential.\n\n### Common mistakes\n- Submitting without reading guidelines.\n- Sending first drafts.\n- Long cover letters that explain the story.\n- Paying fees to dubious competitions.\n- Giving up after a few rejections.\n\n### Try it\nFind three publications or competitions suitable for your story. For each, note eligibility, word limit, deadline, rights and submission method. Write a cover letter for one of them.\n\n### Key takeaways\n- Share stories through magazines, Christian publications, competitions, anthologies and your own platforms.\n- Read guidelines, format properly, proofread and keep records.\n- Write brief cover letters; understand rights; beware dubious fees.\n- Rejection is normal; revise, resubmit and keep writing."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What is the difference between theme and moral?",
      "options": [
-      "Conversions that happen too easily",
-      "Honest struggle",
-      "Complex characters",
-      "Earned endings"
+      "They are the same",
+      "Theme is always stated in the title",
+      "A moral is hidden; a theme is always explained",
+      "Theme is explored through the story; a moral is a lesson stated to the reader"
      ],
-     "answer": 0
+     "answer": 3,
+     "why": "Theme emerges from character, choice and consequence."
+    },
+    {
+     "q": "How does theme usually emerge in good fiction?",
+     "options": [
+      "Through a final paragraph explaining the lesson",
+      "Through a character's sermon",
+      "Through choices, change, images, contrast and the ending",
+      "Through footnotes"
+     ],
+     "answer": 2,
+     "why": "Readers discover theme through the story itself."
+    },
+    {
+     "q": "Which portrayal of faith is weakest in fiction?",
+     "options": [
+      "A character who prays honestly while doubting",
+      "A character who exists only to preach and resolves every problem instantly",
+      "A character who struggles to forgive",
+      "A believer who makes a costly choice"
+     ],
+     "answer": 1,
+     "why": "Preaching characters and instant resolutions feel false."
+    },
+    {
+     "q": "Which layer of revision should come first?",
+     "options": [
+      "Story and structure",
+      "Correcting commas",
+      "Choosing the font",
+      "Checking dialogue tags"
+     ],
+     "answer": 0,
+     "why": "Big decisions come before polishing sentences."
+    },
+    {
+     "q": "What does cutting usually do to a short story?",
+     "options": [
+      "Weakens it",
+      "Makes it too short to publish",
+      "Strengthens it by removing what does not serve the story",
+      "Removes the theme"
+     ],
+     "answer": 2,
+     "why": "Cutting delays, repetition and unnecessary scenes sharpens stories."
+    },
+    {
+     "q": "Which question is most useful to ask feedback readers?",
+     "options": [
+      "Where did you lose interest?",
+      "Did you like it?",
+      "Am I a good writer?",
+      "Should I give up?"
+     ],
+     "answer": 0,
+     "why": "Specific questions reveal where the story needs work."
+    },
+    {
+     "q": "What should a cover letter for a short story include?",
+     "options": [
+      "A full plot summary and the moral",
+      "Praise for the story's brilliance",
+      "A request for immediate payment",
+      "A brief introduction of the story, its length and the writer"
+     ],
+     "answer": 3,
+     "why": "Brief, professional letters let the story speak for itself."
+    },
+    {
+     "q": "What is the best response to a rejection?",
+     "options": [
+      "Reply angrily to the editor",
+      "Consider any feedback, revise if helpful and submit elsewhere",
+      "Stop writing",
+      "Submit the same story to the same publication the next day"
+     ],
+     "answer": 1,
+     "why": "Rejection is common; persistence and revision matter."
     }
    ]
   }
  ],
  "final": [
   {
-   "q": "What are Jesus' parables, as described in this course?",
+   "q": "Why did Jesus teach in parables, according to the course?",
    "options": [
-    "Short fiction that reveals truth about God and people",
-    "Historical reports",
-    "Legal documents",
-    "Songs"
+    "Because people could not understand plain speech",
+    "Stories carry truth in ways that reach hearers deeply and invite them to understand",
+    "Because parables were required by Jewish law",
+    "To avoid teaching anything difficult"
    ],
-   "answer": 0
+   "answer": 1,
+   "why": "Parables reached people through story, inviting them to hear and understand."
   },
   {
-   "q": "What does 'Christian fiction must be true' mean?",
+   "q": "Which is permitted under the STRONGS content standard?",
    "options": [
-    "True to life, human nature and the God who redeems",
-    "Every event must have happened",
-    "It must avoid all difficulty",
-    "It must contain a sermon"
+    "Profanity in dialogue for realism",
+    "Evil shown as attractive and without cost",
+    "Horror-centred stories",
+    "A story showing the real consequences of theft"
    ],
-   "answer": 0
+   "answer": 3,
+   "why": "Wrongdoing may be shown with its consequences."
   },
   {
-   "q": "What made the prodigal son's story move forward?",
+   "q": "Which best describes a premise?",
    "options": [
-    "His desire and the obstacles his own choices created",
-    "Nothing happened",
-    "Others made all his decisions",
-    "He had no desire"
+    "A statement of character, desire, obstacle and stakes",
+    "A list of characters",
+    "The last line of the story",
+    "The title"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "A premise captures the story's core."
   },
   {
-   "q": "Which point of view offers closeness to one character's thoughts?",
+   "q": "What is a character's need?",
    "options": [
-    "Third person limited",
-    "Omniscient",
-    "Second person",
-    "No narrator"
+    "The character's appearance",
+    "The setting of the story",
+    "The deeper lack the character may not recognise",
+    "The number of scenes"
    ],
-   "answer": 0
+   "answer": 2,
+   "why": "Need often differs from conscious desire and creates meaning."
   },
   {
-   "q": "What does 'in medias res' mean?",
+   "q": "What does \"show, don't tell\" mean?",
    "options": [
-    "Beginning in the middle of action",
-    "Beginning with background",
-    "Ending suddenly",
-    "Writing in the present tense"
+    "Never use narration",
+    "Use only dialogue",
+    "Describe everything visually",
+    "Reveal character and emotion through action, speech and detail rather than stating them"
    ],
-   "answer": 0
+   "answer": 3,
+   "why": "Showing lets readers discover for themselves."
   },
   {
-   "q": "Why should each event follow by cause and effect?",
+   "q": "What is head-hopping?",
    "options": [
-    "It makes the plot believable and connected",
-    "It makes the story longer",
-    "It avoids the turning point",
-    "It is unnecessary"
+    "Writing in the first person",
+    "Changing settings",
+    "Moving between characters' thoughts within a scene",
+    "Using flashbacks"
    ],
-   "answer": 0
+   "answer": 2,
+   "why": "Head-hopping breaks point-of-view consistency."
   },
   {
-   "q": "What turns Esther's plot around in chapter 6?",
+   "q": "What should drive the turning point?",
    "options": [
-    "The sleepless king reads the records",
-    "Esther leaves the palace",
-    "Haman is promoted",
-    "Mordecai moves away"
+    "Coincidence",
+    "The character's own choices and actions",
+    "A sudden stranger",
+    "The weather alone"
    ],
-   "answer": 0
+   "answer": 1,
+   "why": "Character-driven turning points are most satisfying."
   },
   {
-   "q": "Which is good description?",
+   "q": "Which ending should be avoided?",
    "options": [
-    "A few telling, sensory details woven into action",
-    "Three pages describing a room",
-    "No details at all",
-    "Only adjectives"
+    "An ending that explains the moral",
+    "An echo ending",
+    "A quiet ending",
+    "An open ending after the main movement is complete"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "Moralising endings undercut the story's power."
   },
   {
-   "q": "How did Jesus often end parables?",
+   "q": "What makes a scene necessary?",
    "options": [
-    "Without explanation: 'He that hath ears to hear, let him hear'",
-    "With a long lecture",
-    "With a list of morals",
-    "With an apology"
+    "It is long",
+    "It contains dialogue",
+    "Something changes by its end",
+    "It describes the weather"
    ],
-   "answer": 0
+   "answer": 2,
+   "why": "Scenes that change nothing can usually be cut."
   },
   {
-   "q": "What should you do after drafting a story?",
+   "q": "How should Nigerian settings be written?",
    "options": [
-    "Read it aloud, get feedback and revise",
-    "Publish immediately",
-    "Never show anyone",
-    "Delete it"
+    "Specifically, accurately and respectfully, with all the senses",
+    "Generically, so they could be anywhere",
+    "As backward or comic",
+    "Only through visual description"
    ],
-   "answer": 0
+   "answer": 0,
+   "why": "Specific, respectful detail makes settings real."
+  },
+  {
+   "q": "What is subtext in dialogue?",
+   "options": [
+    "Words in brackets",
+    "Translations of local languages",
+    "Stage directions",
+    "What lies beneath the words characters say"
+   ],
+   "answer": 3,
+   "why": "Characters often communicate more than they say."
+  },
+  {
+   "q": "How should anger be shown without profanity?",
+   "options": [
+    "It cannot be shown",
+    "Through tone, action and restraint, or by noting that a character used a word without quoting it",
+    "By writing asterisks for swear words",
+    "By using foreign swear words"
+   ],
+   "answer": 1,
+   "why": "Strong emotion can be conveyed without profanity."
+  },
+  {
+   "q": "What should come first when revising?",
+   "options": [
+    "Punctuation",
+    "Story and structure",
+    "Font size",
+    "The cover letter"
+   ],
+   "answer": 1,
+   "why": "Larger issues should be fixed before polishing."
+  },
+  {
+   "q": "What is the best way to deal with rejection from a magazine?",
+   "options": [
+    "Never submit again",
+    "Argue with the editor",
+    "Publish an angry post about the magazine",
+    "Revise if helpful and submit elsewhere"
+   ],
+   "answer": 3,
+   "why": "Persistence and revision are part of the writing life."
   }
  ],
  "title": "Short Story Writing",
  "category": "fiction",
  "level": "Intermediate",
- "effort": "3 hours a week",
- "summary": "Write short fiction with strong characters, tight plots and stories that carry truth without preaching.",
- "about": "Jesus taught in stories, and fiction still opens doors that arguments cannot. This course teaches the craft of the short story: idea, character, point of view, plot, setting, dialogue and theme. You will write and revise a complete short story and learn how Christian writers can tell honest, excellent stories for any audience.",
- "audience": "Aspiring fiction writers, students, and members of the STRONGS Writers community.",
- "prerequisites": "Christian Writing Foundations is helpful but not required.",
+ "effort": "3–4 hours a week",
+ "hours": "32",
+ "summary": "Write short stories that hold readers and carry meaning: ideas and premises, characters with desire, point of view and voice, conflict and structure, openings and endings, scene, setting and dialogue, theme without preaching, revision and submission.",
+ "about": "Jesus taught in stories, and the prophet Nathan reached a king's conscience through one. Short stories still do what lectures cannot: they let readers live another life for a few pages and come back changed. This course teaches the craft of the short story from first idea to submitted manuscript. You will learn what makes a short story different from a novel or an anecdote, and how to grow an idea into a premise. You will build characters who want something and need something else, choose a point of view and find a voice. You will shape conflict and stakes, structure a story around a turning point, and write openings that hook and endings that resonate. Later modules teach scene and summary, pacing, setting drawn from Nigerian and other places, and dialogue that sounds real, including Pidgin and local languages. The final module shows how theme emerges without preaching, how to revise with feedback, and how to submit to magazines and competitions. All work follows the STRONGS content standard of Philippians 4:8. The capstone is a finished, revised short story.",
+ "audience": "Aspiring and developing fiction writers, Christian writers who want to tell stories that carry truth, students of literature, teachers and youth leaders who write stories, and anyone who wants to write short fiction well.",
+ "prerequisites": "None: open to everyone. It builds on Narrative and Descriptive Writing and Christian Writing Foundations, and leads to the Fiction and Novel Writing department courses.",
  "outcomes": [
-  "Outline a short story from idea to ending",
-  "Write in first or third person consistently",
-  "Use the 'show, don't tell' principle in scenes",
-  "Complete and revise a 2,000 to 4,000 word short story"
+  "Write a one-sentence premise and a character profile with desire, need and flaw",
+  "Write the same scene in two points of view and explain the difference",
+  "Outline a story around a turning point with a clear beginning, middle and end",
+  "Write dialogue that reveals character and moves the story forward",
+  "Complete and revise a short story of 2,500–4,000 words ready for submission"
  ],
  "assignment": {
-  "title": "Practical assignment: a complete short story",
-  "body": "Write an original short story of 2,000 to 4,000 words. Hand in:\n\n1. A character sketch of your main character (desire, fear, contradiction, change).\n2. A one-paragraph plot outline showing the turning point.\n3. The complete story.\n4. A 250 to 400 word reflection on your POV choice, how the theme emerges without preaching, feedback from at least one reader, and your main revisions."
+  "title": "Capstone: a finished short story",
+  "body": "Write, revise and prepare for submission an original short story of 2,500–4,000 words that follows the STRONGS content standard.\n\n**Deliverables**\n1. **Premise and character profile (200–300 words):** a one-sentence premise and a profile of the main character (desire, need, flaw, strength, fear, telling detail, speech).\n2. **Outline:** beginning with inciting incident, three escalating steps in the middle, turning point and ending.\n3. **First draft** (labelled).\n4. **Final story (2,500–4,000 words):** with a strong opening, consistent point of view, at least three dramatised scenes, specific setting, natural dialogue, a turning point driven by the character's choice, and a resonant ending without moralising.\n5. **Revision note (300–400 words):** what you changed at each layer, what feedback you received from at least two readers, and how you responded.\n6. **Submission package:** a list of three suitable publications or competitions with their requirements, and a cover letter for one.\n\n**Marking guide (100 marks)**\n- Purpose and audience (15): a clear premise and a story suited to its intended readers and publication.\n- Content (25): a living main character with desire and need, real conflict and rising stakes, and theme that emerges without preaching, within the content standard.\n- Structure (20): effective opening, escalating middle, character-driven turning point and resonant ending; good balance of scene and summary.\n- Style and language (25): consistent point of view and voice, vivid specific setting, natural dialogue, varied and clear sentences.\n- Accuracy and presentation (15): correct grammar and punctuation, accurate details, professional formatting, a complete revision note and submission package.\n\n**Model extract (opening)**\n\"The phone came in on a Tuesday, wrapped in a school handkerchief. 'Screen,' the boy said, and put two thousand naira on the counter. It was a newer model than any Emeka had repaired that month. When he eased off the back, he found a small white label, half scratched away: GRACE ASSEMBLY, SURULERE. CHOIR. He looked up. Across the shop, Oga Chidi's nephew was laughing into his own phone, his feet on the table.\" (Illustrative example.)"
  },
  "reading": [
+  "Anton Chekhov, Selected Stories (public-domain translations)",
+  "O. Henry, Collected Stories",
   "Flannery O'Connor, Mystery and Manners",
-  "Chinua Achebe, Girls at War and Other Stories"
+  "Ursula K. Le Guin, Steering the Craft",
+  "Janet Burroway, Writing Fiction",
+  "Leland Ryken, The Christian Imagination"
  ]
 }

@@ -254,7 +254,7 @@ The earlier writing courses were written before the course quality standard in `
 
 | # | Course | Level | Slug | Status |
 | --- | --- | --- | --- | --- |
-| D4.1 | Short Story Writing | Intermediate | `short-story-writing` | planned |
+| D4.1 | Short Story Writing | Intermediate | `short-story-writing` | written |
 | D4.2 | Creative Nonfiction and Memoir | Intermediate | `creative-nonfiction-and-memoir` | planned |
 | D4.3 | Poetry and Psalm Writing | Foundation | `poetry-and-psalm-writing` | planned |
 | D4.4 | Scriptwriting for Stage and Screen | Intermediate | `scriptwriting-for-stage-and-screen` | planned |
