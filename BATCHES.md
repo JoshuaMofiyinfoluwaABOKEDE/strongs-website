@@ -99,7 +99,7 @@ Department id: `foundations`
 | # | Course | Level | Size | Slug | Status |
 | --- | --- | --- | --- | --- | --- |
 | 43 | Formatting Documents in Word and Google Docs | Foundation | Microcourse | `formatting-documents-in-word-and-google-docs` | written |
-| 44 | Digital Tools and Workflows for Writers | Foundation | Comprehensive | `digital-tools-and-workflows-for-writers` | planned |
+| 44 | Digital Tools and Workflows for Writers | Foundation | Comprehensive | `digital-tools-and-workflows-for-writers` | written |
 | 45 | Writing Responsibly with AI Tools | Intermediate | Comprehensive | `writing-responsibly-with-ai-tools` | planned |
 | 46 | Fact-Checking Your Own Writing | Intermediate | Essential | `fact-checking-your-own-writing` | planned |
 | 47 | Critical Thinking and Clear Reasoning for Writers | Intermediate | Comprehensive | `critical-thinking-and-clear-reasoning-for-writers` | planned |
