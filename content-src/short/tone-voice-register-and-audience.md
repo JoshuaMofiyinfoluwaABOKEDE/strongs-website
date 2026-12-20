@@ -115,6 +115,17 @@ The register and tone change with each reader. The voice, practical and caring, 
 ### Becoming all things to all men, honestly
 Paul wrote, "I am made all things to all men, that I might by all means save some" (1 Corinthians 9:22). Adapting register is not insincerity; it is love for the reader. What must not change is truth. You may change how you say something; you must not change what is true to please an audience.
 
+### The three compared at a glance
+| | Tone | Voice | Register |
+| --- | --- | --- | --- |
+| What it is | The attitude of one message | The writer's recognisable character across messages | The level of language suited to the setting |
+| How often it changes | With every message | Slowly, over a writer's life | With every setting and channel |
+| Main question | How do I feel about this reader and this matter? | Who am I as a writer? | What does this setting expect? |
+| Example of a problem | A thank-you note that sounds cold | Prose that sounds like everyone else | Slang in an application letter |
+| Main fix | Adjust word choice and emphasis | Read widely; write honestly | Study the genre and channel |
+
+When a draft feels wrong, use the table to locate the problem. A complaint that "this does not sound like me" is about voice; "this sounds rude" is about tone; "this is too casual for the bank" is about register.
+
 ### Common mistakes
 - Using "tone" and "voice" as if they meant the same thing.
 - Thinking a strong voice means using one register for everyone.
@@ -541,6 +552,17 @@ A real apology names the wrong, takes responsibility, shows understanding of the
 **After:** "Dear Musa, thank you for applying for the Bright Futures scholarship and for your careful essay on rural health. We received over three hundred applications for twenty places this year, and we are not able to offer you a place. We encourage you to apply again next year; the strongest applications showed a clear plan for using the course in a specific community. We wish you every success in your studies." (Illustrative example.)
 
 The second gives the decision clearly, explains it, offers useful feedback and leaves the door open.
+
+### Words that soften and words that harden
+| Hardening | Softening, still clear |
+| --- | --- |
+| "You failed to submit the report." | "We have not yet received the report." |
+| "Your request is rejected." | "We are unable to approve the request." |
+| "This is unacceptable." | "This does not meet the standard we agreed." |
+| "You must fix this immediately." | "Please correct this by Thursday." |
+| "Obviously, you did not read the guidelines." | "The guidelines ask for three references; this application has one." |
+
+Softening never means hiding the message. Each softened version above still states the problem plainly. What changes is that blame, contempt and exaggeration are removed, so the reader can respond to the facts.
 
 ### Common mistakes
 - Burying bad news so deeply that the reader misses it.
@@ -977,6 +999,19 @@ The quickest way to learn the register of an unfamiliar genre is to read good ex
 
 ### Register in templates
 Many offices rely on templates for letters and notices. Templates save time, but they often carry an old, stiff register: "I am directed to inform you…", "Please be guided accordingly." Review the templates you inherit. Keep the useful structure and update the language so that it suits today's readers.
+
+### One event, several registers
+A single church event may need half a dozen texts, each in a different register. (Illustrative example.)
+
+| Text | Channel | Register features |
+| --- | --- | --- |
+| Invitation to the state governor | Formal letter | Full titles, formal salutation, complete sentences, no contractions |
+| Announcement to members | Read aloud in service | Warm, short sentences, repeated key details |
+| WhatsApp flyer caption | Group chat | Brief, friendly, date and time first, one emoji at most |
+| Press release | Email to newspapers | Neutral, third person, facts first, quotation from a leader |
+| Thank-you note to volunteers | Card or message | Personal, specific praise, warm close |
+
+Planning these together, with a shared fact sheet of names, dates and spellings, keeps the facts consistent while each text keeps the register its readers expect.
 
 ### Common mistakes
 - Using advert energy in solemn genres.

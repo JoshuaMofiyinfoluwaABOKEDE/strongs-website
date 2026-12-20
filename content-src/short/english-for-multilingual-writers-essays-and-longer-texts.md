@@ -187,6 +187,17 @@ Many experienced writers draft the introduction last, or revise it heavily at th
 ### Abstracts and summaries
 In research papers and reports, an abstract or executive summary comes before the introduction. It is a complete miniature of the text: purpose, method, main findings and conclusions, usually in 150 to 300 words. Write it last, and make sure it can be understood without reading the full text.
 
+### Moves in an academic introduction
+| Move | Purpose | Typical language |
+| --- | --- | --- |
+| 1. Context | Show why the topic matters | "Access to clean water remains a major challenge in ..." |
+| 2. Gap or problem | Show what is not yet known or solved | "However, little research has examined ..." |
+| 3. Aim | State what this text does | "This essay examines ..." / "This report assesses ..." |
+| 4. Thesis or main answer | Give the position | "It argues that ..." |
+| 5. Map | Preview the structure | "Section 2 reviews ...; Section 3 ..." |
+
+Many multilingual writers spend too long on the first move. In most essays of 2,000–3,000 words, all five moves fit in one paragraph of 150–250 words.
+
 ### Common mistakes
 - Opening with very general statements or dictionary definitions.
 - Introductions with no thesis or plan.
@@ -365,6 +376,17 @@ The right level of hedging varies by genre. Research articles hedge carefully. P
 ### Practice with a scale
 Write one claim at five levels of confidence, from "proves" to "may possibly". Then decide which level your evidence supports. This simple exercise trains your ear to hear confidence in English sentences.
 
+### Hedges and boosters by strength
+| Strength | Verbs | Adverbs | Phrases |
+| --- | --- | --- | --- |
+| Very cautious | may, might | possibly | "It is possible that ..." |
+| Cautious | suggest, appear, seem | probably, likely | "The evidence suggests that ..." |
+| Moderate | indicate, show | generally, largely | "In most cases ..." |
+| Confident | demonstrate, establish | clearly | "The results show conclusively that ..." |
+| Very confident (use rarely) | prove | certainly, undoubtedly | "There is no doubt that ..." |
+
+Choose the row that matches your evidence. A single small survey can usually "suggest"; it rarely "proves". In academic writing, the very confident row is used sparingly, usually for well-established facts.
+
 ### Common mistakes
 - Using "prove" or "it is a fact" for limited evidence.
 - Stacking several hedges in one claim.
@@ -529,6 +551,20 @@ Not every phrasal verb is too informal ("carry out" research is normal), but che
 ### Learning vocabulary in context
 Lists alone rarely build usable vocabulary. When you meet an Academic Word List word in your reading, copy the whole sentence into your vocabulary notebook, note its grammar (countable or uncountable, preposition that follows), and write one sentence of your own on a topic from your field.
 
+### Informal and academic equivalents
+| Informal or spoken | More academic |
+| --- | --- |
+| a lot of | many, much, a large number of, considerable |
+| get | obtain, receive, become |
+| find out | discover, determine, establish |
+| look at | examine, consider, analyse |
+| go up / go down | increase, rise / decrease, fall |
+| big | large, substantial, significant |
+| show up | appear, emerge |
+| kind of / sort of | somewhat, rather (or omit) |
+
+Use the right-hand column naturally, not mechanically. "The results increased" is less clear than "The results improved". The aim is precision, not long words.
+
 ### Common mistakes
 - Using informal words such as "a lot of", "big" and "thing" in academic work.
 - Overloading sentences with nominalisations.
@@ -586,6 +622,14 @@ APA is common in education, psychology and many social sciences; Harvard (author
 
 ### Common knowledge
 You do not need to cite facts that are common knowledge in your field and widely available, such as "Abuja is the capital of Nigeria". When unsure whether something is common knowledge, cite it.
+
+### Reporting verbs by meaning
+| Writer's stance | Neutral | Agreeing | Questioning |
+| --- | --- | --- | --- |
+| Verbs | states, notes, describes, reports | shows, demonstrates, establishes | claims, asserts, alleges |
+| Example | "Okonkwo (2024) notes that ..." | "Okonkwo (2024) shows that ..." | "Okonkwo (2024) claims that ..." |
+
+The verb you choose tells the reader whether you accept the source. "Shows" signals agreement; "claims" signals doubt. Choose deliberately, and do not use "claims" merely for variety, since readers will take it as criticism.
 
 ### Common mistakes
 - Changing a few words of a source and calling it your own.
@@ -757,6 +801,18 @@ Many international funders ask for a logical framework (logframe) or results fra
 
 ### Reading the funder's guidance
 Before drafting a proposal, read the funder's guidance twice. Note the eligibility rules, priorities, word limits, required sections and scoring criteria. Write each section to answer the funder's questions directly, using their headings. Reviewers often score proposals against a checklist; make it easy for them to find each item.
+
+### Report sections and what international readers look for
+| Section | What readers look for |
+| --- | --- |
+| Executive summary | The main findings and requests on one page |
+| Background | Enough context to understand local conditions, without long history |
+| Methods | How information was gathered, so that results can be trusted |
+| Results | Clear figures, tables and comparisons with targets |
+| Challenges | Honest account of problems and how they were handled |
+| Recommendations or next steps | Specific, numbered actions with owners and dates |
+
+Readers who handle many reports often read only the summary and recommendations closely. Make those sections complete on their own.
 
 ### Common mistakes
 - Assuming international readers know Nigerian places, acronyms and idioms.

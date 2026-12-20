@@ -298,6 +298,17 @@ The revision drops military and contemptuous language, honours the villagers' we
 ### Writing for mixed audiences
 Many Nigerian documents reach readers of several faiths: school letters, workplace notices, community announcements. In such writing, avoid assuming that every reader shares your faith. A school letter might wish families "a peaceful Christmas and a joyful New Year" in December and "Eid Mubarak" at the end of Ramadan. A community notice can invite "all residents" rather than "all brethren". This is courtesy, not compromise.
 
+### Terms to prefer
+| Avoid | Prefer | Why |
+| --- | --- | --- |
+| "Mohammedan" | Muslim | The term Muslims use for themselves |
+| "pagan", "heathen" (as labels for people) | adherents of traditional religion, practitioners of [named tradition] | Accurate and respectful description |
+| "the Catholics are ...", "the Pentecostals are ..." (sweeping) | "many Catholic parishes ...", "some Pentecostal churches ..." | Avoids generalising whole traditions |
+| "fanatics" for devout believers | "devout", "committed", or a description of the specific behaviour | Separates faith from wrongdoing |
+| "Islamic terrorists" (general) | name the specific group | Avoids linking a whole faith to violence |
+
+Precision of this kind is not compromise. A Christian writer can state convictions clearly while describing others accurately.
+
 ### Common mistakes
 - Using insulting labels for other faiths or denominations.
 - Blaming a whole religion for the acts of extremists.
@@ -560,6 +571,18 @@ The revision gives a cause, a named person (with permission), a specific need, a
 ### Titles and terms for workers
 Where workers have recognised titles, use them: "the head cleaner, Mrs Ola", "our security officer, Mr Danjuma", "the farm manager". In meeting minutes and reports, list contributors by role and name, not only by rank. When thanking people, thank the cleaner and the cook as specifically as the guest speaker. Readers notice who is named and who is invisible.
 
+### Terms for social position
+| Avoid | Prefer |
+| --- | --- |
+| "the poor" as a fixed group | "families living on low incomes", "people in poverty" |
+| "illiterates" | "adults who have not had the chance to learn to read" |
+| "house girl", "house boy" | "domestic worker", or the person's name and role |
+| "old people", "the aged" | "older people", "older adults", "elders" where culturally appropriate |
+| "street urchins" | "children living or working on the street" |
+| "villagers" (as a dismissive label) | "residents of [named village]" |
+
+These terms describe a situation rather than define a person by it. They also remind readers that poverty, illiteracy and street life are circumstances people can leave.
+
 ### Common mistakes
 - Turning poor people into a faceless category.
 - Using scornful words for jobs, backgrounds or rural life.
@@ -719,6 +742,18 @@ Many word processors can show readability statistics, such as average sentence l
 
 ### Accessible language for local readers
 In many Nigerian communities, the most accessible version of an important message is not in English at all. For health notices, public information and invitations aimed at whole communities, consider translations into the main local languages, reviewed by fluent speakers, alongside the English version. Pictures and simple symbols help readers with limited literacy. Audio versions, such as announcements on community radio or recorded messages shared in group chats, reach people who cannot read print easily.
+
+### Accessibility at a glance
+| Reader need | Practical step |
+| --- | --- |
+| Low vision | Minimum 12-point body text, strong contrast, no meaning carried by colour alone |
+| Blind readers using screen readers | Real headings, alternative text for images, accessible PDFs |
+| Limited literacy | Short sentences, common words, pictures with captions |
+| Readers of English as an additional language | No idioms, explained abbreviations, consistent terms |
+| Dyslexia | Clear sans-serif font, left-aligned text, generous spacing |
+| Limited data or old phones | Small files, text rather than image-only flyers |
+
+One document rarely needs every step, but checking the table before publishing catches the barriers most likely to exclude your readers.
 
 ### Common mistakes
 - Using bold text instead of real headings.

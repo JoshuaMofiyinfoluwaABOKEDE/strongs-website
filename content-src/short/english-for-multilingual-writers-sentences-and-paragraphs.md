@@ -179,6 +179,17 @@ Also note "look forward to + -ing": "I look forward to meeting you," not "to mee
 ### Keeping tense consistent
 Within a paragraph, stay in one time frame unless the meaning requires a change. A story told in the past should stay in the past: "We arrived at noon. The hall was empty, and the caretaker was asleep." Switching to the present halfway ("Then the pastor comes in and he is shouting") confuses readers, though it is common in spoken storytelling in many languages. In reports, describe what you did in the past and what is generally true in the present: "We interviewed 40 traders. Most traders rely on credit."
 
+### Stative verbs often misused in the progressive
+| Usual in Nigerian speech | Standard written English |
+| --- | --- |
+| "I am having two brothers." | "I have two brothers." |
+| "She is knowing the answer." | "She knows the answer." |
+| "We are understanding the problem now." | "We understand the problem now." |
+| "This bag is belonging to my sister." | "This bag belongs to my sister." |
+| "I am wanting to apply." | "I want to apply." |
+
+Stative verbs describe states (possession, knowledge, feeling, belonging) rather than actions, and in standard written English they are rarely used in the progressive. Some, such as "have", can be progressive when they describe an action: "We are having a meeting."
+
 ### Common mistakes
 - Leaving verbs in the present when a past time word is used.
 - Using the present perfect with a finished time ("yesterday", "last year").
@@ -286,6 +297,16 @@ Only a few marks can end or divide independent clauses in English: the full stop
 ### Checking long sentences
 When a sentence runs past about 30 words, read it again slowly. Count the independent clauses and check how each is joined. Often the cure is simply a full stop in the middle.
 
+### Four ways to join two sentences
+| Method | Example | Effect |
+| --- | --- | --- |
+| Full stop | "The bus was late. We missed the service." | Two separate, equal points |
+| Semicolon | "The bus was late; we missed the service." | Two closely related points |
+| Comma and coordinating conjunction | "The bus was late, so we missed the service." | Relationship stated simply |
+| Subordinating conjunction | "Because the bus was late, we missed the service." | One idea depends on the other |
+
+Each method is correct. Choose according to how closely the ideas are linked and how much you want to show their relationship. A comma alone, without a conjunction, is not one of the options.
+
 ### Common mistakes
 - Joining independent clauses with only a comma.
 - Running clauses together with no punctuation.
@@ -354,6 +375,18 @@ These patterns are not perfectly logical, so learn common phrases as wholes: "in
 
 ### Linking words and sentence length
 Linking words help, but they can also create very long sentences. If a sentence already contains two linking words, consider splitting it. "Although the cost was high and because we had no other choice, we bought it, but it broke within a week" is clearer as "The cost was high, but we had no other choice, so we bought it. It broke within a week."
+
+### Linking words grouped by meaning
+| Meaning | Within a sentence | Between sentences |
+| --- | --- | --- |
+| Addition | and | In addition, Moreover, Also |
+| Contrast | but, although, while | However, In contrast, Nevertheless |
+| Cause | because, since, as | For this reason, |
+| Result | so | Therefore, As a result, Consequently |
+| Example | such as | For example, For instance |
+| Time | when, after, before | Then, Afterwards, Finally |
+
+Notice that "however" and "therefore" normally link sentences, not clauses: "The fees rose. However, enrolment increased", not "The fees rose, however enrolment increased."
 
 ### Common mistakes
 - Using "however" as if it were "but".

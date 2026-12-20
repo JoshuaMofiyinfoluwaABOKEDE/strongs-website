@@ -122,6 +122,16 @@ British style, which Nigerian official writing generally follows, writes the day
 ### Days of the week with dates
 Adding the day helps readers plan: "Saturday 14 June 2027". But check that the day and date match before printing; a mismatched day and date on an invitation causes confusion and phone calls. When in doubt, leave the day out. In a series of dates, such as a programme of events, use the same pattern for every entry.
 
+### Date and time styles compared
+| Style | Date | Time | Where you will see it |
+| --- | --- | --- | --- |
+| British and common Nigerian formal | 14 March 2027 | 3.30 p.m. or 15:30 | Letters, reports, programmes |
+| American | March 14, 2027 | 3:30 p.m. | American publications and software |
+| International standard (ISO 8601) | 2027-03-14 | 15:30 | Databases, file names, technical documents |
+| All-figure (avoid in prose) | 14/03/27 | | Forms; ambiguous for international readers |
+
+Choose one style for a document and keep to it. For file names, the international standard sorts correctly by date: "2027-03-14 Board minutes" will appear in date order in any folder.
+
 ### Common mistakes
 - Writing numeric dates that international readers will misread.
 - Adding "in the morning" to a.m. times.
@@ -174,6 +184,17 @@ The edit adds the space before the unit, fixes "between… and", writes millions
 
 ### Checking figures before publishing
 Before any document with figures goes out, do one pass for numbers alone. Add up every total yourself. Check that a figure quoted in the summary matches the same figure in the body and the table. Check that percentages in a breakdown add up to 100, or explain why they do not (for example, because of rounding). Most embarrassing errors in reports are mismatched figures, not grammar.
+
+### Common units and their symbols
+| Quantity | Unit | Symbol | Example |
+| --- | --- | --- | --- |
+| Length | kilometre, metre, centimetre | km, m, cm | 12 km from Ibadan |
+| Mass | kilogram, gram | kg, g | a 50 kg bag of rice |
+| Volume | litre, millilitre | l (or L), ml | 25 litres of diesel |
+| Area | hectare, square metre | ha, m² | a 2 ha farm |
+| Temperature | degree Celsius | °C | 38 °C in Maiduguri |
+
+Symbols take no full stop and no plural "s": "5 kg", not "5 kgs." or "5 kgs". Leave a space between the number and the symbol, except with the percentage sign in most styles ("38 °C", but "45%"). Write units in full in ordinary prose when no number is attached: "a few kilometres away".
 
 ### Common mistakes
 - Writing "kgs" or "kms" for plural units.
@@ -286,6 +307,18 @@ Some organisations spell their names in unusual ways, with all capitals, lower c
 
 ### When in doubt
 If you cannot decide whether a word is a name, check how the institution writes it on its own letterhead or website, or look in a good dictionary. Avoid the habit of capitalising words simply because they feel important: "our Vision", "the Programme", "every Member". Too many capitals make text look like an advertisement and make true names harder to spot.
+
+### Capital or not?
+| Capital | Lower case |
+| --- | --- |
+| the Federal Ministry of Health | a ministry, the ministry's officials |
+| Lagos State | the state government (in general use) |
+| the River Niger | the river, rivers in the south |
+| the University of Ibadan | a university, several universities |
+| Northern Nigeria (as a recognised region in some contexts) | northern Kaduna (direction) |
+| the Bible, Scripture | biblical, scriptural |
+
+When an institution's full name is shortened in a later reference ("the Ministry"), house styles differ. Many keep the capital for a specific named body; others use lower case. Record your choice in the style sheet.
 
 ### Common mistakes
 - Capitalising important-seeming common nouns: "the Students", "a Rally", "our Pastor".
@@ -408,6 +441,17 @@ Keep the sheet beside you when writing and checking. Share it with everyone who 
 ### Worked example: a report extract
 **Before:** "The P.T.A. met with the L.G.A Chairman & Engr Bello on Tues. They discussed the new J.S.S. block, approx. cost N12m. The N.Y.S.C. member will supervise e.g. the plumbing etc."
 **After:** "The Parent–Teacher Association (PTA) met the local government chairman and Engr. Bello on Tuesday. They discussed the new junior secondary school block, at an estimated cost of ₦12 million. A National Youth Service Corps (NYSC) member will supervise parts of the work, such as the plumbing." (Illustrative example.)
+
+### Latin abbreviations writers confuse
+| Abbreviation | Latin | Meaning | Example |
+| --- | --- | --- | --- |
+| e.g. | exempli gratia | for example | root crops, e.g. yam and cassava |
+| i.e. | id est | that is | the capital, i.e. Abuja |
+| etc. | et cetera | and so on | pens, pencils, rulers, etc. |
+| cf. | confer | compare | cf. Chapter 3 |
+| viz. | videlicet | namely | two states, viz. Oyo and Osun |
+
+Do not use "etc." after "e.g." (the "for example" already signals that the list is incomplete). In plain writing for general readers, the English words ("for example", "that is") are often clearer than the abbreviations.
 
 ### Common mistakes
 - Using short forms without introducing them.

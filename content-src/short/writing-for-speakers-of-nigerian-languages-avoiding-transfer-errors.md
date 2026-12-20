@@ -298,6 +298,19 @@ When editing, run your eye along every noun and ask: Is it countable? Is it sing
 ### Plural of compound nouns
 In compound nouns, the plural usually goes on the main word: "sons-in-law", "heads of department", "passers-by". Nigerian usage sometimes pluralises the wrong part ("head of departments").
 
+### Uncountable nouns often pluralised
+| Often written | Standard written English |
+| --- | --- |
+| informations | information, pieces of information |
+| advices | advice, pieces of advice |
+| equipments | equipment, items of equipment |
+| furnitures | furniture, items of furniture |
+| luggages | luggage, bags |
+| staffs (meaning employees) | staff, members of staff |
+| jewelleries | jewellery, pieces of jewellery |
+
+These nouns are uncountable in standard English, so they take no plural "s" and no "a". To count them, use a unit word: "two pieces of advice", "three items of equipment".
+
 ### Common mistakes
 - Leaving off "-s" after numbers and "many".
 - Writing "one of the" with a singular noun.
@@ -498,6 +511,17 @@ In fiction, drama, memoir and dialogue, Nigerian patterns bring characters to li
 ### Emphasis in formal English
 Formal English shows emphasis through word order, precise verbs and well-chosen adverbs rather than repetition or particles: "The rains failed completely", "Above all, the community needs clean water", "This was the most serious flood in a decade." Choose one emphatic device per sentence; more becomes shouting.
 
+### Spoken Nigerian patterns and formal equivalents
+| Spoken pattern | Formal written English |
+| --- | --- |
+| "The man, he came yesterday." | "The man came yesterday." |
+| "It is me that will go." | "I will go." / "I am the one who will go." |
+| "He is very very serious." | "He is extremely serious." |
+| "I don't have no money." | "I don't have any money." / "I have no money." |
+| "Small small, we will finish." | "Gradually, we will finish." |
+
+These patterns are natural and expressive in speech and in Nigerian Pidgin. In formal writing, use the right-hand forms unless you are quoting someone or deliberately writing in a Nigerian voice.
+
 ### Common mistakes
 - Using reduplication such as "small small" in formal writing.
 - Starting sentences with a topic and then a pronoun.
@@ -613,6 +637,19 @@ If you teach English, use this course's categories when marking. Instead of only
 
 ### Celebrating progress
 Keep your old checklists. Looking back after six months at the patterns you have overcome is encouraging, and a reminder that steady effort works.
+
+### Worked example: a completed checklist
+Halima, a graduate from Kano preparing for a civil service examination, built this checklist from three of her essays. (Illustrative example.)
+
+| Pattern | Count in 2,400 words | Check |
+| --- | --- | --- |
+| Missing or extra "the" | 17 | Read every noun; ask "general or specific?" |
+| Uncountable nouns with "s" | 6 | Search for "informations", "advices", "equipments" |
+| Topic + pronoun ("The director, he ...") | 5 | Search for a comma followed by "he", "she" or "they" |
+| "Discuss about", "emphasise on" | 4 | Search for "about" and "on" after verbs |
+| Tense shifts in narrative | 3 | Read narrative paragraphs for tense only |
+
+After a month of editing with this list, her count for the first pattern fell to four in a similar sample. The checklist made her improvement visible and kept her editing focused.
 
 ### Common mistakes
 - Using a general error list instead of your own patterns.
