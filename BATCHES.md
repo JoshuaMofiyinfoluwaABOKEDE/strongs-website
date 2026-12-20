@@ -88,7 +88,7 @@ Department id: `foundations`
 | # | Course | Level | Size | Slug | Status |
 | --- | --- | --- | --- | --- | --- |
 | 37 | Tone, Voice, Register and Audience | Intermediate | Comprehensive | `tone-voice-register-and-audience` | written |
-| 38 | Mechanics and Style Conventions: Numbers, Capitals and Abbreviations | Foundation | Microcourse | `mechanics-and-style-conventions-numbers-capitals-and-abbreviations` | planned |
+| 38 | Mechanics and Style Conventions: Numbers, Capitals and Abbreviations | Foundation | Microcourse | `mechanics-and-style-conventions-numbers-capitals-and-abbreviations` | written |
 | 39 | Inclusive and Respectful Language | Intermediate | Essential | `inclusive-and-respectful-language` | planned |
 | 40 | English for Multilingual Writers: Sentences and Paragraphs | Foundation | Essential | `english-for-multilingual-writers-sentences-and-paragraphs` | planned |
 | 41 | English for Multilingual Writers: Essays and Longer Texts | Intermediate | Essential | `english-for-multilingual-writers-essays-and-longer-texts` | planned |
