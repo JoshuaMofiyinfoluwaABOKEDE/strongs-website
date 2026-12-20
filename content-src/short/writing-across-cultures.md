@@ -210,27 +210,27 @@ Choose two readers or organisations from different cultures that you write to or
 - In the choice of font
 > The iceberg's hidden part causes most problems.
 ? How should cultural knowledge be used when writing to an individual?
+* As a starting hypothesis, adjusted to the actual reader
 - As a fixed description of that person
 - It should be ignored entirely
-* As a starting hypothesis, adjusted to the actual reader
 - Only for readers outside Nigeria
 > Individuals differ within every culture.
 ? Who described the spectrum from high-context to low-context communication?
 - Geert Hofstede
-* Edward T. Hall
 - Erin Meyer
 - Robert Kaplan
+* Edward T. Hall
 > Hall described it in *Beyond Culture* (1976).
 ? Which is typical of high-context writing?
 - The main request in the first sentence
-* Meaning implied through relationship, courtesy and what is left unsaid
 - Very short greetings
+* Meaning implied through relationship, courtesy and what is left unsaid
 - Agreements relying only on written contracts
 > High-context communication relies on shared context.
 ? A low-context reader ignores a long, indirect request. What is the best revision?
 - Add more courtesies
-- Remove all politeness
 * Keep a brief courtesy and state the request and deadline clearly near the start
+- Remove all politeness
 - Send the same message again
 > Combine courtesy with explicit clarity.
 ? Which Hofstede dimension concerns acceptance of hierarchy and status?
@@ -242,8 +242,8 @@ Choose two readers or organisations from different cultures that you write to or
 ? Why should Hofstede's dimensions be used with caution?
 - They have never been studied
 - They apply only to Nigeria
-* They describe broad national tendencies and have been criticised for treating nations as uniform
 - They are about grammar
+* They describe broad national tendencies and have been criticised for treating nations as uniform
 > Use them as questions, not fixed labels.
 ? Which appeal would usually suit readers with strongly collectivist values?
 - "This will boost your personal career."
@@ -452,40 +452,40 @@ Choose a cause you support. Write two short persuasive paragraphs of 120–180 w
 - That culture has no effect on writing
 > His article launched contrastive rhetoric.
 ? What is a major criticism of Kaplan's original article?
-- It studied too many expert writers
 * It treated differences as weaknesses and linked them too directly to ways of thinking
+- It studied too many expert writers
 - It ignored English writing
 - It was about speech, not writing
 > Later scholars developed intercultural rhetoric without ranking cultures.
 ? A report for an international donor opens with three paragraphs of proverbs and history. What is the best revision?
 - Delete all cultural material
-* State the main point first and move cultural material to where it supports the argument
 - Add more proverbs
 - Translate it into another language
+* State the main point first and move cultural material to where it supports the argument
 > Keep richness, but place it well.
 ? What does "face" refer to in politeness research?
 - A person's appearance
-* A person's public self-image and the respect they want recognised
 - The front page of a document
+* A person's public self-image and the respect they want recognised
 - A type of greeting
 > Criticism and refusals can threaten face.
 ? Which request is most widely understood as clear and polite in international business?
 - "You must send the report."
-- "It would be lovely if reports were sometimes sent."
 * "Could you please send the report by Friday?"
+- "It would be lovely if reports were sometimes sent."
 - "Kindly do the needful."
 > Clear request, reason or deadline, and "please".
 ? Which sequence helps when giving critical feedback across cultures?
+* Acknowledge the work, state the issue clearly, suggest a way forward, close warmly
 - State the problem harshly and end
 - Praise vaguely and never mention the problem
-* Acknowledge the work, state the issue clearly, suggest a way forward, close warmly
 - Ask someone else to tell the reader
 > Clarity and face-saving can work together.
 ? Which kind of evidence might be especially persuasive for readers who value ancestral wisdom?
 - Only statistics
-* Proverbs and tradition
 - Graphs without explanation
 - Anonymous online comments
+* Proverbs and tradition
 > Evidence should fit the readers' values.
 ? What must never change when adapting persuasion for different audiences?
 - The order of points
@@ -676,38 +676,38 @@ Review a flyer, presentation or post you have produced. List every idiom, joke, 
 
 ### Quiz
 ? When unsure how formally to address an international reader, what should you do?
-* Use the reader's title and surname
 - Use their first name
+* Use the reader's title and surname
 - Use "Dear Sir/Madam" always
 - Use a nickname
 > It is easier to become informal later than to repair disrespect.
 ? Why is "12/06/27" a problem in international writing?
-- It is too long
 * Readers in different countries interpret the order of day and month differently
+- It is too long
 - It uses the wrong year
 - Dates should never be written
 > Write "12 June 2027" to avoid ambiguity.
 ? Which closing is most widely understood internationally?
 - "Thanks in anticipation"
 - "Hoping for your favourable consideration, I remain"
-* "Kind regards"
 - "Do the needful"
+* "Kind regards"
 > Some Nigerian English closings sound unusual elsewhere.
 ? Which change makes a text easier for readers of English as an additional language?
 - Adding more idioms
-* Replacing phrasal verbs such as "look into" with single verbs such as "investigate"
 - Using longer sentences
+* Replacing phrasal verbs such as "look into" with single verbs such as "investigate"
 - Using several words for the same thing
 > Single verbs are easier to understand and translate.
 ? What is localisation?
 - Writing only for local readers
-- Translating word for word
 * Adapting a text's language and cultural features, such as examples, images and units, for another culture
+- Translating word for word
 - Using local slang
 > Localisation goes beyond translation.
 ? Why should abbreviations such as "NYSC" be explained for international readers?
-- They are always wrong
 * Readers outside Nigeria may not know what they mean
+- They are always wrong
 - Translators prefer longer texts
 - Abbreviations are rude
 > Explain them at first use.
@@ -904,46 +904,46 @@ Use the nine-point checklist to review an important text you are about to send t
 - Using proverbs
 > Repeating one kind of story makes it the only story readers know.
 ? Which is an example of saviour framing?
-- Showing local leaders organising a project
 * Presenting outsiders as heroes and local people as passive recipients
+- Showing local leaders organising a project
 - Quoting local residents
 - Reporting accurate figures
 > Fair writing shows local agency.
 ? What is the best way to learn what terms a people use for themselves?
 - Use the terms in old books
-* Ask members of that community
 - Invent neutral terms
 - Use the terms your own group uses
+* Ask members of that community
 > People's own terms show respect.
 ? What does it mean for ministry writing to be both faithful and fitting?
-* True to Scripture and suited to the culture of the readers
 - Adjusted to please every culture
 - Written only in English
+* True to Scripture and suited to the culture of the readers
 - Free of any cultural references
 > Paul at Athens shows the balance.
 ? Which scholar argued that translating Scripture honoured and strengthened local languages and cultures?
 - Geert Hofstede
-- Edward T. Hall
 * Lamin Sanneh
+- Edward T. Hall
 - Robert Kaplan
 > Sanneh wrote *Translating the Message* (1989).
 ? Why should ministry materials be tested with local believers?
+* Because local believers know how the words will be heard
 - To delay distribution
 - Because outsiders are always wrong
-* Because local believers know how the words will be heard
 - To avoid translation
 > Testing prevents misunderstanding.
 ? Which is an attitude in Deardorff's model of intercultural competence?
 - Fluency in ten languages
-* Respect, openness and curiosity
 - Avoiding all uncertainty
 - Following one culture's rules everywhere
+* Respect, openness and curiosity
 > Attitudes underlie knowledge and skills.
 ? What should a writer do after a cross-cultural misunderstanding?
 - Avoid that reader in future
 - Blame the reader's culture
-- Assume it will not happen again
 * Politely ask what the reader understood and learn from it
+- Assume it will not happen again
 > Feedback builds competence.
 
 @assignment Capstone project: a cross-cultural writing portfolio
@@ -975,8 +975,8 @@ Show that you can write clearly, respectfully and effectively across cultures.
 ? Which revision best suits a low-context reader?
 - Add more greetings before the request
 - Hint at the request
-* Keep a short courtesy and state the request and deadline early
 - Remove the deadline
+* Keep a short courtesy and state the request and deadline early
 > Clarity comes first for low-context readers.
 ? Which Hofstede dimension relates to preference for rules and detailed procedures?
 - Power distance
@@ -991,16 +991,16 @@ Show that you can write clearly, respectfully and effectively across cultures.
 - A type of translation software
 > It developed from and corrected contrastive rhetoric.
 ? Which strategy best protects face when refusing a request?
+* Acknowledge, give a reason, refuse clearly, offer an alternative and close warmly
 - Refuse without explanation
 - Avoid replying
-* Acknowledge, give a reason, refuse clearly, offer an alternative and close warmly
 - Blame the reader
 > Clarity and courtesy can work together.
 ? A writer gives community leaders stories and endorsements, and a funder data first, using the same true facts. Is this acceptable?
-* Yes, because order and emphasis may change but facts do not
 - No, the same text must be used for all audiences
 - Yes, and the facts may also change
 - No, stories are never acceptable evidence
+* Yes, because order and emphasis may change but facts do not
 > Adapt emphasis, never truth.
 ? Which is the clearest date format for international readers?
 - 12/06/27
@@ -1010,37 +1010,37 @@ Show that you can write clearly, respectfully and effectively across cultures.
 > Writing the month in words avoids ambiguity.
 ? Which is good practice when writing for translation?
 - Use puns to make the text memorable
-- Leave abbreviations unexplained
 * Use complete sentences and provide a glossary of key terms
+- Leave abbreviations unexplained
 - Use ambiguous pronouns
 > Clear, unambiguous text translates better.
 ? Why might "I'm coming" confuse an international reader?
-- It is grammatically wrong
 * In Nigerian usage it can mean "I'll be right back", which others may read differently
+- It is grammatically wrong
 - It is too formal
 - It is offensive everywhere
 > Local idioms do not always travel.
 ? Which image choice is most respectful in a fundraising brochure?
 - Showing only one group as needy and another as givers
 - Using photographs without consent
-* Showing people with dignity, with their consent, including local leadership
 - Using cartoons of traditional dress
+* Showing people with dignity, with their consent, including local leadership
 > Images should represent people fairly.
 ? What is "the danger of a single story"?
 - Writing too many stories
-* When one kind of story about a people becomes the only story readers know
 - Writing fiction
+* When one kind of story about a people becomes the only story readers know
 - Using one source in a bibliography
 > Adichie warned against reducing a people to one narrative.
 ? In cross-cultural ministry writing, what must not change?
 - Images and examples
+* The essential gospel message
 - Language
 - Proverbs
-* The essential gospel message
 > The form may adapt; the message must remain faithful.
 ? Which is usually the first step in building intercultural competence?
-- Memorising facts about every country
 * Cultural self-awareness of your own habits and assumptions
+- Memorising facts about every country
 - Avoiding readers from other cultures
 - Using only formal language
 > Knowing your own culture helps you understand others.

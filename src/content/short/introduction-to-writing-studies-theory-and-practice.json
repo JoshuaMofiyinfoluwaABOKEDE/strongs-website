@@ -44,12 +44,12 @@
     {
      "q": "What did \"current-traditional\" teaching emphasise?",
      "options": [
+      "Correct finished products, paragraph rules and fixed modes",
       "Peer response and multiple drafts",
       "Digital and multimodal writing",
-      "Correct finished products, paragraph rules and fixed modes",
       "Literacy as social practice"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "It focused on the product and correctness."
     },
     {
@@ -67,33 +67,33 @@
      "q": "What does it mean to say writing activities are recursive?",
      "options": [
       "They happen in a fixed order",
-      "Writers move back and forth between planning, drafting and revising",
       "Writers repeat the same sentence",
+      "Writers move back and forth between planning, drafting and revising",
       "Only experts revise"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Writing does not proceed in a straight line."
     },
     {
      "q": "What did \"post-process\" scholars emphasise?",
      "options": [
-      "That writing is always situated in social contexts and cannot be reduced to one universal process",
       "That revision is unnecessary",
+      "That writing is always situated in social contexts and cannot be reduced to one universal process",
       "That process teaching should be abandoned entirely",
       "That only products matter"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": "Context shapes how each text is written."
     },
     {
      "q": "Which is a characteristic of a threshold concept?",
      "options": [
+      "It transforms how a learner understands the subject",
       "It is easy and obvious",
       "It is quickly forgotten",
-      "It applies to only one task",
-      "It transforms how a learner understands the subject"
+      "It applies to only one task"
      ],
-     "answer": 3,
+     "answer": 0,
      "why": "Threshold concepts are transformative and hard to unlearn."
     },
     {
@@ -101,21 +101,21 @@
      "options": [
       "Writing is only cognitive",
       "Good writers write well the first time",
-      "All writers have more to learn",
-      "Genres do not matter"
+      "Genres do not matter",
+      "All writers have more to learn"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Each new situation teaches something new."
     },
     {
      "q": "A student writes a laboratory report like a dramatic essay. Which concept would help most?",
      "options": [
       "Writing is purely individual",
-      "Writing speaks to situations through recognisable forms",
       "Correctness is all that matters",
+      "Writing speaks to situations through recognisable forms",
       "Writers should avoid models"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Genres respond to the needs of a community."
     }
    ]
@@ -144,34 +144,34 @@
     {
      "q": "What is a think-aloud protocol?",
      "options": [
-      "A method in which writers say their thoughts aloud while writing, so researchers can study them",
       "A speech given after writing",
+      "A method in which writers say their thoughts aloud while writing, so researchers can study them",
       "A peer review checklist",
       "A way of dictating letters"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": "Flower and Hayes used think-alouds to study composing."
     },
     {
      "q": "In the Flower and Hayes model, what does the monitor do?",
      "options": [
+      "Switches between planning, translating and reviewing",
       "Checks spelling only",
       "Represents the reader",
-      "Switches between planning, translating and reviewing",
       "Stores long-term knowledge"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "The monitor oversees the writing processes."
     },
     {
      "q": "Why do second-language writers sometimes produce simpler ideas than they can express in their first language?",
      "options": [
       "They know less about the topic",
-      "Language itself uses more working memory",
       "They do not care about the reader",
-      "Their teachers forbid complex ideas"
+      "Their teachers forbid complex ideas",
+      "Language itself uses more working memory"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Overloaded working memory lowers quality."
     },
     {
@@ -189,22 +189,22 @@
      "q": "Which revision habit is typical of expert writers?",
      "options": [
       "Changing only spelling",
-      "Never revising",
       "Revising structure and content, not only words",
+      "Never revising",
       "Revising only after publication"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Experts revise globally."
     },
     {
      "q": "Who wrote *Errors and Expectations* (1977)?",
      "options": [
+      "Mina Shaughnessy",
       "Carolyn Miller",
       "Donald Murray",
-      "Mina Shaughnessy",
       "Brian Street"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Shaughnessy showed that errors have a logic."
     },
     {
@@ -279,54 +279,54 @@
      "options": [
       "They lack intelligence",
       "The community's writing is always badly designed",
-      "They have not yet learned its genres, vocabulary and values",
-      "They have too much experience"
+      "They have too much experience",
+      "They have not yet learned its genres, vocabulary and values"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Difficulty reflects lack of membership, not ability."
     },
     {
      "q": "What did Carolyn Miller argue in \"Genre as Social Action\" (1984)?",
      "options": [
       "Genres are only literary categories",
-      "Genres are typical responses to recurring situations",
       "Genres should be abolished",
+      "Genres are typical responses to recurring situations",
       "Genres never change"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "A genre's features make sense through the action it performs."
     },
     {
      "q": "What are the three moves of Swales's CARS model?",
      "options": [
       "Introduce, explain, conclude",
-      "Claim, reason, evidence",
       "Establish a territory, establish a niche, occupy the niche",
+      "Claim, reason, evidence",
       "Greeting, details, closing"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "CARS describes research article introductions."
     },
     {
      "q": "Which describes the ideological model of literacy?",
      "options": [
+      "Literacy is a set of social practices shaped by culture and power",
       "Literacy is one neutral technical skill",
       "Literacy automatically brings the same benefits everywhere",
-      "Only one kind of literacy counts",
-      "Literacy is a set of social practices shaped by culture and power"
+      "Only one kind of literacy counts"
      ],
-     "answer": 3,
+     "answer": 0,
      "why": "Street and the New Literacy Studies argued for this model."
     },
     {
      "q": "Which is an example of a literacy event?",
      "options": [
       "A conversation with no writing involved",
-      "Reading a Bible passage aloud in a house fellowship",
       "Thinking silently about a problem",
-      "Listening to music"
+      "Listening to music",
+      "Reading a Bible passage aloud in a house fellowship"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "A literacy event involves writing in an interaction."
     },
     {
@@ -377,12 +377,12 @@
     {
      "q": "What is the first step in designing a small study of writing?",
      "options": [
-      "Collect as much writing as possible",
       "Ask a focused question",
+      "Collect as much writing as possible",
       "Write the conclusions",
       "Choose a statistical test"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "A focused question guides method and analysis."
     },
     {
@@ -390,10 +390,10 @@
      "options": [
       "Publishing participants' names without asking",
       "Reporting only positive findings",
-      "Obtaining informed consent",
-      "Avoiding any record of data"
+      "Avoiding any record of data",
+      "Obtaining informed consent"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Participants must know and agree to what the study involves."
     },
     {
@@ -421,23 +421,23 @@
     {
      "q": "Why do writing skills often fail to transfer between settings?",
      "options": [
-      "Skills are lost quickly",
       "Learners may know rules without the concepts to analyse new situations",
+      "Skills are lost quickly",
       "Each setting uses a different alphabet",
       "Teachers forbid transfer"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Concepts and reflection support transfer."
     },
     {
      "q": "Which principle from writing studies should guide someone teaching a writing workshop?",
      "options": [
       "Lecture on grammar and test at the end",
-      "Give real tasks, make conventions explicit and respond to drafts",
       "Mark every error in red",
-      "Avoid models"
+      "Avoid models",
+      "Give real tasks, make conventions explicit and respond to drafts"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Research supports real tasks, explicit teaching and response."
     },
     {
@@ -482,10 +482,10 @@
    "options": [
     "The writer lacks talent",
     "The genre is badly designed",
-    "That each new situation requires new learning",
-    "That the writer should stop writing"
+    "That the writer should stop writing",
+    "That each new situation requires new learning"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "Difficulty is normal."
   },
   {
@@ -513,12 +513,12 @@
   {
    "q": "What did Shaughnessy's work show about learners' errors?",
    "options": [
+    "They often follow patterns with an underlying logic",
     "They are random",
     "They show laziness",
-    "They often follow patterns with an underlying logic",
     "They cannot be taught"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "Errors can be studied to understand learners."
   },
   {
@@ -526,54 +526,54 @@
    "options": [
     "There is no difference",
     "Slips are more serious",
-    "A systematic error reflects a gap in knowledge; a slip is a lapse the writer could correct",
-    "Systematic errors happen only in speech"
+    "Systematic errors happen only in speech",
+    "A systematic error reflects a gap in knowledge; a slip is a lapse the writer could correct"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "Each needs a different response."
   },
   {
    "q": "What is a discourse community?",
    "options": [
     "Any group of people in one place",
-    "A group with shared goals that communicates through particular genres and vocabulary",
     "An online chat group only",
+    "A group with shared goals that communicates through particular genres and vocabulary",
     "A family"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "Swales's definition stresses shared goals and genres."
   },
   {
    "q": "Which of Bitzer's elements refers to limits and beliefs that shape what can be said?",
    "options": [
     "Exigence",
-    "Audience",
     "Constraints",
+    "Audience",
     "Genre"
    ],
-   "answer": 2,
+   "answer": 1,
    "why": "Constraints shape possible responses."
   },
   {
    "q": "What does the \"establish a niche\" move do in a research article introduction?",
    "options": [
-    "Thanks the funders",
     "Points out a gap, problem or question in previous work",
+    "Thanks the funders",
     "States the results",
     "Lists the references"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "It creates space for the new study."
   },
   {
    "q": "Which statement fits Street's ideological model of literacy?",
    "options": [
     "Literacy is a neutral skill with the same effects everywhere",
-    "Literacy practices are shaped by culture, purpose and power",
     "Only literacy in English counts",
-    "Literacy is learned only at school"
+    "Literacy is learned only at school",
+    "Literacy practices are shaped by culture, purpose and power"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "The ideological model sees literacy as social practice."
   },
   {
@@ -601,12 +601,12 @@
   {
    "q": "Which is a principle for teaching writing supported by writing studies?",
    "options": [
+    "Make genre conventions explicit and respond to drafts",
     "Avoid showing models",
     "Respond only to final drafts",
-    "Make genre conventions explicit and respond to drafts",
     "Correct every error equally"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "Explicit teaching and response to drafts help learners."
   }
  ],

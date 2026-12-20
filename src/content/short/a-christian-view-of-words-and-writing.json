@@ -44,23 +44,23 @@
     {
      "q": "What does God's bringing the animals to Adam to name show about language?",
      "options": [
+      "That naming is a God-given task requiring careful attention",
       "That animals can understand human words",
       "That names do not matter",
-      "That naming is a God-given task requiring careful attention",
       "That Adam invented language without God"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Naming is an act of understanding and responsibility given by God."
     },
     {
      "q": "Which is a reasonable link between language and the image of God?",
      "options": [
       "Only Christians can speak meaningfully",
-      "The capacity to reason, relate and communicate reflects our Maker",
       "Animal signals are the same as human writing",
-      "Language is a later human invention unrelated to God"
+      "Language is a later human invention unrelated to God",
+      "The capacity to reason, relate and communicate reflects our Maker"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Our capacity for communication is widely seen as part of bearing God's image."
     },
     {
@@ -68,32 +68,32 @@
      "options": [
       "Habakkuk 2:2",
       "John 20:31",
-      "Romans 15:4",
-      "Exodus 31:18"
+      "Exodus 31:18",
+      "Romans 15:4"
      ],
-     "answer": 3,
+     "answer": 2,
      "why": "The tables of testimony were \"written with the finger of God\"."
     },
     {
      "q": "According to Habakkuk 2:2, why should the vision be written plainly?",
      "options": [
-      "So that the one who reads it may run with it",
       "So that only scholars can understand it",
+      "So that the one who reads it may run with it",
       "So that it can be kept secret",
       "So that it will look impressive"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": "Plain writing lets readers act on the message."
     },
     {
      "q": "What can writing do that speech alone cannot?",
      "options": [
+      "Travel across distance and survive across time",
       "Express emotion",
       "Use words",
-      "Travel across distance and survive across time",
       "Persuade people"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Written words remain and reach readers we will never meet."
     },
     {
@@ -145,22 +145,22 @@
      "q": "Which verse says that \"death and life are in the power of the tongue\"?",
      "options": [
       "James 3:5",
-      "Matthew 12:34",
       "Proverbs 18:21",
+      "Matthew 12:34",
       "Ephesians 4:29"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Proverbs 18:21 states the power of words directly."
     },
     {
      "q": "Why does biblical teaching on the tongue apply to writing?",
      "options": [
-      "Because the Bible mentions computers",
       "Because writing is speech in visible form, and it multiplies and lasts",
+      "Because the Bible mentions computers",
       "Because written words matter less than spoken ones",
       "It does not apply to writing"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "The pen is a tongue that can reach more people for longer."
     },
     {
@@ -188,23 +188,23 @@
     {
      "q": "Which is an example of misleading selection?",
      "options": [
-      "Reporting only a project's successes and hiding its failures",
       "Rounding 1,004 to about 1,000",
+      "Reporting only a project's successes and hiding its failures",
       "Admitting that the evidence is unclear",
       "Publishing a correction"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": "Choosing only favourable facts misleads readers."
     },
     {
      "q": "What should a writer do after discovering an error in a published article?",
      "options": [
+      "Correct it clearly and note what changed",
       "Delete the article quietly",
       "Ignore it if few people noticed",
-      "Correct it clearly and note what changed",
       "Blame the editor"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Integrity shows in how mistakes are handled."
     },
     {
@@ -222,11 +222,11 @@
      "q": "Which reply best follows Proverbs 15:1 in an online disagreement?",
      "options": [
       "A clever reply that humiliates the opponent",
-      "A calm, courteous reply that addresses the point",
       "No reply and a public complaint about the person",
+      "A calm, courteous reply that addresses the point",
       "A reply in capital letters for emphasis"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "\"A soft answer turneth away wrath.\""
     }
    ]
@@ -256,11 +256,11 @@
      "q": "Which craftsman does Exodus 31 describe as filled with the spirit of God for skilled work?",
      "options": [
       "Moses",
+      "Bezalel",
       "Aaron",
-      "Hiram",
-      "Bezalel"
+      "Hiram"
      ],
-     "answer": 3,
+     "answer": 1,
      "why": "Exodus 31:3 describes Bezalel filled with the spirit of God for skilled work."
     },
     {
@@ -279,43 +279,43 @@
      "options": [
       "Never at all",
       "As exciting and rewarding",
-      "Honestly, with its consequences",
-      "Only in non-Christian stories"
+      "Only in non-Christian stories",
+      "Honestly, with its consequences"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Philippians 4:8 shapes what the reader carries away."
     },
     {
      "q": "What does the parable of the talents suggest for writers?",
      "options": [
       "Gifts are best kept safe and unused",
-      "God expects us to use and grow the gifts He gives",
       "Only large gifts matter",
+      "God expects us to use and grow the gifts He gives",
       "Talent is the same for everyone"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "The servant who buried his talent was rebuked."
     },
     {
      "q": "Which describes perfectionism rather than excellence?",
      "options": [
       "Working hard and then releasing the work",
+      "Never finishing for fear of failure",
       "Accepting feedback",
-      "Growing over time",
-      "Never finishing for fear of failure"
+      "Growing over time"
      ],
-     "answer": 3,
+     "answer": 1,
      "why": "Perfectionism is fear that stops writers finishing or sharing."
     },
     {
      "q": "Why does craft matter for Christian writers?",
      "options": [
+      "It is how love for the reader becomes practical",
       "It impresses other writers",
       "It replaces prayer",
-      "It is how love for the reader becomes practical",
       "It guarantees success"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Poor craft hinders the message."
     },
     {
@@ -333,11 +333,11 @@
      "q": "Which statement best reflects 1 Corinthians 10:31 for writers?",
      "options": [
       "Only sermons glorify God",
-      "Ordinary writing done faithfully can glorify God",
       "Secular writing should be avoided",
+      "Ordinary writing done faithfully can glorify God",
       "Every piece should quote Scripture"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "\"Whatsoever ye do, do all to the glory of God.\""
     }
    ]
@@ -347,34 +347,34 @@
   {
    "q": "What does Genesis 1 show about the origin of language?",
    "options": [
-    "Language reflects God, who created by His word",
     "Language was invented by early humans",
+    "Language reflects God, who created by His word",
     "Language is unrelated to creation",
     "Language began at Babel"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "God spoke, and creation came to be."
   },
   {
    "q": "Which purpose of writing is shown in Exodus 17:14?",
    "options": [
+    "A memorial in a book",
     "Entertainment",
     "Persuasion",
-    "A memorial in a book",
     "Advertising"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "Writing preserves memory across generations."
   },
   {
    "q": "What does Luke 1:4 suggest about his reason for writing?",
    "options": [
     "To show his learning",
-    "So that his reader might know the certainty of what he had been taught",
     "To replace other Gospels",
-    "To entertain Theophilus"
+    "To entertain Theophilus",
+    "So that his reader might know the certainty of what he had been taught"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "Writing serves understanding and certainty."
   },
   {
@@ -382,32 +382,32 @@
    "options": [
     "As equal in authority",
     "As a replacement for Scripture",
-    "As unrelated to Scripture",
-    "As bearing witness to what God has said, without adding revelation"
+    "As bearing witness to what God has said, without adding revelation",
+    "As unrelated to Scripture"
    ],
-   "answer": 3,
+   "answer": 2,
    "why": "Hebrews 1:1–2: God has spoken finally in His Son."
   },
   {
    "q": "Which feature of the incarnation offers a model for communication?",
    "options": [
     "Distance from the audience",
-    "Technical vocabulary",
     "Coming near and speaking in forms people could grasp",
+    "Technical vocabulary",
     "Avoiding stories"
    ],
-   "answer": 2,
+   "answer": 1,
    "why": "Jesus spoke to people in their world."
   },
   {
    "q": "What does James 3 compare the tongue to?",
    "options": [
+    "A small fire that can set a great forest alight",
     "A sword and shield",
     "A seed and harvest",
-    "A lamp and oil",
-    "A small fire that can set a great forest alight"
+    "A lamp and oil"
    ],
-   "answer": 3,
+   "answer": 0,
    "why": "Small words can do great damage."
   },
   {
@@ -415,21 +415,21 @@
    "options": [
     "Grammar",
     "Speed",
-    "A right heart, since words flow from it",
-    "Publicity"
+    "Publicity",
+    "A right heart, since words flow from it"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "Character comes before technique."
   },
   {
    "q": "A fellowship reports \"thousands healed\" without checking. Which principle does this break?",
    "options": [
-    "Truthfulness in every word",
     "Creativity",
     "Excellence",
+    "Truthfulness in every word",
     "Courtesy"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "Unverified claims presented as fact are untruthful."
   },
   {
@@ -446,12 +446,12 @@
   {
    "q": "What does Colossians 4:6 mean by speech \"seasoned with salt\"?",
    "options": [
+    "Gracious speech that is still flavourful and fitted to the hearer",
     "Speech that is bland and safe",
     "Speech that stings readers",
-    "Gracious speech that is still flavourful and fitted to the hearer",
     "Speech that avoids hard truths"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "Grace and salt work together."
   },
   {
@@ -459,10 +459,10 @@
    "options": [
     "He wrote books of the Bible",
     "He was a prophet",
-    "He shows that craft can be Spirit-filled service",
-    "He refused to work with his hands"
+    "He refused to work with his hands",
+    "He shows that craft can be Spirit-filled service"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "Exodus 31:3–4."
   },
   {
@@ -480,22 +480,22 @@
    "q": "How can a Christian writer be salt and light in a secular publication?",
    "options": [
     "By inserting Bible verses in every paragraph",
+    "Through honesty, clarity, fairness and excellence, with openness about faith at fitting moments",
     "By hiding all convictions",
-    "By criticising other faiths",
-    "Through honesty, clarity, fairness and excellence, with openness about faith at fitting moments"
+    "By criticising other faiths"
    ],
-   "answer": 3,
+   "answer": 1,
    "why": "Ordinary faithful writing is itself a witness."
   },
   {
    "q": "Which is a respectful way to write for readers of other faiths?",
    "options": [
-    "Assume they share your beliefs",
     "Represent their views fairly and avoid mockery while remaining clear about your own convictions",
+    "Assume they share your beliefs",
     "Avoid ever mentioning your faith",
     "Describe their beliefs in the worst light"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "\"With meekness and fear\" (1 Peter 3:15)."
   }
  ],

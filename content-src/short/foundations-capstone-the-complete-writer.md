@@ -232,13 +232,13 @@ Write your full proposal of 400–600 words using the eight headings. Then test 
 ### Quiz
 ? What distinguishes a complete writer from one who only knows the rules?
 - Knowing more grammar terms
-- Writing faster than others
 * Using many skills together, without strain, on substantial work for real readers
+- Writing faster than others
 - Avoiding long pieces
 > Integration on real work is the mark of the complete writer.
 ? Why does the capstone require a long piece?
-- Long pieces are always better than short ones
 * Only a long piece shows sustained control of argument, voice and accuracy
+- Long pieces are always better than short ones
 - Examiners prefer to read more
 - Short pieces cannot contain errors
 > Control over many pages is the key test.
@@ -249,21 +249,21 @@ Write your full proposal of 400–600 words using the eight headings. Then test 
 * To show that skills transfer across different modes and audiences
 > Range shows you can explain, argue, tell and serve practical needs.
 ? In the self-audit, why should you count problems in each area?
-* Counts reveal patterns that impressions can miss
 - Counts are required by law
 - Counting replaces correction
+* Counts reveal patterns that impressions can miss
 - Counts make the audit longer
 > Feelings about weaknesses are often inaccurate.
 ? Which writing sample is best for an honest audit?
 - Only your most heavily edited essay
-- Writing from many years ago
 * At least 3,000 words of recent work from different settings
+- Writing from many years ago
 - A paragraph copied from a textbook
 > A varied, recent sample shows your real habits.
 ? A proposed topic is "Education in Nigeria". What is the main problem?
+* It is far too broad for 2,500–4,000 words
 - It has no audience
 - It is too narrow
-* It is far too broad for 2,500–4,000 words
 - It cannot be researched
 > Narrow by place, time, group or angle.
 ? Which should a capstone proposal include?
@@ -274,8 +274,8 @@ Write your full proposal of 400–600 words using the eight headings. Then test 
 > A clear proposal makes the project manageable.
 ? What does Luke 14:28 suggest for a writing project?
 - Never start large projects
-* Count the cost and plan before you begin
 - Work without a plan and trust inspiration
+* Count the cost and plan before you begin
 - Finish quickly whatever the quality
 > Planning prevents abandoned projects.
 
@@ -483,16 +483,16 @@ Complete a range plan table for your three pieces, with mode, form, audience and
 - To replace the outline
 > Research questions keep you from wandering.
 ? Which is the best way to keep track of research for a long project?
+* A single research log with source, key points, exact quotations and reliability notes
 - Notes spread across phone, notebook and memory
 - Relying on search history
-* A single research log with source, key points, exact quotations and reliability notes
 - Copying whole articles into the draft
 > One log prevents lost material and misquotation.
 ? What does Proverbs 18:17 suggest for researchers?
 - The first account is always correct
-* Test first accounts against other views
 - Ignore critics
 - Avoid interviews
+* Test first accounts against other views
 > "His neighbour cometh and searcheth him."
 ? When is it time to stop researching?
 - When you have found one good source
@@ -501,22 +501,22 @@ Complete a range plan table for your three pieces, with mode, form, audience and
 - Never; research should continue during final editing
 > Research can become a way of avoiding writing.
 ? What should a working outline for a long piece include?
-* Section labels, main points, material and approximate word counts
 - Only the title and conclusion
+* Section labels, main points, material and approximate word counts
 - Full paragraphs for every section
 - A list of topics without points
 > Points, material and budgets make the outline useful.
 ? Which organising pattern best suits a report recommending action on a community problem?
+* Problem–solution
 - Chronological
 - Descriptive
-* Problem–solution
 - Question-led only
 > Problem, causes, options and recommendation fit a report.
 ? Which set of range pieces best meets the capstone requirement?
 - Three persuasive essays on different topics
 - Two stories and one poem
-* A narrative profile, a persuasive column and a professional letter
 - Three reports for different companies
+* A narrative profile, a persuasive column and a professional letter
 > Range pieces must cover different modes.
 ? Why study model texts before drafting a range piece?
 - To copy their sentences
@@ -725,9 +725,9 @@ Draft all three range pieces using the compact method. For each, write its one-s
 - Using an outline
 > Aim for completeness during drafting; mark problems for later.
 ? What should you do at the end of each drafting session?
+* Write a short note on where the next section begins
 - Delete anything weak
 - Rewrite the introduction
-* Write a short note on where the next section begins
 - Start a new project
 > A note makes the next session easy to begin.
 ? A draft sags in the middle. Which remedy is recommended?
@@ -737,9 +737,9 @@ Draft all three range pieces using the compact method. For each, write its one-s
 * Return to the outline's main points or skip to a section you are eager to write
 > Practical remedies keep the draft moving.
 ? A feature calls the same people "smallholders", "peasant farmers" and "rural producers". What is the problem?
-* Inconsistent terminology that may confuse readers
 - Too much variety in sentence length
 - Incorrect spelling
+* Inconsistent terminology that may confuse readers
 - Wrong tense
 > One thing should have one name throughout.
 ? What is a style sheet for a piece of writing?
@@ -749,16 +749,16 @@ Draft all three range pieces using the compact method. For each, write its one-s
 - A reading list
 > It keeps choices steady and becomes a revision checklist.
 ? Which is a sign of register drift?
+* A conversational piece suddenly using dense technical jargon
 - A consistent warm tone throughout
 - Using headings in a report
-* A conversational piece suddenly using dense technical jargon
 - Short paragraphs in a professional letter
 > Formality should not change without reason.
 ? Which opening best suits a professional range piece?
 - A vivid scene of a woman carrying water
 - A rhetorical question about justice
-* A direct statement of purpose and request to a named official
 - A poem about rain
+* A direct statement of purpose and request to a named official
 > Professional writing puts purpose first.
 ? What standard applies to persuasive range pieces?
 - Effectiveness at any cost
@@ -976,8 +976,8 @@ Ask two or three readers to review your work using specific questions. Keep a fe
 ### Quiz
 ? What should come first in revising a long piece?
 - Proofreading for typing errors
-- Changing the font
 * Structural revision of the whole piece
+- Changing the font
 - Adding more quotations
 > Fix the shape before the sentences.
 ? What is a reverse outline?
@@ -989,8 +989,8 @@ Ask two or three readers to review your work using specific questions. Keep a fe
 ? Why save cut material in a separate file?
 - To add it back during proofreading
 - Because cutting is forbidden
-* So that nothing is lost while the piece is freed of it
 - To increase the word count
+* So that nothing is lost while the piece is freed of it
 > Saving cut passages makes cutting easier.
 ? What is the correct order of the three editing passes?
 - Proofread, copy edit, line edit
@@ -1005,16 +1005,16 @@ Ask two or three readers to review your work using specific questions. Keep a fe
 - To choose the topic
 > Targeted searches make editing efficient.
 ? Which proofreading method helps you see errors you would otherwise miss?
+* Reading aloud slowly or changing the format
 - Reading silently at normal speed
 - Relying only on a grammar checker
 - Proofreading immediately after writing
-* Reading aloud slowly or changing the format
 > Slowing down defeats the brain's tendency to read what it expects.
 ? A peer suggests making a general-readership feature "more academic". What should you do?
 - Rewrite it at once
-* Consider whether the suggestion fits the audience, and set it aside if it does not
 - Remove the peer from your readers
 - Add academic citations to every paragraph
+* Consider whether the suggestion fits the audience, and set it aside if it does not
 > Feedback that changes the audience should usually be set aside.
 ? Why proofread again after the final revision?
 - It is a tradition
@@ -1200,16 +1200,16 @@ Write your twelve-month development plan, with specialist focus, reading, practi
 - Because every publication requires one
 > Audience notes show what each piece set out to do.
 ? Why save the final portfolio as a PDF?
+* Formatting stays fixed on every device
 - PDFs are always shorter
 - PDFs cannot be read on phones
-* Formatting stays fixed on every device
 - It is required by copyright law
 > A fixed format protects your presentation.
 ? Which sources should appear in the portfolio's source list?
 - Every source you looked at
 - Only books
-* Every source you actually used, and only those
 - Sources you intend to read later
+* Every source you actually used, and only those
 > Listing unused sources is misleading.
 ? What is the main purpose of the reflective commentary?
 - To summarise each piece
@@ -1219,27 +1219,27 @@ Write your twelve-month development plan, with specialist focus, reading, practi
 > Reflection explains, with evidence, what you did and learned.
 ? Which statement is the strongest evidence in a reflective commentary?
 - "My punctuation has improved a lot."
-- "I worked very hard."
 * "My first draft had 14 comma splices; the final portfolio has none that I could find."
+- "I worked very hard."
 - "My friends liked it."
 > Specific, measurable evidence is most convincing.
 ? Which tone suits reflective writing?
+* Measured, honest first person
 - Exaggerated confidence
 - Constant self-criticism
 - Impersonal and passive throughout
-* Measured, honest first person
 > Avoid both exaggeration and false modesty.
 ? Which is a sensible next step after the Foundations capstone for most writers?
-* Foundations of Rhetoric: Ethos, Pathos, Logos
 - Stopping study altogether
 - Repeating the same course
 - Choosing courses at random
+* Foundations of Rhetoric: Ethos, Pathos, Logos
 > Persuasion runs through most specialist fields.
 ? What should a twelve-month development plan include?
 - Only a list of courses
 - Only publication targets
-- Only reading
 * Specialist focus, reading, practice and publication, and community
+- Only reading
 > A balanced plan sustains growth.
 
 @assignment Capstone portfolio: the complete writer
@@ -1265,16 +1265,16 @@ Produce a complete portfolio that shows you can integrate the foundations of wri
 - To replace all earlier courses
 > The capstone tests integration, not new rules.
 ? Which is one of the six marks of a complete foundation-level writer?
+* Responsible use of sources
 - Using difficult vocabulary
 - Writing only long pieces
 - Avoiding feedback
-* Responsible use of sources
 > Accurate facts, honest quotation and credit are essential.
 ? What is the main value of an evidence-based self-audit?
 - It proves the writer is talented
-* It shows real strengths and weaknesses through counts and examples
 - It replaces revision
 - It is a summary for the reader
+* It shows real strengths and weaknesses through counts and examples
 > Evidence corrects mistaken impressions.
 ? Which proposed topic is best sized for a 3,000-word capstone?
 - The history of Nigerian literature
@@ -1284,8 +1284,8 @@ Produce a complete portfolio that shows you can integrate the foundations of wri
 > Narrow topics allow depth within the limit.
 ? Which combination of sources is strongest for a feature article?
 - Only internet articles
-- Only one interview
 * Interviews, documents and reliable published information together
+- Only one interview
 - Only the writer's opinions
 > Combining kinds of source gives depth and balance.
 ? What should each entry in a working outline include?
@@ -1297,32 +1297,32 @@ Produce a complete portfolio that shows you can integrate the foundations of wri
 ? Why should drafting and editing be kept separate?
 - Editing is unnecessary
 - Drafting must be perfect
-* Constant editing prevents the draft from being completed
 - Editors do not like drafts
+* Constant editing prevents the draft from being completed
 > Aim for completeness first.
 ? A piece shifts from "you" to "one" and from past to present tense. What is the problem?
 - Too much research
-* Drift in person and tense
 - An unclear audience note
+* Drift in person and tense
 - A weak conclusion
 > Consistency is a mark of control.
 ? Which opening best signals a narrative range piece?
 - "I write to request funding for ..."
-- "Local governments must fund borehole maintenance."
 * "For seven months, Mama Doosuur walked two kilometres before dawn with a basin on her head."
+- "Local governments must fund borehole maintenance."
 - "This guide explains how boreholes work."
 > Narrative opens with a scene, person and time.
 ? What is a reverse outline used for?
+* Recording what each paragraph of a draft actually does, to guide structural revision
 - Planning before research
 - Listing sources
-* Recording what each paragraph of a draft actually does, to guide structural revision
 - Writing the conclusion first
 > It reveals the draft's real structure.
 ? What is the correct order of editing passes?
 - Proofread, line edit, copy edit
-* Line edit, copy edit, proofread
 - Copy edit, line edit, proofread
 - All passes together
+* Line edit, copy edit, proofread
 > Each pass builds on the one before.
 ? Two readers independently say section 5 is confusing. What should you do?
 - Ignore them
@@ -1332,13 +1332,13 @@ Produce a complete portfolio that shows you can integrate the foundations of wri
 > Repeated comments usually point to real problems.
 ? What should the reflective commentary include?
 - A summary of each piece only
-- Praise from friends
 * Decisions, evidence of growth and honest limits
+- Praise from friends
 - A list of grammar rules
 > Reflection explains and evaluates with evidence.
 ? Why is the capstone described as a milestone rather than a finish line?
-- Because writers stop learning after it
 * Because it opens the way to specialist study while foundations must be maintained
+- Because writers stop learning after it
 - Because it has no assessment
 - Because it is optional
 > Specialist work rests on the foundations.

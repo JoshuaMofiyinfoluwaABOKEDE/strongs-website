@@ -171,33 +171,33 @@ Choose a Christian truth you understand well (for example forgiveness, grace or 
 - By writing on tablets of stone
 > "And God said, Let there be light: and there was light" (Genesis 1:3).
 ? What does God's bringing the animals to Adam to name show about language?
+* That naming is a God-given task requiring careful attention
 - That animals can understand human words
 - That names do not matter
-* That naming is a God-given task requiring careful attention
 - That Adam invented language without God
 > Naming is an act of understanding and responsibility given by God.
 ? Which is a reasonable link between language and the image of God?
 - Only Christians can speak meaningfully
-* The capacity to reason, relate and communicate reflects our Maker
 - Animal signals are the same as human writing
 - Language is a later human invention unrelated to God
+* The capacity to reason, relate and communicate reflects our Maker
 > Our capacity for communication is widely seen as part of bearing God's image.
 ? Which passage records God writing with His own finger?
 - Habakkuk 2:2
 - John 20:31
-- Romans 15:4
 * Exodus 31:18
+- Romans 15:4
 > The tables of testimony were "written with the finger of God".
 ? According to Habakkuk 2:2, why should the vision be written plainly?
-* So that the one who reads it may run with it
 - So that only scholars can understand it
+* So that the one who reads it may run with it
 - So that it can be kept secret
 - So that it will look impressive
 > Plain writing lets readers act on the message.
 ? What can writing do that speech alone cannot?
+* Travel across distance and survive across time
 - Express emotion
 - Use words
-* Travel across distance and survive across time
 - Persuade people
 > Written words remain and reach readers we will never meet.
 ? What does calling Jesus "the Word" in John 1 teach?
@@ -389,13 +389,13 @@ Write three short messages of 50–100 words each: one thanking someone specific
 ### Quiz
 ? Which verse says that "death and life are in the power of the tongue"?
 - James 3:5
-- Matthew 12:34
 * Proverbs 18:21
+- Matthew 12:34
 - Ephesians 4:29
 > Proverbs 18:21 states the power of words directly.
 ? Why does biblical teaching on the tongue apply to writing?
-- Because the Bible mentions computers
 * Because writing is speech in visible form, and it multiplies and lasts
+- Because the Bible mentions computers
 - Because written words matter less than spoken ones
 - It does not apply to writing
 > The pen is a tongue that can reach more people for longer.
@@ -412,15 +412,15 @@ Write three short messages of 50–100 words each: one thanking someone specific
 - It should have used a table
 > "Will ye ... talk deceitfully for him?" (Job 13:7).
 ? Which is an example of misleading selection?
-* Reporting only a project's successes and hiding its failures
 - Rounding 1,004 to about 1,000
+* Reporting only a project's successes and hiding its failures
 - Admitting that the evidence is unclear
 - Publishing a correction
 > Choosing only favourable facts misleads readers.
 ? What should a writer do after discovering an error in a published article?
+* Correct it clearly and note what changed
 - Delete the article quietly
 - Ignore it if few people noticed
-* Correct it clearly and note what changed
 - Blame the editor
 > Integrity shows in how mistakes are handled.
 ? What does "speaking the truth in love" mean for writing?
@@ -431,8 +431,8 @@ Write three short messages of 50–100 words each: one thanking someone specific
 > Truth and love belong together (Ephesians 4:15).
 ? Which reply best follows Proverbs 15:1 in an online disagreement?
 - A clever reply that humiliates the opponent
-* A calm, courteous reply that addresses the point
 - No reply and a public complaint about the person
+* A calm, courteous reply that addresses the point
 - A reply in capital letters for emphasis
 > "A soft answer turneth away wrath."
 
@@ -587,9 +587,9 @@ Choose one kind of writing you do or expect to do in your work or studies. Write
 ### Quiz
 ? Which craftsman does Exodus 31 describe as filled with the spirit of God for skilled work?
 - Moses
+* Bezalel
 - Aaron
 - Hiram
-* Bezalel
 > Exodus 31:3 describes Bezalel filled with the spirit of God for skilled work.
 ? What does the idea of "sub-creation" teach?
 * Humans create within God's creation, as small makers under the great Maker
@@ -600,25 +600,25 @@ Choose one kind of writing you do or expect to do in your work or studies. Write
 ? Under the STRONGS content standard, how may evil be shown in fiction?
 - Never at all
 - As exciting and rewarding
-* Honestly, with its consequences
 - Only in non-Christian stories
+* Honestly, with its consequences
 > Philippians 4:8 shapes what the reader carries away.
 ? What does the parable of the talents suggest for writers?
 - Gifts are best kept safe and unused
-* God expects us to use and grow the gifts He gives
 - Only large gifts matter
+* God expects us to use and grow the gifts He gives
 - Talent is the same for everyone
 > The servant who buried his talent was rebuked.
 ? Which describes perfectionism rather than excellence?
 - Working hard and then releasing the work
+* Never finishing for fear of failure
 - Accepting feedback
 - Growing over time
-* Never finishing for fear of failure
 > Perfectionism is fear that stops writers finishing or sharing.
 ? Why does craft matter for Christian writers?
+* It is how love for the reader becomes practical
 - It impresses other writers
 - It replaces prayer
-* It is how love for the reader becomes practical
 - It guarantees success
 > Poor craft hinders the message.
 ? What did Paul do at Athens that writers can learn from?
@@ -629,8 +629,8 @@ Choose one kind of writing you do or expect to do in your work or studies. Write
 > He used their altar and poets, then called for repentance (Acts 17).
 ? Which statement best reflects 1 Corinthians 10:31 for writers?
 - Only sermons glorify God
-* Ordinary writing done faithfully can glorify God
 - Secular writing should be avoided
+* Ordinary writing done faithfully can glorify God
 - Every piece should quote Scripture
 > "Whatsoever ye do, do all to the glory of God."
 
@@ -649,51 +649,51 @@ Show that you understand a Christian view of words and can apply it to your own 
 
 @final
 ? What does Genesis 1 show about the origin of language?
-* Language reflects God, who created by His word
 - Language was invented by early humans
+* Language reflects God, who created by His word
 - Language is unrelated to creation
 - Language began at Babel
 > God spoke, and creation came to be.
 ? Which purpose of writing is shown in Exodus 17:14?
+* A memorial in a book
 - Entertainment
 - Persuasion
-* A memorial in a book
 - Advertising
 > Writing preserves memory across generations.
 ? What does Luke 1:4 suggest about his reason for writing?
 - To show his learning
-* So that his reader might know the certainty of what he had been taught
 - To replace other Gospels
 - To entertain Theophilus
+* So that his reader might know the certainty of what he had been taught
 > Writing serves understanding and certainty.
 ? How should Christian writers relate their own writing to Scripture?
 - As equal in authority
 - As a replacement for Scripture
-- As unrelated to Scripture
 * As bearing witness to what God has said, without adding revelation
+- As unrelated to Scripture
 > Hebrews 1:1–2: God has spoken finally in His Son.
 ? Which feature of the incarnation offers a model for communication?
 - Distance from the audience
-- Technical vocabulary
 * Coming near and speaking in forms people could grasp
+- Technical vocabulary
 - Avoiding stories
 > Jesus spoke to people in their world.
 ? What does James 3 compare the tongue to?
+* A small fire that can set a great forest alight
 - A sword and shield
 - A seed and harvest
 - A lamp and oil
-* A small fire that can set a great forest alight
 > Small words can do great damage.
 ? Which is the first discipline of a Christian writer, according to Matthew 12:34?
 - Grammar
 - Speed
-* A right heart, since words flow from it
 - Publicity
+* A right heart, since words flow from it
 > Character comes before technique.
 ? A fellowship reports "thousands healed" without checking. Which principle does this break?
-* Truthfulness in every word
 - Creativity
 - Excellence
+* Truthfulness in every word
 - Courtesy
 > Unverified claims presented as fact are untruthful.
 ? What are the three questions to ask before publishing?
@@ -703,16 +703,16 @@ Show that you understand a Christian view of words and can apply it to your own 
 - Is it formal, is it short, is it signed?
 > They combine truth, edification and grace.
 ? What does Colossians 4:6 mean by speech "seasoned with salt"?
+* Gracious speech that is still flavourful and fitted to the hearer
 - Speech that is bland and safe
 - Speech that stings readers
-* Gracious speech that is still flavourful and fitted to the hearer
 - Speech that avoids hard truths
 > Grace and salt work together.
 ? Why is Bezalel significant for writers and artists?
 - He wrote books of the Bible
 - He was a prophet
-* He shows that craft can be Spirit-filled service
 - He refused to work with his hands
+* He shows that craft can be Spirit-filled service
 > Exodus 31:3–4.
 ? How does excellence differ from perfectionism?
 - Excellence never accepts feedback
@@ -722,13 +722,13 @@ Show that you understand a Christian view of words and can apply it to your own 
 > Excellence serves the reader; perfectionism protects the writer.
 ? How can a Christian writer be salt and light in a secular publication?
 - By inserting Bible verses in every paragraph
+* Through honesty, clarity, fairness and excellence, with openness about faith at fitting moments
 - By hiding all convictions
 - By criticising other faiths
-* Through honesty, clarity, fairness and excellence, with openness about faith at fitting moments
 > Ordinary faithful writing is itself a witness.
 ? Which is a respectful way to write for readers of other faiths?
-- Assume they share your beliefs
 * Represent their views fairly and avoid mockery while remaining clear about your own convictions
+- Assume they share your beliefs
 - Avoid ever mentioning your faith
 - Describe their beliefs in the worst light
 > "With meekness and fear" (1 Peter 3:15).

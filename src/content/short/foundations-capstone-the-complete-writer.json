@@ -34,22 +34,22 @@
      "q": "What distinguishes a complete writer from one who only knows the rules?",
      "options": [
       "Knowing more grammar terms",
-      "Writing faster than others",
       "Using many skills together, without strain, on substantial work for real readers",
+      "Writing faster than others",
       "Avoiding long pieces"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Integration on real work is the mark of the complete writer."
     },
     {
      "q": "Why does the capstone require a long piece?",
      "options": [
-      "Long pieces are always better than short ones",
       "Only a long piece shows sustained control of argument, voice and accuracy",
+      "Long pieces are always better than short ones",
       "Examiners prefer to read more",
       "Short pieces cannot contain errors"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Control over many pages is the key test."
     },
     {
@@ -66,34 +66,34 @@
     {
      "q": "In the self-audit, why should you count problems in each area?",
      "options": [
-      "Counts reveal patterns that impressions can miss",
       "Counts are required by law",
       "Counting replaces correction",
+      "Counts reveal patterns that impressions can miss",
       "Counts make the audit longer"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": "Feelings about weaknesses are often inaccurate."
     },
     {
      "q": "Which writing sample is best for an honest audit?",
      "options": [
       "Only your most heavily edited essay",
-      "Writing from many years ago",
       "At least 3,000 words of recent work from different settings",
+      "Writing from many years ago",
       "A paragraph copied from a textbook"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "A varied, recent sample shows your real habits."
     },
     {
      "q": "A proposed topic is \"Education in Nigeria\". What is the main problem?",
      "options": [
+      "It is far too broad for 2,500–4,000 words",
       "It has no audience",
       "It is too narrow",
-      "It is far too broad for 2,500–4,000 words",
       "It cannot be researched"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Narrow by place, time, group or angle."
     },
     {
@@ -111,11 +111,11 @@
      "q": "What does Luke 14:28 suggest for a writing project?",
      "options": [
       "Never start large projects",
-      "Count the cost and plan before you begin",
       "Work without a plan and trust inspiration",
+      "Count the cost and plan before you begin",
       "Finish quickly whatever the quality"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Planning prevents abandoned projects."
     }
    ]
@@ -155,23 +155,23 @@
     {
      "q": "Which is the best way to keep track of research for a long project?",
      "options": [
+      "A single research log with source, key points, exact quotations and reliability notes",
       "Notes spread across phone, notebook and memory",
       "Relying on search history",
-      "A single research log with source, key points, exact quotations and reliability notes",
       "Copying whole articles into the draft"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "One log prevents lost material and misquotation."
     },
     {
      "q": "What does Proverbs 18:17 suggest for researchers?",
      "options": [
       "The first account is always correct",
-      "Test first accounts against other views",
       "Ignore critics",
-      "Avoid interviews"
+      "Avoid interviews",
+      "Test first accounts against other views"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "\"His neighbour cometh and searcheth him.\""
     },
     {
@@ -188,23 +188,23 @@
     {
      "q": "What should a working outline for a long piece include?",
      "options": [
-      "Section labels, main points, material and approximate word counts",
       "Only the title and conclusion",
+      "Section labels, main points, material and approximate word counts",
       "Full paragraphs for every section",
       "A list of topics without points"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": "Points, material and budgets make the outline useful."
     },
     {
      "q": "Which organising pattern best suits a report recommending action on a community problem?",
      "options": [
+      "Problem–solution",
       "Chronological",
       "Descriptive",
-      "Problem–solution",
       "Question-led only"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Problem, causes, options and recommendation fit a report."
     },
     {
@@ -212,10 +212,10 @@
      "options": [
       "Three persuasive essays on different topics",
       "Two stories and one poem",
-      "A narrative profile, a persuasive column and a professional letter",
-      "Three reports for different companies"
+      "Three reports for different companies",
+      "A narrative profile, a persuasive column and a professional letter"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Range pieces must cover different modes."
     },
     {
@@ -266,12 +266,12 @@
     {
      "q": "What should you do at the end of each drafting session?",
      "options": [
+      "Write a short note on where the next section begins",
       "Delete anything weak",
       "Rewrite the introduction",
-      "Write a short note on where the next section begins",
       "Start a new project"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "A note makes the next session easy to begin."
     },
     {
@@ -288,12 +288,12 @@
     {
      "q": "A feature calls the same people \"smallholders\", \"peasant farmers\" and \"rural producers\". What is the problem?",
      "options": [
-      "Inconsistent terminology that may confuse readers",
       "Too much variety in sentence length",
       "Incorrect spelling",
+      "Inconsistent terminology that may confuse readers",
       "Wrong tense"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": "One thing should have one name throughout."
     },
     {
@@ -310,12 +310,12 @@
     {
      "q": "Which is a sign of register drift?",
      "options": [
+      "A conversational piece suddenly using dense technical jargon",
       "A consistent warm tone throughout",
       "Using headings in a report",
-      "A conversational piece suddenly using dense technical jargon",
       "Short paragraphs in a professional letter"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Formality should not change without reason."
     },
     {
@@ -323,10 +323,10 @@
      "options": [
       "A vivid scene of a woman carrying water",
       "A rhetorical question about justice",
-      "A direct statement of purpose and request to a named official",
-      "A poem about rain"
+      "A poem about rain",
+      "A direct statement of purpose and request to a named official"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Professional writing puts purpose first."
     },
     {
@@ -367,11 +367,11 @@
      "q": "What should come first in revising a long piece?",
      "options": [
       "Proofreading for typing errors",
-      "Changing the font",
       "Structural revision of the whole piece",
+      "Changing the font",
       "Adding more quotations"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Fix the shape before the sentences."
     },
     {
@@ -390,10 +390,10 @@
      "options": [
       "To add it back during proofreading",
       "Because cutting is forbidden",
-      "So that nothing is lost while the piece is freed of it",
-      "To increase the word count"
+      "To increase the word count",
+      "So that nothing is lost while the piece is freed of it"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Saving cut passages makes cutting easier."
     },
     {
@@ -421,23 +421,23 @@
     {
      "q": "Which proofreading method helps you see errors you would otherwise miss?",
      "options": [
+      "Reading aloud slowly or changing the format",
       "Reading silently at normal speed",
       "Relying only on a grammar checker",
-      "Proofreading immediately after writing",
-      "Reading aloud slowly or changing the format"
+      "Proofreading immediately after writing"
      ],
-     "answer": 3,
+     "answer": 0,
      "why": "Slowing down defeats the brain's tendency to read what it expects."
     },
     {
      "q": "A peer suggests making a general-readership feature \"more academic\". What should you do?",
      "options": [
       "Rewrite it at once",
-      "Consider whether the suggestion fits the audience, and set it aside if it does not",
       "Remove the peer from your readers",
-      "Add academic citations to every paragraph"
+      "Add academic citations to every paragraph",
+      "Consider whether the suggestion fits the audience, and set it aside if it does not"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Feedback that changes the audience should usually be set aside."
     },
     {
@@ -488,12 +488,12 @@
     {
      "q": "Why save the final portfolio as a PDF?",
      "options": [
+      "Formatting stays fixed on every device",
       "PDFs are always shorter",
       "PDFs cannot be read on phones",
-      "Formatting stays fixed on every device",
       "It is required by copyright law"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "A fixed format protects your presentation."
     },
     {
@@ -501,10 +501,10 @@
      "options": [
       "Every source you looked at",
       "Only books",
-      "Every source you actually used, and only those",
-      "Sources you intend to read later"
+      "Sources you intend to read later",
+      "Every source you actually used, and only those"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Listing unused sources is misleading."
     },
     {
@@ -522,33 +522,33 @@
      "q": "Which statement is the strongest evidence in a reflective commentary?",
      "options": [
       "\"My punctuation has improved a lot.\"",
-      "\"I worked very hard.\"",
       "\"My first draft had 14 comma splices; the final portfolio has none that I could find.\"",
+      "\"I worked very hard.\"",
       "\"My friends liked it.\""
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Specific, measurable evidence is most convincing."
     },
     {
      "q": "Which tone suits reflective writing?",
      "options": [
+      "Measured, honest first person",
       "Exaggerated confidence",
       "Constant self-criticism",
-      "Impersonal and passive throughout",
-      "Measured, honest first person"
+      "Impersonal and passive throughout"
      ],
-     "answer": 3,
+     "answer": 0,
      "why": "Avoid both exaggeration and false modesty."
     },
     {
      "q": "Which is a sensible next step after the Foundations capstone for most writers?",
      "options": [
-      "Foundations of Rhetoric: Ethos, Pathos, Logos",
       "Stopping study altogether",
       "Repeating the same course",
-      "Choosing courses at random"
+      "Choosing courses at random",
+      "Foundations of Rhetoric: Ethos, Pathos, Logos"
      ],
-     "answer": 0,
+     "answer": 3,
      "why": "Persuasion runs through most specialist fields."
     },
     {
@@ -556,10 +556,10 @@
      "options": [
       "Only a list of courses",
       "Only publication targets",
-      "Only reading",
-      "Specialist focus, reading, practice and publication, and community"
+      "Specialist focus, reading, practice and publication, and community",
+      "Only reading"
      ],
-     "answer": 3,
+     "answer": 2,
      "why": "A balanced plan sustains growth."
     }
    ]
@@ -580,23 +580,23 @@
   {
    "q": "Which is one of the six marks of a complete foundation-level writer?",
    "options": [
+    "Responsible use of sources",
     "Using difficult vocabulary",
     "Writing only long pieces",
-    "Avoiding feedback",
-    "Responsible use of sources"
+    "Avoiding feedback"
    ],
-   "answer": 3,
+   "answer": 0,
    "why": "Accurate facts, honest quotation and credit are essential."
   },
   {
    "q": "What is the main value of an evidence-based self-audit?",
    "options": [
     "It proves the writer is talented",
-    "It shows real strengths and weaknesses through counts and examples",
     "It replaces revision",
-    "It is a summary for the reader"
+    "It is a summary for the reader",
+    "It shows real strengths and weaknesses through counts and examples"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "Evidence corrects mistaken impressions."
   },
   {
@@ -614,11 +614,11 @@
    "q": "Which combination of sources is strongest for a feature article?",
    "options": [
     "Only internet articles",
-    "Only one interview",
     "Interviews, documents and reliable published information together",
+    "Only one interview",
     "Only the writer's opinions"
    ],
-   "answer": 2,
+   "answer": 1,
    "why": "Combining kinds of source gives depth and balance."
   },
   {
@@ -637,54 +637,54 @@
    "options": [
     "Editing is unnecessary",
     "Drafting must be perfect",
-    "Constant editing prevents the draft from being completed",
-    "Editors do not like drafts"
+    "Editors do not like drafts",
+    "Constant editing prevents the draft from being completed"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "Aim for completeness first."
   },
   {
    "q": "A piece shifts from \"you\" to \"one\" and from past to present tense. What is the problem?",
    "options": [
     "Too much research",
-    "Drift in person and tense",
     "An unclear audience note",
+    "Drift in person and tense",
     "A weak conclusion"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "Consistency is a mark of control."
   },
   {
    "q": "Which opening best signals a narrative range piece?",
    "options": [
     "\"I write to request funding for ...\"",
-    "\"Local governments must fund borehole maintenance.\"",
     "\"For seven months, Mama Doosuur walked two kilometres before dawn with a basin on her head.\"",
+    "\"Local governments must fund borehole maintenance.\"",
     "\"This guide explains how boreholes work.\""
    ],
-   "answer": 2,
+   "answer": 1,
    "why": "Narrative opens with a scene, person and time."
   },
   {
    "q": "What is a reverse outline used for?",
    "options": [
+    "Recording what each paragraph of a draft actually does, to guide structural revision",
     "Planning before research",
     "Listing sources",
-    "Recording what each paragraph of a draft actually does, to guide structural revision",
     "Writing the conclusion first"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "It reveals the draft's real structure."
   },
   {
    "q": "What is the correct order of editing passes?",
    "options": [
     "Proofread, line edit, copy edit",
-    "Line edit, copy edit, proofread",
     "Copy edit, line edit, proofread",
-    "All passes together"
+    "All passes together",
+    "Line edit, copy edit, proofread"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "Each pass builds on the one before."
   },
   {
@@ -702,22 +702,22 @@
    "q": "What should the reflective commentary include?",
    "options": [
     "A summary of each piece only",
-    "Praise from friends",
     "Decisions, evidence of growth and honest limits",
+    "Praise from friends",
     "A list of grammar rules"
    ],
-   "answer": 2,
+   "answer": 1,
    "why": "Reflection explains and evaluates with evidence."
   },
   {
    "q": "Why is the capstone described as a milestone rather than a finish line?",
    "options": [
-    "Because writers stop learning after it",
     "Because it opens the way to specialist study while foundations must be maintained",
+    "Because writers stop learning after it",
     "Because it has no assessment",
     "Because it is optional"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Specialist work rests on the foundations."
   }
  ],

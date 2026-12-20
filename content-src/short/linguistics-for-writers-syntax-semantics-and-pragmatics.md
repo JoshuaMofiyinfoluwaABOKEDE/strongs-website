@@ -231,22 +231,22 @@ Take 200 words of your own writing. Label the class of every word (noun, verb, a
 
 ### Quiz
 ? What is the main difference between descriptive and prescriptive approaches?
-* Descriptive approaches record how language is used; prescriptive approaches state how it should be used in certain settings
 - Descriptive approaches are only for speech
+* Descriptive approaches record how language is used; prescriptive approaches state how it should be used in certain settings
 - Prescriptive approaches are always wrong
 - They are the same
 > Writers need both kinds of knowledge.
 ? Which level of analysis studies meaning in context?
+* Pragmatics
 - Morphology
 - Syntax
 - Phonology
-* Pragmatics
 > Pragmatics studies what readers infer from context.
 ? How many morphemes are in "unhelpful"?
 - One
 - Two
-* Three
 - Four
+* Three
 > un + help + ful.
 ? Which is an example of derivation?
 - walk to walked
@@ -261,9 +261,9 @@ Take 200 words of your own writing. Label the class of every word (noun, verb, a
 - Acronym
 > It blends "Nigeria" and "Hollywood".
 ? Why is "dissatisfied" spelled with two s's?
+* It combines the prefix "dis-" with "satisfied"
 - It is borrowed from French
 - It is an exception with no reason
-* It combines the prefix "dis-" with "satisfied"
 - It is a plural
 > Morphology explains the spelling.
 ? Which is a closed-class word?
@@ -274,8 +274,8 @@ Take 200 words of your own writing. Label the class of every word (noun, verb, a
 > Determiners are a closed class.
 ? What is wrong with "We discussed about the plan" in standard written English?
 - "Discussed" is misspelled
-* "Discuss" is transitive and takes a direct object without "about"
 - "Plan" should be plural
+* "Discuss" is transitive and takes a direct object without "about"
 - Nothing is wrong
 > Write "We discussed the plan."
 
@@ -508,8 +508,8 @@ Take a paragraph of 150–250 words of your own writing. Underline the theme of 
 ? What is wrong with "Having reviewed the applications, the shortlist was published"?
 - It is a fragment
 - It has no verb
-* The introductory phrase dangles because the shortlist did not review anything
 - It is too short
+* The introductory phrase dangles because the shortlist did not review anything
 > The participle phrase must match the subject of the main clause.
 ? "The congregation found the sermon helpful" follows which pattern?
 - SVO
@@ -524,21 +524,21 @@ Take a paragraph of 150–250 words of your own writing. Underline the theme of 
 - A list separated by commas
 > Use a full stop, semicolon or conjunction.
 ? Why is subordination often better than repeated "and"?
-- It makes sentences shorter
 * It signals the relationship between ideas more precisely
+- It makes sentences shorter
 - It removes all commas
 - It avoids verbs
 > "Because", "although" and "if" show how ideas relate.
 ? According to the given–new principle, where should new information usually go?
 - At the start of the sentence
 - In brackets
-* Towards the end of the sentence
 - In a separate paragraph
+* Towards the end of the sentence
 > Readers connect given information before taking in the new.
 ? Which construction highlights the element "a library" by placing it at the end?
 - "A library is what the school needs."
-* "What the school needs is a library."
 - "The school needs it, a library."
+* "What the school needs is a library."
 - "Needs a library, the school."
 > A wh-cleft puts the focus at the end.
 
@@ -742,21 +742,21 @@ Analyse a speech, sermon or opinion piece for its main conceptual metaphors and 
 - Metonymy
 > They share core meaning but differ in association.
 ? "Yam" is a hyponym of which word?
+* Tuber
 - Egusi
 - Farm
-* Tuber
 - Market
 > A hyponym is a kind of its hypernym.
 ? Which pair are gradable antonyms?
 - alive / dead
 - buy / sell
-* rich / poor
 - pass / fail
+* rich / poor
 > There is middle ground between rich and poor.
 ? "The chairman has stopped misusing funds" presupposes what?
 - The chairman never misused funds
-* The chairman misused funds before
 - The chairman is honest
+* The chairman misused funds before
 - The funds are safe
 > Presuppositions survive even if the sentence is negated.
 ? What is ambiguous about "All the members did not attend"?
@@ -766,22 +766,22 @@ Analyse a speech, sermon or opinion piece for its main conceptual metaphors and 
 - The word "members"
 > Write "Not all the members attended" for the second meaning.
 ? How does vagueness differ from ambiguity?
-- They are identical
 * Vagueness means unclear boundaries; ambiguity means two or more distinct meanings
+- They are identical
 - Ambiguity is always intentional
 - Vagueness only affects pronouns
 > Each needs a different kind of revision.
 ? Which expression reflects the conceptual metaphor ARGUMENT IS WAR?
 - "I see what you mean."
 - "We have come a long way."
-* "He defended his claim."
 - "Don't waste my time."
+* "He defended his claim."
 > War vocabulary structures talk about argument.
 ? "Aso Rock issued a statement" is an example of what?
 - Hyponymy
 - Antonymy
-- Entailment
 * Metonymy
+- Entailment
 > The place stands for the presidency.
 
 # Pragmatics | Implicature, speech acts, politeness and deixis.
@@ -970,9 +970,9 @@ Rewrite a request of your own three times using bald on record, positive politen
 > Breaking the maxim of quantity creates an implicature.
 ? What does "Some of the funds were used properly" usually imply?
 - All funds were used properly
-* Not all the funds were used properly
 - No funds were used
 - The funds were stolen
+* Not all the funds were used properly
 > This is a scalar implicature.
 ? Which is an illocutionary act?
 - The movement of the pen
@@ -982,26 +982,26 @@ Rewrite a request of your own three times using bald on record, positive politen
 > The illocution is the act performed in saying something.
 ? "I hereby resign from my position as treasurer with effect from 30 June" is which kind of speech act?
 - Expressive
+* Declaration
 - Assertive
 - Directive
-* Declaration
 > It changes reality when properly issued.
 ? Which politeness strategy minimises imposition and respects the reader's autonomy?
+* Negative politeness
 - Bald on record
 - Positive politeness
-* Negative politeness
 - No politeness
 > "I wonder if you might ..." respects negative face.
 ? Why is "The office will be closed tomorrow" problematic in a written notice?
 - It is impolite
-* "Tomorrow" depends on when the notice is read
 - It uses the passive voice
 - It is too long
+* "Tomorrow" depends on when the notice is read
 > Time deixis needs a specific date in writing.
 ? What problem arises from mixing inclusive and exclusive "we"?
 - Spelling errors
-* Readers are unsure whether they are included, and the text may sound manipulative
 - The text becomes too short
+* Readers are unsure whether they are included, and the text may sound manipulative
 - It breaks a grammar rule
 > Use "we" consistently.
 
@@ -1189,8 +1189,8 @@ Edit a text of 800–1,200 words written by someone else (with permission) or a 
 ### Quiz
 ? Which cohesive tie uses words such as "however" and "therefore"?
 - Reference
-- Ellipsis
 * Conjunction
+- Ellipsis
 - Substitution
 > Conjunctions signal logical relationships.
 ? What is the difference between cohesion and coherence?
@@ -1202,13 +1202,13 @@ Edit a text of 800–1,200 words written by someone else (with permission) or a 
 ? Using "the programme", "the project" and "the scheme" for the same activity weakens which kind of cohesion?
 - Ellipsis
 - Substitution
-* Lexical cohesion
 - Conjunction
+* Lexical cohesion
 > Repeat the key term to keep the lexical chain clear.
 ? In Halliday's framework, which register variable concerns relationships between participants?
 - Field
-* Tenor
 - Mode
+* Tenor
 - Theme
 > Tenor shapes formality and politeness.
 ? A WhatsApp-style message is sent as a formal job application. Which register problem is this?
@@ -1218,16 +1218,16 @@ Edit a text of 800–1,200 words written by someone else (with permission) or a 
 - An entailment problem
 > The channel and relationship call for a different register.
 ? Which feature is typical of more written-like mode?
+* Higher lexical density with ideas packed into noun phrases
 - Clauses chained with "and"
 - Repetition and dependence on shared context
-* Higher lexical density with ideas packed into noun phrases
 - Frequent use of "now" and "here"
 > Written language tends to be denser.
 ? What is a corpus?
 - A grammar rule book
-* A large, searchable collection of texts used as evidence of usage
 - A type of dictionary for children
 - A style guide
+* A large, searchable collection of texts used as evidence of usage
 > Corpora show how words are actually used.
 ? How should an editor treat a Nigerian English feature in a text for an international journal?
 - Always leave it unchanged
@@ -1257,16 +1257,16 @@ Show that you can use linguistic analysis to understand, diagnose and improve re
 - There is no difference
 > Writers need both.
 ? Which process turns "nation" into "national"?
-- Inflection
 * Derivation
+- Inflection
 - Clipping
 - Blending
 > Derivation creates a new word, here changing the class.
 ? Which is the best revision of "The utilisation of the facility by the community is dependent upon the provision of security"?
 - "The facility's utilisation depends on provision of security."
-* "The community will use the facility only if it is secure."
 - "Security provision is dependent upon utilisation."
 - "Utilisation is security-dependent."
+* "The community will use the facility only if it is secure."
 > Turning nominalisations back into verbs improves clarity.
 ? Which test checks whether a group of words is a constituent by asking a question it answers?
 - Substitution
@@ -1276,26 +1276,26 @@ Show that you can use linguistic analysis to understand, diagnose and improve re
 > "Who preached?" "The new pastor of our church."
 ? "The church gave the widow a bag of rice" follows which clause pattern?
 - SVO
+* SVOO
 - SVC
 - SVOC
-* SVOO
 > Indirect object "the widow", direct object "a bag of rice".
 ? Which principle places the most important new information at the end of a sentence?
-- End-weight
 * End-focus
+- End-weight
 - Theme
 - Deixis
 > End-focus gives the key point the strongest position.
 ? Which pair shows hyponymy?
-* "Danfo" and "vehicle"
 - "Hot" and "cold"
 - "Buy" and "sell"
 - "Begin" and "start"
+* "Danfo" and "vehicle"
 > A danfo is a kind of vehicle.
 ? "When did the treasurer return the money?" presupposes what?
 - The treasurer never took money
-* The treasurer returned the money
 - The money was lost
+* The treasurer returned the money
 - The question is rhetorical
 > Questions carry presuppositions.
 ? Which sentence clearly means that some members were absent?
@@ -1305,16 +1305,16 @@ Show that you can use linguistic analysis to understand, diagnose and improve re
 - "The members did not all not attend."
 > Avoid scope ambiguity.
 ? According to Lakoff and Johnson, what are conceptual metaphors?
-- Decorative figures used only in poetry
 * Ways of understanding one domain in terms of another that structure everyday thought
+- Decorative figures used only in poetry
 - Errors in literal language
 - Types of rhyme
 > "Argument is war" shapes how we talk about debate.
 ? A manager replies "Noted" to a detailed proposal. Which maxim does this appear to break, creating an implicature?
-* Quantity
 - Quality
 - Relation
 - Manner
+* Quantity
 > Too little information suggests disinterest.
 ? "We hope to try to reach about 500 households if conditions permit" is weak as which kind of speech act?
 - Expressive
@@ -1324,21 +1324,21 @@ Show that you can use linguistic analysis to understand, diagnose and improve re
 > It fails to commit clearly to future action.
 ? What is negative face in Brown and Levinson's theory?
 - The wish to be disliked
-- Facial expressions in photographs
 * The wish to be free from imposition
+- Facial expressions in photographs
 - Public criticism
 > Requests and orders threaten negative face.
 ? Why should written notices avoid words like "tomorrow" without a date?
-- They are informal
 * Their meaning depends on when the text is read
+- They are informal
 - They are grammatically incorrect
 - They are offensive
 > Time deixis must be anchored in writing.
 ? In Halliday's framework, which variable concerns the subject matter and activity?
-* Field
 - Tenor
 - Mode
 - Rheme
+* Field
 > Field shapes vocabulary and technical terms.
 
 @reading

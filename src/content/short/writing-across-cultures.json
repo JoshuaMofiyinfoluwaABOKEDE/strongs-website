@@ -44,45 +44,45 @@
     {
      "q": "How should cultural knowledge be used when writing to an individual?",
      "options": [
+      "As a starting hypothesis, adjusted to the actual reader",
       "As a fixed description of that person",
       "It should be ignored entirely",
-      "As a starting hypothesis, adjusted to the actual reader",
       "Only for readers outside Nigeria"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Individuals differ within every culture."
     },
     {
      "q": "Who described the spectrum from high-context to low-context communication?",
      "options": [
       "Geert Hofstede",
-      "Edward T. Hall",
       "Erin Meyer",
-      "Robert Kaplan"
+      "Robert Kaplan",
+      "Edward T. Hall"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Hall described it in *Beyond Culture* (1976)."
     },
     {
      "q": "Which is typical of high-context writing?",
      "options": [
       "The main request in the first sentence",
-      "Meaning implied through relationship, courtesy and what is left unsaid",
       "Very short greetings",
+      "Meaning implied through relationship, courtesy and what is left unsaid",
       "Agreements relying only on written contracts"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "High-context communication relies on shared context."
     },
     {
      "q": "A low-context reader ignores a long, indirect request. What is the best revision?",
      "options": [
       "Add more courtesies",
-      "Remove all politeness",
       "Keep a brief courtesy and state the request and deadline clearly near the start",
+      "Remove all politeness",
       "Send the same message again"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Combine courtesy with explicit clarity."
     },
     {
@@ -101,10 +101,10 @@
      "options": [
       "They have never been studied",
       "They apply only to Nigeria",
-      "They describe broad national tendencies and have been criticised for treating nations as uniform",
-      "They are about grammar"
+      "They are about grammar",
+      "They describe broad national tendencies and have been criticised for treating nations as uniform"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Use them as questions, not fixed labels."
     },
     {
@@ -155,67 +155,67 @@
     {
      "q": "What is a major criticism of Kaplan's original article?",
      "options": [
-      "It studied too many expert writers",
       "It treated differences as weaknesses and linked them too directly to ways of thinking",
+      "It studied too many expert writers",
       "It ignored English writing",
       "It was about speech, not writing"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Later scholars developed intercultural rhetoric without ranking cultures."
     },
     {
      "q": "A report for an international donor opens with three paragraphs of proverbs and history. What is the best revision?",
      "options": [
       "Delete all cultural material",
-      "State the main point first and move cultural material to where it supports the argument",
       "Add more proverbs",
-      "Translate it into another language"
+      "Translate it into another language",
+      "State the main point first and move cultural material to where it supports the argument"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Keep richness, but place it well."
     },
     {
      "q": "What does \"face\" refer to in politeness research?",
      "options": [
       "A person's appearance",
-      "A person's public self-image and the respect they want recognised",
       "The front page of a document",
+      "A person's public self-image and the respect they want recognised",
       "A type of greeting"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Criticism and refusals can threaten face."
     },
     {
      "q": "Which request is most widely understood as clear and polite in international business?",
      "options": [
       "\"You must send the report.\"",
-      "\"It would be lovely if reports were sometimes sent.\"",
       "\"Could you please send the report by Friday?\"",
+      "\"It would be lovely if reports were sometimes sent.\"",
       "\"Kindly do the needful.\""
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Clear request, reason or deadline, and \"please\"."
     },
     {
      "q": "Which sequence helps when giving critical feedback across cultures?",
      "options": [
+      "Acknowledge the work, state the issue clearly, suggest a way forward, close warmly",
       "State the problem harshly and end",
       "Praise vaguely and never mention the problem",
-      "Acknowledge the work, state the issue clearly, suggest a way forward, close warmly",
       "Ask someone else to tell the reader"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Clarity and face-saving can work together."
     },
     {
      "q": "Which kind of evidence might be especially persuasive for readers who value ancestral wisdom?",
      "options": [
       "Only statistics",
-      "Proverbs and tradition",
       "Graphs without explanation",
-      "Anonymous online comments"
+      "Anonymous online comments",
+      "Proverbs and tradition"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Evidence should fit the readers' values."
     },
     {
@@ -255,23 +255,23 @@
     {
      "q": "When unsure how formally to address an international reader, what should you do?",
      "options": [
-      "Use the reader's title and surname",
       "Use their first name",
+      "Use the reader's title and surname",
       "Use \"Dear Sir/Madam\" always",
       "Use a nickname"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": "It is easier to become informal later than to repair disrespect."
     },
     {
      "q": "Why is \"12/06/27\" a problem in international writing?",
      "options": [
-      "It is too long",
       "Readers in different countries interpret the order of day and month differently",
+      "It is too long",
       "It uses the wrong year",
       "Dates should never be written"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Write \"12 June 2027\" to avoid ambiguity."
     },
     {
@@ -279,43 +279,43 @@
      "options": [
       "\"Thanks in anticipation\"",
       "\"Hoping for your favourable consideration, I remain\"",
-      "\"Kind regards\"",
-      "\"Do the needful\""
+      "\"Do the needful\"",
+      "\"Kind regards\""
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Some Nigerian English closings sound unusual elsewhere."
     },
     {
      "q": "Which change makes a text easier for readers of English as an additional language?",
      "options": [
       "Adding more idioms",
-      "Replacing phrasal verbs such as \"look into\" with single verbs such as \"investigate\"",
       "Using longer sentences",
+      "Replacing phrasal verbs such as \"look into\" with single verbs such as \"investigate\"",
       "Using several words for the same thing"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Single verbs are easier to understand and translate."
     },
     {
      "q": "What is localisation?",
      "options": [
       "Writing only for local readers",
-      "Translating word for word",
       "Adapting a text's language and cultural features, such as examples, images and units, for another culture",
+      "Translating word for word",
       "Using local slang"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Localisation goes beyond translation."
     },
     {
      "q": "Why should abbreviations such as \"NYSC\" be explained for international readers?",
      "options": [
-      "They are always wrong",
       "Readers outside Nigeria may not know what they mean",
+      "They are always wrong",
       "Translators prefer longer texts",
       "Abbreviations are rude"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Explain them at first use."
     },
     {
@@ -377,67 +377,67 @@
     {
      "q": "Which is an example of saviour framing?",
      "options": [
-      "Showing local leaders organising a project",
       "Presenting outsiders as heroes and local people as passive recipients",
+      "Showing local leaders organising a project",
       "Quoting local residents",
       "Reporting accurate figures"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Fair writing shows local agency."
     },
     {
      "q": "What is the best way to learn what terms a people use for themselves?",
      "options": [
       "Use the terms in old books",
-      "Ask members of that community",
       "Invent neutral terms",
-      "Use the terms your own group uses"
+      "Use the terms your own group uses",
+      "Ask members of that community"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "People's own terms show respect."
     },
     {
      "q": "What does it mean for ministry writing to be both faithful and fitting?",
      "options": [
-      "True to Scripture and suited to the culture of the readers",
       "Adjusted to please every culture",
       "Written only in English",
+      "True to Scripture and suited to the culture of the readers",
       "Free of any cultural references"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": "Paul at Athens shows the balance."
     },
     {
      "q": "Which scholar argued that translating Scripture honoured and strengthened local languages and cultures?",
      "options": [
       "Geert Hofstede",
-      "Edward T. Hall",
       "Lamin Sanneh",
+      "Edward T. Hall",
       "Robert Kaplan"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Sanneh wrote *Translating the Message* (1989)."
     },
     {
      "q": "Why should ministry materials be tested with local believers?",
      "options": [
+      "Because local believers know how the words will be heard",
       "To delay distribution",
       "Because outsiders are always wrong",
-      "Because local believers know how the words will be heard",
       "To avoid translation"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Testing prevents misunderstanding."
     },
     {
      "q": "Which is an attitude in Deardorff's model of intercultural competence?",
      "options": [
       "Fluency in ten languages",
-      "Respect, openness and curiosity",
       "Avoiding all uncertainty",
-      "Following one culture's rules everywhere"
+      "Following one culture's rules everywhere",
+      "Respect, openness and curiosity"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Attitudes underlie knowledge and skills."
     },
     {
@@ -445,10 +445,10 @@
      "options": [
       "Avoid that reader in future",
       "Blame the reader's culture",
-      "Assume it will not happen again",
-      "Politely ask what the reader understood and learn from it"
+      "Politely ask what the reader understood and learn from it",
+      "Assume it will not happen again"
      ],
-     "answer": 3,
+     "answer": 2,
      "why": "Feedback builds competence."
     }
    ]
@@ -482,10 +482,10 @@
    "options": [
     "Add more greetings before the request",
     "Hint at the request",
-    "Keep a short courtesy and state the request and deadline early",
-    "Remove the deadline"
+    "Remove the deadline",
+    "Keep a short courtesy and state the request and deadline early"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "Clarity comes first for low-context readers."
   },
   {
@@ -513,23 +513,23 @@
   {
    "q": "Which strategy best protects face when refusing a request?",
    "options": [
+    "Acknowledge, give a reason, refuse clearly, offer an alternative and close warmly",
     "Refuse without explanation",
     "Avoid replying",
-    "Acknowledge, give a reason, refuse clearly, offer an alternative and close warmly",
     "Blame the reader"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "Clarity and courtesy can work together."
   },
   {
    "q": "A writer gives community leaders stories and endorsements, and a funder data first, using the same true facts. Is this acceptable?",
    "options": [
-    "Yes, because order and emphasis may change but facts do not",
     "No, the same text must be used for all audiences",
     "Yes, and the facts may also change",
-    "No, stories are never acceptable evidence"
+    "No, stories are never acceptable evidence",
+    "Yes, because order and emphasis may change but facts do not"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "Adapt emphasis, never truth."
   },
   {
@@ -547,22 +547,22 @@
    "q": "Which is good practice when writing for translation?",
    "options": [
     "Use puns to make the text memorable",
-    "Leave abbreviations unexplained",
     "Use complete sentences and provide a glossary of key terms",
+    "Leave abbreviations unexplained",
     "Use ambiguous pronouns"
    ],
-   "answer": 2,
+   "answer": 1,
    "why": "Clear, unambiguous text translates better."
   },
   {
    "q": "Why might \"I'm coming\" confuse an international reader?",
    "options": [
-    "It is grammatically wrong",
     "In Nigerian usage it can mean \"I'll be right back\", which others may read differently",
+    "It is grammatically wrong",
     "It is too formal",
     "It is offensive everywhere"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Local idioms do not always travel."
   },
   {
@@ -570,43 +570,43 @@
    "options": [
     "Showing only one group as needy and another as givers",
     "Using photographs without consent",
-    "Showing people with dignity, with their consent, including local leadership",
-    "Using cartoons of traditional dress"
+    "Using cartoons of traditional dress",
+    "Showing people with dignity, with their consent, including local leadership"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "Images should represent people fairly."
   },
   {
    "q": "What is \"the danger of a single story\"?",
    "options": [
     "Writing too many stories",
-    "When one kind of story about a people becomes the only story readers know",
     "Writing fiction",
+    "When one kind of story about a people becomes the only story readers know",
     "Using one source in a bibliography"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "Adichie warned against reducing a people to one narrative."
   },
   {
    "q": "In cross-cultural ministry writing, what must not change?",
    "options": [
     "Images and examples",
+    "The essential gospel message",
     "Language",
-    "Proverbs",
-    "The essential gospel message"
+    "Proverbs"
    ],
-   "answer": 3,
+   "answer": 1,
    "why": "The form may adapt; the message must remain faithful."
   },
   {
    "q": "Which is usually the first step in building intercultural competence?",
    "options": [
-    "Memorising facts about every country",
     "Cultural self-awareness of your own habits and assumptions",
+    "Memorising facts about every country",
     "Avoiding readers from other cultures",
     "Using only formal language"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Knowing your own culture helps you understand others."
   }
  ],

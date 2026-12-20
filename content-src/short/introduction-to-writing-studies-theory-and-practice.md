@@ -199,9 +199,9 @@ Choose one of the five ideas in the table. Write 250–350 words describing a mo
 - Only literary criticism
 > The field investigates writers, texts, contexts and teaching.
 ? What did "current-traditional" teaching emphasise?
+* Correct finished products, paragraph rules and fixed modes
 - Peer response and multiple drafts
 - Digital and multimodal writing
-* Correct finished products, paragraph rules and fixed modes
 - Literacy as social practice
 > It focused on the product and correctness.
 ? Which researcher studied the composing processes of twelfth graders in 1971?
@@ -212,32 +212,32 @@ Choose one of the five ideas in the table. Write 250–350 words describing a mo
 > Emig's study helped launch the process movement.
 ? What does it mean to say writing activities are recursive?
 - They happen in a fixed order
-* Writers move back and forth between planning, drafting and revising
 - Writers repeat the same sentence
+* Writers move back and forth between planning, drafting and revising
 - Only experts revise
 > Writing does not proceed in a straight line.
 ? What did "post-process" scholars emphasise?
-* That writing is always situated in social contexts and cannot be reduced to one universal process
 - That revision is unnecessary
+* That writing is always situated in social contexts and cannot be reduced to one universal process
 - That process teaching should be abandoned entirely
 - That only products matter
 > Context shapes how each text is written.
 ? Which is a characteristic of a threshold concept?
+* It transforms how a learner understands the subject
 - It is easy and obvious
 - It is quickly forgotten
 - It applies to only one task
-* It transforms how a learner understands the subject
 > Threshold concepts are transformative and hard to unlearn.
 ? Which idea helps a skilled novelist who struggles to write a grant proposal?
 - Writing is only cognitive
 - Good writers write well the first time
-* All writers have more to learn
 - Genres do not matter
+* All writers have more to learn
 > Each new situation teaches something new.
 ? A student writes a laboratory report like a dramatic essay. Which concept would help most?
 - Writing is purely individual
-* Writing speaks to situations through recognisable forms
 - Correctness is all that matters
+* Writing speaks to situations through recognisable forms
 - Writers should avoid models
 > Genres respond to the needs of a community.
 
@@ -424,22 +424,22 @@ Carry out an error analysis on 500–1,000 words of a learner's writing (with pe
 
 ### Quiz
 ? What is a think-aloud protocol?
-* A method in which writers say their thoughts aloud while writing, so researchers can study them
 - A speech given after writing
+* A method in which writers say their thoughts aloud while writing, so researchers can study them
 - A peer review checklist
 - A way of dictating letters
 > Flower and Hayes used think-alouds to study composing.
 ? In the Flower and Hayes model, what does the monitor do?
+* Switches between planning, translating and reviewing
 - Checks spelling only
 - Represents the reader
-* Switches between planning, translating and reviewing
 - Stores long-term knowledge
 > The monitor oversees the writing processes.
 ? Why do second-language writers sometimes produce simpler ideas than they can express in their first language?
 - They know less about the topic
-* Language itself uses more working memory
 - They do not care about the reader
 - Their teachers forbid complex ideas
+* Language itself uses more working memory
 > Overloaded working memory lowers quality.
 ? Which describes knowledge-transforming writing?
 - Writing down ideas in the order they come to mind
@@ -449,14 +449,14 @@ Carry out an error analysis on 500–1,000 words of a learner's writing (with pe
 > Mature writers shape material for the reader and purpose.
 ? Which revision habit is typical of expert writers?
 - Changing only spelling
-- Never revising
 * Revising structure and content, not only words
+- Never revising
 - Revising only after publication
 > Experts revise globally.
 ? Who wrote *Errors and Expectations* (1977)?
+* Mina Shaughnessy
 - Carolyn Miller
 - Donald Murray
-* Mina Shaughnessy
 - Brian Street
 > Shaughnessy showed that errors have a logic.
 ? "Between you and I" is an example of which kind of error?
@@ -678,32 +678,32 @@ Map the literacy practices of a community you know (a family, church, workplace 
 ? Why do newcomers to a community often find its writing difficult?
 - They lack intelligence
 - The community's writing is always badly designed
-* They have not yet learned its genres, vocabulary and values
 - They have too much experience
+* They have not yet learned its genres, vocabulary and values
 > Difficulty reflects lack of membership, not ability.
 ? What did Carolyn Miller argue in "Genre as Social Action" (1984)?
 - Genres are only literary categories
-* Genres are typical responses to recurring situations
 - Genres should be abolished
+* Genres are typical responses to recurring situations
 - Genres never change
 > A genre's features make sense through the action it performs.
 ? What are the three moves of Swales's CARS model?
 - Introduce, explain, conclude
-- Claim, reason, evidence
 * Establish a territory, establish a niche, occupy the niche
+- Claim, reason, evidence
 - Greeting, details, closing
 > CARS describes research article introductions.
 ? Which describes the ideological model of literacy?
+* Literacy is a set of social practices shaped by culture and power
 - Literacy is one neutral technical skill
 - Literacy automatically brings the same benefits everywhere
 - Only one kind of literacy counts
-* Literacy is a set of social practices shaped by culture and power
 > Street and the New Literacy Studies argued for this model.
 ? Which is an example of a literacy event?
 - A conversation with no writing involved
-* Reading a Bible passage aloud in a house fellowship
 - Thinking silently about a problem
 - Listening to music
+* Reading a Bible passage aloud in a house fellowship
 > A literacy event involves writing in an interaction.
 ? A trader keeps detailed records in her own abbreviations but finds formal letters hard. What does this show?
 - She is not literate
@@ -921,16 +921,16 @@ Use the theory-informed checklist to plan your next significant piece of writing
 - Survey
 > Ethnography studies practices in context over time.
 ? What is the first step in designing a small study of writing?
-- Collect as much writing as possible
 * Ask a focused question
+- Collect as much writing as possible
 - Write the conclusions
 - Choose a statistical test
 > A focused question guides method and analysis.
 ? Which is an essential research ethics principle?
 - Publishing participants' names without asking
 - Reporting only positive findings
-* Obtaining informed consent
 - Avoiding any record of data
+* Obtaining informed consent
 > Participants must know and agree to what the study involves.
 ? What does "writing to learn" mean?
 - Learning the genres of a profession
@@ -945,16 +945,16 @@ Use the theory-informed checklist to plan your next significant piece of writing
 - Handwriting practice
 > Communication combines written, visual, spatial and other modes.
 ? Why do writing skills often fail to transfer between settings?
-- Skills are lost quickly
 * Learners may know rules without the concepts to analyse new situations
+- Skills are lost quickly
 - Each setting uses a different alphabet
 - Teachers forbid transfer
 > Concepts and reflection support transfer.
 ? Which principle from writing studies should guide someone teaching a writing workshop?
 - Lecture on grammar and test at the end
-* Give real tasks, make conventions explicit and respond to drafts
 - Mark every error in red
 - Avoid models
+* Give real tasks, make conventions explicit and respond to drafts
 > Research supports real tasks, explicit teaching and response.
 ? How should a writer treat theoretical models?
 - As unchangeable rules
@@ -992,8 +992,8 @@ Investigate how writing works in a setting you know, using concepts and methods 
 ? According to the threshold concept "all writers have more to learn", difficulty in a new genre shows what?
 - The writer lacks talent
 - The genre is badly designed
-* That each new situation requires new learning
 - That the writer should stop writing
+* That each new situation requires new learning
 > Difficulty is normal.
 ? In the Flower and Hayes model, which three processes are overseen by the monitor?
 - Reading, writing and publishing
@@ -1008,40 +1008,40 @@ Investigate how writing works in a setting you know, using concepts and methods 
 - A revised essay with a new structure
 > Knowledge-telling retrieves and records what the writer knows.
 ? What did Shaughnessy's work show about learners' errors?
+* They often follow patterns with an underlying logic
 - They are random
 - They show laziness
-* They often follow patterns with an underlying logic
 - They cannot be taught
 > Errors can be studied to understand learners.
 ? What is the difference between a systematic error and a performance slip?
 - There is no difference
 - Slips are more serious
-* A systematic error reflects a gap in knowledge; a slip is a lapse the writer could correct
 - Systematic errors happen only in speech
+* A systematic error reflects a gap in knowledge; a slip is a lapse the writer could correct
 > Each needs a different response.
 ? What is a discourse community?
 - Any group of people in one place
-* A group with shared goals that communicates through particular genres and vocabulary
 - An online chat group only
+* A group with shared goals that communicates through particular genres and vocabulary
 - A family
 > Swales's definition stresses shared goals and genres.
 ? Which of Bitzer's elements refers to limits and beliefs that shape what can be said?
 - Exigence
-- Audience
 * Constraints
+- Audience
 - Genre
 > Constraints shape possible responses.
 ? What does the "establish a niche" move do in a research article introduction?
-- Thanks the funders
 * Points out a gap, problem or question in previous work
+- Thanks the funders
 - States the results
 - Lists the references
 > It creates space for the new study.
 ? Which statement fits Street's ideological model of literacy?
 - Literacy is a neutral skill with the same effects everywhere
-* Literacy practices are shaped by culture, purpose and power
 - Only literacy in English counts
 - Literacy is learned only at school
+* Literacy practices are shaped by culture, purpose and power
 > The ideological model sees literacy as social practice.
 ? Which method best studies the frequency of phrases across thousands of texts?
 - Think-aloud protocol
@@ -1056,9 +1056,9 @@ Investigate how writing works in a setting you know, using concepts and methods 
 - Writing only in one subject
 > Concepts and reflection support transfer.
 ? Which is a principle for teaching writing supported by writing studies?
+* Make genre conventions explicit and respond to drafts
 - Avoid showing models
 - Respond only to final drafts
-* Make genre conventions explicit and respond to drafts
 - Correct every error equally
 > Explicit teaching and response to drafts help learners.
 

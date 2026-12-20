@@ -33,23 +33,23 @@
     {
      "q": "What is the main difference between descriptive and prescriptive approaches?",
      "options": [
-      "Descriptive approaches record how language is used; prescriptive approaches state how it should be used in certain settings",
       "Descriptive approaches are only for speech",
+      "Descriptive approaches record how language is used; prescriptive approaches state how it should be used in certain settings",
       "Prescriptive approaches are always wrong",
       "They are the same"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": "Writers need both kinds of knowledge."
     },
     {
      "q": "Which level of analysis studies meaning in context?",
      "options": [
+      "Pragmatics",
       "Morphology",
       "Syntax",
-      "Phonology",
-      "Pragmatics"
+      "Phonology"
      ],
-     "answer": 3,
+     "answer": 0,
      "why": "Pragmatics studies what readers infer from context."
     },
     {
@@ -57,10 +57,10 @@
      "options": [
       "One",
       "Two",
-      "Three",
-      "Four"
+      "Four",
+      "Three"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "un + help + ful."
     },
     {
@@ -88,12 +88,12 @@
     {
      "q": "Why is \"dissatisfied\" spelled with two s's?",
      "options": [
+      "It combines the prefix \"dis-\" with \"satisfied\"",
       "It is borrowed from French",
       "It is an exception with no reason",
-      "It combines the prefix \"dis-\" with \"satisfied\"",
       "It is a plural"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Morphology explains the spelling."
     },
     {
@@ -111,11 +111,11 @@
      "q": "What is wrong with \"We discussed about the plan\" in standard written English?",
      "options": [
       "\"Discussed\" is misspelled",
-      "\"Discuss\" is transitive and takes a direct object without \"about\"",
       "\"Plan\" should be plural",
+      "\"Discuss\" is transitive and takes a direct object without \"about\"",
       "Nothing is wrong"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Write \"We discussed the plan.\""
     }
    ]
@@ -168,10 +168,10 @@
      "options": [
       "It is a fragment",
       "It has no verb",
-      "The introductory phrase dangles because the shortlist did not review anything",
-      "It is too short"
+      "It is too short",
+      "The introductory phrase dangles because the shortlist did not review anything"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "The participle phrase must match the subject of the main clause."
     },
     {
@@ -199,12 +199,12 @@
     {
      "q": "Why is subordination often better than repeated \"and\"?",
      "options": [
-      "It makes sentences shorter",
       "It signals the relationship between ideas more precisely",
+      "It makes sentences shorter",
       "It removes all commas",
       "It avoids verbs"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "\"Because\", \"although\" and \"if\" show how ideas relate."
     },
     {
@@ -212,21 +212,21 @@
      "options": [
       "At the start of the sentence",
       "In brackets",
-      "Towards the end of the sentence",
-      "In a separate paragraph"
+      "In a separate paragraph",
+      "Towards the end of the sentence"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Readers connect given information before taking in the new."
     },
     {
      "q": "Which construction highlights the element \"a library\" by placing it at the end?",
      "options": [
       "\"A library is what the school needs.\"",
-      "\"What the school needs is a library.\"",
       "\"The school needs it, a library.\"",
+      "\"What the school needs is a library.\"",
       "\"Needs a library, the school.\""
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "A wh-cleft puts the focus at the end."
     }
    ]
@@ -266,12 +266,12 @@
     {
      "q": "\"Yam\" is a hyponym of which word?",
      "options": [
+      "Tuber",
       "Egusi",
       "Farm",
-      "Tuber",
       "Market"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "A hyponym is a kind of its hypernym."
     },
     {
@@ -279,21 +279,21 @@
      "options": [
       "alive / dead",
       "buy / sell",
-      "rich / poor",
-      "pass / fail"
+      "pass / fail",
+      "rich / poor"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "There is middle ground between rich and poor."
     },
     {
      "q": "\"The chairman has stopped misusing funds\" presupposes what?",
      "options": [
       "The chairman never misused funds",
-      "The chairman misused funds before",
       "The chairman is honest",
+      "The chairman misused funds before",
       "The funds are safe"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Presuppositions survive even if the sentence is negated."
     },
     {
@@ -310,12 +310,12 @@
     {
      "q": "How does vagueness differ from ambiguity?",
      "options": [
-      "They are identical",
       "Vagueness means unclear boundaries; ambiguity means two or more distinct meanings",
+      "They are identical",
       "Ambiguity is always intentional",
       "Vagueness only affects pronouns"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Each needs a different kind of revision."
     },
     {
@@ -323,10 +323,10 @@
      "options": [
       "\"I see what you mean.\"",
       "\"We have come a long way.\"",
-      "\"He defended his claim.\"",
-      "\"Don't waste my time.\""
+      "\"Don't waste my time.\"",
+      "\"He defended his claim.\""
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "War vocabulary structures talk about argument."
     },
     {
@@ -334,10 +334,10 @@
      "options": [
       "Hyponymy",
       "Antonymy",
-      "Entailment",
-      "Metonymy"
+      "Metonymy",
+      "Entailment"
      ],
-     "answer": 3,
+     "answer": 2,
      "why": "The place stands for the presidency."
     }
    ]
@@ -389,11 +389,11 @@
      "q": "What does \"Some of the funds were used properly\" usually imply?",
      "options": [
       "All funds were used properly",
-      "Not all the funds were used properly",
       "No funds were used",
-      "The funds were stolen"
+      "The funds were stolen",
+      "Not all the funds were used properly"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "This is a scalar implicature."
     },
     {
@@ -411,44 +411,44 @@
      "q": "\"I hereby resign from my position as treasurer with effect from 30 June\" is which kind of speech act?",
      "options": [
       "Expressive",
+      "Declaration",
       "Assertive",
-      "Directive",
-      "Declaration"
+      "Directive"
      ],
-     "answer": 3,
+     "answer": 1,
      "why": "It changes reality when properly issued."
     },
     {
      "q": "Which politeness strategy minimises imposition and respects the reader's autonomy?",
      "options": [
+      "Negative politeness",
       "Bald on record",
       "Positive politeness",
-      "Negative politeness",
       "No politeness"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "\"I wonder if you might ...\" respects negative face."
     },
     {
      "q": "Why is \"The office will be closed tomorrow\" problematic in a written notice?",
      "options": [
       "It is impolite",
-      "\"Tomorrow\" depends on when the notice is read",
       "It uses the passive voice",
-      "It is too long"
+      "It is too long",
+      "\"Tomorrow\" depends on when the notice is read"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Time deixis needs a specific date in writing."
     },
     {
      "q": "What problem arises from mixing inclusive and exclusive \"we\"?",
      "options": [
       "Spelling errors",
-      "Readers are unsure whether they are included, and the text may sound manipulative",
       "The text becomes too short",
+      "Readers are unsure whether they are included, and the text may sound manipulative",
       "It breaks a grammar rule"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Use \"we\" consistently."
     }
    ]
@@ -478,11 +478,11 @@
      "q": "Which cohesive tie uses words such as \"however\" and \"therefore\"?",
      "options": [
       "Reference",
-      "Ellipsis",
       "Conjunction",
+      "Ellipsis",
       "Substitution"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Conjunctions signal logical relationships."
     },
     {
@@ -501,21 +501,21 @@
      "options": [
       "Ellipsis",
       "Substitution",
-      "Lexical cohesion",
-      "Conjunction"
+      "Conjunction",
+      "Lexical cohesion"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Repeat the key term to keep the lexical chain clear."
     },
     {
      "q": "In Halliday's framework, which register variable concerns relationships between participants?",
      "options": [
       "Field",
-      "Tenor",
       "Mode",
+      "Tenor",
       "Theme"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Tenor shapes formality and politeness."
     },
     {
@@ -532,23 +532,23 @@
     {
      "q": "Which feature is typical of more written-like mode?",
      "options": [
+      "Higher lexical density with ideas packed into noun phrases",
       "Clauses chained with \"and\"",
       "Repetition and dependence on shared context",
-      "Higher lexical density with ideas packed into noun phrases",
       "Frequent use of \"now\" and \"here\""
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Written language tends to be denser."
     },
     {
      "q": "What is a corpus?",
      "options": [
       "A grammar rule book",
-      "A large, searchable collection of texts used as evidence of usage",
       "A type of dictionary for children",
-      "A style guide"
+      "A style guide",
+      "A large, searchable collection of texts used as evidence of usage"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Corpora show how words are actually used."
     },
     {
@@ -580,23 +580,23 @@
   {
    "q": "Which process turns \"nation\" into \"national\"?",
    "options": [
-    "Inflection",
     "Derivation",
+    "Inflection",
     "Clipping",
     "Blending"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Derivation creates a new word, here changing the class."
   },
   {
    "q": "Which is the best revision of \"The utilisation of the facility by the community is dependent upon the provision of security\"?",
    "options": [
     "\"The facility's utilisation depends on provision of security.\"",
-    "\"The community will use the facility only if it is secure.\"",
     "\"Security provision is dependent upon utilisation.\"",
-    "\"Utilisation is security-dependent.\""
+    "\"Utilisation is security-dependent.\"",
+    "\"The community will use the facility only if it is secure.\""
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "Turning nominalisations back into verbs improves clarity."
   },
   {
@@ -614,44 +614,44 @@
    "q": "\"The church gave the widow a bag of rice\" follows which clause pattern?",
    "options": [
     "SVO",
+    "SVOO",
     "SVC",
-    "SVOC",
-    "SVOO"
+    "SVOC"
    ],
-   "answer": 3,
+   "answer": 1,
    "why": "Indirect object \"the widow\", direct object \"a bag of rice\"."
   },
   {
    "q": "Which principle places the most important new information at the end of a sentence?",
    "options": [
-    "End-weight",
     "End-focus",
+    "End-weight",
     "Theme",
     "Deixis"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "End-focus gives the key point the strongest position."
   },
   {
    "q": "Which pair shows hyponymy?",
    "options": [
-    "\"Danfo\" and \"vehicle\"",
     "\"Hot\" and \"cold\"",
     "\"Buy\" and \"sell\"",
-    "\"Begin\" and \"start\""
+    "\"Begin\" and \"start\"",
+    "\"Danfo\" and \"vehicle\""
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "A danfo is a kind of vehicle."
   },
   {
    "q": "\"When did the treasurer return the money?\" presupposes what?",
    "options": [
     "The treasurer never took money",
-    "The treasurer returned the money",
     "The money was lost",
+    "The treasurer returned the money",
     "The question is rhetorical"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "Questions carry presuppositions."
   },
   {
@@ -668,23 +668,23 @@
   {
    "q": "According to Lakoff and Johnson, what are conceptual metaphors?",
    "options": [
-    "Decorative figures used only in poetry",
     "Ways of understanding one domain in terms of another that structure everyday thought",
+    "Decorative figures used only in poetry",
     "Errors in literal language",
     "Types of rhyme"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "\"Argument is war\" shapes how we talk about debate."
   },
   {
    "q": "A manager replies \"Noted\" to a detailed proposal. Which maxim does this appear to break, creating an implicature?",
    "options": [
-    "Quantity",
     "Quality",
     "Relation",
-    "Manner"
+    "Manner",
+    "Quantity"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "Too little information suggests disinterest."
   },
   {
@@ -702,33 +702,33 @@
    "q": "What is negative face in Brown and Levinson's theory?",
    "options": [
     "The wish to be disliked",
-    "Facial expressions in photographs",
     "The wish to be free from imposition",
+    "Facial expressions in photographs",
     "Public criticism"
    ],
-   "answer": 2,
+   "answer": 1,
    "why": "Requests and orders threaten negative face."
   },
   {
    "q": "Why should written notices avoid words like \"tomorrow\" without a date?",
    "options": [
-    "They are informal",
     "Their meaning depends on when the text is read",
+    "They are informal",
     "They are grammatically incorrect",
     "They are offensive"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Time deixis must be anchored in writing."
   },
   {
    "q": "In Halliday's framework, which variable concerns the subject matter and activity?",
    "options": [
-    "Field",
     "Tenor",
     "Mode",
-    "Rheme"
+    "Rheme",
+    "Field"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "Field shapes vocabulary and technical terms."
   }
  ],
