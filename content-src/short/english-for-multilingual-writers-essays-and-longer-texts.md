@@ -645,6 +645,9 @@ Key terms are also guides. Define each important term once and then use it consi
 ### Testing your guidance
 Ask a reader to look only at your introduction, headings and the first sentence of each section. Can they explain your argument from these alone? If so, your guidance is working. If not, strengthen the plan, headings or section openings.
 
+### Guidance in presentations of long texts
+When you present a long report orally, use the same guiding language aloud: announce the parts, mark transitions and summarise as you go. Listeners need even more guidance than readers.
+
 ### Common mistakes
 - Long texts with no plan, headings or transitions.
 - Vague headings such as "Discussion" with no further information.
@@ -825,6 +828,9 @@ Before submission, check the task requirements one last time: word count, format
 
 ### Revising with a checklist
 Combine the five passes with your personal error checklist from the earlier course. In the surface pass, search the document for your known problems: for example, use your word processor's search to find every "however" and check its punctuation, or every "the" before general nouns.
+
+### Knowing when to stop
+Revision can go on forever. Stop when the text answers the task, the argument is clear and supported, your checklist errors are fixed and the requirements are met. Perfect prose is not the goal; clear, honest, well-organised writing is.
 
 ### Common mistakes
 - Revising only grammar and spelling.
