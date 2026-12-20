@@ -144,7 +144,7 @@ Department id: `rhetoric`
 
 | # | Course | Level | Size | Slug | Status |
 | --- | --- | --- | --- | --- | --- |
-| 7 | Evidence: Types, Quality and Use | Intermediate | Essential | `evidence-types-quality-and-use` | planned |
+| 7 | Evidence: Types, Quality and Use | Intermediate | Essential | `evidence-types-quality-and-use` | written |
 | 8 | Building Arguments: Toulmin, Rogerian and Counter-Argument | Intermediate | Comprehensive | `building-arguments-toulmin-rogerian-and-counter-argument` | planned |
 | 9 | Argumentative and Position Writing | Intermediate | Essential | `argumentative-and-position-writing` | planned |
 | 10 | Opinion Writing: Op-Eds and Letters to the Editor | Intermediate | Comprehensive | `opinion-writing-op-eds-and-letters-to-the-editor` | planned |
