@@ -133,23 +133,23 @@ Department id: `rhetoric`
 
 | # | Course | Level | Size | Slug | Status |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Foundations of Rhetoric: Ethos, Pathos, Logos | Foundation | Essential | `foundations-of-rhetoric-ethos-pathos-logos` | written |
-| 2 | Persuasive Writing and Rhetoric (**Deepen**) | Intermediate | Essential | `rhetoric-and-persuasive-writing` | written |
-| 3 | The Rhetorical Situation: Audience, Purpose, Context | Foundation | Essential | `the-rhetorical-situation-audience-purpose-context` | written |
-| 4 | Classical Rhetoric: The Five Canons | Intermediate | Comprehensive | `classical-rhetoric-the-five-canons` | written |
-| 5 | Figurative Language and Rhetorical Style | Intermediate | Comprehensive | `figurative-language-and-rhetorical-style` | written |
-| 6 | Logic, Reasoning and Fallacies in Argument | Intermediate | Comprehensive | `logic-reasoning-and-fallacies-in-argument` | written |
+| 1 | Foundations of Rhetoric: Ethos, Pathos, Logos | Foundation | Essential | `foundations-of-rhetoric-ethos-pathos-logos` | live |
+| 2 | Persuasive Writing and Rhetoric (**Deepen**) | Intermediate | Essential | `rhetoric-and-persuasive-writing` | live |
+| 3 | The Rhetorical Situation: Audience, Purpose, Context | Foundation | Essential | `the-rhetorical-situation-audience-purpose-context` | live |
+| 4 | Classical Rhetoric: The Five Canons | Intermediate | Comprehensive | `classical-rhetoric-the-five-canons` | live |
+| 5 | Figurative Language and Rhetorical Style | Intermediate | Comprehensive | `figurative-language-and-rhetorical-style` | live |
+| 6 | Logic, Reasoning and Fallacies in Argument | Intermediate | Comprehensive | `logic-reasoning-and-fallacies-in-argument` | live |
 
 ### Batch 12
 
 | # | Course | Level | Size | Slug | Status |
 | --- | --- | --- | --- | --- | --- |
-| 7 | Evidence: Types, Quality and Use | Intermediate | Essential | `evidence-types-quality-and-use` | written |
-| 8 | Building Arguments: Toulmin, Rogerian and Counter-Argument | Intermediate | Comprehensive | `building-arguments-toulmin-rogerian-and-counter-argument` | written |
-| 9 | Argumentative and Position Writing | Intermediate | Essential | `argumentative-and-position-writing` | written |
-| 10 | Opinion Writing: Op-Eds and Letters to the Editor | Intermediate | Comprehensive | `opinion-writing-op-eds-and-letters-to-the-editor` | written |
-| 11 | Debate Writing: Cases, Rebuttals and Parliamentary Formats | Intermediate | Comprehensive | `debate-writing-cases-rebuttals-and-parliamentary-formats` | written |
-| 12 | Persuasive Speeches | Intermediate | Comprehensive | `persuasive-speeches` | written |
+| 7 | Evidence: Types, Quality and Use | Intermediate | Essential | `evidence-types-quality-and-use` | live |
+| 8 | Building Arguments: Toulmin, Rogerian and Counter-Argument | Intermediate | Comprehensive | `building-arguments-toulmin-rogerian-and-counter-argument` | live |
+| 9 | Argumentative and Position Writing | Intermediate | Essential | `argumentative-and-position-writing` | live |
+| 10 | Opinion Writing: Op-Eds and Letters to the Editor | Intermediate | Comprehensive | `opinion-writing-op-eds-and-letters-to-the-editor` | live |
+| 11 | Debate Writing: Cases, Rebuttals and Parliamentary Formats | Intermediate | Comprehensive | `debate-writing-cases-rebuttals-and-parliamentary-formats` | live |
+| 12 | Persuasive Speeches | Intermediate | Comprehensive | `persuasive-speeches` | live |
 
 ### Batch 13
 
