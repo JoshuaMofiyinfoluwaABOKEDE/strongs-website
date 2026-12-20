@@ -114,7 +114,7 @@ Department id: `foundations`
 | 51 | Building a Writer's Portfolio | Intermediate | Essential | `building-a-writers-portfolio` | written |
 | 52 | Giving and Receiving Feedback on Writing | Intermediate | Essential | `giving-and-receiving-feedback-on-writing` | written |
 | 53 | Writing Ethics: Truth, Credit and Plagiarism | Foundation | Essential | `writing-ethics-truth-credit-and-plagiarism` | written |
-| 54 | Copyright Basics for Every Writer | Intermediate | Essential | `copyright-basics-for-every-writer` | planned |
+| 54 | Copyright Basics for Every Writer | Intermediate | Essential | `copyright-basics-for-every-writer` | written |
 
 ### Batch 10
 
