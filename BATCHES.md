@@ -102,7 +102,7 @@ Department id: `foundations`
 | 44 | Digital Tools and Workflows for Writers | Foundation | Comprehensive | `digital-tools-and-workflows-for-writers` | written |
 | 45 | Writing Responsibly with AI Tools | Intermediate | Comprehensive | `writing-responsibly-with-ai-tools` | written |
 | 46 | Fact-Checking Your Own Writing | Intermediate | Essential | `fact-checking-your-own-writing` | written |
-| 47 | Critical Thinking and Clear Reasoning for Writers | Intermediate | Comprehensive | `critical-thinking-and-clear-reasoning-for-writers` | planned |
+| 47 | Critical Thinking and Clear Reasoning for Writers | Intermediate | Comprehensive | `critical-thinking-and-clear-reasoning-for-writers` | written |
 | 48 | Exam Writing Skills: Comprehension, Short Answers and Legible Handwriting | Foundation | Comprehensive | `exam-writing-skills-comprehension-short-answers-and-legible-handwriting` | planned |
 
 ### Batch 9
