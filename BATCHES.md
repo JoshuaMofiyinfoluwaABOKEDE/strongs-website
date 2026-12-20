@@ -124,7 +124,7 @@ Department id: `foundations`
 | 56 | Foundations Capstone: The Complete Writer | Advanced | Specialist | `foundations-capstone-the-complete-writer` | written |
 | 57 | Introduction to Writing Studies: Theory and Practice | Intermediate | Essential | `introduction-to-writing-studies-theory-and-practice` | written |
 | 58 | Writing Across Cultures | Intermediate | Essential | `writing-across-cultures` | written |
-| 59 | Linguistics for Writers: Syntax, Semantics and Pragmatics | Advanced | Comprehensive | `linguistics-for-writers-syntax-semantics-and-pragmatics` | planned |
+| 59 | Linguistics for Writers: Syntax, Semantics and Pragmatics | Advanced | Comprehensive | `linguistics-for-writers-syntax-semantics-and-pragmatics` | written |
 
 ## Department 2: Rhetoric, Argument and Persuasion (37 courses)
 Department id: `rhetoric`
