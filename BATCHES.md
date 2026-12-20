@@ -120,7 +120,7 @@ Department id: `foundations`
 
 | # | Course | Level | Size | Slug | Status |
 | --- | --- | --- | --- | --- | --- |
-| 55 | A Christian View of Words and Writing | Foundation | Essential | `a-christian-view-of-words-and-writing` | planned |
+| 55 | A Christian View of Words and Writing | Foundation | Essential | `a-christian-view-of-words-and-writing` | written |
 | 56 | Foundations Capstone: The Complete Writer | Advanced | Specialist | `foundations-capstone-the-complete-writer` | planned |
 | 57 | Introduction to Writing Studies: Theory and Practice | Intermediate | Essential | `introduction-to-writing-studies-theory-and-practice` | planned |
 | 58 | Writing Across Cultures | Intermediate | Essential | `writing-across-cultures` | planned |
