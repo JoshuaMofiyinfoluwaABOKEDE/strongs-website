@@ -87,44 +87,44 @@ Department id: `foundations`
 
 | # | Course | Level | Size | Slug | Status |
 | --- | --- | --- | --- | --- | --- |
-| 37 | Tone, Voice, Register and Audience | Intermediate | Comprehensive | `tone-voice-register-and-audience` | written |
-| 38 | Mechanics and Style Conventions: Numbers, Capitals and Abbreviations | Foundation | Microcourse | `mechanics-and-style-conventions-numbers-capitals-and-abbreviations` | written |
-| 39 | Inclusive and Respectful Language | Intermediate | Essential | `inclusive-and-respectful-language` | written |
-| 40 | English for Multilingual Writers: Sentences and Paragraphs | Foundation | Essential | `english-for-multilingual-writers-sentences-and-paragraphs` | written |
-| 41 | English for Multilingual Writers: Essays and Longer Texts | Intermediate | Essential | `english-for-multilingual-writers-essays-and-longer-texts` | written |
-| 42 | Writing for Speakers of Nigerian Languages: Avoiding Transfer Errors | Foundation | Essential | `writing-for-speakers-of-nigerian-languages-avoiding-transfer-errors` | written |
+| 37 | Tone, Voice, Register and Audience | Intermediate | Comprehensive | `tone-voice-register-and-audience` | live |
+| 38 | Mechanics and Style Conventions: Numbers, Capitals and Abbreviations | Foundation | Microcourse | `mechanics-and-style-conventions-numbers-capitals-and-abbreviations` | live |
+| 39 | Inclusive and Respectful Language | Intermediate | Essential | `inclusive-and-respectful-language` | live |
+| 40 | English for Multilingual Writers: Sentences and Paragraphs | Foundation | Essential | `english-for-multilingual-writers-sentences-and-paragraphs` | live |
+| 41 | English for Multilingual Writers: Essays and Longer Texts | Intermediate | Essential | `english-for-multilingual-writers-essays-and-longer-texts` | live |
+| 42 | Writing for Speakers of Nigerian Languages: Avoiding Transfer Errors | Foundation | Essential | `writing-for-speakers-of-nigerian-languages-avoiding-transfer-errors` | live |
 
 ### Batch 8
 
 | # | Course | Level | Size | Slug | Status |
 | --- | --- | --- | --- | --- | --- |
-| 43 | Formatting Documents in Word and Google Docs | Foundation | Microcourse | `formatting-documents-in-word-and-google-docs` | written |
-| 44 | Digital Tools and Workflows for Writers | Foundation | Comprehensive | `digital-tools-and-workflows-for-writers` | written |
-| 45 | Writing Responsibly with AI Tools | Intermediate | Comprehensive | `writing-responsibly-with-ai-tools` | written |
-| 46 | Fact-Checking Your Own Writing | Intermediate | Essential | `fact-checking-your-own-writing` | written |
-| 47 | Critical Thinking and Clear Reasoning for Writers | Intermediate | Comprehensive | `critical-thinking-and-clear-reasoning-for-writers` | written |
-| 48 | Exam Writing Skills: Comprehension, Short Answers and Legible Handwriting | Foundation | Comprehensive | `exam-writing-skills-comprehension-short-answers-and-legible-handwriting` | written |
+| 43 | Formatting Documents in Word and Google Docs | Foundation | Microcourse | `formatting-documents-in-word-and-google-docs` | live |
+| 44 | Digital Tools and Workflows for Writers | Foundation | Comprehensive | `digital-tools-and-workflows-for-writers` | live |
+| 45 | Writing Responsibly with AI Tools | Intermediate | Comprehensive | `writing-responsibly-with-ai-tools` | live |
+| 46 | Fact-Checking Your Own Writing | Intermediate | Essential | `fact-checking-your-own-writing` | live |
+| 47 | Critical Thinking and Clear Reasoning for Writers | Intermediate | Comprehensive | `critical-thinking-and-clear-reasoning-for-writers` | live |
+| 48 | Exam Writing Skills: Comprehension, Short Answers and Legible Handwriting | Foundation | Comprehensive | `exam-writing-skills-comprehension-short-answers-and-legible-handwriting` | live |
 
 ### Batch 9
 
 | # | Course | Level | Size | Slug | Status |
 | --- | --- | --- | --- | --- | --- |
-| 49 | Timed Writing Under Pressure | Intermediate | Comprehensive | `timed-writing-under-pressure` | written |
-| 50 | Writing Habits, Productivity and Beating Writer's Block | Foundation | Comprehensive | `writing-habits-productivity-and-beating-writers-block` | written |
-| 51 | Building a Writer's Portfolio | Intermediate | Essential | `building-a-writers-portfolio` | written |
-| 52 | Giving and Receiving Feedback on Writing | Intermediate | Essential | `giving-and-receiving-feedback-on-writing` | written |
-| 53 | Writing Ethics: Truth, Credit and Plagiarism | Foundation | Essential | `writing-ethics-truth-credit-and-plagiarism` | written |
-| 54 | Copyright Basics for Every Writer | Intermediate | Essential | `copyright-basics-for-every-writer` | written |
+| 49 | Timed Writing Under Pressure | Intermediate | Comprehensive | `timed-writing-under-pressure` | live |
+| 50 | Writing Habits, Productivity and Beating Writer's Block | Foundation | Comprehensive | `writing-habits-productivity-and-beating-writers-block` | live |
+| 51 | Building a Writer's Portfolio | Intermediate | Essential | `building-a-writers-portfolio` | live |
+| 52 | Giving and Receiving Feedback on Writing | Intermediate | Essential | `giving-and-receiving-feedback-on-writing` | live |
+| 53 | Writing Ethics: Truth, Credit and Plagiarism | Foundation | Essential | `writing-ethics-truth-credit-and-plagiarism` | live |
+| 54 | Copyright Basics for Every Writer | Intermediate | Essential | `copyright-basics-for-every-writer` | live |
 
 ### Batch 10
 
 | # | Course | Level | Size | Slug | Status |
 | --- | --- | --- | --- | --- | --- |
-| 55 | A Christian View of Words and Writing | Foundation | Essential | `a-christian-view-of-words-and-writing` | written |
-| 56 | Foundations Capstone: The Complete Writer | Advanced | Specialist | `foundations-capstone-the-complete-writer` | written |
-| 57 | Introduction to Writing Studies: Theory and Practice | Intermediate | Essential | `introduction-to-writing-studies-theory-and-practice` | written |
-| 58 | Writing Across Cultures | Intermediate | Essential | `writing-across-cultures` | written |
-| 59 | Linguistics for Writers: Syntax, Semantics and Pragmatics | Advanced | Comprehensive | `linguistics-for-writers-syntax-semantics-and-pragmatics` | written |
+| 55 | A Christian View of Words and Writing | Foundation | Essential | `a-christian-view-of-words-and-writing` | live |
+| 56 | Foundations Capstone: The Complete Writer | Advanced | Specialist | `foundations-capstone-the-complete-writer` | live |
+| 57 | Introduction to Writing Studies: Theory and Practice | Intermediate | Essential | `introduction-to-writing-studies-theory-and-practice` | live |
+| 58 | Writing Across Cultures | Intermediate | Essential | `writing-across-cultures` | live |
+| 59 | Linguistics for Writers: Syntax, Semantics and Pragmatics | Advanced | Comprehensive | `linguistics-for-writers-syntax-semantics-and-pragmatics` | live |
 
 ## Department 2: Rhetoric, Argument and Persuasion (37 courses)
 Department id: `rhetoric`
