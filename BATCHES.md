@@ -109,7 +109,7 @@ Department id: `foundations`
 
 | # | Course | Level | Size | Slug | Status |
 | --- | --- | --- | --- | --- | --- |
-| 49 | Timed Writing Under Pressure | Intermediate | Comprehensive | `timed-writing-under-pressure` | planned |
+| 49 | Timed Writing Under Pressure | Intermediate | Comprehensive | `timed-writing-under-pressure` | written |
 | 50 | Writing Habits, Productivity and Beating Writer's Block | Foundation | Comprehensive | `writing-habits-productivity-and-beating-writers-block` | planned |
 | 51 | Building a Writer's Portfolio | Intermediate | Essential | `building-a-writers-portfolio` | planned |
 | 52 | Giving and Receiving Feedback on Writing | Intermediate | Essential | `giving-and-receiving-feedback-on-writing` | planned |
