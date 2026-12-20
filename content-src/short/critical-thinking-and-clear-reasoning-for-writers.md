@@ -185,6 +185,9 @@ An assumption audit found that the proposal assumed: pupils could charge tablets
 ### Your own assumptions
 Assumptions shaped by background, culture, denomination, ethnicity, class and experience are especially hard to see. A writer from Lagos may assume city conditions; a writer from one church tradition may assume others use the same terms. Christian humility, which knows that "we know in part" (1 Corinthians 13:9), helps us look for our own blind spots before we judge others'.
 
+### Assumptions in questions and surveys
+Assumptions often hide in the questions writers ask. A survey asking "How much has the new market improved your income?" assumes that it has improved. A neutral version asks "How has your income changed since the new market opened?" When you write questions for surveys, interviews or examinations, check each one for built-in assumptions, and rewrite it so that every honest answer is possible.
+
 ### Common mistakes
 - Treating your own assumptions as obvious facts.
 - Building a long argument on a single untested assumption.
@@ -538,6 +541,9 @@ An invented Lagos newspaper ran the headline "Mobile phones cause poor exam resu
 
 **Better sentence:** "Pupils who reported more than four hours of daily phone use scored lower on average, although the study could not show whether phone use caused the lower scores."
 
+### Words that signal causal claims
+Many causal claims are made without the word "cause". Watch for verbs and phrases such as "led to", "resulted in", "was responsible for", "drove", "boosted", "due to" and "because of". When you use one, ask what evidence shows the causal link. If the evidence shows only that two things happened together, use softer language: "was followed by", "coincided with", "is associated with". This small change keeps your writing honest about what the evidence can support.
+
 ### Common mistakes
 - Treating correlation as proof of cause.
 - Ignoring confounders, reverse cause and coincidence.
@@ -755,6 +761,9 @@ An invented evaluation of a skills programme in Kano stated: "The programme was 
 The evaluator was asked: What does "successful" mean? What does "empowered" mean? What is "most"?
 
 **Revised:** "We define success as participants earning income from the skill learned within six months of completing training. Of 120 graduates, 74 (62%) reported such income at the six-month follow-up, against the programme target of 50%. We did not measure wider effects such as confidence or household decision-making, which would need a separate study."
+
+### Stipulating a definition
+When a key term has several possible meanings, state the meaning you will use: "In this report, 'youth' means people aged 18 to 35." This is called a **stipulative definition**. It does not claim that other definitions are wrong; it tells readers how to read this text. Once stated, use the term consistently. Stipulative definitions are especially important in reports, proposals and policies, where different readers might otherwise apply different meanings.
 
 ### Common mistakes
 - Using key terms without defining them.
@@ -993,6 +1002,9 @@ Fairness does not mean having no convictions. Christians hold firmly to truths r
 An invented community newsletter in Ibadan published an article supporting the relocation of a roadside market to a new site. The first draft described opponents as "stubborn traders who hate progress". (Illustrative example.)
 
 The editor asked the writer to interview three traders. They explained that the new site had no shade, little foot traffic and higher stall fees, and that many traders were women who needed to stay near their children's schools. The revised article still supported relocation, but stated the traders' concerns accurately, acknowledged that they were legitimate, and argued for shade, reduced fees for the first year and a shuttle from the old site. Several traders wrote to say the article had been fair.
+
+### Writing the strongest version of the other view
+A practical test of fairness is to write the opposing view so well that someone who holds it would agree with your summary. This is sometimes called "steel-manning", in contrast to "straw-manning". Before answering an objection in an essay or report, write it in two or three sentences, then ask: would a thoughtful person on that side accept this as a fair statement? If not, revise it. Answering the strongest version makes your own argument more credible.
 
 ### Common mistakes
 - Responding to a summary of a view rather than the view itself.

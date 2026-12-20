@@ -73,6 +73,19 @@ An invented Economics paper asked two questions about the same topic. (Illustrat
 
 A candidate who wrote only "medium of exchange" for Question B, or a long explanation of four functions for Question A, would lose marks and time.
 
+### Common command words and what they require
+| Command word | What it requires |
+| --- | --- |
+| State / List | Brief points, no explanation |
+| Define | The precise meaning of a term |
+| Describe | Features or events, in order, without explaining why |
+| Explain | Reasons or causes: why or how |
+| Compare | Similarities and differences |
+| Discuss | Several sides, with a conclusion |
+| Evaluate / Assess | Strengths and weaknesses, then a judgement |
+
+Learn these by heart. A candidate who "describes" when the question says "explain" may write well and still lose most of the marks.
+
 ### Common mistakes
 - Starting to write before reading the rubric.
 - Answering the topic but ignoring the command word.
@@ -126,6 +139,9 @@ In her next mock examination she wrote a time plan, stopped her first answer at 
 
 ### Rough work and planning space
 Use rough work pages (where allowed) to jot quick plans before longer answers. A two-minute plan for a 20-minute answer saves time and produces better structure. Cross through rough work neatly before submitting if the instructions say so.
+
+### Practising your time budget
+Your time budget only works if it has been practised. In the weeks before the examination, answer past questions under timed conditions, using a watch, not a phone. Note how long each type of question actually takes you. Many candidates discover that they spend far too long on the first question. Adjust your budget based on these practice results, so that on the day it reflects your real pace.
 
 ### Common mistakes
 - Spending far too long on the first or favourite question.
@@ -545,6 +561,9 @@ In Mathematics, the sciences, Economics and Accounting, short answers often invo
 ### Numbering and layout
 Number your answers exactly as the question paper does (1(a), 1(b)(i)). Leave a line between answers. If you add to an answer later, label the addition clearly ("Continuation of 3(b)"). Examiners mark many scripts quickly; clear numbering prevents marks being missed.
 
+### Using the language of the subject
+Short answers earn more marks when they use the correct technical terms of the subject. In Biology, write "photosynthesis" and "chlorophyll", not "how plants make food" and "the green thing". In Economics, write "demand" and "opportunity cost". Examiners' marking schemes are usually written in these terms. Keep a short glossary for each subject during revision, and practise writing definitions of key terms in one or two sentences.
+
 ### Common mistakes
 - Writing long answers to 1-mark questions.
 - Combining several points into one confusing sentence.
@@ -675,6 +694,9 @@ Each sentence holds one point, in the candidate's own words, with no examples or
 
 ### Timing
 Allocate time by marks like any other question. Spend the first part of your time finding and checking points, not writing. A summary that finds all the right points briefly will earn more than a long, polished summary that misses some. If you finish early, use the remaining minutes to compare your points with the passage once more, checking that none has been left out and that no sentence carries two.
+
+### Counting words quickly
+Many summary questions set a word limit. Counting every word wastes time. Instead, count the words in three of your lines, find the average per line, and multiply by the number of lines. Practise this method with past questions so that you know roughly how many lines your handwriting needs for 50, 80 or 100 words. Stay within the limit; examiners may stop reading or deduct marks when an answer goes far over.
 
 ### Common mistakes
 - Summarising the whole passage instead of the information asked for.
@@ -840,6 +862,9 @@ Handwriting often deteriorates in the final questions just when time is shortest
 Ibrahim, an invented university student in Zaria, had three-hour examinations in which his handwriting became unreadable after two hours. Most of his writing during the semester had been on his phone. (Illustrative example.)
 
 Six weeks before his examinations, he began writing all his revision notes by hand and doing one timed past question a day. Each week he added 15 minutes to a Saturday practice session until he was writing for three hours. He measured his speed every Saturday and asked a friend to check legibility. In the examination, his handwriting stayed clear to the end, and he finished every paper.
+
+### Choosing the right pen
+Small practical choices affect speed and comfort. Use a pen that writes smoothly without pressing hard, and practise with the same type of pen you will use in the examination. Carry at least two spare pens. Some candidates find a slightly thicker pen easier to grip for long periods. Avoid new or untested pens on examination day, and do not use pens that smudge, especially if you are left-handed.
 
 ### Common mistakes
 - Writing so fast that answers become unreadable.

@@ -69,6 +69,9 @@ The checked sentence is less dramatic, but it is true, and it states its source.
 ### Accuracy as a matter of character
 Scripture repeatedly links truthful speech with righteousness: "A faithful witness will not lie" (Proverbs 14:5). For a Christian writer, fact-checking is not only a professional skill but an act of honesty towards readers and of love towards the people written about.
 
+### The cost of correction versus the cost of checking
+Checking a fact before publication usually takes minutes: a phone call, a search of an official website, a look at the original document. Correcting it afterwards can take days and may never fully succeed, because the error has already been shared, quoted and screenshotted. Some errors lead to formal complaints, retractions or legal threats. Seen this way, fact-checking is not a delay but an investment. Build the time into every schedule, especially for documents that will be widely read.
+
 ### Common mistakes
 - Treating fact-checking as optional when time is short.
 - Checking only the claims that look doubtful.
@@ -138,6 +141,18 @@ Checkable claims marked by the editor:
 8. Most popular school in Onitsha (superlative; probably unverifiable opinion).
 
 The revised version dropped claim 8, changed claim 1 to "one of the oldest secondary schools in Anambra State", and confirmed the rest from school records and the principal.
+
+### A colour-coding method
+A practical way to find every checkable claim is to mark a printed copy or a digital copy with highlights:
+
+| Colour | Claim type |
+| --- | --- |
+| Yellow | Numbers, dates and statistics |
+| Green | Names, titles and places |
+| Blue | Quotations |
+| Pink | Statements about cause, "firsts" and superlatives |
+
+Then check each colour in a separate pass. Colour-coding makes it visible when a paragraph is heavy with claims and ensures that none is skipped.
 
 ### Common mistakes
 - Checking only numbers and ignoring names, titles and descriptions.
@@ -298,6 +313,9 @@ Interviews are primary sources for what someone saw, did, said or believes. They
 Chioma, an invented feature writer in Port Harcourt, read in a blog post that "a UN report says 70% of Nigerian youths are unemployed". (Illustrative example.)
 
 She searched for the UN report and could not find one with that figure. She then went to the National Bureau of Statistics, the official source of Nigeria's labour statistics, and found its most recent labour force report. The official unemployment rate for young people was far lower than 70%, and the report explained how unemployment and underemployment were defined and how the methodology had changed. The blog had confused different measures and given a source that did not exist. Chioma used the official figure with its date and definition and explained briefly why different sources give different numbers.
+
+### Recording where each fact came from
+For every fact you check, note the source you used, as precisely as possible: the document name, page, date or link, and the date you checked. Keep these notes in a simple table alongside your draft. If an editor or reader later questions a fact, you can answer quickly and confidently. Writers who skip this step often find themselves unable to remember where a figure came from, and must check it again from the beginning.
 
 ### Common mistakes
 - Citing a blog or news report when the primary source is available.
@@ -590,6 +608,12 @@ Many famous quotations circulating online were never said by the people they are
 
 ### Worked example: a misattributed quotation
 An invented student in Owerri opened an essay with "'Education is the most powerful weapon which you can use to change the world' – Nelson Mandela." His lecturer asked for the source. The student found that the quotation is widely linked to a speech Mandela gave in 2003, but versions of the wording vary. He traced a reliable account of the speech, confirmed the wording he used, and added the occasion and year to his reference. For a second quotation, attributed online to Chinua Achebe, he could find no reliable source at all, so he removed it. (Illustrative example.)
+
+### Names in Nigerian contexts
+Nigerian names raise particular checking issues. The same person may be known by a first name, a church or Islamic name, a title such as "Chief", "Alhaji" or "Engr.", and a family name that may be written differently by different relatives. Yoruba and Igbo names may carry diacritics in careful writing. When you write about a person, ask how they prefer to be named and titled, confirm the spelling in writing (for example, from a business card or official list), and use the same form consistently throughout the document.
+
+### Checking quotations from recordings
+When a quotation comes from a recording, listen to the passage again before publishing, preferably twice. Note the timestamp in your records. If the recording is unclear, paraphrase rather than quote.
 
 ### Common mistakes
 - Spelling names from memory or from someone else's notes.

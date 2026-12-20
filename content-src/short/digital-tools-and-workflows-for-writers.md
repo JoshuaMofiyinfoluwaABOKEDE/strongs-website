@@ -60,6 +60,15 @@ Aisha, an invented second-year student in Zaria, has an Android phone and access
 
 **Better set-up:** Aisha installs the free Google Docs app, signs in with her Google account and drafts there on her phone. She makes her documents available offline. At the computer room she opens the same document in a browser, formats it and exports a PDF. She no longer retypes anything, and her work is saved in two places.
 
+### A starter toolkit by budget
+| Budget | Device | Writing app | Storage and backup |
+| --- | --- | --- | --- |
+| Very low | Smartphone with a cheap Bluetooth or OTG keyboard | Google Docs or a free notes app | Free cloud account |
+| Low | Second-hand laptop | LibreOffice Writer or Google Docs | Free cloud account plus a flash drive |
+| Moderate | New laptop | Microsoft Word or Google Docs | Paid cloud storage plus an external drive |
+
+You do not need the most expensive tools to write well. Many published books were drafted on old laptops. Choose reliable tools you can afford, learn them well, and upgrade only when a real limitation slows your work.
+
 ### Common mistakes
 - Buying expensive software before learning free tools well.
 - Drafting in apps that cannot export the format your reader needs.
@@ -119,6 +128,9 @@ Voice typing produces a rough draft, not a finished one. Always edit afterwards.
 ### Worked example: drafting a sermon summary
 Emeka, an invented church media volunteer in Onitsha, had to type a 600-word summary of a Sunday message each week. Typing with two fingers took him almost two hours. He began dictating a rough version on his phone straight after service, using Gboard voice typing, and then edited it on the church laptop with shortcuts for moving and deleting words. The task now takes about 40 minutes, and he has started a typing course to speed up editing. (Illustrative example.)
 
+### Typing on a phone
+Many Nigerian writers draft on phones. A few habits make this much more efficient: turn on the phone's text replacement feature so that short codes expand into phrases you type often (for example, "stg" for "STRONGS Open College"); use the cursor-control gesture on your keyboard app to move through text precisely; and draft in a proper writing app rather than in a chat window, where text is easily sent by mistake or lost. For long pieces, a small external keyboard connected to the phone can double your speed at little cost.
+
 ### Common mistakes
 - Looking at the keys and typing with two fingers for years without trying to improve.
 - Using the mouse for everything instead of a few key shortcuts.
@@ -173,6 +185,19 @@ Ruth, an invented NGO officer in Calabar, accepted every grammar-tool suggestion
 
 ### Read aloud
 Both Word (Review > Read Aloud) and many phones can read your text aloud. Hearing your words reveals missing words, clumsy sentences and wrong-but-real words that the eye skips. It is one of the most effective free checking tools available.
+
+### A short list of reliable references
+Keep a small set of trusted references open while you write:
+
+| Need | Reference |
+| --- | --- |
+| Spelling and meaning | A major English dictionary such as the Oxford or Cambridge dictionaries online |
+| Word usage and collocation | A learner's dictionary, which gives example sentences |
+| Synonyms | A thesaurus, used with care |
+| Style questions | Your organisation's style guide, or a published guide |
+| Scripture | A reliable KJV text for exact wording and references |
+
+Using the same few references consistently is better than searching a different website each time, because your choices stay consistent across documents.
 
 ### Common mistakes
 - Accepting all suggestions without thinking.
@@ -288,6 +313,9 @@ Tunde, an invented freelance writer in Lagos, kept every file on his laptop desk
 ### Searching instead of hunting
 Both computers and cloud services can search inside documents. Good names make search work: a search for "YouthCamp" finds every related file. Learn your system's search shortcut (Windows key then type; Cmd + Space on a Mac) and use it. Cloud services such as Google Drive and OneDrive also search inside documents, so a remembered phrase from a draft can find a file whose name you have forgotten.
 
+### Version names and the "final" problem
+Many writers end up with files named "Report final", "Report final 2" and "Report final REAL". A simple versioning habit avoids this: add a date or version number to every saved draft, such as "Annual report 2027-03-14 v3", and keep the word "final" only for the version actually sent. When you send a document to someone else, note in your log which version went. If questions come back weeks later, you will know exactly which file they saw.
+
 ### Common mistakes
 - Saving everything to the desktop or Downloads folder.
 - Naming files "final", "final final" or "new".
@@ -340,6 +368,16 @@ Keep your operating system and antivirus up to date. Scan flash drives used on s
 
 ### Worked example: the stolen laptop
 Blessing, an invented postgraduate student in Port Harcourt, had her laptop stolen two weeks before submitting her dissertation. Because her Writing folder synced to OneDrive and she copied it to an external drive every Friday, she signed in on a borrowed computer that evening and lost only one afternoon's work. She changed her password and turned on two-step verification the same day. (Illustrative example.)
+
+### A monthly backup routine
+Backups fail when they depend on memory. Set a fixed time each month, such as the first Saturday, for a ten-minute routine:
+
+1. Confirm that your cloud sync is working by opening a recent file from another device.
+2. Copy your main writing folder to an external drive or flash drive.
+3. Delete obviously unneeded files to keep backups small.
+4. Check that your phone's photos and notes are backed up too.
+
+Put the routine in your calendar with a reminder. It costs a few minutes; losing a year's work costs far more.
 
 ### Common mistakes
 - Keeping important work in one place only.
@@ -487,6 +525,9 @@ Grace, the invented communications officer of a mission hospital in Ogbomoso, us
 ### From the brief to the plan
 Before planning, place the brief or question at the top of your document, highlighted in a colour or set as a comment. Break it into its required parts and turn each part into a heading. This keeps you answering the actual question and prevents missing parts, which is common in assignments and funding applications. Delete the brief before submission.
 
+### Moving between outline and draft
+A digital outline is most useful when it becomes the skeleton of the draft. In Word, the Navigation Pane shows your heading structure; in Google Docs, the document outline does the same. Write your plan as headings, then draft under each one. As you write, you can drag headings in the navigation pane to reorder whole sections, with their text moving with them. This lets you test a new structure in seconds, instead of cutting and pasting paragraphs one by one.
+
 ### Common mistakes
 - Planning in a separate place and then retyping into the document.
 - Typing headings as bold Normal text, so the outline and navigation do not work.
@@ -536,6 +577,9 @@ Many writers find more errors on paper than on screen. If printing is possible, 
 Ibrahim, an invented programme officer in Maiduguri, had a 2,000-word limit for a donor report and a 2,640-word draft. (Illustrative example.)
 
 He saved the draft as v2, then checked word counts section by section. The background section had 780 words, far too many for its importance. He moved 300 words of background to a cuttings file, used Find to locate 27 uses of "very" and "really" and removed most of them, combined two repeated paragraphs, and listened to the report with read-aloud. The final version was 1,985 words, and he could still recover anything he had cut.
+
+### Comparing two versions
+Sometimes you need to see exactly what changed between two drafts, for example when a colleague edited without tracking changes. Word's "Compare" feature (under Review) produces a document showing every difference between two versions. In Google Docs, version history shows changes by date and person. Comparing versions protects you from accidental deletions and helps you understand an editor's decisions.
 
 ### Common mistakes
 - Revising the only copy, so cut text is gone for ever.
@@ -590,6 +634,18 @@ Email remains the main channel for submitting work, contacting editors and deali
 Five invented students at a polytechnic in Ilaro had a group report due. Last semester they had emailed separate files to one member, who spent a night merging them, and two sections used different figures. (Illustrative example.)
 
 **This time:** one student creates a Google Doc with headings for each section and shares it with the group as Editors. Each student writes their section under their heading. They comment on each other's work in Suggesting mode. The group leader resolves comments, checks figures and exports the final PDF. Version history shows who contributed what, which helps when the lecturer asks.
+
+### Naming roles in a shared document
+Confusion grows when everyone edits everything. Before collaboration starts, agree who has which role:
+
+| Role | Permission | Responsibility |
+| --- | --- | --- |
+| Lead writer | Editor | Owns the structure and final wording |
+| Contributors | Editor (own sections) or Suggester | Draft assigned sections |
+| Reviewers | Commenter | Comment; do not change text directly |
+| Approver | Viewer or Commenter | Gives final approval |
+
+Set sharing permissions to match the roles. This prevents well-meaning reviewers from rewriting sections without discussion.
 
 ### Common mistakes
 - Sending documents back and forth as attachments.
@@ -763,6 +819,9 @@ If you use a school, office or cyber café computer:
 Musa, an invented content writer in a town in Niger State, often had six hours of power a day and limited data. (Illustrative example.)
 
 He set his main documents in Google Docs to work offline and installed LibreOffice as a fallback. He drafts on his laptop when the power is on, plans and edits printouts by hand when it is off, and keeps a power bank for his phone. He downloads research PDFs on Sunday nights when his data bundle is cheaper, and does all uploads and emails at a single daily time when the network is strongest. He now meets deadlines he used to miss.
+
+### Paper as a backup tool
+When power or data fails completely, paper still works. Many writers keep a notebook for planning and rough drafts during outages, then type the work up later. Typing from handwritten drafts also gives you a natural revision pass, because you reread every sentence as you type. Keep the notebook dated and numbered so that it can be matched to files later. A torch or rechargeable lamp and a plan for which tasks to do offline make outages less disruptive.
 
 ### Common mistakes
 - Discovering that offline mode was never switched on when the network fails.

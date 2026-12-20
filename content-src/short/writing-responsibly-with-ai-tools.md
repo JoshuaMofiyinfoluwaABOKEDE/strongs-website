@@ -119,6 +119,15 @@ Obinna, an invented youth coordinator in Asaba, used an AI tool to prepare a you
 
 **Poor use:** He also asked for "statistics about drug abuse among Nigerian youth". The tool gave precise percentages with no sources. Obinna could not find them in any official report, so he removed them and used figures from a published government survey instead, with its title and year.
 
+### Questions to ask before using AI for a task
+Before using an AI tool, ask three questions:
+
+1. **If the output is wrong, who could be harmed?** Low-risk tasks, such as suggesting titles, differ from high-risk ones, such as medical or legal information.
+2. **Can I check the output myself?** Use AI only where you have the knowledge or sources to verify what it produces.
+3. **Does using AI here break any rule or expectation?** Schools, employers, publishers and readers may have clear expectations.
+
+If the answers show high risk, no way to check, or a breach of rules, do the task without AI or seek human expertise.
+
 ### Common mistakes
 - Using AI for facts and sources, where it is weakest.
 - Accepting generic, average-sounding text as finished writing.
@@ -281,6 +290,9 @@ Chiamaka, an invented undergraduate in Nsukka, took two courses in the same seme
 ### When rules seem unfair or out of date
 Some rules may seem too strict or behind the times. You may respectfully ask for clarification or suggest a change through proper channels. Until the rule changes, keep it. Breaking a rule because you disagree with it is still breaking the rule, and it damages trust between students and teachers, employees and employers.
 
+### Keeping a record of AI use
+When rules allow AI but require disclosure or care, keep a simple record of how you used it: the date, the tool, what you asked, and what you kept or changed. Many writers keep this in a notebook or a note at the end of their draft file. If a lecturer, editor or employer later asks how AI was used, the record allows an honest, specific answer. It also helps you notice whether you are relying on AI more than you intended.
+
 ### Common mistakes
 - Assuming rules are the same everywhere.
 - Relying on what classmates or colleagues say the rules are.
@@ -335,6 +347,15 @@ Some referencing styles, including APA and MLA, have published guidance on citin
 
 ### Worked example: an NGO report
 An invented NGO in Yola used an AI tool to transcribe and summarise 30 interviews with farmers, then wrote its report from the summaries. The programme manager checked a sample of summaries against the recordings and found that two had attributed comments to the wrong speaker. Staff corrected all the summaries against the recordings. The report's methods section stated: "Interview recordings were transcribed and summarised with the help of an AI tool. All summaries were checked against the original recordings by programme staff before analysis." (Illustrative example.)
+
+### Sample disclosure statements
+| Setting | Example statement |
+| --- | --- |
+| Student essay | "I used an AI tool to suggest possible essay structures. The final structure, argument and all writing are my own." |
+| NGO report | "AI tools were used to summarise interview transcripts. All summaries were checked against the original recordings by the author." |
+| Church newsletter | "Some headings in this issue were suggested by an AI tool and edited by the editorial team." |
+
+Keep statements short, specific and true. Never understate how much AI was used.
 
 ### Common mistakes
 - Hiding AI use because you fear judgement.
@@ -489,6 +510,12 @@ Sister Ngozi, the invented editor of a Catholic parish magazine in Enugu, needed
 ### Keeping ownership of ideas
 Ideas suggested by AI are often common ones that many other writers will also receive. Treat them as starting points. Ask: What do I know, from my own experience, community or research, that this list does not? Your distinctive angle usually comes from there.
 
+### Checking AI suggestions against your audience
+AI suggestions are often generic because they are drawn from patterns across many texts. After brainstorming with AI, test each idea against your actual readers: Is this example relevant to people in Owerri, or does it assume a different country? Would a rural congregation recognise this illustration? Does this angle fit what my editor asked for? Keep the ideas that fit and discard the rest. Often the best result of an AI brainstorm is that it prompts you to think of a better, more specific idea of your own.
+
+### A simple record of the brainstorm
+Save the useful parts of an AI brainstorm in your planning notes, marked clearly as AI suggestions. This keeps your ownership of ideas clear and helps you disclose AI use accurately if required.
+
 ### Common mistakes
 - Letting AI choose your topic and angle without thought.
 - Using AI outlines without checking them against the brief.
@@ -547,6 +574,17 @@ Mr Okoro, an invented school principal in Abakaliki, wanted help with a referenc
 **First prompt:** "Write a reference letter for my student." The result was generic and praised qualities he had never observed.
 
 **Better prompt:** "I am a principal writing a reference for a former student applying to study nursing. I have drafted the letter below. Without adding any claims, suggest how to make the structure clearer and the tone more formal for a UK university admissions team. List changes; do not rewrite the letter." He pasted his draft, after removing the student's surname, date of birth and student number. The suggestions were useful, and every claim in the final letter was his own.
+
+### A prompt checklist
+| Part | Question | Example |
+| --- | --- | --- |
+| Role | What role should the tool take? | "Act as an editor of a church magazine." |
+| Task | What exactly should it do? | "Suggest three ways to shorten this paragraph." |
+| Context | Who are the readers and what is the purpose? | "Readers are teenagers in Nigerian secondary schools." |
+| Constraints | What limits apply? | "Keep British spelling; under 120 words." |
+| Format | How should the answer look? | "Give a numbered list." |
+
+Check your prompt against these five parts before sending it. Missing context is the most common reason for unhelpful answers.
 
 ### Common mistakes
 - Writing one-line prompts with no context or audience.
@@ -771,6 +809,16 @@ Musa, an invented administrator at a hospital in Lokoja, wanted help shortening 
 
 Instead of pasting the report, Musa wrote a version with all patient information removed, describing only the structure: "Section 1: admissions summary; Section 2: three incidents; Section 3: staffing." He asked the AI tool to suggest a shorter structure. He then rewrote the actual report himself, inside the hospital's own system.
 
+### Safer alternatives to pasting sensitive text
+When you want help with a sensitive document, there are safer options than pasting it into a public AI tool:
+
+- Rewrite the problem as a general question without real details ("How should a confidential staff warning letter be structured?").
+- Replace names, places and figures with placeholders before asking.
+- Use tools your organisation has approved, which may have stronger data protections.
+- Ask a trusted human colleague who is bound by the same confidentiality rules.
+
+Choose the option that gives the help you need with the least exposure of other people's information.
+
 ### Common mistakes
 - Pasting whole confidential documents for "a quick summary".
 - Assuming paid tools or private browsing mean full privacy.
@@ -822,6 +870,18 @@ Machine translation is improving but is usually weaker for Nigerian languages th
 An invented NGO in Abuja asked an AI tool to create case studies for a financial literacy manual. The draft featured "Musa, a poor farmer from the north who cannot read", "Chidi, a clever trader" and "Mama Bisi, a gossiping market woman". (Illustrative example.)
 
 The editor rewrote the case studies: a woman cooperative leader in Kano, a young graduate starting a business in Enugu, a retired teacher in Ibadan managing a pension, each shown with strengths and real challenges, and none defined by tribe. A colleague from each region checked the names and details.
+
+### A quick bias check
+After using AI for any text about people, read it with these questions:
+
+| Question | What to look for |
+| --- | --- |
+| Who is shown as expert or leader? | Are Nigerians, women or rural people shown only as recipients? |
+| Whose names and places appear? | Are examples drawn only from other countries? |
+| What is assumed as normal? | Foreign customs, prices or institutions presented as universal |
+| How are groups described? | Stereotypes about ethnic, religious or regional groups |
+
+Correct anything that fails these checks before the text is published.
 
 ### Common mistakes
 - Assuming AI output is neutral because a machine produced it.
@@ -922,6 +982,9 @@ Pastor Daniel, an invented youth pastor in Jos, prepared a six-week guide on the
 
 ### Honesty in the pulpit and on the page
 If a sermon or devotional borrows significantly from another source, human or AI, honesty requires appropriate credit. More importantly, the messenger should have received and lived the message. "Study to shew thyself approved" cannot be delegated to a machine.
+
+### Checking Scripture quotations
+AI tools sometimes produce Bible verses that are misquoted, mixed from different translations, attached to the wrong reference, or invented. Never publish a Scripture quotation from AI without checking it word for word against a reliable Bible text. Check the reference too, and read the surrounding verses to ensure the quotation is used in its proper context. This simple discipline protects readers from error and honours the Scriptures.
 
 ### Common mistakes
 - Preaching AI-generated sermons as personal preparation.

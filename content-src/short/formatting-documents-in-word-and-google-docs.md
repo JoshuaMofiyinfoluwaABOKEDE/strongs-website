@@ -359,6 +359,9 @@ Google Docs saves versions automatically (File > Version history). Word document
 ### Worked example: a scholarship letter
 Ngozi drafted an invented scholarship award letter for a foundation in Owerri. Her director turned on Track Changes and made eleven edits, including correcting the award amount and softening one sentence. He added two comments asking whether the start date had been confirmed. Ngozi accepted nine changes, rejected two with a short reply explaining why, confirmed the date, resolved the comments and saved a clean final version as a PDF. (Illustrative example.)
 
+### Accepting and rejecting changes well
+When a reviewer returns a document full of tracked changes, do not click "Accept all" without reading. Work through the changes one at a time from the start. Accept those that improve the document, reject those that do not, and reply to comments where you disagree, briefly explaining why. Before sending the final version, check that no tracked changes or comments remain: in Word, use Review, then the "Next" button until it reports none; in Google Docs, check that no suggestions or open comments are left. A final document that still shows a reviewer's private comments can embarrass both of you.
+
 ### Common mistakes
 - Editing a colleague's draft directly without tracking, so they cannot see what changed.
 - Leaving comments or tracked changes in a document sent outside the organisation.
@@ -414,6 +417,9 @@ Use hyphens or underscores instead of spaces, put dates in year-month-day order 
 
 ### Worked example: a grant application
 An invented community health group in Jos had to upload a proposal to a donor portal with a 5 MB limit. The Word file was 19 MB because of uncompressed photographs, the contents page was out of date, and two old comments remained. The coordinator compressed the pictures, updated the contents, deleted the comments, ran the accessibility checker, added alt text to four images and exported a 3 MB PDF named "Jos-Community-Health-Proposal-2027.pdf". (Illustrative example.)
+
+### Checking the PDF itself
+Always open the exported PDF before sending it. Exporting can move page breaks, change fonts that are not installed on another computer, or drop images. Check the first and last pages, every table and every image. Confirm that hyperlinks work by clicking two or three of them. If the document will be printed, print one copy and look at it on paper: margins that look fine on screen sometimes cut off text in print. A two-minute check of the PDF protects all the work that went into the document.
 
 ### Common mistakes
 - Sending an editable file when a PDF was needed.
