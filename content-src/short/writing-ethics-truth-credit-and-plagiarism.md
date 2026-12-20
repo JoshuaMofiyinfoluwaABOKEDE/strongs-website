@@ -62,6 +62,17 @@ An invented youth leader in Jos writes a report for his church on an evangelisti
 ### Ethics as love of neighbour
 For the Christian writer, ethics is finally a matter of love. Truthful writing loves readers by giving them what they need to decide well. Fair writing loves the people written about. Giving credit loves fellow writers. Each ethical habit in this course is a practical way of loving your neighbour as yourself.
 
+### Ethical questions to ask before publishing
+| Question | Principle |
+| --- | --- |
+| Is every statement true, as far as I can check? | Truth |
+| Is every person treated fairly and with dignity? | Fairness |
+| Have I credited every source and helper? | Credit |
+| Have I disclosed any interest a reader would want to know? | Transparency |
+| Would I be comfortable if the people described read this? | Golden rule |
+
+These five questions take a minute to ask. They catch most ethical problems before they reach readers.
+
 ### Common mistakes
 - Thinking ethics is only about avoiding illegal acts.
 - Treating small exaggerations as harmless.
@@ -123,6 +134,12 @@ Copywriters, fundraisers and preachers aim to persuade, and persuasion is not wr
 
 The honest version is still positive, and it will survive any parent's questions.
 
+### Truth in images and captions
+Truth applies to images as well as words. A photograph from a different event, place or year presented as current is a form of untruth. So is an edited image that changes what happened, or a caption that misdescribes the scene. Always check where an image came from, use a caption that accurately states who, where and when, and say when an image is illustrative ("File photograph" or "Illustration"). Many false stories online spread through old photographs given new captions.
+
+### Testimonies and stories
+When writing testimonies or ministry stories, report what the person actually said and what can be confirmed. Do not add dramatic details to make the story more moving. A true story told simply honours both the person and God.
+
 ### Common mistakes
 - Presenting invented examples as real.
 - Choosing only the facts that support your view.
@@ -182,6 +199,9 @@ Fairness extends to people we disagree with. Represent their views accurately, i
 
 ### Worked example: a consent request
 "Dear Mrs Ojo, thank you for sharing how the women's cooperative helped your family. We would like to tell your story in our annual report for donors and on our website. We would use your first name and the name of your village, and a photograph if you agree. We will show you the text before it is published, and we can leave out your name or photograph if you prefer. You may change your mind at any time before printing. Would you be willing?" (Illustrative example.)
+
+### Right of reply
+When you write something critical about a named person or organisation, fairness usually requires giving them a chance to respond before publication. Contact them, explain what you plan to say, and give reasonable time for a reply. Include their response fairly, or note that they declined to comment. This practice, standard in journalism, protects you from errors and shows readers that you have been even-handed.
 
 ### Common mistakes
 - Inventing or "improving" quotations.
@@ -359,6 +379,9 @@ An invented church magazine article on forgiveness draws on a Christian book, a 
 
 The second version honours the author, shows where the word study comes from and respects the member's consent.
 
+### Crediting images, data and ideas
+Credit is not only for quotations. Credit photographers and illustrators ("Photo: Amina Bello"), sources of data ("Source: National Bureau of Statistics"), and the origin of distinctive ideas or frameworks ("This approach adapts a model developed by ..."). If you adapted someone's table, chart or diagram, say so. When unsure whether credit is needed, give it; over-crediting rarely harms, while missing credit can damage trust.
+
 ### Common mistakes
 - Citing quotations but not paraphrased ideas.
 - Assuming everything online is common knowledge.
@@ -426,6 +449,9 @@ Chidi, a 300-level student, has an essay due in twelve hours and has not started
 
 ### Responding when you have plagiarised
 If you realise you have plagiarised, deliberately or carelessly, act honestly: withdraw or correct the work before submission if possible; if already submitted, speak to your teacher, editor or supervisor. Confession is hard, but "he that covereth his sins shall not prosper: but whoso confesseth and forsaketh them shall have mercy" (Proverbs 28:13).
+
+### Institutional responses in Nigeria
+Nigerian universities and examination bodies treat plagiarism and examination malpractice seriously, and penalties can include failure, cancellation of results, suspension or expulsion. Many institutions now use similarity-checking software for theses and projects. Policies differ, so read your institution's rules. In the workplace, plagiarism in reports, speeches or publications can lead to disciplinary action and lasting damage to reputation. Knowing the consequences is not the main reason to avoid plagiarism, but it underlines how seriously institutions take it.
 
 ### Common mistakes
 - Believing that plagiarism will not be detected.
@@ -604,6 +630,16 @@ The disclosed review is more trustworthy, and more useful, because it is honest 
 
 ### Where to put a disclosure
 A disclosure helps only if readers see it before they are influenced. Place it at the start of a review or post, beside the link it concerns, or in the first lines of an article, not hidden at the bottom of a long page. Use plain words that ordinary readers understand.
+
+### Disclosure wording examples
+| Situation | Disclosure |
+| --- | --- |
+| Paid promotion | "Sponsored post: I was paid by [company] to write this review." |
+| Free product | "I received this book free from the publisher. My opinions are my own." |
+| Family connection | "The author of this book is my cousin." |
+| Membership | "I serve on the board of the organisation discussed in this article." |
+
+Place the disclosure where readers will see it before they form an opinion, usually at the start.
 
 ### Common mistakes
 - Hiding payments, gifts or relationships from readers.

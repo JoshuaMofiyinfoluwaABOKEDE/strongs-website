@@ -63,6 +63,12 @@ Applicant B did not claim skill; she showed it.
 ### Skill that is seen
 "Seest thou a man diligent in his business? he shall stand before kings" (Proverbs 22:29). Diligent work is often noticed, but a portfolio makes sure it is seen by the right people. Gathering and presenting your work is not pride; it is stewardship of the gifts and labour God has given you.
 
+### Portfolios in Nigerian job and freelance markets
+In Nigeria, writers increasingly compete for remote work with clients abroad, for roles in media houses, NGOs and corporate communications, and for freelance projects found through referrals and online platforms. In all these settings, clients often receive many applications. A portfolio helps a hiring manager quickly see what you can do, especially when your degree is in a different field or your experience is mainly informal, such as church newsletters or campus magazines. A well-presented portfolio can turn that informal experience into visible evidence of skill.
+
+### Starting before you feel ready
+Many writers delay building a portfolio until they have "enough" good work. Start now with what you have, even if it is only three pieces. A small, honest portfolio that grows is better than none at all.
+
 ### Common mistakes
 - Relying on a CV's claims of "excellent writing skills" without evidence.
 - Keeping work scattered in chats, emails and old devices.
@@ -133,6 +139,17 @@ Same writer, two quite different portfolios.
 ### Committing the plan
 "Commit thy works unto the LORD, and thy thoughts shall be established" (Proverbs 16:3). Seek wisdom and counsel as you choose your direction. Then commit to a goal clear enough to guide your choices for the next season.
 
+### Questions for your portfolio brief
+| Question | Example answer |
+| --- | --- |
+| What opportunity do I want? | Communications officer role in a health NGO |
+| Who will read the portfolio? | HR officer and communications manager |
+| What will they look for? | Clear reports, press releases, social media posts, accuracy |
+| What do I want them to conclude? | "This person can write clearly for donors and the public." |
+| What should I leave out? | Fiction and poetry unrelated to the role |
+
+(Illustrative example.) Answer these questions in writing before you select a single piece. The answers will guide every later decision.
+
 ### Common mistakes
 - Building a portfolio before deciding its goal.
 - Writing for yourself rather than the reader who will judge it.
@@ -195,6 +212,18 @@ Rukayat, a final-year mass communication student in Ilorin, assumed she had noth
 
 ### Improving pieces before showing them
 You may lightly revise an old piece for your portfolio: correcting errors, tightening sentences. But if a piece was published, show the published version, or label your revision clearly ("revised for this portfolio"). Never present heavily rewritten work as if it were the original published or client-approved piece.
+
+### Where your work may be hiding
+Writers often forget work they have already done. Search these places during your audit:
+
+- Old email sent folders (letters, proposals, reports)
+- Church, school or association newsletters and programmes
+- Social media posts and articles you shared
+- Assignments and projects from school or university
+- Documents you wrote at work (with permission to share or anonymise)
+- Shared drives and old phones
+
+Download copies now, because online platforms change and posts disappear. Save each item with a clear name and date in a dedicated folder.
 
 ### Common mistakes
 - Assuming you have nothing to show without searching.
@@ -316,6 +345,17 @@ He leaves out his poetry, his student union speeches and a political opinion pie
 
 ### Asking a second reader
 Before you finalise a selection, show the set to one person who knows your target field: a working editor, a communications officer, a lecturer or an experienced writer. Ask two questions: "Which piece would you remove?" and "Which piece would you put first?" Their answers often reveal attachments you did not notice.
+
+### Selection mistakes to avoid
+| Mistake | Why it hurts |
+| --- | --- |
+| Including everything | Reviewers see weak pieces and doubt your judgement |
+| Choosing only your favourites | Personal attachment may not match the reader's needs |
+| Showing only one kind of writing for a varied role | Suggests narrow skill |
+| Including pieces with errors | One mistake can outweigh several good pieces |
+| Using work you have no right to share | Breaches confidentiality or trust |
+
+A good selection shows judgement. Reviewers notice what you leave out as well as what you include.
 
 ### Common mistakes
 - Including weak pieces to make the portfolio look bigger.
@@ -551,6 +591,18 @@ Short testimonials from clients, editors or supervisors add credibility:
 ### Organising case notes consistently
 Use the same order and similar length for every case note, so the reader knows where to look. Many writers place the note above the sample, with the form and context in bold at the start. If your portfolio has categories (for example, "Reports", "Web copy", "Features"), group samples and their notes under clear headings.
 
+### Case note template
+| Element | Example |
+| --- | --- |
+| Title and type | "Community Health Week press release" |
+| Client or setting | "Written for a health NGO in Ibadan (Illustrative example.)" |
+| Brief | "Announce the event and attract local media coverage" |
+| Your role | "Wrote the release; coordinated quotes from the director" |
+| Result | "Covered by two local radio stations and one newspaper" |
+| Skills shown | "News style, interviewing, meeting deadlines" |
+
+Keep each case note to 60–120 words. A short, clear note helps reviewers understand the piece before they read it.
+
 ### Common mistakes
 - Including samples with no explanation.
 - Writing long case notes that bury the sample.
@@ -612,6 +664,9 @@ Musa, a business writer in Abuja, keeps a five-page website with sections for re
 
 ### Order that serves the reader
 "Let all things be done decently and in order" (1 Corinthians 14:40). Whatever the format, the reader should always know where they are: clear headings, consistent layout for every sample, page numbers in PDFs, and simple menus on websites.
+
+### File size and loading speed
+Portfolios fail when they will not open. Keep PDF portfolios under about 10 MB by compressing images before adding them. For website portfolios, test the site on a mobile phone using mobile data, since many reviewers in Nigeria and elsewhere will open it that way. If pages load slowly, reduce image sizes. Provide a direct link to the PDF version on the website as a backup, so that a reviewer with a poor connection can still see your work.
 
 ### Common mistakes
 - Sending large files that bounce or are slow to open.
@@ -679,6 +734,16 @@ Adjust your short bio for each audience. For a health client, lead with health w
 
 ### A profile photograph
 If you use a photograph on your website or profile, choose a clear, recent and professional image: good light, plain background, appropriate dress. It should look like the person who will attend the interview or meeting.
+
+### Bio length guide
+| Version | Length | Use |
+| --- | --- | --- |
+| One-line | 15–25 words | Social media profiles, email signatures |
+| Short | 50–80 words | Pitches, conference programmes, bylines |
+| Medium | 120–200 words | Portfolio about page, proposals |
+| Long | 300–500 words | Book covers, detailed profiles, speaker introductions |
+
+Write all four once, then keep them in a single document. Update them together when your experience changes, so that your profiles stay consistent across platforms.
 
 ### Common mistakes
 - Filling the bio with adjectives instead of evidence.
@@ -867,6 +932,12 @@ Subject: Patient guides for your Ikeja clinic
 ### Patience and steady sowing
 Opportunities often come months after the first contact, when an editor remembers your pitch or a client's colleague needs a writer. Keep sowing steadily; much fruit appears "after many days".
 
+### Tracking your applications
+Keep a simple table of every place you send your portfolio: date sent, recipient, opportunity, what you sent, follow-up date and outcome. This prevents embarrassing mistakes, such as following up twice or sending the wrong version. Over months, the table also shows patterns: which kinds of opportunities respond, which pieces attract interest, and how long replies usually take. Use these patterns to improve your next applications.
+
+### Following up politely
+A single courteous follow-up after one to two weeks is usually appropriate: "I am writing to follow up on my application for the communications officer role, sent on 3 May. I would be glad to provide any further samples." If there is still no reply, move on and keep sowing.
+
 ### Common mistakes
 - Waiting for opportunities instead of sharing work.
 - Sending identical bulk messages to many organisations.
@@ -930,6 +1001,9 @@ For a Christian writer, a portfolio is more than a marketing tool. It is a recor
 
 ### Correcting errors you find later
 If you discover an error in a portfolio already sent, such as a wrong date, a broken link or an inaccurate result, correct the master version at once. If the error matters to a decision someone is making, send a brief correction: "I noticed an error in my case note for the clinic leaflet; the correct figure is ...". Prompt honesty builds trust.
+
+### Updating after each project
+The easiest time to add to your portfolio is immediately after finishing a significant piece of work. While the details are fresh, save a copy, write the case note, and record any results or feedback. Ask the client or supervisor at that moment whether the piece may be shared publicly. Waiting months makes all these steps harder. A short routine at the end of each project keeps the portfolio growing naturally.
 
 ### Common mistakes
 - Updating the portfolio only when an opportunity appears.

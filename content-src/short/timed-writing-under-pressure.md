@@ -473,6 +473,9 @@ Choosing took under a minute because the structure was already known.
 ### Building wisely
 "Through wisdom is an house builded; and by understanding it is established: and by knowledge shall the chambers be filled" (Proverbs 24:3–4). Structure is the house; knowledge fills the rooms. Learn the structures thoroughly before the examination so that on the day your attention goes into filling the rooms well.
 
+### Adapting a structure when the question is unusual
+Sometimes a question does not fit any ready-made structure, for example "Write a letter to your younger self about examinations" or "Discuss a proverb of your choice". Do not panic or force the wrong shape. Identify the form (letter, article, speech) and the command (narrate, explain, argue), then combine the two structures: a letter's opening and closing around an explanation's body, for instance. Spend one extra minute of planning time on this. A sensible hybrid structure, clearly followed, earns more marks than an elegant structure that does not answer the question.
+
 ### Common mistakes
 - Using a "discuss" structure for an "argue" question, and so never taking a side.
 - Forgetting form features that carry easy marks.
@@ -1057,6 +1060,16 @@ His recovery came not from courage in the moment but from a routine practised in
 ### When anxiety is severe
 Some people experience anxiety that seriously affects sleep, eating or daily life around examinations. If that is your experience, speak to a trusted teacher, pastor, counsellor or doctor. Many examining bodies and institutions also have arrangements for candidates with documented needs. Seeking help is wise, not weak.
 
+### A two-minute reset during the paper
+If panic rises during the examination, use a short reset rather than pushing on blindly:
+
+1. Put the pen down and sit back.
+2. Breathe slowly in for four counts and out for six, three or four times.
+3. Look at your time budget and find the next small step ("write the topic sentence of paragraph three").
+4. Pick up the pen and do only that step.
+
+Two minutes spent this way usually save far more time than they cost, because a calm mind writes faster and makes fewer errors.
+
 ### Common mistakes
 - Cramming late into the night before the examination.
 - Arriving late and starting in a rush.
@@ -1114,6 +1127,16 @@ A candidate finishes a 450-word speech with five minutes left. Her checks find: 
 
 ### Watching to the end
 Nehemiah's workers laboured "from the rising of the morning till the stars appeared" (Nehemiah 4:21), watching while they worked. Do not stop watching your answer until time is called. The final check is part of the work, not an extra.
+
+### Correction symbols examiners understand
+| Need | Clean method |
+| --- | --- |
+| Delete a word | One neat horizontal line through it |
+| Insert a word | A caret (^) below the line and the word written above |
+| Insert a sentence | An asterisk at the point and the sentence written at the end, marked with the same asterisk |
+| Start a new paragraph | The symbol // or "NP" in the margin |
+
+Avoid heavy scribbling, correction fluid where it is not allowed, and arrows across the page. Neat corrections show care; messy ones distract the examiner.
 
 ### Common mistakes
 - Using the final minutes to write more instead of checking.
@@ -1181,6 +1204,20 @@ Her log shows steady improvement and tells her exactly what to work on next.
 
 ### Discipline as a spiritual practice
 Paul kept his body under discipline so that he would not be disqualified (1 Corinthians 9:27). Regular practice is an act of discipline: choosing small, steady effort over last-minute panic. That habit reaches far beyond examinations.
+
+### Using past questions well
+Past questions are the best practice material, but they are often used badly. Do not simply read them or memorise model answers. Instead:
+
+1. Choose a question and set a timer for the real time allowed.
+2. Plan and write under examination conditions, by hand if the examination is handwritten.
+3. Mark your answer against the official marking scheme or a trusted guide.
+4. Rewrite one weak paragraph, untimed, to learn from it.
+5. Record the time taken and the main lesson in your progress log.
+
+Spread different question types across your practice weeks, so that no format surprises you on the day.
+
+### When practice reveals a gap in knowledge
+Timed practice sometimes shows that the problem is not writing speed but missing knowledge: you cannot think of examples, or you do not understand the topic. Note these gaps and study them separately, then return to timed writing.
 
 ### Common mistakes
 - Practising only by reading model essays, never writing.

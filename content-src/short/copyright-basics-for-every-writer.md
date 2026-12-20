@@ -791,6 +791,9 @@ A youth ministry in Owerri audits its website. It finds: twelve blog posts with 
 ### Whatever is honest
 "Whatsoever things are honest, whatsoever things are just ... think on these things" (Philippians 4:8). Before you post, ask: is this mine to share in this way? A short pause before clicking "share" is often all integrity requires.
 
+### Creative Commons and open licences
+Some creators choose to share their work under open licences, such as Creative Commons licences, which allow others to use it under stated conditions. Common conditions include giving credit (BY), not using the work commercially (NC), not changing it (ND), and sharing adaptations under the same licence (SA). Before using such material, read the specific licence and follow its conditions exactly, including the form of credit it requires. Open licences make lawful reuse easier, but they are still licences with rules.
+
 ### Common mistakes
 - Assuming that anything online may be copied freely.
 - Forwarding writing without its author's name.
@@ -844,6 +847,9 @@ Halima, a freelance writer in Kaduna, uses an AI tool to suggest an outline for 
 
 ### Wisdom from above
 "For the LORD giveth wisdom: out of his mouth cometh knowledge and understanding" (Proverbs 2:6). New tools require wisdom: neither fearful rejection nor careless dependence. Use them where they genuinely help, within the rules, while keeping your own mind, voice and responsibility at the centre.
+
+### Checking the terms of AI tools
+AI tools have terms of service that may state who owns the output, how your input may be used, and what you may do with the results. These terms differ between tools and change over time. Before using AI output in a published work, especially a commercial one, read the current terms of the tool you used. If the work is important or valuable, seek professional legal advice, because the law in this area is still developing in Nigeria and elsewhere.
 
 ### Common mistakes
 - Assuming AI-generated text is automatically protected and owned by you.
@@ -904,6 +910,14 @@ An invented secondary school in Kano sets up a simple policy for its media club.
 
 ### Respect for creators
 Copyright, at its best, protects people who write, compose, photograph and design, so that they can keep creating. A writer who respects others' rights strengthens the system that also protects their own work. More deeply, respecting others' labour is part of loving our neighbour and honouring the God who gives creative gifts.
+
+### A permissions log
+Organisations that publish regularly benefit from a permissions log: a simple table recording every third-party item used (photographs, quotations, music, maps), its source, the permission or licence, any conditions, and where it was used. When questions arise, the log provides answers immediately. It also prevents staff from reusing material beyond what was permitted, for example using a photograph licensed for a newsletter in a paid advertisement.
+
+| Item | Source | Permission or licence | Conditions | Used in |
+| --- | --- | --- | --- | --- |
+| Photograph of school building | Staff photographer | Employment | Credit staff name | Annual report 2027 |
+| Hymn text (public domain) | Hymnal | Public domain | None | Order of service |
 
 ### Common mistakes
 - Treating copyright as a one-time lesson rather than a habit.

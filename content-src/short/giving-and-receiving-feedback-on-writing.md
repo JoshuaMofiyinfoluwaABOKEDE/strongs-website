@@ -64,6 +64,9 @@ A student in Owerri writes a 600-word essay arguing that every secondary school 
 
 Response B takes three minutes longer to write. It tells the student what to keep, what to fix first and why.
 
+### Feedback that names the next step
+Useful feedback does not only describe what is wrong; it points to what the writer should do next. Compare "The middle section is weak" with "The middle section makes three claims without examples; adding one example to each would make the argument convincing." The second comment gives the writer a clear action. When you give feedback, check that each major comment includes a next step. When you receive feedback without one, ask: "What would you suggest I change?"
+
 ### Common mistakes
 - Giving only a grade or a one-word judgement.
 - Commenting on everything with equal weight.
@@ -129,6 +132,17 @@ Each response fits its stage.
 ### Praise as feedback
 Praise is feedback too, and it matters. Specific praise shows writers what to keep and repeat: "Your opening question works because it is the exact question our readers ask." Without it, writers may cut their strongest material while revising.
 
+### Matching kinds of feedback to the writer's need
+| Writer's situation | Most useful kind of feedback |
+| --- | --- |
+| First draft, unsure of direction | Reader response and higher-order comments |
+| Structure settled, style uneven | Comments on paragraphs and sentences |
+| Final draft before submission | Lower-order comments on accuracy and presentation |
+| Learning a new genre | Expert critique against the genre's conventions |
+| Building confidence after setbacks | Specific praise plus one or two priorities |
+
+Asking which situation the writer is in before responding prevents wasted effort on both sides.
+
 ### Common mistakes
 - Correcting spelling in a draft whose structure still needs major change.
 - Giving expert critique when the writer asked only for a reader's reaction, or the reverse.
@@ -185,6 +199,9 @@ Comment on the writing, not the writer. "This paragraph lacks evidence" is about
 
 ### Prayer and motive
 Before responding to someone's writing, check your motive. Am I trying to help this writer, or to show how clever I am? Am I settling a score? A short prayer for wisdom and a right heart can change the tone of everything you write. Feedback given to build up the writer and serve their readers is a form of service; feedback given to impress or to wound is not.
+
+### Feedback to those above you
+Sometimes you must give feedback to a senior colleague, a pastor or an older relative. Honour and honesty can go together. Ask permission first ("Would you like my comments on the draft?"), begin with what genuinely works, frame concerns as questions or suggestions ("Would readers understand this term?"), and leave the final decision clearly with them. This respects their position while still offering the help they need.
 
 ### Common mistakes
 - Confusing harshness with honesty.
@@ -557,6 +574,11 @@ Some writing touches personal matters: a testimony, a memoir, a letter to a fami
 ### Asking supervisors and clients
 When the reader is also the person who will approve the work, ask early what "good" looks like for them: a model document, a template or a list of must-haves. This turns their later feedback into confirmation rather than surprise.
 
+### A feedback request template
+"Thank you for agreeing to read my draft. It is a 1,200-word article for our church magazine, written for members who are new to the faith. I would especially value your comments on two things: whether the explanation of grace in paragraphs 3–4 is clear, and whether the ending feels too abrupt. Please do not worry about spelling yet. I would be grateful for your comments by Friday." (Illustrative example.)
+
+The template states the purpose, audience, specific questions, what to ignore and the deadline. Readers who receive such requests usually give far more useful responses.
+
 ### Common mistakes
 - Asking "What do you think?" and nothing more.
 - Choosing only readers who will praise you.
@@ -803,6 +825,12 @@ A campus fellowship in Akure starts a writing group for members who write devoti
 - **Members not reading submissions:** agree that only those who have read may respond.
 - **Sensitive content:** agree beforehand how to handle personal or painful material with care and confidentiality.
 
+### The writer's role during critique
+In many workshops, the writer listens silently while others discuss the piece, and then has a short time to ask questions. This practice, common in creative writing workshops, helps the writer hear how readers experience the text without immediately defending it. Writers should take notes, resist explaining what they meant, and thank the group at the end. Later, alone, the writer decides which comments to act on. Explaining these expectations at the start of each session keeps critique calm and useful.
+
+### Keeping critique balanced
+Ask each reviewer to offer at least one strength and one suggestion. This keeps sessions from becoming only negative and helps writers know what to keep as well as what to change.
+
 ### Common mistakes
 - Starting without ground rules.
 - Letting the writer argue with every comment.
@@ -868,6 +896,9 @@ An invented NGO in Makurdi often missed donor deadlines because reports passed t
 ### Learning from each cycle
 After a major document is finished, hold a short review: what did reviewers repeatedly correct? Add those points to a house style sheet or checklist, so the next writer avoids them.
 
+### Reducing review layers
+Some organisations send documents through so many reviewers that writing stalls for weeks. Map your review chain: who must approve, who only needs to be informed, and who reviews which aspect. Combine reviewers where possible, give each a clear focus (facts, policy, tone), and set deadlines for each stage. A shorter, clearer chain produces faster and often better documents, because each reviewer knows exactly what they are responsible for.
+
 ### Common mistakes
 - Sending drafts to many reviewers with no defined roles.
 - Approvers rewriting style at the final stage.
@@ -922,6 +953,17 @@ A blogger in Benue writes about the benefits of community farming cooperatives. 
 **Measured response:** "Thank you for reading and commenting. You are right that many cooperatives struggle with poor management and mistrust; the article mentions this in the section on challenges, but I could have said more. I am writing a follow-up on how some cooperatives protect members' money, and I would welcome examples from your experience."
 
 The writer acknowledges the valid part, ignores the insult, and turns criticism into a conversation.
+
+### Deciding whether to respond
+| Situation | Usual response |
+| --- | --- |
+| A factual error is pointed out | Correct it promptly and thank the person |
+| Fair disagreement with your view | Respond briefly and courteously, or let it stand |
+| Abusive or insulting comments | Do not engage; moderate or block if necessary |
+| Misunderstanding of what you wrote | Clarify once, calmly |
+| A review you dislike of a published book | Usually no response; learn what you can |
+
+Not every comment needs a reply. Responding to every criticism can escalate conflict and draw more attention to it. Choose responses that serve readers and the truth.
 
 ### Common mistakes
 - Replying immediately in anger.

@@ -60,6 +60,9 @@ Linking writing to something you already do daily makes it easier to remember.
 ### Worked example: from bursts to a habit
 Chiamaka, a secondary school teacher in Owerri, wanted to write a devotional book. For two years she wrote only during holidays, producing a few chapters each time and losing momentum during term. She changed her approach: 20 minutes every weekday after her morning devotion, with a target of 200 words. In the first month she missed six days but wrote 3,400 words, more than in the previous holiday. By the end of the term she had a complete first draft of twelve chapters. (Illustrative example.)
 
+### Linking writing to an existing habit
+One of the easiest ways to start a new habit is to attach it to something you already do every day. Write for fifteen minutes immediately after morning devotions, after breakfast, or after the evening news. The existing habit becomes the cue. Over time, the link becomes automatic: you finish your devotion and reach for your notebook without deciding to. Choose a habit that happens at a consistent time, and keep your writing materials where you will see them at that moment.
+
 ### Common mistakes
 - Waiting to feel inspired before writing.
 - Starting with an ambitious habit that cannot be kept.
@@ -120,6 +123,18 @@ Ibrahim works in a government office in Kaduna and wants to write articles for a
 
 ### A season for writing
 "To every thing there is a season, and a time to every purpose under the heaven" (Ecclesiastes 3:1). Your writing time may change with the seasons of the year: examinations, harvest, festive periods, the rainy season's traffic. Review your timetable at the start of each term or quarter, and choose the slot that fits the season you are entering.
+
+### Small pockets of time
+Not all writing needs long, quiet sessions. Short pockets of ten to fifteen minutes can be used for tasks that do not require deep concentration:
+
+| Pocket | Suitable task |
+| --- | --- |
+| Waiting at a bank or clinic | Brainstorm ideas or headlines on your phone |
+| Commute as a passenger | Read over yesterday's draft and note changes |
+| Lunch break | Draft one paragraph |
+| Before sleep | Plan tomorrow's writing session in three lines |
+
+Save deep drafting for longer sessions, and use pockets to keep the project moving between them.
 
 ### Common mistakes
 - Saying "I have no time" without checking where time goes.
@@ -190,6 +205,9 @@ Every week has a clear task and a daily target. When Tolu falls behind in Week 7
 
 ### Adjusting without giving up
 Plans change: illness, exams, family events, power outages. When you fall behind, adjust the plan rather than abandoning it. Move the deadline, reduce the scope or add a session. "The vision is yet for an appointed time ... though it tarry, wait for it" (Habakkuk 2:3). Delay is not defeat.
+
+### Process goals and outcome goals
+Some goals describe results you want ("publish an article in a national newspaper"); others describe actions you control ("submit one article pitch every month"). The first kind, outcome goals, depend partly on other people. The second kind, process goals, depend only on you. Set both, but measure your weekly progress mainly by process goals. If you keep the process, outcomes usually follow over time, and you avoid discouragement when an editor says no.
 
 ### Common mistakes
 - Setting vague goals that cannot be measured.
@@ -423,6 +441,12 @@ Once a week, read your log and ask three questions: How many sessions did I keep
 ### Forgetting what is behind
 Paul wrote of "forgetting those things which are behind" (Philippians 3:13). For writers this includes past failures to finish. An abandoned project in the past does not decide the present one. Start your log today and press on.
 
+### Visual progress
+Many writers find visual tracking motivating. Draw a simple grid on paper with one box for each planned writing session in a month, and fill in a box each time you write. Or make a bar for a project's target length and shade it as the word count grows. Seeing a chain of filled boxes encourages you not to break it. Keep the chart where you will see it daily, such as inside your notebook cover or on the wall above your desk.
+
+### Finishing touches that are often forgotten
+"Finished" usually includes small tasks that are easy to postpone: checking references, writing a title and summary, formatting, getting permission for quotations or photographs, and sending the piece. List these at the start of the project so that the last ten per cent does not become a new obstacle.
+
 ### Common mistakes
 - Not tracking progress, so small gains go unnoticed.
 - Starting new projects whenever the current one becomes difficult.
@@ -528,6 +552,17 @@ Some blocks come from exhaustion, grief, illness or depression rather than from 
 ### Blocks at different stages
 Blocks can strike at any stage: before starting, in the middle, or at the end when a piece must be let go. A block at the end is often fear of release disguised as endless polishing.
 
+### Practical and emotional causes compared
+| Practical causes | Emotional causes |
+| --- | --- |
+| Not enough research or material | Fear of criticism |
+| No clear plan or outline | Perfectionism |
+| Unclear purpose or audience | Discouragement after rejection |
+| Tiredness or poor health | Comparing yourself with others |
+| Too many projects at once | Grief or stress in other areas of life |
+
+Practical causes usually have practical fixes: more research, a clearer plan, rest. Emotional causes need patience, encouragement and sometimes conversation with a trusted friend or pastor.
+
 ### Common mistakes
 - Believing that a block means you lack talent.
 - Treating every block the same way instead of diagnosing its causes.
@@ -577,6 +612,9 @@ Uche, a programme officer at an invented NGO in Calabar, had to write a 3,000-wo
 
 ### Rise up and build
 When Nehemiah shared his plan, the people said, "Let us rise up and build" (Nehemiah 2:18), and they strengthened their hands for the good work. Getting unstuck is often a matter of beginning to build again, one stone at a time.
+
+### Changing the form
+If a piece will not come in its intended form, try writing it in a different one for a while. Write the report as a letter to a friend, the essay as a list of questions and answers, or the sermon outline as a story. Changing the form loosens the pressure of expectations. Once the ideas are on the page, you can move them back into the required form. Many writers find that the new form also reveals a fresher way of presenting the material.
 
 ### Common mistakes
 - Staring at the blank page for long periods.
@@ -628,6 +666,9 @@ Your worth does not rest on the quality of your sentences. For the Christian wri
 
 ### Small steps of courage
 Courage grows by practice. Share one short paragraph before a whole chapter, one blog post before a book, one draft with a friend before a supervisor. Each small exposure that goes well weakens the fear for the next. A sound mind (2 Timothy 1:7) is not one that never feels fear but one that is not ruled by it.
+
+### Comparing with your own past work
+When comparison with other writers discourages you, change the comparison. Find something you wrote a year ago and read it next to your recent work. Note three ways your writing has improved. This kind of comparison is honest and encouraging, because it measures your actual growth rather than the gap between your daily drafts and someone else's polished, published work. "Let every man prove his own work" (Galatians 6:4).
 
 ### Common mistakes
 - Calling perfectionism "high standards".
@@ -742,6 +783,9 @@ Burnout often begins with saying yes to everything: every writing request, every
 ### Rest as trust
 The Sabbath command was also a lesson in trust: Israel could stop working because God would provide. Writers who rest declare that their worth and their future do not depend on one more hour at the desk.
 
+### Your writing space and body
+Long writing sessions can strain the body. A few simple adjustments help: sit so that your feet rest flat and your screen is roughly at eye level; take a short walk or stretch every 45–60 minutes; drink water; and rest your eyes by looking at something distant for a few seconds every twenty minutes. If you write on a phone, avoid bending your neck for long periods. Physical comfort supports mental stamina, and small habits prevent pain that could stop you writing altogether.
+
 ### Common mistakes
 - Treating rest as wasted time.
 - Writing late every night for long periods.
@@ -799,6 +843,9 @@ Where meeting in person is difficult, small online groups on WhatsApp, Telegram 
 
 ### Choosing the right people
 Look for partners who are reliable, kind and honest, and who share a similar level of commitment. A friend who never writes may be a good encourager but a weak accountability partner. Someone a little further along the road than you can be especially helpful.
+
+### Giving accountability, not only receiving it
+Accountability works best when it is mutual. If you ask a friend to check on your progress, offer to do the same for them. Agree a simple, regular question, such as "Did you complete your three sessions this week?", and answer it honestly, without excuses or judgement. Celebrate each other's milestones. Writers who encourage others often find their own commitment strengthened. "Two are better than one; because they have a good reward for their labour" (Ecclesiastes 4:9).
 
 ### Common mistakes
 - Assuming that writing must always be done alone.
@@ -869,6 +916,20 @@ Some weeks will go well and some badly. Illness, family needs and urgent work wi
 
 ### Keeping the plan visible
 A plan in a forgotten folder helps nobody. Print it, stick it near your writing place or save it as the first page of your project folder. Read it during each weekly review.
+
+### A one-page plan template
+| Section | Your entry |
+| --- | --- |
+| Main writing goal for the next twelve weeks | |
+| Projects (no more than three) | |
+| Weekly writing times | |
+| Weekly target (sessions or words) | |
+| Reading for this period | |
+| Accountability partner or group | |
+| Rest day and plan for busy weeks | |
+| Review date | |
+
+Fill it in, sign it and date it. Keeping the plan to one page makes it easy to see and easy to revise.
 
 ### Common mistakes
 - Writing a plan so long and detailed that it is never read.
