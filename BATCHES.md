@@ -146,7 +146,7 @@ Department id: `rhetoric`
 | --- | --- | --- | --- | --- | --- |
 | 7 | Evidence: Types, Quality and Use | Intermediate | Essential | `evidence-types-quality-and-use` | written |
 | 8 | Building Arguments: Toulmin, Rogerian and Counter-Argument | Intermediate | Comprehensive | `building-arguments-toulmin-rogerian-and-counter-argument` | written |
-| 9 | Argumentative and Position Writing | Intermediate | Essential | `argumentative-and-position-writing` | planned |
+| 9 | Argumentative and Position Writing | Intermediate | Essential | `argumentative-and-position-writing` | written |
 | 10 | Opinion Writing: Op-Eds and Letters to the Editor | Intermediate | Comprehensive | `opinion-writing-op-eds-and-letters-to-the-editor` | planned |
 | 11 | Debate Writing: Cases, Rebuttals and Parliamentary Formats | Intermediate | Comprehensive | `debate-writing-cases-rebuttals-and-parliamentary-formats` | planned |
 | 12 | Persuasive Speeches | Intermediate | Comprehensive | `persuasive-speeches` | planned |
