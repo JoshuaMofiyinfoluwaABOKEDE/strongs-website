@@ -91,7 +91,7 @@ Department id: `foundations`
 | 38 | Mechanics and Style Conventions: Numbers, Capitals and Abbreviations | Foundation | Microcourse | `mechanics-and-style-conventions-numbers-capitals-and-abbreviations` | written |
 | 39 | Inclusive and Respectful Language | Intermediate | Essential | `inclusive-and-respectful-language` | written |
 | 40 | English for Multilingual Writers: Sentences and Paragraphs | Foundation | Essential | `english-for-multilingual-writers-sentences-and-paragraphs` | written |
-| 41 | English for Multilingual Writers: Essays and Longer Texts | Intermediate | Essential | `english-for-multilingual-writers-essays-and-longer-texts` | planned |
+| 41 | English for Multilingual Writers: Essays and Longer Texts | Intermediate | Essential | `english-for-multilingual-writers-essays-and-longer-texts` | written |
 | 42 | Writing for Speakers of Nigerian Languages: Avoiding Transfer Errors | Foundation | Essential | `writing-for-speakers-of-nigerian-languages-avoiding-transfer-errors` | planned |
 
 ### Batch 8
