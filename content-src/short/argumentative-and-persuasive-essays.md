@@ -7,7 +7,7 @@
 @summary Write essays that take a clear position and defend it well: frame an arguable thesis, build reasons and evidence, answer the other side fairly, avoid fallacies, persuade with integrity and shape the whole into a convincing essay, in examinations, school, church and public life.
 @about Much of life turns on persuasion. A student must argue a position in an examination; a youth leader must persuade the church council to fund a programme; a citizen writes to a newspaper about a failing road; an NGO officer argues for a policy change. In each case the writer must take a position and win the reader's agreement honestly. This course teaches you to write argumentative and persuasive essays that do this well. You will learn the difference between argument, persuasion and quarrel, and how to frame a thesis that can be argued. You will build a case from reasons and evidence, test the reasoning that links them, and answer counterarguments fairly. You will learn to spot and avoid common fallacies, to use appeals to character, reason and emotion in balance, and to persuade without deception. Finally, you will shape complete essays using classical, Rogerian and problem–solution structures, and write well under time pressure. Examples come from Nigerian schools, churches, newspapers, councils and NGOs, alongside international practice.
 @audience Secondary school leavers, undergraduates, debaters, church and youth leaders, NGO and public-sector workers, opinion writers and anyone who must take a position in writing and defend it.
-@prerequisites None: open to everyone. Builds on: Expository Writing. Leads to: Analytical Essays: Compare-and-Contrast and Cause-and-Effect. Related: Rhetoric and Persuasive Writing; Revising for Structure and Argument.
+@prerequisites None: open to everyone. Builds on: Expository Writing. Leads to: Analytical Essays: Compare-and-Contrast and Cause-and-Effect. Related: Persuasive Writing and Rhetoric; Revising for Structure and Argument.
 @objectives
 - Distinguish argument, persuasion, explanation and quarrel
 - Write arguable theses of fact, value and policy suited to the question and reader
@@ -597,7 +597,7 @@ Find an opinion article, sermon notes or a social media debate. Identify three f
 | Reason | Logos | The argument makes sense | Clear claims, sound reasoning, good evidence |
 | Emotion | Pathos | The reader feels the importance | Concrete human examples, shared values, vivid language |
 
-Rhetoric and Persuasive Writing studies these appeals in depth. Here we focus on how they work inside an argumentative essay.
+Foundations of Rhetoric: Ethos, Pathos, Logos and Persuasive Writing and Rhetoric study these appeals in depth. Here we focus on how they work inside an argumentative essay.
 
 ### Building character on the page
 Readers judge your character from your writing. You build trust by:
