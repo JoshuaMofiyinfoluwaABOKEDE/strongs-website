@@ -111,7 +111,7 @@ Department id: `foundations`
 | --- | --- | --- | --- | --- | --- |
 | 49 | Timed Writing Under Pressure | Intermediate | Comprehensive | `timed-writing-under-pressure` | written |
 | 50 | Writing Habits, Productivity and Beating Writer's Block | Foundation | Comprehensive | `writing-habits-productivity-and-beating-writers-block` | written |
-| 51 | Building a Writer's Portfolio | Intermediate | Essential | `building-a-writers-portfolio` | planned |
+| 51 | Building a Writer's Portfolio | Intermediate | Essential | `building-a-writers-portfolio` | written |
 | 52 | Giving and Receiving Feedback on Writing | Intermediate | Essential | `giving-and-receiving-feedback-on-writing` | planned |
 | 53 | Writing Ethics: Truth, Credit and Plagiarism | Foundation | Essential | `writing-ethics-truth-credit-and-plagiarism` | planned |
 | 54 | Copyright Basics for Every Writer | Intermediate | Essential | `copyright-basics-for-every-writer` | planned |
