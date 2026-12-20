@@ -133,7 +133,7 @@ Department id: `rhetoric`
 
 | # | Course | Level | Size | Slug | Status |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Foundations of Rhetoric: Ethos, Pathos, Logos | Foundation | Essential | `foundations-of-rhetoric-ethos-pathos-logos` | planned |
+| 1 | Foundations of Rhetoric: Ethos, Pathos, Logos | Foundation | Essential | `foundations-of-rhetoric-ethos-pathos-logos` | written |
 | 2 | Persuasive Writing and Rhetoric (**Deepen**) | Intermediate | Essential | `rhetoric-and-persuasive-writing` | planned |
 | 3 | The Rhetorical Situation: Audience, Purpose, Context | Foundation | Essential | `the-rhetorical-situation-audience-purpose-context` | planned |
 | 4 | Classical Rhetoric: The Five Canons | Intermediate | Comprehensive | `classical-rhetoric-the-five-canons` | planned |
