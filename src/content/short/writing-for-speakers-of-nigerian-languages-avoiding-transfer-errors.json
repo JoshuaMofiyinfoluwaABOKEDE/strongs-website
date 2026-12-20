@@ -44,34 +44,34 @@
     {
      "q": "Which is accepted Nigerian English rather than an error in all writing?",
      "options": [
-      "\"He have gone.\"",
       "\"go-slow\" for a traffic jam",
+      "\"He have gone.\"",
       "\"She is my brother, he is kind.\"",
       "\"The informations are ready.\""
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "\"Go-slow\" is established Nigerian English, though international readers may need \"traffic jam\"."
     },
     {
      "q": "Why does understanding the cause of errors help?",
      "options": [
       "It removes the need to check work",
-      "It turns many separate errors into a few patterns",
       "It makes errors acceptable",
-      "It replaces spelling rules"
+      "It replaces spelling rules",
+      "It turns many separate errors into a few patterns"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Knowing the pattern tells you what to check."
     },
     {
      "q": "A writer spells \"think\" as \"tink\". What is the likely cause?",
      "options": [
       "A typing error",
-      "The \"th\" sound is absent from the writer's first language",
       "British spelling",
+      "The \"th\" sound is absent from the writer's first language",
       "A grammar rule"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Many Nigerian languages lack the \"th\" sounds."
     },
     {
@@ -88,12 +88,12 @@
     {
      "q": "What is a calque?",
      "options": [
-      "A spelling error",
       "An expression translated word for word from another language",
+      "A spelling error",
       "A proverb",
       "A type of punctuation"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "\"Next tomorrow\" is a calque."
     },
     {
@@ -101,21 +101,21 @@
      "options": [
       "Any person of your age",
       "A sibling",
-      "A child of your aunt or uncle",
-      "A family friend"
+      "A family friend",
+      "A child of your aunt or uncle"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "English kinship terms are narrower."
     },
     {
      "q": "Which is the best international alternative to \"Please flash me\"?",
      "options": [
       "Please branch me.",
-      "Please send me a quick message.",
       "Please on me.",
+      "Please send me a quick message.",
       "Please follow me."
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "\"Flash\" for a missed call is Nigerian usage."
     }
    ]
@@ -155,12 +155,12 @@
     {
      "q": "Which is correct?",
      "options": [
-      "one of the best school",
       "one of the best schools",
+      "one of the best school",
       "one of the best schools are",
       "ones of the best school"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "\"One of the…\" takes a plural noun."
     },
     {
@@ -168,21 +168,21 @@
      "options": [
       "He is teacher.",
       "The education is important.",
-      "He is a teacher, and education is important.",
-      "He is the teacher, and the education is the key."
+      "He is the teacher, and the education is the key.",
+      "He is a teacher, and education is important."
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Singular countable nouns need \"a\"; general abstract nouns take none."
     },
     {
      "q": "Why might a Yoruba or Igbo speaker write \"My mother said he will come\"?",
      "options": [
-      "Their first language uses one pronoun for \"he\" and \"she\"",
       "English allows either pronoun",
       "It is a respectful form",
+      "Their first language uses one pronoun for \"he\" and \"she\"",
       "It is Pidgin"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": "One third-person pronoun in the first language can transfer."
     },
     {
@@ -199,34 +199,34 @@
     {
      "q": "Which is the formal written form?",
      "options": [
-      "My brother, he is a doctor.",
       "My brother is a doctor.",
+      "My brother, he is a doctor.",
       "My brother is a doctor, isn't it?",
       "Me, my brother is doctor."
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Remove the repeated pronoun."
     },
     {
      "q": "Which corrects \"He said he will come\"?",
      "options": [
       "He say he will come.",
-      "He said he would come.",
       "He said he is coming yesterday.",
-      "He did said he would come."
+      "He did said he would come.",
+      "He said he would come."
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Reported speech shifts \"will\" to \"would\"."
     },
     {
      "q": "Which is a correct question tag?",
      "options": [
       "You are coming, isn't it?",
-      "You are coming, aren't you?",
       "You are coming, is it?",
+      "You are coming, aren't you?",
       "You are coming, abi it?"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "The tag matches the verb."
     }
    ]
@@ -255,23 +255,23 @@
     {
      "q": "Which is a formal English equivalent of \"small small\"?",
      "options": [
-      "gradually",
       "smallly",
+      "gradually",
       "very small small",
       "small-small-ly"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": "Reduplication becomes a single adverb in formal writing."
     },
     {
      "q": "Which is the formal version of \"The money, we have spent it\"?",
      "options": [
-      "The money, we spent.",
       "We have spent the money.",
+      "The money, we spent.",
       "The money we have spent it.",
       "It is the money we spend it."
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Formal writing puts the subject first without the extra pronoun."
     },
     {
@@ -279,65 +279,65 @@
      "options": [
       "Nobody didn't come.",
       "I no get nothing.",
-      "Nobody came.",
-      "I don't have nothing."
+      "I don't have nothing.",
+      "Nobody came."
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Standard written English uses one negative."
     },
     {
      "q": "What is the best plain alternative to \"This is to bring to your notice that\"?",
      "options": [
       "Please be guided accordingly",
-      "I am writing to inform you that",
       "At this point in time",
+      "I am writing to inform you that",
       "Thanks for your anticipated cooperation"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "It states the purpose directly."
     },
     {
      "q": "How should proverbs be used in formal writing?",
      "options": [
       "Never",
-      "As many as possible",
       "Where they illuminate the point, translated and explained clearly",
+      "As many as possible",
       "Only in the native language without translation"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Proverbs enrich writing when readers understand them."
     },
     {
      "q": "Why should you not rely only on reading aloud to find transfer errors?",
      "options": [
-      "Reading aloud is slow",
       "Your ear may share the same transfer pattern",
+      "Reading aloud is slow",
       "It is not allowed in exams",
       "It only finds spelling errors"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Check visually and with search tools too."
     },
     {
      "q": "What is the purpose of a personal transfer checklist?",
      "options": [
       "To list every rule of English",
-      "To check specifically for your own most frequent transfer patterns",
       "To replace a dictionary",
-      "To translate texts"
+      "To translate texts",
+      "To check specifically for your own most frequent transfer patterns"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "A focused checklist targets your real problems."
     },
     {
      "q": "How does this course view your first language?",
      "options": [
       "As an obstacle to remove",
-      "As a gift and a bridge, while you learn to avoid transfer errors in English",
       "As irrelevant to writing",
+      "As a gift and a bridge, while you learn to avoid transfer errors in English",
       "As something to hide"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "All your languages are valuable."
     }
    ]
@@ -370,22 +370,22 @@
    "q": "A writer writes \"tree\" for \"three\". What is the likely cause?",
    "options": [
     "Confusion about plants",
-    "The \"th\" sound is absent from the writer's first language",
     "American spelling",
-    "A grammar rule about numbers"
+    "A grammar rule about numbers",
+    "The \"th\" sound is absent from the writer's first language"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "Sound transfer can affect spelling."
   },
   {
    "q": "Which pair might be confused in spelling because they sound alike in many Nigerian accents?",
    "options": [
     "cat and dog",
-    "ship and sheep",
     "table and chair",
+    "ship and sheep",
     "run and walk"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "Many Nigerian languages have fewer vowel distinctions than English."
   },
   {
@@ -402,34 +402,34 @@
   {
    "q": "In international English, what is your father's brother's son?",
    "options": [
+    "Your cousin",
     "Your brother",
     "Your nephew",
-    "Your cousin",
     "Your uncle"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "English kinship terms are narrower than many Nigerian ones."
   },
   {
    "q": "Which is correct?",
    "options": [
     "many student",
-    "many students",
     "many studentses",
-    "many of student"
+    "many of student",
+    "many students"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "Add \"-s\" to plural countable nouns even after \"many\"."
   },
   {
    "q": "Which sentence correctly uses an article?",
    "options": [
     "She bought new car.",
-    "She bought a new car.",
     "She bought the new car yesterday is good.",
+    "She bought a new car.",
     "She bought car new."
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "Singular countable nouns need an article."
   },
   {
@@ -446,34 +446,34 @@
   {
    "q": "What does \"they\" for one elder reflect?",
    "options": [
-    "A plural subject",
     "A respectful plural from languages such as Yoruba",
+    "A plural subject",
     "An American usage",
     "A printing error"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "In English, use a title with \"he\" or \"she\" instead."
   },
   {
    "q": "How does Nigerian Pidgin usually show past or completed time?",
    "options": [
     "With \"-ed\" endings",
-    "With particles such as \"don\" or \"bin\" before the verb",
     "With question tags",
-    "With capital letters"
+    "With capital letters",
+    "With particles such as \"don\" or \"bin\" before the verb"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "Pidgin uses particles, not verb endings."
   },
   {
    "q": "Which is the formal equivalent of \"He carry the passengers go to the hospital\"?",
    "options": [
     "He carried the passengers go to the hospital.",
-    "He took the passengers to the hospital.",
     "He carry passengers to hospital go.",
+    "He took the passengers to the hospital.",
     "He did carried the passengers to the hospital."
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "Serial verbs become a single English verb."
   },
   {
@@ -490,12 +490,12 @@
   {
    "q": "Which is the best alternative to \"Thanks for your anticipated cooperation\"?",
    "options": [
-    "Please be guided accordingly.",
     "Thank you for your help.",
+    "Please be guided accordingly.",
     "I humbly remain.",
     "At this point in time, thanks."
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "It is clear and courteous."
   }
  ],

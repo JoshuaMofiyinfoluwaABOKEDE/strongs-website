@@ -34,22 +34,22 @@
      "q": "According to this course, what usually produces more finished writing?",
      "options": [
       "Waiting for strong inspiration",
-      "Occasional long sessions during holidays",
       "Brief, regular sessions kept over time",
+      "Occasional long sessions during holidays",
       "Writing only under deadline pressure"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Steady habits create the conditions for ideas and skill to grow."
     },
     {
      "q": "What is the best way to start a new writing habit?",
      "options": [
-      "Promise to write two hours every night",
       "Start small, with a fixed time and amount you can keep",
+      "Promise to write two hours every night",
       "Wait for a free month",
       "Write only when you feel like it"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "A small habit kept beats a large habit abandoned."
     },
     {
@@ -57,54 +57,54 @@
      "options": [
       "The reward after writing",
       "The amount of writing done",
-      "A time, place or event that triggers the writing routine",
-      "A deadline set by an editor"
+      "A deadline set by an editor",
+      "A time, place or event that triggers the writing routine"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Linking writing to a daily cue makes it easier to remember."
     },
     {
      "q": "What is the purpose of a time audit?",
      "options": [
       "To prove you have no time",
-      "To see where your time actually goes and find usable writing slots",
       "To plan holidays",
+      "To see where your time actually goes and find usable writing slots",
       "To measure your writing speed"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Most audits reveal at least one usable slot."
     },
     {
      "q": "A writer has frequent power cuts. What is the most practical response?",
      "options": [
       "Stop writing until power is stable",
-      "Write only at a business centre",
       "Charge devices when power is available and keep a notebook for handwritten sessions",
+      "Write only at a business centre",
       "Buy a new laptop"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Plan around conditions rather than waiting for perfect ones."
     },
     {
      "q": "Which is a SMART goal?",
      "options": [
+      "I will publish one 700-word blog post every Friday for twelve weeks",
       "I want to write more",
       "I will become a famous author",
-      "I will publish one 700-word blog post every Friday for twelve weeks",
       "I should finish my book someday"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "It is specific, measurable, achievable, relevant and time-bound."
     },
     {
      "q": "Why are process goals especially useful?",
      "options": [
       "They guarantee publication",
-      "They are fully within your control",
       "They replace outcome goals entirely",
-      "They need no time limit"
+      "They need no time limit",
+      "They are fully within your control"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "You control the habit even when results vary."
     },
     {
@@ -155,34 +155,34 @@
     {
      "q": "What should you do with a fact you need to check while drafting?",
      "options": [
+      "Mark it with a note such as [CHECK] and keep drafting",
       "Stop and research it immediately",
       "Leave it out of the project",
-      "Mark it with a note such as [CHECK] and keep drafting",
       "Guess and forget about it"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Separate drafting from research and editing."
     },
     {
      "q": "Which task suits a low-energy period?",
      "options": [
       "Drafting a difficult new argument",
-      "Formatting references or organising notes",
       "Writing a key creative passage",
-      "Planning the whole book"
+      "Planning the whole book",
+      "Formatting references or organising notes"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Match tasks to your time and energy."
     },
     {
      "q": "What is the Pomodoro Technique?",
      "options": [
       "A method of outlining books",
-      "Working in timed focus blocks, such as 25 minutes, followed by short breaks",
       "A way of writing without punctuation",
+      "Working in timed focus blocks, such as 25 minutes, followed by short breaks",
       "A citation style"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Timed blocks make focus manageable and breaks planned."
     },
     {
@@ -199,12 +199,12 @@
     {
      "q": "Why is tracking progress useful?",
      "options": [
-      "It replaces writing",
       "It makes small gains visible, which motivates and shows patterns",
+      "It replaces writing",
       "It guarantees publication",
       "It removes the need for goals"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Visible progress encourages persistence."
     },
     {
@@ -212,21 +212,21 @@
      "options": [
       "Start each one immediately",
       "Forget them",
-      "Write them on a \"future projects\" list and continue the current work",
-      "Replace the current project with the best one"
+      "Replace the current project with the best one",
+      "Write them on a \"future projects\" list and continue the current work"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Parking ideas protects the current project."
     },
     {
      "q": "What is a sensible definition of \"finished\"?",
      "options": [
-      "A clear standard decided in advance, such as revised, checked and ready by a deadline",
       "Perfect in every sentence",
       "Whenever you feel tired of it",
+      "A clear standard decided in advance, such as revised, checked and ready by a deadline",
       "When someone else says it is excellent"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": "Perfection is not a finishing line."
     }
    ]
@@ -256,22 +256,22 @@
      "q": "Which statement about writer's block is true?",
      "options": [
       "It only affects beginners",
-      "It proves a person lacks talent",
       "It is common and usually has identifiable causes",
+      "It proves a person lacks talent",
       "It always passes if you wait"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Naming the causes is the first step to removing them."
     },
     {
      "q": "A writer cannot say in one sentence what the piece must do. What is the likely cause of the block?",
      "options": [
-      "Fatigue",
       "An unclear task",
+      "Fatigue",
       "Comparison",
       "Too many sources"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Clarify the purpose before drafting."
     },
     {
@@ -279,21 +279,21 @@
      "options": [
       "A rebuke for his weakness",
       "A new prophecy to write",
-      "Food, water and rest, and then a fresh task",
-      "A long sermon"
+      "A long sermon",
+      "Food, water and rest, and then a fresh task"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Practical care often comes first."
     },
     {
      "q": "What is freewriting?",
      "options": [
       "Writing without paying for software",
-      "Writing non-stop for a set time without correcting or judging",
       "Writing only about free topics",
+      "Writing non-stop for a set time without correcting or judging",
       "Copying from sources freely"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "It separates producing from judging."
     },
     {
@@ -310,23 +310,23 @@
     {
      "q": "What does the \"dear friend\" letter technique help you find?",
      "options": [
-      "The right citation style",
       "Your main point, stated plainly in your own words",
+      "The right citation style",
       "The correct word count",
       "A publisher"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Plain explanation often reveals the main point."
     },
     {
      "q": "How do healthy standards differ from perfectionism?",
      "options": [
       "They accept poor work",
-      "They aim to serve the reader well by the deadline and allow drafts to be rough",
       "They require no revision",
-      "They avoid all feedback"
+      "They avoid all feedback",
+      "They aim to serve the reader well by the deadline and allow drafts to be rough"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Drafts are meant to be rough; revision improves them."
     },
     {
@@ -377,12 +377,12 @@
     {
      "q": "Which is a sign of writing burnout?",
      "options": [
-      "Finishing a project on time",
       "Dreading every session and feeling constantly tired",
+      "Finishing a project on time",
       "Keeping a progress log",
       "Taking a weekly rest day"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Several signs together call for reduced load and rest."
     },
     {
@@ -390,10 +390,10 @@
      "options": [
       "Abandon writing completely",
       "Keep the full schedule regardless of cost",
-      "Reduce goals but keep a small habit alive",
-      "Start several new projects"
+      "Start several new projects",
+      "Reduce goals but keep a small habit alive"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Flexible plans survive seasons; rigid plans break."
     },
     {
@@ -421,23 +421,23 @@
     {
      "q": "What is a realistic planning horizon recommended in this course?",
      "options": [
+      "Twelve weeks",
       "One day",
       "Five years",
-      "Twelve weeks",
       "Whenever inspiration lasts"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Long enough to finish something, short enough to plan realistically."
     },
     {
      "q": "What is the weekly review for?",
      "options": [
       "To punish missed sessions",
-      "To check progress, learn what helped or hindered and plan next week's sessions",
       "To start a new project each week",
-      "To rewrite the whole plan weekly"
+      "To rewrite the whole plan weekly",
+      "To check progress, learn what helped or hindered and plan next week's sessions"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "It stops small delays becoming abandoned projects."
     },
     {
@@ -469,12 +469,12 @@
   {
    "q": "What is the first step in making writing time?",
    "options": [
-    "Buying a new laptop",
     "Auditing how your week is actually spent",
+    "Buying a new laptop",
     "Quitting other commitments",
     "Waiting for a free month"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Audits usually reveal usable slots."
   },
   {
@@ -482,21 +482,21 @@
    "options": [
     "Publish a bestselling book",
     "Win a writing prize",
-    "Write for 25 minutes on four weekdays each week",
-    "Finish the novel by December"
+    "Finish the novel by December",
+    "Write for 25 minutes on four weekdays each week"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "Process goals describe the habit and are fully in your control."
   },
   {
    "q": "Why break a project into small tasks?",
    "options": [
     "To make it look larger",
-    "So that every session has a clear, manageable job",
     "To avoid setting deadlines",
+    "So that every session has a clear, manageable job",
     "To delay starting"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "Unclear next steps cause projects to stall."
   },
   {
@@ -513,23 +513,23 @@
   {
    "q": "What should you avoid while drafting?",
    "options": [
+    "Rewriting the same sentences again and again",
     "Writing quickly",
     "Marking facts to check",
-    "Rewriting the same sentences again and again",
     "Following your plan"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "Separate drafting from editing."
   },
   {
    "q": "Which is an effective focus practice?",
    "options": [
     "Keeping WhatsApp open for quick replies",
-    "Working in timed blocks with the phone silenced and out of reach",
     "Researching every fact during drafting",
-    "Writing while watching television"
+    "Writing while watching television",
+    "Working in timed blocks with the phone silenced and out of reach"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "Single-task focus produces more."
   },
   {
@@ -557,12 +557,12 @@
   {
    "q": "What is a helpful way to handle fear of judgement?",
    "options": [
-    "Never let anyone read your work",
     "Separate drafting from sharing and choose a kind, honest first reader",
+    "Never let anyone read your work",
     "Write only what everyone will like",
     "Ignore all feedback"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Fear is reduced when sharing is controlled."
   },
   {
@@ -570,43 +570,43 @@
    "options": [
     "A reward only after finishing",
     "A sign of laziness",
-    "Part of a productive and sustainable writing life",
-    "Unnecessary for experienced writers"
+    "Unnecessary for experienced writers",
+    "Part of a productive and sustainable writing life"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "Writers who never rest often burn out and stop."
   },
   {
    "q": "What does an accountability partner do?",
    "options": [
     "Writes your work for you",
-    "Checks your progress regularly and encourages you to keep commitments",
     "Grades your writing",
+    "Checks your progress regularly and encourages you to keep commitments",
     "Publishes your work"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "One reliable partner can transform your habits."
   },
   {
    "q": "What is the purpose of a weekly review?",
    "options": [
-    "To check progress and plan next week's sessions",
     "To punish missed sessions",
+    "To check progress and plan next week's sessions",
     "To change projects every week",
     "To count every word written"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "It keeps the plan alive."
   },
   {
    "q": "What should you do after a week in which you wrote nothing?",
    "options": [
+    "Return to the plan without guilt and continue",
     "Abandon the plan",
     "Make next week's goals impossible",
-    "Return to the plan without guilt and continue",
     "Wait for ideal conditions"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "Faithfulness over time matters more than any single week."
   }
  ],

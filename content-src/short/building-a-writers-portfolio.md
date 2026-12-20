@@ -221,21 +221,21 @@ Spend two sessions gathering your writing into one master folder. Create an audi
 - A folder of certificates
 > Selection, presentation and purpose are the key ideas.
 ? Why can a portfolio succeed where a CV's claims do not?
-- It is longer
 * Readers trust evidence of actual work more than descriptions of skill
+- It is longer
 - It replaces interviews
 - It contains references
 > A portfolio shows what you can do.
 ? What is a master collection?
 - The portfolio sent to every opportunity
-* A store of all your good work from which specific portfolios are built
 - A published book
 - A list of clients
+* A store of all your good work from which specific portfolios are built
 > Specific portfolios are drawn from it.
 ? What should a portfolio brief answer first?
 - Which font to use
-* What the portfolio's goal is and who will read it
 - How many pages it has
+* What the portfolio's goal is and who will read it
 - Which platform is fashionable
 > The brief guides every later decision.
 ? A newspaper editor reviewing a portfolio will most likely look for:
@@ -245,21 +245,21 @@ Spend two sessions gathering your writing into one master folder. Create an audi
 - Design skills
 > Different readers look for different evidence.
 ? Where does a good portfolio goal sit?
-- Wherever the pay is highest
 * Where your strengths, sustainable interests and real needs meet
+- Wherever the pay is highest
 - In the most fashionable niche
 - Wherever friends are working
 > Goals need skill, interest and demand.
 ? What does an audit table record?
 - Only titles and dates
-* Form, date, reader, quality, relevance, permission and evidence for each piece
 - Only published pieces
 - Only pieces with results
+* Form, date, reader, quality, relevance, permission and evidence for each piece
 > It makes selection easier and reveals patterns and gaps.
 ? You lightly revise a previously published article for your portfolio. What should you do?
 - Present it as the original published version
-* Show the published version or label the revision clearly
 - Remove the publication's name
+* Show the published version or label the revision clearly
 - Change the date
 > Never present revised work as the original approved piece.
 
@@ -466,16 +466,16 @@ Review the samples you have selected. For each, record who owns or controls it, 
 - At least twenty
 > Fewer, better, relevant pieces serve best.
 ? Which piece should usually come first in a portfolio?
+* The strongest, most relevant piece
 - The oldest piece
 - The longest piece
-* The strongest, most relevant piece
 - A piece in a form the reader does not need
 > Many readers look only at the first two or three pieces.
 ? What is a spec sample?
 - A piece secretly copied from a client
-* A piece written to show what you could do, not commissioned by a client
 - A published newspaper article
 - A piece written by an AI tool
+* A piece written to show what you could do, not commissioned by a client
 > Spec samples must be labelled clearly.
 ? How should a rewrite of a real organisation's public notice be labelled?
 - As commissioned work for that organisation
@@ -490,21 +490,21 @@ Review the samples you have selected. For each, record who owns or controls it, 
 - That no one will edit your work
 > Agreeing in advance prevents misunderstandings.
 ? You ghostwrote a book for a businessman under an agreement not to disclose your role. What should you do?
+* Leave it out and, if appropriate, describe the skill only in general terms
 - Include the book with your name
 - Include it but blur the title
-* Leave it out and, if appropriate, describe the skill only in general terms
 - Mention it only to close friends
 > Ghostwriting agreements must be respected completely.
 ? When may you show a redacted confidential document?
 - Whenever names are removed
 - Never under any circumstances
-* Only where it is permitted, with details removed and clearly labelled
 - Only to friends
+* Only where it is permitted, with details removed and clearly labelled
 > Redaction is not a way around a confidentiality promise.
 ? How should you describe a report you co-wrote?
 - As your sole work
-* By stating exactly which parts you wrote
 - Without mentioning anyone else
+* By stating exactly which parts you wrote
 - As the team leader's work
 > Accurate credit is part of integrity.
 
@@ -705,21 +705,21 @@ Write a one-line bio, a short bio and a long bio. Replace every adjective of sel
 - A list of the writer's hobbies
 > A sample alone leaves the reader guessing.
 ? A client says your newsletter "seemed popular", but you have no figures. What result can you honestly write?
-- "Increased readership by 200%"
 * "The client reported positive feedback from readers"
+- "Increased readership by 200%"
 - "The most successful newsletter in Nigeria"
 - Nothing at all
 > State only what you know.
 ? How should testimonials be used?
 - Written by the writer and attributed to a client
 - Improved to sound stronger
-* Quoted accurately with permission
 - Used without names or permission
+* Quoted accurately with permission
 > Never invent or "improve" a testimonial.
 ? Which format usually suits a specific job application?
 - A shared folder with open permissions
-* A well-organised PDF portfolio
 - A list of links in a text message
+* A well-organised PDF portfolio
 - Printed copies only
 > PDFs are easy to attach and keep a controlled layout.
 ? What is an important check for a writer's website in Nigeria?
@@ -729,16 +729,16 @@ Write a one-line bio, a short bio and a long bio. Replace every adjective of sel
 - It must be expensive
 > Many readers browse mainly on phones.
 ? Why keep backup copies of published samples?
-- To edit them later
 * Publications' websites may remove or move them
+- To edit them later
 - Backups replace case notes
 - Backups are required by law
 > Broken links can remove your evidence.
 ? Which bio sentence is strongest?
 - "I am a passionate, result-driven writer who can write anything."
-* "I write grant proposals for education charities in Nigeria and the UK."
 - "I am the best writer in my city."
 - "Writing is my life and my passion."
+* "I write grant proposals for education charities in Nigeria and the UK."
 > Specific facts persuade more than adjectives.
 ? What should a writer avoid putting in a public bio?
 - Their specialism
@@ -956,45 +956,45 @@ Set up a maintenance routine in your calendar. Run the integrity checklist on yo
 - Changing published samples to fit the job
 > Tailoring chooses which true evidence to show first.
 ? What should a cover email for a portfolio do?
+* Name the opportunity, link key samples to the reader's needs and say what is attached
 - Repeat every case note
 - Run to several pages
-* Name the opportunity, link key samples to the reader's needs and say what is attached
 - Avoid mentioning the portfolio
 > Keep it short; the portfolio carries the evidence.
 ? Why do some applications fail before samples are read?
 - The samples are too good
-* Instructions on number, format or file type were ignored
 - Editors never read portfolios
 - Cover emails are too short
+* Instructions on number, format or file type were ignored
 > Following instructions is evidence of care.
 ? What is a pitch?
 - A bulk advertisement sent to many organisations
-* A short, personal message offering your writing to someone who has not advertised
 - A complaint to an editor
+* A short, personal message offering your writing to someone who has not advertised
 - A published article
 > Personal, relevant pitches are respectful and effective.
 ? You receive no reply to a pitch. What should you do?
 - Send daily reminders
-- Complain publicly
 * Send one polite follow-up after a reasonable time, then move on graciously
+- Complain publicly
 - Never contact anyone again
 > One courteous follow-up is enough.
 ? When should you capture a project's final version and context?
-- Only when you need a portfolio
 * Immediately after each project
+- Only when you need a portfolio
 - Once every five years
 - Never; rely on memory
 > Details are forgotten quickly.
 ? When should a sample be retired?
 - Never
-* When newer work shows the skill better, facts are outdated or permission is withdrawn
 - Only when it is a year old
 - Whenever a reader criticises it
+* When newer work shows the skill better, facts are outdated or permission is withdrawn
 > Retired pieces stay in your private collection.
 ? Which question belongs on the integrity checklist?
 - Is my portfolio longer than others'?
-* Are all results, figures and testimonials accurate?
 - Did I use the most expensive platform?
+* Are all results, figures and testimonials accurate?
 - Are my samples all published?
 > Accuracy protects your reputation.
 
@@ -1022,21 +1022,21 @@ Show that you can build a focused, professional and honest portfolio and tailor 
 - To display every piece you have written
 > Evidence persuades more than claims.
 ? Which should you decide before selecting samples?
-- The portfolio's colour scheme
 * Its goal and target reader
+- The portfolio's colour scheme
 - The platform's popularity
 - The number of pages
 > The brief guides every choice.
 ? What does an audit of existing work help you find?
 - Only your oldest pieces
-* Your strongest pieces, patterns and gaps
 - Other writers' work
 - Clients' contact details
+* Your strongest pieces, patterns and gaps
 > Most writers have more material than they realise.
 ? Which four tests guide sample selection?
 - Length, age, cost and fame
-* Quality, relevance, range and evidence
 - Popularity, colour, design and size
+* Quality, relevance, range and evidence
 - Topic, title, date and font
 > One weak piece can weaken the whole set.
 ? How should a spec sample be presented?
@@ -1046,21 +1046,21 @@ Show that you can build a focused, professional and honest portfolio and tailor 
 - Without any label
 > Truthful labels protect your integrity.
 ? Which material should never appear in a portfolio?
+* Confidential documents you promised not to share
 - Your own blog posts
 - Published articles with your by-line
-* Confidential documents you promised not to share
 - Volunteer work shown with permission
 > Confidentiality promises must be kept.
 ? How should team work be credited?
-* By stating your exact role
 - As your sole work
 - Without mentioning your role
 - As the work of whoever led the team
+* By stating your exact role
 > Accurate credit is part of integrity.
 ? What makes a case note persuasive?
 - Inflated praise of your own skill
-* Specific facts about context, brief, role, approach and honest result
 - Great length
+* Specific facts about context, brief, role, approach and honest result
 - Avoiding any mention of the client
 > Factual notes frame the evidence.
 ? Which result statement is honest when no figures are available?
@@ -1070,33 +1070,33 @@ Show that you can build a focused, professional and honest portfolio and tailor 
 - "Increased engagement by 300%"
 > Qualitative results are real results.
 ? What should a PDF portfolio include?
-- Every piece you have ever written
 * A cover, introduction, contents, samples with case notes, and bio and contact details
+- Every piece you have ever written
 - Only links to social media
 - Personal photographs from holidays
 > A clear structure helps busy readers.
 ? What is the strongest kind of bio sentence?
 - One full of adjectives of self-praise
-* One stating what you write, for whom, with specific evidence
 - One claiming you can write anything
 - One that hides your field
+* One stating what you write, for whom, with specific evidence
 > Specific facts persuade.
 ? What is tailoring?
 - Changing samples' content to match each job
-* Choosing and ordering true evidence for each reader's needs
 - Sending identical portfolios widely
+* Choosing and ordering true evidence for each reader's needs
 - Removing case notes
 > Tailoring never invents experience.
 ? How should you follow up a pitch that gets no reply?
-* Once, politely, after a reasonable time, then move on
 - Daily until they reply
+* Once, politely, after a reasonable time, then move on
 - With a public complaint
 - Never
 > Courtesy protects your reputation.
 ? Which habit keeps a portfolio accurate over time?
+* A regular maintenance routine and an integrity check before each use
 - Updating it only when desperate
 - Never removing old samples
-* A regular maintenance routine and an integrity check before each use
 - Copying other writers' portfolios
 > A portfolio is never finished.
 

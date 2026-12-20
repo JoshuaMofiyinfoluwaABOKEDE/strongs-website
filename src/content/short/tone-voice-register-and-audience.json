@@ -33,67 +33,67 @@
     {
      "q": "Which term names the attitude a single message shows towards its subject and reader?",
      "options": [
-      "Tone",
       "Voice",
+      "Tone",
       "Register",
       "Mode"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": "Tone is the attitude of a particular message."
     },
     {
      "q": "Which best describes voice?",
      "options": [
+      "The recognisable character that runs through a writer's work",
       "The level of formality chosen for a letter",
       "The channel a message travels through",
-      "The recognisable character that runs through a writer's work",
       "The subject matter of a text"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Voice is the writer's consistent personality across texts."
     },
     {
      "q": "In Halliday's description of register, what does tenor refer to?",
      "options": [
       "The subject and activity",
-      "The people involved and their relationship",
       "The channel of communication",
-      "The length of the text"
+      "The length of the text",
+      "The people involved and their relationship"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Tenor concerns the participants and their relationship."
     },
     {
      "q": "Why do written messages often sound colder than intended?",
      "options": [
       "Readers dislike writing",
-      "Facial expression and voice are missing, so readers rely only on words and layout",
       "Written English has fewer words than spoken English",
+      "Facial expression and voice are missing, so readers rely only on words and layout",
       "Printing removes punctuation"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Without voice and face, readers depend wholly on the text."
     },
     {
      "q": "Which of Joos's styles fits a national pledge or a legal oath?",
      "options": [
       "Casual",
+      "Frozen",
       "Consultative",
-      "Intimate",
-      "Frozen"
+      "Intimate"
      ],
-     "answer": 3,
+     "answer": 1,
      "why": "Frozen style is fixed wording used on ceremonial occasions."
     },
     {
      "q": "Which sentence is in the clear consultative middle?",
      "options": [
+      "\"The meeting has moved to Thursday at 4 p.m.\"",
       "\"It is hereby notified that the meeting is rescheduled.\"",
       "\"Meeting moved o, check am.\"",
-      "\"The meeting has moved to Thursday at 4 p.m.\"",
       "\"Kindly be notified accordingly of the rescheduling.\""
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "It is clear, polite and neither stiff nor careless."
     },
     {
@@ -111,11 +111,11 @@
      "q": "What is the weakness of \"Most esteemed Professor, I humbly crave your indulgence…\"?",
      "options": [
       "It is too casual",
-      "It confuses flattery with respect and hides the request",
       "It uses contractions",
+      "It confuses flattery with respect and hides the request",
       "It is in Pidgin"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Excessive formality obscures the request and sounds insincere."
     }
    ]
@@ -155,67 +155,67 @@
     {
      "q": "Which question is NOT one of the five audience questions in this module?",
      "options": [
+      "What is their favourite colour?",
       "What do they already know?",
       "How do they feel about the subject?",
-      "What is their favourite colour?",
       "What do I want them to do?"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "The five questions cover identity, knowledge, relationship, feeling and action."
     },
     {
      "q": "Who is a secondary reader?",
      "options": [
       "The person who must act on the document",
-      "Someone who may also see the document, such as a forwarded recipient",
       "The writer's editor only",
-      "Anyone who reads the first line"
+      "Anyone who reads the first line",
+      "Someone who may also see the document, such as a forwarded recipient"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Secondary readers may read the document without being its main target."
     },
     {
      "q": "When writing to a senior official, how is respect best shown?",
      "options": [
       "By long greetings and many titles",
-      "By stating the request early and making it easy to answer",
       "By avoiding any request",
+      "By stating the request early and making it easy to answer",
       "By using informal language"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Saving a senior reader's time is a form of respect."
     },
     {
      "q": "What turns an order into shared purpose when writing to staff?",
      "options": [
       "Capital letters",
-      "A threat of sanctions",
       "A reason for the instruction",
+      "A threat of sanctions",
       "A longer greeting"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Reasons help readers understand and comply."
     },
     {
      "q": "Which tone best suits an angry customer?",
      "options": [
+      "Respectful, acknowledging and specific",
       "Cheerful and brief",
       "Defensive and detailed",
-      "Respectful, acknowledging and specific",
       "Sarcastic"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Acknowledgement and specifics calm angry readers."
     },
     {
      "q": "Why should humour and idiom be used with care?",
      "options": [
       "They are always unprofessional",
-      "They depend on shared culture and can confuse or hurt readers",
       "They are grammatically incorrect",
-      "They make documents too short"
+      "They make documents too short",
+      "They depend on shared culture and can confuse or hurt readers"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Humour and idiom need shared ground."
     },
     {
@@ -266,12 +266,12 @@
     {
      "q": "When is hedging honest?",
      "options": [
-      "When a decision has been made but you fear the reaction",
       "When you are genuinely uncertain about a claim",
+      "When a decision has been made but you fear the reaction",
       "Whenever you write to seniors",
       "In every safety warning"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Hedging should reflect real uncertainty, not hide decisions."
     },
     {
@@ -279,43 +279,43 @@
      "options": [
       "Write the whole message in capitals",
       "Add several exclamation marks",
-      "State the action, deadline and consequence clearly at the start",
-      "Send the message many times"
+      "Send the message many times",
+      "State the action, deadline and consequence clearly at the start"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Clear action and deadline show urgency without panic."
     },
     {
      "q": "In the bad-news pattern, what usually comes just before the news itself?",
      "options": [
       "A joke",
-      "A brief, honest reason",
       "A list of the reader's faults",
+      "A brief, honest reason",
       "The closing goodwill"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "The reason prepares the reader for the decision."
     },
     {
      "q": "Which is a real apology?",
      "options": [
       "\"We regret any inconvenience that may have been caused.\"",
-      "\"Mistakes happen to everyone.\"",
       "\"We are sorry your salary was paid late; it was our error, and we have changed the procedure.\"",
+      "\"Mistakes happen to everyone.\"",
       "\"Sorry if you were offended.\""
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "It names the wrong, takes responsibility and says what will change."
     },
     {
      "q": "What makes criticism helpful?",
      "options": [
-      "It describes the person's character",
       "It is specific, about the work, and points forward",
+      "It describes the person's character",
       "It is delivered publicly",
       "It avoids any mention of the problem"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Helpful feedback targets the work and gives a way forward."
     },
     {
@@ -323,21 +323,21 @@
      "options": [
       "Shame the person publicly so others learn",
       "Ignore it completely",
-      "Correct the facts publicly and kindly, and raise anything else privately",
-      "Remove the person from the group at once"
+      "Remove the person from the group at once",
+      "Correct the facts publicly and kindly, and raise anything else privately"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Correct facts publicly; correct people privately."
     },
     {
      "q": "Why should emojis be avoided in a condolence message?",
      "options": [
-      "They can make a serious message seem light or careless",
       "They are banned on all apps",
       "They are grammatically wrong",
+      "They can make a serious message seem light or careless",
       "They take too long to type"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": "Emojis suit light messages, not grief or discipline."
     }
    ]
@@ -377,34 +377,34 @@
     {
      "q": "What is the main danger of imitating another writer for too long?",
      "options": [
+      "Your writing can sound hollow and borrowed",
       "It is illegal",
       "It improves your grammar too much",
-      "Your writing can sound hollow and borrowed",
       "Readers will always notice the source"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Imitation helps learning, but a borrowed voice lacks life."
     },
     {
      "q": "What does Amos's prophecy show about voice?",
      "options": [
       "Only trained prophets have voices",
-      "God used the images of Amos's own life and work",
       "Voice should be hidden in prophecy",
-      "Farming images are unsuitable for Scripture"
+      "Farming images are unsuitable for Scripture",
+      "God used the images of Amos's own life and work"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Amos's shepherd and fruit images reflect his own background."
     },
     {
      "q": "Why should voice words in a guide be paired with \"not\" phrases?",
      "options": [
       "To make the guide longer",
-      "To show the limit of each quality, so that it is not overdone",
       "Because adjectives are forbidden",
+      "To show the limit of each quality, so that it is not overdone",
       "To criticise other organisations"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Boundaries make vague adjectives usable."
     },
     {
@@ -433,22 +433,22 @@
      "q": "What should one editor do when unifying a shared document?",
      "options": [
       "Correct spelling only",
-      "Rewrite where needed so the document reads as one voice",
       "Add a new section",
-      "Remove all tables"
+      "Remove all tables",
+      "Rewrite where needed so the document reads as one voice"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Unifying voice may require rewriting, not just proofreading."
     },
     {
      "q": "When is a change of tone in a document acceptable?",
      "options": [
       "Never",
-      "When it is deliberate and signalled, such as moving to an urgent recommendation",
       "Whenever a new author starts",
+      "When it is deliberate and signalled, such as moving to an urgent recommendation",
       "Only in the appendices"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Planned, signalled shifts serve the reader."
     }
    ]
@@ -488,56 +488,56 @@
     {
      "q": "Where is Pidgin usually most suitable in writing?",
      "options": [
+      "A community radio announcement for a broad local audience",
       "An academic thesis",
       "A loan application",
-      "A community radio announcement for a broad local audience",
       "A legal contract"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Pidgin reaches broad local audiences in informal and broadcast channels."
     },
     {
      "q": "How should a local term like \"go-slow\" be handled for international readers?",
      "options": [
       "Leave it unexplained",
-      "Replace it or explain it once",
       "Put it in capitals",
-      "Translate it into Pidgin"
+      "Translate it into Pidgin",
+      "Replace it or explain it once"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "International readers may not know local terms."
     },
     {
      "q": "Why did the advert-style funeral announcement fail?",
      "options": [
       "It was too short",
-      "Its register did not match the dignity the genre expects",
       "It mentioned the church",
+      "Its register did not match the dignity the genre expects",
       "It gave the date"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "The genre expects a dignified register."
     },
     {
      "q": "What is the best way to serve readers with very different needs in one document?",
      "options": [
       "Write only for experts",
-      "Write only for newcomers",
       "Use layers: a plain summary, then detail and clear headings",
+      "Write only for newcomers",
       "Produce no summary"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Layered registers let each reader find what they need."
     },
     {
      "q": "Which symptom suggests excessive hedging and apology?",
      "options": [
-      "Sounding pompous",
       "Sounding timid",
+      "Sounding pompous",
       "Sounding bureaucratic",
       "Sounding preachy"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Too many hedges and apologies make writing timid."
     },
     {
@@ -545,21 +545,21 @@
      "options": [
       "\"Thank you\"",
       "\"Dear Mrs Ojo\"",
-      "\"Obviously\"",
-      "\"By Friday\""
+      "\"By Friday\"",
+      "\"Obviously\""
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "\"Obviously\" can imply the reader is slow."
     },
     {
      "q": "How should you give tone feedback to a colleague?",
      "options": [
       "Tell them they are rude",
-      "Describe the effect of the words and suggest a rewrite",
       "Rewrite everything without comment",
+      "Describe the effect of the words and suggest a rewrite",
       "Say nothing to avoid offence"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Feedback on effects, with a suggestion, helps without wounding."
     }
    ]
@@ -580,67 +580,67 @@
   {
    "q": "Halliday's three factors of register are:",
    "options": [
+    "Field, tenor and mode",
     "Grammar, spelling and punctuation",
     "Formal, informal and frozen",
-    "Field, tenor and mode",
     "Audience, purpose and length"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "Field, tenor and mode describe the situation that shapes register."
   },
   {
    "q": "Which of Joos's styles do most professional documents use?",
    "options": [
     "Frozen or intimate",
-    "Formal or consultative",
     "Casual or intimate",
-    "Only frozen"
+    "Only frozen",
+    "Formal or consultative"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "Professional writing usually sits in the formal or consultative band."
   },
   {
    "q": "What should you do first when writing to a busy senior official?",
    "options": [
     "Write three paragraphs of greetings",
-    "State your request early and clearly",
     "Avoid stating any request",
+    "State your request early and clearly",
     "Use Pidgin to build closeness"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "Saving the reader's time shows respect."
   },
   {
    "q": "Which reader state calls for a gentle, brief and sincere tone?",
    "options": [
     "Excited",
-    "Sceptical",
     "Grieving",
+    "Sceptical",
     "Expert"
    ],
-   "answer": 2,
+   "answer": 1,
    "why": "Grieving readers need gentleness and brevity."
   },
   {
    "q": "Which is an example of honest hedging?",
    "options": [
-    "\"It might perhaps be advisable to postpone\" when you have already postponed",
     "\"The results suggest, but do not prove, that attendance improved\"",
+    "\"It might perhaps be advisable to postpone\" when you have already postponed",
     "\"This programme will certainly end poverty\"",
     "\"Possibly, maybe, we will think\""
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Hedging is honest when the uncertainty is real."
   },
   {
    "q": "In the bad-news pattern, what should the closing do?",
    "options": [
     "Repeat the bad news firmly",
-    "Offer goodwill without repeating the bad news",
     "Apologise many times",
-    "Threaten consequences"
+    "Threaten consequences",
+    "Offer goodwill without repeating the bad news"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "The close maintains the relationship."
   },
   {
@@ -648,10 +648,10 @@
    "options": [
     "\"Sorry for any inconvenience.\"",
     "\"Mistakes happen.\"",
-    "\"We apologise if anyone felt offended.\"",
-    "\"We are sorry the delivery was late; it was our error, and we have changed our process.\""
+    "\"We are sorry the delivery was late; it was our error, and we have changed our process.\"",
+    "\"We apologise if anyone felt offended.\""
    ],
-   "answer": 3,
+   "answer": 2,
    "why": "It names the wrong, accepts responsibility and states the remedy."
   },
   {
@@ -668,34 +668,34 @@
   {
    "q": "What should a voice guide pair with each voice word?",
    "options": [
-    "A Bible verse",
     "A \"not\" phrase that shows its limit",
+    "A Bible verse",
     "A colour",
     "A staff member's name"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Limits make voice words usable."
   },
   {
    "q": "Why do long documents need a separate tone review?",
    "options": [
     "Tone never changes",
-    "Different sections and authors cause unplanned shifts in voice and tone",
     "Grammar checkers fix tone automatically",
-    "Only the introduction matters"
+    "Only the introduction matters",
+    "Different sections and authors cause unplanned shifts in voice and tone"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "Drift between sections must be found and unified."
   },
   {
    "q": "When is Pidgin a good choice in writing?",
    "options": [
     "In a contract",
-    "In a radio announcement for a broad local audience who speak it",
     "In a research report",
+    "In a radio announcement for a broad local audience who speak it",
     "In a letter to a foreign embassy"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "Pidgin suits broad local audiences in suitable channels."
   },
   {
@@ -712,12 +712,12 @@
   {
    "q": "What is the best first step in reviewing a draft for tone?",
    "options": [
-    "Change the font",
     "State its purpose and reader in one sentence",
+    "Change the font",
     "Add exclamation marks",
     "Shorten every sentence"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Tone can only be judged against purpose and reader."
   },
   {
@@ -725,10 +725,10 @@
    "options": [
     "The accusations",
     "The threats",
-    "The firmness and the facts",
-    "The capital letters"
+    "The capital letters",
+    "The firmness and the facts"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "Remove hostility, but keep firmness, facts and a clear request."
   }
  ],

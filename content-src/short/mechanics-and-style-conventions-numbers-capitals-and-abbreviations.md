@@ -192,51 +192,51 @@ Take a small budget or set of measurements from your work or home (a building pr
 
 ### Quiz
 ? Under the common British rule, how should "7" usually be written in ordinary prose?
-* seven
 - 7
+* seven
 - 7th
 - VII
 > One to nine are usually written in words.
 ? How should this sentence begin: "25 pupils passed the test"?
-- Keep it as it is
 * "Twenty-five pupils passed the test."
+- Keep it as it is
 - "25-pupils passed the test."
 - "XXV pupils passed the test."
 > Numbers at the start of a sentence are written in words.
 ? Which date follows British style?
 - May 3rd, 2027
 - 3rd May, 2027
-* 3 May 2027
 - 2027, May 3rd
+* 3 May 2027
 > British style writes day, month and year without ordinals or commas.
 ? Which is correct for a time?
 - 4 p.m. in the evening
-* 4 p.m.
 - 16:00 p.m.
+* 4 p.m.
 - 4pm o'clock
 > "4 p.m." already means afternoon; add nothing more.
 ? How should five thousand naira be written in figures?
 - N5000 naira
-- 5,000₦
 * ₦5,000
+- 5,000₦
 - ₦ 5,000.00k
 > The symbol comes first, with no space and no repeated currency.
 ? A pass rate rises from 40% to 50%. Which statement is correct?
-- It rose by 10 per cent
 * It rose by 10 percentage points
+- It rose by 10 per cent
 - It rose by 50 per cent
 - It doubled
 > The difference between two percentages is measured in percentage points.
 ? Which range is written correctly?
 - from 10–15 pupils
 - between 10–15 pupils
-* between 10 and 15 pupils
 - 10 to–15 pupils
+* between 10 and 15 pupils
 > Use "between… and" with words, not a dash.
 ? Where should the unit go in a table of costs?
 - In every cell
-* In the column heading, such as "Cost (₦)"
 - In a footnote only
+* In the column heading, such as "Cost (₦)"
 - Nowhere
 > Units in headings keep cells clean and easy to compare.
 
@@ -427,26 +427,26 @@ Create a style sheet for a document you are writing or for your organisation's n
 ### Quiz
 ? Which should be capitalised?
 - the rainy season
-- drive north for an hour
 * Yoruba (the language)
+- drive north for an hour
 - a university in the east
 > Names of languages and peoples always take capitals.
 ? Which sentence uses capitals correctly?
-- All Pastors are invited to the meeting.
 * Pastor Ade Ojo will lead the meeting.
+- All Pastors are invited to the meeting.
 - The pastor Ade ojo will lead.
 - pastor Ade Ojo will lead the meeting.
 > A title before a name is capitalised; a general title is not.
 ? Which statement about pronouns for God is correct?
 - They must always be capitalised
 - They must never be capitalised
-* Either style is acceptable if used consistently, but KJV quotations keep their own lower case
 - They should be written in italics
+* Either style is acceptable if used consistently, but KJV quotations keep their own lower case
 > Choose one style and keep it; do not alter quotations.
 ? Which heading is in sentence case?
 - Planning Your First Sermon Series
-* Planning your first sermon series
 - PLANNING YOUR FIRST SERMON SERIES
+* Planning your first sermon series
 - planning your first sermon series
 > Sentence case capitalises only the first word and proper nouns.
 ? In common British style, which title is written without a full stop?
@@ -456,16 +456,16 @@ Create a style sheet for a document you are writing or for your organisation's n
 - Engr
 > Dr is a contraction ending in the word's last letter.
 ? How should a short form be introduced on first use?
-- In capitals only, with no explanation
 * Full name followed by the short form in brackets
+- In capitals only, with no explanation
 - In a footnote at the end of the book
 - Only in the conclusion
 > Give the full name first, then the short form in brackets.
 ? Which is correct?
 - a NYSC member
-* an NYSC member
 - an NAFDAC number
 - a LGAs report
+* an NYSC member
 > NYSC is said letter by letter, starting with the sound "en".
 ? What is a style sheet?
 - A list of fonts
@@ -499,16 +499,16 @@ Remove or invent names of private individuals before submitting.
 - The school has 4-classrooms.
 > One to nine are usually written in words.
 ? Which sentence handles mixed numbers correctly?
-- The school has eight science teachers and 14 arts teachers.
 * The school has 8 science teachers and 14 arts teachers.
+- The school has eight science teachers and 14 arts teachers.
 - The school has eight science teachers and fourteen arts teachers and 120 pupils in 8 classes.
 - The school has 8 science teachers and fourteen arts teachers.
 > Numbers of the same kind in one sentence take the same form when one is 10 or more.
 ? Which date is ambiguous for international readers?
 - 3 May 2027
 - Monday 3 May 2027
-* 03/05/2027
 - May 2027
+* 03/05/2027
 > Numeric dates are read differently in Britain and the United States.
 ? Which time expression is redundant?
 - 9.30 a.m.
@@ -517,22 +517,22 @@ Remove or invent names of private individuals before submitting.
 - noon
 > "a.m." already means morning.
 ? Which money expression is correct?
-* ₦12 million
 - N12m naira
+* ₦12 million
 - 12,000,000₦
 - ₦12,000,000.00k
 > Write the symbol first and avoid repeating the currency.
 ? Which shows units correctly?
+* 5 kg
 - 5kgs
 - 5 kgs
-* 5 kg
 - 5Kg.
 > Space before the unit, no plural s, no full stop.
 ? Which phrase is correct?
 - from 10–15 pupils
-* from 10 to 15 pupils
 - between 10–15 pupils
 - between 10 to 15 pupils
+* from 10 to 15 pupils
 > Use "from… to" or "between… and" with words.
 ? Which should be in lower case?
 - Easter
@@ -547,21 +547,21 @@ Remove or invent names of private individuals before submitting.
 - The students of the University Held a rally.
 > Capitalise the full institution name only.
 ? Which statement about the Bible's books is correct?
-- They are always in italics
 * They are capitalised but not italicised
+- They are always in italics
 - They are in lower case
 - They are in quotation marks
 > Books of the Bible are capitalised but not italicised.
 ? In title case, which words usually stay in lower case?
 - Nouns and verbs
 - The first and last words
-* Short articles, conjunctions and prepositions in the middle
 - Pronouns
+* Short articles, conjunctions and prepositions in the middle
 > Minor words stay lower case unless they begin or end the title.
 ? What is the difference between an initialism and an acronym?
-* An initialism is said letter by letter; an acronym is said as a word
 - An acronym always has full stops
 - An initialism is always longer
+* An initialism is said letter by letter; an acronym is said as a word
 - There is no difference
 > NYSC is an initialism; JAMB is an acronym.
 ? What should you do with a short form used only once in a document?
@@ -571,8 +571,8 @@ Remove or invent names of private individuals before submitting.
 - Leave it unexplained
 > Short forms used once save nothing and add confusion.
 ? Why should "e.g." and "etc." not be used together?
-- They are both Latin
 * "e.g." already shows the list is incomplete
+- They are both Latin
 - "etc." is always informal
 - They need different fonts
 > "e.g." means "for example", so "etc." is redundant.

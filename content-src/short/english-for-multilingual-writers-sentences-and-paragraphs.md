@@ -202,16 +202,16 @@ Write a 120-word account of something you did last week, using the past simple, 
 - A type of grammar error found only in children
 > Transfer explains many predictable errors in multilingual writing.
 ? Which sentence follows English word order?
-- Very important is the farming.
 * Farming is very important.
+- Very important is the farming.
 - The farming very important is.
 - Is very important the farming.
 > English uses subject + verb + complement order.
 ? Which sentence is correct?
 - My brother he is a doctor.
-* My brother is a doctor.
 - My brother is doctor.
 - Is doctor my brother.
+* My brother is a doctor.
 > Do not repeat the subject, and include the article.
 ? Which noun is uncountable in English?
 - book
@@ -221,26 +221,26 @@ Write a 120-word account of something you did last week, using the past simple, 
 > "Information" has no plural and does not take "a".
 ? Which sentence uses articles correctly?
 - She is nurse at the hospital.
-- The life is hard in the city.
 * She is a nurse at the hospital.
+- The life is hard in the city.
 - I bought an phone.
 > Singular countable nouns need an article.
 ? Which is correct?
-- a hour
 * an hour
+- a hour
 - an university
 - a MBA
 > Choose by sound: "hour" begins with a vowel sound.
 ? Which sentence is correct?
 - I have seen him yesterday.
-* I saw him yesterday.
 - I am seeing him yesterday.
 - I see him yesterday.
+* I saw him yesterday.
 > Use the past simple with a finished time.
 ? Which verb pattern is correct?
 - We enjoy to sing.
-* We decided to postpone the meeting.
 - She suggested to go early.
+* We decided to postpone the meeting.
 - I look forward to meet you.
 > "Decide" takes the to-infinitive.
 
@@ -425,27 +425,27 @@ Choose ten words you use often in your writing. Look each one up in a learner's 
 
 ### Quiz
 ? Which is a comma splice?
-* The road was bad, we arrived late.
 - The road was bad, so we arrived late.
+* The road was bad, we arrived late.
 - Because the road was bad, we arrived late.
 - The road was bad; we arrived late.
 > Two independent clauses joined by a comma alone form a comma splice.
 ? Which is a fragment?
-- The meeting ended at noon.
 * Which made everyone angry.
+- The meeting ended at noon.
 - Everyone was angry.
 - The decision made everyone angry.
 > A relative clause cannot stand alone.
 ? Which sentence uses "however" correctly?
 - It rained, however the match continued.
-* It rained. However, the match continued.
 - It rained however, the match continued.
 - However it rained the match continued.
+* It rained. However, the match continued.
 > "However" begins a new sentence or follows a semicolon.
 ? Which sentence is correct?
 - Although the price was high, but we bought it.
-* Although the price was high, we bought it.
 - Although the price was high, so we bought it.
+* Although the price was high, we bought it.
 - Although, the price was high but we bought it.
 > English uses one conjunction to join two clauses.
 ? Which sentence is correct?
@@ -455,21 +455,21 @@ Choose ten words you use often in your writing. Look each one up in a learner's 
 - Although the rain, we went.
 > "Despite" is followed by a noun or -ing form.
 ? Which is correct English?
-- We discussed about the plan.
 * We discussed the plan.
+- We discussed about the plan.
 - We discussed on the plan.
 - We discussed for the plan.
 > "Discuss" takes a direct object.
 ? Which is a natural collocation?
 - make a research
 - say a lie
-* heavy traffic
 - big rain
+* heavy traffic
 > "Heavy traffic" is the natural English combination.
 ? Which tool best shows whether a noun is countable and which prepositions follow it?
 - A bilingual pocket dictionary
-* A learner's dictionary
 - A thesaurus
+* A learner's dictionary
 - A spell checker
 > Learner's dictionaries give grammar and usage information.
 
@@ -647,27 +647,27 @@ Gather at least three pieces of your writing that someone has corrected. Build y
 
 ### Quiz
 ? Which is usually the first sentence of a typical English expository paragraph?
-* The topic sentence
 - A proverb
+* The topic sentence
 - The conclusion
 - A list of sources
 > English readers expect the main point early.
 ? Which topic sentence is most effective?
+* "Free school meals have improved attendance in our district's primary schools."
 - "Education is important."
 - "Our school has 600 pupils."
-* "Free school meals have improved attendance in our district's primary schools."
 - "There are many things to say about schools."
 > It is specific and can guide the paragraph.
 ? What did later researchers say about Kaplan's 1966 diagrams of paragraph organisation?
 - They were perfect
-* They were too simple, though the idea that organisation is partly cultural remains useful
 - They applied only to English
 - They proved all cultures write the same way
+* They were too simple, though the idea that organisation is partly cultural remains useful
 > His work was influential but much debated.
 ? What is cohesion?
 - The length of a paragraph
-* The network of links that ties sentences together
 - The number of transition words
+* The network of links that ties sentences together
 - Correct spelling
 > Cohesion connects sentences so readers move smoothly.
 ? Which sentence order follows the given–new principle?
@@ -677,21 +677,21 @@ Gather at least three pieces of your writing that someone has corrected. Build y
 - Repeat the same information in each sentence
 > Given–new order helps readers follow ideas.
 ? Which sentence has an unclear pronoun?
-- The council built a clinic. It opened in March.
 * The manager told the officer that he would be transferred.
+- The council built a clinic. It opened in March.
 - The pupils finished their work.
 - Amina said she was ready.
 > "He" could refer to the manager or the officer.
 ? What is the best way to use a grammar checker?
 - Accept every suggestion
 - Never use one
-* Accept suggestions only when you understand why they are right
 - Use it instead of reading your work
+* Accept suggestions only when you understand why they are right
 > Grammar checkers help but are not always right.
 ? Why build a personal error checklist?
 - To memorise every rule of English
-* To check specifically for the errors you most often make
 - To impress your teacher
+* To check specifically for the errors you most often make
 - To avoid writing
 > Focused checking is the most efficient way to improve.
 
@@ -729,13 +729,13 @@ All work must be your own. You may use dictionaries and corpora; record any gram
 ? Which noun phrase is correct?
 - some advices
 - an information
-* a piece of equipment
 - three furnitures
+* a piece of equipment
 > Uncountable nouns are counted with "a piece of".
 ? Which sentence uses the article correctly?
 - The life in the village is peaceful.
-* Life in the village is peaceful.
 - A life in a village is peaceful in the village.
+* Life in the village is peaceful.
 - Life in village is peaceful.
 > General abstract nouns take no article; specific "the village" does.
 ? Which sentence is correct?
@@ -752,14 +752,14 @@ All work must be your own. You may use dictionaries and corpora; record any gram
 > "Enjoy" is followed by the -ing form.
 ? Which corrects the comma splice "The bus broke down, we walked home"?
 - The bus broke down, and, we walked home.
-* The bus broke down, so we walked home.
 - The bus broke down we walked home.
 - The bus broke down, however we walked home.
+* The bus broke down, so we walked home.
 > A conjunction after the comma joins the clauses correctly.
 ? What is a fragment?
 - A sentence with two clauses
-* A group of words punctuated as a sentence but lacking an independent clause
 - A very short sentence that is complete
+* A group of words punctuated as a sentence but lacking an independent clause
 - A paragraph with one sentence
 > Fragments lack a subject, finite verb or independent clause.
 ? Which sentence is correct?
@@ -769,21 +769,21 @@ All work must be your own. You may use dictionaries and corpora; record any gram
 - Although tired he was, but finished.
 > One conjunction only; "although" takes a clause.
 ? Which is correct?
-- married with a nurse
 * married to a nurse
+- married with a nurse
 - married for a nurse
 - married at a nurse
 > The fixed combination is "married to".
 ? What is a false friend?
 - A collocation
-* A word that looks similar in two languages but has a different meaning
 - A synonym
 - A word with no translation
+* A word that looks similar in two languages but has a different meaning
 > False friends mislead writers because of their similar form.
 ? What should a paragraph's supporting sentences do?
 - Introduce unrelated new topics
-* Give reasons, evidence, examples and explanation for the topic sentence
 - Repeat the topic sentence word for word
+* Give reasons, evidence, examples and explanation for the topic sentence
 - List proverbs only
 > Support develops the main point.
 ? Which tool helps cohesion most directly?
@@ -793,8 +793,8 @@ All work must be your own. You may use dictionaries and corpora; record any gram
 - Making paragraphs longer
 > Reference and given–new order connect sentences naturally.
 ? What is the honest way to use translation tools in assessed writing?
-- Translate the whole text and submit it as your own
 * Use them to understand or check words, following your institution's rules
+- Translate the whole text and submit it as your own
 - Never look up any word
 - Ask the tool to write the essay
 > Tools may help understanding, but the writing must be yours.

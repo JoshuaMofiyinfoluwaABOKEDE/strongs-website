@@ -44,12 +44,12 @@
     {
      "q": "Which item in most marking schemes matters most?",
      "options": [
+      "Answering the question that was set, in the form asked for",
       "Vocabulary range",
       "Neat handwriting",
-      "Answering the question that was set, in the form asked for",
       "Length"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "A well-written answer to the wrong question scores little."
     },
     {
@@ -67,22 +67,22 @@
      "q": "A question asks you to \"explain\" why traffic jams happen in your city. What does it demand?",
      "options": [
       "A picture of what the traffic looks like",
-      "The causes of traffic jams and how they arise",
       "Both sides of an argument and a verdict",
+      "The causes of traffic jams and how they arise",
       "A story about one journey"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Explain asks for reasons; describe asks for what something is like."
     },
     {
      "q": "A question asks for \"two ways\" the government can help farmers. What is the best response?",
      "options": [
       "List as many ways as possible",
-      "Write one way in great depth",
       "Develop exactly two ways fully",
+      "Write one way in great depth",
       "Discuss whether government should help at all"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Scope words such as \"two\" are hidden demands that carry marks."
     },
     {
@@ -101,10 +101,10 @@
      "options": [
       "30 minutes",
       "50 minutes",
-      "45 minutes",
-      "60 minutes"
+      "60 minutes",
+      "45 minutes"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "1.5 minutes per mark × 30 marks = 45 minutes."
     },
     {
@@ -112,10 +112,10 @@
      "options": [
       "Examiners ask for it",
       "It replaces planning",
-      "Faster writers always score higher",
-      "You cannot set a realistic time budget without knowing it"
+      "You cannot set a realistic time budget without knowing it",
+      "Faster writers always score higher"
      ],
-     "answer": 3,
+     "answer": 2,
      "why": "Your speed tells you how long the writing stage will take."
     }
    ]
@@ -145,22 +145,22 @@
      "q": "What should a five-minute plan include?",
      "options": [
       "The full introduction written out",
-      "Only a list of vocabulary to use",
       "The task line, the main point, ordered paragraph points with examples, and the ending",
+      "Only a list of vocabulary to use",
       "A rough draft of the whole answer"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Key words for each element are enough."
     },
     {
      "q": "Why is putting your strongest point first useful in examinations?",
      "options": [
-      "Examiners only read the first paragraph",
       "If time runs short, you lose your weakest point rather than your best",
+      "Examiners only read the first paragraph",
       "It makes the essay longer",
       "It avoids the need for a conclusion"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Order protects your best material."
     },
     {
@@ -168,10 +168,10 @@
      "options": [
       "Write only perfect ideas",
       "Cross out weak ideas as you go",
-      "Write every idea without judging, then circle the strongest",
-      "Copy a memorised essay plan"
+      "Copy a memorised essay plan",
+      "Write every idea without judging, then circle the strongest"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Judging while listing slows the mind down."
     },
     {
@@ -189,22 +189,22 @@
      "q": "A question says \"Write an essay for or against\" a view. Which structure fits?",
      "options": [
       "Describe",
+      "Argue: position, reasons with evidence, answer to an objection, conclusion",
       "Compare",
-      "Narrate",
-      "Argue: position, reasons with evidence, answer to an objection, conclusion"
+      "Narrate"
      ],
-     "answer": 3,
+     "answer": 1,
      "why": "\"For or against\" requires taking a side."
     },
     {
      "q": "Which feature is essential to a speech?",
      "options": [
-      "A recipient's address",
       "Address of the audience and closing thanks",
+      "A recipient's address",
       "A subject line",
       "A list of recommendations"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Form features carry marks and take seconds."
     },
     {
@@ -212,10 +212,10 @@
      "options": [
       "Change it if a better idea appears in paragraph three",
       "Write a second plan to compare",
-      "Commit to it and follow it",
-      "Abandon it if others are writing faster"
+      "Abandon it if others are writing faster",
+      "Commit to it and follow it"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "An imperfect plan followed beats a perfect plan never finished."
     },
     {
@@ -256,22 +256,22 @@
      "q": "What must a timed opening do?",
      "options": [
       "Define every key term",
-      "Tell a long story",
       "Show the topic, show understanding of the question and state the main point",
+      "Tell a long story",
       "Quote a famous person"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Clear and relevant beats clever."
     },
     {
      "q": "Which opening is weakest?",
      "options": [
-      "\"Why do our streets flood every rainy season? Largely because of what we throw away.\"",
       "\"In this essay I am going to write about flooding.\"",
+      "\"Why do our streets flood every rainy season? Largely because of what we throw away.\"",
       "\"After every heavy rain, the gutter outside our compound overflows with nylon bags.\"",
       "\"Ibadan's drainage will keep flooding until households stop blocking gutters.\""
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Announcing the essay wastes words and shows no thought."
     },
     {
@@ -279,43 +279,43 @@
      "options": [
       "Wait until it does",
       "Copy the question",
-      "Leave space, write the first body paragraph and return",
-      "Skip the introduction entirely"
+      "Skip the introduction entirely",
+      "Leave space, write the first body paragraph and return"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "The opening is often easier once the argument is moving."
     },
     {
      "q": "What are the four steps of the paragraph pattern taught in this course?",
      "options": [
       "Introduction, body, conclusion, signature",
-      "Point, explain, example, link",
       "Topic, adjectives, quotation, proverb",
+      "Point, explain, example, link",
       "Cause, effect, solution, prayer"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Development earns more marks than decoration."
     },
     {
      "q": "Which revision turns decoration into development?",
      "options": [
       "Adding three more adjectives",
-      "Adding a proverb",
       "Replacing a string of long words with a concrete consequence",
+      "Adding a proverb",
       "Making the sentence longer"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Markers reward concrete reasons and details."
     },
     {
      "q": "You have 15 minutes left and two planned paragraphs plus a conclusion still to write. What is the best move?",
      "options": [
-      "Write the next paragraph fully and hope",
       "Drop the weaker paragraph, write the other briefly and write the conclusion",
+      "Write the next paragraph fully and hope",
       "Write all remaining points as notes",
       "Stop writing and check spelling"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "A complete, shorter answer beats a long, unfinished one."
     },
     {
@@ -323,10 +323,10 @@
      "options": [
       "Answering the question directly",
       "A final thought or recommendation",
-      "A new argument not developed in the body",
-      "Pulling the main points together"
+      "Pulling the main points together",
+      "A new argument not developed in the body"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "New arguments in the conclusion are left undeveloped."
     },
     {
@@ -377,23 +377,23 @@
     {
      "q": "What is an \"information dump\" in a university examination?",
      "options": [
-      "A well-organised answer",
       "Pages of memorised notes with no argument that answers the question",
+      "A well-organised answer",
       "A short-answer question",
       "An appendix"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "The question tests what you can do with knowledge."
     },
     {
      "q": "How should time be divided between the two IELTS Academic writing tasks?",
      "options": [
       "Equally, 30 minutes each",
-      "About 20 minutes on Task 1 and 40 minutes on Task 2",
       "40 minutes on Task 1 and 20 on Task 2",
-      "All 60 minutes on Task 2"
+      "All 60 minutes on Task 2",
+      "About 20 minutes on Task 1 and 40 minutes on Task 2"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Task 2 carries more weight."
     },
     {
@@ -411,33 +411,33 @@
      "q": "A statement must be issued at 4 p.m. and needs the director's approval. When should the draft be ready?",
      "options": [
       "At 3.59 p.m.",
-      "At 4 p.m.",
       "Well before, for example by 3.15 p.m., to allow for review",
+      "At 4 p.m.",
       "After it has been sent"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Approval takes time."
     },
     {
      "q": "Under pressure, what should a press statement include?",
      "options": [
+      "Only confirmed facts, with care for privacy",
       "Every rumour circulating",
       "The names of all injured people",
-      "Only confirmed facts, with care for privacy",
       "A long history of the organisation"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Unconfirmed details can mislead and harm."
     },
     {
      "q": "What is the first step in an in-tray exercise?",
      "options": [
       "Answer the first email fully",
-      "Skim every item and note sender, issue and deadline",
       "Write a summary of the instructions",
-      "Reply to the friendliest message"
+      "Reply to the friendliest message",
+      "Skim every item and note sender, issue and deadline"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Prioritising requires seeing everything first."
     },
     {
@@ -488,12 +488,12 @@
     {
      "q": "What should you do if your mind goes blank in the examination?",
      "options": [
+      "Breathe, then start the two-minute list",
       "Wait for inspiration",
       "Leave the room",
-      "Breathe, then start the two-minute list",
       "Copy the question several times"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Writing anything gets the mind moving again."
     },
     {
@@ -501,10 +501,10 @@
      "options": [
       "Write faster at the end",
       "Skip checking the last answer",
-      "Pace effort, take brief resets and check the last answer carefully",
-      "Use smaller handwriting to save time"
+      "Use smaller handwriting to save time",
+      "Pace effort, take brief resets and check the last answer carefully"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Tired writers make more slips."
     },
     {
@@ -532,12 +532,12 @@
     {
      "q": "How should a missed sentence be added to a handwritten answer?",
      "options": [
+      "Use an insertion mark and write the sentence clearly at the end with the same mark",
       "Squeeze it in tiny writing between lines",
       "Use correction fluid over a paragraph",
-      "Use an insertion mark and write the sentence clearly at the end with the same mark",
       "Leave it out"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Corrections should be easy for the marker to follow."
     },
     {
@@ -545,21 +545,21 @@
      "options": [
       "Five hours the night before the examination",
       "Reading model essays only",
-      "Short daily practice under real conditions, with feedback and a progress log",
-      "Writing without time limits until the final week"
+      "Writing without time limits until the final week",
+      "Short daily practice under real conditions, with feedback and a progress log"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Steady practice builds speed, accuracy and calm."
     },
     {
      "q": "What should you record after each marked practice?",
      "options": [
       "Only the mark",
-      "One thing to keep and one thing to change next time",
       "A list of every word used",
+      "One thing to keep and one thing to change next time",
       "Nothing; just move on"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Feedback helps only when you act on it."
     }
    ]
@@ -580,56 +580,56 @@
   {
    "q": "What does \"discuss\" usually demand?",
    "options": [
+    "Consideration of different sides, followed by a view",
     "One side only",
     "A story in sequence",
-    "Consideration of different sides, followed by a view",
     "A list of definitions"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "Discuss weighs sides before judging."
   },
   {
    "q": "A paper gives 90 minutes for 60 marks. How long should a 20-mark question receive, before any reserve?",
    "options": [
     "20 minutes",
-    "30 minutes",
     "40 minutes",
-    "45 minutes"
+    "45 minutes",
+    "30 minutes"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "1.5 minutes per mark × 20 = 30 minutes."
   },
   {
    "q": "What should a five-minute plan be written in?",
    "options": [
     "Full sentences",
-    "Key words and short phrases",
     "A complete draft",
+    "Key words and short phrases",
     "The final handwriting style"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "Plans must be quick to write and easy to follow."
   },
   {
    "q": "Which order protects your best material if time runs short?",
    "options": [
-    "Strongest point first",
     "Weakest point first",
+    "Strongest point first",
     "Alphabetical order",
     "Random order"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "You will lose the last point, not the best one."
   },
   {
    "q": "Which structure fits a question asking you to \"compare\" two systems?",
    "options": [
+    "Point-by-point comparison by criteria, then a conclusion on the overall difference",
     "Narrative",
     "Problem and solution",
-    "Point-by-point comparison by criteria, then a conclusion on the overall difference",
     "Describe"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "Compare requires similarities and differences."
   },
   {
@@ -637,54 +637,54 @@
    "options": [
     "A title in capitals",
     "An address of the audience",
-    "The writer's address, date, salutation, heading and formal close",
-    "A list of recommendations"
+    "A list of recommendations",
+    "The writer's address, date, salutation, heading and formal close"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "Form features are easy marks to keep."
   },
   {
    "q": "What is the best first sentence for a timed opening?",
    "options": [
-    "A clear statement or brief scene that leads straight to the main point",
     "\"Since the creation of the world, man has ...\"",
     "\"In this essay I will write about ...\"",
+    "A clear statement or brief scene that leads straight to the main point",
     "A dictionary definition"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "Clear and relevant beats clever."
   },
   {
    "q": "What does a developed paragraph contain?",
    "options": [
     "Many long words",
-    "Several unrelated points",
     "A point, its explanation, an example and a link to the question",
+    "Several unrelated points",
     "A memorised quotation"
    ],
-   "answer": 2,
+   "answer": 1,
    "why": "Development earns marks."
   },
   {
    "q": "You are well behind time. What should you do?",
    "options": [
+    "Drop the weakest remaining point, shorten paragraphs and always conclude",
     "Keep writing at the same pace",
     "Abandon the conclusion",
-    "Drop the weakest remaining point, shorten paragraphs and always conclude",
     "Rewrite the introduction"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "Complete and shorter beats long and unfinished."
   },
   {
    "q": "In workplace deadline writing, what must be built into the time budget?",
    "options": [
     "Time to decorate the language",
-    "Time for checking facts and for approval",
     "Time to write a long background",
-    "Nothing extra"
+    "Nothing extra",
+    "Time for checking facts and for approval"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "Work backwards from the deadline."
   },
   {
@@ -712,12 +712,12 @@
   {
    "q": "What does a progress log help you do?",
    "options": [
-    "Impress examiners",
     "Track time, length and marks so that you know what to improve next",
+    "Impress examiners",
     "Avoid practising",
     "Memorise model essays"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Recorded progress guides practice."
   }
  ],

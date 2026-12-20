@@ -217,21 +217,21 @@ List ten expressions you use that may come from your first language or from Nige
 - Learning grammar rules
 > Transfer explains predictable patterns in multilingual writing.
 ? Which is accepted Nigerian English rather than an error in all writing?
-- "He have gone."
 * "go-slow" for a traffic jam
+- "He have gone."
 - "She is my brother, he is kind."
 - "The informations are ready."
 > "Go-slow" is established Nigerian English, though international readers may need "traffic jam".
 ? Why does understanding the cause of errors help?
 - It removes the need to check work
-* It turns many separate errors into a few patterns
 - It makes errors acceptable
 - It replaces spelling rules
+* It turns many separate errors into a few patterns
 > Knowing the pattern tells you what to check.
 ? A writer spells "think" as "tink". What is the likely cause?
 - A typing error
-* The "th" sound is absent from the writer's first language
 - British spelling
+* The "th" sound is absent from the writer's first language
 - A grammar rule
 > Many Nigerian languages lack the "th" sounds.
 ? Why will a spell checker not catch "full" written for "fool"?
@@ -241,21 +241,21 @@ List ten expressions you use that may come from your first language or from Nige
 - It is Nigerian English
 > Real-word errors pass spell checks.
 ? What is a calque?
-- A spelling error
 * An expression translated word for word from another language
+- A spelling error
 - A proverb
 - A type of punctuation
 > "Next tomorrow" is a calque.
 ? In international English, what does "cousin" mean?
 - Any person of your age
 - A sibling
-* A child of your aunt or uncle
 - A family friend
+* A child of your aunt or uncle
 > English kinship terms are narrower.
 ? Which is the best international alternative to "Please flash me"?
 - Please branch me.
-* Please send me a quick message.
 - Please on me.
+* Please send me a quick message.
 - Please follow me.
 > "Flash" for a missed call is Nigerian usage.
 
@@ -420,21 +420,21 @@ Write a 150-word account of an event last week, then check every verb: is it in 
 - "Two" makes the noun uncountable
 > Plural marked by number words can make the "-s" seem unnecessary.
 ? Which is correct?
-- one of the best school
 * one of the best schools
+- one of the best school
 - one of the best schools are
 - ones of the best school
 > "One of the…" takes a plural noun.
 ? Which sentence uses articles correctly?
 - He is teacher.
 - The education is important.
-* He is a teacher, and education is important.
 - He is the teacher, and the education is the key.
+* He is a teacher, and education is important.
 > Singular countable nouns need "a"; general abstract nouns take none.
 ? Why might a Yoruba or Igbo speaker write "My mother said he will come"?
-* Their first language uses one pronoun for "he" and "she"
 - English allows either pronoun
 - It is a respectful form
+* Their first language uses one pronoun for "he" and "she"
 - It is Pidgin
 > One third-person pronoun in the first language can transfer.
 ? How should respect for one elder be shown in English?
@@ -444,21 +444,21 @@ Write a 150-word account of an event last week, then check every verb: is it in 
 - Avoid pronouns completely
 > Titles show respect; "they" for one person confuses readers.
 ? Which is the formal written form?
-- My brother, he is a doctor.
 * My brother is a doctor.
+- My brother, he is a doctor.
 - My brother is a doctor, isn't it?
 - Me, my brother is doctor.
 > Remove the repeated pronoun.
 ? Which corrects "He said he will come"?
 - He say he will come.
-* He said he would come.
 - He said he is coming yesterday.
 - He did said he would come.
+* He said he would come.
 > Reported speech shifts "will" to "would".
 ? Which is a correct question tag?
 - You are coming, isn't it?
-* You are coming, aren't you?
 - You are coming, is it?
+* You are coming, aren't you?
 - You are coming, abi it?
 > The tag matches the verb.
 
@@ -631,51 +631,51 @@ Build your five-point transfer checklist following Steps 1 to 3. Then edit a new
 
 ### Quiz
 ? Which is a formal English equivalent of "small small"?
-* gradually
 - smallly
+* gradually
 - very small small
 - small-small-ly
 > Reduplication becomes a single adverb in formal writing.
 ? Which is the formal version of "The money, we have spent it"?
-- The money, we spent.
 * We have spent the money.
+- The money, we spent.
 - The money we have spent it.
 - It is the money we spend it.
 > Formal writing puts the subject first without the extra pronoun.
 ? Which sentence avoids a double negative?
 - Nobody didn't come.
 - I no get nothing.
-* Nobody came.
 - I don't have nothing.
+* Nobody came.
 > Standard written English uses one negative.
 ? What is the best plain alternative to "This is to bring to your notice that"?
 - Please be guided accordingly
-* I am writing to inform you that
 - At this point in time
+* I am writing to inform you that
 - Thanks for your anticipated cooperation
 > It states the purpose directly.
 ? How should proverbs be used in formal writing?
 - Never
-- As many as possible
 * Where they illuminate the point, translated and explained clearly
+- As many as possible
 - Only in the native language without translation
 > Proverbs enrich writing when readers understand them.
 ? Why should you not rely only on reading aloud to find transfer errors?
-- Reading aloud is slow
 * Your ear may share the same transfer pattern
+- Reading aloud is slow
 - It is not allowed in exams
 - It only finds spelling errors
 > Check visually and with search tools too.
 ? What is the purpose of a personal transfer checklist?
 - To list every rule of English
-* To check specifically for your own most frequent transfer patterns
 - To replace a dictionary
 - To translate texts
+* To check specifically for your own most frequent transfer patterns
 > A focused checklist targets your real problems.
 ? How does this course view your first language?
 - As an obstacle to remove
-* As a gift and a bridge, while you learn to avoid transfer errors in English
 - As irrelevant to writing
+* As a gift and a bridge, while you learn to avoid transfer errors in English
 - As something to hide
 > All your languages are valuable.
 
@@ -712,14 +712,14 @@ All work must be your own. Use invented names for private individuals.
 > It is established Nigerian usage, though international readers may need an alternative.
 ? A writer writes "tree" for "three". What is the likely cause?
 - Confusion about plants
-* The "th" sound is absent from the writer's first language
 - American spelling
 - A grammar rule about numbers
+* The "th" sound is absent from the writer's first language
 > Sound transfer can affect spelling.
 ? Which pair might be confused in spelling because they sound alike in many Nigerian accents?
 - cat and dog
-* ship and sheep
 - table and chair
+* ship and sheep
 - run and walk
 > Many Nigerian languages have fewer vowel distinctions than English.
 ? What does "next tomorrow" mean in Nigerian English?
@@ -729,21 +729,21 @@ All work must be your own. Use invented names for private individuals.
 - Yesterday
 > International English says "the day after tomorrow".
 ? In international English, what is your father's brother's son?
+* Your cousin
 - Your brother
 - Your nephew
-* Your cousin
 - Your uncle
 > English kinship terms are narrower than many Nigerian ones.
 ? Which is correct?
 - many student
-* many students
 - many studentses
 - many of student
+* many students
 > Add "-s" to plural countable nouns even after "many".
 ? Which sentence correctly uses an article?
 - She bought new car.
-* She bought a new car.
 - She bought the new car yesterday is good.
+* She bought a new car.
 - She bought car new.
 > Singular countable nouns need an article.
 ? Why might a Hausa speaker be less likely than a Yoruba speaker to confuse "he" and "she"?
@@ -753,21 +753,21 @@ All work must be your own. Use invented names for private individuals.
 - Hausa speakers do not write English
 > Transfer depends on the first language's system.
 ? What does "they" for one elder reflect?
-- A plural subject
 * A respectful plural from languages such as Yoruba
+- A plural subject
 - An American usage
 - A printing error
 > In English, use a title with "he" or "she" instead.
 ? How does Nigerian Pidgin usually show past or completed time?
 - With "-ed" endings
-* With particles such as "don" or "bin" before the verb
 - With question tags
 - With capital letters
+* With particles such as "don" or "bin" before the verb
 > Pidgin uses particles, not verb endings.
 ? Which is the formal equivalent of "He carry the passengers go to the hospital"?
 - He carried the passengers go to the hospital.
-* He took the passengers to the hospital.
 - He carry passengers to hospital go.
+* He took the passengers to the hospital.
 - He did carried the passengers to the hospital.
 > Serial verbs become a single English verb.
 ? Which is a correct question tag?
@@ -777,8 +777,8 @@ All work must be your own. Use invented names for private individuals.
 - She has finished, is it?
 > The tag matches the auxiliary.
 ? Which is the best alternative to "Thanks for your anticipated cooperation"?
-- Please be guided accordingly.
 * Thank you for your help.
+- Please be guided accordingly.
 - I humbly remain.
 - At this point in time, thanks.
 > It is clear and courteous.

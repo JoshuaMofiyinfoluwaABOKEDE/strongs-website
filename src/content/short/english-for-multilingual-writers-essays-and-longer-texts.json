@@ -44,12 +44,12 @@
     {
      "q": "Where should the main point of an English academic essay usually appear?",
      "options": [
+      "In the introduction",
       "Only in the conclusion",
       "In the middle of the body",
-      "In the introduction",
       "In the bibliography"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Readers expect the thesis early."
     },
     {
@@ -57,21 +57,21 @@
      "options": [
       "\"Since time immemorial, man has sought knowledge.\"",
       "\"Webster's dictionary defines education as…\"",
-      "\"Employers report that new graduates lack practical skills; this essay argues for compulsory placements.\"",
-      "\"I greet the lecturer and my classmates.\""
+      "\"I greet the lecturer and my classmates.\"",
+      "\"Employers report that new graduates lack practical skills; this essay argues for compulsory placements.\""
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "It states the problem and argument directly."
     },
     {
      "q": "Why is planning especially helpful when writing in a second language?",
      "options": [
-      "It separates deciding what to say from expressing it in English",
       "It removes the need for grammar",
       "It makes the essay longer",
+      "It separates deciding what to say from expressing it in English",
       "It allows copying from sources"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": "Planning reduces the mental load during drafting."
     },
     {
@@ -88,12 +88,12 @@
     {
      "q": "What is a signpost?",
      "options": [
-      "A heading in capitals",
       "A phrase that tells readers where they are in the text's structure",
+      "A heading in capitals",
       "A citation",
       "A footnote"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Signposts guide readers through the structure."
     },
     {
@@ -101,21 +101,21 @@
      "options": [
       "Restate the main point",
       "Show significance",
-      "Introduce major new evidence",
-      "Draw together the findings"
+      "Draw together the findings",
+      "Introduce major new evidence"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "New evidence belongs in the body."
     },
     {
      "q": "About what share of a 1,500-word essay do introduction and conclusion usually take together?",
      "options": [
       "Half",
-      "About 15–20 per cent",
       "5 per cent",
+      "About 15–20 per cent",
       "40 per cent"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "They frame the body without dominating it."
     }
    ]
@@ -155,78 +155,78 @@
     {
      "q": "In PEEL, what does the second E stand for?",
      "options": [
+      "Explanation",
       "Evidence",
       "Example",
-      "Explanation",
       "Evaluation"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Point, Evidence, Explanation, Link."
     },
     {
      "q": "Why include a counterargument?",
      "options": [
-      "To show fairness and strengthen your case",
       "To weaken your thesis",
       "To fill space",
-      "Because it is required in every sentence"
+      "Because it is required in every sentence",
+      "To show fairness and strengthen your case"
      ],
-     "answer": 0,
+     "answer": 3,
      "why": "Considering other views shows judgement."
     },
     {
      "q": "Which claim is appropriately hedged?",
      "options": [
       "This study proves the method is the best for all schools.",
-      "The results suggest the method improved reading in the six schools studied.",
       "It might perhaps possibly be somewhat helpful.",
+      "The results suggest the method improved reading in the six schools studied.",
       "Everybody knows the method works."
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "The claim matches limited evidence."
     },
     {
      "q": "Which word is a booster?",
      "options": [
       "may",
-      "suggest",
       "clearly",
+      "suggest",
       "possibly"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "\"Clearly\" strengthens a claim."
     },
     {
      "q": "Which is a sign of over-generalisation?",
      "options": [
+      "always",
       "many",
       "some",
-      "always",
       "often"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "\"Always\" is easy to disprove."
     },
     {
      "q": "What does a \"too descriptive\" comment usually mean?",
      "options": [
       "The essay has too many adjectives",
-      "The essay reports sources but does not evaluate them",
       "The essay is too short",
-      "The essay has too many headings"
+      "The essay has too many headings",
+      "The essay reports sources but does not evaluate them"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Evaluation shows the writer's critical voice."
     },
     {
      "q": "How should paragraphs synthesising sources be organised?",
      "options": [
       "One paragraph per source",
-      "By idea, showing where sources agree and differ",
       "Alphabetically by author",
+      "By idea, showing where sources agree and differ",
       "By publication date only"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Synthesis brings sources into conversation."
     }
    ]
@@ -266,78 +266,78 @@
     {
      "q": "What is the Academic Word List?",
      "options": [
-      "A list of difficult literary words",
       "A list of 570 word families common across academic subjects",
+      "A list of difficult literary words",
       "A spelling list for primary schools",
       "A list of banned words"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Averil Coxhead published it in 2000."
     },
     {
      "q": "Which is the academic equivalent of \"look into\"?",
      "options": [
       "find out",
-      "investigate",
       "go up",
-      "get"
+      "get",
+      "investigate"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "\"Investigate\" is a precise single verb."
     },
     {
      "q": "What is patchwriting?",
      "options": [
       "Writing in short patches of time",
-      "Copying a source and changing some words while keeping its structure and much of its wording",
       "Writing in two languages",
+      "Copying a source and changing some words while keeping its structure and much of its wording",
       "Quoting correctly"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Patchwriting can be treated as plagiarism in assessed work."
     },
     {
      "q": "What is the first step to avoid patchwriting?",
      "options": [
       "Copy the passage",
-      "Use a thesaurus on each word",
       "Read until you understand, then close the source",
+      "Use a thesaurus on each word",
       "Change the order of words"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Writing from understanding prevents patchwriting."
     },
     {
      "q": "Which reporting verb suggests the writer doubts the source?",
      "options": [
+      "claims",
       "demonstrates",
       "notes",
-      "claims",
       "shows"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "\"Claims\" can signal doubt."
     },
     {
      "q": "What is metadiscourse?",
      "options": [
       "Discussion of metaphysics",
-      "Language about the text itself that guides the reader",
       "A footnote style",
-      "A summary of sources"
+      "A summary of sources",
+      "Language about the text itself that guides the reader"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "It tells readers where they are and where they are going."
     },
     {
      "q": "Which heading is most informative?",
      "options": [
       "Findings",
-      "Findings: attendance rose in four of six schools",
       "Section 3",
+      "Findings: attendance rose in four of six schools",
       "Other things"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Informative headings guide readers."
     }
    ]
@@ -367,22 +367,22 @@
      "q": "What should come first in a report for busy international readers?",
      "options": [
       "Acknowledgements",
-      "Detailed method",
       "An executive summary with the main findings and recommendations",
+      "Detailed method",
       "Appendices"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Busy readers need the main message first."
     },
     {
      "q": "Which phrase should be replaced for an international reader?",
      "options": [
-      "3 May 2027",
       "\"next tomorrow\"",
+      "3 May 2027",
       "\"Oyo State, south-west Nigeria\"",
       "\"US$18,000\""
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Local idioms may not be understood abroad."
     },
     {
@@ -390,65 +390,65 @@
      "options": [
       "\"We humbly beg your noble organisation.\"",
       "\"This project will eradicate all poverty.\"",
-      "Respectful, clear and honest about needs and risks",
-      "Casual and humorous"
+      "Casual and humorous",
+      "Respectful, clear and honest about needs and risks"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Write as a capable, honest partner."
     },
     {
      "q": "In what order should you revise?",
      "options": [
       "Spelling first, then argument",
-      "Global issues first, then paragraphs, sentences, words and surface",
       "Only grammar",
+      "Global issues first, then paragraphs, sentences, words and surface",
       "Randomly"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Fix the big things first."
     },
     {
      "q": "What is a reverse outline?",
      "options": [
-      "One-sentence summaries of each paragraph, written after drafting",
       "An outline written backwards before drafting",
+      "One-sentence summaries of each paragraph, written after drafting",
       "A list of references",
       "A summary of the conclusion"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": "It reveals structural problems in a draft."
     },
     {
      "q": "What should you cut first to meet a word limit?",
      "options": [
+      "Repetition and unnecessary background",
       "The counterargument",
       "Evidence for main claims",
-      "Repetition and unnecessary background",
       "The thesis"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Protect evidence and counterarguments."
     },
     {
      "q": "Which use of translation tools is honest in assessed work?",
      "options": [
       "Translating a whole essay and submitting it",
-      "Checking individual terms while writing your own English text",
       "Translating a source and presenting it as your own words",
-      "Asking a tool to write the conclusion"
+      "Asking a tool to write the conclusion",
+      "Checking individual terms while writing your own English text"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Tools may support understanding, not replace your writing."
     },
     {
      "q": "How is fluency best built?",
      "options": [
       "By memorising grammar rules only",
-      "Through wide reading, regular writing and timed practice",
       "By avoiding writing until perfect",
+      "Through wide reading, regular writing and timed practice",
       "By using AI to write for you"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Fluency grows with volume and practice."
     }
    ]
@@ -469,34 +469,34 @@
   {
    "q": "Which opening best suits an English academic essay?",
    "options": [
-    "\"Since the dawn of time, man has sought wisdom.\"",
     "\"This essay argues that compulsory placements would improve graduate employability.\"",
+    "\"Since the dawn of time, man has sought wisdom.\"",
     "\"I want to thank God and my lecturer.\"",
     "\"Webster defines education as follows.\""
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "It states the argument directly."
   },
   {
    "q": "What should a thesis statement contain?",
    "options": [
     "A list of all sources",
-    "The main point and often the main reasons",
     "A proverb",
-    "A definition from a dictionary"
+    "A definition from a dictionary",
+    "The main point and often the main reasons"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "The thesis states the position the text will support."
   },
   {
    "q": "What should a conclusion do?",
    "options": [
     "Introduce a new argument",
-    "Restate the main point, draw findings together and show significance",
     "Repeat the introduction word for word",
+    "Restate the main point, draw findings together and show significance",
     "End with a list of thanks"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "Conclusions synthesise and show implications."
   },
   {
@@ -513,34 +513,34 @@
   {
    "q": "Why include and answer a counterargument?",
    "options": [
-    "To confuse the reader",
     "To show fairness and strengthen the argument",
+    "To confuse the reader",
     "To meet the word count",
     "To avoid taking a position"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Engaging other views shows judgement."
   },
   {
    "q": "Which claim is best matched to limited evidence?",
    "options": [
     "\"This proves the method always works.\"",
-    "\"These results suggest the method may help in similar schools.\"",
     "\"It might perhaps possibly maybe help.\"",
-    "\"Everyone agrees it works.\""
+    "\"Everyone agrees it works.\"",
+    "\"These results suggest the method may help in similar schools.\""
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "One or two hedges fit limited evidence."
   },
   {
    "q": "What does it mean to evaluate a source rather than report it?",
    "options": [
     "To copy it accurately",
-    "To judge its strengths and weaknesses with reasons",
     "To list its title",
+    "To judge its strengths and weaknesses with reasons",
     "To ignore it"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "Evaluation shows critical voice."
   },
   {
@@ -570,21 +570,21 @@
    "options": [
     "claims",
     "alleges",
-    "demonstrates",
-    "suggests"
+    "suggests",
+    "demonstrates"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "\"Demonstrates\" signals the writer accepts the evidence."
   },
   {
    "q": "What is the main purpose of metadiscourse in long texts?",
    "options": [
     "To add words",
-    "To guide readers through structure and connections",
     "To replace evidence",
+    "To guide readers through structure and connections",
     "To show off vocabulary"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "Guiding language orients readers."
   },
   {
@@ -601,23 +601,23 @@
   {
    "q": "In revision, what should you address first?",
    "options": [
+    "Whether the text answers the question and has a clear structure",
     "Spelling",
     "Punctuation",
-    "Whether the text answers the question and has a clear structure",
     "Font size"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "Global issues come before surface issues."
   },
   {
    "q": "Which statement about AI writing tools is correct?",
    "options": [
     "Their facts and references are always reliable",
-    "You should check the rules, declare use where required and verify their facts",
     "They may always be used to write assessed work",
-    "They make learning unnecessary"
+    "They make learning unnecessary",
+    "You should check the rules, declare use where required and verify their facts"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "Integrity and verification are essential."
   }
  ],

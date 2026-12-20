@@ -242,9 +242,9 @@ Measure your handwriting speed with the ten-minute test above, and your typing s
 - Whether you can memorise model essays
 > A writer with a method usually beats a faster writer without one.
 ? Which item in most marking schemes matters most?
+* Answering the question that was set, in the form asked for
 - Vocabulary range
 - Neat handwriting
-* Answering the question that was set, in the form asked for
 - Length
 > A well-written answer to the wrong question scores little.
 ? What are the three parts of every timed question?
@@ -255,14 +255,14 @@ Measure your handwriting speed with the ten-minute test above, and your typing s
 > Underline each part before planning.
 ? A question asks you to "explain" why traffic jams happen in your city. What does it demand?
 - A picture of what the traffic looks like
-* The causes of traffic jams and how they arise
 - Both sides of an argument and a verdict
+* The causes of traffic jams and how they arise
 - A story about one journey
 > Explain asks for reasons; describe asks for what something is like.
 ? A question asks for "two ways" the government can help farmers. What is the best response?
 - List as many ways as possible
-- Write one way in great depth
 * Develop exactly two ways fully
+- Write one way in great depth
 - Discuss whether government should help at all
 > Scope words such as "two" are hidden demands that carry marks.
 ? About what share of a 45-minute task should normally go to reading and planning?
@@ -274,14 +274,14 @@ Measure your handwriting speed with the ten-minute test above, and your typing s
 ? A paper gives 150 minutes for 100 marks. How long should a 30-mark question receive, before any reserve?
 - 30 minutes
 - 50 minutes
-* 45 minutes
 - 60 minutes
+* 45 minutes
 > 1.5 minutes per mark × 30 marks = 45 minutes.
 ? Why should you measure your own writing speed?
 - Examiners ask for it
 - It replaces planning
-- Faster writers always score higher
 * You cannot set a realistic time budget without knowing it
+- Faster writers always score higher
 > Your speed tells you how long the writing stage will take.
 
 # Planning fast | The five-minute plan, generating ideas quickly and ready-made structures.
@@ -493,21 +493,21 @@ Make a one-page "structure card" for yourself listing the structures in this les
 ### Quiz
 ? What should a five-minute plan include?
 - The full introduction written out
-- Only a list of vocabulary to use
 * The task line, the main point, ordered paragraph points with examples, and the ending
+- Only a list of vocabulary to use
 - A rough draft of the whole answer
 > Key words for each element are enough.
 ? Why is putting your strongest point first useful in examinations?
-- Examiners only read the first paragraph
 * If time runs short, you lose your weakest point rather than your best
+- Examiners only read the first paragraph
 - It makes the essay longer
 - It avoids the need for a conclusion
 > Order protects your best material.
 ? What should you do in the two-minute list?
 - Write only perfect ideas
 - Cross out weak ideas as you go
-* Write every idea without judging, then circle the strongest
 - Copy a memorised essay plan
+* Write every idea without judging, then circle the strongest
 > Judging while listing slows the mind down.
 ? Which is the best preparation for finding examples on the day?
 - Memorising complete model essays
@@ -517,21 +517,21 @@ Make a one-page "structure card" for yourself listing the structures in this les
 > Stored examples make developed paragraphs possible.
 ? A question says "Write an essay for or against" a view. Which structure fits?
 - Describe
+* Argue: position, reasons with evidence, answer to an objection, conclusion
 - Compare
 - Narrate
-* Argue: position, reasons with evidence, answer to an objection, conclusion
 > "For or against" requires taking a side.
 ? Which feature is essential to a speech?
-- A recipient's address
 * Address of the audience and closing thanks
+- A recipient's address
 - A subject line
 - A list of recommendations
 > Form features carry marks and take seconds.
 ? What should you do after making your plan?
 - Change it if a better idea appears in paragraph three
 - Write a second plan to compare
-* Commit to it and follow it
 - Abandon it if others are writing faster
+* Commit to it and follow it
 > An imperfect plan followed beats a perfect plan never finished.
 ? Why should personal examples be true when presented as true?
 - Examiners check them
@@ -731,45 +731,45 @@ Write a 40-minute essay on a past question, but stop yourself at 25 minutes and 
 ### Quiz
 ? What must a timed opening do?
 - Define every key term
-- Tell a long story
 * Show the topic, show understanding of the question and state the main point
+- Tell a long story
 - Quote a famous person
 > Clear and relevant beats clever.
 ? Which opening is weakest?
-- "Why do our streets flood every rainy season? Largely because of what we throw away."
 * "In this essay I am going to write about flooding."
+- "Why do our streets flood every rainy season? Largely because of what we throw away."
 - "After every heavy rain, the gutter outside our compound overflows with nylon bags."
 - "Ibadan's drainage will keep flooding until households stop blocking gutters."
 > Announcing the essay wastes words and shows no thought.
 ? What can you do if the opening will not come?
 - Wait until it does
 - Copy the question
-* Leave space, write the first body paragraph and return
 - Skip the introduction entirely
+* Leave space, write the first body paragraph and return
 > The opening is often easier once the argument is moving.
 ? What are the four steps of the paragraph pattern taught in this course?
 - Introduction, body, conclusion, signature
-* Point, explain, example, link
 - Topic, adjectives, quotation, proverb
+* Point, explain, example, link
 - Cause, effect, solution, prayer
 > Development earns more marks than decoration.
 ? Which revision turns decoration into development?
 - Adding three more adjectives
-- Adding a proverb
 * Replacing a string of long words with a concrete consequence
+- Adding a proverb
 - Making the sentence longer
 > Markers reward concrete reasons and details.
 ? You have 15 minutes left and two planned paragraphs plus a conclusion still to write. What is the best move?
-- Write the next paragraph fully and hope
 * Drop the weaker paragraph, write the other briefly and write the conclusion
+- Write the next paragraph fully and hope
 - Write all remaining points as notes
 - Stop writing and check spelling
 > A complete, shorter answer beats a long, unfinished one.
 ? What should a conclusion avoid?
 - Answering the question directly
 - A final thought or recommendation
-* A new argument not developed in the body
 - Pulling the main points together
+* A new argument not developed in the body
 > New arguments in the conclusion are left undeveloped.
 ? Why should you know how a computer-based test system behaves?
 - So you can write beyond the time limit
@@ -974,16 +974,16 @@ Create a mini in-tray for yourself with five realistic items from your field, or
 - Formats never change, so any old guide will do
 > Formats and mark allocations can change.
 ? What is an "information dump" in a university examination?
-- A well-organised answer
 * Pages of memorised notes with no argument that answers the question
+- A well-organised answer
 - A short-answer question
 - An appendix
 > The question tests what you can do with knowledge.
 ? How should time be divided between the two IELTS Academic writing tasks?
 - Equally, 30 minutes each
-* About 20 minutes on Task 1 and 40 minutes on Task 2
 - 40 minutes on Task 1 and 20 on Task 2
 - All 60 minutes on Task 2
+* About 20 minutes on Task 1 and 40 minutes on Task 2
 > Task 2 carries more weight.
 ? What does workplace timed writing add to the time budget?
 - Nothing; it is identical to examinations
@@ -993,21 +993,21 @@ Create a mini in-tray for yourself with five realistic items from your field, or
 > Work backwards from the deadline, leaving time for approvers.
 ? A statement must be issued at 4 p.m. and needs the director's approval. When should the draft be ready?
 - At 3.59 p.m.
-- At 4 p.m.
 * Well before, for example by 3.15 p.m., to allow for review
+- At 4 p.m.
 - After it has been sent
 > Approval takes time.
 ? Under pressure, what should a press statement include?
+* Only confirmed facts, with care for privacy
 - Every rumour circulating
 - The names of all injured people
-* Only confirmed facts, with care for privacy
 - A long history of the organisation
 > Unconfirmed details can mislead and harm.
 ? What is the first step in an in-tray exercise?
 - Answer the first email fully
-* Skim every item and note sender, issue and deadline
 - Write a summary of the instructions
 - Reply to the friendliest message
+* Skim every item and note sender, issue and deadline
 > Prioritising requires seeing everything first.
 ? What should you do about AI tools in an online test?
 - Use them secretly if they help
@@ -1207,16 +1207,16 @@ Write your own six-week practice plan, adapted to the examination or test you fa
 - It makes the paper shorter
 > Familiarity calms.
 ? What should you do if your mind goes blank in the examination?
+* Breathe, then start the two-minute list
 - Wait for inspiration
 - Leave the room
-* Breathe, then start the two-minute list
 - Copy the question several times
 > Writing anything gets the mind moving again.
 ? How should a candidate counter fatigue in a long paper?
 - Write faster at the end
 - Skip checking the last answer
-* Pace effort, take brief resets and check the last answer carefully
 - Use smaller handwriting to save time
+* Pace effort, take brief resets and check the last answer carefully
 > Tired writers make more slips.
 ? What should be checked first in the final minutes?
 - Spelling of long words
@@ -1231,21 +1231,21 @@ Write your own six-week practice plan, adapted to the examination or test you fa
 - A record of past marks
 > A targeted search is faster than a general reread.
 ? How should a missed sentence be added to a handwritten answer?
+* Use an insertion mark and write the sentence clearly at the end with the same mark
 - Squeeze it in tiny writing between lines
 - Use correction fluid over a paragraph
-* Use an insertion mark and write the sentence clearly at the end with the same mark
 - Leave it out
 > Corrections should be easy for the marker to follow.
 ? Which practice approach works best?
 - Five hours the night before the examination
 - Reading model essays only
-* Short daily practice under real conditions, with feedback and a progress log
 - Writing without time limits until the final week
+* Short daily practice under real conditions, with feedback and a progress log
 > Steady practice builds speed, accuracy and calm.
 ? What should you record after each marked practice?
 - Only the mark
-* One thing to keep and one thing to change next time
 - A list of every word used
+* One thing to keep and one thing to change next time
 - Nothing; just move on
 > Feedback helps only when you act on it.
 
@@ -1271,64 +1271,64 @@ Show that you can plan, write and check under real time pressure, and that you c
 - Finishing early
 > Reading the question exactly prevents it.
 ? What does "discuss" usually demand?
+* Consideration of different sides, followed by a view
 - One side only
 - A story in sequence
-* Consideration of different sides, followed by a view
 - A list of definitions
 > Discuss weighs sides before judging.
 ? A paper gives 90 minutes for 60 marks. How long should a 20-mark question receive, before any reserve?
 - 20 minutes
-* 30 minutes
 - 40 minutes
 - 45 minutes
+* 30 minutes
 > 1.5 minutes per mark × 20 = 30 minutes.
 ? What should a five-minute plan be written in?
 - Full sentences
-* Key words and short phrases
 - A complete draft
+* Key words and short phrases
 - The final handwriting style
 > Plans must be quick to write and easy to follow.
 ? Which order protects your best material if time runs short?
-* Strongest point first
 - Weakest point first
+* Strongest point first
 - Alphabetical order
 - Random order
 > You will lose the last point, not the best one.
 ? Which structure fits a question asking you to "compare" two systems?
+* Point-by-point comparison by criteria, then a conclusion on the overall difference
 - Narrative
 - Problem and solution
-* Point-by-point comparison by criteria, then a conclusion on the overall difference
 - Describe
 > Compare requires similarities and differences.
 ? Which form feature is essential in a formal letter?
 - A title in capitals
 - An address of the audience
-* The writer's address, date, salutation, heading and formal close
 - A list of recommendations
+* The writer's address, date, salutation, heading and formal close
 > Form features are easy marks to keep.
 ? What is the best first sentence for a timed opening?
-* A clear statement or brief scene that leads straight to the main point
 - "Since the creation of the world, man has ..."
 - "In this essay I will write about ..."
+* A clear statement or brief scene that leads straight to the main point
 - A dictionary definition
 > Clear and relevant beats clever.
 ? What does a developed paragraph contain?
 - Many long words
-- Several unrelated points
 * A point, its explanation, an example and a link to the question
+- Several unrelated points
 - A memorised quotation
 > Development earns marks.
 ? You are well behind time. What should you do?
+* Drop the weakest remaining point, shorten paragraphs and always conclude
 - Keep writing at the same pace
 - Abandon the conclusion
-* Drop the weakest remaining point, shorten paragraphs and always conclude
 - Rewrite the introduction
 > Complete and shorter beats long and unfinished.
 ? In workplace deadline writing, what must be built into the time budget?
 - Time to decorate the language
-* Time for checking facts and for approval
 - Time to write a long background
 - Nothing extra
+* Time for checking facts and for approval
 > Work backwards from the deadline.
 ? In an in-tray exercise, what does the marker mainly test?
 - Handwriting
@@ -1343,8 +1343,8 @@ Show that you can plan, write and check under real time pressure, and that you c
 - Your handwriting slant
 > Missing parts cost the most marks.
 ? What does a progress log help you do?
-- Impress examiners
 * Track time, length and marks so that you know what to improve next
+- Impress examiners
 - Avoid practising
 - Memorise model essays
 > Recorded progress guides practice.

@@ -44,23 +44,23 @@
     {
      "q": "Which comment is most useful?",
      "options": [
+      "\"This sentence has three 'which' clauses; try splitting it in two.\"",
       "\"Good.\"",
       "\"Awkward.\"",
-      "\"This sentence has three 'which' clauses; try splitting it in two.\"",
       "\"Rewrite.\""
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Useful comments are specific, explained and actionable."
     },
     {
      "q": "What did Nancy Sommers' study of teachers' comments suggest?",
      "options": [
       "Teachers' comments were usually too specific",
-      "Many comments were vague and did not show students what mattered most",
       "Students preferred grades without comments",
-      "Comments on grammar were always ignored"
+      "Comments on grammar were always ignored",
+      "Many comments were vague and did not show students what mattered most"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Her findings support specific, prioritised comments."
     },
     {
@@ -88,23 +88,23 @@
     {
      "q": "What is reader response?",
      "options": [
-      "A grade against professional criteria",
       "A report of what the reader experienced while reading",
+      "A grade against professional criteria",
       "A correction of grammar",
       "A publisher's decision"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Any reader can give it, and it is often what writers need most."
     },
     {
      "q": "What is the main danger of flattery?",
      "options": [
       "It takes too long to write",
-      "It leaves the writer unprepared for real readers",
       "It makes the writer defensive",
-      "It always contains errors"
+      "It always contains errors",
+      "It leaves the writer unprepared for real readers"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "\"A flattering mouth worketh ruin\" (Proverbs 26:28)."
     },
     {
@@ -155,34 +155,34 @@
     {
      "q": "What is the two-read method?",
      "options": [
-      "Reading twice as a critic",
       "Reading first as a reader without marking, then as a critic with notes",
+      "Reading twice as a critic",
       "Reading the first and last paragraphs only",
       "Asking two people to read"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "The first read captures the reader's experience."
     },
     {
      "q": "What is the \"believing game\"?",
      "options": [
       "Accepting every claim without question",
-      "Trying to see what is strong and true in a piece",
       "Believing the writer is always right",
-      "A method of grading"
+      "A method of grading",
+      "Trying to see what is strong and true in a piece"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Good reviewers play both the believing and doubting games."
     },
     {
      "q": "Which three moves make a useful comment?",
      "options": [
       "Praise, criticise, praise",
-      "Observe, explain the effect, suggest or ask",
       "Correct, grade, return",
+      "Observe, explain the effect, suggest or ask",
       "Underline, circle, highlight"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "This pattern gives the writer something to act on."
     },
     {
@@ -199,12 +199,12 @@
     {
      "q": "When should a reviewer indicate errors rather than correct them?",
      "options": [
-      "Never",
       "When the writer is learning and should find the fix",
+      "Never",
       "When the deadline is tomorrow",
       "When the writer asked for proofreading"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Indicating builds the writer's skill."
     },
     {
@@ -212,21 +212,21 @@
      "options": [
       "Stay silent out of respect",
       "Announce it at the staff meeting",
-      "Point it out courteously and privately",
-      "Correct it without telling anyone"
+      "Correct it without telling anyone",
+      "Point it out courteously and privately"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Respect does not mean silence."
     },
     {
      "q": "A writer uses a correct Nigerian English expression that international readers may not understand. How should you comment?",
      "options": [
       "Mark it as a grammar error",
-      "Comment on audience, suggesting an alternative for international readers",
       "Ignore it in all cases",
+      "Comment on audience, suggesting an alternative for international readers",
       "Tell the writer to avoid Nigerian English entirely"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Distinguish errors from variety differences."
     }
    ]
@@ -266,67 +266,67 @@
     {
      "q": "Which question asks about the reader's experience?",
      "options": [
-      "\"Is the grammar correct?\"",
       "\"Where, if anywhere, did you lose interest?\"",
+      "\"Is the grammar correct?\"",
       "\"Should I use Times New Roman?\"",
       "\"Is this good?\""
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Only a reader can report their experience."
     },
     {
      "q": "When should you ask for feedback?",
      "options": [
       "The night before the deadline",
-      "Early enough for the feedback to be used",
       "Only after publication",
-      "Never on early drafts"
+      "Never on early drafts",
+      "Early enough for the feedback to be used"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Early feedback can change direction; late feedback fixes small things."
     },
     {
      "q": "A writer thinks, \"Who is she to correct me? She's younger.\" Which trigger is this?",
      "options": [
       "Truth trigger",
-      "Relationship trigger",
       "Identity trigger",
+      "Relationship trigger",
       "Deadline trigger"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Naming the trigger helps you listen to the content."
     },
     {
      "q": "What should you do first when receiving feedback?",
      "options": [
       "Explain what you meant",
-      "Argue with points you disagree with",
       "Receive all of it in silence, then say thank you",
+      "Argue with points you disagree with",
       "Delete the draft"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Hear fully before responding."
     },
     {
      "q": "A reader's comment is harsh in tone. What is the wisest response?",
      "options": [
+      "Look for the useful content behind the tone",
       "Reject the whole comment",
       "Reply harshly",
-      "Look for the useful content behind the tone",
       "Stop writing"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "You can learn from content without accepting the tone."
     },
     {
      "q": "Two of three readers say the middle of your story drags. What does this suggest?",
      "options": [
       "They are biased",
-      "The middle almost certainly needs attention",
       "You should rewrite the whole story",
-      "You should ignore both"
+      "You should ignore both",
+      "The middle almost certainly needs attention"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Independent agreement points to a real problem."
     },
     {
@@ -377,34 +377,34 @@
     {
      "q": "What is the first step of Liz Lerman's Critical Response Process?",
      "options": [
+      "Statements of meaning: what was meaningful or striking in the work",
       "Opinion time",
       "Neutral questions",
-      "Statements of meaning: what was meaningful or striking in the work",
       "The writer defends the work"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Opinions come last, and only with permission."
     },
     {
      "q": "Which is a neutral question?",
      "options": [
       "\"Why is the ending so weak?\"",
-      "\"What did you want the reader to feel at the end?\"",
       "\"Don't you think this is too long?\"",
-      "\"Why didn't you follow my advice?\""
+      "\"Why didn't you follow my advice?\"",
+      "\"What did you want the reader to feel at the end?\""
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Neutral questions carry no hidden opinion."
     },
     {
      "q": "What should the writer usually do while the group responds?",
      "options": [
       "Argue with each point",
-      "Listen and take notes",
       "Leave the room",
+      "Listen and take notes",
       "Rewrite the piece immediately"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Defending blocks listening."
     },
     {
@@ -421,12 +421,12 @@
     {
      "q": "What should an approver at the final stage usually avoid?",
      "options": [
-      "Making a decision",
       "Rewriting the style of a document already reviewed for content",
+      "Making a decision",
       "Checking that key facts are right",
       "Reading the document"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Each reviewer should keep to their role."
     },
     {
@@ -434,10 +434,10 @@
      "options": [
       "Ignore it",
       "Delete the comment",
-      "Thank them and correct the error openly and promptly",
-      "Argue that the date doesn't matter"
+      "Argue that the date doesn't matter",
+      "Thank them and correct the error openly and promptly"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Admitting errors builds credibility."
     },
     {
@@ -469,23 +469,23 @@
   {
    "q": "What should be addressed first in most drafts?",
    "options": [
+    "Higher-order concerns such as purpose, argument and structure",
     "Spelling",
     "Font and formatting",
-    "Higher-order concerns such as purpose, argument and structure",
     "Comma placement"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "Correcting commas in paragraphs that may be cut wastes effort."
   },
   {
    "q": "What is the difference between reader response and expert critique?",
    "options": [
-    "Reader response reports the reading experience; expert critique judges against professional standards",
     "Reader response is always wrong",
     "Expert critique only covers grammar",
-    "There is no difference"
+    "There is no difference",
+    "Reader response reports the reading experience; expert critique judges against professional standards"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "Both are valuable."
   },
   {
@@ -513,12 +513,12 @@
   {
    "q": "Which comment follows the observe–explain–suggest pattern?",
    "options": [
-    "\"Bad paragraph.\"",
     "\"This paragraph introduces the policy in its last sentence; readers may miss it. Could it come first?\"",
+    "\"Bad paragraph.\"",
     "\"Rewrite this in my style.\"",
     "\"Excellent!\""
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "It notes, explains the effect and offers a next step."
   },
   {
@@ -526,54 +526,54 @@
    "options": [
     "Publicly, to show courage",
     "Not at all",
-    "Respectfully, privately, with reference to the request and standard",
-    "Through a third party"
+    "Through a third party",
+    "Respectfully, privately, with reference to the request and standard"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "Respect does not mean silence."
   },
   {
    "q": "What makes a feedback request effective?",
    "options": [
     "Asking \"Any comments?\"",
-    "Stating purpose, reader, stage and specific questions",
     "Sending it after the deadline",
+    "Stating purpose, reader, stage and specific questions",
     "Asking only friends who praise"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "Specific questions bring specific answers."
   },
   {
    "q": "What is the identity trigger?",
    "options": [
     "Disagreeing with the content of feedback",
-    "Reacting to the person giving feedback",
     "Feeling that feedback threatens your sense of who you are",
+    "Reacting to the person giving feedback",
     "Forgetting feedback quickly"
    ],
-   "answer": 2,
+   "answer": 1,
    "why": "Naming triggers helps you listen."
   },
   {
    "q": "Readers disagree about your piece. What should guide your decision?",
    "options": [
+    "The piece's purpose and audience, and any shared problem beneath the comments",
     "The loudest reader",
     "Your first feeling",
-    "The piece's purpose and audience, and any shared problem beneath the comments",
     "Doing everything every reader suggests"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "Return to purpose and audience."
   },
   {
    "q": "Why keep a feedback log?",
    "options": [
     "To record who criticised you",
-    "To gather comments, see patterns and plan revisions by priority",
     "To avoid revising",
-    "To prove readers wrong"
+    "To prove readers wrong",
+    "To gather comments, see patterns and plan revisions by priority"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "The log turns scattered comments into a plan."
   },
   {
@@ -590,23 +590,23 @@
   {
    "q": "In a workplace review process, why name reviewers' roles in advance?",
    "options": [
-    "So that each reviewer focuses on their part and conflicting rewrites are avoided",
     "To reduce the number of drafts written",
+    "So that each reviewer focuses on their part and conflicting rewrites are avoided",
     "To avoid any approval",
     "To make proofreading unnecessary"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "Clear roles prevent chaos and delays."
   },
   {
    "q": "How should a writer respond to a valid public correction?",
    "options": [
+    "Thank the critic and correct the error openly",
     "Delete the comment",
     "Argue at length",
-    "Thank the critic and correct the error openly",
     "Ignore it"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "Open correction builds credibility."
   }
  ],

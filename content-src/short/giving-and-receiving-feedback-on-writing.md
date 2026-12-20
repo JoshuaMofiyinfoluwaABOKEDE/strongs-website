@@ -211,16 +211,16 @@ Recall a time you received feedback that was harsh, one that was flattering, and
 - Because feedback replaces revision
 > Readers see gaps the writer cannot.
 ? Which comment is most useful?
+* "This sentence has three 'which' clauses; try splitting it in two."
 - "Good."
 - "Awkward."
-* "This sentence has three 'which' clauses; try splitting it in two."
 - "Rewrite."
 > Useful comments are specific, explained and actionable.
 ? What did Nancy Sommers' study of teachers' comments suggest?
 - Teachers' comments were usually too specific
-* Many comments were vague and did not show students what mattered most
 - Students preferred grades without comments
 - Comments on grammar were always ignored
+* Many comments were vague and did not show students what mattered most
 > Her findings support specific, prioritised comments.
 ? Which is a higher-order concern?
 - Spelling of a name
@@ -235,16 +235,16 @@ Recall a time you received feedback that was harsh, one that was flattering, and
 - Formatting advice
 > Match feedback to the stage of the draft.
 ? What is reader response?
-- A grade against professional criteria
 * A report of what the reader experienced while reading
+- A grade against professional criteria
 - A correction of grammar
 - A publisher's decision
 > Any reader can give it, and it is often what writers need most.
 ? What is the main danger of flattery?
 - It takes too long to write
-* It leaves the writer unprepared for real readers
 - It makes the writer defensive
 - It always contains errors
+* It leaves the writer unprepared for real readers
 > "A flattering mouth worketh ruin" (Proverbs 26:28).
 ? Which comment focuses on the writing rather than the person?
 - "You are careless."
@@ -469,21 +469,21 @@ Think of a person senior to you whose writing you might be asked to review. Writ
 - Whether the writer is a friend
 > Understanding comes before response.
 ? What is the two-read method?
-- Reading twice as a critic
 * Reading first as a reader without marking, then as a critic with notes
+- Reading twice as a critic
 - Reading the first and last paragraphs only
 - Asking two people to read
 > The first read captures the reader's experience.
 ? What is the "believing game"?
 - Accepting every claim without question
-* Trying to see what is strong and true in a piece
 - Believing the writer is always right
 - A method of grading
+* Trying to see what is strong and true in a piece
 > Good reviewers play both the believing and doubting games.
 ? Which three moves make a useful comment?
 - Praise, criticise, praise
-* Observe, explain the effect, suggest or ask
 - Correct, grade, return
+* Observe, explain the effect, suggest or ask
 - Underline, circle, highlight
 > This pattern gives the writer something to act on.
 ? How many main priorities should an end comment usually name?
@@ -493,21 +493,21 @@ Think of a person senior to you whose writing you might be asked to review. Writ
 - None; it should only praise
 > Prioritised feedback is easier to act on.
 ? When should a reviewer indicate errors rather than correct them?
-- Never
 * When the writer is learning and should find the fix
+- Never
 - When the deadline is tomorrow
 - When the writer asked for proofreading
 > Indicating builds the writer's skill.
 ? A junior officer notices a wrong date in a director's letter. What should she do?
 - Stay silent out of respect
 - Announce it at the staff meeting
-* Point it out courteously and privately
 - Correct it without telling anyone
+* Point it out courteously and privately
 > Respect does not mean silence.
 ? A writer uses a correct Nigerian English expression that international readers may not understand. How should you comment?
 - Mark it as a grammar error
-* Comment on audience, suggesting an alternative for international readers
 - Ignore it in all cases
+* Comment on audience, suggesting an alternative for international readers
 - Tell the writer to avoid Nigerian English entirely
 > Distinguish errors from variety differences.
 
@@ -707,40 +707,40 @@ Gather feedback from at least two readers on a draft. Create a feedback log with
 - Ask only for praise
 > Specific questions bring specific answers.
 ? Which question asks about the reader's experience?
-- "Is the grammar correct?"
 * "Where, if anywhere, did you lose interest?"
+- "Is the grammar correct?"
 - "Should I use Times New Roman?"
 - "Is this good?"
 > Only a reader can report their experience.
 ? When should you ask for feedback?
 - The night before the deadline
-* Early enough for the feedback to be used
 - Only after publication
 - Never on early drafts
+* Early enough for the feedback to be used
 > Early feedback can change direction; late feedback fixes small things.
 ? A writer thinks, "Who is she to correct me? She's younger." Which trigger is this?
 - Truth trigger
-* Relationship trigger
 - Identity trigger
+* Relationship trigger
 - Deadline trigger
 > Naming the trigger helps you listen to the content.
 ? What should you do first when receiving feedback?
 - Explain what you meant
-- Argue with points you disagree with
 * Receive all of it in silence, then say thank you
+- Argue with points you disagree with
 - Delete the draft
 > Hear fully before responding.
 ? A reader's comment is harsh in tone. What is the wisest response?
+* Look for the useful content behind the tone
 - Reject the whole comment
 - Reply harshly
-* Look for the useful content behind the tone
 - Stop writing
 > You can learn from content without accepting the tone.
 ? Two of three readers say the middle of your story drags. What does this suggest?
 - They are biased
-* The middle almost certainly needs attention
 - You should rewrite the whole story
 - You should ignore both
+* The middle almost certainly needs attention
 > Independent agreement points to a real problem.
 ? A reader suggests a rewording that does not sound like you. What should you do?
 - Use it exactly
@@ -948,21 +948,21 @@ Find a public comment or review on a piece of writing (yours or someone else's).
 - Share members' work widely to get more feedback
 > Ground rules make groups safe and useful.
 ? What is the first step of Liz Lerman's Critical Response Process?
+* Statements of meaning: what was meaningful or striking in the work
 - Opinion time
 - Neutral questions
-* Statements of meaning: what was meaningful or striking in the work
 - The writer defends the work
 > Opinions come last, and only with permission.
 ? Which is a neutral question?
 - "Why is the ending so weak?"
-* "What did you want the reader to feel at the end?"
 - "Don't you think this is too long?"
 - "Why didn't you follow my advice?"
+* "What did you want the reader to feel at the end?"
 > Neutral questions carry no hidden opinion.
 ? What should the writer usually do while the group responds?
 - Argue with each point
-* Listen and take notes
 - Leave the room
+* Listen and take notes
 - Rewrite the piece immediately
 > Defending blocks listening.
 ? What problem does a clear review workflow solve?
@@ -972,16 +972,16 @@ Find a public comment or review on a piece of writing (yours or someone else's).
 - The need for approval
 > Defined roles and order make review efficient.
 ? What should an approver at the final stage usually avoid?
-- Making a decision
 * Rewriting the style of a document already reviewed for content
+- Making a decision
 - Checking that key facts are right
 - Reading the document
 > Each reviewer should keep to their role.
 ? A critic correctly points out a wrong date in your published article. What should you do?
 - Ignore it
 - Delete the comment
-* Thank them and correct the error openly and promptly
 - Argue that the date doesn't matter
+* Thank them and correct the error openly and promptly
 > Admitting errors builds credibility.
 ? How should a Christian writer respond to unjust, abusive criticism?
 - Return insult for insult
@@ -1012,16 +1012,16 @@ Show that you can give, request, receive and use feedback skilfully and gracious
 - Covering every error equally
 > These qualities help writers act.
 ? What should be addressed first in most drafts?
+* Higher-order concerns such as purpose, argument and structure
 - Spelling
 - Font and formatting
-* Higher-order concerns such as purpose, argument and structure
 - Comma placement
 > Correcting commas in paragraphs that may be cut wastes effort.
 ? What is the difference between reader response and expert critique?
-* Reader response reports the reading experience; expert critique judges against professional standards
 - Reader response is always wrong
 - Expert critique only covers grammar
 - There is no difference
+* Reader response reports the reading experience; expert critique judges against professional standards
 > Both are valuable.
 ? What does "speaking the truth in love" mean for feedback?
 - Saying only pleasant things
@@ -1036,40 +1036,40 @@ Show that you can give, request, receive and use feedback skilfully and gracious
 - Return it without comment
 > That summary often becomes the heart of the end comment.
 ? Which comment follows the observe–explain–suggest pattern?
-- "Bad paragraph."
 * "This paragraph introduces the policy in its last sentence; readers may miss it. Could it come first?"
+- "Bad paragraph."
 - "Rewrite this in my style."
 - "Excellent!"
 > It notes, explains the effect and offers a next step.
 ? How should feedback to a senior colleague usually be given?
 - Publicly, to show courage
 - Not at all
-* Respectfully, privately, with reference to the request and standard
 - Through a third party
+* Respectfully, privately, with reference to the request and standard
 > Respect does not mean silence.
 ? What makes a feedback request effective?
 - Asking "Any comments?"
-* Stating purpose, reader, stage and specific questions
 - Sending it after the deadline
+* Stating purpose, reader, stage and specific questions
 - Asking only friends who praise
 > Specific questions bring specific answers.
 ? What is the identity trigger?
 - Disagreeing with the content of feedback
-- Reacting to the person giving feedback
 * Feeling that feedback threatens your sense of who you are
+- Reacting to the person giving feedback
 - Forgetting feedback quickly
 > Naming triggers helps you listen.
 ? Readers disagree about your piece. What should guide your decision?
+* The piece's purpose and audience, and any shared problem beneath the comments
 - The loudest reader
 - Your first feeling
-* The piece's purpose and audience, and any shared problem beneath the comments
 - Doing everything every reader suggests
 > Return to purpose and audience.
 ? Why keep a feedback log?
 - To record who criticised you
-* To gather comments, see patterns and plan revisions by priority
 - To avoid revising
 - To prove readers wrong
+* To gather comments, see patterns and plan revisions by priority
 > The log turns scattered comments into a plan.
 ? In a critique group, who decides what changes to make?
 - The chair
@@ -1078,15 +1078,15 @@ Show that you can give, request, receive and use feedback skilfully and gracious
 - The most experienced member
 > The writer keeps ownership of the work.
 ? In a workplace review process, why name reviewers' roles in advance?
-* So that each reviewer focuses on their part and conflicting rewrites are avoided
 - To reduce the number of drafts written
+* So that each reviewer focuses on their part and conflicting rewrites are avoided
 - To avoid any approval
 - To make proofreading unnecessary
 > Clear roles prevent chaos and delays.
 ? How should a writer respond to a valid public correction?
+* Thank the critic and correct the error openly
 - Delete the comment
 - Argue at length
-* Thank the critic and correct the error openly
 - Ignore it
 > Open correction builds credibility.
 

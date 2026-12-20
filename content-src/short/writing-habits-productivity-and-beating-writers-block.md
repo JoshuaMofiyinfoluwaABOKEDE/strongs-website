@@ -211,45 +211,45 @@ Choose one writing project. Write one process goal and one outcome goal in SMART
 ### Quiz
 ? According to this course, what usually produces more finished writing?
 - Waiting for strong inspiration
-- Occasional long sessions during holidays
 * Brief, regular sessions kept over time
+- Occasional long sessions during holidays
 - Writing only under deadline pressure
 > Steady habits create the conditions for ideas and skill to grow.
 ? What is the best way to start a new writing habit?
-- Promise to write two hours every night
 * Start small, with a fixed time and amount you can keep
+- Promise to write two hours every night
 - Wait for a free month
 - Write only when you feel like it
 > A small habit kept beats a large habit abandoned.
 ? In habit design, what is a cue?
 - The reward after writing
 - The amount of writing done
-* A time, place or event that triggers the writing routine
 - A deadline set by an editor
+* A time, place or event that triggers the writing routine
 > Linking writing to a daily cue makes it easier to remember.
 ? What is the purpose of a time audit?
 - To prove you have no time
-* To see where your time actually goes and find usable writing slots
 - To plan holidays
+* To see where your time actually goes and find usable writing slots
 - To measure your writing speed
 > Most audits reveal at least one usable slot.
 ? A writer has frequent power cuts. What is the most practical response?
 - Stop writing until power is stable
-- Write only at a business centre
 * Charge devices when power is available and keep a notebook for handwritten sessions
+- Write only at a business centre
 - Buy a new laptop
 > Plan around conditions rather than waiting for perfect ones.
 ? Which is a SMART goal?
+* I will publish one 700-word blog post every Friday for twelve weeks
 - I want to write more
 - I will become a famous author
-* I will publish one 700-word blog post every Friday for twelve weeks
 - I should finish my book someday
 > It is specific, measurable, achievable, relevant and time-bound.
 ? Why are process goals especially useful?
 - They guarantee publication
-* They are fully within your control
 - They replace outcome goals entirely
 - They need no time limit
+* They are fully within your control
 > You control the habit even when results vary.
 ? What should you do when you fall behind your writing plan?
 - Abandon the project
@@ -448,21 +448,21 @@ Start a progress log today and use it for two weeks. Write a one-sentence defini
 - To report to a supervisor
 > Reading the note lets you continue at once.
 ? What should you do with a fact you need to check while drafting?
+* Mark it with a note such as [CHECK] and keep drafting
 - Stop and research it immediately
 - Leave it out of the project
-* Mark it with a note such as [CHECK] and keep drafting
 - Guess and forget about it
 > Separate drafting from research and editing.
 ? Which task suits a low-energy period?
 - Drafting a difficult new argument
-* Formatting references or organising notes
 - Writing a key creative passage
 - Planning the whole book
+* Formatting references or organising notes
 > Match tasks to your time and energy.
 ? What is the Pomodoro Technique?
 - A method of outlining books
-* Working in timed focus blocks, such as 25 minutes, followed by short breaks
 - A way of writing without punctuation
+* Working in timed focus blocks, such as 25 minutes, followed by short breaks
 - A citation style
 > Timed blocks make focus manageable and breaks planned.
 ? Which is the most effective response to phone distraction?
@@ -472,21 +472,21 @@ Start a progress log today and use it for two weeks. Write a one-sentence defini
 - Writing on the phone instead
 > Change the environment rather than rely on willpower.
 ? Why is tracking progress useful?
-- It replaces writing
 * It makes small gains visible, which motivates and shows patterns
+- It replaces writing
 - It guarantees publication
 - It removes the need for goals
 > Visible progress encourages persistence.
 ? What should you do with exciting new ideas while finishing a project?
 - Start each one immediately
 - Forget them
-* Write them on a "future projects" list and continue the current work
 - Replace the current project with the best one
+* Write them on a "future projects" list and continue the current work
 > Parking ideas protects the current project.
 ? What is a sensible definition of "finished"?
-* A clear standard decided in advance, such as revised, checked and ready by a deadline
 - Perfect in every sentence
 - Whenever you feel tired of it
+* A clear standard decided in advance, such as revised, checked and ready by a deadline
 - When someone else says it is excellent
 > Perfection is not a finishing line.
 
@@ -649,26 +649,26 @@ Write down your own most common perfectionist thought, fear and comparison. For 
 ### Quiz
 ? Which statement about writer's block is true?
 - It only affects beginners
-- It proves a person lacks talent
 * It is common and usually has identifiable causes
+- It proves a person lacks talent
 - It always passes if you wait
 > Naming the causes is the first step to removing them.
 ? A writer cannot say in one sentence what the piece must do. What is the likely cause of the block?
-- Fatigue
 * An unclear task
+- Fatigue
 - Comparison
 - Too many sources
 > Clarify the purpose before drafting.
 ? What did God first provide for Elijah under the juniper tree?
 - A rebuke for his weakness
 - A new prophecy to write
-* Food, water and rest, and then a fresh task
 - A long sermon
+* Food, water and rest, and then a fresh task
 > Practical care often comes first.
 ? What is freewriting?
 - Writing without paying for software
-* Writing non-stop for a set time without correcting or judging
 - Writing only about free topics
+* Writing non-stop for a set time without correcting or judging
 - Copying from sources freely
 > It separates producing from judging.
 ? A writer is stuck on the opening of a report. Which technique fits best?
@@ -678,16 +678,16 @@ Write down your own most common perfectionist thought, fear and comparison. For 
 - Research more sources
 > Writing the easy part first creates momentum.
 ? What does the "dear friend" letter technique help you find?
-- The right citation style
 * Your main point, stated plainly in your own words
+- The right citation style
 - The correct word count
 - A publisher
 > Plain explanation often reveals the main point.
 ? How do healthy standards differ from perfectionism?
 - They accept poor work
-* They aim to serve the reader well by the deadline and allow drafts to be rough
 - They require no revision
 - They avoid all feedback
+* They aim to serve the reader well by the deadline and allow drafts to be rough
 > Drafts are meant to be rough; revision improves them.
 ? According to Galatians 6:4, what should a writer compare their work with?
 - Famous authors' books
@@ -895,16 +895,16 @@ Write your own personal writing plan using the eight sections in the table, for 
 - It guarantees inspiration
 > Rest is part of productivity, not its enemy.
 ? Which is a sign of writing burnout?
-- Finishing a project on time
 * Dreading every session and feeling constantly tired
+- Finishing a project on time
 - Keeping a progress log
 - Taking a weekly rest day
 > Several signs together call for reduced load and rest.
 ? What should a writer do in a very busy season of life?
 - Abandon writing completely
 - Keep the full schedule regardless of cost
-* Reduce goals but keep a small habit alive
 - Start several new projects
+* Reduce goals but keep a small habit alive
 > Flexible plans survive seasons; rigid plans break.
 ? What makes accountability work best?
 - Harsh criticism for missed goals
@@ -919,16 +919,16 @@ Write your own personal writing plan using the eight sections in the table, for 
 - Members read published books aloud
 > Others' presence reduces distraction and helps starting.
 ? What is a realistic planning horizon recommended in this course?
+* Twelve weeks
 - One day
 - Five years
-* Twelve weeks
 - Whenever inspiration lasts
 > Long enough to finish something, short enough to plan realistically.
 ? What is the weekly review for?
 - To punish missed sessions
-* To check progress, learn what helped or hindered and plan next week's sessions
 - To start a new project each week
 - To rewrite the whole plan weekly
+* To check progress, learn what helped or hindered and plan next week's sessions
 > It stops small delays becoming abandoned projects.
 ? How should a writer respond to a bad week?
 - Abandon the plan
@@ -960,21 +960,21 @@ Show that you can build and begin a sustainable writing life. Choose one real wr
 - Natural talent alone
 > Habits create the conditions for ideas and skill to grow.
 ? What is the first step in making writing time?
-- Buying a new laptop
 * Auditing how your week is actually spent
+- Buying a new laptop
 - Quitting other commitments
 - Waiting for a free month
 > Audits usually reveal usable slots.
 ? Which is a process goal?
 - Publish a bestselling book
 - Win a writing prize
-* Write for 25 minutes on four weekdays each week
 - Finish the novel by December
+* Write for 25 minutes on four weekdays each week
 > Process goals describe the habit and are fully in your control.
 ? Why break a project into small tasks?
 - To make it look larger
-* So that every session has a clear, manageable job
 - To avoid setting deadlines
+* So that every session has a clear, manageable job
 - To delay starting
 > Unclear next steps cause projects to stall.
 ? What should a session's closing note contain?
@@ -984,16 +984,16 @@ Show that you can build and begin a sustainable writing life. Choose one real wr
 - Your word count for the year
 > Clear next steps speed up starting.
 ? What should you avoid while drafting?
+* Rewriting the same sentences again and again
 - Writing quickly
 - Marking facts to check
-* Rewriting the same sentences again and again
 - Following your plan
 > Separate drafting from editing.
 ? Which is an effective focus practice?
 - Keeping WhatsApp open for quick replies
-* Working in timed blocks with the phone silenced and out of reach
 - Researching every fact during drafting
 - Writing while watching television
+* Working in timed blocks with the phone silenced and out of reach
 > Single-task focus produces more.
 ? What is the most useful first response to writer's block?
 - Pushing harder for longer
@@ -1008,33 +1008,33 @@ Show that you can build and begin a sustainable writing life. Choose one real wr
 - Comparing your draft with published books
 > Producing must be separated from judging.
 ? What is a helpful way to handle fear of judgement?
-- Never let anyone read your work
 * Separate drafting from sharing and choose a kind, honest first reader
+- Never let anyone read your work
 - Write only what everyone will like
 - Ignore all feedback
 > Fear is reduced when sharing is controlled.
 ? According to this course, rest is:
 - A reward only after finishing
 - A sign of laziness
-* Part of a productive and sustainable writing life
 - Unnecessary for experienced writers
+* Part of a productive and sustainable writing life
 > Writers who never rest often burn out and stop.
 ? What does an accountability partner do?
 - Writes your work for you
-* Checks your progress regularly and encourages you to keep commitments
 - Grades your writing
+* Checks your progress regularly and encourages you to keep commitments
 - Publishes your work
 > One reliable partner can transform your habits.
 ? What is the purpose of a weekly review?
-* To check progress and plan next week's sessions
 - To punish missed sessions
+* To check progress and plan next week's sessions
 - To change projects every week
 - To count every word written
 > It keeps the plan alive.
 ? What should you do after a week in which you wrote nothing?
+* Return to the plan without guilt and continue
 - Abandon the plan
 - Make next week's goals impossible
-* Return to the plan without guilt and continue
 - Wait for ideal conditions
 > Faithfulness over time matters more than any single week.
 

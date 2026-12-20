@@ -32,23 +32,23 @@
     {
      "q": "Under the common British rule, how should \"7\" usually be written in ordinary prose?",
      "options": [
-      "seven",
       "7",
+      "seven",
       "7th",
       "VII"
      ],
-     "answer": 0,
+     "answer": 1,
      "why": "One to nine are usually written in words."
     },
     {
      "q": "How should this sentence begin: \"25 pupils passed the test\"?",
      "options": [
-      "Keep it as it is",
       "\"Twenty-five pupils passed the test.\"",
+      "Keep it as it is",
       "\"25-pupils passed the test.\"",
       "\"XXV pupils passed the test.\""
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Numbers at the start of a sentence are written in words."
     },
     {
@@ -56,43 +56,43 @@
      "options": [
       "May 3rd, 2027",
       "3rd May, 2027",
-      "3 May 2027",
-      "2027, May 3rd"
+      "2027, May 3rd",
+      "3 May 2027"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "British style writes day, month and year without ordinals or commas."
     },
     {
      "q": "Which is correct for a time?",
      "options": [
       "4 p.m. in the evening",
-      "4 p.m.",
       "16:00 p.m.",
+      "4 p.m.",
       "4pm o'clock"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "\"4 p.m.\" already means afternoon; add nothing more."
     },
     {
      "q": "How should five thousand naira be written in figures?",
      "options": [
       "N5000 naira",
-      "5,000₦",
       "₦5,000",
+      "5,000₦",
       "₦ 5,000.00k"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "The symbol comes first, with no space and no repeated currency."
     },
     {
      "q": "A pass rate rises from 40% to 50%. Which statement is correct?",
      "options": [
-      "It rose by 10 per cent",
       "It rose by 10 percentage points",
+      "It rose by 10 per cent",
       "It rose by 50 per cent",
       "It doubled"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "The difference between two percentages is measured in percentage points."
     },
     {
@@ -100,21 +100,21 @@
      "options": [
       "from 10–15 pupils",
       "between 10–15 pupils",
-      "between 10 and 15 pupils",
-      "10 to–15 pupils"
+      "10 to–15 pupils",
+      "between 10 and 15 pupils"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Use \"between… and\" with words, not a dash."
     },
     {
      "q": "Where should the unit go in a table of costs?",
      "options": [
       "In every cell",
-      "In the column heading, such as \"Cost (₦)\"",
       "In a footnote only",
+      "In the column heading, such as \"Cost (₦)\"",
       "Nowhere"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Units in headings keep cells clean and easy to compare."
     }
    ]
@@ -144,22 +144,22 @@
      "q": "Which should be capitalised?",
      "options": [
       "the rainy season",
-      "drive north for an hour",
       "Yoruba (the language)",
+      "drive north for an hour",
       "a university in the east"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Names of languages and peoples always take capitals."
     },
     {
      "q": "Which sentence uses capitals correctly?",
      "options": [
-      "All Pastors are invited to the meeting.",
       "Pastor Ade Ojo will lead the meeting.",
+      "All Pastors are invited to the meeting.",
       "The pastor Ade ojo will lead.",
       "pastor Ade Ojo will lead the meeting."
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "A title before a name is capitalised; a general title is not."
     },
     {
@@ -167,21 +167,21 @@
      "options": [
       "They must always be capitalised",
       "They must never be capitalised",
-      "Either style is acceptable if used consistently, but KJV quotations keep their own lower case",
-      "They should be written in italics"
+      "They should be written in italics",
+      "Either style is acceptable if used consistently, but KJV quotations keep their own lower case"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Choose one style and keep it; do not alter quotations."
     },
     {
      "q": "Which heading is in sentence case?",
      "options": [
       "Planning Your First Sermon Series",
-      "Planning your first sermon series",
       "PLANNING YOUR FIRST SERMON SERIES",
+      "Planning your first sermon series",
       "planning your first sermon series"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Sentence case capitalises only the first word and proper nouns."
     },
     {
@@ -198,23 +198,23 @@
     {
      "q": "How should a short form be introduced on first use?",
      "options": [
-      "In capitals only, with no explanation",
       "Full name followed by the short form in brackets",
+      "In capitals only, with no explanation",
       "In a footnote at the end of the book",
       "Only in the conclusion"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Give the full name first, then the short form in brackets."
     },
     {
      "q": "Which is correct?",
      "options": [
       "a NYSC member",
-      "an NYSC member",
       "an NAFDAC number",
-      "a LGAs report"
+      "a LGAs report",
+      "an NYSC member"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "NYSC is said letter by letter, starting with the sound \"en\"."
     },
     {
@@ -246,12 +246,12 @@
   {
    "q": "Which sentence handles mixed numbers correctly?",
    "options": [
-    "The school has eight science teachers and 14 arts teachers.",
     "The school has 8 science teachers and 14 arts teachers.",
+    "The school has eight science teachers and 14 arts teachers.",
     "The school has eight science teachers and fourteen arts teachers and 120 pupils in 8 classes.",
     "The school has 8 science teachers and fourteen arts teachers."
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Numbers of the same kind in one sentence take the same form when one is 10 or more."
   },
   {
@@ -259,10 +259,10 @@
    "options": [
     "3 May 2027",
     "Monday 3 May 2027",
-    "03/05/2027",
-    "May 2027"
+    "May 2027",
+    "03/05/2027"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "Numeric dates are read differently in Britain and the United States."
   },
   {
@@ -279,34 +279,34 @@
   {
    "q": "Which money expression is correct?",
    "options": [
-    "₦12 million",
     "N12m naira",
+    "₦12 million",
     "12,000,000₦",
     "₦12,000,000.00k"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "Write the symbol first and avoid repeating the currency."
   },
   {
    "q": "Which shows units correctly?",
    "options": [
+    "5 kg",
     "5kgs",
     "5 kgs",
-    "5 kg",
     "5Kg."
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "Space before the unit, no plural s, no full stop."
   },
   {
    "q": "Which phrase is correct?",
    "options": [
     "from 10–15 pupils",
-    "from 10 to 15 pupils",
     "between 10–15 pupils",
-    "between 10 to 15 pupils"
+    "between 10 to 15 pupils",
+    "from 10 to 15 pupils"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "Use \"from… to\" or \"between… and\" with words."
   },
   {
@@ -334,12 +334,12 @@
   {
    "q": "Which statement about the Bible's books is correct?",
    "options": [
-    "They are always in italics",
     "They are capitalised but not italicised",
+    "They are always in italics",
     "They are in lower case",
     "They are in quotation marks"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Books of the Bible are capitalised but not italicised."
   },
   {
@@ -347,21 +347,21 @@
    "options": [
     "Nouns and verbs",
     "The first and last words",
-    "Short articles, conjunctions and prepositions in the middle",
-    "Pronouns"
+    "Pronouns",
+    "Short articles, conjunctions and prepositions in the middle"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "Minor words stay lower case unless they begin or end the title."
   },
   {
    "q": "What is the difference between an initialism and an acronym?",
    "options": [
-    "An initialism is said letter by letter; an acronym is said as a word",
     "An acronym always has full stops",
     "An initialism is always longer",
+    "An initialism is said letter by letter; an acronym is said as a word",
     "There is no difference"
    ],
-   "answer": 0,
+   "answer": 2,
    "why": "NYSC is an initialism; JAMB is an acronym."
   },
   {
@@ -378,12 +378,12 @@
   {
    "q": "Why should \"e.g.\" and \"etc.\" not be used together?",
    "options": [
-    "They are both Latin",
     "\"e.g.\" already shows the list is incomplete",
+    "They are both Latin",
     "\"etc.\" is always informal",
     "They need different fonts"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "\"e.g.\" means \"for example\", so \"etc.\" is redundant."
   }
  ],

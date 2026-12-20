@@ -208,40 +208,40 @@ Find a published testimony, case study or news story about a private individual.
 - Originality, popularity and profit
 > These promises underpin readers' trust.
 ? Which statement about ethics and law is correct?
-- Anything legal is ethical
 * Much unethical writing breaks no law, so integrity asks more than legality
+- Anything legal is ethical
 - Ethics only applies to illegal writing
 - Law and ethics are identical
 > A writer asks, "Is this true, fair and honest?"
 ? A report says "over 300 attended" when about 180 did. What is this?
 - Hedging
-* Exaggeration
 - Misleading omission
 - Fair rounding
+* Exaggeration
 > Overstating size misleads readers.
 ? When is an invented example honest?
 - Never
-* When it is clearly labelled as invented or hypothetical
 - When it supports a good cause
+* When it is clearly labelled as invented or hypothetical
 - When it sounds realistic
 > Presenting invention as fact is fabrication.
 ? Which wording fits limited, early evidence?
 - "Research consistently shows ..."
-- "It is a proven fact that ..."
 * "Early findings indicate ..."
+- "It is a proven fact that ..."
 - "Everyone knows ..."
 > Match certainty to evidence.
 ? Why can "cases doubled" mislead?
-- Doubling is never important
 * Without the base number, readers cannot judge the size of the change
+- Doubling is never important
 - It uses too many words
 - Numbers are always unreliable
 > Give the base, period and source.
 ? How should omitted words in a quotation be marked?
 - They should not be marked
-* With an ellipsis (...)
 - With bold type
 - With a footnote only
+* With an ellipsis (...)
 > Readers should see what you changed.
 ? Before using a beneficiary's story and photograph in a donor report, what should an NGO do?
 - Use it freely, since the NGO helped them
@@ -452,21 +452,21 @@ Read your institution's or employer's policy on plagiarism or academic integrity
 - Writing about the same topic as another writer
 > It is theft from the author and deception of the reader.
 ? A student copies a paragraph, changes a few words and gives no citation. What is this?
+* Patchwriting, a form of plagiarism
 - Proper paraphrase
 - Common knowledge
-* Patchwriting, a form of plagiarism
 - Self-plagiarism
 > Changing a few words does not make text your own.
 ? A writer paraphrases a source fully in their own words but gives no citation. Is this plagiarism?
 - No, because the words are different
-* Yes, because the ideas are still the source's and must be credited
 - Only if the source is a book
 - Only in academic writing
+* Yes, because the ideas are still the source's and must be credited
 > Ideas need credit as well as words.
 ? What is contract cheating?
 - Copying a contract template
-* Submitting work written by someone else as your own where that is forbidden
 - Signing a publishing contract
+* Submitting work written by someone else as your own where that is forbidden
 - Quoting a lawyer
 > Paying or asking others to write prohibited work is dishonest.
 ? How should a preacher use another preacher's outline?
@@ -484,13 +484,13 @@ Read your institution's or employer's policy on plagiarism or academic integrity
 ? What should a careful reader understand about similarity scores?
 - A high score always proves plagiarism
 - A low score always proves originality
-* Scores need judgement: they may include cited quotations and may miss paraphrased plagiarism
 - They replace all other checks
+* Scores need judgement: they may include cited quotations and may miss paraphrased plagiarism
 > Software helps, but judgement is still needed.
 ? Which habit best prevents accidental plagiarism from notes?
 - Copying long passages into notes without marks
-* Taking notes in your own words, marking quotations and recording sources
 - Avoiding notes altogether
+* Taking notes in your own words, marking quotations and recording sources
 - Writing directly from the source on screen
 > Clear notes prevent confusion later.
 
@@ -689,45 +689,45 @@ Choose an ethical dilemma you have faced or might face in writing. Work through 
 ### Quiz
 ? Which use of a ghostwriter is usually acceptable?
 - Writing a student's final-year project
-- Writing an entry for an individual writing competition
 * Drafting a speech that a company chairman approves and delivers
+- Writing an entry for an individual writing competition
 - Writing an examination essay
 > Audiences understand that leaders have speechwriters.
 ? What must a writer do when using AI tools?
-- Use them however they like
 * Follow the setting's rules, disclose where expected, check everything and take responsibility
+- Use them however they like
 - Avoid checking, since AI is accurate
 - Hide all AI use
 > AI tools can produce false facts and invented references.
 ? Which question helps decide whether help is too much?
 - Did it save time?
-* Would the reader or institution accept this level of help if they knew?
 - Did the helper charge a fee?
 - Is the helper a professional?
+* Would the reader or institution accept this level of help if they knew?
 > Honesty depends on the setting's expectations.
 ? What is a conflict of interest?
 - Disagreement between two writers
-* A personal interest that could influence, or appear to influence, what you write
 - A legal dispute
+* A personal interest that could influence, or appear to influence, what you write
 - A difference in writing style
 > Hiding it is the ethical failure.
 ? A blogger receives a free product to review. What should they do?
 - Hide the gift
-- Write only praise
 * Disclose the gift and give an honest view, including weaknesses
+- Write only praise
 - Refuse to review any products ever
 > Disclosure lets readers weigh the review.
 ? Which practice is dishonest?
-- Using real testimonials with permission
 * Writing reviews while posing as customers
+- Using real testimonials with permission
 - Labelling sponsored posts
 - Publishing balanced reviews
 > Fake reviews deceive buyers.
 ? What is the publicity test?
 - Whether the piece will become popular
-* Whether you would be comfortable if readers knew exactly how it was written
 - Whether a newspaper would publish it
 - Whether it has enough readers
+* Whether you would be comfortable if readers knew exactly how it was written
 > Hidden methods are often dishonest ones.
 ? What should a writer do after discovering an ethical mistake in published work?
 - Conceal it
@@ -758,64 +758,64 @@ Show that you can recognise and resolve ethical problems in real writing and com
 - It matters only in examinations
 > Readers rely on truth, credit and good faith.
 ? Which is fabrication?
-- Rounding 1,004 to "about 1,000"
 * Reporting a survey that was never conducted
+- Rounding 1,004 to "about 1,000"
 - Quoting a source accurately
 - Labelling an invented example
 > Fabrication invents facts presented as real.
 ? A school brochure reports only its best results and hides poor ones. What is this?
 - Hedging
-* Misleading selection
 - Common knowledge
 - Paraphrase
+* Misleading selection
 > Choosing only supportive facts misleads.
 ? How should a writer handle a quotation they cannot remember exactly?
 - Invent close wording
-* Paraphrase without quotation marks, or check the exact words
 - Put the best guess in quotation marks
+* Paraphrase without quotation marks, or check the exact words
 - Attribute it to someone else
 > Quotation marks promise exact words.
 ? Which is required before publishing a church member's testimony with their name and photograph?
 - The pastor's permission only
-- Nothing, since testimonies glorify God
 * The member's informed consent
+- Nothing, since testimonies glorify God
 - A lawyer's approval
 > Consent respects the person.
 ? Which is patchwriting?
-- A proper paraphrase with citation
 * Source text with a few words changed and no citation
+- A proper paraphrase with citation
 - A direct quotation with citation
 - A summary in your own words with credit
 > Changing a few words does not make text yours.
 ? What is self-plagiarism?
 - Quoting yourself with credit
-* Reusing your earlier work as new without permission or disclosure where rules require it
 - Writing about yourself
 - Writing in the first person
+* Reusing your earlier work as new without permission or disclosure where rules require it
 > Recycling can breach rules and mislead readers.
 ? When is a fact common knowledge?
 - When it appears online
-* When it is widely known and easily found in many general sources for that audience
 - When the writer believes it
+* When it is widely known and easily found in many general sources for that audience
 - Never; everything must be cited
 > When unsure, cite.
 ? Which is the best way to credit a source in a sermon?
-* A spoken acknowledgement such as "As one commentator puts it ..."
 - No credit is needed in sermons
+* A spoken acknowledgement such as "As one commentator puts it ..."
 - A full reference list read aloud
 - Changing the source's words
 > The form changes; the principle remains.
 ? What is the main reason to avoid plagiarism?
-- Detection software
 * It is dishonest, and the writer does not grow
+- Detection software
 - It takes longer than writing
 - Teachers dislike it
 > Integrity matters even when unobserved.
 ? When is ghostwriting dishonest?
 - Always
 - Never
-* When work must show the named person's own ability, such as student assignments
 - When the ghostwriter is paid
+* When work must show the named person's own ability, such as student assignments
 > Honesty depends on the setting.
 ? What should accompany a paid or sponsored post?
 - Nothing
@@ -830,8 +830,8 @@ Show that you can recognise and resolve ethical problems in real writing and com
 - The similarity test
 > "Do ye even so to them" (Matthew 7:12).
 ? Why write a personal code of ethics in advance?
-- To impress employers
 * To set standards calmly rather than deciding under pressure
+- To impress employers
 - To replace institutional rules
 - Because it is legally required
 > Prepared standards guide hard moments.

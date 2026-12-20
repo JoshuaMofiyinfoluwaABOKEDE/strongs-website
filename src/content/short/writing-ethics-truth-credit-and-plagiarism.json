@@ -44,67 +44,67 @@
     {
      "q": "Which statement about ethics and law is correct?",
      "options": [
-      "Anything legal is ethical",
       "Much unethical writing breaks no law, so integrity asks more than legality",
+      "Anything legal is ethical",
       "Ethics only applies to illegal writing",
       "Law and ethics are identical"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "A writer asks, \"Is this true, fair and honest?\""
     },
     {
      "q": "A report says \"over 300 attended\" when about 180 did. What is this?",
      "options": [
       "Hedging",
-      "Exaggeration",
       "Misleading omission",
-      "Fair rounding"
+      "Fair rounding",
+      "Exaggeration"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Overstating size misleads readers."
     },
     {
      "q": "When is an invented example honest?",
      "options": [
       "Never",
-      "When it is clearly labelled as invented or hypothetical",
       "When it supports a good cause",
+      "When it is clearly labelled as invented or hypothetical",
       "When it sounds realistic"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Presenting invention as fact is fabrication."
     },
     {
      "q": "Which wording fits limited, early evidence?",
      "options": [
       "\"Research consistently shows ...\"",
-      "\"It is a proven fact that ...\"",
       "\"Early findings indicate ...\"",
+      "\"It is a proven fact that ...\"",
       "\"Everyone knows ...\""
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Match certainty to evidence."
     },
     {
      "q": "Why can \"cases doubled\" mislead?",
      "options": [
-      "Doubling is never important",
       "Without the base number, readers cannot judge the size of the change",
+      "Doubling is never important",
       "It uses too many words",
       "Numbers are always unreliable"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Give the base, period and source."
     },
     {
      "q": "How should omitted words in a quotation be marked?",
      "options": [
       "They should not be marked",
-      "With an ellipsis (...)",
       "With bold type",
-      "With a footnote only"
+      "With a footnote only",
+      "With an ellipsis (...)"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Readers should see what you changed."
     },
     {
@@ -155,34 +155,34 @@
     {
      "q": "A student copies a paragraph, changes a few words and gives no citation. What is this?",
      "options": [
+      "Patchwriting, a form of plagiarism",
       "Proper paraphrase",
       "Common knowledge",
-      "Patchwriting, a form of plagiarism",
       "Self-plagiarism"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Changing a few words does not make text your own."
     },
     {
      "q": "A writer paraphrases a source fully in their own words but gives no citation. Is this plagiarism?",
      "options": [
       "No, because the words are different",
-      "Yes, because the ideas are still the source's and must be credited",
       "Only if the source is a book",
-      "Only in academic writing"
+      "Only in academic writing",
+      "Yes, because the ideas are still the source's and must be credited"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Ideas need credit as well as words."
     },
     {
      "q": "What is contract cheating?",
      "options": [
       "Copying a contract template",
-      "Submitting work written by someone else as your own where that is forbidden",
       "Signing a publishing contract",
+      "Submitting work written by someone else as your own where that is forbidden",
       "Quoting a lawyer"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Paying or asking others to write prohibited work is dishonest."
     },
     {
@@ -212,21 +212,21 @@
      "options": [
       "A high score always proves plagiarism",
       "A low score always proves originality",
-      "Scores need judgement: they may include cited quotations and may miss paraphrased plagiarism",
-      "They replace all other checks"
+      "They replace all other checks",
+      "Scores need judgement: they may include cited quotations and may miss paraphrased plagiarism"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Software helps, but judgement is still needed."
     },
     {
      "q": "Which habit best prevents accidental plagiarism from notes?",
      "options": [
       "Copying long passages into notes without marks",
-      "Taking notes in your own words, marking quotations and recording sources",
       "Avoiding notes altogether",
+      "Taking notes in your own words, marking quotations and recording sources",
       "Writing directly from the source on screen"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Clear notes prevent confusion later."
     }
    ]
@@ -256,77 +256,77 @@
      "q": "Which use of a ghostwriter is usually acceptable?",
      "options": [
       "Writing a student's final-year project",
-      "Writing an entry for an individual writing competition",
       "Drafting a speech that a company chairman approves and delivers",
+      "Writing an entry for an individual writing competition",
       "Writing an examination essay"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Audiences understand that leaders have speechwriters."
     },
     {
      "q": "What must a writer do when using AI tools?",
      "options": [
-      "Use them however they like",
       "Follow the setting's rules, disclose where expected, check everything and take responsibility",
+      "Use them however they like",
       "Avoid checking, since AI is accurate",
       "Hide all AI use"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "AI tools can produce false facts and invented references."
     },
     {
      "q": "Which question helps decide whether help is too much?",
      "options": [
       "Did it save time?",
-      "Would the reader or institution accept this level of help if they knew?",
       "Did the helper charge a fee?",
-      "Is the helper a professional?"
+      "Is the helper a professional?",
+      "Would the reader or institution accept this level of help if they knew?"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Honesty depends on the setting's expectations."
     },
     {
      "q": "What is a conflict of interest?",
      "options": [
       "Disagreement between two writers",
-      "A personal interest that could influence, or appear to influence, what you write",
       "A legal dispute",
+      "A personal interest that could influence, or appear to influence, what you write",
       "A difference in writing style"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Hiding it is the ethical failure."
     },
     {
      "q": "A blogger receives a free product to review. What should they do?",
      "options": [
       "Hide the gift",
-      "Write only praise",
       "Disclose the gift and give an honest view, including weaknesses",
+      "Write only praise",
       "Refuse to review any products ever"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "Disclosure lets readers weigh the review."
     },
     {
      "q": "Which practice is dishonest?",
      "options": [
-      "Using real testimonials with permission",
       "Writing reviews while posing as customers",
+      "Using real testimonials with permission",
       "Labelling sponsored posts",
       "Publishing balanced reviews"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Fake reviews deceive buyers."
     },
     {
      "q": "What is the publicity test?",
      "options": [
       "Whether the piece will become popular",
-      "Whether you would be comfortable if readers knew exactly how it was written",
       "Whether a newspaper would publish it",
-      "Whether it has enough readers"
+      "Whether it has enough readers",
+      "Whether you would be comfortable if readers knew exactly how it was written"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Hidden methods are often dishonest ones."
     },
     {
@@ -358,100 +358,100 @@
   {
    "q": "Which is fabrication?",
    "options": [
-    "Rounding 1,004 to \"about 1,000\"",
     "Reporting a survey that was never conducted",
+    "Rounding 1,004 to \"about 1,000\"",
     "Quoting a source accurately",
     "Labelling an invented example"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Fabrication invents facts presented as real."
   },
   {
    "q": "A school brochure reports only its best results and hides poor ones. What is this?",
    "options": [
     "Hedging",
-    "Misleading selection",
     "Common knowledge",
-    "Paraphrase"
+    "Paraphrase",
+    "Misleading selection"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "Choosing only supportive facts misleads."
   },
   {
    "q": "How should a writer handle a quotation they cannot remember exactly?",
    "options": [
     "Invent close wording",
-    "Paraphrase without quotation marks, or check the exact words",
     "Put the best guess in quotation marks",
+    "Paraphrase without quotation marks, or check the exact words",
     "Attribute it to someone else"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "Quotation marks promise exact words."
   },
   {
    "q": "Which is required before publishing a church member's testimony with their name and photograph?",
    "options": [
     "The pastor's permission only",
-    "Nothing, since testimonies glorify God",
     "The member's informed consent",
+    "Nothing, since testimonies glorify God",
     "A lawyer's approval"
    ],
-   "answer": 2,
+   "answer": 1,
    "why": "Consent respects the person."
   },
   {
    "q": "Which is patchwriting?",
    "options": [
-    "A proper paraphrase with citation",
     "Source text with a few words changed and no citation",
+    "A proper paraphrase with citation",
     "A direct quotation with citation",
     "A summary in your own words with credit"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Changing a few words does not make text yours."
   },
   {
    "q": "What is self-plagiarism?",
    "options": [
     "Quoting yourself with credit",
-    "Reusing your earlier work as new without permission or disclosure where rules require it",
     "Writing about yourself",
-    "Writing in the first person"
+    "Writing in the first person",
+    "Reusing your earlier work as new without permission or disclosure where rules require it"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "Recycling can breach rules and mislead readers."
   },
   {
    "q": "When is a fact common knowledge?",
    "options": [
     "When it appears online",
-    "When it is widely known and easily found in many general sources for that audience",
     "When the writer believes it",
+    "When it is widely known and easily found in many general sources for that audience",
     "Never; everything must be cited"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "When unsure, cite."
   },
   {
    "q": "Which is the best way to credit a source in a sermon?",
    "options": [
-    "A spoken acknowledgement such as \"As one commentator puts it ...\"",
     "No credit is needed in sermons",
+    "A spoken acknowledgement such as \"As one commentator puts it ...\"",
     "A full reference list read aloud",
     "Changing the source's words"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "The form changes; the principle remains."
   },
   {
    "q": "What is the main reason to avoid plagiarism?",
    "options": [
-    "Detection software",
     "It is dishonest, and the writer does not grow",
+    "Detection software",
     "It takes longer than writing",
     "Teachers dislike it"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Integrity matters even when unobserved."
   },
   {
@@ -459,10 +459,10 @@
    "options": [
     "Always",
     "Never",
-    "When work must show the named person's own ability, such as student assignments",
-    "When the ghostwriter is paid"
+    "When the ghostwriter is paid",
+    "When work must show the named person's own ability, such as student assignments"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "Honesty depends on the setting."
   },
   {
@@ -490,12 +490,12 @@
   {
    "q": "Why write a personal code of ethics in advance?",
    "options": [
-    "To impress employers",
     "To set standards calmly rather than deciding under pressure",
+    "To impress employers",
     "To replace institutional rules",
     "Because it is legally required"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "Prepared standards guide hard moments."
   }
  ],

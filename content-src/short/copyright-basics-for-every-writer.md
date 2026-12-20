@@ -224,21 +224,21 @@ Choose three pieces you have written: one independently, one for an employer or 
 ### Quiz
 ? What does copyright protect?
 - Ideas
-- Facts
 * The original expression of ideas, fixed in some form
+- Facts
 - Methods and systems
 > Two writers may use the same idea if neither copies the other's expression.
 ? Which is generally not protected by copyright?
+* A historical fact
 - A published novel
 - A blog post
-* A historical fact
 - A written sermon manuscript
 > Facts are free for everyone to use.
 ? Does giving credit make copying a whole book lawful?
 - Yes, always
-* No: credit cures plagiarism, not infringement
 - Only for books published abroad
 - Only if the book is long
+* No: credit cures plagiarism, not infringement
 > Permission is still needed for substantial copying.
 ? How does copyright arise in Nigeria?
 - Only after registration with the Commission
@@ -248,26 +248,26 @@ Choose three pieces you have written: one independently, one for an employer or 
 > Registration is voluntary but useful as evidence.
 ? For literary works by an identified author, how long does copyright last in Nigeria under the 2022 Act?
 - 25 years from publication
-- 50 years from creation
 * The author's life plus 70 years
+- 50 years from creation
 - Forever
 > Other types of work may have different terms.
 ? A modern arrangement of an old public domain hymn is published. What is true?
-- Everything in it is free to use
 * The old words may be free, but the new arrangement may be protected
+- Everything in it is free to use
 - The whole hymn becomes protected again
 - Arrangements are never protected
 > New editions and arrangements can have their own copyright.
 ? What is the difference between an assignment and a licence?
 - There is none
-* An assignment transfers ownership; a licence grants permission while ownership stays
 - A licence transfers ownership
 - Assignments need no writing
+* An assignment transfers ownership; a licence grants permission while ownership stays
 > Nigerian law requires assignments to be in writing.
 ? A volunteer writes devotionals for a church bulletin with no agreement. Who owns the copyright?
 - Automatically the church
-* Possibly the volunteer, unless they agreed otherwise; a clear agreement is wise
 - The bulletin's printer
+* Possibly the volunteer, unless they agreed otherwise; a clear agreement is wise
 - No one
 > Ownership depends on status and agreements.
 
@@ -485,40 +485,40 @@ Look at a recent church programme, bulletin, website or presentation you know. L
 - Copying a whole article into a newsletter
 > Criticism and review with small, credited quotations is the classic case.
 ? Which consideration helps decide whether a use is fair?
-- The user's good intentions alone
 * The effect of the use on the market for the original
+- The user's good intentions alone
 - Whether the user is a Christian organisation
 - The length of the user's own work
 > Purpose, nature, amount and market effect are weighed.
 ? What is true about using copyrighted work for ministry or charity?
-* A good purpose does not by itself make copying fair
 - Ministry use is always exempt
 - Charity use is always exempt
 - Only commercial use needs permission
+* A good purpose does not by itself make copying fair
 > The usual considerations still apply.
 ? A rights holder does not reply to your permission request. What does this mean?
 - Permission is granted
-* You do not have permission
 - You may use half the work
+* You do not have permission
 - You may use it if you credit them
 > Silence is not permission.
 ? What does "NC" mean in a Creative Commons licence?
 - No credit needed
-- No changes allowed
 * Non-commercial use only
+- No changes allowed
 - No copying allowed
 > Each element sets a condition.
 ? Which Bible translation is generally in the public domain in most countries?
+* KJV
 - NIV
 - ESV
-* KJV
 - NLT
 > In the UK, the Crown holds rights in the KJV.
 ? Why should writers be careful quoting song lyrics?
 - Lyrics are never protected
-* Lyrics are short works, so even a few lines may be a substantial part
 - Lyrics can only be quoted in churches
 - Lyrics are always public domain after ten years
+* Lyrics are short works, so even a few lines may be a substantial part
 > Describe the song in your own words and quote minimally.
 ? An image appears on many websites without a watermark. What can you assume?
 - It is free to use
@@ -712,21 +712,21 @@ Search for a distinctive sentence from one of your published pieces to see wheth
 - The right to print a new edition
 > Moral rights protect the author's personal connection with the work.
 ? Under Nigeria's Copyright Act 2022, can moral rights be transferred during the author's life?
-- Yes, by any agreement
 * No; they are not transmissible during the author's life
+- Yes, by any agreement
 - Only to publishers
 - Only to employers
 > The author keeps them even after selling economic rights.
 ? What is a reversion clause?
 - A clause requiring the writer to repay fees
-* A clause returning rights to the author in certain situations, such as when a book goes out of print
 - A clause waiving moral rights
 - A clause about deadlines
+* A clause returning rights to the author in certain situations, such as when a book goes out of print
 > Reversion lets authors reuse rights publishers no longer use.
 ? A client needs to publish your blog posts on its website. What might meet that need while you keep copyright?
 - A full worldwide assignment
-* A licence to publish on its website
 - A moral rights waiver
+* A licence to publish on its website
 - No agreement
 > Licensing can meet the client's need without transferring ownership.
 ? What is a warranty in a writing contract?
@@ -736,21 +736,21 @@ Search for a distinctive sentence from one of your published pieces to see wheth
 - A promise by the publisher to print
 > Give only warranties you can honestly keep.
 ? What is usually the best first step when your work is copied without permission?
+* A private, friendly contact requesting removal, credit or a licence
 - A lawsuit
 - A public accusation online
-* A private, friendly contact requesting removal, credit or a licence
 - Ignoring it
 > Many cases end at the first step.
 ? What should a takedown notice usually include?
 - Only the infringer's name
-* Your details, your work, the location of the copy, a statement that the use is unauthorised, and that your information is accurate
 - A demand for money only
 - A copy of your whole book
+* Your details, your work, the location of the copy, a statement that the use is unauthorised, and that your information is accurate
 > Platforms need specific information to act.
 ? Why should you avoid careless infringement claims?
 - Claims are never effective
-* False claims can harm innocent people and may have legal consequences
 - Copyright cannot be enforced
+* False claims can harm innocent people and may have legal consequences
 - Only lawyers may make claims
 > Be sure before accusing.
 
@@ -925,26 +925,26 @@ Write a one-page copyright checklist for yourself, combining the two checklists 
 ### Quiz
 ? Which online practice is generally safest?
 - Copying a whole article into a WhatsApp group
-- Screenshotting and posting someone's full post
 * Sharing a link to the original article
+- Screenshotting and posting someone's full post
 - Uploading a scanned book
 > Links point readers to the original.
 ? What should you do before forwarding an article without its author's name?
-- Forward it anyway
 * Check whether you can share a link or add credit, and whether the content is true
+- Forward it anyway
 - Add your own name
 - Delete the last paragraph
 > Forwarding without credit spreads copyright and plagiarism problems.
 ? What is usually true when you post on a social media platform?
 - You lose all copyright
-* You grant the platform a licence under its terms, which you should read
 - The platform owns your work forever
 - Others may copy it freely
+* You grant the platform a licence under its terms, which you should read
 > Check what else the terms allow.
 ? What is the US Copyright Office's general position on AI-generated material?
 - It is always protected
-* Material without sufficient human authorship is not protected
 - AI tools own the copyright
+* Material without sufficient human authorship is not protected
 - It is protected for 10 years
 > Human selection, arrangement and modification may be protected.
 ? Does Nigeria's Copyright Act 2022 contain specific AI provisions?
@@ -954,21 +954,21 @@ Write a one-page copyright checklist for yourself, combining the two checklists 
 - Yes, AI outputs are public domain
 > The law is unsettled in many countries.
 ? Which precaution is wise when using AI writing tools?
-- Paste confidential client files freely
 * Read the tool's terms, check outputs and disclose where required
+- Paste confidential client files freely
 - Publish outputs without checking
 - Assume outputs never resemble existing work
 > You remain responsible for what you publish.
 ? What is a permissions register?
 - A list of banned words
-* A record of permissions and licences held, with conditions and expiry dates
 - A register of church members
 - A list of copyright lawyers
+* A record of permissions and licences held, with conditions and expiry dates
 > Organisations should not rely on memory.
 ? When should a writer seek professional advice?
 - Before every blog post
-* When signing significant contracts, facing or making claims, or when legality is genuinely unclear
 - Never
+* When signing significant contracts, facing or making claims, or when legality is genuinely unclear
 - Only after losing a court case
 > Advice early prevents expensive problems.
 
@@ -1001,9 +1001,9 @@ Show that you can apply copyright principles to your own writing and to a real s
 > Registration is voluntary evidence.
 ? What happens when copyright expires?
 - The work belongs to the government
-* The work enters the public domain and may be used freely
 - The heirs own it forever
 - The work must be destroyed
+* The work enters the public domain and may be used freely
 > New editions may still have their own copyright.
 ? Who generally owns copyright first under Nigeria's Act?
 - The publisher
@@ -1018,21 +1018,21 @@ Show that you can apply copyright principles to your own writing and to a real s
 - Published in a newspaper
 > Writing protects both parties.
 ? Which use is most likely fair dealing?
-- Printing a whole modern song for sale
 * Quoting short passages in a credited critical review
+- Printing a whole modern song for sale
 - Uploading a full textbook for students
 - Copying a whole magazine article into a newsletter
 > Purpose, amount and market effect matter.
 ? What should you do if a rights holder ignores your permission request?
 - Use the work anyway
-* Treat it as no permission and choose other material
 - Use half the work
 - Credit them and proceed
+* Treat it as no permission and choose other material
 > Silence is not permission.
 ? What does a CC BY licence require?
 - Nothing
-* Credit to the creator
 - Non-commercial use only
+* Credit to the creator
 - No changes at all
 > Follow every licence condition.
 ? Which statement about Bible translations is correct?
@@ -1042,32 +1042,32 @@ Show that you can apply copyright principles to your own writing and to a real s
 - The KJV is protected everywhere
 > Check each publisher's quotation notice.
 ? Which moral right lets an author object to harmful changes to their work?
-- The right of reproduction
 * The right of integrity
+- The right of reproduction
 - The right of distribution
 - The right of translation
 > Moral rights protect the author's honour and reputation.
 ? Which contract clause returns rights to an author in certain situations?
 - Warranty clause
-* Reversion clause
 - Payment clause
 - Termination of employment clause
+* Reversion clause
 > Reversion lets authors reuse unused rights.
 ? What is the best first step when someone copies your article online?
-* A private, courteous request for removal, credit or a licence
 - A public accusation
 - Immediate legal action
+* A private, courteous request for removal, credit or a licence
 - Copying their work in return
 > Many cases end at the first step.
 ? Who is responsible for AI-generated text that you publish?
 - The AI tool
-- The tool's developer only
 * You, the writer who publishes it
+- The tool's developer only
 - No one
 > Check outputs and follow the rules.
 ? What helps an organisation manage copyright well?
-- Relying on volunteers' memory
 * A simple policy, a permissions register, contributor agreements, training and audits
+- Relying on volunteers' memory
 - Avoiding all external material
 - Waiting until a complaint arrives
 > Simple systems prevent most problems.

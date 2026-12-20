@@ -210,21 +210,21 @@ Take an essay you have written. Label the context, focus and thesis-and-plan in 
 - Only the writer may read the text
 > English academic writing expects the writer to make things clear.
 ? Where should the main point of an English academic essay usually appear?
+* In the introduction
 - Only in the conclusion
 - In the middle of the body
-* In the introduction
 - In the bibliography
 > Readers expect the thesis early.
 ? Which opening is most suitable for an English academic essay?
 - "Since time immemorial, man has sought knowledge."
 - "Webster's dictionary defines education as…"
-* "Employers report that new graduates lack practical skills; this essay argues for compulsory placements."
 - "I greet the lecturer and my classmates."
+* "Employers report that new graduates lack practical skills; this essay argues for compulsory placements."
 > It states the problem and argument directly.
 ? Why is planning especially helpful when writing in a second language?
-* It separates deciding what to say from expressing it in English
 - It removes the need for grammar
 - It makes the essay longer
+* It separates deciding what to say from expressing it in English
 - It allows copying from sources
 > Planning reduces the mental load during drafting.
 ? If you cannot summarise a paragraph in one sentence, what does that suggest?
@@ -234,21 +234,21 @@ Take an essay you have written. Label the context, focus and thesis-and-plan in 
 - It is perfect
 > One paragraph should develop one main idea.
 ? What is a signpost?
-- A heading in capitals
 * A phrase that tells readers where they are in the text's structure
+- A heading in capitals
 - A citation
 - A footnote
 > Signposts guide readers through the structure.
 ? What should a conclusion NOT do?
 - Restate the main point
 - Show significance
-* Introduce major new evidence
 - Draw together the findings
+* Introduce major new evidence
 > New evidence belongs in the body.
 ? About what share of a 1,500-word essay do introduction and conclusion usually take together?
 - Half
-* About 15–20 per cent
 - 5 per cent
+* About 15–20 per cent
 - 40 per cent
 > They frame the body without dominating it.
 
@@ -443,45 +443,45 @@ Choose three sources on a topic you are studying. Write a paragraph of about 200
 - Quotation, paraphrase and summary
 > Claims need evidence and explicit explanation.
 ? In PEEL, what does the second E stand for?
+* Explanation
 - Evidence
 - Example
-* Explanation
 - Evaluation
 > Point, Evidence, Explanation, Link.
 ? Why include a counterargument?
-* To show fairness and strengthen your case
 - To weaken your thesis
 - To fill space
 - Because it is required in every sentence
+* To show fairness and strengthen your case
 > Considering other views shows judgement.
 ? Which claim is appropriately hedged?
 - This study proves the method is the best for all schools.
-* The results suggest the method improved reading in the six schools studied.
 - It might perhaps possibly be somewhat helpful.
+* The results suggest the method improved reading in the six schools studied.
 - Everybody knows the method works.
 > The claim matches limited evidence.
 ? Which word is a booster?
 - may
-- suggest
 * clearly
+- suggest
 - possibly
 > "Clearly" strengthens a claim.
 ? Which is a sign of over-generalisation?
+* always
 - many
 - some
-* always
 - often
 > "Always" is easy to disprove.
 ? What does a "too descriptive" comment usually mean?
 - The essay has too many adjectives
-* The essay reports sources but does not evaluate them
 - The essay is too short
 - The essay has too many headings
+* The essay reports sources but does not evaluate them
 > Evaluation shows the writer's critical voice.
 ? How should paragraphs synthesising sources be organised?
 - One paragraph per source
-* By idea, showing where sources agree and differ
 - Alphabetically by author
+* By idea, showing where sources agree and differ
 - By publication date only
 > Synthesis brings sources into conversation.
 
@@ -671,45 +671,45 @@ Take a long text you have written (at least 1,500 words). Add or improve: a plan
 - Using nicknames
 > "Reduce" becomes "reduction", for example.
 ? What is the Academic Word List?
-- A list of difficult literary words
 * A list of 570 word families common across academic subjects
+- A list of difficult literary words
 - A spelling list for primary schools
 - A list of banned words
 > Averil Coxhead published it in 2000.
 ? Which is the academic equivalent of "look into"?
 - find out
-* investigate
 - go up
 - get
+* investigate
 > "Investigate" is a precise single verb.
 ? What is patchwriting?
 - Writing in short patches of time
-* Copying a source and changing some words while keeping its structure and much of its wording
 - Writing in two languages
+* Copying a source and changing some words while keeping its structure and much of its wording
 - Quoting correctly
 > Patchwriting can be treated as plagiarism in assessed work.
 ? What is the first step to avoid patchwriting?
 - Copy the passage
-- Use a thesaurus on each word
 * Read until you understand, then close the source
+- Use a thesaurus on each word
 - Change the order of words
 > Writing from understanding prevents patchwriting.
 ? Which reporting verb suggests the writer doubts the source?
+* claims
 - demonstrates
 - notes
-* claims
 - shows
 > "Claims" can signal doubt.
 ? What is metadiscourse?
 - Discussion of metaphysics
-* Language about the text itself that guides the reader
 - A footnote style
 - A summary of sources
+* Language about the text itself that guides the reader
 > It tells readers where they are and where they are going.
 ? Which heading is most informative?
 - Findings
-* Findings: attendance rose in four of six schools
 - Section 3
+* Findings: attendance rose in four of six schools
 - Other things
 > Informative headings guide readers.
 
@@ -912,50 +912,50 @@ Write a short personal policy (150–200 words) on how you will use translation 
 ### Quiz
 ? What should come first in a report for busy international readers?
 - Acknowledgements
-- Detailed method
 * An executive summary with the main findings and recommendations
+- Detailed method
 - Appendices
 > Busy readers need the main message first.
 ? Which phrase should be replaced for an international reader?
-- 3 May 2027
 * "next tomorrow"
+- 3 May 2027
 - "Oyo State, south-west Nigeria"
 - "US$18,000"
 > Local idioms may not be understood abroad.
 ? Which tone suits a proposal to an international donor?
 - "We humbly beg your noble organisation."
 - "This project will eradicate all poverty."
-* Respectful, clear and honest about needs and risks
 - Casual and humorous
+* Respectful, clear and honest about needs and risks
 > Write as a capable, honest partner.
 ? In what order should you revise?
 - Spelling first, then argument
-* Global issues first, then paragraphs, sentences, words and surface
 - Only grammar
+* Global issues first, then paragraphs, sentences, words and surface
 - Randomly
 > Fix the big things first.
 ? What is a reverse outline?
-* One-sentence summaries of each paragraph, written after drafting
 - An outline written backwards before drafting
+* One-sentence summaries of each paragraph, written after drafting
 - A list of references
 - A summary of the conclusion
 > It reveals structural problems in a draft.
 ? What should you cut first to meet a word limit?
+* Repetition and unnecessary background
 - The counterargument
 - Evidence for main claims
-* Repetition and unnecessary background
 - The thesis
 > Protect evidence and counterarguments.
 ? Which use of translation tools is honest in assessed work?
 - Translating a whole essay and submitting it
-* Checking individual terms while writing your own English text
 - Translating a source and presenting it as your own words
 - Asking a tool to write the conclusion
+* Checking individual terms while writing your own English text
 > Tools may support understanding, not replace your writing.
 ? How is fluency best built?
 - By memorising grammar rules only
-* Through wide reading, regular writing and timed practice
 - By avoiding writing until perfect
+* Through wide reading, regular writing and timed practice
 - By using AI to write for you
 > Fluency grows with volume and practice.
 
@@ -989,21 +989,21 @@ All writing must be your own. Do not invent sources, data or quotations; use inv
 - publisher-responsible
 > The writer must make the point and connections explicit.
 ? Which opening best suits an English academic essay?
-- "Since the dawn of time, man has sought wisdom."
 * "This essay argues that compulsory placements would improve graduate employability."
+- "Since the dawn of time, man has sought wisdom."
 - "I want to thank God and my lecturer."
 - "Webster defines education as follows."
 > It states the argument directly.
 ? What should a thesis statement contain?
 - A list of all sources
-* The main point and often the main reasons
 - A proverb
 - A definition from a dictionary
+* The main point and often the main reasons
 > The thesis states the position the text will support.
 ? What should a conclusion do?
 - Introduce a new argument
-* Restate the main point, draw findings together and show significance
 - Repeat the introduction word for word
+* Restate the main point, draw findings together and show significance
 - End with a list of thanks
 > Conclusions synthesise and show implications.
 ? In the PEEL pattern, what follows the evidence?
@@ -1013,21 +1013,21 @@ All writing must be your own. Do not invent sources, data or quotations; use inv
 - The title
 > Explanation links evidence to the claim.
 ? Why include and answer a counterargument?
-- To confuse the reader
 * To show fairness and strengthen the argument
+- To confuse the reader
 - To meet the word count
 - To avoid taking a position
 > Engaging other views shows judgement.
 ? Which claim is best matched to limited evidence?
 - "This proves the method always works."
-* "These results suggest the method may help in similar schools."
 - "It might perhaps possibly maybe help."
 - "Everyone agrees it works."
+* "These results suggest the method may help in similar schools."
 > One or two hedges fit limited evidence.
 ? What does it mean to evaluate a source rather than report it?
 - To copy it accurately
-* To judge its strengths and weaknesses with reasons
 - To list its title
+* To judge its strengths and weaknesses with reasons
 - To ignore it
 > Evaluation shows critical voice.
 ? Which sentence shows appropriate academic vocabulary?
@@ -1045,13 +1045,13 @@ All writing must be your own. Do not invent sources, data or quotations; use inv
 ? Which reporting verb shows strong agreement with a source?
 - claims
 - alleges
-* demonstrates
 - suggests
+* demonstrates
 > "Demonstrates" signals the writer accepts the evidence.
 ? What is the main purpose of metadiscourse in long texts?
 - To add words
-* To guide readers through structure and connections
 - To replace evidence
+* To guide readers through structure and connections
 - To show off vocabulary
 > Guiding language orients readers.
 ? What should a report for international readers do with local acronyms?
@@ -1061,16 +1061,16 @@ All writing must be your own. Do not invent sources, data or quotations; use inv
 - Put them in an appendix only
 > International readers may not know local acronyms.
 ? In revision, what should you address first?
+* Whether the text answers the question and has a clear structure
 - Spelling
 - Punctuation
-* Whether the text answers the question and has a clear structure
 - Font size
 > Global issues come before surface issues.
 ? Which statement about AI writing tools is correct?
 - Their facts and references are always reliable
-* You should check the rules, declare use where required and verify their facts
 - They may always be used to write assessed work
 - They make learning unnecessary
+* You should check the rules, declare use where required and verify their facts
 > Integrity and verification are essential.
 
 @reading

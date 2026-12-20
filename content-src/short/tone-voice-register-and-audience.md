@@ -191,39 +191,39 @@ Rewrite this notice at the consultative level: "It has come to the notice of man
 
 ### Quiz
 ? Which term names the attitude a single message shows towards its subject and reader?
-* Tone
 - Voice
+* Tone
 - Register
 - Mode
 > Tone is the attitude of a particular message.
 ? Which best describes voice?
+* The recognisable character that runs through a writer's work
 - The level of formality chosen for a letter
 - The channel a message travels through
-* The recognisable character that runs through a writer's work
 - The subject matter of a text
 > Voice is the writer's consistent personality across texts.
 ? In Halliday's description of register, what does tenor refer to?
 - The subject and activity
-* The people involved and their relationship
 - The channel of communication
 - The length of the text
+* The people involved and their relationship
 > Tenor concerns the participants and their relationship.
 ? Why do written messages often sound colder than intended?
 - Readers dislike writing
-* Facial expression and voice are missing, so readers rely only on words and layout
 - Written English has fewer words than spoken English
+* Facial expression and voice are missing, so readers rely only on words and layout
 - Printing removes punctuation
 > Without voice and face, readers depend wholly on the text.
 ? Which of Joos's styles fits a national pledge or a legal oath?
 - Casual
+* Frozen
 - Consultative
 - Intimate
-* Frozen
 > Frozen style is fixed wording used on ceremonial occasions.
 ? Which sentence is in the clear consultative middle?
+* "The meeting has moved to Thursday at 4 p.m."
 - "It is hereby notified that the meeting is rescheduled."
 - "Meeting moved o, check am."
-* "The meeting has moved to Thursday at 4 p.m."
 - "Kindly be notified accordingly of the rescheduling."
 > It is clear, polite and neither stiff nor careless.
 ? What should never change when you adapt to an audience?
@@ -234,8 +234,8 @@ Rewrite this notice at the consultative level: "It has come to the notice of man
 > You may change how you say something, but not what is true.
 ? What is the weakness of "Most esteemed Professor, I humbly crave your indulgence…"?
 - It is too casual
-* It confuses flattery with respect and hides the request
 - It uses contractions
+* It confuses flattery with respect and hides the request
 - It is in Pidgin
 > Excessive formality obscures the request and sounds insincere.
 
@@ -401,40 +401,40 @@ Write a short message to a church member who has been in hospital for two weeks 
 - Counting the words needed
 > Audience analysis comes before drafting.
 ? Which question is NOT one of the five audience questions in this module?
+* What is their favourite colour?
 - What do they already know?
 - How do they feel about the subject?
-* What is their favourite colour?
 - What do I want them to do?
 > The five questions cover identity, knowledge, relationship, feeling and action.
 ? Who is a secondary reader?
 - The person who must act on the document
-* Someone who may also see the document, such as a forwarded recipient
 - The writer's editor only
 - Anyone who reads the first line
+* Someone who may also see the document, such as a forwarded recipient
 > Secondary readers may read the document without being its main target.
 ? When writing to a senior official, how is respect best shown?
 - By long greetings and many titles
-* By stating the request early and making it easy to answer
 - By avoiding any request
+* By stating the request early and making it easy to answer
 - By using informal language
 > Saving a senior reader's time is a form of respect.
 ? What turns an order into shared purpose when writing to staff?
 - Capital letters
-- A threat of sanctions
 * A reason for the instruction
+- A threat of sanctions
 - A longer greeting
 > Reasons help readers understand and comply.
 ? Which tone best suits an angry customer?
+* Respectful, acknowledging and specific
 - Cheerful and brief
 - Defensive and detailed
-* Respectful, acknowledging and specific
 - Sarcastic
 > Acknowledgement and specifics calm angry readers.
 ? Why should humour and idiom be used with care?
 - They are always unprofessional
-* They depend on shared culture and can confuse or hurt readers
 - They are grammatically incorrect
 - They make documents too short
+* They depend on shared culture and can confuse or hurt readers
 > Humour and idiom need shared ground.
 ? What does Proverbs 25:20 warn against?
 - Speaking too slowly
@@ -621,45 +621,45 @@ Look at the last ten messages you sent in a work or ministry group. Mark any tha
 - Voice, mode, field and tenor
 > The module treats tone as four adjustable dials.
 ? When is hedging honest?
-- When a decision has been made but you fear the reaction
 * When you are genuinely uncertain about a claim
+- When a decision has been made but you fear the reaction
 - Whenever you write to seniors
 - In every safety warning
 > Hedging should reflect real uncertainty, not hide decisions.
 ? What is the best way to show urgency?
 - Write the whole message in capitals
 - Add several exclamation marks
-* State the action, deadline and consequence clearly at the start
 - Send the message many times
+* State the action, deadline and consequence clearly at the start
 > Clear action and deadline show urgency without panic.
 ? In the bad-news pattern, what usually comes just before the news itself?
 - A joke
-* A brief, honest reason
 - A list of the reader's faults
+* A brief, honest reason
 - The closing goodwill
 > The reason prepares the reader for the decision.
 ? Which is a real apology?
 - "We regret any inconvenience that may have been caused."
-- "Mistakes happen to everyone."
 * "We are sorry your salary was paid late; it was our error, and we have changed the procedure."
+- "Mistakes happen to everyone."
 - "Sorry if you were offended."
 > It names the wrong, takes responsibility and says what will change.
 ? What makes criticism helpful?
-- It describes the person's character
 * It is specific, about the work, and points forward
+- It describes the person's character
 - It is delivered publicly
 - It avoids any mention of the problem
 > Helpful feedback targets the work and gives a way forward.
 ? How should a wrong post in a group chat be handled?
 - Shame the person publicly so others learn
 - Ignore it completely
-* Correct the facts publicly and kindly, and raise anything else privately
 - Remove the person from the group at once
+* Correct the facts publicly and kindly, and raise anything else privately
 > Correct facts publicly; correct people privately.
 ? Why should emojis be avoided in a condolence message?
-* They can make a serious message seem light or careless
 - They are banned on all apps
 - They are grammatically wrong
+* They can make a serious message seem light or careless
 - They take too long to type
 > Emojis suit light messages, not grief or discipline.
 
@@ -838,21 +838,21 @@ Take a document of three or more pages that you or your organisation produced. R
 - The number of pages
 > Voice comes from consistent choices in words, rhythm, images, stance and values.
 ? What is the main danger of imitating another writer for too long?
+* Your writing can sound hollow and borrowed
 - It is illegal
 - It improves your grammar too much
-* Your writing can sound hollow and borrowed
 - Readers will always notice the source
 > Imitation helps learning, but a borrowed voice lacks life.
 ? What does Amos's prophecy show about voice?
 - Only trained prophets have voices
-* God used the images of Amos's own life and work
 - Voice should be hidden in prophecy
 - Farming images are unsuitable for Scripture
+* God used the images of Amos's own life and work
 > Amos's shepherd and fruit images reflect his own background.
 ? Why should voice words in a guide be paired with "not" phrases?
 - To make the guide longer
-* To show the limit of each quality, so that it is not overdone
 - Because adjectives are forbidden
+* To show the limit of each quality, so that it is not overdone
 - To criticise other organisations
 > Boundaries make vague adjectives usable.
 ? Which item belongs in an organisational voice guide?
@@ -869,14 +869,14 @@ Take a document of three or more pages that you or your organisation produced. R
 > Different authors bring different voices unless edited.
 ? What should one editor do when unifying a shared document?
 - Correct spelling only
-* Rewrite where needed so the document reads as one voice
 - Add a new section
 - Remove all tables
+* Rewrite where needed so the document reads as one voice
 > Unifying voice may require rewriting, not just proofreading.
 ? When is a change of tone in a document acceptable?
 - Never
-* When it is deliberate and signalled, such as moving to an urgent recommendation
 - Whenever a new author starts
+* When it is deliberate and signalled, such as moving to an urgent recommendation
 - Only in the appendices
 > Planned, signalled shifts serve the reader.
 
@@ -1061,45 +1061,45 @@ Find a harsh, timid or pompous message (your own, or one you write deliberately)
 - Using only one register
 > Code-switching moves between languages or varieties.
 ? Where is Pidgin usually most suitable in writing?
+* A community radio announcement for a broad local audience
 - An academic thesis
 - A loan application
-* A community radio announcement for a broad local audience
 - A legal contract
 > Pidgin reaches broad local audiences in informal and broadcast channels.
 ? How should a local term like "go-slow" be handled for international readers?
 - Leave it unexplained
-* Replace it or explain it once
 - Put it in capitals
 - Translate it into Pidgin
+* Replace it or explain it once
 > International readers may not know local terms.
 ? Why did the advert-style funeral announcement fail?
 - It was too short
-* Its register did not match the dignity the genre expects
 - It mentioned the church
+* Its register did not match the dignity the genre expects
 - It gave the date
 > The genre expects a dignified register.
 ? What is the best way to serve readers with very different needs in one document?
 - Write only for experts
-- Write only for newcomers
 * Use layers: a plain summary, then detail and clear headings
+- Write only for newcomers
 - Produce no summary
 > Layered registers let each reader find what they need.
 ? Which symptom suggests excessive hedging and apology?
-- Sounding pompous
 * Sounding timid
+- Sounding pompous
 - Sounding bureaucratic
 - Sounding preachy
 > Too many hedges and apologies make writing timid.
 ? Which phrase is a typical trigger word to check in a tone review?
 - "Thank you"
 - "Dear Mrs Ojo"
-* "Obviously"
 - "By Friday"
+* "Obviously"
 > "Obviously" can imply the reader is slow.
 ? How should you give tone feedback to a colleague?
 - Tell them they are rude
-* Describe the effect of the words and suggest a rewrite
 - Rewrite everything without comment
+* Describe the effect of the words and suggest a rewrite
 - Say nothing to avoid offence
 > Feedback on effects, with a suggestion, helps without wounding.
 
@@ -1129,46 +1129,46 @@ All work must be your own. Use invented names for individuals in your messages.
 - Voice is only used in speech
 > Tone varies by message; voice is consistent across a writer's work.
 ? Halliday's three factors of register are:
+* Field, tenor and mode
 - Grammar, spelling and punctuation
 - Formal, informal and frozen
-* Field, tenor and mode
 - Audience, purpose and length
 > Field, tenor and mode describe the situation that shapes register.
 ? Which of Joos's styles do most professional documents use?
 - Frozen or intimate
-* Formal or consultative
 - Casual or intimate
 - Only frozen
+* Formal or consultative
 > Professional writing usually sits in the formal or consultative band.
 ? What should you do first when writing to a busy senior official?
 - Write three paragraphs of greetings
-* State your request early and clearly
 - Avoid stating any request
+* State your request early and clearly
 - Use Pidgin to build closeness
 > Saving the reader's time shows respect.
 ? Which reader state calls for a gentle, brief and sincere tone?
 - Excited
-- Sceptical
 * Grieving
+- Sceptical
 - Expert
 > Grieving readers need gentleness and brevity.
 ? Which is an example of honest hedging?
-- "It might perhaps be advisable to postpone" when you have already postponed
 * "The results suggest, but do not prove, that attendance improved"
+- "It might perhaps be advisable to postpone" when you have already postponed
 - "This programme will certainly end poverty"
 - "Possibly, maybe, we will think"
 > Hedging is honest when the uncertainty is real.
 ? In the bad-news pattern, what should the closing do?
 - Repeat the bad news firmly
-* Offer goodwill without repeating the bad news
 - Apologise many times
 - Threaten consequences
+* Offer goodwill without repeating the bad news
 > The close maintains the relationship.
 ? Which apology is strongest?
 - "Sorry for any inconvenience."
 - "Mistakes happen."
-- "We apologise if anyone felt offended."
 * "We are sorry the delivery was late; it was our error, and we have changed our process."
+- "We apologise if anyone felt offended."
 > It names the wrong, accepts responsibility and states the remedy.
 ? In a group chat, how should a factual error by a member be handled?
 - Ignore it
@@ -1177,21 +1177,21 @@ All work must be your own. Use invented names for individuals in your messages.
 - Remove the member
 > Correct facts publicly; correct people privately.
 ? What should a voice guide pair with each voice word?
-- A Bible verse
 * A "not" phrase that shows its limit
+- A Bible verse
 - A colour
 - A staff member's name
 > Limits make voice words usable.
 ? Why do long documents need a separate tone review?
 - Tone never changes
-* Different sections and authors cause unplanned shifts in voice and tone
 - Grammar checkers fix tone automatically
 - Only the introduction matters
+* Different sections and authors cause unplanned shifts in voice and tone
 > Drift between sections must be found and unified.
 ? When is Pidgin a good choice in writing?
 - In a contract
-* In a radio announcement for a broad local audience who speak it
 - In a research report
+* In a radio announcement for a broad local audience who speak it
 - In a letter to a foreign embassy
 > Pidgin suits broad local audiences in suitable channels.
 ? Which sentence best matches the register of a funeral announcement?
@@ -1201,16 +1201,16 @@ All work must be your own. Use invented names for individuals in your messages.
 - "Big celebration loading!"
 > Funeral announcements expect a dignified register.
 ? What is the best first step in reviewing a draft for tone?
-- Change the font
 * State its purpose and reader in one sentence
+- Change the font
 - Add exclamation marks
 - Shorten every sentence
 > Tone can only be judged against purpose and reader.
 ? When fixing a harsh complaint letter, what should you keep?
 - The accusations
 - The threats
-* The firmness and the facts
 - The capital letters
+* The firmness and the facts
 > Remove hostility, but keep firmness, facts and a clear request.
 
 @reading

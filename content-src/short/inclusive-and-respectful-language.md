@@ -175,21 +175,21 @@ List five euphemisms used in your workplace, church or community (for example, "
 - To make writing longer
 > Genesis 1:27 grounds human dignity in God's image.
 ? What is a simple test for describing people?
-- Count the adjectives
 * Write as if the people described will read it
+- Count the adjectives
 - Use only formal words
 - Avoid all names
 > Assuming the subject is present prevents careless insult.
 ? When should a person's ethnicity be mentioned in a news report?
 - Always, for completeness
 - Never, under any circumstances
-* Only when it is relevant to the story
 - Only in the headline
+* Only when it is relevant to the story
 > Relevance decides whether a personal feature belongs in the text.
 ? Which phrase puts the person first?
 - epileptic
-* a woman with epilepsy
 - the epileptic woman case
+* a woman with epilepsy
 - epilepsy patient type
 > People-first language treats the person as primary.
 ? Why are "positive" stereotypes still a problem?
@@ -199,16 +199,16 @@ List five euphemisms used in your workplace, church or community (for example, "
 - They are only used in fiction
 > Any stereotype replaces the individual with a type.
 ? Which is a misleading euphemism?
-- "a man who is blind"
 * "financial irregularities" when the facts show theft
+- "a man who is blind"
 - "passed on" in a condolence letter
 - "disabled people"
 > Euphemism misleads when it hides clear wrongdoing.
 ? What is "respectful precision"?
 - Polite words regardless of accuracy
-* The most accurate word that also honours the person
 - Avoiding all description
 - Using only medical terms
+* The most accurate word that also honours the person
 > Respect and accuracy work together.
 ? How should a writer respond when people disagree about terms?
 - Mock those who prefer other terms
@@ -366,27 +366,27 @@ Choose a policy, handbook page or set of instructions from your workplace, schoo
 
 ### Quiz
 ? In formal and international writing, which term is usually safer than "tribe"?
-* ethnic group, or the group's own name
 - clan
+* ethnic group, or the group's own name
 - native race
 - regional type
 > "Ethnic group" or the people's own name avoids colonial overtones.
 ? When should a suspect's ethnicity be mentioned in a crime report?
-- Always
 * Only when relevant and confirmed, for example to identify a suspect police are seeking
+- Always
 - Only if it is a minority group
 - Only in the headline
 > Unnecessary ethnic labels in crime reporting blame whole peoples.
 ? Which description is accurate and fair?
 - "Muslim terrorists attacked the village."
-* "Boko Haram insurgents attacked the village."
 - "Northern terrorists attacked the village."
 - "Religious people attacked the village."
+* "Boko Haram insurgents attacked the village."
 > Name the group responsible, not a whole faith or region.
 ? What does respectful writing about other faiths require?
 - Pretending all beliefs are the same
-* Accuracy and courtesy, even while stating your own convictions
 - Avoiding any mention of other faiths
+* Accuracy and courtesy, even while stating your own convictions
 - Quoting only critics of other faiths
 > Conviction and courtesy can go together.
 ? Which phrase is the best replacement for "manpower"?
@@ -396,21 +396,21 @@ Choose a policy, handbook page or set of instructions from your workplace, schoo
 - male power
 > "Workforce" includes everyone.
 ? How should a KJV verse that uses "man" generically be quoted?
+* Quote it accurately as written
 - Change it to "person"
 - Remove it
-* Quote it accurately as written
 - Paraphrase it with "they"
 > Scripture is quoted as written; your own prose can be inclusive.
 ? Which salutation suits a school letter to all families?
 - Dear Sir
 - Dear Father
-* Dear Parent or Guardian
 - Dear Mr and Mrs
+* Dear Parent or Guardian
 > It includes every household.
 ? Why avoid "lady doctor"?
 - It is too long
-* It suggests a woman doctor is an exception
 - Doctors dislike titles
+* It suggests a woman doctor is an exception
 - It is spelt wrongly
 > Unnecessary marking implies the role normally belongs to men.
 
@@ -583,45 +583,45 @@ Rewrite a fundraising appeal or charity report so that it treats the people in i
 - immobile person
 > A wheelchair gives mobility; "uses" describes it accurately.
 ? What is the best way to choose between person-first and identity-first language?
+* Follow the preference of the person or community, with person-first as a common default
 - Always use identity-first
 - Always use person-first
-* Follow the preference of the person or community, with person-first as a common default
 - Avoid mentioning disability at all
 > Preference of the people described is the best guide.
 ? What is wrong with the "inspiration" story about disability?
 - It is too short
-* It praises people merely for ordinary activities, making disability the main point
 - It uses medical terms
 - It avoids names
+* It praises people merely for ordinary activities, making disability the main point
 > Treating ordinary life as heroic still centres the disability.
 ? Which phrase is preferred when writing about suicide?
 - committed suicide
-* died by suicide
 - successful suicide
+* died by suicide
 - suicide victim
 > "Committed" echoes the language of crime.
 ? Why should diagnosis names not be used as casual insults?
-* They make real conditions seem trivial or shameful
 - They are too technical
+* They make real conditions seem trivial or shameful
 - They are always misspelled
 - They are only for doctors
 > Casual use adds to stigma.
 ? Which description of poverty is most respectful?
+* families who cannot afford three meals a day
 - the less privileged masses
 - wretched villagers
-* families who cannot afford three meals a day
 - beggars and illiterates
 > Specific facts describe a circumstance without labelling people.
 ? How should children's stories be used in public writing?
 - Freely, with full names
-* With permission from parents or guardians, protecting privacy
 - Only if the story is sad
 - Never under any circumstances
+* With permission from parents or guardians, protecting privacy
 > Children's privacy and dignity must be protected.
 ? What does James 2 condemn?
 - Writing about poverty
-* Favouritism based on wealth
 - Helping the poor
+* Favouritism based on wealth
 - Honouring elders
 > James condemns partiality toward the rich.
 
@@ -798,16 +798,16 @@ Write a 600-word article or report about a group of people, or choose one you ha
 - Reports with statistics
 > The term criticises exploitative images of suffering.
 ? Which story shows agency?
-- "Mrs Okon was rescued from poverty by our generosity."
 * "With a ₦50,000 loan, Mrs Okon expanded her shop and trains two apprentices."
+- "Mrs Okon was rescued from poverty by our generosity."
 - "Poor Mrs Okon had nothing until we came."
 - "We saved Mrs Okon."
 > Agency shows people acting and choosing.
 ? What should alt text for a meaningful image contain?
 - The file name
 - The word "image"
-* A short description of what the image shows and why it matters
 - The photographer's name only
+* A short description of what the image shows and why it matters
 > Alt text conveys the image's meaning to screen reader users.
 ? Which link text is most accessible?
 - Click here
@@ -816,22 +816,22 @@ Write a 600-word article or report about a group of people, or choose one you ha
 - Link
 > Descriptive links tell readers where they lead.
 ? Why should colour not be used alone to show meaning?
-* Some readers cannot distinguish colours
 - Colour printing is expensive
+* Some readers cannot distinguish colours
 - Colours are unprofessional
 - Screen readers dislike colour
 > Add words or symbols so meaning does not depend on colour.
 ? What is a sensitivity reader's role?
-- To censor the writer
 * To point out wording that may be inaccurate or hurtful, so the writer can decide
+- To censor the writer
 - To rewrite the whole text
 - To approve publication legally
 > They help writers see blind spots.
 ? What should be the first response to a complaint about hurtful wording?
 - Reply immediately to defend yourself
-* Listen and read the message fully
 - Delete the complaint
 - Remove the whole article
+* Listen and read the message fully
 > Listening comes before responding.
 ? If you consider a complaint and still believe your wording was fair, what should you do?
 - Ignore the complaint
@@ -872,33 +872,33 @@ Use invented names for private individuals, and do not reproduce anyone's privat
 > Relevance decides whether to mention a feature at all.
 ? What is the main danger of euphemism?
 - It is always rude
-* It can hide responsibility, wrongdoing or facts readers need
 - It is too direct
 - It uses Latin
+* It can hide responsibility, wrongdoing or facts readers need
 > Respect must not become a way to hide the truth.
 ? Which is the best rewrite of "Fulani herdsmen attacked as they always do"?
 - "Northerners attacked again."
-* "Armed men attacked two villages, according to the chairman; police have made no arrests."
 - "Herders attacked, as expected."
+* "Armed men attacked two villages, according to the chairman; police have made no arrests."
 - "The usual attackers struck."
 > State confirmed facts and sources without blaming a people.
 ? How can Christian writers write about other faiths?
 - Mock them to show conviction
-- Pretend all faiths are the same
 * State convictions honestly while describing other faiths accurately and courteously
+- Pretend all faiths are the same
 - Avoid mentioning faith
 > Conviction and courtesy belong together.
 ? Which sentence includes everyone without changing Scripture?
-- Quoting a KJV verse with "man" changed to "person"
 * Writing "Students must submit their projects" in your own prose
+- Quoting a KJV verse with "man" changed to "person"
 - Writing "Each student must submit his project"
 - Removing the verse
 > Use inclusive wording in your own prose; quote Scripture as written.
 ? Which form field suits all families?
 - Father's name
 - Husband's name
-* Parent or guardian's name
 - Head of house (male)
+* Parent or guardian's name
 > It includes every kind of household.
 ? Which phrase is respectful?
 - deaf and dumb
@@ -908,21 +908,21 @@ Use invented names for private individuals, and do not reproduce anyone's privat
 > It puts the person first and avoids pity.
 ? Which is the best description of a person in a mental health crisis?
 - He went mad
-- She is a lunatic
 * He experienced a serious mental health crisis and received treatment
+- She is a lunatic
 - He is a mental case
 > Accurate, non-stigmatising language encourages help-seeking.
 ? Which description of poverty respects people?
-- the wretched masses
 * families who lost their harvest to floods
+- the wretched masses
 - the downtrodden poor
 - beggars
 > Specific circumstances describe without labelling.
 ? What makes a fundraising story dignified?
 - Showing people at their most distressed
-* Showing people as named, capable actors, with consent
 - Hiding the need entirely
 - Using no names or facts
+* Showing people as named, capable actors, with consent
 > Dignity, agency and consent make stories respectful.
 ? Which practice improves digital accessibility?
 - Using bold text instead of headings
@@ -931,14 +931,14 @@ Use invented names for private individuals, and do not reproduce anyone's privat
 - Showing phone numbers only in images
 > Screen readers depend on these features.
 ? When someone says your writing hurt them, what should you do first?
-* Listen fully before responding
 - Defend yourself at once
+* Listen fully before responding
 - Delete the article
 - Ignore it
 > Listening first leads to a wise response.
 ? What belongs in an organisation's respectful-language guide?
-- Staff salaries
 * Preferred terms for groups the organisation writes about, with examples
+- Staff salaries
 - A list of insults
 - Only legal disclaimers
 > A practical guide records preferred terms and examples.

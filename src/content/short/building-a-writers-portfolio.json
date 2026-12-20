@@ -44,34 +44,34 @@
     {
      "q": "Why can a portfolio succeed where a CV's claims do not?",
      "options": [
-      "It is longer",
       "Readers trust evidence of actual work more than descriptions of skill",
+      "It is longer",
       "It replaces interviews",
       "It contains references"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "A portfolio shows what you can do."
     },
     {
      "q": "What is a master collection?",
      "options": [
       "The portfolio sent to every opportunity",
-      "A store of all your good work from which specific portfolios are built",
       "A published book",
-      "A list of clients"
+      "A list of clients",
+      "A store of all your good work from which specific portfolios are built"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Specific portfolios are drawn from it."
     },
     {
      "q": "What should a portfolio brief answer first?",
      "options": [
       "Which font to use",
-      "What the portfolio's goal is and who will read it",
       "How many pages it has",
+      "What the portfolio's goal is and who will read it",
       "Which platform is fashionable"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "The brief guides every later decision."
     },
     {
@@ -88,34 +88,34 @@
     {
      "q": "Where does a good portfolio goal sit?",
      "options": [
-      "Wherever the pay is highest",
       "Where your strengths, sustainable interests and real needs meet",
+      "Wherever the pay is highest",
       "In the most fashionable niche",
       "Wherever friends are working"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Goals need skill, interest and demand."
     },
     {
      "q": "What does an audit table record?",
      "options": [
       "Only titles and dates",
-      "Form, date, reader, quality, relevance, permission and evidence for each piece",
       "Only published pieces",
-      "Only pieces with results"
+      "Only pieces with results",
+      "Form, date, reader, quality, relevance, permission and evidence for each piece"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "It makes selection easier and reveals patterns and gaps."
     },
     {
      "q": "You lightly revise a previously published article for your portfolio. What should you do?",
      "options": [
       "Present it as the original published version",
-      "Show the published version or label the revision clearly",
       "Remove the publication's name",
+      "Show the published version or label the revision clearly",
       "Change the date"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Never present revised work as the original approved piece."
     }
    ]
@@ -155,23 +155,23 @@
     {
      "q": "Which piece should usually come first in a portfolio?",
      "options": [
+      "The strongest, most relevant piece",
       "The oldest piece",
       "The longest piece",
-      "The strongest, most relevant piece",
       "A piece in a form the reader does not need"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Many readers look only at the first two or three pieces."
     },
     {
      "q": "What is a spec sample?",
      "options": [
       "A piece secretly copied from a client",
-      "A piece written to show what you could do, not commissioned by a client",
       "A published newspaper article",
-      "A piece written by an AI tool"
+      "A piece written by an AI tool",
+      "A piece written to show what you could do, not commissioned by a client"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Spec samples must be labelled clearly."
     },
     {
@@ -199,12 +199,12 @@
     {
      "q": "You ghostwrote a book for a businessman under an agreement not to disclose your role. What should you do?",
      "options": [
+      "Leave it out and, if appropriate, describe the skill only in general terms",
       "Include the book with your name",
       "Include it but blur the title",
-      "Leave it out and, if appropriate, describe the skill only in general terms",
       "Mention it only to close friends"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Ghostwriting agreements must be respected completely."
     },
     {
@@ -212,21 +212,21 @@
      "options": [
       "Whenever names are removed",
       "Never under any circumstances",
-      "Only where it is permitted, with details removed and clearly labelled",
-      "Only to friends"
+      "Only to friends",
+      "Only where it is permitted, with details removed and clearly labelled"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Redaction is not a way around a confidentiality promise."
     },
     {
      "q": "How should you describe a report you co-wrote?",
      "options": [
       "As your sole work",
-      "By stating exactly which parts you wrote",
       "Without mentioning anyone else",
+      "By stating exactly which parts you wrote",
       "As the team leader's work"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Accurate credit is part of integrity."
     }
    ]
@@ -266,12 +266,12 @@
     {
      "q": "A client says your newsletter \"seemed popular\", but you have no figures. What result can you honestly write?",
      "options": [
-      "\"Increased readership by 200%\"",
       "\"The client reported positive feedback from readers\"",
+      "\"Increased readership by 200%\"",
       "\"The most successful newsletter in Nigeria\"",
       "Nothing at all"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "State only what you know."
     },
     {
@@ -279,21 +279,21 @@
      "options": [
       "Written by the writer and attributed to a client",
       "Improved to sound stronger",
-      "Quoted accurately with permission",
-      "Used without names or permission"
+      "Used without names or permission",
+      "Quoted accurately with permission"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Never invent or \"improve\" a testimonial."
     },
     {
      "q": "Which format usually suits a specific job application?",
      "options": [
       "A shared folder with open permissions",
-      "A well-organised PDF portfolio",
       "A list of links in a text message",
+      "A well-organised PDF portfolio",
       "Printed copies only"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "PDFs are easy to attach and keep a controlled layout."
     },
     {
@@ -310,23 +310,23 @@
     {
      "q": "Why keep backup copies of published samples?",
      "options": [
-      "To edit them later",
       "Publications' websites may remove or move them",
+      "To edit them later",
       "Backups replace case notes",
       "Backups are required by law"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Broken links can remove your evidence."
     },
     {
      "q": "Which bio sentence is strongest?",
      "options": [
       "\"I am a passionate, result-driven writer who can write anything.\"",
-      "\"I write grant proposals for education charities in Nigeria and the UK.\"",
       "\"I am the best writer in my city.\"",
-      "\"Writing is my life and my passion.\""
+      "\"Writing is my life and my passion.\"",
+      "\"I write grant proposals for education charities in Nigeria and the UK.\""
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Specific facts persuade more than adjectives."
     },
     {
@@ -377,78 +377,78 @@
     {
      "q": "What should a cover email for a portfolio do?",
      "options": [
+      "Name the opportunity, link key samples to the reader's needs and say what is attached",
       "Repeat every case note",
       "Run to several pages",
-      "Name the opportunity, link key samples to the reader's needs and say what is attached",
       "Avoid mentioning the portfolio"
      ],
-     "answer": 2,
+     "answer": 0,
      "why": "Keep it short; the portfolio carries the evidence."
     },
     {
      "q": "Why do some applications fail before samples are read?",
      "options": [
       "The samples are too good",
-      "Instructions on number, format or file type were ignored",
       "Editors never read portfolios",
-      "Cover emails are too short"
+      "Cover emails are too short",
+      "Instructions on number, format or file type were ignored"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Following instructions is evidence of care."
     },
     {
      "q": "What is a pitch?",
      "options": [
       "A bulk advertisement sent to many organisations",
-      "A short, personal message offering your writing to someone who has not advertised",
       "A complaint to an editor",
+      "A short, personal message offering your writing to someone who has not advertised",
       "A published article"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Personal, relevant pitches are respectful and effective."
     },
     {
      "q": "You receive no reply to a pitch. What should you do?",
      "options": [
       "Send daily reminders",
-      "Complain publicly",
       "Send one polite follow-up after a reasonable time, then move on graciously",
+      "Complain publicly",
       "Never contact anyone again"
      ],
-     "answer": 2,
+     "answer": 1,
      "why": "One courteous follow-up is enough."
     },
     {
      "q": "When should you capture a project's final version and context?",
      "options": [
-      "Only when you need a portfolio",
       "Immediately after each project",
+      "Only when you need a portfolio",
       "Once every five years",
       "Never; rely on memory"
      ],
-     "answer": 1,
+     "answer": 0,
      "why": "Details are forgotten quickly."
     },
     {
      "q": "When should a sample be retired?",
      "options": [
       "Never",
-      "When newer work shows the skill better, facts are outdated or permission is withdrawn",
       "Only when it is a year old",
-      "Whenever a reader criticises it"
+      "Whenever a reader criticises it",
+      "When newer work shows the skill better, facts are outdated or permission is withdrawn"
      ],
-     "answer": 1,
+     "answer": 3,
      "why": "Retired pieces stay in your private collection."
     },
     {
      "q": "Which question belongs on the integrity checklist?",
      "options": [
       "Is my portfolio longer than others'?",
-      "Are all results, figures and testimonials accurate?",
       "Did I use the most expensive platform?",
+      "Are all results, figures and testimonials accurate?",
       "Are my samples all published?"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "Accuracy protects your reputation."
     }
    ]
@@ -469,34 +469,34 @@
   {
    "q": "Which should you decide before selecting samples?",
    "options": [
-    "The portfolio's colour scheme",
     "Its goal and target reader",
+    "The portfolio's colour scheme",
     "The platform's popularity",
     "The number of pages"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "The brief guides every choice."
   },
   {
    "q": "What does an audit of existing work help you find?",
    "options": [
     "Only your oldest pieces",
-    "Your strongest pieces, patterns and gaps",
     "Other writers' work",
-    "Clients' contact details"
+    "Clients' contact details",
+    "Your strongest pieces, patterns and gaps"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "Most writers have more material than they realise."
   },
   {
    "q": "Which four tests guide sample selection?",
    "options": [
     "Length, age, cost and fame",
-    "Quality, relevance, range and evidence",
     "Popularity, colour, design and size",
+    "Quality, relevance, range and evidence",
     "Topic, title, date and font"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "One weak piece can weaken the whole set."
   },
   {
@@ -513,34 +513,34 @@
   {
    "q": "Which material should never appear in a portfolio?",
    "options": [
+    "Confidential documents you promised not to share",
     "Your own blog posts",
     "Published articles with your by-line",
-    "Confidential documents you promised not to share",
     "Volunteer work shown with permission"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "Confidentiality promises must be kept."
   },
   {
    "q": "How should team work be credited?",
    "options": [
-    "By stating your exact role",
     "As your sole work",
     "Without mentioning your role",
-    "As the work of whoever led the team"
+    "As the work of whoever led the team",
+    "By stating your exact role"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "Accurate credit is part of integrity."
   },
   {
    "q": "What makes a case note persuasive?",
    "options": [
     "Inflated praise of your own skill",
-    "Specific facts about context, brief, role, approach and honest result",
     "Great length",
+    "Specific facts about context, brief, role, approach and honest result",
     "Avoiding any mention of the client"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "Factual notes frame the evidence."
   },
   {
@@ -557,56 +557,56 @@
   {
    "q": "What should a PDF portfolio include?",
    "options": [
-    "Every piece you have ever written",
     "A cover, introduction, contents, samples with case notes, and bio and contact details",
+    "Every piece you have ever written",
     "Only links to social media",
     "Personal photographs from holidays"
    ],
-   "answer": 1,
+   "answer": 0,
    "why": "A clear structure helps busy readers."
   },
   {
    "q": "What is the strongest kind of bio sentence?",
    "options": [
     "One full of adjectives of self-praise",
-    "One stating what you write, for whom, with specific evidence",
     "One claiming you can write anything",
-    "One that hides your field"
+    "One that hides your field",
+    "One stating what you write, for whom, with specific evidence"
    ],
-   "answer": 1,
+   "answer": 3,
    "why": "Specific facts persuade."
   },
   {
    "q": "What is tailoring?",
    "options": [
     "Changing samples' content to match each job",
-    "Choosing and ordering true evidence for each reader's needs",
     "Sending identical portfolios widely",
+    "Choosing and ordering true evidence for each reader's needs",
     "Removing case notes"
    ],
-   "answer": 1,
+   "answer": 2,
    "why": "Tailoring never invents experience."
   },
   {
    "q": "How should you follow up a pitch that gets no reply?",
    "options": [
-    "Once, politely, after a reasonable time, then move on",
     "Daily until they reply",
+    "Once, politely, after a reasonable time, then move on",
     "With a public complaint",
     "Never"
    ],
-   "answer": 0,
+   "answer": 1,
    "why": "Courtesy protects your reputation."
   },
   {
    "q": "Which habit keeps a portfolio accurate over time?",
    "options": [
+    "A regular maintenance routine and an integrity check before each use",
     "Updating it only when desperate",
     "Never removing old samples",
-    "A regular maintenance routine and an integrity check before each use",
     "Copying other writers' portfolios"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "A portfolio is never finished."
   }
  ],
