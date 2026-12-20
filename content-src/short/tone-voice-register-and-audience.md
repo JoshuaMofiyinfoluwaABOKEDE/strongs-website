@@ -1,0 +1,1222 @@
+@slug tone-voice-register-and-audience
+@title Tone, Voice, Register and Audience
+@category foundations
+@level Intermediate
+@effort 3–4 hours a week
+@hours 14–18 hours
+@summary Learn to sound right for every reader: tell tone, voice and register apart, analyse an audience before you write, control formality, warmth, confidence and urgency, deliver hard news with grace, build a consistent personal or organisational voice, and move between registers, including Nigerian settings where English, Pidgin and respect forms meet.
+@about Two writers can give the same facts and get opposite results. One letter makes a parent feel respected; another, with the same information, makes the parent angry. One church announcement draws volunteers; another sounds like a scolding. The difference is rarely grammar. It is tone, voice and register, and whether the writer understood the audience. This course teaches you to hear and control those qualities. You will learn what each term means and how they work together, using established ideas such as Halliday's field, tenor and mode and Martin Joos's five styles. You will analyse readers: their knowledge, their relationship to you, their culture and their likely feelings. You will practise adjusting formality, warmth, confidence and urgency; writing apologies, refusals and bad news; and keeping tone steady in emails and chat messages. You will then build a voice of your own and an organisational voice guide, and learn to move between registers without losing yourself. Examples come from Nigerian offices, schools, churches, NGOs and businesses, with international cases alongside.
+@audience Students, secretaries and administrators, teachers, church and NGO communicators, civil servants, business owners, content writers and anyone whose writing must suit different readers.
+@prerequisites None: open to everyone. Builds on: Plain English and Concise Writing. Leads to: Inclusive and Respectful Language. Related: Formal and Informal Letters; Word Choice: Precision, Concision and Connotation; Brand Storytelling.
+@objectives
+- Distinguish tone, voice and register, and explain how each shapes a reader's response
+- Analyse an audience's knowledge, relationship, culture and feelings before writing
+- Adjust formality, warmth, confidence and urgency deliberately
+- Deliver apologies, refusals, criticism and bad news with honesty and grace
+- Develop a consistent personal voice and write an organisational voice guide
+- Move between registers and varieties of English appropriately for Nigerian and international readers
+@outcomes
+- Write an audience profile for a real writing task
+- Rewrite one message in three registers for three readers
+- Draft a bad-news letter that is clear, honest and respectful
+- Produce a one-page voice guide for an organisation or ministry
+- Diagnose and repair tone problems in a colleague's draft
+
+# Understanding tone, voice and register | What the three terms mean and how they work together.
+## Why tone matters | Proverbs 15:1; Colossians 4:6
+"A soft answer turneth away wrath: but grievous words stir up anger" (Proverbs 15:1). The words in a message carry facts, but the way they are said carries a relationship. Readers react to that relationship first. If they feel insulted, talked down to or ignored, they may never weigh your facts at all.
+
+### Readers hear before they understand
+Reading feels silent, but readers "hear" a voice behind every text. They form an impression within a few lines: friendly or cold, confident or nervous, respectful or rude. That impression decides how generously they read the rest. A clear request in a hostile tone is often refused; a hard message in a respectful tone is often accepted.
+
+### Tone is part of meaning
+Compare these two lines to a staff member who submitted a report late:
+- "Your report was late again. This is unacceptable."
+- "Your report reached me two days after the deadline. I need it by Friday at noon from now on, because the board meets that afternoon."
+
+Both state the problem. The first gives a verdict and invites defence. The second gives facts, a clear expectation and a reason, and invites correction. The words chosen change what the message means to the reader, not merely how it sounds.
+
+### Where tone problems come from
+Most tone problems are not deliberate. They arise when a writer:
+- writes while angry, tired or rushed;
+- forgets who the reader is, or writes to an imagined reader instead of the real one;
+- copies a template made for a different situation;
+- uses habits from speech that look harsh on paper (capital letters, many exclamation marks, short commands);
+- tries too hard to sound important and becomes stiff or pompous.
+
+### Written tone has fewer signals
+In conversation, tone travels through voice, face and gesture. A Nigerian aunt can say "You don try" with a smile and mean praise, or with a raised eyebrow and mean the opposite. On paper, the smile and eyebrow are gone. The reader has only your words, punctuation and layout. That is why written messages so often sound colder than the writer intended, and why careful writers check tone on purpose.
+
+### Worked example: a school notice
+A school bursar writes to parents about unpaid fees. (Illustrative example.)
+
+**Before:** "ALL PARENTS WHO HAVE NOT PAID SCHOOL FEES SHOULD NOTE THAT THEIR WARDS WILL BE SENT HOME ON MONDAY. NO EXCUSES WILL BE ENTERTAINED."
+
+**After:** "Dear Parent, our records show that second-term fees for your child are still outstanding. Please pay by Friday 14 February, or speak with the bursar's office before then if you need a payment plan. We want every child to stay in class, and we will gladly work with you."
+
+The rule has not changed: fees must be paid. But the second version treats parents as partners, gives a date, offers a route and states the school's real goal. Parents who are struggling are far more likely to come forward.
+
+### Gracious and still firm
+Colossians 4:6 asks that our speech be "alway with grace, seasoned with salt". Grace does not mean weakness. Salt gives flavour and preserves. Good tone is kind and clear at once: it respects the reader and still says what must be said. This course will train you to hold both.
+
+### A quick tone check before sending
+Before you send any message that matters, read it once as the receiver. Ask three questions: Would I be comfortable if this were read aloud in front of the reader's family or colleagues? Does any word sound like a verdict on the person rather than a description of the problem? Is there anything the reader could take as sarcasm? If the answer to any question worries you, change the words now. A two-minute check costs far less than repairing a damaged relationship.
+
+### Common mistakes
+- Thinking tone is decoration added after the "real" content.
+- Writing important messages while angry or hurried.
+- Using capital letters and exclamation marks for emphasis in formal writing.
+- Assuming the reader will hear the friendly voice you hear in your head.
+
+### Try it
+Find a message you received recently that annoyed you or pleased you. Write three sentences explaining which words, punctuation or layout created that effect. Then rewrite one sentence so that it would produce the opposite effect.
+
+### Key takeaways
+- Readers judge the relationship in a message before they judge its facts.
+- Tone is part of meaning, not decoration.
+- Written tone loses the face and voice that soften speech, so it needs deliberate care.
+- Good tone is gracious and firm at the same time.
+
+## Tone, voice and register: three different things | Ecclesiastes 3:1, 7; 1 Corinthians 9:22
+"To every thing there is a season… a time to keep silence, and a time to speak" (Ecclesiastes 3:1, 7). Knowing what to say is half of wisdom; knowing how and when to say it is the other half. The words tone, voice and register name three parts of that "how".
+
+### Tone: the attitude of one message
+Tone is the attitude a piece of writing shows towards its subject and its reader in a particular moment: warm, stern, sympathetic, urgent, playful, formal, hopeful. Tone changes from message to message. The same pastor writes a joyful tone in a wedding announcement and a sombre tone in a funeral notice.
+
+### Voice: the recognisable character of a writer
+Voice is the consistent personality that runs through a writer's or organisation's work. It shows in favourite words, sentence rhythms, kinds of examples and values. Voice changes slowly, if at all. You can recognise a friend's text message without reading the name, because you know their voice. An organisation can have a voice too: a bank may aim to sound steady and reassuring; a youth ministry may aim to sound energetic and direct.
+
+### Register: the level of language suited to the setting
+Register is the variety of language suited to a situation: formal or informal, technical or general, written or spoken. The linguist M. A. K. Halliday described register in terms of three factors:
+| Factor | Question it asks | Example |
+|---|---|---|
+| Field | What is the subject and activity? | A medical report, a football chat, a church budget |
+| Tenor | Who are the people, and what is their relationship? | A junior officer to a permanent secretary; two classmates |
+| Mode | What channel is used? | A printed letter, a WhatsApp message, a radio script |
+
+Change any one of these, and the right register changes too.
+
+### How the three fit together
+A simple way to remember the difference:
+- **Voice** is who you are as a writer.
+- **Register** is the kind of language the situation requires.
+- **Tone** is the attitude you show in this message.
+
+A writer with a warm, direct voice will write a formal register to a governor and an informal register to a cousin, and the tone of each message will depend on its purpose. The voice stays recognisable inside both registers.
+
+### Worked example: one writer, three messages
+Ngozi, a youth leader with a warm and practical voice, writes three messages in one day. (Illustrative example.)
+1. To the local government chairman (formal register, respectful tone): "We would be grateful for permission to use the town hall on Saturday 8 March for a youth career workshop."
+2. To the youth group chat (informal register, excited tone): "Big news: career workshop is on, 8 March, town hall! Bring a friend who needs direction."
+3. To a volunteer who missed a meeting (neutral register, concerned tone): "We missed you on Tuesday. Is everything all right? Let me know if you can still help with registration."
+
+The register and tone change with each reader. The voice, practical and caring, is the same in all three.
+
+### Becoming all things to all men, honestly
+Paul wrote, "I am made all things to all men, that I might by all means save some" (1 Corinthians 9:22). Adapting register is not insincerity; it is love for the reader. What must not change is truth. You may change how you say something; you must not change what is true to please an audience.
+
+### Common mistakes
+- Using "tone" and "voice" as if they meant the same thing.
+- Thinking a strong voice means using one register for everyone.
+- Treating formal register as automatically polite and informal register as automatically rude.
+- Changing the facts, not just the language, to suit a reader.
+
+### Try it
+Choose one piece of news, such as a change in meeting time. Write it for three readers: a senior official, your peers in a group chat and a child. Label each version with its field, tenor and mode, and underline the words that show your own voice in all three.
+
+### Key takeaways
+- Tone is the attitude of one message; it changes often.
+- Voice is the writer's recognisable character; it changes slowly.
+- Register is the variety of language a situation requires, shaped by field, tenor and mode.
+- Adapt register and tone for readers, but never adapt the truth.
+
+## Levels of formality | Philemon 1:8–10; Esther 5:1–3
+Paul could have commanded Philemon, yet "for love's sake I rather beseech thee" (Philemon 1:9). He chose a gentler level of address to win a friend rather than force an outcome. Choosing a level of formality is one of the most common tone decisions a writer makes.
+
+### Joos's five styles
+The linguist Martin Joos, in his short book *The Five Clocks* (1961), described five styles of English, from the most fixed to the most intimate. Writers still find his scheme useful.
+| Style | Where it appears | Example |
+|---|---|---|
+| Frozen | Oaths, liturgy, legal formulas, national pledges | "I do solemnly swear…" |
+| Formal | Official letters, reports, speeches to strangers | "The committee has considered your application." |
+| Consultative | Ordinary professional exchanges, teaching | "Could you send me the figures by Thursday?" |
+| Casual | Friends, colleagues you know well | "Send me the figures when you can." |
+| Intimate | Family, closest friends | Private shorthand and pet names |
+
+Most professional writing sits in the formal or consultative band. Most failures of tone come from choosing a band too far above or below what the relationship needs.
+
+### Markers of formality
+Formal writing tends to use full forms rather than contractions, longer sentences, more abstract nouns, passive constructions where the actor is unimportant, and titles with surnames. Informal writing uses contractions, shorter sentences, everyday words, the active voice, first names and direct address.
+| More formal | More informal |
+|---|---|
+| We regret to inform you | I'm sorry to tell you |
+| Kindly furnish us with | Please send |
+| Attendance is mandatory | Everyone needs to come |
+| Mr Adeyemi | Tunde |
+| commence | start |
+
+### The Nigerian formality question
+Nigerian professional culture often expects more formality and more marks of respect than British or American culture. Titles matter: "Dr", "Engr.", "Pastor", "Alhaji", "Chief". Older readers may expect "Sir" or "Ma". At the same time, international organisations increasingly prefer plain, consultative writing. A good writer knows both expectations and chooses with the specific reader in mind. A letter to a traditional ruler and an email to a foreign donor may need very different levels.
+
+### Too formal, too casual
+Writing that is too formal sounds cold, bureaucratic or self-important: "It is hereby notified that the aforementioned meeting has been rescheduled." Writing that is too casual sounds careless or disrespectful: "Hey, meeting moved o, check the new time." The target is usually the clear middle: "The meeting has moved to Thursday at 4 p.m."
+
+### Worked example: an email to a professor
+**Too casual:** "Hello prof, pls I need ur help with my project, can u check it this week? Thanks."
+**Too formal:** "Most esteemed Professor, I humbly and most respectfully crave your indulgence to graciously peruse my humble project at your earliest convenience."
+**Right:** "Dear Professor Okafor, I would be grateful if you could look at the draft of my project's second chapter, attached. If possible, I would like your comments before our meeting on 20 May. Thank you for your time. Yours sincerely, Kemi Balogun (Year 4, Microbiology)." (Illustrative example.)
+
+The third version is respectful without flattery, clear about the request, and easy to answer.
+
+### Choosing the level: a simple test
+When unsure which level to use, ask how you would speak to this reader if they were in the room. Would you stand up when they entered? Would you call them by their first name? Would you explain the background, or could you start straight away? Then write one step more careful than your speech, because writing is permanent and can be forwarded. If you would call a colleague "Tunde" in the office, "Dear Tunde" is fine in an email; if you would call your director "Sir", use "Dear Mr Adeyemi" or the title he prefers.
+
+### Formality across channels
+The channel also moves the level. The same message to the same person may be slightly more formal in a printed letter than in an email, and slightly less formal in a WhatsApp message. But do not let a casual channel drag a serious message into slang. A resignation, a complaint or an apology deserves care whatever app carries it.
+
+### Common mistakes
+- Equating long words and flattery with respect.
+- Using texting abbreviations ("pls", "u") in professional messages.
+- Dropping titles where the reader expects them.
+- Switching levels mid-message, starting formally and ending in slang.
+
+### Try it
+Rewrite this notice at the consultative level: "It has come to the notice of management that staff members have been observed to be in the habit of arriving late. This is to warn that henceforth defaulters will be dealt with accordingly." Keep the firmness but remove the stiffness.
+
+### Key takeaways
+- Joos's five styles run from frozen to intimate; most professional writing is formal or consultative.
+- Formality shows in contractions, sentence length, vocabulary, voice and forms of address.
+- Nigerian readers often expect titles and respect forms; international readers often prefer plain writing.
+- Aim for the clear middle: respectful, direct and easy to answer.
+
+### Quiz
+? Which term names the attitude a single message shows towards its subject and reader?
+* Tone
+- Voice
+- Register
+- Mode
+> Tone is the attitude of a particular message.
+? Which best describes voice?
+- The level of formality chosen for a letter
+- The channel a message travels through
+* The recognisable character that runs through a writer's work
+- The subject matter of a text
+> Voice is the writer's consistent personality across texts.
+? In Halliday's description of register, what does tenor refer to?
+- The subject and activity
+* The people involved and their relationship
+- The channel of communication
+- The length of the text
+> Tenor concerns the participants and their relationship.
+? Why do written messages often sound colder than intended?
+- Readers dislike writing
+* Facial expression and voice are missing, so readers rely only on words and layout
+- Written English has fewer words than spoken English
+- Printing removes punctuation
+> Without voice and face, readers depend wholly on the text.
+? Which of Joos's styles fits a national pledge or a legal oath?
+- Casual
+- Consultative
+- Intimate
+* Frozen
+> Frozen style is fixed wording used on ceremonial occasions.
+? Which sentence is in the clear consultative middle?
+- "It is hereby notified that the meeting is rescheduled."
+- "Meeting moved o, check am."
+* "The meeting has moved to Thursday at 4 p.m."
+- "Kindly be notified accordingly of the rescheduling."
+> It is clear, polite and neither stiff nor careless.
+? What should never change when you adapt to an audience?
+- The register
+- The tone
+- The level of formality
+* The truth of what you say
+> You may change how you say something, but not what is true.
+? What is the weakness of "Most esteemed Professor, I humbly crave your indulgence…"?
+- It is too casual
+* It confuses flattery with respect and hides the request
+- It uses contractions
+- It is in Pidgin
+> Excessive formality obscures the request and sounds insincere.
+
+# Knowing your audience | Analysing readers before you write.
+## Who is the reader? | Proverbs 27:23; Acts 17:22–23
+"Be thou diligent to know the state of thy flocks" (Proverbs 27:23). A shepherd studies the flock before leading it. A writer studies readers before writing to them. Paul in Athens first observed the city's altars, then began where his hearers were: "Ye men of Athens, I perceive that in all things ye are too superstitious" (Acts 17:22).
+
+### The audience is a real person
+Many weak documents are written to "the reader", an imaginary person who knows everything the writer knows and has plenty of time. Real readers are busy, distracted and differently informed. Before you write, picture a specific person who will read the text: their name, job, age, mood and what they will do with your message.
+
+### Five questions for audience analysis
+1. **Who are they?** Role, age, education, background and language.
+2. **What do they already know?** Expert, informed or new to the subject.
+3. **What is our relationship?** Senior, junior, peer, stranger, customer, member.
+4. **What do they feel about this subject?** Eager, neutral, sceptical, anxious, hostile.
+5. **What do I want them to do?** Approve, attend, pay, understand, change a habit.
+
+The answers decide your register, tone, length, structure and examples.
+
+### Primary and secondary readers
+Most documents have more than one audience. A report to a programme manager may be forwarded to the director and the donor. An email to a parent may be read by both parents and an older child. A church newsletter may reach members, visitors and critics. Identify the primary reader (who must act) and the secondary readers (who may also read), and make sure nothing in the text would embarrass you if any of them saw it.
+
+### Knowledge level shapes everything
+| Reader | What they need | What to avoid |
+|---|---|---|
+| Expert | Precise terms, data, efficiency | Over-explaining basics |
+| Informed non-expert | Clear definitions, the "so what" | Jargon without explanation |
+| Newcomer | Background, examples, simple steps | Assumed knowledge, acronyms |
+| Mixed group | Layers: summary first, detail later | Pitching only to the top or bottom |
+
+### Worked example: one report, two readers
+An NGO officer in Maiduguri writes about a malaria-net distribution. (Illustrative example.)
+- **For the programme team (experts):** "Coverage reached 87% of target households in Ward 3; shortfall traced to late arrival of the second consignment."
+- **For the community leaders (newcomers to the data):** "Most families in Ward 3, almost nine in every ten we planned to reach, now have nets. A few did not, because the second lorry arrived late. We will return on 12 June to reach them."
+
+Both are accurate. The second turns a percentage into a picture, names the cause plainly and tells leaders what will happen next.
+
+### When you cannot know the reader
+For public writing such as a website, notice board or leaflet, you cannot know every reader. Write for an intelligent person who is new to the subject and busy. Use clear headings, explain terms once, and lead with what most readers need.
+
+### Building a reader profile
+For important documents, write a short reader profile and keep it beside you while drafting. For example: "Mrs Adamu, head of finance, 50s, accountant, reads on her phone between meetings, worried about overspending, needs to approve or reject our request by Friday." (Illustrative example.) Every time you are unsure whether to add a detail or explain a term, look at the profile and ask whether Mrs Adamu needs it. The profile turns a vague audience into a person you can serve.
+
+### Testing your draft on a real reader
+Where possible, show the draft to someone like your reader before sending. A colleague from another department can tell you which terms puzzled them. A parent can tell you whether a school letter sounds welcoming. Their reactions are worth more than your guesses.
+
+### Common mistakes
+- Writing for yourself or for an imaginary expert.
+- Forgetting secondary readers who will see a forwarded message.
+- Explaining too little to newcomers or too much to experts.
+- Leaving the desired action unstated.
+
+### Try it
+Choose a document you must write soon. Answer the five audience questions in a short paragraph each, name the primary and secondary readers, and write the one action you want from the primary reader.
+
+### Key takeaways
+- Write to a real, specific reader, not an imaginary one.
+- Ask who they are, what they know, your relationship, how they feel and what you want them to do.
+- Plan for secondary readers as well as the primary reader.
+- Match explanation to knowledge: layers work best for mixed groups.
+
+## Relationship, power and respect | 1 Peter 2:17; Romans 13:7
+"Honour all men. Love the brotherhood. Fear God. Honour the king" (1 Peter 2:17). Scripture asks us to honour everyone, and to give particular honour where it is due. In writing, the relationship between writer and reader, especially differences of age, rank and power, shapes what tone is fitting.
+
+### Writing upwards, across and downwards
+| Direction | Typical readers | Risks | Good practice |
+|---|---|---|---|
+| Upwards | Managers, officials, elders, donors | Flattery, timidity, burying the request | Respectful, concise, clear request |
+| Across | Colleagues, peers, partners | Over-familiarity, vague requests | Friendly, direct, specific |
+| Downwards | Staff, students, volunteers, members | Bossiness, coldness, threats | Clear, warm, reasons given |
+
+### Writing to people above you
+When writing to someone senior, respect is shown less by elaborate phrases than by saving their time. State your request early, give the background they need, and make it easy to say yes. "I am writing to request approval for…" in the first line respects a director's time more than three paragraphs of greetings.
+
+### Writing to people below you
+Those with authority often slip into commands without reasons. Reasons turn orders into shared purpose: "Please submit attendance registers by 3 p.m., so that the office can send figures to the ministry before it closes." People who understand why are more likely to comply, and to tell you early when they cannot.
+
+### Respect forms in Nigerian writing
+Nigerian English has its own respect conventions. Readers may expect titles before names, "Sir" or "Ma" in salutations, and acknowledgement of age or office. A younger writer addressing an elder may open with a greeting that would seem unusually warm elsewhere. These conventions are not errors; they show honour. But they should not become flattery, and international readers may find heavy honorifics confusing. A useful rule: use the title the reader uses for themselves, and greet them the way their position deserves, once, then get to the point.
+
+### Power and kindness
+The more power you hold over a reader, the more your words weigh. A head teacher's mild remark can frighten a new teacher; a pastor's short message can hurt a member for weeks. Writers in authority should read their messages from the receiver's side before sending. Jesus, who had all authority, wrote no harsh memos; He spoke with authority and compassion together.
+
+### Worked example: a memo from a manager
+**Before:** "All staff must submit leave plans by Friday. Failure to comply will attract sanctions."
+**After:** "Please send me your leave plans for the year by Friday 31 January. I need them to make sure every unit stays covered while people are away. If you cannot decide by then, tell me and we will agree a date." (Illustrative example.)
+
+The deadline is the same. The second version gives a reason, a named person and a route for difficulties, and so is more likely to be met.
+
+### Peers and partners
+Writing across, to colleagues and partner organisations, has its own risks. Familiarity can make requests vague: "Help me look at this thing when you get a chance." A peer still needs a clear request, a deadline and the reason. Friendliness and clarity work together: "Could you check the budget table in section 3 by Wednesday? I want to be sure the totals match before it goes to the board."
+
+### When the relationship is uncertain
+Sometimes you do not know where you stand with a reader: a new contact, a partner from another country, someone whose rank you are unsure of. Begin slightly more formally than you think necessary, and follow the reader's lead. If they reply with your first name and a casual sign-off, you can relax a little in your next message.
+
+### Common mistakes
+- Hiding the request when writing to seniors.
+- Issuing orders without reasons when writing to juniors.
+- Using heavy honorifics or none at all, without thinking of the reader.
+- Forgetting how strongly a senior person's words land.
+
+### Try it
+Write two short messages about the same problem, a broken printer: one to your manager asking for repair funds, and one to your team explaining what to do meanwhile. Check that each is respectful and gives a clear action.
+
+### Key takeaways
+- Writing upwards: be respectful by being brief, clear and easy to answer.
+- Writing downwards: give reasons and routes, not just commands.
+- Use respect forms the reader expects, once, then get to the point.
+- The more power you hold, the more carefully you must weigh your words.
+
+## Culture, emotion and the reader's state | Romans 12:15; Proverbs 25:11, 20
+"Rejoice with them that do rejoice, and weep with them that weep" (Romans 12:15). And, "As he that taketh away a garment in cold weather… so is he that singeth songs to an heavy heart" (Proverbs 25:20). The right tone depends not only on who the reader is, but on what they are feeling when they read.
+
+### Reading the emotional temperature
+Before writing, ask how the reader is likely to feel about this subject right now. A parent whose child failed an examination, a customer whose order is late, a member who was not chosen for a role, a farmer whose crops failed: each reads with emotion. A cheerful template message can wound.
+| Reader's state | Helpful tone | Unhelpful tone |
+|---|---|---|
+| Anxious | Calm, clear, reassuring with facts | Vague, alarming, rushed |
+| Angry | Respectful, acknowledging, specific | Defensive, dismissive, sarcastic |
+| Grieving | Gentle, brief, sincere | Cheerful, wordy, preachy |
+| Excited | Warm, energetic, practical | Flat, bureaucratic |
+| Sceptical | Evidence-based, modest | Exaggerated, pushy |
+
+### Culture shapes expectations
+Readers from different cultures expect different things. Some expect a greeting and enquiry about family before business; others find that intrusive. Some value directness; others hear directness as rude. In many Nigerian settings, relationships are acknowledged before requests: "I trust you and your family are well." In many northern European settings, a letter may begin with the request itself. Neither is wrong. Learn what your reader expects, and when unsure, choose a brief courtesy followed by a clear point.
+
+### Humour, idiom and local reference
+Humour and idiom travel badly. A Pidgin joke that delights readers in Lagos may confuse readers in Nairobi or London. A proverb can add warmth for readers who share it and puzzle those who do not. Use humour and local reference when you are sure the reader shares them, and avoid them in messages where the reader is upset.
+
+### Worked example: a delayed delivery
+A small furniture business in Aba writes to a customer whose order is two weeks late. (Illustrative example.)
+**Before:** "Good day! Thanks for your patronage! Your order is still in progress. We'll update you soon!"
+**After:** "Dear Mrs Eze, I am sorry your dining set has not arrived. It was due on 3 March. Our timber supplier delivered late, and the set will now be ready on 17 March. If you would prefer a refund of your deposit instead, I will arrange it within three working days. Please reply or call me on the number below."
+
+The first message ignores the customer's frustration and gives no information. The second apologises, explains, gives a date and offers a choice.
+
+### Christian sensitivity
+Christian writers should take special care not to use Scripture to dismiss feelings. A grieving reader may not need a lecture on God's sovereignty in the first line; they may need someone to say "I am deeply sorry." Truth can follow compassion. Job's friends were most helpful in the seven days they sat in silence (Job 2:13).
+
+### Writing when you are the one who is upset
+Sometimes the emotional reader is you. If a message has made you angry, do not reply at once. Draft your reply, save it, and read it again after an hour or the next morning. Ask a calm friend to read it. Remove any sentence written to win rather than to resolve. "Be ye angry, and sin not: let not the sun go down upon your wrath" (Ephesians 4:26). Anger may be justified; a hasty letter rarely is.
+
+### Common mistakes
+- Using a cheerful template for an upsetting situation.
+- Assuming your own culture's courtesies are universal.
+- Using jokes or idioms with readers who will not share them.
+- Quoting Scripture to close down a reader's feelings.
+
+### Try it
+Write a short message to a church member who has been in hospital for two weeks and missed a role they had planned for. Aim for a gentle, sincere tone. Then write one sentence explaining how your message would change if they were a stranger rather than a friend.
+
+### Key takeaways
+- Ask how the reader feels before you choose your tone.
+- Anxious, angry, grieving, excited and sceptical readers need different tones.
+- Cultures differ in greetings, directness and courtesy; learn your reader's expectations.
+- Humour and idiom need shared ground; compassion comes before correction.
+
+### Quiz
+? What is the first step before writing an important document?
+- Choosing a font
+* Picturing a specific, real reader and analysing them
+- Writing the conclusion
+- Counting the words needed
+> Audience analysis comes before drafting.
+? Which question is NOT one of the five audience questions in this module?
+- What do they already know?
+- How do they feel about the subject?
+* What is their favourite colour?
+- What do I want them to do?
+> The five questions cover identity, knowledge, relationship, feeling and action.
+? Who is a secondary reader?
+- The person who must act on the document
+* Someone who may also see the document, such as a forwarded recipient
+- The writer's editor only
+- Anyone who reads the first line
+> Secondary readers may read the document without being its main target.
+? When writing to a senior official, how is respect best shown?
+- By long greetings and many titles
+* By stating the request early and making it easy to answer
+- By avoiding any request
+- By using informal language
+> Saving a senior reader's time is a form of respect.
+? What turns an order into shared purpose when writing to staff?
+- Capital letters
+- A threat of sanctions
+* A reason for the instruction
+- A longer greeting
+> Reasons help readers understand and comply.
+? Which tone best suits an angry customer?
+- Cheerful and brief
+- Defensive and detailed
+* Respectful, acknowledging and specific
+- Sarcastic
+> Acknowledgement and specifics calm angry readers.
+? Why should humour and idiom be used with care?
+- They are always unprofessional
+* They depend on shared culture and can confuse or hurt readers
+- They are grammatically incorrect
+- They make documents too short
+> Humour and idiom need shared ground.
+? What does Proverbs 25:20 warn against?
+- Speaking too slowly
+- Writing in a formal style
+* Singing cheerful songs to a heavy heart
+- Rebuking a scorner
+> Cheerfulness out of season wounds the sorrowful.
+
+# Controlling tone | Warmth, confidence, urgency and hard messages.
+## The dials of tone: warmth, confidence and urgency | Ruth 2:4; 2 Timothy 4:2
+When Boaz came to his field, he greeted the reapers, "The LORD be with you", and they answered, "The LORD bless thee" (Ruth 2:4). A master's warmth set the tone for the whole field. Paul told Timothy to "reprove, rebuke, exhort with all longsuffering and doctrine" (2 Timothy 4:2): firmness and patience in the same breath. Tone is not one setting but several dials you can turn.
+
+### Four dials
+Think of tone as a set of dials, each of which you can turn up or down.
+| Dial | Turned down | Turned up |
+|---|---|---|
+| Formality | Chatty, relaxed | Official, ceremonial |
+| Warmth | Neutral, businesslike | Friendly, personal, caring |
+| Confidence | Tentative, hedged | Assertive, certain |
+| Urgency | Calm, for information | Pressing, act now |
+
+A good message sets each dial on purpose. A safety warning needs high urgency and high confidence; a thank-you letter needs high warmth and low urgency; a research summary needs moderate confidence and low warmth.
+
+### Turning warmth up or down
+Warmth comes from addressing the reader directly ("you"), naming them, acknowledging their effort or situation, using everyday words and showing that you care about the outcome for them. It goes down when you use passive constructions, abstract nouns and institutional language. "Your contribution is appreciated" is cooler than "Thank you, Halima, for staying late to finish the accounts."
+
+Too much warmth becomes gushing and can seem insincere, especially in formal settings. Three exclamation marks and five "dear"s do not add warmth; specific gratitude does.
+
+### Confidence and hedging
+Confident writing states facts plainly and takes responsibility: "The bridge will be closed from 4 to 10 June." Hedged writing softens claims: "may", "might", "it appears", "possibly". Hedging is honest when you are genuinely uncertain, as in research findings and forecasts. It is weak when it hides a decision or avoids responsibility: "It might perhaps be advisable to consider possibly postponing" should be "We are postponing the meeting."
+
+Over-confidence is the opposite fault: claiming certainty you do not have. "This programme will end poverty in the district" promises more than any writer can deliver. Proverbs 27:1 warns, "Boast not thyself of to morrow; for thou knowest not what a day may bring forth."
+
+### Urgency without panic
+Urgent messages must be clear about what, by when, and why. Capital letters, red fonts and repeated exclamation marks often signal panic rather than importance, and readers learn to ignore them. Instead:
+1. Put the action and deadline in the first line or subject line.
+2. Give the consequence calmly and factually.
+3. Tell readers exactly what to do.
+
+"Action needed by 5 p.m. today: confirm your exam centre, or your registration will lapse. Reply YES with your centre code." This is urgent and calm.
+
+### Worked example: adjusting the dials
+A church secretary needs ushers for a Sunday programme. (Illustrative example.)
+**First draft (cold, urgent, timid):** "It is required that ushers volunteer. If possible, interested persons may perhaps indicate. Very urgent!!!"
+**Revised (warm, confident, appropriately urgent):** "We need six ushers for the thanksgiving service on Sunday 9 November. If you can serve from 8 to 11 a.m., please tell Brother Femi by Wednesday. Thank you: your welcome is often the first thing visitors remember."
+
+The revision raises warmth with thanks and purpose, raises confidence by stating the need plainly, and sets urgency through a clear date rather than exclamation marks.
+
+### Setting the dials before you write
+Before drafting, jot four words beside your reader profile: one for each dial. For a letter declining a supplier's quotation you might write "formal, polite, confident, low urgency". For a reminder about a vaccination deadline you might write "consultative, warm, confident, high urgency". This takes a minute and keeps you from drifting while you write.
+
+### Common mistakes
+- Turning every dial up at once, so the message sounds shouted.
+- Hedging decisions that have already been made.
+- Claiming certainty that the facts do not support.
+- Using capital letters and exclamation marks as a substitute for a clear deadline.
+
+### Try it
+Take one message you sent recently. Rate it from 1 to 5 on each dial: formality, warmth, confidence and urgency. Decide where each dial should have been, and rewrite the message to match.
+
+### Key takeaways
+- Tone has several dials: formality, warmth, confidence and urgency.
+- Warmth comes from specific, personal attention, not from exclamation marks.
+- Hedge only real uncertainty; state decisions plainly; never overclaim.
+- Show urgency with a clear action, deadline and consequence, not with shouting.
+
+## Delivering hard messages | 2 Samuel 12:1–7; Ephesians 4:15
+When David sinned, God sent Nathan. Nathan did not open with an accusation; he told a story that let David see the wrong for himself, then said plainly, "Thou art the man" (2 Samuel 12:7). Paul called this "speaking the truth in love" (Ephesians 4:15). Hard messages need both parts: the truth, clearly; the love, sincerely.
+
+### Kinds of hard messages
+Writers regularly have to deliver:
+- **Bad news:** a rejected application, a cancelled event, a price increase, a job loss.
+- **Refusals:** saying no to a request, invitation or proposal.
+- **Criticism:** feedback on poor work or conduct.
+- **Apologies:** admitting a mistake that harmed the reader.
+
+Each tempts the writer either to blur the message so much that the reader misses it, or to state it so harshly that the reader is wounded.
+
+### A pattern for bad news
+Many business-writing textbooks teach a pattern like this for bad news to readers who will be disappointed:
+1. **Open with something true and relevant:** thanks for their application, acknowledgement of their effort or the shared goal.
+2. **Give the reason** briefly and honestly.
+3. **State the news clearly**, once, in plain words.
+4. **Offer what you can:** an alternative, a next step, feedback, a future opportunity.
+5. **Close with goodwill**, without repeating the bad news.
+
+When the news is urgent, serious or expected, or when the reader prefers directness, put the news first and the reason after. Never bury it so deep that the reader must search for it.
+
+### Refusals that keep relationships
+A good refusal is clear and kind. Avoid vague promises you do not intend to keep ("We will consider it in future") and avoid excessive apology that suggests guilt. "Thank you for inviting me to speak at your youth week. I am unable to accept, because I am already committed to a programme in Jos that weekend. I would be glad to be considered for next year's event."
+
+### Criticism that helps
+Feedback works best when it is specific, about the work rather than the person, balanced with what is good, and points forward.
+| Unhelpful | Helpful |
+|---|---|
+| "This report is rubbish." | "The findings in section 2 are strong. Section 3 needs the figures for Ward 5 and a clear recommendation." |
+| "You are always careless." | "Three totals in the table do not add up; please recheck them before Friday." |
+
+### Apologies that are real
+A real apology names the wrong, takes responsibility, shows understanding of the harm, says what will be done, and does not make excuses. Compare: "We regret any inconvenience that may have been caused" (vague, conditional) with "We are sorry that your salary was paid five days late this month. The delay was our error in processing. Payment reached your account today, and we have changed our procedure so that it does not happen again." (Illustrative example.)
+
+### Worked example: rejecting a scholarship applicant
+**Before:** "We regret to inform you that you were unsuccessful. Due to the large volume of applications, we cannot respond to further correspondence."
+**After:** "Dear Musa, thank you for applying for the Bright Futures scholarship and for your careful essay on rural health. We received over three hundred applications for twenty places this year, and we are not able to offer you a place. We encourage you to apply again next year; the strongest applications showed a clear plan for using the course in a specific community. We wish you every success in your studies." (Illustrative example.)
+
+The second gives the decision clearly, explains it, offers useful feedback and leaves the door open.
+
+### Common mistakes
+- Burying bad news so deeply that the reader misses it.
+- Stating hard news with no sign of respect or care.
+- Apologising vaguely ("any inconvenience") instead of naming the wrong.
+- Criticising the person rather than the work.
+
+### Try it
+Write a short message telling a volunteer that the event they planned has been cancelled because of security concerns. Use the bad-news pattern. Then write a version with the news first, and note which suits this reader better.
+
+### Key takeaways
+- Hard messages need truth and love together.
+- Bad news: acknowledge, explain, state clearly, offer what you can, close with goodwill.
+- Refusals should be clear, kind and free of empty promises.
+- Real apologies name the wrong, take responsibility and say what will change.
+
+## Tone in emails, chats and social media | James 1:19; Proverbs 10:19
+"Let every man be swift to hear, slow to speak, slow to wrath" (James 1:19). Digital messages make it easy to be swift to speak. A reply can go to a hundred people in a second, and a screenshot can outlive any apology. Tone in fast channels needs particular care.
+
+### Why digital tone misfires
+Short messages lose context. "Ok." can mean agreement, annoyance or haste. "See me." from a manager can cause a night of worry. Typed messages also lack the softening of voice and face, and readers often read them in a hurry, between other tasks. Research on email has long suggested that senders overestimate how clearly their tone comes across; whatever the exact figures, the practical lesson is plain: what feels friendly to you may look curt to the reader.
+
+### Email tone
+For work emails:
+- Write a subject line that says what the email is about and what you need: "Request: approval for training budget by 15 May".
+- Greet the reader appropriately: "Dear Mrs Ojo", "Hello Daniel".
+- State the purpose in the first two lines.
+- Keep paragraphs short and requests specific.
+- Close politely and sign with your name and role.
+- Check "Reply all" before sending: does everyone need this?
+
+### WhatsApp and group chats
+Nigerian churches, schools, families and businesses run much of their life on WhatsApp. Group chats need clear norms:
+| Do | Avoid |
+|---|---|
+| Put key details (date, time, place, action) in one message | Spreading one announcement across ten messages |
+| Address disagreements privately | Correcting someone publicly in the group |
+| Use voice notes sparingly for announcements | Long voice notes that cannot be skimmed |
+| Pin or repeat important notices | Assuming everyone saw a message once |
+| Use emojis to soften, if the group does | Using emojis in formal or sad messages |
+
+### Social media and public tone
+On public platforms, your words represent you and your organisation to people you will never meet. Write as if your harshest critic and your most vulnerable reader will both see every post. Never argue in anger in public comments; invite the person to a private conversation. Remember that a ministry's or business's page speaks for everyone in it.
+
+### Emojis, punctuation and capitals
+In informal digital writing, emojis and punctuation carry tone. A full stop at the end of a short chat reply can feel cold to some readers; an exclamation mark can feel friendly. Capitals read as shouting. In professional email, avoid emojis unless your workplace uses them and the subject is light. Never use them in condolence, discipline or complaint messages.
+
+### Worked example: a group chat correction
+A member posts wrong information about a meeting venue in a youth group chat. (Illustrative example.)
+**Unhelpful:** "THAT IS WRONG. Read the announcement before posting rubbish."
+**Helpful:** "Thanks, Tobi. Just to confirm for everyone: Saturday's meeting is at the Community Hall, not the church. See you at 4 p.m."
+
+The helpful version corrects the facts publicly without shaming the person, and anything further can be said privately.
+
+### Voice notes and calls
+In Nigeria many people prefer voice notes to typing. A voice note carries warmth and personality, but it cannot be skimmed, searched or quoted easily, and listeners in a quiet office or a noisy bus may not be able to play it. For announcements and instructions, send text, and use a voice note only to add warmth. When a written exchange begins to heat up, the kindest move is often to stop typing and call: "Can we talk about this by phone?" Many misunderstandings dissolve once people hear each other's voices.
+
+### Common mistakes
+- Replying instantly when annoyed.
+- Sending one-word replies that can be read as cold.
+- Using "Reply all" or group chats for private matters.
+- Using emojis or casual punctuation in serious messages.
+
+### Try it
+Look at the last ten messages you sent in a work or ministry group. Mark any that could have been misread. Rewrite one so that its tone is unmistakable, and draft three simple rules you would suggest for that group.
+
+### Key takeaways
+- Digital messages lose context, so tone misfires easily; check before sending.
+- Emails need clear subject lines, early purpose and specific requests.
+- In group chats, correct facts publicly and people privately.
+- Avoid emojis and casual punctuation in serious, formal or sad messages.
+
+### Quiz
+? Which four dials of tone does this module describe?
+- Grammar, spelling, punctuation and layout
+* Formality, warmth, confidence and urgency
+- Length, speed, colour and font
+- Voice, mode, field and tenor
+> The module treats tone as four adjustable dials.
+? When is hedging honest?
+- When a decision has been made but you fear the reaction
+* When you are genuinely uncertain about a claim
+- Whenever you write to seniors
+- In every safety warning
+> Hedging should reflect real uncertainty, not hide decisions.
+? What is the best way to show urgency?
+- Write the whole message in capitals
+- Add several exclamation marks
+* State the action, deadline and consequence clearly at the start
+- Send the message many times
+> Clear action and deadline show urgency without panic.
+? In the bad-news pattern, what usually comes just before the news itself?
+- A joke
+* A brief, honest reason
+- A list of the reader's faults
+- The closing goodwill
+> The reason prepares the reader for the decision.
+? Which is a real apology?
+- "We regret any inconvenience that may have been caused."
+- "Mistakes happen to everyone."
+* "We are sorry your salary was paid late; it was our error, and we have changed the procedure."
+- "Sorry if you were offended."
+> It names the wrong, takes responsibility and says what will change.
+? What makes criticism helpful?
+- It describes the person's character
+* It is specific, about the work, and points forward
+- It is delivered publicly
+- It avoids any mention of the problem
+> Helpful feedback targets the work and gives a way forward.
+? How should a wrong post in a group chat be handled?
+- Shame the person publicly so others learn
+- Ignore it completely
+* Correct the facts publicly and kindly, and raise anything else privately
+- Remove the person from the group at once
+> Correct facts publicly; correct people privately.
+? Why should emojis be avoided in a condolence message?
+* They can make a serious message seem light or careless
+- They are banned on all apps
+- They are grammatically wrong
+- They take too long to type
+> Emojis suit light messages, not grief or discipline.
+
+# Finding and keeping a voice | Personal voice, organisational voice and consistency.
+## Discovering your writing voice | Psalm 45:1; Amos 7:14–15
+"My tongue is the pen of a ready writer" (Psalm 45:1). Amos told the priest of Bethel, "I was no prophet… but I was an herdman, and a gatherer of sycomore fruit", and the Lord sent him to prophesy (Amos 7:14–15). His prophecies are full of shepherds, lions, baskets of fruit and plumb lines: the images of his own life. God used Amos's voice, not a borrowed one.
+
+### What makes a voice
+A writing voice is built from many small, repeated choices:
+- **Vocabulary:** plain or ornate, technical or everyday, local or international.
+- **Sentence rhythm:** short and punchy, long and flowing, or a mix.
+- **Images and examples:** drawn from farming, football, scripture, business, family.
+- **Stance:** how close you stand to the reader; whether you use "I" and "you".
+- **Values:** what you notice, what you praise, what you will not say.
+
+Readers recognise a voice when these choices are consistent.
+
+### Voice grows from honesty
+Beginning writers often imitate a voice they admire, or a voice they think sounds "educated". Imitation is a good way to learn, but a borrowed voice soon sounds hollow. Your strongest voice comes from writing about what you know, in words you would actually use, for readers you care about. A teacher in Ilorin who writes about her classroom with the words and images of her own days will sound more alive than one who copies the phrases of a foreign textbook.
+
+### Exercises to hear your own voice
+1. **Write as you would speak** to a trusted friend about something you care about, for ten minutes without stopping. Then underline phrases that sound most like you.
+2. **Read your old writing aloud.** Mark sentences that feel natural and those that feel stiff.
+3. **Imitate, then depart.** Copy the rhythm of a paragraph by a writer you admire, then rewrite it in your own words with your own examples.
+4. **Ask a friend** which three words describe how your writing sounds.
+
+### Voice and register together
+A real voice survives a change of register. A formal report and a personal blog by the same writer will differ in register, but they may share clarity, a fondness for concrete examples, or a habit of ending with a practical step. These are signs of voice.
+
+### Worked example: finding a voice
+Emeka, a youth pastor, writes a devotional. (Illustrative example.)
+**Borrowed voice:** "In the contemporary epoch, the youth are confronted with multifarious vicissitudes which necessitate spiritual fortitude."
+**His own voice:** "Every young person I know is fighting something: exam pressure, money, loneliness, temptation. You need strength that does not run out halfway through the week."
+
+The second is simpler, more personal and more believable, and it sounds like a real man speaking to real young people.
+
+### Voice and humility
+A strong voice is not a loud ego. The best Christian writers have distinctive voices that point away from themselves. John the Baptist called himself only "the voice of one crying in the wilderness" (John 1:23). Develop a voice that serves the message and the reader, not one that demands admiration.
+
+### Voice in different kinds of writing
+Voice shows more strongly in some kinds of writing than others. In a personal essay or devotional it can be very strong; in a technical manual it should be quiet, showing mainly in clarity and care for the reader. Do not force personality into documents where readers want only information. Even in a policy or a set of instructions, though, your voice can show in the good order of the steps and in the plainness of the words.
+
+### Common mistakes
+- Copying another writer's voice for too long.
+- Using long, rare words to sound educated.
+- Changing voice completely from one piece to the next.
+- Confusing a strong voice with self-display.
+
+### Try it
+Write 200 words on a subject you know well, as if explaining it to a friend. Then list five features of your voice that you notice: favourite words, rhythms, images, stance and values. Keep this list; you will use it in the capstone.
+
+### Key takeaways
+- Voice is built from repeated choices of words, rhythm, images, stance and values.
+- Your strongest voice grows from honesty about what you know and care about.
+- Imitate to learn, then depart to find your own voice.
+- A real voice survives changes of register and serves the reader.
+
+## Organisational voice and style guides | 1 Corinthians 1:10; Nehemiah 8:8
+Paul urged the church to "all speak the same thing" and to be "perfectly joined together in the same mind" (1 Corinthians 1:10). When an organisation speaks through many writers, readers should still hear one body. When Ezra's helpers read the law to the people, they "gave the sense, and caused them to understand" (Nehemiah 8:8): many readers, one clear message.
+
+### Why organisations need a voice
+A school, church, NGO or business speaks through notices, letters, websites, social media and reports, written by different people. Without guidance, one letter is stiff, another chatty, and the website sounds like a different organisation from the newsletter. Readers notice the inconsistency and trust it less. An organisational voice gives every writer the same target.
+
+### What a voice guide contains
+A simple voice guide fits on one or two pages:
+1. **Who we are:** one or two sentences on mission and audience.
+2. **Voice words:** three to five adjectives, each with "this, not that". For example: "Warm, not sentimental. Confident, not proud. Plain, not childish."
+3. **Register by channel:** formal for official letters, consultative for email, conversational for social media.
+4. **Words we use and avoid:** preferred terms, banned clichés, how to name people and groups.
+5. **Mechanics:** British or American spelling, date and number style, titles, capitalisation of key terms.
+6. **Examples:** a short before-and-after for each channel.
+
+### Voice words with boundaries
+Adjectives alone are vague. "Friendly" can become silly; "professional" can become cold. Pair each word with its limit:
+| We are | We are not |
+|---|---|
+| Warm | Gushing or over-familiar |
+| Clear | Simplistic or patronising |
+| Confident | Boastful or aggressive |
+| Hopeful | Unrealistic or sensational |
+
+### Consistency in practice
+Consistency comes from habits as well as guides: shared templates for common letters, a single person who checks public messages, a short glossary of the organisation's names and terms, and regular review of what has been published. A guide that nobody reads changes nothing; one that is used every week shapes everything.
+
+### Worked example: an NGO voice guide extract
+"Hope Rising Foundation (Illustrative example.) serves families in rural Kogi State. Our voice is warm, practical and respectful. We describe people by their names and situations, not as 'the poor' or 'beneficiaries'. We report results honestly, never exaggerating numbers. We write in British English, use dates as 12 March 2027, and keep social media posts under 80 words. Before: 'Our beneficiaries were happy to receive aid.' After: 'Twenty families in Ajaokuta now have clean water at home.'"
+
+The extract gives voice words, rules about naming people, mechanics and a concrete example.
+
+### Christian organisations and voice
+Ministries face a particular temptation to sound either overly pious or overly promotional. A healthy ministry voice is reverent without being stiff, enthusiastic without hype, and honest about results. Testimonies and figures should be accurate. "Provide things honest in the sight of all men" (Romans 12:17).
+
+### Introducing a guide to a team
+A new guide works best when the team helps to shape it. Share a draft, ask writers to rewrite one recent message using it, and discuss what was hard. Keep the guide where writers actually work: pinned in the staff group, printed beside the office computer, or saved as a shared document. Review it once a year, adding examples from real messages that worked well or went wrong.
+
+### Style guides you can learn from
+Large organisations publish style guides that show what good guidance looks like. The GOV.UK style guide is a widely cited example of plain, consistent public writing. Newspapers keep house style books for spelling, numbers and naming. You do not need to copy them, but reading one will show you how specific good guidance is.
+
+### Common mistakes
+- Writing a voice guide full of vague adjectives with no examples.
+- Letting every department invent its own style.
+- Making the guide so long that no one reads it.
+- Exaggerating results to sound impressive.
+
+### Try it
+Draft the "Voice words" and "Words we use and avoid" sections of a voice guide for an organisation you belong to. Give three voice words with limits, and five words or phrases to use or avoid, each with a reason.
+
+### Key takeaways
+- Organisations speak through many writers, so they need a shared voice.
+- A voice guide covers identity, voice words, register by channel, word lists, mechanics and examples.
+- Pair each voice word with what it is not.
+- Consistency comes from templates, checking and regular use of the guide.
+
+## Consistency across a long document | Proverbs 4:25–26; James 3:10–11
+"Doth a fountain send forth at the same place sweet water and bitter?" (James 3:11). Readers are unsettled when a document changes its tone or voice without reason, as if a different person had taken over halfway through. Long documents, especially those written by several people, need deliberate consistency.
+
+### Where long documents drift
+Tone and voice drift in predictable places:
+- **Between sections by different authors** in a report or proposal.
+- **Between the introduction and the body:** a warm opening followed by a cold, technical body.
+- **In the conclusion**, where writers suddenly become grand or preachy.
+- **In tables, captions and appendices**, where writers stop paying attention.
+- **After long gaps in writing**, when the writer's mood has changed.
+
+### Keeping person and stance steady
+Decide early whether the document uses "we", "I", or the third person, and whether it addresses the reader as "you". Then keep to it. A grant proposal that says "We will train 50 teachers" in one section and "The organisation shall endeavour to facilitate capacity building" in another sounds like two organisations.
+
+### Editing for consistency
+After drafting, do a separate pass only for tone and voice:
+1. Read the opening paragraph of each section in turn. Do they sound like one writer?
+2. Check person (I, we, they) and address (you, the reader).
+3. Check that terms are used the same way throughout.
+4. Check the level of formality in headings, tables and captions.
+5. Read the conclusion aloud. Does it match the body, or does it suddenly preach or boast?
+
+### Shared documents and many writers
+When several people write one document, agree in advance on voice words, person, spelling and terms. Appoint one editor to unify the final text. That editor should rewrite where necessary, not just correct errors, so that the document reads as one.
+
+### Worked example: a project report
+A three-person team writes a report on a literacy programme in Oyo State. (Illustrative example.)
+- Section 1 (by Funmi): "We worked with 12 schools and saw reading scores rise in most of them."
+- Section 2 (by Ibrahim): "Implementation was effected across the identified institutions in line with the stipulated framework."
+- Section 3 (by Grace): "Honestly, it was amazing!!! The kids loved it!"
+
+The editor rewrites Section 2 as "We ran the programme in all 12 schools as planned" and Section 3 as "Teachers and pupils responded well: attendance at reading clubs stayed high throughout the term." All three now share one plain, warm, factual voice.
+
+### Tone shifts with purpose
+Consistency does not mean monotony. A report may move from a neutral account of findings to a more urgent recommendation, or a sermon from explanation to appeal. These shifts are deliberate and signalled. The fault is the unplanned, unmarked change.
+
+### Terms and names
+Consistency of tone depends partly on consistency of terms. If the introduction speaks of "pupils", the body should not switch to "students" and the conclusion to "learners" unless each word means something different. Keep a short list of key terms and names as you write: the programme's official name, how you refer to partners, which titles you use. Readers notice when "the Ministry" becomes "government" and then "the authorities", and they may wonder whether these are three different bodies.
+
+### A style sheet for the project
+Editors of books and long reports keep a style sheet: a single page listing the decisions made for that document, such as spelling (organise, not organize), how numbers and dates appear, which terms are capitalised, and how people are named on first and later mention. Start one on the first day of a long project and share it with every contributor. It saves hours of correction at the end.
+
+### Common mistakes
+- Leaving sections by different authors unedited for voice.
+- Switching between "we" and impersonal constructions.
+- Ending with a grand or preachy conclusion that does not match the body.
+- Treating captions and appendices as exempt from tone.
+
+### Try it
+Take a document of three or more pages that you or your organisation produced. Read only the first paragraph of each section and the last paragraph. Note any changes of voice or tone, and rewrite one paragraph to match the rest.
+
+### Key takeaways
+- Long documents drift in tone between sections, authors and conclusions.
+- Decide person and stance early and keep to them.
+- Edit separately for tone and voice, with one editor unifying shared work.
+- Planned tone shifts are fine; unplanned ones unsettle readers.
+
+### Quiz
+? Which of these is part of a writing voice?
+- The printer used
+* Repeated choices of vocabulary, rhythm and images
+- The paper size
+- The number of pages
+> Voice comes from consistent choices in words, rhythm, images, stance and values.
+? What is the main danger of imitating another writer for too long?
+- It is illegal
+- It improves your grammar too much
+* Your writing can sound hollow and borrowed
+- Readers will always notice the source
+> Imitation helps learning, but a borrowed voice lacks life.
+? What does Amos's prophecy show about voice?
+- Only trained prophets have voices
+* God used the images of Amos's own life and work
+- Voice should be hidden in prophecy
+- Farming images are unsuitable for Scripture
+> Amos's shepherd and fruit images reflect his own background.
+? Why should voice words in a guide be paired with "not" phrases?
+- To make the guide longer
+* To show the limit of each quality, so that it is not overdone
+- Because adjectives are forbidden
+- To criticise other organisations
+> Boundaries make vague adjectives usable.
+? Which item belongs in an organisational voice guide?
+- Staff salaries
+* Preferred spelling and date style
+- The office address only
+- Board meeting minutes
+> Mechanics such as spelling and dates are part of a voice guide.
+? Where do long documents most often drift in tone?
+* Between sections written by different authors
+- In the table of contents only
+- In page numbers
+- In the font size
+> Different authors bring different voices unless edited.
+? What should one editor do when unifying a shared document?
+- Correct spelling only
+* Rewrite where needed so the document reads as one voice
+- Add a new section
+- Remove all tables
+> Unifying voice may require rewriting, not just proofreading.
+? When is a change of tone in a document acceptable?
+- Never
+* When it is deliberate and signalled, such as moving to an urgent recommendation
+- Whenever a new author starts
+- Only in the appendices
+> Planned, signalled shifts serve the reader.
+
+# Moving between registers | Varieties, genres and repairing tone.
+## English, Pidgin and code-switching | Acts 21:37–40; Acts 22:2
+Paul spoke to the Roman captain in Greek, then turned to the Jerusalem crowd and spoke "in the Hebrew tongue", and "they kept the more silence" (Acts 22:2). He chose the language that would reach each audience. Nigerian writers live among several languages every day and constantly choose between them.
+
+### Nigeria's language setting
+Most Nigerian writers move between English, one or more Nigerian languages such as Yoruba, Igbo or Hausa, and Nigerian Pidgin. English is the language of government, education and most formal writing. Pidgin is widely spoken across ethnic lines and is used in music, comedy, advertising and broadcasting, including the BBC's Pidgin service. Nigerian languages carry family, faith and culture.
+
+### What code-switching is
+Code-switching means moving between languages or varieties within a conversation or text. In speech it is normal and often skilful: it can show closeness, humour, emphasis or shared identity. In writing, it is a register choice. It can be powerful in the right place and damaging in the wrong one.
+
+### When to use Pidgin or a Nigerian language in writing
+| Suitable | Usually unsuitable |
+|---|---|
+| Community radio scripts and adverts for a broad local audience | Official letters, reports, applications |
+| Dialogue in stories, to show how characters really speak | Academic essays (except in quotations) |
+| Informal social media for a local audience that uses it | Messages to international readers |
+| Evangelistic tracts written for Pidgin-speaking readers | Legal and financial documents |
+| A greeting or proverb, if the reader shares the language | Messages where clarity matters more than closeness |
+
+When you do use Pidgin or another language in writing, use it well and consistently. Do not mix half-Pidgin into formal English by accident.
+
+### Standard English and Nigerian English
+Nigerian English is a recognised variety with its own vocabulary and usage, as the course Nigerian English: Usage, Variation and International Communication explains. Some usages, such as "flash" (to make a missed call) or "go-slow" (traffic jam), are widely understood in Nigeria but not abroad. In writing for Nigerian readers, they may be the clearest choice. For international readers, choose words they will understand, or explain the local term once.
+
+### Worked example: one message, three codes
+A health worker in Port Harcourt needs to tell mothers about a free vaccination day. (Illustrative example.)
+- **Formal English (letter to the LGA health office):** "The clinic will hold a free immunisation day for children under five on Saturday 21 June, from 9 a.m. to 3 p.m."
+- **Plain English (leaflet for mothers):** "Free vaccines for children under five. Saturday 21 June, 9 a.m. to 3 p.m., at the Health Centre, Rumuokoro. Bring your child's health card."
+- **Pidgin (radio announcement):** "Mama, free injection for pikin wey never reach five years dey Saturday, 21 June, from nine o'clock reach three o'clock for Health Centre, Rumuokoro. Carry your pikin health card come."
+
+Each code suits its reader and channel. None would work as well in another's place.
+
+### Respect for every language
+Choosing English for formal writing is not a judgement that other languages are inferior. Every language can carry truth, beauty and the gospel; at Pentecost, each hearer heard "in our own tongue, wherein we were born" (Acts 2:8). Writers should never mock how others speak, and should treat Pidgin and Nigerian languages with respect, writing them carefully when they use them.
+
+### Writing Pidgin with care
+Nigerian Pidgin has no single official spelling, but careful writers keep their choices consistent within a text. Choose one spelling for common words (for example, "wey", "dey", "pikin") and keep to it. Read the text aloud to a fluent speaker, who will hear any line that sounds forced or unnatural. Avoid inventing Pidgin to sound humorous; badly written Pidgin reads as mockery.
+
+### Common mistakes
+- Slipping into Pidgin phrases in formal documents by accident.
+- Using local terms with international readers without explanation.
+- Writing Pidgin carelessly because it is "only Pidgin".
+- Mocking accents or language varieties for humour.
+
+### Try it
+Choose a short announcement relevant to your community. Write it in formal English, plain English and either Pidgin or a Nigerian language you know well. For each, name the reader and channel it would suit, and one setting where it would be wrong.
+
+### Key takeaways
+- Nigerian writers move among English, Pidgin and Nigerian languages; each is a register choice.
+- Code-switching can build closeness in the right place and damage credibility in the wrong one.
+- Use local terms freely for local readers; explain or replace them for international readers.
+- Respect every language and write each one carefully.
+
+## Matching register to genre and channel | 1 Corinthians 14:8–9; Habakkuk 2:2
+"If the trumpet give an uncertain sound, who shall prepare himself to the battle?" (1 Corinthians 14:8). Each kind of writing is like a different trumpet call. Readers expect a certain sound from a report, a eulogy, an advert or a sermon. When the sound does not match the genre, readers are confused.
+
+### Genres carry expectations
+A genre is a recognised kind of text with its own purpose, structure and register. Readers bring expectations to each:
+| Genre | Expected register and tone |
+|---|---|
+| Official letter | Formal, courteous, precise |
+| Research report | Formal, objective, cautious claims |
+| News story | Neutral, factual, concise |
+| Advertisement | Conversational, energetic, persuasive |
+| Eulogy or condolence | Gentle, sincere, dignified |
+| Sermon or devotional | Reverent, warm, direct appeal |
+| Instructions or manual | Plain, imperative, step by step |
+| Social media post | Conversational, brief, personal |
+
+You can bend these expectations for effect, but only deliberately.
+
+### Channel changes the register
+The same genre shifts with its channel. A church announcement read aloud needs shorter sentences and repetition of key details; the same announcement printed in a bulletin can be denser. A report summary for a mobile phone should be shorter and more scannable than one printed for a board meeting. Ask: will this be read on paper, on a phone, aloud, or on a screen during a meeting?
+
+### Mixed audiences, layered registers
+Some texts serve readers with very different needs. Use layers:
+- A plain summary at the top for everyone.
+- Formal or technical detail in the body or an appendix for experts.
+- Clear headings so each reader finds their part.
+
+A school development plan might open with a one-page summary for parents and staff, followed by detailed costings for the board and the education ministry.
+
+### Worked example: a funeral announcement
+A family writes to announce the death of an elder. (Illustrative example.)
+**Mismatched (advert register):** "Join us for an AMAZING celebration of life!!! Don't miss it! Free food and music!"
+**Matched (dignified register):** "With gratitude to God for a life well lived, the Adebayo family announces the passing of Deacon Samuel Adebayo, aged 84. The funeral service will hold at St Peter's Church, Ogbomoso, on Friday 14 March at 10 a.m. Friends and well-wishers are warmly invited."
+
+Nigerian funerals of elders are often celebrations, and joy is fitting; but the register remains dignified.
+
+### Bending the rules wisely
+Skilled writers sometimes break genre expectations on purpose: a gently humorous annual report, a sermon that opens like a news story, a formal letter with one warm personal line. These work when the writer knows the rule they are bending and the reader will welcome the surprise. Break expectations for the reader's benefit, not to be clever.
+
+### Learning a genre's register
+The quickest way to learn the register of an unfamiliar genre is to read good examples. Before writing your first grant proposal, read three successful ones. Before writing a eulogy, read several delivered at dignified funerals. Note how long the sentences are, how the writers address readers, which words recur, and how they open and close. Then write your own, using what you noticed rather than copying the words.
+
+### Register in templates
+Many offices rely on templates for letters and notices. Templates save time, but they often carry an old, stiff register: "I am directed to inform you…", "Please be guided accordingly." Review the templates you inherit. Keep the useful structure and update the language so that it suits today's readers.
+
+### Common mistakes
+- Using advert energy in solemn genres.
+- Writing read-aloud announcements in long, complex sentences.
+- Forcing all readers through one register when layers would serve them better.
+- Breaking genre conventions by accident rather than by choice.
+
+### Try it
+Take one piece of news, such as the opening of a new library at a school, and write it in three genres: a formal letter to the state education board, a news story for a local paper, and a social media post. Note the register choices you made for each.
+
+### Key takeaways
+- Each genre carries expected registers and tones; readers notice mismatches.
+- Channel changes register: spoken, printed, mobile and screen each need adjustments.
+- Layer registers when one text serves different readers.
+- Bend genre expectations only deliberately, for the reader's benefit.
+
+## Diagnosing and repairing tone | Proverbs 27:17; Galatians 6:1
+"Iron sharpeneth iron; so a man sharpeneth the countenance of his friend" (Proverbs 27:17). Writers improve when others read their work honestly, and when they learn to read their own work as a stranger would. Paul adds the spirit in which correction should come: "restore such an one in the spirit of meekness" (Galatians 6:1).
+
+### Symptoms and causes
+Tone problems show up in recognisable symptoms:
+| Symptom | Likely cause | Repair |
+|---|---|---|
+| Sounds cold or bureaucratic | Passive voice, abstract nouns, no "you" | Name the reader, use active verbs |
+| Sounds rude or bossy | Commands without reasons, capitals | Add reasons, "please", calmer layout |
+| Sounds timid | Excessive hedging and apology | State decisions plainly |
+| Sounds gushing or insincere | Too many intensifiers and exclamation marks | Specific thanks, fewer adverbs |
+| Sounds preachy | Moralising, unrequested advice | Trust the reader, show rather than tell |
+| Sounds pompous | Long, rare words; flattery | Plain words, direct request |
+
+### A five-step tone review
+1. **State the purpose and reader** in one sentence.
+2. **Read aloud**, slowly, as the reader. Mark every phrase that makes you wince.
+3. **Check the dials:** formality, warmth, confidence and urgency.
+4. **Look for trigger words:** "obviously", "simply", "as I said", "you failed to", "kindly note", "with immediate effect".
+5. **Ask someone else** to describe the tone in three words. If their words differ from your intention, revise.
+
+### Giving tone feedback to others
+When you review someone else's draft, describe the effect, not their character: "This sentence may sound like an accusation to the parent" rather than "You are being rude." Suggest a rewrite. Praise what works. Remember that tone is personal; people defend it more fiercely than grammar.
+
+### Worked example: repairing a complaint letter
+A tenant in Kaduna writes to a landlord about a leaking roof. (Illustrative example.)
+**Before:** "I have told you several times about this roof but obviously you don't care. If it is not fixed immediately I will take further action. This is my final warning."
+**After:** "Dear Mr Bello, I am writing again about the leaking roof over the back bedroom, which I first reported on 3 September and again on 20 September. Since then the ceiling has stained and water now drips onto the bed during rain. Please arrange for repairs by 15 October. If repairs are not possible by then, I would like to discuss a reduction in rent until the work is done. Yours sincerely, Hauwa Sani."
+
+The repair keeps the firmness, adds facts and dates, removes the accusation, and proposes a fair next step.
+
+### The tone checklist
+Before sending any important message, check:
+- Have I named the reader appropriately and kept the right level of formality?
+- Is the main point or request clear in the first lines?
+- Have I given reasons for what I ask?
+- Is anything sarcastic, accusing or preachy?
+- Would I be content for this to be forwarded to anyone?
+
+### Tools that help
+Some word processors and online tools offer tone or readability suggestions. They can catch long sentences, passive constructions and certain harsh words. Treat them as a first reader, not a judge: they do not know your reader or your relationship, and they sometimes suggest changes that make writing bland. Your own reading aloud, and a trusted human reader, remain the best tone checks.
+
+### Keeping a tone file
+When you receive a message whose tone you admire, save a copy in a folder. When a message of yours goes wrong, save that too, with a note on what happened. Over a year, this file becomes a private textbook of what works with your readers.
+
+### Common mistakes
+- Reviewing tone silently instead of reading aloud.
+- Ignoring others' reactions because "that is not what I meant".
+- Labelling a colleague's character instead of describing the effect of their words.
+- Removing firmness altogether when fixing harsh tone.
+
+### Try it
+Find a harsh, timid or pompous message (your own, or one you write deliberately). Diagnose it using the symptoms table, apply the five-step review, and rewrite it. Ask someone to describe the tone of both versions in three words each.
+
+### Key takeaways
+- Tone problems have recognisable symptoms and causes; diagnose before you repair.
+- Read aloud, check the dials, find trigger words and ask another reader.
+- Give tone feedback about effects, not character, and offer a rewrite.
+- Repair harshness without losing firmness or clarity.
+
+### Quiz
+? What is code-switching?
+- Changing a password
+* Moving between languages or varieties within a conversation or text
+- Translating a whole book
+- Using only one register
+> Code-switching moves between languages or varieties.
+? Where is Pidgin usually most suitable in writing?
+- An academic thesis
+- A loan application
+* A community radio announcement for a broad local audience
+- A legal contract
+> Pidgin reaches broad local audiences in informal and broadcast channels.
+? How should a local term like "go-slow" be handled for international readers?
+- Leave it unexplained
+* Replace it or explain it once
+- Put it in capitals
+- Translate it into Pidgin
+> International readers may not know local terms.
+? Why did the advert-style funeral announcement fail?
+- It was too short
+* Its register did not match the dignity the genre expects
+- It mentioned the church
+- It gave the date
+> The genre expects a dignified register.
+? What is the best way to serve readers with very different needs in one document?
+- Write only for experts
+- Write only for newcomers
+* Use layers: a plain summary, then detail and clear headings
+- Produce no summary
+> Layered registers let each reader find what they need.
+? Which symptom suggests excessive hedging and apology?
+- Sounding pompous
+* Sounding timid
+- Sounding bureaucratic
+- Sounding preachy
+> Too many hedges and apologies make writing timid.
+? Which phrase is a typical trigger word to check in a tone review?
+- "Thank you"
+- "Dear Mrs Ojo"
+* "Obviously"
+- "By Friday"
+> "Obviously" can imply the reader is slow.
+? How should you give tone feedback to a colleague?
+- Tell them they are rude
+* Describe the effect of the words and suggest a rewrite
+- Rewrite everything without comment
+- Say nothing to avoid offence
+> Feedback on effects, with a suggestion, helps without wounding.
+
+@assignment Capstone project: one message, many readers, and a voice guide
+Show that you can analyse readers, control tone and register, and define a voice. Choose a real organisation you know (a school, church, NGO, business or club) and a real piece of news it must communicate, ideally one that is partly unwelcome, such as a fee increase, a cancelled programme or a change of leader.
+
+1. **Audience profiles** (300–400 words): profiles of three different readers of the news, using the five audience questions, including their likely feelings.
+2. **Three versions of the message** (150–300 words each): one formal letter or email to a senior or external reader, one consultative notice to members or staff, and one short post or announcement for an informal channel (in plain English, or in Pidgin or a Nigerian language if the audience uses it, with an English gloss).
+3. **A hard-news message** (250–350 words) to the reader most likely to be upset, using the bad-news pattern or the direct pattern, with a sentence explaining your choice.
+4. **A one-page voice guide** (400–600 words) for the organisation, with identity, three to five voice words with limits, register by channel, words to use and avoid, mechanics and one before-and-after example.
+5. **A tone review** (200–300 words): diagnose and repair one weak sentence from each of your first drafts, showing before and after.
+6. **Reflection** (150–200 words): what you learned about your own voice, and one habit you will keep.
+
+All work must be your own. Use invented names for individuals in your messages.
+
+**Marking guide:** purpose and audience (25%): readers are analysed accurately and each version suits its reader; content (20%): the news is complete, accurate and honestly stated in every version; structure (15%): versions and the voice guide are logically organised, with requests and news easy to find; style and language (25%): register, tone dials and voice are controlled deliberately and consistently; accuracy and presentation (15%): correct English (and correct Pidgin or Nigerian language where used), consistent mechanics, clean layout.
+
+**Model extract (consultative notice):**
+
+"Dear parents and staff, from next term, the school bus fare will rise from ₦15,000 to ₦18,000 a term. Fuel prices have risen sharply this year, and we have kept the old fare for as long as we could. We know this is a real cost for families. If the increase causes difficulty, please speak with the bursar before 10 January, and we will discuss a payment plan. Thank you for your understanding and support." (Illustrative example.)
+
+@final
+? Which statement best distinguishes tone from voice?
+- Tone is permanent; voice changes every message
+* Tone is the attitude of one message; voice is the writer's recognisable character
+- Tone and voice mean the same thing
+- Voice is only used in speech
+> Tone varies by message; voice is consistent across a writer's work.
+? Halliday's three factors of register are:
+- Grammar, spelling and punctuation
+- Formal, informal and frozen
+* Field, tenor and mode
+- Audience, purpose and length
+> Field, tenor and mode describe the situation that shapes register.
+? Which of Joos's styles do most professional documents use?
+- Frozen or intimate
+* Formal or consultative
+- Casual or intimate
+- Only frozen
+> Professional writing usually sits in the formal or consultative band.
+? What should you do first when writing to a busy senior official?
+- Write three paragraphs of greetings
+* State your request early and clearly
+- Avoid stating any request
+- Use Pidgin to build closeness
+> Saving the reader's time shows respect.
+? Which reader state calls for a gentle, brief and sincere tone?
+- Excited
+- Sceptical
+* Grieving
+- Expert
+> Grieving readers need gentleness and brevity.
+? Which is an example of honest hedging?
+- "It might perhaps be advisable to postpone" when you have already postponed
+* "The results suggest, but do not prove, that attendance improved"
+- "This programme will certainly end poverty"
+- "Possibly, maybe, we will think"
+> Hedging is honest when the uncertainty is real.
+? In the bad-news pattern, what should the closing do?
+- Repeat the bad news firmly
+* Offer goodwill without repeating the bad news
+- Apologise many times
+- Threaten consequences
+> The close maintains the relationship.
+? Which apology is strongest?
+- "Sorry for any inconvenience."
+- "Mistakes happen."
+- "We apologise if anyone felt offended."
+* "We are sorry the delivery was late; it was our error, and we have changed our process."
+> It names the wrong, accepts responsibility and states the remedy.
+? In a group chat, how should a factual error by a member be handled?
+- Ignore it
+* Correct the fact kindly in the group and discuss anything else privately
+- Rebuke the member publicly
+- Remove the member
+> Correct facts publicly; correct people privately.
+? What should a voice guide pair with each voice word?
+- A Bible verse
+* A "not" phrase that shows its limit
+- A colour
+- A staff member's name
+> Limits make voice words usable.
+? Why do long documents need a separate tone review?
+- Tone never changes
+* Different sections and authors cause unplanned shifts in voice and tone
+- Grammar checkers fix tone automatically
+- Only the introduction matters
+> Drift between sections must be found and unified.
+? When is Pidgin a good choice in writing?
+- In a contract
+* In a radio announcement for a broad local audience who speak it
+- In a research report
+- In a letter to a foreign embassy
+> Pidgin suits broad local audiences in suitable channels.
+? Which sentence best matches the register of a funeral announcement?
+- "Don't miss this AMAZING event!!!"
+* "The family announces with gratitude to God the passing of Deacon Samuel Adebayo."
+- "Free food and music, come one come all!"
+- "Big celebration loading!"
+> Funeral announcements expect a dignified register.
+? What is the best first step in reviewing a draft for tone?
+- Change the font
+* State its purpose and reader in one sentence
+- Add exclamation marks
+- Shorten every sentence
+> Tone can only be judged against purpose and reader.
+? When fixing a harsh complaint letter, what should you keep?
+- The accusations
+- The threats
+* The firmness and the facts
+- The capital letters
+> Remove hostility, but keep firmness, facts and a clear request.
+
+@reading
+- M. A. K. Halliday and Ruqaiya Hasan, Language, Context, and Text
+- Martin Joos, The Five Clocks
+- Joseph M. Williams and Joseph Bizup, Style: Lessons in Clarity and Grace
+- Kerry Patterson and others, Crucial Conversations
+- Ann Handley, Everybody Writes
+- Ayo Bamgbose, Ayo Banjo and Andrew Thomas (eds), New Englishes: A West African Perspective
