@@ -458,7 +458,7 @@ A church in Abeokuta prepares a printed programme for its harvest thanksgiving. 
 - A photograph from a search engine for the cover: replaced with a photograph taken by a church member, used with permission.
 
 ### Writing new songs
-"Sing unto him a new song" (Psalm 33:3). One answer to licensing difficulties is to encourage new writing: hymns, choruses and poems by members, used with their agreement. The course areas on songwriting and hymn writing in the School of Writing develop this skill.
+"Sing unto him a new song" (Psalm 33:3). One answer to licensing difficulties is to encourage new writing: hymns, choruses and poems by members, used with their agreement. The School of Writing's songwriting and hymn-writing courses develop this skill.
 
 ### Common mistakes
 - Assuming all Bible translations are free to quote at any length.
