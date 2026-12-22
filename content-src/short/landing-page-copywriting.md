@@ -3,10 +3,11 @@
 @category copywriting
 @level Intermediate
 @effort 3–4 hours a week
+@standard 2
 @summary Plan, write and improve landing pages that turn visitors into leads, registrations, donors and customers: page types, message match, hero sections, benefits, proof, objections, forms, thank-you pages, mobile-first layout and testing.
-@about A landing page is a single web page built for one purpose: to get visitors who arrive from an advert, email, social post or link to take one specific action. It might collect registrations for a conference, sign-ups for a free class, enquiries for a solar installation, donations for a school library or orders for a new book. Because it has one job, every word on it can be planned, written and tested for that job. This course teaches you to plan landing pages from the goal and the traffic source, write every section (hero, benefits, how it works, proof, objections, FAQ, call to action and thank-you page), choose the right structure for lead generation, event registration, sales, admissions and fundraising pages, write copy-first wireframes that designers and page builders can use, write for mobile, speed and accessibility, and launch and improve pages through testing. Examples come from Nigerian businesses, schools, churches, ministries and NGOs, so you can build pages that work for real audiences on real phones.
+@about A landing page is a single web page built for one purpose: to help visitors who arrive from an advert, email, post or link to take one specific action. It might collect registrations for a conference, enquiries for a solar installation, gifts for a school library or orders for a book. Because it has one job, every word on it can be planned, written and tested for that job. This course teaches you to plan a page from its goal and its visitor, and to write every section: hero, benefits, how it works, proof, objections, questions, final call and thank-you page. You will write pages for leads, events, sales, admissions and giving, deliver them in a form that designers can build, and improve them after launch. Every lesson has a graph, map or marked-up page, and three exercises with answers you open after trying. You will study two real offers for one book, from 1772 and 1773, and a finished page explained part by part. Halfway through, you will share a draft. Examples come from Nigerian businesses, schools, churches and NGOs, and from real phones.
 @audience Copywriters, marketers, small business owners, web designers, church and ministry media teams, event organisers, school administrators and NGO communicators.
-@prerequisites Fundamentals of Copywriting is recommended.
+@prerequisites None: open to everyone. It builds on Email Marketing Copywriting and leads to Brand Storytelling.
 @objectives
 - Explain what landing pages are, how they differ from websites and the main types
 - Plan a page from its goal, audience, traffic source and message match
@@ -23,7 +24,7 @@
 
 # Landing page foundations | What landing pages are, planning and structure.
 ## What a landing page is
-When someone clicks an advert, an email link or a "Register now" button, they land somewhere. If they land on a busy home page with menus, news, ten programmes and a gallery, they have to search for what they came for, and many give up. A **landing page** is a page designed specifically for that visitor and that click, with **one goal** and everything on the page serving it.
+When someone clicks an advert, an email link or a "Register now" button, they land somewhere. If they land on a busy home page with menus, news, ten programmes and a gallery, they have to search for what they came for, and many give up. A **landing page** is a page designed specifically for that visitor and that click, with **one goal** and everything on the page serving it. (In this course, organisations, people, prices and results in the examples are invented for teaching unless a real source is named.)
 
 ### Landing pages versus websites
 | | Website (home page) | Landing page |
@@ -48,6 +49,8 @@ A website is like a shopping mall: many shops, many paths. A landing page is lik
 
 ### The attention ratio
 Oli Gardner of Unbounce popularised the idea of the **attention ratio**: the number of things a visitor can click on a page compared with the number of goals. A home page might have 40 links and one goal (ratio 40:1). A focused landing page aims for 1:1: one goal, one main action. Removing distractions (menus, unrelated links, social media icons) often helps visitors complete the action.
+
+![Two pages drawn side by side with every place you can tap marked by a dot. The home page has 24 dots and only one leads to registration. The landing page has a single button.](/courses/landing-page-copywriting/count-the-ways-out.svg "Every dot is a way out. On the first page, 23 of them lead away from what the visitor came for.")
 
 ### Why landing pages matter
 - **Advertising money**: every naira spent on ads that send people to the wrong page is wasted.
@@ -78,7 +81,20 @@ The media team built a landing page: a headline repeating the ad ("Ignite 2026: 
 - **Forgetting the thank-you page.**
 
 ### Try it
-Find three adverts that link to a page. For each, note: what the ad promised, where it led, how many clickable links the page has, and how many goals. Calculate a rough attention ratio. Choose the weakest and list everything you would remove or add.
+**1. Spot it.** Which of these is a landing page?
+(a) A school's page with menus for news, staff, gallery and alumni (b) A page that says "Book a place at our open day, 9 May", with one button (c) A shop's page with 60 products
+
+**2. Fix it.** An advert says "Free hearing checks on Friday". It leads to a clinic's home page. List three things you would remove and one you would add.
+
+**3. Write it.** You meet a visitor who says, "I saw your advert about the open day." Write what you would say to her in five short sentences, following the five steps of the conversation.
+
+:::answers Try first, then open the answers
+1. (b). It has one offer, one date and one thing to do. The other two are useful pages with other jobs. An advert should not send anyone to them.
+2. One good answer: remove the menu, the sliding pictures and the links to social media. Add the words of the advert, "Free hearing checks on Friday", at the top. The visitor needs to see within a moment that she has not taken a wrong turning.
+3. One good answer: "Yes, this is the place. You can sit in on a real lesson and ask the teachers anything. It is free, and you may leave when you like. Mrs Audu came last year, and both her sons are here now. Shall I write your name down for ten o'clock?" She is welcomed, told, reassured, shown proof and asked. Those are the five parts of your page. (In real life, name a parent only with her permission.)
+:::
+
+**For your project:** Choose your campaign and write its one action in a sentence that begins "The visitor will…"
 
 ### Key takeaways
 - A landing page has one goal and serves visitors from a specific campaign.
@@ -129,6 +145,8 @@ Consider:
 | Donation for a well-known cause, existing donors | Short to medium |
 | Donation from new supporters | Medium to long |
 
+![A map with two directions: how much you ask of the visitor, and how well she knows you. Five offers are placed on it. A free guide for subscribers needs about 80 words. A ₦150,000 course for strangers needs about 1,500.](/courses/landing-page-copywriting/how-long-a-page.svg "Length grows with the size of the request and with the distance between you. (Word counts are rough guides, not rules.)")
+
 ### Interviewing the client
 If you're writing for a client, a 30–60-minute interview usually fills the brief. Useful questions:
 
@@ -160,7 +178,20 @@ If you're writing for a client, a 30–60-minute interview usually fills the bri
 - **Forgetting what happens after.**
 
 ### Try it
-Interview someone who runs a business, school, church or NGO (or role-play with a friend) and write a complete 13-part landing page brief for a real campaign. Then decide the page length and explain why.
+**1. Spot it.** Which goal could you count on Monday morning?
+(a) "Raise awareness of our clinic" (b) "Forty parents book a hearing check by Friday" (c) "Engage with our community"
+
+**2. Fix it.** "Our page is for everyone who wants a better future." Rewrite this as a description of one visitor to a page for an evening tailoring class. Include what worries her.
+
+**3. Write it.** You have fifteen minutes with a client who runs a driving school. Write the four questions you would ask first.
+
+:::answers Try first, then open the answers
+1. (b). It has a number, an action and a day. After (a) and (c), everybody can claim success and nobody can improve anything.
+2. One good answer: "Blessing, 34, sells drinks at a motor park until six. She has a machine that she cannot use well. She fears that the others will be younger and faster, and that the class will end after the last bus." You can now write two lines you did not have before, one about the pace and one about closing time.
+3. One good set: "What does a new learner say on the phone before he books?" "Why did the last three people decide not to?" "What do you do that the school down the road does not?" "What happens in the hour after somebody pays?" Each asks for something that happened. "What are your values?" can wait.
+:::
+
+**For your project:** Complete all 13 parts of your brief. Where you do not know an answer, write "ask", and ask.
 
 ### Key takeaways
 - The brief decides most of a page's success: write it first.
@@ -169,7 +200,7 @@ Interview someone who runs a business, school, church or NGO (or role-play with 
 - Choose page length by price, commitment, awareness and audience warmth.
 
 ## Structure, hierarchy and the mobile screen
-Visitors don't read landing pages from top to bottom like a book. They glance at the top, scroll quickly, stop at what interests them, and decide. The structure and visual hierarchy of the page must work with that behaviour, especially on small phone screens, where most Nigerian visitors will see your page.
+Visitors don't read landing pages from top to bottom like a book. They glance at the top, scroll quickly, stop at what interests them, and decide. The structure and visual hierarchy of the page must work with that behaviour, especially on small phone screens, where many of your visitors will see it.
 
 ### A proven landing page structure
 Most effective landing pages follow a structure close to this:
@@ -194,6 +225,8 @@ The first screen (what visitors see before scrolling, sometimes called "above th
 - **What should I do?**
 
 On a phone, the first screen is small: perhaps a headline, a short sub-headline, a button and part of an image. Write the headline and sub-headline so they make sense without anything else.
+
+![A long page drawn beside a curve that shows how many of 100 visitors reach each section: all 100 see the hero, 62 the benefits, 45 how it works, 33 the proof, 24 the questions and 20 the last call.](/courses/landing-page-copywriting/how-far-they-go.svg "Whatever you put lower is read by fewer people. (Illustrative figures; measure your own page.)")
 
 ### Visual hierarchy
 Hierarchy tells the eye what matters most:
@@ -243,7 +276,20 @@ A **wireframe** is a simple layout showing where each element goes. Writing a **
 - **Heavy pages** that load slowly on mobile data.
 
 ### Try it
-Take a landing page brief (from the last lesson). Write a copy-first wireframe for a mobile page using the nine-part structure, with real headlines, subheads, button text and short body copy for each section. Then read only the headlines, subheads and buttons, and check they tell the whole story.
+**1. Spot it.** Here are the headings and button of a page. What do you learn from them alone?
+"Welcome" · "About us" · "Our approach" · "What we offer" · [Submit]
+
+**2. Fix it.** Rewrite those four headings and the button for a workshop that mends school desks and returns them within a week.
+
+**3. Write it.** Write a first screen for the same workshop: a headline of ten words or fewer, one line below it and a button. Read it without a picture.
+
+:::answers Try first, then open the answers
+1. Nothing. They would suit a bank, a church or a fish farm. A visitor who only scans, and many do, leaves knowing no more than when she came.
+2. One good set: "Your broken desks, back in a week" · "We collect them on Friday, after school" · "What it costs for each desk" · "Three schools that sent us theirs" · **[Book a collection]**. Read in order, they tell the whole story.
+3. One good answer: *Headline:* "Send us thirty broken desks. Teach on them next week." (10 words) *Line:* "We collect in Benin City on Fridays, mend them, and bring them back the next Friday. From ₦3,500 a desk." *Button:* **[Book a collection]** It says what, for whom and what to do. If yours needs the picture to make sense, the words have not finished their work.
+:::
+
+**For your project:** Write only the headings and the button of your page. Give them to somebody who knows nothing about it, and ask her what it offers.
 
 ### Key takeaways
 - Most effective pages follow a hero → problem → benefits → how it works → proof → details → FAQ → final CTA structure.
@@ -252,54 +298,54 @@ Take a landing page brief (from the last lesson). Write a copy-first wireframe f
 - Write mobile-first and build copy-first wireframes.
 
 ### Quiz
-? What is the main difference between a landing page and a home page?
-* A landing page has one goal for visitors from a specific campaign
-- A landing page has more menus
-- A home page has no text
-- There is no difference
-> Landing pages focus on one action.
-? What is a 1:1 attention ratio?
-* One clickable goal for one conversion goal
-- One image for every paragraph
-- One visitor for every advert
-- One page per website
-> Fewer distractions help visitors act.
-? Which page type collects contact details in exchange for something valuable?
-* A lead generation page
-- A thank-you page
-- A sales checkout
-- A privacy policy
-> Lead pages trade value for contact details.
-? What should a landing page brief state first?
-* The one precise goal
-- The colour scheme
-- The designer's name
-- The page's word count
-> Everything else serves the goal.
-? Which visitor usually needs a longer landing page?
-* A cold visitor from a social ad considering a higher-priced, new kind of product
-- A subscriber registering for a free event they already know about
-- A loyal donor giving to a familiar cause
-- A customer reordering a familiar product
-> Length depends on price, novelty and awareness.
-? What must the first screen of a landing page answer?
-* What is this, is it for me, and what should I do?
-- Who designed the page?
-- When was the company founded?
-- What are the terms and conditions?
-> The first screen orients and directs the visitor.
-? What is a useful test of a page's hierarchy?
-* Read only the headline, subheadings and buttons to see if they tell the whole story
-- Count the images
-- Check the font name
-- Measure the page in centimetres
-> Scanners rely on headings and buttons.
-? What is a copy-first wireframe?
-* A simple layout containing the real copy, so design is built around the message
-- A finished design with placeholder text
-- A printed brochure
-- A list of colours
-> Copy-first wireframes keep the message central.
+? An advert for a free eye test leads to a hospital home page with a menu of eleven items. What is the main fault?
+- The hospital has too many departments
+* The visitor must search for the test
+- The advert should have been longer
+- The menu should have fewer colours
+> She came for one thing, and the page asks her to look for it.
+? A page has one goal and 18 things to tap. What is its attention ratio?
+* 18 to 1
+- 1 to 1
+- 1 to 18, which is ideal
+- 9 to 1
+> The ratio compares the ways to leave or wander with the one goal.
+? Which goal is ready for a brief?
+- "Let people know about our training"
+- "Improve our image among young people"
+- "Get more traffic from Facebook this year"
+* "Sixty people reserve a seat by 3 May"
+> It names the action, the number and the date.
+? A client says, "Start with the design. We will add words later." What is the best answer?
+- "Good, because pictures are read first"
+- "Yes, if the designer leaves enough space"
+* "First, what should the visitor do?"
+- "Only if the page is a short one"
+> The goal decides the words, and the words decide the layout.
+? Who needs the longest page?
+- A member booking her usual class
+* A stranger considering a ₦150,000 course
+- A subscriber downloading a free checklist
+- A donor giving again to the same school
+> The request is large and the trust is small.
+? In the illustrative chart, 100 visitors see the hero and 33 reach the proof. What follows?
+- Proof is not important to visitors
+- The page should have no proof at all
+- The hero should be made much longer
+* Some proof should appear near the top
+> Most visitors leave before the proof section, so give them a line of it earlier.
+? You read only the headings and the button, and you still do not know what is offered. What needs repair?
+* The headings
+- The body text
+- The logo
+- The footer
+> Headings should carry the story for people who scan.
+? A phone's first screen shows a large photograph and half of the word "Welcome". What should replace it?
+- A larger photograph with the same word
+- A slider with five photographs to swipe
+* A headline that says what is offered, and a button
+- The full address and the history of the organisation
+> The first screen must say what it is, whom it is for and what to do.
 
 # Writing the page | The hero, benefits, how it works, proof, objections and the close.
 ## The hero section
@@ -312,6 +358,8 @@ The hero section (the top of the page) is the most important part of any landing
 4. **Primary call to action**: the button.
 5. **Trust signal** (optional but powerful): a short line of proof, a rating, logos, a number.
 6. **Key details** for events or offers: date, location, price, "free".
+
+![The top of the placement-test page on a phone, with six numbered parts: headline, sub-headline, key detail, picture, button and trust line.](/courses/landing-page-copywriting/six-parts-of-a-hero.svg "The six parts on one small screen. Each answers a question the visitor has not said aloud.")
 
 ### Writing the headline
 The headline should usually be:
@@ -384,7 +432,20 @@ A single line under the button can reduce anxiety:
 - **No button** visible on the first mobile screen.
 
 ### Try it
-Write five different hero sections (headline, sub-headline, visual description, button and trust line) for the same offer, using five different headline patterns. Score each for clarity, match, specificity and benefit. Run a five-second test with three people on your top two.
+**1. Spot it.** An advert says: "Fix your cracked phone screen today, ₦12,000." Which headline should the page have?
+(a) "Welcome to TechCare Solutions" (b) "Cracked screen? Fixed today for ₦12,000" (c) "Innovation at your fingertips"
+
+**2. Fix it.** *Headline:* "Empowering tomorrow's leaders." *Button:* "Learn more." The page offers free chess lessons for children on Sunday afternoons in Yola. Rewrite both and add a sub-headline.
+
+**3. Write it.** Write three trust lines for the chess lessons. One must use a number, one must remove a risk and one must name a person. Mark anything you would have to check.
+
+:::answers Try first, then open the answers
+1. (b). It repeats the promise in nearly the same words, so the visitor knows at once that she is in the right place. (a) and (c) make her wonder.
+2. One good answer: *Headline:* "Free chess lessons for children, Sundays at 3." *Sub-headline:* "Ages 7 to 14, in the library at Jimeta, Yola. No chess set needed." *Button:* **[Save a place for my child]** Chess may well form leaders. A parent choosing a Sunday afternoon wants to know when, where and what to bring.
+3. One good set: "Thirty-one children came last term." (Check the register.) "Come once. If he is bored, you owe us nothing." "Taught by Mr Hassan, who played for the state." (Ask him, and ask for the year.) A trust line that you have not checked can cost you all the trust on the page.
+:::
+
+**For your project:** Write five heroes with five different patterns. Show your best two to three people for five seconds each, and write down what they remember.
 
 ### Key takeaways
 - The hero confirms, communicates value and invites action in seconds.
@@ -439,6 +500,8 @@ A simple three- or four-step section removes uncertainty and makes the action fe
 
 Each step: a number, a short title, a short description. If possible, show time or effort ("2 minutes").
 
+![A time line of the placement test. Booking takes two minutes on Wednesday, the test takes ninety minutes on Saturday, the plan arrives on Monday, and the decision has no date. Only the first two steps need the parent's time.](/courses/landing-page-copywriting/what-it-will-take.svg "The four steps with their real cost in time. A visitor fears what you have not measured.")
+
 ### What's included
 For paid offers, events and programmes, list exactly what's included:
 
@@ -452,7 +515,7 @@ Be complete and concrete. Vague lists ("lots of resources") breed doubt.
 A short "This is for you if…" section helps visitors recognise themselves:
 
 > **This is for you if…**
-> - Your child is in SS2 or SS3 and writing WAEC in 2026
+> - Your child is in SS2 or SS3 and preparing for WAEC
 > - You want to know where they really stand, not guess
 > - You'd like a plan you can follow at home, with or without us
 
@@ -472,7 +535,20 @@ Different readers value different benefits. A parent may care most about safety,
 - **Missing details** visitors need to decide.
 
 ### Try it
-For your landing page, write: a 60–100-word problem section, four benefit blocks, a four-step "how it works", a "what's included" list and a "This is for you if…" section.
+**1. Spot it.** Feature or benefit?
+(a) "The bag has a padded base" (b) "Put it down hard. The laptop will not feel it" (c) "Classes are recorded"
+
+**2. Fix it.** Turn (a) and (c) into one line each that includes both the feature and what it does for the reader.
+
+**3. Write it.** Write a three-step "how it works" for a woman who lends party chairs and collects them the next morning. Put a time in each step.
+
+:::answers Try first, then open the answers
+1. (a) and (c) are features. (b) is a benefit, and we can hear it. But (b) alone leaves a careful buyer asking how.
+2. One good answer: "A padded base, so you can put it down hard." "Every class is recorded, so a power cut on Tuesday costs you nothing on Wednesday." The word "so" is a useful tool. If you cannot finish the sentence after it, the feature may not deserve the space.
+3. One good answer: "1. **Tell us how many** by Thursday. It takes one message. 2. **We set them out** before 8 on Saturday morning. 3. **Go to bed.** We fold and collect them on Sunday from 7." The third step is where most people worry, because they are picturing themselves stacking chairs at midnight.
+:::
+
+**For your project:** Write your benefit blocks and your steps. Time each step yourself, with a watch.
 
 ### Key takeaways
 - Lead with benefits, support with features.
@@ -508,6 +584,48 @@ Choose testimonials that:
 
 > **"I finally know where every naira goes."** I'd tried keeping records before and always gave up after a week. The 15-minute routine actually stuck. — Amaka, boutique owner, Enugu
 
+### Study two offers for one book: Phillis Wheatley, 1772 and 1773
+Phillis Wheatley was taken from West Africa as a child of about seven and sold in Boston as a slave. By eighteen she had written enough poems for a book. On 29 February 1772 a printer advertised for buyers in a Boston magazine. Nothing would be printed until 300 people had signed. This was a landing page on paper. After a list of the poems, it ended like this:
+
+> It is supposed they will make one small Octavo Volume, and will contain about 200 Pages.
+>
+> They will be printed on Demy Paper, and beautiful Types.
+>
+> The Price to Subscribers, handsomely bound and lettered, will be Four Shillings. — Stitched in blue, Three Shillings.
+>
+> It is hoped Encouragement will be given to this Publication, as a reward to a very uncommon Genius, at present a Slave.
+>
+> The Work will be put to the Press as soon as three Hundred Copies are subscribed for, and shall be published with all Speed.
+>
+> Subscriptions are taken in by E. RUSSELL, in Marlborough Street.
+>
+> *Boston Censor, 29 February 1772, closing part (public domain)*
+
+The advert ran three times. The book was not printed in Boston. The next year it came out in London, with her portrait at the front, at a lower price, and with this statement near the beginning:
+
+> **To the PUBLICK.**
+>
+> WE whose Names are under-written, do assure the World, that the POEMS specified in the following Page, were (as we verily believe) written by Phillis, a young Negro Girl, who was but a few Years since, brought an uncultivated Barbarian from Africa, and has ever since been, and now is, under the Disadvantage of serving as a Slave in a Family in this Town. She has been examined by some of the best Judges, and is thought qualified to write them.
+>
+> *[Signed by the Governor, the Lieutenant-Governor and sixteen other men of Boston, among them seven ministers and her master]*
+>
+> N. B. The original Attestation, signed by the above Gentlemen, may be seen by applying to Archibald Bell, Bookseller, No. 8, Aldgate-Street.
+>
+> *From Poems on Various Subjects, Religious and Moral, London, 1773 (public domain). The list of names is shortened here.*
+
+![Bars compare the two offers. In Boston in 1772 the bound book cost 48 pence and the stitched one 36. In London in 1773 the bound book cost 30 pence and the sewn one 24. A list below shows what the second offer added: her portrait and 18 signatures.](/courses/landing-page-copywriting/two-offers-one-book.svg "The London offer cost less and proved more. (Prices from the two adverts; a shilling was 12 pence.)")
+
+| What a page needs | 1772 | 1773 |
+|---|---|---|
+| Proof | "The best Judges" have read the poems. Who? | Eighteen names, and a shop where you may see the signatures |
+| Picture | None | Her portrait, pen in hand |
+| Price | Four shillings bound | Two shillings and six pence bound |
+| Condition | Wait for 300 buyers | Pay one shilling now, the rest on delivery |
+
+We cannot be sure why the first offer failed. Some historians point to buyers who would not believe that an African girl had written the poems. Others point to the price, which was high for Boston. When you change several things at once, you too will not know which one worked.
+
+**Think harder.** The statement uses a cruel word for a child from a continent with its own poets and learning. It also shows what proof cost her: a white writer would not have been asked for it. We study it because it is true history, and because it asks a question of every page you write. Whom do you require to prove more than others, and why?
+
 ### Handling objections
 Use the objections from your brief. For each major objection, decide where to answer it:
 
@@ -542,7 +660,7 @@ End the page with a strong close:
 4. **The button**, same wording as the hero.
 5. **Reassurance** (risk reversal, privacy, what happens next).
 
-> **Find out where your child stands, before it's too late to fix**
+> **Find out where your child stands, while there is still time to act**
 > Free 90-minute test · Personal revision plan by Monday · No obligation
 > Saturday slots fill quickly: only 40 places each week.
 > [Book my child's free test]
@@ -567,7 +685,20 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - **Fake urgency.**
 
 ### Try it
-For your page, write: a proof section with at least four types of proof (use real proof or clearly mark placeholders you must collect), an objection map with placement, an eight-question FAQ and a final CTA section.
+**1. Spot it.** Which proof is strongest, and what is wrong with the others?
+(a) "Trusted by thousands" (b) "'I was sure they would lose my mother's radio. It came back playing.' Mrs Etuk, Uyo" (c) "Experts recommend us"
+
+**2. Fix it.** "Q: What is your organisation's policy regarding cancellation? A: Please refer to our terms and conditions." Rewrite the question as a visitor would ask it, and answer it. Refunds are given until the day before.
+
+**3. Write it.** The page offers a free first lesson in sign language. Write the final call: a headline, one line, the button and one reassurance. Do not add anything new.
+
+:::answers Try first, then open the answers
+1. (b), if she said it and agreed to be quoted. It starts with her doubt, which is probably the reader's doubt too. (a) has no number that can be checked, and (c) has no expert. The men of Boston at least signed their names.
+2. One good answer: "*What if I cannot come?* Tell us by the day before and you get all your money back. After that we cannot refund you, but you may send a friend in your place." It gives the bad news too. A visitor who finds it here will trust the rest.
+3. One good answer: *Headline:* "Say good morning to your deaf neighbour." *Line:* "One free hour, Thursday at 6, in the town library." *Button:* **[Save my place]** *Reassurance:* "You do not need to know a single sign." The headline goes back to the reason for coming. It does not introduce a new one.
+:::
+
+**For your project:** List every claim on your page. Beside each, write the proof that you have, or "collect". If a claim stays unproved, cut it.
 
 ### Key takeaways
 - Use many kinds of real proof, placed near claims and CTAs.
@@ -576,54 +707,54 @@ For your page, write: a proof section with at least four types of proof (use rea
 - Close with a summary, recap, real urgency, the button and reassurance.
 
 ### Quiz
-? Why is the hero section so important?
-* Many visitors never scroll past it
-- It is where the legal text goes
-- It contains the footer
-- Search engines read only the hero
-> The hero must confirm, communicate value and invite action.
-? Which hero headline is strongest?
-* "Free WAEC placement test this Saturday."
-- "Welcome to our website."
-- "Excellence in education."
-- "Click below."
-> Clear, matched, specific headlines work best.
-? What should the visual in a hero section do?
-* Support the message by showing the offer, outcome or real people
-- Decorate the page with random stock photos
-- Replace the headline
-- Rotate through ten messages
-> Visuals should reinforce the promise.
-? What does a "How it works" section do?
-* Removes uncertainty by showing simple steps
-- Lists company directors
-- Explains the website's code
-- Shows the privacy policy
-> Clear steps make action feel easy.
-? What is the purpose of a "This is for you if…" section?
-* To help the right visitors recognise themselves
-- To exclude everyone
-- To list prices
-- To show the company history
-> Visitors act when they see the offer fits them.
-? Where should proof be placed?
-* Near the claims it supports and near calls to action
-- Only at the very bottom
-- On a separate page
-- Nowhere; it distracts
-> Proof works best where doubt arises.
-? How should FAQ questions be written?
-* In the visitor's own words, with honest, specific answers
-- In legal language
-- As long paragraphs without questions
-- Only about the company's history
-> FAQs answer real questions clearly.
-? What should the final CTA section include?
-* A benefit summary, recap, real reason to act, the button and reassurance
-- New, unrelated information
-- Only the company address
-- Several different buttons for different goals
-> The close removes final doubts and invites action.
+? An advert offers "Fresh fish delivered in Warri by 10am". Which headline belongs on the page?
+- "Welcome to a world of freshness"
+- "Our story began beside the river"
+* "Fresh fish at your door in Warri by 10am"
+- "Quality seafood solutions for every home and business"
+> It repeats the promise that brought the visitor.
+? A trust line says "Rated 4.9 by our customers". You ask where the rating is, and nobody knows. What do you do?
+* Remove it until it can be shown
+- Change it to 4.7, which sounds more modest
+- Print it in smaller type below the button
+- Keep it, because most customers are happy
+> A figure without a source is a claim that you cannot support.
+? "90-minute test" becomes "Find out exactly where your child stands". What has changed?
+- A benefit has become a feature
+- A doubt has become a guarantee
+- A price has become an offer
+* A feature has become a benefit
+> The second line says what the test does for the parent.
+? A page for hired chairs explains ordering and delivery but not collection. What will a visitor probably do?
+- Assume that collection is free
+* Worry about the morning after
+- Order more chairs than she needs
+- Read the whole page a second time
+> A missing step becomes a doubt.
+? Which "how it works" step is best?
+- "Our seamless onboarding process begins"
+- "Await further communication from our team"
+* "Pick a Saturday. It takes two minutes."
+- "Register, verify, confirm, submit and proceed"
+> It uses a plain verb and says how long it takes.
+? In 1773 the statement about Wheatley's poems said that the original "may be seen" at a bookshop. Why was that wise?
+* It let doubters check
+- It brought customers to the shop
+- It saved paper in the book
+- It showed that the shop was famous
+> Proof is stronger when anyone can go and look.
+? Between 1772 and 1773 the price, the proof, the portrait and the city all changed. What can we say for certain?
+- That the lower price sold the book
+- That the signatures sold the book
+- That Boston readers disliked poetry
+* That we cannot tell which change mattered most
+> When several things change at once, no single cause is proved.
+? A final section offers a second course that was not mentioned before. What is wrong?
+- It should have come first on the page
+* It opens a new decision at the end
+- It needs a longer description
+- It should have a different button
+> The close should gather what the reader knows and ask for one action.
 
 # Landing pages for different goals | Lead generation, events, sales, admissions, giving and thank-you pages.
 ## Lead generation and event registration pages
@@ -643,12 +774,12 @@ A lead generation page offers something valuable in exchange for contact details
 Make the lead offer concrete:
 
 - Weak: "Download our free e-book."
-- Strong: "Free guide: The 25 WAEC Maths question types that appear every year, with worked answers."
+- Strong: "Free guide: 25 WAEC Maths question types from the last ten years of papers, with worked answers." (Count them before you write this.)
 
 Use specific bullet points ("fascinations") to build desire:
 
 > **Inside the guide:**
-> - The 5 topics that appear in almost every paper, and how to spot them fast
+> - The 5 topics we found most often in those papers, and how to spot them fast
 > - A one-page formula sheet your child can stick on the wall
 > - Three time-saving tricks for the objective section
 > - A 4-week revision timetable you can print
@@ -669,6 +800,8 @@ Event pages must answer the practical questions quickly while building excitemen
 6. **Practical details**: venue with map, directions, parking, accommodation, what to bring, accessibility, children's arrangements.
 7. **FAQ.**
 8. **Final CTA**: "Register free" with any real deadline or capacity limit.
+
+![Two rows of 100 people who registered for a free event. With no message afterwards, 46 came. With a confirmation, directions and a reminder, 71 came.](/courses/landing-page-copywriting/from-page-to-seat.svg "A registration is a promise that is easily forgotten. (Illustrative figures.)")
 
 ### Event copy tips
 - **Lead with what attendees gain**, not just the theme. A theme like "Arise and Shine" means little until explained: "Three days to rediscover God's purpose for your career, relationships and calling."
@@ -699,6 +832,71 @@ For gospel crusades and outreaches, the landing page often serves partners, volu
 
 (Illustrative example.)
 
+### A finished page, part by part
+An invented women's trade group in Ilorin holds a free repair morning for sewing machines. Its advert is a voice note and a picture sent on WhatsApp. The picture says: "Is your sewing machine sleeping? Bring it on Saturday." Here is the whole page.
+
+> **[HERO]**
+>
+> **Is your sewing machine sleeping? Bring it on Saturday.**
+>
+> Free repair morning for tailors and learners. Saturday 14 March, 8am to 1pm, Tanke Community Hall, Ilorin.
+>
+> **[Save a place for my machine]**
+>
+> *Free. You pay only for new parts, and we tell you the price first.*
+>
+> *Picture: three women around an open machine, one holding a torch.*
+
+> **[THE SITUATION]**
+>
+> **It worked, until it did not**
+>
+> It skips stitches. It eats the thread. Or it has not moved since Christmas, and you are sewing your orders on your sister's machine at night.
+
+> **[WHAT WILL HAPPEN]**
+>
+> 1. **Save a place.** Tell us the make and what is wrong. It takes two minutes.
+> 2. **Bring it at your time.** We give each machine 40 minutes, so you will not queue all day.
+> 3. **Watch, and learn.** Mrs Alabi shows you what she is doing, so that you can do it next time.
+
+> **[PROOF]**
+>
+> **Last November: 38 machines came, 31 went home working**
+>
+> Five needed parts that we did not have. Two were beyond repair, and we said so.
+>
+> *"She found a needle tip that had been inside for a year."* Risikat, learner
+
+> **[QUESTIONS]**
+>
+> **Is it really free?** Yes. The hall is lent to us and the mechanics give their morning. If you need a part, most cost between ₦500 and ₦4,000. You decide before we fit it.
+>
+> **What if you cannot mend it?** We will tell you what is wrong and what a full repair should cost, so that nobody can overcharge you.
+>
+> **Can I bring an industrial machine?** Not this time. The tables cannot carry it.
+>
+> **I have no way to carry mine.** Tick the box on the form. Two members with cars collect within Tanke.
+
+> **[LAST CALL]**
+>
+> **Forty places. One could be sewing again by Saturday afternoon.**
+>
+> **[Save a place for my machine]**
+>
+> *We will confirm your time on WhatsApp the same day.*
+
+| Look at | What it does |
+|---|---|
+| The headline | It repeats the picture on WhatsApp word for word |
+| "You pay only for new parts" | It limits the word "free" before anyone can feel tricked |
+| "On your sister's machine at night" | One exact detail does more than "we understand your challenges" |
+| "31 went home working" | It admits the seven that did not, and we believe the 31 |
+| "Not this time" | A clear no saves somebody a wasted journey |
+| The box about cars | It removes the most practical obstacle of all |
+| The last line | It says what happens next, and when |
+
+The page has about 310 words. Every number on it would have to be true on the day. (Illustrative example.)
+
 ### Common mistakes
 - **Vague lead offers.**
 - **Event pages that bury the date and venue.**
@@ -707,7 +905,20 @@ For gospel crusades and outreaches, the landing page often serves partners, volu
 - **Pre-ticked marketing consent.**
 
 ### Try it
-Write a complete lead generation page (hero, what you'll get, who it's for, proof, about, form and reassurance) and a complete event registration page (all eight sections) for real or realistic offers.
+**1. Spot it.** Which event detail is missing, and who will stay at home because of it?
+"Arise Conference. Theme: Total Restoration. Ministering: [six names]. Venue: Glory Arena. Date: 4–6 June. Free!"
+
+**2. Fix it.** "Download our e-book." The booklet has 12 pages and shows how to store yams for four months without losing half of them. Rewrite the offer in 15 words or fewer, and write the button.
+
+**3. Write it.** Write two messages for the repair morning above: the confirmation, sent at once, and the reminder, sent the day before. Use 40 words or fewer each.
+
+:::answers Try first, then open the answers
+1. There is no time, no town, nothing about children and no word about who it is for. A mother cannot plan it, a visitor from the next town cannot find it, and a student may think that it is for pastors. The theme needs a sentence of explanation too.
+2. One good answer: "Free guide: keep your yams for four months and lose fewer." (11 words) *Button:* **[Send me the yam guide]** "Without losing half" is a strong promise. If the method has been tested, give the test. If not, "lose fewer" is honest.
+3. One good answer: *Confirmation:* "Hello Bola, your Butterfly machine has a place on Saturday 14 March at 9.20am, Tanke Community Hall. Please bring its foot and one spool of thread. If you cannot come, reply NO and we will give the place away." *Reminder:* "Hello Bola, see you tomorrow at 9.20. Enter by the blue gate beside the pharmacy. If you need help to carry the machine, ring 0800 000 0000 when you arrive." The second is useful even to someone who has not forgotten.
+:::
+
+**For your project:** Write your page, then the confirmation and the reminder. The page has not finished its work until the person arrives.
 
 ### Key takeaways
 - Lead pages make a concrete offer and build desire with specific bullets.
@@ -755,6 +966,8 @@ Use a long sales page for higher-priced offers, cold audiences or new kinds of p
 15. **Urgency** (if real).
 16. **FAQ.**
 17. **Final CTA and P.S.-style summary.**
+
+![Two sales pages drawn to the same scale. The short one has five sections and shows the price at the top. The long one has nine sections and shows the price after two thirds of the page.](/courses/landing-page-copywriting/where-the-price-stands.svg "On a short page the price may come first. On a long page the reader should know what it buys before she sees it.")
 
 ### Price presentation on the page
 - **Show the price clearly** once the value is established. Don't hide it entirely.
@@ -808,7 +1021,20 @@ Reading the headings alone tells the whole story.
 - **A mismatch between page and checkout.**
 
 ### Try it
-Write a short sales page for a low-priced product and the section headings plus full hero, offer, guarantee and FAQ sections for a long sales page for a higher-priced product.
+**1. Spot it.** Short page or long page?
+(a) A ₦2,500 exercise book, sold to parents who bought it last year (b) A ₦280,000 course in solar installation, advertised to strangers (c) A ₦6,000 devotional by a pastor, sent to his own congregation
+
+**2. Fix it.** On a long page the price line reads: "Contact us for pricing." The course costs ₦280,000, or four payments of ₦75,000. Rewrite the price section in 50 words or fewer.
+
+**3. Write it.** Write a hero for the ₦2,500 exercise book. Include the price, the benefit and the delivery.
+
+:::answers Try first, then open the answers
+1. (a) and (c) short. The price is low and the trust is there. (b) long. A stranger is being asked for a great deal, for something that he cannot see.
+2. One good answer: "**₦280,000**, with tools, meter and safety gear that you keep. Or pay ₦75,000 a month for four months (₦300,000 in all). If you leave in the first week, we return everything except ₦20,000 for materials used." The higher total for instalments is stated, and nobody has to work it out and feel deceived.
+3. One good answer: *Headline:* "The exercise book that survives a school bag." *Line:* "80 leaves, stitched and not glued. ₦2,500. Order by Wednesday and we bring it to the school gate on Friday." *Button:* **[Order for my child]** They bought it last year, so "survives" reminds them of something they have seen.
+:::
+
+**For your project:** Read only the headings of your sales page aloud. Mark the place where you would first ask, "How much?" The price belongs there, or just after.
 
 ### Key takeaways
 - Choose short or long sales pages based on price, familiarity and audience warmth.
@@ -853,6 +1079,8 @@ A good donation page:
 8. **FAQ**: receipts, tax (where relevant), how funds are used if the target is exceeded or missed.
 9. **Final CTA.**
 
+![A square of 200 small boxes, each standing for ten library books. 124 boxes are filled and 76 are empty. Below, three gifts are shown: ₦5,000 is about three books, ₦15,000 is ten, and ₦50,000 is a reading corner.](/courses/landing-page-copywriting/every-square-is-ten-books.svg "The library appeal, honestly counted: ₦1,860,000 of ₦3,000,000, which is 1,240 of 2,000 books. (Illustrative example.)")
+
 ### Giving pages for churches and ministries
 For general giving (tithes, offerings, partnership), the page should be simple and trustworthy:
 
@@ -891,7 +1119,20 @@ Every landing page needs a thank-you page (or confirmation screen). It's seen by
 - **Blank thank-you pages.**
 
 ### Try it
-Write either a complete admissions page or a complete donation page (all sections). Then write thank-you pages for three of the landing pages you've created in this course.
+**1. Spot it.** Which line belongs on a giving page?
+(a) "Your gift of ₦2,000 will buy one lamp for a night-school pupil." (b) "Give now and watch God double it by Friday." (c) "Without you, these children have no future."
+
+**2. Fix it.** "For information on fees, kindly visit the school office during working hours." Fees are ₦145,000 a term, with ₦20,000 more for boarding laundry, payable in two parts. Rewrite this for the page.
+
+**3. Write it.** Someone has just given ₦10,000 towards a borehole. Write the thank-you page in 50 words or fewer, with one next step that is not another request for money.
+
+:::answers Try first, then open the answers
+1. (a), if it is true and somebody can show the receipt. (b) sells a blessing. (c) treats the children as helpless and the reader as guilty. "God loveth a cheerful giver" (2 Corinthians 9:7), and a frightened one is not cheerful.
+2. One good answer: "**₦145,000 a term.** Boarders pay ₦20,000 more for laundry. You may pay half before the first day and half by the end of week six. Uniform and books are extra; here is the list with prices." A parent who can afford it will relax. One who cannot has been spared a journey and an awkward talk.
+3. One good answer: "Thank you, Mr Ojo. Your ₦10,000 has arrived, and the receipt is in your email. We have now paid for 41 of 60 metres. On the day that the water comes, would you like to see it? **[Send me the film]**" It confirms, it reports and it offers something to him.
+:::
+
+**For your project:** Write your thank-you page as if the person were standing in front of you. Then read it aloud and cut whatever you would not say.
 
 ### Key takeaways
 - Admissions pages answer fit, gains, costs, process and trust, with clear fees and dates.
@@ -900,54 +1141,54 @@ Write either a complete admissions page or a complete donation page (all section
 - Every landing page needs a thank-you page that confirms, explains next steps and offers one next action.
 
 ### Quiz
-? Which lead offer description is strongest?
-* "Free guide: The 25 WAEC Maths question types that appear every year, with worked answers"
-- "Download our free e-book"
-- "Get resources"
-- "Click for information"
-> Specific lead offers attract more and better leads.
-? What should an event page make impossible to miss?
-* The date, time and venue
-- The web designer's name
-- The sponsor's full history
-- The event's budget
-> Practical details drive attendance.
-? Why should event pages give generous logistical details?
-* Many people don't attend because of uncertainty about logistics
-- To make the page longer
-- Because search engines require it
-- To replace the programme
-> Answer practical questions to reduce no-shows.
-? When should you use a long sales page?
-* For higher-priced or unfamiliar offers, especially for cold audiences
-- For every product
-- For a ₦500 snack
-- Only for events
-> Length should match the decision.
-? What should happen when a sales page relies on video?
-* The key message should also appear in text, with captions on the video
-- No text is needed
-- The video should be very long and heavy
-- The price should only be in the video
-> Many visitors can't or won't watch video.
-? What should an admissions page include that schools often hide?
-* Clear fees (or at least ranges) and key dates
-- The proprietor's home address
-- Staff salaries
-- Nothing about cost
-> Uncertainty about cost and dates loses applicants.
-? Which is an unethical giving page practice?
-* Promising material blessings in exchange for gifts
-- Showing accurate account details
-- Explaining how gifts are used
-- Offering receipts
-> Giving must be cheerful, informed and free of manipulation.
-? What should a thank-you page do?
-* Confirm, explain next steps, set expectations and offer one next action
-- Say only "Submitted"
-- Redirect to the home page immediately
-- Ask for the same information again
-> Thank-you pages reach people at their most engaged moment.
+? Which lead offer would you trust and want?
+- "Our amazing e-book, absolutely free!!!"
+- "Resources for your growth journey"
+* "One page: what to check before you rent a shop"
+- "The secret that landlords do not want you to know about"
+> It tells you what it is, how long it is and what it is for.
+? In the finished page, why does the repair group say that seven machines were not mended?
+* It makes the 31 easier to believe
+- It explains why the repair is free
+- It warns people not to come
+- It is required by law
+> An honest limit gives weight to the claim beside it.
+? "Free" is in the headline, but some people will pay for parts. Where should that be said?
+- Only when they arrive at the hall
+- In the terms, on a separate page
+- In the reminder on the evening before
+* Beside the first button
+> A condition belongs next to the promise that it limits.
+? 100 people register for a free class and 46 come. What should you try first?
+- A larger hall for the next class
+* A confirmation and a reminder with directions
+- A longer registration form
+- A page without a date on it
+> People forget, or cannot find the place. Two useful messages help with both.
+? A page asks strangers for ₦280,000 and says "Contact us for pricing". What is the likely effect?
+- They trust the course more
+- They read the page more slowly
+* Many leave without asking
+- They assume that it is cheap
+> A hidden price reads as a warning.
+? A course costs ₦280,000 at once, or ₦75,000 for four months. What must the page also say?
+* That instalments total ₦300,000
+- That most people choose instalments
+- That the price will rise next month
+- That instalments are the better choice
+> The buyer should not have to discover the difference alone.
+? Which admissions line helps a parent decide?
+- "We nurture the total child in a serene environment"
+- "Contact the bursar for further enquiries"
+- "Our fees are among the most competitive"
+* "₦145,000 a term, payable in two parts"
+> It answers the question that parents are often too shy to ask.
+? Which thank-you page works hardest?
+- "Success! Your form has been submitted."
+* "You are in. Friday, 5pm. Bring a pen."
+- "Redirecting you to our home page now…"
+- "Thank you. Please complete our survey of 30 questions."
+> It confirms, reminds and tells her what to do next.
 
 # Building, launching and improving | Wireframes, forms, speed, accessibility and testing.
 ## From copy to page: wireframes, forms and working with builders
@@ -973,7 +1214,7 @@ Many copywriters deliver a **copy deck**: a document containing all the page cop
 - **Be flexible on wording to fit layouts**, but protect the core message.
 
 ### Page builders
-Many small organisations build landing pages themselves using tools such as WordPress page builders, Webflow, Wix, Carrd, Systeme.io, Mailchimp or ConvertKit landing pages, Google Sites or Notion-based pages. Whatever the tool:
+Many small organisations build landing pages themselves using tools such as WordPress page builders, Webflow, Wix, Carrd, Systeme.io, Mailchimp or Kit landing pages, Google Sites or Notion-based pages. Whatever the tool:
 
 - Start from a simple, mobile-friendly template.
 - Remove unnecessary navigation and links.
@@ -993,6 +1234,8 @@ Forms are where visitors commit. Copy for forms:
 - **Button**: "Book my child's free test".
 - **Privacy line** under the button: "We never share your details. See our privacy notice."
 - **Consent checkboxes** (unticked) for marketing.
+
+![A falling line shows how many of 100 visitors who start a form finish it: 84 with three fields, 71 with five, 58 with seven, 44 with nine and 33 with eleven. Beside it is a list of which fields the placement test really needs.](/courses/landing-page-copywriting/every-field-costs.svg "Each question you add loses somebody. Ask only what you will use this week. (Illustrative figures.)")
 
 ### Multi-step forms
 For longer forms (applications, consultations), splitting into steps can feel easier:
@@ -1018,7 +1261,19 @@ Keep the approved copy in one shared document, separate from the page builder. I
 - **WhatsApp buttons with nobody answering.**
 
 ### Try it
-Produce a complete copy deck for one of your landing pages, including design notes, all form copy (labels, helper text, errors, button, privacy line and consent), a page title and meta description, and one test variation of the hero.
+**1. Spot it.** A free chess lesson asks for: child's name, age, parent's phone, home address, religion, parent's occupation, blood group. Which three would you keep?
+
+**2. Fix it.** Rewrite these three error messages: "Invalid input." "Field required!" "Error 402: form not submitted."
+
+**3. Write it.** Write the form for the sewing-machine morning: a heading, four labels, one line of help, the button and the privacy line.
+
+:::answers Try first, then open the answers
+1. The child's name, the age and the parent's phone. The others do nothing for a chess lesson, and two of them are private. If you collect it you must protect it, so do not collect it.
+2. One good set: "Please enter 11 digits, starting with 0." "We need a phone number, so that we can send your time." "That did not go through. Your answers are still here; please press the button again." Each says what happened and what to do, and none of them shouts.
+3. One good answer: *Heading:* "Save a place for your machine." *Labels:* "Your name" · "WhatsApp number" · "Make of machine (it is written on the arm)" · "What is it doing wrong?" *Help:* "A few words are enough: 'skips stitches'." *Button:* **[Save my place]** *Privacy:* "We use your number for this repair morning only." If you want to write to them again, add a box, leave it empty and say what you will send.
+:::
+
+**For your project:** For each field on your form, write what you will do with the answer in the week after you get it. If you cannot, delete the field.
 
 ### Key takeaways
 - Deliver copy in a structured copy deck with design notes and all microcopy.
@@ -1054,6 +1309,8 @@ Accessible pages can be used by people with visual, hearing, motor or cognitive 
 
 The Web Content Accessibility Guidelines (WCAG), published by the W3C, are the international reference for accessibility.
 
+![Six samples of text with their contrast. Navy on white, white on blue and dark grey on white pass the 4.5 to 1 rule. Pale grey on white, yellow on white and white on ochre fail it.](/courses/landing-page-copywriting/can-you-read-it.svg "WCAG asks for at least 4.5 to 1 for ordinary text. Try this picture outdoors at noon.")
+
 ### Search (SEO) for landing pages
 Many landing pages receive paid or direct traffic and don't need to rank in search. But pages for ongoing programmes, admissions, events or services can benefit from search visibility:
 
@@ -1070,7 +1327,7 @@ Many landing pages receive paid or direct traffic and don't need to rank in sear
 This is not legal advice, but landing pages commonly need:
 
 - **A privacy notice** explaining what data you collect and why, in line with the Nigeria Data Protection Act 2023.
-- **Clear consent** for marketing messages (unticked boxes).
+- **Clear consent** for marketing messages (unticked boxes). Guidance on the Nigeria Data Protection Commission's 2025 Directive says that direct marketing requires it.
 - **Accurate claims**, substantiated where necessary, in line with consumer protection law (FCCPC) and the Nigerian Code of Advertising Practice.
 - **Clear terms** for offers: prices, refunds, guarantees, deadlines and subscription terms.
 - **Organisation details**: name, address or contact, registration where relevant.
@@ -1088,7 +1345,19 @@ Before launch, check: the page loads quickly on mobile data; images are compress
 - **No privacy notice**, or pre-ticked consent.
 
 ### Try it
-Audit one of your landing pages (or a public one) for speed (run PageSpeed Insights), accessibility (use the copy checklist above), search basics and legal basics. List every issue and write the fixes, including alt text, a page title and a meta description.
+**1. Spot it.** A page has a pale grey phone number, a film that starts by itself and a poster with the date inside the picture. Who is shut out by each?
+
+**2. Fix it.** Write alt text for a photograph on the chess page. It shows a girl of about nine taking an old man's queen while he laughs. Use 20 words or fewer.
+
+**3. Write it.** Write the page title (60 characters or fewer) and the description (155 or fewer) for a page about renting party chairs in Enugu.
+
+:::answers Try first, then open the answers
+1. The grey number shuts out people with weak sight, and everybody in bright sun. The film shuts out people with little data, and people in a quiet office or a church. The poster shuts out people who are blind, and those whose phone has not loaded the picture. Add search engines too, which cannot be sure of the date.
+2. One good answer: "A girl of about nine takes an old man's queen. He is laughing." (13 words) "Children playing chess" is true, but it leaves out why you chose this picture.
+3. One good answer: *Title:* "Party chairs for hire in Enugu, delivered and collected" (55 characters). *Description:* "Plastic or padded chairs, set out before 8am and collected the next morning. See prices for 50, 100 and 200 guests, and book on WhatsApp." (137) Count yours. Search pages cut off what does not fit.
+:::
+
+**For your project:** Open your page outdoors, on mobile data, on the oldest phone you can borrow. Write down everything that annoys you.
 
 ### Key takeaways
 - Fast pages keep visitors; keep heroes simple and images light.
@@ -1164,6 +1433,8 @@ Improvement is a cycle: research → hypothesis → change → measure → learn
 
 (Illustrative example.)
 
+![A line of weekly bookings over ten weeks, rising from 9 to 27. Three changes are marked: a new headline in week 3, two fields removed in week 5 and a WhatsApp button added in week 7. A school holiday is shaded in week 9.](/courses/landing-page-copywriting/three-changes.svg "The change log drawn as a graph. The holiday reminds us that not every rise or fall is our doing. (Illustrative figures.)")
+
 ### Common mistakes
 - **Launching without testing forms and thank-you pages.**
 - **Not checking on real phones.**
@@ -1172,7 +1443,19 @@ Improvement is a cycle: research → hypothesis → change → measure → learn
 - **Measuring only clicks**, not lead quality.
 
 ### Try it
-Create a launch checklist for one of your landing pages and complete it (fix every issue). Then write a measurement plan and three improvement hypotheses based on likely visitor questions or drop-off points. Start a change log.
+**1. Spot it.** 400 people visited a page in March and 24 booked. In April, 300 visited and 24 booked. Did the page get better, worse or stay the same?
+
+**2. Fix it.** "In May we changed the headline, the price, the photograph and the form. Bookings doubled. The new headline works!" What should the writer have said?
+
+**3. Write it.** Visitors keep asking on WhatsApp, "Is there parking?" Write a hypothesis in one sentence: *Because…, if we…, then…* Then say how you will know.
+
+:::answers Try first, then open the answers
+1. Better. March: 24 ÷ 400 = 6%. April: 24 ÷ 300 = 8%. The page turned more of its visitors into bookings, while something else, perhaps the adverts, brought fewer visitors. But the numbers are small, so watch another month before you celebrate.
+2. One good answer: "In May we changed four things and bookings doubled. We do not know which one did it. We will keep them all, and change one at a time from now on." It is less exciting, and it can be believed. Remember the two offers for Wheatley's book.
+3. One good answer: "Because eleven people asked about parking last week, if we put 'Free parking behind the hall' beside the date, then fewer will ask and more will book." You will know by counting two things for the next fortnight: messages about parking, and bookings for every 100 visitors.
+:::
+
+**For your project:** Start your change log today with one line: the date, the page as it is, and this week's numbers.
 
 ### Remember it
 ![Memory chart: The page from top to bottom. Hero: what it is, for whom, and one button; Problem: 'that is my situation'; Benefits: what will change; How it works: three easy steps; Proof: placed beside the claim; Questions: doubts answered; Last call: the same one button.](/courses/landing-page-copywriting/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1184,54 +1467,54 @@ Create a launch checklist for one of your landing pages and complete it (fix eve
 - Test offers and headlines first; with low traffic, test in ads and keep a change log.
 
 ### Quiz
-? What is a copy deck?
-* A structured document with all page copy, design notes and microcopy
-- A deck of playing cards for brainstorming
-- A slide presentation for investors
-- The page's code
-> Copy decks make pages easier to build correctly.
-? What should you always check in a page builder before launch?
-* That all template text is replaced and forms send submissions somewhere
-- That the template's sample text remains
-- That the navigation menu has many links
-- That there is no thank-you page
-> Leftover template text and broken forms destroy results.
-? Why offer a WhatsApp button on Nigerian landing pages?
-* Many visitors prefer to message rather than fill a form
-- WhatsApp buttons are required by law
-- Forms are not allowed
-- It removes the need for anyone to respond
-> Offer the response method your audience prefers, and respond quickly.
-? Which helps page speed?
-* Keeping the hero simple and images compressed
-- Adding sliders and autoplay videos
-- Putting all text inside images
-- Using many pop-ups
-> Light pages keep mobile visitors.
-? Which is accessible button text?
-* "Download the revision guide"
-- "Click here"
-- "Go"
-- "More"
-> Descriptive text helps everyone, including screen-reader users.
-? What is a meta description?
-* A short summary shown in search results that encourages clicks
-- The page's hidden password
-- The copyright notice
-- A description of the designer
-> It supports search visibility for ongoing pages.
-? What should you test first on a landing page, if possible?
-* The offer and the headline
-- The footer font
-- The colour of a single icon
-- The copyright year
-> Offers and headlines usually have the biggest impact.
-? What is a good approach when a page has little traffic?
-* Make research-based changes, test headlines in ads first and keep a change log
-- Never change anything
-- Run ten-variant A/B tests
-- Guess and stop measuring
-> Low-traffic pages can still improve steadily.
+? A free class asks for a home address. The writer cannot say why. What should happen to the field?
+- Mark it as optional
+- Move it to the end of the form
+* Delete it
+- Explain that it is normal
+> If you will not use the answer, do not ask for it.
+? Which error message helps most?
+* "Please enter 11 digits, starting with 0."
+- "Invalid phone number format detected."
+- "Oops! Something went wrong somewhere."
+- "This field is compulsory for all users!"
+> It says how to put it right.
+? A page goes live with "Lorem ipsum" under one heading. Which habit would have caught it?
+- Choosing a more modern template
+- Writing a longer page
+- Adding a second button
+* Reading the finished page on a phone
+> Always review the built page, not only the document.
+? Yellow words on a white page have a contrast of about 1.4 to 1. The guideline asks for 4.5 to 1. What should you do?
+- Make the yellow words bold
+* Use a much darker colour
+- Add a yellow border around the page
+- Put the words in capital letters
+> Contrast depends on the colours. Weight and capitals do not repair it.
+? Which alt text suits a photograph of a full hall on an open day?
+- "IMG_4471"
+- "Photo"
+* "Parents and pupils fill the hall at last year's open day"
+- "Best school in Enugu, open day, admission, fees, results"
+> It tells a person who cannot see it what matters. The last one is a list for search engines.
+? In March 500 visitors made 25 bookings. In April 1,000 made 40. What happened to the conversion rate?
+* It fell from 5% to 4%
+- It rose from 25% to 40%
+- It rose from 4% to 5%
+- It stayed the same
+> 25 ÷ 500 = 5%, and 40 ÷ 1,000 = 4%. There were more bookings, but from many more visitors.
+? A page has only 200 visitors a month. How should you test a new headline?
+- Test ten headlines on the page at once
+- Wait until the page has more visitors
+- Trust the headline that the director likes
+* Try it in two adverts first
+> Adverts gather answers faster, and the winner can move to the page.
+? Bookings fall in the week of a public holiday, just after you added a button. What is the fair conclusion?
+- The button is harmful
+* It is too early to say
+- Holidays never affect bookings
+- The button should be larger
+> Something else changed in the same week.
 
 @assignment Capstone project: a complete landing page campaign
 Choose a real campaign for a business, school, church, ministry or NGO (a lead offer, event, product, admission or appeal). Produce:
@@ -1262,101 +1545,95 @@ A strong project scores 80 or more. If yours is sent back, the marker will name 
 **Model extract:** "Test note: three people saw the hero for five seconds. Two said 'a school'. Nobody said 'free'. The word was in the paragraph below, so I moved it to the headline: 'Free coding classes for girls in Ilorin.' I showed it to three new people, and all three said 'free'." (Illustrative example.)
 
 @final
-? What is a landing page?
-* A page designed for visitors from a specific campaign, with one goal
-- The first page of every website
-- A page about airports
-- A page with many menus
-> Landing pages focus on one action.
-? Why send ad traffic to a landing page rather than the home page?
-* The landing page matches the ad and focuses on one action
-- Home pages are illegal to advertise
-- Landing pages never need copy
-- Home pages load faster
-> Focus and message match improve conversion.
-? What does the attention ratio compare?
-* The number of clickable things to the number of goals
-- Visitors to sales
-- Words to images
-- Ad spend to revenue
-> Aim for one main action per goal.
-? What should a landing page brief begin with?
-* The one precise goal and how it will be measured
-- The colour palette
-- The page's word count
-- The designer's portfolio
-> Everything flows from the goal.
-? On a phone, what must the first screen tell visitors?
-* What it is, whether it's for them and what to do
-- The company's history
-- The privacy policy
-- All the testimonials
-> Orientation and action come first.
-? Which headline best matches an ad saying "Free placement test this Saturday"?
-* "Free WAEC placement test this Saturday"
-- "Welcome to Brightfield"
-- "Excellence in learning since 1998"
-- "Our services"
-> Message match tells visitors they're in the right place.
-? Which button text is strongest?
-* "Book my child's free test"
-- "Submit"
-- "Send"
-- "Click here"
-> Specific buttons say what the visitor gets.
-? Why include a "How it works" section?
-* To show simple steps so the action feels easy and certain
-- To display the website's code
-- To list staff salaries
-- To replace the headline
-> Clear steps reduce uncertainty.
-? Where should testimonials be placed?
-* Near the claims they support and near calls to action
-- Only on a separate page
-- Hidden in the footer
-- Before the headline
-> Proof works best where doubt arises.
-? What must an event page make clear?
-* Benefits of attending, date, time, venue and practical details
-- Only the theme
-- Only speaker photos
-- The organisers' bank balance
-> Practical details and benefits drive registration and attendance.
-? What makes a donation page trustworthy?
-* Specific impact, a clear plan, accountability and honest progress
-- Promises of blessing in return for gifts
-- Vague descriptions of the need
-- Hidden account names
-> Honest, specific, accountable pages earn gifts.
-? Why does every landing page need a thank-you page?
-* It confirms the action, explains next steps and offers one next action
-- It is only for legal reasons
-- It replaces the confirmation email
-- It is not needed
-> Visitors are most engaged right after acting.
-? Which supports accessibility?
-* Alt text, descriptive links, visible labels and good contrast
-- Text inside images
-- "Click here" links
-- Light grey text on white
-> Accessible pages work for everyone.
-? Which is required for a page that collects personal data for marketing?
-* A privacy notice and clear, unticked consent options
-- A pre-ticked consent box
-- No mention of data use
-- A hidden form
-> Data protection law requires transparency and lawful consent.
-? With low traffic, how can you still improve a landing page?
-* Make research-based changes, test headlines in ads and keep a change log
-- Never change the page
-- Run many A/B tests at once
-- Stop measuring
-> Steady, recorded improvements work without huge traffic.
+? Which page should an advert for a Saturday repair morning lead to?
+- The group's home page
+- The group's Facebook profile
+* A page about that Saturday
+- A page listing all past events
+> The page must continue the conversation that the advert began.
+? A client wants a newsletter sign-up, a donation and a course booking on one page. What do you say?
+* "Which one matters most?"
+- "Good. Each visitor can choose one of them"
+- "Then we need three different colours of button"
+- "Let us put the donation at the bottom"
+> One page, one goal. The others can have pages of their own.
+? In a brief you read, "Audience: everybody". What do you ask for?
+- The colours of the logo
+- The names of rival organisations
+- A longer list of services
+* One real visitor and her worry
+> You can write to one person. You cannot write to everybody.
+? A stranger is asked for ₦150,000. A subscriber is asked for her email. How should the two pages differ?
+- The stranger's should have no price
+* The stranger's should be longer
+- The subscriber's should be longer
+- They should be the same length
+> A larger request, made to someone who does not know you, needs more proof and explanation.
+? A visitor sees your first screen for five seconds and says, "Something about a school?" What do you repair?
+* The headline
+- The footer
+- The thank-you page
+- The number of fields
+> The headline did not say what was offered.
+? "Solid oak legs" becomes "Solid oak legs, so it will not rock when three boys climb on it". What was added?
+- A guarantee
+- A price
+* A benefit
+- A testimonial
+> The words after "so" say what the feature does for the owner.
+? The 1773 statement gave eighteen names and a shop where the signatures could be seen. What is the modern form of this?
+- "Trusted by leading experts"
+- "As seen everywhere"
+- "Our customers love us"
+* A named review with a link to the original
+> It can be checked by anybody who doubts it.
+? A page says "Only 5 places left!" every week of the year. What is this?
+- A good use of a deadline
+* A false shortage
+- A risk reversal
+- A lead magnet
+> Urgency must be true, or visitors learn to ignore you.
+? A conference page gives the theme, six speakers and a prayer. Nobody can find the time or the town. Which part of the page failed?
+* The practical details
+- The proof
+- The testimonies
+- The final call
+> People stay away when they cannot plan the journey.
+? A giving page shows a bar at 62%. The true figure is 48%. The manager says, "It encourages people." What is right?
+- Keep 62%, because the cause is good
+- Remove the bar and say "almost there"
+* Show 48%
+- Show 62% with a small star beside it
+> Paul wanted things honest "not only in the sight of the Lord, but also in the sight of men" (2 Corinthians 8:21).
+? Which consent line is fair?
+- "☑ Send me news and offers"
+- "By booking you accept all future messages from us"
+- "Untick this box if you do not wish not to receive news"
+* "☐ Send me the dates of future repair mornings"
+> The box is empty and the promise is exact.
+? A form has eleven fields, and most visitors stop at the sixth. What is the best first test?
+- Make the button larger
+* Cut the fields you do not need
+- Add a film above the form
+- Ask the questions in capital letters
+> The form itself is where they stop.
+? Everything is ready, and the page goes live in an hour. Which check matters most?
+* Fill in the form yourself and see where it goes
+- Compare the shade of blue with the logo
+- Count the words in the second section again
+- Ask the designer for a different font
+> A page whose form fails has no result at all.
+? Bookings rose after you changed the headline and the price together. What do you write in the change log?
+- "The new headline works"
+- "The new price works"
+* "Two changes, one rise, cause unknown"
+- "No change worth recording"
+> An honest log is the one that teaches you something later.
 
 @reading
-- Oli Gardner and Unbounce, landing page guides and articles (unbounce.com)
+- Phillis Wheatley, Poems on Various Subjects, Religious and Moral, 1773 (Project Gutenberg, gutenberg.org/ebooks/409; free to read)
+- J. L. Bell, Boston 1775, articles on the two offers for Wheatley's book (boston1775.blogspot.com, October 2011; free to read)
 - Steve Krug, Don't Make Me Think
+- Oli Gardner and Unbounce, landing page guides and articles (unbounce.com)
 - Joanna Wiebe and Copyhackers, articles on landing page copy (copyhackers.com)
-- Donald Miller, Building a StoryBrand
 - W3C, Web Content Accessibility Guidelines (WCAG) overview (w3.org/WAI)
-- Ann Handley, Everybody Writes
