@@ -27,7 +27,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 3 | Short Story Writing | short-story-writing | upgraded, waiting for review |
 | 4 | Sales Copywriting | sales-copywriting | upgraded, waiting for review |
 | 5 | Advertising Copywriting | advertising-copywriting | upgraded, waiting for review |
-| 6 | Email Marketing Copywriting | email-marketing-copywriting | to do |
+| 6 | Email Marketing Copywriting | email-marketing-copywriting | upgraded, waiting for review |
 | 7 | Landing Page Copywriting | landing-page-copywriting | to do |
 | 8 | Brand Storytelling | brand-storytelling | to do |
 | 9 | Conversion Copywriting | conversion-copywriting | to do |
