@@ -14,13 +14,115 @@ Rules from the Draft 3 decisions (December 2026):
 
 ## Upgrades to Standard 2 (before Batch 14)
 
-Batch 14 waits until the pilots are done. See "Standard 2" in CLAUDE.md.
+Every writing course is to be upgraded, one course at a time, in this order. Batch 14 waits. See "Standard 2" in CLAUDE.md.
 
-| Course | Status |
-|---|---|
-| Fundamentals of Copywriting | upgraded, waiting for review |
-| Christian Writing Foundations | next |
-| Short Story Writing | to do |
+How: read the course; write an upgrade file and run `python3 scripts/upgrade-course.py <slug> <file>`; draw the pictures in `scripts/drawings/<slug>.py`; check quotations with `scripts/quote-check.py` and answer lengths with `scripts/longest.py`; build, check, look at every picture, commit.
+
+| # | Course | Slug | Status |
+|---|---|---|---|
+| 1 | Fundamentals of Copywriting | fundamentals-of-copywriting | upgraded, waiting for review |
+| 2 | Christian Writing Foundations | christian-writing-foundations | upgraded, waiting for review |
+| 3 | Short Story Writing | short-story-writing | upgraded, waiting for review |
+| 4 | Sales Copywriting | sales-copywriting | to do |
+| 5 | Advertising Copywriting | advertising-copywriting | to do |
+| 6 | Email Marketing Copywriting | email-marketing-copywriting | to do |
+| 7 | Landing Page Copywriting | landing-page-copywriting | to do |
+| 8 | Brand Storytelling | brand-storytelling | to do |
+| 9 | Conversion Copywriting | conversion-copywriting | to do |
+| 10 | Direct Response Copywriting | direct-response-copywriting | to do |
+| 11 | Copywriting for Ministry and Business | copywriting-for-ministry-and-business | to do |
+| 12 | Storytelling and Testimony Writing | storytelling-and-testimony-writing | to do |
+| 13 | Nigerian English: Usage, Variation and International Communication | common-errors-in-nigerian-english | to do |
+| 14 | Composition for Secondary School Leavers (WAEC, NECO, JAMB) | composition-for-secondary-school-leavers-waec-neco-jamb | to do |
+| 15 | English Grammar: Parts of Speech and Sentence Structure | english-grammar-i-parts-of-speech | to do |
+| 16 | Grant and Proposal Writing | grant-and-proposal-writing | to do |
+| 17 | Academic and Research Writing | academic-and-research-writing | to do |
+| 18 | Editing and Proofreading | editing-and-proofreading | to do |
+| 19 | Journalism and News Reporting | journalism-and-news-reporting | to do |
+| 20 | Foundations of Rhetoric: Ethos, Pathos, Logos | foundations-of-rhetoric-ethos-pathos-logos | to do |
+| 21 | Blogging and Social Media Writing | blogging-and-social-media-writing | to do |
+| 22 | Newsletter Writing | newsletter-writing | to do |
+| 23 | Creative Nonfiction and Memoir | creative-nonfiction-and-memoir | to do |
+| 24 | Poetry and Psalm Writing | poetry-and-psalm-writing | to do |
+| 25 | Scriptwriting for Stage and Screen | scriptwriting-for-stage-and-screen | to do |
+| 26 | Writing for Children | writing-for-children | to do |
+| 27 | Speechwriting | speechwriting | to do |
+| 28 | Writing Bible Study and Teaching Materials | writing-bible-study-and-teaching-materials | to do |
+| 29 | Writing Devotionals and Articles | writing-devotionals-and-articles | to do |
+| 30 | Book Writing and Self-Publishing | book-writing-and-self-publishing | to do |
+| 31 | Advertising, Propaganda and Media Persuasion: Critical Analysis | advertising-propaganda-and-media-persuasion-critical-analysis | to do |
+| 32 | Argumentative and Position Writing | argumentative-and-position-writing | to do |
+| 33 | Building Arguments: Toulmin, Rogerian and Counter-Argument | building-arguments-toulmin-rogerian-and-counter-argument | to do |
+| 34 | Classical Rhetoric: The Five Canons | classical-rhetoric-the-five-canons | to do |
+| 35 | Debate Writing: Cases, Rebuttals and Parliamentary Formats | debate-writing-cases-rebuttals-and-parliamentary-formats | to do |
+| 36 | Digital Rhetoric and Online Persuasion | digital-rhetoric-and-online-persuasion | to do |
+| 37 | Evidence: Types, Quality and Use | evidence-types-quality-and-use | to do |
+| 38 | Figurative Language and Rhetorical Style | figurative-language-and-rhetorical-style | to do |
+| 39 | Logic, Reasoning and Fallacies in Argument | logic-reasoning-and-fallacies-in-argument | to do |
+| 40 | Opinion Writing: Op-Eds and Letters to the Editor | opinion-writing-op-eds-and-letters-to-the-editor | to do |
+| 41 | Persuasive Speeches | persuasive-speeches | to do |
+| 42 | Petitions, Open Letters and Manifestos | petitions-open-letters-and-manifestos | to do |
+| 43 | Political Rhetoric | political-rhetoric | to do |
+| 44 | Persuasive Writing and Rhetoric | rhetoric-and-persuasive-writing | to do |
+| 45 | Rhetorical Analysis Essays | rhetorical-analysis-essays | to do |
+| 46 | The Rhetorical Situation: Audience, Purpose, Context | the-rhetorical-situation-audience-purpose-context | to do |
+| 47 | Visual Rhetoric | visual-rhetoric | to do |
+| 48 | A Christian View of Words and Writing | a-christian-view-of-words-and-writing | to do |
+| 49 | Advanced English Usage and Style | advanced-english-usage-and-style | to do |
+| 50 | Advanced Punctuation: Colons, Semicolons, Dashes and Brackets | advanced-punctuation-colons-semicolons-dashes-and-brackets | to do |
+| 51 | Analytical Essays: Compare-and-Contrast and Cause-and-Effect | analytical-essays-compare-and-contrast-and-cause-and-effect | to do |
+| 52 | Argumentative and Persuasive Essays | argumentative-and-persuasive-essays | to do |
+| 53 | Building a Writer's Portfolio | building-a-writers-portfolio | to do |
+| 54 | Confusing Words and Common Usage Errors | confusing-words-and-common-usage-errors | to do |
+| 55 | Copyright Basics for Every Writer | copyright-basics-for-every-writer | to do |
+| 56 | Critical Thinking and Clear Reasoning for Writers | critical-thinking-and-clear-reasoning-for-writers | to do |
+| 57 | Digital Tools and Workflows for Writers | digital-tools-and-workflows-for-writers | to do |
+| 58 | English for Multilingual Writers: Essays and Longer Texts | english-for-multilingual-writers-essays-and-longer-texts | to do |
+| 59 | English for Multilingual Writers: Sentences and Paragraphs | english-for-multilingual-writers-sentences-and-paragraphs | to do |
+| 60 | English Grammar: Clauses, Voice and Mood | english-grammar-clauses-voice-and-mood | to do |
+| 61 | English Grammar: Tense, Agreement and Reference | english-grammar-iii-tense-and-time | to do |
+| 62 | Narrative and Descriptive Writing | essay-writing-i-narrative-and-descriptive-essays | to do |
+| 63 | Exam Writing Skills: Comprehension, Short Answers and Legible Handwriting | exam-writing-skills-comprehension-short-answers-and-legible-handwriting | to do |
+| 64 | Expository Writing | expository-writing | to do |
+| 65 | Fact-Checking Your Own Writing | fact-checking-your-own-writing | to do |
+| 66 | Formal and Informal Letters | formal-and-informal-letters | to do |
+| 67 | Formatting Documents in Word and Google Docs | formatting-documents-in-word-and-google-docs | to do |
+| 68 | Foundations Capstone: The Complete Writer | foundations-capstone-the-complete-writer | to do |
+| 69 | Giving and Receiving Feedback on Writing | giving-and-receiving-feedback-on-writing | to do |
+| 70 | Idioms, Phrasal Verbs and Collocations | idioms-phrasal-verbs-and-collocations | to do |
+| 71 | Inclusive and Respectful Language | inclusive-and-respectful-language | to do |
+| 72 | Introduction to Writing: Becoming a Writer | introduction-to-writing-becoming-a-writer | to do |
+| 73 | Introduction to Writing Studies: Theory and Practice | introduction-to-writing-studies-theory-and-practice | to do |
+| 74 | Linguistics for Writers: Syntax, Semantics and Pragmatics | linguistics-for-writers-syntax-semantics-and-pragmatics | to do |
+| 75 | Mechanics and Style Conventions: Numbers, Capitals and Abbreviations | mechanics-and-style-conventions-numbers-capitals-and-abbreviations | to do |
+| 76 | Note-Taking for Writers | note-taking-for-writers | to do |
+| 77 | Openings and Closings | openings-and-closings | to do |
+| 78 | Outlining and Structuring Longer Pieces | outlining-and-structuring-longer-pieces | to do |
+| 79 | Paraphrasing Without Plagiarism | paraphrasing-without-plagiarism | to do |
+| 80 | Plain English and Concise Writing | plain-english-and-clear-writing | to do |
+| 81 | Punctuation for Possession, Quotation and Compound Words | punctuation-for-possession-quotation-and-compound-words | to do |
+| 82 | Punctuation Essentials: Full Stops, Commas and Capitals | punctuation-i-full-stops-commas-and-capitals | to do |
+| 83 | Reading Critically as a Writer | reading-critically-as-a-writer | to do |
+| 84 | Revising for Structure and Argument | revising-for-structure-and-argument | to do |
+| 85 | Self-Editing for Writers | self-editing-for-writers | to do |
+| 86 | Sentence Style: Variety, Rhythm, Emphasis and Elegance | sentence-style-variety-rhythm-emphasis-and-elegance | to do |
+| 87 | Spelling for Writers: Rules, Patterns and Problem Words | spelling-for-writers-rules-patterns-and-problem-words | to do |
+| 88 | Summary and Precis Writing | summary-and-precis-writing | to do |
+| 89 | The Advanced Essay | the-advanced-essay | to do |
+| 90 | The Paragraph: Unity, Coherence and Flow | the-paragraph-unity-coherence-and-flow | to do |
+| 91 | The Writing Process: Plan, Draft, Revise | the-writing-process-plan-draft-revise | to do |
+| 92 | Timed Writing Under Pressure | timed-writing-under-pressure | to do |
+| 93 | Tone, Voice, Register and Audience | tone-voice-register-and-audience | to do |
+| 94 | Vocabulary Building for Writers | vocabulary-building-for-writers | to do |
+| 95 | Word Choice: Precision, Concision and Connotation | word-choice-precision-concision-and-connotation | to do |
+| 96 | World Englishes and International Style Consistency | world-englishes-and-international-style-consistency | to do |
+| 97 | Writing Across Cultures | writing-across-cultures | to do |
+| 98 | Writing Clear Sentences | writing-clear-sentences | to do |
+| 99 | Writing Ethics: Truth, Credit and Plagiarism | writing-ethics-truth-credit-and-plagiarism | to do |
+| 100 | Writing for Speakers of Nigerian Languages: Avoiding Transfer Errors | writing-for-speakers-of-nigerian-languages-avoiding-transfer-errors | to do |
+| 101 | Writing from Sources | writing-from-sources | to do |
+| 102 | Writing Habits, Productivity and Beating Writer's Block | writing-habits-productivity-and-beating-writers-block | to do |
+| 103 | Writing Responsibly with AI Tools | writing-responsibly-with-ai-tools | to do |
 
 # Division 1: Language and Writing Foundations (96 courses)
 

@@ -8,6 +8,7 @@ The upgrade file holds blocks. Each starts with a line "=== kind | where":
   === replace | Lesson            first line(s) up to "--->" are the old text, the rest the new
   === header | @key               replaces one header line
   === quiz | 1                    replaces the quiz of module 1
+  === lesson | 1                  adds a whole new lesson at the end of module 1
   === assignment / === final / === reading   replace the whole part
 Every place must be found exactly once, or nothing is written."""
 import re, sys
@@ -25,7 +26,7 @@ def once(text, old, new, what):
 def lesson(title):
     m = [x for x in re.finditer(r"^## (.+)$", src, re.M) if x[1].split(" | ")[0].strip() == title]
     assert len(m) == 1, f"lesson {title!r}: {len(m)} found"
-    n = re.search(r"^(## |# |### Quiz|@assignment)", src[m[0].end():], re.M)
+    n = re.search(r"^(## |# |### Quiz\n|@assignment)", src[m[0].end():], re.M)
     return m[0].start(), m[0].end() + n.start()
 
 
@@ -55,6 +56,9 @@ for block in re.split(r"^=== ", open(up, encoding="utf8").read(), flags=re.M)[1:
     elif kind == "header":
         assert len(re.findall(rf"^{where[0]} .*$", src, re.M)) == 1, where[0]
         src = re.sub(rf"^{where[0]} .*$", lambda _: text, src, flags=re.M)
+    elif kind == "lesson":
+        q = [m for m in re.finditer(r"^### Quiz\n", src, re.M)][int(where[0]) - 1]
+        src = src[:q.start()] + text + "\n\n" + src[q.start():]
     elif kind == "quiz":
         q = [m for m in re.finditer(r"^### Quiz\n", src, re.M)][int(where[0]) - 1]
         n = re.search(r"^(# |@assignment)", src[q.end():], re.M)

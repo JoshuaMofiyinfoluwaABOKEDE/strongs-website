@@ -44,12 +44,13 @@ Reference documents (claude.ai Docs; read only if needed): Draft 3 Curriculum Au
 
 ## Standard 2: upgraded courses (from 22 December 2026)
 
-`fundamentals-of-copywriting.md` is the model. Add `@standard 2` to the header and the checker enforces the parts marked (checked).
+`fundamentals-of-copywriting.md` is the model; `christian-writing-foundations.md` and `short-story-writing.md` follow it. The order of work is in `BATCHES.md`. Add `@standard 2` to the header and the checker enforces the parts marked (checked).
 
 - **Practice with answers (checked).** `### Try it` has three short tasks (spot it, fix it, write it), then answers the learner opens after trying, then `**For your project:**`. Write the answers as `:::answers Try first, then open the answers`, the answers, and `:::` on its own line. Explain why, and offer "one good answer", not the only one.
 - **Pictures that teach (checked).** At least one in every lesson: a scene, chart, comparison or process that shows what words cannot. On its own line: `![full description for people who cannot see it](/courses/<slug>/<name>.svg "caption")`. Files go in `public/courses/<slug>/`.
-- **They must not look AI-made.** Printed-textbook style: navy with a little ochre, square edges, thin lines, STRONGS fonts, plain numbered circles. No rounded pastel cards, glows, gradients, stock pictures or AI-made people. Drop a picture that is only words in boxes. Draw at 400 units wide so it reads on a phone. Say so when figures in a chart are invented. `scripts/copywriting-diagrams.py` holds the drawing tools; look at every picture before committing.
+- **They must not look AI-made.** Printed-textbook style: navy with a little ochre, square edges, thin lines, STRONGS fonts, plain numbered circles. No rounded pastel cards, glows, gradients, stock pictures or AI-made people. Drop a picture that is only words in boxes. Draw at 400 units wide so it reads on a phone. Say so when figures in a chart are invented. `scripts/lesson_drawing.py` holds the drawing tools and `scripts/drawings/` the pictures for each course; look at every picture before committing.
 - **Complete texts.** At least one real, public-domain or licensed text studied whole, with its source, and one finished model piece explained part by part.
+- **Line breaks.** The build removes spaces at line ends, so end a line of dialogue inside an answer with `\` to keep the break.
 - **Midpoint review.** Learners share a draft in the course forum and answer three set questions about two classmates' drafts.
 - **Fair quizzes (checked).** The right answer may be the longest option in at most 35% of questions. At least half ask the learner to judge a real sentence or situation.
 - **Marking guide (checked)** with marks, and a model extract.
