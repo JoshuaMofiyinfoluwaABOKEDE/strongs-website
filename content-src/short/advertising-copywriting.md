@@ -3,10 +3,11 @@
 @category copywriting
 @level Intermediate
 @effort 3–4 hours a week
+@standard 2
 @summary Write adverts that people notice, remember and act on: big ideas, headlines with visuals, taglines, print, outdoor, radio, TV, social and search ads, and the professional agency process.
-@about Advertising copywriting is the craft of the creative department: the headlines on billboards, the scripts for radio spots and TV commercials, the lines on social media ads, the taglines that people repeat for decades. It is short, sharp and idea-driven, and it lives alongside images, sound and motion. This course teaches you how advertising actually works in the mind, how to turn a creative brief into a big idea, how copywriters and art directors build concepts together, and how to write for every major medium: print, outdoor, radio, television, online video, social media and search. You will learn the special rules of each channel (how many words fit on a billboard, how many seconds a radio listener needs, how to write a hook for a scrolling thumb, how to fit a promise into 30 characters for a search ad) and how to build integrated campaigns. You will also learn the professional side: presenting ideas, handling feedback, working within Nigeria's advertising regulations and building a portfolio that gets you hired. Every lesson has worked examples, common mistakes, practical exercises and key takeaways.
+@about Advertising copywriting is the craft of the creative department: the headlines on billboards, the scripts for radio and television, the lines in a social feed, the taglines that people repeat for decades. It is short, sharp and led by ideas, and it lives beside images, sound and motion. This course teaches how advertising works in the mind, how to turn a creative brief into a big idea, and how words and pictures build a concept together. You will write for print, outdoor, radio, television, online video, social media and search, and learn the special rules of each: how many words fit on a billboard, how a 30-second script is timed, how to fit a promise into 30 characters. You will join them into one campaign, then learn to present it, handle feedback and work within Nigeria's rules. Every lesson has a chart, layout or timeline, and three exercises with answers you open after trying. You will study one complete advert from 1915 and a finished campaign explained part by part. Halfway through, you will share a draft.
 @audience Aspiring agency copywriters, marketing and communications staff, small business owners who run adverts, church and ministry media teams, designers who want to write, and freelancers.
-@prerequisites Fundamentals of Copywriting is recommended but not required.
+@prerequisites None: open to everyone. It builds on Sales Copywriting and leads to Email Marketing Copywriting.
 @objectives
 - Explain how advertising works in memory and attention, and the difference between brand-building and response advertising
 - Turn a creative brief into strong big ideas and campaign concepts
@@ -23,9 +24,11 @@
 
 # How advertising works | Attention, memory, ideas and the brief.
 ## The job of an advert
-An advert has a hard job. It must reach people who did not ask to see it, who are busy doing something else, and who have seen thousands of other adverts that day. In a few seconds it must get noticed, be understood, leave a memory and, ideally, change what people think, feel or do. This lesson explains what advertising is for, so that every line you write has a clear purpose.
+An advert has a hard job. It must reach people who did not ask to see it, who are busy doing something else, and who have seen thousands of other adverts that day. In a few seconds it must get noticed, be understood, leave a memory and, ideally, change what people think, feel or do. This lesson explains what advertising is for, so that every line you write has a clear purpose. (In this course, brands, customers, prices and results in the examples are invented for teaching unless a real source is named.)
 
 ### Two kinds of advertising
+![A sketch of sales over time. Weekend offers make short spikes that fall back to the same level. Brand advertising makes a slow rise that lasts.](/courses/advertising-copywriting/spikes-and-slope.svg "Offers make spikes. Brands raise the ground the spikes stand on. (A sketch of the idea that Binet and Field describe.)")
+
 Advertising researchers Les Binet and Peter Field, who studied hundreds of campaigns for the UK's Institute of Practitioners in Advertising, describe two broad jobs:
 
 1. **Brand building**: creating long-term memories and feelings so that when people are ready to buy, your brand comes to mind first and feels right. Think of a famous soft drink that never explains its taste; it just links itself with joy, friendship and celebration.
@@ -73,7 +76,20 @@ Brief: a new Nigerian paint brand wants people to know its exterior paint does n
 - **Being forgettable.** Safe, average adverts are invisible.
 
 ### Try it
-Collect five adverts from different media (billboard, radio, social media, TV or YouTube, print). For each, write: (1) Is it brand building or sales activation? (2) What is its single-minded proposition? (3) How clearly is the brand linked to the idea? Score brand linkage from 1 to 5.
+**1. Spot it.** Brand building or sales activation?
+(a) "Two for ₦3,000 until Sunday." (b) A film of a grandmother teaching a boy to fold a wrapper, ending with a fabric maker's name. (c) "Your first ride is free. Get the app."
+
+**2. Fix it.** This says five things: "Fast, affordable, friendly, modern and reliable dry-cleaning." Choose one and write a line that only a business with that strength could use.
+
+**3. Write it.** For a bakery near a bus stop, write one brand-building line and one activation line. Say what each should make a passer-by do or feel.
+
+:::answers Try first, then open the answers
+1. (a) and (c) are activation: there is something to do now. (b) is brand building. It asks for nothing, and it hopes to be remembered on the day you choose cloth for a wedding.
+2. One good answer, choosing "fast": "In by nine. On your back by five." A slow shop could not run it. The other four words have not been lost; they can have their own adverts, or none.
+3. One good answer: *Brand:* "The street wakes up to us." It should make people link the smell of morning with this shop. *Activation:* "Hot at 6.30. Gone by 8." It should make them cross the road today. The second line also builds the brand a little, because it is true every day.
+:::
+
+**For your project:** Write one sentence at the top of your brief: "This campaign must mainly build / sell…" Everything will be judged against it.
 
 ### Key takeaways
 - Adverts do two broad jobs: building brands and activating sales.
@@ -116,6 +132,8 @@ Examples of big ideas (described, not quoted):
 - A small German car advertised in 1960s America with mostly empty white space and a tiny car, turning its small size into a mark of intelligence and modesty.
 
 ### Ways to generate ideas
+![A chart of thirty ideas in the order they were written. The first ten are mostly ones that competitors would also have. Fresh ideas appear more often after the fifteenth.](/courses/advertising-copywriting/keep-going.svg "The first ideas arrive quickly because everybody already owns them. (An illustrative session.)")
+
 Professional creatives use techniques like these:
 
 - **Flip the weakness**: what's the product's apparent weakness, and how could it become a strength?
@@ -150,7 +168,20 @@ Big idea: **"Next Month Is Here."** Each advert shows someone who has been "star
 - **Ideas with no legs**: a clever single ad that can't become a campaign.
 
 ### Try it
-Write a creative brief (all ten sections) for a local business, church event or STRONGS programme. Then generate 30 rough ideas using the techniques above. Choose your top three and judge each against the six questions.
+**1. Spot it.** Fact or insight?
+(a) "60% of our customers are women." (b) "People buy a new exercise book when they really want a new start." (c) "Fathers say that they are not hungry until everyone else has eaten."
+
+**2. Fix it.** Turn this fact into an insight by asking why: "Few people replace their toothbrush every three months."
+
+**3. Write it.** Use "flip the weakness" on a small restaurant with only four tables. Write three ideas, and say which has legs.
+
+:::answers Try first, then open the answers
+1. (a) is a fact. (b) and (c) are insights: each one names something true that people rarely say. You can feel an advert inside (c) already.
+2. One good answer: "A toothbrush never tells you that it is finished." Phones warn us and milk turns sour, but a brush just stands there. An idea begins at once: a brush that finally speaks.
+3. One good set: "Four tables. The cook knows yours." "We could fit in more tables. Then we would not know your name." "Booked? Good. That is why it tastes like this." The first has legs. It could become a menu, a radio spot with the cook greeting people, and a sign on each chair. The third may sound proud, so test it.
+:::
+
+**For your project:** Finish your ten-part brief and write 30 ideas in one sitting. Mark the ones a competitor could also run. Do not stop before 30.
 
 ### Key takeaways
 - Every advert starts with a brief; read it carefully and question it.
@@ -162,6 +193,8 @@ Write a creative brief (all ten sections) for a local business, church event or 
 In advertising, the copywriter rarely works alone. Traditionally, a copywriter is paired with an **art director**, and together they create **concepts**: combinations of headline and visual where each needs the other. This partnership was made famous by the Doyle Dane Bernbach agency in the 1960s and remains the core of agency creative work today. Even if you work alone, you must learn to think in words *and* pictures.
 
 ### The headline and the visual
+![Two rough layouts. In the first, a full plate of rice sits above the words Delicious jollof rice. In the second, an empty plate sits above the words The review.](/courses/advertising-copywriting/half-the-work-each.svg "Cover the headline in each. On the left you lose nothing, and on the right you lose the idea.")
+
 The most common beginner mistake in advertising is the headline that **says what the picture already shows**. A photo of a delicious plate of jollof rice with the headline "Delicious jollof rice" wastes both. In a great concept, the headline and the visual each do half the work, and the meaning clicks in the viewer's mind when they connect.
 
 **Example:**
@@ -216,7 +249,20 @@ Insight: "We use the net after malaria visits, not before."
 - **Forgetting the brand** inside a clever concept.
 
 ### Try it
-For one brief, create five concepts, each a different type (visual-led, headline-led, juxtaposition, visual metaphor, demonstration). Sketch a rough layout for each (boxes and words are enough). Show them to three people and note which they understand in under five seconds.
+**1. Spot it.** Which headline repeats the picture?
+(a) Picture: a worn-out school shoe. Headline: "It walked to school 190 times." (b) Picture: a smiling dentist. Headline: "Our friendly dentist." (c) Picture: an alarm clock covered in dust. Headline: "The new mattress is here."
+
+**2. Fix it.** Write a better headline for picture (b). The practice wants to reach people who are afraid.
+
+**3. Write it.** The product is a strong rope. Write two concepts: one led by the picture and one led by the headline. Describe each rough in one sentence.
+
+:::answers Try first, then open the answers
+1. (b). We can see that he is smiling. In (a) the number gives the shoe a story. In (c) the dust and the words only make sense together: nobody has needed the alarm, or perhaps nobody can get up.
+2. One good answer: "He used to be scared too." Now the smile means something. (Only if it is true. Ask him.)
+3. One good answer: *Picture-led:* a goat, a rope and an uprooted tree; only the logo beneath. *Headline-led:* a plain page with "The tree gave up first." and a small coil of rope in the corner. If your friend needs you to explain, keep working.
+:::
+
+**For your project:** Sketch your top three ideas as roughs. Show each for five seconds, take it away, and ask, "What was it saying, and who was it for?"
 
 ### Key takeaways
 - In great advertising, headline and visual each do half the work.
@@ -225,54 +271,54 @@ For one brief, create five concepts, each a different type (visual-led, headline
 - Define a consistent tone of voice and build on your creative partner's ideas.
 
 ### Quiz
-? What are the two broad jobs of advertising described by Binet and Field?
-* Brand building and sales activation
-- Entertainment and education
-- Print and digital
-- Local and international
-> Brands usually need long-term memory building and short-term activation.
-? What is "brand linkage"?
-* How clearly people connect the advert's memory with the brand
-- The logo's size
-- The number of times the advert is shown
-- A link in a social media post
-> Adverts fail if people remember the story but not the brand.
-? What is a single-minded proposition?
-* The one thing the advert should make people believe about the brand
-- A list of all product features
-- The advert's budget
-- The media plan
-> Great advertising says one thing clearly.
-? Which is an insight rather than a fact?
-* "We always plan to start saving next month."
-- "Savings rates fell by 3% last year."
-- "The app was launched in 2025."
-- "Interest is paid monthly."
-> An insight is a revealing human truth, often about a tension.
-? What test shows an idea is a "big idea"?
-* It can produce many adverts across many media
-- It uses many colours
-- It is very long
-- It was the first idea you had
-> Big ideas have legs: they become whole campaigns.
-? What is the most common beginner mistake with headlines and visuals?
-* Writing a headline that says what the picture already shows
-- Using a picture at all
-- Writing too few headlines
-- Using a logo
-> Headline and visual should each do half the work.
-? What is a "scamp" or "rough"?
-* A quick sketch of a concept's layout
-- A finished advert
-- A legal disclaimer
-- A type of slogan
-> Rough layouts help test and explain ideas.
-? Why generate at least 30 ideas before judging?
-* The first ideas are often the obvious ones everyone else has had
-- Clients pay per idea
-- It is a legal requirement
-- To use up time
-> Better ideas usually come after the obvious ones are out of the way.
+? A client needs to sell 40 leftover seats by Friday. Which advert suits the job?
+- A two-minute film about the history of the hall
+- A new tagline to be used for the next ten years
+* "40 seats left for Friday. ₦2,000 at the door"
+- A poster with only the logo and a sunset
+> The job is activation, so give people something to do now.
+? Everybody loved the advert with the dancing goat. Nobody could name the company. What failed?
+* Brand linkage
+- The sense of humour
+- Media budget
+- Music rights
+> The brand was a guest in the idea and not part of it.
+? Which is a single-minded proposition for a torch?
+- Bright, light, cheap, strong and stylish
+- The torch for everyone, everywhere, always
+* It works after it has been dropped
+- Quality you can trust, day and night
+> It says one thing that can be shown and believed.
+? "Nigerians drink a lot of tea in the harmattan." What does this need before it becomes an insight?
+- A more exact percentage
+- A photograph of a teacup
+- A celebrity who drinks tea
+* The human reason behind it
+> A fact says what happens; an insight says why it matters to people.
+? You have written eight ideas and love the third. What should you do?
+- Stop, because the first good idea is usually the best
+* Keep writing, then judge them together
+- Ask the client to choose from the eight
+- Rewrite the third idea eight times
+> Early ideas are often the common ones. Keep it, and go on.
+? Which idea has "legs"?
+* "Things your shoes would say", which could run for years
+- A joke that depends on this Saturday's match
+- A single photograph that cannot be repeated
+- A pun on the name of this month's discount
+> It can become many adverts in many places.
+? Picture: a cracked, dry riverbed. Product: skin cream. Which headline does its half of the work?
+- "A cracked, dry riverbed"
+- "The best cream for dry skin"
+* "January"
+- "Buy our skin cream today"
+> One word joins the picture, the harmattan and the reader's own skin.
+? In a creative pair, the designer suggests a headline. What is the healthy response?
+- "Leave the words to me, please"
+- "I will change the colours, then"
+- "Let the client decide between us"
+* "Good. What if it were shorter?"
+> Both partners own the whole idea and build on each other's work.
 
 # Print, outdoor and the lasting line | Press ads, billboards, posters, flyers and taglines.
 ## Print advertising
@@ -288,6 +334,8 @@ Print advertising (newspapers, magazines, brochures, programmes and inserts) is 
 7. **Mandatory lines**: legal information, regulator numbers, terms.
 
 ### How people read print ads
+![A layout of the school advert with the eye's path numbered: picture, headline, sign-off, and only then the body copy.](/courses/advertising-copywriting/path-of-the-eye.svg "Most readers stop at 3. If 1, 2 and 3 do not carry the message, the body copy will not save it.")
+
 Readers look at the visual first, then the headline, then the sign-off, and only then, if interested, the body copy. David Ogilvy, whose agency studied print ad readership, observed that many more people read headlines than body copy. That's why the headline and visual must carry the message even if no one reads another word.
 
 Ogilvy's practical advice still holds:
@@ -324,9 +372,38 @@ Product: a private secondary school in Abuja.
 **Strong ad (headline-led with visual):**
 > *Visual: a girl at a microscope, looking up and smiling.*
 > **Headline:** "She asked why. We showed her."
-> **Body:** "At Brightfield, science isn't memorised from notes; it's discovered in our fully equipped labs. Small classes of 20 mean every child gets asked, heard and taught. Our 2025 WAEC students achieved credits in English and Mathematics at a rate we're proud to publish on our website."
+> **Body:** "At Brightfield, science isn't memorised from notes; it's discovered in our fully equipped labs. Small classes of 20 mean every child gets asked, heard and taught. Last year's WAEC results are on our website: all of them, not only the best."
 > **CTA:** "Visit on any Saturday in June, 10am–1pm. Plot 14, Gwarinpa. 0803 000 0000."
 > **Sign-off:** Brightfield College. *Curious minds welcome.*
+
+### Study a complete advert: The Penalty of Leadership, 1915
+In 1915 Cadillac had trouble with its new engine, and a rival was quick to say so. Theodore MacManus wrote a reply. It appeared once, in *The Saturday Evening Post* of 2 January 1915. It has no picture of a car, no price and no phone number. Here is all of it, in its American spelling:
+
+> **The Penalty of Leadership**
+>
+> In every field of human endeavor, he that is first must perpetually live in the white light of publicity. Whether the leadership be vested in a man or in a manufactured product, emulation and envy are ever at work. In art, in literature, in music, in industry, the reward and the punishment are always the same. The reward is widespread recognition; the punishment, fierce denial and detraction.
+>
+> When a man's work becomes a standard for the whole world, it also becomes a target for the shafts of the envious few. If his work be merely mediocre, he will be left severely alone — if he achieve a masterpiece, it will set a million tongues a-wagging. Jealousy does not protrude its forked tongue at the artist who produces a commonplace painting. Whatsoever you write, or paint, or play, or sing, or build, no one will strive to surpass or to slander you, unless your work be stamped with the seal of genius.
+>
+> Long, long after a great work or a good work has been done, those who are disappointed or envious continue to cry out that it cannot be done. Spiteful little voices in the domain of art were raised against our own Whistler as a mountebank, long after the big world had acclaimed him its greatest artistic genius. Multitudes flocked to Bayreuth to worship at the musical shrine of Wagner, while the little group of those whom he had dethroned and displaced argued angrily that he was no musician at all. The little world continued to protest that Fulton could never build a steamboat, while the big world flocked to the river banks to see his boat steam by.
+>
+> The leader is assailed because he is a leader, and the effort to equal him is merely added proof of that leadership. Failing to equal or to excel, the follower seeks to depreciate and to destroy — but only confirms once more the superiority of that which he strives to supplant.
+>
+> There is nothing new in this. It is as old as the world and as old as the human passions — envy, fear, greed, ambition, and the desire to surpass. And it all avails nothing. If the leader truly leads, he remains — the leader. Master-poet, master-painter, master-workman, each in his turn is assailed, and each holds his laurels through the ages. That which is good or great makes itself known, no matter how loud the clamor of denial. That which deserves to live — lives.
+>
+> *Theodore MacManus for the Cadillac Motor Car Company, 1915, complete (public domain)*
+
+*Detraction* means unfair criticism. A *mountebank* is a trickster. *Assailed* means attacked. Bayreuth is the German town where Wagner's operas are performed.
+
+| Question | What the advert does |
+|---|---|
+| What is its job? | Brand building. It asks for no sale at all |
+| What is the one message? | We are attacked because we lead |
+| Where is the product? | In five words: "or in a manufactured product" |
+| How does it persuade? | It places a car company beside a painter, a composer and an inventor, and lets us make the link |
+| Why does the end stay with us? | "That which deserves to live — lives." The last word stands alone |
+
+**Think harder.** Is it honest? The advert never mentions the engine trouble. It says that critics are envious, but some critics are right. A leader who will not listen can hide behind words like these. Decide what you think, and write two sentences before you go on. You can admire how a thing is made and still question what it was used for.
 
 ### Common mistakes
 - **"Admission in progress" syndrome**: generic lines every competitor uses.
@@ -335,7 +412,20 @@ Product: a private secondary school in Abuja.
 - **Missing response details** or burying them.
 
 ### Try it
-Find a newspaper or magazine ad for a school, estate, hospital, bank or event. Rewrite it twice: once as a short-copy concept (headline and visual) and once as a long-copy ad (headline, subhead, 150–250 words of body copy, CTA and sign-off).
+**1. Spot it.** Which school line could any school use?
+(a) "Conducive environment." (b) "Every child plants a tree in JSS1 and measures it in SS3." (c) "Excellence is our watchword."
+
+**2. Fix it.** Rewrite this for a hospital: "We offer quality healthcare services with state-of-the-art equipment and qualified personnel."
+
+**3. Write it.** Borrow the shape of "The Penalty of Leadership", not its words. In 60–80 words, write about a small, honest mechanic without naming him until the last line.
+
+:::answers Try first, then open the answers
+1. (a) and (c). They could be printed on any gate in the country. (b) could belong only to a school that does it, and we remember the tree.
+2. One good answer: "The scan is done here, and the doctor explains it the same day." Whoever has carried an envelope across town from a scan centre will understand the difference.
+3. One good answer: "When a man tells you that nothing is wrong with your car, he earns nothing. He has washed his hands, lost an hour and sent you home. His neighbours laugh at him, for they would have found something. They always find something. Yet on Monday you tell your brother, and on Tuesday your brother tells the choir. By Friday there are nine cars under the mango tree. *Sunday Motors, Ring Road.*" It never says "honest". The idea does.
+:::
+
+**For your project:** Write the headline, picture and sign-off of your key visual. Hide the body copy. Is the message still there?
 
 ### Key takeaways
 - Most readers see the visual, headline and sign-off; few read body copy, so the first three must carry the message.
@@ -347,6 +437,8 @@ Find a newspaper or magazine ad for a school, estate, hospital, bank or event. R
 Outdoor advertising (billboards, bus wraps, posters, LED screens, banners) is the most demanding test of an advertising writer. Your reader is moving, often in traffic, sometimes at speed, with a few seconds at most. On the Third Mainland Bridge or the Lagos–Ibadan Expressway, a driver may have two or three seconds to take in your billboard. Flyers and posters are a close cousin: read on walls, poles, notice boards and phones, usually in passing.
 
 ### The billboard rules
+![A road drawn to scale. At 80 kilometres an hour a car covers 67 metres in three seconds. A billboard with five words can be read in that distance. One with nineteen words cannot.](/courses/advertising-copywriting/three-seconds.svg "Three seconds at 80 km/h is 67 metres of road. Your words must fit inside it.")
+
 - **Few words**: many practitioners aim for around seven words or fewer for a roadside billboard. Some of the best use three.
 - **One idea**: there's no time for two.
 - **Big, bold, readable type**: simple fonts with strong contrast.
@@ -375,15 +467,15 @@ Event posters and flyers are some of the most common advertising in Nigerian lif
 Common faults in Nigerian event flyers include: too many speaker photos, the theme in tiny letters and the date hidden, five fonts, and every word in capitals. Apply discipline: one main line, a clear hierarchy, and plenty of space.
 
 ### Example: crusade flyer
-**Cluttered version:** "STRONGS GOSPEL CRUSADE 2026!!! THEME: THE CRUCIFIED CHRIST… MINISTERING: [six names]… VENUE… COME ONE COME ALL… FREE!!! … HEALING!!! DELIVERANCE!!!…"
+**Cluttered version:** "GRACE VALLEY GOSPEL CRUSADE!!! THEME: THE CRUCIFIED CHRIST… MINISTERING: [six names]… VENUE… COME ONE COME ALL… FREE!!! … HEALING!!! DELIVERANCE!!!…"
 
 **Disciplined version:**
 > **Headline:** "Come as you are. Leave forgiven."
-> **Theme line:** The Crucified Christ: STRONGS Gospel Crusade
+> **Theme line:** The Crucified Christ: Grace Valley Gospel Crusade
 > **When/where:** Friday 6 & Saturday 7 March, 5pm daily · Community School Field, [your town]
 > **Draw:** Preaching, worship and prayer for everyone
 > **Action:** Admission free · Bring a friend
-> **Sign-off:** STRONGS · strongsimpact.org
+> **Sign-off:** Grace Valley Church · 0800 000 0000 (Illustrative example.)
 
 (For ministry events, be careful with promises of healing or miracles in advertising. Proclaim Christ clearly and invite people; avoid language that guarantees outcomes or exploits suffering.)
 
@@ -398,8 +490,20 @@ LED billboards can show motion and change content by time of day. Write for the 
 - **Cluttered flyers** with no hierarchy.
 
 ### Try it
-1. Write five billboard lines (seven words or fewer) for a product of your choice, each designed for a specific location you name.
-2. Redesign the text hierarchy of a real event flyer you have seen. Write the new version with no more than 40 words in total, apart from speaker names.
+**1. Spot it.** Which could a driver read safely?
+(a) "Visit www.greenfieldestatesnigerialtd.com/offers or call 0803 000 0000 for flexible payment plans" (b) "Home is 10 minutes away." (c) "Affordable luxury apartments, 24-hour power, security, swimming pool and gym"
+
+**2. Fix it.** Cut (c) to six words or fewer. Choose one benefit for people stuck in traffic.
+
+**3. Write it.** Write three lines for a water company: one for a stadium wall, one for a bus stop in the sun and one for a petrol station. Use seven words or fewer.
+
+:::answers Try first, then open the answers
+1. (b). Five words, one idea, and it means more the longer the traffic lasts.
+2. One good answer: "You would be swimming by now." (6 words.) The pool is no longer a feature on a list. It is where the driver wishes he were.
+3. One good set: *Stadium:* "They have 90 minutes. You have water." (7) *Bus stop:* "It will come. Drink something." (5) *Petrol station:* "And something for the driver?" (5) Each one belongs to its place. If your three lines could be swapped, look again at who is standing there.
+:::
+
+**For your project:** Write your three billboard lines, each with its location. Read them once, aloud, in three seconds.
 
 ### Key takeaways
 - Outdoor copy must work in seconds: few words, one idea, big type, clear brand.
@@ -418,6 +522,8 @@ These words are used loosely, but it helps to distinguish:
 - **Slogan**: often used for either; historically, a rallying phrase.
 
 ### What makes a tagline work
+![Five laundry taglines tested against four questions: is it only ours, is it true, will it be remembered, is it short? Your weekend, back and We wash. You rest. pass all four.](/courses/advertising-copywriting/testing-taglines.svg "The five lines from the worked example below, tested. An empty circle is a reason to keep writing.")
+
 1. **Brevity**: usually two to six words.
 2. **Distinctiveness**: it couldn't easily belong to a competitor. "Quality you can trust" could be anyone's.
 3. **Truth**: it expresses something the brand genuinely delivers.
@@ -481,7 +587,20 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - **Not checking existing use.**
 
 ### Try it
-Choose a brand (real or invented). Write its proposition and three personality words. Then write 100 tagline options, shortlist ten and choose one. Explain in 100 words why your final line works.
+**1. Spot it.** Which tagline is distinctive?
+(a) "Your satisfaction, our priority" (a hotel) (b) "We are up before the bread" (a night-shift taxi service) (c) "Excellence in all we do" (a school)
+
+**2. Fix it.** A bookshop uses "Quality books at affordable prices". Write three lines of five words or fewer that only a bookshop could use.
+
+**3. Write it.** Write ten lines for a barber who works with nervous small boys. Choose one, and defend it in two sentences.
+
+:::answers Try first, then open the answers
+1. (b). It has a time of day, a picture and a promise. The other two could change places and nobody would notice.
+2. One good set: "Start on page one." "Lose an afternoon." "Smells like September." The last will mean something to anyone who has opened new schoolbooks, and nothing to anyone who has not. That is a risk worth weighing.
+3. One good choice: "Sit still. It is already over." It speaks to the boy and makes his mother smile, and it promises speed without using the word. A weaker one, "Haircuts for kids", tells us the trade and leaves out the fear.
+:::
+
+**For your project:** Write at least 50 lines and bring ten to the table above. Search online for your favourite before you fall in love with it.
 
 ### Key takeaways
 - A tagline is a short, lasting line that expresses the brand's promise or attitude.
@@ -490,54 +609,54 @@ Choose a brand (real or invented). Write its proposition and three personality w
 - Check that it is not already used.
 
 ### Quiz
-? In what order do most readers take in a print ad?
-* Visual, headline, sign-off, then body copy if interested
-- Body copy first, then headline
-- Logo only
-- Legal lines first
-> That's why visual and headline must carry the message alone.
-? When does long-copy print advertising work best?
-* For interesting, considered purchases with fascinating facts
-- For every product
-- For billboards on highways
-- When the brand has nothing to say
-> Long copy rewards readers considering significant purchases.
-? About how many words do many practitioners aim for on a roadside billboard?
-* Around seven or fewer
-- Around 50
-- Around 200
-- As many as fit
-> Drivers have only seconds.
-? Why avoid phone numbers on fast-road billboards?
-* Drivers cannot safely note them down
-- They are illegal
-- They make the board too colourful
-- They are too short
-> Fast-road billboards should be read at a glance.
-? What should come first in an event flyer's hierarchy?
-* What it is and why I should care
-- The printer's name
-- All the speaker photos
-- The sponsor list
-> Lead with the main message, then when and where.
-? Which is the most distinctive tagline?
-* "We wash. You rest."
-- "Quality you can trust."
-- "Excellence in service."
-- "The best in town."
-> Distinctive lines couldn't easily belong to a competitor.
-? What is the difference between a tagline and a campaign line?
-* A tagline stays with the brand for years; a campaign line themes one campaign
-- There is no difference
-- A tagline is always longer
-- A campaign line is only for radio
-> Taglines last; campaign lines change.
-? What should you do before adopting a tagline?
-* Check it is not already used by another business
-- Make it at least 15 words
-- Avoid testing it
-- Use it only in small print
-> Checking avoids confusion and legal problems.
+? A reader gives your print advert four seconds. What should have carried the message by then?
+- The body copy and the small print
+* The picture, headline and sign-off
+- The full address and the phone number
+- The photograph credit
+> Few people read further, so the big elements must do the work.
+? In "The Penalty of Leadership", why is there no car?
+- The printers could not reproduce photographs
+- Cadillac had stopped making cars in that year
+* The advert is about the brand's standing
+- Readers already knew the price
+> It sells an attitude towards the company, not a model.
+? What is the fairest criticism of that advert?
+* It treats all critics as envious, though some may be right
+- It is too short for a newspaper
+- It uses the word "leader" only once
+- It does not mention any artists
+> Its craft is strong, and its reasoning leaves something out.
+? At 80 km/h, a car travels about 22 metres each second. Your billboard can be seen for 66 metres. How long does the driver have?
+- One second
+- Two seconds
+* Three seconds
+- About six seconds
+> 66 divided by 22 is 3, so seven words is plenty.
+? Which line makes best use of a billboard above a long queue for petrol?
+- "Quality motor oil for all engines"
+- "Nigeria's favourite motor oil since 1998"
+- "Visit our website for a full list of dealers"
+* "While you wait: when did you last change it?"
+> It uses the place, the moment and the driver's idle mind.
+? A crusade flyer promises, "Every sickness will vanish on Friday!" What is the best advice?
+* Invite people to hear Christ, and promise no outcome
+- Add "terms and conditions apply" at the bottom
+- Change "every sickness" to "most sicknesses"
+- Print the promise in smaller letters
+> We may proclaim and pray. We may not advertise what God will do on a date.
+? Which tagline would be hardest for a rival to steal?
+- "Service you can trust"
+- "Simply the best"
+* "Baked by the same hands since 1971"
+- "Your number one choice"
+> It is particular and, if true, belongs to one bakery.
+? You love your new line. A search shows that a bank in Kenya already uses it. What now?
+- Use it, since the bank is in another country
+* Drop it or take legal advice, and go back to the list
+- Add an exclamation mark, so that it is different
+- Use it until somebody at the bank complains about it
+> An idea that belongs to someone else is not yours to print.
 
 # Radio, TV and video | Writing for the ear and the screen.
 ## Writing for radio and audio
@@ -575,6 +694,8 @@ Always read your script aloud with a stopwatch. Scripts almost always run long.
 - **Live read**: the presenter reads your script in their own style. Write it so it sounds natural for them, and give them key facts they must include.
 
 ### Script format
+![A bar of thirty seconds divided into the parts of the script: traffic noise, the tired man, a phone ping, his wife's message, and the announcer. Three marks show where the brand is named.](/courses/advertising-copywriting/thirty-seconds-of-radio.svg "Nearly half the spot has gone before anyone sells anything. The brand is then named three times. (Timings are approximate.)")
+
 Radio scripts are written in two columns or with clear labels:
 
 > **CLIENT:** Ìrìn Ride · **TITLE:** "Stuck" · **LENGTH:** 30"
@@ -604,7 +725,26 @@ When writing spots in Yoruba, Igbo, Hausa or Pidgin:
 - **Sound effects that confuse** rather than clarify.
 
 ### Try it
-Write two 30-second radio scripts for the same product: one straight announcer spot and one dialogue or slice-of-life spot. Read each aloud with a timer and edit until it fits comfortably in 30 seconds. Then adapt one into Pidgin or another Nigerian language (with help from a native speaker if needed).
+**1. Spot it.** What is wrong with this dialogue? "Hello, Bayo. I see that you are using New Foam Detergent, which removes tough stains and costs only ₦500." "Yes, Kemi. New Foam Detergent is available in all leading stores."
+
+**2. Fix it.** Turn it into six short lines that two real people might say. Use a sound.
+
+**3. Write it.** Write a 15-second spot (30–35 words) for a clinic's free blood-pressure check on Saturday. Read it aloud with a clock.
+
+:::answers Try first, then open the answers
+1. Nobody speaks like that. They know each other's names, the product's name and its price. They are reading a leaflet to us.
+2. One good answer:
+   SFX: Water splashing.\
+   KEMI: Is that the shirt from the naming ceremony?\
+   BAYO: Same shirt.\
+   KEMI: The palm oil one?\
+   BAYO: Look at it.\
+   KEMI (pause): What did you use?\
+   BAYO: New Foam. (The product is named once, at the moment we want to know.)
+3. One good answer: "SFX: A slow heartbeat. ANNOUNCER: You cannot feel high blood pressure. You can check it. Free, this Saturday, eight till two, Hope Clinic, beside the post office. It takes three minutes. Hope Clinic. Saturday." That is 29 words, which leaves room for the heartbeat. The name comes twice, and it frightens nobody more than the truth does.
+:::
+
+**For your project:** Write your 30-second script, labelled and timed. Record it on your phone and play it to someone who is washing plates.
 
 ### Key takeaways
 - Radio uses the theatre of the mind: sound creates the pictures.
@@ -642,6 +782,8 @@ Common TV lengths are 15, 30 and 60 seconds. In a 30-second commercial, there is
 - **Spokesperson**: a celebrity or character presents the brand.
 
 ### Online video and the first seconds
+![Two timelines compared. The thirty-second television film tells a story and names the brand near the end. The twenty-second social video opens with the problem and offers the answer by second two.](/courses/advertising-copywriting/two-clocks.svg "A viewer at home may wait for the ending. A thumb will not.")
+
 Online video (YouTube, Facebook, Instagram, TikTok) follows different rules from TV:
 
 - **The hook comes first.** On social feeds, viewers decide within the first second or two whether to keep watching. Open with the most interesting image, a question, movement or a surprising line. YouTube's skippable ads can be skipped after five seconds, so the brand and key message should appear early.
@@ -678,7 +820,20 @@ A storyboard is a series of sketches showing the key frames of the ad with notes
 - **Ignoring sound-off viewing.**
 
 ### Try it
-Write a 30-second TV script in two columns for a product of your choice. Then adapt the same idea into a 15-second vertical social video script with a hook in the first two seconds and on-screen text throughout. Check: does each one make sense with the sound off?
+**1. Spot it.** Which voice-over is "radio with pictures"?
+(a) Picture: a woman locks her shop. Voice: "A woman is locking her shop." (b) Picture: a woman locks her shop. Voice: "Fourteen hours. And she is smiling."
+
+**2. Fix it.** This social video opens with a logo turning for four seconds, and then the words "Welcome to Bright Eyes Opticians". Write a new first two seconds.
+
+**3. Write it.** Write a 15-second vertical video in three shots for a shoe repairer. Give the picture, the on-screen words and the sound for each. It must work without sound.
+
+:::answers Try first, then open the answers
+1. (a). It tells us what we can see. In (b) the picture and the voice each know something that the other does not.
+2. One good answer: "*Close-up: a menu held further and further away.* TEXT: Is your arm long enough?" The problem is seen, and people who have it will laugh and stay.
+3. One good answer: *0–3s:* a sole flapping open on a wet road. TEXT: "Not today." Sound: slap, slap. *3–10s:* hands, thread, glue, a hammer, quick cuts. TEXT: "20 minutes. ₦1,500." Sound: tapping in rhythm. *10–15s:* the same shoe walking away. TEXT: "Baba Shoe, Gate Market. Till 7." Sound: firm steps. The change in the footsteps is a gift for those who are listening.
+:::
+
+**For your project:** Write your two-column script and its 15-second cut. Read only the video column to a friend. Do they understand the story?
 
 ### Key takeaways
 - TV scripts have a video column and an audio column; let pictures lead.
@@ -698,6 +853,8 @@ An integrated campaign has:
 4. **A journey**: channels work together to move people from awareness to action.
 
 ### The role of each channel
+![A grid of eight channels against four jobs: be noticed, be liked, be found and be chosen. Filled squares show each channel's main job and pale squares its second.](/courses/advertising-copywriting/who-does-what.svg "No channel does everything. Look for an empty column in your own plan. (A guide, not a rule.)")
+
 | Channel | Typical role |
 |---|---|
 | TV and online video | Emotion, story, broad awareness |
@@ -732,6 +889,62 @@ Integrated does not mean identical. Copying the TV script onto a billboard fails
 ### Measuring a campaign
 Agree what success looks like before launch: awareness (surveys), engagement (views, shares), response (clicks, downloads, calls), sales, and longer-term brand measures. Different channels contribute differently; judge the whole, not just the last click.
 
+### A finished campaign, part by part
+This small campaign was written for this course, using the laundry from the tagline lesson. (Illustrative example.)
+
+> **Brand:** a Lagos laundry that collects on Friday evening and returns on Sunday.
+>
+> **Job:** mainly to build the brand, with one clear offer for new customers.
+>
+> **Insight:** People do not hate washing. They hate what it takes from Saturday.
+>
+> **Proposition:** We give you back your weekend.
+>
+> **Line:** We wash. You rest.
+>
+> **Idea:** Show Saturdays that have been returned to their owners.
+>
+> **Key visual:** An empty washing line across a sunny yard. Beneath it, in the only shade, a man is asleep on a mat. *Headline:* "Saturday, 11am." *Sign-off:* We wash. You rest.
+>
+> **Billboard, on the road to the beach:** "Nobody here did laundry today."
+>
+> **Radio, 30 seconds:**
+>
+> SFX: Birds. A chair creaks.
+>
+> MAN (slowly): I can hear something.
+>
+> WOMAN: What?
+>
+> MAN: I don't know. It is very… quiet.
+>
+> WOMAN: That is Saturday.
+>
+> MAN: It has always been like this?
+>
+> WOMAN: Since before you started washing on it.
+>
+> SFX: The chair creaks again.
+>
+> ANNOUNCER: FreshDay collects on Friday, and brings it back ironed on Sunday. FreshDay. We wash. You rest. Your first bag is half price: send "Friday" to FreshDay on WhatsApp.
+>
+> **Social, first line:** "What would you do with four extra hours?" *Creative:* real customers answering in one sentence each, filmed with permission.
+>
+> **Search headlines:** "Laundry Pick-Up in Yaba" · "Collected Friday Evening" · "Back Ironed on Sunday" · "First Bag at Half Price"
+>
+> **On the bag that comes home:** "This took us four hours. What did you do?"
+
+| Choice | Why it works |
+|---|---|
+| "Saturday, 11am." | Two words and a time. The picture says the rest |
+| Empty washing line | The product's result is something that is *not* there |
+| Beach billboard | It could not stand anywhere else |
+| Radio with almost no selling | Quiet is the product, so the spot is quiet; the offer takes one breath |
+| Search is plain | People searching want facts, so the jokes stop here |
+| The bag | The last advert reaches the best audience: someone who has already paid |
+
+**What was left out.** There is no list of machines and no "affordable". One woman does not wash while a man sleeps; when the campaign grows, the next key visual should show her asleep and him missing. Look at who is resting in your pictures.
+
 ### Common mistakes
 - **Different ideas in every channel**, so no single memory forms.
 - **Identical copy pasted** across channels regardless of format.
@@ -739,7 +952,19 @@ Agree what success looks like before launch: awareness (surveys), engagement (vi
 - **No campaign toolkit**, so local teams invent their own versions.
 
 ### Try it
-Take one of your big ideas from earlier in the course. Plan an integrated campaign: a hero execution, and at least five channel executions (billboard line, radio summary, social post or video concept, search ad, and one more). Write one short piece of copy for each, and a paragraph on how they lead people to act.
+**1. Spot it.** One idea or four? *TV:* a family laughing. *Radio:* a price list. *Billboard:* "Go green." *Social:* a football quiz. All are for one cooking-gas company.
+
+**2. Fix it.** Write one idea that could join them. Then rewrite the billboard to fit it.
+
+**3. Write it.** Add one more piece to the laundry campaign for a place that has not been used: a lift, a church car park, a taxi headrest or a wedding. Use ten words or fewer.
+
+:::answers Try first, then open the answers
+1. Four. Each may be pleasant, but nothing adds up. People will remember a family, a number, a colour and a quiz, and not one company.
+2. One good answer: *Idea:* "Dinner does not have to wait." The family is eating early; the radio names the price of a refill delivered in an hour; the quiz asks what you do at 7pm. *Billboard:* "Home by eight. Eating by quarter past."
+3. One good answer, for a wedding: a small card on each table, "Dance. We will deal with the stain." It fits the idea because it gives the evening back. For a lift: "Going up. Lie down when you arrive."
+:::
+
+**For your project:** Write your campaign on one page, as above. Read every piece in a row. Could a stranger tell that they belong together?
 
 ### Key takeaways
 - Campaigns are many adverts connected by one big idea.
@@ -748,60 +973,62 @@ Take one of your big ideas from earlier in the course. Plan an integrated campai
 - Plan the audience journey and measure the whole campaign.
 
 ### Quiz
-? What is radio's great creative strength?
-* The listener's imagination supplies the pictures
-- It is always in English
-- It allows long phone numbers
-- It needs no script
-> Radio is the theatre of the mind.
-? Roughly how many words fit comfortably in a 30-second radio spot?
-* 60–75
-- 20
-- 150
-- 300
-> At about two to two-and-a-half words per second, with room for sound.
-? What is a common fault in radio dialogue?
-* Characters talking like a brochure instead of real people
-- Using two voices
-- Using sound effects
-- Mentioning the brand
-> Dialogue must sound natural.
-? What is a good test for a TV commercial?
-* Does it make sense with the sound off?
-- Is the script over 200 words?
-- Does the logo appear only in the last frame?
-- Does the voice-over describe every picture?
-> Pictures carry most of the memory.
-? What does "V.O." mean in a script?
-* Voice-over, a voice heard but not seen speaking
-- Video only
-- Visual outline
-- Very old
-> V.O. is a voice-over.
-? Why must the hook come first in social video ads?
-* Viewers decide within a second or two whether to keep watching
-- Platforms require it by law
-- Hooks are cheaper to film
-- The end is never seen anyway
-> Attention on feeds is won or lost immediately.
-? What does integration mean in a campaign?
-* One big idea expressed appropriately in every channel
-- The same words pasted into every channel
-- A different idea in each channel
-- Using only one channel
-> The idea stays the same; the expression suits each medium.
-? Which channel is especially good at catching people actively looking for a product?
-* Search ads
-- Billboards
-- TV brand films
-- Radio jingles
-> Search ads appear when people search for what they want.
+? A 30-second script has 110 words. What will happen?
+- It will sound calm and leave room for music
+* The voice will have to rush
+- The station will add ten seconds for free
+- Listeners will remember more of it
+> About 60 to 75 words is comfortable. Cut, and then read it with a clock.
+? In radio, what is the best way to give a contact detail?
+- A full web address, spelt out once
+- A phone number read very quickly
+* One short, simple thing, said twice
+- Three different ways to get in touch
+> The ear cannot look back.
+? Why does the laundry's radio spot have so little talking?
+* The quiet is what it is selling
+- The actors were not available
+- Silence costs less than words
+- The brand did not want to be named
+> The form of the spot demonstrates the benefit.
+? A client wants the logo to spin for five seconds before a TikTok advert begins. What is your best reply?
+- "Yes, brand linkage is always good"
+- "Five seconds is fine, as long as the music is loud enough"
+- "Let us remove the logo completely, then"
+* "They will have gone. Let us put it on the apron"
+> It answers his worry about the brand and keeps the opening for the hook.
+? You watch your advert without sound and cannot tell what is being sold. What should you do?
+- Add a louder voice-over
+* Rework the pictures and on-screen words
+- Ask all the viewers to turn the sound on first
+- Make the film longer
+> Many people watch silently, so the pictures must carry it.
+? Which pair shows the picture and voice sharing the work?
+* A full suitcase on an empty road. Voice: "He said he was fine."
+- A red car on a road. Voice: "Here is a red car."
+- A bowl of soup. Voice: "This is a bowl of hot soup."
+- A map of Kano. Voice: "This is a map of Kano."
+> Each adds something that the other does not say.
+? What makes the laundry's search adverts right, although they have no wit?
+- Google does not allow humour
+- Nobody will ever see them
+* The searcher wants facts, quickly
+- They were written before the big idea
+> Each channel speaks to a different moment.
+? A campaign uses the same 60-word text on its billboard, radio and flyer. What has gone wrong?
+- The idea is not strong enough
+- The text should be longer on radio
+- The flyer should have been written first
+* Copying has been mistaken for unity
+> The idea should stay the same while the form changes.
 
 # Digital advertising | Social media ads, search ads and performance copy.
 ## Social media advertising
 Social media advertising is now where many Nigerian businesses spend most of their advertising budget. Platforms such as Facebook, Instagram, TikTok, X (formerly Twitter), LinkedIn and YouTube let advertisers target audiences by location, age, interests and behaviour, and measure results precisely. The copy has to work in a crowded, fast-moving feed, beside friends' photos and viral videos.
 
 ### The parts of a social ad
+![A drawing of a social advert with its parts labelled: first line, cut-off at See more, picture, headline and button. The words below the cut-off are grey.](/courses/advertising-copywriting/above-the-cut.svg "Everything grey is hidden until someone taps. Would they tap for your first line?")
+
 On Meta platforms (Facebook and Instagram), an ad usually has:
 
 - **Primary text**: the text above the image or video. Only the first line or two shows before "See more", so the opening must carry the message.
@@ -858,7 +1085,20 @@ Read the current policies before writing in sensitive categories. Ads that break
 - **Mismatch**: the ad promises one thing, the landing page shows another.
 
 ### Try it
-Write nine social ad variations for one product: three hooks (pain, gain, curiosity) × three formats (short text, medium text, story-style long text). Write a headline and choose a button for each. Note which audience stage each one targets.
+**1. Spot it.** Cold, warm or hot?
+(a) "You left a pair of size 42s in your basket. We are holding them until Thursday." (b) "Why do new shoes hurt on Sunday and not on Monday?" (c) "You watched us make them. Here is what they cost."
+
+**2. Fix it.** Rewrite the first line: "Greenleaf Farms is proud to announce the launch of our new and improved home-delivery service for fresh vegetables."
+
+**3. Write it.** Write three first lines for a night-school English class, one each for pain, gain and curiosity. Do not say anything about the reader that you could not know.
+
+:::answers Try first, then open the answers
+1. (a) Hot: they were about to buy. (b) Cold: it earns attention from someone who has never heard of you. (c) Warm: they have already shown interest. (Check that following people this closely is explained in your privacy notice.)
+2. One good answer: "The ugu was in the ground at 5 this morning." It takes the reader to the farm. The company's name can wait until she wants it.
+3. One good set: *Pain:* "The interview was going well until they asked you to 'tell us about yourself'." *Gain:* "By Easter you could write the letter yourself." *Curiosity:* "There are five words that Nigerian managers notice in the first email." The last is only honest if the class really teaches those five. "You failed English, didn't you?" would insult people and could break the platform's rules.
+:::
+
+**For your project:** Write your six variations. Cover everything after the first line, and ask three people which ones they would open.
 
 ### Key takeaways
 - Social ads compete with friends' posts; open with the reader and look native.
@@ -873,6 +1113,8 @@ Search advertising is different from almost every other kind of advertising: **t
 On Google Ads, advertisers choose **keywords** (search terms they want to appear for), write ads, and set a budget. When someone searches, Google runs an auction that considers bids and ad quality (including how relevant your ad and landing page are to the search). Better, more relevant copy can mean better positions and lower costs.
 
 ### Responsive search ads
+![Three search results made from the same eight headlines and two descriptions in different orders. In the third, a headline that begins with And makes no sense.](/courses/advertising-copywriting/shuffled-headlines.svg "The system shuffles your lines. The last result shows what happens when one headline leans on another.")
+
 Google's main text format is the **responsive search ad**. You write:
 
 - Up to **15 headlines**, each up to **30 characters**.
@@ -886,7 +1128,7 @@ Character limits make every word count. "Solar Installation in Ibadan" is 28 cha
 Cover different angles across your headlines:
 
 1. **The keyword / what you offer**: "Solar Installers in Ibadan"
-2. **The main benefit**: "Cut Your Fuel Bill to Zero"
+2. **The main benefit**: "Run Your Freezer Without Fuel"
 3. **Proof**: "500+ Homes Powered Since 2021"
 4. **Offer**: "Free Load Assessment"
 5. **Differentiator**: "2-Year Warranty on Everything"
@@ -905,8 +1147,8 @@ The best search ads mirror what the searcher typed and why. Someone searching "c
 ### Descriptions
 Descriptions give more detail. Use them for benefits, proof and the call to action:
 
-> "Free load assessment, so you only pay for what you need. Panels, inverter and batteries installed in 48 hours."
-> "Two-year warranty and a local Ibadan technician on call. Pay in full or spread over 6 months."
+> "Free load assessment, so you pay only for what you need. Installed in 48 hours." (79)
+> "Two-year warranty and a local Ibadan technician. Pay in full or over 6 months." (78)
 
 ### Assets (extensions)
 Search ads can include extra information, often called assets: sitelinks (links to specific pages), callouts (short phrases like "Free delivery"), call buttons, location, prices and more. Write these too; they make ads bigger and more useful.
@@ -925,7 +1167,7 @@ Headlines (sample):
 - "Register Before Classes Fill" (28)
 
 Descriptions:
-- "Experienced subject teachers, past-question practice and a parent report every Friday." (87)
+- "Experienced subject teachers, past-question practice and a parent report every Friday." (86)
 - "Visit our Surulere centre this Saturday for a free placement test and timetable." (80)
 
 ### Common mistakes
@@ -936,7 +1178,20 @@ Descriptions:
 - **Unverifiable claims** like "Number 1 in Lagos".
 
 ### Try it
-Choose a local business and a group of three related search keywords. Write 15 headlines (30 characters max) and 4 descriptions (90 characters max). Count characters carefully. Then write four sitelinks and four callouts.
+**1. Spot it.** Which headline will fail when the lines are shuffled?
+(a) "Plumber in Wuse, Open Now" (b) "And That Is Not All" (c) "Fixed Price Before We Start"
+
+**2. Fix it.** This headline has 41 characters: "The Most Affordable Driving School in Jos". Cut it to 30 or fewer, and remove the claim you cannot prove.
+
+**3. Write it.** Someone searches for "phone fell in water what to do". Write three headlines and one description for a repair shop. Count the characters.
+
+:::answers Try first, then open the answers
+1. (b). It has no meaning alone. (a) and (c) make sense in any order.
+2. One good answer: "Driving Lessons in Jos, ₦8,000" (30). The price lets readers judge what is affordable, and nobody has to believe a boast.
+3. One good answer: "Phone Fell in Water?" (20) "Switch It Off. Bring It Now." (28) "Free Check in 20 Minutes" (24). Description: "Do not charge it. We open it, dry it and tell you honestly if it can be saved." (78) The first advice helps even the person who never comes. That is why they will trust the rest.
+:::
+
+**For your project:** Write your 15 headlines and 4 descriptions in a table with a count beside each. Shuffle them with paper slips, and read three at random.
 
 ### Key takeaways
 - Search ads meet people who are already looking; convince them to click you.
@@ -958,6 +1213,8 @@ Ideas rarely sell themselves. To present well:
 6. **Present a recommendation**, not a menu. If you show three routes, say which you believe in and why.
 
 ### Handling feedback
+![Two billboards for the same school. The first adds everything the client asked for: address, website, phone and five pictures. The second answers his real worry by putting the school's name inside the headline.](/courses/advertising-copywriting/the-real-problem.svg "He asked for more things. What he feared was that nobody would know whose board it was.")
+
 "Without counsel purposes are disappointed: but in the multitude of counsellors they are established" (Proverbs 15:22). And "Iron sharpeneth iron" (Proverbs 27:17). Feedback is part of the job. To handle it well:
 
 - **Listen for the problem behind the suggestion.** "Make the logo bigger" may mean "I'm worried people won't know it's us." Solve the real problem, perhaps with better brand linkage.
@@ -1004,9 +1261,20 @@ Agencies hire copywriters on their **portfolio ("book")**, not their certificate
 - **A portfolio of single, unconnected ads.**
 
 ### Try it
-1. Prepare a five-minute presentation of one of your campaigns: brief, insight, idea, three executions, recommendation.
-2. Imagine a client says, "Can we add our phone number, our address, our website and five product photos to the billboard?" Write how you would respond.
-3. List the campaigns you will include in your portfolio, and what each still needs.
+**1. Spot it.** What might each client really be worried about?
+(a) "Can we make it pop?" (b) "My wife did not understand it." (c) "Our competitor's board has more information."
+
+**2. Fix it.** A client wants "Nigeria's No. 1 Paint". He has no evidence. Suggest a line that he can defend, and tell him why in one sentence.
+
+**3. Write it.** The client asks for a phone number, address, website and five photographs on his expressway billboard. Reply in 60–80 words. Agree with his fear, and do not agree with his list.
+
+:::answers Try first, then open the answers
+1. (a) "I am afraid that people will drive past it." (b) "I am not sure about it either, and it is easier to blame her." She may also be right, so show it to five more people. (c) "Will we look small?" Ask before you answer: "What worries you about this one?"
+2. One good answer: "Still yellow after five rainy seasons", if his tests or his customers' walls can show it. "This one we can prove with a photograph, and 'No. 1' we would have to prove to the regulator."
+3. One good answer: "You want people to know that it is you and to be able to find you. So do we. At that speed a driver has about three seconds, enough for five or six words. If we add the number and the photographs, he will read none of it. Let us put your name in the headline, large, and place the address and phone number on the board at your turning, where cars stop. Shall I show you both?"
+:::
+
+**For your project:** Prepare to present your campaign in five minutes: brief, insight, idea, three pieces, recommendation. Practise the moment when you stop talking.
 
 ### Remember it
 ![Memory chart in rows and columns: What each medium lets you do. Columns: Time, Words, Leans on. Billboard, Seconds, Seven or fewer, One picture; Print, A glance, or more, Headline first, Headline and image; Radio, 30 to 60 seconds, About 2 a second, Sound; TV and video, 6 to 60 seconds, Few, Moving picture; Social, A thumb-stop, First line, A person; Search, A question asked, Very few, The searcher's words.](/courses/advertising-copywriting/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1018,54 +1286,54 @@ Agencies hire copywriters on their **portfolio ("book")**, not their certificate
 - Build a portfolio of 5–8 campaigns that show ideas across media.
 
 ### Quiz
-? Why does only the first line or two of primary text matter so much on Meta ads?
-* The rest is hidden behind "See more"
-- The rest is deleted by the platform
-- Only the first line is billed
-- Readers cannot scroll
-> The opening must carry the message on its own.
-? Which opening is strongest for a social ad?
-* One that speaks to the reader's situation
-- "XYZ is proud to announce…"
-- "Good morning, dear customers"
-- A list of company awards
-> Ads compete with friends' posts; lead with the reader.
-? Why write many variations of social ads?
-* Platforms favour better-performing versions, and testing reveals the best angle
-- Platforms require ten ads
-- To confuse competitors
-- Because each ad can only run once
-> Variations allow learning and optimisation.
-? What is the character limit for a Google responsive search ad headline?
-* 30 characters
-- 90 characters
-- 150 characters
-- No limit
-> Headlines are up to 30 characters; descriptions up to 90.
-? Why must each responsive search ad headline make sense on its own?
-* Google mixes and matches headlines in different combinations
-- Only one headline is ever shown
-- Headlines are read aloud
-- It is required by ARCON
-> Headlines are shuffled, so each must stand alone.
-? A client says "Make the logo bigger." What should you do first?
-* Find the real worry behind the suggestion
-- Refuse
-- Make it fill the whole ad
-- Remove the logo
-> Solve the underlying problem, often brand linkage.
-? Which body regulates advertising and vets adverts in Nigeria?
-* ARCON
-- NAFDAC only
-- WAEC
-- NCC only
-> The Advertising Regulatory Council of Nigeria regulates advertising.
-? What makes a strong beginner's advertising portfolio?
-* 5–8 campaigns showing ideas across media, with brief, insight and idea explained
-- 100 unrelated single ads
-- Only certificates
-- Only logos
-> Agencies hire on campaigns and thinking.
+? Which first line is most likely to stop a tailor who has never heard of you?
+- "We are the leading supplier of sewing accessories"
+* "Your needle broke again at 11pm, before a Saturday wedding"
+- "Dear valued customer, compliments of the season"
+- "Click below to discover our amazing new products"
+> It puts her inside a moment that she knows.
+? "Are you HIV positive?" as the opening of a social advert is a poor choice mainly because:
+- it is a question
+- it is too short to be effective
+- it should name the clinic and its address first
+* it suggests you know something private
+> It can hurt people, and platforms restrict such language.
+? You write only one version of a social advert. What do you lose?
+* The chance to learn which angle works
+- The right to use a photograph
+- The button below the picture
+- Nothing, if the version is good
+> Several angles let readers show you what matters to them.
+? Someone searches for "price of solar inverter Abuja". Which headline fits the search?
+- "Powering a Brighter Tomorrow"
+- "Welcome to Our Website"
+* "Inverters from ₦280,000, Abuja"
+- "A Special Message from Our Founder"
+> The searcher asked about price and place.
+? Why should each search headline make sense alone?
+- Because readers prefer short words
+* Because the system may put it in any place
+- Because only one headline is ever shown to readers
+- Because the law requires it
+> The lines are mixed, so none may depend on its neighbour.
+? The advert promises "Free Placement Test", but the page it opens does not mention one. What will most visitors do?
+- Phone to ask where the test is
+- Search the site until they find it
+- Book a paid class in its place
+* Leave
+> The page must keep the promise that brought them.
+? A creative director says, "I do not like it." What is the best first response?
+* "What is not working for you?"
+- "The client will like it"
+- "I will start again from the beginning"
+- "It took me the whole weekend"
+> A question finds the problem behind the opinion.
+? Your portfolio has 25 single adverts for 25 brands. What would improve it?
+- Five more single adverts, to reach thirty
+- A longer introduction, with more about your childhood
+* Six campaigns, each with its idea explained
+- A certificate on the first page
+> Employers want to see whether your ideas can grow.
 
 @assignment Capstone project: a full advertising campaign
 Choose a real brand, product, cause or ministry programme. Create a complete campaign:
@@ -1098,90 +1366,90 @@ A strong project scores 80 or more. If yours is sent back, the marker will name 
 **Model extract:** "Idea development: 'Clean water for all' was my first line. It could belong to any NGO. In the interviews a girl said that she had been late for school every day of Primary 5. That became the idea: 'The well is why she is late.' The billboard shows only a school bell and an empty desk." (Illustrative example.)
 
 @final
-? Which kind of advertising aims mainly at long-term memory and preference?
-* Brand building
-- Sales activation
-- Search advertising only
-- Direct mail only
-> Brand building creates memories that pay off when people are ready to buy.
-? What is poor brand linkage?
-* People remember the advert but not which brand it was for
-- The logo is too small to print
-- The brand has many products
-- The advert is too short
-> Good adverts build the brand into the idea.
-? What is an insight?
-* A revealing human truth that the work can build on
-- A sales statistic
-- The media budget
-- A legal requirement
-> Insights make people say, "That's so true."
-? Which headline and visual combination is weakest?
-* A photo of jollof rice with the headline "Delicious jollof rice"
-- An empty plate with the headline "The review."
-- A house in heavy rain with "Rainy season. Again."
-- A single mosquito with "It only needs one night."
-> Never repeat what the picture already shows.
-? What is the most important rule for roadside billboards?
-* One idea in very few words that can be read in seconds
-- Include full contact details
-- Use as many images as possible
-- Write a full paragraph
-> Drivers have only seconds.
-? What makes a tagline distinctive?
-* It couldn't easily belong to a competitor
-- It is very long
-- It uses the word "quality"
-- It rhymes
-> Generic lines are forgettable.
-? About how many words fit in a 60-second radio spot?
-* 125–150
-- 30
-- 300
-- 500
-> Allow for pace, sound and pauses.
-? What does "SUPER" mean in a TV script?
-* Text superimposed on screen
-- A celebrity appearance
-- A sound effect
-- The best version
-> SUPER refers to on-screen text.
-? Why design social video for sound off?
-* Many people watch feeds without sound
-- Sound is banned on social media
-- Music is too expensive
-- Captions are required by law
-> Captions and visuals must carry the message.
-? What makes a campaign integrated?
-* One big idea expressed appropriately in each channel
-- Identical copy in every channel
-- Using only television
-- Different ideas for each channel
-> Integration keeps the idea consistent and the execution suited to each medium.
-? What is the key difference of search advertising?
-* The customer is already looking for what you offer
-- It reaches people who are not interested
-- It uses only images
-- It has no character limits
-> Search ads meet active demand.
-? Which claim needs substantiation before you write it?
-* "Clinically proven to reduce pain"
-- "Open Monday to Saturday"
-- "Located in Surulere"
-- "Call us on our hotline"
-> Comparative and scientific claims require evidence.
-? How should a copywriter present ideas to a client?
-* Explain the thinking, show the idea simply, show its legs, and recommend a route
-- Show 20 options without comment
-- Read the script very fast
-- Present only the logo
-> Presentation sells the thinking as well as the work.
-? What is "spec" work in a portfolio?
-* Self-initiated speculative campaigns for real brands, clearly labelled
-- Work stolen from other agencies
-- Only paid client work
-- Specifications for printing
-> Spec work shows your thinking when you lack client work.
+? A telecoms company's sales jump each time it gives free data, and fall back the next week. What might it be neglecting?
+- Bigger bonuses
+* Its brand
+- The colour of its SIM cards
+- More frequent text messages
+> Offers make spikes. Memory and preference lift the level beneath them.
+? Which is an insight about buying school bags?
+- "Most bags are bought in September"
+- "A school bag has two straps and a zip"
+- "Parents spend a lot of money on bags every year"
+* "He wants the one his friends have, and she wants the one that lasts"
+> It shows a tension that an advert could use.
+? Picture: an umbrella turned inside out by the wind. Which headline shares the work?
+* "You bought the cheap one."
+- "An umbrella in the wind."
+- "We sell umbrellas."
+- "Umbrellas for all weathers and all occasions."
+> The words explain the picture, and the picture proves the words.
+? "Whether the leadership be vested in a man or in a manufactured product." Why do the last words matter in the Cadillac advert?
+- They tell us how the car is made
+- They apologise for the engine trouble
+* They are the only hint of what is for sale
+- They name the company's competitor
+> The product slips in, and the reader makes the connection.
+? Which billboard would you choose for a road where cars travel at 100 km/h?
+- "Call 0800 000 0000 to ask about our flexible mortgage plans"
+* "Stop paying his mortgage."
+- "Homes, land, offices, shops, warehouses and serviced plots"
+- "www.yourdreamhomeinthecity.com"
+> Four words, one idea, and every tenant understands.
+? A tagline reads, "Committed to excellence." What is its main weakness?
+- It has only three words
+- It is difficult to pronounce
+- It does not rhyme
+* It could belong to anyone
+> A line that fits everybody belongs to nobody.
+? A jingle writer wants to use a popular gospel song with new words. What must happen first?
+* Get permission from those who own the song
+- Change at least five of the words
+- Use only the chorus
+- Mention the singer at the end
+> Music and lyrics are protected, whatever the purpose.
+? A dialogue spot begins, "As you know, my brother, this bank gives 10% interest." How would you improve it?
+- Have both men say the name of the bank
+- Add clapping after the figure
+* Give them a situation, and let the fact come out in it
+- Read it a little faster, to leave enough room for the address
+> People talk about their lives, not about brochures.
+? Which opening suits a vertical video for a locksmith?
+- The company's logo, with music
+* A hand searching an empty pocket. TEXT: "No. No. No."
+- A map of all the branches
+- The manager welcoming viewers
+> The problem is clear in a second and needs no sound.
+? One big idea appears as a film, a radio spot, a poster and a paper bag. Each looks different. What holds them together?
+- The number of words in each
+- The date on which they appear
+- The person who wrote them
+* The idea and the brand's own signs
+> Unity comes from the idea, the line, the tone and the look.
+? An advert's first line is, "Read this to the end, because it is very important." What is wrong?
+* It asks for attention and gives no reason
+- It is too long for a phone
+- It should be in capital letters
+- It should come after the picture and the headline
+> Earn the tap with something that matters to the reader.
+? "Best Tutorial Centre in Lagos" fits the character limit. Why might you still reject it?
+- Because "Lagos" is too long
+- Because headlines should be questions
+* Because nobody can prove it
+- Because it names the service
+> An unprovable claim is weak and may break the rules.
+? A dairy client asks for an advert that says its yoghurt "cures stomach ulcers". What do you do?
+- Write it, since the client will take the blame
+- Write "may cure" to be careful
+* Decline the claim, and look for one it can prove
+- Write it only for radio, where nobody keeps a record
+> It is a medical claim, and it could harm someone who believes it.
+? You show a client three routes. He asks which he should choose. What should you say?
+- "They are all equally good"
+* "The second, and here is why"
+- "Whichever one is cheapest to make"
+- "I would rather not influence you"
+> Clients pay for judgement as well as ideas.
 
 @reading
 - David Ogilvy, Ogilvy on Advertising
