@@ -410,6 +410,17 @@ English has many irregular verbs whose past forms do not end in "-ed": go/went/g
 ### Tense across a document
 In reports of past events, keep the narrative in the past throughout, and use the present only for things that are still true: "We visited the clinic in May. The clinic serves five villages."
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A transfer analysis and edited portfolio". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one passage of 100–200 words as it was, and the same passage after your changes. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Is the meaning still the same? Point to anything that has shifted.
+2. Which change helped most, and why?
+3. What did the writer miss? Name the rule as well as the place.
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Using base verbs in past narratives.
 - Dropping "-ed" and third-person "-s".
@@ -659,6 +670,9 @@ After a month of editing with this list, her count for the first pattern fell to
 
 ### Try it
 Build your five-point transfer checklist following Steps 1 to 3. Then edit a new 300-word piece of your writing in five passes, one for each item, and record how many corrections you made in each pass.
+
+### Remember it
+![Memory chart in rows and columns: Five places to check. Columns: In many of our languages, In English. Plural, A separate word, An ending: books; He or she, One pronoun, Two: he, she; Time, A small word, A verb change: went; Articles, Often none, a, an, the; Emphasis, Say it twice, very, or a stronger word.](/courses/writing-for-speakers-of-nigerian-languages-avoiding-transfer-errors/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Know your languages and collect evidence from your own writing.

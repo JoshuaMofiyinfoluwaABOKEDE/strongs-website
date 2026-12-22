@@ -436,6 +436,17 @@ Before you publish, read the post once on your phone, as your readers will. Chec
 ### Linking within your blog
 At the end of a post, link to one or two related posts: "If this helped, read next: How to Plan Your Week." Internal links keep readers learning and help search engines understand your blog.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A blog post, content plan and platform set". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main claim in one sentence, and your strongest section so far (200–400 words). Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is the claim? Put it in your own words.
+2. Which reason persuaded you most, and what is it resting on?
+3. What is the best objection that has not been answered?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Long blocks of text with no headings.
 - Too many ideas in one post.
@@ -960,6 +971,9 @@ God built rest into creation. A regular day away from screens is not lost time; 
 
 ### Try it
 Look at the last month's posts on a page you manage. Note the three posts with the most saves or shares and what they had in common. Write three changes for next month and one boundary to protect your heart.
+
+### Remember it
+![Memory chart drawn as a circle: One idea, a week of content. Note: what did a reader ask?; Post: answer it fully; Cut: one point for a caption; Show: a picture or short video; Reply: talk to those who answer; Measure: what helped?.](/courses/blogging-and-social-media-writing/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Measure reach, engagement, clicks, reading time and sign-ups; value saves and shares.

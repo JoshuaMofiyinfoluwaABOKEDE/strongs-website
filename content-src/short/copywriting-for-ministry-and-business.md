@@ -496,6 +496,17 @@ Children aged 3–11 can join Children's Church in the blue building on your lef
 Want to know more? Join our four-week Newcomers' Class, Sundays at 8 a.m., or speak to anyone wearing a green badge.
 If you'd like us to contact you, write your details below. We'll use them only to welcome you and won't share them." (Illustrative example.)
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A copy pack for a ministry and a small business". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your brief in three sentences and the first piece you have drafted. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Who is this for, and what are they being asked to do?
+2. Which claim did you believe, and which did you doubt? Quote the words.
+3. What would stop you from acting today?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Using church language outsiders do not understand.
 - Attacking other faiths or people.
@@ -1050,6 +1061,9 @@ Save the brief, approved final copy and any feedback in one folder for each job.
 
 ### Try it
 Write a brief for a real piece of copy by interviewing the person who needs it. Present your draft with a three-sentence explanation of your choices, and write a polite reply to one piece of feedback you disagree with, offering an alternative.
+
+### Remember it
+![Memory chart in rows and columns: Three everyday pieces. Columns: Event flyer, Appeal, Shop message. Start with, Why come, One person's need, What it does; Must include, Date, time, place, Amount and plan, Price and hours; Proof, Who will speak, Last report, A real review; End with, How to come, How to give, How to order; Never, Hide the cost, Pressure, False 'last one'.](/courses/copywriting-for-ministry-and-business/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Start with a clear brief, including deadline, approver and required wording.

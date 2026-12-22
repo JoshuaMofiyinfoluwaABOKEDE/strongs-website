@@ -447,6 +447,17 @@ Many writers find visual tracking motivating. Draw a simple grid on paper with o
 ### Finishing touches that are often forgotten
 "Finished" usually includes small tasks that are easy to postpone: checking references, writing a title and summary, formatting, getting permission for quotations or photographs, and sending the piece. List these at the start of the project so that the last ten per cent does not become a new obstacle.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A twelve-week writing plan and first fruits". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your plan so far, and one finished part of the project. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is this meant to help the writer or reader do?
+2. Which part is ready to use, and which is still only an intention?
+3. What one thing would you do next?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Not tracking progress, so small gains go unnoticed.
 - Starting new projects whenever the current one becomes difficult.
@@ -940,6 +951,9 @@ Fill it in, sign it and date it. Keeping the plan to one page makes it easy to s
 
 ### Try it
 Write your own personal writing plan using the eight sections in the table, for the next twelve weeks. Put your first weekly review in your calendar. Share the plan with your accountability partner.
+
+### Remember it
+![Memory chart in pairs: Stuck? Find the cause. Columns: What it feels like, Try. 'I do not know what to say', Gather more; ask someone; 'I do not know where to start', Start in the middle; 'It is not good enough', Write a bad draft on purpose; 'It is too big', One paragraph today; 'I am afraid of readers', Write to one kind person; 'I am exhausted', Rest, and set a time to return.](/courses/writing-habits-productivity-and-beating-writers-block/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - A personal writing plan gathers purpose, projects, habits, focus, tracking, block remedies, rest and community.

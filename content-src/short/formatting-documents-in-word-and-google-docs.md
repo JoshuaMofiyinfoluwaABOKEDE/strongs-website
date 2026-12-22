@@ -203,6 +203,17 @@ By convention, table captions often go above the table and figure captions below
 
 Add alternative text (alt text) to images: a short description for people who use screen readers. In Word, right-click the image and choose View Alt Text or Edit Alt Text; in Google Docs, right-click and choose Alt text. Describe what matters: "Volunteers sorting relief materials in a church hall in Makurdi", not "image1.jpg".
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A professionally formatted report". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one passage of 100–200 words as it was, and the same passage after your changes. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Is the meaning still the same? Point to anything that has shifted.
+2. Which change helped most, and why?
+3. What did the writer miss? Name the rule as well as the place.
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Using spaces or tabs to fake a table.
 - Leaving out units or putting them in every cell.
@@ -430,6 +441,9 @@ Always open the exported PDF before sending it. Exporting can move page breaks, 
 
 ### Try it
 Choose a finished document of at least three pages. Run through the eight-point check above, then run Word's accessibility checker or check by hand in Google Docs. Fix what you find, export the document as a PDF with heading bookmarks, and give it a clear file name. Open the PDF on a phone and note anything that still looks wrong.
+
+### Remember it
+![Memory chart in pairs: Habits to swap. Columns: Stop, Do this instead. Pressing Enter for space, Set spacing in the style; Bold for headings, Use Heading 1, 2, 3; Spaces to line things up, Use tabs or a table; Typing page numbers, Insert them; Typing a contents page, Generate it; Sending the .docx to print, Export a PDF; final_final2, Name, date, version.](/courses/formatting-documents-in-word-and-google-docs/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Check styles, contents, spacing, tables, images, comments and spelling before sharing.

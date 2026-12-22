@@ -486,6 +486,17 @@ Many narrative essays draw on real experience. You may shape a true story, simpl
 
 The revision shows the lesson through action and leaves the reader to feel it.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A narrative essay and a descriptive essay". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one sentence on what the piece is about, and 200–400 words of the draft. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What did you see? Name one picture that stayed with you.
+2. Where did you drift or get lost? Quote the exact words.
+3. What do you want to know next?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Not starting a new paragraph for each speaker.
 - Placing punctuation outside the quotation marks.
@@ -1001,6 +1012,9 @@ Narrative and descriptive skills lead naturally to other writing: personal essay
 
 ### Try it
 Take one essay you have written (or write one now). Assess it using the four-area checklist, giving each area a score out of 10 with a one-sentence reason. Identify your biggest weakness and rewrite the paragraph where it is most visible.
+
+### Remember it
+![Memory chart in rows and columns: Two essays, side by side. Columns: Narrative, Descriptive. Answers, What happened?, What is it like?; Order, Time, Space or senses; Moved by, Conflict, Close looking; Strong in, Verbs, dialogue, Nouns, images; Ends with, A change, An impression.](/courses/essay-writing-i-narrative-and-descriptive-essays/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Assess essays in four areas: content, organisation, expression and mechanical accuracy.

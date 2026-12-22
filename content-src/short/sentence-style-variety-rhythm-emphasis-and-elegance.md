@@ -619,6 +619,17 @@ After: "The borehole took two years. Funds ran short, the first contractor disap
 
 The rewrite uses a short opening sentence, a list of three setbacks, a dash for the moment of success, and an ending that lands on "clean water".
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A styled piece with a style commentary". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one passage of 100–200 words as it was, and the same passage after your changes. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Is the meaning still the same? Point to anything that has shifted.
+2. Which change helped most, and why?
+3. What did the writer miss? Name the rule as well as the place.
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Too many short sentences or fragments, which lose their force.
 - Fragments in formal reports and academic writing.
@@ -1049,6 +1060,9 @@ The balanced revision varies length, uses a contrast of then and now, gives a li
 
 ### Try it
 Take a piece of at least 500 words you have written. Apply the eight-step method. Then reread it looking for signs of over-styling and remove at least one device that draws attention to itself. Ask a reader which sentences they remember.
+
+### Remember it
+![Memory chart in rows and columns: Shapes for a sentence. Columns: Shape, Gives. Short, Point., Force; Cumulative, Point, detail, detail, Ease; Periodic, Detail, detail, point, Suspense; Balanced, This; that, Fairness; Antithesis, Not this, but that, Contrast; Triple, One, two and three, Completeness.](/courses/sentence-style-variety-rhythm-emphasis-and-elegance/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Revise for clarity first, then for style.

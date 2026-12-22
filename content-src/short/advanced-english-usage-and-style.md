@@ -425,6 +425,17 @@ Sermons, speeches and radio scripts rely on emphatic structures more than report
 
 > **After:** "Not only did the pastor visit the flood victims, but he also brought relief materials. What we need most is volunteers, not money. It was the secretary, not the chairman, who signed the letter." (Illustrative example.)
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "An editor's dossier". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one passage of 100–200 words as it was, and the same passage after your changes. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Is the meaning still the same? Point to anything that has shifted.
+2. Which change helped most, and why?
+3. What did the writer miss? Name the rule as well as the place.
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Forgetting inversion after "not only," "only after," "never" and "hardly."
 - Using a cleft in every paragraph, so nothing stands out.
@@ -909,6 +920,9 @@ Sometimes an author rejects a well-founded edit. If the issue is an error that w
 
 ### Try it
 Choose five editorial decisions you have made (or would make) in a real document. Write a usage note for each, using the five-part structure. Keep each note under 100 words.
+
+### Remember it
+![Memory chart in pairs: Myth and fact. Columns: The myth, What good writers do. Never end with a preposition, End with one if it sounds natural; Never split an infinitive, Split it if it is clearer; Never begin with 'And', Begin with it, but not often; Never use the passive, Use it when the doer does not matter; Long words show learning, The right word does; There is one correct English, There are several; keep to one.](/courses/advanced-english-usage-and-style/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - A usage note states the issue, options, evidence, decision and reason.

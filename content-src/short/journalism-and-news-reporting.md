@@ -751,6 +751,17 @@ Good features rest on research as solid as any news story. Read earlier reportin
 ### Ending a feature
 Endings should feel earned. Return to the opening person or scene, show what has changed or is still uncertain, or end with a quotation that sums up the story's meaning. Avoid moralising or a sudden summary of facts.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A verified news story, a feature and a source log". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main claim in one sentence, and your strongest section so far (200–400 words). Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is the claim? Put it in your own words.
+2. Which reason persuaded you most, and what is it resting on?
+3. What is the best objection that has not been answered?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - No nut graf, so readers do not know why the story matters.
 - Long descriptive openings that never reach the point.
@@ -1267,6 +1278,9 @@ Decline assignments you are not trained or equipped for, and say so honestly. As
 
 ### Try it
 Write a one-page safety plan for covering a public protest or disaster in your area. Then list three habits you will adopt to protect your wellbeing as a writer or journalist.
+
+### Remember it
+![Memory chart in levels: The inverted pyramid. Lead: who, what, when, where, why, how; Key facts: numbers, names, consequences; Voices: quotations and the other side; Background: how we got here; Extra detail: may be cut.](/courses/journalism-and-news-reporting/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Plan for physical safety, travel with others and leave when danger rises.

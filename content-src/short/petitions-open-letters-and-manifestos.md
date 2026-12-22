@@ -648,6 +648,17 @@ When you study any open letter, ask: Who is addressed, and who is meant to overh
 
 The objection is granted, then turned: the reason for refusing becomes a reason for acting.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A public appeal, from first question to final report". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main claim in one sentence, and your strongest section so far (200–400 words). Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is the claim? Put it in your own words.
+2. Which reason persuaded you most, and what is it resting on?
+3. What is the best objection that has not been answered?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Imitating Zola's accusations without Zola's evidence or his readiness to face the consequences.
 - Copying famous phrases, so the letter sounds borrowed.
@@ -1130,6 +1141,9 @@ In one short paragraph it is honest about success and shortfall, accounts for mo
 
 ### Try it
 Imagine that your appeal has been partly granted. Write a closing report of 120 to 180 words that covers the six points above. Then write three sentences of thanks to the decision-maker which you could honestly sign.
+
+### Remember it
+![Memory chart in rows and columns: Ask, reason or declare?. Columns: Petition, Open letter, Manifesto. Verb, Asks, Reasons, Declares; Speaks to, One authority, A person, in public, Everyone; Strength, Numbers, Argument, Vision; Needs, Signatures, A fair tone, Beliefs, demands; Ends with, A dated request, A direct appeal, A call to join.](/courses/petitions-open-letters-and-manifestos/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Prepare for four endings: granted, partly granted, refused and ignored.

@@ -446,6 +446,17 @@ An introductory element is something that comes **before** the main clause. Do n
 
 > **After:** "Good morning, sir. Unfortunately, because of the heavy rain, the youth programme did not take place. However, we will hold it next Saturday, by God's grace. Having informed the members, we expect a good turnout. Thank you, sir."
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A punctuation-perfect document pack". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one passage of 100–200 words as it was, and the same passage after your changes. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Is the meaning still the same? Point to anything that has shifted.
+2. Which change helped most, and why?
+3. What did the writer miss? Name the rule as well as the place.
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Leaving out the comma of direct address: "Thank you sir," "Hello Ada."
 - Leaving out the comma after "however," "unfortunately" and similar words at the start of a sentence.
@@ -935,6 +946,9 @@ Read slowly, ideally on paper or aloud, and a day after writing if possible.
 
 ### Try it
 Choose a real notice, flyer, letter or report (from your workplace, school or church, removing private details) of at least 200 words. Proofread it using the six passes. Produce a corrected version and a short list of every change, grouped by pass.
+
+### Remember it
+![Memory chart. The first letters spell a word: Commas have a LIFE. L Lists: rice, beans and yam; I Introductions: After church, we ate; F FANBOYS: It rained, but we went; E Extras: My uncle, a tailor, came.](/courses/punctuation-i-full-stops-commas-and-capitals/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Use title case or sentence case for headings, consistently, with no full stops.

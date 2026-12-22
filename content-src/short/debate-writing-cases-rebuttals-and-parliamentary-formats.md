@@ -1078,6 +1078,17 @@ Many debates set principle (rights, freedom, fairness) against practical outcome
 ### Metrics and burdens in weighing
 Sometimes the debate is not decided by whose impact is bigger, but by what the motion requires. If the motion asks whether something "does more harm than good", weigh total harms against total benefits. If it asks what a particular actor should do, weigh by that actor's interests and principles. If one side set itself a burden in its first speech ("we will prove that this policy is affordable"), the judge will ask whether it met that burden. Good weighing therefore often begins with a sentence about the standard: "The question in this debate is not whether uniforms are perfect, but whether abolishing them would leave poor pupils better off." Setting the standard favourably, and fairly, is half of winning the comparison.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A debate case book and adjudication". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your central message in one sentence, and your opening and first point as they would be spoken. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. After one reading, what is the message? Say it without looking back.
+2. Which sentence would be hard to follow by ear alone?
+3. What would a doubtful listener ask?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Never weighing, leaving the judge to decide alone.
 - Claiming every argument is "most important" without reasons.
@@ -1825,6 +1836,9 @@ Judges, opponents and audiences trust debaters who refuse to bluff, and that tru
 
 ### Try it
 Write a short personal code of conduct for debating (150–250 words): how you will argue assigned sides honestly, how you will treat opponents and partners, what you will refuse to do, and how you will respond to winning and losing.
+
+### Remember it
+![Memory chart with branches: Everything in a debate case. Build: Definition; Team line; Two or three arguments; Each argument: Claim; Why it is true; Why it matters; Rebut: Deny; Mitigate; Turn; Outweigh; Weigh: How many; How badly; How likely; How soon; Close: Name the clashes; Show who won each.](/courses/debate-writing-cases-rebuttals-and-parliamentary-formats/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Arguing assigned sides is a legitimate exercise if you do not deceive.

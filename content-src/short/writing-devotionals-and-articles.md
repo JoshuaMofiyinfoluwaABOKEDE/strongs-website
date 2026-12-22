@@ -641,6 +641,17 @@ When children are among the readers or listeners, adjust:
 
 A good family devotional gives every age something, so that parents and children meet God together rather than the adults talking over the children's heads. Whatever the format, test it on a real reader in that setting: send a draft WhatsApp devotional to two friends on their phones, or read a family devotional with an actual family, and adjust what did not work.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A devotional series and an article". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post the one truth you want to teach, the passage it comes from, and one part in draft. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What truth did you hear? Say it in one sentence.
+2. Is it what the passage says? Read the passage around it before you answer.
+3. What could a reader do about it this week?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Posting a 600-word devotional as one long WhatsApp message.
 - Using the same examples for every audience.
@@ -1127,6 +1138,9 @@ Writing is a long-term relationship. Thank editors when they publish your work, 
 
 ### Try it
 Write a pitch for an article you outlined earlier, addressed to a real or realistic editor. Then plan a content calendar for one month of a weekly devotional or column, with dates, themes and passages.
+
+### Remember it
+![Memory chart: The parts of a devotional. Title: what it is about; Reading: a short passage; Key verse: one to carry all day; Opening: a moment the reader knows; Reflection: what the passage says; Application: one situation, one response; Prayer: honest words to borrow; Thought: one line to keep.](/courses/writing-devotionals-and-articles/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - A pitch gives a headline, summary, timeliness, angle, length, deadline and a line about you.

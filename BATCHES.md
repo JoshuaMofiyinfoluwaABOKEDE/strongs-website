@@ -18,6 +18,8 @@ Every writing course is to be upgraded, one course at a time, in this order. Bat
 
 How: read the course; write an upgrade file and run `python3 scripts/upgrade-course.py <slug> <file>`; draw the pictures in `scripts/drawings/<slug>.py`; check quotations with `scripts/quote-check.py` and answer lengths with `scripts/longest.py`; build, check, look at every picture, commit.
 
+Done in every writing course on 22 December 2026: a memory chart, a midpoint review (except Speechwriting, which awaits its full rewrite) and a marking guide. Still needed in each course marked "to do": pictures in every lesson, practice answers, fairer quizzes, complete texts to study.
+
 | # | Course | Slug | Status |
 |---|---|---|---|
 | 1 | Fundamentals of Copywriting | fundamentals-of-copywriting | upgraded, waiting for review |

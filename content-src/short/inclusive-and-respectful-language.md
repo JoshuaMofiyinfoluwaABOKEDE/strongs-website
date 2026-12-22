@@ -360,6 +360,17 @@ Christians hold a range of convictions about the roles of men and women in the h
 ### Names and forms of address
 Address women and men in parallel ways. If a document lists "Dr Bello and Mrs Ada", it gives the man a professional title and surname but the woman a marital title and first name. Write "Dr Bello and Dr Ada Nwosu", or "Mr Bello and Mrs Nwosu". Use "Ms" where a woman's marital status is unknown or irrelevant and she has not stated a preference.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A respectful-language audit and guide". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one passage of 100–200 words as it was, and the same passage after your changes. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Is the meaning still the same? Point to anything that has shifted.
+2. Which change helped most, and why?
+3. What did the writer miss? Name the rule as well as the place.
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Using "he" or "man" for everyone in modern prose.
 - Marking sex unnecessarily: "lady doctor", "male nurse".
@@ -818,6 +829,9 @@ Keep a record of complaints and corrections. If the same kind of problem recurs,
 
 ### Try it
 Write a 600-word article or report about a group of people, or choose one you have written before. Apply the eight-point review. Then imagine a reader from that group objects to one phrase; write a respectful reply, either correcting the phrase or explaining your reasons.
+
+### Remember it
+![Memory chart. The first letters spell a word: Write about people with HONOUR. H Human first: a person, then a condition; O Own words: how do they describe themselves?; N Need: is this detail relevant?; O Openness: no euphemism that hides the truth; U Uniqueness: no 'they are all like that'; R Read by them: would I say it to their face?.](/courses/inclusive-and-respectful-language/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Review writing about people for relevance, accuracy, terms, stereotypes, dignity, honesty, consent and access.

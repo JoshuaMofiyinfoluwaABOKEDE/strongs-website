@@ -701,6 +701,17 @@ Before revising, compare each range piece with the conventions of its form.
 
 A piece that breaks the conventions of its form without good reason looks unpractised, however good its sentences.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "The complete writer". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main question, your outline, and one section in draft (200–400 words). Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is this trying to find out or show?
+2. Where does the order help you, and where does it lose you?
+3. Which statement needs a source, or a clearer link to one?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Treating range pieces as less important than the major piece
 - Writing every piece in the same mode with different labels
@@ -1185,6 +1196,9 @@ Growth as a writer is not only for your own benefit. Look for ways to serve: edi
 
 ### Try it
 Write your twelve-month development plan, with specialist focus, reading, practice and publication, and community. Include three review dates.
+
+### Remember it
+![Memory chart drawn as a circle: How the skills fit together. Think: question and reader; Find: sources and facts; Shape: outline and order; Draft: steadily, not perfectly; Revise: large to small; Share: listen, then finish.](/courses/foundations-capstone-the-complete-writer/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - The capstone is a milestone that opens specialist study.

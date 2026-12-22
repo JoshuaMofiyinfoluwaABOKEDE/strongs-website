@@ -414,6 +414,17 @@ Give comments about effect, not taste. "My eye goes to the logo before the date"
 
 A person passing on a motorcycle can now take in what, when and where. That was the whole purpose.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "Read one image, make one image". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your question or thesis in one sentence, and one paragraph of analysis with its evidence. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What does the writer claim about the text, image or practice?
+2. Does the evidence show it, or only sit beside it?
+3. What other explanation is possible?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Centring everything.
 - Scattering related details around the page.
@@ -875,6 +886,9 @@ Paul's list, "whatsoever things are true, whatsoever things are honest, whatsoev
 
 ### Try it
 Choose one image and write a thesis and a single body paragraph about its most important feature, following the order of the model. Then ask a friend to propose an alternative choice the maker could have used, and add a sentence comparing the two.
+
+### Remember it
+![Memory chart. The first letters spell a word: Read a picture with FACTS. F Frame: what is in, and what was left out?; A Arrangement: where does the eye go first?; C Colour and type: what mood do they set?; T Text: do the words fix or change the meaning?; S Source: who made it, and why?.](/courses/visual-rhetoric/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Look long, record the context and state the message before analysing.

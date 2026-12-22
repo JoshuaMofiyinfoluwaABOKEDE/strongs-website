@@ -461,6 +461,17 @@ Sometimes you must compare three or four options: several venues, several suppli
 ### The comparison conclusion
 A strong conclusion to a comparison restates the thesis in light of the evidence, names the one or two bases that decided the matter, and states the verdict or insight plainly. Where fitting, it notes a limit: "If the church's membership grows less than expected, the central site's advantages would count for more."
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "An analytical essay combining comparison and causal analysis". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your question or thesis in one sentence, and one paragraph of analysis with its evidence. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What does the writer claim about the text, image or practice?
+2. Does the evidence show it, or only sit beside it?
+3. What other explanation is possible?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Ending with a list and no interpretation.
 - Treating all bases as equally important.
@@ -978,6 +989,9 @@ A good title tells the reader the subject and hints at the analysis. "Two Cooper
 
 ### Try it
 Take an analytical essay or a long paragraph you have written. Apply the descriptive-ratio test and a reverse outline. Write a revision plan of five specific changes, then carry out at least two of them.
+
+### Remember it
+![Memory chart in pairs: Before you say 'caused'. Columns: It may be, Ask. Real cause, How does A produce B?; Reverse, Could B produce A?; Third factor, Could C produce both?; Coincidence, Does it happen again?; Only one cause, What else was needed?; Trigger, not root, What made it possible?.](/courses/analytical-essays-compare-and-contrast-and-cause-and-effect/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Revise for thesis, depth, comparison, causation, evidence, voice and correctness.

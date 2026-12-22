@@ -419,6 +419,17 @@ The culvert collapsed in October. Since then, vehicles cannot reach the eight st
 
 Residents are willing to provide labour if the council can supply materials and an engineer. We would be grateful for a meeting with the works department before the end of this month." (Illustrative example.)
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A letter portfolio for real life". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your plan so far, and one finished part of the project. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is this meant to help the writer or reader do?
+2. Which part is ready to use, and which is still only an intention?
+3. What one thing would you do next?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Wrong titles, wrong names or misspelt offices.
 - Bypassing the required channel.
@@ -899,6 +910,9 @@ A resignation letter should be short and gracious: state that you are resigning,
 
 ### Try it
 Write two short sensitive letters (150–200 words each): (a) a letter refusing a request kindly, using the five-step pattern; (b) a resignation letter from a voluntary role. Then list three steps you would take to keep a confidential letter private.
+
+### Remember it
+![Memory chart in rows and columns: Three kinds of letter. Columns: Formal, Semi-formal, Informal. To, A post or office, An elder you know, A friend; Addresses, Two, One, One; Greeting, Dear Sir or Madam,, Dear Mr Bello,, Dear Tola,; Tone, Exact, Warm, respectful, As you speak; Close, Yours faithfully,, Yours sincerely,, Yours, or Love,; Name, Full, signed, Full or first, First.](/courses/formal-and-informal-letters/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Deliver bad news with a buffer, a reason, a clear decision and an alternative.

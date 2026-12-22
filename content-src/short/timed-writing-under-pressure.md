@@ -714,6 +714,17 @@ Her decision: drop paragraph four (the weakest point, on entertainment programme
 ### Rising after a bad start
 "For a just man falleth seven times, and riseth up again" (Proverbs 24:16). Sometimes a timed task begins badly: you misread the question, chose the wrong option, or wasted ten minutes. Do not surrender the rest. Correct what you can quickly, then give the remaining time your full attention. Many candidates recover strongly from poor first minutes.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A timed writing portfolio". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your plan so far, and one finished part of the project. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is this meant to help the writer or reader do?
+2. Which part is ready to use, and which is still only an intention?
+3. What one thing would you do next?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Ignoring warning signs until the last two minutes.
 - Leaving the conclusion unwritten.
@@ -1228,6 +1239,9 @@ Timed practice sometimes shows that the problem is not writing speed but missing
 
 ### Try it
 Write your own six-week practice plan, adapted to the examination or test you face and your weekly timetable. Start a progress log with the columns shown above, and complete your first drill today.
+
+### Remember it
+![Memory chart: An hour, well spent. Read the question: 5; Plan: 8; Write: 40; Check: 7.](/courses/timed-writing-under-pressure/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Timed writing improves through regular, structured practice.

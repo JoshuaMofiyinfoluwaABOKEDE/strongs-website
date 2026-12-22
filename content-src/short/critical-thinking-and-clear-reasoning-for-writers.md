@@ -651,6 +651,17 @@ An invented columnist in Abuja drafted: "Anyone who supports the new levy clearl
 
 The revised version is calmer, fairer and far more persuasive to undecided readers.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A reasoned recommendation". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main claim in one sentence, and your strongest section so far (200–400 words). Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is the claim? Put it in your own words.
+2. Which reason persuaded you most, and what is it resting on?
+3. What is the best objection that has not been answered?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Checking reasoning only in opponents' writing.
 - Reading for style and spelling but never separately for reasoning.
@@ -1135,6 +1146,9 @@ On review, he asked: What does the text actually say? What was its purpose in Jo
 
 ### Try it
 Write a short reflection (250–350 words) on one area where your thinking has changed after careful study or honest conversation. Describe what you believed, what evidence or reasoning changed your mind, and what you now hold firmly or tentatively. Then review a piece of ministry or faith writing you have produced, checking it for context, inference and accuracy.
+
+### Remember it
+![Memory chart in rows and columns: Four things that look like facts. Columns: Example, Test. Fact, It rained on Monday, Check a record; Inference, So the match was off, What else fits?; Opinion, Rain is pleasant, Whose view?; Judgement, They should have warned us, By what standard?.](/courses/critical-thinking-and-clear-reasoning-for-writers/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Loving God with all the mind includes careful, honest thinking.

@@ -428,6 +428,17 @@ A hostel notice (Illustrative example): "All residents should off their fans and
 
 Revised for formal use: "All residents must **switch off** their fans and **switch on** the security light by 10 p.m. If you have a concern about the rules, please **speak to** the warden, who is **in the office** from 8 a.m. to 4 p.m. Forms are available at the office; please **fill one in** and return it there." The revision also replaces "his" with "you", which includes every resident.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A natural-English revision and reference kit". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one passage of 100–200 words as it was, and the same passage after your changes. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Is the meaning still the same? Point to anything that has shifted.
+2. Which change helped most, and why?
+3. What did the writer miss? Name the rule as well as the place.
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Using local verb forms in formal or international documents without noticing.
 - Mocking local forms instead of explaining the standard alternative.
@@ -887,6 +898,9 @@ Revised: "The pastor has **emphasised** the importance of punctuality. Please al
 
 ### Try it
 Apply the five-pass method to a piece of your own writing of at least 400 words. Record every change and start your personal error log with at least ten entries.
+
+### Remember it
+![Memory chart in rows and columns: Verbs and their partners. Columns: Goes with. make, a decision, a mistake, progress, an effort; do, homework, business, your best, harm; take, a photo, a risk, notes, part; have, a meal, a rest, a talk, doubts; give, advice, a speech, permission, thanks; pay, attention, a visit, tribute, a fee; hold, a meeting, a view, talks, office; raise, funds, a question, awareness, hopes.](/courses/idioms-phrasal-verbs-and-collocations/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Revise in five passes: collocations, prepositions, phrasal verbs, idioms, consistency.

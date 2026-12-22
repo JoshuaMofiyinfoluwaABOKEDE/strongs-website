@@ -422,6 +422,17 @@ The new version tells the truth about cost and places, removes six questions and
 ### After the action
 What happens after a person says yes is part of the persuasion, for it teaches them whether to believe you next time. Confirm at once that the message was received. Tell them what will follow and when. If something changes, inform them before they set out from home. Afterwards, thank them and report the result. A person who sent ₦2,000 and heard nothing for three weeks will remember the silence longer than the class. Make it just as simple to cancel or to stop receiving messages as it was to begin.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A digital persuasion portfolio". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main claim in one sentence, and your strongest section so far (200–400 words). Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is the claim? Put it in your own words.
+2. Which reason persuaded you most, and what is it resting on?
+3. What is the best objection that has not been answered?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Asking for five actions at once.
 - Shouting louder when the real problem is a difficult form.
@@ -915,6 +926,9 @@ It fits on one page, protects young people, and measures something that matters.
 
 ### Try it
 Write a one-page strategy for a real group, using the ten points. Then write three "we will not" sentences. Ask the people who would do the work whether it is sustainable, and cut until they say yes.
+
+### Remember it
+![Memory chart. The first letters spell a word: PAUSE before you post. P Purpose: why am I posting?; A Audience: who else will see it?; U Unproved: have I checked the source?; S Shortened: is it fair if cut in half?; E Effect: what will people do with it?.](/courses/digital-rhetoric-and-online-persuasion/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Digital analysis considers speaker, text, design, platform, circulation and response.

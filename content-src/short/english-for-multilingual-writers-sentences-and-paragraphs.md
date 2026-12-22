@@ -441,6 +441,17 @@ Some words are correct but too formal, too informal or too old-fashioned for the
 ### Building a vocabulary notebook
 Keep a notebook or digital file of useful phrases you meet in good English writing, organised by topic: phrases for agreeing and disagreeing, for describing trends, for making requests, for opening and closing letters. Write each phrase in a full example sentence and note where you found it. Review the notebook weekly and try to use two new phrases in your next piece of writing. Over months, this habit replaces translated phrases with natural ones.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A polished paragraph portfolio". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one passage of 100–200 words as it was, and the same passage after your changes. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Is the meaning still the same? Point to anything that has shifted.
+2. Which change helped most, and why?
+3. What did the writer miss? Name the rule as well as the place.
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Combining words that do not naturally go together.
 - Trusting words that look like words in your first language.
@@ -671,6 +682,9 @@ A first draft: "In my opinion the government should invest on the education, bec
 
 ### Try it
 Gather at least three pieces of your writing that someone has corrected. Build your personal five-point checklist. Then use it, in passes, to edit a new 300-word piece of writing, and note how many errors you found for each item.
+
+### Remember it
+![Memory chart in rows and columns: Which article?. Columns: One, counted, Many, Not counted. First mention, a book, books, water; Known to both, the book, the books, the water; In general, a dog is loyal, dogs are loyal, water is life; Names, Lagos, the Alps, –.](/courses/english-for-multilingual-writers-sentences-and-paragraphs/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Every multilingual writer has a personal pattern of errors; find yours.

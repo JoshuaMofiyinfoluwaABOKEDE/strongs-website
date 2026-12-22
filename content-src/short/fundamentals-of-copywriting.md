@@ -47,7 +47,9 @@ In practice, most professional writers do both, and the best content still conta
 ### Where copy lives
 
 
-![A street scene with copy in four places: a billboard, a shop sign, the side of a bus and a phone.](/courses/fundamentals-of-copywriting/where-copy-lives.svg "Copy changes with the place. A billboard gets two seconds; a phone may get two minutes.")Copywriting is everywhere money, attention or commitment changes hands:
+![Four frames drawn to different sizes. A billboard has five words, a shop sign two short lines, a bus panel four words, and a phone screen a heading and four sentences.](/courses/fundamentals-of-copywriting/where-copy-lives.svg "Copy changes with the place. The same bakery says less as the reader has less time.")
+
+Copywriting is everywhere money, attention or commitment changes hands:
 
 - **Advertising**: billboards on the Lagos–Ibadan Expressway, radio jingles, TV commercials, Instagram and Facebook ads, YouTube pre-rolls.
 - **Digital marketing**: websites, landing pages, product descriptions on Jumia or Konga, email campaigns, push notifications, SMS blasts.
@@ -893,7 +895,7 @@ A useful way to think about copy is as a slippery slide: each sentence should ma
 - "Most small businesses in Nigeria don't fail because of bad products."
 - "Your phone is probably costing you two hours a day."
 
-![A playground slide. Three short sentences lie along it and lead down to a button marked Try it free.](/courses/fundamentals-of-copywriting/slippery-slide.svg "Read your first three sentences aloud. If you could stop after any of them without wondering, the slide is broken there.")
+![A line graph of readers remaining from headline to button. With an opening about the reader, about 80 of 100 remain. With a formal welcome, about 14 remain. The figures are invented.](/courses/fundamentals-of-copywriting/slippery-slide.svg "Read your first three sentences aloud. If you could stop after any of them without wondering, the line drops there.")
 
 Each one creates a small question in the reader's mind that only the next sentence can answer.
 
@@ -1779,6 +1781,9 @@ Beginners often charge per word or per hour; experienced copywriters increasingl
 :::
 
 **For your project:** Write your own code of ethics in five to eight lines. Then list three organisations you could offer a sample rewrite this month, and say what you noticed in their present copy that you would improve.
+
+### Remember it
+![Memory chart. The first letters spell a word: Check any copy with READER. R Reader: one real person, not 'everyone'; E Ease: plain words, short sentences; A Advantage: what the feature does for them; D Detail: numbers, names, things we can see; E Evidence: proof you could show today; R Request: one clear next step.](/courses/fundamentals-of-copywriting/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Honest persuasion tells the truth, hides nothing important, respects dignity and follows the rules.

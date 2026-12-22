@@ -461,6 +461,17 @@ Problems: dangling opening, unclear "they" and "this", one 66-word sentence.
 
 > **After:** "After reviewing the applications, the committee prepared a shortlist and invited the shortlisted candidates for interview. The interviews will take place in the second week of June at the head office in Abuja. Most candidates live in the north, so Abuja is easier for them to reach, and the choice will reduce travel costs."
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A fully self-edited document". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one passage of 100–200 words as it was, and the same passage after your changes. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Is the meaning still the same? Point to anything that has shifted.
+2. Which change helped most, and why?
+3. What did the writer miss? Name the rule as well as the place.
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Writing several sentences of 40 words or more in a row.
 - Making every sentence the same length.
@@ -986,6 +997,9 @@ Kemi has five days to finish a 3,000-word grant report for a children's literacy
 
 ### Try it
 Choose a document you must finish soon. Write a self-editing plan with dates, passes and time for each. Check your word processor's language setting, and run one read-aloud pass. Note any tool suggestions you rejected, and why.
+
+### Remember it
+![Memory chart in rows and columns: Four passes, four pairs of eyes. Columns: Look for, Trick. Structure, Order, gaps, Outline it backwards; Sentences, Clutter, rhythm, Read it aloud; Accuracy, Names, numbers, Check each one; Proof, Slips, Change the font.](/courses/self-editing-for-writers/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Use spell checkers, grammar checkers and read-aloud tools as helpers, not judges.

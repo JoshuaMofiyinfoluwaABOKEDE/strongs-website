@@ -481,6 +481,17 @@ Ifeoma, a communications consultant in Lagos, prepares her portfolio. (Illustrat
 ### Keeping a permissions file
 Keep one folder or document listing every sample, its owner, the permission given (with the email or letter saved) and any conditions, such as "show only the published version" or "do not name the client". When a new opportunity arrives, you can check quickly what you may show, instead of relying on memory or asking again.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A complete, tailored writer's portfolio". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your plan so far, and one finished part of the project. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is this meant to help the writer or reader do?
+2. Which part is ready to use, and which is still only an intention?
+3. What one thing would you do next?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Assuming you may show anything you wrote.
 - Including confidential documents with names lightly blurred.
@@ -1014,6 +1025,9 @@ The easiest time to add to your portfolio is immediately after finishing a signi
 
 ### Try it
 Set up a maintenance routine in your calendar. Run the integrity checklist on your current portfolio and fix every problem. Remove or replace at least one sample that no longer represents your best work.
+
+### Remember it
+![Memory chart. The first letters spell a word: A sample earns its place with FIRST. F Fit: right for this reader; I Integrity: my own work, honestly described; R Rights: I am allowed to show it; S Strong: among my best; T Told: a short note says what it did.](/courses/building-a-writers-portfolio/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - A portfolio is never finished; maintain it regularly.

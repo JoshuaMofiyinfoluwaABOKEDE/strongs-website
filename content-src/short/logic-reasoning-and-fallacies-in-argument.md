@@ -697,6 +697,17 @@ Rival explanations: members joined the new church; the earlier service time is h
 
 Testing: the new church may explain some losses, but the drop is concentrated among young families and began exactly when the time changed and the children's church closed. The leadership explanation lacks specific evidence. The best explanation is that the earlier time and the closure of children's church together made attendance harder for young families. Testable prediction: attendance among families should recover now that children's church has reopened, and further if the time is reviewed.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "An argument evaluation and a sound argument of your own". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main claim in one sentence, and your strongest section so far (200–400 words). Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is the claim? Put it in your own words.
+2. Which reason persuaded you most, and what is it resting on?
+3. What is the best objection that has not been answered?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Accepting the first explanation that comes to mind.
 - Ignoring facts that a favoured explanation cannot account for.
@@ -1184,6 +1195,9 @@ A Christian NGO in Jos wants to persuade a local government to fund a youth skil
 
 ### Try it
 Choose a position you hold on a question in your church, community or profession. Build an argument for it using the nine-step method. Write the final argument as a 400-word paragraph or short essay, then list the hidden premises and the objection you answered.
+
+### Remember it
+![Memory chart in rows and columns: Valid or not?. Columns: Second step, So, Valid?. If P, then Q, P, Q, Yes; If P, then Q, Not Q, Not P, Yes; If P, then Q, Q, P, No; If P, then Q, Not P, Not Q, No; P or Q, Not P, Q, Yes; All A are B, x is A, x is B, Yes; All A are B, x is B, x is A, No.](/courses/logic-reasoning-and-fallacies-in-argument/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Scripture reasons carefully; logic serves faith rather than opposing it.

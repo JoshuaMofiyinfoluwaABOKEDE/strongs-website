@@ -196,6 +196,17 @@ Before any document with figures goes out, do one pass for numbers alone. Add up
 
 Symbols take no full stop and no plural "s": "5 kg", not "5 kgs." or "5 kgs". Leave a space between the number and the symbol, except with the percentage sign in most styles ("38 °C", but "45%"). Write units in full in ordinary prose when no number is attached: "a few kilometres away".
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A style sheet and a clean document". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one passage of 100–200 words as it was, and the same passage after your changes. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Is the meaning still the same? Point to anything that has shifted.
+2. Which change helped most, and why?
+3. What did the writer miss? Name the rule as well as the place.
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Writing "kgs" or "kms" for plural units.
 - Using "from 10–15" or "between 10–15".
@@ -461,6 +472,9 @@ Do not use "etc." after "e.g." (the "for example" already signals that the list 
 
 ### Try it
 Create a style sheet for a document you are writing or for your organisation's newsletter, covering at least eight items from this lesson. Then use it to edit one page of a recent document and count how many changes you made.
+
+### Remember it
+![Memory chart in pairs: One common British style. Columns: Not, Write. 9; ten, nine; 10; May 3rd, 2027, 3 May 2027; 5kgs, 5 kg; the Bishop spoke, the bishop spoke; bishop Ade spoke, Bishop Ade spoke; the 1990's, the 1990s; twenty-five %, 25 per cent or 25%; N.A.F.D.A.C., NAFDAC.](/courses/mechanics-and-style-conventions-numbers-capitals-and-abbreviations/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Know the kinds of short forms: abbreviations, contractions, initialisms and acronyms.

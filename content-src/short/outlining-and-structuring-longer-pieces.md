@@ -391,6 +391,17 @@ A booklet for new choir members was a series of sections with the headings "Hist
 - Informative headings: "Rehearsals: Thursdays 5–7 p.m. and Saturday mornings before ministration", "What to wear on Sundays and special services", "How to request leave".
 - "Others" was broken up and its contents moved to the sections where they belonged.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A complete plan for a long piece". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main question, your outline, and one section in draft (200–400 words). Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is this trying to find out or show?
+2. Where does the order help you, and where does it lose you?
+3. Which statement needs a source, or a clearer link to one?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Label headings that say nothing about content.
 - A section called "Others" or "Miscellaneous".
@@ -605,6 +616,9 @@ Keep dated versions of the outline as it changes ("Outline v3, 14 May"). If a ne
 
 ### Try it
 Begin drafting one section of your long piece from your outline, using the point sentence as its first sentence. Keep a note of every place where the draft disagrees with the outline. When you finish the section, update the outline and the controlling idea if needed.
+
+### Remember it
+![Memory chart in rows and columns: Six ways to order a long piece. Columns: Good for, Test. Time, Histories, reports, What came next?; Place, Surveys, travel, Where next?; Theme, Books, reviews, Is each one distinct?; Problem, solution, Proposals, Does it answer?; Cause, effect, Analysis, What produced it?; Importance, Briefings, Could I stop here?.](/courses/outlining-and-structuring-longer-pieces/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Draft from the outline, using point sentences and budgets to stay on track.

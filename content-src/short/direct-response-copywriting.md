@@ -480,6 +480,17 @@ The keyword "SOLAR" is used only on this flyer; radio uses "SUN" and Facebook us
 ### Testing the response path
 Before a campaign goes out, test every response path yourself: call the number, send the WhatsApp message, fill in the form and make a small payment. Many campaigns fail because a phone is switched off or a link is broken.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A complete direct response campaign". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your brief in three sentences and the first piece you have drafted. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Who is this for, and what are they being asked to do?
+2. Which claim did you believe, and which did you doubt? Quote the words.
+3. What would stop you from acting today?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - **Too many ways to respond**, so people choose none.
 - **Hidden or tiny contact details.**
@@ -1026,6 +1037,9 @@ Honest direct response is not weaker. It attracts the right customers, reduces r
 ### Try it
 Collect three aggressive direct response adverts (online, print or broadcast). For each, list every claim and judge whether it is substantiated, typical, clear and lawful. Rewrite the weakest advert as honest direct response copy that still has a strong offer and call to action.
 
+### Remember it
+![Memory chart in levels: What decides the response?. The list: are they the right people?; The offer: is it worth having?; The copy: is it clear and convincing?; The design: is it easy to read and reply to?.](/courses/direct-response-copywriting/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
+
 ### Key takeaways
 - Direct response's power makes ethics essential.
 - Substantiate claims, show typical results, state terms plainly and use only real urgency.
@@ -1097,6 +1111,20 @@ Choose a real product, service, programme or fundraising appeal. Create a comple
 10. **Compliance and ethics note** (250–400 words): claims and evidence, offer terms, data consent and relevant regulations.
 
 Submit everything as one document.
+
+**Marking guide (100 marks)**
+
+| Area | Marks | What the marker looks for |
+|---|---|---|
+| Plan and numbers | 25 | The right list; an offer worth having; sums that add up |
+| Headlines and leads | 20 | Range, then judgement; the chosen lead suits the audience |
+| Response pieces | 25 | A clear reason to reply; an easy, tracked way to do it |
+| Follow-up and testing | 15 | Useful follow-up; a fair test with one big difference |
+| Compliance and presentation | 15 | Terms stated; claims supported; consent respected |
+
+A strong project scores 80 or more. If yours is sent back, the marker will name the area to improve. Never invent a testimonial, a customer or a result; leave a marked space for what you still have to collect.
+
+**Model extract:** "Break-even: price ₦12,000, delivery ₦1,500, product ₦5,500. That leaves ₦5,000 a sale, so I may not pay more than ₦5,000 to win a customer. My target is ₦3,000. If the first 100 leaflets bring one order at a cost of ₦8,000, I stop and change the list before I touch the copy." (Illustrative example.)
 
 @final
 ? What makes advertising "direct response"?

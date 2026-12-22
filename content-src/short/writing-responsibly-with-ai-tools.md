@@ -644,6 +644,17 @@ Aminu added the target number from his project plan, replaced "capacity building
 ### Human feedback still matters
 AI feedback is no substitute for teachers, editors, mentors and peers who know your context, your audience and you. Use AI for quick early checks, then seek human feedback on work that matters. The course Giving and Receiving Feedback on Writing explains how.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "Responsible AI use in a real writing task". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your plan so far, and one finished part of the project. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is this meant to help the writer or reader do?
+2. Which part is ready to use, and which is still only an intention?
+3. What one thing would you do next?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Asking "Is this good?" and accepting praise.
 - Accepting rewritten passages instead of revising yourself.
@@ -1107,6 +1118,9 @@ The invented principal of a private secondary school in Benin City noticed that 
 
 ### Try it
 Write your own one-page AI-use policy using the eight sections and the model in this lesson. Base it on the rules that actually apply to you. Share it with a teacher, supervisor, colleague or mentor and ask for one suggestion. Then add a line to your workflow where you will consult it.
+
+### Remember it
+![Memory chart. The first letters spell a word: Keep the work yours: VOICE. V Verify: every fact, verse and reference; O Own: the thinking is mine; I Inform: say so when it is required; C Confidential: no private details typed in; E Edit: until it sounds like me.](/courses/writing-responsibly-with-ai-tools/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Decide how you will use AI before deadlines put pressure on you.

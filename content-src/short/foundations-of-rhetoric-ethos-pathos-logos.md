@@ -415,6 +415,17 @@ A church in Abeokuta announced a borehole for the community in January. It is no
 
 The letter admits, explains, accounts for the money, shows change and promises verifiable updates.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A balanced persuasive appeal and its analysis". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main claim in one sentence, and your strongest section so far (200–400 words). Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is the claim? Put it in your own words.
+2. Which reason persuaded you most, and what is it resting on?
+3. What is the best objection that has not been answered?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Vague, defensive apologies that sound like legal statements.
 - Blaming others for what was partly or wholly your own failure.
@@ -871,6 +882,9 @@ Good analysts notice absences as well as presences. An investment advert that pr
 
 ### Try it
 Choose one persuasive text: an advert, a political speech extract, a church notice, a fundraising letter or a social-media campaign post. Apply the five-step method, then write a 200-word analysis paragraph using the pattern in this lesson.
+
+### Remember it
+![Memory chart in rows and columns: The three appeals side by side. Columns: Ethos, Pathos, Logos. Speaks to, Trust, Feeling, Reason; Built with, Honesty, skill, Story, detail, Evidence, links; Reader asks, Who are you?, Why care?, Is it true?; Goes wrong, Boasting, Manipulation, Dry or false; In Acts 26, Paul's past, 'I would to God', The prophets.](/courses/foundations-of-rhetoric-ethos-pathos-logos/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Rhetorical analysis asks how a text persuades, not only whether you agree.

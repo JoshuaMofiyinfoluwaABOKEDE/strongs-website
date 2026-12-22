@@ -460,6 +460,17 @@ A church in Abeokuta prepares a printed programme for its harvest thanksgiving. 
 ### Writing new songs
 "Sing unto him a new song" (Psalm 33:3). One answer to licensing difficulties is to encourage new writing: hymns, choruses and poems by members, used with their agreement. The School of Writing's songwriting and hymn-writing courses develop this skill.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A copyright toolkit". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your plan so far, and one finished part of the project. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is this meant to help the writer or reader do?
+2. Which part is ready to use, and which is still only an intention?
+3. What one thing would you do next?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Assuming all Bible translations are free to quote at any length.
 - Treating all hymns as public domain.
@@ -928,6 +939,9 @@ Organisations that publish regularly benefit from a permissions log: a simple ta
 
 ### Try it
 Write a one-page copyright checklist for yourself, combining the two checklists in this lesson. If you work with an organisation, draft a short copyright and content policy for it (300–500 words), including a permissions register template.
+
+### Remember it
+![Memory chart: May I use this?. Is it protected? Old works may be free; Is it mine? Check your contract; Is there a licence? Read its terms; Does an exception fit? Short, fair, credited; Can I ask? Get a written yes; If not: leave it out, or make your own.](/courses/copyright-basics-for-every-writer/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Use a step-by-step checklist before using others' work.

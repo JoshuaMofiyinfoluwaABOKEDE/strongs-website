@@ -680,6 +680,17 @@ A writer argues that a state's new free-textbook scheme has not reached rural sc
 
 Each type of evidence covers a weakness in the others.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "An evidence-based argument with an evidence audit". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main claim in one sentence, and your strongest section so far (200–400 words). Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is the claim? Put it in your own words.
+2. Which reason persuaded you most, and what is it resting on?
+3. What is the best objection that has not been answered?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Choosing a dramatic example that is not typical, without saying so.
 - Using a single case to claim how common something is.
@@ -1426,6 +1437,9 @@ Christian writers sometimes worry that admitting uncertainty weakens faith or wi
 
 ### Try it
 Find two sources that disagree on a question you care about. Identify why they differ (definitions, times, methods, quality, interests). Weigh them using the table, and write a 200-word conclusion with carefully calibrated confidence.
+
+### Remember it
+![Memory chart in rows and columns: Which evidence for which claim?. Columns: Proves best, Always ask. Statistics, How many, Who was counted?; Expert, What it means, Expert in this?; Witness, What happened, Were they there?; Example, That it can happen, Is it typical?; Document, What was agreed, Is it genuine?; Observation, What is there, Who else saw?.](/courses/evidence-types-quality-and-use/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Investigate why evidence conflicts before choosing between sources.

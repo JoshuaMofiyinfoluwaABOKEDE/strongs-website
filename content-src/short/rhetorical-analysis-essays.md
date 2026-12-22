@@ -441,6 +441,17 @@ From your notes, choose for each paragraph two or three short quotations or deta
 
 Every device in the first plan can be found somewhere in the second. But now the essay has something to say.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A complete rhetorical analysis". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your question or thesis in one sentence, and one paragraph of analysis with its evidence. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What does the writer claim about the text, image or practice?
+2. Does the evidence show it, or only sit beside it?
+3. What other explanation is possible?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Planning one paragraph for each appeal.
 - Topic sentences that name a device and stop.
@@ -915,6 +926,9 @@ The introduction states the difficulty and a thesis with method and purpose. Par
 
 ### Try it
 Set a timer for forty minutes and write an analysis of a short passage you have not studied before. The next day, use the six questions to revise it without a time limit. Compare the two versions and write down the one habit you most need to change.
+
+### Remember it
+![Memory chart in levels: Climb from 'what' to 'why'. Purpose: what change does the writer want?; Effect: what does it do to these readers?; Choice: what is that technique called?; Observation: what exactly is on the page?.](/courses/rhetorical-analysis-essays/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - In an examination, read twice, plan briefly and develop two or three paragraphs well.

@@ -380,6 +380,17 @@ A youth group in Onitsha wants to run free evening classes in a community hall c
 
 "We share the association's concern that the hall must remain in good condition for everyone; it is one of the few public spaces in our area (common ground). We understand that some members remember the damage after last year's party, which was never repaired (concession). Our classes would run from 5pm to 7pm on weekdays, with no music or amplifiers, and two adult volunteers would lock up and inspect the hall each evening. We would also pay a ₦50,000 refundable deposit against any damage (evidence and reassurance). We ask only for a one-month trial, after which the association can review our use and decide whether we continue (small step)."
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A persuasive portfolio for one cause". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main claim in one sentence, and your strongest section so far (200–400 words). Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is the claim? Put it in your own words.
+2. Which reason persuaded you most, and what is it resting on?
+3. What is the best objection that has not been answered?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Opening with an attack on the reader's view.
 - Conceding points that are not true, which damages your case.
@@ -844,6 +855,9 @@ Campaigns are usually written by several people: a coordinator, a designer, some
 
 ### Try it
 Plan a four-week campaign for a real event or cause. Write the goal, the core message, three supporting messages, and one piece for each of three channels (a 60-second announcement, a flyer text and a WhatsApp message). Add a measurement plan.
+
+### Remember it
+![Memory chart in rows and columns: Why readers do not act. Columns: They say, You give. Knowledge, 'I did not know', Clear facts; Belief, 'I doubt it', Proof; Value, 'It does not matter', A reason to care; Ability, 'I cannot', An easy first step; Trust, 'Why you?', Honesty, record; Time, 'Not now', A true deadline.](/courses/rhetoric-and-persuasive-writing/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - A campaign coordinates many messages over time towards one measurable goal.

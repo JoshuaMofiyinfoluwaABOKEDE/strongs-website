@@ -674,6 +674,17 @@ In many Nigerian and Christian contexts, writers add "by God's grace" or "if the
 
 > **After:** "The meeting will take place tomorrow at 10am. I am going to see the principal on Monday; I have planned it. When I get there, I will tell him. By next year, we will have finished the building. Look, the bus is about to leave!"
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A tense-accurate writing portfolio". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one passage of 100–200 words as it was, and the same passage after your changes. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Is the meaning still the same? Point to anything that has shifted.
+2. Which change helped most, and why?
+3. What did the writer miss? Name the rule as well as the place.
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Using "will" after when, if, before and as soon as for future events.
 - Using "will" for plans already made where "going to" or the present continuous fits better.
@@ -1428,6 +1439,9 @@ Reference includes how you name people. Decide on the first full mention, then k
 
 ### Try it
 Take a report, essay or set of minutes you have written (at least 300 words). Highlight every reference chain in a different colour. Restart chains with full nouns at paragraph breaks, add summary nouns after bare "this", and make the point of view consistent. Compare the two versions.
+
+### Remember it
+![Memory chart in rows and columns: The twelve tense forms: write. Columns: Past, Present, Future. Simple, wrote, write, will write; Continuous, was writing, am writing, will be writing; Perfect, had written, have written, will have written; Perfect continuous, had been writing, have been writing, will have been writing.](/courses/english-grammar-iii-tense-and-time/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Pronouns and pointing words form chains that hold a text together.

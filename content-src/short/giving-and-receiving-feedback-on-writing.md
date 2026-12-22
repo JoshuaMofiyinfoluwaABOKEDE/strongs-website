@@ -461,6 +461,17 @@ Her note: "Thank you for asking me to read this. The opening thanks are warm and
 
 She is respectful, specific and clear, and she leaves the decision with the director.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A complete feedback cycle". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your plan so far, and one finished part of the project. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is this meant to help the writer or reader do?
+2. Which part is ready to use, and which is still only an intention?
+3. What one thing would you do next?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Staying silent about serious problems because the writer is senior.
 - Criticising seniors publicly when private feedback was possible.
@@ -974,6 +985,9 @@ Not every comment needs a reply. Responding to every criticism can escalate conf
 
 ### Try it
 Find a public comment or review on a piece of writing (yours or someone else's). Classify it using the table, and draft a suitable response or decide not to respond, with a one-sentence reason. If it contains a valid point, write a correction or clarification.
+
+### Remember it
+![Memory chart in rows and columns: Useful at every stage. Columns: Comment on, Leave alone. Idea, Purpose, reader, Wording; First draft, Argument, order, Commas; Second draft, Gaps, paragraphs, Typing slips; Late draft, Sentences, tone, New ideas; Final, Errors only, Structure.](/courses/giving-and-receiving-feedback-on-writing/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Public responses range from fair criticism to abuse; respond according to kind.

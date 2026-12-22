@@ -391,6 +391,17 @@ The true beginning was in the fourth paragraph: "This year, for the first time, 
 
 The thanks were kept, briefly, and the news now leads.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "Opening and closing makeover of two pieces". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one passage of 100–200 words as it was, and the same passage after your changes. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Is the meaning still the same? Point to anything that has shifted.
+2. Which change helped most, and why?
+3. What did the writer miss? Name the rule as well as the place.
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Polishing the opening before the draft is finished.
 - Keeping throat-clearing because it took effort to write.
@@ -614,6 +625,9 @@ The closing returns to the opening image, now changed, and the change carries th
 
 ### Try it
 Take a finished piece. Read only the first and last paragraphs aloud. Use the six-step method to revise them as a matched pair, then underline your new last line and check that nothing weaker follows it.
+
+### Remember it
+![Memory chart in pairs: Pairs that work. Columns: If you open with, You can close with. A scene, The scene again, changed; A question, The answer; A problem, The first step; A surprising fact, What it now means; A quotation, Your own words; A claim, What follows from it.](/courses/openings-and-closings/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Avoid repetition, new arguments, apologies, over-large claims, tacked-on morals and fade-outs.

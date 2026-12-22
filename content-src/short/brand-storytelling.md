@@ -482,6 +482,17 @@ Craft does not mean exaggeration. You may choose which details to tell, order th
 
 (With Aisha's and her guardian's informed consent.)
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A complete brand story system". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your brief in three sentences and the first piece you have drafted. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Who is this for, and what are they being asked to do?
+2. Which claim did you believe, and which did you doubt? Quote the words.
+3. What would stop you from acting today?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - **General statements** instead of details.
 - **Telling** qualities instead of showing them.
@@ -1038,6 +1049,9 @@ Honest correction builds more trust than a cover-up.
 ### Try it
 Review three stories your organisation (or one you know) has published. For each, check truthfulness, consent, dignity, cultural respect and consistency with experience. Rewrite the weakest one and write a one-page storytelling ethics policy, including a consent form template.
 
+### Remember it
+![Memory chart with branches: Where a brand's story lives. Who: The customer is the hero; The brand is the guide; What happens: A want; A problem; A plan; A change; What we stand for: Purpose; Promise; Voice; Where we tell it: About page; Case studies; Posts; Staff; What keeps it true: Consent; Real detail; Labels on examples.](/courses/brand-storytelling/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
+
 ### Key takeaways
 - Never invent; label illustrations and composites.
 - Get informed, recorded consent, with extra care for children and sensitive stories.
@@ -1107,6 +1121,20 @@ Choose a real business, school, church, ministry or non-profit (with permission 
 8. **Ethics note and consent template** (one page).
 
 Submit everything as one document.
+
+**Marking guide (100 marks)**
+
+| Area | Marks | What the marker looks for |
+|---|---|---|
+| Stories gathered | 25 | True, specific and checked; permission recorded |
+| Narrative | 20 | Purpose, promise and values, each proved by a story |
+| Customer as hero | 20 | The brand guides and does not boast |
+| Voice and style | 20 | One recognisable voice; detail we can see |
+| Accuracy and dignity | 15 | Nothing invented; people shown with respect; consent complete |
+
+A strong project scores 80 or more. If yours is sent back, the marker will name the area to improve. Never invent a testimonial, a customer or a result; leave a marked space for what you still have to collect.
+
+**Model extract:** "Value: 'We finish what we promise.' Story that proves it: in the week of the flood the van could not pass, so Mrs Adio's two sons carried 40 loaves across the footbridge to the school. She did not tell us this. The head teacher did. Permission: head teacher, yes; Mrs Adio, yes; sons, not yet asked, so they are not named." (Illustrative example.)
 
 @final
 ? Why did Jesus so often teach in parables?

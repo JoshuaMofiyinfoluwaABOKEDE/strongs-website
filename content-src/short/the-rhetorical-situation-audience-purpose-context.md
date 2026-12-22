@@ -412,6 +412,17 @@ Invoked reader: a faithful disciple whose patience matters more than qualificati
 
 Version B addresses the same real audience but invites them into a more meaningful role, and it removes a hidden barrier by saying no teaching qualification is needed.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A situation analysis and three adapted texts". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main claim in one sentence, and your strongest section so far (200–400 words). Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is the claim? Put it in your own words.
+2. Which reason persuaded you most, and what is it resting on?
+3. What is the best objection that has not been answered?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Thinking about real readers only, and not about the reader the text invites them to be.
 - Flattering readers with roles that are not true.
@@ -867,6 +878,9 @@ The full worksheet is for important writing, but a three-question version suits 
 
 ### Try it
 Choose a real decision or piece of news in your organisation. Complete the situation analysis worksheet for two different audiences. Then write a short version (100–150 words) for each, keeping the facts identical.
+
+### Remember it
+![Memory chart drawn as a circle: Six things around every text. Writer: who am I to them?; Audience: who will read it?; Purpose: what should change?; Need: why now?; Context: what surrounds it?; Genre: what form do they expect?.](/courses/the-rhetorical-situation-audience-purpose-context/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - A ten-question situation analysis prepares you for any important piece of writing.

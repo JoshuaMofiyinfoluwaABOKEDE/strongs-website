@@ -461,6 +461,17 @@ Critical response: check official sources and reliable news before believing or 
 ### Checking Scripture quoted in a text
 When a text supports a claim with a Bible verse, read the verse in its chapter. Ask who is speaking, to whom, and about what. "Touch not mine anointed" (Psalm 105:15), for example, is sometimes used to forbid any questioning of church leaders, though in context it refers to God's protection of the patriarchs. Faithful reading honours Scripture by letting it say what it says.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A critical reader's dossier". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your question or thesis in one sentence, and one paragraph of analysis with its evidence. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What does the writer claim about the text, image or practice?
+2. Does the evidence show it, or only sit beside it?
+3. What other explanation is possible?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Labelling every argument you dislike a fallacy.
 - Missing manipulation in texts you agree with.
@@ -927,6 +938,9 @@ In every setting, fairness to the original is the foundation of a response other
 
 ### Try it
 Write a critical response of 600–800 words to an editorial, opinion article or book chapter, using the structure above. Include a fair summary, at least two points of evaluation with references to the text, and a clear overall judgement.
+
+### Remember it
+![Memory chart in rows and columns: Read three times. Columns: Ask, Mark. First: what?, What does it claim?, The main point; Second: is it so?, How do they know?, Evidence, gaps; Third: how?, How was it built?, Moves to borrow.](/courses/reading-critically-as-a-writer/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - A critical response summarises fairly, then evaluates with reasons.

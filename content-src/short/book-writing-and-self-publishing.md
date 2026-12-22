@@ -673,6 +673,17 @@ Prepare the back-cover text with the final manuscript. In 120 to 180 words, name
 ### A final word on deadlines
 Agree handover dates with your designer and printer, then work backwards to set your own deadline for the final manuscript. Leave a margin for illness, power cuts and late permissions. A rushed final manuscript often leads to costly corrections at proof stage.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A book proposal, sample chapter and publishing plan". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main question, your outline, and one section in draft (200–400 words). Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is this trying to find out or show?
+2. Where does the order help you, and where does it lose you?
+3. Which statement needs a source, or a clearer link to one?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Formatting headings by hand instead of using styles.
 - Leaving unresolved notes in the text.
@@ -1143,6 +1154,9 @@ Moses prayed, "Let the beauty of the LORD our God be upon us: and establish thou
 
 ### Try it
 Write a one-year plan for your book after its launch, with monthly activities. List the files you must keep and where you will store them. Note three reader questions that could become future writing.
+
+### Remember it
+![Memory chart: The road to a printed book. Promise: what will it do for readers?; Outline: every chapter serves the promise; Draft: small, regular sessions; Revise: in layers, after a rest; Readers: beta readers, then an editor; Permissions: quotations and pictures; ISBN and design: one for each format; Launch: two or three months ahead.](/courses/book-writing-and-self-publishing/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - A book's life lasts years; plan steady activity after the launch.

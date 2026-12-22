@@ -414,6 +414,17 @@ A letter from a youth president (Illustrative example): "Myself and the secretar
 
 Corrected: "The secretary and **I** wish to thank the committee for the gift to Tunde and **me**. Between you and **me**, it came at the right time. Any member **who** wishes to contribute should contact the treasurer or **me**. To **whom** should we send the receipt? Each of the members **has** been informed."
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A confusables clinic for a real document and a field guide". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one passage of 100–200 words as it was, and the same passage after your changes. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Is the meaning still the same? Point to anything that has shifted.
+2. Which change helped most, and why?
+3. What did the writer miss? Name the rule as well as the place.
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - "Between you and I"; "for John and I".
 - "Myself" as a polite replacement for "I" or "me".
@@ -660,6 +671,9 @@ Before printing two hundred copies of a crusade flyer, a media volunteer (Illust
 
 ### Try it
 Build your personal confusables list of ten to fifteen watch words from your own writing. Then take one important document you are about to send and apply the full six-step routine. Record how many errors you found and at which step.
+
+### Remember it
+![Memory chart in pairs: Hooks for confusing words. Columns: The pair, The hook. affect, effect, A for action, E for end result; stationary, stationery, e for envelope; principal, principle, The principal is your pal; practice, practise, c for the noun, s for the verb; advice, advise, You hear 'ice' in the noun; complement, compliment, e completes; i like it; less, fewer, Fewer if you can count them; its, it's, it's = it is; lose, loose, Lose has lost an o.](/courses/confusing-words-and-common-usage-errors/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Find your own repeated errors and make them your watch words.

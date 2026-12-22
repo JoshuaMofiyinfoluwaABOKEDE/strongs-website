@@ -690,6 +690,17 @@ Sometimes records are lost and witnesses have died. Say so, and tell readers wha
 ### Thanking sources
 Thank everyone who shared memories or documents, and send them a copy of the finished piece.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A memoir chapter or personal essay". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one sentence on what the piece is about, and 200–400 words of the draft. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What did you see? Name one picture that stayed with you.
+2. Where did you drift or get lost? Quote the exact words.
+3. What do you want to know next?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Relying on one person's memory for important facts.
 - Interviews that collect facts but not scenes or feelings.
@@ -1181,6 +1192,9 @@ Before sending a piece out, ask: is it true, is it fair, and is it well told? If
 
 ### Try it
 Revise a creative nonfiction piece using the layer table. Write an author's note if needed. Find two publications suitable for it and note their guidelines.
+
+### Remember it
+![Memory chart in rows and columns: The two selves in memoir. Columns: The one who lived it, The one who writes. Knows, Only that moment, What came after; Gives us, Scene, Reflection; Tense, Then, Now; Danger, No meaning, Too much meaning; Owes readers, True detail, Honest doubt.](/courses/creative-nonfiction-and-memoir/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Revise in layers: focus, structure, scene and reflection, truth, people, voice, detail and sentences.

@@ -432,6 +432,17 @@ Too-close paraphrase: "The fast growth of private universities has increased acc
 
 Acceptable paraphrase: "More Nigerians can now attend university because private institutions have multiplied, but critics doubt whether many of these institutions have enough qualified lecturers and equipment (Author, year)." (Illustrative example.)
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "An advanced essay with conversation map and revision dossier". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main question, your outline, and one section in draft (200–400 words). Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is this trying to find out or show?
+2. Where does the order help you, and where does it lose you?
+3. Which statement needs a source, or a clearer link to one?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Changing a few words and calling it a paraphrase.
 - Citing at the end of a paragraph so that it is unclear which ideas are borrowed.
@@ -919,6 +930,9 @@ Some advanced essays, especially for journals and postgraduate work, require an 
 
 ### Try it
 Write two alternative conclusions for your essay (200–250 words each): one that opens outward to a further question, and one that returns to the opening with a difference. Then run the seven-step preparation checklist and record what you found.
+
+### Remember it
+![Memory chart in rows and columns: From school essay to advanced essay. Columns: School, Advanced. Begins with, A topic, A real question; Thesis, A side, A side, with its limits; Sources, One by one, In conversation; Objections, One paragraph, They shape the thesis; Structure, Containers, Moves; Ending, A summary, What it changes.](/courses/the-advanced-essay/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Advanced conclusions restate the refined thesis, show significance and open outward.

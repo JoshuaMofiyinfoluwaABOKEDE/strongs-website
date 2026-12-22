@@ -437,6 +437,17 @@ An invented pupil answered three questions on the Agbado Street passage. (Illust
 2. "Identify the figure of speech in 'the street becomes a brown river'." Answer: "simile". **Problem:** no "like" or "as". **Better:** "metaphor".
 3. "What is the grammatical name of 'who complain loudest about flooding'?" Answer: "a sentence". **Better:** "adjectival (relative) clause, qualifying 'residents'".
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "An exam-ready writing portfolio". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your plan so far, and one finished part of the project. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is this meant to help the writer or reader do?
+2. Which part is ready to use, and which is still only an intention?
+3. What one thing would you do next?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Choosing a synonym of the wrong part of speech or form.
 - Giving several alternatives instead of one answer.
@@ -933,6 +944,9 @@ Grace, an invented candidate in a Lagos secondary school, kept eight minutes at 
 
 ### Try it
 Take a practice answer script you have written under timed conditions. Check it using the seven-step final check and list every problem you find. Practise neat corrections: rewrite one page using single-line corrections and an asterisk for an added point. Then, in your next timed practice, reserve ten minutes for checking and note what you catch.
+
+### Remember it
+![Memory chart in rows and columns: What command words want. Columns: Do this, Not this. State, Give the fact, Explain it; Describe, Say what it is like, Say why; Explain, Say how or why, Only list; Compare, Likeness, difference, Two separate notes; Discuss, Both sides, a view, One side; Summarise, Main points only, Examples; Justify, Give reasons, Repeat the answer.](/courses/exam-writing-skills-comprehension-short-answers-and-legible-handwriting/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Fill in details correctly, number answers clearly and use space well.

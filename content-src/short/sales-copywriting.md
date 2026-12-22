@@ -710,6 +710,17 @@ Often the most honest and powerful urgency is simply showing what waiting costs:
 >
 > **Why order this month?** Our next container arrives in three weeks, and the new stock is priced at the current exchange rate, about 12% higher. Orders paid by 30 November keep today's price."
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A complete sales campaign". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your brief in three sentences and the first piece you have drafted. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Who is this for, and what are they being asked to do?
+2. Which claim did you believe, and which did you doubt? Quote the words.
+3. What would stop you from acting today?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - **Hiding the guarantee.** If it's worth offering, it's worth headlining.
 - **Conditions that make it useless.** "Refund only if returned unopened within 24 hours" for a course.
@@ -1291,6 +1302,9 @@ Honest sales copy builds what dishonest copy destroys: trust, repeat customers, 
 ### Try it
 Review a sales page, advert or WhatsApp broadcast of your own or one you've seen. Check it against the five integrity questions and the list of dark patterns. Rewrite any part that fails, and write a one-paragraph note explaining your changes.
 
+### Remember it
+![Memory chart: Eight parts of a sales message. Headline: stop the right reader; Lead: draw them in; Problem: show that you understand; Solution: the product, and why it works; Proof: evidence from people like them; Offer: what they get, and for how much; Risk reversal: a guarantee you will honour; Close: a true reason to act, and one step.](/courses/sales-copywriting/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
+
 ### Key takeaways
 - Persuasion serves the buyer; manipulation exploits them.
 - Avoid dark patterns: fake urgency, fake proof, hidden costs, shaming, bait and switch.
@@ -1360,6 +1374,20 @@ Choose a real product, service, course or event (a small business, a ministry re
 8. **Integrity check** (200–300 words): confirm every claim is true, list the evidence, and explain how the campaign respects consumer protection and data protection rules.
 
 Submit everything as one document.
+
+**Marking guide (100 marks)**
+
+| Area | Marks | What the marker looks for |
+|---|---|---|
+| Buyer and big promise | 20 | One buyer we could recognise; one promise the product can keep |
+| Offer and proof | 25 | A clear offer; evidence that exists today; objections answered fairly |
+| Structure | 20 | The eight parts in a sensible order; each part leads to the next |
+| Style | 20 | The buyer's own words; short sentences; no pressure |
+| Accuracy and integrity | 15 | Claims checked; guarantee and deadline real; clean copy |
+
+A strong project scores 80 or more. If yours is sent back, the marker will name the area to improve. Never invent a testimonial, a customer or a result; leave a marked space for what you still have to collect.
+
+**Model extract:** "Integrity check: my first draft said 'only 20 left'. There were 60, so I took it out and wrote, 'I bake on Fridays. Orders close on Thursday night.' That is true every week, and it still gives a reason to act. I also cut 'everyone loves it'. Four customers have told me so, and I now quote two of them, with permission." (Illustrative example.)
 
 @final
 ? What did John E. Kennedy's definition, "salesmanship in print", mean for copywriters?

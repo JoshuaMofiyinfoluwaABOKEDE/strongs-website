@@ -7,26 +7,13 @@ course("christian-writing-foundations")
 NIGHT, DUSK, WOOD, GREY = "#16294a", "#24406b", "#6d4c2f", "#8a95a3"
 
 
-def head(d, x, y, r=8, hair=NAVY, skin=SKIN):
-    d.add(C(x, y, r, skin) + P(f"M{x-r:g} {y-1:g}a{r:g} {r:g} 0 0 1 {2*r:g} 0z", hair))
-
-
 # 1.1
-d = D("how-far-a-page-travels", "The sermon ends. The page keeps going."); y = d.y
-d.add(R(20, y, 360, 268, SKY) + R(20, y + 222, 360, 46, GRASS))
-d.add(P(f"M34 {y+92:g}L98 {y+48:g}L162 {y+92:g}z", NAVY) + R(42, y + 92, 112, 142, WHITE, 0, NAVY, 1.4) + P(f"M98 {y+48:g}V{y+22:g}M89 {y+31:g}H107", s=NAVY, sw=3))
-person(d, 98, y + 160, ROYAL, .9, "up"); d.add(R(84, y + 138, 28, 26, WOOD))
-for r, xs in ((0, (58, 78, 98, 118, 138)), (1, (68, 88, 108, 128))):
-    for x in xs: d.add(C(x, y + 194 + r * 20, 7, NAVY) + P(f"M{x-10} {y+215+r*20:g}a10 10 0 0 1 20 0z", (ROYAL, GOLD)[r]))
-stops = ((y + 18, "Kano, that evening"), (y + 96, "A hospital, next month"), (y + 174, "A student, ten years on"))
-for i, (t, s) in enumerate(stops):
-    d.add(P(f"M160 {y+130:g}C190 {y+130:g} 186 {t+38:g} 214 {t+38:g}", s=ROYAL, sw=1.8).replace("/>", ' stroke-dasharray="5 4"/>'))
-    d.add(R(218, t, 150, 70, WHITE, 0, NAVY, 1.4)); d.text(226, t + 62, s, 12, 1, NAVY, 140)
-d.add(R(181, y + 98, 20, 26, WHITE, 0, NAVY, 1.4) + "".join(R(184, y + 104 + i * 5, 14, 2, GREY) for i in range(4)))
-t = stops[0][0]; d.add(R(232, t + 8, 122, 34, YEL) + "".join(R(238 + i * 29, t + 13, 23, 15, WHITE) for i in range(4)) + C(254, t + 43, 6, NAVY) + C(332, t + 43, 6, NAVY)); head(d, 278, t + 22, 5); d.add(R(284, t + 20, 6, 8, WHITE, 0, NAVY, 1))
-t = stops[1][0]; d.add(R(236, t + 28, 108, 8, ROYAL) + R(233, t + 14, 5, 32, NAVY) + R(343, t + 24, 5, 22, NAVY) + R(240, t + 20, 22, 8, WHITE, 2, NAVY, 1)); head(d, 256, t + 17, 7); d.add(P(f"M266 {t+27:g}q36 -14 72 0z", CREAM) + R(280, t + 6, 13, 16, WHITE, 0, NAVY, 1))
-t = stops[2][0]; d.add(R(248, t + 34, 90, 5, WOOD) + R(254, t + 39, 4, 9, WOOD) + R(328, t + 39, 4, 9, WOOD)); head(d, 292, t + 14, 8); d.add(P(f"M278 {t+34:g}a14 12 0 0 1 28 0z", ROYAL) + R(310, t + 22, 16, 12, "#d8c79a", 0, NAVY, 1))
-y = d.text(20, y + 292, "The hearers had it once. These readers can read it again.", 14, 0, INK, 360); d.save(y - 8)
+d = D("how-far-a-page-travels", "The voice stops. The page goes on."); y = d.y; b = y + 200
+d.add(P(f"M48 {y:g}V{b:g}H376", s=NAVY, sw=1.4)); d.text(48, y - 6, "People reached", 12.5, 0, MUTED, 120)
+d.add(P(f"M48 {b:g}L64 {b-70:g}H372", s=GREY, sw=3) + P(f"M48 {b:g}L64 {b-14:g}C130 {b-40:g} 170 {b-74:g} 210 {b-100:g}S310 {b-160:g} 372 {b-182:g}", s=ROYAL, sw=3.5))
+d.text(370, b - 50, "Sermon: those in the hall", 13.5, 1, MUTED, 220, "end"); d.text(66, b - 124, "Page: passed on, reprinted, kept", 13.5, 1, ROYAL, 140)
+for x, s in ((64, "Sunday"), (164, "A month"), (264, "A year"), (356, "Ten years")): d.add(P(f"M{x} {b:g}v5", s=NAVY, sw=1.4)); d.text(x, b + 20, s, 12.5, 0, INK, 80, "middle")
+y = d.text(20, b + 50, "This is a sketch, not measured data. A page can also be forgotten: it travels only if somebody finds it worth passing on.", 14, 0, INK, 360); d.save(y - 8)
 
 # 1.2
 d = D("truth-and-love", "What do you say to a man who has lost his job?"); y = d.y
@@ -69,11 +56,11 @@ y = d.text(20, y + 306, "The parts are the same. What changed is that the writer
 d = D("same-message-two-readers", "\u201cGod is with us while we wait\u201d"); y = d.y
 for x in (20, 206): d.add(R(x, y, 174, 200, NIGHT) + R(x, y + 164, 174, 36, "#0c1930"))
 d.add(R(36, y + 20, 40, 48, DUSK, 0, GREY) + C(62, y + 36, 7, "#f5e6b8") + R(34, y + 148, 146, 22, WOOD) + R(34, y + 136, 146, 14, ROYAL) + R(30, y + 118, 6, 58, WOOD))
-head(d, 92, y + 88, 13); d.add(C(82, y + 76, 6, NAVY, NIGHT) + C(102, y + 76, 6, NAVY, NIGHT) + P(f"M72 {y+138:g}q0 -34 20 -36q20 2 20 36z", GOLD) + P(f"M106 {y+116:g}L124 {y+110:g}", s=SKIN, sw=6))
+head(d, 92, y + 88, 13); d.add(P(f"M72 {y+138:g}q0 -34 20 -36q20 2 20 36z", GOLD) + P(f"M106 {y+116:g}L124 {y+110:g}", s=SKIN, sw=6))
 d.add(R(118, y + 74, 54, 44, WHITE, 3, GREY)); d.text(145, y + 92, "Results:", 11, 1, NAVY, 50, "middle"); d.text(145, y + 107, "not yet", 11, 0, RED, 50, "middle")
 d.add(R(226, y + 132, 134, 7, WOOD) + R(236, y + 139, 6, 40, WOOD) + R(344, y + 139, 6, 40, WOOD) + P(f"M293 {y:g}V{y+30:g}", s=GREY, sw=1.5) + P(f"M278 {y+44:g}L286 {y+30:g}H300L308 {y+44:g}z", GOLD))
 for x, c, hr in ((244, ROYAL, NAVY), (342, GOLD, NAVY)): head(d, x, y + 86, 13, hr); d.add(P(f"M{x-19} {y+132:g}q0 -30 19 -32q19 2 19 32z", c))
-d.add(P(f"M326 {y+84:g}q-3 -22 16 -24q20 2 16 24q-16 -8 -32 0z", "#a8501f") + P(f"M352 {y+66:g}l13 -7l-3 14z", "#a8501f")); d.add(R(281, y + 96, 24, 5, WOOD) + R(281, y + 96, 4, 36, WOOD) + R(301, y + 96, 4, 36, WOOD) + R(281, y + 110, 24, 4, WOOD) + C(252, y + 129, 7, WHITE, GREY) + C(334, y + 129, 7, WHITE, GREY))
+d.add(P(f"M326 {y+84:g}q-3 -22 16 -24q20 2 16 24q-16 -8 -32 0z", "#7d4a33") + P(f"M352 {y+66:g}l13 -7l-3 14z", "#7d4a33")); d.add(R(281, y + 96, 24, 5, WOOD) + R(281, y + 96, 4, 36, WOOD) + R(301, y + 96, 4, 36, WOOD) + R(281, y + 110, 24, 4, WOOD) + C(252, y + 129, 7, WHITE, GREY) + C(334, y + 129, 7, WHITE, GREY))
 for x, h, s in ((20, "Waiting for WAEC", "\u201cYou refresh the page again.\u201d"), (206, "Waiting for a child", "\u201cThe house is quiet after supper.\u201d")):
     z = d.text(x, y + 222, h, 14.5, 1, NAVY, 174); d.text(x, z + 1, s, 14, 0, INK, 170)
 d.save(y + 264)
@@ -89,15 +76,12 @@ for n, w, f in seg:
 y = d.text(20, yy + 28, "If your opening takes half the page, your help will not fit.", 14, 0, INK, 360); d.save(y - 8)
 
 # 3.1
-d = D("fog-and-raven", "Say it so that the reader can see it"); y = d.y
-d.add(R(20, y, 150, 212, "#dcdfe3")); 
-for i, (a, w) in enumerate(((36, 118), (28, 90), (52, 110), (30, 126), (44, 96), (32, 116))): d.add(R(a, y + 20 + i * 32, w, 12, "#cdd2d8", 6))
-d.text(95, y + 88, "\u201cGod's provision is multidimensional.\u201d", 13.5, 1, "#6b7785", 144, "middle")
-d.add(R(184, y, 196, 212, SKY) + P(f"M184 {y+92:g}L226 {y+54:g}L262 {y+88:g}L306 {y+42:g}L380 {y+96:g}V{y+160:g}H184z", "#c5b48e") + R(184, y + 150, 196, 62, "#d9c9a0") + P(f"M184 {y+186:g}q30 -12 62 0t66 0t68 -2V{y+212:g}H184z", WATER))
-d.add(P(f"M210 {y+164:g}q-4 -36 20 -38q24 2 26 38z", ROYAL) + P(f"M240 {y+138:g}L266 {y+122:g}", s=SKIN, sw=6)); head(d, 231, y + 112, 12, "#d9dde2"); d.add(P(f"M221 {y+117:g}q10 18 20 0z", "#d9dde2"))
-d.add(P(f"M288 {y+96:g}q18 -16 40 -8l22 -6l-14 14q-14 14 -36 8z", NAVY) + P(f"M306 {y+90:g}q6 -30 34 -34q-4 26 -16 36z", NAVY) + P(f"M289 {y+93:g}l-12 5l13 3z", GOLD) + C(294, y + 94, 1.6, WHITE) + P(f"M264 {y+100:g}q12 -10 22 0v8h-22z", "#c98b4a", NAVY, 1))
-d.text(282, y + 206, "The brook Cherith", 12, 1, NAVY, 190, "middle")
-y = d.text(20, y + 236, "\u201cThe ravens brought him bread and flesh in the morning\u201d (1 Kings 17:6). No one needs to be told that this is provision.", 14, 0, INK, 360); d.save(y - 8)
+d = D("fog-and-raven", "Come down the ladder until we can see it"); y = d.y
+for i, (s, w, n) in enumerate((("God\u2019s provision", 360, "No picture"), ("He gives us food", 300, "Faint"), ("Bread and meat", 240, "Clear"), ("Ravens bring bread and meat, morning and evening", 180, "We are there"))):
+    ls = len(d.lines(s, 14.5, 1, w - 84 if w > 200 else 160)); h = 26 + ls * 19; d.rect(20, y, w if w > 200 else 200, h, (WHITE, MIST, "#b9c8d8", NAVY)[i], NAVY, 0, 1.3)
+    d.text(32, y + 28, s, 14.5, 1, WHITE if i == 3 else NAVY, w - 84 if w > 200 else 170); d.text(368 if i == 0 else 20 + (w if w > 200 else 200) + 10, y + 28, n, 13, 0, MUTED, 130, "end" if i == 0 else "start"); y += h + 8
+d.arrow(f"M388 {d.y+30:g}V{y-14:g}")
+y = d.text(20, y + 20, "1 Kings 17:6 stands on the lowest rung. State a truth at the top if you must, but do not leave the reader there.", 14, 0, INK, 360); d.save(y - 8)
 
 # 3.2
 d = D("return-to-the-opening", "Open with a picture. Come back to it."); y = d.y

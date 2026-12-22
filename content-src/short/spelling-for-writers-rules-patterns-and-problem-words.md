@@ -386,6 +386,17 @@ A few common suffixes change the spelling of the root word in ways the main rule
 
 > **After:** "I believe the candidate is responsible and dependable. His receipt shows he paid. Any misspelt names are unnecessary errors and are not acceptable. We will proceed with his independent assessment." (Illustrative example.)
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A spelling clinic for a real document". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one passage of 100–200 words as it was, and the same passage after your changes. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Is the meaning still the same? Point to anything that has shifted.
+2. Which change helped most, and why?
+3. What did the writer miss? Name the rule as well as the place.
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - "Beleive", "recieve", "acheive".
 - "Mispell", "unecessary", "dissapear".
@@ -621,6 +632,9 @@ A school prize-giving certificate draft reads (Illustrative example): "Awarded t
 
 ### Try it
 Start your spelling log today with ten words you have misspelt recently. Choose or create a memory aid for each. Then use the five-step routine on a document you are about to send.
+
+### Remember it
+![Memory chart in pairs: Hooks for problem words. Columns: Word, Hook. necessary, One collar, two sleeves: one c, two s; separate, There is a rat in it; accommodate, Room for two c's and two m's; definitely, It has finite inside; believe, There is a LIE in the middle; rhythm, Rhythm Has Your Two Hands Moving; occurred, Two c's and two r's; government, It governs: keep the n; environment, It has iron inside.](/courses/spelling-for-writers-rules-patterns-and-problem-words/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Use mnemonics, words within words, word families and "look, say, cover, write, check".

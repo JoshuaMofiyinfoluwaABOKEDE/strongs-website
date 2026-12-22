@@ -462,6 +462,17 @@ Shortlist from 100 lines:
 
 Final: "We wash. You rest." It works on vans, bags, receipts, ads and radio, and can carry many campaigns ("Rest at the beach," "Rest at your sister's wedding").
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A full advertising campaign". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your brief in three sentences and the first piece you have drafted. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Who is this for, and what are they being asked to do?
+2. Which claim did you believe, and which did you doubt? Quote the words.
+3. What would stop you from acting today?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - **Generic lines**: "Excellence in service."
 - **Lines that are too long** to remember.
@@ -997,6 +1008,9 @@ Agencies hire copywriters on their **portfolio ("book")**, not their certificate
 2. Imagine a client says, "Can we add our phone number, our address, our website and five product photos to the billboard?" Write how you would respond.
 3. List the campaigns you will include in your portfolio, and what each still needs.
 
+### Remember it
+![Memory chart in rows and columns: What each medium lets you do. Columns: Time, Words, Leans on. Billboard, Seconds, Seven or fewer, One picture; Print, A glance, or more, Headline first, Headline and image; Radio, 30 to 60 seconds, About 2 a second, Sound; TV and video, 6 to 60 seconds, Few, Moving picture; Social, A thumb-stop, First line, A person; Search, A question asked, Very few, The searcher's words.](/courses/advertising-copywriting/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
+
 ### Key takeaways
 - Present the thinking before the work, and recommend a route.
 - Listen for the problem behind feedback.
@@ -1068,6 +1082,20 @@ Choose a real brand, product, cause or ministry programme. Create a complete cam
 10. **Compliance note** (150–250 words): claims that need substantiation, regulatory considerations and ethical checks.
 
 Submit everything as one document, laid out as you would present it to a client.
+
+**Marking guide (100 marks)**
+
+| Area | Marks | What the marker looks for |
+|---|---|---|
+| Brief and insight | 20 | One audience, one insight, one proposition |
+| Idea | 25 | One idea that is fresh, true and big enough for every channel |
+| Craft in each medium | 25 | Outdoor read in seconds; radio we can see; pictures and words sharing the work |
+| Campaign unity | 15 | Every piece clearly belongs to the same family |
+| Accuracy and compliance | 15 | Claims supported; limits and lengths kept; ethical checks done |
+
+A strong project scores 80 or more. If yours is sent back, the marker will name the area to improve. Never invent a testimonial, a customer or a result; leave a marked space for what you still have to collect.
+
+**Model extract:** "Idea development: 'Clean water for all' was my first line. It could belong to any NGO. In the interviews a girl said that she had been late for school every day of Primary 5. That became the idea: 'The well is why she is late.' The billboard shows only a school bell and an empty desk." (Illustrative example.)
 
 @final
 ? Which kind of advertising aims mainly at long-term memory and preference?

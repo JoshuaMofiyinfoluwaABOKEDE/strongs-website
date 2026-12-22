@@ -371,6 +371,17 @@ Edifying writing does not mean avoiding disagreement. Paul disagreed sharply wit
 
 A Christian who disagrees in this way often persuades more people than one who simply wins the argument.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "My convictions as a writer". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post the one truth you want to teach, the passage it comes from, and one part in draft. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What truth did you hear? Say it in one sentence.
+2. Is it what the passage says? Read the passage around it before you answer.
+3. What could a reader do about it this week?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Confusing grace with flattery or vagueness
 - Using cleverness to humiliate opponents
@@ -577,6 +588,9 @@ Wisdom is needed to know when explicit Christian content fits. Consider the sett
 
 ### Try it
 Choose one kind of writing you do or expect to do in your work or studies. Write 200–300 words on how your Christian convictions should shape it, using the table above as a guide.
+
+### Remember it
+![Memory chart with branches: Why words matter to God. God speaks: He created by His word; He wrote; The Word became flesh; So our words: Will be answered for; Must be true; Should build up; So our craft: Reflects the Maker; Is a trust; Serves everyone.](/courses/a-christian-view-of-words-and-writing/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - A Christian view of writing covers ordinary work, not only religious topics.

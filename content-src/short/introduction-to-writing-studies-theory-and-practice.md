@@ -406,6 +406,17 @@ A teacher in Owerri analysed 1,200 words by a Senior Secondary 2 student. (Illus
 ### Errors as signs of growth
 Some errors appear precisely because a learner is progressing. A learner who starts attempting complex sentences will make new errors in them that did not appear when they wrote only simple sentences. A writer trying academic vocabulary for the first time may misuse some words. Researchers in second language learning call the learner's developing system an **interlanguage**: a real, rule-governed system that moves gradually toward the target. Teachers who understand this will not punish ambition. They will praise the attempt, correct the pattern and encourage the learner to keep stretching.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A small study of writing in a real setting". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your question or thesis in one sentence, and one paragraph of analysis with its evidence. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What does the writer claim about the text, image or practice?
+2. Does the evidence show it, or only sit beside it?
+3. What other explanation is possible?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Marking every error without looking for patterns
 - Assuming errors show laziness or low intelligence
@@ -906,6 +917,9 @@ Over months, these short reflections build a personal store of knowledge about w
 
 ### Try it
 Use the theory-informed checklist to plan your next significant piece of writing. Afterwards, write 200–300 words reflecting on which concepts helped most and why.
+
+### Remember it
+![Memory chart in rows and columns: Who said what. Columns: Main idea, Remember. Flower, Hayes, Planning by goals, Think-aloud; Bereiter, Scardamalia, Telling, transforming, Novice, expert; Shaughnessy, Errors have a logic, Patterns; Bitzer, Exigence, audience, limits, Situation; Miller, Genre is action, Recurring need; Street, Literacy is social, Not one skill.](/courses/introduction-to-writing-studies-theory-and-practice/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Transfer of writing skill improves with concepts, reflection and analysis of new situations.

@@ -428,6 +428,17 @@ Kemi, an invented journalist in Ilorin, was writing a feature on young farmers. 
 ### Photographs and voice notes as capture tools
 Your phone camera can capture whiteboards, documents and noticeboards; your recorder can capture interviews and ideas while walking. Always ask permission before recording people, rename files with a description and date, and transcribe or summarise important recordings soon, while you still remember the context.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A working digital workflow". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your plan so far, and one finished part of the project. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is this meant to help the writer or reader do?
+2. Which part is ready to use, and which is still only an intention?
+3. What one thing would you do next?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Capturing ideas in many different places.
 - Saving facts and quotations without their source.
@@ -893,6 +904,9 @@ Some writers now use artificial intelligence tools in parts of their workflow. T
 
 ### Try it
 Write your own one-page workflow using the ten stages above as a starting point. For each stage, name your tool and where the files live. Create one project folder template and one checklist you will reuse. Then follow your workflow for your next piece of writing and note one change to make.
+
+### Remember it
+![Memory chart: From idea to delivery. Capture: one inbox for every idea; File: one folder to each project; Outline: with heading styles; Draft: internet off; Back up: three copies, two kinds, one elsewhere; Revise: with changes tracked; Export: check the final PDF.](/courses/digital-tools-and-workflows-for-writers/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - A workflow is the repeatable path from idea to delivered document.

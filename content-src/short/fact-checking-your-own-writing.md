@@ -444,6 +444,17 @@ Usman, an invented writer for a development NGO in Katsina, needed the populatio
 
 He used the 2006 census figure from the National Population Commission as the last official count, and the official projection for the current year with its source, writing: "The 2006 census recorded X people in the LGA; official projections estimate about Y in 2026." He dropped the unsourced figure.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A fully fact-checked piece". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main question, your outline, and one section in draft (200–400 words). Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is this trying to find out or show?
+2. Where does the order help you, and where does it lose you?
+3. Which statement needs a source, or a clearer link to one?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Using figures from copies on third-party sites instead of the official source.
 - Ignoring the date of the data.
@@ -924,6 +935,9 @@ The head teacher sent a correction to all parents the same afternoon: "Correctio
 
 ### Try it
 Write a short corrections policy (150–250 words) for yourself or an organisation you write for: how errors are reported, who decides, how corrections are published and how people affected are informed. Then write two model corrections: one for a wrong figure and one for a misspelt name and wrong title of a named person. Start an error log with any errors you found during this course.
+
+### Remember it
+![Memory chart. The first letters spell a word: Stop and SIFT. S Stop: do not share or write it yet; I Investigate the source: who is behind it?; F Find better coverage: who else reports it?; T Trace it: go back to the original.](/courses/fact-checking-your-own-writing/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Open correction builds trust; hiding errors destroys it.

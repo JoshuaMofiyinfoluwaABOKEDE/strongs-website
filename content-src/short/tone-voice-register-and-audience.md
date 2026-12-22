@@ -620,6 +620,17 @@ The helpful version corrects the facts publicly without shaming the person, and 
 ### Voice notes and calls
 In Nigeria many people prefer voice notes to typing. A voice note carries warmth and personality, but it cannot be skimmed, searched or quoted easily, and listeners in a quiet office or a noisy bus may not be able to play it. For announcements and instructions, send text, and use a voice note only to add warmth. When a written exchange begins to heat up, the kindest move is often to stop typing and call: "Can we talk about this by phone?" Many misunderstandings dissolve once people hear each other's voices.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "One message, many readers, and a voice guide". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your plan so far, and one finished part of the project. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is this meant to help the writer or reader do?
+2. Which part is ready to use, and which is still only an intention?
+3. What one thing would you do next?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Replying instantly when annoyed.
 - Sending one-word replies that can be read as cold.
@@ -1081,6 +1092,9 @@ When you receive a message whose tone you admire, save a copy in a folder. When 
 
 ### Try it
 Find a harsh, timid or pompous message (your own, or one you write deliberately). Diagnose it using the symptoms table, apply the five-step review, and rewrite it. Ask someone to describe the tone of both versions in three words each.
+
+### Remember it
+![Memory chart: Five levels of formality. Frozen: 'Our Father, which art in heaven'; Formal: 'We regret to inform you'; Consultative: 'Could we meet on Tuesday?'; Casual: 'See you Tuesday'; Intimate: 'Usual place?'.](/courses/tone-voice-register-and-audience/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Tone problems have recognisable symptoms and causes; diagnose before you repair.

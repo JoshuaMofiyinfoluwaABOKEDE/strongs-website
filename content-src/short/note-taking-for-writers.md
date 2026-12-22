@@ -187,6 +187,17 @@ Six months later, the writer knows exactly which words are Okoro's, which are a 
 ### A source record sheet
 Many writers keep a separate source record for each project: one line per source, numbered. Notes then need only the source number and page ("S3, p. 41"), which saves time while keeping every note traceable. A reference manager can do the same job digitally and produce the reference list for you at the end.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A notes-to-draft file". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your plan so far, and one finished part of the project. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is this meant to help the writer or reader do?
+2. Which part is ready to use, and which is still only an intention?
+3. What one thing would you do next?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Recording the author but not the page numbers.
 - Pasting text without marking it as copied.
@@ -430,6 +441,9 @@ Sometimes the outline shows a gap that no note can fill: a missing statistic, an
 
 ### Try it
 Using the themed notes from the previous lesson, write a one-sentence main idea and an outline. Then write the first section of the draft (200–300 words), using at least one paraphrase with citation, one short quotation and one idea of your own.
+
+### Remember it
+![Memory chart in rows and columns: Which kind of notes?. Columns: Best for, Looks like. Cornell, Study, revision, Cues, notes, summary; Outline, Ordered talks, Indented points; Map, New ideas, Branches; Chart, Comparing, Rows and columns; Cards, Long projects, One idea on each.](/courses/note-taking-for-writers/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Turn theme groups into an outline around a one-sentence main idea.

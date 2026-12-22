@@ -415,6 +415,17 @@ Two sentences from a health newsletter (Illustrative example):
 
 The calibrated version protects readers' health and the writer's credibility. Health claims need especially careful wording.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A word-choice revision portfolio". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one passage of 100–200 words as it was, and the same passage after your changes. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Is the meaning still the same? Point to anything that has shifted.
+2. Which change helped most, and why?
+3. What did the writer miss? Name the rule as well as the place.
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - "Very" and "really" in front of every adjective.
 - Calling everything "crucial", "vital" or "critical".
@@ -887,6 +898,9 @@ The revision replaces six clichés with three true details. The reader now knows
 
 ### Try it
 Read a tribute, a speech or a proposal (your own or a published one). Underline every cliché and buzzword. Replace at least five with specific, true details or plain statements. Read both versions to someone and ask which made the subject clearer.
+
+### Remember it
+![Memory chart in rows and columns: Same fact, different feeling. Columns: Warm, Neutral, Cold. Careful with money, thrifty, economical, mean; Sure of himself, confident, certain, arrogant; Thin, slender, thin, scrawny; Firm, determined, firm, stubborn; Curious, interested, curious, nosy; Young, youthful, young, childish.](/courses/word-choice-precision-concision-and-connotation/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Clichés are worn phrases that show the writer has stopped choosing.

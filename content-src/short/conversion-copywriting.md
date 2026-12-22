@@ -532,6 +532,17 @@ A ministry's online Bible school enrolment page:
 - **Low cognitive load**: three course levels, clearly described; the most popular highlighted.
 - **Honest scarcity**: "Live Q&A groups are limited to 30 students so everyone can ask questions. Next group starts 6 January."
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A full conversion optimisation project". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your brief in three sentences and the first piece you have drafted. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Who is this for, and what are they being asked to do?
+2. Which claim did you believe, and which did you doubt? Quote the words.
+3. What would stop you from acting today?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - **Using principles as tricks** rather than ways to communicate real value.
 - **Too much at once**: every principle crammed into one page.
@@ -1086,6 +1097,9 @@ Keep a simple record of each project: the page, the problem, what you changed, h
 1. Audit a sign-up or checkout flow for dark patterns using the list above. Write a short report with recommended fixes.
 2. Write a one-page scope for a conversion project with a small business, church or NGO: goal, metric, scope, research, deliverables, timeline and how results will be reported.
 
+### Remember it
+![Memory chart drawn as a circle: The conversion cycle. Listen: collect customers' words; Find: where do people leave?; Guess: 'Because… if… then…'; Write: remove one doubt; Test: enough people, one change; Learn: keep it, or drop it.](/courses/conversion-copywriting/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
+
 ### Key takeaways
 - Ethical conversion increases understanding and attracts the right people.
 - Refuse dark patterns; they're dishonest and increasingly illegal.
@@ -1156,6 +1170,20 @@ Choose a real website, app flow or online form (a business, school, church, NGO 
 9. **Client report** (one to two pages) summarising findings, changes and recommended next steps.
 
 Submit everything as one document.
+
+**Marking guide (100 marks)**
+
+| Area | Marks | What the marker looks for |
+|---|---|---|
+| Research | 25 | Real comments, tagged; patterns drawn from them and not from guesses |
+| Diagnosis | 20 | The biggest leak found and explained |
+| Rewritten copy | 25 | Each change removes a named doubt; small copy that helps |
+| Testing | 15 | A clear hypothesis; one change; enough people; a rule set in advance |
+| Ethics and report | 15 | No dark patterns; limits stated; a client could act on it |
+
+A strong project scores 80 or more. If yours is sent back, the marker will name the area to improve. Never invent a testimonial, a customer or a result; leave a marked space for what you still have to collect.
+
+**Model extract:** "Finding: 14 of 50 comments mention fear of 'hidden charges'. The fee appears only on the last screen, and that is where most people leave. Hypothesis: because people fear hidden charges, if we show the full fee on the first screen, then more of those who start will finish. We may lose some at the start, so we will measure both." (Illustrative example.)
 
 @final
 ? What is conversion copywriting primarily focused on?

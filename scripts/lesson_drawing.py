@@ -101,16 +101,36 @@ class D:
         print(self.name, h, len(svg))
 
 
-SKY, GRASS, SKIN, YEL, WATER, DEEP = "#dfe7ee", "#c9d2cb", "#7a4a2f", "#e3b23c", "#8fafc8", "#3b688f"
+SKY, GRASS, SKIN, YEL, WATER, DEEP = "#e9edf0", "#d3d6d2", "#3d2b22", "#c9a24a", "#a9bccb", "#54728c"
 R = lambda x, y, w, h, f, r=0, s="none", sw=1.2: f'<rect x="{x:g}" y="{y:g}" width="{w:g}" height="{h:g}" rx="{r}" fill="{f}" stroke="{s}" stroke-width="{sw}"/>'
 C = lambda x, y, r, f, s="none": f'<circle cx="{x:g}" cy="{y:g}" r="{r:g}" fill="{f}" stroke="{s}" stroke-width="1.5"/>'
 P = lambda path, f="none", s="none", sw=2: f'<path d="{path}" fill="{f}" stroke="{s}" stroke-width="{sw}" stroke-linecap="round" stroke-linejoin="round"/>'
 
 
+DARK = "#3d2b22"
+
+
+def head(d, x, y, r=8, hair="#17120f", skin=DARK):
+    """A plain adult head: no face, close-cut hair."""
+    d.add(f'<ellipse cx="{x:g}" cy="{y:g}" rx="{r*.8:g}" ry="{r:g}" fill="{skin}"/>' + P(f"M{x-r*.82:g} {y-r*.12:g}C{x-r*.9:g} {y-r*1.3:g} {x+r*.9:g} {y-r*1.3:g} {x+r*.82:g} {y-r*.12:g}C{x+r*.6:g} {y-r*.62:g} {x-r*.6:g} {y-r*.62:g} {x-r*.82:g} {y-r*.12:g}z", hair))
+
+
+def bust(d, x, base, c, r=13, hair="#17120f"):
+    """Head, neck and sloping shoulders, cut off at the line y = base."""
+    w, n = r * 1.85, r * .36
+    d.add(P(f"M{x-n:g} {base-r*2.7:g}V{base-r*1.7:g}H{x+n:g}V{base-r*2.7:g}z", DARK)
+          + P(f"M{x-w:g} {base:g}C{x-w:g} {base-r*1.15:g} {x-w*.86:g} {base-r*1.45:g} {x-n*1.5:g} {base-r*1.95:g}L{x:g} {base-r*1.5:g}L{x+n*1.5:g} {base-r*1.95:g}C{x+w*.86:g} {base-r*1.45:g} {x+w:g} {base-r*1.15:g} {x+w:g} {base:g}z", c))
+    head(d, x, base - r * 3.3, r, hair)
+
+
 def person(d, x, y, shirt=ROYAL, k=1.0, arms="down"):
-    """A simple figure standing with its feet at (x, y)."""
-    a = f"M{-9} -40L{-15} -22M9 -40L15 -22" if arms == "down" else "M-9 -40L-17 -54M9 -40L17 -54"
-    d.add(f'<g transform="translate({x} {y:g}) scale({k})">' + P("M-5 -18V0M5 -18V0", s=NAVY, sw=6) + P(a, s=SKIN, sw=5) + R(-11, -44, 22, 28, shirt, 7) + C(0, -54, 9, SKIN) + P("M-9 -56a9 9 0 0 1 18 0z", NAVY) + "</g>")
+    """A standing adult in proportion (about seven heads high), with feet at (x, y)."""
+    if arms == "down":
+        arm = P("M-8.6 -45C-11.5 -38 -11.5 -32 -10.6 -25M8.6 -45C11.5 -38 11.5 -32 10.6 -25", s=shirt, sw=3.8); hand = C(-10.5, -23.5, 1.9, DARK) + C(10.5, -23.5, 1.9, DARK)
+    else:
+        arm = P("M-8.6 -46L-13 -54L-11 -62M8.6 -46L13 -54L11 -62", s=shirt, sw=3.8); hand = C(-10.7, -64, 1.9, DARK) + C(10.7, -64, 1.9, DARK)
+    d.add(f'<g transform="translate({x} {y:g}) scale({k})">' + P("M-6.4 -28L-5.6 -1H-1.4L0 -22L1.4 -1H5.6L6.4 -28z", "#1c2735") + P("M-7 0h5.6M1.4 0H7", s="#1c2735", sw=2) + arm + hand
+          + P("M-2 -52V-46H2V-52z", DARK) + P("M-9.6 -45Q-8 -48.4 -2.4 -49L0 -46.6L2.4 -49Q8 -48.4 9.6 -45L7.4 -35L7.6 -24H-7.6L-7.4 -35z", shirt) + f'<ellipse cx="0" cy="-56.6" rx="4.1" ry="5.2" fill="{DARK}"/>' + P("M-4.2 -57.2C-4.6 -63.4 4.6 -63.4 4.2 -57.2C3 -59.8 -3 -59.8 -4.2 -57.2z", "#17120f") + "</g>")
 
 
 def phone(d, x, y, w, h):

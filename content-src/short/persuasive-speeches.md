@@ -1074,6 +1074,17 @@ The spoken version uses short sentences, concrete images, repetition ("dark"), a
 ### Overuse
 Devices lose force when overused. A speech made entirely of triads and rhetorical questions sounds artificial. Use devices at key moments: the opening, transitions, the climax and the conclusion.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A persuasive speech, delivered and defended". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your central message in one sentence, and your opening and first point as they would be spoken. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. After one reading, what is the message? Say it without looking back.
+2. Which sentence would be hard to follow by ear alone?
+3. What would a doubtful listener ask?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Writing a speech in complex written prose.
 - No signposts, so listeners lose the structure.
@@ -1849,6 +1860,9 @@ The revision keeps the passion and the request, but rests on facts, respects the
 
 ### Try it
 Take your persuasive speech and test it with the five responsibility questions and the persuasion–manipulation table. Revise any passage that fails. Then write a personal statement (150–200 words) describing the kind of persuasive speaker you intend to be.
+
+### Remember it
+![Memory chart: The motivated sequence. Attention: make them look up; Need: show the problem; Satisfaction: offer the answer; Visualisation: let them see it done; Action: tell them what to do today.](/courses/persuasive-speeches/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Persuasion is truthful, respectful, open and free; manipulation is deceptive, hidden and coercive.

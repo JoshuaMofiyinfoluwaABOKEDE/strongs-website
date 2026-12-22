@@ -488,6 +488,17 @@ A poem's title is part of the poem. It can name the subject ("The Tailor at Oja 
 ### Punctuation in poems
 Punctuation guides how a poem is read. Commas and full stops create pauses; dashes create sudden breaks; the absence of punctuation can create flow or ambiguity. Use punctuation deliberately and consistently.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A small collection of poems". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one poem in draft, with one line saying what you hoped it would do. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Read it aloud. Which line do you still hear?
+2. Which image was clear, and which was vague?
+3. Where did the sound or the line break trip you?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Breaking lines randomly, without considering emphasis or rhythm.
 - Thinking free verse means no craft.
@@ -1047,6 +1058,9 @@ Poems for children can be a wonderful ministry: simple, musical, full of images 
 
 ### Try it
 Choose six to eight of your best poems. Arrange them as a small collection with a title and a short introduction of 150–200 words. Identify one magazine, competition or church publication where you could share one poem, and prepare a submission.
+
+### Remember it
+![Memory chart in rows and columns: Three kinds of parallel line. Columns: The second line, Example. Synonymous, Says it again, Psalm 19:1; Antithetic, Turns it round, Proverbs 10:1; Building, Adds more, Psalm 1:1.](/courses/poetry-and-psalm-writing/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Share poems with family, church, school, social media, magazines, competitions and books.

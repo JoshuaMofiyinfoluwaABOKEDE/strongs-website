@@ -1072,6 +1072,17 @@ After answering objections, return to your own case. Do not end an argument on a
 
 The content is similar; the order is chosen for the audience.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "One issue, three arguments". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main claim in one sentence, and your strongest section so far (200–400 words). Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is the claim? Put it in your own words.
+2. Which reason persuaded you most, and what is it resting on?
+3. What is the best objection that has not been answered?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Placing all objections at the end when the audience will not listen until they are heard.
 - Letting counter-argument swamp the main case.
@@ -1804,6 +1815,9 @@ The second conclusion makes the same claim and shows the same confidence. It als
 
 ### Try it
 Take the conclusion of an argument you have written. Rewrite it so that it keeps your claim and confidence but also honours those who disagree, names something they contributed or a value you share, and opens a next step.
+
+### Remember it
+![Memory chart in rows and columns: Three models, three readers. Columns: Toulmin, Classical, Rogerian. Best for, Testers, Undecided, Opponents; Starts with, A claim, The case, Their view; Main tool, The warrant, Proof, rebuttal, Common ground; Aim, Sound, Persuasive, Trusted.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - The aim of argument is truth and right action, which usually need people, not only points.

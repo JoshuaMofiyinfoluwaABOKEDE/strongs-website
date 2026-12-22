@@ -34,7 +34,7 @@ God spoke in many ways, but He made sure His words were written down. He told Ha
 Notice the reasons the Bible writers give. Luke researched "from the very first" and wrote "in order" so that Theophilus might "know the certainty" of what he had been taught (Luke 1:3-4). John wrote "that ye might believe that Jesus is the Christ" (John 20:31). Writing preserved truth, carried it across distance and time, and called readers to faith.
 
 ### What writing can do that speaking cannot
-![A small church on the left with a preacher and hearers inside. Dotted lines carry a sheet of paper from it to a bus passenger, a hospital bed and a student holding an old booklet ten years later.](/courses/christian-writing-foundations/how-far-a-page-travels.svg "The voice stays in the room. The page goes on without the preacher.")
+![A graph with time along the bottom. The line for a sermon rises on Sunday and stays level. The line for a page starts lower and keeps rising for ten years.](/courses/christian-writing-foundations/how-far-a-page-travels.svg "A sermon reaches those in the hall. A page can keep reaching people for years.")
 
 | Spoken word | Written word |
 |---|---|
@@ -629,7 +629,7 @@ Paul said he would "rather speak five words with my understanding… than ten th
 "Without a parable spake he not unto them" (Matthew 13:34). Jesus spoke of seeds, coins, lamps, sheep, bread and fishing nets. He took truth about the kingdom and put it in things people could see and touch. Concrete writing follows His example.
 
 ### Abstract versus concrete
-![On the left the sentence God's provision is multidimensional sits in grey fog. On the right Elijah sits by a brook while a raven brings him bread.](/courses/christian-writing-foundations/fog-and-raven.svg "Both say that God provides. Close your eyes: which one can you still see?")
+![Four bars, each shorter and darker than the last: God's provision; he gives us food; bread and meat; ravens bring bread and meat, morning and evening.](/courses/christian-writing-foundations/fog-and-raven.svg "The lower you go, the more the reader can see.")
 
 | Abstract | Concrete |
 |---|---|
@@ -1154,6 +1154,9 @@ Review the record every few months and ask: what do readers respond to, and what
 :::
 
 **For your project:** Choose your outlet. Find out its length and deadline, cut your article to fit, and write the covering note.
+
+### Remember it
+![Memory chart with branches: The whole course on one page. Before you write: One message; One reader; An outline; As you write: Plain words; Strong opening; Scripture in context; After you write: Message; Structure; Sentences; Accuracy; All the time: Truth; Love; Excellence.](/courses/christian-writing-foundations/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Writing serves readers only when it reaches them; start with outlets near you.

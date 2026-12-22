@@ -418,6 +418,17 @@ In some documents, the choice of mark changes what is promised or required. Comp
 
 The original piles up marks; the revision uses each mark for one clear job.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "Punctuating for structure and effect". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one passage of 100–200 words as it was, and the same passage after your changes. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Is the meaning still the same? Point to anything that has shifted.
+2. Which change helped most, and why?
+3. What did the writer miss? Name the rule as well as the place.
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Using two marks where one would do ("; –").
 - Choosing marks by habit rather than effect.
@@ -640,6 +651,9 @@ In WhatsApp and social media messages, many people use ellipses (or long rows of
 
 ### Try it
 Choose a 100-word passage from a speech or article. Quote it in a paragraph of your own, omitting one phrase with an ellipsis and adding one clarification in square brackets, without changing the meaning. Then rewrite three sentences from a form or notice that overuse slashes.
+
+### Remember it
+![Memory chart in rows and columns: What does each mark say?. Columns: It says, Example. ; semicolon, and also, equally, It rained; we stayed.; : colon, here it is, One rule: be kind.; – dash, look at this, He came – late.; ( ) brackets, by the way, Ada (my aunt) sang.;   square, I added this, 'He Paul wrote'; … ellipsis, words left out, 'In the beginning …'; - hyphen, one idea, a two-day visit.](/courses/advanced-punctuation-colons-semicolons-dashes-and-brackets/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Square brackets show words added to a quotation.

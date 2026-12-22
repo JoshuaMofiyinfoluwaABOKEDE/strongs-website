@@ -548,6 +548,17 @@ End the page with a strong close:
 > [Book my child's free test]
 > *We'll confirm your slot on WhatsApp within an hour.*
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A complete landing page campaign". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your brief in three sentences and the first piece you have drafted. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Who is this for, and what are they being asked to do?
+2. Which claim did you believe, and which did you doubt? Quote the words.
+3. What would stop you from acting today?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - **Proof that's vague or unattributed.**
 - **Testimonials that don't address objections.**
@@ -1163,6 +1174,9 @@ Improvement is a cycle: research → hypothesis → change → measure → learn
 ### Try it
 Create a launch checklist for one of your landing pages and complete it (fix every issue). Then write a measurement plan and three improvement hypotheses based on likely visitor questions or drop-off points. Start a change log.
 
+### Remember it
+![Memory chart: The page from top to bottom. Hero: what it is, for whom, and one button; Problem: 'that is my situation'; Benefits: what will change; How it works: three easy steps; Proof: placed beside the claim; Questions: doubts answered; Last call: the same one button.](/courses/landing-page-copywriting/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
+
 ### Key takeaways
 - Launch with a thorough checklist: goal, message match, mobile, copy, forms, thank-you, speed, accessibility, tracking, legal and people.
 - Measure conversion by source and device, and lead quality.
@@ -1232,6 +1246,20 @@ Choose a real campaign for a business, school, church, ministry or NGO (a lead o
 8. **Measurement and improvement plan**: metrics, three hypotheses and a change log template.
 
 Submit everything as one document (with links or screenshots if you built the pages).
+
+**Marking guide (100 marks)**
+
+| Area | Marks | What the marker looks for |
+|---|---|---|
+| Brief and audience | 20 | One goal; the visitor's source and doubts understood |
+| Message | 25 | A clear hero; benefits before features; proof beside claims |
+| Structure | 20 | Order that answers the next question; works on a phone |
+| Style and small copy | 20 | Plain words; forms, errors and buttons that help |
+| Accuracy and launch | 15 | True claims; consent unticked; checklist complete |
+
+A strong project scores 80 or more. If yours is sent back, the marker will name the area to improve. Never invent a testimonial, a customer or a result; leave a marked space for what you still have to collect.
+
+**Model extract:** "Test note: three people saw the hero for five seconds. Two said 'a school'. Nobody said 'free'. The word was in the paragraph below, so I moved it to the headline: 'Free coding classes for girls in Ilorin.' I showed it to three new people, and all three said 'free'." (Illustrative example.)
 
 @final
 ? What is a landing page?

@@ -705,6 +705,17 @@ So: "**many** people," "**much** money," "**fewer** cars," "**less** traffic." "
 
 > **After:** "Education is important. I want to give you some advice: go to school every day, read many books and spend fewer hours on your phone. Both of you should bring a useful idea to the university meeting."
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "Grammar editor's report". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one passage of 100–200 words as it was, and the same passage after your changes. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Is the meaning still the same? Point to anything that has shifted.
+2. Which change helped most, and why?
+3. What did the writer miss? Name the rule as well as the place.
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Using "the" with general uncountable nouns: "The education is the key."
 - Choosing a/an by spelling instead of sound: "an university," "a hour."
@@ -1475,6 +1486,9 @@ The first sentence is complex (time clause); the second is compound-complex (rel
 
 ### Try it
 Take a paragraph of short, choppy sentences (from your own writing or a passage of eight simple sentences you write yourself). Rewrite it using at least two complex sentences and one compound-complex sentence. Label the structure of each new sentence.
+
+### Remember it
+![Memory chart in rows and columns: The eight parts of speech. Columns: Its job, Examples. Noun, Names, Ada, market, hope; Pronoun, Stands for a noun, she, them, it; Verb, Does or is, run, seem, have; Adjective, Describes a noun, tall, honest; Adverb, How, when, where, quickly, soon; Preposition, Shows position, in, under, with; Conjunction, Joins, and, because; Interjection, Exclaims, Ah! Well!.](/courses/english-grammar-i-parts-of-speech/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - A complex sentence has one independent clause and at least one dependent clause.

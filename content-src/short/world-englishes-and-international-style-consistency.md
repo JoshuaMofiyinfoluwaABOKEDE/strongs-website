@@ -404,6 +404,17 @@ An invitation to an online meeting with partners in Lagos, London and New York (
 
 Revised: "The meeting is on **Friday 7 August 2026** at **16:00 West Africa Time (16:00 London; 11:00 New York)**. Each partner will contribute **US$5,000**." (Check time-zone differences on the date itself, because daylight saving time changes them.) Note also "by 4pm" (Nigerian "by" meaning "at") replaced with "at".
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "An international edition and a style kit". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one passage of 100–200 words as it was, and the same passage after your changes. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Is the meaning still the same? Point to anything that has shifted.
+2. Which change helped most, and why?
+3. What did the writer miss? Name the rule as well as the place.
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - All-number dates in international documents.
 - Times without time zones for international meetings.
@@ -841,6 +852,9 @@ The "after" version is concrete, honest and Nigerian, and it explains just enoug
 
 ### Try it
 Write a 300-word piece for international readers about a custom, place or event in your community. Keep at least three Nigerian words or references, gloss each in a different way (apposition, context, parentheses), and ask a reader from outside Nigeria whether everything was clear.
+
+### Remember it
+![Memory chart in rows and columns: Two standards compared. Columns: British, American. -our, -or, colour, color; -re, -er, centre, center; -ise, -ize, organise (or -ize), organize; Double l, travelled, traveled; Date, 3 May 2027, May 3, 2027; Quotation, single is common, double; Mobile, mobile phone, cell phone.](/courses/world-englishes-and-international-style-consistency/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Keep Nigerian words and references that carry meaning, and help readers understand them.

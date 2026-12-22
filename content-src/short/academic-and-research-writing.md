@@ -712,6 +712,17 @@ End with a short section that draws the review together and states the gap clear
 ### Worked example: reorganising a review
 A master's student's review listed 34 studies one after another, each in a paragraph beginning "In a study by...". The revision grouped them under four themes (awareness, cost, access and trust), compared findings within each, noted where methods differed, evaluated the strongest and weakest studies, and ended with a one-page summary stating the gap. The word count fell by a fifth, and the supervisor's comment changed from "too descriptive" to "well synthesised". (Illustrative example.)
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A research proposal with a literature review". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main question, your outline, and one section in draft (200–400 words). Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is this trying to find out or show?
+2. Where does the order help you, and where does it lose you?
+3. Which statement needs a source, or a clearer link to one?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Listing studies one by one.
 - Including everything ever written rather than what is relevant.
@@ -1233,6 +1244,9 @@ Departmental seminars and academic conferences let you test your research before
 
 ### Try it
 Take feedback you have received on a piece of academic writing. Build a response table of at least six comments and your actions. Then choose one reputable journal in your field and list five points from its author guidelines.
+
+### Remember it
+![Memory chart in rows and columns: Chapter by chapter. Columns: Question it answers, Tense. Introduction, Why this study?, Present; Literature review, What is known?, Present, past; Method, What did I do?, Past; Results, What did I find?, Past; Discussion, What does it mean?, Present; Conclusion, So what?, Present.](/courses/academic-and-research-writing/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Agree expectations with supervisors and respond to feedback professionally.

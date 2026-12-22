@@ -719,6 +719,17 @@ Both are metaphorical. The first may alarm parents and suggest the internet is o
 ### Mixed and dead metaphors
 A **mixed metaphor** combines images that clash: "We must grasp the nettle and nip this problem in the bud before it snowballs." Each image may be fine alone, but together they confuse. A **dead metaphor** is one so familiar that its image is no longer noticed, such as "the leg of a table". Dead metaphors are harmless, but reviving them carelessly can produce unintended comedy. When you use a metaphor, picture it, and keep to one image at a time.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A linguistic analysis and editing report". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your question or thesis in one sentence, and one paragraph of analysis with its evidence. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What does the writer claim about the text, image or practice?
+2. Does the evidence show it, or only sit beside it?
+3. What other explanation is possible?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Treating metaphor only as decoration
 - Using dead metaphors that mislead ("war on poverty" when no conflict is involved)
@@ -1179,6 +1190,9 @@ An editor reviews a 2,000-word NGO report for an international donor and writes 
 
 ### Try it
 Edit a text of 800–1,200 words written by someone else (with permission) or a published text. Write a numbered editing report of 300–500 words explaining your main changes using at least four concepts from this course.
+
+### Remember it
+![Memory chart in levels: Levels of language. Discourse: do the sentences hold together?; Pragmatics: what is meant here?; Semantics: what does it mean?; Syntax: how are the words joined?; Morphology: how is the word built?.](/courses/linguistics-for-writers-syntax-semantics-and-pragmatics/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - A linguistic checklist covers words, syntax, information structure, semantics, pragmatics and discourse.

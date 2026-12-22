@@ -432,6 +432,17 @@ The rewrite names what the patient needs, numbers the steps, starts each with a 
 ### Troubleshooting and the finished result
 Good directive writing anticipates trouble. After the main steps, add a short section headed "If something goes wrong" that answers the two or three problems readers most often meet: the payment fails, the page will not load, the dough will not rise. Then end by describing the finished result, so readers know they have succeeded: "You will receive a confirmation text with your registration number. Keep it until the retreat."
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "An expository essay with a reader test". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main question, your outline, and one section in draft (200–400 words). Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is this trying to find out or show?
+2. Where does the order help you, and where does it lose you?
+3. Which statement needs a source, or a clearer link to one?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Leaving out a step because it seems obvious to you.
 - Putting two or three actions in one step.
@@ -937,6 +948,9 @@ Revision often means cutting. Remove background the reader already knows, repeat
 
 ### Try it
 Revise a piece of expository writing of 500 words or more, using the six layers. Keep a short revision log listing at least one change at each layer and the reason for it.
+
+### Remember it
+![Memory chart in rows and columns: Five ways to explain. Columns: Use it when, Signal words. Define, The term is new, means, is called; Classify, There are many, kinds, groups; Process, It has steps, first, then; Example, It is abstract, such as; Compare, They know one, like, unlike.](/courses/expository-writing/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Revise from the largest issues to the smallest.

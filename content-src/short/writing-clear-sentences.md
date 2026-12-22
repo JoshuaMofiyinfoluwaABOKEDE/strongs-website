@@ -415,6 +415,17 @@ A letter to parents (Illustrative example): "The principal and the PTA chairman 
 
 Revised: "The principal and the PTA chairman met the contractor, who said the new laboratory would be ready by June. Students will then be able to use the laboratory for their practical examinations. Each classroom has new desks, and the list of items is attached. Parents who visit should report to the gate."
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A clear-sentence makeover of a real document". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one passage of 100–200 words as it was, and the same passage after your changes. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Is the meaning still the same? Point to anything that has shifted.
+2. Which change helped most, and why?
+3. What did the writer miss? Name the rule as well as the place.
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Pronouns with two possible antecedents.
 - A lone "this" or "which" for a whole idea.
@@ -676,6 +687,9 @@ Revised (28 words in two sentences): "Some staff members have submitted their mo
 
 ### Try it
 Take a one-page document you have written (a letter, report, notice or essay). Apply the nine-question checklist to every sentence over 20 words and to every instruction. Read the revised version aloud, then ask someone to tell you what it says.
+
+### Remember it
+![Memory chart in pairs: Six repairs. Columns: Trouble, Repair. Two ideas in one, Make two sentences; No clear doer, Put the person first; Action hidden in a noun, Use the verb; Over 25 words, Cut, or split; 'It' could be two things, Name it; A list of mixed forms, Match the forms.](/courses/writing-clear-sentences/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Draft freely, then revise with a clear checklist.

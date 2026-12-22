@@ -440,6 +440,17 @@ Place a financial need after the story and updates, not at the very top. Readers
 ### Following up
 In the next issue, tell readers what their response achieved: how many prayed, what gifts provided, how volunteers helped.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A complete newsletter issue and a plan". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main claim in one sentence, and your strongest section so far (200–400 words). Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is the claim? Put it in your own words.
+2. Which reason persuaded you most, and what is it resting on?
+3. What is the best objection that has not been answered?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Vague prayer requests.
 - Long lists of requests that readers skip.
@@ -951,6 +962,9 @@ Mark the 12th, 50th or 100th issue with thanks to readers. Milestones remind eve
 
 ### Try it
 List the measures you will track for your newsletter and why. Write one reader question for your next issue. Plan one experiment, such as a new subject-line style, to try over three issues.
+
+### Remember it
+![Memory chart: A newsletter readers recognise. Subject: short, specific, honest; Greeting: from a person; Lead story: one person, one moment; Updates: brief, with real figures; Pray or act: one clear request; Dates: what is coming; Goodbye: thanks, and how to unsubscribe.](/courses/newsletter-writing/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Measure opens, clicks, replies, unsubscribes, growth and responses, aware of their limits.

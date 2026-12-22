@@ -669,6 +669,17 @@ Many Nigerian house fellowships mix ages, education levels and backgrounds. Writ
 ### Using learners' experience
 Adults and teenagers often learn as much from one another as from the leader. Build in moments when learners teach each other: pairs explaining a verse to each other, a learner sharing how they applied last week's study, or small groups presenting their findings to the whole group. The leader's guide can suggest when to use these and how to keep them focused on the passage. This also trains future leaders, as Paul trained Timothy to teach others (2 Timothy 2:2). Finally, give learners something to take away: a verse, a question or a written step. Adults and teenagers are busy, and a small reminder carried home helps the session's application survive the week.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A four-session study series". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post the one truth you want to teach, the passage it comes from, and one part in draft. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What truth did you hear? Say it in one sentence.
+2. Is it what the passage says? Read the passage around it before you answer.
+3. What could a reader do about it this week?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Lecturing teenagers instead of engaging them.
 - Avoiding hard questions or giving shallow answers.
@@ -1149,6 +1160,9 @@ Decide early whether materials will be free, sold at cost or sold to fund future
 
 ### Try it
 Prepare the front matter for your four-session series: title page, version and date, copyright and permission statement, a 150–200 word introduction for leaders and a contents page. Then write a one-paragraph distribution and training plan.
+
+### Remember it
+![Memory chart: From text to lesson. Observe: what does it say?; Interpret: what did it mean then?; Apply: what must we do now?; Aim: know, feel, do; Plan: open, study, respond; Try: test it with a real group; Repair: fix what confused them.](/courses/writing-bible-study-and-teaching-materials/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Choose formats that fit your users: print, PDF, phone, web or audio, often in combination.

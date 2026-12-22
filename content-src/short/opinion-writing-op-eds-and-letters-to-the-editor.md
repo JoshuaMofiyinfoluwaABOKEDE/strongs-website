@@ -1067,6 +1067,17 @@ If you make an error, correct it promptly. Most reputable outlets publish correc
 
 The responsible version raises the same concern, rests on checkable facts, and calls for accountability without making an unproven allegation.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "An opinion portfolio ready for submission". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main claim in one sentence, and your strongest section so far (200–400 words). Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is the claim? Put it in your own words.
+2. Which reason persuaded you most, and what is it resting on?
+3. What is the best objection that has not been answered?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Treating "it is my opinion" as permission to misstate facts.
 - Unverified figures, names and quotations.
@@ -1827,6 +1838,9 @@ The second ending criticises clearly, without ethnic slurs or contempt, gives cr
 
 ### Try it
 Read your op-ed draft against the five motive questions and the justice–mercy–humility table. Revise any passage that fails. Then write a short paragraph (100–150 words) explaining how your piece serves the common good.
+
+### Remember it
+![Memory chart: An op-ed in 700 words. Hook: a scene or a fact from this week; Point: your argument in one sentence; Reasons: two or three, with evidence; Other side: put fairly, then answered; Remedy: who should do what; Last line: return to the hook.](/courses/opinion-writing-op-eds-and-letters-to-the-editor/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Do justly, love mercy and walk humbly in opinion writing.

@@ -453,6 +453,17 @@ A reader of your summary may never see the original. Make sure the summary:
 
 Read your summary as if you were the reader who missed the original. If any sentence leaves you asking "who?", "which?" or "what does that mean?", revise it.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A summary and precis portfolio". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one passage of 100–200 words as it was, and the same passage after your changes. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Is the meaning still the same? Point to anything that has shifted.
+2. Which change helped most, and why?
+3. What did the writer miss? Name the rule as well as the place.
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Writing the points as a disconnected list of short sentences.
 - Using "therefore" or "because" where the original claimed no cause.
@@ -957,6 +968,9 @@ Each summary must still be faithful: emphasis can change, but facts and conclusi
 
 ### Try it
 Take a report, policy or long article of at least 2,000 words. Write a one-sentence summary of each section, then an executive summary of 150–250 words. Check it against the fairness table and correct anything that fails.
+
+### Remember it
+![Memory chart: A summary in seven moves. Question: what am I asked to find?; Read: the whole passage, twice; List: the points, briefly; Cut: examples, repeats, quotations; Write: in your own words; Count: words or sentences; Compare: is anything lost or added?.](/courses/summary-and-precis-writing/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - An executive summary gives purpose, main findings, conclusions and recommendations, and stands alone.

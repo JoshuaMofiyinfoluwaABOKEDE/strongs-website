@@ -464,6 +464,17 @@ For longer pieces:
 ### Planning in collaborative writing
 When several people write one document (a committee report, a grant application), agree the outline first, assign sections to named people, set deadlines, and choose one person to bring the draft together into one voice. Share one master copy, so that nobody revises an out-of-date version, and agree in advance who has the final say on disagreements.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A piece taken through the whole process". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main question, your outline, and one section in draft (200–400 words). Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is this trying to find out or show?
+2. Where does the order help you, and where does it lose you?
+3. Which statement needs a source, or a clearer link to one?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Skipping the plan in an examination to "save time".
 - Using one template for every kind of writing.
@@ -962,6 +973,9 @@ Both readers were confused by the budget, and one misunderstood the main point. 
 
 ### Try it
 Give your revised draft to one or two readers with the five questions above. Record their answers. Write a short note listing the changes you will make and the suggestions you will not accept, with reasons. Then make the changes.
+
+### Remember it
+![Memory chart drawn as a circle: The writing process. Understand: the task and the reader; Gather: ideas and facts; Focus: one main point; Outline: the order; Draft: without stopping; Revise: ideas, then words; Publish: check and send.](/courses/the-writing-process-plan-draft-revise/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Choose honest readers who resemble your audience.

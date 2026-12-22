@@ -693,6 +693,17 @@ Query anything that may need permission. Do not assume that "it is on the intern
 ### Worked example: a fact query
 A draft devotional stated: "Over 70% of Nigerian youths now read the Bible daily on their phones." The editor queried: "AU: Could you give the source for this figure? If we can't find one, I suggest: 'Many young Nigerians now read the Bible on their phones.' That keeps the point without a figure we can't support." (Illustrative example.)
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A complete editing job". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one passage of 100–200 words as it was, and the same passage after your changes. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Is the meaning still the same? Point to anything that has shifted.
+2. Which change helped most, and why?
+3. What did the writer miss? Name the rule as well as the place.
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Assuming every quotation in a draft has been checked.
 - Correcting a Bible verse to a different version without asking.
@@ -1206,6 +1217,9 @@ Mr Chinedu Eze agreed to copy-edit a 45,000-word Christian living book for a sel
 
 ### Try it
 Write a one-page editing agreement for a real or imagined job, covering every item in this lesson. Then edit five pages of a document, time yourself, and estimate how long the whole job would take.
+
+### Remember it
+![Memory chart in levels: Four edits, always in this order. Structural: is it the right content in the right order?; Line: is each sentence clear and in the author's voice?; Copy: is it correct and consistent?; Proof: did any error survive in the final layout?.](/courses/editing-and-proofreading/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Estimate time by sampling, and allow a margin.

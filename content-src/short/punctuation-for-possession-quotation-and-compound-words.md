@@ -415,6 +415,17 @@ Titles of works follow one of two capitalisation styles. **Title case** capitali
 
 > **After:** In his novel *Arrow of God*, Achebe uses the word *ofo* (a sacred staff of authority) many times. Our choir sang "Great Is Thy Faithfulness" from the hymnal *Songs of Praise*, and the pastor preached on "Faith That Moves Mountains". (Illustrative example; "Great Is Thy Faithfulness" and *Songs of Praise* are real titles, named only.)
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "Punctuation audit and style note". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one passage of 100–200 words as it was, and the same passage after your changes. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Is the meaning still the same? Point to anything that has shifted.
+2. Which change helped most, and why?
+3. What did the writer miss? Name the rule as well as the place.
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Putting book titles in quotation marks and song titles in italics.
 - Italicising the Bible or its books.
@@ -647,6 +658,9 @@ Corrected (double-quotation style; *-s'* for classical names only):
 
 ### Try it
 Take a real document you have recently written or received (a programme, notice, CV or post). Make the three passes described in this lesson, list every correction you make, and start your personal error list.
+
+### Remember it
+![Memory chart in rows and columns: Where does the apostrophe go?. Columns: Rule, Example. One owner, 's, the girl's book; Many, ends in s, s', the girls' books; Many, no s, 's, the children's books; Owned together, On the last, Ada and Obi's shop; Owned apart, On each, Ada's and Obi's shops; Letters missing, In the gap, don't, it's; Plain plural, None, two CDs, the 1990s.](/courses/punctuation-for-possession-quotation-and-compound-words/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Proofread for one kind of mark at a time.

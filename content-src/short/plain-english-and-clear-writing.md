@@ -492,6 +492,17 @@ For medicines, chemicals and safety procedures, be especially precise:
 
 Always check health and safety content with a qualified professional before publishing.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A plain English makeover". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one passage of 100–200 words as it was, and the same passage after your changes. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Is the meaning still the same? Point to anything that has shifted.
+2. Which change helped most, and why?
+3. What did the writer miss? Name the rule as well as the place.
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Numeric dates that could be read two ways.
 - "12pm" and "12am".
@@ -1050,6 +1061,9 @@ A short test prevented confusion for hundreds of members.
 
 ### Try it
 Choose a document you have rewritten during this course. Test it with at least two people who resemble its readers, using a task test and a paraphrase test. Record what happened in a table (task, result, cause, revision), and revise the document.
+
+### Remember it
+![Memory chart in pairs: Swap these today. Columns: Heavy, Plain. commence, start; endeavour, try; in the event that, if; prior to, before; at this point in time, now; utilise, use; with regard to, about; in order to, to; due to the fact that, because; a large number of, many.](/courses/plain-english-and-clear-writing/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Only readers can show whether a document is clear.

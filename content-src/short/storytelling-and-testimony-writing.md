@@ -391,6 +391,17 @@ Sometimes believers testify about something before it is complete: a healing sti
 
 An honest "God is at work and I am still waiting" encourages many readers more than a story tied up too neatly. It also protects you and the church if the situation changes. Hebrews 11 includes people who "died in faith, not having received the promises" (Hebrews 11:13); faithfulness in waiting is a testimony too.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A testimony and an interviewed story". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one sentence on what the piece is about, and 200–400 words of the draft. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What did you see? Name one picture that stayed with you.
+2. Where did you drift or get lost? Quote the exact words.
+3. What do you want to know next?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Rounding up details to make the story more impressive.
 - Describing sin in detail.
@@ -872,6 +883,9 @@ Keep a copy of every published story with its consent record, the date and where
 
 ### Try it
 Take your interviewed story from Module 3. Edit it using the six-step checklist, give it a strong title, and create a 100–150 word social media version.
+
+### Remember it
+![Memory chart in rows and columns: One testimony, three lengths. Columns: 1 minute, 300 words, 3 minutes. Before, One line, One scene, Two scenes; Meeting Christ, Two lines, The moment, What led to it; After, One line, One change, Change and struggle; Scripture, A phrase, One verse, One, explained.](/courses/storytelling-and-testimony-writing/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Edit stories from big to small: arc, scenes, detail, voice, accuracy and ethics.

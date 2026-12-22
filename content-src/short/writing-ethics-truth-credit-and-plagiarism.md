@@ -453,6 +453,17 @@ If you realise you have plagiarised, deliberately or carelessly, act honestly: w
 ### Institutional responses in Nigeria
 Nigerian universities and examination bodies treat plagiarism and examination malpractice seriously, and penalties can include failure, cancellation of results, suspension or expulsion. Many institutions now use similarity-checking software for theses and projects. Policies differ, so read your institution's rules. In the workplace, plagiarism in reports, speeches or publications can lead to disciplinary action and lasting damage to reputation. Knowing the consequences is not the main reason to avoid plagiarism, but it underlines how seriously institutions take it.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "An ethics audit and personal code". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your plan so far, and one finished part of the project. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is this meant to help the writer or reader do?
+2. Which part is ready to use, and which is still only an intention?
+3. What one thing would you do next?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Believing that plagiarism will not be detected.
 - Treating similarity scores as the only test.
@@ -714,6 +725,9 @@ Fatima, a church magazine editor in Kaduna, receives a powerful testimony from a
 
 ### Try it
 Choose an ethical dilemma you have faced or might face in writing. Work through the eight steps of the framework in writing (300–400 words). Then draft a personal code of writing ethics of five to eight commitments.
+
+### Remember it
+![Memory chart. The first letters spell a word: Four questions before publishing: TRUE. T True: can I show that it is so?; R Respectful: is it fair to those named?; U Unborrowed: have I credited others?; E Exposed: have I declared any interest?.](/courses/writing-ethics-truth-credit-and-plagiarism/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Hard cases need prayerful, structured thinking.

@@ -421,6 +421,17 @@ The introduction states what, when and where, and previews the report.
 ### Writing for a school magazine or newspaper
 When the question names a publication, think about its readers. A school magazine is read by students, teachers and parents; a national newspaper by adults across the country. Choose examples and vocabulary they will recognise. For a newspaper, avoid school slang and explain any local terms. For a school magazine, examples from assemblies, sports and classrooms will connect with readers.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A timed examination portfolio". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your plan so far, and one finished part of the project. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is this meant to help the writer or reader do?
+2. Which part is ready to use, and which is still only an intention?
+3. What one thing would you do next?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Writing an article like a letter, with addresses and "Dear Sir".
 - Forgetting the title of an article or report.
@@ -906,6 +917,9 @@ If you will write by hand, legible handwriting matters. Examiners cannot reward 
 
 ### Try it
 Draw up your own practice plan for the weeks before your examination, using the table as a model. List which past questions you will use, who will mark your work, and how you will track your errors.
+
+### Remember it
+![Memory chart in rows and columns: What each composition needs. Columns: Open with, Tone, End with. Formal letter, Two addresses, title, Formal, Yours faithfully, name; Informal letter, One address, Friendly, First name; Speech, Greetings to guests, Spoken, Thank you; Debate, Greetings, your side, Firm, polite, Restate your side; Article, Title and name, For readers, A strong last line; Report, Title, Factual, Name, post, date; Story, A moment, Vivid, The outcome.](/courses/composition-for-secondary-school-leavers-waec-neco-jamb/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Practise regularly over months, moving from formats to essay types to timed writing.

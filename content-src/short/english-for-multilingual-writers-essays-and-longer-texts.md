@@ -442,6 +442,17 @@ When reading a source, ask: What is the main claim? What evidence supports it? H
 ### Balancing your voice and your sources
 A useful check: in each body paragraph, are your own sentences (claims, explanations, evaluations) at least as many as your sentences reporting sources? If most sentences begin with an author's name, your voice is probably too quiet. Start paragraphs with your own point, and bring sources in as support.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "An essay or report with a revision record". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main question, your outline, and one section in draft (200–400 words). Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is this trying to find out or show?
+2. Where does the order help you, and where does it lose you?
+3. Which statement needs a source, or a clearer link to one?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Summarising sources without evaluating them.
 - Organising one paragraph per source instead of by idea.
@@ -958,6 +969,9 @@ Keep copies of your essays, reports and the feedback you receive in a single fol
 
 ### Try it
 Write a short personal policy (150–200 words) on how you will use translation tools, grammar checkers and AI assistants in your writing, consistent with your institution's or employer's rules. Then plan a four-week fluency routine with specific reading and writing activities.
+
+### Remember it
+![Memory chart: How sure are you?. might, could: one possibility; may, suggests: some evidence; is likely to: good evidence; shows, is: strong evidence; proves, always: almost never right.](/courses/english-for-multilingual-writers-essays-and-longer-texts/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Use translation to understand and check, not to produce your English text.

@@ -356,6 +356,17 @@ After a single day, Emeka's notebook page reads:
 
 From that page he could write a descriptive sketch, a profile, a short article on public speaking and a devotional.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "My writer's starter portfolio". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main claim in one sentence, and your strongest section so far (200–400 words). Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is the claim? Put it in your own words.
+2. Which reason persuaded you most, and what is it resting on?
+3. What is the best objection that has not been answered?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Trusting memory instead of writing ideas down immediately.
 - Throwing away ideas because they seem small; small ideas often grow.
@@ -759,6 +770,9 @@ Samuel, a 24-year-old graduate in Jos, writes his plan:
 
 ### Try it
 Write your personal writing plan (200–300 words) with a goal, a daily habit, a reading plan, the next five courses you will take, a portfolio target and an integrity commitment. Put it where you will see it every week.
+
+### Remember it
+![Memory chart: Five stages, five questions. Prepare: who is it for, and why?; Plan: what is my one point?; Draft: can I get it all down?; Revise: does it say what I mean?; Edit: is it correct?.](/courses/introduction-to-writing-becoming-a-writer/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Write what is true, and never invent facts, quotations or sources.

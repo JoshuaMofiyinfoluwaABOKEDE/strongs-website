@@ -452,6 +452,17 @@ Pray: Dear God, thank you that you care about me. Help me to give my worries to 
 ### Writing take-home pages
 A short take-home page helps parents continue the lesson: the Bible reference, the main truth in one sentence, one question to discuss at home and the memory verse.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A children's book text with art notes and testing". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one sentence on what the piece is about, and 200–400 words of the draft. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What did you see? Name one picture that stayed with you.
+2. Where did you drift or get lost? Quote the exact words.
+3. What do you want to know next?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Lessons with no clear aim.
 - Instructions too complicated for volunteers.
@@ -1028,6 +1039,9 @@ Many Nigerian and African publishers now publish children's books set in African
 
 ### Try it
 Test one of your children's stories with children of the target age (with consent and in a safe setting). Write a testing report of 200–300 words and revise your story in response. Then identify two publishers or channels suitable for it.
+
+### Remember it
+![Memory chart in rows and columns: Writing for each age. Columns: Sentences, They love. 2 to 4, Very short, under 8 words, Repetition, sounds; 4 to 7, Short, with some variety, Surprise, animals; 7 to 10, Longer, clear and direct, Adventure, jokes; 10 to 12, Varied, some complex, Friends, fairness.](/courses/writing-for-children/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Protect children in content: safe, respectful, healthy, never normalising secrecy or presenting the occult as harmless.

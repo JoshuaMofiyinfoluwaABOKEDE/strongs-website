@@ -669,6 +669,17 @@ From an appeal for volunteers for a prison ministry in Port Harcourt. (Illustrat
 
 The opening paradox ("free enough to go to prison") catches attention; the allusion to the penitent thief (Luke 23:39–43) brings biblical hope to the appeal for a Christian audience.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A figured persuasive piece and stylistic analysis". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main claim in one sentence, and your strongest section so far (200–400 words). Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is the claim? Put it in your own words.
+2. Which reason persuaded you most, and what is it resting on?
+3. What is the best objection that has not been answered?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Creating paradoxes that are merely confusing rather than illuminating.
 - Using allusions the audience does not recognise.
@@ -1152,6 +1163,9 @@ Analysis: "The psalm opens with a tricolon of parallel clauses ('walketh… stan
 
 ### Try it
 Choose a persuasive text of 300–500 words (a speech extract, sermon passage, editorial or advert). Write a stylistic analysis of 250–300 words using the six-step method. Then take a persuasive piece of your own and revise it by strengthening the figures at its key moments and cutting decoration elsewhere.
+
+### Remember it
+![Memory chart in rows and columns: Figures you can name on sight. Columns: What it does, Example. Simile, Says 'like', like a tree planted; Metaphor, Says 'is', The LORD is my shepherd; Metonymy, Uses a link, The Villa replied; Synecdoche, Part for whole, all hands on deck; Personification, Makes it human, Hunger knocked; Hyperbole, Exaggerates, waited a century; Litotes, Denies the opposite, no small matter; Anaphora, Repeats the start, We came. We saw.; Antithesis, Sets against, Few words, much work.](/courses/figurative-language-and-rhetorical-style/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Stylistic analysis examines situation, overall style, figures, effect, fit and overall judgement.

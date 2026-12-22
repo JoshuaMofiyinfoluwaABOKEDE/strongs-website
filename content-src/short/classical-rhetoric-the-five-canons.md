@@ -648,6 +648,17 @@ A church in Port Harcourt writes a funding proposal to a foundation for a vocati
 
 ### When genre conventions and audience needs conflict
 Sometimes a genre's standard structure does not suit a particular reader. A funder's template may put the budget last, while your most powerful point is the low cost. In such cases, follow the required structure, because ignoring it may disqualify you, but use the opening summary or introduction to highlight what matters most. Within each section, you still control the order of points. Classical rhetoric's flexibility works inside modern constraints as well as without them.
+### Midpoint review: share your work so far
+You are halfway to your final project, "A persuasive address built through the five canons". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your central message in one sentence, and your opening and first point as they would be spoken. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. After one reading, what is the message? Say it without looking back.
+2. Which sentence would be hard to follow by ear alone?
+3. What would a doubtful listener ask?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Assuming modern genres have nothing to learn from classical arrangement.
 - Forcing every genre into the six classical labels.
@@ -1095,6 +1106,9 @@ Readers judge credibility partly by appearance. A proposal on a clear letterhead
 
 ### Try it
 Take a notice, flyer or document you have written. Redesign its delivery: improve layout, headings, typography and visuals, and decide on the best medium. Write three sentences explaining how your changes help readers.
+
+### Remember it
+![Memory chart in rows and columns: The five canons. Columns: Question, On the page. Invention, What can I say?, Research, topics; Arrangement, In what order?, Structure; Style, In what words?, Sentences, figures; Memory, How will it stay?, Notes, patterns; Delivery, How will it reach them?, Layout, voice.](/courses/classical-rhetoric-the-five-canons/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - In writing, delivery is medium, layout, typography, visuals and distribution.

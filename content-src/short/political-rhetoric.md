@@ -673,6 +673,17 @@ Parliaments have their own rules: members speak through the presiding officer, u
 
 "The first response is a non-reply: it praises the question and the governor. The second is a non-reply which attacks predecessors, although it contains a claim (no records) that could be checked. The third is a full reply, and a useful one. The interviewer obtained it by making the question *smaller*. It is worth noticing that the true answer was not disgraceful. Forty-one schools and a court date is a reasonable account, and the first two responses made it look like a confession."
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A non-partisan study of political speech". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your question or thesis in one sentence, and one paragraph of analysis with its evidence. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What does the writer claim about the text, image or practice?
+2. Does the evidence show it, or only sit beside it?
+3. What other explanation is possible?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Calling every indirect answer a lie.
 - Ignoring unfair or loaded questions.
@@ -1152,6 +1163,9 @@ It takes one paragraph, and answers nearly every honest suspicion before it is r
 
 ### Try it
 Write a publication note for your own analysis, covering selection, checking, translation, readers, responses, disclosure and corrections. Then write a paragraph of 100 to 150 words in honest praise of one act of good political speech, by a figure whose politics you do not share.
+
+### Remember it
+![Memory chart. The first letters spell a word: Read any speech with FRAME. F Frame: what is the problem said to be?; R Record: which claims can be checked?; A Audience: who is 'we', and who is left out?; M Mood: what are we meant to feel?; E Effect: what does it ask us to accept or do?.](/courses/political-rhetoric/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Check accuracy, fairness, response, law, safety, timing and purpose before publishing.

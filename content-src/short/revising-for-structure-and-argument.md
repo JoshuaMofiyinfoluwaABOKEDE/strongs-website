@@ -399,6 +399,17 @@ Christian writers are called to speak the truth in love (Ephesians 4:15). That m
 ### Worked example
 A church magazine article argued for a single Sunday service (Illustrative example). Its draft said: "Those who want two services are only thinking of themselves. Either we unite or the church will divide." In revision, the writer removed the personal attack and the false dilemma, stated the main objection fairly ("Members who work on Sunday mornings would lose their only chance to attend"), and conceded and adjusted: "A short evening service could serve them, while the main service unites the congregation."
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A complete structural revision". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main question, your outline, and one section in draft (200–400 words). Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is this trying to find out or show?
+2. Where does the order help you, and where does it lose you?
+3. Which statement needs a source, or a clearer link to one?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Ignoring the strongest objection.
 - Answering a weak version of the opposing view.
@@ -873,6 +884,9 @@ Two board members and a village fellowship leader read the revised draft with th
 
 ### Try it
 Apply the full ten-step method to your long draft. Keep a record of each step: the reverse outline, the revised thesis, the argument map, the revision plan, before-and-after structure tables, and the response table. This record is the core of your capstone project.
+
+### Remember it
+![Memory chart: Revise from the top down. Thesis: what am I really saying?; Reasons: does each one support it?; Order: is this the reader's order?; Proportion: is the most space on what matters?; Links: does each part lead on?; Cuts: what can go?.](/courses/revising-for-structure-and-argument/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Structural revision follows a sequence: diagnose, rethink, restructure, cohere, test.

@@ -4,17 +4,8 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 from lesson_drawing import *
 
 course("short-story-writing")
-NIGHT, DUSK, WOOD, GREY, SAND, RUST = "#16294a", "#24406b", "#6d4c2f", "#8a95a3", "#d9c9a0", "#a8501f"
+NIGHT, DUSK, WOOD, GREY, SAND, RUST = "#16294a", "#24406b", "#6d4c2f", "#8a95a3", "#d9c9a0", "#7d4a33"
 DASH = ' stroke-dasharray="5 4"/>'
-
-
-def head(d, x, y, r=8, hair=NAVY, skin=SKIN):
-    d.add(C(x, y, r, skin) + P(f"M{x-r:g} {y-1:g}a{r:g} {r:g} 0 0 1 {2*r:g} 0z", hair))
-
-
-def bust(d, x, base, c, r=13, hair=NAVY):
-    """Head and shoulders, cut off at the line y = base."""
-    w = r * 1.5; d.add(P(f"M{x-w:g} {base:g}q0 {-r*2.3:g} {w:g} {-r*2.45:g}q{w:g} {r*.15:g} {w:g} {r*2.45:g}z", c)); head(d, x, base - r * 3.3, r, hair)
 
 
 def label(d, x, y, w=74, h=34, s=9.5):
@@ -31,15 +22,12 @@ def balloon(d, x, y, w, h, tail, dash=0):
 
 
 # 1.1
-d = D("past-the-shield", "Two ways to reach a king"); y = d.y
-d.add(R(20, y, 360, 220, SKY) + R(20, y + 188, 360, 32, SAND))
-person(d, 66, y + 200, GOLD, 1.35, "down"); d.add(P(f"M54 {y+122:g}q12 26 24 0z", "#d9dde2") + P(f"M88 {y+138:g}V{y+202:g}", s=WOOD, sw=4))
-d.add(R(312, y + 92, 52, 100, ROYAL, 0, NAVY, 1.4) + R(306, y + 148, 64, 44, ROYAL, 0, NAVY, 1.4)); bust(d, 336, y + 156, RUST, 14); d.add(P(f"M322 {y+101:g}v-16l7 7l7 -10l7 10l7 -7v16z", YEL, NAVY, 1))
-d.add(P(f"M278 {y+104:g}h34v34q-2 22 -17 30q-15 -8 -17 -30z", WHITE, NAVY, 2) + P(f"M295 {y+108:g}v54M281 {y+130:g}h28", s=NAVY, sw=1.5))
-d.arrow(f"M96 {y+134:g}H274", c=RED); d.text(104, y + 156, "\u201cYou have sinned.\u201d", 14, 1, RED, 170)
-d.add(P(f"M92 {y+104:g}C140 {y+10:g} 270 {y+14:g} 322 {y+78:g}", s=ROYAL, sw=2).replace("/>", ' stroke-dasharray="6 4" marker-end="url(#a)"/>'))
-d.text(200, y + 24, "\u201cA poor man had one lamb\u2026\u201d", 14, 1, ROYAL, 260, "middle")
-y = d.text(20, y + 246, "David was angry with the man in the story. Then Nathan said, \u201cThou art the man\u201d (2 Samuel 12:7).", 14, 0, INK, 360); d.save(y - 8)
+d = D("past-the-shield", "How guarded is David as he listens?"); y = d.y; b = y + 190
+d.add(P(f"M48 {y:g}V{b:g}H376", s=NAVY, sw=1.4)); d.text(48, y - 6, "More guarded", 12.5, 0, MUTED, 120)
+d.add(P(f"M56 {b-60:g}C80 {b-150:g} 110 {b-170:g} 160 {b-172:g}H368", s=RED, sw=3).replace("/>", ' stroke-dasharray="7 5"/>') + P(f"M56 {b-60:g}C110 {b-44:g} 180 {b-18:g} 262 {b-16:g}", s=ROYAL, sw=3.5) + P(f"M262 {b-16:g}H368", s=ROYAL, sw=3.5))
+d.text(366, b - 150, "If he is simply accused", 13.5, 1, RED, 220, "end"); d.dot(118, b - 42, 1); d.dot(200, b - 21, 2); d.dot(296, b - 16, 3); y = b + 28
+for n, s in ((1, "\u201cThe poor man had nothing, save one little ewe lamb\u201d"), (2, "David judges the rich man: he \u201cshall surely die\u201d"), (3, "\u201cThou art the man.\u201d The verdict is already his own")): d.dot(34, y, n); y = d.text(56, y + 5, s, 14, 0, INK, 320) + 12
+y = d.text(20, y + 4, "2 Samuel 12:3, 5 and 7. The curves are a sketch, not a measurement.", 13, 0, MUTED, 360); d.save(y - 8)
 
 # 1.2
 d = D("one-week-of-forty-years", "Choose the days that matter"); y = d.y
@@ -61,33 +49,33 @@ for n, a, b in ((1, "Who?", "Emeka, aged 14"), (2, "What does he need?", "His mo
 d.save(y - 24)
 
 # 2.1
-d = D("want-and-need", "What he wanted, and what he needed"); y = d.y
-d.add(R(20, y, 360, 236, "#eef0e6") + P(f"M20 {y+176:g}q60 -26 120 -4t120 -8t120 6V{y+236:g}H20z", GRASS))
-d.add(R(40, y + 116, 62, 46, WHITE, 0, NAVY, 1.4) + P(f"M32 {y+116:g}L71 {y+84:g}L110 {y+116:g}z", RUST, NAVY, 1.4) + R(64, y + 134, 15, 28, WOOD)); d.text(71, y + 72, "Father's house", 13.5, 1, NAVY, 100, "middle"); person(d, 118, y + 172, GOLD, .8, "up")
-for x, h, c in ((288, 58, "#b98d5a"), (312, 84, "#a5763f"), (338, 50, "#b98d5a")): d.add(R(x, y + 164 - h, 22, h, c) + "".join(R(x + 4 + (i % 2) * 8, y + 170 - h + (i // 2) * 14, 5, 7, NAVY) for i in range(6)) + P(f"M{x} {y+164-h:g}a11 10 0 0 1 22 0z", c, NAVY, 1))
-d.text(326, y + 56, "Far country", 13.5, 1, NAVY, 100, "middle")
-d.add(P(f"M134 {y+122:g}C176 {y+76:g} 236 {y+76:g} 284 {y+116:g}", s=RED, sw=2.6).replace("/>", ' marker-end="url(#a)"/>') + P(f"M300 {y+178:g}C246 {y+224:g} 178 {y+222:g} 134 {y+180:g}", s=ROYAL, sw=2.6).replace("/>", ' stroke-dasharray="7 5" marker-end="url(#a)"/>'))
-d.text(208, y + 78, "Wants freedom", 14, 1, RED, 140, "middle"); d.text(216, y + 230, "Needs his father", 14, 1, ROYAL, 150, "middle"); person(d, 214, y + 192, ROYAL, .85)
-y = d.text(20, y + 262, "\u201cAnd when he came to himself\u201d (Luke 15:17) is where the first road ends and the second begins.", 14, 0, INK, 360); d.save(y - 8)
+d = D("want-and-need", "How far is he from what he needs?"); y = d.y; b = y + 196
+d.add(P(f"M48 {y:g}V{b:g}H376", s=NAVY, sw=1.4)); d.text(48, y - 6, "Distance from his father", 12.5, 0, MUTED, 200)
+d.add(R(218, y, 158, 196, "#f3ead0") + P(f"M56 {b-8:g}C90 {b-30:g} 110 {b-130:g} 150 {b-152:g}S200 {b-172:g} 218 {b-172:g}", s=RED, sw=3.5) + P(f"M218 {b-172:g}C262 {b-164:g} 300 {b-70:g} 366 {b-8:g}", s=ROYAL, sw=3.5) + P(f"M218 {y:g}V{b:g}", s=NAVY, sw=1.2).replace("/>", ' stroke-dasharray="4 4"/>'))
+d.text(60, y + 20, "Driven by the want", 13.5, 1, RED, 160); d.text(368, y + 20, "Drawn by the need", 13.5, 1, ROYAL, 146, "end")
+for n, x, yy in ((1, 84, b - 40), (2, 150, b - 152), (3, 218, b - 172), (4, 340, b - 36)): d.dot(x, yy, n)
+y = b + 28
+for n, s in ((1, "\u201cGive me the portion of goods\u201d (verse 12)"), (2, "A far country, and then a famine (13\u201314)"), (3, "\u201cHe came to himself\u201d (17)"), (4, "His father \u201cran, and fell on his neck\u201d (20)")): d.dot(34, y, n); d.text(56, y + 5, s, 14, 0, INK, 325); y += 30
+d.save(y - 24)
 
 # 2.2
-d = D("bola-at-the-gate", "Which one do you believe?"); y = d.y
-d.add(R(20, y, 124, 196, "#f4f4f2", 0, GREY)); d.text(82, y + 94, "\u201cBola was generous.\u201d", 15, 1, MUTED, 104, "middle"); d.text(82, y + 218, "Told", 15, 1, MUTED, 100, "middle")
-d.add(R(156, y, 224, 196, SKY) + R(156, y + 160, 224, 36, SAND) + R(156, y + 54, 70, 108, WHITE, 0, NAVY, 1.4) + P(f"M150 {y+54:g}L191 {y+26:g}L234 {y+54:g}z", ROYAL) + R(236, y + 84, 5, 78, NAVY) + R(366, y + 84, 5, 78, NAVY) + "".join(P(f"M{x} {y+90:g}V{y+162:g}", s=GREY, sw=2) for x in (346, 354, 362)))
-person(d, 266, y + 176, RUST, 1.35); d.add(C(258, y + 91, 5, NAVY) + C(275, y + 91, 5, NAVY) + P(f"M280 {y+124:g}L300 {y+134:g}", s=SKIN, sw=6) + P(f"M296 {y+130:g}q2 -12 14 -11q12 0 12 11z", "#c98b4a", NAVY, 1)); person(d, 332, y + 176, GOLD, .9, "up")
-d.add(P(f"M204 {y+150:g}h30l-5 8h-20z", WHITE, NAVY, 1.3) + R(200, y + 158, 38, 4, WOOD)); d.text(268, y + 218, "Shown", 15, 1, ROYAL, 160, "middle")
-y = d.text(20, y + 246, "Look at her plate. \u201cI have already eaten,\u201d she tells her mother.", 14, 0, INK, 360); d.save(y - 8)
+d = D("bola-at-the-gate", "Read it like evidence"); y = d.y
+d.rect(20, y, 360, 34, "#f4f4f2", GREY); d.text(32, y + 22, "Told: \u201cBola was generous.\u201d", 14.5, 1, MUTED, 340); y += 54
+d.text(20, y, "Shown", 14.5, 1, ROYAL, 100); d.text(212, y, "What we work out", 14.5, 1, ROYAL, 168); y += 10; hline(d, 20, y, 380); y += 22
+for a, c in (("Bola broke the last of the bread at the gate.", "There is no more"), ("She gave the boy the larger piece.", "She chose this"), ("\u201cI have already eaten,\u201d she told her mother.", "She is hiding it"), ("Her plate was dry.", "She has not eaten")):
+    z = d.text(20, y, a, 14, 0, INK, 168); d.text(212, y, c, 14, 1, NAVY, 168); d.arrow(f"M190 {y-5:g}H206"); y = z + 4; hline(d, 20, y - 12, 380, "#d3dae2", 1); y += 8
+y = d.text(20, y + 6, "Nobody has said \u201cgenerous\u201d. The reader says it.", 14, 0, INK, 360); d.save(y - 8)
 
 # 2.3
-d = D("three-places-to-stand", "Where is the reader standing?"); y = d.y
-d.add(R(20, y, 360, 216, SKY) + R(20, y + 120, 360, 96, SAND) + P(f"M236 {y+120:g}C262 {y+150:g} 216 {y+180:g} 262 {y+216:g}H340C300 {y+180:g} 336 {y+150:g} 306 {y+120:g}z", WATER, DEEP, 1.4))
-person(d, 168, y + 196, ROYAL, 1.5); d.add(C(159, y + 101, 5, NAVY) + C(178, y + 101, 5, NAVY) + P(f"M196 {y+196:g}q-4 -28 12 -32q16 4 12 32z", "#e2cf9f", WOOD) )
-def eye(x, yy): d.add(P(f"M{x-17} {yy:g}q17 -17 34 0q-17 17 -34 0z", WHITE, NAVY, 2) + C(x, yy, 6, ROYAL) + C(x, yy, 2.5, NAVY))
-eye(168, y + 74); eye(74, y + 128); eye(282, y + 36); d.dot(168, y + 48, 1); d.dot(48, y + 128, 2); d.dot(254, y + 36, 3)
-d.add(P(f"M92 {y+130:g}L142 {y+134:g}M282 {y+50:g}L232 {y+116:g}M282 {y+50:g}L330 {y+116:g}", s=NAVY, sw=1.3).replace("/>", DASH)); y += 240
-for n, a, b in ((1, "First person", "\u201cMy hands would not stop shaking.\u201d"), (2, "Close third", "\u201cHalima hoped nobody could see her hands.\u201d"), (3, "Distant third", "\u201cA girl stood at the edge of the water.\u201d")):
-    d.dot(34, y + 3, n); z = d.text(58, y, a, 14, 1, NAVY, 316); y = d.text(58, z - 1, b, 14, 0, INK, 316) + 8
-d.save(y - 18)
+d = D("three-places-to-stand", "What may each narrator tell us?"); y = d.y; X = (206, 274, 342)
+for x, s in zip(X, ("First person", "Close third", "Distant third")): d.text(x, y + 4, s, 13, 1, NAVY, 62, "middle")
+y += 40; hline(d, 20, y - 6, 380)
+for s, v in (("What Halima sees and hears", (2, 2, 2)), ("What Halima thinks", (2, 2, 1)), ("Her own way of speaking", (2, 1, 0)), ("What the driver thinks", (0, 0, 1)), ("What she learns years later", (2, 0, 1))):
+    z = d.text(20, y + 16, s, 14, 0, INK, 150); m = (y + 16 + z) / 2 - 14
+    for x, k in zip(X, v): d.add(C(x, m, 9, WHITE, NAVY) + (C(x, m, 9, NAVY) if k == 2 else P(f"M{x} {m-9:g}a9 9 0 0 0 0 18z", NAVY) if k else ""))
+    y = z + 2; hline(d, 20, y - 6, 380, "#d3dae2", 1)
+y += 16; d.add(C(28, y, 7, NAVY, NAVY) + C(118, y, 7, WHITE, NAVY) + P(f"M118 {y-7:g}a7 7 0 0 0 0 14z", NAVY) + C(262, y, 7, WHITE, NAVY)); d.text(41, y + 5, "Freely", 13, 0, INK, 70); d.text(131, y + 5, "Sparingly", 13, 0, INK, 90); d.text(275, y + 5, "Not allowed", 13, 0, INK, 100)
+d.save(y + 14)
 
 # 3.1
 d = D("the-bottle-empties", "Pressure you can see"); y = d.y
@@ -126,9 +114,9 @@ y = d.text(20, y + 56, "If a reader needs to know about the bus, tell them later
 # 3.4
 d = D("the-crossed-gifts", "Each gift is for something already sold"); y = d.y
 d.text(78, y + 8, "Jim", 17, 1, ROYAL, 90, "middle"); d.text(322, y + 8, "Della", 17, 1, RUST, 90, "middle")
-bust(d, 78, y + 92, ROYAL, 17); d.add(P(f"M302 {y+44:g}q0 -22 20 -22q20 0 20 22q8 26 4 50h-48q-4 -24 4 -50z", "#5a3a20")); bust(d, 322, y + 92, RUST, 17, "#5a3a20")
+bust(d, 78, y + 92, ROYAL, 17); d.add(P(f"M302 {y+44:g}q0 -22 20 -22q20 0 20 22q8 26 4 50h-48q-4 -24 4 -50z", "#2a1d17")); bust(d, 322, y + 92, RUST, 17, "#2a1d17")
 def watch(x, yy): d.add(C(x, yy, 20, YEL, NAVY) + C(x, yy, 14, WHITE, NAVY) + P(f"M{x} {yy:g}v-9M{x} {yy:g}l6 4", s=NAVY, sw=2) + R(x - 4, yy - 28, 8, 7, YEL, 0, NAVY, 1))
-def hairs(x, yy): d.add("".join(P(f"M{x-15+i*6} {yy-20:g}q9 12 0 22t2 20", s="#5a3a20", sw=4) for i in range(6)) + R(x - 20, yy - 24, 40, 7, GOLD, 0, NAVY, 1))
+def hairs(x, yy): d.add("".join(P(f"M{x-15+i*6} {yy-20:g}q9 12 0 22t2 20", s="#2a1d17", sw=4) for i in range(6)) + R(x - 20, yy - 24, 40, 7, GOLD, 0, NAVY, 1))
 def chain(x, yy): d.add("".join(f'<ellipse cx="{x-30+i*12}" cy="{yy + (3 if i%2 else -3):g}" rx="8" ry="5" fill="none" stroke="{GREY}" stroke-width="2.6"/>' for i in range(6)))
 def comb(x, yy): d.add(P(f"M{x-24} {yy-4:g}q24 -22 48 0v6h-48z", RUST, NAVY, 1.2) + "".join(R(x - 23 + i * 6, yy + 2, 3, 16, RUST) for i in range(8)) + "".join(C(x - 12 + i * 12, yy - 6, 2.2, WHITE) for i in range(3)))
 d.text(78, y + 118, "sells his watch", 14, 0, INK, 130, "middle"); d.text(322, y + 118, "sells her hair", 14, 0, INK, 130, "middle"); watch(78, y + 160); hairs(322, y + 156)
@@ -146,14 +134,12 @@ for head_, a, b, la, lb in (("Three weeks of saying nothing", 330, 12, "3 weeks"
 y = d.text(20, y + 6, "Summary crosses the weeks. Scene stops the clock.", 14, 0, INK, 360); d.save(y - 8)
 
 # 4.2
-d = D("road-as-obstacle", "The road is part of the plot"); y = d.y
-d.add(R(20, y, 360, 226, "#c3ced8") + R(20, y + 108, 360, 118, "#a7b59f") + P(f"M20 {y+152:g}H380V{y+206:g}H20z", "#8b8f94") + P(f"M20 {y+179:g}H380", s=WHITE, sw=3).replace("/>", ' stroke-dasharray="16 12"/>') + P(f"M208 {y+108:g}C232 {y+140:g} 186 {y+176:g} 224 {y+226:g}H316C284 {y+180:g} 326 {y+146:g} 288 {y+108:g}z", "#a08258", "#7d6440", 1.6) + "".join(P(f"M{230+i*3} {y+134+i*22:g}q12 -6 24 0t24 0", s="#c9ae84", sw=2) for i in range(4)))
-d.add(P(f"M324 {y+108:g}v-26h46v26z", WHITE, NAVY, 1.4) + P(f"M318 {y+82:g}L347 {y+62:g}L376 {y+82:g}z", RUST)); d.text(347, y + 52, "Market", 14, 1, NAVY, 70, "middle")
-d.add(R(26, y + 106, 78, 58, ROYAL, 0, NAVY, 1.4) + R(104, y + 126, 34, 38, YEL, 0, NAVY, 1.4) + R(112, y + 131, 20, 14, "#dcebf7", 0, NAVY, 1) + C(48, y + 168, 11, NAVY) + C(48, y + 168, 4, WHITE) + C(118, y + 168, 11, NAVY) + C(118, y + 168, 4, WHITE))
-person(d, 184, y + 206, GOLD, 1.15); d.add(C(177, y + 134, 4, NAVY) + C(192, y + 134, 4, NAVY)); 
-for x in (148, 160, 154): d.add(P(f"M{x-9} {y+(208 if x != 154 else 190):g}q-2 -20 9 -22q11 2 9 22z", "#e2cf9f", WOOD, 1.2))
-d.add("".join(P(f"M{30+i*23+(j%2)*10} {y+8+j*26:g}l-4 12", s="#eef3f7", sw=1.4) for i in range(15) for j in range(4) if not (j > 1 and i > 11)))
-y = d.text(20, y + 252, "What she wants is on the other side. How she crosses will tell us who she is.", 14, 0, INK, 360); d.save(y - 8)
+d = D("road-as-obstacle", "A map of the problem"); y = d.y
+d.add(R(20, y, 360, 230, "#f4f1e8", 0, NAVY, 1.2) + P(f"M176 {y:g}C196 {y+60:g} 168 {y+120:g} 206 {y+230:g}H258C222 {y+130:g} 250 {y+60:g} 226 {y:g}z", "#a9bccb", DEEP, 1.3) + P(f"M52 {y+118:g}H182M236 {y+118:g}H346", s=NAVY, sw=5) + P(f"M184 {y+118:g}H234", s=RED, sw=4).replace("/>", ' stroke-dasharray="3 8"/>') + P(f"M62 {y+130:g}C90 {y+206:g} 150 {y+208:g} 206 {y+206:g}M256 {y+206:g}C300 {y+206:g} 330 {y+176:g} 344 {y+130:g}", s=NAVY, sw=1.8).replace("/>", ' stroke-dasharray="6 5"/>') + P(f"M206 {y+200:g}H256M206 {y+212:g}H256", s=NAVY, sw=1.6))
+d.add(C(52, y + 118, 8, GOLD, NAVY) + C(346, y + 118, 8, GOLD, NAVY)); d.text(32, y + 82, "Halima, with three sacks", 13, 1, NAVY, 110); d.text(368, y + 82, "Market closes at noon", 13, 1, NAVY, 100, "end"); d.text(264, y + 24, "River in flood", 13, 1, DEEP, 110)
+d.dot(209, y + 92, 1); d.dot(120, y + 186, 2); d.dot(80, y + 144, 3); y += 256
+for n, s in ((1, "Wade across: quick, and she may lose the maize"), (2, "Walk to the bridge: safe, and she will be late"), (3, "Ask the lorry driver: she must trust a stranger")): d.dot(34, y, n); y = d.text(56, y + 5, s, 14, 0, INK, 320) + 12
+d.save(y - 24)
 
 # 4.3
 d = D("said-and-meant", "What they say, and what they mean"); y = d.y

@@ -149,6 +149,10 @@ When drafting for a leader (pastor, principal, executive):
 - **Format for delivery**: large font (14 to 16 point), double-spaced, short paragraphs, page numbers, pauses marked, names spelled phonetically if needed.
 - **Rehearse** with them if possible; adjust what doesn't sound natural.
 - **Confidentiality**: the speech is theirs. Don't claim credit unless agreed.
+
+### Remember it
+![Memory chart. The first letters spell a word: Build it with SPEAK. S Situation: what is the occasion?; P People: who will be listening?; E Essence: one sentence they will repeat; A Arrangement: open, three points, close; K Kindness to the ear: short, rhythmic, said aloud.](/courses/speechwriting/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
+
 ### Quiz
 ? Which speech should be brief and accurate with names and titles?
 * A vote of thanks

@@ -715,6 +715,17 @@ Spell character names the same way every time, keep scene headings consistent, a
 ### Formatting for church productions
 Church drama teams may not use professional formats. A clear, consistent layout with character names, dialogue and simple directions is enough, as long as everyone can follow it.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A short script with outline and logline". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one sentence on what the piece is about, and 200–400 words of the draft. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What did you see? Name one picture that stayed with you.
+2. Where did you drift or get lost? Quote the exact words.
+3. What do you want to know next?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Using prose formatting for scripts.
 - Inconsistent scene headings and character names.
@@ -1269,6 +1280,9 @@ Ask festival juries or producers for feedback where possible, and use it in your
 
 ### Try it
 Write a one-minute verbal pitch and a one-page pitch document for a script you have written. Find two opportunities (festival, competition, church event or radio station) and note their requirements.
+
+### Remember it
+![Memory chart in rows and columns: Three acts at a glance. Columns: Act 1, Act 2, Act 3. Job, Set up, Confront, Resolve; Length, A quarter, A half, A quarter; Hero, Wants, Struggles, Chooses; Trouble, Arrives, Grows, Peaks; Ends with, No way back, All seems lost, A new normal.](/courses/scriptwriting-for-stage-and-screen/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Pitch briefly: title, form, logline, relevance, producibility and why you.

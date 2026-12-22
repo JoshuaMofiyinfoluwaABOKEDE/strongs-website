@@ -454,6 +454,17 @@ The paragraph states the objection fairly, concedes what is true, adapts (other 
 ### When the other side is right
 Sometimes, while answering objections, you discover that the other side has the better case. Honest writers change their thesis when that happens. Narrow it ("in the town centre only"), qualify it ("for a trial period of one term"), or, if the evidence demands, reverse it. This is not failure; it is the purpose of reasoning. An essay that reaches a sound conclusion after real testing is worth more than one that defends a weak position to the end.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "An argumentative essay with argument map and response to critique". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main claim in one sentence, and your strongest section so far (200–400 words). Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What is the claim? Put it in your own words.
+2. Which reason persuaded you most, and what is it resting on?
+3. What is the best objection that has not been answered?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Ignoring objections altogether.
 - Choosing a weak objection to knock down easily.
@@ -969,6 +980,9 @@ Examination arguments often come in a set form, and the form carries marks. An a
 
 ### Try it
 Set a timer for 45 minutes and write an argumentative essay on one of these: "Should churches charge fees for weddings in their halls?", "Should secondary school students do community service?", "Should local languages be used to teach primary school pupils?" Use the time plan. Then revise it using the seven-step order and note what you changed.
+
+### Remember it
+![Memory chart: One paragraph of argument. Point: what I claim; Reason: why it is so; Evidence: how we know; Link: how that proves the point; Objection: what others would say; Answer: why my point still stands.](/courses/argumentative-and-persuasive-essays/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Revise from thesis to reasons, evidence, reasoning, objections, integrity, then style.

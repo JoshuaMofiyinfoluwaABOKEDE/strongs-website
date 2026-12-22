@@ -436,6 +436,17 @@ In Nigerian English we hear "Please on the fan" and "Off the light". In Standard
 
 > **After:** "The committee met to discuss the welfare of members. After much deliberation, members requested an increase in dues and emphasised prompt payment. The chairman congratulated the treasurer on her report and urged everyone to cope with the new rate, which will result in better services."
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A formal letter and report free of common errors". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one passage of 100–200 words as it was, and the same passage after your changes. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Is the meaning still the same? Point to anything that has shifted.
+2. Which change helped most, and why?
+3. What did the writer miss? Name the rule as well as the place.
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Adding *about*, *for* or *on* after verbs that take a direct object.
 - Adding *up*, *out* or *back* to verbs that do not need them.
@@ -955,6 +966,9 @@ The revision is also more **specific**: it names the community, the time and the
 
 ### Try it
 Choose one formal letter (to a school, council, bank or employer) and one short story scene with two Nigerian characters. Write both on the same topic (for example, a broken borehole). In the letter, use formal Standard English; in the scene, let the characters speak natural Nigerian English. Note how your choices differ.
+
+### Remember it
+![Memory chart in pairs: Ten pairs to know by heart. Columns: Often heard, Standard form. discuss about it, discuss it; The meeting will hold, will take place; furnitures, furniture; an advice, some advice; borrow me a pen, lend me a pen; I am hearing you, I can hear you; reply me, reply to me; off the light, turn off the light; I and my wife, my wife and I; return back, return.](/courses/common-errors-in-nigerian-english/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Modern formal English is plain, polite and direct, not grand.

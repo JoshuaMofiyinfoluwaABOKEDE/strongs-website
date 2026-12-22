@@ -30,7 +30,7 @@ When King David sinned with Bathsheba and arranged Uriah's death, the prophet Na
 Jesus "spake... unto the multitude in parables; and without a parable spake he not unto them" (Matthew 13:34). The prodigal son, the Good Samaritan and the lost sheep are among the best-known stories ever told. They are short, vivid and full of meaning.
 
 ### What fiction can do
-![King David holds up a shield. A straight arrow marked You have sinned stops at the shield. A curved dotted line marked A poor man had one lamb goes over it and reaches him.](/courses/short-story-writing/past-the-shield.svg "An accusation meets the shield. A story goes round it.")
+![A graph of how guarded David is. If he is accused the line rises and stays high. As Nathan tells the story the line falls, so that he has already judged the rich man when he hears, Thou art the man.](/courses/short-story-writing/past-the-shield.svg "An accusation raises a defence. A story lets the hearer reach the verdict himself.")
 
 Fiction is invented story, but it can tell the truth about people, sin, grace, suffering and hope.
 
@@ -319,7 +319,7 @@ A character's **desire** (or goal) is what they consciously pursue in the story.
 - **Visible:** the reader can see them pursuing it through actions.
 
 ### Need: what the character truly lacks
-![A map with a father's house on the left. A solid road marked wants freedom runs to a far country on the right. A dotted road marked needs his father turns back to the house.](/courses/short-story-writing/want-and-need.svg "The story of the lost son is the distance between these two roads.")
+![A graph of the lost son's distance from his father in Luke 15. It climbs while he follows what he wants, turns when he comes to himself, and falls as he goes home.](/courses/short-story-writing/want-and-need.svg "The turning point is the moment when the want gives way to the need.")
 
 Many strong stories also have a **need**: a deeper lack the character may not recognise. The tension between desire and need creates meaning.
 
@@ -396,7 +396,7 @@ Secondary characters, such as friends, parents and rivals, should each serve the
 "Ye shall know them by their fruits" (Matthew 7:16). In stories, as in life, character is shown most clearly by what people do. Zacchaeus ran ahead and climbed a sycamore tree to see Jesus (Luke 19:4); the action tells us more about his longing than any description could. This lesson teaches the ways writers reveal character, and why showing usually works better than telling.
 
 ### Showing and telling
-![Two panels. The first holds only the words Bola was generous. The second shows a girl giving her last piece of bread to a small boy at a gate while her own plate is empty.](/courses/short-story-writing/bola-at-the-gate.svg "We believe the second panel, because we saw it ourselves.")
+![The sentence Bola was generous stands alone at the top. Below it four actions are matched with what a reader works out from each: no bread is left, she chose this, she is hiding it, she has not eaten.](/courses/short-story-writing/bola-at-the-gate.svg "Give the reader the facts in the left column, and trust them with the right.")
 
 | Telling | Showing |
 |---|---|
@@ -482,7 +482,7 @@ The book of Nehemiah begins in the first person: "And it came to pass... as I wa
 | Second person | "You see the river rising." | Unusual, immediate | Can feel forced; rarely sustained |
 
 ### Choosing a point of view
-![A girl stands beside a flooded road. Three eyes mark three positions: inside her head, just behind her shoulder and high above the river.](/courses/short-story-writing/three-places-to-stand.svg "Before you write, decide where the reader is standing.")
+![A table of what three kinds of narrator may tell. First person and close third may give Halima's thoughts freely but never the driver's. A distant narrator may enter either, sparingly.](/courses/short-story-writing/three-places-to-stand.svg "Learn the empty circles. Most point-of-view slips happen there.")
 
 Ask:
 1. Whose story is it? Who has the most at stake?
@@ -1170,7 +1170,7 @@ Jacob slept with a stone for a pillow at a place he later named Bethel (Genesis 
 - **Physical conditions:** weather, noise, light, smells.
 
 ### Setting that works
-![Rain falls on a road cut by brown water. A girl stands on one side with three sacks of maize. A lorry waits behind her, and the market is on the far side.](/courses/short-story-writing/road-as-obstacle.svg "Remove the water and there is no story. That is a setting doing its work.")
+![A map. Halima stands west of a flooded river and the market lies to the east. Three choices are marked: wade across, walk to the bridge, or ask the lorry driver.](/courses/short-story-writing/road-as-obstacle.svg "Every way across costs her something. That is a setting doing its work.")
 
 | Setting as | Example |
 |---|---|
@@ -1711,6 +1711,9 @@ A writing group gives regular deadlines, honest feedback and encouragement. Meet
 :::
 
 **For your project:** Make your submissions record with five columns: title, place, date sent, reply, next step. Fill in the first row.
+
+### Remember it
+![Memory chart in rows and columns: One story, five questions. Columns: Opening, Middle, Turn, End. Want, Shown, Blocked, Tested, Met or lost; Cost, Hinted, Rising, Highest, Paid; Choice, None yet, Small ones, The big one, Lived with; Place, One detail, In the way, Close up, Seen again; Theme, Hidden, Hidden, Felt, Echoed.](/courses/short-story-writing/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Share stories through magazines, Christian publications, competitions, anthologies and your own platforms.

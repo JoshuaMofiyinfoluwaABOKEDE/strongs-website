@@ -519,6 +519,17 @@ Before sending, check: text is at least 14 pixels on phones; colour contrast is 
 ### One primary action
 Even long emails should have one primary call to action, repeated if necessary, with any secondary links visually quieter.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A complete email marketing programme". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your brief in three sentences and the first piece you have drafted. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. Who is this for, and what are they being asked to do?
+2. Which claim did you believe, and which did you doubt? Quote the words.
+3. What would stop you from acting today?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - **Many competing CTAs.**
 - **"Click here" links.**
@@ -1114,6 +1125,9 @@ A ministry with 6,000 subscribers sent everyone the same weekly email about all 
 ### Try it
 Design a segmentation plan for an organisation with at least five segments, and write a preference centre (options and short descriptions). Then take one email and write three personalised versions for three segments. Finally, write a short email privacy notice and check it against the ethics list.
 
+### Remember it
+![Memory chart drawn as a circle: The life of a subscriber. Permission: they said yes; Welcome: keep the first promise; Nurture: be useful, often; Offer: one email, one action; Thank: after they buy or give; Win back: ask, or let them go.](/courses/email-marketing-copywriting/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
+
 ### Key takeaways
 - Segment by interest, stage, behaviour, role and location to make emails relevant.
 - Personalise content, timing and offers, with fallbacks for missing data.
@@ -1184,6 +1198,20 @@ Choose a real business, course, school, church, ministry or NGO. Create a comple
 9. **Segmentation and ethics**: at least five segments, a preference centre and a short privacy notice.
 
 Submit everything as one document.
+
+**Marking guide (100 marks)**
+
+| Area | Marks | What the marker looks for |
+|---|---|---|
+| Permission and audience | 15 | Clear consent; segments that change what is sent |
+| Usefulness | 25 | Emails a reader would miss; honest offers |
+| Sequence | 20 | Right message at the right time; no gaps or repeats |
+| Writing | 25 | Honest subject lines; one idea and one action in each email |
+| Measurement and presentation | 15 | Sensible metrics and tests; clean copy; working details |
+
+A strong project scores 80 or more. If yours is sent back, the marker will name the area to improve. Never invent a testimonial, a customer or a result; leave a marked space for what you still have to collect.
+
+**Model extract:** "Welcome email 1. Subject: 'Your sermon notes template is here.' Preview: 'And one question for you.' Body: 'Here is the template you asked for. It takes about ten minutes to fill in. May I ask one thing? Do you teach adults, teenagers or children? Press reply and type one word. I will send only what fits.'" (Illustrative example.)
 
 @final
 ? Why should an organisation build an email list rather than rely only on social media?

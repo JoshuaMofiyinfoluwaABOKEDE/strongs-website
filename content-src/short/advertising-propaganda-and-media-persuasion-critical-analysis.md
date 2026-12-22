@@ -643,6 +643,17 @@ No nation is protected by its virtue. In our own country rumours, recorded sermo
 
 The first turns a crime into a people, and grief into permission. The second honours the dead by name, says what is known and by whom, shows that both communities have reasonable voices and gives practical help. It is no less serious about the murder. It is *more* serious, because it is trying to prevent the next one.
 
+### Midpoint review: share your work so far
+You are halfway to your final project, "A critical media portfolio". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your question or thesis in one sentence, and one paragraph of analysis with its evidence. Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What does the writer claim about the text, image or practice?
+2. Does the evidence show it, or only sit beside it?
+3. What other explanation is possible?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
 ### Common mistakes
 - Studying atrocities as though only monsters took part.
 - Claiming that propaganda alone caused a genocide.
@@ -1105,6 +1116,9 @@ It begins with good, explains the trick, avoids insulting anyone, offers an alte
 
 ### Try it
 Write a layered response of 100 to 130 words to a false or misleading claim already known in your community. Then adapt the 45-minute plan for a real group, choosing your own example and one Scripture passage or proverb.
+
+### Remember it
+![Memory chart in rows and columns: The seven classic devices. Columns: What it does, Ask. Name-calling, Bad label, Is it fair?; Glittering words, Good label, Meaning what?; Transfer, Borrows honour, Is there a link?; Testimonial, Uses a face, Do they know?; Plain folks, 'I am like you', Is that true?; Card stacking, Hides one side, What is missing?; Bandwagon, 'All agree', Do they? So what?.](/courses/advertising-propaganda-and-media-persuasion-critical-analysis/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
 ### Key takeaways
 - Begin with the truth, mention the falsehood once, explain the trick and return to the truth.
