@@ -58,6 +58,24 @@ for (const file of files) {
     });
     qs(f, `${w} quiz`, m.quiz, 4);
   });
+  // Upgraded courses carry "@standard 2": answers to practice, real pictures, fair quizzes and a marking guide.
+  if (c.standard === "2") {
+    (c.modules ?? []).forEach((m, i) => (m.lessons ?? []).forEach((l, j) => {
+      const where = `module ${i + 1} lesson ${j + 1}`;
+      if (!/^:::answers.*\n[\s\S]+?\n:::$/m.test(l.body)) say(f, `${where}: practice needs an ":::answers" block that is closed with ":::"`);
+      const pics = [...l.body.matchAll(/^!\[([^\]]*)\]\((\S+)(?: "([^"]*)")?\)$/gm)];
+      if (!pics.length) say(f, `${where}: needs at least one picture`);
+      for (const [, alt, src, cap] of pics) {
+        if (alt.length < 20) say(f, `${where}: picture ${src} needs a fuller description for people who cannot see it`);
+        if (!cap) say(f, `${where}: picture ${src} needs a caption`);
+        if (src.startsWith("/") && !fs.existsSync(path.join("public", src))) say(f, `${where}: picture ${src} is missing`);
+      }
+    }));
+    const all = [...(c.modules ?? []).flatMap((m) => m.quiz ?? []), ...(c.final ?? [])];
+    const guess = all.filter((q) => q.options.every((o, k) => k === q.answer || o.length < q.options[q.answer].length)).length / all.length;
+    if (guess > 0.35) say(f, `the right answer is the longest option in ${Math.round(guess * 100)}% of questions (limit 35%)`);
+    if (!/marking guide/i.test(c.assignment?.body ?? "")) say(f, "assignment needs a marking guide");
+  }
   if (!c.assignment?.title || words(c.assignment?.body ?? "") < 40) say(f, "needs a practical assignment (40+ words)");
   qs(f, "final", c.final, 8);
 }

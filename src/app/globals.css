@@ -338,10 +338,12 @@
     margin-top: 0.35em;
   }
   & blockquote {
-    border-left: 3px solid var(--color-gold);
-    padding-left: 1.1em;
-    font-style: italic;
+    border-block: 1px solid var(--color-steel);
+    padding: 0.9em 0.25em;
     color: var(--color-navy);
+  }
+  & blockquote > * + * {
+    margin-top: 0.75em;
   }
   & a {
     text-decoration: underline;
@@ -349,6 +351,41 @@
   & img {
     border-radius: 1rem;
     max-width: 100%;
+  }
+  & figure {
+    margin-block: 1.6em;
+  }
+  & figure img {
+    width: 100%;
+    max-width: 30rem;
+    height: auto;
+    margin-inline: auto;
+    border: 1px solid var(--color-line);
+    border-radius: 2px;
+  }
+  & figcaption {
+    max-width: 30rem;
+    margin: 0.6em auto 0;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    color: var(--color-muted);
+  }
+  & details.answers {
+    border: 1px solid var(--color-steel);
+    border-radius: 2px;
+    background: #fff;
+  }
+  & details.answers > summary {
+    cursor: pointer;
+    padding: 0.8em 1em;
+    font-weight: 600;
+    color: var(--color-navy);
+  }
+  & details.answers > div {
+    padding: 0 1em 1em;
+  }
+  & details.answers > div > * + * {
+    margin-top: 0.8em;
   }
   & code {
     background: var(--color-mist);
@@ -378,6 +415,10 @@
     text-align: left;
     vertical-align: top;
     min-width: 9rem;
+    @media (max-width: 39.99rem) {
+      min-width: 6rem;
+      padding: 0.45em 0.5em;
+    }
   }
   & th {
     background: var(--color-mist);

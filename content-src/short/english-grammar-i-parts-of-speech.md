@@ -1122,6 +1122,8 @@ Although English can produce endless sentences, almost all of them are built on 
 
 Every longer sentence is one of these patterns with extra words added.
 
+In patterns 4 and 7 the adverbial is **required**: "They live" and "She put the files" sound unfinished without it. Other adverbials are optional extras and do not change the pattern. "The youth fellowship meets on Fridays" is still S V, because "The youth fellowship meets" is complete.
+
 ### Objects and pronoun case
 Objects take the object form of pronouns (me, him, her, us, them). Complements after "be" traditionally take the subject form in very formal English ("It is I"), but "It is me" is normal in everyday English. For formal writing, rephrase to avoid the problem: "I am the one who called."
 
@@ -1147,10 +1149,10 @@ When a sentence becomes confusing, strip it back to its basic pattern. "The deci
 | Sentence | Pattern |
 |---|---|
 | "The committee appointed Mrs Ogu treasurer." | S V O C |
-| "The youth fellowship meets on Fridays." | S V A |
+| "The new clinic is behind the market." | S V A |
 | "Grandmother told the children a story." | S V IO O |
 | "The hall looked beautiful." | S V C |
-| "The ushers arranged the chairs neatly." | S V O A |
+| "The ushers placed the chairs in the hall." | S V O A |
 
 ### Common mistakes
 - Leaving out required objects: "I enjoyed at the party," "She put on the table."
@@ -1534,7 +1536,7 @@ Act as the grammar editor for a real or realistic document. Submit everything as
 
 1. **Source text** (300–500 words): choose a piece that contains errors, such as a church bulletin, a school notice, an old essay of your own, a business flyer or a WhatsApp broadcast. Remove names and private details. If you cannot find one, write a passage of your own containing at least 20 errors drawn from this course.
 2. **Labelled extract**: take any 60 consecutive words from the text and label every word with its part of speech in a table.
-3. **Sentence analysis** (8 sentences from the text): for each, identify the simple subject, the finite verb and the sentence pattern (S V, S V O, S V C, S V O O or S V O C), and state its structure (simple, compound, complex or compound-complex).
+3. **Sentence analysis** (8 sentences from the text): for each, identify the simple subject, the finite verb and the sentence pattern (S V, S V O, S V C, S V A, S V IO O, S V O C or S V O A), and state its structure (simple, compound, complex or compound-complex).
 4. **Error log**: a table listing at least 20 errors, with columns for the error, the part of speech involved, the correction and a one-sentence explanation of the rule.
 5. **Corrected text**: the full passage with all errors corrected.
 6. **Practice sheet** (for another learner): ten exercises of your own on the parts of speech you found most often in errors, with an answer key.

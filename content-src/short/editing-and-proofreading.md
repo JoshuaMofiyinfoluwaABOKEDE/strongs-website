@@ -374,9 +374,9 @@ Before (from a ministry newsletter):
 "There was the holding of the medical outreach at Ogbere village on the 12th. A total number of 214 persons were attended to by our team of medical personnel. Malaria was the commonest complaint. It is important to note that drugs were given free of charge. There was much joy." (Illustrative example.)
 
 After:
-"On 12 May our medical team held an outreach at Ogbere village and treated 214 people. Malaria was the most common complaint. All medicines were free, and many families went home rejoicing."
+"On 12 May our medical team held an outreach at Ogbere village and treated 214 people. Malaria was the most common complaint. All medicines were free. There was much joy."
 
-What changed: "There was the holding of" became an active verb; "a total number of… persons were attended to by" became "treated… people"; "It is important to note that" was cut; vague "much joy" became a concrete picture; the date was completed, with a query: "AU: I've assumed May; please confirm the month."
+What changed: "There was the holding of" became an active verb; "a total number of… persons were attended to by" became "treated… people"; "It is important to note that" was cut; and the missing month was supplied, with a query: "AU: I've assumed May; please confirm the month." The vague "much joy" was left alone, with a second query: "AU: Can you add one thing you saw or heard that showed this joy?" A line editor may not invent the detail, however well it would read.
 
 ### Editing writers of English as an additional language
 Many Nigerian writers think in Yoruba, Hausa, Igbo, Pidgin or another language and write in English. Their sentences may carry patterns from their first language ("He is having two children", "I am coming" meaning "I'll be back"). Correct these where readers outside the writer's community would be confused, but keep idioms and images that enrich the text and are understood. Never mock or lecture; simply make the correction and, if helpful, add a short note. The courses Nigerian English and World Englishes explain these patterns.

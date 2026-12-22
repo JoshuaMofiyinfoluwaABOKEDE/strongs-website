@@ -42,6 +42,19 @@ Reference documents (claude.ai Docs; read only if needed): Draft 3 Curriculum Au
 - Write lessons in British English (organise, programme, colour).
 - A merged or removed course gets `@retired` under its title: it leaves the catalogue and closes to new learners, and enrolled learners keep access.
 
+## Standard 2: upgraded courses (from 22 December 2026)
+
+`fundamentals-of-copywriting.md` is the model. Add `@standard 2` to the header and the checker enforces the parts marked (checked).
+
+- **Practice with answers (checked).** `### Try it` has three short tasks (spot it, fix it, write it), then answers the learner opens after trying, then `**For your project:**`. Write the answers as `:::answers Try first, then open the answers`, the answers, and `:::` on its own line. Explain why, and offer "one good answer", not the only one.
+- **Pictures that teach (checked).** At least one in every lesson: a scene, chart, comparison or process that shows what words cannot. On its own line: `![full description for people who cannot see it](/courses/<slug>/<name>.svg "caption")`. Files go in `public/courses/<slug>/`.
+- **They must not look AI-made.** Printed-textbook style: navy with a little ochre, square edges, thin lines, STRONGS fonts, plain numbered circles. No rounded pastel cards, glows, gradients, stock pictures or AI-made people. Drop a picture that is only words in boxes. Draw at 400 units wide so it reads on a phone. Say so when figures in a chart are invented. `scripts/copywriting-diagrams.py` holds the drawing tools; look at every picture before committing.
+- **Complete texts.** At least one real, public-domain or licensed text studied whole, with its source, and one finished model piece explained part by part.
+- **Midpoint review.** Learners share a draft in the course forum and answer three set questions about two classmates' drafts.
+- **Fair quizzes (checked).** The right answer may be the longest option in at most 35% of questions. At least half ask the learner to judge a real sentence or situation.
+- **Marking guide (checked)** with marks, and a model extract.
+- **Honesty.** Label invented examples. Never ask learners to invent a testimonial. No health, money or exam promise that could not be proved.
+
 ## STRONGS content standard (Philippians 4:8)
 
 No sexual content or innuendo; love, courtship and marriage written with honour. No profanity. Evil, crime and violence only with their consequences, never for entertainment. Never present the occult as good or harmless. No romance, horror or occult-centred genres. No deception. No mockery of any tribe, ethnicity, sex, disability, class or faith. Scripture quoted accurately and never twisted.

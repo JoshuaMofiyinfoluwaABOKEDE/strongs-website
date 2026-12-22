@@ -987,7 +987,7 @@ A school development plan might open with a one-page summary for parents and sta
 ### Worked example: a funeral announcement
 A family writes to announce the death of an elder. (Illustrative example.)
 **Mismatched (advert register):** "Join us for an AMAZING celebration of life!!! Don't miss it! Free food and music!"
-**Matched (dignified register):** "With gratitude to God for a life well lived, the Adebayo family announces the passing of Deacon Samuel Adebayo, aged 84. The funeral service will hold at St Peter's Church, Ogbomoso, on Friday 14 March at 10 a.m. Friends and well-wishers are warmly invited."
+**Matched (dignified register):** "With gratitude to God for a life well lived, the Adebayo family announces the passing of Deacon Samuel Adebayo, aged 84. The funeral service will take place at St Peter's Church, Ogbomoso, on Friday 14 March at 10 a.m. Friends and well-wishers are warmly invited."
 
 Nigerian funerals of elders are often celebrations, and joy is fitting; but the register remains dignified.
 

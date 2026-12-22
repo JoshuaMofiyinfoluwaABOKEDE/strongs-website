@@ -12,6 +12,16 @@ Rules from the Draft 3 decisions (December 2026):
 - Where a row says **Deepen**, rewrite the existing course file of that slug at full depth under the new title, keeping its slug so enrolled learners keep their progress. Where a row says **Revised**, the live course has already been renamed or merged under Draft 3.
 - Merged courses are retired with `@retired` (hidden, closed to new learners; enrolled learners keep access). Retired so far: `english-grammar-ii-the-sentence` (merged into Parts of Speech and Sentence Structure), `english-grammar-and-advanced-composition` (removed as a duplicate).
 
+## Upgrades to Standard 2 (before Batch 14)
+
+Batch 14 waits until the pilots are done. See "Standard 2" in CLAUDE.md.
+
+| Course | Status |
+|---|---|
+| Fundamentals of Copywriting | upgraded, waiting for review |
+| Christian Writing Foundations | next |
+| Short Story Writing | to do |
+
 # Division 1: Language and Writing Foundations (96 courses)
 
 ## Department 1: Foundations of Writing (59 courses)

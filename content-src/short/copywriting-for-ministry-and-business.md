@@ -906,7 +906,7 @@ Show the full price, or say clearly what is extra.
 - Going along with dishonest requests to please a client.
 
 ### Try it
-Find three adverts, flyers or posts that make doubtful claims. Rewrite each to be honest and still persuasive. Then write two genuine-style testimonials with the permission details you would need.
+Find three adverts, flyers or posts that make doubtful claims. Rewrite each to be honest and still persuasive. Then ask one real customer or member the questions in this lesson, write up their answer in their own words, and note the permission you would need before publishing it. If you cannot reach anyone yet, write only the questions and the permission request. Do not make up a testimonial.
 
 ### Key takeaways
 - Honesty is the foundation of Christian copywriting.
