@@ -156,7 +156,7 @@ Department id: `rhetoric`
 | # | Course | Level | Size | Slug | Status |
 | --- | --- | --- | --- | --- | --- |
 | 13 | Petitions, Open Letters and Manifestos | Intermediate | Comprehensive | `petitions-open-letters-and-manifestos` | written |
-| 14 | Visual Rhetoric | Intermediate | Essential | `visual-rhetoric` | planned |
+| 14 | Visual Rhetoric | Intermediate | Essential | `visual-rhetoric` | written |
 | 15 | Digital Rhetoric and Online Persuasion | Intermediate | Essential | `digital-rhetoric-and-online-persuasion` | planned |
 | 16 | Advertising, Propaganda and Media Persuasion: Critical Analysis | Intermediate | Comprehensive | `advertising-propaganda-and-media-persuasion-critical-analysis` | planned |
 | 17 | Rhetorical Analysis Essays | Intermediate | Essential | `rhetorical-analysis-essays` | planned |
