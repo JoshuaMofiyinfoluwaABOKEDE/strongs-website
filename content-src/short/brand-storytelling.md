@@ -3,10 +3,11 @@
 @category copywriting
 @level Intermediate
 @effort 3–4 hours a week
+@standard 2
 @summary Find, shape and tell the true stories that make a business, school, church or charity memorable and trusted: origin stories, customer stories, brand narratives, voice, manifestos and stories across every channel.
-@about People forget facts and remember stories. The brands that people love, trust and talk about are the ones whose stories they know: why the founder started, what the brand stands for, whose lives it has changed. Brand storytelling is the discipline of finding those true stories and telling them consistently, so that every advert, About page, social post, pitch and conversation adds to one coherent narrative. In this course you will learn why stories work on the human mind, how to find the story inside any organisation, how to use proven story structures (including making the customer the hero), and how to build a brand narrative with purpose, positioning, voice and a manifesto. You will then learn to tell stories across channels (About pages, video, social media, case studies, speeches and fundraising) and to tell them truthfully and with dignity, especially when telling stories about vulnerable people. Every lesson includes worked examples from Nigerian businesses, schools, churches and non-profits, common mistakes, practical exercises and key takeaways.
+@about People forget facts and remember stories. The organisations that people trust and talk about are often those whose stories they know: why somebody began, what they refuse to compromise, whose life changed. Brand storytelling is the work of finding those true stories and telling them well, so that every advert, About page, post and conversation adds to one picture. In this course you will learn why stories work, how to dig for them in interviews, and how to use proven shapes, with the customer as the hero. You will build a brand narrative with a purpose, a position, a voice and a manifesto. Then you will tell stories in case studies, posts, films and appeals, truthfully and with dignity. Every lesson has a graph, map or marked-up text, and three exercises with answers you open after trying. You will study one complete story from 1901, about three ruined kilns and a pawned watch, and a finished About page explained part by part. Halfway through, you will share a draft. Examples come from Nigerian businesses, schools, churches and charities.
 @audience Business owners and founders, marketers and brand managers, copywriters, church and ministry communicators, NGO and fundraising staff, school administrators and content creators.
-@prerequisites None, though Fundamentals of Copywriting will help.
+@prerequisites None: open to everyone. It builds on Landing Page Copywriting and leads to Conversion Copywriting.
 @objectives
 - Explain why stories are remembered and trusted more than facts alone
 - Find the origin, purpose, values and customer stories inside any organisation
@@ -25,7 +26,9 @@
 ## The power of story | Matthew 13:34; 2 Samuel 12:1-7
 When the prophet Nathan needed to confront King David about his sin with Bathsheba, he did not begin with an accusation. He told a story about a rich man who took a poor man's only lamb. David was furious at the rich man, and then Nathan said four words: "Thou art the man" (2 Samuel 12:7). The story went past David's defences and reached his conscience. Jesus taught the same way: "without a parable spake he not unto them" (Matthew 13:34). The sower, the lost son, the good Samaritan: two thousand years later, people who have never opened a Bible know these stories.
 
-Stories have that power because they are how human beings make sense of the world. Brand storytelling uses that power, honestly, to help people understand, remember and trust an organisation.
+Stories have that power because they are how human beings make sense of the world. Brand storytelling uses that power, honestly, to help people understand, remember and trust an organisation. (In this course, organisations, people and results in the examples are invented for teaching unless a real source is named.)
+
+![A sketch of how guarded King David was as Nathan spoke. His guard is high at the start, falls as he hears of the poor man and his lamb, and is gone when he cries out in anger. Then come four words: Thou art the man.](/courses/brand-storytelling/past-the-guard.svg "Nathan's story, 2 Samuel 12:1–7. By the time David saw that it was about him, he had already judged it. (A sketch of the idea.)")
 
 ### Why stories work
 - **Stories are remembered.** People forget lists of facts quickly, but remember a story and the facts inside it. Researchers such as Jennifer Aaker at Stanford have reported that people recall stories far better than statistics alone.
@@ -70,7 +73,20 @@ The story explains a fact (small classes) and turns it into a value.
 - **Making the brand boast** instead of showing.
 
 ### Try it
-Find one set of facts your organisation (or one you know) uses to describe itself. Rewrite it as a 150-word story about one specific person, ending with the facts. Then read both versions to two people and ask which one they remember the next day.
+**1. Spot it.** Which one will you still remember tomorrow, and why?
+(a) "We have repaired 4,100 wheelchairs in six states." (b) "Musa had been carried to school on his brother's back for three years. On Monday he went alone, and he was late, because he stopped to greet everybody."
+
+**2. Fix it.** Join them. Write three sentences or fewer that keep Musa and use the figure.
+
+**3. Write it.** Nathan did not say, "I have a story about you." In 60 words or fewer, tell a story to a shop owner who shouts at his staff. Do not mention shouting staff.
+
+:::answers Try first, then open the answers
+1. (b), for most people. We can see him. "He was late, because he stopped to greet everybody" tells us what the wheelchair gave him, and no figure could. (a) matters too, but it needs somebody to sit in the chair.
+2. One good answer: "For three years Musa went to school on his brother's back. On Monday he went alone, and he was late, because he stopped to greet everybody. We have now repaired 4,100 wheelchairs." The figure comes last, and now we know what one of the 4,100 looks like.
+3. One good answer: "A farmer had two dogs. He kicked one whenever a goat got out. In time the goats got out more often, for that dog had learnt to look at the farmer and not at the gate." Thirty-six words, and no accusation. If he asks, "What has that to do with me?" the story has already begun its work.
+:::
+
+**For your project:** Find the one number that your organisation is proudest of. Find one person inside it.
 
 ### Key takeaways
 - Stories are remembered, felt, trusted and shared more than facts alone.
@@ -137,6 +153,8 @@ Missing any one, and the story goes flat. No desire: we don't care. No conflict:
 
 (Illustrative example; use your organisation's real story.)
 
+![Two lines. The upper one is flat with four dates marked on it. The lower one shows Morayo's fortunes: a hopeful start, a fall through fifty failed attempts, a turn when an old baker helps, and a climb to 1,200 loaves a day.](/courses/brand-storytelling/dates-or-a-story.svg "The same years, drawn twice. A story needs somewhere to fall from and something to climb. (Illustrative example.)")
+
 ### Common mistakes
 - **Telling a timeline instead of a story.**
 - **No conflict**: everything went smoothly, so nobody cares.
@@ -144,7 +162,20 @@ Missing any one, and the story goes flat. No desire: we don't care. No conflict:
 - **Confusing narrative and story**: trying to put everything into one advert.
 
 ### Try it
-Write down the seven answers of your organisation's brand narrative (purpose, vision, tension, customer, role, values, distinctiveness) in one sentence each. Then list eight possible brand stories you could tell, one for each type.
+**1. Spot it.** Which element is missing?
+"Chika loved shoes. She opened a shoe shop in Aba. Today it has three branches and customers in five states."
+
+**2. Fix it.** You ask Chika what nearly stopped her. She says, "My first hundred pairs came apart in the rain. I bought every one of them back." Rewrite the story in 70 words or fewer.
+
+**3. Write it.** Write the two questions you would ask Chika next. Each should be able to produce a scene.
+
+:::answers Try first, then open the answers
+1. The conflict, and with it the turning point. She wanted something and got it. We are pleased for her and we feel nothing.
+2. One good answer: "Chika's first hundred pairs came apart in the rain. She could have changed her phone number. She went from door to door in Aba and bought them back, all hundred, and it took her five months to pay for it. Then she learnt to stitch what others only glue. Every pair is still stitched. She keeps one of the old ones on the shelf." Every detail beyond her words, such as the five months and the shelf, must come from Chika. Ask before you write it.
+3. One good set: "Whose door did you go to first, and what did she say?" "What did you do on the night you decided?" Both ask for a moment. "How did that make you feel?" usually brings a word such as "bad".
+:::
+
+**For your project:** Write your organisation's history as a list of dates. Then put a cross beside each date that has a story hiding behind it.
 
 ### Key takeaways
 - The brand narrative is the big frame; brand stories are the specific stories within it.
@@ -168,6 +199,8 @@ The founder interview is often the richest source of a brand's origin story. Ask
 8. What would you like people to say about this organisation in 20 years?
 
 Record the conversation (with permission). The best lines are often said casually: "I just didn't want anyone else's mother to go through what mine did."
+
+![A 45-minute interview drawn as a line. In the first ten minutes come general phrases such as quality service. The first real scene arrives at minute 19, and the best line at minute 42, after the interviewer has said that they are finished.](/courses/brand-storytelling/the-best-line-comes-late.svg "Do not switch off the recorder when you say thank you. (One invented interview; the pattern is common.)")
 
 ### Interview customers
 Customers tell you what your brand really means to them, which is often different from what you think. Ask:
@@ -217,7 +250,20 @@ A Lagos printing company describes itself as "a leading provider of quality prin
 - **Ignoring uncomfortable stories** (failures, near-collapse) that are often the most powerful.
 
 ### Try it
-Interview a founder (or leader) and two customers of a business, school, church or charity using the questions above. Record at least five stories in a story bank. Identify the "why", the tension and three proof points.
+**1. Spot it.** Which answer should you follow, and what would you ask?
+(a) "We wanted to provide quality service." (b) "Well, my father never let anyone leave his shop hungry, so…" (c) "The market was growing at the time."
+
+**2. Fix it.** These questions close the door: "Are you proud of your work?" "Was it difficult?" "Do customers like you?" Open each one.
+
+**3. Write it.** A school secretary tells you: "Oh, the bell? The founder's wife still rings it herself." Write the story-bank entry: type, characters, conflict, what it may show, proof and permission. Leave gaps where you do not know.
+
+:::answers Try first, then open the answers
+1. (b). It has a person, a habit and an unfinished sentence. Ask, "Tell me about somebody he fed." (a) and (c) are answers to a form. Smile, wait, and ask, "And what happened on the first day?"
+2. One good set: "What would you show your grandmother first?" "Which week nearly finished you?" "Tell me about the last customer who came back angry." None of them can be answered with yes.
+3. One good answer: *Type:* staff, or origin. *Characters:* the founder's wife (name?), the pupils. *Conflict:* unknown; was there a time when nobody rang it? *May show:* she has never stopped looking after the place. *Proof:* watch her do it on Monday. *Permission:* not yet asked. The gaps are the useful part. They tell you what to do next.
+:::
+
+**For your project:** Hold your first interview this week. Leave the recorder running for five minutes after you have finished.
 
 ### Key takeaways
 - Brand stories are found, not invented: interview founders, customers and staff, and search the archives.
@@ -226,54 +272,54 @@ Interview a founder (or leader) and two customers of a business, school, church 
 - Keep a story bank with permissions and proof.
 
 ### Quiz
-? Why did Nathan's story reach King David when an accusation might not have?
-* It drew David in before he could resist, then applied the truth to him
-- It was very long
-- It was full of statistics
-- It flattered David
-> Stories lower resistance and reach the conscience.
-? Which is a key reason stories work in branding?
-* People remember facts better when they are inside a story
-- Stories are always short
-- Stories replace the need for truth
-- Stories avoid emotion
-> Stories are remembered, felt and shared.
-? What is the difference between a brand narrative and a brand story?
-* The narrative is the big ongoing frame; stories are specific stories within it
-- They are exactly the same
-- A narrative is a slogan
-- A story is a company timeline
-> Narrative is the foundation; stories are told within it.
-? Which of these is a chronology rather than a story?
-* "Founded 1998. Expanded 2005. New office 2012."
-- A founder who failed 50 times before a mentor helped her
-- A customer whose business changed after a loan
-- A teacher who stayed late for a struggling pupil
-> A timeline lacks character, desire, conflict and change.
-? Which element is missing if "everything went smoothly"?
-* Conflict
-- Character
-- A logo
-- A date
-> Without conflict, nothing happens and nobody cares.
-? What is the best way to find a founder's real story?
-* Ask open questions and keep asking "why?" and "what happened next?"
-- Copy a competitor's story
-- Write one yourself without asking
-- Use the company registration date
-> The best material comes from patient, probing interviews.
-? What is a story bank?
-* A record of stories found, with characters, conflict, change, proof and permission
-- A bank account for marketing money
-- A list of slogans
-- A collection of stock photos
-> A story bank keeps a fresh supply of true stories.
-? Can a brand story be invented if it sounds good?
-* No; it must be true, though it can be shaped and selected
-- Yes, if it sells
-- Yes, if no one checks
-- Only for small brands
-> Invented stories are lies and destroy trust.
+? A charity's leaflet opens: "We served 12,400 meals last year." Which second sentence would help readers most?
+- "This was an increase of 8% on the year before."
+* "One of them went to a boy who hid half for his sister."
+- "We thank all our partners for their generous support."
+- "Our vision is a world in which nobody is hungry."
+> The number becomes something we can see.
+? Why did Nathan tell David about a lamb and not about Bathsheba?
+* So that David would judge before he defended
+- So that the servants would not understand him
+- Because the king enjoyed stories about farming
+- Because he did not know the whole truth
+> Once David had condemned the rich man, he had condemned himself.
+? "Founded 2009. Moved to Garki 2014. Second branch 2020." What is this?
+- An origin story
+- A vision story
+- A brand narrative
+* A chronology
+> It has dates, but no desire, no trouble and no change.
+? "The clinic opened on time and everything went well." Which question would find the story?
+- "How many rooms does the clinic have?"
+- "Which year was it registered?"
+* "What nearly stopped it from opening?"
+- "Are you happy with the result?"
+> A story begins where something was in the way.
+? A founder says, "We are passionate about excellence." What should the interviewer do?
+- Write it down as the brand's purpose
+* Ask about a day when it was tested
+- Move on quickly to the next question
+- Suggest a better word than excellence
+> A general claim needs a moment that shows it.
+? A baker adds "after fifty failed attempts" to her story. In truth there were six. What is this?
+* A lie, however small it is
+- A fair way to add drama
+- A composite character
+- A normal part of shaping a story
+> You may choose and arrange true details. You may not enlarge them.
+? Which of these belongs in a story bank?
+- A list of taglines that the brand has considered
+- The prices that rivals charge for the same goods
+- A stock photograph of a smiling family at breakfast
+* A driver's story, with "permission: not yet asked"
+> The bank records what was found, and what must still be checked.
+? Which reason for starting a solar company could carry a brand?
+- "The market was worth billions"
+- "We wanted to be the leading supplier in the region"
+* "My father's welding shop closed because of fuel"
+- "Our partners had the money to invest"
+> It is about a person and a loss, so others can care about it.
 
 # Story structures that work | Customer as hero, classic shapes and the craft of detail.
 ## Making the customer the hero
@@ -328,6 +374,8 @@ A customer-as-hero home page might read:
 > **Success:** "Lights on, freezer cold, music playing, customers coming."
 > **Failure (stakes):** "Or another year of fuel queues and ₦60,000 bills."
 
+![Two home-page openings with words marked. In the first, we, our and us appear nine times and you does not appear. In the second, you and your appear seven times and we appears twice.](/courses/brand-storytelling/who-is-it-about.svg "Take two coloured pens to your own page and count.")
+
 ### Common mistakes
 - **The brand as hero**: "Our story", "our awards", "our vision" dominating every page.
 - **Only external problems**: ignoring how customers feel.
@@ -335,7 +383,20 @@ A customer-as-hero home page might read:
 - **Empathy or authority alone.**
 
 ### Try it
-Write a one-page customer-as-hero brand script for an organisation: character and desire, three levels of problem, guide (empathy and authority), three-step plan, direct and transitional calls to action, failure and success, and transformation. Then use it to rewrite the organisation's home page headline and first screen.
+**1. Spot it.** Who is the hero of each line?
+(a) "Our award-winning team delivers innovative solutions." (b) "By the time your children wake, the water is already hot." (c) "For 30 years we have led the industry."
+
+**2. Fix it.** Rewrite (a) for a company that repairs roofs. Make the owner of the house the hero, and show both empathy and authority.
+
+**3. Write it.** Name the three levels of problem (outside, inside, and why it is wrong) for a man whose hearing is fading. Then write the one line that a hearing clinic should put first.
+
+:::answers Try first, then open the answers
+1. (a) and (c): the company. (b): the parent. She does nothing in the sentence, yet it is her morning that has improved.
+2. One good answer: "You should not have to count buckets when it rains. We have closed 600 roofs in Calabar, and we know which leaks can wait until the dry season and which cannot." The first sentence shows that they know her nights. The second shows that they can help, and that they will not sell her what can wait.
+3. One good answer: *Outside:* he cannot follow a conversation in a noisy room. *Inside:* he has begun to laugh when the others laugh, without knowing why. *Why it is wrong:* nobody should be lonely at his own table. *First line:* "Do you laugh when the others laugh?" The inside problem is usually the one that he has told nobody.
+:::
+
+**For your project:** Mark every "we" and every "you" on your organisation's home page. Rewrite the first screen until "you" is ahead.
 
 ### Key takeaways
 - The customer is the hero; the brand is the guide.
@@ -388,6 +449,8 @@ A picture of the future the brand is building: "Imagine a Nigeria where every ch
 | A fundraising appeal | Vision, with a struggle-to-success story inside |
 | An investor or partner pitch | And–but–therefore, then vision |
 
+![Four small graphs of fortune over time. Before, after, bridge jumps from low to high. Struggle to success falls and climbs in steps. Rebirth starts high, falls through a mistake and rises again. The quest moves sideways with many small drops until it finds what it seeks.](/courses/brand-storytelling/four-shapes.svg "Trace each line with your finger. The shape is what the listener feels.")
+
 ### Story length
 Stories can be told at any length:
 
@@ -409,7 +472,20 @@ Match the shape to the purpose. A founding story often follows the hero's journe
 - **Stories that end before the meaning.**
 
 ### Try it
-Take one true story from your story bank. Tell it in three different shapes: before–after–bridge, and–but–therefore, and struggle to success. Then tell your favourite version at four lengths: six words, one sentence, one paragraph and 300 words.
+**1. Spot it.** Name the shape.
+(a) "Last March we sent 212 parcels to the wrong towns. Here is what we did." (b) "We tasted honey from nineteen villages before we found this one." (c) "On Friday Ngozi waited three hours for change. This Friday she was home by four."
+
+**2. Fix it.** Turn this list into and, but, therefore: "We are a bus company. We have new buses. We have trained drivers. We leave on time. We charge ₦500 more."
+
+**3. Write it.** Tell the wrong-parcels story in six words, then in one sentence, then in 50 words.
+
+:::answers Try first, then open the answers
+1. (a) rebirth. (b) quest. (c) before, after, bridge, although the bridge is missing: what did the bank change?
+2. One good answer: "Most buses to Lokoja wait until they are full, **and** most passengers have stopped complaining, **but** a job interview does not wait, **therefore** ours leaves at 6.30, full or not. That is what the extra ₦500 pays for." The list hid the only interesting fact, and "but" found it.
+3. One good set: *Six words:* "Wrong towns. 212 apologies. New labels." *One sentence:* "In March we sent 212 parcels to the wrong towns, so we threw away our labels and started again." *Fifty words:* "In March, 212 parcels went to the wrong towns. One was a wedding dress. We drove it to Gombe ourselves, all night. Then we found the fault: two towns had one code. Now every label carries the town's name in full, and a person reads it aloud." If the dress was not real, it does not go in.
+:::
+
+**For your project:** Tell your best story in the three lengths above. Which detail survives in all three? That is the heart of it.
 
 ### Key takeaways
 - Know several story shapes and choose the one that fits the moment.
@@ -482,6 +558,41 @@ Craft does not mean exaggeration. You may choose which details to tell, order th
 
 (With Aisha's and her guardian's informed consent.)
 
+### Study a complete story: Three kilns and a watch, 1901
+Booker T. Washington was born a slave in Virginia. In 1881 he opened a school for Black students at Tuskegee, Alabama, with almost no money. Twenty years later he told this story in his book *Up from Slavery*. Here is the whole episode, in the spelling of the edition we used:
+
+> In the early days of the school I think my most trying experience was in the matter of brickmaking. As soon as we got the farm work reasonably well started, we directed our next efforts toward the industry of making bricks. We needed these for use in connection with the erection of our own buildings; but there was also another reason for establishing this industry. There was no brickyard in the town, and in addition to our own needs there was a demand for bricks in the general market.
+>
+> I had always sympathized with the "Children of Israel," in their task of "making bricks without straw," but ours was the task of making bricks with no money and no experience.
+>
+> In the first place, the work was hard and dirty, and it was difficult to get the students to help. When it came to brickmaking, their distaste for manual labour in connection with book education became especially manifest. It was not a pleasant task for one to stand in the mud-pit for hours, with the mud up to his knees. More than one man became disgusted and left the school.
+>
+> We tried several locations before we opened up a pit that furnished brick clay. I had always supposed that brickmaking was very simple, but I soon found out by bitter experience that it required special skill and knowledge, particularly in the burning of the bricks. After a good deal of effort we moulded about twenty-five thousand bricks, and put them into a kiln to be burned. This kiln turned out to be a failure, because it was not properly constructed or properly burned. We began at once, however, on a second kiln. This, for some reason, also proved a failure. The failure of this kiln made it still more difficult to get the students to take part in the work. Several of the teachers, however, who had been trained in the industries at Hampton, volunteered their services, and in some way we succeeded in getting a third kiln ready for burning. The burning of a kiln required about a week. Toward the latter part of the week, when it seemed as if we were going to have a good many thousand bricks in a few hours, in the middle of the night the kiln fell. For the third time we had failed.
+>
+> The failure of this last kiln left me without a single dollar with which to make another experiment. Most of the teachers advised the abandoning of the effort to make bricks. In the midst of my troubles I thought of a watch which had come into my possession years before. I took the watch to the city of Montgomery, which was not far distant, and placed it in a pawn-shop. I secured cash upon it to the amount of fifteen dollars, with which to renew the brickmaking experiment. I returned to Tuskegee, and, with the help of the fifteen dollars, rallied our rather demoralized and discouraged forces and began a fourth attempt to make bricks. This time, I am glad to say, we were successful. Before I got hold of any money, the time-limit on my watch had expired, and I have never seen it since; but I have never regretted the loss of it.
+>
+> Brickmaking has now become such an important industry at the school that last season our students manufactured twelve hundred thousand of first-class bricks, of a quality suitable to be sold in any market. Aside from this, scores of young men have mastered the brickmaking trade—both the making of bricks by hand and by machinery—and are now engaged in this industry in many parts of the South.
+>
+> *Booker T. Washington, Up from Slavery, 1901, chapter 10, complete episode (public domain)*
+
+![A graph of the four attempts. The first three kilns fail and hope sinks lower each time. A watch is pawned for fifteen dollars. The fourth kiln succeeds, and the line climbs to 1,200,000 bricks in one season.](/courses/brand-storytelling/four-kilns.svg "The shape of the story. The lowest point is where he slows down and shows us the watch.")
+
+A *kiln* is an oven for baking bricks. *Making bricks without straw* comes from Exodus 5, where Pharaoh gives the Israelites the same work with less to do it with. *Pawned* means left with a lender in exchange for cash. *Twelve hundred thousand* is 1,200,000.
+
+| Element | In Washington's words |
+|---|---|
+| Desire | "There was no brickyard in the town" |
+| Conflict | Three failures, and each is different |
+| A detail we can feel | "with the mud up to his knees" |
+| Lowest point | "without a single dollar" |
+| Turning point | The watch, and the fifteen dollars |
+| Change | From one ruined kiln to 1,200,000 bricks in a season |
+| Meaning | "I have never regretted the loss of it" |
+
+Notice what he does not say. He never tells us that he is determined. He lets us watch him walk to the pawn-shop. He admits that students left in disgust, and that most of his teachers told him to stop. Because he gives us these, we believe the 1,200,000.
+
+**Think harder.** Washington had a purpose. He wanted readers with money to support a school that taught trades, and to believe that good work would win respect. Other Black leaders of his time, such as W. E. B. Du Bois, answered that respect and rights should not have to be earned with bricks. A true story can still serve an argument. When you tell yours, ask what argument it is serving, and whether you would say it openly.
+
 ### Midpoint review: share your work so far
 You are halfway to your final project, "A complete brand story system". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your brief in three sentences and the first piece you have drafted. Take out names and private details first.
 
@@ -501,7 +612,20 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - **Endings that stop instead of land.**
 
 ### Try it
-Take a flat paragraph describing an organisation's work. Rewrite it as a vivid 200–300-word story using a named character (or clear identity), a specific detail, a sensory detail, one line of dialogue, a turning point and an ending that links to purpose. Mark which details you need to verify.
+**1. Spot it.** Which sentence shows, and which one tells?
+(a) "Mr Udo is a very dedicated night guard." (b) "Mr Udo knows the sound of each teacher's car." (c) "Mr Udo has shown outstanding commitment."
+
+**2. Fix it.** "The hospital faced challenges, but staff worked hard and patients were cared for." You learn that the generator failed at 2am and that two nurses held phone torches for a birth. Rewrite it in 50 words or fewer.
+
+**3. Write it.** Washington gave us a watch. Find one object in your own organisation that holds a story, and write 60 words about it. End with the object.
+
+:::answers Try first, then open the answers
+1. (b) shows. It gives us darkness, listening and years of it, in nine words. (a) and (c) tell us what to think, and we have only the writer's word for it.
+2. One good answer: "At ten past two the generator stopped. Nurse Ebele said, 'Nobody move,' and lit her phone. Nurse Halima lit hers. By those two lights a girl was born at 2.31, and nobody in the room remembers being afraid until afterwards." The names, the words and the minutes must come from the people who were there. If you do not know them, ask, or leave them out.
+3. One good answer: "In the drawer of our front desk there is a brown shoe, left foot, size 24. A boy lost it on his first morning here, when he would not let go of the gate. His mother told us to throw it away. He is in SS2 now, and he is taller than she is. We have still not thrown it away. It is in the drawer." You do not need to add, "We care."
+:::
+
+**For your project:** Underline every general word in your best story: *many, challenges, dedicated, impact*. Replace each with something you could photograph.
 
 ### Key takeaways
 - Specific details are memorable and prove the story is true.
@@ -510,54 +634,54 @@ Take a flat paragraph describing an organisation's work. Rewrite it as a vivid 2
 - Craft shapes truth; it never adds to it.
 
 ### Quiz
-? In the customer-as-hero framework, what role does the brand play?
-* The guide who helps the hero win
-- The hero
-- The villain
-- The narrator only
-> The customer is the hero; the brand is the guide.
-? What are the three levels of problem?
-* External, internal and philosophical
-- Small, medium and large
-- Past, present and future
-- Price, place and product
-> Stories address the practical issue, how it feels and why it's wrong.
-? What two qualities must a guide show?
-* Empathy and authority
-- Wealth and fame
-- Humour and speed
-- Size and age
-> Empathy shows you care; authority shows you can help.
-? What does "and, but, therefore" add to a list of facts?
-* Tension and resolution
-- More facts
-- Rhyme
-- A price
-> "But" creates tension; "therefore" resolves it.
-? Which story shape suits an honest account of a mistake the brand corrected?
-* Rebirth or redemption
-- Rags to riches
-- The quest
-- Before–after–bridge only
-> Redemption stories build trust through honesty.
-? Which sentence shows rather than tells?
-* "Our driver went back, and our baker decorated a replacement in the van on the way."
-- "Our customer service is excellent."
-- "We care about our customers."
-- "We are passionate about quality."
-> Showing gives the reader a scene.
-? Why are specific details so powerful?
-* They stick in memory and act as proof that the story is true
-- They make stories longer
-- They avoid emotion
-- They are required by law
-> Specificity makes stories memorable and believable.
-? What is not allowed in brand storytelling craft?
-* Inventing dialogue or details that didn't happen
-- Choosing which true details to include
-- Ordering events for effect
-- Leaving out irrelevant details
-> Craft shapes truth; it never invents.
+? "You have done the hard part. We will carry the boxes." Who is the hero?
+- The company, because it carries the boxes
+* The customer, who has done the hard part
+- The boxes, because everything depends on them
+- Nobody, since the line has no story
+> The brand offers help at the right moment and gives the credit away.
+? A guide says, "We know how it feels to wait all night for light." What is still missing?
+- Sympathy with the customer
+- A warmer tone
+* Evidence that they can help
+- A longer description of the night
+> Empathy needs authority beside it.
+? "My customers think that I am careless when the network fails." Which level of problem is this?
+* The inside one: how it makes him feel
+- The outside one: what has broken
+- The cost: what he has lost
+- The plan: what he should do
+> The failed network is outside. The shame is inside.
+? Which line uses and, but, therefore?
+- "We bake, we deliver, and we smile"
+- "First we listened. Second, we planned. Third, we built."
+- "Everybody deserves good bread at a fair price every day"
+* "Everybody wants fresh bread, but bakers sleep too, so we bake at noon"
+> "But" brings the trouble, and "so" brings the answer.
+? A company tells how it sent bad stock, repaid everybody and changed supplier. What makes the story trustworthy?
+- It ends with a discount
+- It names the supplier who failed
+* It admits the fault before the cure
+- It is told in fewer than fifty words
+> A brand that can say "we were wrong" is easier to believe when it says "we were right".
+? In Washington's story, which detail does most to show how badly he wanted the bricks?
+- The town had no brickyard
+* He pawned his own watch
+- The clay was hard to find
+- The kiln took a week to burn
+> An action that costs him something says more than any adjective.
+? Why does Washington tell us that most of the teachers advised him to stop?
+- To blame them for the failures
+- To show that he never listened to advice
+- To explain why the third kiln fell
+* To make the choice at the pawn-shop harder
+> A decision means more when good people have advised against it.
+? You know that a customer cried when she saw the finished house. You do not know what she said. What may you write?
+* "She cried"
+- "'I am so happy,' she said through her tears"
+- "She said that she could not find the words"
+- "'God bless you all,' she told the builders"
+> Never invent speech, even when it is likely.
 
 # Building the brand narrative | Purpose, positioning, voice and the manifesto.
 ## Purpose, positioning and the messaging house | Proverbs 29:18
@@ -591,6 +715,8 @@ Example:
 > "For small shop owners in Ibadan who lose sales to power cuts, BrightSun is the solar installer that sizes systems exactly to your load, because we assess every shop before quoting. Unlike installers who sell standard packages, we guarantee your system will carry what you actually use."
 
 Positioning is internal; you don't publish it as copy. But every story and advert should reinforce it.
+
+![A map with two directions: price, and how soon somebody comes when it breaks. Four installers crowd together at low price and slow help. One is dear and quick. BrightSun stands alone at a middle price with help the same day.](/courses/brand-storytelling/an-empty-place.svg "A position is a place where few others stand and some customers want you to. (Illustrative example.)")
 
 ### Values
 Values are what the brand believes and how it behaves. They should be specific enough to guide action. "Integrity, excellence, innovation" could be any company. Better: "We tell customers when they don't need to buy." "We answer every WhatsApp within an hour during working hours." "We'd rather lose a sale than over-promise."
@@ -629,7 +755,20 @@ Churches, ministries and NGOs usually have a clear spiritual or social purpose. 
 - **No messaging house**, so every writer invents a new message.
 
 ### Try it
-For an organisation, write: a purpose statement using the formula, a vision and mission, a positioning statement, three specific values with one story each, and a one-page messaging house.
+**1. Spot it.** Which is a purpose?
+(a) "To be West Africa's largest supplier of school desks by 2030" (b) "So that no child writes on her knees" (c) "To deliver value to all stakeholders"
+
+**2. Fix it.** "Our values are integrity, excellence and teamwork." The organisation is a small pharmacy. Replace the three words with three things that the pharmacy does.
+
+**3. Write it.** Write a positioning statement for a barber who comes to patients' homes after an operation. Use the pattern in this lesson. Then write one line that a customer could actually read.
+
+:::answers Try first, then open the answers
+1. (b). It is about a child, it can be remembered, and it could settle an argument: would this order put a child at a desk? (a) is a target. (c) would suit any company on earth.
+2. One good set: "If a cheaper medicine will do, we say so." "If we are not sure, we telephone your doctor while you wait." "We do not sell medicine without its box and its date." You could catch the pharmacy breaking any of these, and that is what makes them values. (They must also be true, and safe. Let the pharmacist check them.)
+3. One good answer: "For people who are recovering at home and feel unlike themselves, Femi is the barber who comes to the bedside, because he trained in a hospital and works with clean tools and little noise. Unlike a shop, he needs nobody to stand up." *For the customer:* "You need not stand up. Femi will come to you." The statement is the plan. The line is what grew from it.
+:::
+
+**For your project:** Finish the purpose sentence, then read it to a colleague who has never heard it. Ask her what she would stop doing if it were true.
 
 ### Key takeaways
 - Purpose explains why the brand exists, beyond money.
@@ -645,6 +784,8 @@ If a brand were a person, what would it sound like? Calm and wise, like a respec
 - **Tone** adjusts to the situation. A warm, playful brand still uses a gentler tone when apologising, and a serious tone in a safety warning.
 
 Think of a person you know well: they have one personality, but they speak differently at a wedding, at a funeral and in a business meeting. "Let your speech be alway with grace, seasoned with salt" (Colossians 4:6): consistent character, adapted to every listener.
+
+![Five messages from one shop are placed on a scale from light to grave: a birthday wish, a sale, a price rise, a late delivery and an accident in the shop. The tone line falls from message to message. The voice line stays level.](/courses/brand-storytelling/one-voice.svg "Voice is the level line. Tone is the one that moves. (A sketch of the idea.)")
 
 ### Defining the voice
 A practical way to define voice is with **three to four personality traits, each with a "this, not that" clarification**:
@@ -697,7 +838,20 @@ Some brand teams use **archetypes** (based on ideas popularised by Margaret Mark
 - **Ignoring tone shifts** for serious situations.
 
 ### Try it
-Write a voice guide for an organisation: four traits with "we are / we are not", ten words to use and ten to avoid, rules on formality, humour, local language and faith language, and before-and-after examples for an error message, an apology, a social post and an email greeting.
+**1. Spot it.** One of these does not come from the same shop. Which, and how do you know?
+(a) "Morning! The mangoes are in, and they are behaving themselves." (b) "Kindly be informed that operations will commence at 08:00 hours." (c) "We closed early on Friday. Sorry. It was Bimpe's wedding."
+
+**2. Fix it.** Rewrite the odd one in the shop's voice.
+
+**3. Write it.** The same shop must tell its customers that a freezer failed and that 30 people may have bought spoiled fish. Keep the voice and change the tone. Use 60 words or fewer.
+
+:::answers Try first, then open the answers
+1. (b). The others use short sentences, small jokes and people's names. "Kindly be informed" has no person in it at all.
+2. One good answer: "From Monday we open at 8. Kunle has promised." It is shorter, and we know whom to blame.
+3. One good answer: "Please do not eat fish you bought from us on Tuesday or Wednesday. Our freezer failed in the night and we did not see it until noon. If you have eaten it and feel ill, see a doctor today and tell us. Bring the fish or the receipt and we will give your money back. We are very sorry. Bimpe, 0800 000 0000." It still sounds like the same people, but nobody is joking. The instruction comes first, because somebody may be cooking. It has 63 words, three over the limit. Safety is a good reason to go over.
+:::
+
+**For your project:** Write the same news, "we will open late tomorrow", in your brand's voice for three reasons: a holiday, a repair and a death.
 
 ### Key takeaways
 - Voice is the brand's constant personality; tone adapts to the situation.
@@ -773,6 +927,45 @@ Even on the About page, keep the customer in the story. Explain your history in 
 >
 > Twenty years and 640 pupils later, we've kept her one promise: no class bigger than 25, so that every child is seen and known by name…
 
+### A finished About page, part by part
+Two Sieves is an invented grain mill in Saki. Here is its whole About page.
+
+> **Our mother broke a tooth. That is why we sieve it twice.**
+>
+> In 2011 Mama Risi bit on a stone in a bowl of amala. She had bought the flour from the best stall in the market. She put the stone in a matchbox and showed it to every seller in the row. They all said the same thing: "It happens."
+>
+> She did not think that it had to happen. She borrowed a mill from her brother, and she sieved her yam flour, and then she sieved it again. It took twice as long. For the first year she lost money on every bag, and her brother asked for his mill back.
+>
+> Then a food seller in Iseyin bought ten bags, and found nothing in them, and told another.
+>
+> **What we do**
+>
+> We mill yam, cassava and maize for homes, schools and food sellers in Oke-Ogun. Every bag goes through two sieves. If you find a stone, bring it, and we will give you two bags and our apology. It has happened four times since 2016. We keep those stones too.
+>
+> **Who will answer you**
+>
+> Risi's daughter Bose runs the mill. Taiwo looks after the machines and is not to be spoken to before nine. Mama Risi is 71. She comes on Thursdays and puts her hand in a bag without telling us which.
+>
+> **Come and see**
+>
+> You may watch your own yam go through, any weekday from 8 to 4, behind the central mosque in Saki.
+>
+> **[Ask for this week's prices]**
+
+![The About page measured by its words. Of about 250 words, the story takes half, what we do a fifth, the people a sixth and the invitation the rest.](/courses/brand-storytelling/the-page-measured.svg "Half story, half use. A reader who came to check facts finds them in the second half.")
+
+| Look at | What it does |
+|---|---|
+| The headline | It gives a purpose without the word "purpose", and makes us ask what happened |
+| "It happens" | The enemy is an attitude, and nobody is insulted by name |
+| "She lost money on every bag" | The cost of the decision, so we know that it was one |
+| "Four times since 2016" | A company that counts its failures has probably counted correctly |
+| "Not to be spoken to before nine" | One human detail does more than a list of qualifications |
+| "Come and see" | The best proof is an open door |
+| No awards, no "passion" | Nothing was needed there |
+
+In a real page, every one of these facts would have to be true, and everybody named would have to agree. (Illustrative example.)
+
 ### Common mistakes
 - **Buzzword manifestos**: "We are passionate, innovative, customer-centric…"
 - **Manifestos that promise what the brand doesn't do.**
@@ -781,8 +974,20 @@ Even on the About page, keep the customer in the story. Explain your history in 
 - **No call to action** at the end of the About page.
 
 ### Try it
-1. Write a 150–250-word manifesto for an organisation using the five-part pattern. Read it aloud and edit for rhythm.
-2. Write a full About page (500–800 words) with all seven elements.
+**1. Spot it.** Which line could be in anybody's manifesto?
+(a) "We believe in excellence." (b) "We believe a widow should not need a lawyer to read a letter from the council." (c) "We are committed to a better tomorrow."
+
+**2. Fix it.** Rewrite this opening of an About page: "Sunrise Crèche was established in 2015 with a mission to provide quality childcare services in a safe and stimulating environment." You know that the founder, a bus conductor's wife, began when three neighbours left their babies with her on the same morning.
+
+**3. Write it.** Write six lines of a manifesto for a barber, a mechanic or a choir. Use "not" at least once, and name one thing that can be seen or touched.
+
+:::answers Try first, then open the answers
+1. (a) and (c). Nobody has ever printed "We believe in mediocrity." If the opposite of a line is silly, the line says nothing. (b) could start an argument, so it says something.
+2. One good answer: "One Tuesday in 2015, three neighbours knocked on Mrs Ade's door before seven. Each had a baby, and each had a bus to catch. By evening she had run out of milk, and all three had asked, 'And tomorrow?' That was our first day, although nobody had planned it." The date can go lower down, for whoever needs it.
+3. One good answer, for a mechanic: "We show you the old part. / We do not fix what is not broken. / We telephone before the price changes, not after. / We wash our hands before we touch your steering wheel. / If we do not know, we say so, and we send you to Lateef. / Drive home." You could hold him to every line, and "Drive home" is better than any slogan about satisfaction.
+:::
+
+**For your project:** Read your manifesto aloud to someone who works there. At each line ask, "Did we do this last week?" Cut what they cannot answer.
 
 ### Key takeaways
 - A manifesto declares beliefs, enemies, promises, people and a rallying close, in strong, true lines.
@@ -791,54 +996,54 @@ Even on the About page, keep the customer in the story. Explain your history in 
 - Keep the customer in the story and end with a call to action.
 
 ### Quiz
-? What is a brand's purpose?
-* Why it exists beyond making money
-- Its annual sales target
-- Its logo colours
-- Its office address
-> Purpose is about people and the good the brand does.
-? What does a positioning statement define?
-* The space the brand occupies in the customer's mind compared with alternatives
-- The brand's slogan for adverts
-- The location of the shop
-- The company's legal structure
-> Positioning is internal strategy that all copy reinforces.
-? What is the "roof" of a messaging house?
-* The core brand idea or promise
-- The list of products
-- The board of directors
-- The legal disclaimer
-> The roof is supported by pillars and a foundation of proof.
-? What is the difference between voice and tone?
-* Voice is the constant personality; tone adapts to the situation
-- They are the same
-- Tone never changes
-- Voice is only for audio
-> Like a person: one character, many situations.
-? Why should a voice guide include before-and-after examples?
-* Adjectives alone don't show writers what the voice sounds like
-- Examples are required by law
-- To make the guide longer
-- To replace the brand's values
-> Examples turn abstract traits into usable guidance.
-? What is a brand manifesto?
-* A short declaration of what the brand believes, opposes and promises
-- A shipping document
-- A list of prices
-- A product catalogue
-> Manifestos express belief and rally people.
-? What question does an About page need to answer?
-* Can I trust you, and why should I choose you?
-- What is the company's bank balance?
-- What is the CEO's home address?
-- How many printers does the office have?
-> People visit About pages to decide whether to trust you.
-? Which About page headline is strongest?
-* "Every child seen. Every child known."
-- "About Us"
-- "Our History"
-- "Company Profile"
-> A strong headline expresses the purpose or promise.
+? "To be the number one hospital in the region." What is this?
+- A purpose
+* A target
+- A value
+- A position
+> It is about the hospital's rank, and not about anybody it serves.
+? Which value could a customer catch the company breaking?
+- "We put people first"
+- "We are driven by integrity in all our dealings"
+- "Innovation is in our blood"
+* "We tell you when the cheaper one will do"
+> A value is useful when it describes something you do or fail to do.
+? On the map, four installers are cheap and slow to help. Where is the opening?
+* A fair price with quick help
+- A lower price with slower help
+- The same place as the other four
+- A place that no customer wants
+> A position must be both free and wanted.
+? A cheerful brand must announce an injury in its shop. What should change?
+- Both the voice and the tone
+- The voice, but not the tone
+* The tone, but not the voice
+- Neither, because consistency matters
+> The same people are speaking, but this is not a moment for jokes.
+? A voice guide says, "We are friendly and professional." Why is it of little use?
+- It should have at least five adjectives
+* It does not show how that sounds
+- Friendly brands cannot be professional
+- Guides should describe only the logo
+> Writers need examples: this, and not that.
+? "We believe in quality." How can you test a manifesto line like this?
+- Count its words
+- Translate it into another language
+- Ask whether it rhymes
+* Ask whether anyone would say the opposite
+> If nobody would, the line takes no position.
+? Two Sieves says that stones have been found "four times since 2016". What does this do for the reader?
+* It makes the promise believable
+- It warns her to buy elsewhere
+- It shows that sieving does not work
+- It fills a gap in the story
+> An exact, unflattering figure tells her that somebody is counting.
+? Which headline should open a school's About page?
+- "Welcome to our website"
+- "Our history, vision, mission and core values"
+* "Forty children, and we know who is left-handed"
+- "A brief profile of the institution since 1998"
+> It shows attention to each child, in a way nobody else would write.
 
 # Telling stories everywhere | Customer stories, channels, ethics and consistency.
 ## Customer stories and case studies
@@ -882,6 +1087,8 @@ Ask permission to record. Send the draft to the customer for approval before pub
 
 One interview can produce all of these.
 
+![Bars show how one 40-minute interview becomes shorter pieces: about 5,200 words of recording, an 800-word case study, a 180-word summary, 60 words on five slides and a 14-word quotation.](/courses/brand-storytelling/one-interview.svg "One good conversation can feed a month of work. (Rough figures; the bars are to scale.)")
+
 ### Testimonies in churches and ministries
 Testimony is one of the oldest forms of storytelling in the church: "they overcame him by the blood of the Lamb, and by the word of their testimony" (Revelation 12:11). When ministries share testimonies publicly:
 
@@ -905,7 +1112,20 @@ A case study is only as strong as its evidence. Where you report results, such a
 - **Only the best-ever case**: if the result is unusual, say so.
 
 ### Try it
-Interview a real customer (or beneficiary, with permission). Write a full case study (600–1,000 words) using the eight-part structure. Then turn it into three other formats: a one-page summary, a five-slide social carousel and a quote card.
+**1. Spot it.** What is weak about this result?
+"Since using our software, Mrs Bello is extremely satisfied and her business has improved tremendously."
+
+**2. Fix it.** You ring Mrs Bello. She says, "I used to close at nine to count the money. Now I close at seven and it is already counted." Write a headline, and one sentence of result.
+
+**3. Write it.** Write the message in which you send Mrs Bello the draft. Ask her to check it, and make it easy for her to say no. Use 70 words or fewer.
+
+:::answers Try first, then open the answers
+1. "Extremely" and "tremendously" are the writer's words. There is no number, no moment and no Mrs Bello. We learn only that the company is pleased.
+2. One good answer: *Headline:* "Mrs Bello now closes at seven." *Result:* "The counting that took her two hours each night is done before she locks the door." The two hours come from her own words: nine less seven. She has not said that sales went up, so neither do we.
+3. One good answer: "Good evening, Mrs Bello. Here is the story we would like to put on our website, with your photograph. Please change anything that is wrong or that you would rather keep private. If you would prefer that we did not use it, just say no; it will make no difference to our work for you. We will not publish anything until you reply." She must be free to refuse, or her yes is worth little.
+:::
+
+**For your project:** Send your draft to its subject before anyone else sees it. Record the reply, and the date, in the story bank.
 
 ### Key takeaways
 - Customer stories are proof in narrative form, with the customer as hero.
@@ -974,6 +1194,8 @@ Before publishing any story, check:
 ### Keeping one story consistent
 When a brand story appears on a website, WhatsApp status, radio advert and packaging, details can drift: dates change, a founder's story grows in the retelling, numbers are rounded up. Keep a one-page story sheet with the agreed facts, names, dates and key lines, and share it with everyone who writes for the brand. Consistency builds trust; contradictions undermine it.
 
+![A graph of how many loaves were carried across a footbridge, as told on five occasions. The true number is 40. It is told as 40, then 50, then nearly 100, then hundreds. A dotted line at 40 shows what a story sheet would have kept.](/courses/brand-storytelling/the-story-that-grew.svg "Nobody lied on purpose. Each teller rounded up a little. (Illustrative example.)")
+
 ### Common mistakes
 - **One story, copied everywhere unchanged.**
 - **Random content** with no link to the brand narrative.
@@ -981,7 +1203,19 @@ When a brand story appears on a website, WhatsApp status, radio advert and packa
 - **No calendar**, so stories happen only when someone remembers.
 
 ### Try it
-Create a three-month story calendar for an organisation. For each month, choose one hero story and four smaller stories, assign each to a channel, and write one of them in full for its channel (a social post, a short video script, an email or a packaging line).
+**1. Spot it.** The website says that the founder began with ₦20,000. The radio advert says "with nothing". The brochure says "with ₦50,000 borrowed from an aunt". What is the danger, and what do you do first?
+
+**2. Fix it.** This is a caption for a photograph of a bakery at night: "We are proud to be a leading bakery with a commitment to freshness. #quality #bread #passion". Rewrite it as a small story of 25 words or fewer.
+
+**3. Write it.** Take the story of Mama Risi and the stone. Write it for three places: the bag itself (15 words), a WhatsApp status (30 words) and the first line of a radio advert.
+
+:::answers Try first, then open the answers
+1. A customer who hears two versions will believe neither. A journalist will ask which is true. Ask the founder, look for proof, write the answer on the story sheet and correct the other two. "With nothing" is probably the untrue one. People usually begin with something, and with somebody's help.
+2. One good answer: "3.10am. Sule is asleep on the flour bags. The dough is not. In two hours it will wake him." (19 words) It suits a photograph taken at night, and it promises freshness without the word.
+3. One good set: *Bag:* "Our mother broke a tooth on a stone. This flour has been sieved twice." (14) *Status:* "Mama Risi kept the stone that broke her tooth. She shows it to every new worker on the first day. Then she hands them the second sieve." (27) *Radio:* "[Crack.] 'Ah! My tooth!' That was 2011, and that was the last time." One story, three doors into it.
+:::
+
+**For your project:** Write your story sheet: five facts, three names, two dates and one line that must never change.
 
 ### Key takeaways
 - The brand story is told in thousands of fragments across many channels.
@@ -1005,6 +1239,8 @@ Stories have power, and power can be abused. Brand storytellers can exaggerate s
 - For sensitive stories (health, abuse, poverty, conflict), consider whether the person can be identified, and whether publicity could put them at risk.
 - Allow people to withdraw consent for future use.
 - Record consent in writing, and store personal data in line with the Nigeria Data Protection Act 2023.
+
+![A decision path with four questions. Is it true and checked? Has she agreed, knowing where it will appear? Could it bring her harm or shame? Would she be glad to read it? A wrong answer at any point leads to stop, change it, or ask again.](/courses/brand-storytelling/may-we-tell-it.svg "Four questions before any story about a person is published. All four must be answered.")
 
 ### Dignity in non-profit and ministry storytelling
 Fundraising stories have often relied on images of suffering: crying children, flies, ruins. Critics call this "poverty porn". It may raise money in the short term, but it strips people of dignity, reinforces stereotypes and presents the donor as the only hero. Ethical alternatives:
@@ -1047,7 +1283,20 @@ Honest correction builds more trust than a cover-up.
 - **Stories the brand doesn't live.**
 
 ### Try it
-Review three stories your organisation (or one you know) has published. For each, check truthfulness, consent, dignity, cultural respect and consistency with experience. Rewrite the weakest one and write a one-page storytelling ethics policy, including a consent form template.
+**1. Spot it.** Name what is wrong in each.
+(a) "Meet Amina" (she is really three girls, and the page does not say so) (b) A photograph of a crying boy, with his school's name on his shirt (c) "Our programme transformed his life" (he also found a job and a wife that year)
+
+**2. Fix it.** "These poor villagers had never seen clean water until we came to rescue them." Rewrite this. The villagers dug the trench for the pipe themselves in eleven days.
+
+**3. Write it.** A widow agreed last year to have her story on your website. Now she is to marry again, and she asks you to remove it. The page brings in many gifts. Write your reply in 50 words or fewer.
+
+:::answers Try first, then open the answers
+1. (a) is a composite presented as a person. Say "Amina's story is drawn from three girls we work with", or tell one true story. (b) makes a child easy to find, and shows him at a moment he would not choose. (c) claims all the credit. "Our programme was part of a better year for him" is honest, and we like you more for it.
+2. One good answer: "The people of Agbede dug the trench themselves: 600 metres, in eleven days, before the planting. We brought the pipe. The water arrived on a Thursday, and the first bucket went to the oldest woman in the village." The organisation gets one sentence. It is enough.
+3. One good answer: "Dear Mrs Danjuma, congratulations. The story and the photograph came down this morning, and we have asked Google to forget the page too. Thank you for lending it to us for a year. We wish you both great joy." There is no "but". The gifts were never a reason to keep it.
+:::
+
+**For your project:** Put each person in your stories through the four questions. Write the answers in the bank, beside the story.
 
 ### Remember it
 ![Memory chart with branches: Where a brand's story lives. Who: The customer is the hero; The brand is the guide; What happens: A want; A problem; A plan; A change; What we stand for: Purpose; Promise; Voice; Where we tell it: About page; Case studies; Posts; Staff; What keeps it true: Consent; Real detail; Labels on examples.](/courses/brand-storytelling/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1059,54 +1308,54 @@ Review three stories your organisation (or one you know) has published. For each
 - Live the story before you tell it, and correct mistakes openly.
 
 ### Quiz
-? Who should be the hero of a customer case study?
-* The customer
-- The brand's CEO
-- The product designer
-- The competitor
-> Customer stories make the customer the hero.
-? What should you do before publishing a case study?
-* Send the draft to the customer for approval
-- Publish immediately
-- Change their results to look better
-- Remove all numbers
-> Approval protects the customer and the brand.
-? What should a church do when sharing testimonies publicly?
-* Get consent, let people use their own words and glorify God
-- Exaggerate to inspire faith
-- Use children's names and schools freely
-- Present unverified claims as facts in promotions
-> Testimonies must be true, consensual and God-glorifying.
-? What is a story calendar?
-* A plan assigning stories to months and channels with a balance of types
-- A calendar with Bible verses
-- A list of employee birthdays
-- A printing schedule
-> Planning keeps storytelling consistent and varied.
-? Which is an example of adapting a story to a channel?
-* Telling an origin story as one sentence on packaging and three minutes on video
-- Copying the same 1,000 words everywhere
-- Using only the logo
-- Telling a different, unrelated story in each channel
-> Same narrative, channel-appropriate form.
-? What is "poverty porn"?
-* Fundraising content that exploits images of suffering and strips people of dignity
-- A type of documentary film
-- A legal term for donations
-- Photographs of markets
-> Ethical storytelling shows people as agents, not victims.
-? How should composite or illustrative stories be presented?
-* Clearly labelled as composite or illustrative
-- As real, named individuals
-- Without any explanation
-- Only in small print at the bottom
-> Labelling keeps the story honest.
-? What is the most dangerous untruth in brand storytelling?
-* A story the brand doesn't actually live
-- A story that is too short
-- A story told on radio
-- A story with too many details
-> Experience that contradicts the story destroys trust.
+? "Our solution transformed his operations." What is missing from this case study?
+- A stronger adjective
+- The name of the software
+* Something that he can now do
+- A quotation from the director
+> A reader wants to see the change, not to be told that there was one.
+? A customer tells you, "Sales are maybe double, I have not counted." What may you publish?
+* "She thinks that sales have about doubled"
+- "Sales up 100%"
+- "Sales have more than doubled since she joined"
+- "Her sales figures show steady growth"
+> Report it as her estimate, because that is what it is.
+? A story says 40 loaves in the interview and "hundreds" on the radio. What would have prevented this?
+- A shorter advert
+- A louder presenter
+- A different baker
+* A sheet of agreed facts
+> When everybody works from the same facts, the story stops growing.
+? Which text suits a small label on a jar of honey?
+- "Founded with a passion for nature and wellness"
+* "From Baba Sani's hives, under the neem trees in Bama"
+- "For the full history of our company, please visit our website"
+- "The honey that everybody is talking about"
+> A true detail or two is all the room there is.
+? A charity wants to use a photograph of a hungry child, alone and in tears. Which question should come first?
+- "Will it bring in more gifts than last year's?"
+- "Is the picture sharp enough to print?"
+* "Would his mother be glad to see it?"
+- "Does it match our colours?"
+> Dignity comes before effect.
+? A page about "Chinedu" combines four apprentices. What must it say?
+* That he stands for several people
+- Nothing, if every event really happened
+- That names have been spelt differently
+- That the page was approved by the director
+> A composite is honest only when it is labelled.
+? A brand's film says "We always answer". Customers wait three days. What should be repaired first?
+- The film
+- The music in the film
+- The slogan at the end
+* The answering
+> Live the story before you tell it.
+? You find that a story on your website is wrong. The founder says, "Nobody will notice." What do you do?
+- Leave it until someone complains
+* Correct it and say so
+- Delete the whole page without a word
+- Change the date on the page
+> Open correction builds more trust than silence.
 
 @assignment Capstone project: a complete brand story system
 Choose a real business, school, church, ministry or non-profit (with permission to interview its people). Produce:
@@ -1137,96 +1386,96 @@ A strong project scores 80 or more. If yours is sent back, the marker will name 
 **Model extract:** "Value: 'We finish what we promise.' Story that proves it: in the week of the flood the van could not pass, so Mrs Adio's two sons carried 40 loaves across the footbridge to the school. She did not tell us this. The head teacher did. Permission: head teacher, yes; Mrs Adio, yes; sons, not yet asked, so they are not named." (Illustrative example.)
 
 @final
-? Why did Jesus so often teach in parables?
-* Stories reach past people's defences and are remembered
-- Stories avoid the truth
-- He had no other method
-- Parables were required by law
-> Stories engage the mind and heart and are retold.
-? What is a brand, in storytelling terms?
-* The story people tell about you when you're not in the room
-- A logo
-- A product price
-- A building
-> Brand storytelling shapes that story truthfully.
-? Which elements does every good story need?
-* Character, desire, conflict, turning point, change and meaning
-- A logo, a price and a phone number
-- A date, a place and a slogan
-- Statistics only
-> Missing any element makes the story flat.
-? In the customer-as-hero framework, what does the guide offer the hero?
-* Empathy, authority and a clear plan
-- A list of awards
-- Only a discount
-- A long history
-> Guides help heroes win.
-? Which structure turns a list into a story with tension?
-* And, but, therefore
-- And, and, and
-- Before, before, before
-- First, second, third
-> "But" creates tension; "therefore" resolves it.
-? Which is an example of showing rather than telling?
-* A driver going back and a baker decorating a replacement cake in the van
-- "We are passionate about service"
-- "We value our customers"
-- "Excellence is our watchword"
-> Showing gives a scene that proves the quality.
-? What does a positioning statement include?
-* Target customer, need, category, benefit, reason to believe and difference
-- Only the logo
-- Only the founding date
-- The staff list
-> It defines the space the brand owns.
-? What is a messaging house used for?
-* Keeping everyone who writes for the brand telling one consistent story
-- Designing the office
-- Recording sales
-- Planning holidays
-> It organises the core idea, pillars and proof.
-? What should a brand voice guide contain?
-* Traits, "we are / we are not" clarifications, rules and examples
-- Only a list of adjectives
-- Only the logo files
-- The price list
-> Practical examples make voice usable.
-? What makes a manifesto credible?
-* Every line expresses something the brand genuinely does or pursues
-- It uses as many buzzwords as possible
-- It is at least 2,000 words
-- It never mentions people
-> A manifesto must be true to the brand.
-? What should be in a strong case study headline?
-* The result, ideally with a number
-- "Case Study 1"
-- The brand's name only
-- The date
-> Results draw readers in.
-? What is the best way to tell fundraising stories with dignity?
-* Show people as active agents in their own words, with consent
-- Use the most distressing images available
-- Present donors as the only heroes
-- Use children's full names and locations
-> Dignity, consent and agency are essential.
-? What should you do if a published story turns out to be inaccurate?
-* Correct it quickly and openly, apologise and fix the process
-- Delete it quietly and say nothing
-- Defend it anyway
-- Blame the customer
-> Honest correction builds trust.
-? What must happen before a brand tells a story about how it behaves?
-* The organisation must actually behave that way
-- The story must be approved by competitors
-- The story must be very long
-- Nothing; stories are only marketing
-> Live the story before you tell it.
+? "11 pupils. One blackboard. A sitting room." Why does this work better than "humble beginnings"?
+- It is written in shorter sentences
+- It includes a number that has been rounded
+* We can see it
+- It leaves out the founder's name
+> Exact, visible details do what a stock phrase cannot.
+? A hotel describes itself with the words we, our and us fourteen times, and you once. What does this suggest?
+* The hotel is playing the hero
+- The hotel has a strong voice
+- The page is too short
+- The guests have written the page
+> Turn the sentences round until the guest is in the middle of them.
+? "Everything we planned came true." Why will this founder's story be hard to tell?
+- It has no founder
+- It has no ending
+- It is too recent
+* Nothing stood in the way
+> Without an obstacle there is no turning point.
+? In Washington's story, what happens just before the fourth kiln succeeds?
+- The students finally agree to stand in the mud
+* He exchanges his watch for fifteen dollars
+- A rich visitor pays for the bricks
+- The teachers from Hampton arrive
+> The turning point is a choice that costs him something.
+? An interviewer hears, "We started in order to add value." What is the best next question?
+- "How would you define value?"
+- "How much value have you added?"
+* "What were you doing the day before?"
+- "Can I quote you on that?"
+> A question about a particular day brings a scene.
+? Which shape fits this? "We asked 31 weavers before we found one who still uses the narrow loom."
+- Rebirth
+* Quest
+- Before, after, bridge
+- And, but, therefore
+> A long search ends in a find.
+? "Integrity" is on the wall. Last month the shop refused to change a faulty radio. What should be written first?
+- A longer list of values
+- A story about an honest cashier
+- A new design for the wall
+* A rule about faulty goods, which staff then keep
+> A value lives in what is done. The story comes afterwards.
+? A brand jokes in its adverts and writes to a bereaved customer. How should the letter sound?
+* Like the same people, speaking quietly
+- Like a lawyer, to be safe
+- As cheerful as the adverts
+- As if it came from another company
+> The voice stays and the tone changes.
+? "We are not the cheapest. We are the ones who come back on Monday." What does this do?
+- It apologises for the price
+- It attacks a rival by name
+* It takes a position
+- It tells an origin story
+> It says what the brand gives up and what it offers instead.
+? Which case-study headline would you read?
+- "Case study 14: Retail sector"
+- "How we delivered excellence for a valued client"
+- "A success story from the North"
+* "The Kano trader who stopped counting at midnight"
+> It has a person and a change, and it makes us curious.
+? A customer agreed to be interviewed. Nobody told her that her photograph would be on a billboard. Is her consent good?
+* No, because she did not know how it would be used
+- Yes, because she agreed to talk to you
+- Yes, as long as the photograph is flattering
+- No, unless she is paid for it
+> Consent means knowing where and how it will appear.
+? A school's story says "every teacher here knows every child". A new pupil waits a week before anyone learns his name. What is the greatest danger?
+- The story is too short
+* The story has become untrue
+- The pupil may tell another story
+- The headline may need a comma
+> What people experience will always beat what you publish.
+? "Hauwa is nine and wants to be a doctor." Why begin an appeal in this way?
+- It hides the fact that she is hungry
+- It makes the reader feel guilty
+* It shows her as a person with a purpose
+- It avoids having to ask for money
+> We meet her first and her need second.
+? You have a true story that would raise a great deal of money. The mother in it says no. What do you do?
+- Change her name and publish it
+- Ask her again each week until she agrees
+- Publish it without the photograph
+* Leave it out
+> A no is an answer.
 
 @reading
+- Booker T. Washington, Up from Slavery, 1901, chapter 10 (Project Gutenberg, gutenberg.org/ebooks/2376; free to read)
+- W. E. B. Du Bois, The Souls of Black Folk, 1903, "Of Mr. Booker T. Washington and Others" (Project Gutenberg; free to read)
 - Donald Miller, Building a StoryBrand
-- Annette Simmons, The Story Factor
 - Chip Heath and Dan Heath, Made to Stick
-- Simon Sinek, Start With Why
-- Margaret Mark and Carol S. Pearson, The Hero and the Outlaw
+- Annette Simmons, The Story Factor
 - Randy Olson, Houston, We Have a Narrative
-- Kindra Hall, Stories That Stick
+- Margaret Mark and Carol S. Pearson, The Hero and the Outlaw

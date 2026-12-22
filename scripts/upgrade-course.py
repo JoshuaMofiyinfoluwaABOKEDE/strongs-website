@@ -31,7 +31,7 @@ def lesson(title):
 
 
 def section(body, head):
-    a = [x for x in re.finditer(r"^" + re.escape(head) + r".*$", body, re.M)]
+    a = [x for x in re.finditer(r"^" + re.escape(head) + r"$", body, re.M)] or [x for x in re.finditer(r"^" + re.escape(head) + r".*$", body, re.M)]
     assert len(a) == 1, f"heading {head!r}: {len(a)} found"
     n = re.search(r"^### ", body[a[0].end():], re.M)
     return a[0].start(), a[0].end(), a[0].end() + n.start() if n else len(body)
