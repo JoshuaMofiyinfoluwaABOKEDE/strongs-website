@@ -159,7 +159,7 @@ Department id: `rhetoric`
 | 14 | Visual Rhetoric | Intermediate | Essential | `visual-rhetoric` | written |
 | 15 | Digital Rhetoric and Online Persuasion | Intermediate | Essential | `digital-rhetoric-and-online-persuasion` | written |
 | 16 | Advertising, Propaganda and Media Persuasion: Critical Analysis | Intermediate | Comprehensive | `advertising-propaganda-and-media-persuasion-critical-analysis` | written |
-| 17 | Rhetorical Analysis Essays | Intermediate | Essential | `rhetorical-analysis-essays` | planned |
+| 17 | Rhetorical Analysis Essays | Intermediate | Essential | `rhetorical-analysis-essays` | written |
 | 18 | Political Rhetoric (non-partisan analysis) | Advanced | Comprehensive | `political-rhetoric` | planned |
 
 ### Batch 14
