@@ -387,7 +387,7 @@ Write four versions of a thesis for your chosen text, moving from summary to lis
 - Treat the first thesis as a hypothesis, and revise it.
 
 ## Planning the essay | Luke 14:28; 1 Corinthians 14:40
-Before a builder begins a tower, he "sitteth down first, and counteth the cost" (Luke 14:28). Ten minutes of planning can save two hours of confusion. The choice that matters most is how to organise the body, because the order of paragraphs decides whether your essay will be an argument or an inventory.
+Which builder, Jesus asked, "sitteth not down first, and counteth the cost" of a tower before he begins (Luke 14:28)? Ten minutes of planning can save two hours of confusion. The choice that matters most is how to organise the body, because the order of paragraphs decides whether your essay will be an argument or an inventory.
 
 ### Three ways to organise
 | Plan | Description | Good for | Danger |

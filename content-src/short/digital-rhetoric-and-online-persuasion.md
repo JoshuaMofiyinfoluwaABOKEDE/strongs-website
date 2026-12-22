@@ -410,7 +410,7 @@ Some designers build interfaces that push people into choices they did not mean 
 | Pre-ticked boxes | You have "agreed" to something you did not notice |
 | Disguised advert | An advertisement looks like a download button or news story |
 
-Christians should have no part in these methods, including in fundraising. A countdown to a "last chance to receive your miracle" is false urgency in religious dress. Paul could say, "we have renounced the hidden things of dishonesty, not walking in craftiness" (2 Corinthians 4:2).
+Christians should have no part in these methods, including in fundraising. A countdown to a "last chance to receive your miracle" is false urgency in religious dress. Paul could say that he and his companions "have renounced the hidden things of dishonesty, not walking in craftiness" (2 Corinthians 4:2).
 
 ### Worked example: a registration page repaired
 **Before:** "HURRY!!! Only 7 seats left!" (there is no limit). The form asks for name, date of birth, address, marital status, church, occupation and how you heard. The fee of ₦2,000 is mentioned after submission. The decline link reads "No, I am not serious about my future". (Illustrative example.)
