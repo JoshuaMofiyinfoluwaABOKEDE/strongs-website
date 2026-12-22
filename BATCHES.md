@@ -30,7 +30,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 6 | Email Marketing Copywriting | email-marketing-copywriting | upgraded, waiting for review |
 | 7 | Landing Page Copywriting | landing-page-copywriting | upgraded, waiting for review |
 | 8 | Brand Storytelling | brand-storytelling | upgraded, waiting for review |
-| 9 | Conversion Copywriting | conversion-copywriting | to do |
+| 9 | Conversion Copywriting | conversion-copywriting | upgraded, waiting for review |
 | 10 | Direct Response Copywriting | direct-response-copywriting | to do |
 | 11 | Copywriting for Ministry and Business | copywriting-for-ministry-and-business | to do |
 | 12 | Storytelling and Testimony Writing | storytelling-and-testimony-writing | to do |
