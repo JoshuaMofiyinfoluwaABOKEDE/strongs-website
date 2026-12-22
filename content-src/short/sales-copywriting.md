@@ -3,10 +3,11 @@
 @category copywriting
 @level Intermediate
 @effort 3–4 hours a week
+@standard 2
 @summary Write sales copy that turns interested readers into paying customers: the psychology of buying, the big promise, proof, objections, offers, pricing, guarantees and the close, all done honestly.
-@about Sales copywriting is the part of copywriting that asks for money. It is "salesmanship in print": the words on a sales page, product listing, sales letter, WhatsApp broadcast or pitch that do the job a skilled salesperson would do face to face. This course goes beyond the basics into the full craft of selling with words. You will learn why people buy and why they hesitate, how to build a sales argument from a big promise and a believable mechanism, how to gather and present proof, how to answer objections before they are raised, and how to build offers, price presentations and guarantees that make saying yes feel safe. You will write long-form sales letters, product descriptions and conversational sales messages for WhatsApp and Instagram, then learn to close, test and improve. Every lesson includes worked examples from Nigerian and international markets, before-and-after rewrites, common mistakes, a practical exercise and key takeaways. Throughout, you will sell the way Scripture requires: with just weights, true claims and real care for the buyer.
+@about Sales copywriting is the part of copywriting that asks for money. It is "salesmanship in print": the words on a sales page, product listing, sales letter or WhatsApp broadcast that do the job a skilled salesperson would do face to face. This course teaches the full craft. You will learn why people buy and why they hesitate, how to build a sales argument from a big promise and a believable mechanism, how to gather proof, and how to answer objections before they are raised. You will shape offers, prices and guarantees, then write long-form sales pages, product descriptions and chat messages, and learn to close, test and improve. Every lesson has a chart, map or marked-up text, and three exercises with answers you open after trying. You will study the oldest surviving printed advert in English, complete, and a finished sales page explained part by part. Halfway through, you will share a draft. Throughout, you will sell as Scripture requires: with just weights, true claims and real care for the buyer.
 @audience Copywriters who know the basics, small business owners, online vendors, sales and marketing staff, freelancers, coaches and ministry teams selling books, events or training.
-@prerequisites Fundamentals of Copywriting (or equivalent experience writing headlines and basic persuasive copy).
+@prerequisites None: open to everyone. It builds on Fundamentals of Copywriting and leads to Advertising Copywriting.
 @objectives
 - Explain the psychology of buying decisions and the stages a buyer passes through
 - Build a complete sales argument from a big promise, a unique mechanism and layered proof
@@ -25,9 +26,11 @@
 ## Salesmanship in print | Proverbs 22:29; Proverbs 11:1
 In the early 1900s an advertising man named John E. Kennedy walked into the Lord & Thomas agency in Chicago and sent a note to the boss: he could tell him what advertising really was. His answer, three words long, changed the industry: **advertising is salesmanship in print.** Every word on the page has to do what a good salesperson does in a shop. It must greet the right customer, understand what they need, show them the product, answer their doubts and ask for the order.
 
-That idea is the heart of this course. Sales copy is not decoration. It is a salesperson who never sleeps, never gets tired and can speak to ten thousand people at once. Write it well and it sells all night while you sleep. Write it badly and it repels customers at the same speed.
+That idea is the heart of this course. Sales copy is not decoration. It is a salesperson who never sleeps, never gets tired and can speak to ten thousand people at once. Write it well and it sells all night while you sleep. Write it badly and it repels customers at the same speed. (In this course, businesses, customers, prices and results in the examples are invented for teaching unless a real source is named.)
 
 ### What a great salesperson does
+![The shea butter advert with six phrases underlined and numbered: qualify, connect, present, prove, handle objections and close.](/courses/sales-copywriting/six-steps-in-one-advert.svg "The six steps of a sale, found in one short advert. The full text is in the worked example.")
+
 Picture the best phone seller at Computer Village in Ikeja. A young man walks in looking at a mid-range phone. The good seller does not recite the specifications. She asks, "What will you use it for mostly?" He says he makes TikTok videos for his small cake business. Now she knows what matters: camera, storage, battery for long shoots. She shows him a phone and says, "This one records clear video even in your kitchen at night, and the battery lasts a full day of filming. Try it." He hesitates over the price. She says, "Compare it with the one you were looking at: you'd need to buy a memory card and a power bank. This one already has 256GB." He buys.
 
 Look at the steps:
@@ -69,7 +72,19 @@ The second version qualifies (dry skin), connects (harmattan, ashy by noon), pre
 - **Pushing instead of serving.** Pressure without understanding creates refunds, complaints and bad reviews.
 
 ### Try it
-Choose one product you know well. Write down the six steps of a sale (qualify, connect, present, prove, handle objections, close) and, for each, one sentence your copy could use. Then join the six sentences into a short sales message of 120–180 words.
+**1. Spot it.** Which step of the sale is missing from this message? "Tired of hand-washing uniforms every Sunday? Our washing service collects on Saturday and returns them ironed on Sunday evening. Forty families in Bodija already use it."
+
+**2. Fix it.** Turn this from catalogue to salesperson in two sentences: "Raincoat. Child size. Yellow. ₦7,000."
+
+**3. Write it.** Choose a product you know well. Write one sentence for each of the six steps, then join them into a message of 120–180 words.
+
+:::answers Try first, then open the answers
+1. The close. It qualifies, connects, presents and proves, and then it stops. The reader does not know what to do or what it costs. "Send your address on WhatsApp for a price today" would finish the job. The doubt about lost or damaged clothes is also unanswered.
+2. One good answer: "The rain starts at 7.20, just when school does. This bright yellow raincoat covers a child and the school bag, and drivers can see it: ₦7,000." The buyer is a parent, so the sentence talks about the walk to school and not about the coat.
+3. Check yours with a pencil. Can you mark all six steps? The step most people miss is the objection. Ask one real person, "What would stop you from buying this?" and answer that.
+:::
+
+**For your project:** Choose the product, service or event you will sell throughout this course. Write its six sentences on the first page of your campaign pack.
 
 ### Key takeaways
 - Sales copy is salesmanship in print: it must do everything a good salesperson does.
@@ -81,6 +96,8 @@ Choose one product you know well. Write down the six steps of a sale (qualify, c
 Every sale is a contest between two forces inside the reader's mind: **the desire for change** and **the fear of change**. Your copy wins when desire is stronger than fear at the moment of decision. It loses when fear wins, even if the reader wanted the product.
 
 ### The forces that push towards buying
+![Two arrows push right towards change: fuel bills and lights all day. Two arrows push left against change: fear of the installer and the habit of the generator. The line between them is where the buyer stands.](/courses/sales-copywriting/four-forces.svg "A buyer stands where the arrows meet. You can lengthen the blue arrows or shorten the red ones.")
+
 Researchers who study why people switch products (the "jobs to be done" school, associated with Clayton Christensen and Bob Moesta) describe four forces. Two push the buyer forward:
 
 1. **Push of the situation**: frustration with how things are now. "My generator fuel bill is eating my profit."
@@ -137,7 +154,20 @@ Product: a home solar kit for small shops.
 - **Pure logic with no feeling.** The reader agrees but does not act.
 
 ### Try it
-For a product of your choice, write the four forces in two columns: "pushing forward" (push, pull) and "holding back" (anxiety, habit). Write at least three items in each. Then write one sentence of copy for each item.
+**1. Spot it.** Name the force in each customer remark: push, pull, anxiety or habit.
+(a) "My sister has one, and her kitchen is so quiet." (b) "This one has burnt my rice twice this week." (c) "Who will repair it if it spoils?" (d) "I know my old stove. We have been together for ten years."
+
+**2. Fix it.** This copy works on one force only: "Our gas cooker is modern, beautiful and efficient." Add a sentence for anxiety and one for habit.
+
+**3. Write it.** For your own product, write two items for each force. Then write one line of copy for the strongest item holding your buyer back.
+
+:::answers Try first, then open the answers
+1. (a) Pull. (b) Push. (c) Anxiety. (d) Habit. Notice that (d) is almost affection. Do not insult the old stove; the buyer loves it.
+2. One good answer: "Our own technician fits it, checks for leaks while you watch, and leaves you his number. Keep your old stove for the first month if you like." The first answers a fear. The second lets the habit go slowly.
+3. A good line names the fear in the buyer's words and gives a fact. "You will meet the installer before you pay" is stronger than "Do not worry, we are reliable", which only asks for trust.
+:::
+
+**For your project:** Put your four forces in a table. This is the heart of your sales research summary.
 
 ### Key takeaways
 - A sale happens when desire for change beats fear of change.
@@ -171,6 +201,8 @@ Headline, problem, solution, proof, offer, risk reversal and close in five lines
 **3,000 words (sales page):** Each part gets its own section with subheadings, multiple testimonials, a full objection-handling section, an FAQ and a summary before the final call to action.
 
 ### Matching length to the decision
+![A chart with price rising upwards and how well the buyer knows the product along the bottom. Sachet water needs almost no words, a familiar phone some, a new bookkeeping course many, and a solar system for a new buyer the most.](/courses/sales-copywriting/how-much-to-say.svg "The dearer and stranger the product, the more the page must say. (Positions are a judgement, not a measurement.)")
+
 A common question is "How long should sales copy be?" The answer: **as long as it takes to make the sale, and not one word longer.** Length depends on:
 
 - **Price**: a ₦2,000 item needs less persuasion than a ₦500,000 one.
@@ -207,6 +239,28 @@ Product: a ₦15,000 online course on bookkeeping for small business owners.
 >
 > Enrolment closes Friday so we can start the group together on Monday. **[Join Simple Books]** *(close)*
 
+### Study a complete advert: Caxton, about 1477
+This is the oldest surviving printed advertisement in English. William Caxton, who brought printing to England, put it up in Westminster to sell a handbook that told priests how to order the services of the church year. Here is the whole of it, in his spelling:
+
+> If it plese ony man spirituel or temporel to bye ony pyes of two and thre comemoracions of Salisburi vse enpryntid after the forme of this present lettre whiche ben wel and truly correct, late hym come to Westmonester in to the almonesrye at the reed pale and he shal haue them good chepe.
+>
+> Supplico stet cedula.
+>
+> *William Caxton, about 1477, complete (public domain; two copies survive, in Oxford and Manchester)*
+
+In today's English: *If anyone, in the church or outside it, would like to buy any of the service handbooks of the Salisbury use, printed in the same type as this notice, and well and truly correct, let him come to Westminster, to the almonry, at the sign of the red stripe, and he shall have them at a good price. Please leave this notice up.*
+
+| Caxton's words | Part of the sale | What we can learn |
+|---|---|---|
+| "ony man spirituel or temporel" | The right reader | He calls priests first, and shuts nobody out |
+| "pyes of two and thre comemoracions" | The product | He uses the trade name his buyers used |
+| "after the forme of this present lettre" | Demonstration | The advert is a sample: you are looking at the print quality |
+| "wel and truly correct" | The main doubt | Handwritten copies had errors, so accuracy mattered most |
+| "good chepe" | Price | A promise, though not a figure |
+| "come to Westmonester… at the reed pale" | Action | One place, with a sign you can find |
+
+It has no guarantee, no deadline and no story. For this buyer, who already wanted the book, it did not need them. That is the lesson of the chart above. A stranger to printing would have needed far more.
+
 ### Common mistakes
 - **Missing parts.** No proof, no risk reversal or no close: each gap loses buyers.
 - **Wrong length for the decision.** A long letter for an impulse snack, or one paragraph for a ₦300,000 programme.
@@ -214,7 +268,19 @@ Product: a ₦15,000 online course on bookkeeping for small business owners.
 - **The product appears too early.** Before the reader feels the problem, they do not care about the solution.
 
 ### Try it
-Take any sales advert or page you have seen recently. Label its parts using the eight-part anatomy. Which parts are missing or weak? Rewrite the message to include all eight, keeping it under 200 words.
+**1. Spot it.** Which of the eight parts can you find here? "Your phone is full again. ClearSpace moves your photos to a memory card in one tap. ₦1,500. If it does not free up space, bring it back. Come to Shop 14 today."
+
+**2. Fix it.** The product appears too early. Reorder and reword: "We sell quality reading glasses. They are ₦4,000. Do you hold your Bible at arm's length to read it?"
+
+**3. Write it.** Rewrite Caxton's notice for a WhatsApp status today, in fewer than 50 words. Keep only what he actually promised.
+
+:::answers Try first, then open the answers
+1. Hook and problem ("Your phone is full again"), solution with a little mechanism, price as part of the offer, risk reversal, and a close. Proof is missing. "Try it on your own phone before you pay" would supply it, because a demonstration is proof.
+2. One good answer: "Do you hold your Bible at arm's length to read it? Try a pair of our reading glasses at the table after service. ₦4,000, and you will know in one verse." The problem comes first, and the verse is the demonstration.
+3. One good answer: "Priests and readers: the Salisbury service handbook is now in print, in the same clear type you are reading. Carefully corrected. Fairly priced. Come to the almonry in Westminster, at the red stripe." If you wrote "best in England" or "only 10 left", you added a claim that he did not make.
+:::
+
+**For your project:** Mark your product on the chart above. Decide how long your main piece should be, and write one sentence to explain why.
 
 ### Key takeaways
 - All sales messages share eight parts; only the length changes.
@@ -223,54 +289,54 @@ Take any sales advert or page you have seen recently. Label its parts using the 
 - Problem before product: the reader must care before they will listen.
 
 ### Quiz
-? What did John E. Kennedy say advertising is?
-* Salesmanship in print
-- Art for the masses
-- Information about products
-- Entertainment that sells
-> Kennedy's definition means copy must do the work of a skilled salesperson.
-? Which is the clearest test of whether copy is sales copy rather than brand copy?
-* It asks for the order
-- It uses the company logo
-- It is printed on paper
-- It is under 100 words
-> Sales copy asks for a decision now; brand copy builds memory and liking.
-? In the four forces model, what are the two forces that hold a buyer back?
-* Anxiety about the new and habit of the present
-- Push of the situation and pull of the solution
-- Price and delivery time
-- Logic and emotion
-> Anxiety and habit resist change; copy must reduce both.
-? Why might "Stop losing ₦40,000 a month on fuel" outperform "Save ₦40,000 a month"?
-* People tend to feel losses more strongly than equal gains
-- It is shorter
-- It mentions fuel twice
-- Readers prefer negative words
-> Loss aversion means avoiding a loss can motivate more than an equal gain.
-? A reader says "I can't afford it", but the real problem is that they don't believe it works. What is the true barrier?
+? "Our customers enjoy fast delivery nationwide." What is the best rewrite?
+- "All of our valued customers enjoy very fast delivery nationwide"
+* "Order by 2pm and it reaches you in Enugu tomorrow"
+- "Delivery is one of the things we are known for"
+- "We deliver faster than every other shop in Nigeria"
+> It speaks to one person and says something that can be checked.
+? A page describes a course well but ends with the school's address and logo. What is missing?
+* A clear request for the order
+- A longer description of the course
+- A second logo at the top
+- A quotation from a famous person
+> Sales copy asks for a decision; this page only informs.
+? "I have always bought from Mama Nkechi." Which force is speaking?
+- Push of the situation
+- Pull of the new solution
+- Anxiety about the new
+* Habit of the present
+> The buyer is loyal to what is familiar.
+? Buyers of a used-car service keep asking for a cheaper price. When asked why they left, most say, "I was not sure you were real." What is the true obstacle?
+- The price
+- The lack of urgency
 * Trust
-- Price
-- Urgency
-- Need
-> Price objections often hide a trust or clarity problem.
-? Which part of a sales message explains why the product works?
-* The mechanism
-- The close
-- The headline
-- The guarantee
-> The mechanism makes the promise believable by explaining how it is delivered.
-? How long should sales copy be?
-* As long as the decision requires, and no longer
-- Always under 300 words
-- Always at least 2,000 words
-- The same length as competitors' copy
-> Length depends on price, awareness, risk and trust.
-? What is the purpose of each sentence in Sugarman's "slippery slide"?
-* To get the next sentence read
-- To include a keyword
-- To mention the price
-- To fill the page
-> Every sentence should pull the reader into the next.
+- The colour of the page
+> Price was the polite reason; doubt was the real one.
+? Which "so that" goes deepest for a mother buying a reading lamp?
+- So that the room is brighter in the evening
+- So that the lamp can be charged during the day
+- So that she does not have to buy candles every week
+* So that her son can finish what she could not
+> It reaches the hope behind the purchase.
+? How does Caxton prove the quality of his printing?
+- He names the churches that bought it
+* He prints the notice in the same type
+- He offers the buyer his money back
+- He says that it is the best in the land
+> The advert is itself a sample of the work.
+? Which product needs the longest copy?
+- A bottle of a well-known soft drink
+- A second-hand phone that the buyer has already asked for
+* A ₦400,000 training by a school nobody has heard of
+- A loaf of bread at the usual price
+> It is dear, unfamiliar and asks for trust.
+? A sales email opens, "We are pleased to announce our new product." Why is this a weak start?
+* It is about the seller, not the reader's problem
+- It does not use enough capital letters
+- It should give the full price first
+- Announcements are not allowed in emails
+> The reader has not yet been given a reason to care.
 
 # Building the sales argument | The big promise, the mechanism, proof and objections.
 ## The big promise and the unique mechanism
@@ -291,6 +357,8 @@ Compare:
 - Stronger: "Write clear, error-free work emails in 30 days, using one 15-minute exercise a day."
 
 ### Why a mechanism matters
+![A graph with the size of the promise along the bottom and belief going up. Belief falls as the promise grows. A second, higher line shows belief when the seller explains how the product works.](/courses/sales-copywriting/promise-and-belief.svg "A bigger promise is believed less. An explanation lifts the line; a louder adjective does not. (A sketch.)")
+
 In crowded markets, readers have heard every promise. "Lose weight." "Make money online." "Grow your church." They no longer believe the promise alone. What makes a promise believable again is a **mechanism**: the reason, method or ingredient that explains *why* this product delivers the result when others did not.
 
 Eugene Schwartz, author of *Breakthrough Advertising*, taught that when a market is sophisticated, you win not by promising more but by introducing a new mechanism. Examples of mechanisms:
@@ -326,11 +394,20 @@ Product: a 6-week online course on public speaking for young professionals.
 - **Promising what the product cannot deliver for most buyers.** It brings refunds, complaints and, under consumer protection law, possible penalties.
 
 ### Try it
-For a product you are selling (or want to sell), write:
+**1. Spot it.** Promise, mechanism or neither?
+(a) "Read a whole book of the Bible each month." (b) "You read standing up, for ten minutes, before you touch your phone." (c) "A revolutionary, life-changing experience."
 
-1. Five versions of the big promise. Choose the most important, specific and believable.
-2. One sentence explaining the problem mechanism.
-3. One sentence explaining the solution mechanism, and a short name for it.
+**2. Fix it.** This promise is too big to believe: "Speak perfect French in seven days!" Make it smaller, clearer and more useful.
+
+**3. Write it.** A tailoring class says, "Most learners fail because they start with cutting." Write the solution mechanism and give it an honest name.
+
+:::answers Try first, then open the answers
+1. (a) Promise. (b) Mechanism: it tells us how. (c) Neither. It could be printed on a shoe or a sermon, and it would mean as little on both.
+2. One good answer: "Greet, buy and ask directions in French after seven evenings." The reader can picture using it in Cotonou next week.
+3. One good answer: "In our class you sew before you cut. For two weeks you work with pieces that are already cut, so your hands learn the machine first. We call it Sew First." The name is plain and it describes something real. "The Quantum Stitch System" would describe nothing.
+:::
+
+**For your project:** Write five promises, choose one, and write its mechanism in one sentence. If you cannot explain how it works, ask the maker before you write another word.
 
 ### Key takeaways
 - Build every sales message around one big promise.
@@ -342,6 +419,8 @@ For a product you are selling (or want to sell), write:
 A promise without proof is just a claim. Readers, especially online, are sceptical. They have seen too many adverts that lied. Your job is to make the promise feel not only attractive but true. Scripture itself establishes truth by witnesses: "at the mouth of two witnesses, or at the mouth of three witnesses, shall the matter be established" (Deuteronomy 19:15). John opens his letter with proof: what "we have heard… seen with our eyes… and our hands have handled" (1 John 1:1). Good sales copy does the same.
 
 ### The proof ladder
+![Eight bars grow longer from your own claim, through explanation, details, testimonials, case studies and demonstration, to third-party proof and a guarantee.](/courses/sales-copywriting/proof-ladder.svg "Which bars does your page reach? The order is a guide. A weak guarantee will not beat a strong demonstration.")
+
 Not all proof is equal. From weakest to strongest:
 
 1. **Your own claim**: "Our cream is the best." (Almost no weight.)
@@ -361,7 +440,7 @@ A good testimonial is specific, believable and about a result. Compare:
 - Weak: "Great product! — Tola"
 - Strong: "I was sceptical because I'd tried three creams that left my face oily. This one sank in in about a minute and my skin stayed soft through a whole day at the market. I've ordered twice since. — Tolani A., trader, Bodija Market, Ibadan"
 
-The strong one has a before (sceptical, tried others), a specific result, a detail that only a real user would know, and a real-sounding identity. To gather testimonials like this, do not ask customers "Can you give us a review?" Ask:
+The strong one has a before (sceptical, tried others), a specific result, a detail that only a real user would know, and an identity that somebody could check. To gather testimonials like this, do not ask customers "Can you give us a review?" Ask:
 
 1. What was going on before you bought?
 2. What almost stopped you from buying?
@@ -397,7 +476,19 @@ Specific numbers feel truer than round ones: "4,213 students" sounds counted; "t
 - **Fake or edited proof.** Deceptive and, increasingly, illegal.
 
 ### Try it
-For your product, build a **proof inventory**. List every piece of proof you have or could gather, under the eight levels of the proof ladder. Then write three questions you will send to recent customers to get specific testimonials.
+**1. Spot it.** Put these in order, weakest first: (a) a video of the pump filling a tank in nine minutes; (b) "Trusted by thousands"; (c) "Filled my tank before I finished breakfast. Mrs Dada, Akobo"; (d) "It has a wider pipe, so more water passes through."
+
+**2. Fix it.** A customer wrote, "Good service, God bless you." You want something more useful. What do you do?
+
+**3. Write it.** Write four questions to send to a real customer, so that the answers could become a case study.
+
+:::answers Try first, then open the answers
+1. (b), (d), (c), (a). "Trusted by thousands" is only a claim. The pipe explains. Mrs Dada is a witness. The video lets us be the witness.
+2. Do not improve it yourself. Go back and ask: "Thank you! What was going on before you called us? What nearly stopped you? What changed?" Then use her words, with her permission. Adding a detail she never said would be false witness, however kind it sounds.
+3. One good set: "What was happening before you bought it? What had you already tried? What made you hesitate? What is different now, and can you put a number on it?" The third is the most valuable, because future buyers are hesitating in the same way.
+:::
+
+**For your project:** Fill in your proof inventory. Leave a marked space, "still to collect", wherever you have nothing. Never fill the space from imagination.
 
 ### Key takeaways
 - Promises need proof; use several kinds together.
@@ -439,6 +530,8 @@ Make a three-column table:
 | "I'm not good with technology." | "I'll get stuck and embarrassed." | "If you can use WhatsApp, you can use this. Our team will set it up with you on a call." |
 
 ### Where to place objection answers
+![A plan of a sales page with four places marked. After the promise: will it work for me? After the proof: are these people real? After the price: is it worth it? Beside the button: what if I change my mind?](/courses/sales-copywriting/where-doubts-arise.svg "Each doubt has an address. Answer it there, not at the bottom of the page.")
+
 - **In the flow**: answer the biggest objection right where it arises. After the price, address affordability. After the promise, address "will it work for me?".
 - **In an FAQ section**: for smaller or practical questions (delivery, payment methods, refunds).
 - **In testimonials**: choose testimonials that answer specific objections. "I'm 58 and not good with phones, but I finished the course."
@@ -469,7 +562,20 @@ This turns the objection into a next step instead of a dead end.
 - **Being defensive or dismissive.**
 
 ### Try it
-Build an objection map for your product with at least eight objections across the seven families. For the top three, write the paragraph of copy that answers each. Then write a ten-question FAQ for the rest.
+**1. Spot it.** What is the real fear behind each remark?
+(a) "I will think about it." (said of a school application form) (b) "Do you have a shop?" (c) "My children will spoil it."
+
+**2. Fix it.** This answer argues with the reader: "If you think ₦30,000 is expensive, you do not value your health." Rewrite it.
+
+**3. Write it.** You sell an evening class. The objection is, "I am always too tired after work." Write a reply of 50–70 words that respects the tiredness.
+
+:::answers Try first, then open the answers
+1. (a) Often "I do not understand something, and I am embarrassed to ask", or "I must speak to my husband." (b) "If something goes wrong, can I find you?" (c) "I will waste my money." The words on top are polite. Answer what is underneath.
+2. One good answer: "₦30,000 is a real amount of money. It covers three visits and all the tests, and you can pay ₦10,000 at each visit." It agrees, explains and makes it lighter.
+3. One good answer: "You will be tired. Most of the class will be, too. So we begin at 6.30 with tea, we sit down to work, and we finish by 8. There is nothing to read at home. If a day has been too long, watch the recording on Saturday. Come once, tired, and see how you feel when you leave." It does not pretend that the tiredness will vanish.
+:::
+
+**For your project:** Build your objection map with at least eight objections, and mark where on the page each will be answered.
 
 ### Key takeaways
 - Silent objections cause most lost sales; answer them in the copy.
@@ -478,54 +584,54 @@ Build an objection map for your product with at least eight objections across th
 - Reassure; do not argue.
 
 ### Quiz
-? What is a "big promise" in sales copy?
-* The single most important benefit, stated specifically and believably
-- The biggest possible exaggeration
-- A list of every benefit
-- The price discount
-> A big promise is important, specific, believable and distinctive, not exaggerated.
-? Why does a mechanism matter in a crowded market?
-* It explains why this product works when others failed, restoring belief
-- It makes the copy longer
-- It replaces the need for proof
-- It lets you avoid mentioning the price
-> Sophisticated readers believe new mechanisms more than bigger promises.
-? Which is an example of a dishonest mechanism?
-* A pseudo-scientific term that cannot be explained or proven
-- "Automatic daily round-ups"
-- "Unrefined shea whipped cold"
-- "Three points and one story"
-> Fake mechanisms deceive readers and are unethical and potentially illegal.
-? Which of these is the strongest proof?
-* A demonstration showing the product working
-- The company saying it is the best
-- A round number like "thousands of customers"
-- A stock photo of a smiling person
-> Demonstrations let readers see the result for themselves.
-? Which question best draws out a useful testimonial?
-* "What almost stopped you from buying?"
-- "Can you write us a review?"
-- "Did you like it?"
-- "Rate us out of five"
-> Specific questions draw out specific, believable answers.
-? Where should you answer the biggest objection?
-* In the flow of the copy, where the doubt arises
-- Only in the small print
-- In a separate email weeks later
-- Nowhere; it draws attention to the problem
-> Major objections must be answered where the reader feels them.
-? What does the "feel, felt, found" pattern do?
-* Shows empathy, normalises the doubt and gives evidence
-- Pressures the reader to decide quickly
-- Hides the price
-- Replaces testimonials
-> It reassures without arguing.
-? A reader says they need to ask their spouse. What is the best response in copy?
-* Give them an easy summary to share, turning the objection into a next step
-- Tell them to decide alone
-- Ignore the objection
-- Offer a discount that expires in one hour
-> Respect the objection and make the next step easy.
+? Which promise is specific and believable?
+- "Transform your finances for ever"
+- "Become a millionaire before December"
+* "Know on Friday how much you made on Thursday"
+- "Enjoy an amazing financial breakthrough this very month"
+> We can picture it, and it is within reach.
+? "It works because of advanced bio-energy technology." What is wrong with this mechanism?
+* It names nothing that could be explained or checked
+- It is too short for a sales page
+- It should come after the price and the guarantee
+- It would be better with a testimonial beside it
+> A mechanism must point to something real.
+? A market is full of "Lose weight fast" adverts. What would help an honest fitness class to be believed?
+- Promising to work even faster than the others
+- Writing the promise in larger letters
+- Leaving out any mention of effort
+* Explaining how its method is different
+> In a tired market, the "how" restores belief.
+? Which testimonial would persuade a careful buyer most?
+- "Wonderful! I recommend it to everybody in the whole world!"
+* "It held my freezer through two nights without light. Kunle, Ogbomoso"
+- "I am so happy with this company and all of its staff"
+- "Five stars from me. Keep up the good work, God bless"
+> It gives a use, a result and a person.
+? A client hands you ten five-star reviews that he wrote himself. What do you do?
+- Use five of them, so that it looks natural
+- Change the names and use them all
+- Use them with a note that says "sample reviews"
+* Refuse them, and offer to interview real buyers
+> False witness cannot be made right by using less of it.
+? "What if it does not fit?" Where should a dress page answer this?
+- Only in the terms and conditions
+* Beside the size chart and the price
+- In a separate email, sent after payment
+- At the very bottom of the page
+> The doubt arises when she chooses a size, so answer it there.
+? "Is this real?" asks a first-time visitor. Which answer is strongest?
+* The street address, the owner's name and a map
+- "Yes, we are one hundred per cent genuine sellers"
+- "Many people ask us that question"
+- "Trust us, we would never deceive anyone"
+> Facts can be checked. Promises of honesty cannot.
+? What does "feel, felt, found" do well?
+- It proves that the reader is mistaken
+- It hides the objection until the very end of the page
+* It accepts the doubt and then gives evidence
+- It gets the reader to feel guilty
+> The reader is respected before being reassured.
 
 # The offer | Value, pricing, guarantees and honest urgency.
 ## Building an offer people want to accept | Luke 14:28
@@ -540,6 +646,8 @@ Copywriters often say that a great offer with average copy will beat great copy 
 6. **Delivery**: how and when they receive it.
 
 ### Value equation
+![A fraction. On top: the result they want, multiplied by how likely it feels. Below: the wait, multiplied by the effort. Notes show what raises the top and lowers the bottom.](/courses/sales-copywriting/value-as-a-fraction.svg "Raise what is above the line, or lower what is below it. The price has not been touched.")
+
 Alex Hormozi, in *$100M Offers*, describes value as roughly: the **dream outcome** multiplied by the **perceived likelihood of achieving it**, divided by the **time delay** and the **effort and sacrifice** required. You can increase value without lowering the price by:
 
 - Making the outcome more desirable (clearer, bigger, more specific).
@@ -588,7 +696,20 @@ Same price. Much stronger offer.
 - **Hidden costs.** Delivery, VAT or renewal charges revealed only at checkout.
 
 ### Try it
-Take a product and write its current offer in one line. Then rebuild it using the six parts. Add three bonuses, each solving a specific obstacle. Rewrite the offer as a bulleted box for a sales page.
+**1. Spot it.** Which bonus fits a course on starting a small poultry farm? Why?
+(a) A free branded mug (b) A list of vets and feed sellers by state (c) An e-book on social media (d) A cleaning timetable to hang on the wall
+
+**2. Fix it.** The offer hides a cost: "Join our gym for ₦5,000! (Registration ₦15,000. Card ₦2,000.)"
+
+**3. Write it.** Turn "Drum lessons. ₦20,000 a month" into a full offer of 60–90 words. Do not lower the price.
+
+:::answers Try first, then open the answers
+1. (b) and (d). Each removes something that could make the buyer fail: not finding help, and forgetting to clean. (a) and (c) are gifts, not help.
+2. One good answer: "₦22,000 to begin: this covers registration, your card and the first month. After that it is ₦5,000 a month." The first figure is higher, and nobody feels tricked at the desk.
+3. One good answer: "Four Saturday lessons a month, one hour each, never more than three learners. We lend you a practice pad and sticks to take home. By the end of the first month you will play two church rhythms with a singer. If your child is ill, you may move one lesson. ₦20,000 a month. Come to the first lesson, and pay only if you want to continue." The outcome, support, effort and risk are all clearer. The price has not moved.
+:::
+
+**For your project:** Write your offer sheet with all six parts. Beside each bonus, write the obstacle that it removes.
 
 ### Key takeaways
 - A strong offer beats strong copy; help shape the offer, not just describe it.
@@ -605,6 +726,8 @@ In most sales copy, reveal the price **after** the reader understands the value.
 In Nigeria, many social media sellers answer "How much?" with "DM for price". Readers often find this frustrating and leave. Where possible, show the price clearly once the value is clear.
 
 ### Anchoring
+![A line graph of total cost. A generator's fuel costs start at nothing and rise by 60,000 naira a month. The solar kit starts at 1.2 million and stays level. The lines meet at month 20.](/courses/sales-copywriting/when-it-pays-for-itself.svg "The same facts as the paragraph below, but the reader can see month 20. (Illustrative figures; repairs are left out.)")
+
 People judge prices by comparison. The first number they see becomes an **anchor**. Honest anchors include:
 
 - **The cost of the problem:** "Generator fuel costs most shops ₦50,000–₦70,000 a month. The solar kit costs ₦1.2 million once, and pays for itself in under two years."
@@ -659,7 +782,20 @@ Never apologise for a fair price ("Sorry it's a bit expensive…"). Explain it. 
 - **Apologetic tone.** It tells the reader you don't believe in the value either.
 
 ### Try it
-For a product priced above ₦20,000, write: (1) two honest anchors, (2) a price breakdown, (3) a three-tier option table, and (4) a short paragraph that justifies the price without apologising.
+**1. Spot it.** Honest or dishonest?
+(a) "Was ₦60,000, now ₦25,000" (it has never sold for ₦60,000) (b) "A taxi there and back costs ₦9,000. Our bus is ₦2,500." (c) "Only ₦274 a day!" with no mention that the full year must be paid at once.
+
+**2. Fix it.** Remove the apology: "Sorry, our cakes are a bit costly, please bear with us."
+
+**3. Write it.** A 90-page exam workbook costs ₦5,400. Write one honest anchor and one accurate breakdown.
+
+:::answers Try first, then open the answers
+1. (a) Dishonest: a false reference price. (b) Honest, if both figures are true today. (c) The sum may be right, but it hides something the buyer needs to know. Add "₦100,000, paid yearly".
+2. One good answer: "Our cakes are ₦35,000 and above. We bake on the morning of your event, with butter, and we deliver them ourselves." Reasons have replaced the apology.
+3. One good answer: "One hour with a private teacher costs about the same as this whole book" (only if you have checked local rates). "₦5,400 for 90 pages is ₦60 a page." Do the sum again before you print it. A wrong breakdown is worse than none.
+:::
+
+**For your project:** Write the pricing section of your page: value first, then the price, then the terms. Check every sum twice.
 
 ### Key takeaways
 - Reveal the price after the value is clear, but don't hide it.
@@ -671,6 +807,8 @@ For a product priced above ₦20,000, write: (1) two honest anchors, (2) a price
 Every purchase involves risk, and someone has to carry it. If the buyer carries all of it, many will not buy. **Risk reversal** moves some or all of that risk to the seller, and it is one of the most powerful tools in sales copy. **Urgency** gives the reader a reason to act now rather than "later", which usually means never. Both are powerful, and both can be abused. This lesson teaches how to use them truthfully.
 
 ### Types of guarantees
+![Bars show how risk is shared between buyer and seller under six arrangements, from no returns, where the buyer carries everything, to pay after it works, where the seller does.](/courses/sales-copywriting/who-carries-the-risk.svg "Every guarantee answers one question: who loses if this goes wrong? (Proportions are a judgement.)")
+
 1. **Unconditional money-back guarantee:** "If you're not satisfied within 30 days, for any reason, we'll refund you."
 2. **Conditional guarantee:** "Complete all lessons and assignments. If you don't feel more confident writing reports, we'll refund you." (Conditions must be fair and clear.)
 3. **Results guarantee:** "If your phone isn't fixed, you don't pay." Only for results you control.
@@ -728,7 +866,20 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - **Making guarantees you can't keep.** Results you don't control.
 
 ### Try it
-Write three guarantee options for your product (unconditional, conditional and service). Choose one and write it as a named box with a heading and a reason you can offer it. Then list every honest source of urgency you have, and write one paragraph using the strongest.
+**1. Spot it.** Which of these reasons to hurry is honest?
+(a) "The hall holds 80, and 61 have paid." (it is true) (b) "Offer ends tonight!" (it said so last week too) (c) "The planting season starts in three weeks."
+
+**2. Fix it.** This guarantee is useless: "Satisfaction guaranteed. Terms apply." Write one that a buyer could use.
+
+**3. Write it.** You repair generators. What could you honestly guarantee, and what could you not? Write a guarantee box of 40–60 words.
+
+:::answers Try first, then open the answers
+1. (a) and (c). The first is a real limit, and it moves as people pay, so keep it up to date. The third is a fact of nature. (b) teaches readers that your word means nothing.
+2. One good answer: "Wash it five times. If the colour runs, bring it back with the receipt within 30 days, and we will replace it or return your money. You choose." It says what, how, when and what happens.
+3. You control your work and your parts, but not the fuel or how it is used. One good answer: "**The Same Fault Promise.** If the fault we repaired comes back within 60 days, we will repair it again and you will pay nothing, not even for the visit. This does not cover a new fault or bad fuel. Our number is on the sticker inside." The limit makes it more believable.
+:::
+
+**For your project:** Name and write your guarantee. Before you publish it, ask whoever will pay for refunds, "Will you honour this on a bad day?"
 
 ### Key takeaways
 - Risk reversal moves risk from buyer to seller and makes saying yes easier.
@@ -737,54 +888,54 @@ Write three guarantee options for your product (unconditional, conditional and s
 - Fake scarcity is lying, and it destroys trust.
 
 ### Quiz
-? According to many copywriters, what usually matters more than the copy itself?
-* The offer
-- The font
-- The page colour
-- The length of the headline
-> Copy presents the offer; a weak offer is hard to rescue.
-? Which change increases value without reducing price?
-* Shortening the time to the first result
-- Making the product harder to use
-- Removing the guarantee
-- Adding unrelated bonuses
-> Value rises when outcomes are faster, surer and easier.
-? What makes a good bonus?
-* It removes a specific obstacle to buying or succeeding
-- It has the biggest "value" figure possible
-- It is unrelated to the product
-- It is mentioned only at checkout
-> Bonuses should solve real problems for the buyer.
-? Which is an honest price anchor?
-* The real cost of the problem the product solves
-- A "was" price the product was never sold at
-- A competitor's price you made up
-- A random large number
-> Honest anchors compare with real costs.
-? Why is "DM for price" often a weak approach?
-* Many readers leave, and it can feel like hiding something
-- It is illegal everywhere
-- It is too long
-- It shows the price too early
-> Clear prices respect the reader and reduce drop-off.
-? What should a strong guarantee have?
-* A name, a prominent place, plain wording and prompt honouring
-- Tiny grey text
-- Conditions that are hard to meet
-- No explanation
-> A visible, clear, honoured guarantee builds trust.
-? Which is an example of legitimate urgency?
-* Registration closes Friday because classes start Monday
-- A countdown timer that resets on refresh
-- "Only 2 left" when stock is plentiful
-- A "last chance" message sent every week
-> Legitimate urgency is based on real deadlines, limits or costs.
-? What is the "cost of inaction"?
-* Showing honestly what the reader loses by waiting
-- Charging a fee for late payment
-- Threatening the reader
-- Raising the price every hour
-> Showing the real cost of delay is honest and powerful urgency.
+? An offer has a good product, a fair price and seven unrelated free gifts. What would improve it?
+- Three more gifts, to reach ten
+- A higher stated value for each of the gifts
+* Fewer extras, each removing an obstacle
+- Moving the gifts above the product
+> A bonus should help the buyer succeed.
+? Without touching the price, which change raises value most for a busy tailor?
+* "Your first record is done with you, on Day 1"
+- "Our course has been completely redesigned"
+- "The course now contains 60 more lessons"
+- "Our team is passionate about small businesses"
+> It shortens the wait and lowers the effort.
+? A post says "DM for price". What do many readers conclude?
+- That the product must be very cheap
+- That the seller is good at conversation
+- That the price is the same for all
+* That something is being hidden
+> Silence about price costs trust, so state it once the value is clear.
+? "₦24,000 a year is only ₦2,000 a month." When is this honest?
+- Always, because the arithmetic is right
+* When it is also clear how much is paid and when
+- Never, because yearly prices should not be divided
+- Only when the product is for a business
+> The sum helps only if the real payment is plain.
+? A generator costs ₦60,000 a month in fuel. A kit costs ₦900,000. After how many months are the totals equal?
+- 9 months
+- 12 months
+* 15 months
+- 20 months
+> 900,000 divided by 60,000 is 15.
+? Which guarantee should you never write?
+- "If the zip fails within six months, we will replace it"
+- "If you leave after the first class, we return your fee"
+- "If we arrive late, the delivery is free"
+* "If you take this course, you will get a job"
+> The seller does not control an employer's decision.
+? A shop has 200 bags and writes "Only 3 left!" What is this?
+- Ordinary marketing that most readers expect
+* A false statement made to rush the buyer
+- Acceptable if the bags sell quickly
+- A kind of guarantee
+> Pressure built on a lie is still a lie.
+? A buyer asks for the refund you promised, and gives no reason. What do you do?
+* Pay it promptly and thank her
+- Ask her to explain in writing first
+- Offer a voucher in place of the money
+- Remind her how much work you did
+> "Let your communication be, Yea, yea; Nay, nay."
 
 # Sales formats | Long-form sales letters, product descriptions and conversational selling.
 ## Writing the long-form sales letter
@@ -833,6 +984,8 @@ Many readers skip from the headline straight to the end. The P.S. is one of the 
 > P.S. Remember, you can try Simple Books for 14 days. If it doesn't show you where your money goes, you get every naira back. Enrolment closes Friday at midnight.
 
 ### Making long copy easy to read
+![A bar divided to show how the words of the model page are shared: opening and problem, why it happens, what you get, proof and fit, offer and price, promise and close.](/courses/sales-copywriting/how-the-page-is-shared.svg "The model page below, measured. More than half of it is about the reader before the price appears.")
+
 - Subheadings every few paragraphs that tell the story by themselves.
 - Short paragraphs: one to three sentences, especially on mobile.
 - Bold key phrases sparingly so scanners pick up the argument.
@@ -863,6 +1016,76 @@ Do not try to write a 4,000-word letter from top to bottom in one sitting. Profe
 >
 > If you hesitated, you are not alone. In most churches we speak to, visitor cards go into a drawer and stay there…
 
+### A finished sales page, part by part
+This page was written for this course. Simple Books and everyone in it are invented. (Illustrative example.) It is shorter than your own project will be, so that you can see every joint. Read it first as a tired shop owner at 9pm.
+
+> *For people who run a small shop and keep the money in one drawer*
+>
+> **Know What You Really Made Today, in 15 Minutes, With a Notebook**
+>
+> You sold well this month. You know you did, because your feet hurt.
+>
+> So where is the money?
+>
+> Nobody has stolen it. It went out in small ways. A bag of ice. Transport for the boy. Rice for the house, taken from the shelf and never written down. Mama Seyi's credit, which you were going to remember.
+>
+> **Why the big blue ledger did not help**
+>
+> You may have bought one before. Most people fill in three pages and stop. They are not lazy. The ledger asks for everything at night, when they are tired, and by then they have forgotten half of it.
+>
+> **What is different here**
+>
+> Simple Books uses the Two-Pocket Habit. Money for the shop goes in one pocket and money for the house in the other. Each time you move money between them, you make one mark. At closing time you count two pockets and write four numbers. That is all.
+>
+> **What you will be able to do**
+>
+> - Say what you made today, not what you sold
+> - See which three items bring in most of your profit
+> - Know who owes you, how much, and since when
+> - Pay yourself a fixed amount, and stop "borrowing" from the shop
+>
+> **Someone who tried it**
+>
+> "In the second week I found ₦38,000 of credit I had forgotten. I was angry, and then I was happy. Two people have paid." *Chioma, provisions, Enugu*
+>
+> **This is not for you if** you already have an accountant, or if you want to get rich quickly. It is a small habit, and it works only on the days you do it.
+>
+> **What you get**
+>
+> Six short videos you can watch on your phone. A printed cash book, delivered to you. A WhatsApp group where a real person answers questions on weekday evenings, for six weeks.
+>
+> A part-time bookkeeper would cost you more than this every month. Simple Books is **₦15,000, once**. You may pay in two parts of ₦7,500.
+>
+> **The 14-Day Promise**
+>
+> Use it for two weeks. If you still cannot say what you made yesterday, send us one message. We will return your ₦15,000 within three working days, and you may keep the cash book.
+>
+> We start together on Monday, so we close the list on Friday at 6pm.
+>
+> **[Start my cash book]**
+>
+> *You will get a WhatsApp message within ten minutes, from Ife, with your first video.*
+>
+> P.S. Tonight, before you sleep, try to write down what you made today. If you can do it, you do not need us. If you cannot, you have until Friday.
+
+| Part | What it does |
+|---|---|
+| Pre-head | Calls one person by a detail only she would recognise |
+| Headline | A promise, a time and a tool, with no adjectives |
+| First lines | Agree with her, make her smile, then ask her own question |
+| "Nobody has stolen it" | Removes a suspicion, then shows four small leaks she can see |
+| The blue ledger | The problem mechanism. It takes away the blame |
+| Two-Pocket Habit | The solution mechanism, named and simple enough to repeat |
+| Benefits | Each starts with a verb and could be checked |
+| Chioma | A number, a feeling and an honest limit: two people have paid, not all |
+| "Not for you if" | Turns some buyers away, so the rest trust it |
+| Price | Comes after the value, beside a true comparison, with terms |
+| Promise | The test is clear: can you say what you made yesterday? |
+| Button and next step | Her voice; then a name and a time |
+| P.S. | A free test that proves the need without the product |
+
+**What was left out.** There is no fake discount, no timer and no "limited slots". The deadline is real because the group starts together.
+
 ### Common mistakes
 - **Long and padded.** Long copy must be full of substance, not repetition.
 - **A wall of text.** Without subheadings, white space and bullets, nobody reads it.
@@ -870,7 +1093,20 @@ Do not try to write a 4,000-word letter from top to bottom in one sitting. Profe
 - **Fascinations the product doesn't deliver.**
 
 ### Try it
-Outline a long-form sales page for a product of your choice using all sixteen parts. For each part, write two or three bullet points of what you will say. Then write ten fascinations and a P.S.
+**1. Spot it.** Which of these fascinations could the seller be unable to deliver?
+(a) "The four numbers to write at closing time" (b) "The secret that banks do not want you to know" (c) "What to say to a customer who has owed you since March"
+
+**2. Fix it.** Cut this opening to two short sentences: "In today's challenging economic environment, many small business owners across the nation are facing numerous difficulties in the area of financial record-keeping."
+
+**3. Write it.** Write a P.S. for your own page that gives the reader something to try tonight, free.
+
+:::answers Try first, then open the answers
+1. (b). It hints at a plot, and there is probably no such secret. (a) and (c) are just as interesting, and they can be kept.
+2. One good answer: "You were busy all day. Do you know what you made?" The long sentence was about "business owners across the nation". Nobody has ever thought of herself in that way.
+3. Good answers prove the need. For an English course: "P.S. Read your last work email aloud. If you stopped to breathe in the middle of a sentence, start with lesson two." Weak ones only repeat "Buy now". A free test helps even the person who never buys, which is a good sign that you are serving and not only selling.
+:::
+
+**For your project:** Outline your page using the sixteen parts, and write the offer and guarantee first. Then draft your headline list.
 
 ### Key takeaways
 - The long-form letter is a full sales conversation for higher-stakes decisions.
@@ -882,6 +1118,8 @@ Outline a long-form sales page for a product of your choice using all sixteen pa
 Product descriptions are the most common sales copy in the world. Every item on Jumia, Konga, Jiji, an Instagram shop or a Shopify store needs one. Yet most are copied from the manufacturer, stuffed with specifications or left almost blank. A good product description answers the shopper's questions, paints the experience of owning the product and removes the last doubts before "Add to cart".
 
 ### What shoppers need from a description
+![A drawing of a blender with four labels. Each label pairs a shopper's question with the answer: will it leave lumps, is it big enough, will pepper splash, what comes in the box.](/courses/sales-copywriting/questions-on-a-blender.svg "Her hands would have asked these questions in the shop. On a page, your words must answer them.")
+
 Online shoppers cannot touch, smell, try on or ask questions in person. Your description must replace those senses. They want to know:
 
 1. **What is it, and is it for me?**
@@ -953,7 +1191,20 @@ Near the description, add trust signals: genuine review count and rating, return
 - **Missing practical details.** Size, compatibility, what's in the box.
 
 ### Try it
-Choose three products from an online store or a local business. Rewrite each description using the five-part structure, with at least four feature-benefit bullets and a specifications table. Write one in a playful voice and one in a premium voice.
+**1. Spot it.** Which bullet has a benefit?
+(a) "10,000mAh battery" (b) "600D polyester" (c) "Wide mouth, so your whole hand fits in to wash it"
+
+**2. Fix it.** Add the benefit to (a) and (b) without exaggerating.
+
+**3. Write it.** Describe a plain plastic bucket in 60–80 words for a student moving into a hostel. Then write a title that she might search for.
+
+:::answers Try first, then open the answers
+1. (c). The word "so" carries it from the object to the person.
+2. One good answer: "10,000mAh battery: about two full charges for most phones, so it can last a weekend at camp." "600D polyester: a thick, tough cloth for bags that get dragged." Check the first with the maker, because phones differ. If you cannot check it, say less.
+3. One good answer: "The hostel tap runs at 5am, and then it does not. This 20-litre bucket holds enough for a bath and your cup of noodles. The lid keeps the lizards out, and it is strong enough to sit on when the chairs are taken. The handle has a grip, because it is three floors up." *Title:* "20 Litre Plastic Bucket with Lid and Grip Handle, Blue". Only say it can be sat on if the maker agrees.
+:::
+
+**For your project:** Write one product description and one marketplace title. Ask a friend what is still unclear, and add only that.
 
 ### Key takeaways
 - Product descriptions must replace the senses the online shopper doesn't have.
@@ -973,6 +1224,8 @@ In Nigeria and much of Africa, a huge share of sales do not happen on websites. 
 Scripture's advice suits it perfectly: "Let your speech be alway with grace, seasoned with salt, that ye may know how ye ought to answer every man" (Colossians 4:6).
 
 ### The "How much?" moment
+![Two chats side by side. In the first the seller answers 18,500 and the buyer writes OK. In the second the seller gives the price, two useful facts and a question, and the buyer answers with her size.](/courses/sales-copywriting/two-replies.svg "Both sellers answered the question. Only one kept the conversation open.")
+
 The most common enquiry is two words: "How much?" Many vendors reply with just the price, and the conversation dies. Instead, answer the question *and* move the conversation forward:
 
 **Weak:**
@@ -1041,7 +1294,20 @@ For higher-priced offers (coaching, solar installations, school admissions), cop
 - **Broadcasting to people who never agreed to receive messages.**
 
 ### Try it
-Write a complete WhatsApp sales sequence for a product: the reply to "How much?", two qualifying questions, a recommendation message, payment and delivery details, an order confirmation, a follow-up for a buyer who went quiet, and an after-delivery review request.
+**1. Spot it.** Service or pestering?
+(a) One message two days after the enquiry: "I kept your size aside until Friday. Shall I release it?" (b) "Good morning" with a flower picture, every day, to all contacts. (c) A third message after the buyer wrote, "No, thank you."
+
+**2. Fix it.** The buyer asks, "How much is the small generator?" The seller replies, "It depends." Write a better reply.
+
+**3. Write it.** A buyer says, "I saw it cheaper elsewhere." Reply in 40–60 words without insulting the other seller.
+
+:::answers Try first, then open the answers
+1. (a) is service: it gives her something to decide. (b) is noise, and people mute it. (c) is pestering. "No" is an answer.
+2. One good answer: "The small ones are ₦145,000 and ₦180,000, both new, with a year's warranty. The difference is what they can carry. Will you be running a freezer, or only lights and a fan?" She now has both prices, a reason for the difference and an easy question.
+3. One good answer: "You may well have. Please check two things there: is it new, and who repairs it? Ours is ₦145,000 because it is new and our own mechanic covers it for a year. If theirs offers the same, take it. If you would like to compare them, send me the photo and I will tell you honestly what I see." It costs a sale now and then. It also earns the next one.
+:::
+
+**For your project:** Write your seven chat templates. Read each aloud. If it sounds like a machine, take out one sentence and put in a question.
 
 ### Key takeaways
 - Much African selling happens in chat; it needs fast, warm, two-way copy.
@@ -1050,54 +1316,54 @@ Write a complete WhatsApp sales sequence for a product: the reply to "How much?"
 - Respect consent and the buyer's "no".
 
 ### Quiz
-? Why is a long-form sales letter used?
-* For higher-priced or unfamiliar offers that need a full explanation
-- For every product, including cheap snacks
-- Only for printed mail
-- To replace the need for proof
-> Long-form copy suits decisions that require more information and trust.
-? What is a "fascination"?
-* A benefit bullet that creates specific curiosity
-- A large image
-- A discount code
-- The company history section
-> Fascinations promise a specific benefit and hint at how.
-? Why include a "who this is not for" section?
-* It shows honesty and helps the right readers feel the offer is for them
-- To reduce the number of sales
-- To fill space
-- To insult some readers
-> Disqualifying the wrong readers builds trust with the right ones.
-? Why does the P.S. matter?
-* Many readers skip to the end, so it is one of the most-read parts
-- It is required by law
-- It contains the terms and conditions
-- It is where the headline goes
-> Use the P.S. to restate the promise, guarantee and deadline.
-? What must a product description replace for online shoppers?
-* The senses they cannot use, such as touch, sight up close and trying on
-- The price
-- The delivery company
-- The logo
-> Descriptions help shoppers imagine the product they cannot handle.
-? What is the best reply to "How much?"
-* The price, a couple of benefits, and a question to keep the conversation going
-- Only the price
-- "DM for price"
-- A long advert with no price
-> Answer the question and move the conversation forward.
-? How often should you follow up with a buyer who went quiet?
-* Once or twice politely, respecting their "no"
-- Every day until they buy
-- Never
-- Every hour
-> Polite follow-up is service; constant messages are harassment.
-? Under Nigeria's Data Protection Act 2023, what do you need before sending marketing broadcasts to people's personal data?
-* A lawful basis, such as their consent
-- Nothing; all numbers can be messaged
-- Only a business name
-- A NAFDAC number
-> Marketing to personal data requires a lawful basis such as consent.
+? In the model page, why does the seller say, "Nobody has stolen it"?
+- To show that she has checked the accounts
+* To clear a suspicion and turn to the real cause
+- To accuse the staff without naming them
+- To make the letter longer
+> The reader may be blaming someone; the page points to small leaks.
+? "This is not for you if you already have an accountant." What does this line gain?
+- It fills space before the price
+- It makes accountants feel respected
+- It lowers the number of refunds to nothing
+* It shows honesty and sharpens the fit
+> Turning some people away makes the rest more confident.
+? When in the process should you write the offer and guarantee?
+* Early, because they shape the rest
+- Last, once the headline is perfect
+- After the page has been published
+- Only if the client asks for them
+> The page exists to present the offer.
+? "Bluetooth 5.3, 40mm drivers, 300mAh." What does a shopper still need to know?
+- The name of the factory
+- The names of the engineers who designed it
+* What these will mean when she wears them
+- The same figures in a larger font
+> Features need to be joined to life with the product.
+? Which marketplace title will be found and understood?
+- "Super Amazing Cool Bag!!! Buy Now"
+* "Boys' School Bag, 20 Litre, Waterproof Base, Navy"
+- "Bag"
+- "Best bag school bag bags for school boy bag girl bag"
+> It uses the words buyers type, and it can still be read.
+? A description says that a lamp lasts "all night". The maker says six hours. What should you write?
+- "All night", since most people sleep for six hours
+- "Many, many hours of beautiful light"
+- Nothing at all about how long it lasts
+* "Six hours on a full charge"
+> The exact figure is honest and more useful.
+? "How much is the cake?" Which reply is best?
+- "Kindly check our page for all prices"
+- "₦25,000"
+* "₦25,000, and it feeds about 20. When is the party?"
+- "How much is your budget, ma?"
+> It answers, adds something useful and asks the next question.
+? You have the numbers of everyone in your church's directory. May you add them to your sales broadcast?
+* No, they gave their numbers for another purpose
+- Yes, because they are your brothers and sisters
+- Yes, if you greet them politely first
+- Yes, if you only send one advert each day
+> Consent for one use is not consent for another.
 
 # Closing, testing and ethics | Asking for the sale, improving results and selling with integrity.
 ## The close and the call to action | Acts 26:28
@@ -1132,6 +1398,8 @@ The call to action (CTA) is the button, link, keyword or instruction. Good CTAs:
 King Agrippa said to Paul, "Almost thou persuadest me to be a Christian" (Acts 26:28). Many readers reach the end of a sales page almost persuaded. What tips them over is usually one more reassurance, one more proof, or simply a clear and easy invitation. That's why closes repeat the guarantee and why CTAs explain what happens next.
 
 ### What happens after the click
+![A graph of a buyer's doubt from the moment she pays to the day the parcel arrives. Without messages the line climbs for three days. With a message at ten minutes, one day and on delivery, it stays low.](/courses/sales-copywriting/after-she-pays.svg "She has paid, and she has nothing in her hand. Each message brings the line down. (A sketch.)")
+
 The close does not end with the button. The confirmation page, the thank-you message and the first email are all copy. They should:
 
 - Confirm the purchase clearly.
@@ -1163,7 +1431,20 @@ A buyer who feels uncertain after paying is more likely to ask for a refund. A b
 - **A hard close without reassurance** that pushes away careful buyers.
 
 ### Try it
-Write three different closes (summary, choice and two-roads) for a product of your choice. For each, write the CTA button text and a line of "what happens next". Then write the confirmation message the buyer receives.
+**1. Spot it.** What is wrong with each button?
+(a) "Submit" (b) "Buy now, or stay poor" (c) "Learn more", "Call us", "Follow us" and "Order", side by side
+
+**2. Fix it.** Rewrite (a) for a form that books a free eye test on Saturday. Add one line below the button.
+
+**3. Write it.** Write the message that a buyer should receive within ten minutes of paying for a ₦45,000 sewing machine.
+
+:::answers Try first, then open the answers
+1. (a) says what the computer does, not what she gets. (b) shames her, and it is cruel. (c) asks for four decisions at the moment when you need one.
+2. One good answer: "**[Book my free eye test]** *Saturday, 9am to 2pm. We will send your time by SMS today.*"
+3. One good answer: "Hello Mrs Bako, we have your ₦45,000. Thank you. Your machine leaves Kaduna tomorrow morning and should reach you on Thursday. Musa will call before he comes; his number is below. Please test it while he is there. If anything worries you before then, reply here. This is Rahila, and I read every message." It confirms, tells her what is next and gives her a person.
+:::
+
+**For your project:** Write your close, your button, the line below it and the first message after payment.
 
 ### Key takeaways
 - The close summarises, reassures, gives a reason to act now and makes the action clear.
@@ -1214,6 +1495,8 @@ Many small Nigerian businesses don't have thousands of website visitors. You can
 - **Use sequential tests:** run version A for two weeks, then version B, noting other changes (like holidays) that could affect results.
 
 ### Reading results honestly
+![Ten small tests of two identical pages. In each, 100 people visit. One page seems to win five times and the other five times, once by 3 to 6 and once by 6 to 4.](/courses/sales-copywriting/same-page-ten-tests.svg "Both pages are the same: 4 in 100 buy. A computer drew these ten results by chance. Any one of them could have fooled you.")
+
 - **Wait for enough data.** Five sales against three sales means very little. Look for clear, repeated differences.
 - **Change one thing at a time** so you know what caused the result.
 - **Record every test** in a simple spreadsheet: date, what changed, results, what you learned.
@@ -1237,7 +1520,20 @@ A Lagos bakery's WhatsApp status for birthday cakes said: "Order your birthday c
 - **Not recording tests**, so lessons are forgotten.
 
 ### Try it
-Plan three A/B tests for a sales message: one on the offer, one on the headline and one on the CTA. For each, write versions A and B, what you will measure, how long you will run it, and how you will decide the winner.
+**1. Spot it.** What has gone wrong in each test?
+(a) Version A ran in December and version B in January. (b) The headline, price and photo were all changed. (c) "B is better: 4 sales against 2."
+
+**2. Fix it.** 800 people saw a page and 20 bought. Next month 500 saw it and 15 bought. Which month was better? Show the sum.
+
+**3. Write it.** Plan one test for a small shop with 60 WhatsApp contacts. Say what you will change, what you will count, and what you will *not* conclude.
+
+:::answers Try first, then open the answers
+1. (a) The season changed as well as the page. (b) If sales rise, you will not know why. (c) The numbers are far too small. Look again at the ten tests in the chart.
+2. 20 ÷ 800 = 2.5%. 15 ÷ 500 = 3%. The second month converted better, although it had fewer sales. The difference is small, so watch a third month before you celebrate.
+3. One good answer: "Change only the first line of the Friday status. Count replies, not views. Run each line on three Fridays, in turn. I will not conclude that one line is better unless it wins every time, and even then I will call it a hint, because 60 people is a small number." Small sellers often learn more by asking five buyers, "What nearly stopped you?"
+:::
+
+**For your project:** Write your three-test plan. For each test, write the result that would change your mind.
 
 ### Key takeaways
 - Sales copy can be measured; use that to improve it.
@@ -1269,6 +1565,8 @@ If any answer troubles you, rewrite.
 - **Exploiting vulnerability:** targeting the sick, the desperate or the grieving with false hope.
 
 ### Claims that need special care
+![Twenty dots show what twenty students of a course earned in a month. Most are near nothing, a few are modest, and one is far to the right. The advert quoted only that one.](/courses/sales-copywriting/typical-or-best.svg "Every dot is true. Quoting only the last one is not. (Illustrative figures.)")
+
 Some claims carry legal and moral risk:
 
 - **Health claims:** Products that claim to treat, cure or prevent disease are regulated. In Nigeria, NAFDAC controls the registration and advertising of foods, drugs, cosmetics and medical devices. Never write that a herbal product "cures diabetes" or "cures fibroids".
@@ -1300,7 +1598,20 @@ Honest sales copy builds what dishonest copy destroys: trust, repeat customers, 
 - **Ignoring data protection** when building contact lists.
 
 ### Try it
-Review a sales page, advert or WhatsApp broadcast of your own or one you've seen. Check it against the five integrity questions and the list of dark patterns. Rewrite any part that fails, and write a one-paragraph note explaining your changes.
+**1. Spot it.** Which can stand, which needs evidence and which must go?
+(a) "This tea cures ulcers." (b) "Handmade in Abeokuta." (c) "Students earn up to ₦500,000 a month." (d) "Sow a seed for this oil and receive your visa."
+
+**2. Fix it.** Rewrite (c), using the chart above: of 20 students, 14 earned less than ₦20,000 in the month, 5 earned between ₦20,000 and ₦90,000, and one earned ₦500,000.
+
+**3. Write it.** A client asks you to write (a). Write your reply in 60–90 words. Be firm, and leave the door open.
+
+:::answers Try first, then open the answers
+1. (a) must go: it claims to cure a disease. (b) can stand if it is true. (c) needs evidence, and even with evidence "up to" hides what usually happens. (d) must go. It sells a promise that God has not made, to people who are desperate.
+2. One good answer: "Of our last 20 students, most earned less than ₦20,000 in their first month. Five earned up to ₦90,000. One, who already had clients, earned ₦500,000." Fewer people will click. Those who do will know what they are buying. (That last detail about clients would also need to be true.)
+3. One good answer: "Thank you for thinking of me. I cannot write that the tea cures ulcers. It is a medical claim, it could lead a sick person to stop treatment, and it could bring you trouble with NAFDAC. I would be glad to write about what we can show: where the leaves are grown, how it tastes and how your mother made it. If the tea is registered, please send me the number. Shall we begin there?"
+:::
+
+**For your project:** Do your integrity check last, with a red pen. List every claim and write the evidence beside it. If the space is empty, the claim goes.
 
 ### Remember it
 ![Memory chart: Eight parts of a sales message. Headline: stop the right reader; Lead: draw them in; Problem: show that you understand; Solution: the product, and why it works; Proof: evidence from people like them; Offer: what they get, and for how much; Risk reversal: a guarantee you will honour; Close: a true reason to act, and one step.](/courses/sales-copywriting/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1312,54 +1623,54 @@ Review a sales page, advert or WhatsApp broadcast of your own or one you've seen
 - Know ARCON, the FCCPC, the Data Protection Act and NAFDAC rules, and be willing to say no.
 
 ### Quiz
-? What should a close do besides asking for the order?
-* Summarise value, restate the guarantee, give a reason to act now and explain what happens next
-- Introduce a new product
-- Repeat the company history
-- Remove the price
-> A complete close removes every last obstacle to acting.
-? Which CTA is strongest?
-* "Reserve my seat for ₦25,000 →"
-- "Click here"
-- "Submit"
-- "Continue"
-> Strong CTAs start with a verb and say what the reader gets.
-? What is a "choice close"?
-* Asking the reader which option they want rather than whether to buy
-- Letting the reader choose the price
-- Offering a refund
-- Giving no options
-> The question shifts from "whether" to "which".
-? In an A/B test, how many elements should differ between versions?
-* One
-- All of them
-- At least three
-- It doesn't matter
-> Changing one element shows what caused the difference.
-? What should you usually test first?
-* The offer and the headline
-- The button colour
-- The font size of the footer
-- The page background
-> Offers and main messages usually produce the biggest differences.
-? A headline produces more sales but many more refunds. What should you conclude?
-* It may be over-promising, so it is not a clear winner
-- It is the best headline
-- Refunds don't matter
-- Stop testing
-> Look beyond the first sale to the full result.
-? Which Nigerian agency controls the advertising of foods, drugs and cosmetics?
-* NAFDAC
-- JAMB
-- NYSC
-- INEC
-> NAFDAC regulates registration and advertising of these products.
-? Which law protects consumers against false or misleading representations in Nigeria?
-* The Federal Competition and Consumer Protection Act 2018
-- The Electoral Act
-- The Land Use Act
-- The Copyright Act only
-> The FCCPA, enforced by the FCCPC, protects consumers.
+? Which button tells the reader what she will get?
+- "Proceed"
+* "Send me the meal plan"
+- "Click here to continue"
+- "Submit your details"
+> It names the thing she wants, in her voice.
+? A buyer has paid and has heard nothing for two days. What is she most likely to feel?
+* Doubt about whether she was right to buy
+- Relief that nobody is disturbing her with messages
+- Pride in having made a quick decision
+- Eagerness to recommend the shop
+> Silence after payment feeds fear, so confirm and explain.
+? "You can carry on losing money, or you can be wise and buy." What is wrong with this two-roads close?
+- It is too short to persuade
+- It gives the reader a choice
+- It should mention the price first
+* It insults anyone who does not buy
+> A fair two-roads close describes both roads without contempt.
+? 1,200 people saw a page and 36 bought. What is the conversion rate?
+- 0.3%
+- 1.2%
+* 3%
+- 36%
+> 36 divided by 1,200 is 0.03, or 3%.
+? Page B had 6 sales and page A had 3, from 100 visitors each. What can you say?
+* Very little yet, because chance alone could do this
+- B is twice as good as A
+- A should be deleted today
+- The test proves that short pages sell better
+> Two identical pages can easily produce this gap.
+? A new headline brings 40% more sales and three times as many refunds. What has probably happened?
+- The product has become worse
+- The buyers have become more difficult to please this year
+- The headline is a success and should be kept
+* The headline promises more than the product gives
+> Refunds are part of the result.
+? "Our student Bayo made ₦700,000!" It is true, but he is the only one. What does honesty require?
+- Nothing more, because the statement is true
+* Saying what students usually earn as well
+- Changing his name to protect him
+- Adding "God willing" to the sentence
+> A true exception presented as normal will mislead.
+? A client's herbal drink is not registered, and he wants an advert that says it treats hypertension. What should you do?
+- Write "may help to treat hypertension" in its place
+- Write it, but ask him to sign that he is responsible
+* Decline the claim, and explain why
+- Write it in Pidgin, so that it seems less official
+> Softer words and signatures do not make a medical claim safe or lawful.
 
 @assignment Capstone project: a complete sales campaign
 Choose a real product, service, course or event (a small business, a ministry resource, or your own offer). Produce a complete sales campaign pack:
@@ -1390,90 +1701,90 @@ A strong project scores 80 or more. If yours is sent back, the marker will name 
 **Model extract:** "Integrity check: my first draft said 'only 20 left'. There were 60, so I took it out and wrote, 'I bake on Fridays. Orders close on Thursday night.' That is true every week, and it still gives a reason to act. I also cut 'everyone loves it'. Four customers have told me so, and I now quote two of them, with permission." (Illustrative example.)
 
 @final
-? What did John E. Kennedy's definition, "salesmanship in print", mean for copywriters?
-* Copy must do everything a skilled salesperson does
-- Copy should be printed rather than digital
-- Adverts should look like newspapers
-- Salespeople should write the adverts
-> Sales copy qualifies, connects, presents, proves, handles objections and closes.
-? Which pair of forces pushes a buyer towards change?
-* Push of the situation and pull of the new solution
-- Anxiety and habit
-- Price and delivery
-- Brand and logo
-> Push and pull move buyers forward; anxiety and habit hold them back.
-? What restores belief in a crowded, sceptical market?
-* A new, real mechanism that explains why the product works
-- A bigger exaggeration
-- More exclamation marks
-- A lower-quality product
-> Sophisticated readers respond to new mechanisms, not louder promises.
-? Which testimonial is strongest?
-* One with a before, a specific result and a real identity
-- "Great product!"
-- An anonymous five-star rating
-- A quote from a stock photo model
-> Specific, attributed testimonials are believable.
-? Where should the biggest objection be answered?
-* In the flow of the copy where the doubt arises
-- Only in the FAQ
-- Only after purchase
-- Nowhere
-> Address major doubts where readers feel them.
-? Which of these improves an offer without cutting the price?
-* Adding bonuses that remove obstacles and a strong guarantee
-- Hiding the delivery fee
-- Removing payment options
-- Making the product harder to use
-> Better offers add value and reduce risk.
-? What is wrong with "Was ₦50,000, now ₦15,000" if it was never sold at ₦50,000?
-* It is a misleading price claim
-- It is too long
-- It uses numbers
-- Nothing; it is normal
-> Fake reference prices deceive buyers and breach consumer protection principles.
-? Which is legitimate urgency?
-* "Orders by 20 December arrive before Christmas"
-- A timer that resets on reload
-- "Only 1 left" every day for months
-- "Final chance" sent weekly
-> Real deadlines and real limits are honest urgency.
-? What is the purpose of a "who this is not for" section?
-* To build trust and help the right readers recognise themselves
-- To insult readers
-- To reduce the page length
-- To hide the price
-> Honest disqualification increases trust.
-? What is the best way to answer "How much?" on WhatsApp?
-* Give the price with value and a question that continues the conversation
-- Reply "DM for price"
-- Send only the price
-- Ignore the message
-> Respect the question and keep the conversation going.
-? Why should post-purchase messages be treated as copy?
-* They reassure buyers, explain next steps and reduce refunds
-- They are legally required to be long
-- They replace the product
-- They are only for complaints
-> The buyer's experience after paying is part of the sale.
-? Which claim is most likely to be illegal and deceptive?
-* "This herbal tea cures diabetes"
-- "Delivered in Lagos within 48 hours"
-- "Fits a 15-inch laptop"
-- "One-year warranty on the motor"
-> Disease-cure claims for unregistered products breach NAFDAC rules and deceive.
-? In testing, what should you do when results are very small (5 sales versus 3)?
-* Wait for more data before declaring a winner
-- Declare the winner immediately
-- Stop selling
-- Change everything
-> Small numbers can be chance; look for clear, repeated differences.
-? What does Leviticus 19:35–36 teach a sales copywriter?
-* Use just weights and measures: be honest in every dealing
-- Never sell anything
-- Only sell in the temple
-- Charge the highest price possible
-> Scripture requires honest weights, claims and terms.
+? A phone seller asks, "What will you use it for mostly?" before she shows anything. In copy, what does the same job?
+- Listing every phone in the shop
+* Opening with one buyer's situation
+- Stating the price in the very first headline
+- Giving the history of the brand
+> Both begin with the person and not the product.
+? "Stop paying ₦8,000 a month for a cyber café." Why might this beat "Save ₦8,000 a month"?
+- It contains more words
+- It is a stronger promise than the other
+- It sounds more official
+* It speaks of a loss she already feels
+> People usually feel losses more keenly than equal gains.
+? A broadcast for a church retreat has a hook, details, a price and a place to pay. Nobody books. Three people ask, "Is there security at the camp?" What was missing?
+* An answer to the main fear
+- A shorter headline
+- A lower price
+- More photographs of the food
+> The silent objection was safety, and the questions revealed it.
+? Which line is a mechanism?
+- "The best driving school in Ilorin"
+- "You will love our friendly instructors"
+* "You drive in an empty field for three days before you meet traffic"
+- "Hundreds of drivers have trained with us over the years"
+> It explains why learners succeed.
+? What makes "well and truly correct" a strong phrase in Caxton's notice?
+- It is written in old spelling
+* It answers his buyers' biggest worry
+- It promises a refund for mistakes
+- It is the longest phrase in the notice
+> Copies made by hand often had errors, so accuracy decided the sale.
+? A client says, "Tidy up this review for me. She meant to say that it doubled her sales." What do you say?
+- "Of course, since that is what she meant"
+- "I will add it, but in smaller letters"
+- "Let us write that sales grew, without a figure"
+* "Let us ask her, and use what she says"
+> Only the witness can give her testimony.
+? A page's biggest objection is answered in question 14 of the FAQ. What is the best move?
+* Answer it where the doubt first arises
+- Print the whole FAQ in bold letters
+- Move it to question 1 of the FAQ
+- Delete it, because few people read it
+> Many readers will have left before they reach the FAQ.
+? Which bonus removes an obstacle for a buyer of a home oven?
+- A free key ring with the shop's logo
+- A discount on a television
+* A visit to connect the gas and test it
+- A wall calendar with pictures of cakes
+> It takes away the fear and trouble of fitting it.
+? "Normally ₦80,000. Today ₦30,000!" It has always been sold at ₦30,000. What is this?
+- A clever use of anchoring
+* A false reference price
+- A fair way to show value
+- A kind of payment plan
+> An anchor must be true, or it misleads.
+? Which guarantee gives the buyer most confidence?
+- "We are committed to your total satisfaction at all times"
+- "Refunds may be considered in special cases"
+- "No refund after payment, but we are trustworthy"
+* "Not right? Return it by Friday for your full ₦12,000"
+> It says what to do, by when, and what she will receive.
+? In a long page, why place a button near the top as well as at the end?
+- To make the page look busier
+- To hurry people past the price
+* Some readers are ready before the others
+- Search engines require two buttons
+> Let the convinced act, and let the careful read on.
+? A buyer writes, "Let me ask my wife." Which reply sells with respect?
+* "Good idea. Here is a short summary you can show her"
+- "A man should be able to decide for himself"
+- "Hurry, the price will double tomorrow morning"
+- "There is no need, she will be happy when she sees it"
+> It treats the conversation at home as part of the sale.
+? You can run only one test this month. Which is likely to teach you most?
+- A blue button against a green one
+- A full stop against no full stop
+- Two shades of the same background
+* Pay in full against pay in two parts
+> A change to the offer usually matters more than decoration.
+? Before publishing, you ask, "Would I be happy if the buyer knew exactly how I wrote this?" What does the question test?
+- Whether the grammar is correct
+* Whether you are persuading or manipulating
+- Whether the page is long enough
+- Whether the client will be pleased
+> Honest persuasion has nothing to hide.
 
 @reading
 - Joseph Sugarman, The Adweek Copywriting Handbook

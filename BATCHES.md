@@ -25,7 +25,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 1 | Fundamentals of Copywriting | fundamentals-of-copywriting | upgraded, waiting for review |
 | 2 | Christian Writing Foundations | christian-writing-foundations | upgraded, waiting for review |
 | 3 | Short Story Writing | short-story-writing | upgraded, waiting for review |
-| 4 | Sales Copywriting | sales-copywriting | to do |
+| 4 | Sales Copywriting | sales-copywriting | upgraded, waiting for review |
 | 5 | Advertising Copywriting | advertising-copywriting | to do |
 | 6 | Email Marketing Copywriting | email-marketing-copywriting | to do |
 | 7 | Landing Page Copywriting | landing-page-copywriting | to do |
