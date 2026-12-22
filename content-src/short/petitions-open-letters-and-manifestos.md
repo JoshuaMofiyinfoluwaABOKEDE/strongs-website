@@ -149,7 +149,7 @@ Other countries have their own routes. The First Amendment to the United States 
 | Risk | What it means in simple terms | Safer practice |
 | --- | --- | --- |
 | Defamation | Publishing a false statement that harms someone's reputation | State only what you can prove; describe actions, not character |
-| Online offences | Laws such as Nigeria's Cybercrimes Act cover some false or threatening messages sent online | Check facts twice; never threaten or harass |
+| Online offences | Laws such as Nigeria's Cybercrimes Act 2015 (amended in 2024) cover some false or threatening messages sent online | Check facts twice; never threaten or harass |
 | Contempt of court | Statements that could interfere with a case being heard | Avoid arguing the guilt of anyone on trial |
 | Privacy and data | Names, phone numbers and addresses are personal data, protected by the Nigeria Data Protection Act 2023 | Collect only what you need; say how it will be used; store it securely |
 | Incitement | Words that stir people to violence or hatred | Call only for lawful, peaceful action |
