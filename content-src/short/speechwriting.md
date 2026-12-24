@@ -2,239 +2,1234 @@
 @title Speechwriting
 @category speech-sermon
 @level Intermediate
-@effort 2–3 hours a week
-@summary Write speeches that sound natural, hold attention and move listeners, for yourself or for someone else to deliver.
-@about Speeches are written for the ear, not the eye. This course teaches how to write addresses, welcome speeches, toasts, valedictory speeches, eulogies and short talks: knowing the occasion and audience, structuring the message, writing in a speakable style, using rhetorical devices, and writing in someone else's voice when you draft for a leader.
-@audience Student leaders, ministry leaders, executives' assistants, writers and anyone asked to speak or write for a speaker.
-@prerequisites None. Public Speaking and Preaching is a helpful companion course.
+@effort 3–4 hours a week
+@hours 30
+@standard 2
+@summary Write speeches that sound natural, fit the clock and stay with the people who heard them: the brief, one clear message, openings, endings, language for the ear, occasion speeches, and writing for someone else to deliver.
+@about Speeches are written for the ear and not the eye. A listener cannot turn back a page. This course teaches you to write for that listener: welcome addresses, votes of thanks, graduation speeches, toasts, tributes and short talks for churches, schools, offices and families. You will begin with the brief, and learn to find one sentence worth saying and the stories that will carry it. You will build an opening, a middle that can be followed without notes, and an ending that people take home. You will learn how short words, repetition, contrast and silence work on the ear, and how to lay out a script so that a nervous speaker can read it. Later modules deal with particular occasions, with grief, with protocol and mixed audiences, and with drafting in another person's voice. Every lesson has a chart, plan or marked-up speech, and three exercises with answers you open after trying. You will study Abraham Lincoln's farewell to his neighbours, whole, and take a finished graduation speech apart. The capstone is a speech of 600 to 800 words, rehearsed, timed and delivered.
+@audience Student leaders, ministry leaders, head teachers, executives' assistants, community leaders, and anyone who has been asked to "say a few words" or to write them for somebody else.
+@prerequisites None: open to everyone. It builds on Persuasive Speeches, and Public Speaking and Preaching is a helpful companion. It leads to Speechwriting for Leaders, Officials and Public Life.
 @objectives
-- Analyse the occasion, audience and purpose of a speech
-- Structure a speech with a strong opening, clear body and memorable close
-- Write for the ear using rhythm, repetition and rhetorical devices
-- Write occasion speeches and draft in another person's voice
+- Turn an invitation into a complete speech brief
+- Find one central message and the true stories that carry it
+- Build openings, middles and endings that a listener can follow on one hearing
+- Write for the ear with short sentences, repetition, contrast and silence
+- Write welcomes, thanks, graduation speeches, toasts and tributes
+- Draft honestly and discreetly in another person's voice
 @outcomes
-- Write a speech brief for any occasion
-- Outline a speech around one central message
-- Use at least five rhetorical devices appropriately
-- Draft and rehearse a five-minute occasion speech
+- Complete a speech brief for any occasion in one page
+- State a speech's message in one sentence that a listener could repeat
+- Write a script that fits its time to within thirty seconds
+- Lay out and mark a script so that someone else could deliver it
+- Rehearse, time and deliver a speech of about five minutes, and learn from it
 
-# Occasion and message | What every speech needs before a word is written.
+# Before you write | The brief, the message and the material.
 ## Occasion, audience, purpose | Ecclesiastes 3:1-7; Proverbs 15:23
-"To every thing there is a season... a time to keep silence, and a time to speak" (Ecclesiastes 3:1, 7). "A word spoken in due season, how good is it!" (Proverbs 15:23).
+"A word spoken in due season, how good is it!" (Proverbs 15:23). The same words, out of season, are only noise. A fine speech on leadership will fail at a naming ceremony, and a funny one will wound at a funeral. So a speechwriter's first page is not the speech. It is the **brief**: a page of answers about the day.
 
-Before writing, answer the **speech brief**:
+This lesson covers the first two letters of a word that will carry you through the course, SPEAK. **S** is for *situation*, and **P** is for *people*.
 
-- **Occasion**: graduation, wedding, funeral, launch, award, church anniversary, conference opening?
-- **Audience**: who will be there? How many? What do they know, feel and expect?
-- **Purpose**: to inform, inspire, honour, persuade, welcome, thank, comfort?
-- **Time**: how long exactly? (About 130 to 150 spoken words per minute; a five-minute speech is roughly 650 to 750 words.)
-- **Setting**: indoors or outdoors, microphone, protocol, who speaks before and after?
-- **Speaker**: you or someone else? Their style, position and relationship to the audience.
+### The six questions of a brief
+| Question | What you need to know |
+|---|---|
+| Occasion | What is happening, and why today? |
+| People | Who will be there, how many, and what sort of week have they had? |
+| Purpose | What should be different when you sit down? |
+| Time | How many minutes, and who decides? |
+| Place | Indoors or out? A microphone? A generator? |
+| Speaker | You, or somebody else? What are they to these people? |
 
-A beautiful speech at the wrong length or wrong tone fails. A simple speech that fits the moment succeeds.
+Most people answer the first question and stop. The second is worth more. "Four hundred parents" is a number. "Four hundred parents who have been standing since eight, and whose fees went up in September" is an audience.
+
+### Purpose is a verb
+"To give the welcome address" is not a purpose. It is an item on a programme. Finish this sentence instead: *When I sit down, they will...* They will know where the toilets are. They will feel that the visitor was expected. They will put their names on the list by the door. If you cannot finish it, you are not ready to write.
+
+### Count the words before you write them
+Most people speak in public at 120 to 150 words a minute, and the best often go more slowly. Laughter, applause, a crying baby and your own breathing all take time as well. For planning, count 130 words a minute, and take a tenth off for the room.
+
+- A two-minute vote of thanks: about 230 words.
+- A five-minute speech: 600 words, 650 at the most.
+- A ten-minute address: about 1,200 words.
+
+If you have been given five minutes and you write a thousand words, you have not written a generous speech. You have written one that will be read too fast, or cut on the platform by a frightened person.
+
+### Ask, don't guess
+Ring the organiser. It takes four minutes. Ask who speaks before you and after you, what went wrong last year, and whether there is anyone in the room you should know about: a widow, a donor, a boy who should have been graduating. A secretary who has served through nine chairmen will tell you more than the programme will.
+
+### Worked example: from an invitation to a brief
+The invitation says: "You are invited to give a goodwill message at our 25th anniversary." After one telephone call, the brief says this:
+
+- **Occasion:** a clinic in Ganye is 25 years old. The founder, a nurse, died in June.
+- **People:** about 150: staff, patients, two chiefs and her three children.
+- **Purpose:** the staff will feel that somebody has noticed them.
+- **Time:** three minutes, after the state official and before the food.
+- **Place:** a canopy, one microphone, probably rain on the canopy.
+- **Speaker:** a teacher whose twins were born there.
+
+(Illustrative example.) The speech is not written yet, but we already know that it should be short, that it should mention the night the twins came, and that it should not try to compete with the official or the rain.
+
+### Common mistakes
+- Starting to write before asking how long you have.
+- Describing the audience by number only.
+- Writing a purpose that nobody could check.
+- Forgetting who speaks just before you.
+- Learning about the bereaved family from the platform.
+
+### Try it
+x
+
+### Key takeaways
+- The brief comes before the speech: occasion, people, purpose, time, place, speaker.
+- A purpose says what will be different when you sit down.
+- Plan on about 130 words a minute, less a tenth.
+- One telephone call to the organiser is worth a page of guesses.
+
 ## One central message | Acts 2:36; Joshua 24:14-15
-Peter's Pentecost speech built to one sentence: "God hath made that same Jesus, whom ye have crucified, both Lord and Christ" (Acts 2:36). Joshua's farewell built to one choice: "choose you this day whom ye will serve" (Joshua 24:15).
+On the day of Pentecost Peter spoke about Joel, about David, about a tomb and about a promise. All of it leaned towards one sentence: "God hath made that same Jesus, whom ye have crucified, both Lord and Christ" (Acts 2:36). When the crowd heard it, "they were pricked in their heart" and asked what they should do. They could ask, because they knew exactly what had been said.
 
-Write your **central message** in one sentence: "Graduates, your degree is a tool; your character will decide what you build with it."
+**E** in SPEAK is for *essence*: one sentence that they will repeat.
 
-Then choose **two or three supporting points**, each with a story, example or fact.
+### The bus-stop test
+Imagine that a woman leaves the hall and meets her sister at the bus stop. "What did he say?" asks the sister. Whatever the woman answers is your speech. Everything else has gone. So write her answer first, and then write the speech that will produce it.
 
-Listeners can't re-read, so:
+### From topic to sentence
+| Topic | Message |
+|---|---|
+| Education | "Your certificate opened the door. Your character will decide which room you stay in." |
+| Our 25 years | "For 25 years, somebody here has always got up when the bell rang." |
+| Unity | "We don't have to agree about the hall in order to sweep it." |
 
-- **Say what you'll say, say it, then say what you said** (in fresh words).
-- **Signpost**: "Let me share three things...", "The second thing is..."
-- **Fewer ideas, more depth**: one memorable message beats ten forgotten ones.
+(Illustrative examples.) A topic is a place to stand. A message is something said. Notice that each message has a verb in it, and that somebody could disagree with it.
+
+### Two or three supports
+A listener can hold two or three things. Choose supports that do *different* work: a story, a fact, a comparison. Three stories that make the same point are one story told three times.
+
+Test every support by putting "because", "for example" or "so" between it and the message. If none of them fits, it belongs in another speech. Speakers love their digressions, and nobody at the bus stop has ever mentioned one.
+
+### Saying it more than once
+A reader can go back. A listener cannot, so *you* must go back. Say the message near the start, come back to it in the middle in different words, and say it at the end. Joshua did this with a choice: "choose you this day whom ye will serve" (Joshua 24:15). He then answered it himself, and by the end of the chapter the people had said it back to him three times.
+
+### Worked example: finding the sentence
+A school secretary drafts a speech for the head teacher on prize-giving day. Her notes have eleven points: exam results, the new toilet block, lateness, the PTA levy, the choir, gratitude to God, uniforms and so on.
+
+She asks him: "If they remember only one of these, which?" He thinks about it, and says something that is not on the list: "I want the ones who are not getting a prize to come back in January."
+
+That is the speech. The message becomes: "There are ninety prizes on this table and six hundred of you, and I have come to talk to the other five hundred and ten." The results and the choir can go in the printed programme. The levy can go in a letter. (Illustrative example.)
+
+### Common mistakes
+- Writing a topic where the message should be.
+- Trying to please everybody who sent in a point.
+- Three supports that all do the same job.
+- Saying the message only once, near the end, when half the room has gone.
+- A message with which nobody could possibly disagree.
+
+### Try it
+x
+
+### Key takeaways
+- Write one sentence that a listener could repeat at the bus stop.
+- A topic names a subject; a message says something about it.
+- Two or three supports, each doing different work.
+- Say it early, return to it, and end with it.
+
+## Finding the material | 2 Samuel 12:1-7; Luke 1:1-3
+Nathan had to tell a king that he was a murderer. He could have begun with the law. He began with a poor man who had "nothing, save one little ewe lamb" (2 Samuel 12:3). The king was angry before he knew that the story was about himself. One small lamb did what a sermon might not have done.
+
+Speeches are carried by particular things: a lamb, a bell, a torn exercise book. You cannot invent them. You must go and find them.
+
+### Where to look
+- **People who were there.** Ask, "What do you remember about the first day?" and not "How would you describe the early years?"
+- **Paper.** Minute books, old programmes, letters, registers, a receipt for the first bag of cement.
+- **The place itself.** Walk round it. Count something.
+- **Your own memory,** if you belong to the story.
+
+Write down exact words, with the name and the date. A good line from the caretaker is worth more than a good line from a book of quotations.
+
+### What makes a story usable
+| Question | Why it matters |
+|---|---|
+| Is it true, and can I show that it is? | Somebody in the room was there |
+| Can it be told in under a minute? | That is about 130 words |
+| Does it lead to the message? | Otherwise it is only entertainment |
+| Is it mine to tell? | The person may be sitting in row three |
+| Has everybody heard it? | If so, tell the part they have not heard |
+
+### Facts for the ear
+A figure goes past quickly. Give one, not five, and turn it into something that can be seen. "The clinic has recorded 11,412 deliveries" is accurate, and it is gone in a second. "More than eleven thousand children. If they all came back today, they would fill this field, and the road, and the next field" stays. (Illustrative example.) Do the sum honestly, though, because a surveyor may be present.
+
+### Quotations and verses
+One is usually enough. Choose something short, check the wording and the source, and say why it belongs to *this* day. Many famous sayings on the internet were never said by the person named under them. If you cannot find where it comes from, leave it out, or say it in your own words. When you quote Scripture, give it the time and the voice that it deserves. It should not be an ornament on the way to something else.
+
+### Worked example: three hours of looking
+For the anniversary speech in Ganye, the writer spent one morning at the clinic. She found:
+
+- a ledger from the first week, with nine names and the sum each had paid, one of them "two hens";
+- a night guard who said, "When the bell goes, I open the gate before I open my eyes";
+- a bench with one leg shorter than the others, which nobody would allow to be thrown away.
+
+She used the guard. She used the hens as well, in a single sentence. She left out the bench, although she loved it, because it did not lead to the message. (Illustrative example.)
+
+### Common mistakes
+- Going to the internet before going to the people.
+- Using a quotation because it is famous.
+- Telling somebody's private trouble without asking.
+- Five statistics in a row.
+- Improving a true story until the people in it no longer recognise it.
+
+### Try it
+x
+
+### Key takeaways
+- Small particular things carry a speech, and they must be found and not invented.
+- Ask people about a day, an object or a first time.
+- A story must be true, short, yours to tell, and on the way to the message.
+- One figure that can be pictured beats five that cannot.
+
 ### Quiz
-? About how many words are spoken per minute in a speech?
-* 130 to 150
-- 20 to 30
-- 500 to 600
-- 1,000
-? What is a speech brief?
-* Answers about the occasion, audience, purpose, time, setting and speaker
-- A short speech
-- The speaker's clothing
-- The microphone check
-? How many supporting points should most speeches have?
-* Two or three
-- Twelve
-- None
-- As many as possible
-? Why signpost in a speech?
-* Listeners can't re-read, so they need guidance
-- To make it longer
-- Signposts are for roads only
-- To confuse the audience
+? You are told: "Just say a few words at the launch." What should you do first?
+- Look for a joke that suits every audience
+- Write a full draft while the invitation is fresh in your mind
+* Ring and ask how long, to whom and why
+- Reply that you would prefer to speak for at least twenty minutes
+> The brief comes before the speech.
+? Which of these is a purpose, and not just an item on a programme?
+- To deliver the welcome address
+- To talk about the importance of volunteers
+- To represent the chairman, who has travelled
+* To have twelve names on the list by the door
+> It says what will be different when you sit down, and you could check it.
+? You have five minutes. About how many words should your script have?
+- 250
+* 600
+- 1,000, if you speak clearly
+- 1,500, because nobody minds a few extra minutes
+> At about 130 words a minute, less a tenth for the room, five minutes is roughly 600 words.
+? "I shall be speaking on the topic of leadership." What is still missing?
+- A definition of leadership from a dictionary
+- The name of a famous leader who can be quoted
+* Something said about it
+- An apology for choosing such a common subject
+> A topic is not yet a message.
+? A woman leaves the hall and says, "He told us that the well belongs to whoever will clean it." What does this tell you about the speech?
+* It had a message, and it travelled
+- The speaker ought to have used longer sentences
+- She has misunderstood what he was trying to say
+- It was mainly a speech about cleaning
+> She can repeat it at the bus stop, which is the test.
+? A draft tells three stories, and each shows that the founder was generous. What would you advise?
+- Add a fourth, so that nobody can doubt it
+- Put the longest one first, while people are fresh
+- Tell all three, but at a much greater speed
+* Keep the best, and find a support that does other work
+> Three stories with one point are one story told three times.
+? You find a perfect quotation online, with the name of a famous writer under it. What next?
+- Use it, since the name is printed there
+- Use it, but say that you cannot remember who said it
+* Look for the book or the letter it came from
+- Change two words, so that it becomes your own
+> Many famous sayings were never said by the person named; check or leave it out.
+? The bursar tells you privately that he once slept in the store room because he had no rent. It would make a wonderful story for his send-off. What should you do?
+- Tell it, since it is to his credit
+- Tell it, and say that it was about "a certain bursar"
+- Tell it only if the audience begins to look bored
+* Ask him
+> It is his story, and he may be sitting in row three with his children.
 
-# Structure and style | Writing for the ear.
-## Openings and closings | Acts 17:22-23; Ecclesiastes 12:13-14
-**Openings** (first 30 to 60 seconds) must win attention:
+# Building the speech | Openings, middles and endings.
+## Openings and protocol | Acts 17:22-23; Proverbs 25:11
+When Paul stood up in Athens he did not begin with himself. He said that he had walked round their city, and had found an altar "TO THE UNKNOWN GOD" (Acts 17:23). In two sentences he had told them that he had looked at them carefully, and that he had come about something they already cared for.
 
-- A short **story** or personal moment.
-- A **question** to the audience.
-- A striking **fact** or image.
-- A **quotation** (brief, credited) or a Bible verse.
-- A gracious **acknowledgement** of the occasion.
+People decide very early whether to listen. They are kind for about thirty seconds, and after that they are kind only to those who deserve it.
 
-Paul in Athens opened by noticing their altar (Acts 17:23): he started where his audience was.
+### Protocol, and then the speech
+In many Nigerian settings a speech opens by recognising the people of honour. This is good manners, and leaving it out will be noticed. But a list of nineteen names has already used up two of your five minutes, and may still miss out somebody's uncle.
 
-**Protocol**: in many Nigerian settings, speeches begin by recognising dignitaries. Keep it brief and correct ("The Vice-Chancellor, distinguished guests, graduands, ladies and gentlemen"), then move quickly to your opening.
+- **Get the list and the order from the organiser**, in writing, with titles and pronunciation.
+- **Group people.** "Your Royal Highness, Mr Chairman, our parents, our guests, and Primary Six."
+- **If names have already been read out,** say, "I stand on the existing protocol", and begin.
+- **Then stop.** Take a breath. The speech starts now.
 
-**Closings** are remembered most:
+### Five ways to begin
+| Opening | Example (illustrative) |
+|---|---|
+| A moment | "At ten past three on a wet Tuesday, I knocked on that gate." |
+| A question they will answer in their heads | "Who taught you to tie your shoes?" |
+| Something in the room | "The chair I was given today has my grandfather's initials on it." |
+| A figure they can picture | "This hall holds four hundred. Last year we turned away three hundred more." |
+| The message itself | "I have come to say thank you to the people who stayed outside." |
 
-- Return to the opening story or image.
-- Restate the central message memorably.
-- End with a call, a blessing, a toast or a short powerful line.
+### Openings to avoid
+- **The apology.** "I'm not really a speaker, and I wasn't given much time to prepare." Now they are worried about you.
+- **The dictionary.** "According to the dictionary, *success* is..."
+- **The weather report.** "It gives me great pleasure and a deep sense of humility to stand before this august gathering."
+- **The joke from the internet.** Half of them have had it on WhatsApp.
 
-Ecclesiastes ends: "Let us hear the conclusion of the whole matter: Fear God, and keep his commandments" (12:13). Know your last line before you start writing.
-## Writing for the ear | Psalm 136:1-9; Isaiah 40:1-9; Matthew 5:3-11
-Speeches are heard once, so write for the ear:
+### Write it last
+Many writers draft the opening first, spend a day on it, and then find that the speech has gone somewhere else. Write a rough one and move on. When the whole speech is finished, look at your second paragraph. Very often the real beginning is there, and the first paragraph was only you clearing your throat.
 
-- **Short sentences** and simple words.
-- **Concrete images**, not abstractions.
-- **Rhythm**: vary sentence length; read aloud as you write.
-- **Personal words**: "you", "we", "us".
-- **Rhetorical devices**:
-  - **Repetition (anaphora)**: repeating the opening of phrases. The Beatitudes repeat "Blessed are..." (Matthew 5:3-11).
-  - **Refrain**: Psalm 136 repeats "for his mercy endureth for ever".
-  - **Triads (rule of three)**: "faith, hope, charity" (1 Corinthians 13:13).
-  - **Contrast (antithesis)**: "not as a servant, but... a brother beloved" (Philemon 1:16).
-  - **Rhetorical questions**: "Who shall separate us from the love of Christ?" (Romans 8:35).
-  - **Vivid imagery**: "Every valley shall be exalted, and every mountain and hill shall be made low" (Isaiah 40:4).
+### Worked example: cutting to the door
+First draft: "Distinguished ladies and gentlemen, it is with great joy and a heart full of gratitude to Almighty God that I stand here this afternoon to say a few words on this joyous and auspicious occasion of the 25th anniversary of this great clinic, which has touched so many lives, including my own, as I shall now explain."
 
-Mark pauses in the script with a slash (/) and underline words to stress.
+Final version: "Your Royal Highnesses, our nurses, our neighbours. / At ten past three on a wet Tuesday, I knocked on that gate with my wife leaning on my arm. I had not finished knocking when it opened."
+
+(Illustrative example.) The gratitude has not been removed. It is in the gate.
+
+### Common mistakes
+- A list of dignitaries longer than the first story.
+- Mispronouncing a name you could have asked about.
+- Beginning with an apology.
+- Beginning with a definition.
+- Explaining what you are about to do, and not doing it.
+
+### Try it
+x
+
+### Key takeaways
+- Do the protocol correctly and briefly, then stop and begin.
+- Start with a moment, a question, something in the room, a figure or the message.
+- Never apologise for yourself in the first breath.
+- Write the opening last: it is often hiding in your second paragraph.
+
+## A middle the ear can follow | Nehemiah 8:8; 1 Corinthians 14:9
+"Except ye utter by the tongue words easy to be understood, how shall it be known what is spoken? for ye shall speak into the air" (1 Corinthians 14:9). A reader who is lost can look at the headings. A listener who is lost looks at the ceiling.
+
+**A** in SPEAK is for *arrangement*: open, two or three points, close. The middle is where most speeches lose people, and it is almost always because nobody told them where they were.
+
+### Choose one road
+| Pattern | Good for | How it sounds |
+|---|---|---|
+| Then, now, next | Anniversaries, farewells | "In 1999... Today... And when these children are forty..." |
+| Problem, answer, your part | Appeals, launches | "The bridge is out. Here is the plan. Here is what I need from you." |
+| Three lessons | Graduations | "She taught me three things, and the first was to arrive early." |
+| One story, told in stages | Tributes, short talks | You leave the story, say something, and come back to it |
+
+Use one pattern for one speech. A speech that begins as "then, now, next" and turns into "three lessons" will feel long even if it is short.
+
+### Signposts
+Signposts are short sentences that tell the listener where you are. They look dull on paper and are a mercy in the air.
+
+- "I want to tell you about two nights."
+- "That was the first."
+- "Now, the second night was different."
+- "So what do we do with this?"
+
+Say the number only if you will keep to it. If you promise three points, somebody in the back row is counting on her fingers.
+
+### One idea, one paragraph, one breath
+In a script, start a new paragraph for each new thought. Do not say "the former", "the latter", "as mentioned above" or "respectively", since a listener has no above. Repeat the noun: not "it", but "the bridge".
+
+### Rise and rest
+Nobody can listen hard for five minutes without a rest. After a figure, give them a face. After a sad story, let them breathe, and perhaps smile. Put your strongest story after the middle and not before it, because a room is most tired at about two-thirds of the way.
+
+### Worked example: giving a middle a road
+Draft: "Our volunteers have given a great deal. There are also problems with the borehole. In 2019 we began with six people. The council has been helpful. Volunteers are needed on Saturdays. We are grateful to the church for the pump."
+
+Rearranged with the pattern *problem, answer, your part*:
+
+"The pump broke in March, and since then our children have been walking to the river. / The church has bought us a new pump. The council has lent us an engineer. / So there is one thing left, and it isn't money. It is six people, on Saturday, with shovels."
+
+(Illustrative example.) Nothing has been added. It now has a road through it.
+
+### Common mistakes
+- Two patterns in one speech.
+- Promising three points and giving five.
+- "Respectively", "the latter" and other words that need a page.
+- All the figures together, and then all the stories.
+- The best story used up in the first minute.
+
+### Try it
+x
+
+### Key takeaways
+- Choose one pattern and keep to it.
+- Signposts tell listeners where they are.
+- One thought to a paragraph; repeat the noun.
+- Give the room a rest after every hard thing.
+
+## Endings people take home | Ecclesiastes 12:13; Joshua 24:15
+"Let us hear the conclusion of the whole matter: Fear God, and keep his commandments" (Ecclesiastes 12:13). After twelve chapters of searching, the last words are short enough to carry in one hand.
+
+People remember the end of a speech better than the middle. Many speakers know this, and still end with "Well, I think that's all. Thank you for listening."
+
+### Know your last line first
+Before you write the middle, write the last sentence. It may change. But a driver who knows the address takes fewer wrong turnings.
+
+### Five ways to end
+| Ending | When it suits |
+|---|---|
+| Go back to the opening story, and finish it | Almost always |
+| Say the message one last time, in its shortest form | When you want something remembered |
+| Ask for one action, with a place and a time | Appeals and launches |
+| A blessing or a prayer | Church occasions, weddings, farewells |
+| A toast, and everybody stands | Weddings, retirements |
+
+### Stop when you have stopped
+"In conclusion" is a promise. If you say it, there should be less than a minute left. The unkindest thing that a speaker can do is to end three times. Write the last line, and put nothing after it: no "once again", no "in a nutshell", and no thanks to the caterers. If people must be thanked, do it before you turn for home.
+
+### A whole speech: Lincoln says goodbye
+On 11 February 1861 Abraham Lincoln left Springfield, Illinois, by train to become President of the United States. It was raining. The country was breaking in two, and war was two months away. A crowd of neighbours had come to the station. He had not planned to speak. This is all that he said. (From *Speeches and Letters of Abraham Lincoln*, Project Gutenberg, eBook 14721. Several versions exist, because he wrote it down on the train afterwards.)
+
+> My Friends, No one not in my situation can appreciate my feeling of sadness at this parting. To this place, and the kindness of these people, I owe everything. Here I have lived a quarter of a century, and have passed from a young to an old man. Here my children have been born, and one is buried. I now leave, not knowing when or whether ever I may return, with a task before me greater than that which rested upon Washington. Without the assistance of that Divine Being who ever attended him I cannot succeed. With that assistance I cannot fail. Trusting in Him, who can go with me and remain with you, and be everywhere for good, let us confidently hope that all will yet be well. To His care commending you, as I hope in your prayers you will commend me, I bid you an affectionate farewell.
+
+**Read it aloud. It takes little more than a minute. Then notice:**
+
+1. **It fits the brief.** The occasion is a parting, and the people are his neighbours. He does not talk about policy.
+2. **There is one message:** I cannot do this without God, or without you.
+3. **"Here... Here..."** Two sentences begin with the same word, and between them is a whole family life. "And one is buried" is four words long.
+4. **He sets two sentences against each other.** "Without the assistance... I cannot succeed. With that assistance I cannot fail."
+5. **He gives them something to do.** He asks for their prayers, in the last sentence, without raising his voice.
+6. **The last word is "farewell".** Nothing comes after it. He never lived there again.
+
+### Common mistakes
+- Trailing off: "So, yes, that's about it."
+- Saying "finally" more than once.
+- A new idea in the last minute.
+- Thanking people after the last line.
+- An ending so grand that it does not fit the day.
+
+### Try it
+x
+
+### Key takeaways
+- Write the last line before you write the middle.
+- Return to the opening, repeat the message, ask, bless or raise a toast.
+- When you say that you are ending, end.
+- Lincoln's farewell has one message, and its last word is "farewell".
+
 ### Quiz
-? Why should you know your last line before writing?
-* Closings are remembered most and guide the whole speech
-- It saves paper
-- Speeches have no endings
-- To end early
-? How should protocol be handled in Nigerian settings?
-* Briefly and correctly, then move quickly to the opening
-- Skip it entirely
-- Make it the longest part
-- Recognise only friends
-? Which device is used in the Beatitudes?
-* Repetition (anaphora) of 'Blessed are...'
-- Rhetorical question
-- Silence
-- Footnotes
-? What is the rule of three?
-* Grouping ideas in threes for rhythm and memory
-- Speaking for three hours
-- Using three microphones
-- Three speakers at once
+? Nineteen dignitaries have already been greeted by name. You are next, with four minutes. What should you say?
+- All nineteen names again, more slowly
+* "I stand on the existing protocol," and begin
+- Nothing about them, as if they were not in the room
+- The names of only the four who are most important to you
+> It is courteous and short, and it leaves you your four minutes.
+? "I'm not much of a speaker, and I only heard about this yesterday." What does this opening do?
+- It wins the audience, because everyone likes modesty
+- It lowers expectations, which always helps a speech
+* It makes them worry about you
+- It gives the organiser the credit that is due to him
+> Never open with an apology; begin with something for them.
+? Where is the true opening of a first draft often found?
+- In the title
+- In the last paragraph, just before the thanks
+- In a book of quotations
+* In the second paragraph
+> The first paragraph is often the writer clearing his throat.
+? "The former has been repaired and the latter abandoned." Why does this fail in a speech?
+- "Abandoned" is too sad a word for an audience
+* A listener cannot look back to see which was which
+- It should be in the present tense
+- It gives the bad news before the good news
+> Repeat the nouns: the bridge has been repaired, the road abandoned.
+? You say, "I have three points," and then make five. What happens in the hall?
+- People are grateful for the two that were free
+- Nobody notices, since nobody counts
+* They stop trusting your signposts
+- The fourth and fifth are remembered better than the rest
+> Say the number only if you will keep to it.
+? Which ending is best for an appeal for blood donors?
+- "In conclusion, blood is important, as I have said."
+- "Thank you for your kind attention. God bless you all."
+- "Let us all try to do something about this, in our own way."
+* "The van is by the gate until four. I'll walk over with you."
+> One action, with a place and a time, and someone to go with.
+? "Without the assistance of that Divine Being... I cannot succeed. With that assistance I cannot fail." What is Lincoln doing here?
+* Setting two sentences against each other
+- Asking a question that he does not answer
+- Repeating himself because he had not prepared
+- Quoting a verse that his neighbours would know by heart
+> Without and with, succeed and fail: the contrast makes it easy to hold.
+? A speaker says "finally" at minute six, minute eight and minute eleven. What would you tell her?
+- To say it once more, so that people are certain
+- To replace it with "last but not least" each time
+* To say it once, and mean it
+- To say it at the very beginning, to prepare them
+> "Finally" is a promise that there is less than a minute left.
 
-# Occasions and other voices | Special speeches and ghostwriting.
-## Occasion speeches | Romans 12:15; 2 Samuel 1:17-27; John 2:1-11
-"Rejoice with them that do rejoice, and weep with them that weep" (Romans 12:15). Different occasions need different tones.
+# Writing for the ear | Short breaths, patterns of sound, and the page in the speaker's hand.
+## Short words, short breaths | Matthew 5:37; Ecclesiastes 9:17
+"The words of wise men are heard in quiet more than the cry of him that ruleth among fools" (Ecclesiastes 9:17). Plain words, said quietly, go further than large ones shouted.
 
-- **Welcome address**: greet, honour guests, state the purpose of the gathering, set the tone (3 to 5 minutes).
-- **Vote of thanks**: thank specific people and groups accurately and warmly; be brief (2 to 3 minutes). Check names and titles.
-- **Graduation or valedictory speech**: memories, gratitude, a central challenge for the future. Avoid inside jokes that exclude.
-- **Wedding toast**: a short story about the couple, warmth, a blessing or toast. Never embarrass the couple.
-- **Eulogy or tribute**: honour the person's life with specific stories and qualities, comfort the grieving, and point to Christian hope where appropriate. David's lament for Saul and Jonathan (2 Samuel 1:17-27) honours even a flawed king.
-- **Award acceptance**: thank, give God glory, share the credit; keep it short.
+**K** in SPEAK is for *kindness to the ear*. The listener has no page, no dictionary and no second chance. Kindness means doing the hard work yourself, so that they need not.
 
-Respect time limits. Overrunning is the most common complaint about speeches.
-## Writing for someone else | 2 Samuel 12:1-7; Proverbs 25:11; Romans 16:22
-Tertius wrote down Paul's letter to the Romans and greeted the readers himself: "I Tertius, who wrote this epistle, salute you in the Lord" (Romans 16:22). Writing for others is an old and honourable service.
+### Write what you would say
+Read this aloud: "The implementation of the programme has facilitated a significant improvement in attendance." Now say it to a friend: "Since we began the breakfasts, the children come." The second is what you meant.
 
-When drafting for a leader (pastor, principal, executive):
+| On paper | In the air |
+|---|---|
+| "We are desirous of" | "We want" |
+| "In the event that it rains" | "If it rains" |
+| "Prior to the commencement of" | "Before" |
+| "A large number of individuals" | "Many people" |
+| "It is imperative that we" | "We must" |
 
-- **Interview them**: what do they want to say? What stories do they tell? What phrases do they use?
-- **Listen to their voice**: recordings of past speeches. Match their vocabulary and rhythm.
-- **Respect their convictions**: never put words in their mouth they wouldn't believe or say.
-- **Check every fact**, name and title. They'll be blamed for errors.
-- **Format for delivery**: large font (14 to 16 point), double-spaced, short paragraphs, page numbers, pauses marked, names spelled phonetically if needed.
-- **Rehearse** with them if possible; adjust what doesn't sound natural.
-- **Confidentiality**: the speech is theirs. Don't claim credit unless agreed.
+Use contractions where the speaker would: *it's*, *don't*, *we'll*. A script without them makes a warm person sound like a notice board.
+
+### One breath, one thought
+Stand up and read each sentence in one breath. If you need a second breath, the sentence is too long or it holds two thoughts. Most sentences in a speech should have fewer than twenty words, and some should have three.
+
+### Vary the length
+Twelve short sentences in a row sound like hammering. Let one run on now and then, gathering up the small things as it goes, the bell and the gate and the lamp and the nurse with her shoes undone. Then stop. The short sentence after a long one is where people look up.
+
+### Say what can be seen
+"Assistance was rendered" shows us nothing. "Six men carried the generator up the hill" shows us everything. Look for the verb. Who did what, with which hand?
+
+### Silence
+A pause is part of the writing. Put one after a question, after a figure, before the most important sentence, and after it. Two seconds will feel like a week to the speaker and like good manners to everybody else. In this course we mark a short pause with one stroke ( / ) and a long one with two ( // ).
+
+### Worked example: the same paragraph, twice
+For the eye: "It is worthy of note that throughout the entirety of the clinic's existence, irrespective of prevailing conditions, personnel have consistently demonstrated an exemplary degree of responsiveness to emergencies occurring during nocturnal hours."
+
+For the ear: "In twenty-five years, that bell has rung on Christmas night. / It has rung in the floods. / It has rung when the staff had not been paid. // And every time, somebody got up."
+
+(Illustrative example.) The first is one sentence of 30 words. The second is four short sentences, and an old woman at the back could repeat the last one.
+
+### Common mistakes
+- Writing for the newspaper that may print it.
+- Sentences that cannot be said in one breath.
+- Every sentence the same length.
+- "Was done", "was given", "was observed", with nobody doing anything.
+- Being afraid of silence.
+
+### Try it
+x
+
+### Key takeaways
+- Write what you would say to a friend, and then tidy it.
+- One thought to a breath; mostly under twenty words.
+- Follow a long sentence with a short one.
+- Write the pauses into the script.
+
+## Repetition, contrast and threes | Matthew 5:3-11; Psalm 136:1-9; Philemon 1:15-16
+Jesus opened the Sermon on the Mount with nine sentences that begin "Blessed are". Psalm 136 answers every line with "for his mercy endureth for ever", twenty-six times. Nobody who hears it needs to be told what the psalm is about. In print, an editor might cross out the repetitions. In the air, they are what holds the thing up.
+
+These patterns are called *figures*. You will meet many of them in Figurative Language and Rhetorical Style. A speechwriter needs four, used well.
+
+### Four patterns worth learning
+| Pattern | What it does | From Scripture |
+|---|---|---|
+| **Repeated beginning** (anaphora) | Builds, and carries people along | "Blessed are the poor in spirit... Blessed are they that mourn" (Matthew 5:3-4) |
+| **Refrain** | Gives them a line to join in with | "for his mercy endureth for ever" (Psalm 136) |
+| **Contrast** (antithesis) | Makes a choice plain | "Not now as a servant, but above a servant, a brother beloved" (Philemon 1:16) |
+| **Threes** (tricolon) | Feels complete | "faith, hope, charity, these three" (1 Corinthians 13:13) |
+
+### How to use them
+- **Repeat the right words.** Repeat the ones that carry the message. "In my opinion, we should... In my opinion, we should..." repeats the opinion and not the thing.
+- **Break the pattern to end it.** Three sentences alike, and then one that is different. The different one is what they remember: "The bell has rung... It has rung... It has rung... *Somebody got up.*"
+- **Put the longest or the strongest last.** "The gate, the lamp, and a hand on your shoulder" climbs. Try it backwards, and it falls downstairs.
+- **One pattern for each part of the speech.** If everything is in threes, nothing is.
+
+### Questions
+A question makes people answer in their heads, and so they are working with you. "Who shall separate us from the love of Christ?" asks Paul (Romans 8:35), and he leaves a moment before he lists the things that cannot. Ask only questions that you want answered. "Do we want our children to fail?" is not a question but a push.
+
+### Pictures
+A comparison should be quicker than an explanation. "A village without a midwife is a bridge with the middle plank missing" can be seen at once. If you must explain the picture, choose another.
+
+### When to leave it plain
+At a graveside, or when you must give bad news, take the patterns out. Decoration at such a time sounds as if you had been enjoying yourself. "He was my friend. I shall miss him on Thursdays" is enough.
+
+### Worked example: building a refrain
+Notes: *the founder never locked the gate; never asked for payment first; never said she was tired.*
+
+Flat: "She was accessible, compassionate and hard-working."
+
+With a repeated beginning, broken at the end: "She never locked that gate. / She never asked who would pay. / She never told us she was tired. // We found out in June."
+
+(Illustrative example.) The last sentence breaks the pattern, and nobody in Ganye will need it explained.
+
+### Common mistakes
+- A pattern in every paragraph.
+- Repeating empty words.
+- Threes in which the third says the same as the second.
+- Questions that push and do not ask.
+- Fine language at a moment that needs plain words.
+
+### Try it
+x
+
+### Key takeaways
+- Four patterns are enough: repeated beginnings, a refrain, contrast and threes.
+- Repeat the words that carry the message, and then break the pattern.
+- A question should leave room for an answer.
+- In grief or bad news, be plain.
+
+## The page in the speaker's hand | Habakkuk 2:2; Nehemiah 8:4-8
+"Write the vision, and make it plain upon tables, that he may run that readeth it" (Habakkuk 2:2). A speaker is not running, but her hands are shaking, the sun is on the paper, and she must look up every few seconds and find her place again. A script is a tool for that moment. It does not have to look like an essay.
+
+### Laying out a script
+- **Large type:** 16 to 18 point, and larger for older eyes.
+- **Space:** double-spaced, with wide margins.
+- **Short lines and short paragraphs.** End each line where the voice would rest.
+- **Top two-thirds of the page only,** so that the speaker's chin does not sink on to her chest.
+- **No sentence runs over the page.** Turning a page in the middle of a sentence is a small disaster.
+- **Number every page,** print on one side, and do not staple. Pages should slide.
+- **Spell names as they sound:** "Nkechinyere (n-KAY-chin-YEH-reh)". Ask the owner of the name how it is said.
+
+### Marks for the voice
+| Mark | Meaning |
+|---|---|
+| / | A short pause: one breath |
+| // | A long pause: count two |
+| underline | Lean on this word |
+| [look up] | Say this line without the page |
+
+Mark lightly. If every line has five marks, the speaker will read the marks and not the speech.
+
+### Notes or a full script?
+| A full script | Notes on a card |
+|---|---|
+| Exact time, exact words | Freer, and warmer |
+| Best for tributes, official statements, nerves | Best for talks you have given before |
+| Danger: reading to the paper | Danger: wandering, and running over |
+
+A good middle way is a full script in which the opening, the ending and one story are known by heart. Those are the three places where you most need your eyes.
+
+### Timing
+Reading silently tells you nothing. Stand up, speak at the speed you will use, include the pauses, and use a clock. Do it twice and write the time at the top of page one. Then mark a **cut**: a paragraph in brackets that can be dropped if the programme is running late. It nearly always is.
+
+### Worked example: a page of the script
+The Ganye speech, page 1, as the speaker would hold it:
+
+At ten past three /
+on a wet Tuesday, /
+I knocked on that gate. //
+
+[look up] I hadn't finished knocking /
+when it opened. //
+
+(Illustrative example.) There are twenty words on it, and there is nowhere to get lost.
+
+### Common mistakes
+- Twelve-point type and a bright sun.
+- A sentence that runs over the page.
+- Marks on every word.
+- Timing it in your head.
+- No cut ready when the chairman whispers, "Please, two minutes."
+
+### Midpoint review: share your work so far
+You are halfway to your final project, "An occasion speech". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your brief, your message in one sentence, and your opening (100–200 words). Take out names and private details first.
+
+Then reply to two classmates with these three questions:
+
+1. What will you tell your sister at the bus stop? Write it in one sentence.
+2. Read the opening aloud. Where did you have to stop for breath?
+3. What would you like to hear next?
+
+Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
+
+### Try it
+x
+
+### Key takeaways
+- A script is a tool for shaking hands and bright sun: large, spaced and unstapled.
+- End lines where the voice rests, and never break a sentence over a page.
+- Know the opening, the ending and one story by heart.
+- Time it aloud, twice, and have a cut ready.
+
+### Quiz
+? Which sentence was written for the ear?
+- "Refreshments will be made available upon the conclusion of proceedings."
+- "It is anticipated that refreshments shall subsequently be provided."
+* "When we finish, there's food under the tree."
+- "Attendees are advised that catering arrangements have been put in place."
+> It is what a person would say, and it can be seen.
+? You run out of breath in the middle of a sentence. What should you do?
+- Practise until you can hold your breath for longer
+- Say it faster
+* Break it into two
+- Put a comma in the place where you had to stop
+> One thought to a breath; a second breath usually means a second thought.
+? "The bell rang at Christmas. It rang in the floods. It rang when nobody had been paid. Somebody got up." Which sentence will people remember?
+- The first, because it mentions Christmas
+- The second, since floods are frightening
+- The third, because it is the longest of the four
+* The last, because it breaks the pattern
+> Three alike and one different: the different one stands out.
+? "We are grateful for the donation of books, the gift of books and the provision of books." What is wrong with this three?
+* All three are the same thing
+- A list ought to have at least four items
+- Books should not be mentioned so early in a speech
+- The strongest of the three has been left until last
+> A three should move; each part must add something.
+? You must tell the staff that the clinic will close. How should you say it?
+- With a repeated beginning, to give them courage
+- With a joke first, so that they are relaxed
+- With a comparison that helps them to picture it
+* Plainly, and early
+> Bad news wants plain words; decoration sounds like enjoyment.
+? Why should a script not be stapled?
+- Staples are untidy in photographs
+* So that pages can slide without a noise
+- So that the pages can be read in a different order
+- Because the organiser will want to copy each page
+> The speaker moves each page aside and never has to fold or flap.
+? You read your speech silently in four minutes. How long will it take on the day?
+- Four minutes
+- Less, because you will be excited
+* Longer, and you must time it aloud to know
+- Exactly eight, since speaking takes twice as long as reading
+> Silent reading is faster than speech and leaves out the pauses.
+? The chairman whispers, "Please, two minutes." You have five left. What saves you?
+- Reading the rest at twice the speed
+- Telling the audience that the chairman is hurrying you
+- Stopping at once, wherever you happen to be
+* A cut that you marked at home
+> Mark a paragraph in brackets beforehand, and go straight to your ending.
+
+# Speeches for the day | Welcomes and thanks, celebrations, and grief.
+## Welcomes and votes of thanks | Romans 16:1-16; 1 Thessalonians 5:18
+At the end of his longest letter, Paul greets more than twenty people by name, and for many he adds what they did. "Mary, who bestowed much labour on us." "Priscilla and Aquila... who have for my life laid down their own necks" (Romans 16:3-6). He does not write, "Thanks to all who contributed in one way or another."
+
+Welcomes and thanks are the most frequent speeches in the world, and the worst written, because nobody thinks that they matter. They matter to the person who is being thanked.
+
+### The welcome address
+A welcome has three jobs: to make people glad they came, to tell them what is going to happen, and to hand over. Two or three minutes will do it.
+
+1. **Greet,** with the protocol.
+2. **Say why today matters,** in one sentence and one picture.
+3. **Look after them.** Where the water is, when it will end, what the children may do.
+4. **Introduce and sit down.**
+
+Do not give the guest speaker's speech for him. If the guest has come to speak about malaria, do not spend six minutes on malaria.
+
+### Introducing a speaker
+Give the audience one reason to listen and one reason to like him. A CV read aloud does neither. "Dr Tanko has written nine papers on clean water. He started because of a well in his mother's compound, and he is going to tell us about the well." Ask him beforehand how to say his name, and what he would rather you left out.
+
+### The vote of thanks
+You will often be asked to do this at five minutes' notice. Listen to the programme with a pencil in your hand.
+
+- **Thank for something particular.** "Thank you to the choir, who learnt the second hymn last night because we changed it."
+- **Thank the invisible.** The boy who carried the chairs. The women who have been cooking since four. The man who kept the generator alive.
+- **Check names and titles,** and thank people in an order that nobody can be hurt by.
+- **Two minutes.** Everyone is hungry.
+
+### Accepting an award
+Say thank you to the people who gave it, say who else it belongs to, say what it will help you to do, and sit down. A minute is a good length. If you wish to give glory to God, do it simply, and do not make it sound as if he had voted.
+
+### Worked example: a vote of thanks in 90 seconds
+"Your Royal Highness, friends. / I have been asked to say thank you, and I have been watching you all day to see who to thank. // Thank you to Dr Tanko, who told us about the well, and who has not yet eaten. / Thank you to the choir. I know that the second hymn was changed at nine o'clock last night. Nobody else would have known. / Thank you to the ladies behind the hall. We could smell you, and it helped. // And there is a boy called Istifanus, who has carried a hundred and fifty chairs, and in twenty minutes he is going to carry them all back. / Unless each of us takes one. // Thank you. The food is ready."
+
+(Illustrative example.) It is about 120 words long. It thanks four people for four exact things, and it gets the chairs moved.
+
+### Common mistakes
+- "Time will not permit me to mention everybody."
+- Reading out a two-page CV.
+- Giving the main speech before the main speaker.
+- Thanking the important and forgetting the tired.
+- Getting a name wrong at the moment of honouring it.
+
+### Try it
+x
+
+### Key takeaways
+- A welcome greets, says why today matters, looks after people and hands over.
+- Introduce a speaker with one reason to listen and one reason to like him.
+- Thank particular people for particular things, and notice the invisible ones.
+- Keep it to two or three minutes, with every name checked.
+
+## Graduations, weddings and toasts | John 2:1-11; Proverbs 27:2; Romans 12:15
+"Rejoice with them that do rejoice" (Romans 12:15). Jesus was invited to a wedding, and he went. At happy occasions people want to be pleased, so half your work is done. The other half is not to spoil it by being long, or by being about yourself.
+
+### Graduation and valedictory speeches
+The graduands are hot, proud and a little frightened. Behind them sit the people who paid.
+
+- **Turn round and thank the back rows.** Do it with something they will recognise: the second job, the sold land, the call every Sunday night.
+- **One message about what comes next.** Not five keys to success.
+- **Memories that let everyone in.** A joke that only Room 14 understands shuts out the other four hundred.
+- **Be honest.** Some of them will not find work this year. A speech that pretends otherwise will be remembered with bitterness.
+
+### Weddings and toasts
+A toast is a short speech with a glass at the end of it, and the glass may hold water or juice.
+
+1. Say who you are and how you know them.
+2. Tell one short, kind, true story that shows why they belong together, or what sort of person is getting married.
+3. Give a wish or a blessing.
+4. Ask everyone to stand, and say the names clearly, so that all can repeat them.
+
+Never mention anyone they might have married. Never tell a story that the grandmother should not hear. If you are not certain whether it is funny or unkind, it is unkind. Marriage is honourable (Hebrews 13:4), and the speeches should be too.
+
+### Birthdays, anniversaries and retirements
+Choose one quality, and prove it with one story. "Let another man praise thee, and not thine own mouth" (Proverbs 27:2): this is the day for the other man to do it, while the person can still hear. Many of the best things ever said about people have been said a week too late.
+
+### A finished speech, taken apart
+Here is a complete valedictory speech. (Illustrative example: the school and the people are invented.)
+
+> Madam Principal, our teachers, our parents. And Set 14. //
+>
+> In our first week here, Sister Agatha gave each of us a watch with a second hand and told us to count the pulse of the person sitting next to us. / I had Rahila. / I counted for one minute and wrote down a hundred and thirty. Sister looked at it. She said, "Is Rahila dying?" / I said no, Sister. She said, "Then count again. And this time, look at her." //
+>
+> That is what I want to talk about. / Count again, and look at her. //
+>
+> We have learnt a great deal in three years. We can find a vein in the dark. We can sleep standing up. We know eleven things that cause a fever, and Musa knows twelve. / But tomorrow somebody will hand us forty patients and one pair of hands, and we shall begin to count and stop looking. / Everybody does. The good ones notice, and go back. //
+>
+> Our parents are sitting behind us. Please don't turn round yet. / My father sold his motorcycle in our second year. He told me he was tired of it. / He has walked to work for nineteen months. / I don't think he was tired of it. // I expect that every one of us has a motorcycle somewhere. / So now, please, turn round. //
+>
+> *(Pause for as long as it takes.)*
+>
+> Some of us have a post to go to. Some of us have been waiting for a letter, and it hasn't come. / If you are one of those, this is for you. The watch still works. There is somebody in your street who is ill tonight, and nobody has looked at her. / You don't need a letter for that. //
+>
+> Sister Agatha retired last year. She is in the third row, and she is pretending to read the programme. / Sister, I counted again. / It was seventy-two. // She wasn't dying. / She was frightened, and so was I. / And you knew. //
+>
+> Set 14: / count again. // And look at her. //
+
+**How it works, part by part:**
+
+1. **Protocol takes one line,** and the last people greeted are the ones she is speaking to.
+2. **She opens with a moment.** There is a watch, a mistake and a line of dialogue.
+3. **The message arrives early,** in six words that came out of the story.
+4. **The threes are light.** "A vein in the dark... sleep standing up... eleven things that cause a fever", and then a joke that anyone can understand.
+5. **She thanks the parents with one motorcycle.** She does not say "sacrifice". Then she gives four hundred people something to do.
+6. **She is honest about jobs,** and gives those without one a reason to hold up their heads. She makes no promise.
+7. **The ending finishes the first story.** We have waited to hear whether Rahila was all right.
+8. **The last line is the message,** broken by a pause. There is no "thank you for listening".
+
+It has about 325 words, and with the pauses it runs for just over three minutes.
+
+### Common mistakes
+- Five keys to success.
+- Jokes for one table.
+- A toast that turns into a sermon, or into a history of the friendship.
+- Any story about a former suitor.
+- Promising what nobody can promise.
+
+### Try it
+x
+
+### Key takeaways
+- At a graduation, thank the people at the back, and give one honest message.
+- A toast is a true, kind, short story with a blessing at the end.
+- If you are unsure whether it is funny or unkind, leave it out.
+- Praise people while they can hear it.
+
+## Tributes and eulogies | 2 Samuel 1:17-27; John 11:33-36; 1 Thessalonians 4:13-14
+When Saul and Jonathan died, David wrote a lament and had it taught to the people. "How are the mighty fallen!" (2 Samuel 1:19). Saul had tried to kill him. David does not mention it. Nor does he pretend: he praises what was truly there, their courage and their love for each other, and he is silent about the rest.
+
+A eulogy is the hardest speech that most people will ever give, and they usually have three days to write it. This lesson is here so that you will have read it before you need it.
+
+### What a eulogy is for
+- To let people see the person once more.
+- To say on behalf of everybody what they cannot say.
+- To comfort, without hurrying anyone.
+- Where the family shares the hope, to speak of the resurrection: "that ye sorrow not, even as others which have no hope" (1 Thessalonians 4:13).
+
+It is not a biography. The dates belong in the printed programme.
+
+### Gathering the person
+Sit with the family. Bring no list. Ask: "What did he say when he came in at the door?" "What did he always carry?" "What did he do that annoyed you?" They will laugh, and then they will tell you the rest. Write down the exact words.
+
+Choose one or two true qualities, and a small story for each. "He was generous" slides past. "He never finished a plate if there was a child in the room" brings him back.
+
+### Being truthful about a difficult person
+Some of those who died were hard to live with, and the people whom they hurt are sitting in the front row. Do not call a cruel man gentle. Everyone will know, and it will wound them again. Say what is true and kind, keep it short, and let the silences stand. "He was not an easy man. He worked harder than anyone I have known, and he could mend anything except a quarrel." (Illustrative example.) Show it to the family first.
+
+### Hope without hurry
+Jesus knew that he was about to raise Lazarus, and still "Jesus wept" (John 11:35). Do not tell people that they should not cry. Do not explain why God allowed it. You do not know. Speak of the hope plainly, once, and leave room.
+
+### Take care about the death itself
+Do not describe how the person died unless the family has asked you to and it is fitting. If the death was sudden or painful, speak about the life. If you are grieving too, ask somebody to stand near you with a copy, ready to read on if you cannot. No one will think less of you.
+
+### Worked example: from a list to a person
+Programme: "Mama Dorcas Bala, 1948 to 2026. Trader, deaconess, mother of six."
+
+Eulogy, opening: "If you ever bought groundnuts from Mama Dorcas, you know that she filled the cup, and levelled it with her hand, and then looked at you, and put a few more on top. / She called that part 'for the road'. // I have been trying to work out what I have of hers, and I think that most of it is 'for the road'."
+
+(Illustrative example.) There are no adjectives in it at all, and those who knew her can see her hand.
+
+### Common mistakes
+- Reading the biography aloud.
+- Praise that could be said of anybody.
+- Calling a hard person easy.
+- Explaining the death.
+- Telling mourners not to weep.
+
+### Try it
+x
+
+### Key takeaways
+- A eulogy lets people see the person once more; the dates go in the programme.
+- Ask the family about habits, sayings and small annoyances.
+- Be truthful and kind, and let silence cover what is better not said.
+- Speak of hope plainly, without hurrying grief.
+
+### Quiz
+? "Thanks to all those who contributed in one way or another." What is wrong with this?
+- It ought to come at the start of the programme
+- It is too short for people who have worked so hard
+* Nobody in the room has been thanked
+- It leaves out the word "sincerely"
+> Paul names people and says what they did (Romans 16).
+? You are introducing a speaker who will talk about clean water. What should you do?
+- Read out her CV, to show how well qualified she is
+- Explain why clean water matters, to prepare the ground
+- Tell the audience that she needs no introduction
+* Give one reason to listen, and one to like her
+> Then sit down. The subject is hers.
+? In the vote of thanks, why is the boy with the chairs a good choice?
+* He is someone that nobody else had noticed
+- It fills the time while the food is being served
+- It teaches young people that they should be useful
+- He may one day be more important than the guests
+> Thanks for the invisible work are heard by everyone who does it.
+? A valedictory speech promises, "Every one of us will succeed." Why does the finished speech in this lesson avoid that?
+- Because it is a cliché about success
+- Because the principal would not have allowed it
+* Because it may not be true, and some of them know it
+- Because a speech should never mention the future at all
+> Honest encouragement lasts longer than a promise no one can keep.
+? In that speech, what do the parents hear about?
+- The meaning of sacrifice
+* A motorcycle
+- The cost of three years' fees
+- Everything that their children have learnt since they came
+> One object says it for every family in the room.
+? You know a very funny story about the groom and a girl he once hoped to marry. When should you tell it?
+- Near the start, to relax the guests
+- After the toast, when the older people have gone home
+- Only if you leave out her name
+* Never
+> Never mention anyone they might have married.
+? The dead man was harsh to his children, who are sitting in the front row. What should the eulogy do?
+- Call him a loving father, for the sake of peace
+- List what he did, because truth matters most
+* Say what is both true and kind, and be brief
+- Avoid mentioning him, and speak about death in general
+> Do not wound them with a lie or with a list; show it to the family first.
+? At a Christian funeral, which sentence helps most?
+- "Dry your tears. A believer has no reason to cry."
+- "God needed her in heaven more than we needed her here."
+- "Everything happens for a reason, as we shall one day see."
+* "Jesus wept at a grave, and he knew what was coming next."
+> It gives hope and lets people grieve (John 11:35).
+
+# Other voices, other days | Writing for someone else, mixed audiences, and rehearsal.
+## Writing for someone else | Romans 16:22; Proverbs 11:13
+"I Tertius, who wrote this epistle, salute you in the Lord" (Romans 16:22). For nearly sixteen chapters we have been listening to Paul. Then, for one verse, the man holding the pen looks up and waves. It is an old and honourable job.
+
+Leaders have people to write for them because they have more speeches than hours. There is nothing false in it, as long as the speaker means every word when he says it.
+
+### Begin with their voice
+- **Talk to them** for twenty minutes, and record it with permission. Ask, "What do you want to say to them?" and then, "Why?"
+- **Listen to earlier speeches.** How long are the sentences? Do they tell jokes? Which words do they never use?
+- **Keep a word list:** the phrases that are theirs, the stories they tell, the verses they love, and the words they stumble over.
+
+If you give a quiet man a thundering speech, he will read it like a letter from the bank.
+
+### Whose words are they?
+| You may | You may not |
+|---|---|
+| Find a better way to say what they think | Decide what they think |
+| Suggest a story from their life that they have forgotten | Invent one |
+| Draft a promise for them to consider | Slip a promise in and hope |
+| Tell them that a line is unwise | Leave it in and say nothing |
+
+If you cannot in conscience write what you are asked to write, say so early and quietly.
+
+### Drafting and approval
+1. Agree the brief and the one sentence *before* you draft.
+2. Send a draft early, with a note: "Three facts need checking, on page two."
+3. Expect changes, and ask what is behind them.
+4. If six people must approve it, let one person decide. A speech that has been mended by a committee has no pulse.
+5. Read the final version aloud to the speaker, or better still, have them read it aloud to you.
+
+### Checking
+Every name, figure, date, title and quotation must be checked, because they will carry the blame for your mistake. Keep a copy with the sources in the margin.
+
+### Confidentiality
+"A talebearer revealeth secrets: but he that is of a faithful spirit concealeth the matter" (Proverbs 11:13). The speech belongs to the person who gives it. When people praise it, you may smile. Do not post the draft, and do not tell the story at dinner. You will also hear things in the course of the work that were not meant for you. Leave them where you heard them.
+
+### Worked example: the same message, two voices
+Message: *the new classroom is late, and it is our fault.*
+
+For a brisk, dry head teacher: "The classroom was promised for September. It is now January. I have looked for somebody else to blame, and I can't find anyone."
+
+For a warm, slow bishop: "My children, we told you September. / And you waited. / You taught the little ones under that tree, and it rained, and you did not write to me. // I should have been told. No. / I should have asked."
+
+(Illustrative examples.) The fact is the same and the apology is the same, and you could not swap the speakers.
+
+### Common mistakes
+- Writing it as *you* would say it.
+- Putting an opinion or a promise into somebody's mouth.
+- Letting everybody edit.
+- Facts sent out unchecked because the hour was late.
+- Telling people afterwards that you wrote it.
+
+### Try it
+x
+
+### Key takeaways
+- Learn the speaker's voice before you write a line.
+- You may find the words, but not decide the beliefs.
+- Agree the one sentence first, and let one person approve.
+- Check everything, and keep it to yourself.
+
+## Mixed rooms and hard moments | 1 Corinthians 9:19-22; Proverbs 15:1; Acts 21:37-40
+In Jerusalem a crowd was trying to kill Paul. He asked the Roman officer for leave to speak, and he asked in Greek. Then he turned to the crowd and "spake unto them in the Hebrew tongue" (Acts 21:40), and they grew quiet. The same man, on the same steps, in the same minute, had two audiences and two languages.
+
+Many rooms in Nigeria are like that. This lesson is about speaking to all of the room.
+
+### Languages
+- **Greet in the language of the place,** even if you know only the greeting. Practise it with someone who will laugh at you kindly.
+- **If there is an interpreter,** halve the length. Every sentence will be said twice. Give the interpreter the script the day before, speak in whole thoughts and wait.
+- **Proverbs travel badly.** One that delights one people may puzzle or insult another. Ask.
+- **Say important things twice,** once in each language if you can.
+
+### Faiths
+At a town meeting, a school or a government function, some of those present will be Christians, some Muslims and some neither. You need not hide your faith, and you should not use the platform to corner people who cannot leave. Speak for yourself: "As a Christian, I believe that...". Do not say "we all believe" when we do not. If prayers are part of the programme, let those who were asked to pray do so.
+
+### Politics, tribes and history
+Before you speak, ask what may *not* be said, and why. A land dispute, last year's election, a name for the town that only one side uses. You may decide to speak about it, but you should never step on it by accident. Never praise one people by comparing them with another.
+
+### Bad news and apologies
+A good apology has four parts, and no *if* in it:
+
+1. **What we did.** "We told you that the water was safe. It was not."
+2. **Whom it hurt.** "Eleven families were ill."
+3. **What we are doing,** with a date.
+4. **How you will be able to check.**
+
+"We apologise for any inconvenience" has none of the four. If the matter could go to court, take legal advice before you speak, but do not let it stop you from being kind.
+
+### When the room is angry
+"A soft answer turneth away wrath" (Proverbs 15:1). Say what they are angry about, in words they would accept, before you say anything else. Speak more slowly than you want to. Do not tell people to calm down. Persuasive Speeches deals with hostile audiences in more detail.
+
+### Worked example: an apology rewritten
+Before: "The management regrets any inconvenience that may have been experienced by some consumers and wishes to assure the general public that measures are being put in place."
+
+After: "On 3 May we told you that the water was safe. It was not. / Eleven families in Angwan Rimi were ill, two of them with small children. / The pipe was closed on Thursday. It will stay closed until two tests are clean, and we shall paste both results on this door. // I'm sorry. I should have come here sooner."
+
+(Illustrative example.) People may still be angry. But they will not be angry about the apology.
+
+### Common mistakes
+- Twenty minutes, plus an interpreter.
+- "We all believe" in a mixed room.
+- A proverb nobody checked.
+- Apologising for "any inconvenience".
+- Telling angry people to calm down.
+
+### Try it
+x
+
+### Key takeaways
+- Greet in the local language, and halve the length if you are interpreted.
+- Speak for yourself about faith, and do not corner those who cannot leave.
+- Find out what may not be said before you step on it.
+- An apology says what was done, whom it hurt, what will change and how to check.
+
+## Rehearse, deliver, learn | Ecclesiastes 9:10; Exodus 4:10-12
+Moses said to God, "I am slow of speech, and of a slow tongue" (Exodus 4:10). God did not tell him that he was wrong. He said, "I will be with thy mouth, and teach thee what thou shalt say." Then he gave him Aaron, which is to say that he gave him somebody to practise with.
+
+A speech is finished in rehearsal and not on the page. The last changes are made by the mouth.
+
+### Four rehearsals
+| Rehearsal | What it is for |
+|---|---|
+| 1. Alone, aloud, sitting | Find the words you trip on, and change them |
+| 2. Standing, with a clock | Find the true length, and cut |
+| 3. Recorded on a phone | Hear where you hurry and where you drone |
+| 4. In front of one honest person | Ask them for the message in one sentence |
+
+If the honest person cannot give you the message, do not practise any more. Go back to the page.
+
+### What to change
+- **A word you trip on twice.** Change the word. It is not your tongue's fault.
+- **A place where you always speed up.** You do not believe it, or it is dull. Cut it.
+- **A joke that nobody laughs at.** It has had its chance.
+- **Anything after the last line.**
+
+### On the day
+- Go early. Stand where you will stand, and look at the back row.
+- Test the microphone with a real sentence, not "Hello, hello".
+- Drink some water. Keep your pages, and a second copy, with *you*.
+- Before the first word, look at them and breathe out. It will feel long. It is about two seconds.
+- If you lose your place, stop, find it and go on. Do not apologise. Silence looks like confidence from the third row.
+- Finish, and hold still for a moment before you gather your papers.
+
+### Nerves
+Your heart will beat fast. It did for Moses. Nerves shrink when your attention is on somebody else, so choose one friendly face on each side of the room and speak to them. It also helps to know your first two sentences so well that you could say them asleep.
+
+### Afterwards
+Within an hour, while it is warm, write down four things: how long it ran, where they went quiet, where they coughed, and what somebody said to you afterwards. Keep it with the script. In a few years you will have a book about speeches that nobody else could write.
+
+### Worked example: what the phone heard
+Our speaker from Ganye recorded his third rehearsal. Before it, he thought that he spoke slowly. The recording showed 171 words a minute, no pause after "it opened", and the word "basically" six times. In the next one he marked three pauses, crossed out "basically", and ran at 128 words a minute. His wife, who had been leaning on his arm that night, was his honest person. She said, "You left out that it was raining." (Illustrative example.)
+
+### Common mistakes
+- Rehearsing in your head.
+- Practising the opening forty times and the ending never.
+- Testing the microphone by blowing into it.
+- Apologising when you lose your place.
+- Writing nothing down afterwards.
 
 ### Remember it
 ![Memory chart. The first letters spell a word: Build it with SPEAK. S Situation: what is the occasion?; P People: who will be listening?; E Essence: one sentence they will repeat; A Arrangement: open, three points, close; K Kindness to the ear: short, rhythmic, said aloud.](/courses/speechwriting/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
 
+### Try it
+x
+
+### Key takeaways
+- Rehearse four times: aloud, timed, recorded, and in front of an honest person.
+- Change the words you trip on, and cut the parts you hurry through.
+- Go early, breathe out, and hold still at the end.
+- Write down what happened, the same day.
+
 ### Quiz
-? Which speech should be brief and accurate with names and titles?
-* A vote of thanks
-- A three-hour lecture
-- An unplanned rant
-- A novel
-? What should a wedding toast never do?
-* Embarrass the couple
-- Share a warm story
-- Offer a blessing
-- Be short
-? What is the most common complaint about speeches?
-* Overrunning the time
-- Being too short
-- Having a clear message
-- Using stories
-? What should you do first when writing for a leader?
-* Interview them about what they want to say
-- Write whatever you like
-- Copy someone else's speech
-- Avoid talking to them
+? You are drafting for a chairman who speaks in short, dry sentences. Your draft is full of warmth and long descriptions. What have you done?
+- Improved his image with the staff
+- Given him a chance to show another side of himself
+* Written your speech, and not his
+- Made the speech longer, which he will be glad of
+> Learn the voice first; he will read this like a letter from the bank.
+? While drafting, you think of a promise that would delight the audience. What may you do?
+- Put it in, and see whether he notices
+- Put it in as "we hope to", which commits nobody
+- Announce it yourself after the speech is over
+* Suggest it to him before he speaks
+> You may draft a promise for consideration, but he must decide to make it.
+? A colleague says, "That was a wonderful speech the bishop gave!" You wrote it. What do you say?
+* "Yes, wasn't it?"
+- "Thank you. It took me three days."
+- "You should have seen what he sent me at first."
+- "I can't tell you who wrote it, but you would be surprised."
+> The speech belongs to the person who gave it.
+? You have ten minutes, and an interpreter. About how long should your script be?
+- The same as usual, because the interpreter is quick
+- Twice the usual length, so that both languages are fair
+* About five minutes' worth
+- Fifteen minutes' worth, in case he leaves things out
+> Every sentence is said twice, so halve the length.
+? At a town meeting of Christians and Muslims, which sentence is both honest and fair?
+- "We all know that Christ is the answer to this problem."
+* "I'm a Christian, and this is why I care about the well."
+- "Let us leave religion out of it, as it only causes trouble."
+- "All our religions teach exactly the same thing in the end."
+> He speaks for himself, hides nothing and claims nothing for others.
+? "We apologise for any inconvenience caused to some customers." What is missing?
+- The word "sincerely"
+- The name of the company, in full
+- A promise that it will never happen again
+* What was done, and to whom
+> A real apology names the act and the people, and says what will change.
+? In every rehearsal you trip over "particularly regrettable irregularities". What should you do?
+- Say it slowly on the day
+- Practise it twenty times before you go to bed
+* Change the words
+- Leave a pause before it, so that you can prepare
+> If the mouth refuses twice, the page is wrong.
+? Your honest listener enjoyed the speech, but cannot tell you what it was about. What next?
+- Find another listener who pays more attention
+- Speak louder in the important places
+- Add a sentence that says, "This speech is about..."
+* Go back to the page and find the message
+> Rehearsal cannot mend a speech that has no essence.
 
-@assignment Practical assignment: an occasion speech
-Choose a real or likely occasion (a graduation, church anniversary, welcome address, tribute or award). Hand in:
+@assignment Capstone: an occasion speech
+Write, rehearse and deliver a speech of about five minutes for a real or likely occasion: a welcome, a graduation, a toast, a retirement, a tribute, a church anniversary, a launch. You may write it for yourself or for someone else to give.
 
-1. A completed speech brief.
-2. A full speech script of 600 to 800 words (about five minutes), formatted for delivery with pauses and emphasis marked.
-3. A list of at least five rhetorical devices you used, with examples from your script.
-4. A recording of you (or the intended speaker) delivering it, and a 150-word reflection on what you changed after hearing it aloud.
+**Deliverables**
+1. **Brief (one page):** occasion, people, purpose, time, place and speaker, with one thing you learnt by asking the organiser.
+2. **The message** in one sentence of no more than 25 words, and three pieces of material you found, with where or from whom.
+3. **Script (600–800 words),** laid out for delivery: large type, short lines, pauses marked, names spelled as they sound, and one cut in brackets.
+4. **Notes on craft (150–250 words):** two patterns you used, with the lines, and one place where you chose to be plain.
+5. **Recording** of the speech as delivered or rehearsed, with its running time. If you cannot record, ask a listener to write down the time and the message as they heard it.
+6. **Reflection (150–250 words):** what you changed after hearing it aloud, and what you would do next time.
+
+Every story must be true and must be told with permission where it concerns somebody else. Take out private details before you submit.
+
+**Marking guide (100 marks)**
+- Purpose and audience (20): a full brief; the speech fits the day, the room and the clock.
+- Content (20): one clear message; true, particular material; honest claims.
+- Structure (20): an opening that earns attention, one road through the middle, an ending that ends.
+- Style and language (25): sentences for the ear; well-chosen patterns; the right tone; the speaker's own voice.
+- Accuracy and presentation (15): names and facts checked; a script that a nervous person could use; recording and reflection complete.
+
+**Model extract (from a retirement speech)**
+"Mr Danjuma, please don't stand up. / You have stood up for thirty-one years. //
+
+I counted, because I teach mathematics and I can't help it. / Two assemblies a week, thirty-one years. / That is about two thousand four hundred mornings, standing at that door, saying each child's name as they came in. //
+
+I asked him once how he remembered them all. / He said, 'I don't. I read it off the exercise book. / But they don't need to know that.' //
+
+Well, sir. / Now they do."
+
+(Illustrative example. Two assemblies a week for about 39 weeks of term makes 78 a year, and 31 years makes 2,418. Somebody will check.)
 
 @final
-? What does Ecclesiastes 3:7 say?
-* There is a time to keep silence and a time to speak
-- Always speak
-- Never speak
-- Speak only at night
-? How long is a five-minute speech in words, roughly?
-* 650 to 750 words
-- 100 words
-- 2,000 words
-- 5,000 words
-? What was the one central point of Peter's Pentecost speech?
-* God has made Jesus both Lord and Christ
-- The weather
-- The history of Rome
-- The temple's beauty
-? Which is a good opening technique?
-* A short story or a question to the audience
-- A long apology
-- Reading the programme
-- Silence for five minutes
-? Why use short sentences in speeches?
-* Listeners hear them once and need clarity
-- They are easier to type
-- Long sentences are illegal
-- To save ink
-? Which is a rhetorical question?
-* Who shall separate us from the love of Christ?
-- Please sit down.
-- The meeting starts at 4pm.
-- Thank you all.
-? How should a eulogy honour the person?
-* With specific stories and qualities, comforting the grieving
-- With gossip
-- With general statements only
-- By criticising the family
-? How did Tertius serve Paul?
-* He wrote down the letter to the Romans
-- He preached for Paul
-- He replaced Paul
-- He refused to write
-? When writing for someone else, what must you respect?
-* Their convictions and voice
-- Only your own style
-- Nothing
-- The audience's demands only
-? Which formatting helps a speaker deliver a script?
-* Large font, double spacing and marked pauses
-- Tiny font in one long paragraph
-- No page numbers
-- Handwritten notes only
+? What is the first page a speechwriter should write?
+- The opening story
+- The list of dignitaries
+* The brief
+- The closing prayer
+> It answers six questions about the day before a word of the speech is written.
+? Which is a message, and not a topic?
+- "Youth and national development"
+- "The challenges facing our cooperative today"
+- "Some thoughts on faith and work"
+* "If we lend to each other, nobody here need see a moneylender again."
+> It says something, and somebody could repeat it.
+? A script of 1,100 words has been written for a slot of five minutes. What will happen?
+- It will be finished with a minute to spare
+* It will be rushed, or it will overrun
+- It will take five minutes if the speaker is experienced
+- The audience will be glad that they are getting more
+> Five minutes holds about 600 to 650 words.
+? Which opening is likely to win a tired hall?
+- "The dictionary defines service as the act of helping."
+- "I shall not take much of your time, although I have a lot to say."
+* "There's a dent in that door, and I know who made it."
+- "Permit me to begin by expressing my profound appreciation."
+> It is particular and it is in the room, and we want to know who.
+? "Here my children have been born, and one is buried." Why does Lincoln's sentence move us?
+- It uses unusual and beautiful words
+* It says a great thing in a few plain words
+- It gives us full details of how the child died
+- It asks the crowd to feel sorry for the speaker
+> He does not decorate it.
+? "He was faithful. He was fearless. He was... usually late." What is the third part doing?
+* Breaking the pattern
+- Insulting the man in front of his family
+- Showing that the writer ran out of good qualities
+- Repeating the second part in different words
+> Two alike and one different: the surprise brings a smile and a real person.
+? Where should the lines end in a script?
+- At the edge of the page, to save paper
+- After exactly ten words
+* Where the voice would rest
+- At every comma and nowhere else
+> The layout should do the breathing for the speaker.
+? You are asked for a vote of thanks at five minutes' notice. What helps most?
+- A set of phrases that will fit any occasion
+- A quick look at the list of important guests
+- An apology for having had no time to prepare
+* The notes you made while you were watching
+> Thank particular people for particular things that you saw.
+? A bride's friend has eight minutes of memories. The toast should take two. Which should she keep?
+- The one that everyone at her own table knows
+- As many as she can fit in by speaking quickly
+- The one about the man the bride nearly married
+* One, true and kind, that shows who is getting married
+> Then the blessing, the names, and the glass.
+? Which line belongs in a eulogy?
+- "He attended Government College from 1961 to 1966."
+* "He always knocked on his own front door."
+- "He was a man of many parts, who touched countless lives."
+- "I shall now read the full account of his final illness."
+> It is one habit, and those who loved him can hear it.
+? A leader asks you to write that the project was finished on time. It was not. What should you do?
+- Write it, since the words are his and not yours
+- Write "broadly on time", which could mean anything
+* Tell him you can't, and offer a true sentence
+- Write it, and tell the newspapers afterwards
+> Say so early and quietly; he will carry the blame if it goes out.
+? You lose your place in the middle of a speech. What is best?
+- Say sorry, and explain that the pages are mixed up
+- Make something up until you find it again
+- Go straight to the thanks and sit down
+* Stop, find it, and go on
+> A silence feels long to you and looks like confidence to them.
 
 @reading
 - Peggy Noonan, On Speaking Well
 - Sam Leith, You Talkin' to Me? Rhetoric from Aristotle to Obama
+- Abraham Lincoln, Speeches and Letters (Project Gutenberg, eBook 14721)
+- William Safire (editor), Lend Me Your Ears: Great Speeches in History
+- The Sermon on the Mount, Matthew 5–7 (King James Version), read aloud
