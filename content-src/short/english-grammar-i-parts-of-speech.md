@@ -3,9 +3,10 @@
 @category foundations
 @level Foundation
 @effort 2–3 hours a week
-@hours 18–24 hours
+@hours 20–26 hours
+@standard 2
 @summary Master the building blocks of English and how they fit together: the parts of speech, subjects and predicates, sentence patterns, phrases, clauses and the four sentence structures, with clear rules, Nigerian examples and practice that sticks.
-@about Every sentence you will ever write is built from words doing particular jobs, arranged in patterns that English readers expect. This course teaches both. First it takes you through the parts of speech one by one: nouns and how they form plurals and possessives; pronouns and how to choose between I and me, who and whom; verbs and their forms, including the irregular verbs that trouble many writers; modal and phrasal verbs; adjectives and adverbs; articles and other determiners; prepositions and the fixed pairings English expects; and conjunctions that join ideas. Then it shows how those words become sentences: subject and predicate, the five basic sentence patterns, phrases, independent and dependent clauses, and simple, compound, complex and compound-complex sentences. Each lesson explains the rule simply, shows it in sentences from Nigerian homes, schools, markets, churches and offices, corrects the errors writers most often make, and ends with practice. By the end you will be able to name any word's job, take any sentence apart and build sound sentences of your own.
+@about Every sentence you will ever write is built from words doing particular jobs, arranged in patterns that English readers expect. This course teaches both. First it takes you through the parts of speech one by one: nouns and how they form plurals and possessives; pronouns and how to choose between I and me, who and whom; verbs and their forms, including the irregular verbs that trouble many writers; modal and phrasal verbs; adjectives and adverbs; articles and other determiners; prepositions and the fixed pairings English expects; and conjunctions that join ideas. Then it shows how those words become sentences: subject and predicate, the five basic sentence patterns, phrases, independent and dependent clauses, and simple, compound, complex and compound-complex sentences. Each lesson explains the rule simply, shows it in sentences from Nigerian homes, schools, markets, churches and offices, corrects the errors writers most often make, and ends with practice. By the end you will be able to name any word's job, take any sentence apart and build sound sentences of your own. Every lesson has a diagram or marked-up sentence, and three exercises with answers you open after trying. In the last lesson you will take a complete old fable apart, sentence by sentence.
 @audience Secondary school students and leavers, university students, workers, writers and anyone who wants a firm, practical understanding of English grammar.
 @prerequisites None: open to everyone. Recommended next: English Grammar: Tense, Agreement and Reference.
 @objectives
@@ -54,6 +55,8 @@ The same word can belong to different classes in different sentences. You cannot
 - "I will wait **after** the service." (preposition)
 - "We ate **after** the guests had left." (conjunction, because it joins a clause)
 
+![Three sentences containing the word fish, marked. In We bought fish at Oyingbo market it is labelled noun, the thing bought. In The boys fish in the river on Saturdays it is labelled verb, what the boys do. In She ordered fish pepper soup it is labelled noun describing soup, which kind of soup.](/courses/english-grammar-i-parts-of-speech/one-word-three-jobs.svg "The word does not change. Its place in the sentence does.")
+
 ### Content words and function words
 Nouns, main verbs, adjectives and most adverbs are **content words**: they carry the meaning. Pronouns, determiners, prepositions, conjunctions and helping verbs are **function words**: they hold the sentence together. Function words are short and common, but they cause many errors precisely because we use them without thinking.
 
@@ -83,7 +86,19 @@ Nouns, main verbs, adjectives and most adverbs are **content words**: they carry
 - Ignoring small function words, where many errors happen.
 
 ### Try it
-Copy out three sentences from a newspaper, a textbook and your Bible. Label every word with its part of speech, using the table above. Find at least one word that could belong to a different class in another sentence, and write that sentence.
+**1. Spot it.** Name the job of *water* in each: (a) "Please water the pepper." (b) "The water is cold." (c) "They dug a water channel."
+
+**2. Fix it.** A learner labels "The choir sang after the sermon" like this: *after* = conjunction. What is it here, and how can you tell?
+
+**3. Write it.** Write two sentences with the word *light*. Make it a noun in one and a verb or an adjective in the other.
+
+:::answers Try first, then open the answers
+1. (a) verb: it is what you are asked to do. (b) noun: it names the thing. (c) a noun doing an adjective's work: it tells you which kind of channel.
+2. A preposition. What follows is only a noun phrase, "the sermon". A conjunction would bring a whole clause: "after the sermon **ended**". Look to the right of the word, and it will tell you what it is.
+3. One good answer: "The light went at eight." (noun) "This box is light." (adjective) "Light the stove." is a verb. If you can put *the* or *a* in front of it and it still makes sense, it is probably a noun.
+:::
+
+**For your project:** Choose your source text now, or start collecting. A bulletin, a notice or a flyer of 300 words is enough.
 
 ### Key takeaways
 - Grammar describes how English works so that writers and readers understand each other.
@@ -129,6 +144,8 @@ To show ownership, use an apostrophe.
 
 Never use an apostrophe to make an ordinary plural: "Fresh tomatoes" not "Fresh tomato's."
 
+![Four possessives set out in two steps. Step one, write the owner or owners. Step two, add the mark. Student plus apostrophe s: the student's result, one student. Students plus apostrophe: the students' results, many students. Children plus apostrophe s: the children's classroom. Boss plus apostrophe s: the boss's office.](/courses/english-grammar-i-parts-of-speech/where-the-apostrophe-goes.svg "Write the owner first, whole and correctly spelt. Then add the mark. It never goes inside the owner.")
+
 ### Collective nouns and agreement
 In British English, a collective noun can take a singular verb when the group acts as one unit ("The committee **has** approved the budget") or a plural verb when the members act individually ("The committee **are** arguing among themselves"). American English usually prefers the singular. Choose one and be consistent within a piece.
 
@@ -146,7 +163,19 @@ Corrections: "parents" is a plain plural (no apostrophe); "furniture," "equipmen
 - Forgetting capital letters on proper nouns: "lagos," "christmas."
 
 ### Try it
-Write the plural of these nouns: church, lady, knife, potato, child, radio, sheep, city, box, roof. Then write ten sentences, each using one uncountable noun correctly (advice, information, furniture, equipment, luggage, news, rice, water, money, knowledge).
+**1. Spot it.** Which of these signboards needs no correction? (a) "Fresh Tomato's" (b) "Ladies' Wear" (c) "Childrens Shoes" (d) "Quality Furnitures"
+
+**2. Fix it.** "The parents was given many informations about the childrens' result's."
+
+**3. Write it.** Write one sentence with *advice* and a number, and one about something that belongs to more than one teacher.
+
+:::answers Try first, then open the answers
+1. (b): the wear of ladies. The others: "Fresh Tomatoes" (only a plural), "Children's Shoes" (the owner is *children*), "Quality Furniture" (uncountable).
+2. "The parents **were** given **a lot of information** about the **children's results**." *Results* is an ordinary plural, so it has no apostrophe at all.
+3. One good pair: "My aunt gave me two pieces of advice, and I followed one." "The teachers' car park is full." (Illustrative examples.) For the second, write the owners first, *teachers*, and then add the mark.
+:::
+
+**For your project:** Go through your source text for nouns only. List every one with a wrong plural, a wrong apostrophe or a missing capital.
 
 ### Key takeaways
 - Nouns name people, places, things and ideas; proper nouns take capitals.
@@ -171,6 +200,8 @@ Personal pronouns change form depending on their job in the sentence. This is ca
 
 - Use the **subject** form when the pronoun does the action: "**She** sings in the choir."
 - Use the **object** form after a verb or preposition: "The pastor thanked **her**." "Between you and **me**."
+
+![A sentence drawn as three slots. The slot before the verb takes I, he, she, we, they. The verb thanked is in the middle. The slot after the verb takes me, him, her, us, them. Below, the word for and a slot that also takes me, him, her, us, them.](/courses/english-grammar-i-parts-of-speech/two-slots.svg "Before the verb, one set. After a verb or a preposition, the other.")
 
 ### The "and" test
 Errors often happen when a pronoun is joined to another noun. Remove the other person and test the pronoun alone.
@@ -211,7 +242,19 @@ A pronoun must agree with the noun it refers to: "Each student must bring **his 
 - Using "myself" instead of "me": "Send it to myself."
 
 ### Try it
-Write ten sentences using the "and" test: five with pronouns as subjects ("My friend and I…") and five as objects ("…for my friend and me"). Then write two sentences each for its/it's and who/whom.
+**1. Spot it.** Which sentence is right? (a) "The driver waited for Bisi and I." (b) "Bisi and me waited for the driver." (c) "The driver waited for Bisi and me."
+
+**2. Fix it.** "Whom told you that the school has lost it's bus? Myself and him saw it yesterday."
+
+**3. Write it.** Rewrite so that nobody can misunderstand: "Halima told Grace that her mother was in the office."
+
+:::answers Try first, then open the answers
+1. (c). Take Bisi out: "waited for me". In (a) you would be left with "waited for I", and in (b) with "me waited".
+2. "**Who** told you that the school has lost **its** bus? **He and I** saw it yesterday." *Who* does the telling, so it is the subject.
+3. The mother could be Halima's or Grace's. One good answer: "Halima told Grace, 'Your mother is in the office.'" If it was Halima's mother: "Halima said that her own mother was in the office, and told Grace about it." Say who, and the question goes away.
+:::
+
+**For your project:** Circle every pronoun in your source text and draw a line to the noun it stands for. Where you cannot draw the line, you have found an error.
 
 ### Key takeaways
 - Pronouns change form for subject, object and possessive jobs.
@@ -219,54 +262,54 @@ Write ten sentences using the "and" test: five with pronouns as subjects ("My fr
 - Possessive pronouns, including its, never take apostrophes.
 - Make every pronoun clearly refer to one noun.
 ### Quiz
-? In "The boys fish in the river," what part of speech is "fish"?
-- Noun
-* Verb
-- Adjective
-- Preposition
-> Here "fish" names the action the boys perform.
-? Which of these is a function word rather than a content word?
-- Market
-- Honest
-- Sell
-* Because
-> Conjunctions, prepositions, pronouns and determiners are function words.
-? Which sentence uses an uncountable noun correctly?
-* She gave me some good advice
-- She gave me an advice
-- She gave me two advices
-- She gave me many advices
-> "Advice" is uncountable in Standard English.
-? What is the correct plural of "knife"?
-- Knifes
-- Knifs
-* Knives
-- Knive
-> Many nouns ending in -fe change to -ves.
-? Which is the correct possessive form?
-- The childrens' playground
-- The childrens playground
-* The children's playground
-- The children playground's
-> "Children" does not end in -s, so it takes 's.
-? Which sentence is correct?
-* Tunde and I went to the market
-- Tunde and me went to the market
-- Me and Tunde went to the market
-- Tunde and myself went to the market
-> Remove "Tunde": "I went," not "me went."
-? Which sentence uses "its" correctly?
-- Its raining today
-- It's colour is blue
-- The church celebrated it's anniversary
-* The choir has changed its rehearsal time
-> "Its" without an apostrophe shows possession; "it's" means "it is" or "it has."
-? Which relative pronoun is correct: "The woman ___ we visited is a nurse"?
-- Who
-* Whom
-- Which
-- Whose
-> "We visited her": the pronoun is an object, so "whom" is correct.
+? "The farmers **farm** two hectares." What is the bold word here?
+* A verb
+- A noun
+- An adjective
+- An adverb describing the hectares
+> It is what the farmers do.
+? "She arrived **before** the rain." Why is *before* a preposition here?
+- It comes in the middle of the sentence
+- It tells us about time
+- It is a short word that holds the sentence together
+* Only a noun phrase follows it
+> A conjunction would bring a clause: "before the rain began".
+? Which sign is correct?
+- "Mens' Hostel"
+- "Mans Hostel"
+- "Mens Hostel, Main Campus"
+* "Men's Hostel"
+> The owner is men, and the mark is added to the whole word.
+? "She gave me three advices." What is the best correction?
+- "three advice"
+- "three advises, all of them good"
+* "three pieces of advice"
+- "three of advice"
+> Count the pieces, because advice cannot be counted.
+? "The bishop thanked my husband and ___." Which word fits?
+- I
+- myself
+* me
+- mine
+> Take the husband out: "thanked me".
+? "The dog hurt it's leg." What is wrong?
+- "Dog" needs a capital letter
+* "It's" means "it is"
+- "Leg" should be plural
+- "Hurt" should be "hurted", since it is past
+> Belonging to it is its, with no apostrophe.
+? "Tolu told Kemi that she had won." What should an editor ask?
+- Was it a race?
+* Who won?
+- Is Tolu a boy or a girl?
+- Should "told" be "said to" in formal writing?
+> She could be either of them.
+? Which sentence uses *myself* correctly?
+* "I cut myself."
+- "Myself and Ngozi cooked."
+- "Give it to Ngozi or myself."
+- "The letter was signed by the chairman and myself."
+> The subject and the object are the same person.
 
 # Verbs: the engine of the sentence | Kinds of verbs, verb forms, modals and phrasal verbs.
 ## What verbs do | Exodus 3:14
@@ -289,6 +332,10 @@ The three primary helping verbs are **be** (am, is, are, was, were, been, being)
 | "The farmer **grew** maize." | "The child **grew** tall." |
 
 After a linking verb, use an **adjective**, not an adverb: "The soup tastes **good**" (not "well"); "I feel **bad**" (not "badly").
+
+![Two drawings of the verb taste. In the first, an arrow runs from She to the soup: she does something to it. In the second, the soup and delicious stand on either side of an equals sign: the soup is delicious. A third line shows She felt the cloth with an arrow, and a fourth shows The cloth feels soft with an equals sign.](/courses/english-grammar-i-parts-of-speech/arrow-or-equals.svg "An action verb is an arrow. A linking verb is an equals sign.")
+
+Try putting *is* in place of the verb. "The soup **is** delicious" still makes sense, so *tastes* is linking there. "She **is** the soup" does not, so *tasted* is an action.
 
 ### Transitive and intransitive verbs
 - A **transitive** verb takes an object, the person or thing that receives the action: "She **wrote** a letter." "They **built** a school."
@@ -317,7 +364,19 @@ Some verbs are used differently in everyday Nigerian speech and Standard English
 - Confusing the main verb and helping verbs when checking agreement.
 
 ### Try it
-Write five sentences with action verbs and five with linking verbs. Then write three pairs of sentences where the same verb is action in one and linking in the other (taste, look, feel, smell, grow, appear).
+**1. Spot it.** Arrow or equals sign? (a) "He smelt gas." (b) "The kitchen smells wonderful." (c) "Her voice sounded tired." (d) "The guard sounded the alarm."
+
+**2. Fix it.** "The new pastor looks well-manneredly. We are knowing him since January and we enjoyed at his first sermon."
+
+**3. Write it.** Write two sentences with *turn*: one where it is an action, and one where it links (as in "The milk turned sour").
+
+:::answers Try first, then open the answers
+1. (a) arrow, (b) equals, (c) equals, (d) arrow. "Her voice was tired" works. "The guard was the alarm" does not.
+2. "The new pastor **looks well-mannered**. We **have known** him since January, and we **enjoyed** his first sermon." *Looks* is an equals sign, so it takes an adjective.
+3. One good pair: "She turned the key." "The sky turned grey before noon." (Illustrative examples.) *Is* fits the second: the sky was grey.
+:::
+
+**For your project:** Underline every verb in your source text, with its helpers. You will need them for the sentence analysis.
 
 ### Key takeaways
 - Every complete sentence needs a verb; verbs show action, state or being.
@@ -382,6 +441,8 @@ English verbs have only a few forms, but choosing the right one is essential. Mo
 - **Raise / rise:** you raise something (raise your hand, raised funds); something rises by itself (the sun rose; prices have risen).
 - **Past simple versus past participle:** use the past participle after have/has/had or be. "I have **gone**," not "I have went." "The song was **sung**," not "was sang."
 
+![Irregular verbs in three families. First family, i a u: sing sang sung, ring rang rung, drink drank drunk, swim swam swum, begin began begun. Second family, the last two the same: bring brought brought, buy bought bought, teach taught taught, think thought thought. Third family, ending in n: write wrote written, eat ate eaten, break broke broken, give gave given, take took taken.](/courses/english-grammar-i-parts-of-speech/verb-families.svg "Learn a family at a time. The third column is the one that follows have.")
+
 ### Learning irregular verbs efficiently
 Learn irregular verbs in groups that share a pattern: sing, sang, sung; ring, rang, rung; drink, drank, drunk; swim, swam, swum. Another group keeps the same form for past simple and past participle: bring, brought, brought; buy, bought; think, thought; teach, taught. A few never change at all: cut, put, set, let, hit, cost, shut. Learning patterns is faster than learning a hundred verbs one at a time.
 
@@ -397,7 +458,19 @@ Learn irregular verbs in groups that share a pattern: sing, sang, sung; ring, ra
 - Forgetting British doubling: "traveled" for "travelled" in British spelling.
 
 ### Try it
-Cover the right two columns of the irregular verbs table and test yourself until you can write all three forms of every verb. Then write a 150-word account of a recent event using at least ten irregular verbs correctly.
+**1. Spot it.** Find the wrong form in each: (a) "I have drank it." (b) "He laid on the mat and slept." (c) "Prices have raised again."
+
+**2. Fix it.** "They have broke the lock and stole nothing, but the goat has ran away. My brother have went to look for it."
+
+**3. Write it.** Write four sentences about a journey you have made. Use the past participle of *drive*, *forget*, *see* and *wear*, each with *have* or *had*.
+
+:::answers Try first, then open the answers
+1. (a) "have **drunk**". (b) "He **lay** on the mat": he laid nothing down but himself. (c) "Prices have **risen**": nobody is mentioned who raised them.
+2. "They have **broken** the lock and **stolen** nothing, but the goat has **run** away. My brother **has gone** to look for it."
+3. One good answer: "We had driven an hour before my uncle spoke. He had forgotten the gifts. I have never seen a man turn a car so fast. He had worn his new cap for nothing." (Illustrative example.) Check the third column: *driven, forgotten, seen, worn*.
+:::
+
+**For your project:** Check every verb that follows *has*, *have*, *had*, *was* or *were* against the third column.
 
 ### Key takeaways
 - Verbs have five forms: base, -s, past simple, past participle and -ing.
@@ -422,6 +495,8 @@ The main modal verbs are: can, could, may, might, must, shall, should, will, wou
 | will | future, willingness | "I **will** call you." |
 | would | polite requests, conditions, past habit | "I **would** like tea." |
 | shall | offers and suggestions with I/we (British), formal rules | "**Shall** we begin?" |
+
+![A scale from possible to certain about a visitor. It might be Musa stands near the low end, it could be Musa a little higher, it should be Musa higher still, and it must be Musa near the top. It is Musa stands at the very top, where the door has been opened.](/courses/english-grammar-i-parts-of-speech/how-sure-are-you.svg "Somebody knocks. The modal tells us how sure you are. (The places on the scale are approximate.)")
 
 ### Rules for modals
 1. Modals are followed by the **base form** of the verb, without "to": "She can **sing**," not "She can sings" or "She can to sing."
@@ -468,7 +543,19 @@ Some phrasal verbs common in Nigerian speech are not used in Standard English, o
 - Overusing phrasal verbs in very formal documents.
 
 ### Try it
-Write one sentence for each modal in the table, showing its main meaning. Then rewrite these in formal English: "We put off the meeting," "They looked into the complaint," "She set up a foundation," "The fuel ran out," "He turned down the offer."
+**1. Spot it.** Which is the strongest? (a) "You could see a doctor." (b) "You must see a doctor." (c) "You should see a doctor."
+
+**2. Fix it.** "She can sings, but she might could not come. Please on the fan, and tell the secretary to put up the form immediately." The form should be sent away for later.
+
+**3. Write it.** You are asking a busy official for a letter. Write the request twice: once with *can* and once with *could* or *would*. Which would you send?
+
+:::answers Try first, then open the answers
+1. (b). *Could* offers an idea, *should* gives advice, and *must* leaves no choice.
+2. One good answer: "She can **sing**, but she **might not be able to** come. Please **switch on** the fan, and tell the secretary to **put off** (or **postpone**) the form." One modal at a time, and the particle changes everything: *put up*, *put off*, *put out* and *put away* are four different instructions.
+3. One good pair: "Can you give me the letter today?" "Could you please let me have the letter by Thursday?" The second leaves the reader room, and gives a day. Send that one.
+:::
+
+**For your project:** Look for *off*, *on*, *up* and *out* in your source text. Some will be right. Some will be verbs that need repairing.
 
 ### Key takeaways
 - Modal verbs add ability, permission, possibility and obligation.
@@ -476,54 +563,54 @@ Write one sentence for each modal in the table, showing its main meaning. Then r
 - Phrasal verbs combine a verb and particle into a new meaning.
 - Use single-word verbs in formal writing and avoid non-standard forms such as "cope up."
 ### Quiz
-? In "She is selling pepper," which word is the helping verb?
-* is
-- She
-- selling
-- pepper
-> "Is" helps the main verb "selling" to show continuous action.
-? Which sentence uses a linking verb correctly?
-- The soup tastes well
-- The soup tastes goodly
-* The soup tastes good
-- The soup taste good
-> After a linking verb, use an adjective, and the -s form for a singular subject.
-? Which sentence contains a transitive verb?
-- The baby slept
-* They built a school
-- The bus arrived
-- The guests laughed
-> "Built" takes the object "a school."
-? What is the past participle of "go"?
-- Went
-- Goed
-- Going
-* Gone
-> "I have gone," not "I have went."
-? Which sentence is correct?
-- She had drank the water
-* She had drunk the water
-- She had drunked the water
-- She had drink the water
-> After "had," use the past participle "drunk."
-? Which sentence uses "lie" or "lay" correctly?
-- I am going to lay down
-- She laid down yesterday afternoon
-- He has laid in bed all day
-* Please lay the cutlery on the table
-> "Lay" needs an object, such as "the cutlery."
-? Which sentence uses a modal verb correctly?
-* You must register by Friday
-- He can sings well
-- You should to rest
-- We may can come
-> Modals take the base form, without "to," and only one modal at a time.
-? What is the Standard English form of "cope up with"?
-- Cope out with
-- Cope on
-* Cope with
-- Cope up
-> The particle "up" is not used with "cope" in Standard English.
+? In which sentence is *looks* a linking verb?
+- "She looks at the sky."
+* "She looks worried."
+- "She looks for her keys every morning before work."
+- "She looks after three children."
+> She is worried: the verb works like an equals sign.
+? "The flowers smell ___." Which word is right?
+- sweetly
+- in a sweetly way
+* sweet
+- more sweeter
+> After a linking verb, use an adjective.
+? "The passengers waiting since dawn." What is missing?
+- An object
+- A subject
+- An adverb of place
+* A helping verb
+> "Have been waiting": waiting cannot stand alone.
+? "The thief has ran away." What is the correction?
+- "has runned away"
+- "have ran away"
+- "has been ran away since"
+* "has run away"
+> Run, ran, run: use the third form after has.
+? "Yesterday he ___ on the bench and slept."
+* lay
+- laid
+- lied
+- has lain
+> Lie, lay, lain. Laid needs an object.
+? Which sentence follows the rules for modals?
+* "He must pay."
+- "He must to pay."
+- "He musts pay before he can be allowed to go in."
+- "He must pays."
+> The base form, with no to and no -s.
+? You are fairly sure, but not certain, that the bus has gone. Which fits?
+- "It must go."
+- "It has gone, and I saw it leave the park."
+* "It should have gone by now."
+- "It cannot have gone."
+> Should shows an expectation, not proof.
+? In a formal report, what could replace "They put off the election"?
+- "They put up the election."
+* "They postponed the election."
+- "They off the election."
+- "They put the election away until some other time."
+> One exact verb suits a formal page.
 
 # Describing words | Adjectives, adverbs, articles and determiners.
 ## Adjectives
@@ -560,6 +647,8 @@ When several adjectives come before a noun, native speakers follow a usual order
 - "a **lovely small old round brown Yoruba wooden** stool" (an extreme example).
 - In practice, use two or three: "a **beautiful red Ankara** dress," "a **large old wooden** door."
 
+![Eight numbered places in a row leading to the noun: opinion, size, age, shape, colour, origin, material, purpose. Two examples are set on the line. A beautiful red Ankara dress fills places 1, 5 and 7. A large old wooden door fills places 2, 3 and 7. The places in between are empty.](/courses/english-grammar-i-parts-of-speech/the-queue-of-adjectives.svg "Adjectives stand in a queue. Most places are empty, but nobody jumps.")
+
 ### Choosing adjectives well
 Strong writing uses exact adjectives sparingly. "Very big" is weaker than "huge"; "very tired" is weaker than "exhausted." Often a strong noun needs no adjective at all: "a mansion" instead of "a very big house." Avoid empty adjectives such as "nice," "good" and "great" when you can name the actual quality.
 
@@ -581,7 +670,19 @@ Nouns often describe other nouns, working like adjectives: "a **church** bus," "
 - Piling up vague adjectives instead of choosing one exact one.
 
 ### Try it
-Write the comparative and superlative of: big, careful, busy, good, bad, expensive, thin, far. Then describe a market, a church service or a classroom in 120 words, using no more than eight adjectives, each exact.
+**1. Spot it.** Which is right? (a) "Of the twins, Taiwo is the tallest." (b) "Of the twins, Taiwo is the taller." (c) "Of the twins, Taiwo is the more taller."
+
+**2. Fix it.** "She wore a cotton white lovely gown, and it was more better than her nigerian friend own."
+
+**3. Write it.** Describe the door of the house you live in, in one sentence, with exactly two adjectives. Choose words that would help a stranger to find it.
+
+:::answers Try first, then open the answers
+1. (b). Twins are two, so use the comparative. *More* and *-er* never go together.
+2. "She wore a **lovely white cotton** gown, and it was **better** than her **Nigerian** friend's." Opinion, colour, material. *Friend's* takes the apostrophe because the gown belongs to her.
+3. One good answer: "It is the green door with a broken hinge." (Illustrative example.) *Nice* and *beautiful* would not help anybody to find it. *Green* and *broken* would.
+:::
+
+**For your project:** Strike out every *very*, *nice*, *great* and *good* in your source text. Put back only those you cannot replace.
 
 ### Key takeaways
 - Adjectives describe or limit nouns and pronouns.
@@ -628,6 +729,8 @@ Adverbs are flexible, but placement can change meaning. Watch "only":
 
 Put "only" next to the word it limits. Frequency adverbs usually go before the main verb but after "be": "She **always** arrives early." "She is **always** early."
 
+![The sentence Musa paid his dues printed three times with the word only in a different place, and an arrow from only to the word it limits. Only Musa paid his dues: nobody else did. Musa only paid his dues: he did not do anything more. Musa paid only his dues: he did not pay for anything else.](/courses/english-grammar-i-parts-of-speech/only-moves.svg "Only takes hold of the word that comes next. Move it, and Musa is praised or blamed for something different.")
+
 ### Using adverbs well
 Strong verbs often make adverbs unnecessary. "He ran quickly" can be "He sprinted." "She spoke quietly" can be "She whispered." Weak intensifiers such as "very," "really" and "extremely" lose force when overused. Use adverbs when they add real information.
 
@@ -649,7 +752,19 @@ Some adverbs comment on a whole sentence or link it to the one before: however, 
 - Overusing "very" and "really" instead of choosing stronger words.
 
 ### Try it
-Write one sentence for each adverb type in the table. Then write three sentences showing how moving "only" changes the meaning. Finally, replace "very" in these phrases with a single exact word: very happy, very hungry, very cold, very angry, very old, very tired.
+**1. Spot it.** Which sentence says that Ada was almost idle? (a) "Ada worked hard." (b) "Ada hardly worked."
+
+**2. Fix it.** "The nurse spoke soft and explained it very good. She almost treated forty patients that day." She treated thirty-eight.
+
+**3. Write it.** Replace each pair with one strong verb: *walked slowly*, *ate quickly*, *looked secretly*. Put one of them in a sentence.
+
+:::answers Try first, then open the answers
+1. (b). *Hardly* means "almost not". One *-ly* has ruined Ada's good name.
+2. "The nurse spoke **softly** and explained it very **well**. She treated **almost forty** patients that day." "She almost treated them" would mean that she nearly did, and did not.
+3. One good set: *strolled* or *crept*, *gobbled*, *peeped*. "He peeped into the pot and closed it again." (Illustrative example.)
+:::
+
+**For your project:** Find *only*, *just*, *almost* and *even* in your source text. Is each one beside the word it belongs to?
 
 ### Key takeaways
 - Adverbs describe verbs, adjectives, other adverbs and whole sentences.
@@ -684,6 +799,8 @@ The choice depends on the **sound** that follows, not the letter.
 - Meals in general: "We had **breakfast** at seven."
 - Languages and school subjects: "She speaks **Hausa**." "We study **Mathematics** on Tuesdays."
 - Titles before names: "**Pastor** Okon," "**President** Smith" (but "**the** pastor," "**the** president").
+
+![A decision path for a noun. First question: does the reader know which one? If yes, use the. If no, second question: is it one thing that can be counted? If no, use no article: water, teachers, advice. If yes, third question: what sound comes next? A vowel sound takes an: an hour, an NGO. A consonant sound takes a: a book, a university.](/courses/english-grammar-i-parts-of-speech/a-an-the-or-nothing.svg "Three questions, asked in this order, settle most articles.")
 
 ### Other determiners
 | Type | Examples | Use |
@@ -723,7 +840,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - "Less people" instead of "fewer people."
 
 ### Try it
-Write a/an before: hour, uniform, NGO, egg, European, honest answer, one-room flat, MBA. Then write ten sentences using many, much, few, a few, little, a little, fewer, less, some and any correctly.
+**1. Spot it.** Three of these need *an*: *hour, university, MTN shop, uniform, honest trader, European*. Which three?
+
+**2. Fix it.** "The honesty is important. I need an advice from teacher who knows the law, because I have less friends than before."
+
+**3. Write it.** Write two sentences about a goat (or a bus, or a visitor). Use *a* in the first and *the* in the second.
+
+:::answers Try first, then open the answers
+1. *Hour*, *MTN shop* ("em") and *honest trader*. *University*, *uniform* and *European* begin with the sound of *you*, which is a consonant sound.
+2. "**Honesty** is important. I need **some** advice from **a** teacher who knows the law, because I have **fewer** friends than before."
+3. One good answer: "A goat walked into the examination hall. The goat was the only one of us who looked calm." (Illustrative example.) At the second mention, the reader knows which goat.
+:::
+
+**For your project:** Take ten nouns from your source text through the three questions.
 
 ### Key takeaways
 - A/an introduce non-specific singular nouns; "the" points to specific or known ones.
@@ -731,54 +860,54 @@ Write a/an before: hour, uniform, NGO, egg, European, honest answer, one-room fl
 - Use no article for general plurals and uncountables, and for school, church and home in their usual sense.
 - Match quantifiers to countable or uncountable nouns: many/few for countables, much/little for uncountables.
 ### Quiz
-? Which sentence is correct?
-- She is more taller than her brother
-- She is the most tallest in the class
-* She is the taller of the two sisters
-- She is the tallest of the two sisters
-> Use the comparative for two people and never combine "more" with -er.
-? Which is the usual adjective order?
-* A beautiful red Ankara dress
-- A red beautiful Ankara dress
-- An Ankara red beautiful dress
-- A red Ankara beautiful dress
-> Opinion comes before colour, and colour before origin or material.
-? Which sentence uses "good" or "well" correctly?
-- She sings good
-- He did good in the examination
-- They played very good
-* She is a good singer and sings well
-> "Good" describes nouns; "well" describes verbs.
-? What does "They hardly worked" mean?
-- They worked with great effort
-* They did almost no work
-- They worked late
-- They worked in a hard place
-> "Hardly" means "almost not"; "hard" means "with effort."
-? Which phrase is correct?
-* An honest man
-- An university
-- A hour
-- A NGO
-> Choose a or an by sound: "honest" begins with a vowel sound.
-? Which sentence uses articles correctly?
-- The education is the key to success
-- I go to the church every Sunday to worship
-* Education is the key to success
-- She gave me an useful idea
-> General uncountable nouns usually take no article.
-? Which sentence is correct?
-- There were less people at the meeting
-* There were fewer people at the meeting
-- There were much people at the meeting
-- There were little people at the meeting
-> "People" is countable, so use "fewer" and "many."
-? What is the difference between "few members came" and "a few members came"?
-- There is no difference
-- "Few" means more members came
-- "A few" means nobody came
-* "Few" stresses that disappointingly few came; "a few" means some came
-> "Few" and "little" are negative in feeling; "a few" and "a little" are positive.
+? Which is in the usual order?
+- "a leather old brown bag"
+- "a brown leather old bag"
+- "a bag which is leather, old and also brown in colour"
+* "an old brown leather bag"
+> Age, colour, material.
+? "Ibadan is more bigger than Oyo." What must go?
+- "bigger"
+* "more"
+- "than"
+- "is"
+> Bigger is already comparative.
+? "Of the three routes, this is the ___."
+* shortest
+- shorter
+- more short
+- most shortest one
+> Three or more take the superlative.
+? "He speaks English good." What is the correction?
+- "He speaks good."
+- "He speaks goodly English to everybody he meets."
+* "He speaks English well."
+- "He speaks well English."
+> Speaks is a verb, so it needs the adverb.
+? "She nearly fell into every gutter" or "She fell into nearly every gutter". Which one means that she got wet?
+* The second
+- The first
+- Both
+- Neither, since nearly means that it did not happen
+> In the first she nearly fell. In the second she fell, many times.
+? Which is right?
+- "an uniform"
+- "a hour"
+- "an university in the north of the country"
+* "an NGO"
+> Listen: "en-gee-oh" begins with a vowel sound.
+? "A few members came" and "Few members came". What does the second add?
+- A larger number
+- A formal greeting
+* Disappointment
+- The idea that the members came late to the meeting
+> Few means almost none. A few means some.
+? "The love is patient." What should be changed, if you mean love in general?
+- "Love" should be plural
+* "The" should be removed
+- "Is" should be "are"
+- "Patient" should be "patiently", as it describes a verb
+> General ideas take no article.
 
 # Connecting words | Prepositions, conjunctions, interjections and putting it all together.
 ## Prepositions
@@ -798,6 +927,8 @@ A preposition is followed by a noun, pronoun or noun phrase, called its **object
 | among | in the middle of three or more | among the trees |
 | beside | next to | sit beside me |
 | besides | in addition to | Besides English, she speaks Hausa |
+
+![A plan of a street corner with seven marked places. A dot inside the shop is in the shop. A dot on its roof is on the roof. A dot at the edge by the door is at the door. A dot under the table is under the table. A dot next to the shop is beside the shop. A dot with a building on each side is between the shop and the bank. A dot with trees all round is among the trees.](/courses/english-grammar-i-parts-of-speech/where-is-it.svg "In has walls around it, on touches a surface, and at is only a point.")
 
 ### Prepositions of time
 | Preposition | Use | Example |
@@ -842,7 +973,19 @@ It is acceptable in modern English to end a sentence with a preposition when tha
 - Confusing between/among and beside/besides.
 
 ### Try it
-Write twelve sentences: four using in/on/at for time, four using in/on/at for place, and four using fixed pairings from this lesson. Then correct: "She is married with a doctor," "I am good in mathematics," "We have lived here since five years," "Congratulations for your promotion."
+**1. Spot it.** Two of these need a preposition added, and two need one taken away: (a) "Please reply my letter." (b) "We entered into the bus." (c) "Listen the news." (d) "They requested for help."
+
+**2. Fix it.** "The wedding is in Saturday on 11am at Ibadan. My sister is married with the groom's brother since two years."
+
+**3. Write it.** Tell a visitor how to find your house, church or school from the nearest bus stop. Use at least four prepositions of place.
+
+:::answers Try first, then open the answers
+1. Add: (a) "reply **to** my letter", (c) "listen **to** the news". Take away: (b) "entered the bus", (d) "requested help".
+2. "The wedding is **on** Saturday **at** 11am **in** Ibadan. My sister **has been** married **to** the groom's brother **for** two years." *Since* needs a starting point ("since 2025"); *for* needs a length.
+3. One good answer: "Get down at the pharmacy. Our street is beside it. Walk to the end, and you will see a blue gate between two mango trees. We are on the first floor." (Illustrative example.) Ask somebody to draw your directions. If the drawing is wrong, look at your prepositions first.
+:::
+
+**For your project:** Check every verb in your source text that is followed by *about*, *for*, *on* or *of*. Some of them should be alone.
 
 ### Key takeaways
 - Prepositions link nouns and pronouns to the rest of the sentence.
@@ -881,6 +1024,8 @@ Subordinating conjunctions introduce a dependent idea that cannot stand alone an
 
 "**Although** the generator failed, the programme continued." "We will start **as soon as** the pastor arrives." Module 6 of this course explains how these build complex sentences.
 
+![Two clauses drawn as bars: it rained, and we went. In the first drawing they are joined by although at the front. In the second they are joined by but in the middle. In the third both although and but are used, and one of the two links is crossed out in red.](/courses/english-grammar-i-parts-of-speech/one-link-is-enough.svg "Two ideas need one link. Choose the front one or the middle one.")
+
 ### Correlative conjunctions
 These work in pairs: **both … and**, **either … or**, **neither … nor**, **not only … but also**, **whether … or**. Keep the parts balanced: "She is **not only** a nurse **but also** a choir leader," not "She not only is a nurse but also a choir leader" (the parts should match in form).
 
@@ -905,7 +1050,19 @@ Interjections express sudden feeling: **Oh! Ah! Alas! Wow! Hurray! Well,** … T
 - Overusing "and" to join every idea instead of showing the real relationship.
 
 ### Try it
-Write one sentence with each FANBOYS conjunction and one with each relationship in the subordinating table. Then correct: "Because he was sick, so he stayed home," "Although she studied hard, but she failed," "Neither the pastor or his wife came."
+**1. Spot it.** What does the conjunction say about the two ideas? (a) "He was poor, so he was honest." (b) "He was poor, but he was honest." (c) "He was poor and he was honest."
+
+**2. Fix it.** "Because the road was bad, so we arrived late. Neither the driver or the mate apologised."
+
+**3. Write it.** Join these two in two ways, so that the meaning changes: *The shop was closed. She smiled.*
+
+:::answers Try first, then open the answers
+1. (a) says that poverty made him honest. (b) says that honesty is a surprise in a poor man, which is unkind. (c) states two facts and leaves you to think. One small word carries the opinion.
+2. "Because the road was bad, we arrived late. Neither the driver **nor** the mate apologised."
+3. One good pair: "The shop was closed, but she smiled." "She smiled because the shop was closed." In the first, she is patient. In the second, there is a story to be told.
+:::
+
+**For your project:** Look for *although … but* and *because … so* in your source text. Then look for a paragraph where every sentence is joined by *and*.
 
 ### Key takeaways
 - Coordinating conjunctions (FANBOYS) join equal ideas.
@@ -971,6 +1128,31 @@ Step by step:
 
 > **Corrected:** "The secretary and I have discussed the new equipment, and we were very happy with its quality. Although the price was higher, we both agree."
 
+### A finished page from an editor's report
+Here is one short notice, taken through the whole method. Your project will look like this, only longer.
+
+> **Before:** "All the member's are inform that their will be a meeting in Sunday. Each of the leaders have to come with his reports, and myself will provides an useful form. Late coming is more worse than absent."
+
+![The notice marked up with nine numbered errors: member's, inform, their, in, have, myself, provides, an, more worse. Below, each number is explained by its part of speech: 1 noun, 2 verb, 3 determiner, 4 preposition, 5 verb, 6 pronoun, 7 verb, 8 determiner, 9 adjective.](/courses/english-grammar-i-parts-of-speech/nine-errors-named.svg "Name the part of speech, and you know which lesson to go back to.")
+
+| No. | Error | Part of speech | Correction | Rule |
+|---|---|---|---|---|
+| 1 | member's | Noun | members | An ordinary plural has no apostrophe. |
+| 2 | are inform | Verb | are informed | After *be*, use the past participle. |
+| 3 | their | Determiner | there | *Their* means belonging to them. |
+| 4 | in Sunday | Preposition | on Sunday | *On* goes with days. |
+| 5 | Each … have | Verb | Each … has | *Each* is singular. |
+| 6 | myself | Pronoun | I | *Myself* cannot be the subject. |
+| 7 | will provides | Verb | will provide | After a modal, use the base form. |
+| 8 | an useful | Determiner | a useful | *Useful* begins with the sound of *you*. |
+| 9 | more worse | Adjective | worse | *Worse* is already comparative. |
+
+> **After:** "All members are informed that there will be a meeting on Sunday. Each of the leaders should bring a report, and I will provide a form. Coming late is worse than not coming."
+
+(Illustrative example.)
+
+The last sentence needed more than a correction. "Worse than absent" compares an action with an adjective, so the editor rewrote it. She also asked the secretary whether he really meant it, because many people would say the opposite. An editor repairs the grammar, and then reads what is left.
+
 ### Common mistakes
 - Correcting by feel without checking the rule.
 - Fixing one error and creating another (changing "equipments" but leaving "it's").
@@ -978,7 +1160,19 @@ Step by step:
 - Giving corrections without explanations when helping others.
 
 ### Try it
-Find a paragraph of about 100 words from a notice, flyer, WhatsApp broadcast or your own old writing. Analyse it using the six steps. List every error, name the part of speech involved, correct it and explain the rule in one sentence each.
+**1. Spot it.** In "The little girl from Uyo sang sweetly", name the part of speech of *little*, *from* and *sweetly*.
+
+**2. Fix it.** "Each of the boy are bringing they own hoe, and the principal have promise to works with them." Name the part of speech of each error.
+
+**3. Write it.** Explain to a younger learner, in one sentence and without grammar words, why "between you and I" is wrong.
+
+:::answers Try first, then open the answers
+1. *little*: adjective, describing *girl*. *from*: preposition, leading to *Uyo*. *sweetly*: adverb, telling us how she sang.
+2. "Each of the **boys** (noun) **is** (verb) bringing **his** (determiner) own hoe, and the principal **has promised** (verb) to **work** (verb) with them." Six repairs, and four of them are verbs.
+3. One good answer: "You would say 'behind me' and 'with me', so say 'between you and me' as well." If you can explain it with no hard words, you understand it.
+:::
+
+**For your project:** Make your error table now, with these same five columns. Twenty rows is the target.
 
 ### Key takeaways
 - Analyse a sentence in order: verb, subject, objects, describing words, determiners, connecting words.
@@ -987,54 +1181,54 @@ Find a paragraph of about 100 words from a notice, flyer, WhatsApp broadcast or 
 - Use grammar to explain corrections, not only to make them.
 
 ### Quiz
-? In "after the service," what is "the service"?
-- The verb of the phrase
-* The object of the preposition
-- A conjunction
-- An adverb
-> A preposition is followed by its object; together they form a prepositional phrase.
-? Which sentence uses prepositions of time correctly?
-- The meeting is in Monday at March
-- The meeting is at Monday in 10am
-- The meeting is on 10am in Monday
-* The meeting is on Monday at 10am
-> Use "on" for days and "at" for clock times.
-? Which sentence is correct in Standard English?
-* We will discuss the budget
-- We will discuss about the budget
-- Please reply my message
-- The house comprises of four rooms
-> "Discuss" takes a direct object without "about."
-? Which sentence uses conjunctions correctly?
-- Although it rained, but we went
-- Because he was ill, so he stayed home
-* Although it rained, we went
-- Being that it was late, we left
-> Use one linking word for one link: "although" alone is enough.
-? Which of these is a coordinating conjunction?
-- Although
-- Because
-* Yet
-- Unless
-> FANBOYS: for, and, nor, but, or, yet, so.
-? In "We walked round the lake," what part of speech is "round"?
-* Preposition
-- Noun
-- Adjective
-- Verb
-> "Round" here relates "walked" to "the lake," with "the lake" as its object.
-? When analysing a faulty sentence, which should you usually find first?
-- The longest adjective
-- The punctuation marks
-- The last word
-* The verb and its helpers
-> Finding the verb, then its subject, gives you the frame of the sentence.
-? Why should editors explain grammar corrections?
-- To show off their knowledge
-* So that writers understand the rule and stop repeating the error
-- Because explanations are required by law
-- To make documents longer
-> Explanations help writers learn and build trust.
+? "The keys are ___ the hook ___ the door."
+* on, beside
+- in, at the back
+- at, under
+- on top, by beside
+> On touches a surface; beside means next to.
+? "I have lived here ___ 2019."
+- for
+- from
+* since
+- during the whole of
+> Since takes a starting point. For takes a length.
+? "Kindly reply my message." What is needed?
+- Remove "my"
+* Add "to" after "reply"
+- Change "reply" to "reply back"
+- Add "for" after "message", because it is a request
+> You reply to a message.
+? "Although she was ill, but she sang." How many repairs would put it right?
+- None
+- Two: remove both joining words
+* One: remove either joining word
+- Three, counting the comma and the word "she"
+> Two ideas need one link.
+? "It was market day, ___ the road was empty." Which word shows surprise?
+* yet
+- so
+- and
+- for
+> Yet marks an unexpected contrast.
+? "He is not only a pastor but also teaches." What is the fault?
+- "Only" is spelt wrongly
+- It needs an exclamation mark
+- "But also" may not be used in formal English sentences
+* The two halves do not match
+> "He is not only a pastor but also a teacher."
+? In the edited notice, why did the editor question "worse than absent" after correcting it?
+- The spelling was still wrong
+* She was not sure the secretary meant it
+- It was too short to be a rule
+- Notices are not allowed to compare one thing with another
+> Correct grammar can still say something the writer does not mean.
+? When a sentence feels wrong, what should you find first?
+- The adjectives
+- The articles
+- The longest word, because errors hide there
+* The verb
+> The verb leads you to the subject, and everything hangs on those two.
 
 # What makes a sentence | Subject and predicate, sentence patterns and phrases.
 ## Subject and predicate | John 11:35
@@ -1077,6 +1271,8 @@ The subject usually comes before the verb, but not always.
 ### Why this matters in practice
 Most sentence errors, from wrong agreement to fragments, begin with failing to find the true subject and verb. Editors check these two first because everything else hangs on them. Make it a habit: whenever a sentence feels wrong, locate its subject and finite verb before changing anything else.
 
+![The sentence After the long rains, the road to the farm settlement near Abakaliki became impassable, set out in three parts. After the long rains is marked time, not the subject. The road to the farm settlement near Abakaliki is marked complete subject, with road in bold as the key noun. Became impassable is marked predicate, with became in bold as the finite verb.](/courses/english-grammar-i-parts-of-speech/find-the-road.svg "Fourteen words, and all of them hang on two: road became.")
+
 ### Four purposes of sentences
 | Type | Purpose | Ends with | Example |
 |---|---|---|---|
@@ -1100,7 +1296,19 @@ Most sentence errors, from wrong agreement to fragments, begin with failing to f
 - Mistaking an -ing word or "to" verb for a finite verb ("The students waiting" has no finite verb).
 
 ### Try it
-Copy ten sentences from a newspaper or textbook. For each, underline the finite verb, circle the simple subject and bracket the complete predicate. Include at least one question, one command and one "there is/are" sentence.
+**1. Spot it.** Find the simple subject and the finite verb: "Behind the mosque, near the old well, stood three women."
+
+**2. Fix it.** Two of these are not sentences. Complete them: (a) "The students waiting under the tree." (b) "Run!" (c) "To finish the work before dark."
+
+**3. Write it.** Write one sentence with its subject after its verb, beginning with *There* or with a place.
+
+:::answers Try first, then open the answers
+1. *women* and *stood*. Neither the mosque nor the well did the standing.
+2. (b) is complete: the subject *you* is understood. One good answer for (a): "The students **were** waiting under the tree." For (c): "**We hurried** to finish the work before dark." *Waiting* and *to finish* are not finite verbs. They cannot hold up a sentence alone.
+3. One good answer: "On the doorstep lay a letter with no stamp." (Illustrative example.) The subject, *letter*, arrives late, and the reader leans forward to meet it.
+:::
+
+**For your project:** Choose your eight sentences. Under each, write only two words: the simple subject and the finite verb.
 
 ### Key takeaways
 - A sentence needs a subject, a finite verb and a complete thought.
@@ -1134,6 +1342,8 @@ Although English can produce endless sentences, almost all of them are built on 
 Every longer sentence is one of these patterns with extra words added.
 
 In patterns 4 and 7 the adverbial is **required**: "They live" and "She put the files" sound unfinished without it. Other adverbials are optional extras and do not change the pattern. "The youth fellowship meets on Fridays" is still S V, because "The youth fellowship meets" is complete.
+
+![Seven sentence patterns drawn as rows of blocks. S V: The baby, slept. S V O: Amina, bought, a phone. S V C: The soup, is, hot. S V A: They, live, near the stadium. S V IO O: The bank, gave, her, a loan. S V O C: They, named, the baby, Oluwaseun. S V O A: She, put, the files, on the desk. The verb block is dark in every row.](/courses/english-grammar-i-parts-of-speech/seven-patterns.svg "The verb decides how many blocks must follow it.")
 
 ### Objects and pronoun case
 Objects take the object form of pronouns (me, him, her, us, them). Complements after "be" traditionally take the subject form in very formal English ("It is I"), but "It is me" is normal in everyday English. For formal writing, rephrase to avoid the problem: "I am the one who called."
@@ -1172,7 +1382,19 @@ When a sentence becomes confusing, strip it back to its basic pattern. "The deci
 - Overloading one sentence with many adverbials until the pattern is lost.
 
 ### Try it
-Write two sentences of your own for each of the seven patterns, using Nigerian settings. Label each part (S, V, O, IO, C, OC, A). Then fix these: "We enjoyed during the holiday," "She laid on the bed the baby carefully," "The music sounds well."
+**1. Spot it.** Give the pattern: (a) "The council named the road Unity Avenue." (b) "The road is narrow." (c) "The council built a road."
+
+**2. Fix it.** Something is missing or wrong in each: (a) "She put on the shelf." (b) "The yam tastes sweetly." (c) "We enjoyed at the beach."
+
+**3. Write it.** Write one sentence about food in the pattern S V IO O, and turn it round with *to* or *for*.
+
+:::answers Try first, then open the answers
+1. (a) S V O C: *Unity Avenue* renames *the road*. (b) S V C. (c) S V O.
+2. (a) "She put **the pot** on the shelf": *put* needs a thing and a place. (b) "The yam tastes **sweet**": an equals sign, so an adjective. (c) "We enjoyed **ourselves** at the beach", or "We enjoyed the beach".
+3. One good pair: "My grandmother saved me the biggest piece of fish." "My grandmother saved the biggest piece of fish for me." (Illustrative example.) The end of a sentence is its strongest place. In the second, the fish was for *me*.
+:::
+
+**For your project:** Add the pattern to each of your eight sentences.
 
 ### Key takeaways
 - Sentences are built from subjects, verbs, objects, complements and adverbials.
@@ -1201,7 +1423,7 @@ Not every group of words is a sentence. "In the morning," "the tall man in the b
 8. **Gerund phrase**: an -ing form used as a noun. "**Selling pure water** pays her school fees."
 
 ### The noun phrase and its head
-In a noun phrase, the key noun is called the **head**. Everything else modifies it. In "the three newly elected members of the board," the head is **members**. This matters for agreement: "The list of names **is** long" (head: list), not "are long." Module 3 returns to this.
+In a noun phrase, the key noun is called the **head**. Everything else modifies it. In "the three newly elected members of the board," the head is **members**. This matters for agreement: "The list of names **is** long" (head: list), not "are long." English Grammar: Tense, Agreement and Reference returns to this.
 
 ### Phrases add detail and variety
 Phrases let you pack information into a sentence smoothly.
@@ -1224,6 +1446,8 @@ Start: "The choir sang."
 
 The pattern is still S V O A, but the sentence now carries five times the information without confusion.
 
+![Four steps in which a sentence grows. The choir sang: 3 words. The forty-member youth choir sang a new hymn: 8 words. With at the thanksgiving service: 12 words. With Dressed in white at the front: 15 words. A dark line under the words choir sang shows that the core is the same in every step.](/courses/english-grammar-i-parts-of-speech/a-sentence-grows.svg "Twelve words were added. The subject and the verb have not moved.")
+
 ### Common mistakes
 - Treating a phrase as a sentence: "After the long meeting in the hall." (A fragment: a phrase is not a sentence.)
 - Losing the head of a long noun phrase and making the verb agree with the wrong word.
@@ -1231,7 +1455,19 @@ The pattern is still S V O A, but the sentence now carries five times the inform
 - Stacking so many phrases that the reader loses the main point.
 
 ### Try it
-Write one example of each of the eight kinds of phrases. Then take a simple sentence ("The trader opened her shop") and expand it step by step, as in the worked example, to at least 20 words, labelling each phrase you add.
+**1. Spot it.** Phrase or clause? (a) "before the harvest" (b) "before we harvested" (c) "the woman selling oranges by the gate"
+
+**2. Fix it.** "The box of mangoes are heavy. After a long day at the farm in the hot sun."
+
+**3. Write it.** Join these three facts into one sentence, using phrases and only one finite verb: *Mr Bature is a carpenter. He has no left hand. He made this table.*
+
+:::answers Try first, then open the answers
+1. (a) phrase. (b) clause: *we harvested* is a subject and a finite verb. (c) phrase: *selling* is not finite. It is long, but length does not make a clause.
+2. One good answer: "The box of mangoes **is** heavy after a long day at the farm in the hot sun." The head is *box*. The second group had no subject and no finite verb, so it has been given a home in the first.
+3. One good answer: "Mr Bature, a carpenter with no left hand, made this table." (Illustrative example.) Three sentences became one, and *made* is the only finite verb.
+:::
+
+**For your project:** In your eight sentences, put a bracket round every phrase that could be lifted out. What is left is the pattern.
 
 ### Key takeaways
 - A phrase is a group of words without both a subject and a finite verb.
@@ -1239,54 +1475,54 @@ Write one example of each of the eight kinds of phrases. Then take a simple sent
 - The head of a noun phrase controls agreement.
 - Use phrases to combine ideas smoothly, but keep the main point clear.
 ### Quiz
-? Which of these is a complete sentence?
-- After the long rains in Abakaliki
-* Jesus wept
-- The students waiting outside the hall
-- To finish the project on time
-> "Jesus wept" has a subject, a finite verb and a complete thought.
-? In "Every member of the choir has received a uniform," what is the simple subject?
-- Choir
-- Uniform
-- Every
-* Member
-> Find the verb ("has received") and ask who received: every member.
-? What is the subject of the command "Close the gate"?
-* An understood "you"
-- Gate
-- Close
-- There is no subject, so it is not a sentence
-> Commands have an understood subject, "you."
-? Which pattern is "The bank gave her a loan"?
+? "Under the bridge sat an old man with a flute." What is the simple subject?
+* man
+- bridge
+- flute
+- old man with a flute under the bridge
+> Who sat? The man.
+? Which is a complete sentence?
+- "The choir singing in the rain."
+- "Because of the noise."
+* "Listen."
+- "To see the governor and speak to him about the road."
+> The subject you is understood.
+? "The list of absent workers ___ on the wall."
+- are
+* is
+- were
+- have been
+> The head is list, not workers.
+? What is the pattern of "The rain made the road slippery"?
 - S V O
-- S V C
-* S V IO O
-- S V O C
-> "Her" is the indirect object; "a loan" is the direct object.
-? Which sentence correctly uses a subject complement?
-- The food smells nicely
-- The food smells deliciously
-* The food smells delicious
-- The food smell delicious
-> After the linking verb "smells," use an adjective.
-? What is the difference between a phrase and a clause?
-* A clause has a subject and a finite verb; a phrase does not
-- A phrase is always longer than a clause
-- A clause never contains a verb
-- There is no difference
-> "After the service" is a phrase; "after the service ended" is a clause.
-? In "The list of names is long," why is "is" correct?
-- Because "names" is plural
-- Because "long" is an adjective
-- Because "of" is a preposition
-* Because the head of the subject is "list," which is singular
-> The verb agrees with the head noun of the subject phrase.
-? What is "my cousin" in "Kunle, my cousin, is a pilot"?
-- A verb phrase
+- S V O A
+- S V IO O
+* S V O C
+> Slippery describes the object, road.
+? "She placed the baby." Why does it feel unfinished?
+* Place needs a thing and a place
+- Baby should be plural
+- The verb is irregular
+- It has no adjective to tell us about the baby
+> S V O A: she placed the baby on the mat.
+? Which group of words is a clause?
+- "after a long and tiring journey from Yola"
+- "the boy with the red cap"
+- "to win the prize"
+* "after they left"
+> They left is a subject with a finite verb.
+? "Tired from the farm, the bed looked beautiful." What is wrong?
+- Tired should be tiring
+* The bed was not tired
+- Beautiful should be beautifully
+- Nothing: the phrase stands first, as it should
+> The opening phrase describes the subject, so the subject must be the tired person.
+? "Mama Ngozi, our oldest member, planted the tree." What is "our oldest member"?
+- The object
+- A dependent clause
 * An appositive
-- An adverb phrase
-- A participle phrase
-> An appositive is a noun phrase that renames the noun beside it.
+- The predicate of the sentence, set off by commas
+> A noun phrase that renames the noun beside it.
 
 # Clauses and sentence structures | Simple, compound, complex and compound-complex sentences.
 ## Independent and dependent clauses
@@ -1342,6 +1578,8 @@ Grammar can show what matters most. Put your main point in the independent claus
 
 One sentence, four clauses, one main idea.
 
+![A sentence drawn as a map. On a solid line stands the main clause, everyone found a seat. Three dependent clauses hang from it on thin lines: Although the hall was small, contrast; who came, which people; because the ushers worked hard, reason.](/courses/english-grammar-i-parts-of-speech/what-hangs-from-what.svg "One clause stands on its own feet. The other three hang from it.")
+
 ### Common mistakes
 - Writing a dependent clause alone as a sentence: "Because the road was bad."
 - Thinking a long clause must be independent; length does not decide it.
@@ -1349,7 +1587,19 @@ One sentence, four clauses, one main idea.
 - Burying the main idea in a dependent clause while giving a minor detail the main clause.
 
 ### Try it
-Write ten sentences, each with one independent and one dependent clause. Use at least five different subordinating words. Then underline the independent clause twice and the dependent clause once, and state the job of each dependent clause (adverb, adjective or noun).
+**1. Spot it.** Which can stand alone? (a) "Unless the price comes down" (b) "The price came down" (c) "Which came down last week"
+
+**2. Fix it.** "I could not call you. Because my battery was dead. Although I tried to borrow a phone."
+
+**3. Write it.** Write one sentence about a football match in which the main point is that your side lost. Then change the clauses round, so that the main point is that they played well.
+
+:::answers Try first, then open the answers
+1. Only (b). (a) leaves us waiting for the result. (c) could be a question, but as a statement it needs something to describe.
+2. One good answer: "I could not call you because my battery was dead, although I tried to borrow a phone." Both dependent clauses now hang from the main one.
+3. One good pair: "Although they played well, our side lost." "Although our side lost, they played well." The facts are the same. The clause that stands alone is the one people will remember.
+:::
+
+**For your project:** Mark the main clause in each of your eight sentences.
 
 ### Key takeaways
 - A clause has a subject and a finite verb.
@@ -1409,6 +1659,8 @@ Professional writers often place a short simple sentence after one or two longer
 
 The first sentence is now compound (two clauses joined by "so," showing result). The second is simple with a compound verb ("began … and was finished").
 
+![Two clauses, The rain stopped and we went out, joined in five ways. With only a comma the join is broken and marked with a red cross. With a full stop, with a comma and the word so, with a semicolon, and with a semicolon followed by therefore and a comma, the join holds.](/courses/english-grammar-i-parts-of-speech/five-joins.svg "A comma alone is not strong enough to hold two sentences together.")
+
 ### Common mistakes
 - Joining two independent clauses with only a comma (a comma splice): "The rain stopped, we went out."
 - Using "however" like "but": "It rained, however we went." (Use a semicolon before "however.")
@@ -1416,7 +1668,19 @@ The first sentence is now compound (two clauses joined by "so," showing result).
 - Putting a comma between a compound verb: "The students sang, and danced." (No comma needed for two verbs sharing one subject.)
 
 ### Try it
-Write five simple sentences, including one with a compound subject and one with a compound verb. Then write six compound sentences, one for each FANBOYS conjunction except "for," and two using a semicolon (one with "however" or "therefore").
+**1. Spot it.** Simple or compound? (a) "The nurses and the doctors went on strike and marched to the ministry." (b) "The nurses went on strike, and the wards closed."
+
+**2. Fix it.** "The borehole is broken, however the council has not come, we are still drinking from the stream."
+
+**3. Write it.** Write three sentences about a power cut. Make the middle one no longer than three words.
+
+:::answers Try first, then open the answers
+1. (a) simple: a double subject and a double verb, but only one clause. (b) compound: each half has its own subject and its own verb.
+2. One good answer: "The borehole is broken; however, the council has not come. We are still drinking from the stream."
+3. One good answer: "At twenty past seven the fridge shuddered, the radio died and the whole street groaned together. Then silence. Somewhere behind us, a small generator coughed and began to boast." (Illustrative example.) "Then silence" has no verb. A writer may do that on purpose, once.
+:::
+
+**For your project:** Look for comma splices in your source text. They are the commonest error in notices.
 
 ### Key takeaways
 - A simple sentence has one independent clause, though it may be long.
@@ -1478,6 +1742,27 @@ Long complex sentences should still be easy to read aloud in one breath per clau
 
 The first sentence is complex (time clause); the second is compound-complex (relative clause "which sent an engineer" plus two independent clauses).
 
+### Study a complete text: The Crow and the Pitcher
+This fable was already being told nearly two thousand years ago. George Fyler Townsend put it into English in 1867. It is five sentences long.
+
+> "A crow perishing with thirst saw a pitcher, and hoping to find water, flew to it with delight. When he reached it, he discovered to his grief that it contained so little water that he could not possibly get at it. He tried everything he could think of to reach the water, but all his efforts were in vain. At last he collected as many stones as he could carry and dropped them one by one with his beak into the pitcher, until he brought the water within his reach and thus saved his life.
+>
+> Necessity is the mother of invention."
+>
+> *Three Hundred Aesop's Fables, translated by George Fyler Townsend, 1867 (public domain). Complete.*
+
+![The five sentences of the fable drawn as bars by length, with main clauses dark and dependent clauses light. Sentence 1, simple, 18 words. Sentence 2, complex, 23 words. Sentence 3, compound-complex, 18 words. Sentence 4, complex, 36 words. The moral, simple, 6 words.](/courses/english-grammar-i-parts-of-speech/a-fable-measured.svg "The hardest work is in the longest sentence. The lesson is in the shortest.")
+
+Take them one at a time.
+
+1. **Simple**, though it is not short. One subject, *crow*, has two verbs: *saw* and *flew*. "Perishing with thirst" and "hoping to find water" are phrases.
+2. **Complex.** The main clause is only "he discovered". *When he reached it* tells us the time, and *that it contained so little water* is what he discovered. A last clause gives the result: *that he could not possibly get at it*. His hope goes down with every clause.
+3. **Compound-complex.** "He tried everything" and "all his efforts were in vain" are joined by *but*. Hidden after *everything* is a clause with no *that*: "he could think of".
+4. **Complex.** Two verbs do the work, *collected* and *dropped*, and the end is held back by *until*. The sentence is long because the work was long.
+5. **Simple.** S V C: *necessity*, *is*, *the mother of invention*. After thirty-six words come six.
+
+Nobody told Townsend to use four structures. He had a story that needed them.
+
 ### Common mistakes
 - Forgetting the comma after an introductory dependent clause: "When the bell rang the students rushed out" (acceptable when short, but clearer with a comma).
 - Writing long chains of dependent clauses with no clear main clause.
@@ -1485,7 +1770,19 @@ The first sentence is complex (time clause); the second is compound-complex (rel
 - Using only one structure throughout a piece.
 
 ### Try it
-Take a paragraph of short, choppy sentences (from your own writing or a passage of eight simple sentences you write yourself). Rewrite it using at least two complex sentences and one compound-complex sentence. Label the structure of each new sentence.
+**1. Spot it.** In the fable's second sentence, what would be lost if it were written as three short sentences: "He reached it. It contained little water. He could not get at it"?
+
+**2. Fix it.** Join these into one or two sentences that show how the facts are related: "The teacher was absent. The class prefect took the register. Two boys climbed out of the window. She wrote their names down."
+
+**3. Write it.** Tell a fable or a family story in four sentences. Use a simple sentence, a complex one, a compound one, and then a very short one.
+
+:::answers Try first, then open the answers
+1. The surprise. *When he reached it, he discovered* puts us beside the crow, looking in. In the short version we are told three facts, and nobody discovers anything. We also lose *so … that*, which ties the little water to his trouble.
+2. One good answer: "Because the teacher was absent, the class prefect took the register. When two boys climbed out of the window, she wrote their names down." Two complex sentences: the first shows the reason, and the second shows the moment.
+3. One good answer: "My grandfather never learned to read. When his first letter came, he carried it to three houses before he found somebody who could. She read it aloud, and he asked her to read it again. It was the bill." (Illustrative example.) Notice where the short one goes.
+:::
+
+**For your project:** Label the structure of your eight sentences. Then write your corrected text, and read it aloud before you hand it in.
 
 ### Remember it
 ![Memory chart in rows and columns: The eight parts of speech. Columns: Its job, Examples. Noun, Names, Ada, market, hope; Pronoun, Stands for a noun, she, them, it; Verb, Does or is, run, seem, have; Adjective, Describes a noun, tall, honest; Adverb, How, when, where, quickly, soon; Preposition, Shows position, in, under, with; Conjunction, Joins, and, because; Interjection, Exclaims, Ah! Well!.](/courses/english-grammar-i-parts-of-speech/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1496,54 +1793,54 @@ Take a paragraph of short, choppy sentences (from your own writing or a passage 
 - Put a comma after a dependent clause that begins the sentence.
 - Mix all four structures, choosing each for its emphasis and clarity.
 ### Quiz
-? Which group of words is a dependent clause?
-* Because the traders returned
-- The traders returned
-- After the long journey
-- To return to the market
-> It has a subject and verb but begins with "because," so it cannot stand alone.
-? In "The book that you lent me was excellent," what job does "that you lent me" do?
-- Noun clause
-- Adverb clause
-* Adjective (relative) clause
-- Independent clause
-> It describes the noun "book."
-? Which is a simple sentence?
-- The rain stopped, and we went out
-* Chika and Emeka passed the examination
-- When the rain stopped, we went out
-- The rain stopped; we went out
-> One independent clause, even with a compound subject.
-? Which sentence correctly joins two independent clauses?
-- The road was flooded, we turned back
-- The road was flooded however we turned back
-- The road was flooded, however, we turned back
-* The road was flooded, so we turned back
-> Use a comma plus a coordinating conjunction, or a semicolon.
-? Which conjunction best shows result?
-- But
-* So
-- Or
-- Nor
-> "So" shows that the second idea follows from the first.
-? What punctuation usually follows a dependent clause at the start of a sentence?
-- A semicolon
-- A full stop
-- A colon
-* A comma
-> "If it rains, the outreach will move indoors."
-? Which is a compound-complex sentence?
-* When the pastor preached, many people wept, and several came forward
-- When the pastor preached, many people wept
-- The pastor preached, and the choir sang
-- The pastor preached powerfully
-> It has two independent clauses and one dependent clause.
-? Why should main ideas usually go in the independent clause?
-- Because dependent clauses are always wrong
-- Because independent clauses must be short
-* Because the independent clause carries the sentence's main emphasis
-- Because readers skip dependent clauses
-> Grammar signals importance; the main clause carries the main point.
+? Which can stand alone as a sentence?
+* "The land was sold"
+- "If the bus is full"
+- "Who sold us the land in 2019"
+- "While we were still praying"
+> A subject, a finite verb and a complete thought.
+? "I know where he keeps the key." What is the dependent clause doing?
+- It describes "I"
+* It is the object of "know"
+- It tells us when
+- It gives the reason why the key was hidden
+> A noun clause can do a noun's job.
+? You want readers to remember that the project was finished. Which is best?
+- "Although the project was finished, it was late."
+- "The project, which was finished, was late."
+- "The project was late, although it was in the end finished."
+* "Although it was late, the project was finished."
+> The main clause carries the main point.
+? "The lights went out, everybody screamed." What kind of error is this?
+- A fragment
+* A comma splice
+- A dangling phrase
+- A double negative, because of "out"
+> A comma alone cannot join two sentences.
+? Which is correctly punctuated?
+- "It was late, however we stayed."
+- "It was late however, we stayed."
+- "It was late however; we stayed until the end."
+* "It was late; however, we stayed."
+> A semicolon before however, and a comma after it.
+? "Bola and Femi washed and dried the plates." What structure is it?
+* Simple
+- Compound
+- Complex
+- Compound-complex, with four parts
+> One clause, with a double subject and a double verb.
+? "He tried everything he could think of." How many clauses does it have?
+- One
+- Three
+* Two
+- None, since a word is missing
+> "(That) he could think of" is a hidden relative clause.
+? Why does Townsend end the fable with a six-word sentence?
+- Fables may not be longer
+- He had no more facts to give
+* The short sentence gives the lesson weight
+- Every paragraph must end with a simple sentence of six words
+> After thirty-six words, six stand out.
 
 @assignment Capstone project: grammar editor's report
 Act as the grammar editor for a real or realistic document. Submit everything as one document.
@@ -1571,103 +1868,90 @@ All work must be your own; do not use AI tools to find or correct the errors.
 (Illustrative example.)
 
 @final
-? Why can't you always tell a word's part of speech by looking at it alone?
-* Because its class depends on the job it does in the sentence
-- Because dictionaries disagree
-- Because English has no rules
-- Because only nouns have classes
-> "Fish," "after" and "round" can each belong to several classes.
-? Which sentence is correct?
-- Please send me the informations
-- She bought new furnitures for the office
-* We need more information about the furniture
-- The luggages are in the boot
-> Information, furniture and luggage are uncountable.
-? Which is the correct plural possessive?
-- The student's results were released (for many students)
-* The students' results were released
-- The students results' were released
-- The students's results were released
-> A plural ending in -s takes only an apostrophe.
-? Choose the correct sentence.
-- The pastor invited my wife and I
-- The pastor invited I and my wife
-- The pastor invited myself and my wife
-* The pastor invited my wife and me
-> Remove "my wife": "invited me," not "invited I."
-? Which sentence uses a verb form correctly?
-- The letter was wrote last week
-* The song was sung by the children's choir
-- She has took the money to the bank
-- They have went home
-> After "was" or "has," use the past participle: sung, taken, gone, written.
-? What follows a modal verb?
-- The -s form of the verb
-- "To" plus the base form
-- The past participle only
-* The base form without "to"
-> "She can sing," "You should rest."
-? Which sentence is the most suitable for a formal report?
-* The meeting has been postponed until further notice
-- They put off the meeting till further notice
-- They offed the meeting
-- The meeting was rounded up for now
-> Formal writing prefers single-word verbs such as "postpone."
-? Which phrase is correct?
-- The most happiest day
-- A more better plan
-* The happiest day of my life
-- The more happiest of all
-> Use -est or most, never both.
-? Which sentence uses an adverb correctly?
-- The choir sang beautiful
-- The choir sang good
-* The choir sang beautifully
-- The choir sang very nice
-> "Beautifully" describes how they sang.
-? Which is correct?
-* An hour
-- A hour
-- An uniform
-- An one-room flat
-> The h in "hour" is silent, so it begins with a vowel sound.
-? "There was ___ traffic today than yesterday." Which word fits?
-- Fewer
-- Many
-- A few
-* Less
-> "Traffic" is uncountable, so use "less."
-? Which sentence uses prepositions correctly?
-- She is married with a doctor
-* She has lived in Enugu since 2019
-- I am good in Mathematics
-- We have lived here since five years
-> Use "since" with a point in time and "in" for cities.
-? Which sentence uses a correlative conjunction correctly?
-* Either you pay today or you lose your seat
-- Neither the pastor or his wife came
-- She is not only kind but generous also
-- Both the boys as well as the girls passed
-> Correlatives come in fixed pairs: either … or, neither … nor, both … and.
-? Which sentence is fully correct?
-- The team has discussed about it's plans
-- The team have discussed about their plans
-* The team has discussed its plans
-- The team has discuss its plans
-> No preposition after "discuss," "its" without an apostrophe, and the past participle after "has."
-
-? Which sentence follows the pattern S V O C?
-- The farmer sold yams
-* They elected her treasurer
-- The hall is in the church
-- She gave him a gift
-> "Her" is the object and "treasurer" renames it.
-? What is "Although the hall was small, everyone found a seat"?
-- Simple
-* Complex
-- Compound
-- Compound-complex
-> It has one independent clause and one dependent clause.
+? "Please **book** the hall." What part of speech is *book* here?
+* Verb
+- Noun
+- Adjective
+- Determiner, as it comes before "the hall"
+> It is what you are asked to do.
+? Which sentence needs no correction?
+- "The ladies's bags are here."
+* "The women's bags are here."
+- "The informations are here."
+- "My luggages were lost on the way from Kano."
+> Women is the owner, so add 's.
+? "Him and his wife has arrived." What is the correction?
+* "He and his wife have arrived."
+- "Him and his wife have arrived."
+- "His wife and him has arrived."
+- "He and his wife has arrived, together with their children."
+> A subject pronoun, and two people take have.
+? "The bell has rang." Which form is right?
+* "has rung"
+- "has ringed"
+- "has rang"
+- "have rang, once at eight and again at nine"
+> Ring, rang, rung.
+? "This tea tastes bitterly." What is the reason for the change to *bitter*?
+- Tea cannot be counted
+* *Tastes* works like an equals sign here
+- *Bitterly* is an adjective
+- The sentence is about the past
+> The adjective describes tea, not the way it does its tasting.
+? Which sentence says that nobody but Hauwa was invited?
+- "Hauwa only was invited to speak, and she spoke well."
+* "Only Hauwa was invited."
+- "Hauwa was invited only on Friday."
+- "Hauwa was only invited."
+> Only stands beside the word it limits.
+? "He is an honest man and a useful member of an union." Which article is wrong?
+- "an" before "honest"
+- "a" before "useful"
+* "an" before "union"
+- None: all three follow the spelling rule
+> Union begins with the sound of you.
+? "We discussed about it in Monday." How many prepositions need attention?
+- One: change "in" to "at"
+- One: remove "about"
+- None, if the meeting was informal
+* Two: remove "about", and change "in" to "on"
+> Discuss takes none, and days take on.
+? "Because he slept late, so he missed the bus." What does it show?
+- A missing subject
+- A wrong tense
+- Two sentences that should not be joined to each other
+* Two links where one is enough
+> Keep because or so, not both.
+? "There were nine goats in the classroom." What is the real subject?
+* Goats
+- There
+- Classroom
+- Nine, because it gives the number
+> There only holds the place.
+? What is the pattern of "The villagers elected her leader"?
+- S V IO O
+* S V O C
+- S V O A
+- S V C, because leader is a noun
+> Leader renames her, the object.
+? "Running to catch the bus, my shoe fell off." Who was running, according to the grammar?
+- The writer
+- The bus
+* The shoe
+- Nobody: the phrase has no meaning without a subject of its own
+> The phrase attaches itself to the subject. Write "Running to catch the bus, I lost a shoe."
+? Which sentence is complex?
+- "She cooked, and he ate."
+- "She cooked rice, beans and fish."
+- "Cooking all day, she forgot the time and also the visitors."
+* "She cooked until the gas finished."
+> One main clause, and one that begins with until.
+? You find "furnitures" in a friend's letter. What is the most useful comment?
+- "This is wrong."
+- "Please check your English before you send letters out."
+* "Furniture has no plural, like advice."
+- "I have changed line 6."
+> It gives the rule, and another word that follows it.
 
 @reading
 - Michael Swan, Practical English Usage
