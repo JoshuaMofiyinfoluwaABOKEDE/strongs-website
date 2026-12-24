@@ -3,9 +3,10 @@
 @category foundations
 @level Foundation
 @effort 2–3 hours a week
-@hours 12–15 hours
+@hours 15–18 hours
+@standard 2
 @summary Find and fix the grammar, preposition, vocabulary, spelling and style errors that most often weaken formal writing in Nigeria, while respecting Nigerian English as a living variety.
-@about Nigerian English is a real and respected variety of English, rich in its own words and expressions. But in examinations, job applications, official letters, reports and writing for international readers, certain everyday Nigerian forms are marked as errors, and they can cost a writer marks, opportunities and credibility. This course helps you tell the difference and write Standard English with confidence when the situation calls for it. You will learn where common errors come from: mother-tongue transfer, direct translation, overgeneralised rules and spelling by sound. You will then work through the most frequent problem areas: verbs and tenses, nouns that cannot be counted, pronouns, prepositions and phrasal verbs, words with local meanings, confusable words, redundant expressions, spelling, letter conventions and formal tone. Every lesson explains the standard form and why it is preferred, gives Nigerian examples with before-and-after rewrites, and helps you build a personal error log so the corrections stay with you.
+@about Nigerian English is a real and respected variety of English, rich in its own words and expressions. But in examinations, job applications, official letters, reports and writing for international readers, certain everyday Nigerian forms are marked as errors, and they can cost a writer marks, opportunities and credibility. This course helps you tell the difference and write Standard English with confidence when the situation calls for it. You will learn where common errors come from: mother-tongue transfer, direct translation, overgeneralised rules and spelling by sound. You will then work through the most frequent problem areas: verbs and tenses, nouns that cannot be counted, pronouns, prepositions and phrasal verbs, words with local meanings, confusable words, redundant expressions, spelling, letter conventions and formal tone. Every lesson explains the standard form and why it is preferred, gives Nigerian examples with before-and-after rewrites, and helps you build a personal error log so the corrections stay with you. Every lesson has a chart, diagram or marked-up text, and three exercises with answers you open after trying. You will also study a complete letter that King Eyo Honesty of Creek Town, Calabar, wrote in the trading English of 1842, and take a finished modern letter apart, line by line.
 @audience Students preparing for WAEC, NECO, JAMB and university work; job seekers; civil servants, teachers, church and NGO workers; and anyone in Nigeria or the diaspora who writes formal English and wants it to be correct and confident.
 @prerequisites None: open to everyone. The English Grammar courses and Punctuation Essentials are helpful companions for learners who want the full rules behind each correction.
 @objectives
@@ -61,6 +62,8 @@ Errors in formal writing have real costs:
 
 Both suit their setting. Notice what changed: "hold" became "take place", "by 2pm" became "at 2pm", "flash me" became "call me", and the Pidgin was replaced.
 
+![Two versions of one message, marked up. The WhatsApp message says Bros, the meeting will hold by 2pm. Abeg flash me when you reach junction. The email says Dear Mrs Bello, The meeting will take place at 2pm. Please call me when you arrive at the junction. Four matching places are underlined and numbered: the greeting, will hold and will take place, by and at, flash and call.](/courses/common-errors-in-nigerian-english/one-message-twice.svg "One message, two readers. The numbers join the places that changed.")
+
 ### Common mistakes
 - Thinking all Nigerian English is wrong and feeling ashamed of it.
 - Thinking any form you hear daily must be correct in formal writing.
@@ -68,7 +71,19 @@ Both suit their setting. Notice what changed: "hold" became "take place", "by 2p
 - Using Pidgin or text-speak in examinations and official letters.
 
 ### Try it
-Write the same short message (inviting someone to a meeting) three times: once to a close friend, once to your pastor or a senior colleague, and once to a stranger in another country. Underline every word you changed between versions and note why.
+**1. Spot it.** Which of these would trouble a reader in Nairobi, and which would only sound informal? (a) "Our bus broke down, so we took an okada (motorcycle taxi)." (b) "The training will be next tomorrow." (c) "I'll be there in a bit."
+
+**2. Fix it.** Rewrite for the head of a school you have never met: "Good day ma. The seminar will hold by 10. Flash me when you're around."
+
+**3. Write it.** Invite somebody to a meeting twice: once to a close friend, once to a stranger in another country. Two sentences each.
+
+:::answers Try first, then open the answers
+1. (b) is the trouble. The words are all English, so the reader will not think of asking, and may come on the wrong day. (a) explains its Nigerian word in two words and loses nothing. (c) is informal in any country, but it is clear.
+2. One good answer: "Dear Mrs Eze, The seminar will take place at 10am. Please call me when you arrive, and I will meet you at the gate." Four things changed: a name, *take place*, *at*, *call*.
+3. One good answer. Friend: "Guy, we dey meet for Musa's place on Friday, 5 sharp. Come with your brother." Stranger: "We are meeting on Friday 14 May at 5pm (Lagos time) and would be glad if you could join us. The link is below." The second one gives the date, the time zone and the way in, because the stranger cannot guess them. (Illustrative examples.)
+:::
+
+**For your project:** Collect three pieces of your own writing: a letter, a long message and something from school or work. You will take your errors from them.
 
 ### Key takeaways
 - Nigerian English is a real variety of English, not "broken English".
@@ -108,6 +123,13 @@ Nigerian Pidgin is a full language of its own, and many words and patterns pass 
 ### 6. Hypercorrection and old models
 Some errors come from trying too hard to sound correct. Writers taught that formal letters need grand phrases may write "I humbly wish to crave your kind indulgence". Old textbooks and official letters sometimes pass on forms that are now dated or wrong.
 
+### See one rule stretched
+Follow a single rule and you can watch six errors being made in the same way.
+
+![A tree. The rule Add s for more than one sits at the top. One branch, where it works, holds chairs, tables, bags and suggestions. The other branch, where it is stretched too far, holds furnitures, equipments, luggages, advices, informations and jewelleries, each struck through.](/courses/common-errors-in-nigerian-english/a-rule-stretched.svg "The writer is not careless. The same good rule made every word on both branches.")
+
+This is good news. You do not have six errors to learn. You have one, and a short list of words that refuse the *-s*.
+
 ### Worked example: tracing errors to their causes
 > **Before:** "My sister, he has travelled to Abuja since last week. He bought many equipments for his shop and he said I should not worry, isn't it?" (Illustrative example.)
 
@@ -126,7 +148,19 @@ Some errors come from trying too hard to sound correct. Writers taught that form
 - Correcting one example ("furnitures") but not the whole family (equipments, informations, luggages).
 
 ### Try it
-Look back at three pieces of your own formal writing (a letter, an essay, a report). Find five errors. For each, write the correction and decide which of the six causes above best explains it.
+**1. Spot it.** Name the most likely cause of each: (a) "I can hear the smell of burning." (b) "He gave me two advices." (c) "goverment" (d) "I humbly wish to crave your kind indulgence."
+
+**2. Fix it.** "Mama Tolu said he will come tomorrow, isn't it? He bought many luggages." Find three errors, and give the cause of each.
+
+**3. Write it.** Think of an expression from your own language that makes people laugh when it is put word for word into English. Write the word-for-word version, then what an English reader would say.
+
+:::answers Try first, then open the answers
+1. (a) direct translation: several Nigerian languages use one verb for hearing and smelling. (b) a rule stretched too far. (c) spelling by sound, since few people pronounce the *n*. (d) an old model, copied from old letters.
+2. *he* for a woman, twice (first-language pronoun); *isn't it?* (one fixed tag for everything; here, take it out); *luggages* (the *-s* rule stretched). Corrected: "Mama Tolu said she would come tomorrow. She bought a lot of luggage."
+3. There is no single answer. If yours is Yoruba, *o rí mi fín* put word by word means little in English; "he looks down on me" is what the English reader would say. The point is that you must carry over the meaning and leave the words behind.
+:::
+
+**For your project:** Find five errors in your three pieces of writing. Beside each one, write its cause from this lesson.
 
 ### Key takeaways
 - Most errors are logical: they come from patterns you already know.
@@ -173,6 +207,13 @@ The writer's error log includes "looking forward to + verb" and "would/will in p
 
 "Look forward to" is followed by *-ing* (because *to* is a preposition here), and "would" is more polite and logical than "will" in a conditional request.
 
+### Watch the errors fall
+Count the same thing every week, and the log will show you whether it is working.
+
+![A line graph of errors found in each 300 words over eight weeks. It starts at 14, moves to 13, 11, 11, 8, 6, 5 and ends at 4. A note says that a second line, for the hold error alone, falls from 4 to 0 by week four.](/courses/common-errors-in-nigerian-english/eight-weeks-of-a-log.svg "One learner's error log, week by week. (Illustrative figures.)")
+
+Look at the shape. Nothing much happens for the first two weeks, because the writer is still finding errors she never saw before. The error she wrote down most often went first.
+
 ### Common mistakes
 - Relying only on a grammar checker.
 - Keeping a list of corrections but never reading it before writing.
@@ -180,7 +221,19 @@ The writer's error log includes "looking forward to + verb" and "would/will in p
 - Looking up spellings but not usage (which preposition, countable or uncountable).
 
 ### Try it
-Start your error log today. Enter at least eight items from your own recent writing or from corrections you have received. For each, check the correct form in a learner's dictionary and copy one example sentence from it.
+**1. Spot it.** Two learners keep logs. One writes "Preposition error. Be careful." The other writes "discuss about the plan → discuss the plan. *Discuss* takes no preposition; *a discussion about* does." Which log will still help in six months, and why?
+
+**2. Fix it.** Complete this entry: *What I wrote:* "I look forward to hear from you." *Correct form:* … *Reason:* …
+
+**3. Write it.** Look up *advice* and *request* in a learner's dictionary (both the Oxford and the Cambridge have free websites). For each, copy out one thing about its grammar that you did not know.
+
+:::answers Try first, then open the answers
+1. The second. It holds the wrong form, the right form and the reason, so it teaches again each time it is read. The first only scolds.
+2. *Correct form:* "I look forward to hearing from you." *Reason:* here *to* is a preposition, as in "look forward to the holiday", so the verb takes *-ing*.
+3. You should have found that *advice* is marked [U], uncountable, and that *request* the verb takes its object directly ("request a refund") while the noun takes *for* ("a request for a refund").
+:::
+
+**For your project:** Open your error log today with at least eight entries, each with a reason and a cause. You need twenty by the end.
 
 ### Key takeaways
 - An error log of your own mistakes is the most powerful tool for improvement.
@@ -188,54 +241,54 @@ Start your error log today. Enter at least eight items from your own recent writ
 - Read well-edited English daily to train your ear.
 - Check rather than guess, and read important work aloud.
 ### Quiz
-? In this course, what does "error" mean?
-- Any sentence that contains Pidgin
-* A form marked as incorrect or unclear in formal Standard English
-- Any form that a grammar checker underlines
-- Any word or phrase used mainly in Nigeria
-> Nigerian forms may be right in some settings but marked as errors in formal or international writing.
-? Which statement about Nigerian English is accurate?
-- It has no words recognised by major dictionaries
-- It is identical to Nigerian Pidgin
-- It is a broken form of English that should be avoided everywhere
-* It is a recognised variety of English with its own vocabulary and patterns
-> Linguists describe Nigerian English as one of the world's Englishes.
-? Which spelling rule should a formal document follow?
-* Choose one standard and use it consistently
-- Spell words as they are pronounced
-- Mix British and American spellings freely
-- Always use American spelling
-> Consistency is the key requirement, and Nigerian institutions have traditionally used British spelling.
-? "My mother called me; he said I should come." What is the most likely cause of this error?
-- Overuse of phrasal verbs
-- Hypercorrection
-* Transfer of a single third-person pronoun from a first language
+? A report for a partner in Ghana says, "The clinic opens next tomorrow." What is the best change?
+- "The clinic opens upper tomorrow, by God's grace."
+- "The clinic will hold its opening next tomorrow."
+* "The clinic opens on Thursday 6 May."
+- "The clinic opens next tomorrow (in two days' time from now)."
+> A day and a date leave nothing to guess.
+? "Na wa o!" says a trader in a short story set in Aba. What should the editor do?
+- Change it to "How surprising!"
+- Put it in capital letters
+* Leave it as it is
+- Move it out of the dialogue and into the narration
+> Dialogue should sound like the person who speaks it.
+? In this course, when is a form called an error?
+- Whenever a Nigerian language has shaped it
+- Whenever a grammar checker underlines it on the screen
+- Whenever an older person would not have said it
+* When formal Standard English marks it wrong or unclear
+> The word is about the setting, not about Nigerians.
+? "She bought two equipments." Which cause fits best?
 - Spelling by sound
-> Some Nigerian languages use one pronoun for both "he" and "she".
-? Why do writers produce forms such as "furnitures" and "equipments"?
-- Because of Pidgin spelling rules
-- Because the words are verbs
-* Because the regular plural rule has been applied too widely
-- Because these plurals are standard in British English
-> These nouns are uncountable and do not take -s.
-? "I can hear the smell of the soup" is an example of which source of error?
-* Direct translation from a Nigerian language
-- Overgeneralising a plural rule
-- Mixing British and American spelling
-- Spelling by sound
-> In Standard English we "smell" a smell.
-? What is an error log?
-- A list of words from the dictionary
-- A list of every error in the English language
-- A grammar checker's report
-* A personal record of your own frequent errors and their corrections
-> A log of your own errors targets the mistakes you actually make.
-? Which is correct?
-- I look forward for hearing from you
-* I look forward to hearing from you
-- I look forward to hear from you
-- I am looking forward to hear from you
-> In "look forward to", "to" is a preposition and takes the -ing form.
+- Direct translation of an idiom
+- An old letter-writing formula
+* A good rule stretched too far
+> Most nouns take -s, so the writer gave one to a noun that refuses it.
+? "My brother has a new job; she starts on Monday." What is the likely cause?
+- Hypercorrection by a careful writer
+* One pronoun for he and she in the first language
+- Confusion between two English tenses
+- Influence from American spelling
+> Yoruba, for example, uses ó for both.
+? Which entry in an error log is most useful?
+* "request for a chair → request a chair (verb: no for)"
+- "Bad grammar again. Try harder!"
+- "Prepositions: revise the whole chapter before the examination."
+- "Teacher underlined line 4 in red"
+> It gives the wrong form, the right one and the reason.
+? A phrase appears millions of times online. What does that prove about it?
+- That it is correct in formal English
+* Only that many people write it
+- That a dictionary will have accepted it
+- That examiners now allow it in essays
+> Common errors are common. Check a dictionary or a usage guide.
+? "Dear Mrs Bello, the meeting will hold by 2pm." The meeting starts at two exactly. How many changes are needed?
+* Two: "take place" and "at"
+- None
+- One: "hold" only
+- Three: "take place", "at" and "Mrs"
+> An event takes place, and an exact time takes at.
 
 # Grammar errors | Verbs, nouns, pronouns, determiners, prepositions and phrasal verbs.
 ## Verb and tense errors | James 5:12
@@ -262,6 +315,11 @@ The past perfect (*had* + past participle) shows that one past event happened **
 
 - ✗ "I had told you yesterday to bring your file." ✓ "I told you yesterday to bring your file."
 - ✓ "By the time the bus arrived, we had waited for two hours."
+
+### See the tenses on a line
+![Three time lines, each ending at now. On the first, a single dot on Monday, a finished day: I paid on Monday. On the second, a band that runs from three years ago up to now: I have lived here for three years. On the third, two dots, the bus leaving at 8 and the arrival at 8.10: when I arrived, the bus had left.](/courses/common-errors-in-nigerian-english/three-time-lines.svg "A finished time takes the simple past. A band that touches now takes the present perfect. The earlier of two past events takes had.")
+
+When you are unsure, draw the line. If your sentence has *yesterday*, *last week* or a past date in it, the time is finished and cut off from now, so *have* cannot stand beside it.
 
 ### Continuous forms with state verbs
 Verbs describing states (*have* for possession, *know*, *understand*, *want*, *like*, *believe*, *own*, *belong*) are not normally used in the continuous form.
@@ -298,7 +356,19 @@ Verbs describing states (*have* for possession, *know*, *understand*, *want*, *l
 - Turning adjectives into verbs ("opportuned").
 
 ### Try it
-Rewrite these sentences in Standard English: (1) "The crusade will hold at the stadium." (2) "I have paid the fees last month." (3) "We are having a new pastor." (4) "I had called you in the morning but you did not pick." (5) "He was not opportuned to see the governor." Add each correction you needed to your error log.
+**1. Spot it.** One of these three is already right. Which? (a) "The crusade will hold at the stadium." (b) "I have not seen him today." (c) "I have paid the fees last month."
+
+**2. Fix it.** "We are having a new pastor. He was not opportuned to greet everybody because he has arrived late yesterday. I had told the ushers to welcome him."
+
+**3. Write it.** Write three sentences about your own week: one with *yesterday*, one with *since*, and one with *by the time*.
+
+:::answers Try first, then open the answers
+1. (b). Today is not finished, so *have* is right. (a) should be "will take place at" or "will be held at". (c) should be "I paid the fees last month."
+2. "We have a new pastor. He did not have the opportunity to greet everybody because he arrived late yesterday. I told the ushers to welcome him." Keep *had told* only if you mean that you told them **before** he came, and you want to show that order.
+3. One good answer: "Yesterday I sold eleven crates. I have had this stall since 2023. By the time the rain stopped, my first customers had gone home." (Illustrative example.) *Yesterday* pulls the simple past, *since* pulls *have*, and *by the time* pulls *had* for the earlier event.
+:::
+
+**For your project:** Search your three pieces for *have*, *has* and *had*. Draw a line for each. Add every correction to your log.
 
 ### Key takeaways
 - Events "take place" or "are held"; they do not "hold".
@@ -361,6 +431,8 @@ In compounds like *brother-in-law*, the main noun takes the plural: **brothers-i
 
 Note: *experience* is uncountable when it means knowledge or skill ("a lot of experience") but countable when it means an event ("a frightening experience").
 
+![The opening of a job letter marked up. It reads: I wish to apply for the post of a staff in your organisation. Myself and my brother-in-laws run a small business selling furnitures and electrical equipments, and I have gained many experiences. Six places are struck through and numbered: a staff, myself and, brother-in-laws, furnitures, equipments, many experiences. Notes give the standard forms.](/courses/common-errors-in-nigerian-english/six-in-two-sentences.svg "Two sentences, six nouns and pronouns to repair. A recruiter meets all of them before the end of the first paragraph.")
+
 ### Common mistakes
 - Adding *-s* to uncountable nouns.
 - Calling one person "a staff".
@@ -369,7 +441,19 @@ Note: *experience* is uncountable when it means knowledge or skill ("a lot of ex
 - Mixing up *he* and *she*.
 
 ### Try it
-Correct these: (1) "Please send me the informations." (2) "She is one of the best teacher in Ilorin." (3) "Myself and the choir members are grateful." (4) "Two staffs were promoted." (5) "My sister-in-laws are coming." Then check your last three formal letters or emails for the same errors.
+**1. Spot it.** Which sentences are right? (a) "Two members of staff were promoted." (b) "She is one of the best teacher in Ilorin." (c) "The pastor invited Tunde and me."
+
+**2. Fix it.** "Myself and the choir are grateful for your advices. One of our member will bring the informations, and my sister-in-laws are coming with the equipments."
+
+**3. Write it.** Write two sentences of a thank-you letter from yourself and two other people. Use *furniture* or *equipment* with a number.
+
+:::answers Try first, then open the answers
+1. (a) and (c). For (c), take Tunde away: "The pastor invited me." In (b), *one of* needs a plural: "one of the best teachers".
+2. "The choir and I are grateful for your advice. One of our members will bring the information, and my sisters-in-law are coming with the equipment."
+3. One good answer: "My colleagues and I thank you for the three pieces of furniture that arrived on Tuesday. The desks are already in Primary 4." (Illustrative example.) The number goes on *pieces*, because *furniture* will not take it.
+:::
+
+**For your project:** Check the first paragraph of every formal letter you can find. Nouns and pronouns go wrong there most often.
 
 ### Key takeaways
 - Furniture, equipment, information, advice, luggage and jewellery have no plural.
@@ -431,6 +515,8 @@ In Nigerian English we hear "Please on the fan" and "Off the light". In Standard
 - **in** a longer period: in March, in 2025, in the morning
 - "**By** 2pm" means "no later than 2pm"; for an exact time, use "**at** 2pm".
 
+![Three boxes, one inside the other. The largest is marked in March, in 2027, in the morning. Inside it a middle box is marked on Friday, on 12 March. Inside that, a small one is marked at 2pm, at noon. Below, a line from 9am to 3pm shows by 2pm as everything up to 2 o'clock, and at 2pm as one point.](/courses/common-errors-in-nigerian-english/in-on-at.svg "In for the long stretch, on for the day, at for the point. By 2pm covers all the time up to 2 o'clock.")
+
 ### Worked example
 > **Before:** "The committee met to discuss about the welfare of members. After much deliberations, members requested for an increase in dues and emphasised on prompt payment. The chairman congratulated the treasurer for her report and urged everyone to cope up with the new rate, which will result to better services." (Illustrative example.)
 
@@ -454,7 +540,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Writing "by" when you mean an exact time.
 
 ### Try it
-Write ten sentences, one with each of these correctly used: *discuss*, *request* (verb), *a request for*, *cope with*, *congratulate on*, *result in*, *wait for*, *explain to*, *switch off*, *on the other hand*. Add the three you found hardest to your error log.
+**1. Spot it.** "The committee will discuss the request for a transfer and demand for an answer." One *for* is right and one is wrong. Which?
+
+**2. Fix it.** "I am waiting you. Please on the generator, and come by exactly 6pm so that we can discuss about the wedding."
+
+**3. Write it.** Use each of these in a sentence of your own: *congratulate … on*, *result in*, *married to*, *explain … to*.
+
+:::answers Try first, then open the answers
+1. "The request **for** a transfer" is right, because *request* is a noun there. "Demand **for** an answer" is wrong, because *demand* is a verb there: "demand an answer". The noun takes the preposition and the verb does not.
+2. "I am waiting **for** you. Please **switch on** the generator, and come **at** exactly 6pm so that we can **discuss** the wedding."
+3. One good set: "We congratulated Halima on her result. The leak resulted in a flooded store. My aunt is married to a tailor. He explained the form to us twice." (Illustrative examples.)
+:::
+
+**For your project:** Add the four prepositions you get wrong most often to your log, each with a whole sentence.
 
 ### Key takeaways
 - *Discuss*, *request*, *demand*, *emphasise* and *comprise* take no preposition as verbs.
@@ -462,54 +560,54 @@ Write ten sentences, one with each of these correctly used: *discuss*, *request*
 - Learn fixed pairs: congratulate on, result in, pay attention to, married to.
 - Switch on and turn off; never "on" or "off" as verbs.
 ### Quiz
-? Which sentence is correct in Standard English?
-- The meeting will be holding on Friday
-- The meeting will held on Friday
-- The meeting will hold on Friday
-* The meeting will take place on Friday
-> In Standard English, "hold" needs an object; events "take place".
-? Which sentence correctly uses the past tense with "yesterday"?
-- I had seen him yesterday
-* I saw him yesterday
-- I have saw him yesterday
-- I have seen him yesterday
-> A finished past time takes the past simple, not the present perfect.
-? Which sentence is correct?
-- I am having three brothers
-- I am knowing the answer
-* I have three brothers
-- We are owning the shop
-> State verbs such as "have" (possess), "know" and "own" are not usually continuous.
-? How should you refer to one person who works in an organisation?
-* A member of staff or an employee
-- One staffs
-- A staffer of the staffs
-- A staff
-> "Staff" refers to the whole group of workers.
-? Which noun phrase is correct?
-* Two pieces of furniture
-- Many informations
-- Three furnitures
-- Some equipments
-> Furniture is uncountable, so we count it with "pieces of".
-? Which is the correct subject form?
-- I and my wife thank you
-- Me and my wife thank you
-* My wife and I thank you
-- Myself and my wife thank you
-> "Myself" is not a subject, and polite order puts "I" last.
-? Which sentence is correct?
-- We will discuss on the budget
-* We will discuss the budget
-- We will discuss over about the budget
-- We will discuss about the budget
-> "Discuss" takes a direct object without a preposition.
-? Which pairing is correct?
-- Congratulate him for his promotion
-- It will result to a crisis
-- Please on the light
-* She is married to a doctor
-> "Married to" is standard; the others should be "congratulate on", "result in" and "switch on".
+? Which sentence is right?
+- "I have seen the doctor yesterday."
+* "I saw the doctor yesterday."
+- "I had seen the doctor yesterday."
+- "I am seeing the doctor since yesterday."
+> Yesterday is finished, so it takes the simple past.
+? "I am having three brothers." What is wrong?
+- Brothers should be singular
+- Nothing, if the brothers are present
+* Having shows possession here, so it should be "I have"
+- It should be "I have been having"
+> State verbs are not normally used in the -ing form.
+? "By the time the ambulance came, the rain had stopped." Is had right here?
+- No, had is only for formal letters
+- No, both events are in the past
+* Yes, the rain stopped before the ambulance came
+- Yes, because rain cannot be counted
+> Had marks the earlier of two past events.
+? "One of the ___ was absent." Which word fits?
+* pupils
+- pupil
+- pupil's
+- pupils'
+> One of always takes a plural noun, and the verb stays singular.
+? Which sentence would a careful editor pass?
+- "Myself and my wife thank you."
+- "I and my wife thank you for the kindness you showed."
+- "Me and my wife thank you."
+* "My wife and I thank you."
+> Put yourself last, and use I as the subject.
+? "They requested for a hall, and their request for a hall was granted." What should go?
+* The first "for"
+- The second "for"
+- Both of them
+- Neither, since each follows the same word
+> The verb takes no preposition. The noun does.
+? You must hand in a form no later than noon. Which is right?
+- "Submit it at noon."
+* "Submit it by noon."
+- "Submit it on noon."
+- "Submit it in noon."
+> By covers all the time up to the hour.
+? "Please off the light." What does Standard English need?
+- A polite word: "kindly off the light"
+- A preposition: "off from the light"
+- A plural: "off the lights"
+* A verb: "turn off the light"
+> On and off are not verbs in Standard English.
 
 # Vocabulary and idiom | Nigerian meanings, confusable words and redundant expressions.
 ## Words with Nigerian meanings
@@ -563,6 +661,11 @@ Ask three questions:
 
 > **After:** "Our team visited the community last week. Because of heavy traffic, we stopped at a local restaurant for lunch and arrived late. The chief was not available, so we will return the day after tomorrow."
 
+### When a word costs you a day
+![A strip of five calendar days, Monday to Friday, with Monday marked as today. Tuesday is tomorrow. Wednesday is what a Nigerian writer means by next tomorrow. A reader who has not met the phrase may guess Tuesday or may guess Wednesday, shown by two dashed arrows. Below the strip: Wednesday 14 April leaves nothing to guess.](/courses/common-errors-in-nigerian-english/next-tomorrow.svg "Today is Monday. Which day will the visitor come?")
+
+Some local words only sound strange. A few cost money: a missed visit, a wrong date, a payment that was "reverted". For days and dates, write the day and the date, whoever the reader is.
+
 ### Common mistakes
 - Using Nigerian meanings of English words in writing for international readers.
 - Removing words for Nigerian things instead of explaining them.
@@ -570,7 +673,19 @@ Ask three questions:
 - Using "severally" to mean "several times".
 
 ### Try it
-List ten Nigerian English words or expressions you use every day. For each, write (a) its meaning, (b) a formal or international equivalent, and (c) one setting where the Nigerian form is the best choice.
+**1. Spot it.** Which word in each sentence might mislead a reader in London? (a) "I have complained severally about the pump." (b) "Kindly revert before Friday." (c) "The director has travelled."
+
+**2. Fix it.** Rewrite for an overseas partner: "Our driver branched at the mechanic's because of go-slow, so we met the chief not on seat. We go again next tomorrow." Today is Tuesday 4 May.
+
+**3. Write it.** Write one sentence containing a word for a Nigerian thing that you would refuse to translate. Explain it in five words or fewer, inside the sentence.
+
+:::answers Try first, then open the answers
+1. (a) *severally*, which elsewhere means "separately": write "several times". (b) *revert*, which elsewhere means "go back to an earlier state": write "reply". (c) *has travelled*: the reader does not learn that he is still away. Write "is away until Monday".
+2. One good answer: "Heavy traffic delayed us, and our driver had to stop at a mechanic's workshop. When we arrived, the chief was not available. We will return on Thursday 6 May."
+3. One good answer: "She paid for the generator with money from her *ajo*, a rotating savings club." The Yoruba word stays, because the English one is longer and colder. (Illustrative example.)
+:::
+
+**For your project:** Mark every word in your three pieces that a reader in another country might misread. Decide for each: keep, explain or replace.
 
 ### Key takeaways
 - Nigerian vocabulary includes words for Nigerian things, English words with local meanings, and translated or Pidgin expressions.
@@ -587,8 +702,10 @@ Some pairs of English words look or sound alike but mean different things. Other
 
 ✗ "Please borrow me your phone." ✓ "Please **lend** me your phone." / "May I **borrow** your phone?"
 
+![A diagram of one pen. Ada has the pen and Bola wants it. An arrow carries the pen from Ada to Bola. On Ada's side: Ada lends it to Bola. On Bola's side: Bola borrows it from Ada. Under each is what that person says: Bola says Please lend me your pen, or May I borrow your pen?](/courses/common-errors-in-nigerian-english/one-pen-two-verbs.svg "The pen moves once. The verb depends on whose side you are telling it from.")
+
 ### Advice and advise, practice and practise
-In British English, the **noun** ends in *-ice* and the **verb** in *-ise* (or *-ize*, depending on the dictionary):
+In British English, these **nouns** are spelt with *c* and the **verbs** with *s*:
 
 | Noun | Verb |
 |---|---|
@@ -634,7 +751,19 @@ American English uses *practice* and *license* for both noun and verb.
 - Writing *it's* for the possessive.
 
 ### Try it
-Write a pair of sentences for each of the following, using both words correctly: borrow/lend, advice/advise, lose/loose, affect/effect, principal/principle, fewer/less. Then search your last five emails or messages for these words and correct any errors.
+**1. Spot it.** Three words are wrong here: "The principal gave us good advise on how to practice our lines, and the affect was immediate." (British spelling.)
+
+**2. Fix it.** "Please borrow me ₦5,000 till Friday. Its for transport, and I have less coins than I thought."
+
+**3. Write it.** Write one sentence that uses both *lose* and *loose* correctly, and one that uses both *principal* and *principle*.
+
+:::answers Try first, then open the answers
+1. *advise* should be **advice** (noun). *practice* should be **practise** (verb, after *to*). *affect* should be **effect** (noun, after *the*).
+2. "Please **lend** me ₦5,000 until Friday. **It's** for transport, and I have **fewer** coins than I thought." Coins can be counted; money cannot, so you have *less money* but *fewer coins*.
+3. One good pair: "Tie the loose end, or you will lose the goat." "Our principal acts on one principle: the smallest child eats first." (Illustrative examples.)
+:::
+
+**For your project:** Search your three pieces for *its*, *affect*, *effect*, *advice* and *practice*. Test each one.
 
 ### Key takeaways
 - You borrow from; you lend to.
@@ -692,6 +821,8 @@ Many sentences begin with words that add nothing:
 
 The message is now half the length and twice as clear. Nothing important was lost: the deadline, the reason and the action are all still there, and a busy member can take them in at a glance.
 
+![A notice marked up. Struck through: I wish to use this medium to inform all and sundry that at this point in time, each and, on or before is changed to by, The reason is, in advance, Please kindly note that, back. What is left is short. Two bars below compare the length of the first version and the second.](/courses/common-errors-in-nigerian-english/what-can-go.svg "Strike out every word that repeats another. The deadline, the reason and the instruction all survive.")
+
 ### Common mistakes
 - Adding *back* to *return*, *reply* and *revert*.
 - Writing "ATM machine" and "PIN number" in formal documents.
@@ -700,7 +831,19 @@ The message is now half the length and twice as clear. Nothing important was los
 - Opening with empty phrases such as "It is pertinent to note that".
 
 ### Try it
-Find a notice, announcement or circular (from your church, school or workplace) of at least 100 words. Rewrite it to say the same thing in no more than 60% of the words, removing redundancy and wordiness. Count the words before and after.
+**1. Spot it.** Underline the word that says nothing new: (a) "Repeat it again." (b) "He returned back to Jos." (c) "Enter your PIN number." (d) "They joined together."
+
+**2. Fix it.** Cut this to twelve words or fewer: "Please kindly be informed that the bus will be leaving on a daily basis at exactly 7am in the morning."
+
+**3. Write it.** Take a real notice from your church, school or workplace. Write it again in no more than 60 per cent of the words. Count both.
+
+:::answers Try first, then open the answers
+1. (a) *again*, (b) *back*, (c) *number*, (d) *together*.
+2. One good answer: "The bus leaves at 7am every day." That is seven words. *In the morning* repeats *am*, *exactly* repeats *at*, and "Please kindly be informed" tells the reader only that a notice is coming.
+3. Check three things before you are satisfied. Is the date or time still there? Is the reason still there? Does the reader still know what to do? If one of them went, you cut a word that was working.
+:::
+
+**For your project:** Cut one of your three pieces by a quarter. Keep the longer version beside it.
 
 ### Key takeaways
 - Remove words whose meaning is already contained in another word.
@@ -708,54 +851,54 @@ Find a notice, announcement or circular (from your church, school or workplace) 
 - Use one polite word, not two.
 - Cut empty openers and get to the point.
 ### Quiz
-? What is the best formal equivalent of "next tomorrow"?
-- Tomorrow morning
-* The day after tomorrow
-- Very soon
-- Next week
-> "Next tomorrow" is a Nigerian expression meaning the day after tomorrow.
-? How should a word for a Nigerian thing, such as "okada", be handled for international readers?
-- Put it in capital letters
-- Always remove it
-- Replace it with a word that means something different
-* Keep it and explain it briefly
-> Words for Nigerian things often have no exact equivalent, so a short explanation helps.
-? Which sentence is correct?
-* Please lend me your umbrella
-- Please lend me from your umbrella
-- Please borrow your umbrella to me
-- Please borrow me your umbrella
-> You lend to someone; you borrow from someone.
-? In British English, which sentence is correct?
-- I will advice you to wait
-- She gave me good advise
-* I advise you to practise every day
-- He went to practise at a medical practise
-> The verbs are "advise" and "practise"; the nouns are "advice" and "practice".
-? Which sentence is correct?
-- The new rule has affect attendance
-- The new rule has effected attendance badly
-* The new rule has affected attendance badly
-- The new rule had an affect on attendance
-> "Affect" is the verb meaning to influence; "effect" is usually the noun.
-? What does "severally" mean in Standard English?
-* Separately
-- Rarely
-- Several times
-- Seriously
-> In Standard English, "severally" means separately or individually.
-? Which phrase is NOT redundant?
-- Return back
-- Free gift
-- PIN number
-* Reply
-> "Reply" already means to answer back.
-? What is the most concise rewrite of "at this point in time"?
-- Currently at this time
-* Now
-- At this present moment in time
-- At the current time period
-> One plain word replaces the whole phrase.
+? "I have warned him severally." What might a reader in London understand?
+- That the warnings were severe
+* That each warning was given separately
+- That several people gave the warning together
+- That he was warned in writing
+> Elsewhere severally means separately. Write "several times".
+? A report for Berlin mentions an okada. What is the best treatment?
+* "an okada (motorcycle taxi)"
+- Delete it and write only "transport"
+- Leave it without any help
+- Put it in capitals each time it appears
+> Keep words for Nigerian things, and explain them once.
+? "Please borrow me your charger." What is the speaker really asking for, by the dictionary?
+- The charger, but only for a short time
+- To buy the charger from the owner
+* Nothing that makes sense: the verb should be "lend"
+- To give the listener a charger
+> You borrow from; you lend to.
+? In British spelling, which sentence is right?
+- "She gave me good advise."
+- "The doctor's practise is closed."
+* "She advised me to practise daily."
+- "I advice you to wait."
+> Verbs with s, nouns with c.
+? "Less people came this year." What is the correction?
+- "Lesser people came this year."
+* "Fewer people came this year."
+- "Few number of people came this year."
+- "Least people came this year."
+> People can be counted, so fewer.
+? Which phrase says the same thing twice?
+- "a final decision"
+- "an early reply"
+- "a free ticket"
+* "revert back"
+> Revert already means go back.
+? "It is pertinent to note that the lift is broken." What is the best version?
+- "Kindly note that the lift is broken."
+- "It should be noted that the lift is broken at this time."
+- "Note pertinently that the lift is broken."
+* "The lift is broken."
+> The opening told the reader nothing.
+? You cut a notice from 90 words to 40. What must you check first?
+* That the date, the reason and the action remain
+- That it still sounds official
+- That every sentence is the same length
+- That no word is used more than once
+> Cutting is only good if the reader still has what they need.
 
 # Spelling, conventions and style | Spelling, letter conventions and formal register.
 ## Spelling errors and sound-alike words
@@ -778,6 +921,11 @@ Spelling errors are the easiest errors for a reader to spot and the easiest for 
 | maintainance | maintenance | *main-ten-ance* |
 | recieve | receive | *i* before *e* except after *c* |
 | wierd | weird | an exception to the rule above |
+
+### Learn the hard spot, not the word
+![Eight words in large letters with the difficult letters underlined: accommodation with cc and mm, committee with mm, tt and ee, separate with the first a after p, government with n before ment, privilege with no d, definitely with i after f and n, occurred with cc and rr, embarrass with rr and ss.](/courses/common-errors-in-nigerian-english/the-hard-spot.svg "Nobody misspells the whole of accommodation. The trouble is always in the same one or two places.")
+
+When a word goes wrong, find the letters that went wrong and learn those. You already know the rest.
 
 ### Sound-alike words
 Where a speaker does not distinguish certain sounds, words that sound alike are often confused in writing. The cure is to know both spellings and their meanings.
@@ -834,7 +982,19 @@ Set your spell checker to your chosen variety, and keep to it in every document.
 - Writing *alot*, *inspite* and *everyday* (for "each day").
 
 ### Try it
-Ask a friend to dictate the twenty-four words in this lesson's first two tables to you. Mark your answers, add any errors to your error log, and create your own memory aid for each.
+**1. Spot it.** The spell checker passed this sentence. Find three wrong words: "We leave in Owerri now, so please fell free to come and seat with us any day."
+
+**2. Fix it.** "The commitee definately recieved a seperate accomodation allowance."
+
+**3. Write it.** Ask somebody to read out these ten words while you write them: *government, argument, occurred, maintenance, pronunciation, privilege, embarrass, sincerely, weird, committee*. Mark them yourself.
+
+:::answers Try first, then open the answers
+1. *leave* should be **live**, *fell* should be **feel**, *seat* should be **sit**. All three wrong words are real words, so no machine will catch them for you unless it understands the sentence.
+2. "The **committee definitely received** a **separate accommodation** allowance."
+3. For every one you missed, write down only the letters that went wrong: "occu**rr**ed", "mainte**na**nce", "pron**un**ciation". Test yourself on those tomorrow, and again next week.
+:::
+
+**For your project:** Make a list of your own hard spots. Six is plenty to begin with.
 
 ### Key takeaways
 - Many misspellings follow patterns from pronunciation and word roots.
@@ -890,6 +1050,31 @@ An email subject line should say exactly what the email is about: ✗ "Hello" or
 
 > **After:** "Subject: Application for the Admin Officer role / Dear Hiring Manager, I am writing to apply for the Admin Officer role advertised in the Punch newspaper. I have attached my CV and certificates. I look forward to hearing from you. Yours faithfully, Femi Ogunleye"
 
+### A finished letter, part by part
+Here is a complete letter from a parent to a school she does not know well. Read it once as the school would.
+
+> **Subject: Request to move Ruth Danjuma (JSS 2B) to the 7.30am bus**
+>
+> Dear Mr Okafor,
+>
+> I am writing to ask whether my daughter, Ruth Danjuma of JSS 2B, can move from the 6.45am bus to the 7.30am bus from Monday 10 May.
+>
+> We moved to Rayfield last week, and the 6.45am bus does not come to our new street. The 7.30am bus stops at the junction beside us. The driver, Mr Pam, tells me that he has two empty seats.
+>
+> I understand that the fare for the second bus is ₦4,000 more each month, and I am ready to pay the difference.
+>
+> I would be grateful for a reply by Thursday 6 May, so that I can arrange her transport for the following week. My number is below.
+>
+> Yours sincerely,
+> Grace Danjuma (Mrs)
+> 0800 000 0000
+
+(Illustrative example.)
+
+![The bus letter drawn as a page with seven numbered parts: 1 the subject says who and what, 2 a name, so the letter ends Yours sincerely, 3 the request comes first with a date, 4 two facts the school can check, 5 the difficulty she has already solved, 6 a polite deadline with a reason, 7 a closing that matches the greeting.](/courses/common-errors-in-nigerian-english/a-letter-part-by-part.svg "Seven parts, about 130 words. Nothing in the letter is there only to sound respectful.")
+
+Look for what is missing. There is no "I humbly wish", no "kind consideration", no "thanks in anticipation". The respect is in the work she has done before asking: she has spoken to the driver, found out the fare and given the school time to answer.
+
 ### Common mistakes
 - Using "Yours sincerely" with "Dear Sir or Madam" (use "Yours faithfully").
 - Writing "Your's" or capitalising "Faithfully".
@@ -898,7 +1083,19 @@ An email subject line should say exactly what the email is about: ✗ "Hello" or
 - Relying on dated formulas such as "Thanks in anticipation".
 
 ### Try it
-Find an old formal letter or email you sent. Rewrite it using modern conventions: a precise subject line, a correct salutation and closing, no dated formulas, no text-speak and correct capitals. List every change you made.
+**1. Spot it.** Match each greeting to its closing: "Dear Sir or Madam", "Dear Dr Musa", "Hello Ngozi". Closings: "Best wishes", "Yours faithfully", "Yours sincerely".
+
+**2. Fix it.** "Subject: URGENT!!! / Dear Mr Bello, Please Find Attached Herewith My Receipt... Thanks in anticipation. Your's Faithfully, Kemi."
+
+**3. Write it.** Write only the subject line for each: (a) you want a refund for a phone that stopped working, (b) you are applying to teach Mathematics, (c) you must move Thursday's meeting.
+
+:::answers Try first, then open the answers
+1. Dear Sir or Madam → Yours faithfully. Dear Dr Musa → Yours sincerely. Hello Ngozi → Best wishes. If you wrote the name, end sincerely.
+2. One good answer: "Subject: Receipt for March rent, Flat 6 / Dear Mr Bello, I have attached my receipt for the March rent. Please let me know if you need anything else. Yours sincerely, Kemi Alade." He is named, so *sincerely*. The subject now says what is inside.
+3. One good set: (a) "Refund request: phone bought 3 April, receipt 2291". (b) "Application: Mathematics teacher". (c) "Thursday's meeting: could we move it to Friday at 2pm?" Each could be answered, or filed, without being opened.
+:::
+
+**For your project:** Write the first draft of your formal letter. Then number its parts, as in the picture. Take out any part that has no job.
 
 ### Key takeaways
 - Use "Yours sincerely" with a name and "Yours faithfully" with "Dear Sir or Madam".
@@ -937,6 +1134,29 @@ Mixing Pidgin into English ("Abeg, the report dey late") is natural in conversat
 
 The skill this course builds is not to stop writing Nigerian English but to **choose**: to know which form you are using and why.
 
+### Study a complete letter: King Eyo Honesty, 1842
+Long before there was a Nigeria, people on this coast were writing English and making it their own. The kings and traders of Calabar kept accounts and wrote letters in it, in a trading English that seamen, merchants and chiefs all understood.
+
+King Eyo Honesty of Creek Town wrote this letter on 1 December 1842. The day before, a British naval officer had settled a treaty with him to stop the selling of slaves. (*Palaver* means trouble or dispute; *Romall* is an Indian cloth; *copper rods* were money.)
+
+> "I am very glad you come and settle treaty proper, and thank you for doing everything right for me yesterday. Long time I look for some Man-of-war, and when French man come I think he want war, and send one canoe to let you know, but too much wind live for him catch Fernando Po, and no one come help me keep treaty as Mr. Blount promise, and when I no give slaves French Man-of-war come make plenty palaver, but I no will. One thing I want for beg your Queen, I have too much man now, I can't sell slaves, and don't know what for do for them. But if I can get some cotton and coffee to grow, and man for teach me, and make sugar cane for we country come up proper, and sell for trade side I very glad. Mr. Blyth tell me England glad for send man to teach book and make we understand God all same white man do. If Queen do so I glad too much, and we must try do good for England always. What I want for dollar side is proper India Romall and copper rods, I no want fool thing, I want thing for trade side, and must try do good for Queen Victoria and all English woman. I hope Queen and young King can live long time proper, and I am, Sir, your friend."
+>
+> (Signed) KING EYO HONESTY
+>
+> *To Commander Raymond, Man-of-War Ship* Spy. *Creek Town, December 1, 1842. Printed in Hope Masterton Waddell, Twenty-Nine Years in the West Indies and Central Africa, 1863, page 664 (public domain).*
+
+An examiner today would mark almost every line. But ask the questions this course has taught you.
+
+- **Who is the reader?** A sea captain who hears this English in every port. He understood it.
+- **What does the writer want?** Seed, a teacher of farming, teachers of "book" and of God, and goods worth having. All of it is there, and none of it is vague.
+- **Does he give reasons?** Yes. He has stopped selling people, so his country must have other work. That is a stronger argument than any grand phrase.
+
+![Bars showing how the words of King Eyo's letter are shared out. Thanks for the treaty, and the good wishes at the end: 37 words. The broken promise and the French ship: 63. Work and trade in place of selling people: 60. Teachers of book and of God: 39. The goods he wants: 36.](/courses/common-errors-in-nigerian-english/what-the-king-asked.svg "Where the words of the letter go.")
+
+In 1846, Hope Waddell and his companions reached Calabar and opened a mission there, with schools. We cannot say how much one letter did. But the king had asked for teachers, in English of his own, and he had been understood.
+
+The lesson is not that rules do not matter. If Eyo had been writing to Parliament, he would have needed a different English, and he might have asked a clerk for it. The lesson is that a letter is judged first by whether its reader knows what is wanted, and why.
+
 ### A final checklist for formal writing
 Before you send any formal document, check:
 
@@ -965,7 +1185,19 @@ The revision is also more **specific**: it names the community, the time and the
 - Removing all Nigerian flavour from creative writing where it belongs.
 
 ### Try it
-Choose one formal letter (to a school, council, bank or employer) and one short story scene with two Nigerian characters. Write both on the same topic (for example, a broken borehole). In the letter, use formal Standard English; in the scene, let the characters speak natural Nigerian English. Note how your choices differ.
+**1. Spot it.** For each piece, say which English you would choose: (a) a petition to the state Ministry of Works, (b) a grandmother speaking in a short story, (c) a poster for a youth meeting in Warri, (d) an email to a university in Canada.
+
+**2. Fix it.** "I humbly wish to crave your kind indulgence to bring to your notice that the undersigned was not paid for March." Make it plain, polite and under fifteen words.
+
+**3. Write it.** Put King Eyo's request for farming help into modern formal English, in two or three sentences. Do not add anything he did not say.
+
+:::answers Try first, then open the answers
+1. (a) and (d) formal Standard English. (b) the English that grandmother would really speak. (c) is open. Pidgin may be exactly right for a poster in Warri, if the people you want will be glad to read it.
+2. One good answer: "I have not yet been paid for March. Could you please look into it?" That is fourteen words, and it asks for something, which the first version never did.
+3. One good answer: "I have many people who need work, now that I no longer sell slaves. If you could send me cotton and coffee to plant, and someone to teach me how to grow them and sugar cane well enough to sell, I would be very glad." Compare the two. Yours is easier for a stranger today. His sounds more like a man.
+:::
+
+**For your project:** Finish your letter and your report. Read both aloud. Wherever you would be embarrassed to say the words to the person's face, make them plainer.
 
 ### Remember it
 ![Memory chart in pairs: Ten pairs to know by heart. Columns: Often heard, Standard form. discuss about it, discuss it; The meeting will hold, will take place; furnitures, furniture; an advice, some advice; borrow me a pen, lend me a pen; I am hearing you, I can hear you; reply me, reply to me; off the light, turn off the light; I and my wife, my wife and I; return back, return.](/courses/common-errors-in-nigerian-english/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -976,54 +1208,54 @@ Choose one formal letter (to a school, council, bank or employer) and one short 
 - Keep Pidgin out of formal writing; use it deliberately in creative writing.
 - The goal is choice: know which English you are using, and why.
 ### Quiz
-? Which spelling is correct?
-- Acommodation
-- Accomodation
-- Accommadation
-* Accommodation
-> Accommodation has a double "c" and a double "m".
-? Why do sound-alike errors such as "live" for "leave" often slip through?
-- Because they are both correct in all settings
-* Because a spell checker accepts any correctly spelt word
-- Because dictionaries list them as the same word
-- Because they only occur in handwriting
-> Both words are real words, so the checker does not flag them.
-? Which pair shows British spelling?
-- Colour and program (for an event)
-- Color and programme
-* Colour and programme
-- Color and program
-> British English uses "colour" and "programme" for an event.
-? Which closing goes with "Dear Sir or Madam"?
-* Yours faithfully
-- Yours Faithfully
-- Yours sincerely
-- Your's faithfully
-> "Yours faithfully" is used when you do not know the reader's name.
-? Which is the modern replacement for "Please find attached herewith"?
-* I have attached
-- Kindly see the herewith attachment
-- Thanks in anticipation
-- Please find attached herewith enclosed
-> Plain phrasing such as "I have attached" is modern and clear.
-? Which sentence is in plain, polite modern formal English?
-- I humbly wish to crave your kind indulgence
-- I wish to bring to your notice
-* I am writing to ask whether you could help
-- Your humble servant begs to inform you
-> Modern formal English is polite and direct, not grand.
-? Where is Nigerian Pidgin most appropriate in writing?
-- In a report to an international donor
-* In dialogue for a story set in Nigeria
-- In a job application
-- In a WAEC essay
-> Pidgin is natural in creative writing that portrays real Nigerian speech.
-? What is the main skill this course builds?
-- Memorising a list of grammar rules
-- Removing all Nigerian words from every piece of writing
-- Writing only in American English
-* Choosing the right form of English for each reader and setting
-> The aim is to know which English you are using and why.
+? Which word is spelt correctly?
+- accomodation
+* accommodation
+- acommodation
+- accommadation
+> Two c's and two m's: room for all of them.
+? The spell checker passes "We leave in Enugu, on Zik Avenue." Why?
+- Because the sentence is right
+- Because Zik is not in its dictionary
+- Because it was set to American English
+* Because "leave" is a real word, though the wrong one
+> A checker knows spelling. It may not know what you meant.
+? A letter begins "Dear Mr Lawal". How should it end?
+- "Yours faithfully,"
+- "Your's sincerely,"
+* "Yours sincerely,"
+- "Your humble servant,"
+> A name takes sincerely.
+? Which subject line helps the reader most?
+- "Urgent and important!!!"
+- "Good morning sir"
+* "Leaking roof, Primary 3: request for repair"
+- "Complaint letter from a very concerned parent of the school"
+> It says what, where and what is wanted.
+? In the bus letter, why does Mrs Danjuma mention the ₦4,000?
+* To answer the school's next question before it is asked
+- To show that she can afford the school
+- To complain about the price of transport
+- To make the letter longer and more respectful
+> She has already solved the difficulty the school would raise.
+? What makes King Eyo's letter effective for its reader?
+* It says plainly what he wants, and why
+- It follows the rules of Standard English
+- It hides what he wants until the end
+- It uses the grand phrases of the court
+> The captain knew that English, and nothing in the request was vague.
+? A letter to a bank ends, "Remain blessed in the Lord's vineyard." What is the best advice?
+- Keep it, and add a verse for strength
+* Leave it out; use "Yours faithfully"
+- Translate it into Latin
+- Move it to the subject line
+> Keep religious formulas for readers who share them.
+? "The undersigned was not in receipt of the parcel." What is the plain version?
+- "The above-named has not received same."
+- "I am not in receipt of the said parcel as at now."
+- "The parcel was not received by the undersigned."
+* "I have not received the parcel."
+> Say who, and say what.
 
 @assignment Capstone project: a formal letter and report free of common errors
 Show that you can recognise and correct common Nigerian English errors and write confident formal Standard English. Submit everything as one document.
@@ -1042,90 +1274,90 @@ All work must be your own; do not use AI tools to write, correct or rewrite any 
 **Model extract (corrected passage):** "Dear Mrs Okeke, I am writing to let you know that the PTA meeting will take place the day after tomorrow at 4pm. My colleagues and I have discussed the need for new furniture, and we would like to request your approval. Please reply when you can. Thank you for your help. Yours sincerely," (Illustrative example.)
 
 @final
-? Which statement best describes Nigerian English?
-- The same as Nigerian Pidgin
-* A recognised variety of English that suits some settings and not others
-- A form of English used only in speech
-- A collection of errors that should always be corrected
-> Nigerian English is a variety; the question is which setting it suits.
-? Which sentence is correct in formal Standard English?
-- The seminar will held in the main hall
-- The seminar will hold in the main hall
-- The seminar will be holding in the main hall
-* The seminar will take place in the main hall
-> Events take place or are held; "hold" needs an object.
-? Which sentence is correct?
-* She went to Abuja last week
-- She had gone to Abuja last week yesterday
-- She has went to Abuja last week
-- She has travelled to Abuja last week
-> A finished past time takes the past simple.
-? Which noun phrase is correct?
-- Two equipments
-- Some luggages
-* Some useful information
-- Many advices
-> "Information" is uncountable.
-? "He is a staff of the bank" should be:
-- He is a staff at the bank
-- He is a staffs of the bank
-* He works for the bank
-- He is one of the staff of the bank's staffs
-> One worker is an employee or a member of staff.
-? Which sentence is correct?
-* The chairman emphasised the need for unity
-- They could not cope up with the work
-- We need to discuss about the budget
-- Members requested for a meeting
-> "Emphasise" takes a direct object; the others add unneeded words.
-? Which preposition is correct: "We congratulate you ___ your promotion"?
-- With
-- For
-- At
-* On
-> In Standard English, we congratulate someone on an achievement.
-? Which is the best formal equivalent of "Please on the generator"?
-- Please on to the generator
-* Please switch on the generator
-- Please on-switch the generator
-- Please put the generator on-on
-> "On" is not a verb; we switch on or turn on.
-? What should you write instead of "Please borrow me ₦2,000"?
-- Please borrow ₦2,000 to me
-- Please borrow me from ₦2,000
-- Please lend ₦2,000 from me
-* Please lend me ₦2,000
-> You lend to someone and borrow from them.
-? Which expression is redundant?
-- To date
-* Revert back
-- Reply
-- Return
-> "Revert" already means to go back.
-? Which sentence is correctly spelt?
-- The commitee will seperate the items
-- The committe will separate the items
-* The committee will separate the items
-- The commitee will separete the items
-> Committee has double m, t and e; separate has "a rat" in the middle.
-? Which closing goes with "Dear Mr Bello"?
-* Yours sincerely
-- Your's sincerely
-- Thanks in anticipation
-- Yours faithfully
-> "Yours sincerely" is used when you address the reader by name.
-? Which version is plain, polite and modern?
-* I would be grateful if you could approve my request
-- I humbly crave your kind indulgence to approve my request
-- It is pertinent to bring to your notice my request
-- The undersigned humbly begs for approval
-> Politeness comes from courtesy and clarity, not grand phrases.
-? When is "next tomorrow" a suitable choice?
-- In a report to an overseas donor
-- In a job application
-* In dialogue for a Nigerian character
-- In a WAEC essay
-> Nigerian expressions suit dialogue and informal writing for Nigerian readers.
+? "The harvest will hold on Sunday." Which is the best correction for a formal notice?
+- "The harvest is holding on Sunday."
+- "The harvest shall hold on Sunday."
+- "The harvest will be holding up on Sunday."
+* "The harvest will take place on Sunday."
+> Events take place or are held.
+? Which writer has made the wisest choice?
+- A student who writes Pidgin in a WAEC letter to the governor
+- A clerk who writes "next tomorrow" to a supplier in Leeds
+* A novelist whose Warri mechanic speaks Pidgin
+- An editor who changes every "agbada" to "gown"
+> The right English is the one that suits the reader and the setting.
+? "He told me that she is coming," writes a man about his father. The reader is confused. What should be checked first?
+* Whether "she" is the right pronoun
+- The tense of "told"
+- The spelling of "coming"
+- The missing question tag
+> He and she often change places in second-language writing.
+? "I have graduated in 2022." Why is this wrong?
+- Graduate needs a preposition before a year
+- The year should be written in words
+- "Have" should be "had"
+* A finished date cannot go with "have"
+> Write "I graduated in 2022."
+? "The hospital has 40 staffs, and one of the nurse is a clergy." How many nouns need repair?
+- One
+* Three: staff, nurses, member of the clergy
+- Two: staff and nurses
+- None, in British English
+> Staff and clergy name groups, and one of needs a plural.
+? Which sentence uses its prepositions correctly?
+- "We congratulated him for his promotion and discussed about the party."
+- "The delay resulted to a loss, on the long run."
+* "The delay resulted in a loss, and he is angry with us."
+- "She is married with a doctor and is angry on me."
+> Result in, and angry with a person.
+? "Myself, Uche and Bala went." What is the standard form?
+- "I, Uche and Bala went."
+* "Uche, Bala and I went."
+- "Me, Uche and Bala went."
+- "Uche, Bala and myself went."
+> Others first, and I as the subject.
+? "Its a pity the club lost it's coach." What is right?
+* "It's a pity the club lost its coach."
+- "Its a pity the club lost its coach."
+- "It's a pity the club lost it's coach."
+- "Its' a pity the club lost its coach."
+> It's means it is. Its means belonging to it.
+? Which is the shortest version that loses nothing? "At this point in time, each and every member should endeavour to pay on a daily basis."
+* "Every member should pay daily."
+- "Pay."
+- "Members should pay now."
+- "All and sundry should pay each day at this time."
+> Who, what and how often are all still there.
+? "Dear Sir or Madam … Yours sincerely, Amaka." What is wrong?
+- "Dear Sir or Madam" is no longer allowed
+* With no name, it should end "Yours faithfully"
+- "Yours" needs an apostrophe
+- She should have signed with her surname only
+> No name: faithfully. A name: sincerely.
+? A donor in Oslo reads, "The director is not on seat; he will revert." What will she probably miss?
+- That the letter is polite
+- That there is a director
+* That he is out, and will reply
+- That his chair has been taken away from the office
+> Both phrases have local meanings. Use "is away" and "will reply".
+? Your log shows "discuss about" five times and "embarass" once. What should you practise first?
+- "embarrass", because spelling is easier to fix
+- Both for the same number of minutes
+- Neither, since you now know about them
+* "discuss", because it keeps coming back
+> Work on the error that costs you most often.
+? King Eyo wrote, "I no want fool thing, I want thing for trade side." What would formal English keep?
+- The word order, because he was a king
+* The meaning: useful goods for trade, not trinkets
+- The word "fool", because it is English
+- Nothing, since the letter has many errors
+> Change the form if the reader needs it. Never lose the meaning.
+? You have corrected a friend's application letter. What should you do about the errors you found?
+* Show her each one, with the reason
+- Fix them silently, so that she is not embarrassed
+- Tell her that her English is poor
+- Send the letter for her
+> With the reason, she can correct the whole family of errors next time.
 
 @reading
 - David Jowitt, Nigerian English Usage: An Introduction

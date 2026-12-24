@@ -7,6 +7,7 @@ The upgrade file holds blocks. Each starts with a line "=== kind | where":
   === end | Lesson | ### Head     puts the text at the end of that heading's section
   === replace | Lesson            first line(s) up to "--->" are the old text, the rest the new
   === header | @key               replaces one header line
+  === append | @key               adds words to the end of one header line
   === quiz | 1                    replaces the quiz of module 1
   === lesson | 1                  adds a whole new lesson at the end of module 1
   === assignment / === final / === reading   replace the whole part
@@ -53,6 +54,9 @@ for block in re.split(r"^=== ", open(up, encoding="utf8").read(), flags=re.M)[1:
             if kind == "after": body = body[:h] + "\n" + text + "\n\n" + body[h:].lstrip("\n")
             if kind == "end": body = body[:e].rstrip("\n") + "\n\n" + text + "\n\n" + body[e:]
         src = src[:a] + body + src[b:]
+    elif kind == "append":
+        assert len(re.findall(rf"^{where[0]} .*$", src, re.M)) == 1, where[0]
+        src = re.sub(rf"^({where[0]} .*)$", lambda m: m[1] + " " + text, src, flags=re.M)
     elif kind == "header":
         assert len(re.findall(rf"^{where[0]} .*$", src, re.M)) == 1, where[0]
         src = re.sub(rf"^{where[0]} .*$", lambda _: text, src, flags=re.M)

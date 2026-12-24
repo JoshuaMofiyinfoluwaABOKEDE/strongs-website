@@ -3,9 +3,10 @@
 @category foundations
 @level Foundation
 @effort 2–3 hours a week
-@hours 10–12 hours
+@hours 14–16 hours
+@standard 2
 @summary Prepare for the English composition tasks of the West African and Nigerian school-leaving examinations: understand how essays are marked, choose and read questions well, write letters, speeches, articles, reports, stories, descriptions and arguments in the expected forms, and plan, write and check under time pressure.
-@about Every year hundreds of thousands of Nigerian candidates sit the English Language papers of the West African Senior School Certificate Examination (WASSCE) and the NECO Senior School Certificate Examination, and many also sit JAMB's Use of English. The essay section often decides whether a candidate earns the credit they need. Yet many candidates lose marks not because they cannot write, but because they misread the question, ignore the required format, run out of time or scatter small errors across the page. This course prepares you for the composition tasks of these examinations. You will learn what each examination tests and how essays are usually marked for content, organisation, expression and mechanical accuracy. You will practise each common composition type: letters, speeches, debates, articles, reports, narrative, descriptive, argumentative and expository essays. You will learn to plan and manage your time, avoid the errors that cost the most marks, and build a practice routine with past questions. Examination details change, so the course also shows you how to check the current syllabus for yourself.
+@about Every year hundreds of thousands of Nigerian candidates sit the English Language papers of the West African Senior School Certificate Examination (WASSCE) and the NECO Senior School Certificate Examination, and many also sit JAMB's Use of English. The essay section often decides whether a candidate earns the credit they need. Yet many candidates lose marks not because they cannot write, but because they misread the question, ignore the required format, run out of time or scatter small errors across the page. This course prepares you for the composition tasks of these examinations. You will learn what each examination tests and how essays are usually marked for content, organisation, expression and mechanical accuracy. You will practise each common composition type: letters, speeches, debates, articles, reports, narrative, descriptive, argumentative and expository essays. You will learn to plan and manage your time, avoid the errors that cost the most marks, and build a practice routine with past questions. Examination details change, so the course also shows you how to check the current syllabus for yourself. Every lesson has a chart, layout or marked-up text, and three exercises with answers you open after trying. You will study the complete petition that Olaudah Equiano, who was born in Igboland, handed to the Queen of England in 1788, and a finished 450-word examination letter marked under the four areas.
 @audience SS2 and SS3 students, private candidates, repeating candidates, adult learners preparing for school-leaving examinations, and teachers, parents and tutors who prepare them.
 @prerequisites None: open to everyone. Builds on: The Paragraph: Unity, Coherence and Flow. Leads to: Formal and Informal Letters. Related: Narrative and Descriptive Writing; Argumentative and Persuasive Essays; Nigerian English: Usage, Variation and International Communication.
 @objectives
@@ -63,6 +64,8 @@ The essay task normally states a minimum length; for WASSCE it has for many year
 ### Worked example: a candidate who prepared wisely
 Amina, an SS3 student in Gombe, began her preparation by downloading the current syllabus and collecting five years of past questions. (Illustrative example.) She listed every composition question by type and found that letters and speeches appeared every year, articles nearly every year, and stories less often. She practised the frequent types first, while still preparing for every type. Her preparation was focused because it was based on the real examination.
 
+![Bars counting the kinds of composition Amina found in five years of past papers. Formal letter 5 years out of 5, informal letter 5, speech or debate 5, article 4, story 3, argumentative essay 3, report 2, description 1.](/courses/composition-for-secondary-school-leavers-waec-neco-jamb/five-years-of-papers.svg "What Amina's list told her. (Illustrative figures: make your own from real papers.)")
+
 ### Common mistakes
 - Preparing from rumours and "expo" claims instead of the official syllabus.
 - Ignoring the required length.
@@ -70,7 +73,19 @@ Amina, an SS3 student in Gombe, began her preparation by downloading the current
 - Assuming JAMB tests nothing that writing practice can help with.
 
 ### Try it
-Find the current English Language syllabus for the examination you will sit. Write down: the papers and sections, the time for the essay paper, the required essay length and the number of essay questions you must answer. Collect at least three past composition question sets and list the types of essay they include.
+**1. Spot it.** Which source should you trust for this year's essay length: (a) a forwarded message that says "WAEC has reduced it to 300", (b) your uncle, who passed in 2009, (c) the current syllabus?
+
+**2. Fix it.** A candidate says, "I only practise stories, because stories are my best." Look at Amina's chart. What would you tell him?
+
+**3. Write it.** For the examination you will sit, copy down four facts from the current syllabus: the papers, the time for the essay paper, the essay length and how many essays you must write. Beside each, write the page or web address where you found it.
+
+:::answers Try first, then open the answers
+1. (c). Your uncle may well be right, but syllabuses change. The forwarded message may be a mistake or a trick. If one of them turns out to be true, the syllabus will say so.
+2. One good answer: "In those papers there was a letter every year and a story in only three years out of five. Keep your stories, but if there is no story question on the day, you need two other kinds that you can write well."
+3. If you could not find one of the four, that is the most useful thing you learned today. Ask your English teacher this week, not in the month of the examination.
+:::
+
+**For your project:** Your four facts are the beginning of item 1, the syllabus summary.
 
 ### Key takeaways
 - Know which examinations you will sit and what each English paper involves.
@@ -92,6 +107,8 @@ Composition in WASSCE has long been marked under four headings, and NECO uses a 
 | Mechanical accuracy | 10 | Grammar, spelling, punctuation, capital letters; marks are deducted for errors |
 
 Check the current marking guide with your teachers; figures may change. But the four areas have been stable for a long time and give you a clear target.
+
+![A bar of 50 marks split into four parts: content 10, organisation 10, expression 20, mechanical accuracy 10. Below it, two candidates out of 50. Tola: content 8, organisation 8, expression 13, accuracy 2, total 31. Sani: content 7, organisation 9, expression 13, accuracy 7, total 36.](/courses/composition-for-secondary-school-leavers-waec-neco-jamb/where-fifty-marks-go.svg "The same quality of expression, five marks apart. (Illustrative scores, using the division above.)")
 
 ### Content: say the right things
 Content marks reward relevance and development. Examiners ask: Has the candidate answered this question, for this audience, with enough good points? A beautifully written essay on the wrong topic scores poorly. Three to five well-developed points usually earn more than ten undeveloped ones.
@@ -127,7 +144,19 @@ Errors: "Their" (should be "There"), "alot" (should be "a lot"), comma splice (s
 - Writing far beyond the required length and multiplying errors.
 
 ### Try it
-Take a composition you wrote recently. Mark it yourself under the four areas, using the table above. For mechanical accuracy, underline every error and count them. Set one target for each area for your next composition.
+**1. Spot it.** Look at Tola's and Sani's scores in the picture. Tola had slightly better ideas. Where did he lose the lead?
+
+**2. Fix it.** "My name is Ngozi, I am in SS3, we was asked to wrote about our town." Find four errors, and write the sentence again.
+
+**3. Write it.** Mark your last composition under the four headings. Beside each mark, write one reason that begins with "because".
+
+:::answers Try first, then open the answers
+1. In mechanical accuracy: 2 against 7. His ideas earned him one mark more. His errors cost him five. Ten quiet minutes of checking would have been worth more to him than another page.
+2. Two comma splices, *was* for *were*, and *wrote* for *write*. One good answer: "My name is Ngozi, and I am in SS3. We were asked to write about our town."
+3. A useful reason points to a place on the page: "Organisation 6, because my third paragraph has two different ideas in it." If your reason is only "because it was not very good", look again until you can point.
+:::
+
+**For your project:** Keep the four headings beside you. You will use them on all three timed compositions.
 
 ### Key takeaways
 - Compositions are commonly marked for content, organisation, expression and mechanical accuracy.
@@ -183,6 +212,8 @@ Question: "As the senior prefect of your school, write a speech to be delivered 
 
 A candidate who writes a story about their own school days, however vivid, has missed the question.
 
+![An examination question marked up with four kinds of underline. The words As the senior prefect of your school and write a speech are marked type. Graduating students is marked audience. Reminding and advising are marked purpose. The school's values and how to face life after secondary school are marked content, numbered one and two.](/courses/composition-for-secondary-school-leavers-waec-neco-jamb/question-taken-apart.svg "Two minutes with a pencil. Everything the examiner will look for is in the question itself.")
+
 ### Questions based on a situation
 Some questions set a situation: "Your school is planning to stop the use of mobile phones on campus. Write a letter to the principal…" Read the situation as carefully as the task. It tells you who you are (a student), whom you are writing to (the principal), and what has happened (a planned ban). Use those details in your composition; candidates who ignore the situation and write generally lose content marks.
 
@@ -193,7 +224,19 @@ Some questions set a situation: "Your school is planning to stop the use of mobi
 - Forcing a memorised essay onto a different question.
 
 ### Try it
-Take three composition questions from a past paper. For each, underline and label the type, audience, purpose and content requirements. Then decide which one you would choose and write two sentences explaining why.
+**1. Spot it.** "Write a letter to your friend in another town, telling him two things you like about your new school and one thing you would change." How many separate things must the letter contain?
+
+**2. Fix it.** For that question, a candidate wrote three warm paragraphs about her new school's library, teachers and football field. She said nothing else. What has she lost, and what one paragraph would save it?
+
+**3. Write it.** Take one real past question. Copy it out and underline type, audience, purpose and content. Then write your first sentence, in the right register.
+
+:::answers Try first, then open the answers
+1. Three: two things you like, and one you would change. The numbers are instructions, not suggestions.
+2. She has given three things she likes and no change at all, so part of the question is unanswered, and content marks go with it. One paragraph on what she would change, such as the time the gate closes, would save it. She could drop one of the three to make room.
+3. Test your first sentence. Could it only belong to this question? "I am writing to tell you about something" could begin any letter. "You will not believe it, but my new school has a goat that comes to assembly" could begin only one. (Illustrative example.)
+:::
+
+**For your project:** Do this for three questions from one past paper. That is item 2.
 
 ### Key takeaways
 - Read all the options before choosing.
@@ -202,54 +245,54 @@ Take three composition questions from a past paper. For each, underline and labe
 - Prepare ideas and formats, never memorised essays.
 
 ### Quiz
-? Which examination's English paper has no essay section?
-- WASSCE
-- NECO SSCE
-* JAMB UTME Use of English
-- None of them
-> JAMB's Use of English uses computer-based multiple-choice questions.
-? Where should a candidate find the current essay length and time allowed?
-- In a social media post about "expo"
-* In the examination body's current syllabus and official past papers
-- From an old handout without a date
-- By guessing from last year's experience
-> Official sources give the current requirements.
-? Which marking area usually carries the most marks in WASSCE composition?
-- Content
-- Organisation
-* Expression
+? A post online says this year's essay question has leaked. What should you do?
+- Prepare that topic and one other, to be safe
+- Memorise a full answer in case it is true
+* Ignore it, and go on with your practice plan
+- Send it to your friends so that they can check
+> It is dishonest if true and a waste of time if false.
+? Musa will sit only JAMB's UTME. Is composition practice useless to him?
+- Yes, the examination has no English paper
+* No, he is tested on sentences, vocabulary and reading
+- Yes, he should read only past answers
+- No, since he must also write a letter in the examination hall
+> There is no essay, but the questions test what writing teaches.
+? A candidate's essay is well written, but it is about a different topic. Where does it lose most directly?
 - Mechanical accuracy
-> Expression has commonly carried 20 of the 50 marks.
-? Correct letter format mainly earns marks for:
-- Content
-* Organisation
-- Mechanical accuracy
-- Expression
-> Format and paragraphing fall under organisation.
-? Why can writing far beyond the required length lower a score?
-- Examiners do not read long essays
-* More writing usually means more errors, and errors are counted
-- Long essays are disqualified
-- It reduces the content mark automatically
-> Careful writing at the required length is safer.
-? What are the four key elements to find in a question?
-* Type, audience, purpose and content
-- Title, date, address and signature
-- Introduction, body, conclusion and length
-- Grammar, spelling, punctuation and handwriting
-> These decide what and how you write.
-? A question asks you to describe your school and tell your friend about holiday plans. What must you do?
-- Describe the school only
-- Discuss holiday plans only
-* Address both the school and the holiday plans
-- Choose whichever part you prefer
-> Every part of the question carries content marks.
-? Why should you not memorise and reproduce a whole essay?
-- Memorising is forbidden by law
-* It rarely fits the actual question, so much of the content becomes irrelevant
-- Examiners only accept new handwriting
-- It makes the essay too short
-> Prepare ideas and formats, not whole essays.
+- Handwriting
+* Content
+- Spelling
+> Content rewards answering this question.
+? "We was happy, they gave us rice we ate it." How many corrections does it need to become standard?
+* At least three
+- One
+- Two
+- None, because the meaning is clear
+> Was, the comma splice, and the missing join or full stop before "we ate it".
+? One essay has 700 words and 30 errors. Another, equally good, has 470 words and 9. The required length is 450. Which is wiser?
+- The first, because long essays earn more
+- The first, since nobody counts errors past 450 words
+- Neither, because both are over the limit
+* The second: errors are counted, and it is long enough
+> Reach the length comfortably, then use the time to check.
+? "Write a letter to your principal stating three effects of noise and suggesting two solutions." Ada gives five effects. What is missing?
+* The two solutions
+- A story about noise
+- A sixth effect
+- The principal's nickname
+> The numbers in the question are instructions.
+? Which question should you choose?
+- The one your friend is choosing
+- The one at the top of the page
+- The one with the shortest wording, since it must be the easiest
+* The one whose form you know and for which you have enough ideas
+> Ask the four questions about every option before you decide.
+? "Hello my guy, how body?" In which composition could this opening be right?
+- A semi-formal letter to a pastor
+* None in the examination, unless a character says it in a story
+- A formal letter to an editor
+- An article for the school magazine, if the readers are all students
+> Even an informal letter in the examination uses correct English.
 
 # Functional compositions | Letters, speeches and debates, articles and reports.
 ## Letters in the examination | 2 John 1:12; Acts 15:23
@@ -287,6 +330,8 @@ No recipient's address and no title in an informal letter.
 ### Semi-formal letter format
 Like the informal letter (writer's address and date; no recipient's address in most school conventions), but with a respectful salutation ("Dear Uncle Bayo," "Dear Pastor Ade,"), a polite tone and a subscription such as "Yours sincerely," followed by full name.
 
+![Two letters drawn as pages side by side. The formal letter shows, from the top: writer's address and date at the right, recipient's title and address at the left, Dear Sir, a heading, the body, and Yours faithfully with signature and full name. The informal letter shows only the writer's address and date at the right, Dear Tunde, the body, and Your friend with a first name.](/courses/composition-for-secondary-school-leavers-waec-neco-jamb/two-layouts.svg "Four things in the formal letter that the informal letter does without: a second address, a heading, a signature and a surname.")
+
 ### Common content patterns
 - Formal complaint: state the problem, give evidence and effects, suggest solutions, close courteously.
 - Application: state the post or opportunity, give qualifications, express willingness, request an interview or response.
@@ -299,6 +344,39 @@ Strong: "I write to draw your attention to the dangerous state of the road leadi
 
 The strong opening states the subject and the request at once.
 
+### Study a complete formal letter: Olaudah Equiano, 1788
+Olaudah Equiano wrote that he was born in a village called Essaka, in Igbo country. He was sold into slavery as a boy, bought his own freedom, and became one of the best-known writers in London, where he was also called Gustavus Vassa. On 21 March 1788 he handed this petition to Queen Charlotte. Parliament was then arguing about the slave trade.
+
+> "Madam,
+>
+> Your Majesty's well known benevolence and humanity emboldens me to approach your royal presence, trusting that the obscurity of my situation will not prevent your Majesty from attending to the sufferings for which I plead.
+>
+> Yet I do not solicit your royal pity for my own distress; my sufferings, although numerous, are in a measure forgotten. I supplicate your Majesty's compassion for millions of my African countrymen, who groan under the lash of tyranny in the West Indies.
+>
+> The oppression and cruelty exercised to the unhappy negroes there, have at length reached the British legislature, and they are now deliberating on its redress; even several persons of property in slaves in the West Indies, have petitioned parliament against its continuance, sensible that it is as impolitic as it is unjust—and what is inhuman must ever be unwise.
+>
+> Your Majesty's reign has been hitherto distinguished by private acts of benevolence and bounty; surely the more extended the misery is, the greater claim it has to your Majesty's compassion, and the greater must be your Majesty's pleasure in administering to its relief.
+>
+> I presume, therefore, gracious Queen, to implore your interposition with your royal consort, in favour of the wretched Africans; that, by your Majesty's benevolent influence, a period may now be put to their misery; and that they may be raised from the condition of brutes, to which they are at present degraded, to the rights and situation of freemen, and admitted to partake of the blessings of your Majesty's happy government; so shall your Majesty enjoy the heartfelt pleasure of procuring happiness to millions, and be rewarded in the grateful prayers of themselves, and of their posterity.
+>
+> And may the all-bountiful Creator shower on your Majesty, and the Royal Family, every blessing that this world can afford, and every fulness of joy which divine revelation has promised us in the next.
+>
+> I am your Majesty's most dutiful and devoted servant to command,
+> Gustavus Vassa, The Oppressed Ethiopean."
+>
+> *From The Interesting Narrative of the Life of Olaudah Equiano, 1789 (public domain). The word "negroes" was usual then; today write "Africans" or "Black people".*
+
+You would not use this English in WAEC. Kings and queens were addressed that way, and it is more than two hundred years old. But look at the order.
+
+1. **Who the reader is, and why he dares to write.** One sentence.
+2. **What it is about, and that it is not for himself.**
+3. **The facts, with a surprise:** even some slave owners have asked for a change.
+4. **Why this reader:** she is known for helping, and here the need is greatest.
+5. **The request:** speak to the King, so that the trade in misery ends.
+6. **A courteous close.**
+
+That is your letter to the local government chairman: who I am, the problem, the proof, why you, what I ask, thank you. Your English will be plainer, and your addresses will be in the right place. The bones are the same.
+
 ### Common mistakes
 - Putting the recipient's address in an informal letter, or leaving it out of a formal one.
 - Using slang or abbreviations ("u", "pls") in any examination letter.
@@ -306,7 +384,19 @@ The strong opening states the subject and the request at once.
 - Spending three paragraphs on greetings in an informal letter before reaching the purpose.
 
 ### Try it
-Write the full layout (addresses, date, salutation, title if needed, opening sentence, closing and subscription) for: (a) a letter to your local government chairman about a broken borehole; (b) a letter to your cousin abroad about your examination preparations; (c) a letter to your former teacher thanking her for her support.
+**1. Spot it.** Three things are wrong with this informal letter: it has the friend's address on the left, it is headed "MY NEW SCHOOL", and it ends "Yours faithfully, Musa Ibrahim". Say what each should be.
+
+**2. Fix it.** "I am writing this letter to complain bitterly about a very serious issue which is disturbing us in this community." Write an opening that names the place, the problem and the request. Invent the details.
+
+**3. Write it.** Write the full layout, but not the body, of a letter to your local government chairman about a broken borehole.
+
+:::answers Try first, then open the answers
+1. Leave the friend's address out. Leave the heading out. End with "Your friend, Musa": first name only.
+2. One good answer: "I write to inform you that the only borehole in Angwan Rimi has not worked since 4 January, and to ask the council to repair it." (Illustrative example.) After this sentence the chairman could already act.
+3. Check yours against the picture: your address and the date at the right; "The Chairman", the council and the town at the left, lower down; "Dear Sir," or "Dear Madam,"; a heading such as "BROKEN BOREHOLE AT ANGWAN RIMI"; space for the body; "Yours faithfully,"; a signature; your full name. Eight things. Any one of them left out is a mark thrown away.
+:::
+
+**For your project:** If your functional composition is a letter, draw its layout now, before you write a word of it.
 
 ### Key takeaways
 - Know the three kinds of letter and their registers.
@@ -358,6 +448,8 @@ Examination speeches come in many occasions: a send-forth ceremony, a prize-givi
 ### Length and balance in a debate
 In a 450-word debate speech, the vocatives and introduction should be brief, about 60–80 words, so that most of the space goes to three or four well-developed arguments and a short rebuttal. A debate that spends half its length on greetings has little room left to win the argument.
 
+![Two debate speeches of 450 words drawn as bars. In the first, greetings and introduction take 190 words, arguments 220, answering the other side none, and the close 40. In the second, greetings and introduction take 70, arguments 270, answering the other side 70, and the close 40.](/courses/composition-for-secondary-school-leavers-waec-neco-jamb/debate-by-the-word.svg "Both speeches have 450 words. Only one of them argues with anybody.")
+
 ### Common mistakes
 - Leaving out the vocatives, or listing them in a confused order.
 - Writing a speech in the style of an essay with no direct address.
@@ -365,7 +457,19 @@ In a 450-word debate speech, the vocatives and introduction should be brief, abo
 - Forgetting to thank the audience at the end.
 
 ### Try it
-Write the vocatives, introduction and conclusion (150–200 words) for each: (a) a speech as the head girl or head boy at your school's prize-giving day on the importance of hard work; (b) a debate speech supporting or opposing the motion "Social media does more harm than good to students".
+**1. Spot it.** A debater opposes the motion "Day schools are better than boarding schools." In paragraph three he writes, "Although day students also have better food and see their parents every day, which is very important." What has he done?
+
+**2. Fix it.** Turn that sentence into a rebuttal that helps his own side.
+
+**3. Write it.** Write the first forty words of a send-forth speech to your seniors, after the vocatives. No "I am very happy to be here".
+
+:::answers Try first, then open the answers
+1. He has made two points for the other side and answered neither. The sentence is not even finished. A judge would give the other team the marks.
+2. One good answer: "My opponents will say that day students see their parents every day. But many of them reach home after dark, eat and sleep. A boarder writes home, and has his evenings for his books." He names the point, then takes it away.
+3. One good answer: "Six years ago, most of you came through that gate crying. I know, because my brother was one of you. Today some of us will cry, and you will be the ones walking out smiling. Before you go, we want to say three things." (Illustrative example.) It is forty-four words, and the listener wants the three things.
+:::
+
+**For your project:** If you chose a speech or a debate, count the words in each part and compare them with the second bar.
 
 ### Key takeaways
 - Speeches need vocatives, a clear purpose, direct address and a closing thanks.
@@ -421,6 +525,11 @@ The introduction states what, when and where, and previews the report.
 ### Writing for a school magazine or newspaper
 When the question names a publication, think about its readers. A school magazine is read by students, teachers and parents; a national newspaper by adults across the country. Choose examples and vocabulary they will recognise. For a newspaper, avoid school slang and explain any local terms. For a school magazine, examples from assemblies, sports and classrooms will connect with readers.
 
+### Keep your feelings out of a report
+![A paragraph from a report, marked up. It reads: On Tuesday 14 March at about 8.15 pm a fire broke out in Room 6. The words it was the most terrible night of my life are struck out. The matron, Mrs Bala, switched off the light at the meter. The words like a true heroine are struck out. Four mattresses were burned. Nobody was hurt. The words we thank God, for the wicked fire was defeated, are struck out.](/courses/composition-for-secondary-school-leavers-waec-neco-jamb/facts-not-feelings.svg "What stays is what the principal needs in order to act.")
+
+The struck-out words are not bad words. In a letter to a friend, or a story, they might be the best ones. The principal has different questions. When? Where? Who did what? What was lost? What must we change?
+
 ### Midpoint review: share your work so far
 You are halfway to your final project, "A timed examination portfolio". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your plan so far, and one finished part of the project. Take out names and private details first.
 
@@ -439,7 +548,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Leaving out recommendations at the end of a report.
 
 ### Try it
-Write the title, introduction and conclusion for: (a) an article for your school magazine on "How to Prepare for Examinations"; (b) a report to your principal on the inter-house sports competition. Each should be 120–180 words.
+**1. Spot it.** Article or report? (a) "Have you ever fallen asleep on your Biology notes?" (b) "The competition began at 9.20 a.m., eighty minutes late." (c) "I recommend that the generator be serviced before each event."
+
+**2. Fix it.** From a report: "The food was horrible and it finished very fast and people were annoyed, honestly it was a disgrace." Rewrite it with facts. Invent the numbers and say that you did.
+
+**3. Write it.** Write a title and one opening sentence for an article on preparing for examinations. Your title may not contain the words *importance*, *tips* or *how to*.
+
+:::answers Try first, then open the answers
+1. (a) article: it talks to a reader. (b) report. (c) report: only a report recommends in this way, at the end, to somebody who can act.
+2. One good answer: "Food was cooked for 200, but about 260 people came. It was finished by 1.30 p.m., and some of the visiting athletes were not served." (Invented figures.) Now the principal can see what to do next year: count the visitors.
+3. One good answer: "The Night Before Is Too Late". "Every June, the light in our hostel common room burns until 3 a.m., and every August we find out that it did not help." (Illustrative example.)
+:::
+
+**For your project:** Choose your functional composition now, and write its layout and first paragraph.
 
 ### Key takeaways
 - Articles need a title, the writer's name, an engaging introduction and a message.
@@ -448,54 +569,54 @@ Write the title, introduction and conclusion for: (a) an article for your school
 - No addresses or salutations in articles.
 
 ### Quiz
-? Which subscription matches "Dear Sir" in a formal letter, as commonly taught?
-* Yours faithfully
-- Your friend
-- Your loving son
-- Cheers
-> Teachers commonly pair "Dear Sir/Madam" with "Yours faithfully".
-? What should an informal letter not contain?
-- The writer's address
-- The date
-- A friendly opening
-* The recipient's address
-> Informal letters carry only the writer's address and date.
-? What is the purpose of vocatives in a speech?
-- To end the speech
-* To address the people present respectfully, in order of rank
-- To state the title
-- To list the speaker's achievements
-> Vocatives greet the audience before the speech begins.
-? In a debate, what must a speaker never do?
-- Greet the judges
-- Give reasons
-- Answer the opposing side
-* Change sides halfway through
-> A debater holds one clear stand throughout.
-? Which feature belongs in an article but not a letter?
-- "Dear Sir"
-- The recipient's address
-* A title with the writer's name below it
-- "Yours faithfully"
-> Articles have titles and bylines, not salutations.
-? What should end a report?
-- A greeting to the reader's family
-* Recommendations and the writer's name and position
-- A rhetorical question
-- "Thank you for listening"
-> Reports close with recommendations and identification.
-? Which opening best suits a formal letter of complaint?
-- "How are you and your family?"
-* "I write to draw your attention to the dangerous state of the road to our school."
-- "I am writing this letter to tell you about the issue I want to tell you."
-- "Guess what happened last week!"
-> It states the subject and purpose at once.
-? Which tone suits a report on a hostel fire?
-- Dramatic and emotional
-- Humorous
-* Factual and impersonal
-- Persuasive and urgent
-> Reports state facts plainly for an authority.
+? Which of these has two addresses?
+- An informal letter
+* A formal letter
+- An article
+- A speech
+> The writer's address goes at the right and the recipient's at the left.
+? "Dear Sir, … Your loving friend, Bayo." What is wrong?
+- Bayo should have put his address at the end
+- "Dear Sir" belongs in a speech
+- The comma after "Sir"
+* The closing does not match the greeting
+> Dear Sir goes with Yours faithfully, and a full name.
+? In his petition to the Queen, why does Equiano say he does not ask pity for himself?
+- Because he had never suffered
+- Because he did not trust the Queen
+* To show that he pleads for millions of others
+- To make the letter longer, as custom required
+> The request gains weight when it is not for the writer.
+? What does Equiano ask the Queen to do?
+* To speak to the King for the enslaved
+- To give him money for a book
+- To free one of his relatives in Jamaica
+- To write to the newspapers
+> "Your interposition with your royal consort" means her word with the King.
+? A 450-word debate has 200 words of greeting. What should the speaker do?
+- Add another greeting for the time-keeper
+- Speak faster, so that the arguments fit
+* Cut the greeting and add a rebuttal
+- Remove the conclusion
+> About 60 to 80 words is enough before the arguments begin.
+? Which line belongs in a debate rebuttal?
+- "My opponents are not serious people."
+- "I agree with everything they have said."
+- "Let us forget about the other side and think about ourselves."
+* "They say it costs more. But who pays for the transport?"
+> It names the other side's point and answers it.
+? "The fire was so wicked that I nearly fainted." Where does this belong?
+* In a letter to a friend
+- In a report to the principal
+- In the title of an article
+- In the recommendations of a report
+> A report keeps to facts that help someone act.
+? Where does the writer's name go in a report?
+- Under the title, as in an article
+* At the end, with the writer's position
+- At the top right, above the date
+- Nowhere, because reports are secret
+> The reader needs to know who is reporting, and in what office.
 
 # Essays that tell, show, argue and explain | Narrative, descriptive, argumentative and expository compositions, and expression that scores.
 ## Narrative and descriptive compositions | Psalm 78:2–4; Ecclesiastes 3:11
@@ -515,6 +636,8 @@ Use the past tense consistently. Use dialogue sparingly and punctuate it correct
 
 ### Illustrating a proverb
 For "Write a story to illustrate the proverb 'Pride goes before a fall'", the story must clearly show pride leading to a fall. State the proverb, ideally near the end, and make sure the events prove it. A story that merely mentions the proverb without showing it loses content marks.
+
+![A line graph of tension in a 450-word story. It begins at a low level, rises at 60 words when the narrator hides the school fees in his sock, rises again at 200 when he finds the sock empty, reaches its highest point at 330 when he must tell his father, and falls to rest at 450 with the given last sentence: I have learnt my lesson.](/courses/composition-for-secondary-school-leavers-waec-neco-jamb/story-by-the-word.svg "A story planned for 450 words. The highest point comes at about three quarters, so there is room for the ending.")
 
 ### The descriptive composition
 Descriptive questions ask you to describe a place, person, event or object: "Describe your favourite market", "Describe a ceremony you attended."
@@ -550,7 +673,19 @@ Most examination stories are written in the first person ("I"), especially when 
 - Switching between past and present tense.
 
 ### Try it
-Write a 450-word story that ends with "That was the happiest day of my life." Then write a 250-word description of a place you know well, using at least four senses and a clear plan.
+**1. Spot it.** A story must end with "I have learnt my lesson." In candidate A's story, a thief is caught by the police while the narrator watches. In candidate B's, the narrator lends out money that is not his. Whose story earns the last sentence?
+
+**2. Fix it.** "The food at the party was nice and there were many different kinds." Give the reader a smell, a sound and one dish by name.
+
+**3. Write it.** Plan a story that ends "That was the happiest day of my life." Write one line for each: the opening, the trouble, the highest point, the ending. The happy thing may not be a prize or a car.
+
+:::answers Try first, then open the answers
+1. B's. The one who learns must be the one who did wrong. In A's story, only the thief could truthfully say the last sentence.
+2. One good answer: "You could smell the jollof from the road, a little burnt, the way it should be. Under the canopy, spoons were already scraping the bottom of the cooler." (Illustrative example.)
+3. One good plan: *Opening:* my grandmother has not spoken since her illness in March. *Trouble:* I am the one who sits with her, and I have run out of things to say. *Highest point:* I sing the wrong words of her favourite hymn. *Ending:* she corrects me. (Illustrative example.) A small thing, and only this family could have it.
+:::
+
+**For your project:** Plan your narrative or descriptive piece in four lines, then write it in one sitting.
 
 ### Key takeaways
 - Narratives need an engaging opening, clear order, a conflict, a climax and a resolution.
@@ -593,6 +728,8 @@ Many questions ask for causes and solutions: "Write a letter to the editor discu
 
 Match solutions to causes: if bad roads are a cause, repairing roads is a solution.
 
+![Three causes of flooding on the left joined by lines to three solutions on the right. Blocked drains joins to a monthly clean-up and bins. Houses built on the water's path joins to enforcing planning rules. No drains on new streets joins to the council digging drains. A fourth solution, government should create awareness, has no line and is marked matches nothing.](/courses/composition-for-secondary-school-leavers-waec-neco-jamb/causes-meet-solutions.svg "Draw the lines before you write. A solution with no line answers nothing.")
+
 ### Balanced points
 Examiners reward points that are relevant, distinct and developed. Compare:
 - Undeveloped: "Another cause is poverty."
@@ -619,7 +756,19 @@ A strong introduction to an argumentative or expository composition is short: on
 - Forgetting the form (article, letter, speech) while focusing on the argument.
 
 ### Try it
-Write a 450-word article for your school magazine on "The causes of lateness to school and how to reduce it", using the causes-and-solutions plan.
+**1. Spot it.** Which point is developed? (a) "Lateness is bad and students should stop it, because it is not good for them." (b) "Lateness also hurts the punctual. When six people walk in at 8.20, the teacher stops, and thirty others lose the thread."
+
+**2. Fix it.** The cause is "Many students live far from the school." The candidate's solution is "Parents should train their children well." Write a solution that meets the cause.
+
+**3. Write it.** Write one paragraph of 70–90 words giving one reason for or against school uniforms. Use one example from a school day.
+
+:::answers Try first, then open the answers
+1. (b). It gives a reason, a time and a number, and shows what happens. (a) says "bad" twice.
+2. One good answer: "The school could ask the owners of two or three buses to leave the motor park by 6.45 on school days, and the Parent-Teacher Association could agree a fare." It is about distance, as the cause was.
+3. One good answer: "Uniforms also protect the student who has only two shirts. In my first week in JSS 1, nobody could tell whose father sold land and whose mother sold pepper. We found out in the end, but by then we were friends. On the one day each term when we wear our own clothes, some of my classmates stay at home, and I know why. Uniforms cannot make us equal, but from Monday to Friday they keep the difference out of the classroom." (Illustrative example.) That is eighty-two words, with one reason only.
+:::
+
+**For your project:** Plan your argumentative or expository composition as pairs, and draw the lines.
 
 ### Key takeaways
 - Argumentative compositions take a clear position supported by developed reasons.
@@ -671,6 +820,8 @@ Some words suit formal compositions and others informal ones. In a formal letter
 ### Showing rather than telling
 In narrative and descriptive compositions, expression improves when you show instead of merely telling. "I was afraid" tells; "My hands shook so much that I dropped the torch" shows. Examiners reward writers who let readers see and feel the moment.
 
+![Bars showing the length of each sentence. The weak version is a single sentence of 29 words. The strong version has three sentences of 8, 13 and 19 words.](/courses/composition-for-secondary-school-leavers-waec-neco-jamb/one-breath-or-three.svg "The worked example, sentence by sentence. The reader needs somewhere to breathe.")
+
 ### Common mistakes
 - Using memorised "big" phrases that are clichés or wrong.
 - Writing every sentence in the same pattern.
@@ -678,7 +829,19 @@ In narrative and descriptive compositions, expression improves when you show ins
 - Slipping into slang or Pidgin in a formal composition.
 
 ### Try it
-Take a paragraph of 100–150 words from one of your compositions. Rewrite it to improve expression: replace any cliché, vary sentence length and structure, add two accurate linking words, and keep the register consistent.
+**1. Spot it.** Which sentence would an examiner reward? (a) "It was a red-letter day of great jubilation and merriment galore." (b) "Even the gateman danced."
+
+**2. Fix it.** Break this into three sentences and repair it: "On reaching the farm the snake was seen by my uncle and he shouted and we all ran and my slippers was left behind and I did not go back for it."
+
+**3. Write it.** Write three sentences about rain. The first must have fewer than six words, the second more than fifteen, and the third about ten.
+
+:::answers Try first, then open the answers
+1. (b). Three words of *merriment* tell the examiner that you have read other people's essays. A dancing gateman tells him that you were there.
+2. One good answer: "When we reached the farm, my uncle saw the snake first and shouted. We all ran. I left my slippers behind, and I did not go back for them." The first version said that the snake had reached the farm. *Slippers* are *them*.
+3. One good answer: "The rain came at noon. It swept across the football field so fast that the goalkeeper was wet before the striker had looked up. Nobody asked the referee whether we should stop." (Illustrative example.) Read yours aloud. You should hear the change of length.
+:::
+
+**For your project:** In each composition, find your longest sentence and your shortest. If they are nearly the same, break one.
 
 ### Key takeaways
 - Expression rewards precise, appropriate language, not pomp.
@@ -687,54 +850,54 @@ Take a paragraph of 100–150 words from one of your compositions. Rewrite it to
 - Keep register consistent with the composition type.
 
 ### Quiz
-? What must a story ending with a given sentence do?
-- Mention the sentence somewhere in the middle
-* Lead naturally to that exact sentence as its ending
-- Use the sentence as its title
-- Avoid the sentence
-> The events must build to the given ending.
-? How should a proverb story be written?
-- Mention the proverb in the first line only
-* Show the proverb's truth through the events of the story
-- Explain the proverb's origin
-- List several other proverbs
-> Content marks reward showing the proverb in action.
-? What gives a descriptive composition a "dominant impression"?
-- Listing every object in the place
-* Details chosen to leave one overall feeling, such as busy or peaceful
-- Using the present tense
-- Avoiding the senses
-> A clear overall impression unifies a description.
-? In a causes-and-solutions essay, solutions should:
-- Be unrelated to the causes
-* Match the causes as far as possible
-- Come before the causes
-- Be fewer than one
-> Matching solutions to causes shows clear thinking.
-? Which point is developed?
-- Another cause is poverty
-- Poverty is also a cause
-* Poverty drives some candidates into malpractice because they fear wasting money already sacrificed for the fee
-- There is poverty
-> It explains how the cause works.
-? What is wrong with "Last but not the least"?
-- Nothing
-* It is a cliché and is wrongly formed; the phrase is "last but not least"
-- It is too formal
-- It is a proverb
-> Stock phrases often cost more than they earn.
-? Which sentence is best for emphasis?
-* Then the lights went out.
-- And then after that the lights, which had been on, went out at that time.
-- The lights went out and we were scared and we ran.
-- Lights out.
-> A short sentence can carry emphasis.
-? Which would lower expression marks in a formal letter?
-- A clear statement of purpose
-- Accurate linking words
-* Slang such as "abeg do something"
-- Varied sentences
-> Register must stay formal throughout.
+? "Write a story to illustrate the proverb 'A stitch in time saves nine.'" Which plot fits?
+* A man ignores a small leak until the ceiling falls
+- A tailor wins a competition with nine dresses
+- A girl learns to sew from her grandmother and is happy
+- Nine friends travel together and share their food
+> The proverb is about acting early, so the plot must show what delay costs.
+? A story is told by "I", who is locked in a room. Which sentence breaks the point of view?
+- "I heard keys, and then nothing."
+- "Somebody was laughing downstairs."
+- "I counted the bars on the window."
+* "In the next street, my mother was buying bread."
+> The narrator could not have seen it.
+? Which sentence describes best?
+- "The market was very, very busy."
+* "A boy was selling cold water to people who had no hand free to drink it."
+- "The market was a beehive of activities."
+- "There were so many things in the market that I cannot describe them."
+> We can see the crowd without being told that there was one.
+? The cause is "Drains are blocked with refuse." Which solution matches?
+- Better pay for teachers
+- Prayer that the rain will be small this year
+* Bins on each street, emptied every week
+- A public lecture on the history of the town
+> The solution must act on the cause.
+? "Social media has good sides and bad sides, so it depends." Why is this weak in a debate or argument?
+* It takes no side
+- It is too short to be a paragraph
+- It does not define social media
+- It uses the word "so"
+> An argumentative composition needs a position from the first paragraph.
+? Which opening is best for an article on lateness?
+- "Lateness, according to the dictionary, is the act of being late."
+- "Since the creation of the world, man has been late."
+* "By 7.45 the gate is shut, and the queue outside it is longer than the assembly."
+- "I am writing this article to talk about lateness, which is my topic."
+> It starts close to the subject and lets the reader see it.
+? "The man of timbre and calibre was the cynosure of all eyes." What is the best advice?
+- Add one more idiom for balance
+* Say plainly who he was and what people did
+- Explain the hard words in brackets
+- Keep it for the introduction only
+> Expression rewards the right word, not the grand one.
+? Which pair of sentences shows instead of telling?
+- "She was sad. She was really very sad."
+- "It was a sad letter. Everybody knew it."
+- "She felt a feeling of sadness in her inside."
+* "She read the letter twice. Then she sat on the step."
+> We see what she did, and work out what she felt.
 
 # Examination technique | Planning and time, mechanical accuracy and practice.
 ## Planning and managing time | Proverbs 21:5; Luke 14:28
@@ -789,6 +952,44 @@ Plan jotted:
 - Suggestions: post a doctor; regular drug supply; repair building; solar power.
 - Conclusion: hope for quick action; thanks.
 
+### The plan, written out
+Here is the letter that came from that plan. Read it as an examiner would.
+
+> 5, Hospital Road,
+> Gidan Kudu,
+> Niger State.
+> 9th March, 2027.
+>
+> The Chairman,
+> Kudu Local Government Council,
+> Kudu.
+>
+> Dear Sir,
+>
+> **POOR STATE OF THE GIDAN KUDU HEALTH CENTRE**
+>
+> I write on behalf of the young people of Gidan Kudu to draw your attention to the poor state of our health centre, and to suggest how it may be improved.
+>
+> The first problem is that there is seldom a doctor. One is expected every Tuesday, but he came only twice between November and February. On other days a single nurse attends to everybody. In January, a neighbour of ours in labour had to be carried twenty kilometres on a motorcycle to the General Hospital. She and her baby are alive, but we do not wish to depend on that road again.
+>
+> Secondly, the centre has very few drugs. Patients are given a prescription and told to buy the medicine in town. Many of them are farmers who do not have the fare, so they go home and wait. An illness that could have been treated in three days then lasts for three weeks.
+>
+> The building itself is also in a bad condition. The roof of the women's ward leaks in two places, and when it rains the beds are pushed together in one corner. Moreover, there has been no light at night since the generator broke down last year. The nurse delivers babies by the light of a telephone.
+>
+> We know that the council has many needs to meet. We therefore suggest four steps, beginning with the cheapest. The council could publish the days on which the doctor will come, so that patients do not walk to the centre in vain. It could supply the ten commonest drugs every quarter. The roof could be repaired before the rains begin in May; our youth association will provide the labour if the council provides the zinc. Finally, two solar lamps, one for the ward and one for the delivery room, would mean that nobody had to give birth in the dark.
+>
+> We would be grateful if you or your representative could visit the centre before the end of April. We would gladly show you round.
+>
+> Yours faithfully,
+> *H. Musa*
+> Hauwa Musa
+
+(Illustrative example. The places and people are invented. The body has about 330 words, so if your syllabus asks for 450, you would develop one more point.)
+
+![The letter to the chairman marked under the four areas. Content: four problems and four suggestions that match them. Organisation: both addresses, heading, one idea in each paragraph. Expression: seldom, so they go home and wait, by the light of a telephone. Accuracy: read once more for tense and full stops. Below, a bar shows how fifty minutes were spent: reading 5, planning 5, writing 32, checking 8.](/courses/composition-for-secondary-school-leavers-waec-neco-jamb/fifty-minutes.svg "Fifty minutes, and what the examiner finds at the end of them.")
+
+Now look at how little the plan contained, and what the writer added. The plan said "no light at night". The letter says "The nurse delivers babies by the light of a telephone." The plan holds the points. The marks for expression are earned while you write, by seeing each point happen.
+
 ### Common mistakes
 - Writing without a plan.
 - Spending too long on the essay and too little on other sections.
@@ -796,7 +997,19 @@ Plan jotted:
 - Counting every word instead of estimating by lines.
 
 ### Try it
-Take three past composition questions. For each, set a timer for five minutes and make a plan. Then write one of them in full within the time budget for your paper, and check how close your estimate of length was.
+**1. Spot it.** In Hauwa's letter, which suggestion answers the problem of patients who come on the wrong day? Which problem gets the most words, and is that right?
+
+**2. Fix it.** You have twelve minutes left and two paragraphs still to write. Which should you do: (a) write both quickly and stop, (b) write one good paragraph and a short conclusion, then check, or (c) write one long paragraph with both ideas?
+
+**3. Write it.** Set a timer for five minutes. Plan this question: "Write an article for your school magazine on why students should learn a trade before they leave school." Stop when the timer rings.
+
+:::answers Try first, then open the answers
+1. Publishing the doctor's days. The absent doctor gets the most words of the four problems, and that is right: it is the most serious, and it comes first.
+2. (b). An unfinished essay loses marks for organisation, and an unchecked one loses marks for accuracy. One developed point and a conclusion protect both.
+3. Your plan should have the form (article: title, your name, no address), a first idea, four points with an example beside each, and an ending. If you have ten points and no examples, you have made a list. Cross out six and add four examples.
+:::
+
+**For your project:** Hand in the five-minute plan for each composition, even if it is untidy. The marker wants to see it.
 
 ### Key takeaways
 - Budget your time across the whole paper and keep to it.
@@ -853,6 +1066,8 @@ Corrected: "There are many causes of examination malpractice in our schools. One
 
 Errors fixed: "Their", "cause", comma splice, "one of them are", "lazyness", "who does", and the slang "expo".
 
+![A candidate's sentence marked up by an examiner. Their are many cause of examination malpractice in our schools, one of them are the lazyness of some students who does not want to read, they prefer to depend on expo. Eight places are struck out and numbered: Their, cause, the comma after schools, are, lazyness, does, the comma after read, expo.](/courses/composition-for-secondary-school-leavers-waec-neco-jamb/eight-in-one-sentence.svg "Thirty-one words and eight errors. In a marked paper, each one may cost you.")
+
 ### Common mistakes
 - Ignoring errors because "the examiner will understand".
 - Mixing British and American spelling.
@@ -860,7 +1075,19 @@ Errors fixed: "Their", "cause", comma splice, "one of them are", "lazyness", "wh
 - Never reviewing past errors.
 
 ### Try it
-Collect your last three marked compositions. List every error, group them by type, and write the correct form beside each. Then write a 150-word paragraph and check it specifically for the three types of error you make most often.
+**1. Spot it.** One of these four sentences is correct. Which? (a) "Each of the boys have a cutlass." (b) "The news were good." (c) "Neither of my parents was there." (d) "My trouser is torn."
+
+**2. Fix it.** "Last week monday we travel to benin, the road was bad and it's bridge has collapse."
+
+**3. Write it.** Write four sentences about yesterday. Then go through them with only one question: is every verb in the past?
+
+:::answers Try first, then open the answers
+1. (c). *Neither* is singular. The others should be: "Each of the boys **has**", "The news **was** good", "My trousers **are** torn".
+2. "Last **Monday** we **travelled** to **Benin**. The road was bad, and **its** bridge **had collapsed**." That is seven repairs in all: the day, its capital, the verb, the town's capital, the comma splice, *its* and *had collapsed*.
+3. Checking for one thing at a time is slower than reading through, and finds far more. In the examination, read once for verbs and once for full stops. If there is time, read a third time for your own special errors.
+:::
+
+**For your project:** Begin your error list. Group the errors by type, and put the type you make most often at the top.
 
 ### Key takeaways
 - Most errors fall into spelling, concord, tense, punctuation, capitals, prepositions and local usages.
@@ -882,6 +1109,8 @@ A steady plan over several months works better than a rush in the final weeks. O
 | Week 12 | Review your error list, formats and plans; light practice only |
 
 (Illustrative example; adjust to your timetable.)
+
+![A chart of twelve weeks. Each week has a column of small squares for questions planned and a dark square for a composition written in full. Weeks 1 to 4 show three plans and one composition. Weeks 5 to 8 show three plans and one composition. Weeks 9 to 11 show two plans and two timed compositions. Week 12 shows two plans only. Totals: 32 planned, 14 written.](/courses/composition-for-secondary-school-leavers-waec-neco-jamb/twelve-weeks.svg "One way to spend twelve weeks: 32 questions planned, 14 of them written in full.")
 
 ### Using past questions well
 Past questions are the best practice material. Use them actively:
@@ -916,7 +1145,19 @@ If you will write by hand, legible handwriting matters. Examiners cannot reward 
 - Seeking "expo" or other malpractice instead of preparing.
 
 ### Try it
-Draw up your own practice plan for the weeks before your examination, using the table as a model. List which past questions you will use, who will mark your work, and how you will track your errors.
+**1. Spot it.** Bisi writes two compositions a day for a week, and nobody reads them. Emeka writes one a week for twelve weeks, and his tutor marks each. Who will improve more, and why?
+
+**2. Fix it.** A plan says: "January: study hard. February: study harder. March: pray and revise." Rewrite January so that a friend could check whether you did it.
+
+**3. Write it.** Draw your own twelve weeks (or as many as you have left). For each week write one past question to answer in full, and the name of the person who will mark it.
+
+:::answers Try first, then open the answers
+1. Emeka. Bisi will practise the same errors fourteen times. Writing makes you faster; marking makes you better.
+2. One good answer: "January: every Saturday from 8 to 9, one letter or speech from the 2022–2025 papers. Mr Audu marks it by Wednesday. By 31 January I can lay out both kinds of letter from memory." A friend could check every part of that.
+3. If you cannot name a marker, ask somebody this week. A classmate with the four headings and your error list is much better than nobody.
+:::
+
+**For your project:** Finish your three timed compositions, then leave them for a day before you mark them yourself.
 
 ### Remember it
 ![Memory chart in rows and columns: What each composition needs. Columns: Open with, Tone, End with. Formal letter, Two addresses, title, Formal, Yours faithfully, name; Informal letter, One address, Friendly, First name; Speech, Greetings to guests, Spoken, Thank you; Debate, Greetings, your side, Firm, polite, Restate your side; Article, Title and name, For readers, A strong last line; Report, Title, Factual, Name, post, date; Story, A moment, Vivid, The outcome.](/courses/composition-for-secondary-school-leavers-waec-neco-jamb/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -928,54 +1169,54 @@ Draw up your own practice plan for the weeks before your examination, using the 
 - Prepare honestly; malpractice risks your results and robs you of skill.
 
 ### Quiz
-? Why spend about five minutes planning in the examination?
-- To use up time
-* To organise format, points and conclusion so the essay is well structured and complete
-- Because the plan is marked separately
-- To copy the question
-> Planning prevents running out of ideas or time.
-? For a 450-word composition, how many body paragraphs is a sensible plan?
-- One
-* About four
-- Twelve
-- None
-> Four body paragraphs of 80–90 words balance the essay.
-? How can you estimate your word count quickly?
-- Count every word twice
-* Find your average words per line and multiply by the number of lines
-- Guess from the number of pages
-- Ask the invigilator
-> Estimating by lines is quick and accurate enough.
-? If you are running out of time, what should you do?
-- Stop in the middle of a paragraph
-* Write a short conclusion so the composition is complete
-- Start a new essay
-- Leave the paper blank
-> A finished essay scores better than an unfinished one.
-? Which sentence is correct?
-- Each of the students have a book
-- The people was many
-* Each of the students has a book
-- One of them are lazy
-> "Each" takes a singular verb.
-? Which is the correct form?
-- Discuss about the problem
-- Emphasise on the point
-* Cope with the pressure
-- Off the light
-> "Cope with" is standard; the others add unnecessary or wrong words.
-? Why keep a personal error list?
-- To show the examiner
-* To review and check specifically for the errors you make most often
-- To memorise model essays
-- To replace practice
-> Targeted checking reduces repeated errors.
-? Which practice habit is most effective?
-- Memorising model essays
-- Practising only in the final week
-* Regular timed practice with feedback under the four marking areas
-- Avoiding past questions
-> Regular, checked practice builds real skill.
+? You have 50 minutes for the essay. Which plan is wisest?
+- Write for 50 minutes without stopping
+- Plan for 30, then write very fast
+- Write for 45, then plan for 5
+* Read and plan for 10, write for 32, check for 8
+> Planning prevents gaps, and checking saves marks already earned.
+? Your lines average nine words. About how many lines make 450 words?
+* 50
+- 30
+- 45
+- 90
+> 450 divided by 9 is 50.
+? Halfway through, you see that you have written a story instead of a report. You have 30 minutes. What is best?
+* Make a two-minute plan and start again as a report
+- Finish the story well, and hope that the examiner enjoys it
+- Write "Report" at the top and go on
+- Leave the essay and go home early
+> There is still time to answer the question that was set.
+? In Hauwa's letter, what does "our youth association will provide the labour" add?
+- It shows that the council is lazy
+- It fills up the required length
+* It makes the request easier to grant
+- It proves that Hauwa is the leader of the association
+> She has already met part of the cost.
+? "Each of the workers ___ given a helmet." Which word fits?
+- were
+* was
+- are
+- have
+> Each is singular.
+? How should you use the last eight minutes?
+- Copy the whole essay again neatly on a fresh sheet of paper
+- Add two more paragraphs
+- Count every word in the essay
+* Read for tense, then for full stops, then for your own errors
+> One question at a time finds more errors.
+? Which note on your error list is most useful?
+- "English is hard."
+- "Comma: be careful!!"
+* "Comma splice, 5 times: use a full stop, or and."
+- "I made 14 mistakes in the last essay, which is too many."
+> It names the error, how often it comes, and the cure.
+? Why plan more questions than you write?
+- Examiners give extra marks for plans that you kept at home
+* Planning is quick, and it prepares you for any topic
+- Writing in full teaches nothing new
+- Plans can be memorised and used in the hall
+> Five minutes each, and you have met thirty topics.
 
 @assignment Capstone project: a timed examination portfolio
 Show that you can choose, plan, write and check compositions to examination standard. Use past WASSCE or NECO composition questions, or questions your teacher provides in the same style. Submit everything as one document.
@@ -1009,90 +1250,78 @@ POOR STATE OF THE COMMUNITY HEALTH CENTRE, OKE-ANAYE
 I write to draw your attention to the poor state of the community health centre at Oke-Anaye and to suggest ways in which it may be improved." (Illustrative example.)
 
 @final
-? Which body sets the WASSCE?
-* The West African Examinations Council (WAEC)
-- The National Examinations Council (NECO)
-- The Joint Admissions and Matriculation Board (JAMB)
-- The Federal Ministry of Education
-> WAEC conducts the WASSCE.
-? What is the safest source for the current essay length?
-- A friend's old notes
-- A social media post
-* The examination body's current official syllabus
-- Last year's rumours
-> Syllabuses change; check the official source.
-? Which marking area rewards relevance and well-developed points?
-* Content
-- Organisation
-- Expression
-- Mechanical accuracy
-> Content marks depend on answering the question well.
-? Which area is affected most by format and paragraphing?
-- Content
-* Organisation
-- Expression
-- Mechanical accuracy
-> Format and order fall under organisation.
-? What should you do before choosing a question?
-- Choose the first one
-* Read all the options carefully
-- Count the words in each question
-- Ask the invigilator to choose
-> Reading every option helps you choose well.
-? Which letter is written to a former teacher thanking her?
-- Formal
-- Informal
-* Semi-formal
-- Business
-> Respectful but warm letters to known elders are semi-formal.
-? Which belongs in a debate speech?
-- "Dear Sir"
-- "Yours faithfully"
+? Which preparation is based on the real examination?
+- A list of "likely topics" sold at the gate
+* The current syllabus and five years of past papers
+- An essay that won a prize in another country
+- What came out in the year your brother sat the paper
+> Start from what the examining body itself publishes.
+? Content 8, organisation 4, expression 14, accuracy 7. What should this candidate practise first?
+* Layouts and paragraphing
+- Collecting more ideas on each topic
+- Learning longer words
+- Writing faster
+> Organisation is the weakest mark, and formats can be learned in a week.
+? "Write to your cousin abroad, describing a festival in your town and inviting him to the next one." What are the two parts?
+- A greeting and a farewell
+- A formal letter and a story
+* A description and an invitation
+- The history of the festival and the names of its chiefs
+> Leave one out and part of the question is unanswered.
+? Which is a semi-formal letter?
+- To the editor of a newspaper
+* To your former teacher, thanking her
+- To your twin brother
+- To the manager of a bank you have never met
+> You know her, but you owe her respect.
+? What should come first in a formal letter's body?
+- A prayer for the reader's family
+* The purpose of the letter
+- The history of the problem
+- An apology for disturbing him
+> "I write to…" tells a busy reader at once.
+? Which vocative suits a debate?
+- "Dear Sir or Madam,"
+- "To whom it may concern,"
 * "Mr Chairman, panel of judges, accurate time-keeper…"
-- The recipient's address
-> Debates open with full vocatives.
-? What distinguishes a report from an article?
-- Reports have no title
-* Reports are factual and impersonal and end with recommendations
-- Reports use slang
-- Reports always use vocatives
-> Reports inform an authority plainly.
-? A story must "illustrate the proverb 'Pride goes before a fall'". What is essential?
-- Mention the proverb in the title only
-* Events that show pride leading to a fall
-- A description of a market
-- A list of proverbs
-> The story must demonstrate the proverb.
-? In causes-and-solutions questions, the best solutions:
-- Ignore the causes
-* Match the causes discussed
-- Are as many as possible
-- Come before the introduction
-> Matched solutions show clear thinking.
-? Which is the best expression?
-- The cynosure of all eyes was the celebrant
-* Everyone watched the celebrant cut the cake
-- Last but not the least, the celebrant
-- Without mincing words, the celebrant was there
-> Precise, plain wording beats clichés.
-? Which sentence has no error?
-- Yesterday I go to the market
-- Their are many causes
-* We arrived late. The gate was closed.
-- One of them are lazy
-> The comma splice and agreement errors are absent.
-? What is the main reason to avoid examination malpractice?
-- It is too expensive
-* It is dishonest, risks cancelled results and robs you of real skill
-- It takes too long
-- Examiners prefer long essays
-> Honest preparation builds lasting ability.
-? Which practice routine is best in the final three months?
-- Cramming in the last week only
-- Memorising five model essays
-* Learning formats, then essay types, then timed practice with feedback
-- Writing without ever checking errors
-> Steady, staged practice builds skill.
+- "My beloved in the Lord, praise the Lord!"
+> Greet the people who are in the hall, in order.
+? A report says, "The match was fantastic." What would you ask the writer?
+- "Which player was your favourite?"
+- "Could you make it sound more exciting for the principal?"
+- "Why did you not write a poem?"
+* "What was the score, and how many watched?"
+> A report gives facts that the reader can use.
+? A story must end with "I never lied to her again." What must the story contain?
+* A lie, and what it cost
+- A happy family
+- A lie told by somebody else in the village
+- A long description of her
+> The last sentence must be earned by the events.
+? "However, the rain stopped, therefore we were wet." What is wrong?
+- Nothing, both words are formal
+- Rain cannot stop in the past tense
+* The linking words do not show the real relation
+- A sentence may not begin with "However" in formal English
+> However shows contrast and therefore shows result. Neither fits here.
+? Which correction is best for "We arrived late, the hall was full"?
+* "We arrived late, and the hall was full."
+- "We arrived late the hall was full."
+- "We arrived late, the hall, was full."
+- "Arriving late, the hall was full."
+> A joining word mends the comma splice. The last version says that the hall arrived late.
+? Ten minutes remain, and your essay has no ending. What should you do?
+- Leave it, since the points matter more than how it ends
+- Write another point quickly
+- Write "Time up" and draw a line
+* Write two or three closing sentences, then check
+> A short conclusion protects your marks for organisation.
+? What is the best reason to have somebody mark your practice?
+- They can predict the questions
+- They will write the next one for you
+- They will be pleased with the effort that you have made
+* They see errors that you have stopped seeing
+> Marking turns practice into improvement.
 
 @reading
 - The West African Examinations Council, current WASSCE English Language syllabus and chief examiners' reports
