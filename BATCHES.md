@@ -49,7 +49,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 25 | Scriptwriting for Stage and Screen | scriptwriting-for-stage-and-screen | upgraded, waiting for review |
 | 26 | Writing for Children | writing-for-children | upgraded, waiting for review |
 | 27 | Speechwriting | speechwriting | upgraded, waiting for review |
-| 28 | Writing Bible Study and Teaching Materials | writing-bible-study-and-teaching-materials | to do |
+| 28 | Writing Bible Study and Teaching Materials | writing-bible-study-and-teaching-materials | upgraded, waiting for review |
 | 29 | Writing Devotionals and Articles | writing-devotionals-and-articles | to do |
 | 30 | Book Writing and Self-Publishing | book-writing-and-self-publishing | to do |
 | 31 | Advertising, Propaganda and Media Persuasion: Critical Analysis | advertising-propaganda-and-media-persuasion-critical-analysis | to do |
