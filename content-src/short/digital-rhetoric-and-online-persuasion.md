@@ -4,8 +4,9 @@
 @level Intermediate
 @effort 3–4 hours a week
 @hours 10–12 hours
+@standard 2
 @summary Understand how persuasion changes online and practise it with wisdom: read platforms and algorithms, write for audiences you cannot see, build credibility on a screen, craft posts, threads and calls to action, argue without destroying peace, lead message campaigns, detect dark patterns and falsehood, and plan an honest digital strategy.
-@about A sentence spoken in a room fades when the listeners go home. A sentence posted online can be copied, searched, cut in half and sent to strangers years later. Digital rhetoric is the study and practice of persuasion in these conditions. This course looks beneath tips and trends to the principles that remain when platforms change. You will learn how circulation, networks, algorithms and interfaces shape what people see and believe. You will learn how to build credibility on a screen, write posts and threads that carry a real argument, combine text with links, images, audio and video, and design a clear call to action. You will practise disagreement in public, moderation of groups, and campaigns that travel through WhatsApp, hashtags and forwarded messages. You will also learn to defend yourself and others: recognising manipulative design, checking claims quickly, and thinking clearly about artificial intelligence and synthetic media. Everything is taught with a Christian concern for truth, peace and the person at the other end.
+@about A sentence spoken in a room fades when the listeners go home. A sentence posted online can be copied, searched, cut in half and sent to strangers years later. Digital rhetoric is the study and practice of persuasion in these conditions. This course looks beneath tips and trends to the principles that remain when platforms change. You will learn how circulation, networks, algorithms and interfaces shape what people see and believe. You will learn how to build credibility on a screen, write posts and threads that carry a real argument, combine text with links, images, audio and video, and design a clear call to action. You will practise disagreement in public, moderation of groups, and campaigns that travel through WhatsApp, hashtags and forwarded messages. You will also learn to defend yourself and others: recognising manipulative design, checking claims quickly, and thinking clearly about artificial intelligence and synthetic media. Everything is taught with a Christian concern for truth, peace and the person at the other end. Every lesson has a chart or a marked-up message, and three exercises with answers you open after trying. You will take apart a real swindler's letter that was sent by post in 1910, and a finished digital analysis, before you write your own.
 @audience Intermediate writers, students, bloggers, social media and communications volunteers, youth and ministry leaders, NGO staff, small-business owners, group administrators, and any thoughtful citizen of the internet.
 @prerequisites None: open to everyone. Builds on: Visual Rhetoric. Leads to: Advertising, Propaganda and Media Persuasion: Critical Analysis. Related: Blogging and Social Media Writing; Writing Responsibly with AI Tools; Fact-Checking Your Own Writing.
 @objectives
@@ -63,6 +64,8 @@ Months later this message is still being forwarded in another state. People arri
 
 The second message is no longer than it needs to be. It carries its place, date, expiry and source with it wherever it goes.
 
+![The clinic's message with five parts marked. Free blood pressure and sugar tests: 1 what. At Oke-Ado Health Centre, Ibadan: 2 where. On Friday 12 June 2026, 9 a.m. to 1 p.m.: 3 when, with the year. Please do not forward after that date: 4 when to stop. Questions, Nurse Taiwo's office: 5 whom to ask.](/courses/digital-rhetoric-and-online-persuasion/packed-for-the-journey.svg "Whoever receives it, and whenever, it can answer for itself. (Illustrative example.)")
+
 ### Digital rhetoric and neighbouring courses
 Blogging and Social Media Writing teaches the craft of regular content. Copywriting courses teach selling. This course asks the wider question: how does persuasion work in digital spaces, and how can we take part truthfully? Keep that question in view through every lesson.
 
@@ -77,7 +80,19 @@ In a single hour online you may be a **reader** of other people's persuasion, a 
 - Using emergency language for ordinary news.
 
 ### Try it
-Find a message forwarded to you in the last month. List what a stranger could not tell from it: author, date, place, source, purpose. Rewrite it so that it could travel safely.
+**1. Spot it.** A message arrives: "Prayer meeting moved to the big hall this Friday. Tell everyone!" It is the ninth time that it has been forwarded. What four things can its reader not know?
+
+**2. Fix it.** "Our shop is closing down! Everything half price till Saturday!" Prepare this for travel, in 35 words or fewer.
+
+**3. Write it.** Open the last message that you forwarded. Reread it as a stranger in another state. Write down what that stranger would misunderstand.
+
+:::answers Try first, then open the answers
+1. Which church, which town, which Friday, and whether it is still true. There may be a fifth: who said so.
+2. One good answer: "Bisi Fabrics, 8 Market Road, Osogbo, closes on Saturday 14 March 2026. Until then everything is half price. Ask for Bisi: number below." (Illustrative example.) It is true wherever it lands, and it knows when to stop.
+3. Most people find a missing date. If yours has a place, a date and a name, you are already a better carrier than most.
+:::
+
+**For your project:** Choose the purpose for your portfolio. Write one message about it that could safely be forwarded to anybody.
 
 ### Key takeaways
 - Digital rhetoric is persuasion made, spread or shaped by digital technology, and its study.
@@ -136,6 +151,8 @@ A youth leader writes on his public page after a poor turnout: "As usual, only s
 
 The concern was real. It belonged in the second message, not on the housetop.
 
+![A small circle inside a large one. The small circle: the members he was thinking of. In the large circle around it: the girl who was in hospital; her mother; two people planning a first visit; the guest speaker.](/courses/digital-rhetoric-and-online-persuasion/who-was-in-the-room.svg "He wrote it for the small circle. It was read in the large one. (Illustrative example.)")
+
 ### Common mistakes
 - Assuming that only friends will read a post.
 - Correcting individuals in public with "no names".
@@ -144,7 +161,19 @@ The concern was real. It belonged in the second message, not on the housetop.
 - Keeping one character for one platform and a different one elsewhere.
 
 ### Try it
-Look at your last ten posts or public messages. For each, write down whom you imagined and three other people who may have read it. Mark any that would have been better sent privately, and rewrite one of them for its real audience.
+**1. Spot it.** Which would you be content to have read aloud at a meeting next year? (a) "Some of our elders are frankly past it." (b) "I'd like us to try younger leaders for the outing." 
+
+**2. Fix it.** "To the person who left the kitchen dirty AGAIN: we all know who you are." This is in a group of sixty. Rewrite it, or move it.
+
+**3. Write it.** Look at your last ten posts or messages. Imagine that your mother, your manager and a person whom you have quarrelled with are all reading. Which one would you change?
+
+:::answers Try first, then open the answers
+1. (b). It says nearly the same thing, and nobody has to be ashamed of it.
+2. One good answer to the group: "The kitchen needs ten minutes before we lock up. Who can stay tonight?" And then, privately: "Did you get called away? The pots are still there." You have found a volunteer, and you may find that there was a reason.
+3. If you changed none, ask somebody else to look.
+:::
+
+**For your project:** Describe your imagined audience in three lines, and then three people outside it who will certainly see what you write.
 
 ### Key takeaways
 - The imagined audience and the actual audience are rarely the same.
@@ -189,6 +218,8 @@ A nutrition project posts two videos. Video 1, "Five foods killing your husband!
 
 If the team measures views, it will make more videos like the first. Its purpose, however, is that children should eat better. Saves and questions are nearer to that purpose than views. The team decides to track three things: recipes requested, women attending the cooking day, and what mothers report a month later. Video 2 was the success.
 
+![Two pairs of bars. Views: video 1, 82,000; video 2, 3,100. People who asked for the recipe: video 1, none; video 2, 61.](/courses/digital-rhetoric-and-online-persuasion/eighty-two-thousand-and-nobody-asked.svg "By one measure the first video won. By the other, nobody came. (Illustrative figures.)")
+
 ### Common mistakes
 - Treating popularity as proof of truth or value.
 - Chasing rumours about "beating the algorithm".
@@ -197,7 +228,19 @@ If the team measures views, it will make more videos like the first. Its purpose
 - Believing that everyone sees what you see.
 
 ### Try it
-For one day, note the first ten items your main platform shows you. Beside each write why you think it was chosen for you and what it wanted from you. Then write your own page's or project's purpose in one sentence, and list two measures that are closer to it than likes.
+**1. Spot it.** A health post has 40,000 views. A smaller one has 300, and nineteen people came to be tested. Which should the clinic repeat?
+
+**2. Fix it.** "Type AMEN if you love your mother!" gets 6,000 replies. Your purpose is to have mothers' blood pressure checked. Ask something better.
+
+**3. Write it.** For one day, note what the first ten things on your feed made you feel. Count them: angry, amused, envious, informed, grateful.
+
+:::answers Try first, then open the answers
+1. The smaller one. Forty thousand people have been *shown* something. Nineteen people have done something.
+2. One good answer: "When did your mother last have her blood pressure taken? Ask her today, and tell us what she said." There will be fewer replies, and some of them may save a life.
+3. The feed has been choosing for you. If anger or envy came first, you now know what it has learnt to give you. You may teach it something else by what you stop to read.
+:::
+
+**For your project:** Write the two or three signs by which you will know that your work is doing good. If "views" is one of them, say why.
 
 ### Key takeaways
 - Ranking systems choose what we see, mainly by predicting what we will respond to.
@@ -206,54 +249,54 @@ For one day, note the first ten items your main platform shows you. Beside each 
 - Work with a platform's form, but measure success by your own purpose.
 
 ### Quiz
-? In digital rhetoric, "the interface itself argues" means that:
-- Computers have opinions
-* Buttons, colours, counters and defaults can influence what people do
-- Every website contains a debate
-- Design has no effect on readers
-> Design choices can persuade without a sentence being written.
-? Writing for circulation means that a message should:
-- Always ask to be forwarded
-- Be posted several times a day
-- Be as short as possible at any cost
-* Carry its own date, place and source wherever it is forwarded
-> Second readers often receive a message without its context.
-? "Context collapse" describes a situation in which:
-* Audiences from different parts of life read the same message together
-- A website stops working
-- A post has no comments
-- A writer forgets the topic
-> Family, friends, clients and elders may all be in one online room.
-? A leader wants to ask absent members why they missed a meeting. The best place is:
-- A comment under someone else's photo
-- A joke in a large group
-- A public post with "no names"
-* A private, kind message to each person
-> Concern for individuals belongs in private.
-? Most members of an online group usually:
-- Leave within a week
-* Read without posting
-- Post every day
-- Disagree loudly
-> Silent readers form their opinions by watching.
-? Ranking algorithms on social platforms generally favour content that is:
-- Most carefully qualified
-- Written by experts
-* Predicted to gain a response
-- Most accurate
-> Prediction of engagement is not a test of truth.
-? Which is the wisest protection against losing contact with your audience?
-- Open ten accounts on one platform
-- Post only at midnight
-* Keep a website or contact list that you control
-- Buy followers
-> A home of your own survives changes in platforms.
-? A cooking project's aim is better nutrition. Which measure fits it best?
-* Messages asking for the recipe
-- Angry comments
-- Number of hashtags
-- Total views
-> Measures should be close to the real purpose.
+? "Sale ends this Friday!" It is still being forwarded in August. What was left out?
+* The date
+- An emoji
+- The price
+- The hashtag
+> A travelling message must carry its own day, month and year.
+? A counter on a page says, "14 people are viewing this." Who is persuading you?
+- The fourteen people
+* Whoever designed the page
+- The person who sent you the link
+- Nobody, since it is only information
+> Design argues, even when no one is speaking.
+? You are neither the writer nor the reader of a false message. You passed it on. What are you?
+- A victim
+- Not responsible
+- An editor
+* A carrier
+> It is the third position, and the one we think about least.
+? "Some of you prefer sleep to God. No names." One of the absent had been in hospital. Where did the concern belong?
+- On the church's other page
+- In a longer public post
+* In a private message
+- In the next sermon
+> Public thanks, private care.
+? A joke delights your classmates, puzzles a client and wounds an aunt, in the same minute. What is this called?
+- A deepfake
+- A dark pattern
+* Context collapse
+- A filter bubble
+> All your audiences are standing in one room.
+? "Only my followers can see this." What is the safest thing to assume?
+- That the settings will never change
+* That anyone may see it, one day
+- That nobody reads the old posts
+- That they will keep it to themselves
+> A screenshot needs only one follower.
+? A mocking post gets ten times as many replies as a kind one. What have the numbers shown?
+- That kindness has gone out of fashion
+- That mockery is true
+- What the church ought to teach
+* What people react to
+> Reaction is not the same as good.
+? A nutrition project wants children to eat better. Which figure should it watch?
+* Mothers who asked for the recipe
+- The number of angry comments
+- The number of its followers
+- Views of its loudest video
+> Measure what stands nearest to your purpose.
 
 # Persuading online | Credibility on a screen, posts and threads that argue, and calls to action.
 ## Ethos on a screen | Proverbs 22:1; 2 Corinthians 8:21
@@ -276,6 +319,8 @@ Studies of web credibility, including well-known work led by B. J. Fogg at Stanf
 
 ### Reputation is built in small acts
 Online ethos grows through habits that look unimportant: answering a question fully, crediting the person whose idea you used, admitting that you do not know, keeping a promise to "post the link tomorrow", and refusing to join in when a crowd is mocking someone. Each is a small deposit. One forged certificate, or one stolen article, can empty the account.
+
+![A line graph of trust over four years. It rises slowly and steadily for three years, to about 80 out of 100. At one point it drops at once to about 15. After that it climbs again, very slowly.](/courses/digital-rhetoric-and-online-persuasion/three-years-and-one-afternoon.svg "It took three years to climb, and one stolen article to come down. (Illustrative example.)")
 
 ### Borrowed trust
 Likes, follower counts, testimonials and blue ticks are kinds of borrowed trust. They can be helpful and can be false. Followers may be bought. Verification marks mean different things on different platforms, and some can be paid for. Use testimonials only with permission, in the person's own words, and never invent one. If you are paid to recommend something, say so plainly at the beginning: "Paid partnership" or "They gave me this book free of charge".
@@ -301,7 +346,19 @@ If you are beginning, you have no reputation to display, and that is not a disgr
 - Deleting an error silently and denying that it was ever there.
 
 ### Try it
-Audit one page you manage, or one you admire, using the eight signals in the table. Give each a mark of 0, 1 or 2. Choose the lowest and write exactly what should be added or changed this week.
+**1. Spot it.** Which one line would do most for a new caterer's page? (a) "No. 1 in West Africa!!!" (b) "Jollof for 50: ₦90,000. Call Mrs Eze before noon and we can cook for tomorrow." (c) "God is in control."
+
+**2. Fix it.** "Correction: the admin made some mistakes in the last post, sorry for any inconvenience." What does the reader still not know? Write it properly.
+
+**3. Write it.** Look at your own page, or your church's, as a stranger. In one minute, can you find who, where, and whom to ring? Write down what was missing.
+
+:::answers Try first, then open the answers
+1. (b). Dish, price, name and time: each of them could be checked, and each is a small risk that she has taken. (c) is true, and tells the customer nothing about rice.
+2. What was wrong, and what is right. One good answer: "Correction: yesterday we wrote that the class costs ₦2,000. It costs ₦2,500. If you have already booked, you will pay the old price." (Illustrative example.)
+3. It is usually the telephone number, or a number that has changed.
+:::
+
+**For your project:** Audit the page or account that you will use. List three repairs, and make one of them today.
 
 ### Key takeaways
 - Honesty must be made visible online, because identity is easy to fake.
@@ -358,6 +415,8 @@ Readers cannot see your smile. Irony is easily misread, and capital letters shou
 
 Each post holds one step: problem, evidence, cost, a working example and action. Post 4 says "They say", because the writer has not checked it himself. The writer goes first.
 
+![Five rooms one above another, each with a door. 1, the claim: we are the problem. 2, the proof: sand, and a child's sandal. 3, the cost: 500 naira a home, every time. 4, it can be done: Araromi Street did it. 5, what to do: write your street, choose a week.](/courses/digital-rhetoric-and-online-persuasion/five-rooms.svg "People may leave by any door, so every room must have something in it. (Illustrative example.)")
+
 ### Common mistakes
 - Squeezing three arguments into one post.
 - Openings that promise what the text does not give.
@@ -366,7 +425,19 @@ Each post holds one step: problem, evidence, cost, a working example and action.
 - Posting at the height of anger.
 
 ### Try it
-Choose one argument you care about. Write it first as a single post of no more than 80 words and then as a five-post thread. Ask a friend to read only post 3 of the thread. Does it make sense and remain fair by itself?
+**1. Spot it.** Bait or honest? (a) "Doctors are BEGGING people not to do this." (b) "Three things to keep in the car during the rains. The third costs nothing." (c) "What this widow said will make you cry."
+
+**2. Fix it.** "Our school has no toilets, and the road is bad, and also the head teacher has been transferred." How many posts is this? Write the first.
+
+**3. Write it.** Write a five-post thread on your subject. Then read only post 3 to a friend. Does it make sense alone?
+
+:::answers Try first, then open the answers
+1. (b) is honest, if there really are three and the third really is free. (a) and (c) promise a feeling, and hide what they are about.
+2. Three. One good answer: "Two hundred and six children go to our school. There is no toilet. This is what they do at break." (Illustrative example.) Now somebody will read the next.
+3. If it does not, someone will share it by itself and be misunderstood. Put the subject back into it.
+:::
+
+**For your project:** Draft your thread. Check that every claim has its source in the same post.
 
 ### Key takeaways
 - Give each post one point, with a reason or example.
@@ -385,6 +456,8 @@ B. J. Fogg's behaviour model offers a helpful explanation. It proposes that a pe
 | Motivation | People understand but do not care | Show the benefit; tell a true story; answer a doubt |
 | Ability | People say "I will do it later" | Remove steps; allow a phone call; shorten the form |
 | Prompt | People say "I forgot" | Ask clearly, at the right time; send one reminder |
+
+![Two staircases of bars for 100 people who opened the page. The first form: opened 100, read 80, began the form 45, finished it 12. After six questions were removed and the fee was shown: opened 100, read 80, began 62, finished 55.](/courses/digital-rhetoric-and-online-persuasion/where-they-got-off.svg "The people were willing. The form was in the way. (Illustrative figures.)")
 
 ### Writing the call
 A good call to action is **one** action, stated with a verb, with what will happen next: "Send your name and street to this number by Friday. You will receive the rota on Sunday." Compare "Get involved!" which asks for enthusiasm and gives nothing to do. Put the call where the reader is ready for it, usually after the reason. Repeat it once if the page is long. Do not surround it with five other buttons.
@@ -441,7 +514,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Making it easy to join and hard to leave.
 
 ### Try it
-Find a call to action in something you or your organisation has published. Diagnose it with the motivation, ability and prompt table. Rewrite it as one clear action with a next step. Then check it against the list of dark patterns.
+**1. Spot it.** Motivation, ability or prompt? (a) "I meant to come, but I forgot which day." (b) "I couldn't open the form on my phone." (c) "What is it for, anyway?"
+
+**2. Fix it.** "Get involved! Like, share, subscribe, comment, donate, volunteer and pray!" Choose one, and say what happens next.
+
+**3. Write it.** Go through your own form or sign-up as though you were a stranger with ₦50 of data. Count the steps, and take out two.
+
+:::answers Try first, then open the answers
+1. (a) prompt, (b) ability, (c) motivation. Shouting louder would help only (c), and that not much.
+2. One good answer: "Can you give one Saturday morning in May? Send your name to this number, and Tunde will ring you tonight." The rest can wait until he has come once.
+3. The commonest thing to cut is a question to which you did not really need the answer.
+:::
+
+**For your project:** Write your call to action in fewer than thirty words. Under it, write what you will do for the person within a day of their answer.
 
 ### Key takeaways
 - People act when motivation, ability and a prompt meet.
@@ -450,54 +535,54 @@ Find a call to action in something you or your organisation has published. Diagn
 - Refuse dark patterns, however good the cause.
 
 ### Quiz
-? Why does 2 Corinthians 8:21 suit the subject of online ethos?
-- It forbids public collections
-- It teaches that appearance is everything
-- It concerns the design of letters
-* It shows honesty being made visible to others
-> Paul arranged matters so that people could see they were honest.
-? Which description builds the most credibility?
-* "Sewing classes in Aba since 2019. Six weeks, ₦25,000. 14 Azikiwe Lane."
-- "Best fashion academy in Africa!!!"
-- "DM for price"
-- "Trusted by everybody everywhere"
-> Specific, checkable details earn more trust than superlatives.
-? If you were given a product free of charge, your review should:
-- Say so in tiny text at the end
-- Mention it only if someone asks
-* Say so clearly near the beginning
-- Hide it, because the review is honest
-> Readers deserve to know about an interest before they are persuaded.
-? How much should a single short post normally try to argue?
-- Every point on the subject
-- Three unrelated claims
-* One claim with one good reason or example
-- Nothing at all
-> A narrow focus makes a small space effective.
-? In a well-built thread, each post should:
-- Depend completely on the post before it
-* Make one step and remain fair if shared alone
-- End with a mystery
-- Repeat the first post
-> Individual posts often travel by themselves.
-? People say "I will register later" but never do. According to the behaviour model, first examine:
-* Whether registering is easy enough
-- Whether the people are lazy
-- Whether to add a false deadline
-- Whether the page has enough capital letters
-> Difficulty, not lack of desire, is often the obstacle.
-? A "No" button reads "No, I don't care about children." This is:
-- A helpful prompt
-* A dark pattern that shames the user
-- A clear call to action
-- Good use of pathos
-> It manipulates people through embarrassment.
-? Which link text is best?
-- "Link"
-- "Click here"
-- "See this!!!"
-* "Read the council's budget, page 12"
-> It tells the reader where the link goes and why it matters.
+? People often judge a page before they have read it. By what?
+- By the number of words on it
+- By its age
+* By how it looks and how easily it works
+- By who else is reading it
+> So make true pages look careful, and distrust a page that is only handsome.
+? "Best academy in Africa!!! DM for price." What would make a stranger ring?
+- "Best academy in the whole world!!!"
+- A picture of a famous designer
+- More exclamation marks
+* "Six weeks, ₦25,000, eight in a class."
+> It is a real place with a real price.
+? You find a mistake in yesterday's post. Which is best?
+* Correct it openly
+- Say that the page was hacked
+- Delete it, and say nothing
+- Leave it, and hope that it sinks
+> An honest correction adds to your credit.
+? A friend offers to write you ten glowing reviews. What do you say?
+- Yes, if they are likely to be true one day
+* No
+- Yes, but only on the smaller site
+- Yes, if they are short
+> A testimonial that nobody gave is a lie with stars on it.
+? "What this pastor did next will SHOCK you." Why does a good writer avoid this?
+- Capital letters are never allowed
+- Pastors ought not to be mentioned online
+* It promises more than it gives
+- It is too long
+> One click is won, and a reader is lost.
+? Post 4 of a thread is shared by itself. What will save it from being misunderstood?
+- The number 4/5
+* It makes sense alone
+- The writer's good name
+- The replies underneath
+> Write each step so that it is fair if it travels without the others.
+? "I'll do it later," they all say, and nobody does. What should you look at first?
+- Their characters
+- The number of exclamation marks
+- The picture at the top
+* The form
+> The fault is often ability, and not motivation.
+? A church page shows a countdown to "your last chance of a miracle". It starts again for each visitor. What is this?
+* False urgency
+- A borrowed signal of trust
+- A clear prompt
+- Good timing
+> Paul "renounced the hidden things of dishonesty" (2 Corinthians 4:2).
 
 # Argument, community and campaigns | Disagreeing online, leading and moderating groups, and messages that move through networks.
 ## Disagreeing in public | Proverbs 26:4–5; 2 Timothy 2:23–25
@@ -549,6 +634,8 @@ Set a limit, such as two replies. After that, repeat your source and leave. The 
 
 The critic may never be satisfied. But two hundred others have now seen a calm person open the books. The second reply was for them.
 
+![A block of two hundred small squares, all pale: the people who are reading and say nothing. One square is red: the person who wrote the comment.](/courses/digital-rhetoric-and-online-persuasion/the-two-hundred-who-said-nothing.svg "One man is shouting. Write for the others. (Illustrative example.)")
+
 ### Common mistakes
 - Replying to everything.
 - Answering the weakest or rudest version of a view and ignoring the strongest.
@@ -557,7 +644,19 @@ The critic may never be satisfied. But two hundred others have now seen a calm p
 - Staying in an argument in order to have the last word.
 
 ### Try it
-Find an online disagreement in which you have no part. Classify three participants using the table. Then write the reply you think should have been given to one of them, using the four-step pattern, in no more than 90 words.
+**1. Spot it.** Answer, answer privately, or leave alone? (a) "Is it true that the vaccine drive has been cancelled?" (b) "lol clowns" (c) A friend has shared an old photograph as though it were from today.
+
+**2. Fix it.** "You people never answer questions, because you have something to hide." You have an answer. Write the first sentence.
+
+**3. Write it.** Find a disagreement online that you did not join. Write the reply that you would have been proud of, in sixty words. Don't post it.
+
+:::answers Try first, then open the answers
+1. (a) Answer, publicly and at once: others are wondering the same thing. (b) Leave alone. (c) Privately, with the link, and kindly.
+2. One good answer: "You asked in March, and nobody replied. That was our fault. Here are the figures." If he was right about something, begin there. It leaves very little for him to shout about.
+3. If you would still be proud of it tomorrow, you may post it tomorrow.
+:::
+
+**For your project:** Write your reply to a hostile comment, using the four-part pattern.
 
 ### Key takeaways
 - Decide whether to answer by weighing harm, hearers, onlookers and your own state.
@@ -614,6 +713,8 @@ At 9.40 p.m. a member forwards: "URGENT! Armed men have entered Phase 2. Share t
 
 He was fast, named his source, gave people something useful to do and praised the behaviour he hoped to see again. He did not shame the person who had forwarded it. He wrote to her privately.
 
+![A time line. 9.40, the alarm is forwarded: share to all groups now. 9.42, please do not forward yet; I am calling the post. 9.49, Sergeant Musa says no; it was a generator. Next morning, thank you to the eleven who waited.](/courses/digital-rhetoric-and-online-persuasion/nine-minutes.svg "Two short messages, nine minutes, and a street that went to sleep. (Illustrative example.)")
+
 ### Common mistakes
 - Creating a group with no stated purpose.
 - Writing twenty rules and enforcing them only against some people.
@@ -622,7 +723,19 @@ He was fast, named his source, gave people something useful to do and praised th
 - Letting unchecked alarms spread because they might be true.
 
 ### Try it
-Write a purpose statement and five rules for a group you belong to. Then write three moderator messages: one to redirect an off-topic post, one to pause a quarrel and one to handle an unchecked alarm. Each should be under 50 words.
+**1. Spot it.** Which is a rule that people can keep? (a) "Members must be of good behaviour at all times." (b) "Adverts on Saturdays only." 
+
+**2. Fix it.** Two members have now sent eleven angry messages about a parking space. It is 10.50 p.m. Write your message, in thirty words or fewer.
+
+**3. Write it.** Write a summary of the last week in a group that you belong to, in five lines. Would it have been useful to somebody who had been away?
+
+:::answers Try first, then open the answers
+1. (b). Everybody knows whether it has been broken, and on what day. (a) leaves the administrator to decide, and somebody will say that he decided for his friend.
+2. One good answer: "Mr Okoro, Mr Bala: let's stop here for tonight. I'll ring you both in the morning. Everyone else, sleep well." It names no fault, and tells all three parties what happens next.
+3. If you would have been glad of it, offer to write it every Saturday. It is a quiet way of leading.
+:::
+
+**For your project:** Write your purpose and five rules. Then write what happens when one of them is broken.
 
 ### Key takeaways
 - A group's purpose, rules and leadership create its ethos.
@@ -671,6 +784,8 @@ A campaign is a series of connected messages aimed at one outcome. Plan it on on
 - **Calendar:** launch, reminder, midpoint, thanks.
 - **Measure:** how you will know.
 
+![Bars growing threefold. The first ten: 10. After one step: 30 more. After two: 90 more. After three: 270 more. Together, 400 people.](/courses/digital-rhetoric-and-online-persuasion/ten-people-who-agreed-to-begin.svg "Ten carriers, each passing it to three. It is why the first ten matter, and why a mistake cannot be called back. (Illustrative figures.)")
+
 ### Worked example: a one-week campaign
 **Outcome:** 150 children's books collected for a village school by 30 April. (Illustrative example.)
 
@@ -692,7 +807,19 @@ The invitation to say *why I loved this book* gives each carrier something of th
 - Forgetting to report the result and thank the carriers.
 
 ### Try it
-Plan a one-week campaign for a real, modest outcome, using the eight planning points. Write the core message in twelve words or fewer, and adapt it for a forwarded text, a post and a voice note. Shorten the forwarded text by half. Is it still true?
+**1. Spot it.** Which is still true when it has been cut in half? (a) "Don't drink the stream water until it has been boiled." (b) "The stream water is safe, if you boil it first."
+
+**2. Fix it.** #helpourschoolnow. Improve this hashtag, and then add the thing that a hashtag cannot do by itself.
+
+**3. Write it.** Give your core message aloud to one person. Ask them to pass it to another, and that one to a third. Write down what comes back.
+
+:::answers Try first, then open the answers
+1. (a). Cut it short, and "Don't drink the stream water" is still safe advice. Cut (b), and "The stream water is safe" may make a child ill. Put the warning first.
+2. One good answer: #FinishedToFirst, with capitals, so that people and screen readers can read it, and with a next step: "Bring your book to Hope Bookshop before 30 April."
+3. The words that survived three mouths are your message. Use those.
+:::
+
+**For your project:** Write your campaign on one page. Name the ten people who will begin it, and ask three of them today.
 
 ### Key takeaways
 - Portable messages are simple, concrete, useful, dated and true when shortened.
@@ -701,54 +828,54 @@ Plan a one-week campaign for a real, modest outcome, using the eight planning po
 - Plan a campaign from outcome to report, and adapt the form to each platform.
 
 ### Quiz
-? Proverbs 26:4–5 teaches an online writer to:
-- Answer every foolish comment
-* Judge when an answer will help and when it will not
-- Never reply to anyone
-- Answer insults with insults
-> The two proverbs together call for discernment.
-? In a public comment thread, you are often writing mainly for:
-- The angriest person
-- The platform's owners
-* The silent readers who are watching
-- Nobody
-> Onlookers form their view from how you respond.
-? A friend shares a false picture. Usually the best first step is to:
-- Mock the post publicly
-- Remove them from your contacts
-- Share a different rumour
-* Tell them privately and offer the link you checked
-> Most people who share falsehoods were themselves deceived.
-? A good set of group rules is:
-- Long enough to cover every case
-- Known only to the administrators
-* Short, explained and applied to everyone equally
-- Enforced only on new members
-> People can remember and respect a few fair rules.
-? An alarming, unchecked message appears late at night. The administrator should first:
-- Insult the person who sent it
-- Forward it in case it is true
-- Delete the group
-* Ask people to wait and contact a reliable source
-> Quick checking prevents panic without ignoring real danger.
-? Which quality matters most for something likely to be shortened by others?
-* It remains true when shortened
-- It contains many statistics
-- It uses rare words
-- It has a long introduction
-> Explanations are often lost as messages travel.
-? The main limitation of a hashtag is that it:
-* Gathers attention but does not by itself bring about change
-- Can be used by only one person
-- Must contain ten words
-- Cannot be read by phones
-> Attention needs a definite next step.
-? Why capitalise each word in a hashtag?
-- It makes the post louder
-* It is easier for people and screen readers to read
-- Platforms demand it
-- It prevents others from using it
-> Clear word boundaries help every reader.
+? "lol clowns" says a stranger under your post. Two hundred people are reading. What is the best reply?
+- A long account of your qualifications
+* None
+- A request that everyone report him
+- "You are the clown."
+> Not everything needs an answer.
+? "You are right that the levy hasn't gone up since 2019." What is the writer doing?
+- Giving in
+- Changing the subject
+* Granting a true point
+- Being sarcastic
+> Begin with what is right, if anything is.
+? Your friend has shared a false picture, and nobody has been harmed yet. What first?
+* Send her a private message with the link
+- Correct her in front of everybody
+- Share a different picture
+- Leave the group
+> She was probably deceived before she misled anybody.
+? You have replied twice. He has replied nine times. What now?
+- Delete everything that he wrote
+- A third reply, stronger than the others
+- Ask your friends to join in
+* Leave your source, and go
+> The last word is not a prize.
+? An administrator deletes every message that criticises the committee. What will happen?
+* It will go on elsewhere
+- Nobody will notice
+- Members will trust the committee more
+- The criticism will stop
+> Remove threats and hatred; answer criticism.
+? "URGENT! Armed men in Phase 2! Share now!!!" It is 9.40 at night. What should the leader do first?
+- Forward it, to be on the safe side
+* Ask people to wait, and ring
+- Tell the sender off in front of everyone
+- Wait until the morning
+> He was quick, calm, and named his source.
+? "The herbs are safe, provided that you are not pregnant." Why is this a dangerous message to forward?
+- It has no picture
+- It does not say who grows the herbs
+* Half of it may be lost
+- It is too short
+> Begin with the warning, so that what is left is still true.
+? A hashtag has been used forty thousand times, and the road is still broken. What was missing?
+- More people to use it
+- A famous person
+- A better hashtag
+* Something for them to do
+> Join every wave of attention to a definite next step.
 
 # Truth, machines and strategy | Checking claims, artificial intelligence and synthetic media, and digital analysis and planning.
 ## Checking claims at the speed of the feed | Proverbs 14:15; Acts 17:11
@@ -783,6 +910,34 @@ Researchers at Stanford, among them Sam Wineburg and Sarah McGrew, compared how 
 
 Fact-checkers can also be mistaken. Look at their evidence, not only at their verdict.
 
+### A whole swindle: the letter from the Spanish prison
+Nothing in this lesson began with the internet. This letter was sent by post to a stranger in the United States, and was printed in an American newspaper in 1910. The spelling and grammar are the swindler's. It is complete, except for his name.
+
+> Dear Sir,
+>
+> Although I know you only from good references of your honesty, my sad situation compels me to reveal you an important affair in which you can procure a modest fortune saving at the same time that of my darling daughter.
+>
+> Before being imprisoned here, I was established as a banker in Russia as you will see by the enclosed article about me of many English newspapers which have published my arrest in London.
+>
+> I beseech you to help me to obtain a sum of 480,000 dollars I have in America and to come here to raise the seizure of my baggage paying to the registrar of the court, the expenses of my trial and recover my portmanteau containing a secret pocket where I have hidden the document indispensable to recover said sum.
+>
+> As a reward I will give up to you the third part, viz., 160,000 dollars. I cannot receive your answer in the prison, but you must send a cablegram to a person of my confidence who will deliver it to me.
+>
+> Awaiting your cable to instruct you in all my secret, I am sir, ...
+
+![The letter's hooks marked with numbers. Although I know you only from good references of your honesty: 1. An important affair, a modest fortune: 2. My darling daughter: 3. The enclosed article: 4. Paying to the registrar of the court the expenses of my trial: 5. I cannot receive your answer in the prison: 6. All my secret: 7.](/courses/digital-rhetoric-and-online-persuasion/the-hooks-in-a-letter.svg "Seven hooks in one short letter. Every one of them is still in use.")
+
+There was no prisoner, no trunk and no daughter. In 1905 the American minister in Madrid wrote to his government about such letters. He explained that the first one hardly ever asks for money. It is only meant to wake up greed, and to teach the reader to keep quiet. If he answers, more letters follow: from a kind priest, with a cross at the top of the paper; from lawyers, with seals and stamps; and at last, news that the prisoner has died, and that the little girl is waiting. *Then* comes the bill. People sent hundreds of dollars. One man had mortgaged his house.
+
+**Try SIFT on it:**
+
+1. **Stop.** What do I feel? Flattered, sorry for the child, and a little rich.
+2. **Investigate.** Who gave him these "good references"? He does not say.
+3. **Find.** Has anyone else had this letter? In 1910 you would have had to ask a newspaper. Today it takes a minute: copy one odd sentence, and search for it.
+4. **Trace.** The article is *enclosed*. The proof comes in the same envelope as the claim. Ring the newspaper, and not the prisoner.
+
+**Two more things are worth knowing.** This trick is sometimes called by the name of our country. It is much older. A French detective described it almost two hundred years ago, and this letter was printed four years before Northern and Southern Nigeria were joined. No nation invented greed. And the people who were caught were not all fools. The minister himself said that the later papers were so well made that a sensible person might believe them. If it happens to somebody you know, begin with kindness, for shame is what keeps the next victim from being warned.
+
 ### What to do with what you find
 If it is **true**, share it with its source. If **false**, do not share it, "even to warn people", without clearly marking it false in the first words. If **uncertain**, say so or stay silent. Uncertainty is a respectable result. When you correct others, begin with the truth, mention the false claim briefly, explain how you know, and end with the truth again.
 
@@ -795,6 +950,8 @@ If it is **true**, share it with its source. If **false**, do not share it, "eve
 - **Trace (60 seconds).** The picture of a "press conference" appears in a news report from three years ago on another subject.
 - **Result.** False. I reply to the group: "WAEC results have not been cancelled. The official site has a normal notice today, link here. The message going round uses an old picture and an imitation news site. Please do not forward it."
 
+![A bar of 220 seconds divided into four steps. Stop, 10 seconds. Investigate the source, 60 seconds. Find better coverage, 90 seconds. Trace the picture, 60 seconds.](/courses/digital-rhetoric-and-online-persuasion/less-than-four-minutes.svg "The longest step was looking to see what others say. (Illustrative example.)")
+
 ### Common mistakes
 - Sharing first and checking later.
 - Judging a site by its design or by its own "About" page.
@@ -803,7 +960,19 @@ If it is **true**, share it with its source. If **false**, do not share it, "eve
 - Treating "I could not confirm it" as "It is false".
 
 ### Try it
-Take two messages from your phone, one you hope is true and one you hope is false. Give each four minutes of SIFT. Write down what you found at each step and your conclusion: true, false, misleading or uncertain. Were you equally strict with both?
+**1. Spot it.** Which SIFT move is each? (a) You find that the photograph is from a flood in 2012. (b) You notice that your heart is racing. (c) You look at what three newspapers say.
+
+**2. Fix it.** "Is this true??? 😱 [forwarded message]" has gone to a group of 500. What has the sender done? What should she have done?
+
+**3. Write it.** Take one claim from your phone today. Give it four minutes by the clock. Write down each step and what you found.
+
+:::answers Try first, then open the answers
+1. (a) trace, (b) stop, (c) find better coverage.
+2. She has told 500 people the claim, and nobody the answer. One good way: ask one person who is likely to know, and tell the group only when there is something to tell.
+3. "I could not find out" is a good result. It means that you do not pass it on.
+:::
+
+**For your project:** Write your SIFT record, with times, and the correction that you would post.
 
 ### Key takeaways
 - Distinguish honest error, deliberate falsehood and harmful use of truth.
@@ -853,6 +1022,8 @@ A clip shows a well-known bishop announcing that members should send ₦10,000 t
 
 Notice that he never needed to prove *how* the video was made. The request itself failed the test.
 
+![A table of two columns. What can be faked: his face, his voice, the church's logo, a news clipping. What to look at: the hurry, before midnight; the personal account; it came as a forward; nobody at the office knows of it.](/courses/digital-rhetoric-and-online-persuasion/judge-the-request.svg "Everything on the left can be copied. What is on the right gives him away. (Illustrative example.)")
+
 ### Common mistakes
 - Believing that you can always see when something is fake.
 - Declaring something fake simply because it is embarrassing to your side.
@@ -861,7 +1032,19 @@ Notice that he never needed to prove *how* the video was made. The request itsel
 - Accusing a student or writer solely because a detector said so.
 
 ### Try it
-Write a one-page guide for your family or fellowship called "Before You Send Money or Share a Video". Use no more than 120 words, no technical terms, and include the five-step routine in your own language.
+**1. Spot it.** Which would make you stop, whether or not the video looks real? (a) The bishop's left hand looks odd. (b) He asks for money to a personal account, before midnight.
+
+**2. Fix it.** A youth group wants a picture for its poster about hunger. Someone offers a computer-made photograph of a crying child. What would you say, and what could they use?
+
+**3. Write it.** Agree a family word tonight. Write down whom you will tell, and how. (Do not write down the word.)
+
+:::answers Try first, then open the answers
+1. (b). The hand may be a trick of the light, and next year's fakes will have good hands. The request would be wrong even if the bishop had really made it.
+2. One good answer: "That child doesn't exist, and people will give because they think that she does. Let's use a drawing, and say that it is one; or the empty store-room, which is real." 
+3. Tell the oldest and the youngest first. They are the ones who will be rung.
+:::
+
+**For your project:** Write two sentences for your strategy: how your group will use such tools, and what it will never use them for.
 
 ### Key takeaways
 - Fluent text and lifelike pictures are not evidence of truth.
@@ -886,8 +1069,36 @@ An online text is more than its words. Use six lenses.
 
 A traditional analysis stops after the first two. The other four are what makes it *digital*. Save dated screenshots, because online texts change or vanish. Respect privacy: do not name private individuals who commented, and do not reproduce messages from closed groups without permission.
 
+![A line graph over seven days. Posts shared rise from 20 to 190. Books delivered rise to 34 on day 3 and then fall to 6. A mark at day 3 says: the address is lost.](/courses/digital-rhetoric-and-online-persuasion/talk-went-up-and-books-went-down.svg "On the third day the address was cropped off. (Illustrative figures.)")
+
 ### A thesis for digital analysis
 Join lenses. "The appeal succeeded because its form, a blank certificate which users filled with a teacher's name, turned each reader into a co-author, and because the platform showed each completed certificate to that teacher's other pupils." This thesis explains text, design, platform and circulation in one sentence.
+
+### A finished analysis, taken apart
+Here is a complete short analysis, of the length that an editor or a teacher might ask for. (Illustrative example: the campaign and the figures are invented.)
+
+> **The shelf that lost its address**
+>
+> In the first week of May, a small library in Ilesa asked its town for children's books. In seven days nearly seven hundred people posted about it. Exactly 126 books arrived. This analysis asks why so much talk brought so few books, and finds the answer in the campaign's cleverest idea.
+>
+> The words of the appeal are ordinary: "We have a shelf. Please help us to fill it." What moved people was its form. Each reader received a picture of an empty shelf with one white space on it, and was asked to write there the title of the first book that he or she had loved. To reply was to remember, in public, a small and private joy. One woman wrote *Chike and the River*, and added that her father had read it to her by torchlight. The page then showed her answer to her friends, and they began to add their own.
+>
+> So the design made every reader a co-author, and the platform did the rest, for it favours whatever people stop to answer. Shares rose every day of the week, from 20 on Monday to 190 on Sunday.
+>
+> But look at what was being shared. In Monday's picture the collection address stood under the shelf, in small grey type. To make room for longer titles, people began to crop it. In forty shared pictures that I looked at from Monday and Tuesday, 36 still had the address. In forty from the weekend, 5 did. Deliveries reached 34 on Wednesday, and then fell every day, to 6 on Sunday. The feeling had travelled, and the instruction had been left behind.
+>
+> It would be wrong to call this a failure. A hundred and twenty-six books is 126 more than the shelf had, and the library says that eleven people have since offered to come and read. But the lesson is a plain one. In a room, a speaker may give the address at the end. Online, whatever stands at the edge will be cut off. If the address had been written on the shelf itself, among the books, nobody could have shared the one without the other.
+
+**How it works, part by part:**
+
+1. **The first paragraph holds the puzzle:** much talk, few books. The reader wants to know why, and so reads on.
+2. **The thesis joins two lenses.** The design that made it spread is also what lost the address.
+3. **It describes before it judges.** Someone who never saw the campaign can picture the shelf.
+4. **One real answer stands for hundreds.** Only the title and the torch are mentioned. The woman is not named.
+5. **It explains the platform in half a sentence,** without pretending to know its secrets.
+6. **It counts, and says how.** "In forty shared pictures that I looked at..." It is a small sample, and is called one.
+7. **It is fair.** The last paragraph says what went well.
+8. **It ends with something that you could use tomorrow:** put the address on the shelf.
 
 ### The one-page strategy
 1. **Purpose.** What change do we seek, for whom?
@@ -925,7 +1136,19 @@ It fits on one page, protects young people, and measures something that matters.
 - Having no safeguards for children, and no plan for errors.
 
 ### Try it
-Write a one-page strategy for a real group, using the ten points. Then write three "we will not" sentences. Ask the people who would do the work whether it is sustainable, and cut until they say yes.
+**1. Spot it.** Which lens is each? (a) "The button that says yes is green and large; no is grey." (b) "By the third day the address had been cropped off." (c) "The page does not say who paid for it."
+
+**2. Fix it.** "This campaign was very effective, because it went viral." Turn this into a thesis that joins two lenses.
+
+**3. Write it.** Write three sentences that begin "We will not...". Read them to whoever will share the work with you.
+
+:::answers Try first, then open the answers
+1. (a) design, (b) circulation, (c) speaker.
+2. One good answer: "The campaign spread because each reader was asked for a story of his own, but it lost its address on the way, so that more people talked about it than brought a book." (Illustrative example.) It joins text and circulation, and it is honest about both.
+3. If they agree at once, ask about the hardest case. "Not even if a big donor wants it?" That is where the sentence earns its place.
+:::
+
+**For your project:** Put your portfolio together. Read it once as a maker, once as a reader, and once as a carrier.
 
 ### Remember it
 ![Memory chart. The first letters spell a word: PAUSE before you post. P Purpose: why am I posting?; A Audience: who else will see it?; U Unproved: have I checked the source?; S Shortened: is it fair if cut in half?; E Effect: what will people do with it?.](/courses/digital-rhetoric-and-online-persuasion/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -937,54 +1160,54 @@ Write a one-page strategy for a real group, using the ten points. Then write thr
 - Decide what you will not do, prepare for mistakes and make room for rest.
 
 ### Quiz
-? Your aunt sincerely forwards a false cure. This is an example of:
+? Your aunt forwards a false cure, because she loves you. What is this?
+- The liar's dividend
+- Malinformation
 * Misinformation
 - Disinformation
-- Malinformation
-- Satire
-> The content is false, but she does not intend harm.
-? The first move in SIFT is to:
-- Scan the whole page carefully
-- Send it to a friend
-* Stop and notice your reaction
-- Share the message for comment
-> Strong feelings tend to switch off careful checking.
-? Lateral reading means:
-- Reading only headlines
-- Reading a page from right to left
-* Leaving a page to see what others say about its source
-- Reading a page twice
-> Fact-checkers look beyond the page before trusting it.
-? The "liar's dividend" is the advantage gained when:
-- A false story earns advertising money
-- A detector catches a false image
-- A witness changes his story
-* A guilty person dismisses a true recording as fake
-> The existence of fakes makes real evidence easier to deny.
-? A caller with your son's voice urgently asks for money. You should first:
-* End the call and ring him on the number you already have
-- Send part of the money
-- Ask the caller to repeat the story
-- Post the number online
-> Independent contact defeats a cloned voice.
-? Which use of a generated image is honest?
-- A "photograph" of a beneficiary who does not exist
-* An illustration clearly labelled as generated
-- A picture of a crowd at your event that never gathered
-- A false picture of an opponent
-> Viewers must not be led to mistake it for a record.
-? What makes an analysis truly digital, and not simply textual?
-- It is published online
-- It is typed on a computer
-- It includes hashtags
-* It also studies design, platform, circulation and response
-> Those lenses show how the medium shapes persuasion.
-? A small team is planning its online work. The wisest choice is usually to:
-- Post hourly for a month and then stop
-* Serve one or two places well and say what it will not do
-- Measure only the number of followers
-- Open an account on every platform
-> Clear limits make steady, careful work possible.
+> It is false, and she means no harm; explain it kindly.
+? What did the professional fact-checkers do that the students did not?
+- They read the page twice
+* They left the page to ask elsewhere
+- They looked carefully for spelling mistakes
+- They trusted the "About" section
+> It is called lateral reading.
+? In the letter from the Spanish prison, the proof of his story is enclosed with it. Why is that a warning?
+* He has chosen the evidence himself
+- Newspapers are always wrong
+- An honest prisoner would have sent more than one article
+- He should have sent a photograph
+> Ring the newspaper, and not the prisoner.
+? Why did the first letter hardly ever ask for money?
+- Money could not be sent by post
+- The swindler was ashamed
+- He hoped to be given the money freely
+* He wanted only an answer
+> First greed and secrecy; the bill comes later.
+? You cannot find out whether a message is true. What should you do with it?
+- Send it, and add "not sure"
+- Send it only to your family
+- Say that it is false
+* Keep it to yourself
+> Uncertain is a respectable result, and a reason not to forward.
+? Your son's voice rings: "Daddy, I've been arrested. Send money now, and tell no one." What first?
+* Put the phone down, and ring his own number
+- Keep him talking, and listen for mistakes
+- Send half of it
+- Ask to speak to the officer
+> A voice can be copied. Use the number that you already have.
+? A politician is caught on a true recording and says, "It's a fake." What is he using?
+- Context collapse
+* The liar's dividend
+- Lateral reading
+- A dark pattern
+> Since anything can be faked, the guilty can doubt what is real.
+? Which line belongs in a good digital strategy?
+- "We will post as often as possible."
+- "We will be on every platform."
+* "We will not picture children in need."
+- "We will respond to each situation as it arises."
+> A strategy is also a list of what you refuse to do.
 
 @assignment Capstone project: a digital persuasion portfolio
 Choose a real and worthwhile purpose, such as a reading club, health message, community repair, small business or ministry outreach. Submit everything as one document, with screenshots or mock-ups where useful. Do not publish anything that involves other people without their permission.
@@ -1005,90 +1228,78 @@ All work must be your own; do not use AI tools to write it. Quote no more than 1
 "The words of the appeal are ordinary. What moved people was its form. Each reader received a picture of an empty school shelf with a space on it, and was asked to add the title of the first book they had ever loved. To reply was therefore to remember, in public, a small personal joy, and the platform then showed that memory to the reader's own friends, who began to add theirs. The design turned donors into storytellers. It also carried a weakness. By the third day many shared pictures no longer showed the collection address, so that attention went on rising while deliveries slowed. Circulation had kept the feeling and lost the instruction." (Illustrative example.)
 
 @final
-? Digital rhetoric differs from traditional rhetoric chiefly because it must also consider:
-* Interfaces, algorithms and circulation
-- Whether the speaker is honest
-- The use of reasons
-- The feelings of the audience
-> Honesty, reasons and feelings matter everywhere; the systems are new.
-? Which message is best prepared for forwarding?
-- One with no author
-- One that ends "Share to all your groups now!"
-* One that includes place, full date, source and an expiry
-- One that says "this Friday"
-> A travelling message must carry its own context.
-? Online expression is persistent and searchable. A sensible response is to:
-- Never write anything
-* Post only what you could stand by years later
-- Post quickly before people notice
-- Use a false name for harsh remarks
-> Words may be found long after the moment has passed.
-? High engagement on a post shows that:
-- It is true
-* People reacted to it
-- It achieved its purpose
-- Everyone agreed with it
-> Reaction is not proof of truth, usefulness or agreement.
-? Which action best repairs credibility after an online error?
-- Quiet deletion
-- Blaming the administrator
-- Posting many new items to bury it
-* A visible correction saying what was wrong and what is right
-> Open correction shows that truth matters more than image.
-? "The cheapest protein in Bodija market this week was not fish" is a good opening because it is:
-- Shocking and vague
-- A promise the post cannot keep
-* Specific, interesting and capable of being true
-- Written in capitals
-> Honest openings are concrete.
-? The three elements of Fogg's behaviour model are:
-- Ethos, pathos and logos
-- Text, image and sound
-- Stop, find and trace
-* Motivation, ability and prompt
-> Action happens when all three come together.
-? A countdown timer that restarts for each visitor is an example of:
-* False urgency
-- Anchorage
-- Lateral reading
-- Context collapse
-> It invents a deadline in order to hurry people.
-? When disagreeing in public, you should answer:
-- The rudest comment only
-- A view nobody has expressed
-* The strongest honest version of the other view
-- Every reply until the other person stops
-> Fairness persuades onlookers as well as opponents.
-? A group's leaders are criticised politely in the group. The moderator should normally:
-- Delete it at once
-- Remove the critic
-- Close the group for a week
-* Leave the message and respond to it
-> Deleting fair criticism drives it elsewhere and damages trust.
-? A campaign gathers thousands of likes and nothing changes. What was probably missing?
-- A second logo
-* A definite next step for supporters
-- A longer hashtag
-- More capital letters
-> Attention needs an action to serve.
-? "I could not confirm this" should be reported as:
-- False
-- True
-- Not worth mentioning to anyone who asks
-* Uncertain
-> Lack of confirmation is not disproof.
-? The most dependable way to test a suspicious video is to:
-- Look only for strange hands
-* Check its source, other coverage and original context
-- Rely on one detection tool
-- Ask how many people have shared it
-> Visual signs and detectors are often wrong.
-? Which statement belongs in a good digital strategy?
-* "We will not use pictures of children receiving aid."
-- "We will be everywhere."
-- "We will decide who answers messages later."
-- "We will go viral."
-> Clear refusals protect people and guide a team.
+? What has not changed since Paul spoke in the market at Athens?
+- Who can see it
+- How long it lasts
+* What people need before they will trust you
+- How far a single sentence can travel in one day
+> Honesty, reasons, feeling: only the pipes are new.
+? Which message may safely be sent on by strangers?
+- "You know the place. Same time as last year!"
+* "Free eye tests, Grace Hall, Jos, 18 July 2026, 9 to 1."
+- "Come to the clinic on Friday, it's free!"
+- "Important health news, pass it on quickly!"
+> Place, date and year go with it.
+? Before you post, you ask, "Would I be content for this to be found in ten years' time?" Which property are you thinking of?
+- How many people can see it
+- How popular it is
+- How easily it can be shared
+* How long it lasts
+> It lasts, and it can be found.
+? "The algorithm's secret, only ₦15,000!" What should you think?
+* That it is not worth it
+- That it will work for a month or two
+- That you ought to buy it before others do so
+- That it is cheap at the price
+> The details are secret and keep changing.
+? A new writer has no reputation. What should she say?
+- "Thousands of people already trust this page."
+* "I am a second-year nursing student; here are my sources."
+- "I am a leading health expert."
+- Nothing about herself, in case someone asks
+> Modest and exact is believable; time will do the rest.
+? A thread hides its best evidence in post nine. What is likely to happen?
+- The platform will move it up
+- It will be shared more often than post one
+* Most of them will never see it
+- Readers will respect the build-up
+> People leave by every door; put strong evidence early.
+? The class costs ₦2,000. Where should the page say so?
+- In a reply, if somebody asks
+- Nowhere, since it is a small sum
+- On the last screen, after they have given their name
+* Beside the date and the place
+> A cost that is hidden until the end is a dark pattern.
+? For whom is a calm reply to an insult mostly written?
+* Those who are only reading
+- The person who wrote the insult to you
+- The platform's moderators
+- Your own friends
+> They will judge you by how you treat him.
+? A good moderator's message is usually
+- written the next day, when everyone has forgotten.
+- longer than the message that it answers.
+* shorter and calmer than what it answers.
+- in capital letters, so that it is noticed.
+> Fast, brief, factual, kind.
+? "BREAKING: exam results cancelled! Share before they delete it!" Your heart is racing. What does that tell you?
+- That you should warn your sister
+* That it is time to stop
+- That it has already been deleted
+- That it is probably true
+> Strong feeling is the moment at which we stop checking.
+? A handsome video shows a pastor asking for "seed" money to a personal account. You cannot see anything wrong with the picture. What now?
+- Assume that it is real, since it looks real
+- Study his hands and his shadow
+- Send a small amount, to test it
+* Ring the church office
+> The request fails the test, whatever the picture is like.
+? In the finished analysis, what was the campaign's cleverest idea, and also its weakness?
+* A picture that people changed
+- It asked for books, and not for any money
+- It was launched on a Monday
+- It was run by a small library
+> They made it their own, and the address was cropped off.
 
 @reading
 - Douglas Eyman, Digital Rhetoric: Theory, Method, Practice

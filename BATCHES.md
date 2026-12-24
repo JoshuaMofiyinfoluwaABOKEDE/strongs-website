@@ -57,7 +57,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 33 | Building Arguments: Toulmin, Rogerian and Counter-Argument | building-arguments-toulmin-rogerian-and-counter-argument | upgraded, waiting for review |
 | 34 | Classical Rhetoric: The Five Canons | classical-rhetoric-the-five-canons | upgraded, waiting for review |
 | 35 | Debate Writing: Cases, Rebuttals and Parliamentary Formats | debate-writing-cases-rebuttals-and-parliamentary-formats | upgraded, waiting for review |
-| 36 | Digital Rhetoric and Online Persuasion | digital-rhetoric-and-online-persuasion | to do |
+| 36 | Digital Rhetoric and Online Persuasion | digital-rhetoric-and-online-persuasion | upgraded, waiting for review |
 | 37 | Evidence: Types, Quality and Use | evidence-types-quality-and-use | to do |
 | 38 | Figurative Language and Rhetorical Style | figurative-language-and-rhetorical-style | to do |
 | 39 | Logic, Reasoning and Fallacies in Argument | logic-reasoning-and-fallacies-in-argument | to do |
