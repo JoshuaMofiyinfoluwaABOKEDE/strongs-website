@@ -928,28 +928,28 @@ Here is one complete session, small enough to print on one side of a sheet. A fi
 
 > **WHO IS THIS?** Mark 4:35-41 · Adults · 45 minutes
 >
-> **Know:** Jesus has power over the sea, as only God has.\\
-> **Feel:** free to bring him our fear, even the rude kind.\\
+> **Know:** Jesus has power over the sea, as only God has.\
+> **Feel:** free to bring him our fear, even the rude kind.\
 > **Do:** say to God, in your own words, one thing that frightens you this week.
 >
 > **Before they come (10 minutes):** Read the passage twice. Read Psalm 107:23-30. Put the chairs close together.
 >
 > **1. Open (5 min).** Ask: *When were you last on the water, or in a storm?* Two or three answers are enough.
 >
-> **2. Look (12 min).** Read the passage aloud, slowly. Ask somebody to tell the story back without looking.\\
-> **a.** What does Mark tell us about the wind, the waves and the ship (verse 37)?\\
-> **b.** Where is Jesus, and what is under his head (verse 38)?\\
-> **c.** Find two questions that are asked in the boat, and one that is asked at the end. Who asks each one?\\
+> **2. Look (12 min).** Read the passage aloud, slowly. Ask somebody to tell the story back without looking.\
+> **a.** What does Mark tell us about the wind, the waves and the ship (verse 37)?\
+> **b.** Where is Jesus, and what is under his head (verse 38)?\
+> **c.** Find two questions that are asked in the boat, and one that is asked at the end. Who asks each one?\
 > *Look for: "carest thou not that we perish?" (38), "Why are ye so fearful?" (40), "What manner of man is this?" (41).*
 >
-> **3. Think (13 min).**\\
-> **d.** Four of these men were fishermen. What does it tell you that *they* were afraid?\\
-> **e.** They were afraid in the storm. In verse 41 they "feared exceedingly", and the sea is calm. What are they afraid of now?\\
+> **3. Think (13 min).**\
+> **d.** Four of these men were fishermen. What does it tell you that *they* were afraid?\
+> **e.** They were afraid in the storm. In verse 41 they "feared exceedingly", and the sea is calm. What are they afraid of now?\
 > *Look for: they knew from the Psalms who stills the sea. This is the heart of the passage. If you are short of time, cut (d) and keep (e).*
 >
-> **4. Live (10 min).**\\
-> **f.** "Carest thou not?" It is a rude prayer, and he got up. What does that tell us about bringing our fear to him?\\
-> **g.** On your own piece of paper, finish this: *Lord, carest thou not that...* You need not show it to anyone.\\
+> **4. Live (10 min).**\
+> **f.** "Carest thou not?" It is a rude prayer, and he got up. What does that tell us about bringing our fear to him?\
+> **g.** On your own piece of paper, finish this: *Lord, carest thou not that...* You need not show it to anyone.\
 > *He does not promise that no boat will ever sink. Do not say so. Some in the room may have lost somebody.*
 >
 > **5. Close (5 min).** Let there be a minute of silence. Then read verse 39 aloud, once. Stay behind for a while, in case someone wants to talk.
@@ -1119,22 +1119,22 @@ Long before most people owned a Bible, parents taught their children by question
 >
 > By daily bread is meant all those things which are needed for our support and well-being in life, as food and clothing, home and property, happy family relations, a good government, favorable weather, peace and health, faithful friends, good neighbors, and the like.
 >
-> *What do you pray for in the fourth petition?*\\
+> *What do you pray for in the fourth petition?*\
 > I pray God to give me daily bread.
 >
-> *What is meant by daily bread?*\\
+> *What is meant by daily bread?*\
 > By daily bread is meant all those things which are needed for our support and well-being in life, as food and clothing, home and property, etc.
 >
-> *Of what does the word "daily" remind you?*\\
+> *Of what does the word "daily" remind you?*\
 > I must be content with that which God gives me. (Proverbs 30:8; 1 Timothy 6:6.)
 >
-> *Why are the words "this day" added?*\\
+> *Why are the words "this day" added?*\
 > They are added that I should not be anxious for the morrow, but let each day bear its own burdens. (Matthew 6:34.)
 >
-> *Does God give daily bread to those only who pray for it?*\\
+> *Does God give daily bread to those only who pray for it?*\
 > No; He gives daily bread also to the wicked, but they receive it without thanksgiving, and miss His blessing. (Matthew 5:45.)
 >
-> *How should the children of God receive their daily bread?*\\
+> *How should the children of God receive their daily bread?*\
 > They should ask God to bless their daily bread, and return Him thanks for it.
 
 **What a writer can learn from it:**
