@@ -55,7 +55,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 31 | Advertising, Propaganda and Media Persuasion: Critical Analysis | advertising-propaganda-and-media-persuasion-critical-analysis | upgraded, waiting for review |
 | 32 | Argumentative and Position Writing | argumentative-and-position-writing | upgraded, waiting for review |
 | 33 | Building Arguments: Toulmin, Rogerian and Counter-Argument | building-arguments-toulmin-rogerian-and-counter-argument | upgraded, waiting for review |
-| 34 | Classical Rhetoric: The Five Canons | classical-rhetoric-the-five-canons | to do |
+| 34 | Classical Rhetoric: The Five Canons | classical-rhetoric-the-five-canons | upgraded, waiting for review |
 | 35 | Debate Writing: Cases, Rebuttals and Parliamentary Formats | debate-writing-cases-rebuttals-and-parliamentary-formats | to do |
 | 36 | Digital Rhetoric and Online Persuasion | digital-rhetoric-and-online-persuasion | to do |
 | 37 | Evidence: Types, Quality and Use | evidence-types-quality-and-use | to do |

@@ -4,8 +4,9 @@
 @level Intermediate
 @effort 3–4 hours a week
 @hours 14–18 hours
+@standard 2
 @summary Master the five-part method classical teachers used to train speakers and writers for over two thousand years: invention (finding what to say), arrangement (putting it in order), style (choosing the words), memory (holding and retrieving material) and delivery (presenting it), applied to modern writing, speeches and digital texts.
-@about Greek and Roman teachers divided the work of persuasion into five tasks, later called the five canons of rhetoric: invention, arrangement, style, memory and delivery. Christian teachers from Augustine onward adapted them, and they shaped education across Europe, Africa and beyond for centuries. They remain one of the most practical frameworks a writer can learn, because they break any persuasive task into stages you can work through deliberately. In this course you will trace the classical tradition from Athens and Rome to the Christian church, learn the three kinds of rhetoric (deliberative, forensic and epideictic), and then work through each canon in depth. You will use stasis theory and the topics to find arguments, arrange material with the six-part classical oration and its modern variants, apply the virtues and levels of style, use memory techniques for speaking and for managing research, and treat delivery as both a spoken art and a matter of layout, medium and design in writing. Examples come from Scripture, the classical world, and Nigerian churches, courts, councils, schools and workplaces.
+@about Greek and Roman teachers divided the work of persuasion into five tasks, later called the five canons of rhetoric: invention, arrangement, style, memory and delivery. Christian teachers from Augustine onward adapted them, and they shaped education across Europe, Africa and beyond for centuries. They remain one of the most practical frameworks a writer can learn, because they break any persuasive task into stages you can work through deliberately. In this course you will trace the classical tradition from Athens and Rome to the Christian church, learn the three kinds of rhetoric (deliberative, forensic and epideictic), and then work through each canon in depth. You will use stasis theory and the topics to find arguments, arrange material with the six-part classical oration and its modern variants, apply the virtues and levels of style, use memory techniques for speaking and for managing research, and treat delivery as both a spoken art and a matter of layout, medium and design in writing. Examples come from Scripture, the classical world, and Nigerian churches, courts, councils, schools and workplaces. Every lesson has a chart or a marked-up text, and three exercises with answers you open after trying. You will study the whole of Queen Elizabeth's speech at Tilbury, and take a finished council address apart, canon by canon, before you write your own.
 @audience Intermediate writers and speakers, students of English, law, theology and communication, preachers and teachers, debaters, advocates, and professionals who want a complete method for planning and presenting persuasive work.
 @prerequisites None: open to everyone. Builds on: Persuasive Writing and Rhetoric; Foundations of Rhetoric: Ethos, Pathos, Logos. Leads to: Figurative Language and Rhetorical Style. Related: Outlining and Structuring Longer Pieces; Speechwriting; History of Rhetoric: Classical to Modern.
 @objectives
@@ -38,6 +39,8 @@ Romans adopted and organised Greek rhetoric. The *Rhetorica ad Herennium*, an an
 ### The church and rhetoric
 Early Christians were divided about rhetoric. Some distrusted it as pagan and proud; Paul himself refused to rely on "enticing words of man's wisdom" (1 Corinthians 2:4). Yet many church fathers had been trained in it. Augustine of Hippo, a North African who had taught rhetoric professionally before his conversion, wrote *On Christian Teaching*. In its fourth book he argued that Christian teachers should learn eloquence, because it would be foolish to leave it to those defending falsehood. He adapted Cicero's three duties of the speaker (to teach, to delight and to move) for preaching, and insisted that wisdom matters more than eloquence.
 
+![A time line drawn to scale, from 500 BC to AD 500. About 460 BC, the first teachers in Sicily. About 330 BC, Aristotle's Rhetoric. About 85 BC, the Rhetorica ad Herennium. 55 BC, Cicero's On the Orator. About AD 58, Paul before Felix. About AD 95, Quintilian. AD 426, Augustine finishes On Christian Teaching.](/courses/classical-rhetoric-the-five-canons/nine-hundred-years-in-a-line.svg "Augustine stood as far from Aristotle as we stand from the Middle Ages. He was still reading the same rules.")
+
 ### Rhetoric through the centuries
 Rhetoric remained a core subject in schools and universities across Europe for over a thousand years, as one of the three language arts with grammar and logic. Missionary and colonial schools brought this tradition to Nigeria, where it met rich African traditions of oratory, proverb and debate. Nigerian law courts, parliaments, pulpits and classrooms still show its influence in their forms of address, structures of argument and styles of speech.
 
@@ -64,7 +67,19 @@ A classically trained listener notices that she begins by praising the universit
 - Using classical terms to impress rather than to clarify.
 
 ### Try it
-Choose a speech or sermon you have heard recently. In 150 words, describe how it began, how it was ordered and how it ended. Then note one place where it matched the pattern in the worked example and one place where it differed.
+**1. Spot it.** Which teacher would have said each? (a) "Pay me, and I will make the weaker case look the stronger." (b) "First be a good man; then learn to speak." (c) "Why should liars have all the eloquence?"
+
+**2. Fix it.** "Classical rhetoric is a foreign thing that has nothing to do with Nigeria." Correct this in two sentences, without claiming too much on either side.
+
+**3. Write it.** Listen to one speech this week: a sermon, an announcement or a debate in the bus. Note how it began, what it told, what it proved, and how it stopped.
+
+:::answers Try first, then open the answers
+1. (a) a sophist of the kind that Plato attacked; (b) Quintilian; (c) Augustine. These are not their words, but they are their positions.
+2. One good answer: "The names for it are Greek and Latin, and they came here with the schools and the courts. The thing itself, a careful speech before people who must decide, was already old in our palaces and village squares."
+3. You will usually find four parts, even when the speaker has never heard of Cicero. The one most often missing is the proof.
+:::
+
+**For your project:** Choose the issue for your address. Write down who must decide, judge or celebrate, and on what day.
 
 ### Key takeaways
 - Formal rhetoric developed in Greek city-states where citizens argued in courts and assemblies.
@@ -122,6 +137,9 @@ A parish secretary in Onitsha must present a proposal to the parish council for 
 
 ### Where writers usually go wrong
 Most weak writing fails at the first two canons, not the third. Writers who struggle often believe their problem is style: they think they need better vocabulary or more elegant sentences. Far more often, they have not found enough strong material (invention) or have not decided on a clear order (arrangement). A plain sentence carrying a strong, well-placed argument persuades more than an elegant sentence carrying nothing. When a draft feels weak, ask first whether you have something worth saying and a sensible order for saying it; only then polish the words. Classical teachers gave invention the longest treatment in their handbooks for exactly this reason: it is the canon on which the others depend.
+
+![Two bars of 120 minutes. How most of us do it: 5 minutes finding, 110 minutes on the words, 5 minutes saying it. How a trained speaker does it: finding 50, ordering 15, words 30, memory and delivery 25.](/courses/classical-rhetoric-the-five-canons/where-two-hours-go.svg "The words take a quarter of the time, because the rest has been done. (Illustrative example.)")
+
 ### Common mistakes
 - Starting with style (choosing fine words) before inventing and arranging.
 - Treating the canons as a strict sequence instead of a flexible checklist.
@@ -129,7 +147,19 @@ Most weak writing fails at the first two canons, not the third. Writers who stru
 - Misunderstanding invention as making things up.
 
 ### Try it
-Choose a short persuasive task you face (a talk, a letter, a proposal). Write two or three lines under each canon describing what you will do. Identify the canon you usually neglect.
+**1. Spot it.** Which canon has failed? (a) A fine speech, read into the speaker's chest. (b) Beautiful sentences that say nothing. (c) Good reasons, in the order in which he happened to think of them.
+
+**2. Fix it.** "I'll start writing, and see what comes." You have two hours to prepare a five-minute appeal. Divide up the two hours.
+
+**3. Write it.** Take something that you wrote last month. Give it a mark out of five for each canon.
+
+:::answers Try first, then open the answers
+1. (a) delivery, (b) invention, (c) arrangement. Notice that polishing the words would have mended none of them.
+2. One good answer: 50 minutes finding, 15 ordering, 30 writing, 25 saying it aloud. Most people spend 110 minutes on the words and none on the rest.
+3. The lowest mark tells you which module of this course to read twice.
+:::
+
+**For your project:** Make a page with five headings, one for each canon. Everything you do for the capstone will go on it.
 
 ### Key takeaways
 - The five canons are invention, arrangement, style, memory and delivery.
@@ -176,6 +206,8 @@ A water project in a village in Benue State has failed after six months. (Illust
 - **Deliberative**: A proposal to the community asks what should be done now. Repair, redrill or seek another source? It weighs costs and benefits.
 - **Epideictic**: At the community meeting, the chairman thanks the young men who carried water to the clinic every day during the breakdown, honouring their service and encouraging others.
 
+![A table with three rows. Looking back: Was it drilled as deep as we paid for? The hearers are judges. Here and now: Thank you to the men who carried water to the clinic. The hearers are witnesses. Looking ahead: Shall we mend it, or drill again? The hearers will decide.](/courses/classical-rhetoric-the-five-canons/one-borehole-three-speeches.svg "The same pump, and three quite different meetings. (Illustrative example.)")
+
 ### Audiences as judges
 Aristotle observed that each kind of rhetoric casts the audience in a different role. In deliberative rhetoric, listeners judge the future, as members of an assembly deciding what to do. In forensic rhetoric, they judge the past, as jurors or a disciplinary panel. In epideictic rhetoric, they act more as spectators who appreciate and share in the praise or blame. Asking "What role is my audience playing?" helps writers address them correctly. A board deciding on a budget wants options and consequences; a panel investigating a complaint wants evidence; a congregation at a thanksgiving wants to celebrate together.
 ### Common mistakes
@@ -185,7 +217,19 @@ Aristotle observed that each kind of rhetoric casts the audience in a different 
 - Ignoring the values that each kind of audience uses to judge.
 
 ### Try it
-List three pieces of writing or speaking you have done or heard recently. Identify the dominant kind of rhetoric in each, its central question and its main values. Note any that mixed two kinds.
+**1. Spot it.** Past, present or future? (a) "Did the driver stop?" (b) "Should we buy a second bus?" (c) "She drove us safely for twenty years."
+
+**2. Fix it.** At a retirement service, a speaker spends ten minutes on why the pension rules must be changed. What kind of speech was wanted? Rescue one sentence of his for the occasion.
+
+**3. Write it.** Take one event you know. Write three opening sentences for it: one that asks what happened, one that asks what to do, and one that honours somebody.
+
+:::answers Try first, then open the answers
+1. (a) forensic, (b) deliberative, (c) epideictic. The time of the verb usually gives it away.
+2. Epideictic: it should have honoured the person. One good answer: "For thirty-one years she signed other people's pension forms on the day they came in. We hope that somebody does the same for hers." The point has been made, and she is still in the middle of it.
+3. If your third sentence could be said of anyone, put in one thing that this person did.
+:::
+
+**For your project:** Write your kind, your central question, and the two values by which your listeners will judge.
 
 ### Key takeaways
 - Deliberative rhetoric concerns the future and asks what is beneficial.
@@ -194,54 +238,54 @@ List three pieces of writing or speaking you have done or heard recently. Identi
 - Identifying the kind tells you the central question, values, evidence and tone.
 
 ### Quiz
-? According to tradition, formal rhetoric teaching began in:
-- Rome, among senators
-* Syracuse, where citizens argued property claims in court
-- Alexandria, in the great library
-- Jerusalem, in the temple courts
-> Corax and Tisias are traditionally said to have taught there.
-? Plato criticised some sophists because they:
-- Refused to charge fees
-- Taught only grammar
-- Wrote too many books
-* Seemed to care more about winning than truth
-> He argued that rhetoric without truth is mere flattery.
-? Quintilian endorsed the definition of the orator as:
-* A good man skilled in speaking
-- A clever arguer for any cause
-- A master of gesture
-- A judge of the law
-> Character was essential to his ideal.
-? Augustine argued in On Christian Teaching that Christians should:
-- Reject all eloquence as pagan
-- Use only the grand style
-* Learn eloquence while valuing wisdom above it
-- Leave rhetoric to lawyers
-> It would be foolish to leave eloquence to falsehood.
-? The canon concerned with finding available arguments is:
-- Arrangement
-- Style
+? "First be a good man; then learn to speak." Whose teaching is this closest to?
+- Gorgias
+- Protagoras
+* Quintilian
+- Corax
+> He took up the old definition of the orator as a good man skilled in speaking.
+? Why did Augustine think that Christian teachers should learn eloquence?
+- Because the Romans would not listen to anyone else
+- Because Paul had been a teacher of rhetoric in Athens
+- Because eloquence is greater than wisdom
+* Because it should not be left to those who defend lies
+> But he put wisdom first.
+? A speech has lovely sentences, and nobody can say what it was about. Which canon was neglected?
 * Invention
+- Style
+- Memory
 - Delivery
-> Inventio means finding.
-? In written work, delivery includes:
-* Layout, typography, medium and design
-- Only the speaker's voice
-- Only grammar
-- Only research
-> Delivery covers how the text reaches the reader.
-? Forensic rhetoric is mainly concerned with:
-- The future and what is beneficial
-- The present and what is honourable
-- The style of the speech
-* The past and what is just
-> It is the rhetoric of accusation and defence.
-? A tribute at a funeral is an example of:
-- Deliberative rhetoric
-* Epideictic rhetoric
-- Forensic rhetoric
-- Stasis theory
-> Epideictic rhetoric praises or blames on ceremonial occasions.
+> There was nothing to say; polishing the words cannot mend that.
+? In rhetoric, what does inventio mean?
+- Learning a speech by heart
+* Finding what there is to say
+- Making a new machine
+- Making up a story
+> The Latin word means "finding".
+? "Did the treasurer sign the cheque?" What kind of rhetoric will answer this?
+- Epideictic
+- Deliberative
+* Forensic
+- None of the three
+> It asks what happened in the past, and whether it was right.
+? A speaker at a funeral argues about how the family's land should be shared. What has gone wrong?
+* He has brought the wrong kind of speech
+- He should have used the grand style
+- He has left out the refutation
+- He has spoken for too long
+> The occasion called for honour, and not for a decision.
+? In a deliberative speech, what are the hearers asked to do?
+- To admire the speaker
+- To judge what somebody did
+- To remember somebody who has died
+* To decide what to do next
+> They look to the future: will this help, or harm?
+? You have two hours to prepare a talk. Where would a trained speaker spend most of them?
+- On finding better words
+* On finding out what there is to say
+- On choosing what to wear
+- On drawing the slides
+> Invention had the longest treatment in the old handbooks, and for good reason.
 
 # Invention | Stasis theory, the topics, and gathering material.
 ## Stasis: finding the point at issue | Acts 25:18–20; Proverbs 18:17
@@ -291,6 +335,8 @@ Members are talking past each other. Using stasis, the secretary separates the q
 
 Once the fact and definition are agreed, most members see that dismissal is out of proportion, and the council adopts a new rule for written approvals.
 
+![Four steps going up. Step 1, did it happen: yes, 340,000 naira over; ticked. Step 2, what was it: overspending, with spoken approval; ticked. Step 3, how serious was it: this is where they differ. Step 4, what should be done: wait until step 3 is settled.](/courses/classical-rhetoric-the-five-canons/where-the-council-was-stuck.svg "Two ticks, and then the real question. They had been arguing about the fourth. (Illustrative example.)")
+
 ### Stasis as a tool for peace
 Stasis theory is not only a weapon for winning arguments. It is also a tool for resolving conflict. When a family, church or workplace is divided, asking calmly "Do we agree on what happened? Do we agree on what to call it? Do we agree on how serious it is? Do we agree on what should be done?" often reveals that people agree on more than they thought. The real disagreement may be narrow and solvable. Mediators, counsellors and church leaders can use the four questions to slow down a heated dispute, separate facts from judgements, and guide people towards the one point that truly needs resolving. "Blessed are the peacemakers" (Matthew 5:9).
 ### Common mistakes
@@ -300,7 +346,19 @@ Stasis theory is not only a weapon for winning arguments. It is also a tool for 
 - Spending time proving points nobody disputes.
 
 ### Try it
-Choose a current disagreement in your community, workplace or church. Write one question for each of the four stases. Identify the stasis where the real disagreement lies, and write two sentences explaining how this changes what an argument should focus on.
+**1. Spot it.** Which question are they stuck on: fact, definition, quality or procedure? "Yes, he took it. Yes, it was wrong. But the police? For a boy of twelve?"
+
+**2. Fix it.** Two sisters. "You never came to the hospital!" "The visiting hours were cruel!" They are answering different questions. Which two? What should be settled first?
+
+**3. Write it.** Take a quarrel that you know well. Write the four questions, and put a tick beside each one on which both sides would agree. Stop at the first without a tick.
+
+:::answers Try first, then open the answers
+1. Procedure. The other three have been agreed. Anybody who goes on proving that he took it is wasting the meeting's time.
+2. The first is a question of fact, and the second of quality (there was a good reason). First: did she come? She did not, and she should say so. After that, the visiting hours may be heard as a reason. Before it, they are only an excuse.
+3. That is the point at issue. You may find that the shouting has all been about a different one.
+:::
+
+**For your project:** Find the stasis of your issue. Write it as a question. This is what your proof must answer, and nothing else.
 
 ### Key takeaways
 - Stasis is the point where two sides meet in disagreement.
@@ -349,6 +407,8 @@ A student in Enugu must give a three-minute speech on "Why our school should hav
 
 From this, the student chooses the three strongest points for her audience: health, a practical buyer nearby, and the example of other schools.
 
+![Five boxes around the question, why should our school recycle. Definition: it only means two bins, not one. Comparison: now we burn it behind the hostels. Relationship: the smoke makes asthma worse. Circumstance: a buyer already comes to this street. Testimony: the nurse's own book.](/courses/classical-rhetoric-the-five-canons/five-places-to-look.svg "Ten minutes, five places, five arguments. Three of them went into the speech. (Illustrative example.)")
+
 ### Topics and the audience
 The topics generate material, but the audience decides which material will persuade. Testimony from a respected traditional ruler may carry great weight in a rural community and little with an international donor, who may prefer published data. Comparison with a neighbouring state may motivate officials who care about their state's standing. Arguments from definition may matter most to lawyers and committees bound by rules. After working through the topics, look at your list through the eyes of your reader and ask which answers they will find most convincing.
 ### Common mistakes
@@ -358,7 +418,19 @@ The topics generate material, but the audience decides which material will persu
 - Neglecting testimony, or relying on it alone.
 
 ### Try it
-Choose a proposal you might make in your community. Work through all five common topics, writing at least two answers under each. Then circle the three strongest pieces of material for your intended audience and explain your choice in two sentences.
+**1. Spot it.** From which place does each come? (a) "The next parish did it, and it works." (b) "The nurse says that she sees six cases a week." (c) "If we wait, the rains will come first."
+
+**2. Fix it.** "We need a library because reading is good, and also because reading is useful, and because books help us to read." How many arguments are there? Visit two more places, and find one in each.
+
+**3. Write it.** Visit all five places for your own issue. Write two answers in each, quickly, and do not judge them yet.
+
+:::answers Try first, then open the answers
+1. (a) comparison, (b) testimony, (c) relationship (consequences). Three places give three quite different arguments. Somebody who dislikes one may be moved by another.
+2. One, three times. *Circumstance*: "The old vestry is empty, dry, and has a lock." *Comparison*: "We spent more on the canopy, which we have used twice." (Illustrative example.)
+3. Eight of your ten answers may be weak. That is how it is meant to work. You would not have found the other two by staring at the paper.
+:::
+
+**For your project:** Copy your answers on to the invention worksheet, with a source beside each one that needs it.
 
 ### Key takeaways
 - The topics are "places" where arguments can be found.
@@ -411,6 +483,8 @@ She collects: attendance figures for youth meetings (falling); a survey of 40 yo
 
 She selects the survey results (relevant and local), the cost figures (needed for a funding decision), a brief mention of falling attendance (relevant), and the failed team (inconvenient but important, which she addresses by proposing a coach and a one-year review). She drops the national crime article (too general) and the gang story (true but potentially shaming to the boy's family).
 
+![Seven items in a list. Kept: 28 of 40 want football; the cost of kits and pitch; fewer at youth meetings; the other team that failed, marked as honest. Struck out: an article on crime in the whole country, too general; a line from a ministry leader; the boy who joined a gang, because it would shame his family.](/courses/classical-rhetoric-the-five-canons/seven-found-four-kept.svg "The failed team stayed in. The boy's story was left out, and that was right too. (Illustrative example.)")
+
 ### How much material is enough?
 Classical teachers advised gathering more material than you will use, so that you can choose the best. A practical rule is to aim for two or three times as much as you need. If you have only just enough, every weak point must stay in. If you have plenty, you can keep only what is strongest for this reader. But do not let gathering become a way of avoiding writing. Set a limit: when you can answer your main research questions and have at least two pieces of strong support for each main point, begin to arrange and draft.
 ### Common mistakes
@@ -420,7 +494,19 @@ Classical teachers advised gathering more material than you will use, so that yo
 - Hiding inconvenient evidence.
 
 ### Try it
-For a proposal or essay you are working on, write five questions research should answer. Find material for at least three. Record each with its source. Then select the material you will use and note one inconvenient fact and how you will deal with it.
+**1. Spot it.** You have nine facts and three minutes. Which should you drop first: the most surprising, the least relevant, or the one that hurts your case?
+
+**2. Fix it.** "According to research, 80% of youths love football." You remember reading this somewhere. What do you do with it?
+
+**3. Write it.** Look at your worksheet. Put K (keep), D (drop) or H (honest: it hurts, but must be said) beside each line.
+
+:::answers Try first, then open the answers
+1. The least relevant. A surprising fact that belongs is worth gold. The one that hurts belongs in your refutation, for you may be sure that somebody else has it too.
+2. Find it, with its source and its date, or leave it out. Better still, ask forty people on your own street. "Twenty-eight of the forty whom we asked" is smaller than 80 per cent, and much stronger.
+3. If you have no H, look again. If you have no D, you have been too kind to yourself.
+:::
+
+**For your project:** Finish your short list with its sources. Aim to have twice as much as you will use.
 
 ### Key takeaways
 - Modern invention includes research from personal, documentary, published and testimonial sources.
@@ -429,54 +515,54 @@ For a proposal or essay you are working on, write five questions research should
 - Deal openly with inconvenient material; let evidence change your mind when it should.
 
 ### Quiz
-? Stasis in argument means:
-* The point where two sides meet in disagreement
-- A refusal to argue
-- The conclusion of a speech
-- A figure of speech
-> The stasis is the question on which a dispute turns.
-? Which stasis asks "Was it right or wrong, serious or minor?"
-- Conjecture
-- Definition
-* Quality
+? "He did take it. But it was a loan." Which stasis is this?
 - Procedure
-> Quality concerns the nature and seriousness of the act.
-? Why should fact usually be settled before quality?
-- Facts are more interesting
-* There is little point judging an act until it is agreed what happened
-- Quality is never important
-- It makes the argument shorter
-> The stases form a sequence.
-? The word topos originally meant:
-- Topic sentence
-- Argument
-- Speech
-* Place
-> Arguments were imagined as stored in places in the mind.
-? Asking "How does this scheme compare with paying for each clinic visit?" uses the topic of:
+- Fact
+- Quality
+* Definition
+> They agree about what happened, and differ about what to call it.
+? A meeting is arguing about the punishment. Half of them do not believe that it happened. What should the chairman do?
+- Ask both sides to speak more quietly
+* Go back to the question of what happened
+- Close the meeting, and call the police
+- Take a vote on the punishment
+> Settle the fact before the definition, the quality and the remedy.
+? Why did the Uyo council calm down?
+* They found out what they really disagreed about
+- The youth pastor apologised and left
+- They agreed not to speak of it again
+- The money was paid back
+> It is a tool for making peace as well as for winning.
+? "It costs less than the generator that we already run." Which topic is this?
 - Definition
+- Circumstance
 * Comparison
 - Testimony
-- Circumstance
-> Comparison asks about likeness and difference.
-? "The wages of sin is death" (Romans 6:23) argues mainly from:
-- Comparison
-- Testimony
-- Definition
-* Relationship (cause and effect)
-> It states a consequence.
-? When research uncovers a fact that weakens your case, you should:
-* Deal with it openly, often in the refutation
-- Hide it
-- Delete your research
-- Change the fact
-> Honest handling of inconvenient facts protects ethos.
-? Which is a sound reason to drop a piece of material?
-- It is inconvenient
-- It supports your claim
-* It is too general for the audience or could unfairly shame someone
-- It comes from a reliable source
-> Selection weighs relevance, audience and honesty.
+> More or less, better or worse: this is the place called comparison.
+? You have worked through all five topics and have fourteen ideas. What next?
+- Keep the ones with the longest words
+- Visit the five topics again
+- Use all fourteen, in the order in which you found them
+* Choose the few that this audience will feel
+> The topics produce material; the audience decides which of it matters.
+? In your research you find that a scheme like yours failed in the next town. What should you do with this?
+- Forget it
+* Say so, and show what you will do differently
+- Mention it only if you are asked
+- Say that people in the next town are careless
+> An honest answer to a hard fact builds trust.
+? A true story would help your case, and would shame a family in your church. What should you do?
+* Leave it out
+- Tell it, but change the boy's age
+- Tell it without the name; people will guess
+- Tell it, since it is true
+> Selection is a matter of love as well as of proof.
+? How much should you gather before you begin to write?
+- One strong point; the rest can be added as you speak
+- Exactly as much as will fit
+* Two or three times what you will use
+- Everything that has been written on the subject
+> Then the weak points can be left at home.
 
 # Arrangement | The classical oration, adapting arrangement, and arrangement in modern genres.
 ## The six parts of the classical oration | Acts 24:10–21; Acts 26:2–23
@@ -493,6 +579,8 @@ The *Rhetorica ad Herennium* and Cicero describe a speech in six parts. Names va
 | 4. Proof | confirmatio | Present arguments and evidence for your case |
 | 5. Refutation | refutatio (confutatio) | Answer the opposing arguments |
 | 6. Conclusion | peroratio | Sum up, amplify and move the audience |
+
+![A bar of eight minutes divided into six parts. Introduction half a minute. Facts one minute. Division half a minute. Proof three and three-quarter minutes. Refutation one and a quarter minutes. Conclusion one minute.](/courses/classical-rhetoric-the-five-canons/eight-minutes-shared-out.svg "The proof takes nearly half. The opening and the close are the parts to learn by heart.")
 
 ### The introduction (exordium)
 The introduction prepares the audience. Classical teachers said it should make listeners attentive (interested), receptive (able to understand) and well disposed (favourable to the speaker). With a friendly audience, the introduction can be direct. With a hostile or suspicious one, teachers recommended a subtle approach (*insinuatio*), beginning with common ground before reaching the main point.
@@ -529,7 +617,19 @@ A nurse at a hospital in Ibadan responds in writing to a charge that she left he
 - Ignoring the opponent's arguments, or ending without a clear final appeal.
 
 ### Try it
-Outline a short defence or argument (real or imagined) using all six parts. Write one or two sentences for each part. Mark where your strongest argument appears in the proof.
+**1. Spot it.** Which part is missing from this? "Good evening. Our roof leaks in four places. We should mend it before June, because the rains will ruin the piano. Please vote yes."
+
+**2. Fix it.** "Before I begin, let me say a few words about the history of this association, which was founded in 1974..." The listeners have already been sitting for an hour. Write an exordium of two sentences.
+
+**3. Write it.** Write the six parts of your address in six sentences, one for each.
+
+:::answers Try first, then open the answers
+1. The refutation (and there is no division, though in so short a speech nobody misses it). "Some of you will ask why we didn't mend it last year" would let out the question that they are all holding.
+2. One good answer: "You have been sitting for an hour, so I shall take four minutes. In that time, eleven litres of water will come through the roof of this hall." (Illustrative example.) It is kind to them, and it is already the subject.
+3. These six sentences are a whole speech. If you were cut off after a minute, you could give just these.
+:::
+
+**For your project:** Write your six-part outline. Beside each part, write its length in minutes.
 
 ### Key takeaways
 - The classical oration has six parts: introduction, statement of facts, division, proof, refutation and conclusion.
@@ -582,6 +682,8 @@ For a supportive general meeting (natural order): introduction thanking members;
 
 For a group of landlords who oppose levies (artificial order): introduction acknowledging their past contributions and concern about rising costs; immediate refutation of their main objection ("we already pay tenement rates") by showing what the rates do and do not cover; then facts and proof; conclusion proposing a three-month trial with published accounts.
 
+![Two columns of blocks. For members who agree: introduction, facts, division, proof, refutation, vote. For landlords who don't: introduction, refutation about the rates they already pay, facts, proof, a three-month trial.](/courses/classical-rhetoric-the-five-canons/the-levy-in-two-orders.svg "The refutation has moved from fifth to second. Everything else followed it. (Illustrative example.)")
+
 ### Testing your arrangement
 Before drafting fully, test the arrangement. Read only the first sentence of each section or paragraph in order. Does the argument still make sense? Does each step follow from the last? Is the strongest material where readers will notice it? You can also explain your plan aloud to a friend in one minute; if you cannot, the arrangement may not be clear yet. Changing the order at the outline stage takes minutes; changing it after drafting can take hours.
 ### Common mistakes
@@ -591,7 +693,19 @@ Before drafting fully, test the arrangement. Read only the first sentence of eac
 - Making the parts disproportionate to the situation.
 
 ### Try it
-Take the outline you wrote in the previous lesson. Rewrite it in artificial order for a hostile audience. Explain in three sentences why you changed the order as you did.
+**1. Spot it.** You have three arguments: one strong, one fair and one weak. In what order would Nestor place them? What would a modern editor do with the third?
+
+**2. Fix it.** A speech to angry landlords opens: "Our three reasons are health, safety and beauty." Change what comes first.
+
+**3. Write it.** Write two orders for your address: one for people who agree with you, and one for people who don't. Use the same material.
+
+:::answers Try first, then open the answers
+1. Strong first, weak in the middle, fair (or your second best) at the end. Many editors would simply cut the weak one. Three men hold a line better when none of them is about to run.
+2. One good answer: "You already pay tenement rates, and you want to know what they are for. So did we. Here is the answer that the council gave us." They came with that question. They can now put it down.
+3. If the two are the same, you are probably writing for yourself.
+:::
+
+**For your project:** Decide between natural and artificial order. Write your reason in one sentence, with the word *because* in it.
 
 ### Key takeaways
 - Arrangement must fit audience, purpose and moment; the six parts are a guide, not a cage.
@@ -611,6 +725,8 @@ Take the outline you wrote in the previous lesson. Rewrite it in artificial orde
 | Proof | body paragraphs | findings | proposed solution and justification | evidence and rights |
 | Refutation | counter-argument | limitations, alternatives considered | risks and responses | answering likely excuses |
 | Conclusion | conclusion | conclusions and recommendations | budget, request | requested remedy and deadline |
+
+![A short letter of complaint with six numbered parts. I have bought from you since 2019 and would like to go on doing so: 1 introduction. The pump I bought on 3 May stopped on 9 June: 2 facts. We agree that it is broken; we differ about who should pay: 3 division. Your guarantee says twelve months, and here is the receipt: 4 proof. You say that the voltage was too high; the pump is made for 240 volts, and we have a stabiliser: 5 refutation. Please replace it by 30 June: 6 conclusion.](/courses/classical-rhetoric-the-five-canons/an-old-pattern-in-a-new-letter.svg "Two thousand years old, and it still gets a pump replaced. (Illustrative example.)")
 
 ### The modern argumentative essay
 The standard argumentative essay taught in schools and universities is a compressed classical oration: introduction with thesis, body paragraphs of proof, a counter-argument and rebuttal, and a conclusion. The course Argumentative and Persuasive Essays teaches it in detail.
@@ -648,6 +764,31 @@ A church in Port Harcourt writes a funding proposal to a foundation for a vocati
 
 ### When genre conventions and audience needs conflict
 Sometimes a genre's standard structure does not suit a particular reader. A funder's template may put the budget last, while your most powerful point is the low cost. In such cases, follow the required structure, because ignoring it may disqualify you, but use the opening summary or introduction to highlight what matters most. Within each section, you still control the order of points. Classical rhetoric's flexibility works inside modern constraints as well as without them.
+### A finished address, canon by canon
+Here is the whole of the speech from which the model extract at the end of this course is taken. It was given to a market council, by a trader, in about four minutes. (Illustrative example: the market, the people and the figures are invented.)
+
+> Mr Chairman, members of the council: good evening. I have sold rice in this market for nineteen years, and I have carried it out through water in six of them.
+>
+> You know what happens. The channel behind the yam line is blocked at the culvert. Every July it fills. Last July it stood in forty-one shops for three days. We lost ₦2.6 million in goods, and Mama Risi's grandson was in hospital for a week, because he had played in it.
+>
+> We agree on more than we disagree. We all want the channel cleared, and we all know what it costs: ₦900,000, and then ₦60,000 a month to keep it clear. We differ about one thing only. Who should pay?
+>
+> I say that we should, for one year, and I have three reasons. First, we can. There are three hundred and ten of us. ₦500 a month from each is ₦1.86 million in the year, and the whole work comes to ₦1.62 million. Second, it is cheaper than the flood. Last July cost each of those forty-one shops more than sixty thousand naira. The levy is six thousand. Third, it can be done before the rains. The contractor can begin on Monday.
+>
+> Some say that the state must do it. They are right: it should. But the state has promised us this channel for six years, and this July, like the last six, will not wait for a promise. Let us clear it, keep every receipt, and send the bill to the state with all our names on it. Others ask who will hold the money. That is a fair question in this market. So the accounts will be read aloud here on the first Monday of every month, and any trader may ask to see the book.
+>
+> Five hundred naira: that is a cup of rice. I am asking each of you for one cup of rice a month, so that when the water comes down from the hill this year it goes past us, and our goods, our customers and our children are dry. Mr Chairman, I ask for the vote tonight.
+
+**What each canon did:**
+
+1. **Invention.** The stasis is found and spoken aloud: not *whether*, but *who should pay*. The reasons come from three different places: circumstance (we can), comparison (the flood costs more) and relationship (before the rains).
+2. **Arrangement.** One short paragraph for each of the six parts. The refutation answers the two things that people were whispering.
+3. **Style.** Plain nearly all the way. It rises only at the end, and only as far as a cup of rice.
+4. **Memory.** A card would hold it: *rice, forty-one shops, who pays, three reasons, two answers, a cup*. The listeners can carry it home as well, because the cup of rice came at the beginning and again at the end.
+5. **Delivery.** There are two places to stop and say nothing: after "Who should pay?", and after "That is a fair question in this market."
+
+**Check the sums, as an opponent would.** 310 × ₦500 × 12 = ₦1,860,000. The work: ₦900,000 + 12 × ₦60,000 = ₦1,620,000. The loss: ₦2,600,000 ÷ 41 is a little over ₦63,000. One wrong figure would have sunk all the rest.
+
 ### Midpoint review: share your work so far
 You are halfway to your final project, "A persuasive address built through the five canons". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your central message in one sentence, and your opening and first point as they would be spoken. Take out names and private details first.
 
@@ -666,7 +807,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Writing online texts with a slow, natural-order opening that readers abandon.
 
 ### Try it
-Choose a genre you write often (a report, a proposal, a letter, a blog post). Map its usual structure onto the six classical parts in a two-column table. Note which parts it compresses, expands or rearranges, and why.
+**1. Spot it.** Where does a news report put its *peroratio*, the thing that matters most?
+
+**2. Fix it.** A web page about a free clinic begins: "Since its foundation the Trust has sought to..." The reader is holding a sick child. Rewrite the first line.
+
+**3. Write it.** Take a letter or report that came to you. Write the name of a classical part in the margin beside each paragraph. Which is missing?
+
+:::answers Try first, then open the answers
+1. In the first line. It has been turned upside down, for a reader who may stop at any moment.
+2. One good answer: "Free clinic for children under five: today until 4 p.m., behind the Central Mosque." (Illustrative example.) The Trust can explain itself later, to somebody who has time.
+3. In letters of complaint the refutation is usually missing. Adding "You may say that the guarantee has ended; it ends in June" can save a month of letters.
+:::
+
+**For your project:** Look at your outline as the listener will meet it. Is the thing that they must do said clearly, and said near the end?
 
 ### Key takeaways
 - Many modern genres descend from or echo the classical oration.
@@ -675,54 +828,54 @@ Choose a genre you write often (a report, a proposal, a letter, a blog post). Ma
 - A six-part classical outline is a dependable planning tool for any persuasive genre.
 
 ### Quiz
-? Which part of the classical oration states what is agreed and what is disputed?
-- Introduction
-- Statement of facts
-* Division
-- Conclusion
-> The partitio maps the dispute and the points to be proved.
-? Classical teachers said the introduction should make the audience:
-* Attentive, receptive and well disposed
-- Afraid, silent and obedient
-- Amused, relaxed and distracted
-- Critical, sceptical and impatient
-> These three aims prepare listeners to hear the case.
-? The statement of facts should be:
-- Long and detailed in every case
-- Neutral and free of any interpretation
-- Placed after the conclusion
-* Brief, clear, plausible and honest
-> Classical teachers required brevity, clarity and plausibility.
-? Placing the strongest arguments at the beginning and end of the proof is called:
-- Climactic order
-* Nestorian order
-- Chronological order
-- Logical order
-> It is named after Nestor's placing of troops.
-? When an audience strongly holds an opposing view, the refutation should usually come:
-* Early, before your own proof
-- At the very end
-- Not at all
-- Only in a footnote
-> Otherwise they will not listen to your arguments.
-? Starting a report with an executive summary that gives the conclusion first is an example of:
-- Natural order
-- A refutation
-* Artificial order suited to busy readers
-- Epideictic rhetoric
-> Busy readers need the answer before the reasoning.
-? In a proposal, the "risks and responses" section most resembles the classical:
-- Introduction
-* Refutation
-- Statement of facts
-- Division
-> It answers likely objections.
-? Online writing often uses front-loaded structure because:
-- Classical rhetoric requires it
-- It is always more honest
-- Search engines forbid conclusions
-* Many readers skim or stop early
-> The main point must come first for skimming readers.
+? "I don't dispute that I left the ward. The question is whether that was misconduct." Which part of the oration is this?
+- The conclusion
+- The introduction
+- The proof
+* The division
+> It says what is agreed, and what remains to be decided.
+? What should the statement of facts be?
+- Long, so that nothing is left out
+- Exciting, with the worst part kept back
+* Short, clear and easy to believe
+- Neutral, with no thought for the listener
+> And honest: a false one will be found out.
+? Why does the trader say, "I have carried it out through water in six of them"?
+* To show, in one line, that she knows
+- To fill the time while people sit down
+- To complain about her age
+- To prove that rice is heavier when it is wet
+> It wins trust, and it is already the subject.
+? The landlords have come to say that they already pay rates. Where should you deal with this?
+- Only if one of them shouts it out
+* Straight after your greeting
+- In the last minute
+- In a letter to be sent afterwards
+> With an audience that is against you, answer the main objection first.
+? What did Nestor do with his weakest troops?
+- Sent them home
+* Put them in the middle
+- Put them in front, to tire the enemy
+- Put them behind, to guard the tents
+> Strong at the front and at the back; listeners remember beginnings and endings.
+? A busy commissioner will read half a page. What should come first?
+- The names of everybody on your committee
+- The weakest reason, building up to the strongest
+* What you want him to do
+- The history of the matter
+> Put the conclusion first when the reader may stop at any moment.
+? "Read only the first sentence of each paragraph." What does this test?
+- Your spelling
+- How long the paragraphs are
+- Whether the style is grand enough
+* Whether the order makes sense
+> If the argument can be followed from these alone, the arrangement is sound.
+? In the market speech, what does the promise to read the accounts aloud do?
+* It answers a doubt that people were whispering
+- It makes the speech longer, as custom requires
+- It adds a fourth reason for paying
+- It shows that the speaker is an accountant
+> A good refutation meets the objection that is really in the room.
 
 # Style | The virtues of style, the three levels, and style through revision.
 ## The virtues of style | Titus 2:7–8; 1 Corinthians 14:8–9
@@ -762,6 +915,8 @@ After: "From next month, please submit your monthly report by the 5th. We need t
 
 The revision is correct ("their" not "there"), clear (plain words), appropriate (a colleague's courteous request rather than a threat), and modestly ornamented only by its plain rhythm and helpful reason.
 
+![The first memo with the unnecessary words struck out. Struck out: Further to the aforementioned paradigm shift in our operational modalities, all and sundry are hereby enjoined to henceforth ensure the timely submission of. Remaining: monthly reports, by the 5th. Struck out: failing which appropriate sanctions shall be meted out accordingly. Written in: so that our funder has them by the 10th.](/courses/classical-rhetoric-the-five-canons/what-the-memo-lost.svg "Everything in red was noise, or a threat. The reason was not there at all. (Illustrative example.)")
+
 ### Decorum in Scripture
 Scripture itself shows decorum. The language of the Psalms differs from that of Leviticus; Proverbs speaks in short, memorable sayings, while Paul's letters reason in long, connected arguments. Jesus spoke to fishermen in images of nets and boats, and to farmers in images of seed and soil. The message was always true, and the manner always fitted the hearers and the occasion. Christian writers who learn decorum follow this example: they do not change the truth to suit the audience, but they choose words the audience can receive.
 ### Common mistakes
@@ -771,7 +926,19 @@ Scripture itself shows decorum. The language of the Psalms differs from that of 
 - Treating correctness as everything, while ignoring clarity and decorum.
 
 ### Try it
-Find a notice, memo or letter that uses inflated or unclear language. Rewrite it to satisfy all four virtues, and add a note of one sentence for each virtue explaining what you changed.
+**1. Spot it.** Which virtue has failed? (a) "Yo, my lord, the accused didn't do nothing." (b) "The meeting, which had been postponed, and which was, as you may recall, to have been held, will be." (c) "Kindly expedite same."
+
+**2. Fix it.** "All and sundry are hereby enjoined to desist forthwith from the indiscriminate disposal of refuse." Write it for a wall.
+
+**3. Write it.** Take one official sentence that you received this month. Write it as its author would have said it to his mother.
+
+:::answers Try first, then open the answers
+1. (a) propriety, and correctness too. (b) clarity. (c) clarity: *same* what? It has saved two words and lost the reader.
+2. One good answer: "Please don't drop rubbish here. The bin is by the gate." It is correct, clear, courteous, and useful. The second sentence does more than the first, for it tells them what to do.
+3. It will be shorter, and probably kinder. Then ask how much of the original was there only to sound official.
+:::
+
+**For your project:** Write one rule of propriety for your occasion: a title, a greeting, or something that must not be joked about.
 
 ### Key takeaways
 - The four virtues of style are correctness, clarity, propriety (decorum) and ornament.
@@ -803,6 +970,8 @@ The grand style uses elevated language, strong rhythm, powerful figures and inte
 ### Mixing the levels
 Classical teachers recommended varying the levels within a long speech. Constant grand style exhausts listeners; constant plain style may lose them. A typical pattern begins plainly, rises to the middle style in narrative and illustration, and reaches the grand style briefly at the climax. Augustine advised the same for preachers.
 
+![A line graph of an eight-minute speech, with three heights: plain, middle and grand. It begins plain, rises to middle for the story at minute 1, goes back to plain for the proof from minute 2 to 6, rises to middle, reaches grand at about 7 minutes, and ends plain.](/courses/classical-rhetoric-the-five-canons/the-line-of-a-speech.svg "It rises when they are ready, stays there for less than a minute, and comes down to the vote. (Illustrative example.)")
+
 ### Choosing the level
 Ask:
 
@@ -824,6 +993,29 @@ Each suits a different moment: the notice, the newsletter feature, the closing a
 
 ### The plain style in Christian tradition
 Many Christian teachers have favoured the plain style. Puritan preachers in England deliberately adopted a "plain style" of preaching so that ordinary hearers could understand and apply the Scriptures. John Wesley wrote that he aimed to speak plain truth for plain people. This does not mean they never rose to grandeur; their sermons often ended with powerful appeals. But they believed clarity served the gospel better than display. Nigerian preachers and writers can learn from this tradition: grandeur moves people briefly, but clarity changes what they understand and do.
+### A whole speech: Elizabeth at Tilbury, 1588
+In August 1588 an English army was camped at Tilbury, near the mouth of the Thames, waiting for a Spanish invasion. The Queen went down to speak to it. Her own ships had already driven the Spanish fleet away to the north, but nobody on shore could yet be sure of it. This is the whole speech, in the form in which it is usually printed. It comes from a letter that was written many years later by a chaplain who had been there, so we cannot be certain of every word.
+
+> My loving people,
+>
+> We have been persuaded by some that are careful of our safety, to take heed how we commit ourselves to armed multitudes, for fear of treachery; but I assure you I do not desire to live to distrust my faithful and loving people. Let tyrants fear, I have always so behaved myself that, under God, I have placed my chiefest strength and safeguard in the loyal hearts and good-will of my subjects; and therefore I am come amongst you, as you see, at this time, not for my recreation and disport, but being resolved, in the midst and heat of the battle, to live and die amongst you all; to lay down for my God, and for my kingdom, and my people, my honour and my blood, even in the dust.
+>
+> I know I have the body but of a weak and feeble woman; but I have the heart and stomach of a king, and of a king of England too, and think foul scorn that Parma or Spain, or any prince of Europe, should dare to invade the borders of my realm; to which rather than any dishonour shall grow by me, I myself will take up arms, I myself will be your general, judge, and rewarder of every one of your virtues in the field.
+>
+> I know already, for your forwardness you have deserved rewards and crowns; and We do assure you in the word of a prince, they shall be duly paid you. In the mean time, my lieutenant general shall be in my stead, than whom never prince commanded a more noble or worthy subject; not doubting but by your obedience to my general, by your concord in the camp, and your valour in the field, we shall shortly have a famous victory over those enemies of my God, of my kingdom, and of my people.
+
+**Read it with the course in your hand:**
+
+1. **The kind** is deliberative, for she wants them to stand and fight. But she reaches it through honour, which is the value of the third kind.
+2. **The opening is the difficulty.** Her advisers were afraid to let her near so many armed men. She tells the soldiers so. Trust, shown like that, is the whole exordium: "I assure you I do not desire to live to distrust my faithful and loving people."
+3. **She says the objection herself.** "I know I have the body but of a weak and feeble woman." Every man there had thought it. Then comes *but*, and it is over.
+4. **The words are mostly short:** heart, king, blood, dust, field. Grand style does not mean long words.
+5. **She says "I myself" twice,** and then "general, judge, and rewarder". The rhythm climbs by one step at a time.
+6. **She comes down again** to pay, and to who is in command. An army wants to know both.
+7. **The last sentence is built in threes:** obedience, concord, valour; my God, my kingdom, my people.
+
+**And judge it.** "They shall be duly paid you." History is less grand here. Many of the sailors who had fought the Spanish ships were left sick, hungry and unpaid in the weeks that followed. A promise made in the grand style is still a promise. "Better is it that thou shouldest not vow, than that thou shouldest vow and not pay" (Ecclesiastes 5:5).
+
 ### Common mistakes
 - Using the grand style for routine notices, producing bombast.
 - Using only the plain style for moments that call for feeling and celebration.
@@ -831,7 +1023,19 @@ Many Christian teachers have favoured the plain style. Puritan preachers in Engl
 - Reaching for grandeur before the audience has been taught and engaged.
 
 ### Try it
-Choose a subject from your community or church. Write three short passages (about 60 words each) in the plain, middle and grand styles. Then identify an occasion that would suit each.
+**1. Spot it.** Plain, middle or grand? (a) "Bring a hoe." (b) "Let them say, when they are old, that we gave back." (c) "Mango trees shaded this road once, and traders rested under them."
+
+**2. Fix it.** A notice about parking says: "O ye drivers of this congregation, shall we not arise and be counted?" Bring it down to its proper level.
+
+**3. Write it.** Take one fact about your issue. Write it at all three levels, in one sentence each.
+
+:::answers Try first, then open the answers
+1. (a) plain, (b) grand, (c) middle. The hoe matters as much as the other two. Without it nothing will be planted.
+2. One good answer: "Please leave the space by the side door free for the ambulance." The old version was funny. This one may save somebody's life.
+3. If the grand one makes you blush, try saying it after the other two. It needs somewhere to climb from.
+:::
+
+**For your project:** Mark your address P, M or G, paragraph by paragraph. G should appear once.
 
 ### Key takeaways
 - The three levels of style are plain, middle and grand, linked to teaching, delighting and moving.
@@ -872,6 +1076,8 @@ After revision: "For twenty-two years, Mrs Eze led this school. She knew every p
 
 The clarity pass removed padding; the correctness pass fixed punctuation; the propriety pass raised the tone to suit a tribute; the ornament pass replaced vague praise with concrete detail and a closing contrast.
 
+![The draft tribute with padding struck out: who was, for a period of time spanning about, was a person who was always very very committed to the education of the students, by all and sundry. What remains: Mrs Eze, headmistress, twenty-two years. Two notes: 1, start here: For twenty-two years, Mrs Eze led this school. 2, say why she was loved: She knew every pupil's name.](/courses/classical-rhetoric-the-five-canons/mrs-eze-in-red-ink.svg "The two versions are nearly the same length. Only one of them is about Mrs Eze. (Illustrative example.)")
+
 ### Getting a second reader
 Writers are poor judges of their own style, because they know what they meant to say. A second reader who resembles your audience will notice unclear sentences, misjudged tone and showy phrases that you cannot see. Ask them specific questions: Where did you lose interest? Which sentence was hardest to follow? Did anything sound wrong for the occasion? Thank them for honest answers, even when they sting. "Faithful are the wounds of a friend" (Proverbs 27:6).
 ### Common mistakes
@@ -881,7 +1087,19 @@ Writers are poor judges of their own style, because they know what they meant to
 - Assuming style is decoration rather than an expression of respect for readers.
 
 ### Try it
-Choose a passage of about 200 words that you have written. Revise it in five passes (clarity, correctness, propriety, ornament, concision). Keep each version, and write two sentences on which pass made the biggest difference.
+**1. Spot it.** In which pass would you catch each? (a) "The Honourable Mrs Commissioner" (b) "there reports" (c) "It was a beautiful, lovely, splendid and wonderful day."
+
+**2. Fix it.** "He was a man who was very generous." Replace the adjective with something he did.
+
+**3. Write it.** Do all five passes on one paragraph of your own. Use a different colour for each. Which colour is there most of?
+
+:::answers Try first, then open the answers
+1. (a) propriety, (b) correctness, (c) concision, or ornament. Four adjectives have been sent to do the work of one good detail.
+2. One good answer: "He kept a second plate on the table, and it was never there for long." (Illustrative example.) *Generous* has gone, and nobody will miss it.
+3. The commonest colour is your habit. It is worth writing on a card, and putting above your desk.
+:::
+
+**For your project:** Write your address in full. Then make the five passes, on five different days if you can, or after five cups of tea.
 
 ### Key takeaways
 - Classical teachers trained style through imitation and graded exercises.
@@ -890,54 +1108,54 @@ Choose a passage of about 200 words that you have written. Revise it in five pas
 - Style reflects character; clear, fitting language shows respect for readers.
 
 ### Quiz
-? Which virtue of style did Quintilian treat as the first virtue of eloquence?
-- Ornament
+? Quintilian wanted a style that the listener
+- would admire.
+- could understand if he tried.
+* could not fail to understand.
+- would have to study afterwards.
+> Clarity is the first virtue of eloquence.
+? "Kindly be informed that same has been actioned accordingly." Which virtue is most lacking?
 * Clarity
-- Correctness
-- Brevity
-> He wanted listeners unable to misunderstand.
-? Decorum means:
-- Decoration with figures of speech
-- Grammatical correctness
-- Speaking loudly and clearly
-* Fitness to subject, audience and occasion
-> Cicero considered it the most important principle.
-? Inflated official language such as "all and sundry are hereby enjoined" mainly fails in:
-* Clarity and propriety
 - Ornament
 - Memory
-- Delivery
-> It obscures meaning and sounds harsh to colleagues.
-? Cicero linked the plain style to the duty of:
-- Moving
-- Delighting
-* Teaching
-- Praising
-> Plain style suits explanation.
-? The grand style becomes bombast when it is:
-- Used briefly at a climax
-- Earned by earlier evidence
-* Used too often or without real cause
-- Suited to a great occasion
-> Inflated language without cause sounds empty.
-? Classical teachers recommended that a long speech should:
-* Vary the levels, rising to grandeur at the climax
-- Stay in the grand style throughout
-- Stay in the plain style throughout
-- Avoid the middle style
-> Variety keeps attention and gives the climax force.
-? Imitation in classical education was:
-- Copying others' work and claiming it as one's own
-- Forbidden by Quintilian
-- Only for advanced orators
-* A training method for learning techniques before developing one's own voice
-> The aim was to learn, not to plagiarise.
-? The best single test of style before sending a text is to:
-- Count the long words
-* Read it aloud
-- Add more figures
-- Ask whether it is long enough
-> The ear catches awkward rhythm and poor fit.
+- Correctness
+> Who did what? The reader cannot tell.
+? A joke that was perfect at the youth camp falls flat at a burial. Which principle explains this?
+- Correctness
+* Decorum
+- Ornament
+- Clarity
+> Fitness: what is excellent in one place may be offensive in another.
+? "Meet at the hall at 7. Bring a hoe." What level is this, and is it right for a notice?
+- Middle, and right
+- Plain, and too low for a public notice
+- Grand, and wrong
+* Plain, and right
+> People need to know when, where, and what to bring.
+? When has a speaker earned the grand style?
+- As soon as he stands up
+* When they have understood, and need to be moved
+- Whenever the subject is religious
+- When the audience is very large and has come a long way
+> Augustine kept it for hearers who knew what was right and had not yet done it.
+? "I know I have the body but of a weak and feeble woman." Why does Elizabeth say this to soldiers?
+* To name their doubt, and answer it
+- To show that women should not lead armies
+- Because her advisers had told her to
+- To ask them for pity
+> She says it before they can; then comes "but".
+? "She was very kind and very hard-working." What would improve this in a tribute?
+- "She was the kindest person who has ever lived."
+- "She was extremely kind and extremely hard-working."
+* "She stayed behind until the last child had been fetched."
+- "Words cannot express her kindness and hard work."
+> One true action is worth more than any number of adjectives.
+? Why revise in passes?
+- Because the Romans believed that five was a lucky number
+- Because each pass makes the text longer
+- Because a computer cannot find spelling mistakes
+* Because nobody can look for everything at once
+> Clarity, correctness, propriety, ornament, concision: one at a time.
 
 # Memory and delivery | Memory for speakers and writers, spoken delivery, and delivery on the page and screen.
 ## Memory | Psalm 119:11; Deuteronomy 6:6–9
@@ -985,6 +1203,8 @@ A young church member in Abeokuta must give a five-minute report to the annual g
 
 She writes the report in full, then reduces it to a card with five key words: "Growth, Outreach, Camp, Money, Next year." She imagines walking from the church gate (growth: new members gathering at the gate), to the door (outreach: going out through the door), to the hall (camp: tents in the hall), to the office (money: the treasurer's desk), to the altar (next year: dedicating plans). She memorises her opening and closing sentences, rehearses aloud three times, and speaks confidently, glancing at the card only once.
 
+![A plan of a church compound with a dotted route through five numbered places. 1, the gate: growth, new people coming in. 2, the door: outreach, going out. 3, the hall: camp, tents between the pews. 4, the office: money, the treasurer's desk. 5, the altar: next year.](/courses/classical-rhetoric-the-five-canons/a-walk-through-the-church.svg "She walked through it in her mind, and the report came out in the right order. (Illustrative example.)")
+
 ### Common mistakes
 - Memorising word for word and panicking when a word is forgotten.
 - Reading a speech from a script without eye contact.
@@ -992,7 +1212,19 @@ She writes the report in full, then reduces it to a card with five key words: "G
 - Forgetting to help readers and listeners remember the key points.
 
 ### Try it
-Choose a short talk you might give (three to five minutes). Reduce it to five key words. Create a memory route with five places and an image for each point. Rehearse aloud twice using only the route, then note how much you remembered.
+**1. Spot it.** Which of these would you learn by heart: the opening, the third argument, the figures, or the last sentence?
+
+**2. Fix it.** A card reads: "Good evening everyone. I would like to begin by thanking the committee for giving me the opportunity to speak on the important subject of..." There is no room left. Write the card again.
+
+**3. Write it.** Choose five places on your way home. Put one of your points in each, as a picture that is odd enough to remember. Walk through it twice in your mind, and then say the points to somebody.
+
+:::answers Try first, then open the answers
+1. The opening and the last sentence. Put the figures on the card, where they cannot slip. The third argument you should *know*, and find new words for.
+2. One good answer: "THANK. Roof: 4 holes. Piano. ₦310,000. *Last year?* VOTE." Six lines, and you can read them at arm's length.
+3. Most people can do five at the first attempt. The odder the picture, the better it stays: not "money", but the treasurer asleep on a heap of coins at your neighbour's gate.
+:::
+
+**For your project:** Make your key-word card, and write down your memory route. Rehearse once with the card, and once without it.
 
 ### Key takeaways
 - Classical memory meant both memorising speeches and keeping a rich store of knowledge.
@@ -1017,6 +1249,8 @@ Classical teachers divided vocal delivery into volume, stability and flexibility
 | Pauses | before and after key points, to let them land |
 | Articulation | clear consonants and complete words |
 | Tone | matched to the content: warm, firm, joyful, solemn |
+
+![A passage from the market speech marked for speaking. We all want the channel cleared, stroke, and we all know what it costs. Stroke. We differ about one thing only. Stroke. Who should pay? Two strokes. I say that we should. Notes: 1, slow down; 2, look at them, and wait; 3, quietly.](/courses/classical-rhetoric-the-five-canons/where-to-stop-and-breathe.svg "One stroke is a breath. Two strokes are long enough for them to think. (Illustrative example.)")
 
 ### Body
 Classical teachers paid close attention to gesture, posture and facial expression. Modern advice remains similar:
@@ -1052,7 +1286,19 @@ Delivery changes with the setting. In a large church or open-air crusade, a spea
 - Ignoring the cultural expectations of greeting, dress and posture.
 
 ### Try it
-Record yourself giving a two-minute talk on your phone. Watch it and note one strength and two areas for improvement under voice and body. Practise again and record a second version.
+**1. Spot it.** The chairman reads ten pages without looking up. Which one change would help most, if you could make only one?
+
+**2. Fix it.** "I'm sorry, I'm not really a speaker, and I didn't have much time to prepare, but..." Cut this. What should fill the space?
+
+**3. Write it.** Record one minute of your address on a phone. Listen to it once for speed, once for the ends of your sentences, and once for "er". Do it again.
+
+:::answers Try first, then open the answers
+1. One good answer: give out the figures on a page, and *talk* about three of them. He cannot look up until he has less to read.
+2. Nothing should. Stand, look at them, breathe, and begin with your first real sentence. An apology asks them to look for faults, and they are quite able to do that without help.
+3. Nearly everyone is too fast, and drops the last word of each sentence, which is generally the one that matters.
+:::
+
+**For your project:** Mark your script with strokes for pauses. Rehearse three times aloud, standing up, and once in front of somebody.
 
 ### Key takeaways
 - Delivery strongly affects how words are received.
@@ -1096,6 +1342,8 @@ Before: a typed page of small text in capitals, with the dates in the middle of 
 
 After: a poster with a clear headline ("Free immunisation for children under 5"), the days and times in large type, a simple table of which vaccines are given at which age, a photograph of a nurse with a smiling mother and baby (used with consent), the information repeated in Yoruba, and the poster placed at the entrance at eye level. A matching WhatsApp image is sent to community groups.
 
+![Two notices side by side. The first is a page of small lines, all alike, with the date buried in the middle. The second has a large headline, Free immunisation for children under 5, then Tuesday and Thursday, 9 to 1, then the place, then the same in Yoruba.](/courses/classical-rhetoric-the-five-canons/one-notice-two-walls.svg "The words are nearly the same. Only one of them has been delivered. (Illustrative example.)")
+
 ### Delivery and credibility
 Readers judge credibility partly by appearance. A proposal on a clear letterhead, neatly formatted, with consistent headings and an accurate table of contents, signals a careful organisation. A blurred photocopy with mixed fonts signals the opposite, even if the content is strong. This is why classical delivery and modern design both belong to rhetoric: the form of a text is part of its argument. Investing a little time in presentation often repays itself many times over in the reader's trust.
 ### Common mistakes
@@ -1105,7 +1353,19 @@ Readers judge credibility partly by appearance. A proposal on a clear letterhead
 - Forgetting readers with low vision, low literacy or another first language.
 
 ### Try it
-Take a notice, flyer or document you have written. Redesign its delivery: improve layout, headings, typography and visuals, and decide on the best medium. Write three sentences explaining how your changes help readers.
+**1. Spot it.** A notice in capitals, bold and red, with six exclamation marks. What stands out?
+
+**2. Fix it.** A WhatsApp message about a changed meeting is 180 words long, and the new time is in the ninth line. Write the first line.
+
+**3. Write it.** Put your handout on the wall and stand three metres away. What can you read? Is it the thing that matters most?
+
+:::answers Try first, then open the answers
+1. Nothing does. When everything shouts, the eye goes somewhere quieter. One bold line on a plain page would be seen from the road.
+2. One good answer: "Thursday's meeting is now at 5 p.m., not 4." (Illustrative example.) Now the other 170 words may be read, or not.
+3. If you can read only the name of your organisation, you have made a poster about yourselves.
+:::
+
+**For your project:** Make your one page of written delivery. Then write your reflection, and say what the third rehearsal taught you.
 
 ### Remember it
 ![Memory chart in rows and columns: The five canons. Columns: Question, On the page. Invention, What can I say?, Research, topics; Arrangement, In what order?, Structure; Style, In what words?, Sentences, figures; Memory, How will it stay?, Notes, patterns; Delivery, How will it reach them?, Layout, voice.](/courses/classical-rhetoric-the-five-canons/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1117,54 +1377,54 @@ Take a notice, flyer or document you have written. Redesign its delivery: improv
 - Design for the medium and for accessibility so that every intended reader can receive the message.
 
 ### Quiz
-? The method of places (memory palace) works by:
-* Linking points to vivid images placed along a familiar route
-- Writing every word on cards
-- Repeating a speech once quickly
-- Reading the speech aloud from a script
-> Walking the route in the mind recalls the points in order.
-? Cicero linked the origin of the method of places to the story of:
-- Demosthenes practising with pebbles
-- Quintilian's school in Rome
-* Simonides identifying guests by where they had sat
-- Augustine's conversion in Milan
-> Simonides remembered seating positions after the hall collapsed.
-? For most modern speakers, the best memory approach is to:
-- Memorise every word exactly
-* Memorise the structure, opening and closing, using a key-word outline
-- Read every word from paper
-- Speak without any preparation
-> Structure is easier to hold and allows natural delivery.
-? Demosthenes reportedly said that the most important part of oratory is:
-- Invention
-- Arrangement
-- Memory
-* Delivery
-> Delivery, delivery and delivery.
-? Which is a good delivery practice?
-- Reading a script without looking up
-* Pausing before and after key points
-- Speaking faster on important points
-- Keeping the voice at one pitch
-> Pauses let important points land.
-? In many Nigerian settings, delivery includes:
-- Ignoring dignitaries to save time
-- Always speaking in English only
-- Avoiding eye contact with the audience
-* Greeting elders and dignitaries with proper titles before beginning
-> Cultural expectations are part of fitting delivery.
-? Writing a whole message in capital letters usually:
-* Makes it harder to read and suggests shouting
-- Makes it easier to read
-- Looks more professional
-- Improves accessibility
-> Capitals reduce readability and seem aggressive.
-? Which helps accessibility in written delivery?
-- Low contrast between text and background
-- Very small fonts to save space
-* Plain language, readable fonts and local-language versions
-- Images with no captions
-> Accessible delivery includes as many readers as possible.
+? What should a speaker know by heart?
+- The figures, and nothing else
+- Nothing; it should all come from the moment
+* The opening, the order, and the close
+- Every word
+> If you lose a word you can find another; if you lose the order, you are lost.
+? In the method of places, what do you put in each place?
+- The name of somebody in the audience
+* A vivid picture that stands for one point
+- A paragraph, written out in full
+- A copy of your notes
+> Then walk through the house in your mind.
+? Which of these will the listeners still have tomorrow?
+* "one cup of rice a month"
+- "expenditure of approximately ₦1.62 million"
+- "a comprehensive programme of remedial drainage works"
+- "the aforementioned levy"
+> Things we can see are remembered better than abstractions.
+? The speaker has just asked, "Who should pay?" What should she do now?
+- Go straight on, before anyone can interrupt
+- Look down, to find her place
+- Say it again, louder
+* Stop, and look at them
+> A pause lets the question land.
+? A preacher uses the same big gestures in a room with nine people. What has he forgotten?
+* That delivery must fit the place
+- The microphone
+- To greet the elders
+- His notes
+> In a small room a conversational voice is better.
+? A poster has five typefaces, four colours, and everything in bold. What will people see?
+- That it was expensive to print
+- The most important line
+* Nothing in particular
+- The date
+> When everything stands out, nothing does.
+? A clinic's notice must reach grandmothers who do not read English. What is the best change?
+- A longer explanation
+- Larger English letters
+- A sign saying that translation is available on request
+* The same words in their own language, and a radio announcement
+> Delivery means that it arrives.
+? "Let no one tell me about layout: only the words matter." How would a classical teacher reply?
+- He would agree, for the ancients had no layout
+* How it reaches them is part of what it says
+- Words have never mattered as much as looks
+- Layout matters only for poems
+> Delivery was one of the five tasks, and Demosthenes is said to have put it first.
 
 @assignment Capstone project: a persuasive address built through the five canons
 Show that you can use all five canons to plan, write and present a persuasive address. Choose a real issue in your church, school, workplace or community on which an audience must decide, judge or celebrate. Submit everything as one document, plus the delivery materials.
@@ -1186,96 +1446,78 @@ All work must be your own; do not use AI tools to write the address. Do not inve
 "Members of the council, we agree on more than we disagree. We all want a clean market, and we all know that the drainage channel floods every July. The question before us is not whether to act, but who should pay. Some say the state must do it. They are right that it should; but the state has promised this channel for six years, and this July, like the last six, will not wait for a promise. … So I ask you tonight to vote for the traders' levy for one year only, with the accounts read at every monthly meeting, so that when the rains come, our goods, our customers and our children are safe." (Illustrative example.)
 
 @final
-? The five canons of rhetoric, in their usual order, are:
-- Ethos, pathos, logos, kairos, decorum
-- Introduction, facts, proof, refutation, conclusion
+? Which order do the five canons follow?
 * Invention, arrangement, style, memory, delivery
-- Fact, definition, quality, procedure, policy
-> They describe the tasks of preparing persuasion.
-? Which classical work set out the five canons clearly and described the method of places?
-* The Rhetorica ad Herennium
-- Plato's Gorgias
-- Augustine's Confessions
-- Aristotle's Poetics
-> The anonymous Roman handbook is a key early source.
-? Deliberative rhetoric mainly asks:
-- What happened in the past?
-- Who deserves praise now?
-- How should words be ornamented?
-* What course of action is beneficial for the future?
-> It belongs to councils and assemblies.
-? Which stasis asks "What kind of act was it?"
-- Conjecture
-* Definition
-- Quality
-- Procedure
-> Definition classifies the act.
-? Which is one of the five common topics?
-* Comparison
-- Gesture
-- Pronunciation
-- Typography
-> The common topics are definition, comparison, relationship, circumstance and testimony.
-? Inventio means:
-- Making things up
-- Arranging material
-* Finding available material
-- Delivering a speech
-> The orator finds what is there to be used.
-? The part of the classical oration that answers opponents is the:
-- Exordium
-* Refutatio
-- Narratio
-- Partitio
-> Refutation deals with opposing arguments.
-? For a hostile audience, a subtle introduction beginning from common ground is called:
-- Peroratio
-- Confirmatio
-- Memoria
-* Insinuatio
-> It approaches the main point indirectly.
-? Which order places the strongest arguments first and last?
-- Chronological
-* Nestorian
-- Climactic
-- Alphabetical
-> Weaker arguments go in the middle.
-? Which is the correct list of the four virtues of style?
-- Volume, pace, pitch, pause
-- Plain, middle, grand, sublime
-- Ethos, pathos, logos, kairos
-* Correctness, clarity, propriety, ornament
-> Theophrastus is credited with naming them.
-? The grand style is best used:
-* Briefly, at a climax, when earned by earlier teaching and evidence
-- In every routine notice
-- Only in legal documents
-- Never by Christian writers
-> Constant grandeur becomes bombast.
-? Classical schools trained style through:
-- Avoiding all reading
-- Memorising dictionaries
-* Imitation and graded exercises (progymnasmata)
-- Writing only original fiction
-> Students learned techniques from admired writers.
-? In writing, delivery includes:
-- Only the writer's handwriting
-- Only grammar and spelling
-* Medium, layout, typography, visuals and distribution
-- Only the research process
-> Delivery covers how the text reaches the reader.
-? Augustine adapted Cicero's three duties of the speaker as:
-* Teach, delight and move
-- Accuse, defend and judge
-- Inform, sell and entertain
-- Read, write and speak
-> He applied them to Christian teaching.
-? Helping readers remember key points is best achieved by:
-- Burying them in long paragraphs
-- Using only abstract language
-- Avoiding summaries
-* Clear structure, purposeful repetition, memorable phrasing and concrete images
-> Memory applies to the audience as well as the speaker.
+- Delivery, style, arrangement, invention, memory
+- Arrangement, delivery, invention, style, memory
+- Style, invention, memory, delivery, arrangement
+> Find it, order it, word it, hold it, give it.
+? Paul before Felix answers each charge in turn (Acts 24). What kind of rhetoric is this?
+- Epideictic
+* Forensic
+- Deliberative
+- It is a sermon, and does not belong to any kind
+> Accusation and defence: what was done, and was it wrong?
+? "How are the mighty fallen!" (2 Samuel 1:19) What does David's lament do?
+- It accuses the Philistines before a judge
+- It decides who will be the next king
+* It honours the dead, and the values they stood for
+- It argues for a new army
+> This is epideictic speech.
+? Two neighbours: "Your goat ate my yams!" "Your fence has been broken since May!" What would help them?
+- To decide which of them is louder
+- To count how many goats there are in the village
+- To ask who built the fence in the first place
+* To ask first whether the goat did eat the yams
+> One argues fact and the other quality; begin with the fact.
+? "If we don't clear it now, July will clear out our shops." From which topic does this come?
+- Comparison with other markets
+- Testimony
+* Relationship: cause and effect
+- Definition
+> It argues from what will follow.
+? You have ten minutes. What is a sensible share for the proof?
+* About five
+- One minute
+- Two minutes
+- All ten
+> It is the heart of the speech; the other parts serve it.
+? What does insinuatio mean?
+- Speaking for longer than you promised
+* Coming to the point gently, from common ground
+- Hinting at something wicked
+- Repeating the objection in a mocking voice
+> It is for listeners who are suspicious or hostile.
+? A report begins with an executive summary. What would a classical teacher call this?
+- The grand style
+- A mistake
+- A refutation that has been placed too early
+* An artificial order, suited to the reader
+> The conclusion has been moved to the front, for people in a hurry.
+? "The heavens declare the glory of God" (Psalm 19:1). "Bring a hoe." Which is better style?
+- The second, because it is shorter
+* Neither: each suits its purpose
+- Neither, because they lack a verb
+- The first, because it is grander
+> Decorum: the right words for this matter, these people and this day.
+? In the speech at Tilbury, which words are doing most of the work?
+* Heart, king, blood, dust
+- Persuaded, resolved, commanded
+- Forwardness, recreation, multitudes
+- Lieutenant, general, obedience
+> The grand style often stands on the shortest words.
+? A speaker promises something splendid at the climax, and does not do it. What has he damaged?
+- His style
+- His memory
+- His arrangement
+* His character
+> A good man skilled in speaking: the first half matters more.
+? You have finished a draft, and it feels weak. What should you ask first?
+- "Is it long enough?"
+- "Which words could be replaced by finer ones?"
+* "Do I have something to say, and is it in a good order?"
+- "Are there enough figures of speech?"
+> Most weak writing fails in the first two canons.
 
 @reading
 - Aristotle, Rhetoric

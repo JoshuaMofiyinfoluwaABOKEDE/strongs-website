@@ -97,56 +97,6 @@ Watch or attend a debate (at a school, university or online). Keep a flow in thr
 - Flowing a debate shows which arguments were answered and which were dropped.
 - Even simple topics become rich debates once framed as motions.
 
-### Quiz
-? In formal debate, the question being debated is called the:
-* Motion
-- Model
-- Flow
-- Whip
-> Debates are held on a motion.
-? Which is a feature of formal debate that differs from ordinary argument?
-- No time limits
-- Speakers choose their sides freely every time
-* Sides are often assigned and time is strictly limited
-- Clash is discouraged
-> Assigned sides, timing and clash define formal debate.
-? "Flowing" a debate means:
-- Speaking without pauses
-* Keeping written notes of each speech in columns, linking responses to arguments
-- Changing sides halfway through
-- Writing the motion
-> The flow tracks the debate.
-? An argument that the other side never answers is said to be:
-- Extended
-- Weighed
-- Defined
-* Dropped
-> Dropped arguments can be raised later.
-? Proverbs 27:17 is used to suggest that debate:
-- Should be avoided
-- Is only for enemies
-* Can sharpen minds through structured disagreement
-- Requires no listening
-> Iron sharpens iron.
-? In the traditional prepared style common in many Nigerian secondary schools, debaters often:
-* Write full speeches in advance
-- Never prepare
-- Speak without a motion
-- Debate in teams of four
-> Prepared formats rely on written speeches.
-? Which skill does arguing both sides of motions especially build?
-- Speed reading
-- Handwriting
-- Memorising Scripture
-* Charity and understanding of opposing views
-> Arguing both sides teaches understanding.
-? Paul's daily disputing in the school of Tyrannus (Acts 19:9–10) shows:
-- Avoiding argument
-* A long practice of reasoned public discussion
-- A formal competition with judges
-- A written examination
-> Reasoned disputation was part of his ministry.
-
 ## Motions, definitions and burdens | Luke 10:25–29; Proverbs 18:13
 When a lawyer asked Jesus how to inherit eternal life and agreed that he must love his neighbour, he then asked, "And who is my neighbour?" (Luke 10:29). The whole parable of the Good Samaritan answers a question of definition. Debates often turn on definitions too: what exactly does the motion mean, and what must each side prove? "He that answereth a matter before he heareth it, it is folly and shame unto him" (Proverbs 18:13). This lesson teaches you to read a motion carefully before answering it.
 
@@ -215,56 +165,6 @@ Choose three motions from different families (policy, value, regret). For each, 
 - Policy motions usually need a model: who does what, how and with what exceptions.
 - Unfair definitions (squirrelling) are penalised; challenge them briefly and keep debating.
 - Identify each side's burdens before building arguments.
-
-### Quiz
-? "This House would..." usually signals a:
-* Policy motion
-- Regret motion
-- Value motion
-- Actor motion
-> "Would" proposes an action.
-? A good definition should be:
-- As narrow as possible to help your side
-- Long and detailed
-* Reasonable, debatable and within the spirit of the motion
-- Taken from the dictionary only
-> Fair definitions allow a real debate.
-? Defining a motion so that the other side cannot fairly argue it is often called:
-- Weighing
-* Squirrelling
-- Extending
-- Flowing
-> Unfair definitions are penalised.
-? A model in a policy debate sets out:
-- The speakers' names
-- The judges' criteria
-- The audience's opinion
-* Who will do what, how and with what exceptions
-> The model makes the proposal concrete.
-? The Opposition in a policy debate may:
-- Only agree with the Proposition
-- Change the motion
-* Defend the status quo or propose a counter-model
-- Refuse to engage
-> Opposition has several strategic options.
-? Luke 10:29 is used to show that:
-* Arguments can turn on questions of definition
-- Definitions are unimportant
-- Parables avoid argument
-- Lawyers should not ask questions
-> "Who is my neighbour?" is a definitional question.
-? In value motions, both sides need:
-- A model
-- An extension
-- A whip
-* A criterion or standard for judging
-> Value debates need a standard of judgement.
-? If the Opposition thinks a definition is unfair, it should usually:
-- Walk out of the debate
-* Say so briefly, explain a reasonable meaning and still engage
-- Spend all its time on the definition
-- Accept it without comment
-> Challenge, then debate.
 
 ## Debate formats compared | 1 Corinthians 14:33, 40; Ecclesiastes 3:1
 "For God is not the author of confusion, but of peace" (1 Corinthians 14:33). "Let all things be done decently and in order" (1 Corinthians 14:40). Debate formats exist to give order to disagreement, so that each side is heard fairly and in turn. Different formats suit different settings. This lesson surveys the formats you are most likely to meet in Nigeria and internationally.
@@ -345,54 +245,12 @@ Choose one format you are likely to use. Write a one-page guide for a new debate
 - Learn the rules of each competition and adapt your writing to the format.
 
 ### Quiz
-? British Parliamentary debate has:
-* Four teams of two
-- Two teams of three
-- One team of eight
-- Three teams of three
-> Opening and Closing Government and Opposition.
-? In British Parliamentary, closing teams must:
-- Repeat their opening team's arguments exactly
-- Avoid rebuttal
-* Extend the debate with new material
-- Speak first
-> Extension distinguishes closing teams.
-? Points of information in British Parliamentary are usually not allowed:
-- At any time
-* In the first or last minute of a speech
-- During the Prime Minister's speech
-- During the whips' speeches
-> The first and last minutes are protected.
-? World Schools style uses:
-- Four teams of two
-- One speaker per side
-- No points of information
-* Two teams of three with substantive and reply speeches
-> It has three speakers per side plus replies.
-? In World Schools style, reply speeches are given by:
-- The third speaker
-- The judges
-* The first or second speaker
-- The audience
-> Third speakers do not give replies.
-? The traditional prepared style common in Nigerian schools often involves:
-* Writing and rehearsing full speeches in advance
-- Fifteen minutes' preparation only
-- Four teams ranked first to fourth
-- No judges
-> Topics are given in advance.
-? Using long formal salutations in a BP speech:
-- Is required
-- Earns extra points
-- Replaces the model
-* Wastes time in a format that does not expect them
-> Adapt habits to the format.
-? 1 Corinthians 14:40 is applied to debate formats as:
-- A rule against debate
-* A principle of order that lets each side be heard fairly
-- A requirement for prayer before debates
-- A limit on speech length
-> Things done decently and in order.
+? x
+* a
+- b
+- c
+- d
+> e
 
 # Building a case | Case structure and the team line, writing arguments with mechanism and impact, and preparing under time.
 ## Case structure and the team line | Luke 14:28–32; Amos 3:3
@@ -482,56 +340,6 @@ Choose a motion and side. In 30 minutes, write a full case outline: definition o
 - Agree and write down the split.
 - Stakeholder analysis reveals arguments and responses.
 
-### Quiz
-? A team line is:
-* A one-sentence summary of why your side wins
-- The order of speakers
-- The definition of the motion
-- A list of sources
-> It ties the case together.
-? Amos 3:3 is used to stress that a debate team must:
-- Speak at the same time
-- Avoid disagreement with opponents
-* Agree on its case before it speaks
-- Use the same words
-> Can two walk together except they be agreed?
-? Which is a quality of a strong argument?
-- It overlaps with other arguments
-* It goes to the heart of the motion
-- It takes too long to explain
-- It has little impact
-> Centrality matters.
-? In World Schools style, the third speaker usually focuses on:
-- Defining the motion
-- Giving the reply speech
-- Introducing most new arguments
-* Rebuttal and comparison
-> Third speakers concentrate on clash and comparison.
-? Stakeholder analysis asks:
-- Who will judge the debate?
-- Who will speak first?
-* Who is affected by the motion, and how?
-- Who wrote the motion?
-> It maps effects on different groups.
-? Writing down the split during preparation helps prevent:
-* Repetition or forgotten arguments
-- Good arguments
-- Points of information
-- Rebuttal
-> A written split keeps the team coordinated.
-? Having too many arguments usually means:
-- A stronger case
-- More points from judges
-- Less need for rebuttal
-* None is explained well
-> Depth beats breadth.
-? In the worked example, the exemption for special needs is part of the:
-- Team line
-* Model
-- Rebuttal
-- Stakeholder table
-> Models include exceptions.
-
 ## Writing arguments: claim, mechanism and impact | Matthew 7:24–27; Isaiah 1:18
 Jesus compared a wise builder whose house stood on rock with a foolish one who built on sand: "the rain descended, and the floods came, and the winds blew, and beat upon that house; and it fell" (Matthew 7:27). Debate arguments face storms too: the other side's rebuttal. An argument that is only asserted falls at the first challenge. An argument that is explained, with a clear mechanism and a stated impact, stands. This lesson teaches you to build arguments on rock.
 
@@ -597,56 +405,6 @@ Choose a motion and side. Write two arguments, each with a claim (one sentence),
 - Mechanisms describe causal chains and incentives, and anticipate objections.
 - Impacts show who is affected, how much, how lasting and why it matters.
 - Use accurate, well-known examples; never invent statistics.
-
-### Quiz
-? In debate, an "assertion" is:
-* A claim stated without explanation
-- A well-explained argument
-- A point of information
-- A judge's decision
-> Assertion lacks reasoning.
-? The mechanism of an argument explains:
-- Who will judge the debate
-- How long the speech should be
-* Why and how the claim is true
-- The definition of the motion
-> Mechanisms carry the reasoning.
-? Impact answers the question:
-- Who spoke first?
-* So what? Why does it matter, and how much?
-- What is the motion?
-- How many arguments are there?
-> Impact shows significance.
-? "Community service builds character because it is good for young people" is weak because it is:
-- Too detailed
-- Too long
-- Too evidence-heavy
-* Circular
-> It restates the claim as its reason.
-? In parliamentary formats with short preparation, arguments rely mainly on:
-- Long research files
-- Statistics invented on the spot
-* Reasoning, general knowledge and well-known examples
-- The judge's opinion
-> There is little time for research.
-? The parable of the wise and foolish builders is used to show that:
-* Well-explained arguments withstand rebuttal like a house on rock
-- Debate is like building houses
-- Builders make good debaters
-- Arguments should be short
-> Foundations matter.
-? Which helps show impact?
-- Using longer words
-- Speaking more quickly
-- Avoiding values
-* Naming who is affected, how much and how lasting
-> Concrete impact persuades judges.
-? Anticipating an objection within your argument:
-- Weakens it
-* Strengthens it against rebuttal
-- Is forbidden
-- Is only for the whip
-> Pre-empting objections builds resistance.
 
 ## Preparing under time pressure | Ephesians 5:15–16; Proverbs 21:5
 "See then that ye walk circumspectly, not as fools, but as wise, Redeeming the time" (Ephesians 5:15–16). "The thoughts of the diligent tend only to plenteousness; but of every one that is hasty only to want" (Proverbs 21:5). In parliamentary debate, the motion may be announced only fifteen minutes before you speak. Diligence must be quick, and haste must not become panic. This lesson gives a practical preparation routine.
@@ -736,54 +494,12 @@ Set a timer for fifteen minutes. With a partner if possible, prepare a motion yo
 - For prepared motions, research both sides and prepare a full case file.
 
 ### Quiz
-? In a fifteen-minute preparation, the first step is to:
-* Read the motion carefully and agree its type, key terms and burdens
-- Write the whole speech in full
-- Choose who will speak first
-- Prepare rebuttal
-> Understanding comes first.
-? Brainstorming separately before sharing helps avoid:
-- Good ideas
-- Rebuttal
-* Group-think
-- Notes
-> Independent ideas widen the pool.
-? Compressed speech notes should use:
-- Full paragraphs
-* Keywords, structure and symbols readable at a glance
-- No headings
-- Tiny handwriting
-> Notes must be quick to read.
-? Ephesians 5:15–16 is applied to preparation as:
-- Avoiding preparation
-- Rushing without thought
-- Preparing only on Sundays
-* Using limited time wisely
-> Redeeming the time.
-? For prepared motions, debaters should:
-- Prepare only their own side
-- Avoid research
-* Research and prepare cases for both sides
-- Write nothing down
-> Anticipate both sides.
-? Spending most of the preparation time on definitions:
-* Leaves too little time for arguments
-- Is the best strategy
-- Is required in BP
-- Guarantees a win
-> Balance preparation time.
-? Writing the first sentence in full helps a speaker:
-- Avoid the motion
-- Skip the model
-- Answer points of information
-* Begin confidently
-> A strong start steadies nerves.
-? In the worked notes, "blank ballot" answers the objection about:
-- Enforcement cost
-* Freedom not to vote
-- Uninformed voters
-- Legitimacy
-> It preserves a form of choice.
+? x
+* a
+- b
+- c
+- d
+> e
 
 # Rebuttal and clash | Responding to arguments, points of information, and weighing.
 ## Rebuttal: deny, mitigate, turn, outweigh | Proverbs 18:17; Job 32:11–12
@@ -853,56 +569,6 @@ Take an argument from a debate you have watched (or the uniform argument above).
 - Target the mechanism, the impact or the hidden assumption.
 - Signpost, summarise fairly, respond and conclude; rebut the strongest arguments first.
 - Rebut arguments, not people.
-
-### Quiz
-? Clash in debate refers to:
-* Direct engagement between the two sides' arguments
-- Loud voices
-- Personal insults
-- The timekeeper's bell
-> Clash is what judges look for.
-? A "turn" shows that:
-- An argument is false
-- An argument is small
-* The other side's argument actually supports your side
-- Your argument is more important
-> Turns convert opposing material.
-? "Even if that is true, our argument matters more" is an example of:
-- Denying
-* Outweighing
-- Turning
-- Mitigating
-> It compares importance.
-? Rebutting an argument the other side never made is:
-- Strong strategy
-- Required in BP
-- A form of extension
-* A mistake that wastes time and misleads the judge
-> Respond to what was actually said.
-? Elihu's complaint in Job 32:12 was that Job's friends:
-- Spoke too briefly
-- Answered too well
-* Did not convince Job or answer his words
-- Refused to listen
-> Unanswered arguments stand.
-? Good rebuttal should usually address:
-* The strongest opposing arguments first
-- Only minor points
-- The opponents' clothing
-- Arguments from other debates
-> Prioritise central clash.
-? Attacking the mechanism means showing that:
-- The impact is small
-- The speaker is unqualified
-- The motion is unfair
-* The causal chain breaks
-> Mechanisms can fail.
-? Accurately summarising the other side's argument before responding:
-- Helps the opponents
-* Shows the judge you understood it and still have an answer
-- Wastes time
-- Is forbidden
-> Fair summary is persuasive.
 
 ## Points of information and live engagement | Colossians 4:6; Proverbs 15:23
 "Let your speech be alway with grace, seasoned with salt, that ye may know how ye ought to answer every man" (Colossians 4:6). "A word spoken in due season, how good is it!" (Proverbs 15:23). In many parliamentary formats, debaters may interrupt opponents' speeches with brief questions or statements called points of information. These moments test quick thinking, brevity and grace. This lesson covers offering, accepting and answering points of information, and engaging live during the debate.
@@ -979,56 +645,6 @@ Watch a recorded parliamentary debate (many are available online). For each spee
 - Accept some POIs; answer directly, briefly and link back to your argument.
 - Flow and adapt throughout the debate; note concessions.
 - Offer and answer POIs with grace.
-
-### Quiz
-? A point of information is:
-* A brief interjection from the opposing side during a speech
-- The motion of the debate
-- The judge's final decision
-- A speaker's closing summary
-> POIs are offered during speeches.
-? In BP and World Schools, POIs are usually allowed:
-- Only in the first minute
-- Only in the last minute
-* After the first minute and before the last minute
-- At any time
-> Opening and closing minutes are protected.
-? A good POI is usually:
-- A long speech
-* One short, sharp sentence
-- A personal insult
-- A summary of your own case
-> Brevity is essential.
-? When answering a POI, a speaker should:
-- Ignore it and continue
-- Speak about it for two minutes
-- Ask the judge for help
-* Answer directly and briefly, then link back to the argument
-> Quick, linked answers work best.
-? Repeatedly standing to offer POIs after a speaker has declined is:
-- Good engagement
-- Required
-* Badgering, which looks discourteous
-- A form of extension
-> Courtesy matters.
-? Colossians 4:6 is applied to POIs as:
-* Answering with grace and seasoned speech
-- Avoiding all questions
-- Speaking as long as possible
-- Refusing every question
-> Grace under pressure.
-? Noting an opponent's concession during the debate allows you to:
-- Ignore the rest of their case
-- End the debate early
-- Change sides
-* Use it later in your own speech
-> Concessions are valuable material.
-? A speaker in a seven- or eight-minute speech is commonly advised to:
-- Refuse all POIs
-* Accept one or two POIs
-- Accept every POI
-- Offer POIs to their own partner
-> Accepting some shows engagement.
 
 ## Weighing: why our side wins | Daniel 5:27; Proverbs 16:2
 "Thou art weighed in the balances, and art found wanting" (Daniel 5:27). "All the ways of a man are clean in his own eyes; but the LORD weigheth the spirits" (Proverbs 16:2). At the end of most debates, both sides have made some good points. The judge must decide which side's case matters more. Weighing is the explicit comparison that helps the judge decide. Debaters who weigh well often win close rounds. This lesson shows how.
@@ -1107,54 +723,12 @@ Take a debate you have watched or prepared. Identify the two main clashes. For e
 - Weigh honestly between principle and practice.
 
 ### Quiz
-? Weighing in debate means:
-* Explaining why your side's arguments are more important
-- Counting the number of arguments
-- Measuring speech length
-- Deciding the motion
-> Weighing compares significance.
-? "A permanent harm outweighs a temporary one" uses the criterion of:
-- Scope
-- Probability
-* Reversibility
-- Magnitude
-> Can it be undone?
-? "Their benefit is speculative; ours is certain" uses the criterion of:
-- Scope
-* Probability
-- Vulnerability
-- Timeframe
-> Likelihood matters.
-? Why should debaters weigh explicitly?
-- Judges dislike weighing
-- It replaces rebuttal
-- It shortens speeches
-* So the judge does not have to decide the comparison alone
-> Explicit weighing guides judges.
-? Daniel 5:27 is used to illustrate:
-- Rebuttal
-- Points of information
-* Being weighed in the balances and judged
-- Definitions
-> Weighing leads to judgement.
-? Naming the key clashes helps a speaker to:
-* Structure the comparison and show why they win each issue
-- Avoid the other side's arguments
-- Repeat their own case
-- Change the motion
-> Clash analysis organises weighing.
-? Ignoring the other side's strongest argument when weighing:
-- Is good strategy
-- Is required in World Schools
-- Wins automatically
-* Weakens your weighing in the judge's eyes
-> Weigh against their best point.
-? In the worked example, the Opposition argues its harm falls on:
-- Wealthy students
-* The most vulnerable students
-- Teachers only
-- Government officials
-> Vulnerability adds weight.
+? x
+* a
+- b
+- c
+- d
+> e
 
 # Speeches by role | Opening speeches, middle and extension speeches, and whip and reply speeches.
 ## Opening speeches | Acts 2:14–36; Proverbs 18:13
@@ -1232,56 +806,6 @@ Choose a motion and write a full outline for either the first Proposition or the
 - Signpost, repeat the team line and keep time.
 - Plan timings for each section.
 
-### Quiz
-? In British Parliamentary, the first Government speaker is the:
-* Prime Minister
-- Government Whip
-- Member of the Government
-- Leader of the Opposition
-> The Prime Minister opens the debate.
-? The first Proposition speech is mostly constructive because:
-- Rebuttal is forbidden
-- Judges dislike rebuttal
-* There is nothing yet to rebut
-- The motion is not yet known
-> It opens the debate.
-? The first Opposition speech should usually include:
-- Only rebuttal
-* Response to the definition, stance, rebuttal and constructive arguments
-- Only constructive arguments
-- No arguments
-> It both responds and builds.
-? Peter's speech in Acts 2 is used as an example of:
-- A whip speech
-- A point of information
-- An adjudication
-* Framing the issue, correcting a misunderstanding and building to a clear conclusion
-> A model of opening persuasion.
-? Signposting means:
-- Holding up signs
-- Ignoring structure
-* Telling listeners clearly where you are in the speech
-- Repeating the motion only
-> "My first argument is..."
-? A common mistake in opening speeches is:
-* Spending too long on the introduction and definitions
-- A clear model
-- Signposting
-- Stating the team line
-> Time must be saved for arguments.
-? If the Proposition's definition is reasonable, the Opposition should usually:
-- Challenge it anyway
-- Redefine the motion
-- Leave the debate
-* Accept it and debate
-> Do not challenge reasonable definitions.
-? In the outline, "Compulsory voting makes government answer to everyone" is the:
-- Model
-* Team line
-- Split
-- Rebuttal
-> It summarises why the side wins.
-
 ## Middle speeches and extensions | Ecclesiastes 4:9–12; Nehemiah 4:16–20
 "Two are better than one; because they have a good reward for their labour" (Ecclesiastes 4:9). When Nehemiah's builders worked on the wall, "every one with one of his hands wrought in the work, and with the other hand held a weapon" (Nehemiah 4:17). Middle speakers in debate do both: they build their own case and defend it against attack. In British Parliamentary, closing teams must also build something new. This lesson covers second speakers and BP extensions.
 
@@ -1355,56 +879,6 @@ Choose a motion. Imagine you are the Member of the Government in BP and the open
 - Extensions must be signposted, central, well explained and consistent with the opening team.
 - Coordinate with partners so later speakers have clear issues to compare.
 
-### Quiz
-? A second (deputy) speaker usually needs to:
-* Rebut, rebuild and present new arguments
-- Only repeat the first speaker
-- Avoid rebuttal
-- Give the reply speech
-> Middle speakers build and defend.
-? In British Parliamentary, an extension is:
-- A longer speech
-- A point of information
-* New material that adds to the team's side and distinguishes it from its opening team
-- A change of definition
-> Closing teams must extend.
-? Contradicting your own side's opening team in BP is often called:
-- Extending
-* Knifing
-- Weighing
-- Squirrelling
-> Knifing is usually penalised.
-? Rebuilding an argument means:
-- Repeating it word for word
-- Abandoning it
-- Moving to a new motion
-* Restating it, identifying the attack and showing why the attack fails
-> Rebuilding adds analysis.
-? Which is a kind of extension?
-- Repeating the model
-- Challenging the definition
-* Analysis of a stakeholder not yet discussed
-- Reading the motion aloud
-> New stakeholders count as extensions.
-? Nehemiah 4:17 is used to illustrate middle speakers who:
-* Build their own case while defending it against attack
-- Only build
-- Only fight
-- Avoid work
-> One hand worked; the other held a weapon.
-? In World Schools style, third speakers usually:
-- Introduce most new arguments
-- Give the model
-- Give the reply speech
-* Concentrate on rebuttal and comparison
-> They focus on clash.
-? An extension should be:
-- Hidden until the end
-* Clearly signposted, central and well explained
-- Unrelated to the motion
-- Identical to the opening team's case
-> Signpost and explain it.
-
 ## Whip and reply speeches | Ecclesiastes 12:13; Acts 26:29
 "Let us hear the conclusion of the whole matter" (Ecclesiastes 12:13). At the close of his defence, Paul summed up his hope in one sentence to Agrippa: "I would to God, that not only thou, but also all that hear me this day, were both almost, and altogether such as I am, except these bonds" (Acts 26:29). The final speeches of a debate draw everything together and tell the judge why one side should win. This lesson covers whip speeches in British Parliamentary and reply speeches in World Schools style.
 
@@ -1477,54 +951,12 @@ Watch or recall a debate. Write a whip or reply speech outline using the clash-b
 - Finish clearly and confidently.
 
 ### Quiz
-? In most BP rules, whip speakers should not:
-* Introduce new arguments
-- Respond to the other side
-- Summarise the debate
-- Weigh clashes
-> Whips summarise and compare.
-? World Schools reply speeches are given:
-- Before the first speech
-- Only by third speakers
-* In reverse order, Opposition first
-- By the judges
-> Replies reverse the order.
-? An issue-based summary organises the speech by:
-- Speaker
-* Key clashes
-- Alphabetical order
-- Length of arguments
-> Clash-based summaries help comparison.
-? A reply speech is best described as:
-- A fourth substantive speech
-- A point of information
-- A new model
-* A biased overview explaining why the side won
-> It reflects on the debate.
-? Trying to mention every point in a final speech:
-- Is the best approach
-- Is required by rules
-* Dilutes focus on the decisive issues
-- Always wins
-> Select what decided the debate.
-? Ecclesiastes 12:13 is used because:
-* Final speeches give "the conclusion of the whole matter"
-- Final speeches should be long
-- Summaries are forbidden
-- Debates should end without conclusions
-> Conclusions draw everything together.
-? In the worked whip outline, the team's extension is highlighted because:
-- It was the opening team's argument
-- Whips must introduce it for the first time
-- Judges ignore extensions
-* In BP each team must show why its own contribution matters
-> Closing teams compete with their opening team.
-? A strong final speech requires:
-- New arguments
-* Clarity, fairness, comparison, selection and confidence
-- Personal attacks
-- Reading the motion repeatedly
-> These qualities persuade judges.
+? x
+* a
+- b
+- c
+- d
+> e
 
 # Beyond the round | Prepared speeches, adjudication and feedback, and debate with integrity.
 ## Writing prepared debate speeches | Proverbs 25:11; Ecclesiastes 12:9–10
@@ -1600,56 +1032,6 @@ Choose a motion commonly used in school debates. Write a full prepared speech of
 - Replace formulaic phrases with fresh, specific language.
 - Write for matter, manner and method.
 - Time your speech and deliver it from cue cards rather than word-for-word memory.
-
-### Quiz
-? In many Nigerian school debates, judges score:
-* Matter, manner and method
-- Speed, volume and height
-- Uniform, posture and handwriting
-- Only the conclusion
-> These three criteria are common.
-? "I am here to convince and not to confuse you" is an example of:
-- A fresh opening
-- A definition
-* A formulaic phrase
-- A rebuttal
-> Judges have heard it many times.
-? Salutations in a prepared speech should be:
-- As long as possible
-* Brief and gracious, as the competition expects
-- Left out of every competition
-- Repeated after each point
-> Keep them short.
-? A five-minute speech at a natural pace is roughly:
-- 200 words
-- 2,000 words
-- 100 words
-* 600–750 words, though you should time yourself
-> Time it aloud.
-? Memorising a speech word for word can:
-- Guarantee natural delivery
-- Improve matter
-* Make delivery stiff and lead to panic if a line is forgotten
-- Replace rehearsal
-> Learn structure and key lines instead.
-? "Method" refers mainly to:
-* Organisation, structure and timing
-- Voice and gesture
-- The facts used
-- The judges' scoring sheet
-> Method is organisation.
-? Ecclesiastes 12:10 is used because the Preacher:
-- Spoke without preparation
-- Avoided writing
-- Used formulaic phrases
-* Sought to find acceptable words
-> Careful choice of words.
-? The worked introduction is effective because it:
-- Uses long salutations
-* Opens with a concrete image and states a clear position
-- Defines every term at length
-- Repeats a common formula
-> Fresh images persuade.
 
 ## Adjudication and feedback | Deuteronomy 1:16–17; Proverbs 18:13, 17
 Moses charged the judges of Israel: "Hear the causes between your brethren, and judge righteously... Ye shall not respect persons in judgment; but ye shall hear the small as well as the great" (Deuteronomy 1:16–17). Judging a debate is a small form of judgement, but the same principles apply: hear both sides fully, judge by the standard, not by favour, and explain the decision. This lesson covers adjudicating debates and giving feedback, skills every debater and coach needs.
@@ -1728,56 +1110,6 @@ Watch a recorded debate and flow it. Write a 300–400-word adjudication: decisi
 - Give specific, actionable, balanced, respectful and prioritised feedback.
 - Avoid bias and personal views about the motion.
 
-### Quiz
-? Adjudicators should usually judge:
-* What was said in the debate, not their personal views
-- According to which side they agree with
-- By the school's reputation
-- By the speakers' accents
-> Judge the debate as presented.
-? An oral adjudication should usually begin with:
-- Feedback for each speaker
-- A summary of the motion's history
-* The decision
-- The judge's personal opinion
-> State the result first.
-? Deuteronomy 1:16–17 instructs judges to:
-- Favour the great
-* Hear the small as well as the great and not respect persons
-- Avoid hearing both sides
-- Decide quickly without reasons
-> Impartiality is required.
-? Which feedback is most useful?
-- "Good speech."
-- "Not convincing."
-- "You should try harder."
-* "Your incentives argument needed a clearer mechanism explaining why officials would care."
-> Specific and actionable.
-? Prioritised feedback means:
-- Listing every possible fault
-- Only praising
-* Focusing on two or three main points
-- Only criticising
-> Focus helps improvement.
-? In the worked adjudication, Proposition won mainly because:
-* It won the larger, more certain health clash
-- It spoke louder
-- Opposition had fewer speakers
-- The judge agreed with the motion
-> Winning the key clash decided it.
-? Adjudication guidance often asks judges to imagine:
-- A specialist expert
-- A supporter of one side
-- A child
-* An average reasonable, informed person
-> The standard is the reasonable listener.
-? Rewarding a famous school because of its reputation is:
-- Fair
-* Bias
-- Required
-- Weighing
-> Judge the debate, not reputation.
-
 ## Debate, truth and character | Ephesians 4:15; 2 Timothy 2:23–25
 "But speaking the truth in love, may grow up into him in all things" (Ephesians 4:15). "But foolish and unlearned questions avoid, knowing that they do gender strifes. And the servant of the Lord must not strive; but be gentle unto all men, apt to teach, patient" (2 Timothy 2:23–24). Debate trains skill in argument. Like any skill, it can serve truth or undermine it, build character or corrupt it. This final lesson considers the ethics of debating, including arguing sides you do not hold, and how a Christian can debate with integrity.
 
@@ -1848,54 +1180,12 @@ Write a short personal code of conduct for debating (150–250 words): how you w
 - Debate skills can serve Christian witness when used with truth and love.
 
 ### Quiz
-? Arguing an assigned side you do not personally hold is generally:
-* A legitimate exercise if done without deception
-- Always dishonest
-- Forbidden in Christian schools
-- The same as lying
-> Everyone knows sides are assigned.
-? Winning a debate round shows that:
-- The position is true
-- The other side was dishonest
-* The side was more persuasive in that round
-- The judges agreed personally
-> Persuasion in a round is not proof of truth.
-? A debater tempted to quote a half-remembered statistic should:
-- State it confidently as fact
-* Argue from reasoning or admit the exact figure is unknown
-- Invent a more precise number
-- Attribute it to a famous source
-> Never bluff evidence.
-? Ephesians 4:15 calls believers to:
-- Win every argument
-- Avoid debate
-- Speak only to believers
-* Speak the truth in love
-> Truth and love together.
-? Which is a virtue in debate?
-- Mocking opponents for laughs
-- Ignoring the rules when convenient
-* Summarising opponents' arguments fairly
-- Arrogance in victory
-> Fair summary is honest.
-? If an assigned side would truly require blasphemy or deception, a Christian debater may:
-* Respectfully decline
-- Do it anyway to win
-- Change the motion secretly
-- Leave without explanation
-> Conscience limits participation.
-? Acts 20:31 is used to show that Paul's reasoning was:
-- Cold and detached
-- Only for winning
-- Never public
-* Accompanied by care and tears for his hearers
-> Persuasion served people's good.
-? Outside the debate round, the aim should be to:
-- Win every conversation
-* Seek truth rather than victory
-- Avoid all disagreement
-- Repeat debate speeches
-> Prove all things; hold fast that which is good.
+? x
+* a
+- b
+- c
+- d
+> e
 
 @assignment Capstone project: a debate case book and adjudication
 Show that you can prepare, write and judge debates at an intermediate level. Choose one format (British Parliamentary, World Schools or the traditional prepared style used in your school or region) and one motion suited to it (from a past competition or your own, framed fairly and without mocking any faith, tribe or group). Submit everything as one document.
