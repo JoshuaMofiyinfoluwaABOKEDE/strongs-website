@@ -4,8 +4,9 @@
 @level Intermediate
 @effort 3–4 hours a week
 @hours 32
+@standard 2
 @summary Win and manage funding with integrity: understanding funders, finding the right fit, concept notes, problem statements, objectives and theories of change, work plans, logical frameworks, budgets, persuasive and compliant proposals, and honest reporting.
-@about Churches, schools, NGOs, community groups, researchers and social enterprises across Nigeria depend on grants and partnerships to serve people. Yet many good projects are never funded because their proposals are unclear, poorly matched to the funder, or weak in planning and budgeting. This course teaches you to write proposals that funders can trust and fund. You will learn how funding works, how to find funders whose priorities match your work, and how to write concept notes and letters of inquiry. You will build the core of a proposal: an evidence-based problem statement, clear goals and SMART objectives, a theory of change, and a plan that involves the people you serve. You will write work plans, logical frameworks with indicators, and budgets with clear narratives. Later modules cover organisational capacity, sustainability, risk, writing for reviewers, and submitting complete, compliant applications. The final module covers grant agreements, honest narrative and financial reporting, and building lasting relationships with funders. The capstone is a complete proposal for a real project, with a logframe and budget.
+@about Churches, schools, NGOs, community groups, researchers and social enterprises across Nigeria depend on grants and partnerships to serve people. Yet many good projects are never funded because their proposals are unclear, poorly matched to the funder, or weak in planning and budgeting. This course teaches you to write proposals that funders can trust and fund. You will learn how funding works, how to find funders whose priorities match your work, and how to write concept notes and letters of inquiry. You will build the core of a proposal: an evidence-based problem statement, clear goals and SMART objectives, a theory of change, and a plan that involves the people you serve. You will write work plans, logical frameworks with indicators, and budgets with clear narratives. Later modules cover organisational capacity, sustainability, risk, writing for reviewers, and submitting complete, compliant applications. The final module covers grant agreements, honest narrative and financial reporting, and building lasting relationships with funders. The capstone is a complete proposal for a real project, with a logframe and budget. Every lesson has a chart, plan or marked-up text, and three exercises with answers you open after trying. You will study the complete petition of 1751 that won public money for the first hospital in Pennsylvania, and take a finished concept note apart, line by line.
 @audience NGO and community organisation staff and volunteers, church and ministry administrators, school leaders, researchers seeking grants, social entrepreneurs, and anyone who writes funding proposals or manages grants.
 @prerequisites None: open to everyone. It builds on Academic and Research Writing and Business and Professional Writing courses, and leads to the Policy, Development and Grant Writing department courses.
 @objectives
@@ -25,6 +26,8 @@
 # Before you write | Understanding funders, finding the right fit, and concept notes.
 ## How grant funding works | Nehemiah 2:1-8; Philippians 4:14-19; Proverbs 3:27
 When Nehemiah went before King Artaxerxes, he did not simply ask for help. He had prayed, he knew exactly what he needed, and he asked clearly: letters for safe passage, timber from the king's forest, and a time frame (Nehemiah 2:5-8). The king granted his requests "according to the good hand of my God upon me" (Nehemiah 2:8). Grant writing follows the same pattern: prayerful preparation, a clear plan and a specific request to someone with the resources and interest to help.
+
+![A time line of Nehemiah's project. From the month Chisleu to the month Nisan, about four months, he mourned, fasted, prayed and prepared. Then one conversation with the king. Later, 52 days of building. The bar for preparing is more than twice as long as the bar for building.](/courses/grant-and-proposal-writing/before-he-asked.svg "Nehemiah 1:1, 2:1 and 6:15. He had prepared for about four months before he said a word to the king.")
 
 ### What a grant is
 A **grant** is money given by a funder to an organisation or person to carry out agreed work, usually without repayment. It is not a gift with no strings: the recipient agrees to do the work described, spend the money as planned and report on results. A **proposal** is the document that asks for the grant.
@@ -71,7 +74,19 @@ A community health association in Oyo State wanted to train volunteers to suppor
 - Exaggerating needs or results to win funding.
 
 ### Try it
-List five funders that might support work in your field and area. For each, note the funder type, its stated priorities, the geography it covers, and how it accepts applications. Use only information from the funder's own website or published materials.
+**1. Spot it.** Read Nehemiah 2:5-8. What three things did he ask the king for, and what did the king ask him first (verse 6)?
+
+**2. Fix it.** "We are passionate about children and we need your support so that God will bless you." Rewrite this for a foundation that funds reading. Invent the details.
+
+**3. Write it.** Finish this sentence for one funder you know of: "They want to see … happen in …, and our work helps because …"
+
+:::answers Try first, then open the answers
+1. He asked for leave to go, letters to the governors, and a letter to Asaph for timber. The king asked how long it would take. Funders still ask that first, and Nehemiah had the answer: "I set him a time."
+2. One good answer: "Seventy-one Primary 4 pupils in our three schools cannot yet read a short paragraph. We ask for ₦3.6 million to teach them after school for eight months." (Illustrative example.) The first version tells the reader about the writer. This one tells him about the children and the money.
+3. If you could not finish the sentence, you do not know the funder well enough to write to them yet. Go back to their website and read what they have paid for already.
+:::
+
+**For your project:** Choose the project you will write about. Write one line each for the need, the place, the people and the rough cost.
 
 ### Key takeaways
 - A grant funds agreed work; a proposal asks for it, and the recipient must deliver and report.
@@ -119,6 +134,8 @@ Score each funder honestly before applying:
 
 If the answer to any of the first three is no, do not apply. Bending your project to fit a funder's priorities ("mission drift") can pull your organisation away from its calling.
 
+![Bars that shrink at each question. Funders on the first list: 40. Work in our state: 22. We are eligible: 13. Our work is their priority: 6. The grant is the right size: 4. We can meet the requirements now: 3.](/courses/grant-and-proposal-writing/forty-down-to-three.svg "Five questions, asked before a word is written. (Illustrative figures.)")
+
 ### Registration and readiness
 Many funders require proof that an organisation is properly constituted and accountable. In Nigeria, non-profit organisations commonly register as incorporated trustees with the Corporate Affairs Commission, and some also register with the Special Control Unit against Money Laundering (SCUML). Funders may also ask for a governing document, a board list, bank details in the organisation's name, recent financial statements or audited accounts, and policies such as safeguarding and anti-fraud. Prepare these before you need them.
 
@@ -145,7 +162,19 @@ Many funders, especially foundations and church partners, prefer to know organis
 - Leaving registration and documents until the deadline.
 
 ### Try it
-Find one real call for proposals relevant to your work. Fill in the table of nine items from the call. Then complete a fit assessment and decide whether to apply, giving reasons.
+**1. Spot it.** Which of these is most likely to be a trick? (a) A foundation that asks for two years of accounts. (b) A message that says your NGO has been selected for $50,000, if you pay ₦45,000 for processing. (c) An embassy that asks for a two-page form.
+
+**2. Fix it.** Your group teaches adults to read. A funder pays only for work with girls under 15. A colleague says, "Let us just add some girls." What would you say to him?
+
+**3. Write it.** Take one real call. Copy out its deadline (with the time zone), its page limit and its first selection criterion.
+
+:::answers Try first, then open the answers
+1. (b). A real funder does not charge you to receive a grant, and you cannot be selected for something you never applied for. Never pay, and never send bank details.
+2. One good answer: "Then we would be running a project we do not understand, for a group we have not met, to get money that must all be spent on it. Let us look for somebody who cares about adults." That is mission drift, stopped at the door.
+3. Check the time zone twice. A call that closes at 5pm in Washington closes at 10pm or 11pm in Lagos, and one that closes at 5pm in Brussels closes at 4pm or 5pm. Many good proposals have arrived an hour late.
+:::
+
+**For your project:** Fill in a fit assessment for three funders. Choose one, and write down why you refused the other two.
 
 ### Key takeaways
 - Research funders through their own materials, reports and networks; beware of fee scams.
@@ -197,6 +226,33 @@ Before: "Greetings from Hope Foundation. We are a non-governmental organisation 
 
 After: "Hope Foundation requests ₦12 million over 12 months to provide catch-up literacy classes for 300 out-of-school girls aged 10–14 in two communities in Kano State, contributing to your priority of girls' education in northern Nigeria." (Illustrative example.)
 
+### A finished concept note, part by part
+Here is a whole concept note from a small organisation. It has about 330 words.
+
+> **Reading by Rains: after-school reading for 71 children in Kuta**
+>
+> **Summary.** Seventy-one of the 120 Primary 4 pupils in three Kuta schools cannot read a forty-word English paragraph. We will teach them in small groups after school, four days a week, for eight months. By July 2027 we expect at least 55 of them to read a paragraph of that kind aloud and tell us what it says. We request ₦3.6 million.
+>
+> **The problem.** In October 2026, with the head teachers' permission, we listened to every Primary 4 pupil in the three schools read. Seventy-one could not finish the paragraph. Forty of the 71 could not name all the letters. Their teachers have classes of about sixty and no time to go back. In Primary 5 every subject is taught from an English textbook, so a child who cannot read falls behind in all of them.
+>
+> **What we will do.** Nine local volunteers, most of them women who have finished secondary school, will be trained for three days and supported by a retired teacher. Each will teach a group of eight children. Every child will be tested three times: in November, March and July.
+>
+> **What will change.** At least 55 of the 71 children will read the paragraph. We say 55, not 71, because in our trial last year 17 of 22 children reached that level.
+>
+> **Who we are.** Kuta Women's Reading Circle has run a children's library in the town since 2019. We are registered, and our accounts for 2024 and 2025 have been audited.
+>
+> **Cost.** The whole project will cost ₦4 million over ten months. Our members will give ₦400,000. The schools will lend us classrooms free of charge. We ask you for ₦3.6 million, mainly for volunteers' stipends, books and the retired teacher's allowance.
+>
+> **What will remain.** Nine trained tutors who live in the town, and 71 sets of books, which will go to the library.
+>
+> **Contact:** Mrs Laraba Gimba, Secretary, 0800 000 0000
+
+(Illustrative example. The people, places and figures are invented for teaching.)
+
+![The concept note marked with seven numbered notes: 1 a title that says what, who and where; 2 a summary with the amount in it; 3 evidence they collected themselves, with a date; 4 who does what and how often; 5 a modest target with its reason; 6 what others are giving; 7 what remains when the money ends.](/courses/grant-and-proposal-writing/concept-note-marked.svg "Seven places where a reviewer stops looking for reasons to say no.")
+
+Look at the fifth part. "We say 55, not 71, because in our trial last year 17 of 22 children reached that level." Seventeen of 22 is 77 per cent, and 55 of 71 is 77 per cent. A reviewer who does the sum will trust the rest of the page.
+
 ### Common mistakes
 - Long introductions about the organisation's history.
 - No clear request or amount.
@@ -205,7 +261,19 @@ After: "Hope Foundation requests ₦12 million over 12 months to provide catch-u
 - Claiming fit that does not exist.
 
 ### Try it
-Write a two-page concept note for a real or planned project, using the table structure. Begin with a 120-word summary that answers all seven questions. Then write a one-paragraph opening for a letter of inquiry to a specific funder.
+**1. Spot it.** In the Kuta concept note, find the sentence that answers each question: how do you know? who will do it? what if it does not work for everybody?
+
+**2. Fix it.** "Our project will touch the lives of many less-privileged children in the area of education." Turn it into one sentence with a number, an age, a place and a length of time.
+
+**3. Write it.** Write a title for your project in ten words or fewer. It must tell a stranger what, for whom and where.
+
+:::answers Try first, then open the answers
+1. "We listened to every Primary 4 pupil in the three schools read." "Nine local volunteers … will be trained for three days." "We say 55, not 71, because …" The last is the rarest in real proposals, and the most persuasive.
+2. One good answer: "We will teach 71 nine- and ten-year-olds in Kuta to read, four afternoons a week, from November to July." (Illustrative example.)
+3. Test it on somebody who does not know the project. "Hope Rising Initiative" tells them nothing. "Clean water for Uzo-Agu Primary School" tells them everything.
+:::
+
+**For your project:** Write your concept note now, in the order of the Kuta note. Leave the summary till last.
 
 ### Key takeaways
 - Concept notes and letters of inquiry are short first steps towards a full proposal.
@@ -214,54 +282,54 @@ Write a two-page concept note for a real or planned project, using the table str
 - Be specific, show honest fit and respect limits.
 
 ### Quiz
-? What is a grant?
-- A loan to be repaid with interest
-- A gift with no obligations
-* Money given to carry out agreed work, which must be accounted for
-- A salary for the organisation's director
-> Grants fund agreed work and require delivery and reporting.
-? What do most funders want from proposals?
-* Fit with their priorities, real need, a clear plan, value for money, trustworthiness and results
-- The longest possible document
-- A request for as much money as possible
-- Photographs only
-> Funders seek to achieve their own goals through capable partners.
-? What is mission drift?
-- A change of office location
-- Sending proposals late
-- Reporting results honestly
-* Bending an organisation's work away from its calling to chase funding
-> Mission drift weakens organisations by pulling them from their purpose.
-? An email offers a large grant if you pay a processing fee first. What is it likely to be?
-- A genuine opportunity
-* A scam
-- A government requirement
-- A normal foundation process
-> Genuine funders do not usually require applicants to pay fees to receive grants.
-? Which item should you note from a call for proposals?
-- The funder's favourite colour
-* Eligibility rules and selection criteria
-- The names of other applicants
-- The reviewers' home addresses
-> Eligibility and criteria decide whether and how to apply.
-? If a project does not match a funder's priorities or geography, what should you do?
-- Apply anyway
-- Change the project completely
-- Copy the funder's words into the proposal
-* Not apply to that funder
-> Poor fit wastes effort and risks mission drift.
-? Which concept note sentence is most specific?
-* "We will train 150 unemployed people aged 18–30 in Aba in tailoring over nine months."
-- "We want to empower youths."
-- "We have done many projects."
-- "There is a big problem."
-> It names who, how many, where, what and how long.
-? Which opening is best for a letter of inquiry?
-- Greetings and a long history of the organisation
-- A request for "kind assistance" with no details
-* A specific request linking the project to the funder's priority
-- A list of the board members
-> Funders want to know immediately what is asked and why it fits them.
+? Your church wants to repair its roof. Which funder should you write to first?
+* One that has repaired church halls in your state
+- One that funds malaria research
+- One with the largest grants in the world, because it has more to give
+- Every funder on the list
+> Look at what they have already paid for.
+? What question did the king ask Nehemiah?
+- What will you pay me?
+* How long will it take?
+- Who else has supported you?
+- Do you have a certificate, and has it been signed by the governor?
+> "For how long shall thy journey be? and when wilt thou return?" (Nehemiah 2:6)
+? A text message offers a grant in exchange for a ₦30,000 "clearance fee". What is wisest?
+- Pay half now and half later
+- Reply with your account number only
+- Ask them to deduct the fee from the grant before they send it
+* Delete it, and warn others
+> Real funders do not charge you to receive a grant.
+? A call is open to organisations registered for three years. Yours is two years old. What should you do?
+- Apply, and explain that you work very hard
+* Look for another funder, and note this one for next year
+- Apply under the name of an older organisation without telling the funder
+- Change the date on the certificate
+> If you are not eligible, nothing else in the proposal will be read.
+? Which opening would a busy reviewer prefer?
+* "We request ₦3.6 million to teach 71 children in Kuta to read."
+- "Compliments of the season to you and your household."
+- "Our NGO was founded by a visionary leader who has won many awards."
+- "Poverty is a big problem in the world today."
+> The amount, the work, the people and the place are all there in one line.
+? Why does the Kuta note promise 55 readers and not 71?
+- To ask for less money
+- Because sixteen children will leave the town
+* Their trial showed that about three in four succeed
+- Because funders do not like large numbers
+> A modest target with a reason is more believable than a perfect one.
+? When should you write the final version of the summary?
+- Before you choose the project
+- After the funder has replied
+* Last, when everything else is settled
+- Never, if the proposal is short enough
+> Draft it first to think. Write it last to be right.
+? "This aligns with your priority of girls' education." The project is for adult men. What is this?
+- Good use of the funder's language
+- A polite way of beginning
+- A theory of change
+* A false claim of fit
+> Use the funder's words only where they are true of your work.
 
 # Building the case | Problem, objectives, theory of change and people.
 ## The problem statement | Nehemiah 1:3-4; Nehemiah 2:17; Proverbs 18:13
@@ -305,6 +373,40 @@ Your project should address some of the root causes. Be honest about which ones 
 ### Writing with dignity
 Describe problems without degrading the people affected. Avoid language such as "helpless villagers" or "ignorant parents". Describe conditions and barriers, and show people's own efforts and strengths: "Despite long distances, many women walk to the clinic for their first visit; fewer return because of transport costs."
 
+### Study a complete petition: Philadelphia, 1751
+In 1751 there was no hospital in the American colony of Pennsylvania where poor people could be treated. A doctor, Thomas Bond, had tried to collect money for one and failed. His friend Benjamin Franklin helped him, and on 23 January this petition, in Franklin's handwriting, was read in the Assembly. The spelling is of its time. So are the words for mental illness, which nobody should use today.
+
+> "To the honourable House of Representatives of the Province of Pennsylvania, The Petition of sundry Inhabitants of the said Province, Humbly showeth,
+>
+> That with the Numbers of People, the number of Lunaticks or Persons distempered in Mind and deprived of their rational Faculties, hath greatly encreased in this Province.
+>
+> That some of them going at large are a Terror to their Neighbours, who are daily apprehensive of the Violences they may commit; And others are continually wasting their Substance, to the great Injury of themselves and Families, ill disposed Persons wickedly taking Advantage of their unhappy Condition, and drawing them into unreasonable Bargains, &c.
+>
+> That few or none of them are so sensible of their Condition, as to submit voluntarily to the Treatment their respective Cases require, and therefore continue in the same deplorable State during their Lives; whereas it has been found, by the Experience of many Years, that above two Thirds of the Mad People received into Bethlehem Hospital, and there treated properly, have been perfectly cured.
+>
+> Your Petitioners beg Leave farther to represent, that tho' the good Laws of this Province have made many compassionate and charitable Provisions for the Relief of the Poor, yet something farther seems wanting in Favour of such, whose Poverty is made more miserable by the additional Weight of a grievous Disease, from which they might easily be relieved, if they were not situated at too great a Distance from regular Advice and Assistance; whereby many languish out their Lives, tortur'd perhaps with the Stone, devour'd by the Cancer, deprived of Sight by Cataracts, or gradually decaying by loathsome Distempers; who, if the Expense in the present manner of Nursing and Attending them separately when they come to Town were not so discouraging, might again, by the judicious Assistance of Physic and Surgery, be enabled to taste the Blessings of Health, and be made in a few Weeks, useful Members of the Community, able to provide for themselves and Families.
+>
+> The kind Care our Assemblies have heretofore taken for the Relief of sick and distempered Strangers, by providing a Place for their Reception and Accommodation, leaves us no Room to doubt their showing an equal tender Concern for the Inhabitants. And we hope they will be of Opinion with us, that a small Provincial Hospital, erected and put under proper Regulations, in the Care of Persons to be appointed by this House, or otherwise, as they shall think meet, with Power to receive and apply the charitable Benefactions of good People towards enlarging and supporting the same, and some other Provisions in a Law for the Purposes above mentioned, will be a good Work, acceptable to God and to all the good People they represent.
+>
+> We therefore humbly recommend the Premises to their serious consideration."
+>
+> *Signed by thirty-three citizens. From Morton and Woodbury, The History of the Pennsylvania Hospital, 1895 (public domain).*
+
+![Bars showing how the words of the petition are shared out. Who asks, and whom: 22 words. The first need, people ill in mind: 147. The second need, the sick poor far from help: 159. Why this Assembly: 40. What is asked for: 95.](/courses/grant-and-proposal-writing/a-petition-measured.svg "Where the words of the petition go. Two thirds of them are about the need.")
+
+**What still works**
+- **A specific gap.** The poor are helped already, and strangers have a place. Sick inhabitants do not.
+- **The funder's own record.** "The kind Care our Assemblies have heretofore taken" shows that this is a small step from what they already do.
+- **A modest request:** "a small Provincial Hospital", under rules the Assembly can set.
+- **What will come of it:** people made "in a few Weeks, useful Members of the Community".
+
+**What a reviewer would send back today**
+- "Greatly encreased." From what to what?
+- "Above two Thirds … perfectly cured." Who counted, and what did they mean by cured? No source is given, and modern readers should not believe the figure.
+- "A Terror to their Neighbours." It frightens the reader about the very people the hospital is for. Compare "Writing with dignity", above.
+
+The petition succeeded. The lesson on budgets tells you what the Assembly asked for in return.
+
 ### Worked example: strengthening a problem statement
 Before: "Many children in our community are not going to school. This is very bad for the future of our nation. Something must be done urgently."
 
@@ -321,7 +423,19 @@ End the problem statement by pointing towards your project: which causes you wil
 - Ignoring what others are already doing.
 
 ### Try it
-Draw a problem tree for an issue your organisation addresses. Then write a 300-word problem statement using the five elements and at least two kinds of evidence, citing sources.
+**1. Spot it.** Which of the five elements is missing here? "In Oke-Ode ward, 180 of 400 households fetch water from the stream (our survey, May 2026). In the dry season it takes women up to three hours a day. A church group has repaired one well."
+
+**2. Fix it.** "The ignorant villagers refuse to bring their children for vaccination." Say the same thing with dignity, and leave room for a reason.
+
+**3. Write it.** Write the first sentence of your own problem statement. It must hold a place, a group of people and one number.
+
+:::answers Try first, then open the answers
+1. The causes. We know who, where, how many, what it costs them and what others have done. We do not know why there are no working wells, so we cannot tell whether your project would help.
+2. One good answer: "Fewer than half of the children in the village have been vaccinated. Mothers told us that the clinic is a two-hour walk away, and that the vaccine had run out on their last visit." (Illustrative example.) Once you ask why, the villagers stop being the problem.
+3. If you have no number, write "[count]" in the space, and plan to go and count. Do not put in a number that merely sounds right.
+:::
+
+**For your project:** Finish your 300-word problem statement. Underline every claim that has no source, and find one or take the claim out.
 
 ### Key takeaways
 - A problem statement shows a specific problem, group and place, with evidence, causes, consequences and the gap.
@@ -362,6 +476,8 @@ A simple narrative form:
 
 Many funders also accept or request a diagram showing the pathway from activities to outputs, outcomes and goal.
 
+![A chain of four steps with the number of people at each. 60 volunteers trained, then 1,200 women registered, then 840 women attend four or more visits, then safer births. Between the steps are the conditions that must hold: volunteers keep visiting, clinics are open and staffed, care is good when they arrive.](/courses/grant-and-proposal-writing/only-if.svg "The project controls the boxes. It can only hope for what is written between them. (Illustrative figures.)")
+
 ### Assumptions
 Every theory of change rests on **assumptions**, conditions outside your control that must hold for success. Examples: clinics stay open, security allows travel, prices remain stable. Name them honestly. Funders respect applicants who understand risks.
 
@@ -388,7 +504,19 @@ Read your theory of change aloud to someone outside the project and ask them to 
 - Ignoring assumptions and risks.
 
 ### Try it
-For your project, write a goal, two outcomes, three outputs and SMART objectives for each outcome. Then write a theory of change of 150–200 words in "if... then... because... assuming..." form.
+**1. Spot it.** Goal, outcome, output or activity? (a) Print 500 posters. (b) 500 posters displayed. (c) More parents bring babies for vaccination. (d) Fewer children die of measles in the state.
+
+**2. Fix it.** Make this SMART: "To help farmers get better harvests." Invent sensible details.
+
+**3. Write it.** Write your theory of change in one sentence of no more than fifty words, with *if*, *then* and *because*.
+
+:::answers Try first, then open the answers
+1. (a) activity, (b) output, (c) outcome, (d) goal. You can promise the first two, aim at the third, and only contribute to the last.
+2. One good answer: "By December 2027, at least 60 of the 90 maize farmers trained in Bokkos will store their harvest in sealed bags, and lose less than one bag in ten to weevils." (Illustrative example.) It can be counted, and it says when.
+3. One good answer: "If volunteers teach the 71 children in groups of eight, then most will read by July, because their difficulty is not the children but classes of sixty." Now ask a friend, "Which word do you not believe?" That is your weak link.
+:::
+
+**For your project:** Write your goal, outcomes, outputs and SMART objectives. Then number them. Every activity in the next module must carry one of these numbers.
 
 ### Key takeaways
 - Distinguish goal, outcomes, outputs and activities, using the funder's terms.
@@ -408,6 +536,8 @@ Funders want to know exactly who will benefit:
 - **How selected:** clear, fair criteria.
 
 Avoid double-counting and inflated indirect numbers. "Indirect beneficiaries: 50,000 (the whole LGA)" is rarely credible.
+
+![Three groups drawn as squares, one square for every 200 people. Women the project will visit: 6 squares, 1,200 people. Their households: 30 squares, about 6,000 people. The whole local government area, claimed as indirect beneficiaries: 250 squares, 50,000 people. The last group is crossed out as not credible.](/courses/grant-and-proposal-writing/who-will-really-benefit.svg "One square is 200 people. A reviewer can believe the first two groups. (Illustrative figures.)")
 
 ### Participation
 Show how the people you serve have shaped and will shape the project:
@@ -461,7 +591,19 @@ Every project should give participants a safe way to raise concerns or complaint
 - No safeguarding policy or reporting mechanism.
 
 ### Try it
-Describe your project's target group using who, how many, where and how selected. List three groups who might be excluded and how you will include them. Draft a one-page summary of your safeguarding approach.
+**1. Spot it.** A project will photograph rescued children for its website. Name two questions that must be answered before anybody lifts a camera.
+
+**2. Fix it.** "The meeting to choose beneficiaries will hold at 2pm on Friday at the chief's palace, upstairs." Who might not be there? Change the arrangement.
+
+**3. Write it.** Write three sentences telling a parent how to make a complaint about your project, safely, without going through the person they are complaining about.
+
+:::answers Try first, then open the answers
+1. Has a parent or guardian given informed consent, and has the child agreed? Could the picture let somebody find or shame the child? If the answer to the second is yes, consent is not enough. Do not take it.
+2. Friday at 2pm shuts out Muslims at prayer. Upstairs shuts out people who cannot climb. The palace may shut out those who fear the chief, or who are not from the ruling family. One good answer: "Two meetings, on Tuesday morning and Thursday evening, in the primary school. For anyone who cannot come, a volunteer will call at the house."
+3. One good answer: "If anything about the project worries you, call or text Mrs Audu on 0800 000 0000. She does not work in this town, and she will not tell the staff your name. She will call you back within two days." (Illustrative example.)
+:::
+
+**For your project:** Write your target group in four parts: who, how many, where and how chosen. Then name three groups who might be left out.
 
 ### Key takeaways
 - Describe direct and indirect beneficiaries precisely and credibly.
@@ -470,54 +612,54 @@ Describe your project's target group using who, how many, where and how selected
 - Safeguard participants, do no harm, and protect consent and data.
 
 ### Quiz
-? What does a strong problem statement include?
-- The organisation's need for funds
-- General statements about national problems
-- A list of the board members
-* A specific problem, group and place, with evidence, causes, consequences and the gap
-> Funders need a clear, evidenced picture of the need.
-? What should you do if local data is unavailable?
-- Invent plausible figures
-- Leave out all evidence
-* Say so honestly and use the best available evidence, explaining its limits
-- Use figures from another country without saying so
-> Honesty about evidence builds credibility.
-? In a problem tree, what are the roots?
-- The effects of the problem
-* The causes of the problem
-- The project activities
-- The funder's priorities
-> Roots represent causes; branches represent effects.
-? Which is an output rather than an outcome?
-* 60 volunteers trained
-- Increased use of antenatal care
-- Improved maternal health
-- Fewer complications in pregnancy
-> Outputs are what the project directly produces.
-? Which objective is SMART?
-- To improve health in the community
-- To sensitise people
-* By month 24, at least 70% of registered pregnant women will attend four or more antenatal visits
-- To empower women
-> It is specific, measurable, achievable, relevant and time-bound.
-? What does a theory of change explain?
-* How and why activities will lead to the intended change, and the assumptions involved
-- The organisation's history
-- The budget lines
-- The reporting schedule
-> A theory of change makes the logic and assumptions of the project visible.
-? Which indirect beneficiary figure is most credible?
-- The whole population of the state
-- 50,000 people in the LGA
-- Everyone who hears about the project
-* The estimated households and newborns of the 1,200 women served
-> Indirect beneficiaries should be closely linked to direct beneficiaries.
-? What is safeguarding?
-- Saving money for the project
-* Protecting people, especially children and vulnerable adults, from abuse, exploitation and harm
-- Locking the office
-- Backing up project files
-> Safeguarding protects participants from harm by anyone connected with the project.
+? Which sentence belongs in a problem statement?
+- "We urgently need a new bus."
+- "Transport is very important in the life of every nation."
+* "Pupils from Gidan Mai walk 7 km, and 31 of 58 left school last year."
+- "Our bus will change everything."
+> It shows the need. "We need a bus" is a solution looking for a problem.
+? In the 1751 petition, which claim would a reviewer question first today?
+- That the law already helped the poor
+* That over two thirds were "perfectly cured"
+- That the hospital should be small and well governed
+- That sick strangers had been given a place
+> No source is given, and "cured" is not explained.
+? Why does the petition mention what earlier Assemblies had done?
+- To blame them
+* To show that this request fits their own record
+- To fill the page
+- To show that no more money was needed
+> A small step from what a funder already does is easier to approve.
+? "Train 40 tailors by June." What is this?
+- An outcome
+- A goal
+* An output
+- An assumption that lies outside the project's control
+> It is what the project directly produces.
+? "If we give farmers phones, harvests will double." What is the weakest point?
+* Nothing explains how a phone grows more maize
+- Farmers may already have phones
+- The word "double" is informal
+- It does not say which kind of phone, or who will pay for the calls
+> A theory of change must show the steps between.
+? Which claim about people reached is most believable?
+- "The entire state, directly and indirectly"
+- "Over one million, through social media and word of mouth"
+- "Everybody in the community and beyond"
+* "90 farmers, and about 500 people in their homes"
+> The first number can be counted, and the second can be worked out from it.
+? A volunteer wants to tell a participant's story in the proposal. What comes first?
+- A good photograph
+- The approval of the funder
+- A change of name, after which no consent is needed
+* The person's informed consent
+> Changing the name may also be wise. It does not replace asking.
+? "Helpless widows" appears in a draft. What is the best change?
+* "widows, most of whom farm land they do not own"
+- "poor helpless widows"
+- "widows who cannot do anything for themselves without support"
+- "beneficiaries"
+> It shows the barrier, and their own effort.
 
 # Planning the work | Activities, logframes, monitoring and budgets.
 ## Activities, work plans and timelines | Nehemiah 4:16-21; Nehemiah 3:1-2; 1 Corinthians 14:40
@@ -549,6 +691,8 @@ A **work plan** lists activities against time, often as a Gantt chart: activitie
 | 3.1 Quarterly review meetings | | | X | | | X | ... |
 
 Show dependencies: volunteers must be trained before home visits begin.
+
+![A twelve-month chart for the Kuta reading project. Recruit and train tutors: months 1 and 2. Test the children: months 2, 6 and 10. Teach the groups: months 3 to 10. Tutors' monthly meeting: every month from 3 to 10. Final report: month 11.](/courses/grant-and-proposal-writing/twelve-months.svg "Read down any month to see who will be busy. Teaching cannot start until the tutors have been trained and the children tested.")
 
 ### Staffing and roles
 Explain who will manage and deliver the project:
@@ -585,7 +729,19 @@ Some activities depend on buying goods or services: equipment, printing, transpo
 - Listing partners who have not agreed.
 
 ### Try it
-List all activities for your project under their objectives, describing each with the six elements. Draw a 12-month Gantt chart. Write a short staffing section naming roles and responsibilities.
+**1. Spot it.** What is wrong with this order? Month 1: open the clinic. Month 2: recruit the nurse. Month 3: order the drugs.
+
+**2. Fix it.** "Activity 4: Capacity building for relevant stakeholders." Rewrite it with what, who, how many, where and when.
+
+**3. Write it.** List the five activities in your project that cannot begin until another has finished. Beside each, write what it is waiting for.
+
+:::answers Try first, then open the answers
+1. It is backwards. Drugs take longest to arrive, so they are ordered first. The nurse is recruited next, and the clinic opens when both are in the building. A reviewer who sees this will wonder who planned it.
+2. One good answer: "Activity 4: Training for school committees. In March, our accountant will spend one day with the committees of six schools (about 40 people), in the council hall, showing them how to keep a simple cash book." (Illustrative example.)
+3. If your list has fewer than five, look again at buying things, getting permission and hiring people. Those three are where most delays hide.
+:::
+
+**For your project:** Draw your Gantt chart. Then mark the rainy season, the examinations, Ramadan and Christmas on it, and see what they cover.
 
 ### Key takeaways
 - Describe each activity's what, who, where, how many, when and contribution.
@@ -619,6 +775,8 @@ An **indicator** is a measurable sign of change. Good indicators are:
 - **Time-bound**, with targets.
 
 Include **baseline** values (the situation before the project) and **targets** (what you aim to achieve). If no baseline exists, plan to collect it at the start.
+
+![A line graph of women who can name three danger signs in pregnancy. At the start 22 per cent. The target line rises straight to 60 per cent at month 24. The measured line stands at 27 per cent in month 6, well under the target line, at 41 in month 12 and at 54 in month 18. A note at month 6 says: visits moved to evenings.](/courses/grant-and-proposal-writing/below-the-line.svg "Month 6 was the useful one. It showed that something was wrong while there was time to change it. (Illustrative figures.)")
 
 ### Means of verification
 For each indicator, say where the data will come from: registers, surveys, attendance sheets, observation, photographs, records. Make sure you can actually obtain them.
@@ -654,7 +812,19 @@ Check data regularly: spot-check volunteer records, compare registers, and train
 - M&E plans that collect data but never use it.
 
 ### Try it
-Build a logframe for your project with a goal, one or two outcomes, two or three outputs and activities. For each level, write indicators with baselines and targets, means of verification and assumptions. Then write a half-page M&E plan.
+**1. Spot it.** Which is an indicator? (a) "Improved farming" (b) "Number of farmers using sealed bags" (c) "Farmers will be happy"
+
+**2. Fix it.** "Indicator: 100% of children love reading. Means of verification: observation." Write an indicator that somebody could check, and say how.
+
+**3. Write it.** For one output in your project, write four things on one line: the baseline, the target, where the figure will come from, and who will collect it.
+
+:::answers Try first, then open the answers
+1. (b). It can be counted, and two people counting would get the same answer.
+2. One good answer: "Indicator: average number of library books borrowed by each child in a month (baseline 0, target 2 by June). Means of verification: the library's borrowing book." Love cannot be measured. Borrowing can, and it is what love of reading looks like from outside.
+3. One good line: "Baseline 0; target 9 tutors trained by month 2; from the signed attendance sheet; collected by the Secretary." If you cannot name the person, nobody will collect it.
+:::
+
+**For your project:** Build your logframe. Then try it from the bottom up: *if* we do these activities, *then* we get this output. If you hesitate, something is missing.
 
 ### Key takeaways
 - A logframe summarises goal, outcomes, outputs and activities with indicators, verification and assumptions.
@@ -702,6 +872,20 @@ A **budget narrative** (or budget justification) explains each line: why it is n
 ### Co-funding and in-kind contributions
 Many funders want to see other contributions: your own funds, other grants, or **in-kind** support such as free venues, volunteer time or donated materials. Show these honestly and value them reasonably. They demonstrate commitment and sustainability.
 
+### What 1751 can teach us about matching funds
+The Pennsylvania petition met resistance. Members from the countryside said that the hospital would serve only the city. So Franklin proposed a bargain. The Assembly would give £2,000, but only if the people first raised £2,000 themselves. Members who thought it could never be done agreed at once, since it would cost them nothing to look generous.
+
+Then the organisers told the public that every gift would now be doubled.
+
+![Two bars. The people had to raise 2,000 pounds. By 16 August 1751 they had given or promised 2,751 pounds. The Assembly's grant of 2,000 pounds is added to it, making more than 4,700 pounds.](/courses/grant-and-proposal-writing/every-gift-doubled.svg "Subscriptions reported on 16 August 1751, in whole pounds, and the grant that they released.")
+
+Franklin admitted later that there was some cunning in it. But the idea was sound, and funders still use it. Money that you have raised yourself shows that people who know you believe in the work. It also makes the next gift easier to ask for.
+
+### A small budget, line by line
+![The Kuta budget of 4 million naira as bars. Tutors' stipends 1,440,000. Retired teacher's allowance 900,000. Books and slates 810,000. Bank charges, audit and contingency 260,000. Training 210,000. Transport 200,000. Three rounds of testing 180,000.](/courses/grant-and-proposal-writing/four-million-naira.svg "Every line belongs to something in the concept note. (Illustrative figures.)")
+
+Here is the narrative for the largest line: "Nine tutors × 8 months × ₦20,000 = ₦1,440,000. Each tutor teaches about 32 hours a month. The stipend covers transport and a meal. It is not a salary, and tutors have been told so." One multiplication, one reason, and one honest sentence.
+
 ### Matching budget and narrative
 Reviewers check that the budget matches the proposal text. If the narrative says 60 volunteers, the budget must not cost 50. If the work plan has quarterly meetings, the budget must include them. Inconsistencies suggest poor planning or worse.
 
@@ -735,7 +919,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Inflating costs or double-charging.
 
 ### Try it
-Prepare a line-item budget for your project using the funder's format or the table above, with units, quantities, unit costs and totals. Write a budget narrative explaining at least six lines. Check that every activity in your work plan appears in the budget.
+**1. Spot it.** Check this line: "Training materials: 60 volunteers × ₦6,500 = ₦309,000."
+
+**2. Fix it.** The Kuta concept note promises to test each child three times. Suppose that the budget had "Testing: 2 rounds × ₦60,000 = ₦120,000". What would a reviewer think, and what are the two honest ways to repair it?
+
+**3. Write it.** Write the narrative for one line of your own budget: the sum, where the price came from, and why the project needs it.
+
+:::answers Try first, then open the answers
+1. 60 × 6,500 is ₦390,000. Two figures changed places. A reviewer may forgive one slip, but will then check every other line.
+2. The reviewer would think that you had not read your own proposal. Either pay for the third round (₦180,000), or test twice and change the text. Do not leave it and hope.
+3. One good answer: "Slates: 71 × ₦1,800 = ₦127,800. Price from two shops in Minna, 3 October 2026. The children write on them at every session, so we do not buy exercise books." (Illustrative example.)
+:::
+
+**For your project:** Build your budget. Then read the proposal with the budget beside it, and tick each line when you meet its activity.
 
 ### Key takeaways
 - Budgets must be linked to activities, realistic, complete, reasonable, compliant and clear.
@@ -744,54 +940,54 @@ Prepare a line-item budget for your project using the funder's format or the tab
 - Show co-funding honestly, match budget and narrative, and never inflate or double-charge.
 
 ### Quiz
-? What should each activity description include?
-- Only the activity's title
-* What, who, where and for whom, how many, when and how it contributes
-- The names of the funder's staff
-- The total project budget
-> Detailed activity descriptions show careful planning.
-? What does a Gantt chart show?
-- The budget categories
-- The organisation's board
-- The problem tree
-* Activities against time, with timing and dependencies
-> A Gantt chart presents the work plan visually.
-? Why should a work plan allow for start-up time?
-* Recruitment, procurement and approvals take time before activities begin
-- Funders require exactly three months
-- Staff need holidays
-- Start-up costs are not allowed
-> Realistic plans account for preparation before delivery.
-? In a logframe, what are means of verification?
-- The project's activities
-- The funder's priorities
-* The sources of data that show whether indicators are achieved
-- The project's assumptions
-> Means of verification name where evidence for each indicator will come from.
-? What is a baseline?
-- The final target
-- The project's budget
-- The funder's deadline
-* The situation before the project begins
-> Baselines allow change to be measured.
-? What is the difference between monitoring and evaluation?
-- There is no difference
-- Evaluation happens daily; monitoring happens once
-* Monitoring tracks activities and outputs continuously; evaluation assesses outcomes and why
-- Monitoring is only financial
-> Both are needed, for different purposes.
-? What should a budget line show?
-- Only a total figure
-* Units, quantities, unit costs and totals
-- A rough estimate
-- The names of suppliers' families
-> Clear calculations let reviewers check reasonableness.
-? Which practice breaks budget integrity?
-* Charging the same costs to two different funders
-- Showing in-kind contributions honestly
-- Keeping quotations to justify costs
-- Writing a budget narrative
-> Double-charging misrepresents costs and is dishonest.
+? Home visits begin in month 2. Volunteers are trained in month 3. What should you do?
+- Leave it, because the funder will not notice
+- Remove the training
+- Make the visits longer, to cover the difference
+* Train first, then visit
+> The order must follow what depends on what.
+? Which is the best means of verification for "number of girls attending"?
+* "The daily register"
+- "General observation"
+- "The project manager's opinion at the end of every term"
+- "A letter of thanks"
+> It is written down at the time, by a named person, and can be checked.
+? At month 6 a result is far below target. What is the best use of that information?
+* Find out why, and change something
+- Leave it out of the report
+- Lower the target without telling anyone
+- Wait until the end, when all the results can be seen together
+> Monitoring is for steering while there is time.
+? The narrative says 12 workshops. The budget pays for 10. What will a reviewer suspect?
+- That you are generous
+- That workshops are cheap
+* That the plan was not checked
+- That two of them will be held without any participants
+> The two documents must describe the same project.
+? "Miscellaneous: ₦600,000." What is the trouble?
+- It is too small
+- It should be in dollars
+- It ought to be placed at the top of the budget, where it can be seen
+* Nobody can see what it is for
+> Name each cost, or call it contingency if the funder allows that.
+? Rent for the hall is given free. What should the budget show?
+- Nothing at all
+- The normal price, to be paid to you
+* The hall, at a fair value, as a contribution in kind
+- A note at the end of the final report, if there is space
+> It shows that others are giving too.
+? In 1751, what made people more willing to give to the hospital?
+- The Assembly paid for everything
+* Each gift released an equal public grant
+- They were told that they would be fined
+- The names of those who refused to give were read out in church
+> A matching grant doubles the effect of every gift.
+? "Improved capacity of women." How could you make this an indicator?
+- Add the word "greatly"
+* Count something women do now that they did not do before
+- Ask the project staff whether they feel that it has improved
+- Put it in capital letters
+> For example, the number who keep a cash book for three months.
 
 # Writing and submitting | Capacity, sustainability, persuasion and compliance.
 ## Capacity, sustainability and risk | Proverbs 24:3-4; Luke 14:28-30; Ecclesiastes 11:2
@@ -837,6 +1033,8 @@ Be honest. Not everything can continue without funding; explain what will and ho
 
 (Illustrative example.)
 
+![A chart of four risks. The upward direction is harm to the project and the direction to the right is how likely it is. Insecurity on the road is high in harm and medium in likelihood. Clinics without staff is high in harm and medium in likelihood, a little lower. Rising prices is medium in harm and very likely. Volunteers leaving is medium in both.](/courses/grant-and-proposal-writing/four-risks.svg "The top right-hand corner needs a plan before the project begins. The rest need somebody watching.")
+
 ### Worked example: a sustainability plan
 A borehole project in a Benue community planned sustainability in three ways: a water committee elected by the community, trained in basic maintenance and record-keeping; a small monthly fee per household, agreed in community meetings, to fund repairs; and an agreement with the local government's water department to provide technical support for major faults. The proposal stated honestly that major replacements after five years would need further funding. (Illustrative example.)
 
@@ -854,7 +1052,19 @@ Many funders ask to see written policies on finance, procurement, safeguarding, 
 - Hiding weaknesses instead of showing how they are being addressed.
 
 ### Try it
-Write a 250-word capacity statement for your organisation, a 200-word sustainability section and a risk table with at least four risks for your project.
+**1. Spot it.** Which is the strongest claim of capacity? (a) "We are a leading organisation in Nigeria." (b) "We have run a children's library since 2019, and 340 children hold cards." (c) "Our director has a PhD."
+
+**2. Fix it.** "Sustainability: After the project, we will continue to seek funding from donors." Why is this weak? Write something better for the Kuta project.
+
+**3. Write it.** Name the thing most likely to go wrong in your project. Write one sentence saying what you will do **before** it happens, and one for after.
+
+:::answers Try first, then open the answers
+1. (b). It can be checked, and it is close to the work proposed. (a) is an opinion, and (c) may have nothing to do with teaching children to read.
+2. It says only that you will ask again. One good answer: "The nine tutors live in Kuta. The three head teachers have agreed to give each of them two periods a week in the school timetable from September 2027. The books stay in the library. The stipends will end, and we expect to lose some tutors." The last sentence is honest, and it helps.
+3. One good answer: "Before: we will train two spare tutors. After: if a tutor leaves, a spare takes the group within a week." (Illustrative example.) "We will monitor the situation" is not a plan.
+:::
+
+**For your project:** Write your capacity statement without the words *leading*, *passionate*, *vast* or *reputable*.
 
 ### Key takeaways
 - Show capacity through specific track record, governance, financial systems, people and relationships.
@@ -873,6 +1083,8 @@ Funders usually publish selection criteria, sometimes with scores. Use them:
 3. Give more space to criteria worth more points.
 
 Reviewers should never have to hunt for information.
+
+![Two sets of bars for one proposal. The points on offer: need 15, method 30, results and measurement 25, organisation 10, budget 20. The pages written: need 4, method 2, results half a page, organisation 3, budget half a page.](/courses/grant-and-proposal-writing/points-and-pages.svg "Three pages about the organisation, for 10 points. Half a page on results, for 25. (Illustrative figures.)")
 
 ### Plain, specific writing
 | Weak | Stronger |
@@ -929,7 +1141,19 @@ A simple map of project sites, a clear chart of baseline data or a one-page diag
 - Pleading, flattering or exaggerating.
 
 ### Try it
-Take the selection criteria from a real call. Map each criterion to a section of your proposal and note any gaps. Rewrite three vague sentences from your draft to be plain and specific.
+**1. Spot it.** The picture shows a ten-page proposal. If you could move two pages, where would you take them from, and where would you put them?
+
+**2. Fix it.** "Robust sensitisation of critical stakeholders will be leveraged to mainstream sanitation." Say it so that a tired reviewer understands it the first time.
+
+**3. Write it.** A criterion reads: "The applicant shows that the project offers value for money (10 points)." Write a heading and two sentences that answer it.
+
+:::answers Try first, then open the answers
+1. Take one from the organisation and one from the need. Put both into results and method, or split them with the budget. Pages do not earn points; answers do. But 25 points cannot be earned in half a page.
+2. One good answer: "We will meet the market women, the drivers' union and the school heads, and agree where the four toilets will stand and who will clean them." (Illustrative example.) To write that, you have to know what you are going to do.
+3. One good answer: "**Value for money.** The project costs ₦56,338 for each child taught, less than a term's private lessons in the town. Classrooms are free, and the tutors walk to work." ₦4 million divided by 71 is ₦56,338. (Illustrative example.) Let the reviewer see the sum.
+:::
+
+**For your project:** List the criteria with their points. Count your words for each one, and see whether the two lists agree.
 
 ### Key takeaways
 - Write to the funder's criteria, using their headings and weighting.
@@ -965,6 +1189,8 @@ Work backwards from the deadline:
 | 2–3 days | Submit (allow time for technical problems) |
 
 Online submission systems often slow down near deadlines. Submit early.
+
+![A calendar counting back from the deadline. Weeks 8 to 6: read the call and ask partners for letters. Weeks 6 to 4: logic and problem. Weeks 4 to 2: full draft and budget. Week 2: somebody else reads it. Week 1: checklist. Three days before: submit. The last three days are marked for power cuts, slow networks and forgotten passwords.](/courses/grant-and-proposal-writing/count-back.svg "Count back from the deadline, and leave the last three days empty.")
 
 ### Submitting
 - Keep a **copy** of everything submitted.
@@ -1003,7 +1229,19 @@ Ask a colleague to read the final version against the funder's criteria and the 
 - Giving up after one rejection.
 
 ### Try it
-Create a compliance checklist for a real call, and a backwards timeline from its deadline. Start a proposal library folder with at least five reusable documents.
+**1. Spot it.** The call says "maximum 10 pages, 11-point type, audited accounts for two years, one PDF". You have 11 pages in 11-point, two years of audited accounts, and a Word file. How many things must you repair?
+
+**2. Fix it.** You are one page over. A colleague makes the type 9-point. What would you do instead?
+
+**3. Write it.** Your proposal has been refused. Write the three-sentence email that you will send to the funder.
+
+:::answers Try first, then open the answers
+1. Two: the length and the kind of file. The accounts are in order.
+2. Cut. Look first for sentences that say the same thing twice, for the history of the organisation, and for adjectives. Small type breaks the rules and annoys the reader, and some funders will not open the proposal at all.
+3. One good answer: "Dear Ms Olsen, Thank you for considering our proposal and for letting us know so quickly. If you are able to share any comments from the reviewers, we would use them to improve our next application. We wish you well with the projects you have chosen." (Illustrative example.) No argument and no sadness. She may well remember you next year.
+:::
+
+**For your project:** Write your timeline backwards from a real or realistic deadline, with a name beside each task.
 
 ### Key takeaways
 - Check eligibility, format, sections, attachments, signatures, budget, consistency and deadline.
@@ -1012,54 +1250,54 @@ Create a compliance checklist for a real call, and a backwards timeline from its
 - Learn from rejection and build a reusable proposal library.
 
 ### Quiz
-? Which statement shows capacity most convincingly?
-- "We have vast experience."
-- "We are passionate and committed."
-* "Since 2019 we have delivered three maternal health projects in Oyo State, audited annually."
-- "We are the best organisation in Nigeria."
-> Specific, verifiable track record builds confidence.
-? What does a sustainability section explain?
-* How benefits will continue after the grant ends
-- How the organisation will spend the money quickly
-- How to find more funders for the same activities
-- The organisation's history
-> Funders want lasting change, not only activity during funding.
-? Which belongs in a risk table?
-- The names of reviewers
-- The organisation's logo
-- The project's photographs
-* Likelihood, impact and mitigation for each risk
-> A risk table shows how risks will be managed.
-? How should a proposal address selection criteria?
-- Ignore them and write freely
-* Address each clearly, ideally under headings matching the funder's wording
-- Mention them only in the conclusion
-- Copy them without answering
-> Reviewers score against criteria, so each must be easy to find.
-? Which sentence is plainest and most specific?
-- "We intend to embark upon comprehensive sensitisation activities."
-* "We will hold 36 community meetings to explain antenatal care to pregnant women."
-- "The project will have a huge impact on thousands."
-- "We are passionate about change."
-> It says exactly what will happen.
-? Why do inconsistencies between sections matter?
-- They make proposals longer
-- They are required by funders
-- They make budgets easier
-* They suggest careless planning and lose marks
-> Reviewers check consistency across the proposal.
-? When should a proposal usually be submitted?
-* A few days early, allowing for technical problems
-- In the last hour before the deadline
-- After the deadline, with an apology
-- Whenever the writer feels ready
-> Early submission avoids system problems and last-minute errors.
-? What is the best response to rejection?
-- Never apply again
-- Complain publicly about the funder
-* Thank the funder, learn from any feedback and improve
-- Resubmit the same proposal immediately to the same call
-> Rejection is common and can lead to stronger proposals.
+? Which statement of capacity can be checked?
+- "We are a reputable organisation."
+- "We have vast experience in many fields, at home and abroad."
+- "Our staff are hard-working and prayerful."
+* "We have run three clinics since 2020, audited each year."
+> Dates, numbers and an auditor.
+? "The project will continue by the grace of God." What does a reviewer still need to know?
+* Who will pay, and who will do the work
+- Which church you attend
+- Whether you have faith
+- Why grace is mentioned in an application for public money
+> Faith is not a reason to leave out the plan.
+? A criterion worth 30 points gets one paragraph. One worth 5 gets two pages. What is wrong?
+- Two pages are never enough
+- Paragraphs should not be counted
+* The space does not follow the points
+- Nothing, if both of them are written in good English
+> Give more room to what earns more.
+? "Children will die if you do not fund us." What is the best advice?
+* Give the figures, and let the reader judge
+- Add a photograph of a sick child
+- Say it twice, so that it is noticed
+- Put it in the summary, where the reviewer will read it first
+> Pressure and guilt weaken trust.
+? You are two pages over the limit. What should go first?
+- The budget
+* Praise of your own organisation
+- The results
+- The headings, which take up a lot of space on the page
+> Keep what is scored.
+? The portal closes at 5pm on Friday. When should you submit?
+- Friday at 4.55pm
+- Friday at 4pm, when the network is usually faster
+* Tuesday or Wednesday
+- Saturday, with an apology
+> Leave room for power cuts and forgotten passwords.
+? A funder asks, "Can you do it for ₦3 million instead of ₦4 million?" What is an honest reply?
+- "Yes, no problem at all, sir."
+* "Yes, for fifty children instead of 71. Here is the new budget."
+- "No. We will find somebody else who understands our vision and its value."
+- "Yes", and then change nothing
+> Less money buys less work. Show which part goes.
+? Your proposal was refused with useful comments. What next?
+- Reply, explaining why the reviewers were wrong
+- Send the same proposal to them next week
+- Give up on grants, since they are only for people with connections
+* Thank them, improve it, and try again
+> Most proposals are refused. The comments are free help.
 
 # Managing the grant | Agreements, reporting and relationships.
 ## Grant agreements and compliance | Luke 16:10-12; Romans 13:7-8; Matthew 5:37
@@ -1102,6 +1340,8 @@ Projects change. Prices rise, security shifts, partners leave. When changes are 
 
 Funders generally prefer honest early communication to surprises in the final report.
 
+![Two budgets of 3 million naira, before and after an approved change. Transport grows from 600,000 to 850,000. Training falls from 900,000 to 650,000. The other lines, 1,500,000, do not move. The total is the same. A note says: approved in writing, 14 June.](/courses/grant-and-proposal-writing/one-line-to-another.svg "₦250,000 moved, and the total did not. The date of the letter matters as much as the figures. (Illustrative figures.)")
+
 ### Branding and acknowledgement
 Acknowledge funders as the agreement requires: on materials, signs, reports and publications. Some funders ask not to be named publicly; respect that too.
 
@@ -1125,7 +1365,19 @@ If an audit is required, choose a qualified auditor early, give them full access
 - Hiding problems until the final report.
 
 ### Try it
-Read a sample grant agreement or the terms of a funder you know. Fill in the table of eleven items. Then list the records and systems your organisation would need to comply.
+**1. Spot it.** A project officer uses ₦80,000 of grant money to pay the office rent, "just until Friday". It is repaid on Friday. Is anything wrong?
+
+**2. Fix it.** "Dear Sir, fuel is now too costly so we used the training money for transport. Regards." This was sent after the money had been spent. Write the letter that should have been sent before.
+
+**3. Write it.** List the first five things you would do in the week after signing an agreement.
+
+:::answers Try first, then open the answers
+1. Yes. The money was given for agreed work, and rent was not part of it. Paying it back does not change that, and the bank statement will show it to the auditor. If the office has no rent, that is a problem to take to the board today.
+2. One good answer: "Dear Mr Hassan, Bus fares on our routes have risen by 40 per cent since January (receipts attached). At this rate our transport line will be finished in May. The training line will have ₦250,000 left, because the hall was given to us free. May we move that amount to transport? No activity would be lost. We will change nothing until we hear from you." (Illustrative example.) The last sentence is the important one.
+3. One good list: read the agreement again with the finance officer; open a separate cost code or account; write every report date in the calendar; make a file; meet the whole team and tell them what has been promised.
+:::
+
+**For your project:** Add a one-page plan for looking after the money: who asks, who approves, who pays, who records. No name should appear twice in a row.
 
 ### Key takeaways
 - Read and understand the agreement before signing; ask about anything unclear.
@@ -1165,6 +1417,8 @@ Follow the funder's templates and deadlines exactly.
 
 "Lying lips are abomination to the LORD: but they that deal truly are his delight" (Proverbs 12:22).
 
+![Three pairs of bars comparing target and achieved. Volunteers trained: target 60, achieved 58. Women registered: target 600, achieved 540. Women attending four or more visits: target 55 per cent, achieved 52. Each pair is drawn as a percentage of its target: 97, 90 and 95.](/courses/grant-and-proposal-writing/target-and-truth.svg "None of the three targets was met. A funder who sees this chart will still trust you, if you say why.")
+
 ### Financial reports
 - Show **budget, actual spending and variance** for each line.
 - **Explain variances** above the threshold the funder sets.
@@ -1202,7 +1456,19 @@ Share results with the people you serve as well as funders: at community meeting
 - Hiding challenges.
 
 ### Try it
-Write a two-page interim narrative report for an imagined or real project, including an indicators table with at least four indicators, one challenge and response, and one lesson learned. Then write a short explanation for a budget variance.
+**1. Spot it.** "We trained 60 volunteers (58 completed)." What would you change?
+
+**2. Fix it.** "Due to unforeseen circumstances beyond our control, some activities could not be fully optimised." The truth is that the trainer was ill for two weeks, and the third workshop was not held. Report it.
+
+**3. Write it.** Write three sentences on something that did not work in a project, a class or an event of yours: what you expected, what happened, and what you would do next time.
+
+:::answers Try first, then open the answers
+1. Put the true number first: "58 of 60 volunteers completed the training." The brackets are where writers hide things, and reviewers know it.
+2. One good answer: "Two of the three workshops were held. The third was cancelled because the trainer was ill. It will take place on 9 September, and there is no extra cost." That is shorter than the fog, and nobody will telephone to ask what you meant.
+3. One good answer: "We expected mothers to come on Saturday mornings. Eleven came, because Saturday is market day. Next time we will ask them for the day before we choose it." (Illustrative example.) The third sentence is worth more to a funder than a page of success.
+:::
+
+**For your project:** Write your integrity statement. Name the figures in your proposal that are estimates.
 
 ### Key takeaways
 - Submit narrative and financial reports on time, in the funder's format.
@@ -1233,6 +1499,8 @@ Depending on a single funder is risky. Build a mix:
 | Earned income (services, products, fees) | Independence | Must not distract from mission |
 | Government partnerships | Scale and sustainability | Bureaucracy; payment delays |
 | In-kind support | Reduces costs | Needs management |
+
+![Two bars showing where an organisation's money comes from. Now: one grant 85 per cent, members 10, sales 5. In three years: the same grant 35, a second grant 25, churches and local businesses 20, members 12, sales 8.](/courses/grant-and-proposal-writing/if-one-leaves.svg "If the first funder leaves today, 85 per cent of the work stops. In three years, about a third would. (Illustrative figures.)")
 
 ### Integrity in relationships
 - Do not tell different funders different stories about the same project.
@@ -1269,7 +1537,19 @@ Thank funders in ways they welcome: in reports, at events, or privately if they 
 - Accepting funding that pulls the organisation away from its mission.
 
 ### Try it
-Write a one-page funder relationship plan for one funder: communication schedule, thank-you approach, visit plan and how you will handle problems. Then draw a simple funding mix chart for your organisation now and in three years' time.
+**1. Spot it.** Your funder's officer is coming to visit. Somebody suggests bringing forty extra children from another school, "so that the place looks full". What do you say?
+
+**2. Fix it.** "Thank you for your generous support, which has impacted many lives." Write a thank-you that could only be about your project.
+
+**3. Write it.** Draw your organisation's money as a bar, now and in three years. Under the second bar, write the first thing you would have to do on Monday.
+
+:::answers Try first, then open the answers
+1. No. It is a lie told with children. The officer may well count them, or ask one of them her teacher's name. Show the nineteen who are there, and explain where the others are.
+2. One good answer: "On Tuesday, Hadiza read a whole page aloud to her grandmother, who cannot read. In November she did not know all her letters. Thank you for the books." (Illustrative example; in real life, ask Hadiza's family before you use her story.)
+3. Beware of a second bar full of new grants. Those are the hardest money to count on. "Ask twenty former pupils for ₦2,000 a month" is a thing you can start on Monday.
+:::
+
+**For your project:** Read the whole proposal aloud from beginning to end, with one other person following the budget. Then submit it.
 
 ### Remember it
 ![Memory chart in levels: The logic of a project. Goal: the lasting change we hope to help bring; Outcomes: what people will do differently; Outputs: what we will deliver; Activities: what we will do each week; Inputs: people, money, time.](/courses/grant-and-proposal-writing/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1281,54 +1561,54 @@ Write a one-page funder relationship plan for one funder: communication schedule
 - Keep integrity in every relationship, as stewards before God.
 
 ### Quiz
-? What should an organisation do before signing a grant agreement?
-- Sign quickly to secure the money
-- Change the budget without telling the funder
-- Ignore the reporting requirements
-* Read it fully and ask about anything unclear or unworkable
-> Signing commits the organisation to every term.
-? Why should grant funds be tracked separately?
-- To hide spending
-- To avoid paying staff
-* To show clearly how the grant was spent and comply with the agreement
-- Because funders forbid bank accounts
-> Separate tracking makes accountability and reporting possible.
-? What should you do when significant budget changes are needed?
-- Make them quietly
-* Discuss them early with the funder and get written approval
-- Wait until the final report
-- Stop the project
-> Honest early communication protects trust.
-? What should a narrative report include?
-* Progress against objectives, indicators, stories, challenges and lessons
-- Only a list of activities
-- Only photographs
-- Only the budget
-> Narrative reports show what changed and what was learned.
-? A target was 600 women registered and 540 were registered. What should the report say?
-- 600
-- About 600
-* 540, with an explanation of the shortfall
-- Nothing about numbers
-> Honest reporting gives actual figures and explains variances.
-? What must agree in a grant report?
-* The narrative and financial reports
-- The font sizes
-- The number of photographs and pages
-- The funder's and organisation's logos
-> Reported activities should match reported spending.
-? Why should organisations diversify funding?
-- To make reporting easier
-- Because one funder is always enough
-- To avoid all grants
-* Depending on a single funder is risky if its priorities change
-> A mix of sources gives stability.
-? Which practice keeps integrity in funder relationships?
-- Telling different funders different stories
-* Being willing to decline funding that compromises the mission
-- Staging events for site visits
-- Applying twice for the same costs without disclosure
-> Integrity sometimes means saying no.
+? When should the finance officer first read the grant agreement?
+* Before it is signed
+- When the auditor arrives
+- When the money has been spent
+- At the end of the first year, when the report is due
+> After you have signed, it is too late to ask.
+? Prices rise, and you need to move money between lines. What is the right order?
+- Move it, then report it at the end
+- Move it, then ask for forgiveness if anyone complains about it
+* Ask, wait for written approval, then move it
+- Ask, then move it the same day
+> The date on the approval must come before the spending.
+? You find that a staff member has altered receipts. What should you do?
+* Report it as the agreement requires
+- Warn him privately and say nothing
+- Wait until the audit, in case nobody notices
+- Correct the receipts yourself, so that the books will balance at the end
+> Hiding it makes you part of it.
+? "Achieved: 540 of 600." Which comment helps most?
+- "Good progress was made."
+- "Achieved: almost all."
+- "The target was perhaps too high for the conditions in which we were working."
+* "Floods closed two villages for five weeks; visits have restarted."
+> The cause, and what is being done.
+? "Participants' lives were transformed." The only data are attendance sheets. What should the report say?
+- "Participants' lives were greatly transformed."
+* "86 women attended at least ten sessions."
+- "Transformation was observed by all the staff in every one of the sessions."
+- "We trust that lives were transformed."
+> Do not claim an outcome when you have measured only an output.
+? A photograph from last year's project looks better than this year's. May you use it?
+- Yes, if nobody asks
+* No, unless the caption says what and when it shows
+- Yes, if you remove the date from the corner
+- Yes, because the work is the same and the people are similar
+> The reader will take it as proof of this year's work.
+? Two funders have each paid for the same vehicle. What is this?
+- Co-funding
+- Good value for money
+- A contribution in kind from the second funder to the first
+* Double-charging
+> Tell both at once, and agree what to do.
+? One funder gives 85 per cent of your income. What is the main danger?
+- You will have too few reports to write
+- They will ask for the vehicle back
+* If they stop, most of the work stops
+- Other funders will be jealous, and will refuse to work with you
+> A mix of sources gives you time to recover.
 
 @assignment Capstone: a complete grant proposal
 Write a full proposal for a real or realistic project in your community, church, school or organisation, addressed to a real funder or a realistic funder profile.
@@ -1353,96 +1633,90 @@ Write a full proposal for a real or realistic project in your community, church,
 "Out-of-school girls in Ward 4 of Gwale LGA, Kano State, face early marriage and limited livelihoods because family costs and distance keep them from school. The Second Chance Literacy Project will provide nine-month catch-up classes for 300 girls aged 10–14 in two community learning centres, train 12 local women as facilitators, and support 200 graduates to enrol in formal school. We request ₦24 million over 18 months; the LGA Education Authority will provide classrooms and enrolment support." (Illustrative example.)
 
 @final
-? What is a proposal?
-- A receipt for funds received
-* The document that asks a funder for a grant to carry out agreed work
-- A thank-you letter
-- A legal registration document
-> A proposal presents the case and plan for funding.
-? Which funder is most suitable for a maternal health project in Oyo State?
-- A funder focused only on secondary education in Kenya
-- A funder supporting arts in Europe
-- Any funder with money
-* A funder whose priorities include maternal health in Nigeria
-> Fit with priorities and geography is essential.
-? What should a concept note summary answer?
-* What problem, for whom, where, what you will do, what will change, how much and how long
-- Only the organisation's history
-- Only the budget total
-- The names of all staff
-> A strong summary covers every key question briefly.
-? Which is the best evidence for a problem statement?
-- An invented percentage that sounds realistic
-- A general statement that "everyone knows"
-* Cited official data, research, your own survey and community voices
-- The organisation's need for funds
-> Real, cited evidence makes the problem credible.
-? Which is a SMART objective?
-- To empower youths
-- To reduce poverty in Nigeria
-- To sensitise the community
-* To train 150 unemployed people aged 18–30 in Aba in tailoring by month 9
-> It is specific, measurable, achievable, relevant and time-bound.
-? What does a theory of change make visible?
-- The funder's budget
-- The organisation's logo
-* The logic and assumptions linking activities to change
-- The reviewers' names
-> It explains how and why the project should work.
-? What must a safeguarding approach include?
-- Only a policy document filed away
-* A policy, safe recruitment, training, safe reporting and a response process
-- Locking all doors
-- Banning children from projects
-> Safeguarding protects people through practical systems.
-? What is an indicator?
-* A measurable sign of change
-- A project activity
-- A budget category
-- A risk
-> Indicators show whether objectives are being achieved.
-? What should a budget narrative do?
-- Repeat the budget table in words
-- List the funder's priorities
-* Explain why each cost is needed and how it was calculated
-- Replace the budget
-> Narratives justify and clarify costs.
-? Which is a credible sustainability strategy?
-* The State Primary Health Care Board will integrate trained volunteers into its programme
-- "The community will continue the project."
-- "We will find more money somewhere."
-- "The project will last forever."
-> Specific ownership by a lasting institution is credible.
-? Why should reviewers never have to hunt for information?
-- They are not allowed to read the whole proposal
-- Proposals should be very short
-- Information is optional
-* They score many proposals against criteria and need answers clearly placed
-> Clear organisation helps reviewers score fairly.
-? What is a common reason good proposals are rejected?
-- They are too honest
-* Missing documents, late submission or ignored format rules
-- They include budgets
-- They mention risks
-> Compliance failures can undo excellent work.
-? A project's costs change during implementation. What should happen?
-- Spend as needed and explain later
-* Seek the funder's written approval for significant changes
-- Stop reporting
-- Use another funder's money
-> Approved changes keep the grant compliant.
-? What should a grant report do with shortfalls?
-- Hide them
-- Round them up
-- Blame the community
-* Report them honestly with explanations and responses
-> Honest reporting builds trust and supports learning.
-? What does faithful use of grants mean for Christian organisations?
-* Stewardship of resources entrusted by God through human partners
-- Spending quickly to show activity
-- Using funds for any good cause
-- Keeping funds as reserves
-> Faithful stewardship honours God, partners and the people served.
+? What should you do before you write a proposal?
+* Check that the funder wants this kind of work, here
+- Collect the signatures
+- Decide how much you would like to receive
+- Write the history of your organisation from the beginning
+> Fit comes first. A good proposal to the wrong funder is wasted.
+? "Reduce poverty in Nigeria by 2028." Why is this a poor objective for a tailoring class?
+* One class cannot do it
+- It has no date
+- Poverty is not a priority of funders
+- It does not say which kind of sewing machine will be bought
+> Make it the goal you contribute to, and promise what the class can do.
+? A survey found 214 of 600 children out of school. Which sentence is accurate?
+- "Most children are out of school."
+* "About 36 per cent are out of school."
+- "Nearly half of the children are out of school."
+- "600 children are out of school in the ward, according to our survey."
+> 214 divided by 600 is 0.357.
+? Which is an assumption, not an activity?
+- "Print the registers"
+- "Train the nurses"
+- "Hold a meeting with the chiefs of the six villages in March"
+* "The clinic stays open"
+> It must be true for the project to work, but you do not control it.
+? Who should help to decide what the project does?
+- Only the funder
+- The director alone, to save time
+* The people it is meant to serve
+- Whoever can speak the best English at the first meeting
+> Projects designed with people are more likely to work and to last.
+? "Monthly: 9 tutors × ₦20,000." The project runs for eight months. What is the line total?
+- ₦180,000
+- ₦160,000
+- ₦14,400,000
+* ₦1,440,000
+> 9 × 20,000 × 8.
+? What does a Gantt chart show best?
+- How much each activity costs
+- Who will benefit
+* What happens when, and what overlaps
+- Why the problem exists, and what will happen if nothing is done
+> Rows are activities and columns are months.
+? A reviewer writes, "Unclear how success will be measured." Which part was weak?
+- The summary
+* The indicators
+- The letter of support
+- The history and mission of the organisation
+> Give a baseline, a target and a source for each result.
+? Which sentence is most persuasive?
+* "The pump at Uzo-Agu has been broken since May, and 212 pupils fetch water from the stream."
+- "We are deeply passionate about water."
+- "Water is life, as everybody knows."
+- "Kindly come to our aid as soon as possible."
+> A place, a date and a number.
+? A partner is named in the proposal but has not been asked. What should you do?
+- Leave it, since they are friends
+* Ask them now, or take the name out
+- Write "proposed partner" in small type at the foot of the last page
+- Ask them after the grant is approved
+> Partners must have agreed before you say that they have.
+? The funder's template has no space for your favourite story. What should you do?
+- Add a page
+- Send it in a separate email to the director
+* Follow the template
+- Use your own template, because it shows your work better than theirs does
+> Reviewers compare proposals side by side. The template makes that possible.
+? The budget line for books is 15 per cent overspent. What does the report need?
+* The figure and the reason
+- Silence, unless they ask
+- A new line called "Others"
+- An apology from the director, printed on headed paper and signed
+> Explain a variance before you are asked.
+? "Failure is not an option for us." Why might a funder prefer another applicant?
+- They dislike confident people
+* The other one has said what could go wrong, and what they would do
+- The sentence is too short
+- They would rather support a project which they expect to fail
+> Naming risks shows that you have thought about them.
+? The grant has ended, and the funder will not renew. What is the best last act?
+- Ask why, several times
+- Remove their name from your website the same day
+- Keep the unspent balance as a reward for all your hard work
+* Send the final report on time, with thanks
+> Doors stay open behind people who finish well.
 
 @reading
 - Mim Carlson and Tori O'Neal-McElrath, Winning Grants Step by Step

@@ -71,6 +71,7 @@ class D:
         for i, l in enumerate(self.lines(s, size, b, w)):
             path, w0, x0 = outline(l, x, y + i * lh, size, b, fill, anchor)
             self.add(path)
+            if x0 + w0 > 394 or x0 < 4: print("  OFF THE EDGE:", self.name, l)
             if strike: self.add(f'<path d="M{x0 - 2:.1f} {y + i * lh - size * .32:.1f}H{x0 + w0 + 2:.1f}" stroke="{fill}" stroke-width="1.5"/>')
         return y + (i + 1) * lh
 

@@ -37,7 +37,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 13 | Nigerian English: Usage, Variation and International Communication | common-errors-in-nigerian-english | upgraded, waiting for review |
 | 14 | Composition for Secondary School Leavers (WAEC, NECO, JAMB) | composition-for-secondary-school-leavers-waec-neco-jamb | upgraded, waiting for review |
 | 15 | English Grammar: Parts of Speech and Sentence Structure | english-grammar-i-parts-of-speech | upgraded, waiting for review |
-| 16 | Grant and Proposal Writing | grant-and-proposal-writing | to do |
+| 16 | Grant and Proposal Writing | grant-and-proposal-writing | upgraded, waiting for review |
 | 17 | Academic and Research Writing | academic-and-research-writing | to do |
 | 18 | Editing and Proofreading | editing-and-proofreading | to do |
 | 19 | Journalism and News Reporting | journalism-and-news-reporting | to do |
