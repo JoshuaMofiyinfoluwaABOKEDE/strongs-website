@@ -4,8 +4,9 @@
 @level Foundation
 @effort 2–3 hours a week
 @hours 24
+@standard 2
 @summary Learn to write poems of praise, lament and everyday life by studying how the Psalms work: parallelism, images and honesty, then the poet's tools of image, sound, rhythm, line and form, and finally revising, performing and sharing your poems.
-@about The Psalms are the prayer book and songbook of God's people. They teach us to praise, lament, confess, give thanks and trust, and they do it in poetry. This course uses the Psalms as a school for poets. You will learn how Hebrew poetry works through parallelism, concrete images and fearless honesty, and you will explore the main kinds of psalms. You will then learn the poet's tools: images and metaphors, sound and rhythm, lines, stanzas and forms from free verse to the sonnet. In the third module you will write your own psalms of praise, laments and confessions, and poems about the people, places and moments of everyday life, drawing also on African oral traditions such as praise poetry. The final module teaches you to revise poems, read and perform them aloud, and share them with readers and congregations. No experience is needed: bring a notebook, a Bible and a willingness to look closely and listen. The capstone is a small collection of six to eight revised poems with a short introduction.
+@about The Psalms are the prayer book and songbook of God's people. They teach us to praise, lament, confess, give thanks and trust, and they do it in poetry. This course uses the Psalms as a school for poets. You will learn how Hebrew poetry works through parallelism, concrete images and fearless honesty, and you will explore the main kinds of psalms. You will then learn the poet's tools: images and metaphors, sound and rhythm, lines, stanzas and forms from free verse to the sonnet. In the third module you will write your own psalms of praise, laments and confessions, and poems about the people, places and moments of everyday life, drawing also on African oral traditions such as praise poetry. The final module teaches you to revise poems, read and perform them aloud, and share them with readers and congregations. No experience is needed: bring a notebook, a Bible and a willingness to look closely and listen. The capstone is a small collection of six to eight revised poems with a short introduction. Every lesson has a chart or a marked-up poem, and three exercises with answers you open after trying. You will study George Herbert's "Love" whole, and follow one new poem from its first draft to its last line.
 @audience Beginners who want to write poetry, Christians who want to pray and worship in poems, choir members and worship leaders, students of literature, teachers, and anyone who loves words.
 @prerequisites None: open to everyone. It builds on Introduction to Writing: Becoming a Writer, and leads to the Poetry department courses and the Songwriting, Lyric and Hymn Writing division.
 @objectives
@@ -38,6 +39,8 @@ In 1753, the English scholar Robert Lowth described this feature in lectures on 
 | Synonymous (echoing) | The second line repeats the idea in new words | "Bless the LORD, O my soul: and all that is within me, bless his holy name" (Psalm 103:1) |
 | Antithetic (contrasting) | The second line states the opposite | "A soft answer turneth away wrath: but grievous words stir up anger" (Proverbs 15:1) |
 | Synthetic (building) | The second line extends or completes the first | "The LORD is my shepherd; I shall not want" (Psalm 23:1) |
+
+![Psalm 19 verse 1 set out in two rows with lines joining the partners. The heavens is joined to the firmament. Declare is joined to sheweth. The glory of God is joined to his handywork.](/courses/poetry-and-psalm-writing/one-thought-twice.svg "Three pairs, and each second word is a little closer to the ground.")
 
 ### Why parallelism works
 Parallelism:
@@ -86,7 +89,19 @@ Parallel lines are easy to remember and powerful when spoken. Many preachers and
 - Copying psalm phrases without making them your own.
 
 ### Try it
-Read Psalm 19:1-6 and Psalm 103:1-5 aloud. Mark each pair of lines as echoing, contrasting or building. Then write six pairs of your own lines: two of each type, about something you have seen this week.
+**1. Spot it.** Echo, contrast or build? (a) "A wise son maketh a glad father: but a foolish son is the heaviness of his mother" (Proverbs 10:1). (b) "Thy word is a lamp unto my feet, and a light unto my path" (Psalm 119:105). (c) "He that keepeth thee will not slumber" following "He will not suffer thy foot to be moved" (Psalm 121:3).
+
+**2. Fix it.** "The Lord is good to me; / yes, the Lord is very good to me." The second line has only repeated the first more loudly. Write a second line that adds something.
+
+**3. Write it.** Write one line about this morning. Then write three different second lines for it: an echo, a contrast and a building line.
+
+:::answers Try first, then open the answers
+1. (a) contrast: wise and foolish, glad and heavy. (b) echo: lamp and light, feet and path. (c) build: first the foot is held, and then we learn who is awake to hold it.
+2. One good answer: "The Lord is good to me; / he remembered the rent before I did." The first line makes a claim, and the second brings the evidence.
+3. Read each pair aloud. You will probably like the third best, because it moves. Keep the other two as well, since a whole poem of building lines has nowhere to rest.
+:::
+
+**For your project:** Copy out one psalm of fewer than ten verses, by hand, one half-line to a row. Mark each pair E, C or B.
 
 ### Key takeaways
 - Hebrew poetry depends on parallelism, rhythm, images and honesty, not rhyme.
@@ -113,6 +128,8 @@ The psalmists used images from their world: sheep, deserts, cedars, oil lamps. Y
 "My heart is a zinc roof in the first rain:
 every drop of your word makes music."
 (Illustrative example.)
+
+![A table with three columns: what the psalmist wanted to say, what he saw, what you might see. Longing: a deer at the water brooks, Psalm 42:1; a yellow can at the end of the queue. Safety: a rock and a fortress, Psalm 18:2; the gate, locked, with everyone in. Waiting: they that watch for the morning, Psalm 130:6; the night guard, looking east.](/courses/poetry-and-psalm-writing/their-world-and-yours.svg "He wrote about what was outside his door. Look outside yours.")
 
 ### Metaphor and simile
 - A **simile** compares using "like" or "as": "like a tree planted by the rivers".
@@ -152,7 +169,19 @@ Ask of each image: have I seen this myself?
 - Honesty that becomes contempt rather than prayer.
 
 ### Try it
-List ten images from your daily world, using all five senses. Choose one abstract truth about God (faithfulness, mercy, protection, presence) and write a four-to-six-line poem that expresses it through one of your images. Then write four honest lines to God about something difficult.
+**1. Spot it.** Which line could only have been written by somebody who was there? (a) "Your grace is like an ocean." (b) "Your grace came like the neighbour's boy with a bucket, while the roof was still burning." (c) "Your grace is amazing and wonderful."
+
+**2. Fix it.** "I was at the lowest point of my life." Put the reader somewhere low that you know: a gutter, a well, a floor.
+
+**3. Write it.** Finish this three times, each time with something you have really seen: "Lord, I am like ______."
+
+:::answers Try first, then open the answers
+1. (b). There is a boy, a bucket and a fire. The sea in (a) is a good image that a great many people have already used. (c) is praise with no picture in it.
+2. One good answer: "I sat on the kitchen floor / and learnt the pattern of the tiles." Nobody says "low", and everybody feels it.
+3. Cross out any answer you have heard in a song. What is left may be smaller and odder, such as a goat on a rope or a phone with one bar. That is the one to write about.
+:::
+
+**For your project:** Begin a list headed "Things I have seen". Add three a day for a week. Your poems will come out of this list, and not out of the word "grace".
 
 ### Key takeaways
 - Concrete images make poetry vivid; the Psalms are full of them.
@@ -192,6 +221,8 @@ Many laments follow a pattern:
 
 Psalm 13 moves through these in six verses. Psalm 88 is unusual: it ends in darkness, showing that Scripture allows lament without immediate resolution.
 
+![Three psalms drawn as rows of squares, one for each verse. Psalm 100: call, call, reason, call, reason. Psalm 13: two verses of complaint, two of asking, one of trust, one of praise. Psalm 88: eighteen verses, the first two a cry for help and the other sixteen complaint and questions, with no praise at the end.](/courses/poetry-and-psalm-writing/three-psalms-in-verses.svg "One square is one verse. Psalm 88 is not a mistake. Somebody needed it.")
+
 ### Acrostic psalms
 Some psalms are **acrostics**: each line or section begins with the next letter of the Hebrew alphabet. Psalm 119 has 22 sections of eight verses, one for each letter. Lamentations 1–4 also use acrostic patterns. Acrostics show careful craft and help memory.
 
@@ -222,7 +253,19 @@ The book of Psalms moves broadly from many laments towards abundant praise; its 
 - Ignoring the occasion and audience of a poem.
 
 ### Try it
-Read Psalms 13, 30 and 100. Identify each kind and mark the parts of its pattern. Then write a short acrostic poem using the letters of one word that matters to you (such as GRACE, HOPE or the name of your town).
+**1. Spot it.** What kind of psalm does each line belong to? (a) "Wash me throughly from mine iniquity" (Psalm 51:2). (b) "Blessed is the man that walketh not in the counsel of the ungodly" (Psalm 1:1). (c) "Why standest thou afar off, O LORD?" (Psalm 10:1).
+
+**2. Fix it.** A praise poem reads: "Praise him! Praise him! Oh, praise him! He is worthy to be praised!" Which part of the pattern is missing? Add two lines of it.
+
+**3. Write it.** Write a five-line lament about something small, such as a lost key or a late bus, with one line for each part: address, complaint, request, trust, vow.
+
+:::answers Try first, then open the answers
+1. (a) penitential, (b) wisdom, (c) lament. Notice that the lament begins with a question, and that it is asked to God's face.
+2. The reasons. One good answer: "for the well at Ganye did not dry, / and we were three weeks from the rain." (Illustrative example.) Now the shout has something under it.
+3. A small trouble teaches the pattern without hurting you. If your poem made you smile, that is allowed. Keep the shape for a day when you need it.
+:::
+
+**For your project:** Choose the kind of psalm you will write first for your collection. Find one psalm of that kind and read it aloud every day this week.
 
 ### Key takeaways
 - The Psalms include praise, lament, thanksgiving, trust, wisdom, royal and penitential poems.
@@ -231,54 +274,54 @@ Read Psalms 13, 30 and 100. Identify each kind and mark the parts of its pattern
 - Acrostics and occasional poems are ancient forms you can use.
 
 ### Quiz
-? What is the main feature of Hebrew poetry that survives translation?
-- Rhyme
-- Fixed syllable counts
-* Parallelism
-- Alliteration
-> Parallelism is built on ideas, so it carries into other languages.
-? Which type of parallelism is "A soft answer turneth away wrath: but grievous words stir up anger"?
-* Antithetic
-- Synonymous
-- Synthetic
-- Acrostic
-> The second line states the opposite of the first.
-? What is synonymous parallelism?
-- Two unrelated lines
-- A line that contradicts the first
-- A rhyming couplet
-* A second line that repeats the idea of the first in new words
-> Echoing lines deepen the same thought.
-? What makes Psalm 42:1 powerful?
-- It rhymes
-* It uses a concrete image of a thirsty deer to show longing for God
-- It is very long
-- It uses abstract words
-> Concrete images make feelings vivid.
-? Which line is a cliché?
-- "My heart is a zinc roof in the first rain."
-* "God is my anchor in the storms of life."
-- "The old women crossed the river holding hands."
-- "The generator coughed into the dark."
-> Overused phrases lose their power to move readers.
-? What does the honesty of the Psalms teach poets?
-- To hide difficult feelings
-- To express contempt for God
-- To write only joyful poems
-* To bring real feelings, including grief and complaint, to God in faith
-> The Psalms model honest prayer that still trusts God.
-? What is usually the last element in the lament pattern?
-* A vow to praise
-- Complaint
-- Address
-- Request
-> Many laments end with a promise to praise God.
-? What is an acrostic poem?
-- A poem with no lines
-- A poem that must rhyme
-* A poem in which each line or section begins with the next letter of an alphabet or word
-- A poem about the cross only
-> Psalm 119 is the most famous biblical acrostic.
+? "A soft answer turneth away wrath: but grievous words stir up anger" (Proverbs 15:1). What kind of parallelism is this?
+- Echoing, because both lines are about speech
+- None, because the two lines do not rhyme
+- Building, because the second line finishes the first
+* Contrasting
+> The second line turns the first round: soft and grievous, turns away and stirs up.
+? "The Lord is kind; / the Lord is so very kind." What is weak about the second line?
+- It uses the name of the Lord for a second time
+* It says the same thing, only louder
+- It contradicts what the first line has told us
+- It is longer than the first line of the pair
+> An echo should bring a new word or picture, not more volume.
+? Why can we still feel the poetry of the Psalms in English?
+* Because ideas can be paired in any language
+- Because the translators added rhymes of their own
+- Because every line has exactly the same number of syllables
+- Because English and Hebrew share most of their sounds
+> Parallelism is built on thought, so much of it survives translation.
+? Which line gives the reader something to see?
+- "You have been so good to me in so many ways."
+- "Your faithfulness is truly beyond description."
+* "You left the lamp on, and the door unlocked."
+- "I cannot begin to express what I am feeling."
+> A lamp and a door: the faithfulness is there without the word.
+? A poet in Yola writes that her soul is "white as the snow on the hills". What would you ask her?
+- "Would it not be better to rhyme hills with something?"
+- "Is snow mentioned anywhere in the Bible?"
+* "What is white where you live?"
+- "Could you use a longer word than white?"
+> Snow is a fine biblical image, but her own world will give her something she has seen.
+? "How long wilt thou forget me, O LORD? for ever?" (Psalm 13:1). What does this teach a Christian poet?
+- That the psalmist had stopped believing by then
+- That a good poem should always begin with a question
+- That complaint belongs outside worship
+* That honest pain may be spoken to God
+> The question is asked to God, in faith, even while faith is struggling.
+? A poem says "Praise him!" nine times and stops. Which part of the praise pattern has been left out?
+* The reasons
+- The complaint
+- The call
+- The request
+> "For the LORD is good; his mercy is everlasting" (Psalm 100:5) gives the reason.
+? What is unusual about Psalm 88?
+- It praises God without giving any reasons at all
+* It ends in darkness
+- It is the only psalm that has no author named
+- It is written as an acrostic on the Hebrew alphabet
+> It shows that Scripture has room for a lament that has not yet been answered.
 
 # The poet's tools | Image, sound, rhythm, line and form.
 ## Image and metaphor | Psalm 18:2; John 15:1-5; Matthew 13:31-33
@@ -309,6 +352,8 @@ Fresh comparisons are surprising but fitting. Ask:
 4. Has this comparison been used so often that it is a cliché?
 
 "Her laughter was like music" is tired. "Her laughter ran down the corridor like a child let out of class" is fresh. (Illustrative example.)
+
+![Two overlapping circles. The left is her laughter: heard, not seen; she covers her mouth. The right is a child let out of class: a uniform, a bag, a bell. Where they overlap: sudden, running, cannot be called back.](/courses/poetry-and-psalm-writing/where-two-things-meet.svg "The simile lives in the middle. If the middle is empty, choose again. (Illustrative example.)")
 
 ### Mixed metaphors
 A **mixed metaphor** combines images that clash: "The storm of trouble ignited the seeds of fear." Storms do not ignite seeds. Keep each comparison consistent, or move clearly from one to another.
@@ -346,7 +391,19 @@ A strong image can carry several meanings at once. A lamp can mean light, guidan
 - Images that are unclear or do not fit the poem's world.
 
 ### Try it
-Choose three abstract feelings (gratitude, fear, hope). For each, write a fresh simile and a metaphor from your own world. Then write a six-to-ten-line poem built around one image, moving from observation to meaning.
+**1. Spot it.** Which comparison is mixed, which is tired and which works? (a) "Her voice was as sweet as honey." (b) "The root of the matter has now taken off." (c) "He carried his good news home like an egg."
+
+**2. Fix it.** "My grandmother was very old and very strong." Choose one thing that is both old and strong, and say she was that.
+
+**3. Write it.** Take an object within reach. Write four things that are true of it. Then write: "Faith is a ______", and use one of the four to explain why.
+
+:::answers Try first, then open the answers
+1. (a) is tired. (b) is mixed, since roots do not fly. (c) works: we see how he walks, and we know that he is afraid of dropping it.
+2. One good answer: "My grandmother was the step at the front of the house, / worn in the middle, and everyone stood on her." It says old and strong, and a third thing that you may not have planned.
+3. One good answer: "Faith is a torch: it lights the next two steps, and not the road." The second half does the work. Without it, "faith is a torch" is only a label.
+:::
+
+**For your project:** Choose the one image that your collection could be built around. Write it at the top of a page, and list everything that is true about it.
 
 ### Key takeaways
 - Images are the heart of many poems; show rather than state.
@@ -381,9 +438,11 @@ Better still for many modern poems: unrhymed lines with strong images and rhythm
 Types of rhyme include **full rhyme** (stone/alone), **slant rhyme** (stone/sun), and **internal rhyme** (rhymes within a line). Slant rhyme often sounds more natural in modern poems.
 
 ### Rhythm and metre
-**Rhythm** is the pattern of stressed and unstressed syllables. **Metre** is a regular rhythm. The most common in English is **iambic**: an unstressed syllable followed by a stressed one (da-DUM), as in "the LORD is MY shep-HERD" when spoken naturally. Many traditional hymns use regular metres, which is why hymn tunes can be swapped between texts with the same metre.
+**Rhythm** is the pattern of stressed and unstressed syllables. **Metre** is a regular rhythm. The most common in English is **iambic**: an unstressed syllable followed by a stressed one (da-DUM), as in the first line of the Scottish Psalter's Psalm 23 (1650): "The LORD'S my SHEP-herd, I'LL not WANT." Many traditional hymns use regular metres, which is why hymn tunes can be swapped between texts with the same metre.
 
 You do not need to count syllables for free verse, but you should listen for rhythm: does the line flow, stumble or land with force?
+
+![The first two lines of the Scottish Psalter's Psalm 23, with each syllable marked as low or high. The LORD'S my SHEPherd, I'LL not WANT: eight syllables, four beats. He MAKES me DOWN to LIE: six syllables, three beats. The marks rise and fall like small, even hills.](/courses/poetry-and-psalm-writing/the-beat-of-a-hymn.svg "Eight syllables, then six: this is Common Metre, and hundreds of hymn tunes will fit it.")
 
 ### Rhythm in Nigerian languages and speech
 Yoruba, Igbo and many other Nigerian languages are tonal, and their poetry often uses tone, repetition and call-and-response. If you write in or draw from these languages, let their rhythms shape your English lines. Repetition and praise names, common in oral traditions, can give English poems great energy.
@@ -417,7 +476,19 @@ Traditional hymnbooks label metres such as Common Metre (8.6.8.6), Long Metre (8
 - Never reading poems aloud.
 
 ### Try it
-Read Psalm 150 aloud and note its repetition and rhythm. Write an eight-line poem of praise using at least three sound devices. Then write a four-line rhymed stanza and a four-line unrhymed version of the same idea, and compare them aloud.
+**1. Spot it.** Read aloud: "The slow boat slid across the still brown river." Which sound comes most often, and does it suit the boat?
+
+**2. Fix it.** "I love to pray at break of day, / it helps me on my merry way." The rhyme has chosen the words. Say what you mean without rhyming.
+
+**3. Write it.** Clap the rhythm of your own full name. Write a line with the same beat.
+
+:::answers Try first, then open the answers
+1. The *s*: slow, slid, across, still. It is a soft, sliding sound, and it suits a boat on quiet water. It would be a poor choice for a quarrel.
+2. One good answer: "Before the first bus I say your name. / It is easier then. Nobody has asked me for anything." "Merry" was only there because it was needed by "day".
+3. If your line sounds natural when you say it at an ordinary speed, it has the beat of speech. If you had to push one word to make it fit, change the word and not the beat.
+:::
+
+**For your project:** Record yourself reading one draft. Listen once without the paper, and mark every place where you stumbled. The poem stumbled there, not you.
 
 ### Key takeaways
 - Poems are meant to be heard; sound and rhythm make them memorable.
@@ -488,6 +559,40 @@ A poem's title is part of the poem. It can name the subject ("The Tailor at Oja 
 ### Punctuation in poems
 Punctuation guides how a poem is read. Commas and full stops create pauses; dashes create sudden breaks; the absence of punctuation can create flow or ambiguity. Use punctuation deliberately and consistently.
 
+### A whole poem: "Love"
+George Herbert was a country priest in England. He asked a friend to print his poems only if they might help "any dejected poor soul", and they came out in 1633, the year he died. This is the last poem in his book, all of it. (Public domain. The spelling here follows *The Oxford Book of English Verse*; in this poem "meat" means food.)
+
+> Love bade me welcome; yet my soul drew back,\
+> Guilty of dust and sin.\
+> But quick-eyed Love, observing me grow slack\
+> From my first entrance in,\
+> Drew nearer to me, sweetly questioning\
+> If I lack'd anything.
+>
+> "A guest," I answer'd, "worthy to be here:"\
+> Love said, "You shall be he."\
+> "I, the unkind, ungrateful? Ah, my dear,\
+> I cannot look on Thee."\
+> Love took my hand and smiling did reply,\
+> "Who made the eyes but I?"
+>
+> "Truth, Lord; but I have marr'd them: let my shame\
+> Go where it doth deserve."\
+> "And know you not," says Love, "Who bore the blame?"\
+> "My dear, then I will serve."\
+> "You must sit down," says Love, "and taste my meat."\
+> So I did sit and eat.
+
+**Read it again slowly, and notice:**
+
+1. **It is one scene.** A tired, dusty traveller stands at the door of a house, and the host will not let him leave. Herbert never stops to say "this is about grace".
+2. **The guest argues.** He has three objections: I am not worthy, I cannot look, I should serve. Each one is answered with great courtesy.
+3. **The lines go out and come back.** A long line of ten syllables is followed by a short one of six, eighteen times in all, like someone stepping forward and shrinking back.
+4. **"Who made the eyes but I?"** *Eyes* and *I* sound the same, and the whole argument is in that small joke.
+5. **The last line has only small words.** Six syllables, six words. The guest has stopped arguing.
+
+![Bars for the six lines of a stanza of Herbert's poem, showing their syllables: ten, six, ten, six, ten, six. The long lines are marked Love comes forward, and the short lines are marked the guest draws back or gives way.](/courses/poetry-and-psalm-writing/herbert-long-and-short.svg "Every stanza has the same shape. Read it aloud and you can feel the step back.")
+
 ### Midpoint review: share your work so far
 You are halfway to your final project, "A small collection of poems". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one poem in draft, with one line saying what you hoped it would do. Take out names and private details first.
 
@@ -507,7 +612,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Visual gimmicks that distract from the poem.
 
 ### Try it
-Write the same idea as a free verse poem of eight to twelve lines, a rhyming quatrain, a haiku and an acrostic. Note which form suits the idea best and why.
+**1. Spot it.** Where would you break this, so that the surprise comes last? "I opened the letter and it was empty."
+
+**2. Fix it.** These lines are broken anyhow: "My father was a / man who never said / that he was / tired." Break the same words so that one of them waits.
+
+**3. Write it.** Write a haiku (five, seven and five syllables) about something that happened today. Count on your fingers.
+
+:::answers Try first, then open the answers
+1. One good answer: "I opened the letter / and it was / empty." The last word stands alone, as the page did. "I opened the / letter and it was empty" throws the surprise away.
+2. One good answer: "My father was a man / who never said / that he was tired." Read it, and pause at the end of each line. "Who never said" hangs in the air for a moment, and we begin to think of everything that he never said.
+3. Check the count, and then check that there is a *thing* in it. "Life is beautiful" has five syllables and nothing to look at.
+:::
+
+**For your project:** Write one draft for your collection as free verse, then again as rhymed quatrains. Keep whichever one tells the truth more easily.
 
 ### Key takeaways
 - Line endings create emphasis; use end-stopping and enjambment deliberately.
@@ -516,54 +633,54 @@ Write the same idea as a free verse poem of eight to twelve lines, a rhyming qua
 - Choose forms that serve the poem's meaning and purpose.
 
 ### Quiz
-? What is a metaphor?
-- A comparison using "like" or "as"
-- A rhyming couplet
-- A list of images
-* A statement that one thing is another
-> "The LORD is my shepherd" is a metaphor.
-? Which is a fresh comparison?
-- "Her laughter was like music."
-- "His heart was as cold as ice."
-* "Her laughter ran down the corridor like a child let out of class."
-- "She was as busy as a bee."
-> Fresh comparisons are surprising yet fitting.
-? What is a mixed metaphor?
-- A metaphor and simile in the same poem
-* A combination of images that clash
-- A metaphor used twice
-- A metaphor from Scripture
-> "The storm ignited the seeds" mixes incompatible images.
-? What is alliteration?
-* Repetition of initial consonant sounds
-- Repetition of end sounds
-- Repetition of a whole line
-- A word that sounds like its meaning
-> "The rain on the roof, the rush of the river" uses alliteration.
-? What is a forced rhyme?
-- Any rhyme
-- A rhyme within a line
-* A weak word chosen only because it rhymes
-- A slant rhyme
-> Forced rhymes damage meaning and tone.
-? What is an iamb?
-* An unstressed syllable followed by a stressed one
-- Three stressed syllables
-- A line of fourteen syllables
-- A rhyming pair of lines
-> Iambic rhythm (da-DUM) is the most common in English.
-? What is enjambment?
-- A line that ends with a full stop
-- A stanza of four lines
-- A repeated refrain
-* A line that runs on into the next without a pause
-> Enjambment creates momentum and surprise.
-? How many lines does a sonnet usually have?
-- Three
-* Fourteen
-- Eight
-- Nineteen
-> Sonnets traditionally have fourteen lines.
+? "The flood of debt set fire to our plans." What has gone wrong?
+- The line is too short for so serious a subject
+- Debt is not a suitable subject for a poem
+- It is a simile and needs the word "like"
+* A flood cannot set anything on fire
+> The metaphors are mixed: water in one half and fire in the other.
+? Which is a metaphor, and not a simile?
+* "Hope is a small lamp."
+- "Hope burned as steadily as a lamp."
+- "I was hoping for a small lamp for my room."
+- "Hope is like a small lamp."
+> A metaphor says that one thing is another.
+? "He carried his good news home like an egg." Why does this work?
+- Because "home" and "egg" are both short words
+* Because we can see how he walks
+- Because no poem has ever mentioned an egg
+- Because eggs are a symbol of new life
+> The picture is fresh, and it tells us that he is careful and a little afraid.
+? "I love to sing, I love to pray, / I ate some rice at noon today." What has the rhyme done?
+- It has given the poem a rhythm it did not have before
+- It has turned a prayer into a psalm of thanksgiving
+* It has chosen the meaning
+- It has made the poem suitable for children
+> Noon and rice are there only because something had to rhyme with "pray".
+? Two hymns are both marked 8.6.8.6. What can a choir do?
+- Be sure that both were written by the same person
+- Know that each hymn has twenty-eight verses in it
+- Sing the two hymns at the same time as a round
+* Sing either text to either tune
+> Common Metre gives the same number of syllables in every matching line.
+? "I waited all night for the rain / that did not come, and then it came." What do we call the first line's ending?
+- End-stopped, because the line ends there
+- A mistake, since the comma ought to have come first
+* Enjambed, because the sense runs on
+- A slant rhyme between "rain" and "came"
+> The sentence crosses the line break, and the reader is carried over with it.
+? In Herbert's "Love", long lines alternate with short ones. What does this help us to feel?
+* A guest who comes forward and shrinks back
+- The speed at which the meal is being served
+- That the poem was meant for two choirs to sing
+- That the poet had run out of things to say
+> Ten syllables and then six, all the way through the poem.
+? How does Herbert's poem end?
+- With a moral that explains who Love is
+* With the guest sitting down to eat
+- With the guest leaving before the meal
+- With a promise that he will serve for ever
+> "So I did sit and eat": six small words, and the argument is over.
 
 # Writing your own poems | Praise, lament, confession and everyday life.
 ## Writing psalms of praise and thanksgiving | Psalm 100:1-5; Psalm 30:11-12; Psalm 145:1-7
@@ -621,6 +738,8 @@ Now I tell the woman who sells bread at the gate:
 the Lord has given my child her hunger back."
 (Illustrative example.)
 
+![The thanksgiving psalm about the feverish daughter, with five parts marked. I will thank you, Lord: 1 thanks. The fever held my daughter for six nights: 2 the trouble. I walked the corridor and called your name: 3 the cry. On the seventh morning, she asked for bread: 4 the answer. Now I tell the woman who sells bread: 5 telling others.](/courses/poetry-and-psalm-writing/six-nights-and-a-morning.svg "The bread at the end is the whole poem. Without the six nights it would be only bread. (Illustrative example.)")
+
 ### Praise in hard times
 Habakkuk praised God when "the fig tree shall not blossom" and "there shall be no herd in the stalls" (Habakkuk 3:17-18). Some of the most powerful praise poems are written in difficulty, not after it. Such poems do not deny the hardship; they name it and still choose to praise. They can strengthen readers who are still waiting for answers.
 
@@ -635,7 +754,19 @@ Praise can also celebrate God's work across the whole Bible story: creation, the
 - Poems for congregations that are too complex to follow together.
 
 ### Try it
-Write a praise psalm of 12–16 lines using the four-part pattern, with at least three specific reasons and three images from your world. Then write a thanksgiving psalm of 8–12 lines for a specific answer to prayer.
+**1. Spot it.** Which of these gives a reason? (a) "Lord, you are awesome beyond measure!" (b) "You kept the bridge standing until the last child was over." (c) "Let everybody shout for joy!"
+
+**2. Fix it.** "Thank you, Lord, for healing me." The trouble and the cry have been left out. Add one line of each before it.
+
+**3. Write it.** Write six lines of thanks for something that happened this month. Do not use the words *bless*, *great* or *wonderful*.
+
+:::answers Try first, then open the answers
+1. (b). We could say it to a stranger and he would understand why you are singing. (c) is a call, which is a useful part of the pattern, but it needs a reason after it.
+2. One good answer: "I could not climb to my own bed. / I said your name on every stair." And then: "This week I carried the water up myself." (Illustrative example.) The healing is easier to see when we have stood on the stairs.
+3. Without the three easy words you had to say what happened. That is all a thanksgiving psalm is: telling it, to God, where others can hear.
+:::
+
+**For your project:** Finish your praise or thanksgiving psalm. Ask a friend to read it and tell you what God did. If they can only say "he was good", add the missing line.
 
 ### Key takeaways
 - Praise celebrates God's character and works; thanksgiving remembers a specific deliverance.
@@ -660,6 +791,8 @@ Write a praise psalm of 12–16 lines using the four-part pattern, with at least
 5. **Vow or praise:** a commitment to praise.
 
 You may follow it closely, or let the poem move more freely. Some laments, like Psalm 88, stay in the dark; that too is honest.
+
+![The five chapters of Lamentations drawn as a row of blocks by number of verses: 22, 22, 66, 22 and 22. A mark in chapter 3, at verses 21 to 26, reads: This I recall to my mind, therefore have I hope. Two chapters of grief follow after it.](/courses/poetry-and-psalm-writing/hope-in-the-middle.svg "Hope stands near the middle of the book, with grief on both sides of it.")
 
 ### Communal lament
 Some laments speak for a community: Psalm 44, Psalm 74, Lamentations. Communal laments can express grief over national troubles, violence, injustice, disasters or the state of the church. Write them with care: avoid blaming groups unfairly, and bring the community's pain before God.
@@ -709,7 +842,19 @@ Sometimes a lament says only a few words; silence can carry weight.
 - Graphic or harmful detail.
 
 ### Try it
-Write a personal lament of 10–16 lines using the five-part pattern about a real difficulty (one you are ready to write about). Then write a communal lament or a confession poem of 8–12 lines.
+**1. Spot it.** Which confession is still making excuses? (a) "I spoke against my brother, and I enjoyed it." (b) "If I offended anyone, Lord, you know that I was under pressure."
+
+**2. Fix it.** "Why, Lord? But I know you have a plan, so I am fine." The poem has run from the question to the answer in one breath. Give the question three lines of its own.
+
+**3. Write it.** Write four lines of lament for somebody else, using "we" or "she", and not "I". Do not give a name.
+
+:::answers Try first, then open the answers
+1. (b). It has an *if*, an *anyone* and a reason. David wrote, "Against thee, thee only, have I sinned" (Psalm 51:4). There is no *if* in it.
+2. One good answer: "Why, Lord, was the chair by the window hers? / Why did we buy the cloth for Easter? / Why is it still folded?" Trust may come later in the poem, or in another poem.
+3. Read it as though you were that person. If any line would embarrass her, take it out. If it could be read in church with her sitting there, it is ready.
+:::
+
+**For your project:** Write the lament or confession for your collection. If it is a private confession, keep it private, and choose another for sharing. Your marker does not need to know your sins.
 
 ### Key takeaways
 - Lament and confession bring grief and sin honestly before God; they are acts of faith.
@@ -762,6 +907,8 @@ He hums a chorus from his childhood church
 and does not know he is praying."
 (Illustrative example.)
 
+![The poem about the tailor with four parts marked. He threads the needle twice: 1 what the hands do. The light is going and the bride will not wait: 2 why it matters today. His glasses are older than his apprentice: 3 a life, in one object. He does not know he is praying: 4 the turn.](/courses/poetry-and-psalm-writing/the-tailor-marked.svg "Three facts, and then one thing he does not know. (Illustrative example.)")
+
 ### Occasional poems
 Poems for occasions, such as birthdays, weddings, funerals, dedications, retirements and anniversaries, are an old and useful tradition. Make them personal: include specific memories, names (with permission) and details, keep them short enough to read aloud, and match the tone to the occasion. A good occasional poem becomes a treasured keepsake for a family or church.
 
@@ -771,6 +918,45 @@ Poems about work honour the dignity of labour: farmers, nurses, teachers, driver
 ### Small moments
 The smallest moment, such as a child's first word or a neighbour's greeting, can carry a poem if you look closely enough.
 
+### A finished poem, from draft to last line
+Here is a first draft, straight from a notebook:
+
+> I admire nurses so much, they are really hard-working people.\
+> When the light goes off at night they still take care of everyone.\
+> They are like angels sent from God to watch over us\
+> because God never sleeps and neither do they.
+
+It is sincere, but there is no nurse in it. The poet asked herself: *which* nurse, on *which* night, and what were her hands doing? Four drafts later she had this. (Illustrative example.)
+
+> **Night Duty**
+>
+> At two the generator coughs and stops.\
+> She does not run. She has a torch\
+> held in her teeth, and both hands free.
+>
+> Bed four is asking for his son.\
+> Bed nine is asking for the time.\
+> The ward is asking, in the dark, for water.
+>
+> She pours it by the sound it makes.\
+> One cup. One cup. One cup.
+>
+> *Behold, he that keepeth Israel*\
+> *shall neither slumber nor sleep.*
+>
+> At six the light comes back all by itself\
+> and finds her sitting, with her shoes off,\
+> writing down who slept.
+
+**What changed, and why:**
+
+1. **"Nurses" became one nurse.** We can only watch one person at a time.
+2. **"Hard-working" has gone.** The torch in her teeth says it.
+3. **"Is asking" comes three times.** This is parallelism, learnt from the Psalms. The third time it is the whole ward that asks.
+4. **The sound does the measuring.** "One cup. One cup. One cup." has three full stops, and you must read it slowly.
+5. **The angels have gone, and a verse has come** (Psalm 121:4). The poet does not say that the nurse is like God. She puts the two side by side, and lets us think about who was awake.
+6. **The last line is a job.** She writes down who slept. She was not one of them. The poem does not point this out.
+
 ### Common mistakes
 - Thinking only grand subjects are worthy of poetry.
 - General praise of people instead of specific actions.
@@ -779,7 +965,19 @@ The smallest moment, such as a child's first word or a neighbour's greeting, can
 - Writing about real people in ways that hurt them.
 
 ### Try it
-Spend fifteen minutes observing an ordinary scene. Write a 10–14 line poem about it. Then write a praise-name poem to God of 6–10 lines using epithets drawn from your culture and experience.
+**1. Spot it.** Which line honours the woman most? (a) "She was a virtuous woman and a mother in Israel." (b) "She ironed the usher's shirt and never told him it was she who had."
+
+**2. Fix it.** "The market was busy and full of life." Choose one stall, one pair of hands and one sound.
+
+**3. Write it.** Watch someone at work for ten minutes. Write eight lines in which you never say that they work hard.
+
+:::answers Try first, then open the answers
+1. (b), for most readers. (a) borrows two fine phrases from the Bible, and we have learnt nothing about her. In (b) we have learnt something that she would rather we did not know.
+2. One good answer: "The fish woman's knife goes *tak*, *tak*, and stops. / She is looking for her change purse with her elbow." The rest of the market will fill itself in.
+3. If a line says "hard-working", "humble" or "faithful", find what the hands were doing when you thought of the word, and write that.
+:::
+
+**For your project:** Write your everyday poem. Go back to the place once after your first draft. There is always something you got wrong, and it is usually the best thing in the poem.
 
 ### Key takeaways
 - Poetry can find holiness in ordinary life: work, family, markets and seasons.
@@ -788,54 +986,54 @@ Spend fifteen minutes observing an ordinary scene. Write a 10–14 line poem abo
 - Use seasons and specific places to connect life, faith and creation.
 
 ### Quiz
-? What is the difference between praise and thanksgiving?
-- They are identical
-* Praise celebrates God's character and works; thanksgiving remembers a specific deliverance
-- Thanksgiving is only for harvest
-- Praise must rhyme
-> Both are biblical forms with different emphases.
-? What makes a praise poem strong?
-- Repeating "God is great" many times
-- Using as many exclamation marks as possible
-- Avoiding any mention of God's works
-* Specific reasons for praise expressed in images
-> The Psalms give reasons and images for praise.
-? What should a thanksgiving psalm usually include?
-* The trouble, the cry, the answer and praise
-- Only the answer
-- Only a list of blessings
-- Complaints only
-> Thanksgiving tells the story of deliverance.
-? Why is lament an act of faith?
-- Because it hides feelings
-- Because it always ends happily
-* Because it speaks pain to God rather than away from Him
-- Because it avoids honesty
-> Lament brings grief into prayer.
-? What does a confession poem appeal to?
-- The writer's own goodness
-- Other people's faults
-- Good luck
-* God's mercy
-> Psalm 51 appeals to God's lovingkindness.
-? How should communal laments treat groups of people?
-- Blame them freely
-- Mock them
-* Fairly, without unjust blame, bringing the community's pain to God
-- Ignore the community entirely
-> Communal lament seeks God's help, not scapegoats.
-? What are oríkì?
-- Yoruba cooking songs
-* Yoruba praise poems or praise names
-- Hausa trading records
-- Igbo proverbs about weather
-> Oríkì celebrate persons, families or towns with epithets and images.
-? Which line honours a person most effectively?
-* "She saved the last piece of fish for the visitor, every time."
-- "She is very kind."
-- "She is the best mother in the world."
-- "She is wonderful."
-> Specific actions reveal character, as in Proverbs 31.
+? "On the seventh morning, she asked for bread." In a thanksgiving psalm, which part of the pattern is this?
+- The cry
+* The answer
+- The trouble
+- The call to praise
+> The child who could not eat is hungry again: God has answered.
+? You are writing a poem for the whole church to say together. What matters most?
+* That it can be understood and spoken at once
+- A form as difficult as the villanelle
+- Images that nobody has met before
+- As many names for God as the page will hold
+> A congregation hears it once and must speak it together.
+? Habakkuk 3:17–18 praises God when there is no fruit and no herd. What kind of praise is this?
+- Praise that pretends the trouble is not there
+- Praise that thanks God for sending the trouble
+* Praise that names the loss and still sings
+- Praise that waits until the harvest has come in
+> "Although the fig tree shall not blossom" comes before "yet I will rejoice".
+? "Lord, if anyone was hurt, you know I meant well." Why is this a poor confession?
+- It does not contain the word "repent" anywhere
+- It ought to be addressed to the person who was hurt
+- It is far too short to be a poem
+* It has an excuse in it
+> Psalm 51 has no *if* and no reason why.
+? A poem about violence on a road blames one tribe. What should the poet do?
+- Add a second tribe, so that the blame is shared fairly
+- Leave the tribe's name out and hint at it instead
+- Print it, because a lament must be honest
+* Bring the grief to God, and leave out the blame
+> A communal lament speaks for the hurt; it must not wound a people unfairly.
+? Oríkì use praise names, repetition and vivid description. How may a Christian poet use this tradition?
+- By using it only for poems that nobody else will read
+* By borrowing the craft and not the worship
+- Not at all, since the techniques belong to others
+- By translating praises to any deity into English
+> Praise names can honour a person truthfully, or praise God.
+? In "Night Duty", what tells us that the nurse is skilled and calm?
+* The torch in her teeth, and both hands free
+- The generator, which stops at two in the morning
+- The poet calls her an angel sent from God
+- The poet says that nurses are hard-working people
+> We watch what she does and come to our own opinion.
+? "Behold, he that keepeth Israel shall neither slumber nor sleep" stands in the middle of that poem. What does the poet leave to the reader?
+- The reference, because the verse was invented
+- The rhyme that would join the verse to the ward
+* The link between the nurse and the verse
+- The name of the hospital where the nurse was working
+> The two are placed side by side without "just as" or "like".
 
 # Revising, performing and sharing | Making poems better and bringing them to readers.
 ## Revising poems | Proverbs 27:17; Jeremiah 36:28-32; Ecclesiastes 12:10
@@ -898,6 +1096,8 @@ Some nights I hold it, Lord,
 and ask you to hold him."
 (Illustrative example.) The revision replaces abstract statements with an object, a place and a prayer.
 
+![The draft about the grandfather, with these words struck out: very sad, a really good man, very much every single day, I know he is in heaven. Below it, the things that replaced them in the revision: a walking stick, a handle worn to the shape of his palm, the path to the church at Ikire.](/courses/poetry-and-psalm-writing/five-lines-of-a-draft.svg "Everything struck out told us how to feel. What is left can be picked up and held. (Illustrative example.)")
+
 ### Reading other poets
 Read good poems widely, including public-domain classics such as George Herbert, Christina Rossetti and Gerard Manley Hopkins, and contemporary poets in published collections. Notice how they use images, sound and line. Reading poems is the best training for revising your own.
 
@@ -915,7 +1115,19 @@ Revise with your ears as well as your eyes.
 - Revising only for rhyme, not meaning and image.
 
 ### Try it
-Take one poem you have written in this course. Revise it using the table, cutting at least 20% of the words. Replace three weak words with stronger ones, and rewrite the ending so it does not explain the meaning.
+**1. Spot it.** Which line in this poem can go? "The kettle sang. / Nobody had come. / I laid out two cups. / I was feeling very lonely."
+
+**2. Fix it.** Strengthen the verbs and nouns: "The bird went quickly to the tree with food in its mouth."
+
+**3. Write it.** Take your weakest draft and cut it by a third. Do not add a word. Read it again tomorrow.
+
+:::answers Try first, then open the answers
+1. The last. The two cups have already said it, and more quietly.
+2. One good answer: "The weaver bird shot to the mango tree with a caterpillar." It is shorter, and the bird has become a particular bird. (Check that weaver birds near you do eat caterpillars. Poets are allowed to look things up.)
+3. Most drafts are better for it. If you now miss a line, you know that it was doing some work, and you can put it back.
+:::
+
+**For your project:** Choose two poems, and keep the first draft and the last. Under each pair write what you changed and why. You will need these notes for the capstone.
 
 ### Key takeaways
 - Rest, then read your poem aloud as if someone else wrote it.
@@ -970,6 +1182,8 @@ Some nights I hold it, Lord, / [slow]
 and ask you to HOLD him." [stop; silence]
 (Illustrative example: / short pause; // longer pause; capitals for emphasis.)
 
+![A time line of the walking-stick poem read aloud. Dark bars show the voice and white gaps show the silence. Six lines take 17 seconds of voice. The pauses between them are 1, 2, 1, 2 and 1 seconds, and there are 2 seconds of silence after the last line.](/courses/poetry-and-psalm-writing/sound-and-silence.svg "Of twenty-six seconds, nine are silence. (Illustrative example.)")
+
 ### Reading others' poems aloud
 Practise by reading psalms and public-domain poems aloud before reading your own. Notice where you naturally pause and what you emphasise. Reading Scripture aloud well is a valuable skill for any Christian, and it prepares you to read your own poems with confidence. Listen to experienced readers and preachers, and notice how they use pace, pause and emphasis.
 
@@ -990,7 +1204,19 @@ Thank the audience, and stop. Let the poem's last line be the last thing they he
 - Choosing poems unsuited to the occasion.
 
 ### Try it
-Choose two of your poems. Mark pauses and emphasis. Practise each aloud five times, then read them to at least three people or record them. Ask your listeners which lines they remember.
+**1. Spot it.** A reader says: "This poem is about how I felt when my father died and it shows that we should value our parents. It's called 'The Stick'." What would you cut?
+
+**2. Fix it.** Mark this for reading, with / for a short pause and // for a long one: "She pours it by the sound it makes. One cup. One cup. One cup."
+
+**3. Write it.** Practise one of your own poems until you can say it to a wall without the paper. Time it.
+
+:::answers Try first, then open the answers
+1. Everything except the title. If the poem works, the explanation spoils it. If it does not, the explanation will not save it.
+2. One good answer: "She pours it by the sound it makes. // One cup. / One cup. / One cup. //" Let each cup take as long as pouring takes.
+3. It is nearly always longer than you guessed. If you have been given three minutes, choose a poem that takes two.
+:::
+
+**For your project:** Record two of your poems. Before you send the recording, listen to the first ten seconds. If you hear yourself hurrying, do it once more.
 
 ### Key takeaways
 - Poems come alive when spoken; poetry began as an oral art.
@@ -1040,6 +1266,8 @@ Your poems are protected by copyright from the moment you write them. When shari
 ### Worked example: a small collection
 A choir member gathered twelve of her poems into a chapbook titled *Harmattan to Harvest*. She arranged them from dry-season laments through Easter poems to harvest thanksgiving. She printed fifty copies with her church's media team, gave them to members at the harvest service, and read three poems during the offering. Several members asked to use her poems in their own prayer times. (Illustrative example.)
 
+![A line graph of twelve poems in order. Across: the number of the poem. Up: from lament to joy. The line begins low with three harmattan poems, climbs through the first rains, drops at poem 6, Good Friday, rises at poem 7, Easter, moves through ordinary days, and ends high at the harvest.](/courses/poetry-and-psalm-writing/harmattan-to-harvest.svg "Twelve poems, and one journey. (Illustrative example.)")
+
 ### Writing groups and workshops
 Poetry groups provide regular feedback, deadlines and encouragement. Meet monthly, read poems aloud, and give specific, kind feedback. Many churches, campuses and cities have writing groups; if none exists, start one with two or three friends.
 
@@ -1057,7 +1285,19 @@ Poems for children can be a wonderful ministry: simple, musical, full of images 
 - Seeking applause rather than serving readers.
 
 ### Try it
-Choose six to eight of your best poems. Arrange them as a small collection with a title and a short introduction of 150–200 words. Identify one magazine, competition or church publication where you could share one poem, and prepare a submission.
+**1. Spot it.** A magazine asks for "three to five poems in one Word document, no names on the poems". You have twelve poems you love. What do you send?
+
+**2. Fix it.** "Dear Sir/Ma, find attached my inspiring and life-changing poems which the Holy Spirit gave me." Write a cover note that an editor would like to read.
+
+**3. Write it.** Choose the first and the last poem of your collection. Write one sentence for each to say why it stands there.
+
+:::answers Try first, then open the answers
+1. Your strongest three to five, in one document, with your name only in the email. Send twelve, and the editor learns only that you do not follow instructions.
+2. One good answer: "Dear Ms Okon, Please find three poems attached, 'Night Duty', 'The Queue' and 'After Psalm 130'. They have not been published before. I am a nurse in Uyo. Thank you for reading them. Imoh Effiong." (Illustrative example.) Let the poems do the inspiring.
+3. The first should open a door, and the last should leave it open. If your last poem is the one that explains everything, try the one before it.
+:::
+
+**For your project:** Lay your poems out on the floor, one to a sheet. Change the order until each seems to answer the one before. Number them, and leave them there overnight.
 
 ### Remember it
 ![Memory chart in rows and columns: Three kinds of parallel line. Columns: The second line, Example. Synonymous, Says it again, Psalm 19:1; Antithetic, Turns it round, Proverbs 10:1; Building, Adds more, Psalm 1:1.](/courses/poetry-and-psalm-writing/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1069,54 +1309,54 @@ Choose six to eight of your best poems. Arrange them as a small collection with 
 - Respect copyright and share humbly, for readers' good and God's glory.
 
 ### Quiz
-? What should a poet usually do with a final line that explains the poem's meaning?
-- Make it longer
-- Put it in capital letters
-* Replace it with an image, turn or quiet line that lets readers feel the meaning
-- Move it to the title
-> Trusting images makes endings resonate.
-? Which word choice is stronger?
-* "trudged"
-- "walked slowly"
-- "moved in a slow way"
-- "went very slowly"
-> One precise verb is stronger than a weak verb with an adverb.
-? What usually happens to poems during good revision?
-- They get much longer
-- They lose all images
-- They become prose
-* They get shorter and sharper
-> Cutting unnecessary words strengthens poems.
-? What is the most common problem when reading poems aloud?
-- Reading too slowly
-* Reading too fast
-- Pausing at stanza breaks
-- Making eye contact
-> Nervous readers rush; slow, clear reading serves the poem.
-? What should spoken word poetry in church be?
-- Loud above all
-* True to Scripture, clear, crafted and humble
-- Focused on the performer
-- As long as possible
-> Performance poetry should serve the message.
-? What is a chapbook?
-- A long novel
-- A hymnbook
-- A magazine
-* A short printed collection of poems
-> Chapbooks often contain 15–30 poems.
-? When does a poem you write become protected by copyright?
-* From the moment you write it
-- Only after registration
-- Only after publication
-- Never
-> Copyright arises automatically when a work is created.
-? Why should Christian poets share their poems?
-- For applause and fame
-- To compete with other poets
-* For the good of readers and the glory of God
-- Because publishing is required
-> Matthew 5:16 directs our light towards God's glory.
+? "The two cups stood on the table. / I was so lonely." What would you do with the second line?
+- Make it stronger: "I was terribly, terribly lonely"
+- Add a third line that gives the reason for it
+- Move it to the top, so that the subject is clear
+* Cut it
+> The two cups have said it already.
+? Which change makes the line stronger?
+* "She walked slowly" to "She trudged"
+- "She walked slowly" to "She was walking slowly along"
+- "She walked slowly" to "She walked in a slow manner"
+- "She walked slowly" to "She walked very slowly"
+> One exact verb replaces a verb and its helper.
+? After reading a friend's poem, which comment will help her most?
+- "You should read more poetry before you write it."
+- "It's lovely. Don't change a word."
+* "I can still see the stick by the door."
+- "It isn't really my kind of poem, to be honest."
+> She learns which image stayed, and can build on it.
+? You are about to read a poem at a funeral. What should you say first?
+- A full account of what each verse means
+* The title, and perhaps one short sentence
+- The date on which you began to write it, and why
+- An apology for not being a real poet
+> Let the poem do the work.
+? A reader races through his poem in half the time it took at home. What is the likeliest cause?
+* Nerves
+- The poem was too long for the occasion
+- The microphone, which makes a voice sound faster
+- The audience was impatient for the meal
+> Nervous readers rush; mark the pauses and keep them.
+? You want to print a living songwriter's chorus on the back of your chapbook. What must you do?
+- Change one or two of the words before you print it
+- Put quotation marks round it
+* Ask for permission
+- Print her name under it in small letters
+> Song lyrics are protected even when they are short; credit alone is not permission.
+? A magazine wants three to five poems. How many should you send?
+- Ten, so that the editor has a wide choice
+* Between three and five
+- One, so that the editor is not tired
+- All of them, with a note explaining your favourites
+> Following the guidelines is the first thing an editor sees.
+? How should you decide the order of the poems in a small collection?
+- With the longest first and the shortest last
+- By the date on which each was written
+- In alphabetical order, so that titles are easy to find
+* So that each one leads on to the next
+> A collection has a movement, such as from lament to hope.
 
 @assignment Capstone: a small collection of poems
 Write, revise and arrange a small collection of six to eight original poems.
@@ -1146,90 +1386,78 @@ Wash the morning, and we will sing."
 (Illustrative example.)
 
 @final
-? What is parallelism in Hebrew poetry?
-- Rhyming every line
-- Counting syllables
-- Using only one line per verse
-* The pairing of lines that echo, contrast or build on each other
-> Parallelism is the heartbeat of Hebrew poetry.
-? Which line from Psalm 19 shows synonymous parallelism?
-- "Bless the LORD."
-- "A soft answer turneth away wrath."
-* "The heavens declare the glory of God; and the firmament sheweth his handywork."
-- "The LORD is my shepherd."
-> The second line echoes the first in new words.
-? Why are concrete images important in poetry?
-- They make poems longer
-* They let readers see, hear and feel what the poem expresses
-- They avoid the need for words
-- They are required by publishers
-> Images make poetry vivid and memorable.
-? Which is a church cliché to avoid in poems?
-* "Showers of blessing."
-- "The old women crossed the river holding hands."
-- "The lamp kept burning until morning."
-- "Dust on the hibiscus leaves."
-> Familiar church phrases lose power in poems.
-? What is the usual movement of a lament psalm?
-- From praise to complaint
-- From confession to judgement
-* From address and complaint to request, trust and vow
-- From story to moral
-> Laments typically move towards trust and praise.
-? What is a simile?
-* A comparison using "like" or "as"
-- A statement that one thing is another
-- A rhyming pair of lines
-- A repeated refrain
-> "Like a tree planted by the rivers" is a simile.
-? Which sound device repeats initial consonants?
-- Assonance
-- Rhyme
-- Onomatopoeia
-* Alliteration
-> Alliteration repeats beginning consonant sounds.
-? What is free verse?
-- Poetry with no craft
-* Poetry without fixed metre or rhyme that still uses deliberate craft
-- Poetry that must rhyme
-- Poetry in fourteen lines
-> Free verse uses lines, sound and images deliberately.
-? What does a haiku usually focus on, as taught in English?
-- A long argument
-* A moment, often in nature, in three short lines
-- A story with many characters
-- A sermon
-> Haiku capture a single moment.
-? What should Christian poets borrow from praise traditions such as oríkì?
-- Worship of other deities
-- Insults against rival families
-- Nothing at all
-* Techniques such as praise names, epithets and repetition, directed to God
-> Techniques can be borrowed while worship is directed to God alone.
-? What does good poetry revision usually include?
-* Cutting, sharpening words and trusting images
-- Adding adjectives
-- Explaining the meaning at the end
-- Making every line rhyme
-> Revision strengthens poems through precision.
-? How should a poem be read aloud?
-- As fast as possible
-- In a monotone
-* Slowly and clearly, with pauses and natural expression
-- With exaggerated drama
-> Clear, unhurried reading lets the poem speak.
-? Which poems are generally in the public domain?
-- All poems on the internet
-- Modern worship song lyrics
-- Any poem by a Christian
-* Poems published before 1929, such as George Herbert's
-> Older works are generally out of copyright.
-? What is the right motive for sharing Christian poetry?
-- Personal fame
-- Winning every competition
-* Readers' good and God's glory
-- Being better than other poets
-> Matthew 5:16 directs our light towards God.
+? "The LORD is my shepherd; I shall not want" (Psalm 23:1). What does the second half do?
+- It contradicts the first half
+- It repeats the first half in other words
+- It asks a question about the first half
+* It builds on the first half
+> Because he is a shepherd, something follows: this is building parallelism.
+? Which line would you keep in a poem about a power cut?
+* "Somebody laughed, and we found the matches by it."
+- "It was a very dark and difficult night."
+- "How we suffer from the lack of constant electricity!"
+- "Darkness is a symbol of ignorance."
+> There is a sound, an action and a surprise in it.
+? "Lord, the roof has gone. / Send us dry nights. / You kept us in the last storm. / We will sing under whatever we have." Which part of the lament pattern is "You kept us in the last storm"?
+- Vow
+* Trust
+- Request
+- Complaint
+> It remembers what God has already done.
+? What is wrong with "Her smile lit up the room like the sun"?
+- It is a metaphor and needs "like"
+- It is not possible for a smile to be bright
+* It has been used too often
+- It is a mixed metaphor
+> A worn comparison no longer makes anyone see.
+? Where does the English reader's ear and eye rest longest in a line of verse?
+- On its first word
+* On its last word
+- On whichever word has been printed in capitals
+- On its longest word
+> Put a word that matters there.
+? Which of these is true of free verse?
+* It has no fixed metre, but its line breaks are chosen
+- It is easier than other forms and needs no revision
+- It may not use rhyme, rhythm or repetition
+- It is prose that has been cut into short lines
+> Free verse uses line, sound and image on purpose.
+? A thanksgiving poem begins and ends with "Thank you, Jesus". The friend who reads it asks, "What for?" What is missing?
+- A stronger word than "thank you" at the end
+- A reference to a psalm of thanksgiving
+- A second verse addressed to the friend
+* The trouble, and what God did
+> Thanksgiving remembers a particular rescue.
+? "She was generous and humble, a mother to all." How would you improve this for a retirement?
+- Compare her with a famous woman whom all will know
+- Add three more good qualities to the list
+* Tell one thing that she did
+- Put it into rhyming couplets for the occasion
+> "She saved the last piece of fish for the visitor, every time."
+? Herbert's guest says, "I cannot look on Thee", and Love answers, "Who made the eyes but I?" What makes the answer so good?
+* It answers the fear with a gift
+- It makes the guest feel guilty about his eyes
+- It changes the subject to something easier
+- It is longer than the question
+> The eyes he is ashamed to lift were made by the one he is afraid of.
+? You read your draft aloud and trip twice over the same words. What should you change?
+- Your breathing
+* Those words
+- The place where you stand to read
+- The title of the poem
+> If the tongue stumbles every time, the line needs work.
+? Your last line reads, "And so we learn that God is always near." The line before it is "The lamp was still burning at six." What would you do?
+- Turn the lesson into a question for the reader
+- Cut the lamp, because the lesson matters more
+- Keep both, because the second explains the first
+* Stop at the lamp
+> Trust the image to carry the meaning.
+? A poem about your cousin's illness has turned out well. What comes before posting it?
+- A picture of her in hospital
+- A line to say that it is dedicated to her
+* Her permission
+- A few days, so that more people will be online
+> It is her illness, and her privacy.
 
 @reading
 - The Book of Psalms (King James Version)
