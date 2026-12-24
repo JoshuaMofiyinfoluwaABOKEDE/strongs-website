@@ -528,8 +528,8 @@ Many sentences carry a piece of information that is useful but not essential: a 
 ### The pair-of-commas principle
 When extra information comes in the middle of a sentence, it needs a comma **before and after** it:
 
-- "My uncle**,** who lives in Jos**,** is a pharmacist."
-- "Mrs Okonkwo**,** our new principal**,** addressed the parents."
+- "My uncle, who lives in Jos, is a pharmacist."
+- "Mrs Okonkwo, our new principal, addressed the parents."
 
 If the extra information comes at the start or end of the sentence, only one comma is needed, because the full stop or capital letter takes the place of the other:
 

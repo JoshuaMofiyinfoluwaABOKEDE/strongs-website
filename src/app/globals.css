@@ -348,6 +348,10 @@
   & a {
     text-decoration: underline;
   }
+  & pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
   & img {
     border-radius: 1rem;
     max-width: 100%;

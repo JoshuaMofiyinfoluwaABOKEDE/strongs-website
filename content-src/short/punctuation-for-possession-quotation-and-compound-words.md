@@ -555,10 +555,10 @@ Write ten compound modifiers you might use at work, church or school (for exampl
 ### Prefixes
 Most prefixes join directly to the word: **re**write, **pre**school, **non**violent, **sub**committee, **co**worker. Use a hyphen:
 
-1. **Before a capital letter or number:** **pre-**Christian, **anti-**Nigerian, **post-**2015, **mid-**1990s.
-2. **With "ex-" (former), "self-" and "all-":** **ex-**president, **self-**discipline, **all-**inclusive.
-3. **To avoid a double vowel that would confuse:** **re-**enter, **co-**owner, **pre-**eminent (though "cooperate" and "coordinate" are often written solid; check your dictionary and style guide).
-4. **To avoid confusion with another word:** **re-**cover (cover again) vs recover; **re-**sign (sign again) vs resign; **re-**form (form again) vs reform.
+1. **Before a capital letter or number:** **pre**-Christian, **anti**-Nigerian, **post**-2015, **mid**-1990s.
+2. **With "ex-" (former), "self-" and "all-":** **ex**-president, **self**-discipline, **all**-inclusive.
+3. **To avoid a double vowel that would confuse:** **re**-enter, **co**-owner, **pre**-eminent (though "cooperate" and "coordinate" are often written solid; check your dictionary and style guide).
+4. **To avoid confusion with another word:** **re**-cover (cover again) vs recover; **re**-sign (sign again) vs resign; **re**-form (form again) vs reform.
 
 ### Numbers and fractions
 - Hyphenate compound numbers from twenty-one to ninety-nine when written in words: **twenty-one**, **forty-five**, **one hundred and thirty-two**.

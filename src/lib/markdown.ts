@@ -65,7 +65,8 @@ md.use({
 });
 
 export function renderMarkdown(src: string): string {
-  // Inside a quotation every new line is meant (Before, After, Headline...), so keep it as a line break.
-  const text = (src || "").replace(/^(> ?[^\s>|].*?) *$(?=\n> ?[^\s>|])/gm, "$1  ");
+  // Inside a quotation every new line is meant (Before, After, Headline...), so keep it as a line break
+  // (whether or not the writer ended it with a backslash).
+  const text = (src || "").replace(/^(> ?[^\s>|].*?)\\? *$(?=\n> ?[^\s>|])/gm, "$1  ");
   return md.parse(text, { async: false }) as string;
 }

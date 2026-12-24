@@ -16,6 +16,8 @@ Rules from the Draft 3 decisions (December 2026):
 
 Every writing course is to be upgraded, one course at a time, in this order. Batch 14 waits. See "Standard 2" in CLAUDE.md.
 
+Rows 1 to 37 and Batch 13 went live on 24 December 2026, before review. Row 38 is next.
+
 How: read the course; write an upgrade file and run `python3 scripts/upgrade-course.py <slug> <file>`; draw the pictures in `scripts/drawings/<slug>.py`; check quotations with `scripts/quote-check.py` and answer lengths with `scripts/longest.py`; build, check, look at every picture, commit.
 
 Done in every writing course on 22 December 2026: a memory chart, a midpoint review (except Speechwriting, which awaits its full rewrite) and a marking guide. Still needed in each course marked "to do": pictures in every lesson, practice answers, fairer quizzes, complete texts to study.
@@ -269,12 +271,12 @@ Department id: `rhetoric`
 
 | # | Course | Level | Size | Slug | Status |
 | --- | --- | --- | --- | --- | --- |
-| 13 | Petitions, Open Letters and Manifestos | Intermediate | Comprehensive | `petitions-open-letters-and-manifestos` | written |
-| 14 | Visual Rhetoric | Intermediate | Essential | `visual-rhetoric` | written |
-| 15 | Digital Rhetoric and Online Persuasion | Intermediate | Essential | `digital-rhetoric-and-online-persuasion` | written |
-| 16 | Advertising, Propaganda and Media Persuasion: Critical Analysis | Intermediate | Comprehensive | `advertising-propaganda-and-media-persuasion-critical-analysis` | written |
-| 17 | Rhetorical Analysis Essays | Intermediate | Essential | `rhetorical-analysis-essays` | written |
-| 18 | Political Rhetoric (non-partisan analysis) | Advanced | Comprehensive | `political-rhetoric` | written |
+| 13 | Petitions, Open Letters and Manifestos | Intermediate | Comprehensive | `petitions-open-letters-and-manifestos` | live |
+| 14 | Visual Rhetoric | Intermediate | Essential | `visual-rhetoric` | live |
+| 15 | Digital Rhetoric and Online Persuasion | Intermediate | Essential | `digital-rhetoric-and-online-persuasion` | live |
+| 16 | Advertising, Propaganda and Media Persuasion: Critical Analysis | Intermediate | Comprehensive | `advertising-propaganda-and-media-persuasion-critical-analysis` | live |
+| 17 | Rhetorical Analysis Essays | Intermediate | Essential | `rhetorical-analysis-essays` | live |
+| 18 | Political Rhetoric (non-partisan analysis) | Advanced | Comprehensive | `political-rhetoric` | live |
 
 ### Batch 14
 
