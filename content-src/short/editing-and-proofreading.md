@@ -4,8 +4,9 @@
 @level Intermediate
 @effort 3–4 hours a week
 @hours 30
+@standard 2
 @summary Edit other people's writing with skill and courtesy: the levels of editing, structural and line editing, copy-editing to a style sheet, checking facts and Scripture, and proofreading for print and screen.
-@about Every book, bulletin, report and article that readers trust has passed through an editor's hands. This course trains you to do that work for others. You will learn the levels of editing and how to agree which one a writer needs; how to read a manuscript as an editor and write a clear editorial report; how to fix structure, sharpen sentences and adjust tone without taking over the author's voice; and how to copy-edit to a house style, keep a style sheet, and check facts, quotations, Scripture references and permissions. The final module teaches proofreading as a disciplined method: separate passes, standard marks, PDF and print proofs, and editing for websites and social media. Throughout, you will practise the courtesy that makes authors trust you: clear queries, explained changes and respect for the writer's purpose. Examples come from Nigerian churches, publishers, schools, NGOs and offices, with international practice alongside. The capstone is a complete editing job on a real draft, with an edited text, a style sheet, author queries and a cover note.
+@about Every book, bulletin, report and article that readers trust has passed through an editor's hands. This course trains you to do that work for others. You will learn the levels of editing and how to agree which one a writer needs; how to read a manuscript as an editor and write a clear editorial report; how to fix structure, sharpen sentences and adjust tone without taking over the author's voice; and how to copy-edit to a house style, keep a style sheet, and check facts, quotations, Scripture references and permissions. The final module teaches proofreading as a disciplined method: separate passes, standard marks, PDF and print proofs, and editing for websites and social media. Throughout, you will practise the courtesy that makes authors trust you: clear queries, explained changes and respect for the writer's purpose. Examples come from Nigerian churches, publishers, schools, NGOs and offices, with international practice alongside. The capstone is a complete editing job on a real draft, with an edited text, a style sheet, author queries and a cover note. Every lesson has a chart, drawing or marked-up page, and three exercises with answers you open after trying. You will study Benjamin Franklin's complete story of a hatter whose friends edited his signboard, and a finished page of parish history, before and after, with every query the editor sent.
 @audience Church and ministry publications teams, campus fellowship editors, office staff who edit reports and letters, aspiring freelance editors and proofreaders, writers who edit for others, and teachers who mark extended writing.
 @prerequisites None: open to everyone. It builds on Self-Editing for Writers, and leads to Book Writing and Self-Publishing.
 @objectives
@@ -44,6 +45,8 @@ Publishers use slightly different names, but the work falls into recognisable le
 
 The order matters. There is no point perfecting commas in a chapter that will be cut. Big decisions come first; small ones come last.
 
+![Five small pages with a shaded area on each, from large to small. Developmental editing shades the whole book. Structural editing shades whole sections. Line editing shades a paragraph. Copy-editing shades single words. Proofreading shades one full stop.](/courses/editing-and-proofreading/how-close-you-look.svg "Each level looks more closely than the one before. Start far away.")
+
 ### Where the levels overlap
 In real work, especially in churches, schools and small organisations, one person often does several levels at once. That is fine, as long as you know which level you are working at and you do not slip into heavier editing than the author agreed to. Many editing disputes begin when a writer asked for a proofread and received a rewrite.
 
@@ -72,7 +75,19 @@ Now everyone knew what "edit it" meant.
 - Leaving it unclear who makes the final decision.
 
 ### Try it
-Choose a document someone has asked you, or might ask you, to edit: a report, a sermon handout, an article or a chapter. Write a six-line editing brief using the questions above. Then name the level you think it needs and give one reason.
+**1. Spot it.** Name the level: (a) "Chapter 6 should come before Chapter 2." (b) "The page number is missing on page 14." (c) "This sentence is clear, but it takes thirty words to say what ten could." (d) "Do we need a book on this at all?"
+
+**2. Fix it.** A message says, "Abeg help me look at my thesis, it's urgent, just small editing." Write three questions to ask before you say yes.
+
+**3. Write it.** Write a one-sentence brief for the last thing somebody asked you to check. It must name the level and the deadline.
+
+:::answers Try first, then open the answers
+1. (a) structural, (b) proofreading, (c) line editing, (d) developmental. If you spend a day on (b) and then agree to (a), the day is lost.
+2. Three good ones: "How many pages, and by what day?" "Do you want errors corrected, or do you want to know whether the argument works?" "Does your department allow an editor, and how much may one do?" The third protects both of you. *Small* means different things to different people.
+3. One good answer: "Copy-edit the four-page welfare report by Thursday noon, British spelling, changes tracked, and do not touch the figures." (Illustrative example.) Anybody could now tell whether the job had been done.
+:::
+
+**For your project:** Find your document, get the writer's permission in writing, and agree the brief.
 
 ### Key takeaways
 - Editing serves both the author and the reader.
@@ -104,6 +119,8 @@ Now read with questions:
 7. **Sentences:** are there recurring habits, such as long sentences, passive verbs or jargon?
 
 Look for **patterns**, not just single errors. "Most paragraphs open with a date" is more useful to an author than thirty separate comments.
+
+![A line graph of one reader's interest through a 60-page manuscript. It starts fairly high, dips at page 4 with the note who is Mr Okafor, falls low between pages 12 and 18 with the note a list of donations, leaps to its highest at page 22 with the note the best story in the book, and then settles at a middle level.](/courses/editing-and-proofreading/where-the-reader-woke.svg "Notes from a first reading, drawn as a line. The best page in the book is page 22. (Illustrative example.)")
 
 ### The editorial report
 For developmental or structural work, write an **editorial report** (sometimes called an editorial assessment or editorial letter). A clear structure is:
@@ -137,7 +154,19 @@ For short items such as a church notice, you may read twice in ten minutes. For 
 - Burying the biggest issue among small ones.
 
 ### Try it
-Take an article or chapter of 1,500 words or more. Read it once without marking and keep page-numbered reactions. Then write a short editorial report using the six sections in the table, with no more than three main priorities.
+**1. Spot it.** Look at the picture. If you could make only one suggestion to this author, what would it be?
+
+**2. Fix it.** An editor's report begins: "Your work contains many errors. The grammar is poor, and it is too long." Write a better first paragraph for the book in the picture.
+
+**3. Write it.** Read a page by somebody else without a pen in your hand. Afterwards, write down three moments: where you were interested, where you were lost and where you wanted to stop.
+
+:::answers Try first, then open the answers
+1. Open with the story on page 22. It costs the author nothing, since the words are already written, and it gives the reader a reason to go through pages 4 to 18.
+2. One good answer: "This is the story of a parish that began with seventeen people in a classroom, told by somebody who was there. On page 22, when the roof goes, I could not stop reading. My main suggestion is that readers should not have to wait so long to reach it." (Illustrative example.) It shows that you have read the book, and that you liked it. The author will now read page two of your report.
+3. If you found it hard not to pick up the pen, that is normal. The pen looks at sentences. Your job today was to look at the reader, and the reader was you.
+:::
+
+**For your project:** Do both readings of your document. Write the editorial report before you change a word.
 
 ### Key takeaways
 - Read the whole piece before changing anything.
@@ -185,6 +214,8 @@ After: "AU: Do you mean the building was completed in 1998 or that it was dedica
 ### Explaining your changes
 You need not explain every comma. But for any change that alters meaning, structure or voice, add a brief reason: "Moved this paragraph up so the reader meets Mama Grace before she speaks." Explanations teach the author, and authors who learn need less editing next time.
 
+![A paragraph by a village pastor with six changes made by a new editor. Two are kept: receive is corrected in spelling, and an unclear he becomes Elder Bako. Four are crossed out and marked stet: big big yams changed to large yams, the hoe does not lie changed to hard work is rewarded, we waited, we waited, we waited changed to we waited for some time, and my people changed to the community.](/courses/editing-and-proofreading/better-or-different.svg "Six changes. Two were better. Four were only different, and the pastor's voice went with them.")
+
 ### When authors disagree
 Sometimes an author rejects a change you believe is important. Respond calmly:
 
@@ -209,7 +240,19 @@ The second comment says the same thing, but it names a strength, explains the re
 - Giving way on matters of accuracy or integrity to avoid conflict.
 
 ### Try it
-Find three comments you have received or given on writing that were unhelpful. Rewrite each as a specific, neutral, helpful query of no more than 40 words.
+**1. Spot it.** The author wrote, "That year the rain forgot us." An editor changed it to "That year there was low rainfall." Better, or only different?
+
+**2. Fix it.** Rewrite as a query of forty words or fewer: "You keep contradicting yourself about how many children she had!!"
+
+**3. Write it.** An author replies, "I do not agree with your changes to paragraph three. I am a graduate of English." The paragraph has a wrong date in it, and one sentence you do not like. Write your answer.
+
+:::answers Try first, then open the answers
+1. Only different, and worse. *Forgot us* tells you what it was like to stand in that field. The new version could come from a weather office.
+2. One good answer: "AU: On page 6 Mrs Eze has four children, and on page 19 she has five. Was one born between the two scenes, or should the numbers match?" (28 words.) The author may have a perfectly good reason, and you have left room for it.
+3. One good answer: "Thank you. I have put your sentence back as it was. The date is a different matter: the minute book gives 1979 and the paragraph has 1997. Could you check it before Friday?" (Illustrative example.) You gave way on taste and held firm on fact. And you did not mention anybody's degree.
+:::
+
+**For your project:** Go through your changes with one question: better, or only different? Undo the second kind.
 
 ### Key takeaways
 - The author owns the work: you suggest; the author decides within the brief.
@@ -218,54 +261,54 @@ Find three comments you have received or given on writing that were unhelpful. R
 - Yield on taste; hold firm, graciously, on accuracy and integrity.
 
 ### Quiz
-? Which level of editing deals mainly with the order and proportion of chapters or sections?
-- Proofreading
+? The author asked for a proofread. You returned a rewrite. What went wrong?
+- You worked too quickly
+- You should have charged more
+- The author did not know the proper meaning of the word proofread
+* You worked at a level nobody had agreed to
+> Agree the level first, in the brief.
+? "Is this the right book for young mothers?" Which level is this?
+* Developmental
+- Structural
 - Copy-editing
-* Structural editing
-- Line editing
-> Structural editing moves, cuts and balances whole sections so the piece is in the right order and proportion.
-? Why should big editing decisions come before small ones?
-* Because there is no point correcting details in text that may be cut or moved
-- Because proofreading is less important than other work
-- Because authors prefer to see large changes first
-- Because copy-editing cannot be done on paper
-> Fixing commas in a chapter that will later be removed wastes time, so editors work from the big picture down.
-? Which question belongs in an editing brief?
-- What is the editor's favourite writing style?
-- How many errors did the author make last time?
-- Which font does the editor prefer?
-* Who has the final say on disputed changes?
-> The brief should settle in advance who decides when author and editor disagree.
-? What should an editor do on the first reading of a manuscript?
-- Correct every spelling error on each page
-* Read at normal speed as a reader and note reactions with page numbers
-- Rewrite the opening paragraph
-- Count the words in each chapter
-> The first read is for experiencing the piece as a reader would, so the big problems become clear.
-? What is the main advantage of identifying patterns rather than single errors?
-- It makes the editorial report longer
-* It helps the author fix a recurring problem throughout the text
-- It avoids the need to read the whole manuscript
-- It means the editor never needs tracked changes
-> One comment about a recurring habit is more useful than thirty separate corrections.
-? Which is the best opening for an editorial report?
-- A list of the worst errors
-- A statement of the editor's fees
-- A rewrite of the first chapter
-* A short summary of the piece's purpose and reader as the editor understands it
-> Opening with a summary shows that the editor understood the work and lets the author correct any misunderstanding early.
-? Which query is written in the most helpful way?
-* AU: Do you mean the hall was completed or dedicated in 1998? Page 3 gives 1997. Please confirm.
-- This is wrong.
-- Why would anyone write this?
-- Unclear!!
-> It is specific, neutral, brief and points the author to the exact problem.
-? When should an editor hold firm against an author's rejection of a change?
-- Whenever the editor prefers a different word
-- Whenever the author's sentences are long
-* When the issue concerns accuracy, law or the organisation's agreed standards
-- Never, because the author always decides everything
-> On taste the author decides; on accuracy, legal risk or agreed standards the editor should raise the matter clearly with whoever has final say.
+- Proofreading
+> It asks about the purpose and the reader, before any question of order.
+? You begin correcting commas on page 1. On page 40 you see that the first three chapters should go. What did you skip?
+- The style sheet
+* The first full reading
+- The spelling checker
+- The meeting at which the fee for the work should have been agreed
+> Read it all before you mark any of it.
+? Which note from a first reading is most useful?
+- "Good."
+- "Bad grammar throughout, as I expected."
+* "p. 12: I stopped caring who gave what"
+- "Boring!!"
+> It says where, and what happened to the reader.
+? An editorial report lists 41 problems. What will the author probably do?
+- Fix all of them in order
+- Thank you for being so thorough
+* Give up, or fix the easy ones
+- Ask for another report with the remaining problems in it
+> Two to four priorities can be acted on.
+? "The hoe does not lie," writes a farmer-pastor. What should you do?
+- Explain it in brackets
+- Change it to "Hard work pays"
+- Ask him for the source of the quotation and the page number
+* Leave it
+> It is his voice, and readers will understand.
+? Which is a good query?
+- "AU: Dates!!!"
+* "AU: Page 3 says 1997 and page 8 says 1998. Which?"
+- "AU: You are careless with dates."
+- "AU: Please check all the facts in the whole of this chapter again."
+> It points to the places, and can be answered in one word.
+? The author rejects your change to a sentence that is dull but correct. What now?
+* Let it stand
+- Change it anyway
+- Refuse to go on
+- Write to the publisher, and explain why the author is mistaken
+> Taste belongs to the author. Accuracy is another matter.
 
 # Structural and line editing | Fixing order and proportion, sharpening sentences, and adjusting tone.
 ## Structural editing | 1 Corinthians 14:40; Luke 1:3
@@ -318,6 +361,8 @@ The editor's reverse outline showed two problems. The examination results, the p
 
 The editor queried the author for the reasons behind the fee increase rather than inventing them.
 
+![Two lists joined by lines. The old order of the school report: reflections on education, staff changes, sports, examination results, fees. The new order: summary, examination results, fees, staff changes, sports, reflection. The line for examination results rises from fourth to second. The line for reflections falls from first to last. The summary has no line, because it is new.](/courses/editing-and-proofreading/what-moved.svg "What parents most want to know has moved up. Almost nothing was cut.")
+
 ### Presenting structural changes
 Structural changes are best proposed before you edit line by line. Send the author the reverse outline, the proposed new order and a short reason for each move. Once agreed, make the moves, then edit sentences in their new places.
 
@@ -329,7 +374,19 @@ Structural changes are best proposed before you edit line by line. Send the auth
 - Forgetting to check cross-references ("as we saw above") after moving material.
 
 ### Try it
-Make a reverse outline of a document of at least eight paragraphs. Mark repetitions, gaps and misplaced sections. Propose a new order in no more than six numbered lines, with one reason for each change.
+**1. Spot it.** Here is a reverse outline of a talk on malaria. (1) Mosquitoes breed in still water. (2) My childhood in Kano. (3) Sleep under a net. (4) Clear the water near your house. (5) Mosquitoes breed in still water. Find a repetition, and a line that is in the wrong place.
+
+**2. Fix it.** Put the talk in a better order. You may cut one line.
+
+**3. Write it.** Make a reverse outline of something you wrote last month: one line for each paragraph. Give each line a verb.
+
+:::answers Try first, then open the answers
+1. Lines 1 and 5 say the same thing. Line 2 may be a good opening, but it interrupts the argument where it stands.
+2. One good order: 2 (a childhood story in which somebody was ill), 1 (why mosquitoes come), 4 (clear the water), 3 (sleep under a net). Cause, then two things to do, ending with the one that can be done tonight.
+3. If you cannot find a verb for a paragraph, it may not be doing anything. "Explains why the date was changed" is a job. "Background" is not.
+:::
+
+**For your project:** Attach your reverse outline to the editorial report, with an arrow for anything you want to move.
 
 ### Key takeaways
 - Order is how readers follow thought; settle it before polishing sentences.
@@ -378,6 +435,25 @@ After:
 
 What changed: "There was the holding of" became an active verb; "a total number of… persons were attended to by" became "treated… people"; "It is important to note that" was cut; and the missing month was supplied, with a query: "AU: I've assumed May; please confirm the month." The vague "much joy" was left alone, with a second query: "AU: Can you add one thing you saw or heard that showed this joy?" A line editor may not invent the detail, however well it would read.
 
+### Study a complete story: the hatter's sign
+In 1776, Congress was cutting and changing the Declaration of Independence line by line, and its writer, Thomas Jefferson, had to sit and listen. Benjamin Franklin, who was sitting beside him, saw his face, and told him this. Jefferson wrote it down in 1818.
+
+> "'I have made it a rule,' said he, 'whenever in my power, to avoid becoming the draughtsman of papers to be reviewed by a public body. I took my lesson from an incident which I will relate to you. When I was a journeyman printer, one of my companions, an apprentice Hatter, having served out his time, was about to open shop for himself, his first concern was to have a handsome signboard, with a proper inscription. He composed it in these words "John Thompson, Hatter, makes and sells hats for ready money," with a figure of a hat subjoined. But he thought he would submit it to his friends for their amendments. The first he shewed it to thought the word "Hatter" tautologous, because followed by the words "makes hats" which shew he was a Hatter. It was struck out. The next observed that the word "makes" might as well be omitted, because his customers would not care who made the hats. If good & to their mind, they would buy by whomsoever made. He struck it out. A third said he thought the words "for ready money," were useless as it was not the custom of the place to sell on credit. Every one who purchased expected to pay. They were parted with, and the inscription now stood "John Thompson sells hats." "sells hats" says his next friend? "Why nobody will expect you to give them away. What then is the use of that word?" It was stricken out, and "hats" followed it,—the rather as there was one painted on the board. So his inscription was reduced ultimately to "John Thompson" with the figure of a hat subjoined.'"
+>
+> *Thomas Jefferson, anecdotes of Dr Franklin, sent to Robert Walsh, 4 December 1818. From The Works of Thomas Jefferson, edited by Paul Leicester Ford, volume 12, 1905 (public domain).*
+
+![Five signboards one below another, each shorter than the last. John Thompson, Hatter, makes and sells hats for ready money: 10 words. John Thompson makes and sells hats for ready money: 9. John Thompson sells hats for ready money: 7. John Thompson sells hats: 4. John Thompson: 2. A hat is painted on every board.](/courses/editing-and-proofreading/the-hatters-sign.svg "Ten words down to two. Which board would you have stopped at?")
+
+People laugh at the friends. But look again: every one of them gave a reason, and not one of the reasons is foolish. *Hatter* does repeat *makes hats*. That is why the story is useful to an editor.
+
+What went wrong?
+- **Nobody asked what the sign was for.** A sign must tell a stranger in the street that he can buy a hat here. "John Thompson sells hats", with the picture, does that.
+- **Each friend saw only one word.** Four small cuts, each sensible, made one large loss that nobody chose.
+- **"For ready money" was information.** It told customers not to ask for credit. A question to John might have saved it.
+- **The author agreed to everything.** Some authors will. That makes the editor more responsible, not less.
+
+Before you cut a word, ask what it is doing. Then, at the end, read the whole thing again and ask whether it still does its work.
+
 ### Editing writers of English as an additional language
 Many Nigerian writers think in Yoruba, Hausa, Igbo, Pidgin or another language and write in English. Their sentences may carry patterns from their first language ("He is having two children", "I am coming" meaning "I'll be back"). Correct these where readers outside the writer's community would be confused, but keep idioms and images that enrich the text and are understood. Never mock or lecture; simply make the correction and, if helpful, add a short note. The courses Nigerian English and World Englishes explain these patterns.
 
@@ -389,7 +465,19 @@ Many Nigerian writers think in Yoruba, Hausa, Igbo, Pidgin or another language a
 - Ignoring how paragraphs connect, and fixing only single sentences.
 
 ### Try it
-Take a 250-word passage written by someone else. Give it a medium line edit with tracked changes. Then write three short notes explaining your three most important changes.
+**1. Spot it.** At which of the five boards would you stop, and why?
+
+**2. Fix it.** Give this a medium line edit: "There was the conduct of an interview by the panel of the candidates numbering six in total. It should be noted that two were found to be suitable for appointment."
+
+**3. Write it.** Take a paragraph by somebody else. Cut it by a third. Then write one query about something you wanted to know and could not find.
+
+:::answers Try first, then open the answers
+1. The fourth, "John Thompson sells hats", is a good answer: a stranger can use it. The third is a good answer too, if John really is tired of people who ask for credit. The fifth is a man's name and a picture. The wrong answer is "the shortest".
+2. One good answer: "The panel interviewed six candidates and found two suitable." Nine words for thirty, and nothing is lost.
+3. The query matters more than the cut. "AU: What did she say when the roof fell in?" may bring back the best sentence in the piece.
+:::
+
+**For your project:** Do your line edit now. When you have finished, read the clean copy without looking at the original, and ask whether it still does its work.
 
 ### Key takeaways
 - Line editing serves meaning first, then flow, economy, precision and rhythm.
@@ -417,6 +505,8 @@ When the tone does not match, mark the passage and suggest a shift: "AU: This pa
 - **Anger:** capital letters, many exclamation marks, accusing questions.
 - **Preachiness:** moralising where the reader asked for information.
 - **Over-apology or anxiety:** "We are so very sorry to trouble you, if it is not too much…"
+
+![The church notice marked up. Attention in capitals with three exclamation marks: 1 shouting. Some people: 2 accuses everybody. Anyhow and unacceptable in capitals: 3 anger, with no reason given. Will be dealt with: 4 a threat, with nothing said about where to park instead.](/courses/editing-and-proofreading/four-faults-of-tone.svg "The facts are correct and so is the spelling. The notice still fails.")
 
 ### Sensitivity: people, groups and stories
 Editors protect readers and the people written about. Watch for:
@@ -451,7 +541,19 @@ Tone can drift. A report may open formally, turn chatty in the middle and end in
 - Imposing your own tone instead of the one that suits the reader.
 
 ### Try it
-Find a notice, email or letter whose tone is harsher, colder or more anxious than it needs to be. Rewrite it in 100–150 words to keep the message firm but gracious. List three changes you made and why.
+**1. Spot it.** One of these is firm **and** gracious. Which? (a) "Late forms will not be accepted after Friday, because the bus must be paid for on Saturday." (b) "We are so sorry to trouble you, but if you don't mind, could you perhaps try to send the form?" (c) "Those who like to be late should stay at home."
+
+**2. Fix it.** "As usual, the village people came late and ate everything." This is from a report on a wedding outreach. Keep the facts that matter.
+
+**3. Write it.** Write a notice of forty words or fewer telling choir members that anybody who misses two rehearsals will not sing on Sunday. They should finish reading it without feeling insulted.
+
+:::answers Try first, then open the answers
+1. (a). It says no, and it says why. (b) is so gentle that nobody will act on it. (c) insults even those who are early.
+2. One good answer: "Most guests from Gidan Mangoro arrived after two, because the bridge was under water. The food ran out by three." (Illustrative example.) The first version blamed people for a flood. You will need to query the author for the real reason. Do not invent one.
+3. One good answer: "Dear choir, from June, only those who attended both rehearsals in the week will sing on Sunday. We need every voice to know its part. If something keeps you away, please call Sister Ruth before the rehearsal." (Illustrative example.) Thirty-seven words, with a rule, a reason and a way out.
+:::
+
+**For your project:** Read your document once for tone only. Mark any paragraph that sounds like a different person.
 
 ### Key takeaways
 - Tone must suit the reader and the purpose.
@@ -460,54 +562,54 @@ Find a notice, email or letter whose tone is harsher, colder or more anxious tha
 - Gracious does not mean weak: keep necessary truths, and say them with grace.
 
 ### Quiz
-? What is a reverse outline?
-- An outline written before the first draft
-- The author's original plan, read backwards
-- A table of contents for the printed book
-* A list made after reading, showing what each section says and does
-> A reverse outline is made from the existing draft and exposes repetition, gaps and wrong order.
-? A report's main finding appears on page 31 of 40. What structural problem is this?
-- A weak ending
-- A gap
-* A buried lead
-- Over-familiar tone
-> When the most important point appears late, readers may never reach it.
-? When should structural changes be proposed?
-- After proofreading is complete
-* Before detailed line editing begins
-- Only if the author asks twice
-- After the book is printed
-> Settling the structure first avoids polishing sentences that will be moved or cut.
-? What should an editor do when an argument has a missing step?
-* Query the author to supply the missing step
-- Write the missing material and present it as the author's
-- Delete the whole argument
-- Ignore it, since structure is not the editor's concern
-> Editors identify gaps but should not invent content; the author must supply it.
-? Which line-editing weight suits most church, NGO and office documents?
-- Light, correcting only obvious errors
-- None, because these documents do not need editing
-* Medium, fixing unclarity, wordiness and weak transitions
-- Heavy, rewriting most sentences
-> A medium edit improves clarity and flow without overriding the author.
-? Which revision best shows the "known before new" principle?
-* The committee met in March. Its first decision was to repair the roof.
-- In March there was a meeting. Repairs to the roof were decided.
-- Roof repairs: decided. Committee: met, March.
-- A decision about the roof was what the committee made when it met in March.
-> The second sentence starts with "Its", linking back to the committee, before giving new information.
-? How should an editor handle Nigerian English patterns in a text for international readers?
-- Leave everything, since correction is disrespectful
-- Mock the patterns in comments so the author remembers
-- Rewrite the whole text in formal academic English
-* Correct patterns that would confuse readers while keeping idioms and images that are understood
-> The editor clarifies for the reader while respecting the writer's voice and culture.
-? Which change best improves the tone of an angry church notice?
-- Adding more capital letters for emphasis
-* Giving the reason for the request and a practical solution
-- Removing the message entirely
-- Adding a Bible verse that condemns the offenders
-> Explaining why and offering a solution keeps the message firm but gracious.
+? In a reverse outline, two lines say the same thing. What does that suggest?
+- The point is important, and should be made again
+- The outline is wrong
+- A third paragraph is needed, so that the point becomes clear
+* Two paragraphs should probably be one
+> Repetition shows up when each paragraph is one line.
+? A fee increase is announced on the last page of a report. What is the structural problem?
+- The fee is too high
+- The page has no heading
+* The reader's most urgent news comes last
+- Fees should be discussed only in a private letter to each of the parents
+> Put what matters most where it will be read.
+? Which advice of the hatter's friends contained useful information for customers that was then lost?
+- To cut "Hatter"
+- To cut "makes"
+* To cut "for ready money"
+- To cut the picture of the hat that was painted on the board
+> It told buyers that there was no credit. (Nobody cut the picture.)
+? What should somebody have asked before the first cut to the sign?
+* What must this sign do?
+- How much does each word cost?
+- Is "Hatter" correctly spelt?
+- How many friends has John Thompson, and are they all agreed?
+> Every cut should be tested against the purpose.
+? "The committee met. A decision was taken. It was about water." What does this need most?
+- Longer words
+* Joining
+- A quotation
+- More facts about the members of the committee and their names
+> "The committee met and decided to repair the well."
+? You are line-editing a report and would like it to say "forty children cheered". The author wrote "there was joy". What may you do?
+* Ask whether anybody cheered
+- Write it, since it is probably true
+- Write "many children cheered"
+- Write it in brackets, so that the author will notice it later on
+> An editor may not invent. A query may bring something better.
+? "Even a child knows this." What is wrong with the tone?
+- It is too formal
+- It is too short
+- It praises children more than it praises the adults who will read it
+* It looks down on the reader
+> Whoever did not know it now feels foolish.
+? A testimony names a neighbour and says that he steals. Nobody has been to court. What must you do?
+- Correct the spelling of his name
+* Flag it: it could harm him, and the publisher
+- Move it to the end
+- Make it stronger, because the truth should not be hidden
+> Statements that damage a real person need proof, and the decision is not yours alone.
 
 # Copy-editing | Correctness, consistency, house style and checking what the text claims.
 ## The copy-editor's checklist | Nehemiah 8:8; Proverbs 22:20-21
@@ -557,6 +659,8 @@ After:
 
 Changes: *it's* to *its*; *at Ibadan* to *in Ibadan*; date style to the house format; comma splice joined with "and"; "youths" to "young people" (house style); "vs" format to the standard Bible reference; "Pst." spelt out to match the first mention; British spelling *baptised*. Query added: "AU: Is 52 the total including leaders? The programme says 60 registered."
 
+![The retreat paragraph with nine numbered corrections: 1 it's to its, 2 at Ibadan to in Ibadan, 3 14th to 16th to 14 to 16, 4 comma splice mended with and, 5 youths to young people, 6 vs to a colon, 7 Pst. to Pastor, 8 baptized to baptised, 9 a query about the number 52.](/courses/editing-and-proofreading/nine-in-three-sentences.svg "Three sentences, eight corrections and one question. The question may matter most.")
+
 ### Where to check when unsure
 No copy-editor remembers every rule. Keep a small set of trusted references beside you: a good dictionary for the variety of English you are using (for British English, an Oxford or Collins dictionary), the house style or a recognised style guide, and the Bible version named in the text. When a dictionary and your memory disagree, trust the dictionary, and add the answer to your style sheet so you need not look it up twice.
 
@@ -568,7 +672,19 @@ No copy-editor remembers every rule. Keep a small set of trusted references besi
 - Making the same correction inconsistently across the text.
 
 ### Try it
-Copy-edit a 300-word passage from a newsletter, report or bulletin. Work in the four passes described above. Record how many changes you made in each pass and write at least two author queries.
+**1. Spot it.** Error or style choice? (a) "But nobody came." (b) "The team have there own bus." (c) "This is the man I spoke to." (d) "Neither of the boys were hurt."
+
+**2. Fix it.** Copy-edit, and send one query: "The programme will hold on 31st November, 2026 at 10 AM prompt. The guest speaker Dr. Mrs Bassey will speaks on 'Marriage', 'Money' and 'Prayer' in her four lectures."
+
+**3. Write it.** Copy-edit a real notice from a wall or a phone. Count how many changes were errors and how many were your taste.
+
+:::answers Try first, then open the answers
+1. (a) style, (b) error (*their*; *the team have* is acceptable in British English), (c) style, (d) error in formal writing (*was*).
+2. One good answer: "The programme will take place on [date] November 2026 at 10 a.m. The guest speaker, Dr (Mrs) Bassey, will speak on 'Marriage', 'Money' and 'Prayer' in her four lectures." Query: "AU: November has thirty days. Is it Monday 30 November? And there are four lectures but three titles. What is the fourth?" A copy-editor who only mended the grammar would have sent two hundred people out on a day that does not exist.
+3. If more than a quarter were taste, undo them. The writer will trust the others more.
+:::
+
+**For your project:** Copy-edit in four passes, and keep a count for each. The counts will go into your cover note.
 
 ### Key takeaways
 - Copy-editing makes the text correct and consistent so nothing distracts from the sense.
@@ -634,8 +750,22 @@ In a 120-page Christian living book, an editor found *Holy Spirit* 84 times, *Ho
 - Writing a house style so long that nobody uses it.
 - Keeping the style sheet to yourself instead of passing it on.
 
+![Bars showing how often one book used each name. Holy Spirit 84 times, Holy Ghost 31, Spirit of God 22. After the author's answer: Holy Spirit in his own text, Holy Ghost only inside quotations from the King James Version.](/courses/editing-and-proofreading/count-before-you-ask.svg "Count first, then ask. A number helps the author to see the question.")
+
 ### Try it
-Create a one-page style sheet for a document you are editing or have recently read. Include at least four sections and fifteen entries. Then write a five-point house style for a real church, school or organisation that has none.
+**1. Spot it.** How many decisions does a style sheet need for this sentence? "Rev. Mrs. Okoro met 12 women at 4pm on the 3rd of May in Ile Ife."
+
+**2. Fix it.** A bulletin has *Bro. Tunde*, *Brother Tunde*, *Bro Tunde* and *Mr Tunde Alao*, all for one man. Write the style sheet entry that ends the matter.
+
+**3. Write it.** Open anything your church, school or office has published. Find three things that are done in two ways. Write one rule for each.
+
+:::answers Try first, then open the answers
+1. At least five: *Rev.* or *Revd*, with or without a full stop; *12* or *twelve*; *4pm*, *4 pm* or *4 p.m.*; the form of the date; *Ile-Ife* with its hyphen. The hyphen is a fact and the rest are choices, but write all of them down.
+2. One good entry: "Alao, Tunde: *Brother Tunde Alao* at first mention, then *Brother Tunde*. No abbreviation in running text." It tells the next person what to do the second time.
+3. One good set: "Say *10am*, not *10:00 AM*. Say *Bible study*, small s. Write phone numbers as 0800 000 0000." Three rules are enough to begin a house style. Add one whenever somebody asks.
+:::
+
+**For your project:** Your style sheet should have twenty entries by the time you finish. Start with every name in the document.
 
 ### Key takeaways
 - A house style settles form for an organisation; a style sheet records decisions for one project.
@@ -690,6 +820,8 @@ Christian publications must quote the Bible accurately. "Ye shall not add unto t
 
 Query anything that may need permission. Do not assume that "it is on the internet" means "it is free to use". Copyright Basics for Every Writer explains the principles.
 
+![A devotional paragraph with five claims numbered and a verdict for each. 1 John 3:17, For God so loved the world: wrong verse, it is 3:16. 2 Over 70 per cent of young Nigerians: no source, query. 3 As the Bible says, God helps those who help themselves: not in the Bible. 4 In 1807 Britain passed a law against the slave trade: correct. 5 A verse of a modern song, eight lines: needs permission.](/courses/editing-and-proofreading/five-claims-checked.svg "One short paragraph, five things to check, and one of them right.")
+
 ### Worked example: a fact query
 A draft devotional stated: "Over 70% of Nigerian youths now read the Bible daily on their phones." The editor queried: "AU: Could you give the source for this figure? If we can't find one, I suggest: 'Many young Nigerians now read the Bible on their phones.' That keeps the point without a figure we can't support." (Illustrative example.)
 
@@ -712,7 +844,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Changing a doubtful fact silently instead of querying it.
 
 ### Try it
-Take a sermon handout, devotional or article with at least five Bible references and two other quotations. Check every reference and quotation. Write a short report listing what you checked, what you found, and the queries you would send.
+**1. Spot it.** Which of these must you check, and which may you trust? (a) "Water boils when it is heated enough." (b) "As Spurgeon said, 'Prayer moves the hand that moves the world.'" (c) "Money is the root of all evil (1 Timothy 6:10)."
+
+**2. Fix it.** Correct (c), and write the query you would send with it.
+
+**3. Write it.** Take any page with three Bible references on it. Look each one up. Write what the page says and what the verse says.
+
+:::answers Try first, then open the answers
+1. (a) needs nothing. (b) needs a source: sayings like this are passed round with several names on them, and you may not find it in anything Spurgeon published. (c) must be checked, because one important word is missing.
+2. "For the love of money is the root of all evil" (1 Timothy 6:10, KJV). Query: "AU: The verse speaks of the *love* of money, so I have restored the words. Does your next paragraph still follow? It seems to argue against money itself." A corrected verse may leave the argument with nothing to stand on. Tell the author.
+3. If all three were right, you have a careful author. Check the fourth anyway.
+:::
+
+**For your project:** Make your list of everything checked: the item, where you looked, and what you found. "Not found" is a result.
 
 ### Key takeaways
 - Notice inconsistencies, query doubtful claims and check easily verifiable facts.
@@ -721,54 +865,54 @@ Take a sermon handout, devotional or article with at least five Bible references
 - Flag material that may need permission or credit; never assume online content is free to use.
 
 ### Quiz
-? Which task belongs to copy-editing rather than structural editing?
-- Moving a chapter to the front of the book
-* Making the spelling of names consistent throughout
-- Cutting a long section on church history
-- Deciding whether the book should be two books
-> Copy-editing deals with correctness and consistency at the level of words, names and numbers.
-? Why do many copy-editors work in several passes?
-- Because publishers pay more for each pass
-- Because authors require it by law
-- Because computers cannot check spelling
-* Because trying to notice everything at once leads to missed errors
-> Focusing on one kind of problem at a time catches more errors.
-? Which of these is a style choice rather than an error?
-* Beginning a sentence with "But"
-- "Their going to church tomorrow"
-- "Each of the students have a Bible"
-- Two full sentences joined only by a comma
-> Beginning with a conjunction is a matter of style; the others are errors.
-? What is the difference between a house style and a style sheet?
-- They are the same thing
-- A style sheet is longer than a house style
-* A house style covers an organisation's work; a style sheet records decisions for one project
-- A house style is only for books; a style sheet is only for articles
-> House styles set general rules; a style sheet records the specific decisions made in one project.
-? When should an editor start the style sheet?
-- After the whole text has been edited
-- Only if the author requests it
-- When the proofreader asks for it
-* From the first page of editing
-> Starting at the beginning ensures every decision is recorded and applied consistently.
-? An author uses KJV wording but gives an NIV reference label. What should the editor do?
-- Change the wording to NIV without telling the author
-- Remove the verse
-* Query which version is intended and label it correctly
-- Leave it, since readers will not notice
-> Version mismatches must be queried and labelled accurately, not silently changed.
-? A draft quotes a well-known preacher, but no source can be found. What is the best response?
-- Keep the quotation since it sounds like him
-* Query the author for the source and suggest paraphrasing without attribution if none is found
-- Attribute it to a different preacher
-- Change the wording so it becomes the author's own idea without credit
-> Misattributed quotations damage trust; if no source exists, paraphrase without attribution.
-? Which item most clearly needs a permissions query?
-* Several verses of a modern worship song's lyrics
-- A phrase the author invented
-- The author's own photograph of the church
-- A sentence that names the KJV
-> Song lyrics are protected by copyright, so their use needs checking.
+? "Its" or "it's": "The bank changed ___ hours."
+- it's
+- its'
+* its
+- it is
+> Belonging to it: no apostrophe.
+? A colleague changes every "But" at the start of a sentence to "However". What is he doing?
+- Correcting an error
+* Changing a style choice into another
+- Following the grammar of formal English
+- Making the text shorter
+> Beginning with But is not an error.
+? You find 46 uses of "programme" and must change it to "program" for an American reader. Which should stay?
+* The one in the title of a British book
+- The one in the first sentence
+- The ones in headings
+- All those which refer to a programme that took place in Nigeria
+> Titles and quotations keep their own spelling.
+? When should you start a style sheet?
+- When the proofs arrive
+- When the author asks for one
+* On page one
+- After the second mistake in the same name
+> Every decision you make once should not have to be made twice.
+? The house style says "10am". The author likes "10 A.M.". The booklet is for the organisation. Which do you use?
+- The author's
+* The house style
+- Both, on alternate pages
+- Neither, but write "ten o'clock in the morning" wherever it occurs
+> On matters of form, the organisation's style usually wins.
+? "God helps those who help themselves (Proverbs 3:5)." What is the main problem?
+- The colon
+- The verse is too long
+- It should be printed in italics, as all quotations are
+* These words are not in the Bible
+> Look the verse up, and query it kindly.
+? A writer has copied two verses of a new worship song into a booklet for sale. What do you ask?
+* "Do we have permission?"
+- "Is it in the right key?"
+- "Could we have the chorus as well?"
+- "Is the name of the singer spelt correctly at the end of it?"
+> Credit is not permission.
+? You cannot find a source for a striking statistic. What is the best repair?
+- Leave it, with "reportedly"
+- Round it to the nearest ten
+- Put "according to experts" in front of the figure
+* Ask the author, and offer a sentence without it
+> The point can often survive without a number.
 
 # Proofreading | The final check on page proofs, PDFs and screens.
 ## A proofreading method | Proverbs 25:2; Luke 1:3
@@ -812,6 +956,8 @@ Sometimes you proofread **against copy**: comparing the proof with the edited ma
 ### Worked example: errors a proof can hide
 A Sunday programme proof for a church in Abeokuta looked clean at first reading. The proofreader's passes found: (1) "Offerring" in a heading, missed because headings are skimmed; (2) the second reading listed as Psalm 23 in the order of service but Psalm 32 in the reading box; (3) the phone number for the counselling desk with one digit missing; (4) the date given as Sunday 15 March when 15 March fell on a Saturday that year. (Illustrative example.) None was found by reading for meaning; all were found by checking items separately.
 
+![The proof of a Sunday programme with four places circled and numbered. 1 the heading Offerring, with a double r. 2 Psalm 23 in the order of service and Psalm 32 in the reading box. 3 a phone number with ten digits. 4 Sunday 15 March 2025, which was a Saturday.](/courses/editing-and-proofreading/four-on-one-page.svg "Read quickly, it looks clean. Each of the four was found by a pass that looked for one thing.")
+
 ### Proofreading checklists
 Experienced proofreaders keep a checklist for each kind of job: a church programme, a book, a website, a flyer. Each time an error escapes into print, they add a line to the list. Over time, the checklist becomes a record of your organisation's typical mistakes, such as a pastor's name always misspelt or the wrong year in the footer, and it protects every future publication.
 
@@ -823,7 +969,19 @@ Experienced proofreaders keep a checklist for each kind of job: a church program
 - Proofreading for hours without a break.
 
 ### Try it
-Proofread a printed church programme, school newsletter or brochure using all five passes. List every error you find, and note which pass found it.
+**1. Spot it.** Three errors are hiding here: "The the harvest thanksgiving will begin at 10am. Please bring you gifts to the alter before 9.45am."
+
+**2. Fix it.** At proof stage you find a sentence that is dull but correct, a heading in the wrong size, and a chapter with no page 47. Which do you mark?
+
+**3. Write it.** Write a checklist of six lines for one thing your group publishes often. Begin each line with a verb.
+
+:::answers Try first, then open the answers
+1. *The the*, *you* for *your*, and *alter* for *altar*. The last two are real words, so the spell checker is content. Did you also wonder whether gifts should come before the service begins? That is a query and not an error.
+2. The heading and the missing page. The page is urgent: telephone, do not write. Leave the dull sentence alone. Its time was three weeks ago.
+3. One good list for a church programme: "Match the day to the date. Count the digits in every phone number. Read the headings backwards. Look up every reading. Say every name aloud. Ask one person who has not seen it." (Illustrative example.)
+:::
+
+**For your project:** Proofread a page of your final text in five passes. Write down what each pass found.
 
 ### Key takeaways
 - Proofreading catches errors in the final layout; it is not editing.
@@ -852,6 +1010,8 @@ This system means the designer can scan the margins and never miss a correction.
 | Close up space | Linked curves between letters | The close-up mark |
 
 You do not need to memorise every symbol, but you should know the common ones and use them consistently. When in doubt, add a short written note.
+
+![Three lines of a proof with marks in the text and in the margin. In line one a caret stands between of and church, and the margin says the. In line two one e in seperate is struck through, and the margin says a. In line three the doubled word is is struck through, and the margin has the delete sign. Each margin note ends with a stroke.](/courses/editing-and-proofreading/two-places-for-each-mark.svg "The mark in the text says where. The mark in the margin says what.")
 
 ### Marking PDFs
 Most proofs now arrive as PDFs. PDF readers offer comment tools such as sticky notes, highlight, strike-through, insert text and replace text. Good practice:
@@ -896,7 +1056,19 @@ For larger jobs, keep a list of the corrections you marked. When the revised pro
 - Not checking the revised proof against the corrections list.
 
 ### Try it
-Take a one-page PDF (a flyer, programme or form). Mark at least eight corrections using a PDF reader's insert, replace and strike-through tools. Then write the same eight corrections as a numbered list that a designer could follow without seeing your marks.
+**1. Spot it.** Which note could a designer follow without telephoning you? (a) "Check spelling, page 3." (b) "Page 3, line 8: change *principle* to *principal*." (c) "Page 3 is not good."
+
+**2. Fix it.** Turn these into clear corrections: "date??" (the page says 5 July and should say 6 July), and "logo ugly" (it has been stretched sideways).
+
+**3. Write it.** Write five numbered corrections for any printed page near you, even if the errors are small. Give the page, the line, the old words and the new.
+
+:::answers Try first, then open the answers
+1. (b). The page, the line, the old and the new. Nothing is left to guess.
+2. "Page 1, line 4: change *5 July* to *6 July*." "Page 1, logo: it has been stretched. Please use the original proportions." *Ugly* tells the designer that you are unhappy. *Stretched* tells her what to do.
+3. Test them on a friend. Give your friend the list and the page, and say nothing. If you are asked a question, that correction needs rewriting.
+:::
+
+**For your project:** Mark your proof page, then write the same corrections as a list. The two should agree exactly.
 
 ### Key takeaways
 - Every correction needs a clear mark in the text and an instruction the designer cannot misread.
@@ -964,6 +1136,8 @@ A campus fellowship drafted this WhatsApp broadcast: "Join us for Fresh Fire 202
 
 The proofreader's checks found: 17th was a Saturday that month; the phone number had ten digits instead of eleven; the guest minister used "Rev. Dr" on his own materials; and "Main Auditorium" needed the campus name for visitors. The corrected broadcast went out once, correctly, instead of three times with corrections.
 
+![A calendar for October 2026 with the 17th circled. It falls in the Saturday column. Beside it, the words of the broadcast: this Sunday 17th. An arrow shows that Sunday is the 18th.](/courses/editing-and-proofreading/sunday-the-seventeenth.svg "Ten seconds with a calendar. Half the visitors would have come on the wrong day.")
+
 ### Accessibility checks
 Many readers use phones with large text settings, and some use screen readers. Check that text is large enough to read without zooming, that colour is not the only way information is shown, that link text says where it leads ("Register for the retreat" rather than "click here"), and that videos have captions where possible. Accessible text serves everyone, not only people with disabilities.
 
@@ -975,7 +1149,19 @@ Many readers use phones with large text settings, and some use screen readers. C
 - Changing significant errors silently after publication.
 
 ### Try it
-Proofread a web page, email or flyer from your church, school or organisation. Use the relevant checklist above. Write up what you found and draft a short, honest correction notice for the most serious error.
+**1. Spot it.** A flyer says: "Night of Worship, Friday 14 August 2026, 10pm–5am, Kings Hall. Tel: 0801 234 567." Two things need checking at once, and one important fact is missing for a visitor. What are they?
+
+**2. Fix it.** The flyer has gone to 300 people with the wrong phone number. Write the correction, in thirty words or fewer.
+
+**3. Write it.** Write alt text (a description for somebody who cannot see it) for a photograph on your phone. Use one sentence, and do not begin "Picture of".
+
+:::answers Try first, then open the answers
+1. The phone number has ten digits. The day must be matched with the date (14 August 2026 is a Friday, so that is right, but you had to look). A visitor needs the street and the town. There may be many King's Halls, and this one has lost its apostrophe.
+2. One good answer: "Correction: the number for Friday's Night of Worship is 0801 234 5678. The last digit was missing. Everything else is the same. Please pass this on." (26 words.) It says what was wrong and what is right, and that nothing else has moved.
+3. One good answer: "Three women in blue lappas carry a sewing machine up the steps of a church." (Illustrative example.) Somebody who cannot see it now knows why you kept it.
+:::
+
+**For your project:** If your document will be read on a phone, open it on one. Mark what changes.
 
 ### Key takeaways
 - Screen text spreads fast; check it before it goes out.
@@ -984,54 +1170,54 @@ Proofread a web page, email or flyer from your church, school or organisation. U
 - Correct significant errors openly after publishing, and update your checklist.
 
 ### Quiz
-? What is the main difference between proofreading and editing?
-- Proofreading happens before the first draft
-- Proofreading improves the author's style
-* Proofreading catches errors in the final layout rather than improving style
-- Proofreading is only done by computers
-> At proof stage, text has been edited and laid out, so the proofreader's job is to catch errors.
-? Why do writers often miss errors in their own text?
-* Because the mind fills in what it expects to see
-- Because spelling rules change frequently
-- Because errors are only visible in print
-- Because proofreading requires special software
-> Familiarity with the text makes the brain read what it expects rather than what is there.
-? Which proofreading pass checks running headers and the contents page?
-- The text pass
-- The special items pass
-- The final look
-* The navigation pass
-> The navigation pass checks page numbers, headers and the contents page against the actual pages.
-? What does "stet" mean on a proof?
-- Delete this word
-* Let the original text stand
-- Start a new paragraph
-- Insert a space
-> "Stet" is Latin for "let it stand" and cancels an earlier mark.
-? Which PDF comment is most useful to a designer?
-- "Fix this."
-* "Line 3: change recieve to receive."
+? At proof stage you think of a more beautiful opening sentence. What do you do?
+- Put it in quietly
+* Nothing
+- Telephone the printer
+- Send it to the author, and ask for the whole page to be set again
+> Proofreading catches errors. Improving belongs to an earlier stage.
+? Why are errors in headings so often missed?
+- Headings have no errors
+* The eye jumps over them to the text
+- They are in a foreign type
+- Designers do not allow anyone to change them after the first proof
+> Give headings a pass of their own.
+? A programme says "Sunday 15 March 2025". What will show you the error?
+- A dictionary
+- The spelling checker
+* A calendar
+- Reading the sentence aloud several times, slowly and with care
+> 15 March 2025 was a Saturday.
+? What do dots under a word and "stet" in the margin mean?
+- Delete it
+- Make it bold
+* Leave it as it was
+- Put it in another language, such as Latin
+> Stet means "let it stand".
+? Which PDF comment will give the designer the least trouble?
 - "Spelling?"
-- "This page has some problems."
-> It says exactly where the error is and exactly what to change.
-? What should you check on a printer's proof that you might not see in a PDF?
-- Whether the author's argument is persuasive
-- Whether the chapters are in the right order structurally
-- Whether the book has a good title
-* Colours, trimming, page order and image sharpness on the actual paper
-> A printed proof shows how colour, paper, trimming and binding actually turn out.
-? Before sending an email newsletter, what step catches broken merge fields?
-* Sending a test email to yourself and one other person
-- Changing the subject line
-- Adding more images
-- Asking the readers afterwards
-> A test email shows exactly what recipients will see, including personalisation fields.
-? A flyer with the wrong date has been widely shared. What is the best response?
+- "There is a mistake in this paragraph."
+- "Please go through the page again and correct whatever is wrong."
+* "Line 3: *recieve* → *receive*"
+> One correction, exact words, no guessing.
+? The corrected proof comes back. What must you check besides your own corrections?
+- The price
+- The designer's name
+- The first chapter only, because that is where most errors are
+* The lines around them
+> Every correction can cause a new error beside it.
+? "Dear [FIRST_NAME]," arrives in 4,000 inboxes. Which check was left out?
+* Sending a test email first
+- Checking the spelling
+- Asking a lawyer
+- Reading the newsletter aloud to the members of the committee
+> A test shows the merge fields as a reader will see them.
+? A flyer with the wrong venue has been shared 200 times. What is best?
+* Post a clear correction that says what was wrong
 - Delete it and say nothing
-- Wait for people to notice
-* Correct the original and post a clear correction
-- Blame the designer publicly
-> Open, prompt correction protects readers and builds trust.
+- Change the venue of the event
+- Wait to see how many people telephone to ask about it
+> Copies remain. Only a correction can follow them.
 
 # Editing in practice | Tools, different kinds of text, and working as an editor.
 ## Tools and tracked changes | Proverbs 24:3-4; 1 Corinthians 14:40
@@ -1072,6 +1258,8 @@ Find and Replace is powerful but dangerous. Replacing every "Rev" with "Revd" wi
 
 Search is excellent for checking consistency: search for both "e-mail" and "email", both "Holy Ghost" and "Holy Spirit", or for double spaces.
 
+![A list of words that contain the letters rev, with what Replace All would do to each. Rev. Okon becomes Revd Okon: wanted. Revelation becomes Revdelation, reverence becomes revderence, and prevent becomes prevdent. Only the first was wanted.](/courses/editing-and-proofreading/replace-all.svg "One click, one correction, and three new errors. Use whole word and match case.")
+
 ### Spelling and grammar checkers
 Built-in checkers and online tools catch many typos. But they:
 
@@ -1096,7 +1284,19 @@ Not every author uses a computer comfortably. Some older ministers and writers p
 - Pasting confidential documents into online tools without permission.
 
 ### Try it
-Take a 500-word document. Turn on tracked changes, make at least ten edits and three comments, then create a clean copy. Name both files with a clear version pattern. Use Find to check the consistency of two terms.
+**1. Spot it.** You must change *mass* to *Mass* in a church magazine. Which of these would Replace All damage, if you forget the whole-word option? (a) "a massive crowd" (b) "Mass will begin at six" (c) "massage oil"
+
+**2. Fix it.** An author's folder holds *book.docx*, *book new.docx*, *book new FINAL.docx* and *book FINAL use this one.docx*. Rename them so that a stranger would know the order.
+
+**3. Write it.** Edit any 200 words with tracked changes on. Then accept all the changes and read the result aloud. What did you miss?
+
+:::answers Try first, then open the answers
+1. (a) and (c) would become *Massive* and *Massage*. (b) is what you wanted.
+2. First ask the author which is the latest. Then: *Book_v1_author.docx*, *Book_v2_author.docx*, *Book_v3_author.docx*, *Book_v4_author.docx*. Keep all four, and put your own work in *v5*. A date in the name helps too. The word *final* does not.
+3. Tracked changes hide things: a doubled space, a missing word where two edits meet, a sentence with two verbs. Always read the clean copy.
+:::
+
+**For your project:** Check that tracking was on from your first change. Save the clean copy under its own name.
 
 ### Key takeaways
 - Turn tracking on first, make small separate changes and put explanations in comments.
@@ -1133,6 +1333,8 @@ Before: "So I want us to look at, look at this word, beloved, this word 'abide',
 
 After: "Look at the word *abide*. In John 15:4 Jesus says, 'Abide in me, and I in you.'"
 
+![A forty-minute sermon drawn as bars. Spoken: 4,800 words, of which teaching 2,300, stories 900, repeated phrases 1,100, calls to the congregation 500. Printed: 2,600 words, of which teaching 1,900, stories 700. Repeated phrases and calls are gone.](/courses/editing-and-proofreading/from-pulpit-to-page.svg "What a voice needs, a page may not. (Illustrative figures.)")
+
 ### Editing material by and for the young
 Children's and youth material needs special care: language suited to the age, illustrations that match the text exactly, positive models of behaviour, and no content that frightens or confuses. Writing for Children covers the craft. The editor checks reading level, consistency between words and pictures, and anything that could mislead a young reader.
 
@@ -1157,7 +1359,19 @@ Many texts come with external rules: a journal's author guidelines, a funder's p
 - Forgetting that pictures in children's books are part of the text.
 
 ### Try it
-Choose two different kinds of text from the table. For each, write the five editing priorities you would set before you began. Then edit 200 words of one of them.
+**1. Spot it.** For which of these must you not improve the style, even if you could? (a) a land agreement, (b) a newsletter, (c) a testimony, (d) the minutes of a meeting that have already been signed.
+
+**2. Fix it.** Prepare for print, keeping the preacher's voice: "He was a carpenter. Somebody say carpenter! A car-pen-ter! He knew, he knew wood, my brothers. He knew what a tree can become."
+
+**3. Write it.** Write three questions you would ask before you edit a testimony that names another person.
+
+:::answers Try first, then open the answers
+1. (a) and (d). A clearer word in an agreement may be a different promise. Signed minutes are a record. If they are wrong, the meeting corrects them, and not the editor.
+2. One good answer: "He was a carpenter. He knew wood. He knew what a tree can become." Three short sentences, and the preacher is still there. If you had written "As a carpenter, he had an understanding of timber", he would not be.
+3. Three good ones: "Does that person know that this will be printed?" "Could a reader find them from the details, even without the name?" "Is everything said about them true, and does the story need it?"
+:::
+
+**For your project:** Write the five priorities for your kind of text at the top of your brief.
 
 ### Key takeaways
 - The principles of editing stay the same; the priorities change with the kind of text.
@@ -1205,6 +1419,27 @@ Editing skill grows through practice and feedback. Ways to grow:
 ### Worked example: a clear agreement
 Mr Chinedu Eze agreed to copy-edit a 45,000-word Christian living book for a self-publishing author. His agreement stated: copy-edit only (no structural changes); British spelling and KJV; tracked changes in Word plus a style sheet; one round of author queries included; delivery in four weeks from receipt of the final manuscript; fee calculated per 1,000 words at an agreed rate, half on starting and half on delivery; further rounds or added chapters charged at the same rate. When the author later sent two new chapters, the agreement made the conversation simple. (Illustrative example.)
 
+### A finished page, before and after
+Here is one paragraph from the elder's parish history, as it came and as it went back.
+
+> **Before**
+> "In the year 1974 St. Lukes Parish was started by Catechist Daniel Obi, it began in a classroom of Community Primary school. There was no less than 17 persons in attendance at the first service which held on Easter Sunday 7th April. Mr Obi use to trek nine miles from Amechi every Sunday come rain come shine. His wife Mama Comfort cooked for the workers in the same pot she used for her nine children. By 1978 they had moved to the present site, the building was dedicated by the Bishop in 1977. Truly God is good."
+
+> **After**
+> "St Luke's Parish began in 1974, in a classroom of Community Primary School. The first service was held on Easter Sunday [1], and seventeen people came [2]. Every Sunday, come rain, come shine, Catechist Daniel Obi trekked nine miles from Amechi. His wife, Mama Comfort, cooked for the workers in the same pot she used for her nine children. By 1978 the congregation had moved to its present site, where the Bishop dedicated the building [3]. [4]"
+
+> **Queries**
+> 1. AU: In 1974, Easter Sunday was 14 April. The 7th was Palm Sunday. Which was it?
+> 2. AU: "No less than 17": were there exactly seventeen, or do we not know? If there is a register, may I see it?
+> 3. AU: You give 1977 for the dedication and 1978 for the move. Did they dedicate it before they moved in?
+> 4. AU: May I leave out "Truly God is good" here? The nine miles and the pot have already said it.
+
+(Illustrative example. The parish and its people are invented. The calendar is real.)
+
+![The paragraph from the parish history measured. Before: 97 words. After: 73 words, with ten corrections and four questions. Every fact is still there: 1974, seventeen, nine miles, one pot, nine children, 1978.](/courses/editing-and-proofreading/before-and-after.svg "A quarter shorter, and every fact has been kept or questioned.")
+
+What did the editor leave alone? *Trekked*, because that is what people here say, and it is what he did. *Come rain, come shine.* The pot. She corrected ten things, asked four questions, and invented nothing.
+
 ### Doing it unto the Lord
 "Whatsoever ye do, do it heartily, as to the Lord, and not unto men" (Colossians 3:23). Most of an editor's work is invisible: readers never see the errors that were caught. Faithfulness in this hidden work honours God, serves readers and builds the trust on which every good publication depends.
 
@@ -1216,7 +1451,19 @@ Mr Chinedu Eze agreed to copy-edit a 45,000-word Christian living book for a sel
 - Never reviewing your own mistakes and speed.
 
 ### Try it
-Write a one-page editing agreement for a real or imagined job, covering every item in this lesson. Then edit five pages of a document, time yourself, and estimate how long the whole job would take.
+**1. Spot it.** In the finished page, which query could change the first line of the parish's anniversary booklet?
+
+**2. Fix it.** You edited 4 sample pages in 50 minutes. The book has 120 pages. You can work two hours a day, five days a week. The client wants it in one week. Write your reply.
+
+**3. Write it.** Write the four or five lines of an agreement for a small job: what, how much, by when, for what fee (or none), and what happens if it grows.
+
+:::answers Try first, then open the answers
+1. The first. If the parish began on Palm Sunday, fifty years of anniversaries may have been kept in the wrong week. One look at a calendar did that.
+2. 120 pages ÷ 4 × 50 minutes is 1,500 minutes, or 25 hours. At ten hours a week, that is two and a half weeks, before queries. One good answer: "I timed four pages. The book will need about 25 hours, so I can return it in three weeks and a half, including your answers to my questions. In one week I could do a proofread only. Which would help you more?" (Illustrative example.)
+3. One good answer: "Copy-edit of a 12-page booklet. British spelling, KJV. Returned by 9 June with one round of questions. No fee. If pages are added, we will agree a new date." (Illustrative example.) The last line saves friendships.
+:::
+
+**For your project:** Write the cover note last. Begin with something you truly admired. Then say what you changed, what you need, and by when.
 
 ### Remember it
 ![Memory chart in levels: Four edits, always in this order. Structural: is it the right content in the right order?; Line: is each sentence clear and in the author's voice?; Copy: is it correct and consistent?; Proof: did any error survive in the final layout?.](/courses/editing-and-proofreading/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1228,54 +1475,54 @@ Write a one-page editing agreement for a real or imagined job, covering every it
 - Grow through an error log, style guides, feedback and varied practice.
 
 ### Quiz
-? When should tracked changes be turned on?
-- After the first ten changes
-- Only for the final proofread
-- Only if the author asks
-* Before you begin editing
-> Turning tracking on first ensures every change is visible to the author.
-? Why should an editor send a clean copy as well as a tracked copy of a heavily edited document?
-- So the author cannot see the changes
-- Because tracked changes are illegal in some countries
-* So the author can read the edited text smoothly
-- Because a clean copy replaces the need for comments
-> A clean copy lets the author judge how the edited text reads as a whole.
-? What is the danger of using "Replace All" to change "Rev" to "Revd"?
-- It will change every capital letter
-* It may also change words such as "Revelation"
-- It will delete the whole document
-- It will only work in Google Docs
-> Short strings occur inside other words, so whole-word options and individual review are safer.
-? What should an editor do when editing a sermon for print?
-* Turn spoken patterns into readable prose while keeping the preacher's voice, and seek approval
-- Remove the preacher's signature phrases for consistency
-- Add new points the preacher did not make
-- Publish without the preacher seeing it, since it is the editor's job
-> The sermon appears under the preacher's name, so voice and approval matter.
-? How should an editor treat the wording of a legal contract?
-- Rewrite it in plain English throughout
-- Change all long sentences into short ones
-* Correct only obvious errors and query any other change
-- Ignore it, since legal documents never contain errors
-> Changing legal wording may change meaning, so editors restrict themselves and query.
-? What is the best way to estimate how long an editing job will take?
-* Edit a sample of typical pages, time yourself and multiply, allowing a margin
-- Guess from the number of chapters
-- Ask the author how long they think it should take
-- Always quote one week
-> Sampling gives evidence for an estimate, and a margin allows for surprises.
-? A student asks you to "edit" their thesis by writing new chapters for them. What does editing ethics require?
-- Write the chapters, since the student is paying
-- Write them but charge more
-- Write them and add your name as co-author without telling the university
-* Decline to write the chapters, because editing must not replace the author's own work
-> An editor improves the author's work but must not produce work the author submits as their own.
-? Which habit most helps an editor grow over time?
-- Never looking back at past jobs
-* Keeping a log of missed errors and what would have caught them
-- Accepting only one kind of text
-- Relying entirely on grammar checkers
-> Reviewing your own misses turns each job into a lesson.
+? When should you turn on tracked changes?
+- After the first page
+- When the author complains
+- At the end, so that the changes can all be seen together
+* Before the first change
+> Changes made before tracking are invisible to the author.
+? You replace every "Rev" with "Revd". What may happen to the last book of the Bible?
+- Nothing
+* It becomes "Revdelation"
+- It will be put in capitals
+- It will be removed from the list of contents automatically
+> Use whole word and match case.
+? "He lead the choir for nine years." The checker finds nothing wrong. Why?
+- The sentence is correct
+* "Lead" is a real word
+- Checkers do not work on verbs
+- The program must have been set to American English by mistake
+> It should be led. A machine may not know which word you meant.
+? While copy-editing a contract, you find an ugly sentence. What do you do?
+- Rewrite it
+- Cut it
+- Make it clearer, and tell the lawyer about it afterwards
+* Query it, and leave the words alone
+> In a contract, another word may be another promise.
+? In the parish history, how did the editor find the wrong date?
+* She checked when Easter fell
+- She remembered 1974
+- She asked the Bishop
+- She compared it with the date that is given in another parish's history
+> The day and the feast had to agree, and they did not.
+? Why did she ask to cut "Truly God is good"?
+- It is not true
+- It has no verb
+* The story had already said it
+- Religious statements do not belong in the history of a parish
+> She asked. The author may still say no.
+? 3 sample pages take 45 minutes. How long will 60 pages take at that speed?
+* 15 hours
+- 9 hours
+- 4 hours and a half
+- 45 hours, if the queries and the second round are included
+> 15 minutes a page, times 60, is 900 minutes.
+? A student offers you money to write her thesis "since you are an editor". What do you say?
+- Yes, if she pays before you start
+- Yes, but only two chapters
+* No, but I can mark what is unclear, if her department allows it
+- Yes, as long as your name does not appear anywhere in the thesis
+> An editor improves an author's work. An editor does not become the author.
 
 @assignment Capstone: a complete editing job
 Edit a real document of 1,500–2,500 words written by someone else (with their permission), such as a chapter, report, article, sermon transcript or booklet section. If you cannot find one, use a piece you wrote at least six months ago and treat it as someone else's.
@@ -1301,90 +1548,90 @@ Edit a real document of 1,500–2,500 words written by someone else (with their 
 Thank you for trusting me with your chapter on the women's fellowship. Its warmth and its stories, especially the one about the borrowed sewing machine, will move readers. My main suggestion is to begin the chapter with that story rather than the list of founding members, which I have moved to a box at the end. I have also queried three dates that differ from the parish timeline (comments 2, 5 and 9). All other changes are small corrections, shown in tracked changes, and a clean copy is attached for easy reading. I look forward to your replies by Friday." (Illustrative example.)
 
 @final
-? Which level of editing asks whether the piece is the right one for its purpose and reader?
-- Copy-editing
-* Developmental editing
-- Proofreading
-- Line editing
-> Developmental editing deals with concept, content and scope.
-? What should happen before an editor begins changing a document?
-- The editor should rewrite the opening
-- The proofreader should check the layout
-- The author should approve every future change in advance
-* Editor and author should agree a brief covering level, style, method and deadline
-> A brief prevents misunderstandings about what "edit" means.
-? What is the best test before making a change to an author's sentence?
-* Is this better for the reader, or only different?
-- Does it sound like my writing?
-- Does it make the sentence longer?
-- Has the author used this word before?
-> If a change is only different, not better for the reader, the editor should leave it.
-? What does a reverse outline help an editor see?
-- The author's spelling errors
-- Whether the fonts are consistent
-* Repetition, gaps and misplaced sections in the structure
-- Whether all the links work
-> Listing what each section says and does exposes structural problems.
-? A testimony names a teenager's school and street. What should the editor do?
-- Publish it, since the testimony is true
-- Change the names silently
-- Delete the whole testimony
-* Query whether consent was given and whether identifying details should be removed
-> Editors protect vulnerable people by checking consent and identifying details.
-? Which is a copy-editing task?
-- Deciding to split a book into two volumes
-- Moving the conclusion to the beginning
-* Checking that a table's totals add up and the table is mentioned in the text
-- Rewriting the author's examples
-> Copy-editing includes checking tables, figures and cross-references for accuracy and consistency.
-? What should an editor do with quoted Scripture that differs from the house Bible version?
-- Change it to the house version
-* Leave the quotation's wording, check it against its own version and label it correctly
-- Remove it
-- Paraphrase it
-> Quotations are never changed to fit house style; they are checked and labelled.
-? What is a style sheet for?
-* Recording a project's decisions on spelling, names, numbers and terms
-- Choosing fonts and colours for the cover
-- Listing the editor's fees
-- Marking proof corrections
-> The style sheet keeps every decision consistent across the project and for the proofreader.
-? Which technique helps proofreaders overcome the mind's habit of filling in what it expects?
-- Reading faster
-- Reading only the first sentence of each paragraph
-* Reading aloud or line by line with a ruler
-- Relying entirely on spellcheck
-> Slowing down and changing how you read breaks the habit of reading for meaning.
-? Which proof correction is clearest?
-* "Line 2: change Sunday 15 March to Sunday 16 March."
-- "Wrong date."
-- "Check this."
-- "See me."
-> It shows exactly where the change goes and what it is.
-? What is alt text?
-- A second version of the text for print
-- A subject line for an email
-- A short summary at the top of an article
-* A description of an image for people using screen readers
-> Alt text makes images accessible and should be checked on web pages.
-? What should an editor do with a statistic that has no source?
-- Keep it, as it supports the point
-* Query the author for a source and suggest a version without the figure if none is found
-- Change the figure to a rounder number
-- Add a source from memory
-> Unsupported figures damage trust, so the editor queries and offers an honest alternative.
-? Which belongs in a written editing agreement?
-- The editor's personal opinions about the topic
-* The number of editing rounds included and what happens if the scope changes
-- A promise that no errors will remain
-- The author's private contact list
-> Rounds and changes of scope are frequent sources of dispute and should be agreed in writing.
-? Why should editors keep a client's unpublished work confidential?
-- Because unpublished work is always illegal to read
-- Because it saves time
-- Because publishers forbid editors to read manuscripts
-* Because the work belongs to the author, and trust depends on discretion
-> Confidentiality honours the author's ownership and makes editing relationships possible.
+? Put these in order: copy-edit, structural edit, proofread, line edit.
+* Structural, line, copy, proof
+- Copy, line, structural, proof
+- Line, structural, copy, proof
+- Proof, copy, line and then structural, from small to large
+> From the largest question to the smallest.
+? Which question belongs in every editing brief?
+- What is the author's age?
+* Who has the final say?
+- How many books has the author sold?
+- Which other editors have refused the work, and for what reasons?
+> Decide this before there is a disagreement.
+? "Cut this, it's boring." How could you make it a useful comment?
+- Add "sorry"
+* Say what the reader is waiting for, and suggest what to keep
+- Write it in green and not in red
+- Say that other people also found it boring
+> Name the effect on the reader, and offer a way forward.
+? A report's best news is on page 31. What do you suggest?
+- Bold type on page 31
+- A note at the front saying "see page 31"
+- Removing pages 1 to 30, as nobody will want to read them
+* A summary of it on page 1 or 2
+> Busy readers may never reach page 31.
+? "We waited, we waited, we waited." An editor cuts two of the three. What may be lost?
+- Three commas
+- The grammar
+* The waiting
+- Nothing: repetition is always a fault in good writing
+> Sometimes repetition is the meaning. Ask before you cut.
+? Which of these is an error in a formal report?
+* "Less than ten women was present."
+- "And so we began."
+- "This is what we came for."
+- "To fully understand it, read the notes."
+> Fewer, and were. The other three are style.
+? You notice "Ile Ife" on page 2 and "Ile-Ife" on page 9. What do you do?
+* Choose the right one, and record it
+- Leave both, since readers know the town
+- Change page 9
+- Ask the author which of the two towns is meant in each of the places
+> Check a reliable source, then write it on the style sheet.
+? The author writes KJV after a verse that is worded as in the NIV. What do you do?
+- Change KJV to NIV quietly
+- Leave it, because the meaning is the same
+* Ask which version is wanted, then make words and label agree
+- Take out the label
+> The words and the label must match, and the choice is the author's.
+? Which pass will find a contents page that sends readers to the wrong chapter?
+- The text pass
+- The layout pass
+- None of them, since the contents page is made by the computer
+* The navigation pass
+> Compare every entry with the real page.
+? A designer's proof has lost a whole paragraph. The page still reads well. Which kind of proofreading would find it?
+- Reading blind
+- Reading aloud
+- Reading each of the lines from right to left with a ruler
+* Reading against copy
+> Only a comparison with the edited manuscript shows what is missing.
+? Your editing has made a teenager's devotional sound like a bishop's. What should you do?
+- Congratulate yourself
+* Go back, and correct only what was wrong
+- Ask a bishop to check it
+- Add some slang, so that it will sound young again
+> Correct errors within the voice. Do not replace the voice.
+? Why send a clean copy as well as the tracked one?
+- To hide the number of changes
+- In case the first file is lost by the author or the printer
+* So that the author can read it as a reader will
+- Because printers ask for two files
+> Among the coloured marks, nobody can hear the sentences.
+? The story of the hatter's sign warns editors against one thing above all. What is it?
+* Forgetting what the whole is for
+- Asking friends for advice
+- Using long words
+- Working for authors who sell hats, or anything else, for money
+> Every cut had a reason. Together they emptied the sign.
+? What is the best sign that your editing served the author?
+- The page is covered in red
+* The author says, "Yes, that is what I meant"
+- The author says that it no longer needs an author
+- Nobody notices that the author has a voice
+> The work is still the author's, and it is clearer.
 
 @reading
 - Judith Butcher, Caroline Drake and Maureen Leach, Butcher's Copy-editing

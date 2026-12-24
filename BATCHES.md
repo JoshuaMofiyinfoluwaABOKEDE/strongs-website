@@ -39,7 +39,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 15 | English Grammar: Parts of Speech and Sentence Structure | english-grammar-i-parts-of-speech | upgraded, waiting for review |
 | 16 | Grant and Proposal Writing | grant-and-proposal-writing | upgraded, waiting for review |
 | 17 | Academic and Research Writing | academic-and-research-writing | upgraded, waiting for review |
-| 18 | Editing and Proofreading | editing-and-proofreading | to do |
+| 18 | Editing and Proofreading | editing-and-proofreading | upgraded, waiting for review |
 | 19 | Journalism and News Reporting | journalism-and-news-reporting | to do |
 | 20 | Foundations of Rhetoric: Ethos, Pathos, Logos | foundations-of-rhetoric-ethos-pathos-logos | to do |
 | 21 | Blogging and Social Media Writing | blogging-and-social-media-writing | to do |
