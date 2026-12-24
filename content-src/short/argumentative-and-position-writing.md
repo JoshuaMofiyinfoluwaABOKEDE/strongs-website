@@ -98,56 +98,6 @@ Think of an organisation you belong to: a church, association, school, union or 
 - Good position writing is clear, reasonable, fair, useful, consistent and honest.
 - Move from stance to position to recommendation.
 
-### Quiz
-? "We are concerned about rising school fees" is best described as a:
-* Stance
-- Position
-- Recommendation
-- Rejoinder
-> It is a general orientation, not a definite view.
-? A recommendation differs from a position because it:
-- Is vaguer
-- Avoids evidence
-* Proposes a specific action to a decision-maker
-- Is always shorter
-> Recommendations say what should be done.
-? Compared with an essay, a position paper usually:
-- Has no headings
-* Uses headings and often speaks for an organisation
-- Speaks only for the individual writer
-- Is never read after it is marked
-> Position documents are organised for decision-makers.
-? Why does the "afterlife" of a position paper matter?
-- It is usually destroyed
-- It is read only by teachers
-- It cannot be revised
-* Readers may quote it back to the organisation years later
-> A position is a public commitment.
-? Elijah's question in 1 Kings 18:21 challenged people who:
-- Took a clear position
-- Wrote position papers
-* Would not decide between two opinions
-- Refused to worship
-> They halted between two opinions.
-? Which quality means readers can state your position in one sentence?
-* Clarity
-- Consistency
-- Integrity
-- Usefulness
-> A clear position is easily restated.
-? Stating a position an organisation does not actually hold, to look reasonable, violates:
-- Clarity
-- Brevity
-- Format
-* Integrity
-> Position writing must say what the body believes.
-? Who among the following commonly writes position papers?
-- Only judges
-* Professional associations, NGOs, churches, students and public servants
-- Only poets
-- Only journalists
-> Position writing is widely used.
-
 ## Forming a position responsibly | Proverbs 18:13; Acts 15:6–21
 "He that answereth a matter before he heareth it, it is folly and shame unto him" (Proverbs 18:13). When the church in Jerusalem faced the question of circumcision for Gentile believers, it did not issue a decree at once. "The apostles and elders came together for to consider of this matter" (Acts 15:6). They heard testimony, examined Scripture, debated, and only then James said, "Wherefore my sentence is..." (Acts 15:19). A position worth stating is a position worth forming carefully. This lesson sets out a responsible process.
 
@@ -206,56 +156,6 @@ Choose a question your organisation might need to answer. Work through the six-s
 - Organisational positions need proper approval; mark drafts as drafts.
 - Sometimes the right choice is no position, stated clearly.
 - A good process makes the written position stronger and more credible.
-
-### Quiz
-? The council in Acts 15 is used to illustrate:
-* Hearing testimony, examining Scripture and debating before deciding
-- Issuing decisions immediately
-- Avoiding all decisions
-- Letting one person decide alone
-> They considered the matter before James gave his sentence.
-? Which question is best defined for a position?
-- "What do we think about housing?"
-- "Is the government good?"
-* "Should the association support section 12, which caps advance rent at one year?"
-- "What is our stance on everything?"
-> Precise questions can be answered.
-? When gathering facts about a bill, you should:
-- Rely on a newspaper headline
-* Read the actual bill, not only summaries
-- Ask only supporters
-- Skip this step if time is short
-> Primary documents prevent misunderstanding.
-? Before an organisational position is adopted, a written draft should be:
-- Published widely
-- Signed by the writer as the body's view
-- Kept from the governing body
-* Clearly marked as a draft
-> Only adopted positions speak for the body.
-? A responsible reason to take no position is that:
-- The issue is difficult
-- The writer is busy
-* The question falls outside the organisation's mission or competence
-- Positions are always risky
-> Mission and competence limit positions.
-? Consulting only those who already agree with you:
-* Leaves out evidence and perspectives you need
-- Saves time without cost
-- Is required for unity
-- Strengthens the position
-> Hear all those affected.
-? Proverbs 18:13 warns against:
-- Taking any position
-- Consulting members
-- Writing down reasons
-* Answering a matter before hearing it
-> Hear before you answer.
-? Recording the reasons for a decision helps because:
-- It makes meetings longer
-* The written position then reflects real reasoning
-- It removes the need for approval
-- Reasons are never read
-> Positions should rest on recorded reasons.
 
 ## Writing the position statement | Matthew 5:37; Habakkuk 2:2
 "But let your communication be, Yea, yea; Nay, nay" (Matthew 5:37). "Write the vision, and make it plain upon tables, that he may run that readeth it" (Habakkuk 2:2). A position statement is the shortest form of position writing: a paragraph or a page that says plainly where you stand and why. It may appear at the top of a position paper, in a press release, on a website or in a letter. This lesson teaches you to write one that a busy reader can grasp at a glance.
@@ -328,54 +228,12 @@ Write a one-sentence and a one-paragraph position statement for your organisatio
 - Be firm and courteous; criticise proposals, not people.
 
 ### Quiz
-? Which question does a position statement answer first?
-* Who is speaking
-- What the bibliography contains
-- How long the paper is
-- When the writer was born
-> The speaker comes first.
-? "Supports with amendments" means the organisation:
-- Opposes the proposal completely
-- Has no view
-* Will support it if specific changes are made
-- Supports it exactly as it stands
-> Amendments are conditions of support.
-? Why write the one-sentence version first?
-- It is required by law
-* If you cannot, your position is not yet clear
-- It replaces the full paper
-- Readers prefer single sentences
-> Clarity starts with one sentence.
-? "The fellowship has observed with great concern the recent developments" is weak because it:
-- Is too specific
-- Uses a precise verb
-- Names the decision-maker
-* Says nothing about the actual position, reasons or request
-> It is throat-clearing.
-? Habakkuk 2:2 is used to stress that:
-- Visions should be secret
-- Writing should be long
-* Positions should be written plainly for readers in a hurry
-- Tables are better than paragraphs
-> "Make it plain... that he may run that readeth it."
-? In a position statement, tone should be:
-* Firm and courteous, criticising proposals rather than people
-- Angry to show seriousness
-- Vague to avoid offence
-- Humorous
-> Measured language strengthens credibility.
-? How many main reasons should a one-paragraph statement usually give?
-- At least ten
-- None
-- One for every section of the bill
-* Two or three strong ones
-> A few strong reasons are clearer.
-? "Notes with interest" should be avoided unless:
-- The organisation strongly opposes the proposal
-* That is genuinely all the organisation can say
-- The statement is very long
-- The proposal is from the government
-> Vague phrases commit to nothing.
+? x
+* a
+- b
+- c
+- d
+> e
 
 # The position paper | Its anatomy, defining the issue fairly, and arguments, counter-positions and recommendations.
 ## The anatomy of a position paper | Acts 15:19–29; Proverbs 24:3–4
@@ -462,56 +320,6 @@ Choose an issue on which your organisation might write a position paper. Draft a
 - Identify the organisation, the date and the adopting body.
 - Format for use: numbered sections, tables, appendices, suitable length.
 
-### Quiz
-? Why is the summary usually written last?
-* By then the writer knows exactly what the paper says
-- It is the least important section
-- Readers never read it
-- It must be longer than the paper
-> The summary distils the finished paper.
-? Which heading is most informative?
-- "Argument 2"
-- "Discussion"
-* "The relocation site lacks public transport, which would cut traders off from customers"
-- "Points"
-> Informative headings state the point.
-? A position paper should state the date of adoption because:
-- It looks official
-* Positions change, and readers need to know which version they are reading
-- Dates are legally required
-- It replaces the summary
-> Dating shows currency.
-? The letter in Acts 15:23–29 resembles a position paper because it includes:
-- Only greetings
-- Statistics and appendices
-- A bibliography
-* Background, decision, basis and specific requirements
-> It states the problem, the decision and its requirements.
-? Numbering sections and paragraphs is useful when:
-- The paper is a poem
-- There is no summary
-* The paper will be discussed in a meeting
-- The writer wants it longer
-> Numbers let people refer to specific points.
-? Background that already argues one side is a problem because:
-* Readers trust a paper whose background is fair
-- Background should be omitted
-- It makes the paper shorter
-- It breaks the numbering
-> Fair background builds credibility.
-? Long data sets are best placed:
-- In the summary
-- In the title
-- Nowhere
-* In appendices
-> Appendices keep the main text readable.
-? If a commissioner has time for two pages, a ten-page paper:
-- Will certainly be read
-* May not be read at all
-- Is more persuasive
-- Needs no summary
-> Length must suit the reader.
-
 ## Defining the issue and writing fair background | Luke 1:1–4; Proverbs 18:17
 Luke began his Gospel by explaining that he had "perfect understanding of all things from the very first" and would write "in order" so that Theophilus might "know the certainty" of what he had been taught (Luke 1:3–4). A position paper's background section does similar work: it sets out, in order, what the reader needs to know before the argument begins. Done well, it builds trust. Done badly, it signals that the whole paper is one-sided. This lesson covers defining the issue and writing fair background.
 
@@ -576,56 +384,6 @@ Write a background section of 300–400 words for the issue you outlined in the 
 - Describe proposals in their authors' terms before criticising.
 - Include inconvenient facts and keep judgement for later.
 - Fair facts often persuade more than angry adjectives.
-
-### Quiz
-? The background of a position paper should be something an opponent could:
-* Accept as accurate
-- Never read
-- Use to mock the writer
-- Ignore completely
-> Fair background builds trust.
-? "The plan would bulldoze people's homes" is less suitable for background than:
-- "The plan is wicked"
-- "The plan is the worst ever"
-* "The plan would remove structures within 15 metres of drainage channels"
-- "No one supports the plan"
-> Neutral language describes accurately.
-? Why should you state a proposal's aims in its authors' terms?
-- To agree with them
-* So that readers see the proposal fairly before you criticise it
-- Because it is required by law
-- To make the paper longer
-> Fair description precedes critique.
-? Background should usually take up:
-- More than half the paper
-- Exactly one sentence
-- Only the appendix
-* No more than about a quarter of the paper
-> Background serves the argument; it should not swamp it.
-? Where facts are disputed, the background should:
-- Give only your preferred figure
-- Leave the facts out
-* Report the different figures and their sources
-- Average the figures
-> Honesty about disputes builds trust.
-? In the worked example, which fact quietly weakens the relocation plan?
-* There are fewer stalls than traders
-- The date of the announcement
-- The government's stated aims
-- The name of the market
-> Accurate facts can be powerful evidence.
-? Defining the scope means stating:
-- The writer's qualifications
-- The number of pages
-- The adopting body
-* What the paper covers and what it does not
-> Scope sets boundaries.
-? Luke 1:3–4 is used to show the value of:
-- Writing only from memory
-* Setting things out in order so the reader may know the certainty
-- Leaving out background
-- Writing for many readers at once
-> Ordered background builds understanding.
 
 ## Arguments, counter-positions and recommendations | Proverbs 15:22; Exodus 18:17–23
 "Without counsel purposes are disappointed: but in the multitude of counsellors they are established" (Proverbs 15:22). When Jethro saw Moses judging the people alone from morning to evening, he named the problem ("The thing that thou doest is not good... thou art not able to perform it thyself alone"), proposed a solution, gave specific steps (choose able men as rulers of thousands, hundreds, fifties and tens) and stated the benefit ("so shall it be easier for thyself") (Exodus 18:17–23). His counsel was argued and actionable. This lesson covers the heart of a position paper: arguments, counter-positions and recommendations.
@@ -719,54 +477,12 @@ For your position paper outline, write three argument sections (150–200 words 
 - Number recommendations so they can be discussed and tracked.
 
 ### Quiz
-? Jethro's counsel in Exodus 18 is used to illustrate:
-* Naming a problem, proposing specific steps and stating the benefit
-- Vague advice
-- Refusing to give counsel
-- Writing long background
-> His advice was argued and actionable.
-? Placing the most important argument first suits readers who:
-- Read everything twice
-- Prefer suspense
-* Are busy and may stop early
-- Never read headings
-> Lead with strength for busy readers.
-? "The guideline exceeds the powers given by the enabling law" is what kind of argument?
-- Cost
-* Legal
-- Need
-- Practical
-> It concerns lawfulness.
-? A strong recommendation is:
-- "Something should be done"
-- Addressed to no one in particular
-- Kept vague to avoid offence
-* Specific, addressed, feasible and time-bound
-> Decision-makers need actionable recommendations.
-? Why include counter-positions in a position paper?
-- To fill space
-- To agree with opponents
-* Ignoring them makes the paper look uninformed or evasive
-- Because they replace recommendations
-> Fair engagement builds credibility.
-? Recommendations should be numbered so that:
-* They can be discussed and tracked
-- They look official
-- They are longer
-- They replace the summary
-> Numbers help meetings and follow-up.
-? In the worked example, Recommendation 2 answers an argument about:
-- Stall prices
-- Sanitation
-- Market fees
-* Lack of public transport to the new site
-> Recommendations should follow from arguments.
-? A recommendation outside the decision-maker's power is:
-- Strong
-* Not feasible
-- Time-bound
-- Prioritised
-> Feasibility requires power and resources.
+? x
+* a
+- b
+- c
+- d
+> e
 
 # Positions in different settings | Organisations and churches, assigned positions and Model United Nations, and submissions to public bodies.
 ## Writing positions for organisations and churches | Acts 15:22–29; 2 Corinthians 8:20–21
@@ -838,56 +554,6 @@ Draft a short position (300–400 words) for a church, fellowship or association
 - Church positions combine scriptural basis, pastoral care, clear distinctions and public reasoning.
 - Include commitments the organisation itself will keep.
 
-### Quiz
-? When writing for an organisation, you should usually avoid:
-* "I think"
-- "We"
-- "The Association believes"
-- "We call on"
-> The corporate voice replaces the personal.
-? Before publishing an organisational position, the draft should be:
-- Posted on social media for votes
-- Signed only by the writer
-* Approved by those with authority, and the approval recorded
-- Kept secret from the executive
-> Only approved positions speak for the body.
-? If a new position departs from an earlier one, the paper should:
-- Hide the earlier position
-* Say so and explain why
-- Delete the earlier position from the records
-- Ignore the difference
-> Consistency or explained change builds trust.
-? Romans 14 is cited in the lesson to show that church positions should distinguish:
-- Rich and poor congregations
-- Old and new members
-- Urban and rural churches
-* Matters of clear doctrine from matters where believers may differ
-> Some matters are left to conscience.
-? Which part of a church position addresses members affected?
-- Occasion
-- Affirmations
-* Pastoral word
-- References
-> Pastoral care belongs in church statements.
-? The worked church position's commitment to publish diocesan accounts shows:
-* The church taking responsibility itself, not only asking others to act
-- Irrelevance to the levy
-- Agreement with the levy
-- A legal requirement
-> Commitments add integrity.
-? 2 Corinthians 8:21 stresses providing for honest things:
-- Only before the Lord
-- Only before the church
-- Only in private
-* In the sight of the Lord and of men
-> Organisations must be seen to act honestly.
-? Using Scripture as decoration rather than reasoned basis means:
-- Quoting it accurately and applying it
-* Citing verses that merely mention similar words without showing how they bear on the question
-- Leaving Scripture out
-- Using the KJV
-> Scripture should be applied, not decorated.
-
 ## Assigned positions and Model United Nations | Proverbs 18:17; Acts 24:1–9
 When Tertullus, a hired orator, presented the high priest's case against Paul before Felix, he was speaking for others (Acts 24:1–9). Advocates, spokespeople, debaters and students often must present positions assigned to them, positions they may not personally hold. That is legitimate, provided it is done honestly and the writer does not deceive. Tertullus's speech, full of flattery and false charges, shows what not to do. This lesson covers writing assigned positions, with Model United Nations as the main example.
 
@@ -955,56 +621,6 @@ Choose a country (not your own) and a current international issue. Research the 
 - Research positions from official statements, voting records and reliable sources.
 - Write in role, not in your own voice.
 - Representing others' reasoning fairly builds understanding.
-
-### Quiz
-? Tertullus in Acts 24 is an example of:
-* How not to present an assigned case, with flattery and false charges
-- An ideal advocate
-- A Model United Nations delegate
-- A church council
-> His speech was flattering and dishonest.
-? In MUN, students act as:
-- Judges of the International Court
-- Journalists covering the UN
-* Delegates of member states in simulated UN committees
-- UN staff members
-> MUN simulates UN bodies.
-? When an MUN conference gives format guidelines, you should:
-- Ignore them for a better format
-* Follow them
-- Write an essay instead
-- Use the format from another conference
-> Conferences set their own formats.
-? The best source for a country's position includes:
-- A friend's guess
-- A cartoon about the country
-- An unrelated blog
-* The government's official statements and UN voting record
-> Primary sources show actual policy.
-? In an MUN paper, the delegate should write:
-- Their own personal views
-- Only about their own country
-* In the country's voice, consistent with its policies
-- Without any proposals
-> Write in role.
-? Which is an ethical limit on assigned positions?
-* You should not deceive or present invented facts
-- You must believe every assigned position
-- You must refuse all assignments
-- You may invent policy if it helps
-> Accuracy and honesty remain binding.
-? A proposed solution in an MUN paper should be:
-- Anything the delegate likes
-- Copied from another country
-- Left out
-* Realistic and consistent with what the country would support
-> Proposals must fit the country's interests.
-? Writing assigned positions well helps a writer to:
-- Abandon convictions
-* Understand how others reason
-- Avoid research
-- Use the first person
-> It builds understanding of other views.
 
 ## Submissions to public consultations and hearings | Ezra 5:6–17; Nehemiah 5:1–13
 When the governor Tattenai questioned the rebuilding of the temple, he wrote to King Darius. He reported what he had seen, recorded the Jews' own account of their authority, and asked the king to search the records and send his decision (Ezra 5:6–17). Darius searched, found Cyrus's decree, and ruled (Ezra 6:1–12). The letter was factual, fair to the other party and clear about the decision sought. When the poor of Judah "cried" against their brethren over debts and mortgaged fields, their complaint reached Nehemiah, who acted (Nehemiah 5:1–13). Citizens and groups still bring their views before authorities. This lesson covers writing submissions to public consultations and hearings.
@@ -1089,54 +705,12 @@ Find a current or recent public consultation in your state or at federal level (
 - Be respectful, evidence-based, concise and non-partisan.
 
 ### Quiz
-? In legislative settings, a written submission is often called a:
-* Memorandum
-- Manifesto
-- Sermon
-- Press release
-> Committees invite memoranda.
-? Before writing a submission, you should first:
-- Write your recommendations
-- Contact the media
-* Read the call, including the deadline, format and the actual document
-- Prepare a speech
-> The call sets the rules.
-? Which part of a submission do legislators often find most useful?
-- The cover page
-* Specific comments with proposed wording
-- General complaints
-- A long history of the submitter
-> Worded amendments are easy to adopt.
-? "About the submitter" explains:
-- The committee's members
-- The history of the bill
-- The hearing date
-* Who you are, whom you represent and why your view is relevant
-> Standing adds weight.
-? Tattenai's letter in Ezra 5 is a model because it:
-- Attacked the Jews
-- Ignored the Jews' account
-* Reported facts fairly and asked the king for a decision
-- Was sent after the decision
-> It was factual and clear about what was sought.
-? At a public hearing, the oral presentation should:
-* Highlight the most important points briefly
-- Read the whole memorandum aloud
-- Introduce entirely new arguments
-- Avoid questions
-> Time is short; focus on key points.
-? Partisan language in a submission is a mistake because:
-- Committees prefer one party
-- It is always illegal
-- It shortens the submission
-* It distracts from the merits and weakens credibility
-> Argue the merits.
-? A submission sent after the deadline:
-- Is always accepted
-* May not be considered
-- Gets priority
-- Replaces earlier submissions
-> Deadlines matter.
+? x
+* a
+- b
+- c
+- d
+> e
 
 # Responding and revising | Argued responses and rejoinders, recommendation memos, and changing or defending positions with integrity.
 ## Argued responses and rejoinders | Proverbs 18:17; Galatians 2:11–14
@@ -1212,56 +786,6 @@ Find a published position (a ministry statement, an association's press release,
 - State agreements; they narrow the dispute and build credibility.
 - Argue against what was said, not suspected motives.
 - When criticised, admit what is true and correct what is false without retaliating.
-
-### Quiz
-? A rejoinder answers:
-* A specific published position
-- Any question at all
-- Only a court judgment
-- A private letter
-> It responds to a particular document.
-? Why include points of agreement in a response?
-- To surrender your position
-- To fill space
-* To show fairness and narrow the dispute
-- Because rules require it
-> Agreement makes disagreement more credible.
-? Guessing what an opponent "secretly wants" is a mistake because:
-- Motives never matter
-* It replaces answering their argument with speculation
-- It makes the response too short
-- It is a form of agreement
-> Answer what was said.
-? If criticism of your organisation is true, you should:
-- Deny it
-- Attack the critic
-- Ignore it
-* Admit it and state what you will do
-> Proverbs 28:13: whoso confesseth and forsaketh shall have mercy.
-? Paul's response to Peter in Galatians 2:11–14 is used to show:
-- Avoiding disagreement
-- Disagreeing in secret
-* Clear, principled disagreement with stated reasons
-- Agreeing with everything
-> He withstood him and explained why.
-? In the worked example, the proposal for publishing fees and giving notice is the:
-* Alternative
-- Summary
-- Point of agreement
-- Identification
-> It offers a way forward.
-? A fair summary of a five-point position should:
-- Cover only the two weakest points
-- Use only your own words
-- Omit the conclusion
-* Represent the position as its authors would recognise it
-> Fair summary is the foundation of a response.
-? 1 Peter 3:9 warns against:
-- Responding at all
-* Rendering railing for railing
-- Correcting errors
-- Agreeing with critics
-> Do not retaliate.
 
 ## Recommendation memos and decision papers | Exodus 18:17–24; Proverbs 11:14
 "Where no counsel is, the people fall: but in the multitude of counsellors there is safety" (Proverbs 11:14). Jethro did not simply criticise Moses; he recommended a course of action, and "Moses hearkened to the voice of his father in law, and did all that he had said" (Exodus 18:24). Inside organisations, positions often take the form of a memo recommending what a decision-maker should do. This lesson covers the recommendation memo, sometimes called a decision paper or options paper.
@@ -1342,56 +866,6 @@ Identify a decision facing a group you belong to. Write a one-page recommendatio
 - Compare options fairly against stated criteria.
 - Include risks, mitigation and next steps.
 - Fair treatment of other options protects your credibility.
-
-### Quiz
-? The main purpose of a recommendation memo is to:
-* Help a decision-maker choose between options
-- Record minutes of a meeting
-- Announce a decision already made
-- Replace a position paper
-> It supports a decision.
-? "Bottom line up front" means:
-- Writing the conclusion first and leaving the rest out
-- Placing the budget last
-* Putting the recommendation near the top
-- Using bold type throughout
-> Busy readers see the recommendation first.
-? A comparison table in a memo helps the decision-maker:
-- Avoid reading the memo
-* See trade-offs between options at a glance
-- Hide weaknesses of the recommended option
-- Add more pages
-> Tables show trade-offs clearly.
-? Rigging the comparison against other options:
-- Makes the memo more persuasive
-- Is required by good practice
-- Removes risks
-* Damages trust in this and future recommendations
-> Fairness protects credibility.
-? Which belongs in the "risks and mitigation" section?
-- The names of all committee members
-- The history of the church
-* What could go wrong with the recommended option and how to manage it
-- The decision-maker's views
-> Risks need plans.
-? In the worked example, why is Option B recommended?
-* It meets the need immediately without a large upfront cost
-- It is the cheapest in the long run
-- Volunteers prefer it
-- It is the most flexible
-> It suits the current budget and need.
-? Proverbs 11:14 teaches that:
-- Counsel is unnecessary
-- Leaders should decide alone
-- People fall when there is too much counsel
-* In the multitude of counsellors there is safety
-> Good counsel protects.
-? Criteria in a memo should be:
-- Hidden from the decision-maker
-* Stated openly and relevant to the decision-maker
-- Chosen to favour the writer
-- Limited to cost only
-> Open criteria allow fair judgement.
 
 ## Revising, defending and changing positions | Acts 11:1–18; Proverbs 4:18
 When Peter returned to Jerusalem after visiting Cornelius, the believers "contended with him". Peter "rehearsed the matter from the beginning, and expounded it by order unto them": the vision, the Spirit's word, the gift of the Holy Ghost to the Gentiles. "When they heard these things, they held their peace, and glorified God" (Acts 11:1–18). Peter explained a change of practice, and the church changed its view. "The path of the just is as the shining light, that shineth more and more unto the perfect day" (Proverbs 4:18). Positions develop. This final lesson covers how to revise, defend or change positions with integrity.
@@ -1476,54 +950,12 @@ Choose a position you or your organisation has held. Review it using the five qu
 - Keep all documents consistent with the current position.
 
 ### Quiz
-? Peter's explanation in Acts 11 shows:
-* Explaining a change openly so others could understand
-- Hiding a change of practice
-- Refusing to answer critics
-- Changing position under pressure
-> He rehearsed the matter in order.
-? Changing a position because of new evidence is:
-- Always a sign of weakness
-- Forbidden
-* A mark of integrity
-- Unnecessary to explain
-> Good reasons justify change.
-? Superseded positions should usually be:
-- Deleted from all records
-* Marked clearly as replaced, with the date
-- Republished unchanged
-- Hidden from members
-> An honest record shows changes.
-? When explaining a change, you should state:
-- Only the new position
-- Only the reasons
-- Nothing at all
-* The earlier position, the new position and what has changed
-> Readers need the whole picture.
-? Daniel 1:8–16 is used to illustrate:
-- Changing a position under pressure
-- Hiding convictions
-* Firm, respectful defence of a position with a proposed test
-- Refusing all dialogue
-> Firmness and courtesy together.
-? A press release that contradicts a position paper:
-* Confuses readers and may be used against the organisation
-- Shows flexibility
-- Is normal and harmless
-- Replaces the position paper
-> Documents must agree.
-? A register of current positions helps an organisation to:
-- Avoid taking positions
-- Hide old positions
-- Write longer papers
-* Check new documents for consistency
-> Consistency needs a record.
-? Proverbs 4:18 compares the path of the just to:
-- A closed door
-* A shining light that shines more and more
-- A winding road
-- A heavy burden
-> Understanding grows.
+? x
+* a
+- b
+- c
+- d
+> e
 
 @assignment Capstone project: a position portfolio
 Show that you can form, state and use a position in the documents organisations actually use. Choose one real issue on which a body you know (a church, association, school, union, NGO, community group or workplace) needs to take a position or make a decision. Submit everything as one document.
