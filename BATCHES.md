@@ -58,7 +58,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 34 | Classical Rhetoric: The Five Canons | classical-rhetoric-the-five-canons | upgraded, waiting for review |
 | 35 | Debate Writing: Cases, Rebuttals and Parliamentary Formats | debate-writing-cases-rebuttals-and-parliamentary-formats | upgraded, waiting for review |
 | 36 | Digital Rhetoric and Online Persuasion | digital-rhetoric-and-online-persuasion | upgraded, waiting for review |
-| 37 | Evidence: Types, Quality and Use | evidence-types-quality-and-use | to do |
+| 37 | Evidence: Types, Quality and Use | evidence-types-quality-and-use | upgraded, waiting for review |
 | 38 | Figurative Language and Rhetorical Style | figurative-language-and-rhetorical-style | to do |
 | 39 | Logic, Reasoning and Fallacies in Argument | logic-reasoning-and-fallacies-in-argument | to do |
 | 40 | Opinion Writing: Op-Eds and Letters to the Editor | opinion-writing-op-eds-and-letters-to-the-editor | to do |

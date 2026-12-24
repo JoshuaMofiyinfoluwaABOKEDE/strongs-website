@@ -4,8 +4,9 @@
 @level Intermediate
 @effort 3–4 hours a week
 @hours 10–12 hours
+@standard 2
 @summary Learn to find, judge and use evidence like a careful advocate: match evidence to the claim, carry the burden of proof, use statistics, testimony, examples and documents well, test sources and numbers, avoid cherry-picking, and weave evidence into writing with clear explanation and honest statements of uncertainty.
-@about An argument is only as strong as the evidence beneath it. Many writers have good instincts and sound logic but weak support: a statistic with no source, a quotation that does not quite say what they claim, one dramatic story offered as proof of a trend. This course teaches you to handle evidence with skill and integrity. You will learn what different kinds of claim require, who carries the burden of proof and how high the standard should be. You will study the main types of evidence (statistics, testimony, expert opinion, examples, cases, documents and direct observation) and what each can and cannot show. You will learn practical tests for sources, for numbers and for bias, including lateral reading and the habit of looking for missing evidence. Finally you will practise using evidence in writing: introducing it, quoting and paraphrasing fairly, explaining why it matters, and weighing conflicting evidence without overstating your case. Throughout, the course draws on Nigerian settings and on Scripture's own concern for true witness.
+@about An argument is only as strong as the evidence beneath it. Many writers have good instincts and sound logic but weak support: a statistic with no source, a quotation that does not quite say what they claim, one dramatic story offered as proof of a trend. This course teaches you to handle evidence with skill and integrity. You will learn what different kinds of claim require, who carries the burden of proof and how high the standard should be. You will study the main types of evidence (statistics, testimony, expert opinion, examples, cases, documents and direct observation) and what each can and cannot show. You will learn practical tests for sources, for numbers and for bias, including lateral reading and the habit of looking for missing evidence. Finally you will practise using evidence in writing: introducing it, quoting and paraphrasing fairly, explaining why it matters, and weighing conflicting evidence without overstating your case. Throughout, the course draws on Nigerian settings and on Scripture's own concern for true witness. Every lesson has a chart or a marked-up page, and three exercises with answers you open after trying. You will follow Dr John Snow from door to door in London in 1854, in his own words, and take a finished letter to a council apart before you write your own.
 @audience Intermediate writers, students, journalists, debaters, advocates, policy and NGO staff, church and ministry writers, researchers and anyone who argues in writing and wants to support claims properly.
 @prerequisites None: open to everyone. Builds on: Logic, Reasoning and Fallacies in Argument. Leads to: Building Arguments: Toulmin, Rogerian and Counter-Argument. Related: Fact-Checking Your Own Writing; Critical Thinking and Clear Reasoning for Writers.
 @objectives
@@ -35,6 +36,8 @@ In any argument you will meet three layers.
 - **The evidence** is what shows the reason is true: the number of children who cross each school day, the record of falls reported at the health centre, photographs, a letter from the headteacher.
 
 A reason without evidence is only another claim. Readers who already agree may nod, but a sceptical reader will ask, "How do you know?" Evidence is your answer to that question.
+
+![Three layers. At the top, the claim: build a footbridge. It rests on the reason: children are in danger on the planks. That rests on four blocks of evidence: 140 children cross each day; 6 falls in the clinic's book; photographs; the head teacher's letter.](/courses/evidence-types-quality-and-use/what-holds-it-up.svg "Take away the bottom row, and the rest is only opinion. (Illustrative example.)")
 
 ### What counts as evidence
 Evidence is any information that makes a claim more or less likely to be true. It includes:
@@ -89,7 +92,19 @@ If the answer to question 4 is no, you have two honest choices: find the evidenc
 - Forgetting that evidence can weaken your case as well as strengthen it.
 
 ### Try it
-Take a paragraph you have written recently that argues for something. Underline each claim. Beside each, write "fact", "value" or "policy", and list the evidence you gave. Where there is none, write down what evidence a sceptical reader would need, and where you could find it.
+**1. Spot it.** Fact, value or policy? (a) "The bridge is the ugliest in the state." (b) "The bridge was closed for nine days in July." (c) "The bridge should be rebuilt before the school year begins."
+
+**2. Fix it.** "Everybody knows that our clinic is always out of drugs." Write a sentence that a stranger could check.
+
+**3. Write it.** Write one claim about your street. Under it, write the three things that a polite doubter would ask to see.
+
+:::answers Try first, then open the answers
+1. (a) value, (b) fact, (c) policy. For (b), one page of a logbook would do. For (c), you need a good deal more.
+2. One good answer: "On four of the five Mondays in March, the clinic's board said that there were no malaria tablets." (Illustrative example.) *Everybody* has gone, and so has *always*. What is left is much harder to answer.
+3. If you could already hand over all three, your claim is ready. If not, you have your first errands.
+:::
+
+**For your project:** Choose the question for your argument. Write your claim, and say which of the three kinds it is.
 
 ### Key takeaways
 - A reason without evidence is only another claim.
@@ -128,6 +143,8 @@ The **standard of proof** is how much evidence is enough. It rises with the seri
 
 These are general descriptions. Nigerian courts apply the standards set out in the Evidence Act 2011 and in case law, and a legal writer should consult those sources directly rather than relying on a summary.
 
+![Five bars rising in height. Where to buy rice: low. Which of two neighbours owns the wall: more likely than not. Whether a medicine is safe: high. Whether a man should go to prison: beyond reasonable doubt. An accusation against a person's name: as high as that.](/courses/evidence-types-quality-and-use/how-high-is-the-bar.svg "The more harm it would do to be wrong, the higher you must jump. These heights are only a picture, and not a measurement.")
+
 ### Extraordinary claims
 The more surprising a claim, the more evidence it needs. A writer who claims that a local government built three classroom blocks last year needs ordinary evidence: contract records, photographs, a visit. A writer who claims that the same blocks were built for a tenth of the usual cost needs much more, because the claim contradicts what readers know about building costs.
 
@@ -149,7 +166,19 @@ The higher the stakes, the higher the bar.
 - Making extraordinary claims on ordinary evidence.
 
 ### Try it
-Write three claims on one issue you care about: one minor, one moderate, one serious. For each, state who carries the burden of proof, what standard is fitting, and what evidence would meet it.
+**1. Spot it.** Who must do the proving? (a) "Let's keep the meeting at six, as it is." (b) "Let's move it to four."
+
+**2. Fix it.** "Can you prove that he did *not* take it?" What is wrong with the question? What should be asked?
+
+**3. Write it.** Write down something that you said this week about another person. What standard of proof had it reached? What standard did it need?
+
+:::answers Try first, then open the answers
+1. (b). The present arrangement stands until somebody shows why it should not. The first speaker need only wait, and then see whether the case is good enough.
+2. It puts the burden on the wrong man. Nobody can prove that he did not do a thing that nobody saw. Ask, "What do we know? Who saw it? When was it last there?"
+3. Most of us find a gap. If it has already been repeated, go to the person to whom you said it, and close it.
+:::
+
+**For your project:** Write down who has the burden in your argument, and how high the bar should be. What would it cost if you were wrong?
 
 ### Key takeaways
 - The person who makes a claim, especially one that would change things, carries the burden of proof.
@@ -189,6 +218,8 @@ A useful test is to imagine an intelligent opponent reading your evidence. What 
 
 Many arguments overreach: the evidence is good but the claim is bigger than the evidence can carry. The cure is either more evidence or a narrower claim. Words such as "in this ward", "in the period studied", "among the traders surveyed" are not weakness; they are accuracy.
 
+![Squares one inside another. The largest: the young people of Nigeria. Inside it: one state. Inside that: one town. Inside that: one school. Inside that, a small gold square: one class of forty, who were asked.](/courses/evidence-types-quality-and-use/forty-pupils-and-a-nation.svg "The evidence is the small gold square. The claim was the whole page. (Illustrative example.)")
+
 ### The evidence–claim fit table
 When planning an argument, set out each claim with its evidence, and judge the fit.
 
@@ -221,7 +252,19 @@ Fit also depends on the reader. A church council may trust its own records and t
 - Using evidence your reader has no reason to trust, without explaining why it is reliable.
 
 ### Try it
-Choose an argument you are working on. Build an evidence–claim fit table for its three most important claims. For any claim where the fit is poor, either note the evidence you need or rewrite the claim so that its scope matches what you can show.
+**1. Spot it.** Which evidence is about the right thing? Claim: "The new teacher has improved the children's reading." (a) She has a master's degree. (b) They like her. (c) In January nine of thirty could read the page aloud. In June, twenty-one could.
+
+**2. Fix it.** "Nigerians no longer greet each other. This morning three people passed me without a word." Bring the claim down to the size of the evidence.
+
+**3. Write it.** Take your claim, and write three sizes of it: for your street, your town, and the country. Ring the one that your evidence can carry.
+
+:::answers Try first, then open the answers
+1. (c). It measures the thing itself, before and after. You would still want to ask what else had changed since January. (a) and (b) are pleasant, and beside the point.
+2. One good answer: "Three people passed me this morning without a word, and I found that I minded. Do we greet each other less than we used to?" It is now a real question, and a better opening.
+3. It is nearly always the smallest. That is no disgrace. A true thing about one street can be acted on.
+:::
+
+**For your project:** Make your evidence-and-claim table. Fill in the last column honestly.
 
 ### Key takeaways
 - Evidence must be relevant: it must bear on the specific claim.
@@ -231,12 +274,54 @@ Choose an argument you are working on. Build an evidence–claim fit table for i
 - Choose evidence your particular reader will find credible.
 
 ### Quiz
-? x
-* a
-- b
-- c
-- d
-> e
+? "Clearly, everyone agrees that the road is a disgrace." How much evidence does this contain?
+- A good deal, since everyone agrees
+- Some, because of the word "clearly"
+* None
+- Enough for a policy claim
+> Confident words are not evidence.
+? "The council should mend the school roof." What does this claim need?
+- The opinion of the head teacher
+- One good photograph
+- Proof that the roof is leaking, and no more
+* A problem, a cause, a remedy and a cost
+> A policy claim needs support at every stage.
+? "My mixture cures malaria. Prove that it doesn't!" What has the seller done?
+* Put the burden on the wrong person
+- Appealed to an expert
+- Offered a fair test
+- Stated a value
+> He makes the claim, so he must support it; lives depend on it.
+? Which needs the strongest evidence?
+- "The bus is usually late on Mondays."
+* "The treasurer has been stealing."
+- "Many people find the hall too hot."
+- "The rice is cheaper at Bodija."
+> The more harm a false claim would do, the higher the bar.
+? "The borehole has improved attendance: it cost ₦14 million." What is wrong with the evidence?
+- It is out of date
+* It is about something else
+- It comes from only one witness
+- It is too small a sum
+> What it cost says nothing about who came to school.
+? Forty pupils in one class were asked. What may you write?
+- "Pupils everywhere have given up novels."
+- "It has been proved that schools are failing."
+- "Nigerian youths do not read."
+* "In this class of forty, six had read a novel."
+> Let the claim be no bigger than the evidence.
+? You have looked for evidence and found none. Which is honest?
+- Ask the reader to prove you wrong
+- Write "studies have shown"
+* Say less, or say nothing
+- Say it more firmly
+> Find it, or soften the claim.
+? Attendance rose after the new roof. It was also the year in which school meals began. What does this show?
+* That you have not yet ruled out the other cause
+- That roofs improve attendance
+- That attendance figures cannot be trusted
+- That meals are of no use
+> Sufficient evidence deals with the obvious alternatives.
 
 # Types of evidence | Statistics and data, testimony and expert opinion, and examples, cases and documents.
 ## Statistics and data | Numbers 1:2–3; Luke 14:28
@@ -268,6 +353,8 @@ A good habit is to give both: "120 of 300 candidates (40%) failed Mathematics." 
 
 ### Percentages and percentage points
 If a pass rate rises from 20% to 30%, it has risen by **ten percentage points**, but by **fifty per cent** (because ten is half of twenty). Both statements are true; they mean different things. Writers sometimes choose whichever sounds more dramatic. Say clearly which you mean.
+
+![Two bars. Last year: 20 of every 100 passed. This year: 30 of every 100 passed. The added part is marked: ten percentage points. Beside it: half as many again, or 50 per cent.](/courses/evidence-types-quality-and-use/ten-points-or-fifty-per-cent.svg "One rise, and two true descriptions of it. Say which you mean. (Illustrative figures.)")
 
 ### Where good data come from
 Prefer data whose source and method you can name.
@@ -305,7 +392,19 @@ Proverbs 11:1 says that "a false balance is abomination to the LORD". A distorte
 - Claiming false precision from small or rough data.
 
 ### Try it
-Find one statistic you have used, or one from a recent news report. Rewrite the sentence so that it includes the source, the date, the base (out of how many) and a meaningful comparison. If any of these cannot be found, write a note explaining what is missing and how that limits the claim.
+**1. Spot it.** Which figure tells you most? (a) "Sixty pupils failed." (b) "Sixty of the seventy pupils failed." (c) "Failures have reached record levels!"
+
+**2. Fix it.** "Our pass rate has risen by a massive 50%!" It went from 20 in every hundred to 30. Say it so that nobody can misunderstand.
+
+**3. Write it.** Count something for ten minutes: people at a bus stop, cars without lights, pupils with a pen. Write one sentence with the number, the total, the place and the time.
+
+:::answers Try first, then open the answers
+1. (b). With the total, sixty becomes a disaster. Out of six hundred it would have been one pupil in ten.
+2. One good answer: "Last year 20 of every 100 candidates passed; this year 30 did." It is still good news, and you will not have to explain yourself when the inspector comes.
+3. One good answer: "Between 7.00 and 7.10 this morning, 11 of the 34 motorcycles that passed our gate had no light." (Illustrative example.) You have now done what most people who talk about motorcycles have never done.
+:::
+
+**For your project:** Add at least two figures to your evidence log. Give each its total, its date and its source.
 
 ### Key takeaways
 - Statistics suit claims about how many, how much, how often and how fast.
@@ -329,6 +428,8 @@ To judge testimony, ask:
 5. **Corroboration**: do independent witnesses or records agree?
 
 Under Moses' law, two or three witnesses were needed (Deuteronomy 19:15) partly because independent agreement is much harder to fake than a single account.
+
+![A table of three people who speak of the flood. The trader in the eastern aisle: she was there; she lost stock, so ask someone else as well. The councillor: he was in Abuja; he will have to pay. A man at the bus stop: he heard it from his brother; he has nothing to gain, and nothing to tell.](/courses/evidence-types-quality-and-use/three-people-at-the-flood.svg "None of them is lying. Only one was there. (Illustrative example.)")
 
 ### Hearsay and second-hand reports
 "My cousin said the councillor took the money" is hearsay: a report of what someone else claims. In law, hearsay is restricted because the original speaker cannot be questioned. In writing, treat it with the same caution. Trace the claim back to someone who actually knows, or present it plainly as an unconfirmed report, or leave it out. Never present a rumour as fact, especially about a person's character.
@@ -369,7 +470,19 @@ Christian writers often appeal to Scripture, to respected teachers and to church
 - Cutting a quotation so that it appears to say something the speaker did not mean.
 
 ### Try it
-Find an article or post that relies on testimony or on an expert. Apply the five testimony questions or the five expert tests. Write a short paragraph judging how much weight the evidence deserves, and suggest one source that could corroborate or challenge it.
+**1. Spot it.** Whose word would you want? The question is whether the driver stopped at the crossing. (a) His employer. (b) A professor of transport. (c) A girl who was selling oranges at the crossing.
+
+**2. Fix it.** "According to experts, cold water causes fever." Ask three questions of this sentence.
+
+**3. Write it.** Ask two people, separately, about something that they both saw. Write down where their accounts agree, and where they don't.
+
+:::answers Try first, then open the answers
+1. (c). She was there. The employer was not, and he has an interest. The professor knows everything about crossings, and nothing about this one. If you can, find a second person who saw it.
+2. One good set: "Which experts?" "Experts in what?" "Where did they say so?" If nobody can answer, there were no experts.
+3. They will usually differ about times, colours and numbers, and agree on what mattered to them. That is not lying. It is how memory works, and it is why one witness is not enough.
+:::
+
+**For your project:** Interview one person who knows. Write down the exact words, the date, and what he or she stands to gain or lose.
 
 ### Key takeaways
 - Judge testimony by access, ability, interest, consistency and corroboration.
@@ -438,6 +551,38 @@ A writer argues that a state's new free-textbook scheme has not reached rural sc
 
 Each type of evidence covers a weakness in the others.
 
+![Bars showing deaths in every hundred people. The factory, which kept tubs of water from the Broad Street pump: 18 of about 200, or 9 in a hundred. The workhouse, which had its own well: 5 of 535, or 1 in a hundred. The brewery, which had its own well: none of more than 70.](/courses/evidence-types-quality-and-use/the-people-round-the-pump.svg "John Snow's own figures, London, 1854. Everybody lived on the same few streets, and only their water was different.")
+
+### Evidence at work: Dr Snow and the pump
+In the first days of September 1854, cholera killed hundreds of people in a few streets of London. Most doctors believed that it came from bad air. John Snow, a doctor who lived near by, suspected the water. He asked for the list of those who had died, and went from door to door. This is his own account of what he did (from *On the Mode of Communication of Cholera*, second edition, 1855).
+
+> On proceeding to the spot, I found that nearly all the deaths had taken place within a short distance of the pump. There were only ten deaths in houses situated decidedly nearer to another street pump. In five of these cases the families of the deceased persons informed me that they always sent to the pump in Broad Street, as they preferred the water to that of the pump which was nearer. In three other cases, the deceased were children who went to school near the pump in Broad Street. Two of them were known to drink the water; and the parents of the third think it probable that it did so. The other two deaths, beyond the district which this pump supplies, represent only the amount of mortality from cholera that was occurring before the irruption took place.
+>
+> With regard to the deaths occurring in the locality belonging to the pump, there were sixty-one instances in which I was informed that the deceased persons used to drink the pump-water from Broad Street, either constantly or occasionally. In six instances I could get no information, owing to the death or departure of every one connected with the deceased individuals; and in six cases I was informed that the deceased persons did not drink the pump-water before their illness.
+>
+> The result of the inquiry then was, that there had been no particular outbreak or increase of cholera, in this part of London, except among the persons who were in the habit of drinking the water of the above-mentioned pump-well.
+>
+> I had an interview with the Board of Guardians of St. James’s parish, on the evening of Thursday, 7th September, and represented the above circumstances to them. In consequence of what I said, the handle of the pump was removed on the following day.
+
+![Eighty-three small squares, one for each death that Snow looked into. Sixty-one are red: they drank from the pump. Six are grey: nobody was left to ask. Six are pale: their families said that they had not drunk from it. Ten are gold: they lived nearer to another pump, and eight of those ten had some link with Broad Street.](/courses/evidence-types-quality-and-use/eighty-three-deaths.svg "61 + 6 + 6 + 10 = 83. He counted every one, even those that did not fit.")
+
+**What kinds of evidence are here?**
+
+1. **A document:** the register of deaths, made by somebody else, for another purpose.
+2. **Observation:** he walked from the houses to the pumps, and saw which was nearer.
+3. **Testimony:** he asked the families, one by one.
+4. **A comparison.** A little later in the book he looks for people who lived there and did *not* fall ill. The workhouse had its own well. The brewery had its own well, and the men drank beer. The factory kept tubs of water from the pump.
+
+**And how does he use it?**
+
+1. **He goes after the cases that spoil his idea.** Ten people had lived nearer to another pump. Why had they died? He asked, and five of the families said that they sent to Broad Street because they liked the water better.
+2. **He counts what he does not know.** "In six instances I could get no information." He does not add them to his side.
+3. **He counts what is against him.** Six had not drunk the water, as far as anyone knew. He prints it.
+4. **His words are exactly as strong as his facts:** "I was informed that..."; "think it probable".
+5. **He acts.** He told the parish officers on the Thursday evening. On the Friday, the pump had no handle.
+
+He was careful about that, too. People like to say that the handle ended the epidemic. Snow himself pointed out that the disease was already dying down, partly because so many had fled, and that nobody could say how much good it had done. It would have made a better story to leave that out.
+
 ### Midpoint review: share your work so far
 You are halfway to your final project, "An evidence-based argument with an evidence audit". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main claim in one sentence, and your strongest section so far (200–400 words). Take out names and private details first.
 
@@ -457,7 +602,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Observing or photographing people, especially children, without proper consent and care.
 
 ### Try it
-Choose one claim from your current work. Find at least three different types of evidence for it (for example, a document, an example and a piece of observation or testimony). Write a paragraph that uses all three and states one honest limit.
+**1. Spot it.** What can one example prove? (a) That all goalkeepers are tall. (b) That not all goalkeepers are tall. 
+
+**2. Fix it.** "I remember that the hall was packed that night." It was three years ago, and you need the number for a report. Where might you look?
+
+**3. Write it.** Sit somewhere for fifteen minutes, with permission if you need it. Before you begin, decide on two things to count. Write the time at the top.
+
+:::answers Try first, then open the answers
+1. (b). One short goalkeeper settles it. No number of tall ones will ever quite prove (a).
+2. The attendance book, the offering record, photographs (count the rows), the order for chairs, or the caretaker's diary. Any of them was made that night. Your memory has been improving the story ever since.
+3. Look at your notes and ask, "Would somebody else, sitting there, have written the same?" If so, you have an observation. If not, you may have an opinion with a time on it.
+:::
+
+**For your project:** Add a document and an observation to your log. You should now have at least four kinds.
 
 ### Key takeaways
 - Examples illustrate, represent or disprove; check that they are typical.
@@ -467,12 +624,54 @@ Choose one claim from your current work. Find at least three different types of 
 - Combining types of evidence covers each type's weaknesses.
 
 ### Quiz
-? x
-* a
-- b
-- c
-- d
-> e
+? "120 candidates failed." What would you ask first?
+- "Which subject is hardest?"
+- "Is this a record?"
+* "Out of how many?"
+- "Who is to blame?"
+> A raw number means little without its total.
+? A pass rate goes from 40% to 50%. Which is true?
+- It has risen by ten per cent
+* It has risen by ten percentage points
+- It has risen by fifty percentage points
+- It has doubled
+> Ten points; and, since ten is a quarter of forty, 25 per cent.
+? A thief ran past at midnight, forty metres away, in the rain. The witness is certain of his face. What matters most here?
+* How well she could see
+- That she is certain
+- That she is a church member
+- That she has nothing to gain
+> Ability: distance, darkness and stress all count.
+? A famous footballer recommends a cough mixture. Which test does he fail?
+- Accurate reporting
+- Agreement with other footballers
+- Real expertise in football
+* The right field
+> He is an expert in something else.
+? "All village schools lack electricity." What will disprove this?
+* One village school with electricity
+- A survey of a hundred towns
+- Nothing can disprove it
+- A letter from the Ministry
+> One counterexample is enough against "all".
+? Why did Dr Snow visit the ten families who lived nearer to another pump?
+- They were the richest in the parish
+- He had finished with all the others
+- They had asked him to come
+* They did not fit his idea
+> Go first to the evidence that could prove you wrong.
+? "In six instances I could get no information." Why does Snow tell us this?
+- To show how hard he had worked
+* So that we know what he does not know
+- Because the number six was important
+- To blame the families for leaving
+> He counts the unknown separately, and does not add it to his side.
+? Why are old minutes often better evidence than old memories?
+- They cannot be forged
+- They are always complete
+* They were made at the time
+- They are written in much better English
+> And even so, check that you have the final version.
 
 # Judging quality | Testing sources, reading numbers critically, and spotting bias and missing evidence.
 ## Testing sources | Acts 17:11; Proverbs 14:15
@@ -486,6 +685,8 @@ The Bereans "received the word with all readiness of mind, and searched the scri
 | Tertiary | Summaries of secondary sources | Encyclopaedias, fact sheets, many websites | Good starting points, rarely enough to cite alone |
 
 Wherever possible, trace a claim to its primary source. A news report says, "A study found that..."; find the study. A post says, "The new law requires..."; find the law.
+
+![Five steps down from a spring. The survey: 3 of the 40 pupils we asked. The report: 8 per cent in one school. The newspaper: 8 per cent of pupils. A post: thousands of pupils. A forward: our children are finished.](/courses/evidence-types-quality-and-use/back-to-the-spring.svg "The further from the spring, the muddier the water. Go upstream. (Illustrative example.)")
 
 ### Questions to ask of any source
 Librarians have developed several checklists. One well-known version, the CRAAP test, was created at the Meriam Library of California State University, Chico. It asks about **currency, relevance, authority, accuracy and purpose**. In plain terms:
@@ -536,7 +737,19 @@ It helps to think of trust as a scale rather than a yes-or-no.
 - Sharing or citing urgent, unsourced messages.
 
 ### Try it
-Choose three sources you have used or plan to use. For each, write one line on currency, relevance, authority, accuracy and purpose, then spend five minutes reading laterally about it. Assign each a grade of trust and note how you will use it.
+**1. Spot it.** Primary or secondary? (a) The minutes of the meeting. (b) A newspaper's report of the meeting. (c) The secretary's own notes, made that night.
+
+**2. Fix it.** A website is called "National Institute for Healthy Living", with a crest and a doctor in a white coat. It sells tea. Test it without reading another word of it.
+
+**3. Write it.** Take a claim from a newspaper, and trace it back as far as you can. How many steps did it take? Did the number change on the way?
+
+:::answers Try first, then open the answers
+1. (a) and (c) are primary, and (b) is secondary. If (a) and (c) disagree, you have something interesting.
+2. Leave the page. Search for the name together with *who owns*, *complaint* or *review*. See whether any hospital or ministry mentions it. Anyone can buy a crest.
+3. If you reached a report with a method in it, well done. If the trail ended at "studies show", put the claim down.
+:::
+
+**For your project:** Test your two most important sources. Write down what others say about them, and not only what they say of themselves.
 
 ### Key takeaways
 - Trace claims to primary sources wherever possible.
@@ -567,6 +780,8 @@ Every statistic comes from a process. Ask:
 | Mode | The most common value | May describe only one cluster |
 
 If nine workers earn ₦80,000 a month and the owner earns ₦2,000,000, the mean monthly income is about ₦272,000, but the median is ₦80,000. (Illustrative example.) A writer who says "the average income at this firm is over ₦270,000" is technically right and practically misleading. For incomes, house prices and similar figures with a few very large values, the median usually describes the typical person better.
+
+![Ten bars for ten monthly incomes. Nine are 80,000 naira. One is 2,000,000. A line marks the mean at 272,000, far above nine of the ten. The median is 80,000.](/courses/evidence-types-quality-and-use/nine-and-one.svg "The “average” is a sum of money that nobody here has ever been paid. (Illustrative figures.)")
 
 ### Correlation and causation
 Two things that rise and fall together are **correlated**. That does not show that one causes the other. Ice-cream sales and drowning both rise in hot weather; neither causes the other. A third factor (heat) drives both.
@@ -613,7 +828,19 @@ The corrected version is honest about scale, gives a plausible alternative expla
 - Making or sharing charts with truncated or unlabelled axes.
 
 ### Try it
-Find a news article or report that uses a statistic or chart. Apply the five sampling questions, check which average is used, and check for correlation–causation claims and visual distortion. Write a corrected or clarified version of the key sentence.
+**1. Spot it.** Nine people in a room earn ₦80,000 a month. A man who earns ₦2,000,000 walks in. What happens to the average? What happens to the people?
+
+**2. Fix it.** "People who own umbrellas have more accidents, so umbrellas are dangerous." Find what is really causing both.
+
+**3. Write it.** Find a chart in a newspaper or on your phone. Where does the upright line begin? Who made the chart, and what do they want?
+
+:::answers Try first, then open the answers
+1. The mean jumps to ₦272,000. Nobody in the room has any more money than before. The median, the one in the middle, is still ₦80,000.
+2. Rain. People buy umbrellas where it rains, and roads are slippery where it rains. Whenever two things go up together, look for a third behind them.
+3. If the line begins at 50 rather than 0, draw it again on paper, from 0. The mountain often turns into a slope.
+:::
+
+**For your project:** Go through every figure in your log. Who was counted? How were they chosen? When? Write the answers beside it.
 
 ### Key takeaways
 - Every statistic comes from a process; ask who was counted, how, how many and when.
@@ -679,6 +906,8 @@ If the last answer is yes, include it and respond to it. Hidden evidence that is
 
 The fair version is less triumphant, but a school board, parent or inspector is far more likely to trust it.
 
+![Four bars of candidates who gained a credit in English. 2021: 60 per cent. 2022: 82. 2023: 58. 2024: 85, in gold, and marked: the only year that was printed; the first year of the selection test.](/courses/evidence-types-quality-and-use/the-year-they-chose.svg "The gold bar is true. So are the other three. (Illustrative figures.)")
+
 ### Common mistakes
 - Searching only for evidence that agrees with you.
 - Reporting the best year, case or quotation as if it were typical.
@@ -687,7 +916,19 @@ The fair version is less triumphant, but a school board, parent or inspector is 
 - Hoping no one will notice inconvenient evidence.
 
 ### Try it
-Run the missing-evidence audit on an argument you have written or are writing. List at least two pieces of evidence you left out or did not look for. Find them if you can, and revise one paragraph to include and answer them.
+**1. Spot it.** Which is missing? "All six of the traders that we interviewed at the new market say that business is good."
+
+**2. Fix it.** "Attendance doubled between January and February!" In December it had been higher than in either month. Write the sentence so that a December member would not smile.
+
+**3. Write it.** Write the letter that your strongest opponent would send to the editor about your argument. Give him his best fact.
+
+:::answers Try first, then open the answers
+1. The traders who left. Those who are still there are the ones for whom it worked. Go and find someone who has packed up.
+2. One good answer: "Attendance rose from 40 in January to 80 in February. It is still below December's 110." (Illustrative example.) You keep your good news, and you have told them the rest before they told you.
+3. If his fact is not already in your draft, put it in, and answer it.
+:::
+
+**For your project:** Do your missing-evidence audit. Be hardest on the fact that you most hoped nobody would notice.
 
 ### Key takeaways
 - Confirmation bias affects everyone; check it by seeking evidence that would prove you wrong.
@@ -697,12 +938,54 @@ Run the missing-evidence audit on an argument you have written or are writing. L
 - Facing inconvenient evidence openly builds more trust than hiding it.
 
 ### Quiz
-? x
-* a
-- b
-- c
-- d
-> e
+? A post says, "A new law bans street trading." What should you look for?
+* The law
+- The number of people who have shared it
+- A lawyer's opinion of street trading
+- Another post that says the same
+> Go back to the primary source.
+? A website looks splendid, and you have never heard of it. What would a professional fact-checker do?
+- Look for spelling mistakes
+* Leave it, and ask elsewhere
+- Trust it if it has a crest
+- Read every page with care
+> This is lateral reading.
+? A union publishes figures on wages. How should you use them?
+- Only if they agree with what you think
+- Not at all, because a union is not neutral
+- As though they came from the government
+* With care, saying whose figures they are
+> An interested source may still be accurate; name it, and check.
+? "The average worker here earns ₦272,000." Nine of the ten earn ₦80,000. What has happened?
+- Somebody has made a mistake in adding up
+- The median has been used in place of the mean
+* One very large salary has pulled up the mean
+- The nine have forgotten part of their pay
+> For incomes, the median usually describes most people better.
+? Ice-cream sales and drownings rise together. Why?
+- Ice cream makes it harder to swim
+* Hot weather brings both
+- It is a mistake in the figures
+- Swimmers buy more ice cream
+> Look for a third thing behind the two.
+? "This tablet halves your risk!" It falls from 2 in 1,000 to 1 in 1,000. What should a careful writer add?
+* The figures themselves
+- Nothing, since "halves" is true
+- That everyone should take it
+- The colour of the tablet
+> Relative and absolute: give both.
+? "Every rich man I know left school early." Who is missing?
+- Rich women
+- Those who are still at school today
+* Those who left, and are poor
+- The rich men's teachers
+> We see those who survived, and forget those who did not.
+? You find a fact that hurts your case. No one else seems to have noticed it. What will serve you best?
+- Put it in very small type
+- Wait to see whether anybody mentions it
+- Leave it out, and be ready with an answer
+* Put it in, and deal with it
+> A fact that is found later destroys trust in all the others.
 
 # Using evidence in writing | Introducing and citing, explaining, and weighing conflicting evidence.
 ## Introducing, quoting and paraphrasing evidence | Luke 4:16–21; Proverbs 25:11
@@ -716,6 +999,8 @@ Many writing teachers use a simple pattern for handling evidence:
 3. **Explain**: show how the evidence supports your point (the next lesson).
 
 Evidence dropped into a paragraph without introduction or explanation is sometimes called a "dropped quotation". The reader is left to guess why it is there.
+
+![A short paragraph in three marked parts. The ward engineer inspected the culvert in 2024: 1 introduce. His report states that it is blocked and too narrow: 2 cite. So the flood does not come from the rain alone. It comes from a pipe that belongs to the council: 3 explain.](/courses/evidence-types-quality-and-use/introduce-cite-explain.svg "Who says so, what they say, and why it matters here. (Illustrative example.)")
 
 ### Signal phrases
 A **signal phrase** introduces evidence and its source. Choose the verb carefully, because it tells the reader how to take the evidence.
@@ -773,7 +1058,19 @@ The evidence is now introduced, attributed and tied to a specific claim.
 - Omitting the source because "everyone knows it".
 
 ### Try it
-Take three pieces of evidence you plan to use. For each, decide whether to quote, paraphrase or summarise, write a signal phrase with a carefully chosen verb, and give the source in the style your reader expects.
+**1. Spot it.** Which verb is fair? The report says that 14 schools have no toilet, and you believe it. (a) The report *admits* (b) The report *states* (c) The report *claims*
+
+**2. Fix it.** "'Water is life.' Therefore the council should act." What work is the quotation doing? Replace it with something that does some.
+
+**3. Write it.** Take one quotation from your notes. Write it three ways: quoted, paraphrased, and in a five-word summary. Which would your reader want?
+
+:::answers Try first, then open the answers
+1. (b). *Admits* hints that they wanted to hide it. *Claims* hints that it isn't true.
+2. None: it is a flag, and not a fact. One good answer: "According to the ward's own list, two of its eleven boreholes were working on 3 March." (Illustrative example.)
+3. Quote when somebody might say, "He can't have put it like that." Otherwise, your own words will be quicker.
+:::
+
+**For your project:** Draft two paragraphs of your argument with *introduce, cite, explain*. Underline your signal phrases.
 
 ### Key takeaways
 - Use the ICE pattern: introduce, cite, explain.
@@ -825,8 +1122,46 @@ A rough guide for argumentative paragraphs: for every sentence of evidence, at l
 
 The explanation interprets ("almost half"), connects (sanitation to attendance), qualifies ("not a survey") and extends (priority for spending).
 
+![The paragraph on school toilets with four parts marked. 14 of our 31 schools had no functioning toilet, almost half: 1 interpret. Some girls stay at home for several days each month: 2 connect. Their accounts are not a survey: 3 qualify. They belong near the top of the list: 4 extend.](/courses/evidence-types-quality-and-use/so-what-so-what.svg "Four times the reader says, “So what?”, and four times he is answered. (Illustrative example.)")
+
 ### Avoiding over-explanation
 Explanation should add something. Do not restate evidence in different words, or explain what any reader can see. "This statistic is very important and shows a lot" adds nothing. Aim for explanation that a thoughtful reader would not have supplied alone.
+
+### A finished argument, taken apart
+Here is the whole of the letter about Okpara Market, which you have met in pieces. (Illustrative example: the market, the people and the figures are invented.)
+
+> *To the Chairman, Works Committee*
+>
+> **The culvert under Bridge Road**
+>
+> Dear Sir,
+>
+> We ask the Committee to clear and widen the culvert under Bridge Road before the rains begin in April.
+>
+> The eastern aisle of Okpara Market floods. The Association keeps a daily book, and in the last rainy season it recorded eleven days on which there was water in the aisle for more than three hours. That is about one market day in every ten. Twenty-three traders have signed the enclosed statement, saying that they lost goods. By their own estimates they lost ₦1.9 million. We have not been able to check those estimates, and some may be high. But we have seen the rice.
+>
+> We do not think that the cause is only the rain. Your own engineer, Mr T. Bello, looked at the culvert in 2024. His report (page 6) states that it is blocked with silt, and that it was "too narrow for the present flow" even when it was new. The water comes down from the hill, meets a pipe that cannot take it, and turns into the market.
+>
+> Two facts seem to point the other way, and the Committee ought to have them. First, the aisle did not flood in 2022, although the culvert was the same. The rains that year were light: the school's gauge measured about two-thirds of the usual amount. Second, some of the silt is our own rubbish. We have begun to deal with that. Since January there has been a skip at the eastern gate, and two of our members sweep the drain on Fridays.
+>
+> We can't tell you that a wider culvert will end all flooding at Okpara. The engineer does not say so, and nor do we. He does say that it would carry the flow of an ordinary year. The road is a local government road, and its drains are listed in the Council's works budget at page 31. He puts the cost at ₦2.4 million. If our traders' figures are anywhere near the truth, the market loses most of that in a single season.
+>
+> May two of us come to your meeting on 12 February? We will bring the book.
+>
+> *Mrs Patience Edet, Secretary, Okpara Market Association*
+
+**How it works, part by part:**
+
+1. **The request comes first,** and it has a place and a date.
+2. **The number is given a meaning at once.** Eleven days becomes "one market day in every ten".
+3. **Four kinds of evidence:** a record, testimony, an expert's report, and a measurement.
+4. **The weakest figure is labelled.** "We have not been able to check those estimates, and some may be high."
+5. **The best witness is the council's own man,** and the page is given.
+6. **It quotes six words,** because the wording matters. The rest is in the writer's own.
+7. **It brings out the two facts that hurt it,** and answers them. The Committee will not now find them for itself.
+8. **It claims no more than the engineer does.** "He does say that it would carry the flow of an ordinary year."
+9. **The link is spoken:** council road, council drain, council budget.
+10. **It ends with a small, easy yes,** and with the evidence under her arm.
 
 ### Common mistakes
 - Assuming evidence speaks for itself.
@@ -836,7 +1171,19 @@ Explanation should add something. Do not restate evidence in different words, or
 - Explaining what is obvious while skipping what is not.
 
 ### Try it
-Take one paragraph from your current work. Highlight evidence in one colour and explanation in another. If evidence outweighs explanation, add interpreting, connecting, qualifying or extending sentences until each piece of evidence has clear explanation.
+**1. Spot it.** Interpret, connect, qualify or extend? (a) "That is nearly one stall in two." (b) "These are the traders' own estimates." (c) "And the bylaw gives drains to the council."
+
+**2. Fix it.** "Last year the library lent 312 books. This is very significant and shows a lot." Write the second sentence again.
+
+**3. Write it.** Read a paragraph of yours aloud to a friend. He may say only two words: "So what?" Answer him each time. Write down what you said.
+
+:::answers Try first, then open the answers
+1. (a) interpret, (b) qualify, (c) connect.
+2. One good answer: "That is six a week, in a town with four secondary schools. Either our young people do not read, or they do not know that the door is open." (Illustrative example.) It says what the number means, and where to look next.
+3. What you said to him is usually better than what you had written. Put it in.
+:::
+
+**For your project:** Finish your argument. Check that each main piece of evidence has at least one sentence that explains it.
 
 ### Key takeaways
 - Evidence rarely speaks for itself; writers must give the sense.
@@ -899,6 +1246,8 @@ A writer is evaluating whether a youth skills centre in Kano has helped graduate
 
 The writer explains the conflict, weighs it, uses calibrated language and draws a modest but useful conclusion.
 
+![Two bars. The centre's report: 70 per cent, who had earned anything at all in the year. The university's study: 45 per cent of a random sample, who had regular work. The second is given more weight: it is independent, and was chosen at random.](/courses/evidence-types-quality-and-use/two-figures-both-true.svg "They disagree because they were not counting the same thing. (Illustrative figures.)")
+
 ### Humility and conviction
 Christian writers sometimes worry that admitting uncertainty weakens faith or witness. But honesty about the limits of evidence on practical and empirical matters is part of truthfulness. Paul could say "I know whom I have believed" (2 Timothy 1:12) and also "now we see through a glass, darkly" (1 Corinthians 13:12). Firm conviction where the evidence is strong, and humility where it is not, both honour the truth.
 
@@ -910,7 +1259,19 @@ Christian writers sometimes worry that admitting uncertainty weakens faith or wi
 - Concluding nothing at all because evidence is imperfect.
 
 ### Try it
-Find two sources that disagree on a question you care about. Identify why they differ (definitions, times, methods, quality, interests). Weigh them using the table, and write a 200-word conclusion with carefully calibrated confidence.
+**1. Spot it.** The ministry says that 2,000 children were fed. The headmaster says that he never saw more than 1,400. Must one of them be lying?
+
+**2. Fix it.** "This proves beyond any doubt that lesson centres are emptying our Sunday schools." You spoke to fourteen parents. Say it at the right strength.
+
+**3. Write it.** Write one sentence at each of four strengths about something that you believe: it is certain, it is likely, there are signs, we don't know. Which is true?
+
+:::answers Try first, then open the answers
+1. No. The ministry may have counted names on a list, and the headmaster plates on a table. Ask each of them *what* he counted, and on what day.
+2. One good answer: "Eleven of the fourteen parents whom I asked gave the lesson centre as the reason. That is not a survey, but it is worth looking into." 
+3. Most people find that they have been saying "certain" and meaning "likely". It is quite a relief to say so.
+:::
+
+**For your project:** Write your section on conflict and limits. Finish with what evidence would change your mind.
 
 ### Remember it
 ![Memory chart in rows and columns: Which evidence for which claim?. Columns: Proves best, Always ask. Statistics, How many, Who was counted?; Expert, What it means, Expert in this?; Witness, What happened, Were they there?; Example, That it can happen, Is it typical?; Document, What was agreed, Is it genuine?; Observation, What is there, Who else saw?.](/courses/evidence-types-quality-and-use/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -923,12 +1284,54 @@ Find two sources that disagree on a question you care about. Identify why they d
 - Humility about uncertain evidence and conviction about strong evidence both serve the truth.
 
 ### Quiz
-? x
-* a
-- b
-- c
-- d
-> e
+? Which phrase quietly calls the engineer a liar?
+- "The engineer notes"
+* "The engineer claims"
+- "The engineer recommends"
+- "The engineer reports"
+> Choose the verb that suits the evidence, and not your side.
+? When is a direct quotation most useful?
+- When you have not understood the passage
+- When the speaker is famous
+- When the paragraph is too short
+* When the exact words matter
+> A law, a promise, or something that people will not believe was said.
+? The report says, "not without risk, but the best option available". You print "the best option available". What have you done?
+- Added emphasis
+- Paraphrased it
+* Hidden the warning
+- Shortened it fairly
+> A cut must not change the meaning.
+? "312 books were lent last year." Then the paragraph ends. What is missing?
+* What it means, and why it matters
+- Another figure
+- The names of the borrowers
+- A quotation about reading
+> Ask, "So what?"
+? "These are the traders' own estimates, not audited figures." What does this sentence do for the writer?
+- It shifts the blame on to the traders
+- It ruins his argument
+* It earns trust for the rest
+- It repeats what he has just said
+> To qualify is to be exact about how much you know.
+? In the letter about the culvert, why does Mrs Edet mention the year when it did not flood?
+- Because she could not find any other figures
+- To praise the council for that year
+- To make the letter longer
+* So that the Committee hears it from her, with the reason
+> She faces the awkward fact before anyone can use it.
+? One report says 70 per cent, and another 45. What should you do first?
+* Find out what each of them counted
+- Take the average of the two
+- Leave both of them out
+- Print the higher
+> They may both be true of different things.
+? The evidence is thin, and points one way. Which wording fits?
+- "It has now been proved that..."
+* "There are early signs that..."
+- "Nobody can ever know whether..."
+- "It is obvious to anyone that..."
+> Say it exactly as strongly as the evidence allows.
 
 @assignment Capstone project: an evidence-based argument with an evidence audit
 Show that you can find, judge and use evidence honestly and persuasively. Choose a real question in your community, church, workplace, school or state on which a decision is needed (for example, whether a church should start a weekday tutorial programme, whether a market needs a new drainage channel, or whether a school should change its examination timetable). Submit everything as one document.
@@ -948,96 +1351,78 @@ All work must be your own; do not use AI tools to write the argument or the audi
 "Our Sunday school register shows that average attendance among 13- to 17-year-olds fell from 46 in the first quarter of 2024 to 29 in the last quarter. (Illustrative example.) The fall is real, but its cause is less clear. Eleven of the fourteen parents I spoke to said their children now attend a Sunday morning lesson centre that opened in September; three blamed the length of the main service. Fourteen conversations are not a survey, and I may have spoken mostly to parents I already know. Still, the timing fits closely, and no other change in the church happened that quarter. I therefore suggest a three-month trial of a Saturday afternoon class before we draw firmer conclusions."
 
 @final
-? Which best describes evidence?
-* Information that makes a claim more or less likely to be true
-- The writer's strongest opinion
-- Any quotation from an authority
-- The conclusion of an argument
-> Evidence bears on whether a claim is true.
-? A policy claim usually needs evidence of:
-- The writer's sincerity only
-- The problem only
-* The problem, the remedy and acceptable cost
-- Public popularity
-> Each stage of a policy case needs support.
-? Who generally carries the burden of proof?
-- The audience
-* The person making the claim, especially one proposing change
-- Whoever speaks last
-- The oldest person present
-> Claimants must support their claims.
-? Using evidence from one class of students to make a claim about all Nigerian youth is a problem of:
-- Relevance
-- Presumption
-- Framing
-* Scope
-> The claim overreaches the evidence.
-? "120 of 300 candidates (40%)" is a good way to present data because it:
-- Uses only percentages
-- Avoids a source
-* Shows both scale and proportion
-- Is more dramatic
-> Readers see how many out of how many.
-? An expert's opinion is strong evidence when:
-* The expert is qualified in the relevant field and reflects the wider consensus
-- The expert is famous in any field
-- The expert is paid by an interested party
-- The quotation is shortened to fit
-> Authority must be relevant and representative.
-? Case studies are strongest at showing:
-- How common something is nationally
-- Precise percentages
-- Random samples
-* How and why something happened
-> Depth is their strength.
-? Lateral reading means:
-- Reading a source very slowly from top to bottom
-* Checking what other reliable sources say about a source
-- Reading only headlines
-- Reading only primary sources
-> Fact-checkers leave a site to check it.
-? For figures with a few very large values, such as incomes, the typical case is usually best shown by the:
-* Median
-- Mean
-- Total
-- Highest value
-> The median resists distortion.
-? Correlation between two trends:
-- Always proves causation
-- Is never useful evidence
-* Does not by itself show that one causes the other
-- Proves a third factor
-> Look for third factors and direction of cause.
-? Reporting only the best year of results is:
-- Survivorship bias
-* Cherry-picking
-- False precision
-- Lateral reading
-> Selected truths create a false picture.
-? In the ICE pattern, explanation comes:
-- Before the evidence is introduced
-- Instead of citing a source
-- Only in the conclusion
-* After the evidence is introduced and cited
-> Introduce, cite, then explain.
-? The signal verb "concedes" suggests the source:
-- Is lying
-- Is neutral
-* Agrees with a point against its own interest
-- Is uncertain
-> Concessions carry special weight.
-? False balance means:
-* Presenting a question as evenly divided when the evidence is not
-- Weighing evidence carefully
-- Stating uncertainty honestly
-- Giving more weight to independent sources
-> Fairness means representing evidence as it is.
-? Which wording best fits evidence that is suggestive but not conclusive?
-- "This proves beyond doubt..."
-- "Everyone knows..."
-- "It is impossible that..."
-* "The evidence suggests..."
-> Calibrated language matches the evidence.
+? What is evidence?
+- Whatever makes a paragraph longer
+- Figures, but not stories
+- Anything at all that supports your own side of it
+* Whatever bears on whether a claim is true
+> It may count against you as well as for you.
+? "The Sabbath market is wrong." What kind of claim is this, and what does it need?
+- Policy: it needs a budget
+* Value: it needs a standard
+- Fact: it needs a count of the stalls
+- None: such things may not be argued about
+> Say by what standard, and show that it applies.
+? You propose a change, and your neighbour likes things as they are. Who has to make the case?
+* You do
+- Whoever speaks first
+- Both equally
+- He does
+> The one who would change things carries the burden.
+? "Two traders say that the flooding is worse every year." What would you do with the claim?
+- Drop the subject of flooding altogether
+- Print it, since traders ought to know
+* Look for the records
+- Print it, with "scientists say"
+> Two memories cannot carry "every year".
+? A clinic "saw 4,800 patients". Which addition tells the reader most?
+- "The clinic was built in 1987."
+* "That is ten a day for each of its two nurses."
+- "The exact figure was 4,802."
+- "This is a very large number."
+> Give a number something to stand beside.
+? "My cousin says that the councillor took the money." What may you write?
+* Nothing, until you have found someone who knows
+- "It is widely believed that the councillor took the money."
+- "Did the councillor take the money?"
+- "The councillor took the money."
+> Hearsay about a person's name is not to be passed on, even as a question.
+? The factory by the pump had 200 workers, and 18 died. The brewery next door had over 70, and none died. Why is this strong evidence?
+- Because the factory was larger
+- Because brewers are stronger than other men
+- Because Dr Snow was a famous man
+* Because so little else was different
+> Same street, same air, different water.
+? Snow said that nobody could tell how much good had been done by taking off the handle. What does this show?
+- That he had lost interest in the matter
+- That the parish had acted too late to matter
+* That he would not claim more than he knew
+- That he had been wrong about the water
+> The disease was already dying down, and he said so.
+? A chart shows prices leaping up. Its lowest line is ₦900, and its highest ₦940. What should you do?
+- Trust it, since the figures are correct
+- Ignore it, since charts are always false
+- Buy quickly, before they leap again
+* Draw it again from zero
+> A cut axis turns a small step into a cliff.
+? You want to know whether you are being fair. Whom should you ask to read your draft?
+* Someone who disagrees with you
+- Someone who has no time to read it closely
+- Someone who admires your work
+- Someone who gave you the evidence
+> "His neighbour cometh and searcheth him" (Proverbs 18:17).
+? Nearly every engineer says that the bridge is unsafe, and one says that it is safe. How should you report it?
+- "The bridge is safe, according to an engineer."
+* "Nearly every engineer we asked says that it is unsafe."
+- "The matter is too technical to be discussed here."
+- "Engineers are divided."
+> Fairness is not pretending that one is equal to twenty.
+? You have finished your argument. Which question should you ask last?
+- "Have I used all my evidence?"
+- "Is it longer than theirs?"
+* "What would show that I am wrong?"
+- "Will they be impressed?"
+> And have you told the reader?
 
 @reading
 - Anthony Weston, A Rulebook for Arguments
