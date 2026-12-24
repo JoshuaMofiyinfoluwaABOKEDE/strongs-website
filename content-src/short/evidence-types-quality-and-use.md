@@ -98,56 +98,6 @@ Take a paragraph you have written recently that argues for something. Underline 
 - Policy claims need evidence of the problem, the remedy and the cost.
 - When you cannot find evidence, soften the claim rather than bluffing.
 
-### Quiz
-? In an argument, evidence is best described as:
-* Information that makes a claim more or less likely to be true
-- A confident restatement of the claim
-- Any quotation from a famous person
-- The writer's strongest feeling about the issue
-> Evidence bears on whether the claim is true.
-? "The youth service is the church's most important ministry" is a claim of:
-- Fact
-- Policy
-* Value
-- Definition only
-> It judges importance, which is a value.
-? Which evidence best supports the claim "Attendance has fallen since March"?
-- A testimony from one member who loves the service
-* The attendance register for the months concerned
-- A quotation from a famous preacher
-- The pastor's opinion of the youth leader
-> A claim about a trend needs records or counts.
-? A policy claim usually needs evidence that:
-- Only the problem exists
-- Only the proposal is popular
-- Only the writer is qualified
-* There is a problem, the proposal addresses it, and its costs are acceptable
-> Policy claims have several stages, each needing support.
-? "Everybody knows the market floods" is weak because:
-- It is too long
-- It uses a statistic
-* It appeals to popularity instead of offering checkable evidence
-- It is a value claim
-> Popular belief is not proof.
-? Deuteronomy 19:15 is used in this lesson to show that:
-* Serious claims needed more than one supporting witness
-- Only priests could give evidence
-- Evidence does not matter in matters of faith
-- Every case needed exactly three witnesses
-> A matter was established by two or three witnesses.
-? If you cannot find evidence for a claim, the honest choice is to:
-- Add "clearly" to the sentence
-- Invent a plausible figure
-- Remove all your other evidence
-* Find the evidence or soften the claim
-> Bluffing damages trust.
-? Which of these is NOT a type of evidence listed in the lesson?
-- Documents and records
-* The writer's certainty
-- Direct observation
-- Expert opinion
-> Certainty is a feeling, not evidence.
-
 ## The burden of proof and the standard of proof | Proverbs 18:17; Deuteronomy 17:6
 "He that is first in his own cause seemeth just; but his neighbour cometh and searcheth him" (Proverbs 18:17). The first speaker sounds convincing until someone examines the case. Who must do the proving, and how much proof is enough? These two questions shape every argument, from a church council debate to a court case. Writers who understand them argue more fairly and more effectively.
 
@@ -207,56 +157,6 @@ Write three claims on one issue you care about: one minor, one moderate, one ser
 - The standard of proof rises with the seriousness of the claim and the cost of error.
 - Extraordinary claims need extraordinary evidence.
 - Accusations against people need the highest care and a fair hearing.
-
-### Quiz
-? The burden of proof generally lies with:
-* The person who makes the claim, especially one proposing change
-- Whoever speaks second
-- The audience
-- Whoever is more senior
-> Claims must be supported by those who make them.
-? "Prove my mixture doesn't work!" is an example of:
-- Meeting the burden of proof
-- A sound inference
-* Shifting the burden of proof
-- Presumption of innocence
-> The absence of disproof is not proof.
-? In a policy debate, presumption often favours:
-- The side with more speakers
-* The present arrangement, until a case for change is made
-- Whichever side has the newest idea
-- The side that speaks first
-> The side proposing change must make its case.
-? The standard "balance of probabilities" means:
-- Beyond all possible doubt
-- Certain proof from three witnesses
-- Whatever the majority believes
-* More likely than not
-> It is the usual civil standard.
-? Why does the standard of proof rise for serious claims?
-- Serious claims are always false
-- Readers prefer longer articles
-* The cost of being wrong is greater
-- Serious claims need fewer sources
-> Grave consequences demand stronger evidence.
-? Proverbs 18:17 teaches that:
-* A case that sounds just may change once examined
-- The first speaker is always right
-- Neighbours should not take part in disputes
-- Evidence is unnecessary among friends
-> Examination tests the first account.
-? An accusation about a person's character in a public letter needs:
-- Only a strong feeling
-- The same evidence as choosing where to buy rice
-- No evidence if the writer is a leader
-* Specific verified incidents and a fair hearing
-> Reputation deserves the highest care.
-? For legal standards of proof in Nigeria, a legal writer should:
-- Rely on a general course summary
-* Consult the Evidence Act 2011 and case law directly
-- Use the civil standard for every case
-- Follow foreign standards only
-> Primary legal sources govern legal writing.
 
 ## Matching evidence to the claim | 1 Thessalonians 5:21; Proverbs 14:15
 "Prove all things; hold fast that which is good" (1 Thessalonians 5:21). "The simple believeth every word: but the prudent man looketh well to his going" (Proverbs 14:15). Testing is not only for readers. A wise writer tests whether each piece of evidence really supports the claim it is attached to. Good evidence in the wrong place is still weak support. This lesson teaches the fit between claim and evidence: relevance, sufficiency and scope.
@@ -331,54 +231,12 @@ Choose an argument you are working on. Build an evidence–claim fit table for i
 - Choose evidence your particular reader will find credible.
 
 ### Quiz
-? Evidence is relevant when:
-* If true, it makes the claim more or less likely
-- It is expensive to collect
-- It comes from a famous person
-- It is emotionally moving
-> Relevance is about bearing on the claim.
-? School registers before and after a borehole was built are relevant to a claim about:
-- The cost of the borehole
-- The senator's popularity
-* Changes in school attendance
-- Water quality
-> Registers measure attendance directly.
-? Evidence is sufficient when:
-- It fills a full page
-* There is enough of good quality to support the claim and answer obvious objections
-- It agrees with the writer
-- It includes a statistic
-> Sufficiency is about enough, strong enough support.
-? Using evidence from one village to make a claim about "rural Nigeria" is a problem of:
-- Relevance
-- Presumption
-- Tone
-* Scope
-> The claim reaches further than the evidence.
-? The best revision when evidence cannot support a large claim is often to:
-- Add more adjectives
-- Remove the evidence
-* Narrow the claim to what the evidence shows
-- Cite no source
-> Accurate scope builds credibility.
-? An academic examiner will usually expect:
-* Published research and transparent methods
-- Only personal testimony
-- Social media comments
-- Popular opinion
-> Evidence must fit the reader's standards.
-? Phrases such as "among the traders surveyed" in a claim show:
-- Weakness and uncertainty
-- Bias against traders
-- Shifting the burden of proof
-* Accuracy about the claim's scope
-> They match the claim to the evidence.
-? Proverbs 14:15 contrasts the simple, who believe every word, with:
-- The rich, who buy evidence
-* The prudent, who look well to their going
-- The young, who ask questions
-- The elders, who never doubt
-> Prudence tests before trusting.
+? x
+* a
+- b
+- c
+- d
+> e
 
 # Types of evidence | Statistics and data, testimony and expert opinion, and examples, cases and documents.
 ## Statistics and data | Numbers 1:2–3; Luke 14:28
@@ -456,56 +314,6 @@ Find one statistic you have used, or one from a recent news report. Rewrite the 
 - Name the source and date of every figure.
 - Never invent or exaggerate the precision of a number.
 
-### Quiz
-? Statistics are most useful for claims about:
-* How many, how much, how often or how fast
-- Personal feelings only
-- The meaning of a poem
-- Whether a person is kind
-> Numbers suit quantitative claims.
-? "120 of 300 candidates (40%) failed" is stronger than "120 failed" because it:
-- Uses more words
-- Avoids a source
-* Shows both scale and proportion
-- Is more dramatic
-> The reader sees how many out of how many.
-? A pass rate rising from 20% to 30% has risen by:
-- Ten per cent
-* Ten percentage points, which is a fifty per cent increase
-- Thirty percentage points
-- Twenty per cent
-> Points and per cent differ.
-? Which is the best habit when using a figure?
-- Round it to look larger
-- Leave out the base to keep it short
-- Use the most dramatic version available
-* Give its source and the date it was collected
-> Source and date let readers check.
-? Reporting "63.33%" from an informal survey of thirty people is a problem of:
-- Scope
-- Relevance
-* False precision
-- Presumption
-> The precision exceeds the data's quality.
-? For a claim about attendance in one church, the best evidence is often:
-* The church's own carefully kept register
-- A national survey
-- A famous preacher's opinion
-- A foreign study
-> Local records suit local claims.
-? Proverbs 11:1 is applied in this lesson to:
-- Market prices only
-- Banking regulations
-- The census in Numbers
-* Distorted statistics as a false balance in words
-> Honest measures include honest numbers.
-? If you have no figure for something, you should:
-- Estimate one and present it as a finding
-* Say so, or describe the situation in words
-- Borrow a figure from another country
-- Remove the claim and all related evidence
-> Never invent a statistic.
-
 ## Testimony, expert opinion and authority | John 21:24; Luke 1:1–2
 John closes his Gospel with a statement of testimony: "This is the disciple which testifieth of these things, and wrote these things: and we know that his testimony is true" (John 21:24). Luke built his account on what was "delivered" by those "which from the beginning were eyewitnesses, and ministers of the word" (Luke 1:2). Much of what we know comes through other people: witnesses who saw, and experts who studied. This lesson teaches how to use testimony and expert opinion well, and how to avoid misusing authority.
 
@@ -569,56 +377,6 @@ Find an article or post that relies on testimony or on an expert. Apply the five
 - Expert opinion is strong evidence only within the expert's field and when it reflects the wider consensus.
 - Report disagreements among experts honestly.
 - Quote Scripture and respected teachers accurately and in context.
-
-### Quiz
-? Asking whether a witness was in a position to know tests their:
-* Access
-- Interest
-- Consistency
-- Fame
-> Access is about being able to know.
-? "My cousin said the councillor took the money" is an example of:
-- Expert testimony
-- Official statistics
-* Hearsay
-- Direct observation
-> It reports what someone else claims.
-? An appeal to authority becomes a fallacy when:
-- The expert is quoted accurately
-* The person is not an expert in the relevant field
-- Most experts agree
-- The expert is independent
-> Authority must come from the right field.
-? When experts genuinely disagree, a fair writer should:
-- Quote only the side they prefer
-- Hide the disagreement
-- Avoid the topic entirely
-* Say so honestly and represent the main views
-> Honest writing reports real debate.
-? A witness who gains money if a claim is believed:
-- Must be lying
-- Should never be quoted
-* Calls for corroboration from independent sources
-- Is the strongest possible witness
-> Interest does not prove falsehood but calls for checking.
-? In the worked example, the aunt's story serves best as:
-* An illustration that fits the experts' warnings
-- Proof that all creams are dangerous
-- A statistic
-- Expert opinion
-> One case illustrates; broader evidence carries the claim.
-? Acts 17:11 shows the Bereans:
-- Refusing to listen to Paul
-- Accepting every teaching without question
-- Appointing their own experts
-* Checking even Paul's teaching against the Scriptures
-> Respected teachers are tested by Scripture.
-? Why did Moses' law require two or three witnesses?
-- To make trials longer
-* Independent agreement is much harder to fake than one account
-- Because one witness was never truthful
-- To involve every family
-> Corroboration strengthens testimony.
 
 ## Examples, cases, documents and observation | 1 John 1:1–3; Luke 1:3–4
 John writes of "that which we have heard, which we have seen with our eyes, which we have looked upon, and our hands have handled" (1 John 1:1). Luke wrote "in order" so that Theophilus might "know the certainty of those things" (Luke 1:3–4). Concrete examples, carefully kept records and direct observation give readers something to hold. This lesson covers these remaining types of evidence and shows what each can and cannot prove.
@@ -709,54 +467,12 @@ Choose one claim from your current work. Find at least three different types of 
 - Combining types of evidence covers each type's weaknesses.
 
 ### Quiz
-? A single case that disproves a universal claim is called:
-* A counterexample
-- An illustrative example
-- A representative example
-- Hearsay
-> One counterexample defeats "all" or "never".
-? Case studies are strongest at showing:
-- Exactly how common something is
-- National averages
-* How and why something happened
-- Percentage changes
-> Depth is the strength of a case.
-? Why are documents made at the time often reliable?
-- They are always typed
-* They were created for their own purposes before any dispute arose
-- They cannot be forged
-- They are always official
-> Contemporary records are less shaped by later disputes.
-? When citing a document you should record:
-- Only its title
-- The writer's opinion of it
-- Its number of pages only
-* Its title, author or issuing body, date and reference
-> Full details let readers check.
-? Good direct observation is:
-- Remembered weeks later
-- Kept secret from readers
-* Planned, recorded at the time and honest about its limits
-- Always about large populations
-> Careful method makes observation credible.
-? If your example is unusually extreme, you should:
-* Say plainly that it is an extreme case
-- Present it as typical
-- Remove all other evidence
-- Add statistics you guessed
-> Honesty about typicality keeps trust.
-? A version of a Nigerian law posted on social media should be:
-- Trusted if it is widely shared
-- Quoted without date
-- Treated as final
-* Checked against official sources or a reputable legal database
-> Unofficial copies may be out of date.
-? In the worked example, the statement "Three schools are not a survey" serves to:
-- Weaken the argument unfairly
-* State an honest limit while keeping a serious question open
-- Shift the burden of proof
-- Introduce hearsay
-> Stated limits build credibility.
+? x
+* a
+- b
+- c
+- d
+> e
 
 # Judging quality | Testing sources, reading numbers critically, and spotting bias and missing evidence.
 ## Testing sources | Acts 17:11; Proverbs 14:15
@@ -828,56 +544,6 @@ Choose three sources you have used or plan to use. For each, write one line on c
 - Read laterally: find out what others say about a source before trusting it.
 - Treat trust as a scale and cite accordingly.
 - Urgency and anonymity are warning signs.
-
-### Quiz
-? Minutes of a council meeting are an example of a:
-* Primary source
-- Secondary source
-- Tertiary source
-- Hearsay source
-> They are first-hand records.
-? The CRAAP test was created at:
-- The University of Lagos
-- The World Health Organization
-* The Meriam Library, California State University, Chico
-- The BBC
-> It is a librarians' checklist from Chico.
-? Lateral reading means:
-- Reading every line of a website slowly
-* Leaving a source to check what other reliable sources say about it
-- Reading only the headline
-- Reading sources in alphabetical order
-> Fact-checkers read across, not just down.
-? In SIFT, the "T" stands for:
-- Translate the article
-- Trust the website
-- Type a summary
-* Trace claims to their original context
-> Tracing finds the original.
-? A message urging "share before they delete it" should make you:
-- Share it quickly
-- Trust it because it is urgent
-* Stop and check, because urgency is a warning sign
-- Quote it as a primary source
-> Pressure to share often signals misinformation.
-? A campaign group's report should be:
-* Used with its purpose noted and key claims corroborated
-- Ignored entirely
-- Treated as neutral
-- Cited without attribution
-> Interested sources can still contain good data.
-? Judging a website mainly by its professional appearance is:
-- The best test of credibility
-- Required by the CRAAP test
-- A form of lateral reading
-* Unreliable, because anyone can build a polished site
-> Appearance is not evidence of accuracy.
-? The Bereans in Acts 17:11 are an example of:
-- Refusing new ideas
-* Combining openness with careful checking
-- Trusting every teacher
-- Rejecting Scripture
-> They received the word and searched the Scriptures.
 
 ## Reading numbers critically | Proverbs 20:10; 2 Corinthians 4:2
 "Divers weights, and divers measures, both of them are alike abomination to the LORD" (Proverbs 20:10). Paul refused to handle "the word of God deceitfully" (2 Corinthians 4:2). Numbers can be handled deceitfully too, sometimes on purpose and often by accident. A writer who cannot read numbers critically will pass on other people's errors. This lesson covers the questions to ask of any statistic before you use it.
@@ -956,56 +622,6 @@ Find a news article or report that uses a statistic or chart. Apply the five sam
 - Give absolute as well as relative risk.
 - Read and draw charts with honest axes, units and periods.
 
-### Quiz
-? A self-selected online poll usually:
-* Cannot be assumed to represent the wider population
-- Represents the whole population accurately
-- Is the most reliable kind of survey
-- Uses random sampling
-> Those who choose to respond may differ from others.
-? When a few very large values are present, which average usually describes the typical case best?
-- The mean
-- The highest value
-* The median
-- The total
-> The median resists distortion from extremes.
-? Ice-cream sales and drownings rising together is an example of:
-- Proof of causation
-* Correlation driven by a third factor
-- Relative risk
-- A truncated axis
-> Hot weather drives both.
-? Risk falling from 2 in 1,000 to 1 in 1,000 is:
-- A fall of one percentage point
-- A doubling
-- Meaningless
-* A halving in relative terms but a small absolute reduction
-> Give both relative and absolute figures.
-? A bar chart whose vertical axis starts at 90% tends to:
-- Hide differences
-- Show absolute risk
-* Exaggerate small differences
-- Represent the median
-> Truncated axes distort comparisons.
-? In the worked example, the rise in reported burglaries might partly reflect:
-* A new, easier way of reporting
-- A fall in population
-- A truncated axis
-- The mean income
-> Changes in reporting affect recorded figures.
-? Before claiming that A causes B, you should ask whether:
-- A and B are both interesting
-- A happened after B
-- Many people already believe it
-* A third factor or reverse causation could explain the link
-> Rule out alternatives first.
-? Proverbs 20:10 condemns:
-- Counting the people
-* Divers weights and divers measures
-- Using averages
-- Drawing charts
-> Dishonest measures are an abomination.
-
 ## Bias, cherry-picking and missing evidence | Proverbs 18:17; Proverbs 11:1
 "He that is first in his own cause seemeth just; but his neighbour cometh and searcheth him" (Proverbs 18:17). Every writer is "first in his own cause". We notice evidence that supports us and overlook what does not. This lesson names the common forms of bias in gathering and presenting evidence, and gives habits that help us search ourselves before our neighbour does.
 
@@ -1081,54 +697,12 @@ Run the missing-evidence audit on an argument you have written or are writing. L
 - Facing inconvenient evidence openly builds more trust than hiding it.
 
 ### Quiz
-? Confirmation bias is the tendency to:
-* Notice and remember information that confirms what we already believe
-- Confirm every source with a librarian
-- Prefer statistics to testimony
-- Doubt everything
-> We favour evidence that agrees with us.
-? Quoting only the best year of exam results is an example of:
-- Lateral reading
-- Representative sampling
-* Cherry-picking
-- Survivorship bias only
-> Selected truths create a false whole.
-? "Every successful businessperson I know dropped out of university" ignores:
-- Publication bias
-* The many dropouts who did not succeed and are not noticed
-- Relative risk
-- The median
-> Survivorship bias hides failures.
-? Publication bias means:
-- All studies are published equally
-- Newspapers never publish studies
-- Only government studies are published
-* Studies with striking results are more likely to be published
-> The published record may exaggerate effects.
-? A useful first step against confirmation bias is to:
-- Search only trusted friends' posts
-- Avoid reading opposing views
-* Write down what evidence would show you are wrong, then look for it
-- Use only one source
-> Deliberately seek disconfirming evidence.
-? Why is it better to include inconvenient evidence and respond to it?
-* Hidden evidence discovered later destroys trust far more
-- It makes the essay longer
-- Readers prefer weak arguments
-- It removes the need for other evidence
-> Openness protects credibility.
-? In the worked example, which factor might explain the 2024 rise apart from the teaching method?
-- The school's name
-- The examination date
-- The number of teachers
-* The new SS3 selection test
-> Selection could raise pass rates on its own.
-? Witnesses swearing to tell "the whole truth" relates most closely to avoiding:
-- False precision
-* Cherry-picking
-- Lateral reading
-- Hearsay
-> The whole truth excludes selective reporting.
+? x
+* a
+- b
+- c
+- d
+> e
 
 # Using evidence in writing | Introducing and citing, explaining, and weighing conflicting evidence.
 ## Introducing, quoting and paraphrasing evidence | Luke 4:16–21; Proverbs 25:11
@@ -1208,56 +782,6 @@ Take three pieces of evidence you plan to use. For each, decide whether to quote
 - Quote fairly, without changing the meaning, and mark omissions and additions.
 - Give every piece of evidence a findable source.
 
-### Quiz
-? In the ICE pattern, the "I" stands for:
-* Introduce
-- Investigate
-- Imply
-- Illustrate
-> Introduce the evidence and its source first.
-? The signal verb "claims" usually suggests:
-- Neutral fact
-- Strong agreement
-* Some doubt about the statement
-- A legal ruling
-> "Claims" signals that the statement may be questioned.
-? Direct quotation is most appropriate when:
-- You want to fill space
-* The exact wording itself matters
-- You do not understand the source
-- The source is very long
-> Quote when wording is evidence.
-? Cutting a quotation so that it changes its meaning is:
-- Acceptable if you use an ellipsis
-- A useful summary technique
-- Required in journalism
-* Unfair to the source and misleading to readers
-> Quotations must keep their meaning.
-? Square brackets in a quotation show:
-- Omitted words
-- The source's name
-* Words added by the writer for clarity
-- Emphasis in the original
-> Brackets mark additions.
-? In journalism and opinion writing, sources are usually:
-* Attributed in the sentence
-- Placed in footnotes only
-- Left out to save space
-- Given in APA style
-> Readers need attribution in the text.
-? A famous quotation used as decoration rather than evidence:
-- Always strengthens an argument
-- Is required in every introduction
-- Counts as a statistic
-* Adds little unless it bears on the specific claim
-> Evidence must support a claim.
-? If you translate a quotation from Hausa into English, you should:
-- Present it as the original
-* Say that the translation is your own
-- Leave out the source
-- Use square brackets around the whole quotation
-> Readers should know who translated it.
-
 ## Explaining evidence: the link to your claim | Nehemiah 8:8; Acts 8:30–35
 When Ezra read the law to the people, the Levites "read in the book in the law of God distinctly, and gave the sense, and caused them to understand the reading" (Nehemiah 8:8). Philip asked the Ethiopian official, "Understandest thou what thou readest?" and then, beginning at the same scripture, explained it (Acts 8:30–35). Evidence does not explain itself. A writer must "give the sense". This lesson covers the most neglected step in using evidence: explaining how it supports the claim.
 
@@ -1320,56 +844,6 @@ Take one paragraph from your current work. Highlight evidence in one colour and 
 - Interpret, connect, qualify and extend.
 - Apply the "so what?" test after every piece of evidence.
 - Explanation should add insight, not repeat the evidence.
-
-### Quiz
-? In Toulmin's model, the warrant is:
-* The principle that connects the evidence to the claim
-- The source of a quotation
-- A legal document
-- The conclusion of the argument
-> The warrant bridges evidence and claim.
-? Nehemiah 8:8 is used to show that:
-- Only Levites should read
-- Reading aloud is unnecessary
-* Evidence must be explained so that readers understand it
-- Explanations should be very long
-> They "gave the sense".
-? Which explanatory move limits evidence honestly?
-- Interpret
-* Qualify
-- Connect
-- Extend
-> Qualifying states the limits.
-? The "so what?" test asks:
-- Whether the evidence is recent
-- Whether the source is famous
-- Whether the paragraph is long enough
-* Whether the next sentence explains why the evidence matters
-> Every piece of evidence needs its significance shown.
-? A paragraph that is mostly quotations and figures with little explanation tends to:
-- Be more persuasive
-- Need fewer sources
-* Read like a list rather than an argument
-- Show strong analysis
-> Explanation turns evidence into argument.
-? "This statistic is very important and shows a lot" is weak explanation because it:
-* Adds nothing the reader could not supply
-- Is too specific
-- Uses a signal verb
-- States a warrant
-> Explanation should add insight.
-? When should you state a warrant explicitly?
-- Never
-- Only in legal writing
-- Only at the end of the essay
-* When your reader might not accept the link between evidence and claim
-> Doubtful links need stating and support.
-? In the worked example, linking sanitation to girls' attendance is an example of:
-- Qualifying
-* Connecting
-- Quoting
-- Summarising
-> It ties the evidence to the claim.
 
 ## Weighing conflicting evidence and stating uncertainty | Acts 15:6–21; Proverbs 25:2
 When the church in Jerusalem met to settle the question of Gentile believers, "the apostles and elders came together for to consider of this matter" (Acts 15:6). They heard Peter's account, Barnabas and Paul's report of signs among the Gentiles, and James's reading of Scripture, and only then reached a judgement. Real questions often bring evidence that points in different directions. "It is the glory of God to conceal a thing: but the honour of kings is to search out a matter" (Proverbs 25:2). This lesson shows how to weigh conflicting evidence and how to state your conclusion with the confidence the evidence deserves.
@@ -1449,54 +923,12 @@ Find two sources that disagree on a question you care about. Identify why they d
 - Humility about uncertain evidence and conviction about strong evidence both serve the truth.
 
 ### Quiz
-? When two sources give different figures, the first step is to:
-* Investigate why they differ
-- Choose the higher figure
-- Ignore both
-- Average them
-> Differences often come from definitions, methods or times.
-? A random survey usually deserves more weight than:
-- An independent tracer study
-- A systematic review
-* A few informal interviews, on questions of how common something is
-- Official records
-> Systematic methods support general claims better.
-? "The evidence suggests" expresses:
-- Very high confidence
-* Moderate confidence
-- No confidence
-- Certainty
-> It signals likely but not established.
-? False balance is:
-- Weighing sources carefully
-- Stating uncertainty honestly
-- Using calibrated language
-* Presenting a question as evenly divided when the evidence clearly favours one side
-> Fairness means representing the evidence as it is.
-? Which wording fits evidence that is genuinely mixed?
-- "It is well established that..."
-- "The evidence clearly proves..."
-* "The evidence is mixed..."
-- "Everyone agrees that..."
-> Mixed evidence should be described as mixed.
-? In the worked example, why did the writer give more weight to the tracer study?
-* It was independent and more systematic
-- It found a higher figure
-- It was older
-- It was written by the centre
-> Independence and method add weight.
-? Acts 15:6–21 shows church leaders:
-- Deciding without discussion
-- Ignoring Scripture
-- Voting without evidence
-* Hearing several kinds of evidence before reaching a judgement
-> They considered testimony, reports and Scripture.
-? Concluding nothing at all because evidence is imperfect is:
-- The most honest approach
-* A mistake, since a calibrated conclusion is usually possible
-- Required in academic writing
-- A form of cherry-picking
-> Modest conclusions are still conclusions.
+? x
+* a
+- b
+- c
+- d
+> e
 
 @assignment Capstone project: an evidence-based argument with an evidence audit
 Show that you can find, judge and use evidence honestly and persuasively. Choose a real question in your community, church, workplace, school or state on which a decision is needed (for example, whether a church should start a weekday tutorial programme, whether a market needs a new drainage channel, or whether a school should change its examination timetable). Submit everything as one document.
