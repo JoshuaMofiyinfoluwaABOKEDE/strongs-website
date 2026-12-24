@@ -375,7 +375,7 @@ In 1893 Beatrix Potter wrote a letter with pictures to a boy called Noel, who wa
 - She cries until her mother hears her and comes running
 - A kind policeman carries her home on his shoulders
 > She remembers what Mama said and acts on it; the adult she finds is a safe one.
-? What does "He was put in a pie by Mrs. McGregor" do for *The Tale of Peter Rabbit*?
+? What does "He was put in a pie by Mrs. McGregor" do for The Tale of Peter Rabbit?
 - It shows that the book was meant for adults
 * It makes the danger real, calmly
 - It is a mistake that later editions have taken out

@@ -1218,7 +1218,7 @@ Many place pieces are really about belonging: who is at home here, who is an out
 * It explores a question and does not set out to prove an answer
 - It must be shorter than a thousand words
 - It needs no evidence of any kind
-> Montaigne's word *essais* means "attempts".
+> Montaigne's word essais means "attempts".
 ? "There are four chairs in my kitchen, and I live alone." Why is this a good opening?
 - It states the thesis clearly in the first line
 - It tells readers exactly what the essay will conclude

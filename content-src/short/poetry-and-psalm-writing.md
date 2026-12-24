@@ -1009,7 +1009,7 @@ It is sincere, but there is no nurse in it. The poet asked herself: *which* nurs
 - It ought to be addressed to the person who was hurt
 - It is far too short to be a poem
 * It has an excuse in it
-> Psalm 51 has no *if* and no reason why.
+> Psalm 51 has no if and no reason why.
 ? A poem about violence on a road blames one tribe. What should the poet do?
 - Add a second tribe, so that the blame is shared fairly
 - Leave the tribe's name out and hint at it instead

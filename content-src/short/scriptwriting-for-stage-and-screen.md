@@ -281,7 +281,7 @@ Introduce each major character in a moment that shows who they are. In screenpla
 - Add the reason: "Kemi feels betrayed by her business partner"
 * Find something that Kemi does
 > An audience can see an action, but it cannot see a feeling.
-? What was the one prop that the monks were told to hold up at the end of *Quem quaeritis*?
+? What was the one prop that the monks were told to hold up at the end of Quem quaeritis?
 - A book containing the words of the angel
 - A lamp, to show that it was morning
 * The empty grave cloth
