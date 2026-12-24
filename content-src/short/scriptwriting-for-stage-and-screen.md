@@ -4,8 +4,9 @@
 @level Intermediate
 @effort 3–4 hours a week
 @hours 32
+@standard 2
 @summary Write scripts for stage, film, television, web series, radio and church drama: premises and loglines, characters who want something, three-act structure, scenes and beats, outlines and treatments, dialogue and visual action, professional formats, and revision, collaboration and production.
-@about Drama reaches people where they are: in theatres and churches, on cinema and phone screens, through radio in the market and the bus. Nigeria's film industry, often called Nollywood, is one of the largest in the world, and churches, schools and ministries across the country use drama to teach, evangelise and celebrate. This course teaches you to write scripts that can be performed and produced. You will learn how drama differs from prose, how to build a premise and logline, and how to create characters whose wants drive the action. You will structure stories in three acts, build scenes from beats, and write outlines, step outlines and treatments. You will practise dialogue for performance and visual storytelling, and learn the formats used for screenplays, stage plays and radio drama. Later modules explore writing for the stage and church, for film and web series, and for radio and audio. The final module covers table reads and rewriting, working with directors, actors and producers, rights and contracts, and the STRONGS content standard in drama. The capstone is a finished short script with an outline and logline.
+@about Drama reaches people where they are: in theatres and churches, on cinema and phone screens, through radio in the market and the bus. Nigeria's film industry, often called Nollywood, is one of the largest in the world, and churches, schools and ministries across the country use drama to teach, evangelise and celebrate. This course teaches you to write scripts that can be performed and produced. You will learn how drama differs from prose, how to build a premise and logline, and how to create characters whose wants drive the action. You will structure stories in three acts, build scenes from beats, and write outlines, step outlines and treatments. You will practise dialogue for performance and visual storytelling, and learn the formats used for screenplays, stage plays and radio drama. Later modules explore writing for the stage and church, for film and web series, and for radio and audio. The final module covers table reads and rewriting, working with directors, actors and producers, rights and contracts, and the STRONGS content standard in drama. The capstone is a finished short script with an outline and logline. Every lesson has a plan, chart or marked-up page, and three exercises with answers you open after trying. You will study one of the oldest church plays in Europe, whole, and take a finished four-minute skit apart before you write your own.
 @audience Church and ministry drama teams, aspiring screenwriters and playwrights, students of theatre and film, radio producers, youth and children's ministers who write skits, and writers who want to move into script forms.
 @prerequisites None: open to everyone. It builds on Short Story Writing and Narrative and Descriptive Writing, and leads to the Scriptwriting for Screen, Stage and Audio department courses.
 @objectives
@@ -65,8 +66,30 @@ Script:
 
 The audience understands her worry through action, objects and sound, without anyone stating it.
 
+![A table: how each form shows that Mama Bisi is worried. In a story: she was worried about her son. On stage: she lifts the cloth, looks at the cold food and covers it again. On screen: a close view of the phone, no messages, 11.48. On radio: an okada comes near, a chair scrapes back, the okada goes by.](/courses/scriptwriting-for-stage-and-screen/one-worry-four-ways.svg "The worry is the same. What carries it is different every time. (Illustrative example.)")
+
 ### Reading scripts
 Writers learn scriptwriting by reading scripts as well as watching productions. Many published plays are available in libraries and bookshops, and some film scripts are published in book form. Public-domain plays, such as Shakespeare's, show how dialogue and stage directions carry drama. As you read, imagine the performance: what would the audience see and hear?
+
+### A whole play in three lines
+After the fall of Rome, written plays almost disappeared from western Europe. Then, in the tenth century, monks began to sing a short dialogue on Easter morning. It is named after its first Latin words, *Quem quaeritis*, "Whom do you seek?", and many historians see it as a beginning of church drama. Here is all of it, in a plain English translation made for this course.
+
+> **ANGELS:** Whom do you seek in the tomb, followers of Christ?
+>
+> **THE WOMEN:** Jesus of Nazareth, who was crucified, O heavenly ones.
+>
+> **ANGELS:** He is not here. He has risen, as he foretold. Go, tell them that he has risen from the tomb.
+
+An English rule book for monasteries, written about the year 970, tells the monks how to act it. One brother puts on a white robe and slips quietly to the "tomb", where he sits with a palm branch in his hand. Three others come slowly towards him, carrying incense, like people looking for something. When they have heard the news, they hold up the empty grave cloth for everyone to see.
+
+**It already has everything a script needs:**
+
+1. **Characters who want something.** The first word is a question about it: whom do you *seek*?
+2. **An obstacle.** What they want is not there.
+3. **A turn.** They came to look after a body, and leave with news.
+4. **An action that ends it:** "Go."
+5. **A prop that says it without words.** The monks were told to show the cloth. An empty cloth is worth a page of speech.
+6. **A production they could manage.** Four monks, one robe, one palm branch, one cloth.
 
 ### Common mistakes
 - Writing scripts like novels, with thoughts the audience cannot see.
@@ -76,7 +99,19 @@ Writers learn scriptwriting by reading scripts as well as watching productions. 
 - Treating Christian drama as an excuse for weak craft.
 
 ### Try it
-Take a short paragraph from a story or memoir that describes a character's feelings. Rewrite it as 100–150 words of script action that shows those feelings through behaviour, objects and sound only.
+**1. Spot it.** Which of these can an audience see or hear? (a) "Bola remembers how kind her aunt once was." (b) "Bola unfolds her aunt's letter along creases that have nearly worn through." (c) "Bola has always been a proud woman."
+
+**2. Fix it.** "Pastor Audu is ashamed of having shouted at the caretaker." Write it as an action that a camera could record.
+
+**3. Write it.** Watch one minute of any film with the sound off. Write down only what you saw, in the present tense.
+
+:::answers Try first, then open the answers
+1. (b). The worn creases tell us that she has read it a hundred times, so we also get the memory in (a). An actor cannot play (a) or (c) until you give her something to do.
+2. One good answer: "PASTOR AUDU finds the broom, sweeps the last of the steps himself, and leans it by the caretaker's door." (Illustrative example.) He has not said sorry yet. We can see it coming.
+3. If you wrote "he is worried", go back and ask what he did that made you think so. That is the line you want.
+:::
+
+**For your project:** Write down the form of your capstone (stage, screen or radio) and where it could really be performed or recorded.
 
 ### Key takeaways
 - Drama shows stories through action and speech; Scripture itself uses enacted messages.
@@ -128,6 +163,8 @@ Idea: "A play about forgiveness in a family."
 Premise: A widow and her estranged son meet again at the reading of his late father's will.
 Logline: "When a dying man's will leaves the family house to the son who walked out ten years ago, his widow must decide whether to fight her own child in court or open the door she locked behind him." (Illustrative example.)
 
+![The logline about the family house, with four parts marked. A dying man's will leaves the house to the son who walked out ten years ago: 1 the event. His widow: 2 the character. Must decide whether to fight her own child in court: 3 the choice. Or open the door she locked behind him: 4 what is at stake.](/courses/scriptwriting-for-stage-and-screen/a-logline-in-four-parts.svg "Four parts, one breath. (Illustrative example.)")
+
 ### The "what if" question
 Many premises begin with a "what if" question: What if a pastor's son discovered his father's debts? What if a village's only bridge collapsed on election day? Ask several "what if" questions about a situation you know, and develop the most dramatic into a logline.
 
@@ -139,7 +176,19 @@ Many premises begin with a "what if" question: What if a pastor's son discovered
 - Premises that cannot be produced with available resources.
 
 ### Try it
-Write five loglines for possible scripts: one church skit, one stage play, one short film, one web series episode and one radio drama. Test them against the table and tell your best one to three people.
+**1. Spot it.** What is missing from this logline? "When the only well in her village fails, twelve-year-old Hauwa sets out to find the engineer who promised to come back."
+
+**2. Fix it.** "A touching story about a family who learn the true meaning of Christmas." Turn it into a logline with a person, a goal and something in the way.
+
+**3. Write it.** Write three "What if...?" questions about your own street. Choose the one that worries you most, and write its logline.
+
+:::answers Try first, then open the answers
+1. The obstacle, and perhaps the clock. One good answer adds: "...but he has changed his name, and the rains are nine weeks away." The rest is strong: she is a particular person, and we can see what she wants.
+2. One good answer: "When the family's Christmas goat is stolen on the 23rd, a boy who has told everyone he is brave must ask for help from the neighbour he has been mocking." (Illustrative example.) The meaning of Christmas can now look after itself.
+3. Say it aloud to somebody. If they ask "And what happened?", begin. If they say "That's nice", go back to the three questions.
+:::
+
+**For your project:** Write your logline in fifty words or fewer. Underline the character, the goal, the obstacle and the stakes, each in a different colour.
 
 ### Key takeaways
 - A premise is the core situation: who wants what, what stands in the way and what is at stake.
@@ -159,6 +208,8 @@ Blind Bartimaeus heard that Jesus was passing and cried out. When people told hi
 | Action | What they do to overcome it | He shouts louder |
 
 Strong dramatic characters have wants that lead to **visible action**: things the audience can see and hear.
+
+![The story of Bartimaeus in Mark 10:46 to 52, drawn as rising steps. 1, he hears that it is Jesus, and cries out. 2, many tell him to hold his peace. 3, he cries the more a great deal. 4, Jesus stands still and calls him. 5, he casts away his garment and comes. 6, he is asked what he wants, says it, and receives his sight.](/courses/scriptwriting-for-stage-and-screen/bartimaeus-will-not-stop.svg "Each time the obstacle rises, so does he.")
 
 ### Active protagonists
 The **protagonist** is the main character. In drama, the protagonist must be **active**: making choices and taking actions that drive the story. Passive characters who only react to events make weak drama.
@@ -203,7 +254,19 @@ Introduce each major character in a moment that shows who they are. In screenpla
 - Characters who end exactly as they began with nothing revealed.
 
 ### Try it
-Create a character profile for a protagonist: want, need, obstacle, flaw, strength and arc. Then write three visible actions the character could take to pursue the want. Create an antagonist with a motive that makes sense from their point of view.
+**1. Spot it.** Which want could an actor play? (a) "She wants to be happy." (b) "She wants him to say her name." (c) "She wants closure."
+
+**2. Fix it.** "Emeka is sad because his father has not forgiven him." Give Emeka something to do about it in this scene, and give the father a reason to refuse.
+
+**3. Write it.** Choose a character from your script. Finish these: "Today she wants ______. To get it, she first tries ______. When that fails, she ______."
+
+:::answers Try first, then open the answers
+1. (b). We can watch her try, and we shall know when she has it. (a) and (c) happen inside her, and the actress will have nothing to do but look thoughtful.
+2. One good answer: "Emeka has come to mend his father's radio. His father says it isn't broken. It is." The father refuses because letting his son mend it would mean that the quarrel was over.
+3. The third blank is where your character begins. Anyone will ask nicely. What does *she* do when asking nicely has failed?
+:::
+
+**For your project:** Write a want, a need, an obstacle and an arc for your protagonist. Then write one sentence in which your antagonist explains why he is right.
 
 ### Key takeaways
 - Characters are defined by what they want and what they do to get it.
@@ -212,54 +275,54 @@ Create a character profile for a protagonist: want, need, obstacle, flaw, streng
 - Reveal character through action and plan arcs; write roles that can be cast.
 
 ### Quiz
-? Why is a script described as a blueprint?
-- It is always printed in blue
-- It must be followed word for word by actors
-* It guides a performance that many collaborators will create
-- It describes the theatre building
-> Directors, actors and crew bring the script to life.
-? What can a script not do that prose can?
-* Describe characters' thoughts directly to the audience
-- Use dialogue
-- Describe action
-- Have scenes
-> Scripts must show thoughts through action, speech and image.
-? What is a logline?
-- The first line of dialogue
-- A list of the cast
-- A stage direction
-* A one- or two-sentence summary of the story used for pitching
-> Loglines summarise character, goal, obstacle and stakes.
-? Which logline is strongest?
-- "A story about forgiveness."
-* "When a will leaves the family house to the son who left ten years ago, his widow must decide whether to fight him in court or open the door."
-- "Some people have problems in a family."
-- "A drama about life."
-> It names specific characters, a goal, an obstacle and stakes.
-? Why should a scriptwriter think about production early?
-- Production is not the writer's concern
-* Scripts must be producible with the resources available
-- Directors prefer impossible scripts
-- It makes the script longer
-> Premises should fit the production reality.
-? What does it mean for a protagonist to be active?
-- They move around the stage a lot
-- They speak the most lines
-- They are always happy
-* They make choices and take actions that drive the story
-> Active protagonists pursue goals through visible action.
-? How should a human antagonist be written?
-* With understandable motives, believing they are right
-- As purely evil with no reasons
-- As a comic figure only
-- Without any dialogue
-> Understandable antagonists make drama stronger.
-? What is a character arc?
-- The path an actor walks on stage
-- The curve of the stage
-* The change a character undergoes during the story
-- The order of scenes
-> Arcs show growth or revelation.
+? "Kemi feels betrayed." What should a scriptwriter do with this line?
+- Give it to a narrator who can explain it to the audience
+- Put it in capitals so that the actress notices it
+- Add the reason: "Kemi feels betrayed by her business partner"
+* Find something that Kemi does
+> An audience can see an action, but it cannot see a feeling.
+? What was the one prop that the monks were told to hold up at the end of *Quem quaeritis*?
+- A book containing the words of the angel
+- A lamp, to show that it was morning
+* The empty grave cloth
+- The stone from the door of the tomb
+> It says "He is not here" without a word.
+? A page of correctly formatted screenplay usually runs for about
+* one minute.
+- as long as the director wants it to, so no estimate is possible.
+- ten seconds.
+- five minutes, once the music has been added.
+> This rule of thumb is one reason why the standard layout exists.
+? "A story about the importance of honesty in public life." Why is this not a logline?
+- Honesty is not a fit subject for a film
+* Nobody in it wants or does anything
+- It is too short to interest a producer
+- It does not say how long the film will be
+> It names a theme; a logline needs a character, a goal and an obstacle.
+? Your drama team has ten volunteers and one platform. Which premise fits?
+* A family waiting for a verdict
+- A sea battle in which two fleets are destroyed
+- A flood that sweeps away a whole village overnight
+- A journey through six countries to find a lost brother
+> One room and a handful of people, with the verdict coming from outside.
+? Bartimaeus is told to be quiet and "cried the more a great deal" (Mark 10:48). What does this show a writer?
+- That a crowd should always be given lines to speak
+* That we learn who he is when he is blocked
+- That a character ought to shout when he is angry
+- That a blind character must be played by a blind actor
+> His action under pressure shows how much he wants it.
+? Which antagonist is most interesting?
+- A man who does evil because he enjoys it
+- A stranger with no name who threatens everybody
+- A witch who can do whatever the plot happens to need
+* A landlord who believes he has waited long enough
+> A good opponent has a reason, and thinks that he is right.
+? "Things keep going wrong for Danladi, and he bears them patiently." What does this hero need?
+- A friend who tells the audience how patient he is
+- A sadder childhood
+* Something to try
+- More things to go wrong, one after another
+> A protagonist must act and choose; suffering alone does not drive a drama.
 
 # Structure | Acts, scenes, beats, outlines and treatments.
 ## Three-act structure | Genesis 37:1-36; Genesis 45:1-15; Esther 4:13-17
@@ -305,6 +368,8 @@ Title: "The Last Bus" (Illustrative example.)
 - Act Two: She walks; a street hawker helps her find shelter; she learns Ibrahim is the son of a patient she treated harshly that morning. Midpoint: she overhears that his mother has died. Low point: Ibrahim returns, soaked, and asks why she was cruel to his mother.
 - Act Three: Tola apologises and admits her exhaustion and bitterness. Ibrahim, grieving, still drives her home. Resolution: next morning she brings flowers to the family's house.
 
+![A line graph of the trouble in The Last Bus. The first quarter is Act One, the middle half Act Two, the last quarter Act Three. 1: she misses the bus. 2: rain, and the phone dies. 3, midpoint: his mother has died. 4, crisis: he asks why she was cruel. 5, climax: she tells the truth. Then the line falls, to flowers in the morning.](/courses/scriptwriting-for-stage-and-screen/the-last-bus-as-a-graph.svg "The deepest point comes just before the choice. (Illustrative example.)")
+
 ### Structure and theme
 Structure also carries theme. The climax should test the protagonist on the story's central question: will Tola choose pride or humility? Will Joseph choose revenge or reconciliation?
 
@@ -316,7 +381,19 @@ Structure also carries theme. The climax should test the protagonist on the stor
 - Treating structure as a rigid formula.
 
 ### Try it
-Outline a script in three acts, identifying the inciting incident, first turning point, midpoint, low point, climax and resolution. Then compress it into a five-minute skit outline.
+**1. Spot it.** In "The Last Bus", Tola's phone dies and the rain begins. Is this the climax, the midpoint or the end of Act One? How do you know?
+
+**2. Fix it.** "In the end, a rich uncle arrives from London and pays the debt." What is wrong with this climax? Repair it without the uncle.
+
+**3. Write it.** Take a story everyone knows, such as Jonah or the lost son. Write one sentence for each: inciting incident, end of Act One, midpoint, lowest point, climax.
+
+:::answers Try first, then open the answers
+1. The end of Act One. She can no longer go back to an ordinary evening, and she must find another way home. The climax comes much later, when she must answer Ibrahim.
+2. Nobody in the story did it. The hero has been let off, and so has the writer. One good answer: "She stands up at the meeting and reads out the debt herself, with her own signature at the bottom." A climax is a choice that costs something.
+3. For the lost son, one good set is: he asks for his share; he leaves; the famine comes; he envies the pigs; he goes home and says it. Notice that the father runs *after* the son has made his choice.
+:::
+
+**For your project:** Draw a line for your script, with five dots on it. Write one sentence at each dot. If two dots say the same thing, one of them is missing.
 
 ### Key takeaways
 - Three-act structure divides a story into set-up, confrontation and resolution.
@@ -353,6 +430,8 @@ Nehemiah 2 in beats:
 
 Each beat shifts the situation, building to the turn.
 
+![A line graph of how much danger Nehemiah is in through seven beats of Nehemiah 2:1 to 8. 1, the king notices his sad face: high. 2, very sore afraid: highest. 3, for what dost thou make request: falling. 4, so I prayed: still tense. 5, he asks to go and build: a small rise. 6, how long: falling. 7, letters and timber granted: low.](/courses/scriptwriting-for-stage-and-screen/nehemiah-in-seven-beats.svg "He is lowest at the second beat, and he prays at the fourth.")
+
 ### Entering late, leaving early
 A useful principle is to **enter scenes late and leave early**: start as close to the important moment as possible, and end as soon as the turn has happened. Skip greetings and small talk unless they matter.
 
@@ -381,7 +460,19 @@ On screen, most scenes are short, often one to three pages. On stage, scenes may
 - Every scene the same length and tone.
 
 ### Try it
-Choose a scene from Scripture (Ruth 3, John 21:15-17 or Nehemiah 2) and break it into beats. Then write the beats for a scene of your own, identifying the goal, conflict and turn, before writing any dialogue.
+**1. Spot it.** A scene goes: a man asks for a loan; his friend agrees; they shake hands and talk about football. Where is the turn?
+
+**2. Fix it.** Start this scene later and end it sooner: "They greet. He offers her a seat. She sits. He offers a drink. She declines. She tells him the school is closing. He is shocked. They talk about the weather. She stands. They say goodbye."
+
+**3. Write it.** Write a scene of eight beats, one line for each, in which someone returns a borrowed thing that is broken.
+
+:::answers Try first, then open the answers
+1. There is none, because nobody refuses and nothing changes. Give the friend a reason to say no, or let him say yes and ask for something in return.
+2. One good answer: "SHE: The school is closing. / He puts down the bottle he was about to open. End." The seat, the drink and the weather were only the writer warming up.
+3. Look at your last beat and your first. If you could swap them without anyone noticing, nothing has turned.
+:::
+
+**For your project:** Choose the most important scene in your outline. List its beats, and mark the one where it turns.
 
 ### Key takeaways
 - A scene is a unit of action that must have a purpose, goal, conflict and turn.
@@ -432,6 +523,8 @@ Share outlines with directors, producers or drama team leaders before writing th
 ### Worked example: finding a problem in the outline
 A writer's step outline for a 15-minute church drama showed eight scenes, the first five of which introduced characters without conflict. The turning point came in scene seven. The writer merged scenes one to three, moved the inciting incident to scene two, and added a complication in scene five. The drama now started faster and built steadily. (Illustrative example.)
 
+![Two rows of squares. The first outline has eight scenes; the first five are plain, showing no conflict, and the turning point is scene seven. The second outline has six scenes; only the first is plain, conflict begins in scene two, and a new complication is in scene three.](/courses/scriptwriting-for-stage-and-screen/eight-scenes-and-six.svg "One square is one scene. The trouble used to begin in the seventh. (Illustrative example.)")
+
 ### Index cards
 Many scriptwriters plan with index cards, one per scene, pinned to a wall or laid on a table. Cards make it easy to see the whole story, move scenes, spot gaps and colour-code characters or storylines. Digital tools offer the same function, but physical cards help many writers think more freely.
 
@@ -449,7 +542,19 @@ Update the outline as the script changes.
 - Not sharing outlines with collaborators early.
 
 ### Try it
-Write a step outline (8–15 scenes) and a one-page treatment for a short script. Then write a half-page synopsis including the ending.
+**1. Spot it.** Which line belongs in a step outline? (a) "Theme: pride goes before a fall." (b) "INT. BANK - DAY. Idris is refused the loan, and lies about it on the phone to his wife." (c) "We get to know the family."
+
+**2. Fix it.** "The film explores the complicated relationship between two brothers." Rewrite it as the first two sentences of a treatment.
+
+**3. Write it.** Write your whole story as eight lines, one for each scene. Beside each line write one word for what has changed.
+
+:::answers Try first, then open the answers
+1. (b). Something happens, somewhere, to someone. (c) is a hope. What would we *see* while we were getting to know them?
+2. One good answer: "Two brothers carry a wardrobe up four flights of stairs. They have not spoken since the second floor." It is in the present tense, and we can see it. The relationship is certainly complicated.
+3. Any scene for which you wrote "nothing" or "we learn that" is a scene to cut, or to join to its neighbour.
+:::
+
+**For your project:** Complete your step outline and send it to one person who might help to produce the script. Ask where they became impatient.
 
 ### Key takeaways
 - Plan with loglines, synopses, step outlines, treatments and beat sheets.
@@ -458,54 +563,54 @@ Write a step outline (8–15 scenes) and a one-page treatment for a short script
 - Share outlines with collaborators early.
 
 ### Quiz
-? What is the main function of Act One?
-- To resolve the story
-- To introduce the climax
-- To show the credits
-* To set up the world, protagonist and problem, leading to commitment to the goal
-> Act One establishes the story and launches the main struggle.
-? What is a midpoint?
-- The exact middle page of a script
-- The interval in a stage play
-* A major shift that raises stakes or changes direction in Act Two
-- The final scene
-> The midpoint keeps Act Two moving.
-? How should the climax be driven?
-- By coincidence
-* By the protagonist's choices and actions
-- By an outside rescuer
-- By the antagonist alone
-> Climaxes are strongest when the protagonist decides.
-? What must a scene do?
-* Have a purpose, a goal, conflict and a turn
-- Include at least five characters
-- Last exactly two minutes
-- End with a song
-> Scenes that change nothing should be cut.
-? What is a beat?
-- A drum rhythm under dialogue
-- A pause in a stage play
-* The smallest unit of change within a scene
-- A scene heading
-> Beats are shifts in action, tactic or information.
-? What does "enter late, leave early" mean?
-* Begin a scene close to the important moment and end soon after the turn
-- Actors should arrive late to rehearsal
-- Scenes should have long entrances
-- The audience should arrive late
-> It keeps scenes tight and focused.
-? What is a step outline?
-- A dance routine
-- A list of props
-- A cast list
-* A numbered list of every scene with a brief description
-> Step outlines map the story scene by scene.
-? Why share an outline with collaborators before writing the script?
-- To ask them to write it
-* Changes are much easier at outline stage than after pages are written
-- Because outlines are legally required
-- To avoid writing a script at all
-> Early feedback saves time and improves the story.
+? In a ninety-minute film, roughly where does Act Two end?
+- At about 45 minutes, exactly half way through
+- At about 20 minutes
+- At about 85 minutes, just before the credits
+* At about 68 minutes
+> The three acts take about 25, 50 and 25 per cent.
+? The hero is about to lose the farm when he finds oil under it. What is wrong with this climax?
+* He did nothing to bring it about
+- The discovery should have been made by his enemy
+- Oil is found only in certain states
+- A climax ought to happen at night
+> A climax should turn on the protagonist's choice, not on luck.
+? Joseph's brothers stand before him, and they do not know who he is (Genesis 42–45). Why is this such a strong crisis?
+- The brothers have come a very long way for food
+- The audience does not know that he is their brother
+* He has the power to do either thing
+- He has already decided to forgive them all
+> The hardest choice is a free one: revenge or mercy.
+? A scene ends exactly as it began. What should you do?
+- Make it longer, so that something may happen
+* Change something in it, or cut it
+- Add music at the end
+- Move it to Act Two, where the pace can be slower
+> Every scene must turn.
+? In Nehemiah 2, what is happening just before Nehemiah makes his request?
+* He prays
+- He is measuring the wall by night with a few men
+- He is reading a letter from Jerusalem to the king
+- He leaves the room to consult the queen, who is on his side
+> "So I prayed to the God of heaven": a silent beat between a question and its answer.
+? What does it mean to enter a scene late?
+- To save the main character for the second act of the play
+* To begin as near as you can to what matters
+- To let the actors arrive after the audience has sat down
+- To begin the play after the time that was advertised
+> Skip the greetings and start where the trouble is.
+? Your step outline says: "Scene 4. We see that they are a close family." How would you mend it?
+- "Scene 4. The family, who have always been close, are together."
+- "Scene 4. We see that they are a very close family."
+- "Scene 4. A scene showing the theme of closeness."
+* "Scene 4. Four of them share one mango, and argue over the stone."
+> An outline lists what happens and what can be seen.
+? Should a synopsis for a competition give away the ending?
+- No: it should finish with a question
+- Only when the ending is a happy one for the hero
+* Yes: the reader needs the whole story
+- No: the judges would lose their pleasure in it
+> A synopsis tells the story from beginning to end.
 
 # Writing the page | Dialogue, visual action and formats.
 ## Dialogue for performance | Proverbs 15:23; Colossians 4:6; Matthew 5:37
@@ -562,6 +667,8 @@ TOLA: My phone is dead.
 IBRAHIM: Get in."
 (Illustrative example.) The tightened version is quicker, tenser and more speakable.
 
+![Bars showing words spoken. Before: Tola 43, Ibrahim 0. After: Tola 8, Ibrahim 6, with one silence between them.](/courses/scriptwriting-for-stage-and-screen/forty-words-to-eight.svg "She says less, he says something, and we lean in.")
+
 ### Reading dialogue aloud
 Read every scene aloud, ideally with other people. Lines that look fine on the page often sound stiff, long or unnatural when spoken. Listen for tongue-twisters, accidental rhymes and places where actors would need to breathe. Adjust until each line feels natural in the mouth.
 
@@ -576,7 +683,19 @@ Real people interrupt and talk over each other. In scripts, a dash at the end of
 - Comedy that mocks groups; profanity.
 
 ### Try it
-Write a two-person scene of one to two pages in which two characters want different things and neither says it directly. Read it aloud with a partner, then cut every line that does not change something.
+**1. Spot it.** Which of these sounds like two people who already know the facts? (a) "As you know, John, you are my elder brother and we lost Mama in 2015." (b) "You still have her cup." "It's a cup."
+
+**2. Fix it.** "I am very angry because you did not come to my graduation." Write it so that she never says she is angry and never says "graduation".
+
+**3. Write it.** Write six lines between two people who both know that one of them is leaving tomorrow. Neither may mention it.
+
+:::answers Try first, then open the answers
+1. (b). We learn that someone has died, that he has kept something, and that he does not want to discuss it. In (a) the only person being informed is the audience, and the audience can tell.
+2. One good answer: "They called my name, and I looked at the gate." "I was in traffic." "For three years?" (Illustrative example.) The last line does it.
+3. Give it to two people to read aloud. If they slow down without being asked, the subtext has got through.
+:::
+
+**For your project:** Cover the names in one of your scenes, and ask a friend to say who is speaking. Wherever they guess wrong, that character needs a voice.
 
 ### Key takeaways
 - Dramatic dialogue advances story, reveals character, creates conflict, carries subtext and is speakable.
@@ -612,6 +731,8 @@ After: "Tola turns away from the window. In the glass, the reflection of a blue 
 ### Images that carry meaning
 Strong scripts use **visual motifs**: images that recur and gather meaning. In "The Last Bus", the blue headscarf might appear in the hospital, in the car and at the family's house, tracing Tola's journey from callousness to repentance.
 
+![A time line of The Last Bus with a blue scarf marked at three places. In the ward, morning: Tola pushes it aside. In the car, night: she sees it on the back seat, reflected in the window. At the family's house, next day: she puts her flowers down beside it. Under each, one word: a nuisance, a question, a person.](/courses/scriptwriting-for-stage-and-screen/one-scarf-three-scenes.svg "The scarf has not changed. She has. (Illustrative example.)")
+
 ### Sound
 On screen and stage, sound tells stories too: rain, generators, a call to prayer, a phone ringing unanswered, a door closing. Include sounds that matter.
 
@@ -640,7 +761,19 @@ Choose props with meaning: a wedding photograph turned face down, a school unifo
 - Ignoring sound.
 
 ### Try it
-Write a one-page scene with no dialogue at all, in which a character makes an important decision. Use only actions, objects and sounds. Then identify one visual motif you could carry through a whole script.
+**1. Spot it.** Which action line should be cut, and why? (a) "Rain. A single sandal on the step." (b) "She realises that nothing will ever be the same." (c) "He puts the ring in the sugar bowl."
+
+**2. Fix it.** "The camera pans slowly to reveal a dolly shot of the sad old man, who is thinking about the war." Write it as one clean action line.
+
+**3. Write it.** Choose one object that will appear three times in your script. Write one line for each time, so that it means something different at the end.
+
+:::answers Try first, then open the answers
+1. (b). It cannot be filmed. The actress can only stand there. If the sandal and the sugar bowl are right, she will not need it.
+2. One good answer: "An OLD MAN polishes one boot. There is only one." (Illustrative example.) The director will know where to put the camera.
+3. A good third time needs no explanation. If you had to add "remembering the first day", the first two were not clear enough.
+:::
+
+**For your project:** Take a page of your script and cross out every line of dialogue. Can someone still follow what is happening? Put back only what they needed.
 
 ### Key takeaways
 - Show stories through images: action, objects and sound.
@@ -672,6 +805,8 @@ Character: IBRAHIM (O.S.)
 Dialogue: Get in.
 
 (O.S. means "off screen": the voice is heard but the speaker is not seen. V.O. means "voice-over".)
+
+![A screenplay page with five parts marked. EXT. BUS STOP, NIGHT: 1 scene heading, where and when. Rain. TOLA, thirties, nurse's uniform, shelters under a broken roof: 2 action, only what we see and hear. TOLA in the middle of the page: 3 character name. Under it, in brackets, not looking at him: 4 parenthetical, used rarely. I missed the bus: 5 dialogue, in a narrow column.](/courses/scriptwriting-for-stage-and-screen/a-page-of-screenplay.svg "One page, laid out like this, runs for about a minute. (Illustrative example.)")
 
 ### Stage play format
 Stage plays use a different format. Common conventions include:
@@ -734,7 +869,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Ignoring competition or producer format requirements.
 
 ### Try it
-Write the same short scene (one to two pages) in screenplay format, stage play format and radio format. Note what changes in each and why.
+**1. Spot it.** Find three faults: "Int hospital, tola walks in and she feels nervous about seeing him again. Tola: hello."
+
+**2. Fix it.** Turn this into a radio script of four numbered lines: "Musa knocks. Nobody comes. He goes in and finds the kettle still boiling."
+
+**3. Write it.** Lay out half a page of your own script in the format of your chosen medium. Compare it with the picture in this lesson.
+
+:::answers Try first, then open the answers
+1. The scene heading should be on its own line, in capitals, with the time: INT. HOSPITAL WARD - DAY. Her name should be in capitals. "She feels nervous" cannot be seen: what does she do? And the speaker's name needs its own line above "Hello."
+2. One good answer: "1. SFX: Knocking. A pause. Knocking again. 2. MUSA: (calling) Mama Ladi? 3. SFX: Door creaks open. A kettle, boiling hard, its lid rattling. 4. MUSA: (quietly) Mama?" The kettle has to be heard, so give it a lid that rattles.
+3. Check the small things: the same spelling of every name, a time of day in every heading, and numbered pages. They tell a producer that you will not waste her time.
+:::
+
+**For your project:** Put your first three scenes into the correct format before you write any more. It is slow for a day, and after that your hands will do it.
 
 ### Key takeaways
 - Standard formats help everyone read and produce scripts.
@@ -743,54 +890,54 @@ Write the same short scene (one to two pages) in screenplay format, stage play f
 - Use software or templates, but know the format yourself.
 
 ### Quiz
-? Which dialogue line is most speakable and dramatic?
-- "As you know, our father died last year and left us the house."
-* "Get in."
-- "I am very angry with you because of what you did."
-- "Good evening, how are you, I am fine, thank you for stopping."
-> Short, purposeful lines work best in performance.
-? What is "as you know" exposition?
-- A character's private thoughts
-- A stage direction
-- A monologue
-* Characters telling each other information they both already know, for the audience's benefit
-> It sounds false and should be avoided.
-? How should comedy be written in STRONGS drama?
-* From character and situation, without mocking groups
-- By mocking tribes or disabilities
-- With profanity
-- It should be avoided entirely
-> Kind humour from character and situation is welcome.
-? What should action lines describe?
-- Characters' private thoughts
-- Camera angles in detail
-* Only what the audience can see and hear
-- The writer's opinions
-> Action lines describe the visible and audible.
-? What is a visual motif?
-- A camera movement
-- The film's poster
-- A type of lighting
-* A recurring image that gathers meaning through the script
-> Motifs carry meaning without words.
-? What does INT. mean in a scene heading?
-- Introduction
-- Interval
-* Interior: the scene takes place indoors
-- International
-> INT. and EXT. indicate interior and exterior scenes.
-? Why is a screenplay page often estimated at about one minute?
-- Because actors speak one page per minute by law
-* Because standard formatting in a fixed-width font produces a fairly consistent page-to-time ratio
-- Because directors require it
-- Because all films are 90 pages
-> Standard format makes length estimates possible.
-? What do radio scripts mark clearly that other formats may not need?
-* Sound effects and music cues
-- Camera angles
-- Costume details
-- Lighting changes
-> Audio drama tells stories through sound.
+? "As you know, Mama, Papa has been the village head for twenty years." What is wrong?
+- It should be spoken by Papa, to avoid confusion
+- "Mama" and "Papa" are too informal for a stage play
+* She knows it already
+- Twenty years is too long for a village head
+> The line is meant for the audience; find a quarrel or a need that brings it out.
+? "MAMA: You're thin. SON: Lagos food." What lies under these lines?
+- Nothing: two people are greeting each other
+* Years of being apart
+- A warning that Lagos is a dangerous city
+- A discussion of diet and health
+> This is subtext: the love and the reproach are never spoken.
+? A character curses in anger. How can a script keep the STRONGS standard and stay truthful?
+- Print the word, and apologise for it in a note
+- Let the character say that he is feeling very angry
+- Print the first letter of the word, followed by stars
+* Show the anger in what he does
+> A thrown cup, or an action line saying that he swears off stage, is enough.
+? Which action line is best?
+* "Bala lays two places, then puts one back."
+- "Bala is standing in a room which contains a table, four chairs and a lamp."
+- "Bala, who has never got over the death of his wife, is lonely."
+- "Close-up on Bala as a tear rolls down his cheek in slow motion."
+> It is brief, it is visible, and it lets us work out the rest.
+? In "The Last Bus", the blue headscarf appears three times. What do we call this?
+* A motif
+- A treatment
+- A transition
+- A slugline
+> An image that comes back gathers meaning each time.
+? What does INT. KITCHEN – NIGHT tell the crew?
+- That the scene should last for one whole night
+- That the kitchen must be built inside a studio
+- That the scene interrupts the one before it
+* An indoor scene, in a kitchen, at night
+> INT. means interior; the heading gives the place and the time.
+? A voice is heard, but the speaker is standing just outside the frame. What do you write beside the name?
+- V.O.
+- EXT.
+* O.S.
+- SFX
+> "Off screen": he is there, but we do not see him. V.O. is a voice laid over the pictures.
+? "TOLA: (sadly, with a slight frown, touching her left ear) No." What would an actor say about this line?
+- That it needs one or two more directions
+* That she can decide that for herself
+- That the direction should be printed in capitals
+- That a frown cannot be seen from a distance
+> Parentheticals should be rare; trust the scene and the actor.
 
 # Forms and contexts | Stage and church drama, screen, and audio.
 ## Writing for the stage and church | Nehemiah 8:1-8; Psalm 96:3; 1 Corinthians 14:26
@@ -849,11 +996,89 @@ When dramatising Scripture:
 ### Worked example: a skit outline
 Title: "The Queue" (five minutes). Setting: a bank queue. Characters: an impatient businessman, an elderly woman, a young man, a bank guard. Situation: the businessman pushes ahead of the elderly woman. The young man gives up his place to her; the businessman complains. Turn: the bank manager walks out and greets the elderly woman as the bank's oldest customer and the young man as her grandson, who works there. Message (unstated): "the last shall be first" (Matthew 20:16). (Illustrative example.)
 
+![A plan of a church platform seen from above, for the skit called The Queue. The queue runs from left to right across the middle. 1, the businessman comes in from the left and pushes ahead. 2, the old woman is pushed back. 3, the young man leaves his place for her. 4, the manager comes from the door at the back to the front, and greets her. The audience sits below.](/courses/scriptwriting-for-stage-and-screen/the-queue-from-above.svg "Everything important happens at the front, in the middle, where the back row can see it. (Illustrative example.)")
+
 ### Children in church drama
 Children's dramas should have simple, clear lines, active roles for many children, short scenes and plenty of movement. Rehearsal time is limited, so give younger children few lines and use narrators or songs to carry the story. Make sure parents know what children will do and wear, and supervise rehearsals safely.
 
 ### Music and drama
 Songs and music can strengthen church dramas, especially at transitions and climaxes. Choose music that fits the story and check that you have permission to use it.
+
+### A finished skit, taken apart
+Here is a complete skit of the kind a youth group could learn in an afternoon. (Illustrative example.)
+
+> **EXACT CHANGE**
+> *A skit for three actors and four chairs. About three minutes.*
+>
+> *Four chairs in two rows: a bus. MADAM ROSE (50s) sits in front with a large bag on her knees. JOSIAH (20) sits behind her in a pressed white shirt, holding a brown envelope as if it might break. The CONDUCTOR hangs from an invisible door. Everybody sways.*
+>
+> **CONDUCTOR:** Your money, your money. Enter with your change o!
+>
+> *JOSIAH gives him a note. The CONDUCTOR counts some back without looking, and turns to shout at the road. JOSIAH counts it. He counts it again.*
+>
+> **JOSIAH:** Conductor.
+>
+> **CONDUCTOR:** I've given you your change!
+>
+> **JOSIAH:** Yes, but...
+>
+> **CONDUCTOR:** *(to the road)* Ojota! Ojota! *(to JOSIAH)* If it's not complete, wait till we get down.
+>
+> *JOSIAH sits back. MADAM ROSE has not turned round.*
+>
+> **MADAM ROSE:** How much?
+>
+> **JOSIAH:** Ma?
+>
+> **MADAM ROSE:** How much extra did he give you?
+>
+> *A pause.*
+>
+> **JOSIAH:** One thousand.
+>
+> **MADAM ROSE:** Hm. *(She looks at the road.)* That's lunch.
+>
+> **JOSIAH:** It's lunch till Friday.
+>
+> **MADAM ROSE:** Interview?
+>
+> **JOSIAH:** *(hiding the envelope)* How did you know?
+>
+> **MADAM ROSE:** The shirt. *(Pause.)* He shouted at you.
+>
+> **JOSIAH:** He did.
+>
+> **MADAM ROSE:** So it's his own fault.
+>
+> *JOSIAH looks at the money. The bus jerks to a stop, and they all fall forward and back.*
+>
+> **CONDUCTOR:** Ojota! Enter with your... *(He is counting. He stops, and counts again. He pats one pocket, then the other. Suddenly he looks about seventeen.)* Driver, wait. Wait. Oga will kill me.
+>
+> *JOSIAH stands, and holds out the note.*
+>
+> **JOSIAH:** You weren't listening.
+>
+> *The CONDUCTOR looks at it. He takes it. He opens his mouth and, for the first time, nothing comes out. Then he wipes the step with his own cloth, so that JOSIAH's shoes stay clean, and JOSIAH gets down.*
+>
+> **MADAM ROSE:** *(calling after him)* Young man! Which company?
+>
+> *JOSIAH holds up the envelope. She reads the name on it. She looks at the bag on her knees, turns it round, and the audience sees the same name printed on the side.*
+>
+> *Lights down.*
+>
+> **CONDUCTOR:** *(in the dark, quietly)* Enter with your change, please.
+
+**How it works, part by part:**
+
+1. **Four chairs are a bus.** The swaying does the rest. Nobody needs a set.
+2. **The want is small and exact.** Josiah wants to keep a thousand naira, and he wants to be honest. He cannot have both.
+3. **He tries to do right at once, and is stopped.** This makes it harder. He now has a reason to keep it, and the audience is given time to want it for him.
+4. **Madam Rose never tells him what to do.** She argues the other side. She is testing him, but we do not know it yet.
+5. **The turn is in the conductor's hands.** He counts, stops, and pats his pockets. "Suddenly he looks about seventeen" tells the actor everything.
+6. **The climax is a choice, made in one action.** Josiah stands and holds out the note. There is no speech about honesty.
+7. **The step.** The thanks is given with a cloth.
+8. **The bag.** We are not told that he gets the job. Doing right is not a trick for winning things, and an honest script leaves that open.
+9. **"Please."** One word has been added to the conductor's first line, and it is the last thing we hear.
 
 ### Common mistakes
 - Too many locations and scene changes.
@@ -863,7 +1088,19 @@ Songs and music can strengthen church dramas, especially at transitions and clim
 - Scripts that ignore available performers and rehearsal time.
 
 ### Try it
-Write a five-minute skit (three to five pages) for a church or youth meeting, with one location, two to five characters and a clear turn. Then list the props and rehearsal time it would need.
+**1. Spot it.** Your church has a platform four metres wide, one microphone and eight volunteers. Which scene will work? (a) The crossing of the Red Sea, with chariots. (b) Two Hebrew women at a door on the night of the Passover, listening. (c) A film projected on to a sheet.
+
+**2. Fix it.** A skit about gossip ends: "And so, brothers and sisters, we learn that gossip is bad. Let us pray." Give it an ending the audience can work out for themselves.
+
+**3. Write it.** Draw the space where your script will be performed. Mark the entrances, and where the back row sits. Walk one scene through it with your finger.
+
+:::answers Try first, then open the answers
+1. (b). The whole terror of that night is outside the door, and costs nothing. The audience will build Egypt for you.
+2. One good answer: the gossip's own phone rings. She looks at the name, and all the other women suddenly remember that they have somewhere to be. Lights down. (Illustrative example.)
+3. Can the back row see what matters? A ring cannot be seen from there, but a chair knocked over can.
+:::
+
+**For your project:** If your script is for the stage, count its scene changes. Try to halve them. If it is for screen or radio, choose one scene and imagine that it had to be done in a church hall. You will find out what it is really about.
 
 ### Key takeaways
 - The stage offers live presence and imagination, with limits on locations and visibility.
@@ -880,6 +1117,8 @@ Jesus spoke in parables drawn from daily life: farmers sowing, women baking, mer
 - **Visual storytelling:** images can carry meaning without words.
 - **Realism:** real streets, homes, markets and landscapes.
 - **Editing:** time can jump, scenes can intercut.
+
+![Three frames of the same moment from Two Plates. In the first the whole kitchen is seen, with a small table and a door. In the second, the table fills the frame, with two chairs. In the third there is only one plate, covered with a cloth. Under them: where we are; who is missing; what she has done about it.](/courses/scriptwriting-for-stage-and-screen/how-close-is-the-camera.svg "From the back of a church hall you would only ever get the first. (Illustrative example.)")
 
 ### Screen forms
 | Form | Typical length | Notes |
@@ -933,7 +1172,19 @@ Show the diversity of Nigerian life honestly: different regions, languages, fait
 - Ignoring subtitles and sound quality.
 
 ### Try it
-Write a one-page premise and step outline for a short film of 8–12 minutes that could be shot in one or two locations with two to four actors. Then write the first two pages in screenplay format.
+**1. Spot it.** You have two days, one house and three actors. Which film can you make? (a) A family flees across a border. (b) Two sisters divide their late mother's kitchen. (c) A football team reaches the final.
+
+**2. Fix it.** A web episode opens with forty seconds of the sun rising over the city. Your viewer is on a bus. Write a first image that will stop her thumb.
+
+**3. Write it.** Write the last ten seconds of an episode so that somebody will need to see the next one. Do not use a gun, a slap or a scream.
+
+:::answers Try first, then open the answers
+1. (b). It needs one kitchen, two women and a great many objects with stories in them. You could spend the whole budget on lunch for the crew.
+2. One good answer: "A hand writes 'I have not been honest with you' on the back of a church bulletin, then folds it into an aeroplane." (Illustrative example.) The sun can rise later.
+3. One good answer: "She finds her own handwriting in a diary that is not hers." A question holds people longer than a shock does.
+:::
+
+**For your project:** List the locations, actors and props in your script. Beside each write *have*, *borrow*, *buy* or *cut*.
 
 ### Key takeaways
 - The screen excels at close-ups, locations, visual storytelling, realism and editing.
@@ -991,6 +1242,8 @@ Audio drama on podcasts and messaging platforms can be shorter and more flexible
 5. CHIDI: The council. They're closing the market. Next week."
 (Illustrative example.) Within seconds, the listener knows the place, the characters and the problem.
 
+![A chart of sounds against time for the opening of the market scene, twelve seconds long. The market noise runs all the way, loud for three seconds and then lower. A generator runs under it. Mama Risi speaks from second 2 to 5, Chidi calls from 5 to 7, Mama Risi answers 7 to 9, and Chidi gives his news from 9 to 12.](/courses/scriptwriting-for-stage-and-screen/twelve-seconds-of-market.svg "In twelve seconds we know the place, both people and the trouble. (Illustrative example.)")
+
 ### Writing for listeners in other languages
 Many radio dramas are produced in several languages. Write clear, simple scripts that translate well, avoid puns that will not survive translation, and work with skilled translators and native-speaker actors. Check that cultural references fit each audience.
 
@@ -1011,7 +1264,19 @@ Short, deliberate silences can create tension or emotion.
 - Lecturing in educational dramas.
 
 ### Try it
-Write a three-to-five minute radio drama scene with two or three characters, at least four sound effects and a clear turn. Read it aloud with friends and record it on a phone.
+**1. Spot it.** Listen to this in your head: "ADA: Oh look, here comes my cousin Peter in his red shirt, carrying a goat." What is wrong, and what could the listener hear instead?
+
+**2. Fix it.** "He reads the letter, and his face falls." Make it work on radio.
+
+**3. Write it.** Close your eyes where you are and listen for two minutes. Write down five sounds. Could a stranger guess the place from them?
+
+:::answers Try first, then open the answers
+1. Nobody talks like that. One good answer: "SFX: A goat, protesting. / ADA: Peter! Not in the house!" Now we have the cousin, the goat and the trouble, in four words of speech.
+2. One good answer: "SFX: Paper unfolding. / CHUKS: (reading) 'Dear Mr Obi, we thank you for...' (He stops.) / SFX: Paper, folded again, smaller. / MOTHER: (from another room) Is it from them?" The silence after "for" is his face.
+3. The best sound is usually the one nobody would think of: not "traffic" but a loose metal sheet that bangs whenever a lorry goes by.
+:::
+
+**For your project:** Even if you are writing for stage or screen, record one scene on a phone and play it to somebody who has not read it. Ask them where it happens and how many people are there.
 
 ### Key takeaways
 - Audio drama uses voices, effects, music and silence, sparking listeners' imagination.
@@ -1020,54 +1285,54 @@ Write a three-to-five minute radio drama scene with two or three characters, at 
 - Serials need consistent characters, recaps, hooks and messages woven into story.
 
 ### Quiz
-? What is a strength of stage drama?
-- Unlimited locations
-- Close-ups of small objects
-* Live presence and immediacy
-- Expensive special effects
-> The stage offers shared live experience.
-? What should church drama avoid?
-* Preaching in costume instead of dramatising
-- Clear messages
-- Scriptural accuracy
-- Producible scripts
-> Good church drama dramatises; it does not just preach.
-? How should invented scenes in biblical dramas be handled?
-- Presented as part of Scripture
-- Made romantic for interest
-- Avoided completely in all cases
-* Kept consistent with the text and clearly imaginative, not presented as Scripture
-> Faithfulness to Scripture is essential.
-? What does a skit usually need?
-- Many locations
-* One situation, few characters and a quick turn
-- A full three-act structure of 90 minutes
-- Expensive costumes
-> Skits are short and focused.
-? Which is a sensible choice for a low-budget short film?
-- A car chase through Lagos
-* One house and two or three actors
-- A crowd of 500 extras
-- A storm created with special effects
-> Contained stories suit small budgets.
-? What do web series episodes need at the end?
-- A long credits sequence
-- A summary of the whole series
-- A sermon
-* A hook or turn that makes viewers want the next episode
-> Hooks keep audiences returning.
-? How can audio drama establish location quickly?
-* With sound effects such as market noise or rain
-- With long descriptions by a narrator only
-- With visual sets
-- With subtitles
-> Sound creates place in the listener's mind.
-? Why should radio scenes limit the number of characters?
-- Radio stations charge per character
-- Actors prefer small casts
-* Listeners can become confused about who is speaking
-- It makes scenes longer
-> Clarity is essential when the audience cannot see.
+? A play for a church hall depends on the audience seeing a name engraved in a ring. What is the problem?
+- The name would have to be a real one
+- Rings should not be worn on a platform
+- An engraved ring costs more than a plain one
+* The back rows cannot see it
+> On stage, use props and movements that carry to the last row.
+? In "Exact Change", why does Madam Rose say, "So it's his own fault"?
+- She wants a share of the money for herself
+- She is angry because the conductor has shouted at her as well
+* She is giving Josiah an excuse, to see if he takes it
+- She has not understood what has happened
+> She argues the other side; the bag tells us why.
+? The skit does not tell us that Josiah gets the job. Why is that a good decision?
+- The writer had not decided what would happen next
+* Honesty is right even when it is not rewarded
+- The skit had to end within three minutes
+- It leaves room for a second skit about the interview
+> A script that always pays the honest man teaches people to be honest for pay.
+? You are writing a play about Ruth. The text does not say what she whispered on the road. What may you do?
+* Imagine it, in keeping with the text, and make no claim for it
+- Invent it, and tell the audience that it is in the Bible
+- Leave Ruth out of any scene where her words are not given
+- Add a love scene, since the book ends with a marriage
+> Imagined dialogue must fit Scripture and must not be passed off as Scripture.
+? Which premise suits two days, one location and two actors?
+- A general looks back on three wars he has fought in
+- A choir travels to Accra and loses its bus on the way
+- A village celebrates the return of its football champions
+* A night guard finds a child asleep at the gate
+> One place, one night, two people and an immediate question.
+? Why do web series need subtitles?
+- Because the law requires them in every country
+- Because they make a short episode seem longer than it is
+* Because many people watch with the sound off
+- Because actors on small budgets speak unclearly
+> They also serve deaf viewers and those who speak another language.
+? "SFX: A goat. ADA: Peter! Not in the house!" What has the writer avoided?
+* Having Ada describe what she sees
+- Telling the listener where the scene is happening
+- Using more than one character in a scene
+- The cost of recording a real goat in a studio
+> The sound and her protest tell us everything.
+? In a radio scene, six people are arguing. The listener is lost. What would you do first?
+- Give each speaker a line that states his name and age
+* Cut the scene to two or three voices
+- Ask the actors to speak louder than one another
+- Add a narrator who lists the people in the room
+> Too many voices are the commonest cause of confusion on radio.
 
 # Revision, collaboration and production | Rewriting, working with others, rights and pitching.
 ## Table reads and rewriting | Jeremiah 36:28-32; Proverbs 27:17; Proverbs 15:22
@@ -1113,6 +1378,8 @@ Directors, producers and drama team leaders will give notes. Listen for the prob
 ### Worked example: what a table read revealed
 At a table read of a 20-minute church drama, the team noticed that the opening scene took six minutes before the conflict appeared, that two sisters sounded identical, and that a comic scene in the middle drew big laughs but stopped the story. The writer cut the opening to two minutes, gave one sister a habit of quoting proverbs and the other of answering questions with questions, and moved the comic scene earlier, linking it to the main conflict. (Illustrative example.)
 
+![Two bars showing the running time of the church drama. Before: 20 minutes, with 6 minutes before the trouble begins. After: 16 minutes, with 2 minutes before the trouble begins.](/courses/scriptwriting-for-stage-and-screen/six-minutes-of-waiting.svg "The play is shorter, and there is more play in it. (Illustrative example.)")
+
 ### Rehearsal rewrites
 During rehearsals, actors may find lines that do not work. Be available to adjust them, but protect the story's structure and meaning. Keep a master copy of the script and circulate updated pages with clear dates so everyone uses the same version.
 
@@ -1130,7 +1397,19 @@ Watch performances with the audience. Note where they laugh, go quiet or lose in
 - Ignoring production realities in revision.
 
 ### Try it
-Hold a table read of a script you have written, with at least three readers. Time it and record their reactions. Then make a rewrite plan using the passes in the table, and cut at least 10% of the pages.
+**1. Spot it.** At the read, everyone laughs in the wrong place. What do you do? (a) Explain the scene to them. (b) Write down the line, and say nothing. (c) Tell the actor to be more serious.
+
+**2. Fix it.** The producer says, "Can he have a dog?" You do not want a dog. What might she really be asking for?
+
+**3. Write it.** Read your longest speech aloud at a natural speed, standing up. Mark every place where you needed a breath, and every word you tripped on. Cut it by half.
+
+:::answers Try first, then open the answers
+1. (b). The laugh is information, and it is free. Afterwards you can ask what they were laughing at. An audience will not hear your explanation.
+2. Perhaps that he is hard to like, or that he is alone in too many scenes and has nobody to talk to. Ask: "What would the dog give us?" Then solve that. You may not need a dog. You may find that he needs a sister.
+3. It is nearly always better. If the actors ask for the cut lines back, believe them.
+:::
+
+**For your project:** Hold your table read. Time it. Write your report the same evening, before you begin to remember it more kindly than it was.
 
 ### Key takeaways
 - Scripts must be heard; table reads reveal problems silent reading misses.
@@ -1191,6 +1470,8 @@ Writers should be credited appropriately ("Written by..."). Co-writers should ag
 ### Worked example: a clear agreement
 A writer agreed to write a 30-minute evangelistic drama for a church's annual outreach. Their written agreement stated: one script and two rounds of rewrites; delivery dates; a modest honorarium; the church may perform the play at its own events without further payment; the writer keeps copyright and may license it to other churches; and the writer is credited in programmes and recordings. (Illustrative example.)
 
+![The written agreement for the outreach drama, set out as questions and answers. How many rewrites? Two. May the church perform it? Yes, at its own events. May another church? Only with the writer's licence. Who keeps the copyright? The writer. Is the writer named? Yes, in programmes and recordings.](/courses/scriptwriting-for-stage-and-screen/what-was-agreed.svg "Every line answers a question that might have become a quarrel. (Illustrative example.)")
+
 ### Credits for church and volunteer productions
 Even in volunteer productions, give credit to writers, directors and performers in programmes, announcements and video descriptions. Recognition encourages people and honours their work.
 
@@ -1205,7 +1486,19 @@ Keep copies of agreements, emails and permissions with each script. If questions
 - Failing to credit co-writers and contributors.
 
 ### Try it
-Draft a one-page writing agreement for a script you might write for a church, school or production company. Then list the music and images a production of your script would need, and how you would obtain permission.
+**1. Spot it.** You wrote a play for your church as a gift. Another church films it and puts it on a video site with advertisements. What should have been written down?
+
+**2. Fix it.** "We'll sort out the money and the credit later, we're all brethren." Write two sentences that agree with the love in this and still put it on paper.
+
+**3. Write it.** Write a six-line agreement for your own script: what you will deliver, by when, who may use it and where, who owns it, how you will be named, and what happens if it is cancelled.
+
+:::answers Try first, then open the answers
+1. Who may perform it, and whether anyone may record it and earn from it. The first church could give away only what you had given it.
+2. One good answer: "Because we're brethren, I would like us never to quarrel about this. Can we each write down what we think we've agreed, and compare?" (Illustrative example.) People who mean well are usually glad of it.
+3. If you could not finish a line, that is the one to talk about first. For paid work, ask someone who knows contracts to read it before you sign.
+:::
+
+**For your project:** Add a page to your script file headed "Permissions": music, pictures, any story that you have adapted, and any child who will act. Fill it in as you go.
 
 ### Key takeaways
 - Drama is collaborative: respect each role and the director's interpretation.
@@ -1262,6 +1555,8 @@ Producers or collaborators may ask for content that breaks your convictions. Res
 ### Worked example: a pitch
 "'Two Plates' is a ten-minute short film set in one kitchen with two actors. A widow who cooks for her absent son every night invites a hungry water-seller in for dinner, and the meal changes them both. It speaks to family breakdown and hospitality, and could be shot in two days with a small crew. I have written three church dramas performed at our annual outreach, and one won our campus drama competition." (Illustrative example.)
 
+![The pitch for Two Plates marked in five parts. Ten-minute short film, one kitchen, two actors: 1 what it is and what it costs. A widow who cooks for her absent son: 2 who. Invites a hungry water-seller in, and the meal changes them both: 3 what happens. Family breakdown and hospitality: 4 why it matters. Three church dramas, and a campus prize: 5 why you.](/courses/scriptwriting-for-stage-and-screen/thirty-seconds.svg "Seventy-three words, and a producer already knows what it would cost. (Illustrative example.)")
+
 ### Producing your own work
 Many writers start by producing their own short scripts with friends: a church drama, a phone-shot short film, a podcast drama. Producing your own work teaches you how scripts become performances, builds a portfolio and connects you with collaborators. Start small and finish projects.
 
@@ -1279,7 +1574,19 @@ Ask festival juries or producers for feedback where possible, and use it in your
 - Compromising convictions to get produced.
 
 ### Try it
-Write a one-minute verbal pitch and a one-page pitch document for a script you have written. Find two opportunities (festival, competition, church event or radio station) and note their requirements.
+**1. Spot it.** A festival has a high entry fee, no list of past winners and a prize for everyone who enters. What does this tell you?
+
+**2. Fix it.** "My film is about hope and I believe that God will use it to change the nations." Pitch the *film*, in two sentences.
+
+**3. Write it.** Practise your pitch aloud until it takes thirty seconds. Then give it to someone who does not like films.
+
+:::answers Try first, then open the answers
+1. The prize is probably your fee. Look for past winners you can contact, a named jury and a real screening. If you cannot find them, keep the money for lunch for your actors.
+2. One good answer: "A widow sets two plates every night, and she lives alone. One evening a hungry boy knocks and asks for water." (Illustrative example.) Now they can see it, and they will ask you about the hope.
+3. Watch for the moment when they look away. That is where the pitch is too long.
+:::
+
+**For your project:** Finish your production note. Then name one place where this script could really be performed, and write to them this month.
 
 ### Remember it
 ![Memory chart in rows and columns: Three acts at a glance. Columns: Act 1, Act 2, Act 3. Job, Set up, Confront, Resolve; Length, A quarter, A half, A quarter; Hero, Wants, Struggles, Chooses; Trouble, Arrives, Grows, Peaks; Ends with, No way back, All seems lost, A new normal.](/courses/scriptwriting-for-stage-and-screen/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1291,54 +1598,54 @@ Write a one-minute verbal pitch and a one-page pitch document for a script you h
 - Hold to the content standard and your convictions; faithful drama can be gripping and true.
 
 ### Quiz
-? What is a table read?
-- A list of props on a table
-- The final performance
-- A review in a newspaper
-* A reading of the script aloud by actors or volunteers before production
-> Table reads reveal how a script sounds.
-? What should a writer do during a table read?
-- Interrupt readers to explain lines
-- Argue with reactions
-* Listen, time the reading and take notes
-- Leave the room
-> Listening reveals problems and strengths.
-? What might a director's note "Can she cry here?" really mean?
-- The actor wants more lines
-* The director does not feel the character's emotion in the scene
-- The scene is too short
-- The director dislikes the character
-> Writers should look for the problem behind suggestions.
-? Who usually leads the creative interpretation once a script is in production?
-* The director
-- The writer
-- The audience
-- The caterer
-> Directors interpret the script with actors and crew.
-? Who owns the copyright in an original script, unless agreed otherwise?
-- The first theatre to perform it
-- The audience
-* The writer
-- The actors
-> Writers own original scripts unless rights are assigned.
-? What is needed to adapt a modern novel into a play?
-* Permission from the rights holder, unless the work is in the public domain
-- Nothing; adaptation is free
-- Only credit in the programme
-- A change of title
-> Adaptations require rights unless the source is in the public domain.
-? What should a short pitch include?
-- The full script read aloud
-- The writer's life story
-- The names of every character
-* Title, form, logline, relevance, producibility and why you
-> Brief, focused pitches work best.
-? How should a writer respond when asked to add content that breaks the content standard?
-- Agree to secure the job
-* Respond graciously, offer alternatives and be prepared to decline
-- Add it secretly
-- Complain publicly
-> Integrity is part of the Christian writer's witness.
+? What should the writer do during a table read?
+- Read the leading part, to show how it should sound
+* Listen, and take notes
+- Explain each scene before the actors begin to read it
+- Stop the reading whenever a line is misread
+> You are there to hear what is on the page, without your help.
+? "Can she cry here?" asks the director. What is the most useful reply?
+- "That is the actress's business, and not yours or mine."
+- "No. She is a strong woman."
+* "What are you not feeling in this scene?"
+- "Yes. I will add that to the script now."
+> Look for the problem behind the suggestion, and then solve it your own way.
+? At the read, the opening runs for six minutes before anything goes wrong. What do you cut?
+* The minutes before the trouble
+- The ending, to bring the play back to its proper length
+- Nothing, since audiences need time to know the characters
+- The trouble, so that the opening can breathe
+> We get to know people quickest when something is happening to them.
+? You want to put a living author's short story on the stage. What do you need?
+- Only to print her name in the programme
+- Nothing, as long as no one pays for a ticket
+- Nothing, if you change the names and the setting
+* Her permission
+> An adaptation needs the permission of whoever holds the rights.
+? You wrote a play as a volunteer, and nothing was put in writing. Who normally owns the copyright?
+- The pastor of the church where it was performed
+- No one, because the script was given as a gift
+* You do
+- Whoever paid for the costumes and the printing
+> The writer owns it unless it was agreed otherwise or written as an employee.
+? A producer likes your script but wants a scene with sexual content "for the market". What is a faithful reply?
+- "Write it yourself, and leave my name on it."
+* "I can't write that. May I show you another way to hold them?"
+- "Fine, as long as it is short and comes near the end."
+- "How dare you? I shall tell everybody what you asked me."
+> Be gracious, offer something that serves the story, and be ready to walk away.
+? Which is the best first sentence for a pitch?
+- "It's a bit hard to explain, but it's really good."
+- "This film will be the greatest ever to come out of Nigeria."
+- "I have been passionate about film since I was very young."
+* "A widow sets two plates every night, and she lives alone."
+> We can see it, and we want to know about the second plate.
+? A festival wants a large fee and names no jury and no past winners. What should you do?
+* Leave it alone until you can check it
+- Enter under another name, in case it is not honest
+- Enter two scripts, to double your chances
+- Enter, because every prize helps a portfolio
+> Research an opportunity before you pay for it.
 
 @assignment Capstone: a short script with outline and logline
 Write a complete, revised short script of 10–20 pages for stage, screen or radio, producible with realistic resources, following the STRONGS content standard.
@@ -1369,90 +1676,78 @@ She looks at the covered plate. She opens the door."
 (Illustrative example.)
 
 @final
-? Why is a script called a blueprint?
-- It must be printed on blue paper
-* It guides a performance created by many collaborators
-- It is a legal document
-- It is read only by the writer
-> Scripts become performances through collaboration.
-? What should a logline include?
-- A list of actors
-- The full ending only
-- The theme stated as a moral
-* A specific character, goal, obstacle and stakes
-> Loglines summarise the dramatic core.
-? Why must a dramatic protagonist be active?
-* Because drama is driven by characters pursuing goals through visible action
-- To have more lines than others
-- Because passive characters cannot be cast
-- To move around the stage more
-> Active protagonists drive the story.
-? What happens at the end of Act One?
-- The story resolves
-- The credits roll
-* The protagonist commits to or is thrown into the main struggle
-- The antagonist wins
-> The first turning point launches Act Two.
-? What is a beat in a scene?
-- A musical rhythm
-- A stage direction
-- A camera move
-* The smallest unit of change within a scene
-> Beats build scenes towards their turn.
-? What is a treatment?
-- A cast list
-- A budget
-* A prose description of the story in present tense, scene by scene
-- A contract
-> Treatments convey story and tone to collaborators.
-? Which dialogue is most dramatic and speakable?
-- "As you know, we are siblings and our mother died."
-* "You're thin." / "Lagos food." / "There is food here."
-- "I feel very sad and confused right now."
-- "Good morning, how are you, I am fine, thank you."
-> Short lines with subtext carry emotion.
-? What should action lines avoid?
-* Describing thoughts the audience cannot see
-- Present tense
-- Visible actions
-- Brevity
-> Action lines describe only what is seen and heard.
-? What does EXT. mean in a scene heading?
-- Extra scene
-- Extended scene
-* Exterior: the scene takes place outdoors
-- Exit
-> INT. and EXT. mark interior and exterior locations.
-? Which is a strength of radio drama?
-* Listeners' imagination creates the pictures
-- Close-ups of faces
-- Unlimited visual effects
-- No need for sound
-> Audio drama works through the imagination.
-? How should church drama treat biblical stories?
-- Add romance for interest
-- Change the outcomes for surprise
-- Avoid them entirely
-* Faithfully, with reverence, and with invented material consistent with Scripture and not presented as Scripture
-> Faithfulness and reverence are essential.
-? What does a table read reveal?
-- Only spelling errors
-* Lines hard to say, scenes that drag, confusion and moments that work
-- The budget
-- The best camera angles
-> Hearing the script exposes its strengths and weaknesses.
-? Which is required before adapting someone else's modern book?
-- A new title
-* Permission from the rights holder
-- Credit only
-- Nothing
-> Adaptation rights are needed for works still in copyright.
-? What does the STRONGS content standard require for evil in drama?
-- It must never appear
-- It may be shown as attractive
-- It must be explained in a narrator's sermon
-* It is shown with consequences, never for entertainment
-> Drama can show sin honestly without glamourising it.
+? What is a script?
+- A novel that has been set out in short lines of speech
+- A story with most of the description left out
+- A record of what the actors said on the first night
+* A plan from which other people make a performance
+> It is a blueprint for directors, actors, designers and crew.
+? "When the only teacher leaves, a boy who cannot read ______." Which ending gives this logline a goal and an obstacle?
+- "remembers the good times they used to have together"
+* "must run the school until the inspector has gone"
+- "learns that education is the key to success"
+- "is very unhappy, and so are all his friends"
+> We can see what he must do, and why it will be hard.
+? Which want is visible on stage?
+* He wants his father to sit down and eat.
+- He wants a future in which everything is different.
+- He wants inner peace.
+- He wants to understand himself better.
+> We can watch him try, and we shall see whether it happens.
+? Ibrahim tells Tola that his mother is dead. The story can no longer be about getting home. What is this point called?
+- The logline
+- The inciting incident
+* The midpoint
+- The resolution
+> It comes near the middle and changes what the story is about.
+? Which scene should be cut?
+- One in which a promise is broken in silence
+- One in which two old enemies share an umbrella
+- One in which a debt is discovered
+* One in which three friends agree how nice it is to be friends
+> Nobody wants anything, and nothing changes.
+? A script has 14 pages and the church has given you seven minutes. What should you do?
+- Perform it all, because the congregation will enjoy it
+* Cut it, then time it aloud
+- Print it in smaller type so that it has seven pages
+- Ask the actors to speak twice as fast
+> A page runs for about a minute, and performances usually run over.
+? "You're late." "The kettle is still hot." What is the second speaker doing?
+- Giving information about the kettle
+- Repeating what she has said in different words
+* Forgiving her, or perhaps blaming her
+- Changing the subject because he is not listening
+> The line can be played in more than one way, which is what subtext gives an actor.
+? Which of these belongs in a spec screenplay?
+* "She sniffs the soap, and puts it back quickly."
+- "The camera tilts up and then tracks slowly to the left."
+- "This scene is very emotional and must be played with care."
+- "She is reminded of her childhood in Jos."
+> It is an action that can be filmed, and it leaves the camera to the director.
+? "Whom do you seek?" Why is this a good first line for a play?
+- It gives the names of all the characters
+- It is short enough for a choir to learn
+* It asks a character what she wants
+- It tells the audience how the play is going to end
+> Drama begins with a want.
+? A church drama shows a native doctor healing a child by magic, and everyone rejoices. What does the STRONGS standard say?
+- It must be moved to the first act, so that it is soon forgotten
+* It may not show the occult as good
+- It is allowed because such things do happen
+- It is allowed if the costume is respectful
+> The occult is never presented as good or harmless.
+? On radio, how can we know that a woman has left the room?
+* Her footsteps, and a door
+- The narrator says that she has gone out
+- She says, "I am now leaving the room."
+- There is silence until another person speaks
+> Show the action in sound.
+? Your friend helped to write a third of your script. What is right?
+- To mention him in a speech if the script wins a prize
+- To thank him privately, and keep the title page simple
+- To pay him a third of what an actor would earn
+* To name him as co-writer
+> Agree the credit in advance, and do not take credit for another's work.
 
 @reading
 - Aristotle, Poetics (public-domain translations)

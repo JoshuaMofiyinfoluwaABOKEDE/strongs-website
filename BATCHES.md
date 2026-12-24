@@ -46,7 +46,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 22 | Newsletter Writing | newsletter-writing | upgraded, waiting for review |
 | 23 | Creative Nonfiction and Memoir | creative-nonfiction-and-memoir | upgraded, waiting for review |
 | 24 | Poetry and Psalm Writing | poetry-and-psalm-writing | upgraded, waiting for review |
-| 25 | Scriptwriting for Stage and Screen | scriptwriting-for-stage-and-screen | to do |
+| 25 | Scriptwriting for Stage and Screen | scriptwriting-for-stage-and-screen | upgraded, waiting for review |
 | 26 | Writing for Children | writing-for-children | to do |
 | 27 | Speechwriting | speechwriting | to do |
 | 28 | Writing Bible Study and Teaching Materials | writing-bible-study-and-teaching-materials | to do |
