@@ -41,7 +41,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 17 | Academic and Research Writing | academic-and-research-writing | upgraded, waiting for review |
 | 18 | Editing and Proofreading | editing-and-proofreading | upgraded, waiting for review |
 | 19 | Journalism and News Reporting | journalism-and-news-reporting | upgraded, waiting for review |
-| 20 | Foundations of Rhetoric: Ethos, Pathos, Logos | foundations-of-rhetoric-ethos-pathos-logos | to do |
+| 20 | Foundations of Rhetoric: Ethos, Pathos, Logos | foundations-of-rhetoric-ethos-pathos-logos | upgraded, waiting for review |
 | 21 | Blogging and Social Media Writing | blogging-and-social-media-writing | to do |
 | 22 | Newsletter Writing | newsletter-writing | to do |
 | 23 | Creative Nonfiction and Memoir | creative-nonfiction-and-memoir | to do |

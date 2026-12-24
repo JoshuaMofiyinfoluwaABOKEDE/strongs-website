@@ -3,9 +3,10 @@
 @category rhetoric
 @level Foundation
 @effort 2–3 hours a week
-@hours 9–12 hours
+@hours 12–15 hours
+@standard 2
 @summary Learn the three classical appeals that sit under all persuasion: earn trust with ethos, move hearts honestly with pathos, and convince minds with logos, then balance them for real readers in Nigerian and international settings and analyse how others use them.
-@about Every time you write to change someone's mind, you rely on three things whether you know it or not: whether the reader trusts you, whether they care, and whether your reasons make sense. Aristotle called these ethos, pathos and logos more than two thousand years ago, and they remain the simplest and most useful map of persuasion. This course opens the Department of Rhetoric, Argument and Persuasion. You will learn what rhetoric is and is not, why Christians may persuade without manipulating, and how each appeal works on the page. You will build credibility through competence, character and goodwill; use story, detail and shared values without exploiting fear or guilt; and set out claims, reasons and evidence a reader can follow. Finally, you will learn to balance the appeals for different readers and to analyse them in letters, adverts, speeches and posts. Examples come from Nigerian churches, schools, markets, offices and communities, with international cases alongside.
+@about Every time you write to change someone's mind, you rely on three things whether you know it or not: whether the reader trusts you, whether they care, and whether your reasons make sense. Aristotle called these ethos, pathos and logos more than two thousand years ago, and they remain the simplest and most useful map of persuasion. This course opens the Department of Rhetoric, Argument and Persuasion. You will learn what rhetoric is and is not, why Christians may persuade without manipulating, and how each appeal works on the page. You will build credibility through competence, character and goodwill; use story, detail and shared values without exploiting fear or guilt; and set out claims, reasons and evidence a reader can follow. Finally, you will learn to balance the appeals for different readers and to analyse them in letters, adverts, speeches and posts. Examples come from Nigerian churches, schools, markets, offices and communities, with international cases alongside. Every lesson has a graph, diagram or marked-up text, and three exercises with answers you open after trying. You will study the whole of the speech with which Abigail turned back four hundred armed men (1 Samuel 25), and take a finished letter apart, sentence by sentence.
 @audience New writers, secondary school leavers, undergraduates, church and youth leaders, NGO and office staff, and anyone who needs to make a case in writing and wants a clear starting point in persuasion.
 @prerequisites None: open to everyone. Builds on: Foundations Capstone: The Complete Writer; Linguistics for Writers: Syntax, Semantics and Pragmatics. Leads to: The Rhetorical Situation: Audience, Purpose, Context. Related: Argumentative and Persuasive Essays; Tone, Voice, Register and Audience; Writing Across Cultures.
 @objectives
@@ -73,8 +74,22 @@ The first notice relies on authority alone. The second gives a reason (the flood
 - Copying a persuasive formula without asking whether it suits this reader.
 - Confusing loudness or long words with persuasive power.
 
+![The second notice marked up with five numbered notes. The gutter that flooded the children's classroom in July: 1 a reason. Two hours if thirty come, most of a day if ten do: 2 a sum the reader can do. Brother Chidi has borrowed shovels: 3 somebody has planned this. Sister Ada is bringing breakfast: 4 somebody cares about me. Please come: 5 a request, not a threat.](/courses/foundations-of-rhetoric-ethos-pathos-logos/five-means-in-one-notice.svg "Five of the available means, in one short notice.")
+
 ### Try it
-Find two short persuasive texts you received this week: a WhatsApp broadcast, a church announcement, a poster or an advert. For each, write three sentences: what the writer wanted you to do, whether it worked on you, and why you think it did or did not.
+**1. Spot it.** Which of these is rhetoric, in the sense used in this course? (a) A mother persuading a child to take his medicine. (b) A list of bus times. (c) A politician promising everything to everybody.
+
+**2. Fix it.** "Students are warned to desist from walking on the grass forthwith." Give the reader one reason and one thing to do.
+
+**3. Write it.** You want three neighbours to help you push a car. Write what you would shout, in one breath. Then write what you would put in a message to a neighbour you hardly know.
+
+:::answers Try first, then open the answers
+1. (a) and (c). Both try to move somebody. (c) may be dishonest rhetoric, but it is rhetoric. (b) only informs, although a company that prints it neatly also wants to be trusted.
+2. One good answer: "We planted this grass in June, and it needs two more months. Please use the path by the library until September." (Illustrative example.) The reader learns why, where to walk instead and when it will end.
+3. One good pair: "Boys! Hands, please! One push!" and "Good evening, Mr Danjuma. I live at number 9. My car has stopped across the gate and I can't move it alone. Could you help me for two minutes?" (Illustrative examples.) The same need, and two situations. That is Aristotle's "any given case".
+:::
+
+**For your project:** Choose a real need, and one real reader who could do something about it.
 
 ### Key takeaways
 - Rhetoric is the art of finding the available means of persuasion in a particular case.
@@ -109,6 +124,8 @@ So Christian rhetoric has limits that other rhetoric may not accept. A Christian
 - flatter readers in order to get something from them;
 - misrepresent the people who disagree.
 
+![A plan of forty seats at a training day. Ten are taken and thirty are empty. Beside it are the words of the advert: Only three places left.](/courses/foundations-of-rhetoric-ethos-pathos-logos/only-three-left.svg "“Only three places left.” Would the writer show you this plan?")
+
 ### Persuasion is still good
 Some believers swing to the opposite error and think persuasion itself is worldly. But God reasons with his people: "Come now, and let us reason together, saith the LORD" (Isaiah 1:18). Abigail persuaded David not to shed blood (1 Samuel 25:23–33). Nehemiah persuaded a king and then a discouraged people. Refusing to persuade often means leaving the field to those with worse causes.
 
@@ -138,7 +155,19 @@ Many writers persuade for an employer or client: a marketing officer, a fundrais
 - Labelling every opponent's argument "propaganda" while excusing your own exaggerations.
 
 ### Try it
-Write a short, manipulative appeal (no more than 80 words) asking church members to attend a revival programme. Then rewrite it as an honest appeal of about 120 words. Underline each change and note which of the four questions it answers.
+**1. Spot it.** Which is manipulation? (a) "The clinic closes at four, so come before three." (b) "If you really loved God, you would not need to ask what the money is for." (c) "Smoking harms your lungs. Here is how my uncle stopped."
+
+**2. Fix it.** "Everybody has paid except you." In fact, 31 of 50 have paid. Write a true sentence that still encourages him.
+
+**3. Write it.** Write one sentence that you could say to a friend but would be ashamed to have printed beside your photograph. What does the shame tell you?
+
+:::answers Try first, then open the answers
+1. (b). It answers a fair question with a threat to the reader's faith. (a) is a real deadline with a reason. (c) is a true danger, with a way out.
+2. One good answer: "Thirty-one of the fifty members have paid, and we hope to finish by Friday." It is still a nudge. He can check it, and he is not alone, which you ought to tell him.
+3. The shame is the test in this lesson, felt from inside: *would it survive if the reader saw the method?* You need not keep the sentence. Keep the feeling.
+:::
+
+**For your project:** Write the sentence you most want your reader to believe. Beside it, write how the reader could check it.
 
 ### Key takeaways
 - Persuasion gives true reasons and respects freedom; manipulation hides, pressures and exploits.
@@ -171,6 +200,8 @@ Aristotle saw that each corner of the triangle gives a kind of persuasive proof.
 
 Ethos persuades through the credibility of the writer. Pathos persuades by putting the reader in a fitting state of feeling. Logos persuades through reasons and evidence in the message itself.
 
+![A triangle. At the left corner, the writer: ethos, can I trust this person? At the right corner, the reader: pathos, do I care? At the top, the message: logos, does it make sense? A dashed ring round the whole triangle is labelled why now?](/courses/foundations-of-rhetoric-ethos-pathos-logos/three-corners.svg "Three corners, three questions, and one more all round them.")
+
 ### The appeals work together
 Most effective persuasion uses all three, though not in equal measure.
 
@@ -198,7 +229,19 @@ The triangle is not only a tool for analysis. It is also a quick planning checkl
 - Ignoring timing: the right request at the wrong time often fails.
 
 ### Try it
-Take a short persuasive text you wrote recently (an application, a request, a post). Mark each sentence E, P or L according to the appeal it mainly uses. Which appeal is missing or weak? Add one sentence to strengthen it.
+**1. Spot it.** Mark each E, P or L. (a) "I have driven this road every day for nine years." (b) "Eleven lorries have overturned here since January." (c) "One of the drivers had a birthday cake on the seat beside him."
+
+**2. Fix it.** Put (a), (b) and (c) into the order you would use for a busy engineer at the Ministry of Works. Add a request.
+
+**3. Write it.** Write three sentences to persuade your family to eat supper together one evening a week: one of each kind.
+
+:::answers Try first, then open the answers
+1. (a) E, (b) L, (c) P. In a real case, you would only use (c) if it was true, and if the family would not mind.
+2. One good answer: "Eleven lorries have overturned at the Gyel bend since January. I have driven it every day for nine years, and the edge gave way in the last rains. Would you send somebody to measure it before the end of the month?" The cake is left out. For him, eleven is enough. In a newspaper article the cake might come first.
+3. One good set: "I did the cooking last week, so I know what I am asking (E). We have not all sat down together since 14 March (L). Grandfather has started talking to the radio (P)." (Illustrative example.)
+:::
+
+**For your project:** Fill in your appeal plan. If one of the three columns is empty, that is where your work begins.
 
 ### Key takeaways
 - The rhetorical triangle links writer, audience and message, surrounded by purpose and context.
@@ -207,54 +250,54 @@ Take a short persuasive text you wrote recently (an application, a request, a po
 - Kairos, the right moment, often decides whether good persuasion succeeds.
 
 ### Quiz
-? Aristotle defined rhetoric as the ability to:
-- Win every argument by any means
-* See the available means of persuasion in any given case
-- Speak beautifully on great occasions
-- Teach grammar to public speakers
-> Aristotle's definition stresses seeing the possibilities in a particular case.
-? When a newspaper calls a speech "empty rhetoric", it is describing:
-- Rhetoric as Aristotle defined it
-- A speech with too many reasons
-- A speech delivered without notes
-* Bad rhetoric: words with nothing behind them
-> The phrase criticises poor use of the tool, not the tool itself.
-? Which test best separates persuasion from manipulation?
-* Whether the reader would feel respected if they saw the method
-- Whether the writer uses any emotion
-- Whether the piece is longer than one page
-- Whether the writer is an expert
-> Manipulation depends on the reader not noticing what is being done.
-? Which is an example of false urgency?
-- Stating a real deadline from the school handbook
-- Inviting readers to attend a meeting next week
-* Saying "only three places left" when there are thirty
-- Explaining why a project must start before the rains
-> Inventing scarcity pressures readers with a falsehood.
-? In the rhetorical triangle, pathos is most closely linked to:
-- The writer
-- The message
-* The audience
-- The medium
-> Pathos concerns the feelings and values of the audience.
-? Which appeal answers the reader's question "Can I trust this person?"
-* Ethos
-- Logos
-- Pathos
+? "Aristotle taught that rhetoric means seeing the available means of persuasion in any given case." What follows?
+- One good formula will work everywhere
+- Only trained speakers can persuade
+* You must look at each case afresh
+- The best means of persuasion is always a well-chosen quotation
+> "Any given case" means that the reader and the moment matter.
+? A newspaper calls a speech "mere rhetoric". What does it mean?
+- A speech in Greek
+* Fine words with nothing behind them
+- A speech that uses all three appeals
+- A speech which has been written by somebody other than the speaker
+> It describes bad rhetoric, not rhetoric itself.
+? "Only two bags left!" says the trader. There are forty in the store. What is it?
+* False urgency
+- Good business
 - Kairos
-> Ethos is the credibility of the writer.
-? Kairos refers to:
-- The writer's education
-- The reader's emotions
-- The order of the argument
-* The right or opportune moment
-> Kairos asks, "Why now?"
-? Why did the second Enugu sanitation notice persuade better than the first?
-- It was shorter
-* It added reasons, concrete detail, signs of organisation and a gentle appeal
-- It threatened more serious punishment
-- It used more formal vocabulary
-> It used more of the available means of persuasion.
+- An appeal to the reader's reason, since two is a real number
+> It rushes the buyer with something untrue.
+? Which question is the best test of manipulation?
+- Did it work?
+* Would the reader feel used, if they saw how it was done?
+- Was it polite?
+- Has anybody else used the same method without being criticised?
+> Honest persuasion survives being seen.
+? Your employer asks you to write that a cream "cures" a disease. It does not. What should you do?
+* Refuse, in private and with reasons
+- Write "may cure"
+- Write it, since you are paid
+- Write it, but in smaller letters at the bottom of the page
+> Being paid does not change the rules.
+? "I have been a nurse for twenty years." Which appeal is it mainly?
+- Pathos
+- Logos
+- Kairos
+* Ethos
+> It tells the reader why to trust the speaker.
+? The council asks for money for a well, on the day after the stream dries up. What has it used?
+- Flattery
+- Prior ethos
+* Kairos
+- An appeal to authority, because the council is the government
+> The moment makes the request urgent without a word being added.
+? A request has excellent reasons, but the writer cheated these readers last year. What will probably happen?
+- The reasons will be enough
+- They will feel sorry for him
+- They will read the reasons more carefully, and then agree
+* They will not get as far as the reasons
+> Logos without ethos is often ignored.
 
 # Ethos: earning trust | Competence, character, goodwill, and repairing damaged credibility.
 ## What ethos is: competence, character and goodwill | 1 Timothy 4:12; Titus 2:7–8
@@ -278,6 +321,8 @@ Classical writers distinguished two kinds of credibility.
 - **Constructed ethos** is the credibility you create in the text itself, through accuracy, fairness, tone and care.
 
 A respected professor has strong prior ethos, but a careless, rude email can damage it in one paragraph. A young graduate with no reputation can build strong ethos through a well-researched, courteous, precise proposal. Writers cannot always control prior ethos. They can always work on constructed ethos.
+
+![Two lines showing a reader's trust from the first line of a letter to the last. A well-known professor starts high and falls as he misspells the reader's name, gives a wrong date and is rude. An unknown graduate starts low and rises as she names her experience, gives figures that can be checked and offers to be supervised. The lines cross near the middle.](/courses/foundations-of-rhetoric-ethos-pathos-logos/two-lines-of-trust.svg "What you bring is where the line starts. What you write is where it goes.")
 
 ### Ethos in Scripture
 Paul often built ethos before making requests. In his letter to Philemon he could have commanded, but he wrote: "though I might be much bold in Christ to enjoin thee that which is convenient, Yet for love's sake I rather beseech thee" (Philemon 8–9). He reminded Philemon of their relationship (goodwill), of his own suffering for the gospel (character) and of his apostolic standing (competence), and then he asked.
@@ -305,7 +350,19 @@ The first version criticises the school and claims nothing. The second shows con
 - Criticising the reader in the opening lines.
 
 ### Try it
-Think of a request you need to make to someone who does not know you well. Write three sentences, one showing competence, one showing character and one showing goodwill. Make sure every claim is true and specific.
+**1. Spot it.** Competence, character or goodwill? (a) "If the pump fails in the first year, we will repair it free." (b) "I trained as a midwife in Ilorin." (c) "I should tell you that the seller is my brother."
+
+**2. Fix it.** "I am a very honest and highly experienced person of integrity." The reader has never met you. Replace the claims with two facts.
+
+**3. Write it.** You are seventeen, and you want to tell the adults in your church how the young people see the services. Write your first two sentences.
+
+:::answers Try first, then open the answers
+1. (a) goodwill: he will carry the risk for you. (b) competence. (c) character: she has told you something that could hurt her own case.
+2. One good answer: "I kept the accounts of the traders' union for six years, and they were audited each December. The last auditor's name and number are below." You have not used the word *honest*. You do not need to.
+3. One good answer: "I have sat at the back of this church since I was four, and I love it. On Sunday I asked eleven of my friends one question, and I would like to tell you what they said." (Illustrative example.) Belonging, love and some homework. Nobody will ask how old you are.
+:::
+
+**For your project:** Write down what your reader already thinks of you. Then choose the one fact about yourself that would help most.
 
 ### Key takeaways
 - Ethos is the reader's trust in the writer, built from competence, character and goodwill.
@@ -364,8 +421,22 @@ The revision gives the vote, the figures, the reason, a source, an acknowledgeme
 - Writing angrily and expecting the reader to trust you.
 - Sending a persuasive piece without proofreading.
 
+![The cooperative secretary's letter with five phrases shaded and numbered: 1 members voted 41 to 9, a number that includes the people who disagreed; 2 about 60 per cent since 2022, how much and since when; 3 see the attached statement, you can check; 4 is a real burden for some families, he knows what it costs them; 5 the final decision rests with the next general meeting, he does not claim power that he has not got.](/courses/foundations-of-rhetoric-ethos-pathos-logos/five-reasons-to-trust.svg "He never asks to be trusted. He gives five reasons.")
+
 ### Try it
-Take a persuasive paragraph you have written. Underline every vague claim and replace it with a specific, checkable one. Add one sentence that states a fair version of the opposing view. Then proofread the whole paragraph aloud.
+**1. Spot it.** Which sentence would make you trust the writer more, and why? (a) "Studies have shown that it works." (b) "It worked in two of the three schools where we tried it."
+
+**2. Fix it.** "The so-called welfare committee has again shown its usual incompetence." You still have to tell the reader that the food arrived two days late. Do so, and be fair.
+
+**3. Write it.** Write the best case you can, in two sentences, for something you disagree with. Show it to somebody who believes it, and ask, "Is that what you think?"
+
+:::answers Try first, then open the answers
+1. (b). It admits one failure, so we believe the two successes. (a) could be said of anything.
+2. One good answer: "The food reached the camp on Thursday, two days after it was promised. The committee says that the lorry was held at a checkpoint, and it has now arranged a second route." You have asked them, printed their answer and kept the fact.
+3. If the person says, "Yes, exactly", you have earned the right to disagree. If the answer is "Well, not really", you were about to argue with somebody who does not exist.
+:::
+
+**For your project:** Add one sentence to your appeal that says fairly what a reasonable person might say against it.
 
 ### Key takeaways
 - Accuracy, named sources and honest limits are the foundation of ethos.
@@ -415,6 +486,8 @@ A church in Abeokuta announced a borehole for the community in January. It is no
 
 The letter admits, explains, accounts for the money, shows change and promises verifiable updates.
 
+![A line graph of a community's trust in the borehole project. January, the promise: high. February, nothing happens: it starts to fall. June: very low. July, the honest letter: a small rise. Then a small rise for each Friday notice in August and September. October, water: nearly as high as in January.](/courses/foundations-of-rhetoric-ethos-pathos-logos/how-trust-comes-back.svg "It fell quickly, and came back in small steps. The letter was only the first. (Illustrative example.)")
+
 ### Midpoint review: share your work so far
 You are halfway to your final project, "A balanced persuasive appeal and its analysis". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main claim in one sentence, and your strongest section so far (200–400 words). Take out names and private details first.
 
@@ -433,7 +506,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Expecting one letter to undo months of disappointment.
 
 ### Try it
-Think of a time an organisation you know (a school, a church, a company) broke a promise. Write a 200-word statement it could have issued, using the four steps: admit specifically, explain without excusing, show what has changed, and promise verifiable updates.
+**1. Spot it.** Which is a real apology? (a) "We are sorry if anybody was offended." (b) "We printed your name under another man's photograph. We should have checked." (c) "Mistakes were made."
+
+**2. Fix it.** "Owing to circumstances beyond our control, results will be delayed." The truth is that the secretary lost the file, and has since found it. Write the notice.
+
+**3. Write it.** Is there somebody to whom you owe a specific sentence? Write it: what I did, what it cost you, and what I will do. You need not show it to anyone.
+
+:::answers Try first, then open the answers
+1. (b). It says what was done, to whom, and what ought to have happened. (a) makes the offence the reader's problem, and (c) hides the person who made the mistake.
+2. One good answer: "The results are late because we mislaid a file last week. It has been found and nothing is missing. The results will be on the board at noon on Wednesday. We are sorry for the worry." The truth is shorter than the excuse, and a good deal less alarming.
+3. If the sentence has *but* in it, look at everything after the *but*. It is usually an excuse.
+:::
+
+**For your project:** If your reader has a reason to doubt you or your group, deal with it in the first paragraph.
 
 ### Key takeaways
 - Ethos can be lost through error, broken promises, misconduct or association.
@@ -442,54 +527,54 @@ Think of a time an organisation you know (a school, a church, a company) broke a
 - Trust is rebuilt by changed behaviour and kept promises over time.
 
 ### Quiz
-? Aristotle's three sources of a speaker's credibility are:
-* Competence, character and goodwill
-- Wealth, age and education
-- Volume, gesture and vocabulary
-- Logic, emotion and timing
-> Phronesis, arete and eunoia: practical wisdom, virtue and goodwill.
-? "Constructed ethos" is credibility that:
-- A writer inherits from family
-- A reader gives automatically to elders
-* A writer creates in the text itself
-- Comes only from academic degrees
-> It is built through accuracy, fairness, tone and care on the page.
-? Which sentence builds ethos most effectively?
-- "Studies show this is the best approach."
-* "Our survey of 50 of the 400 traders suggests most would use the new stalls."
-- "As anyone with sense knows, this is right."
-- "I am an expert, so trust me."
-> It is specific, sourced and honest about its limits.
-? Quoting a famous pastor on the safety of a medicine is weak borrowed ethos because:
-- Pastors should never be quoted
-- Quotations always damage ethos
-- Medicine is not a suitable topic for writing
-* The source lacks the relevant expertise
-> Borrowed ethos must be relevant to the source's competence.
-? In Philemon 8–9, Paul builds goodwill by:
-- Threatening Philemon with church discipline
-* Choosing to appeal for love's sake rather than command
-- Listing his academic qualifications
-- Offering Philemon money
-> He sets aside his authority and appeals through relationship.
-? Which response to a broken promise best rebuilds trust?
-- "We regret any inconvenience that may have been caused."
-- "The delay was caused by factors beyond our control."
-- "We will do better next time."
-* "We failed to check the contractor's references; here is what we have changed."
-> Specific admission with evidence of change rebuilds credibility.
-? What usually happens when a writer responds to prejudice with contempt?
-* It confirms the reader's suspicion
-- The reader is shamed into agreement
-- The writer's ethos improves
-- The argument becomes more logical
-> Contempt damages goodwill and confirms distrust.
-? Why does careless presentation affect persuasion?
-- Readers only care about appearance
-- It makes the argument longer
-* It signals that the writer did not take the matter seriously
-- It changes the logic of the argument
-> Readers judge the writer's care by the care of the text.
+? A mechanic says, "You don't need a new engine. It's only the belt." Why do you trust him?
+- He used a technical word
+* He could have made more money by lying
+- He is a mechanic
+- Engines are never as badly damaged as their owners believe
+> Speaking against your own interest shows character.
+? Which is constructed ethos?
+- The writer is a famous judge
+* The letter gives exact dates and is fair to both sides
+- The writer's father is well known
+- The letter is printed on the headed paper of a large company
+> It is made by the text itself.
+? "I am a humble servant of the people." Why may this weaken ethos?
+* It claims a virtue, and does not show it
+- Humility is a fault
+- It is too short
+- Servants are not usually asked for their opinion about such matters
+> Let the facts say it.
+? A village meeting has to hear from a young engineer. What will probably help her most at the start?
+- Her certificates
+- Her laptop
+- A list of all the countries in which she has worked
+* That her grandmother farmed here
+> Know which kinds of credibility your readers value.
+? You find an error in a leaflet you have already given out. What builds most trust?
+- Hoping that nobody notices
+- Reprinting it quietly
+- Adding a line which says that all information is subject to change
+* Saying what was wrong, and what is right
+> A specific correction shows character.
+? "Dr Obi, a famous singer, says the vaccine is safe." What is wrong with this borrowed ethos?
+- Singers are not to be trusted
+- The vaccine may not be safe
+* Fame in music is not knowledge of medicine
+- The sentence ought to have named at least two of his songs
+> Borrow from somebody who knows this subject.
+? A letter spells the reader's name wrongly. What has it said?
+- That the writer is in a hurry to help
+- That names are difficult
+* "I did not take care over you"
+- Nothing, because everybody makes such mistakes from time to time
+> Presentation is part of ethos.
+? "We are sorry if anybody was upset." What is missing?
+* What was done
+- The word "very"
+- A signature
+- A full account of how upset the readers have really been
+> An apology must admit something in particular.
 
 # Pathos: moving the heart honestly | Why emotion belongs in argument, its tools, and its abuse.
 ## Why emotion belongs in persuasion | Romans 12:15; John 11:33–35
@@ -537,8 +622,22 @@ The story gives one face to the statistic and connects the programme to a value 
 - Using a single emotion, such as fear, for every purpose.
 - Forgetting that the reader's values, not the writer's, decide what moves them.
 
+![Four hundred small dots in rows, each standing for five pupils, two thousand in all. One dot is drawn larger, in gold, and is labelled Hauwa.](/courses/foundations-of-rhetoric-ethos-pathos-logos/one-among-two-thousand.svg "We can look at one. Then we can bear to look at the rest.")
+
 ### Try it
-Choose a cause you care about. Write two sentences that state the facts without feeling. Then write a short paragraph (about 100 words) that helps a reader feel what those facts warrant, using one concrete person or scene. Check that nothing is exaggerated.
+**1. Spot it.** What feeling does each sentence invite, and does it fit? (a) "The bridge will not last another rainy season." (b) "Our enemies will laugh at us if this wall is not painted." (c) "Forty of you gave blood on Saturday. Three people are alive today."
+
+**2. Fix it.** "Road safety is an important issue which concerns us all." Make a reader feel why, without blood and without exaggeration.
+
+**3. Write it.** Write two sentences about somebody waiting. Do not name the feeling.
+
+:::answers Try first, then open the answers
+1. (a) concern, which fits if the bridge has been inspected. (b) shame, and it does not fit: it is only paint. (c) gratitude and joy, which fit very well, if a doctor has confirmed it.
+2. One good answer: "There is a pair of school sandals on the verge at Mile 6. The girl who owns them can walk again, but it took a year." (Illustrative example.) A real appeal must use a real case, with the family's consent.
+3. One good answer: "She has put his plate on the table and covered it. It is the third time that she has warmed it." (Illustrative example.) You did not say *worried* or *love*, and we know both.
+:::
+
+**For your project:** Find the one face in your appeal. Ask that person's permission before you write another word.
 
 ### Key takeaways
 - Pathos puts readers in a fitting frame of mind; the feeling should match the facts.
@@ -575,6 +674,8 @@ Images and comparisons carry feeling. Nathan did not accuse David directly at fi
 ### Word choice and connotation
 Words carry emotional colour. "Teenagers loitering" and "young people waiting" may describe the same scene, but they produce different feelings. Choose words that fit the truth and the reader's dignity. The course Word Choice: Precision, Concision and Connotation explores this in detail.
 
+![Six ways to describe one scene, some young men standing outside a shop, placed on a line from cold to warm. Loitering, hanging about, standing, waiting, gathered, keeping watch for the shopkeeper.](/courses/foundations-of-rhetoric-ethos-pathos-logos/six-words-one-scene.svg "The scene is the same. Which word is true? (The places on the line are approximate.)")
+
 ### Appeals to shared identity and values
 Phrases that invoke shared identity ("as parents", "as members of this parish", "as old students of this great school") call on belonging and pride. Used honestly, they remind readers of real commitments. Used carelessly, they can feel like flattery. Keep them specific and true.
 
@@ -596,7 +697,19 @@ Not every tool suits every reader. A busy official may find a long story irritat
 - Flattering readers with identity appeals that sound hollow.
 
 ### Try it
-Rewrite these abstract sentences using concrete detail and, if suitable, a short story or comparison: (a) "The clinic is understaffed." (b) "Many graduates are unemployed." (c) "The choir needs new robes." Keep every detail plausible and honest.
+**1. Spot it.** Which one could you draw? (a) "The school is in a deplorable state." (b) "Rain comes through the roof on to the register."
+
+**2. Fix it.** "The aged in our community face numerous challenges." Replace it with one person, one place and one thing you could see.
+
+**3. Write it.** Compare a debt of ₦4,000,000 to something your reader knows, so that its size can be felt.
+
+:::answers Try first, then open the answers
+1. (b). Try drawing *deplorable*. If a reader cannot see it, the reader has to take your word for it.
+2. One good answer: "Baba Yusuf is eighty-one. He has moved his bed beside the door, because he can no longer carry a lamp and a stick." (Illustrative example.) We worked out the danger for ourselves, and that is why we feel it.
+3. One good answer: "It is two hundred bags of rice at ₦20,000 a bag. If each family in the street gave one bag, we would run out of families before we ran out of debt." (Invented prices: use today's.) Check your sum, and use a price your reader pays.
+:::
+
+**For your project:** Find the most abstract sentence in your appeal. Replace it with something you could photograph.
 
 ### Key takeaways
 - Story, concrete detail, imagery and comparison are the main tools of pathos.
@@ -646,6 +759,8 @@ Compare a legitimate urgent appeal: "The blood bank at a teaching hospital in La
 
 The second gives a real, checkable reason, a specific action and a real time limit, and it releases readers from pressure.
 
+![The broadcast marked up. URGENT with three exclamation marks: 1 pressure. In the next hour: 2 no time to think. A terrible thing will happen to your family: 3 fear, with no cause given. A woman in Ikeja: 4 who? A story nobody can check. No reason is given anywhere.](/courses/foundations-of-rhetoric-ethos-pathos-logos/four-signs.svg "Four signs of manipulation in two sentences. The best answer is to delete it.")
+
 ### Pathos and the reader's dignity
 Honest pathos also protects the dignity of the people it describes. Photographs of starving children, stories that reduce widows to objects of pity, and descriptions that expose a family's private shame may raise money, but they treat human beings made in God's image as tools. Ask: would the person in this story be comfortable reading what I have written about them? Have they agreed to it? Have I shown their strength and agency as well as their need? A widow who has kept her children in school by selling akara before dawn is a person of courage, not only a case of hardship.
 ### Common mistakes
@@ -655,7 +770,19 @@ Honest pathos also protects the dignity of the people it describes. Photographs 
 - Forwarding emotional messages without checking them.
 
 ### Try it
-Collect one manipulative appeal (an advert, a broadcast, a sermon excerpt or a post). Identify which signs from the table it shows. Then write one paragraph explaining how an honest writer could make a similar request, or why the request should not be made at all.
+**1. Spot it.** Name the sign: disproportion, substitution, exploitation, pressure or deception. (a) "Decide now. Don't tell your wife; she won't understand." (b) A photograph of a hungry child from another country, used to raise money for a church fence. (c) "Will you let one wet match burn down the whole nation?"
+
+**2. Fix it.** "Sow this seed tonight or you will miss your miracle." A preacher honestly needs ₦300,000 for the hall. Write what he could say.
+
+**3. Write it.** Think of an advert or message that nearly caught you. Write what it made you feel, and the question that would have broken the spell.
+
+:::answers Try first, then open the answers
+1. (a) pressure, and worse: anyone who asks you to hide a decision from your family does not want it examined. (b) deception and exploitation together. (c) disproportion.
+2. One good answer: "The hall costs ₦300,000 a month, and we are ₦120,000 short. If you are able to help, there is a box at the door, and the account will be read out on the first Sunday. If you are not able, you are just as welcome." See 2 Corinthians 9:7: "not grudgingly, or of necessity".
+3. Good questions are: "Who gains if I act now?" "What happens if I wait until tomorrow?" "Whom can I ring?" Any honest offer can survive all three.
+:::
+
+**For your project:** Do the integrity check now, while you can still change the appeal.
 
 ### Key takeaways
 - Pathos becomes manipulation through disproportion, substitution, exploitation, pressure or deception.
@@ -664,54 +791,54 @@ Collect one manipulative appeal (an advert, a broadcast, a sermon excerpt or a p
 - Check every emotional appeal with five questions before sending it.
 
 ### Quiz
-? Aristotle described pathos as:
-- Making the audience as emotional as possible
-- Proving the speaker's honesty
-* Putting the audience into a fitting frame of mind
-- Arranging reasons in logical order
-> The key word is "fitting": the feeling should match the facts.
-? Why do reasons alone often fail to change behaviour?
-* Agreement without feeling often produces no action
-- Readers never understand reasons
-- Reasons are always false
-- Emotion is more truthful than reason
-> Feeling turns agreement into motivation.
-? Which is the most concrete description?
-- The school lacks adequate facilities
-- Learning conditions are poor
-- The environment is not conducive
-* Forty-three pupils share one classroom and the youngest sit on cement blocks
-> Concrete detail lets the reader see the situation.
-? Why should a single story usually be combined with numbers?
-- Stories are never persuasive alone
-* The story moves readers, while the numbers show the true scale
-- Numbers are more emotional than stories
-- It makes the piece longer
-> A story alone can mislead about how common a problem is.
-? Nathan's parable in 2 Samuel 12 shows pathos used to:
-* Rouse a fitting sense of injustice before applying the truth
-- Flatter the king
-- Hide the real message permanently
-- Frighten David into obedience
-> The story stirred David's sense of justice, then Nathan applied it.
-? Which is a sign that pathos has become manipulation?
-- The writer tells a short, true story
-- The writer names a real deadline
-* The feeling is far stronger than the facts justify
-- The writer appeals to shared values
-> Disproportion is a mark of manipulation.
-? How does 2 Corinthians 9:7 describe right giving?
-- Under pressure of a deadline
-* As a person purposes in the heart, not grudgingly or of necessity
-- Out of fear of judgement
-- In secret, without any appeal
-> Honest appeals invite willing giving.
-? The best response to a chain message threatening harm if not forwarded is to:
-- Forward it to be safe
-- Forward it with a warning
-- Rewrite it more politely and forward it
-* Refuse to forward it
-> It is invented fear with no legitimate purpose.
+? What did Aristotle mean by putting readers in a fitting frame of mind?
+- Making them cry
+- Making them as angry as possible
+* Helping them feel what the facts deserve
+- Making them forget the facts, so that they will act more quickly
+> The important word is fitting.
+? "₦4,000 bought her a pair of glasses, and she could read the board." What does the ₦4,000 add?
+- It makes the story sadder
+* It shows that help is within reach
+- It proves that glasses are cheap everywhere
+- It takes the reader's attention away from the girl herself
+> Feeling needs somewhere to go.
+? Which is most concrete?
+- "Living conditions are poor."
+- "People there face hardship on a daily basis."
+- "The facilities are inadequate."
+* "Eleven people share one tap."
+> You can see it, and count it.
+? A letter tells one sad story. It does not say how common such cases are. What is the danger?
+* Readers may think it happens everywhere
+- The story may be too short
+- Readers will not feel anything
+- The person in the story may become more famous than the writer
+> Give the one, then the many.
+? Nathan told David a story before he accused him. Why was that wise?
+* David judged the case before he knew it was his own
+- Kings like stories
+- He was afraid to speak
+- He hoped that David would never find out what the story meant
+> The feeling came first, and it was just.
+? "If you were a true friend, you would lend it." What is this?
+- An honest reason
+- Fair concern
+* Guilt used as pressure
+- An appeal to shared values, which is always acceptable
+> It makes refusing shameful, and gives no reason.
+? You have a widow's permission to tell her story. What else should you ask yourself?
+- Whether she is poor enough
+- Whether the photograph is sad enough
+- Whether readers will be able to work out where it is that she lives
+* Whether it shows her strength as well as her need
+> Would she be glad to read it?
+? A doctor writes, "Fake drugs are on sale in this market. Check for this seal." Is the fear honest?
+- No: fear is always wrong
+* Yes: the danger is real, and there is something to do
+- No: doctors should only give facts
+- Yes, because doctors are entitled to frighten people for their own good
+> A real danger, its real size, and a practical response.
 
 # Logos and balance | Reasons and evidence, balancing the appeals, and analysing persuasion.
 ## Logos: claims, reasons and evidence | Isaiah 1:18; Acts 17:2–3
@@ -759,6 +886,8 @@ Assertion only: "The youth service should be on Saturday morning. Evening is a b
 
 With logos: "The youth service should move to 10am on Saturdays (claim) because evening attendance has fallen and many young people cannot travel safely after dark (reasons). Attendance records show an average of 38 members this year, down from 61 last year (evidence). In our survey of 45 youth members, 31 said they would attend more often in the morning, and 19 mentioned the lack of transport after 6pm (evidence). Since the church hall is free on Saturday mornings, the change costs nothing (link to practicality)."
 
+![The youth service argument drawn as a tree. At the top the claim: move the service to 10am. Two reasons hang from it. First, fewer people come in the evening, resting on: 61 last year, 38 this year. Second, travel after dark is hard, resting on: 19 of 45 say there is no transport after six. A third piece stands beside them: 8 of 45 prefer the evening, which counts against the claim.](/courses/foundations-of-rhetoric-ethos-pathos-logos/what-holds-it-up.svg "Pull out a reason, and see whether the claim still stands.")
+
 ### Counter-evidence and honesty
 Logos is strengthened, not weakened, when you admit evidence that cuts against your claim. If the youth service survey also showed that eight members preferred the evening, say so and explain why the morning still serves more people. Readers who discover hidden counter-evidence later stop trusting everything you wrote. Readers who see you deal openly with it conclude that your reasoning is fair. This is where logos and ethos meet: careful handling of awkward facts proves both your competence and your character. The later course Building Arguments: Toulmin, Rogerian and Counter-Argument shows how to answer objections in a structured way.
 
@@ -771,7 +900,19 @@ Beginners sometimes think that logos requires technical vocabulary. The opposite
 - Confusing a strong feeling with a strong reason.
 
 ### Try it
-Write one claim about a change you would like in your school, workplace or church. Add two reasons and at least one piece of evidence for each. Then write one sentence linking each piece of evidence to its reason.
+**1. Spot it.** Claim, reason or evidence? (a) "The library should open on Saturdays." (b) "Forty-four of the sixty pupils we asked said they would come." (c) "Pupils who live far away cannot use it on weekdays."
+
+**2. Fix it.** "We should buy a new generator because it is necessary." Give a real reason, and a piece of evidence that somebody could check.
+
+**3. Write it.** Write a claim about your street. Add *because*. Then ask, "How do I know?" and answer that too.
+
+:::answers Try first, then open the answers
+1. (a) claim, (c) reason, (b) evidence. Say them in the order a, c, b, and you have an argument.
+2. One good answer: "We should buy a new generator, because repairing the old one costs more. The four repairs since March came to ₦310,000, and a new one of the same size is ₦420,000 (receipts and a quotation are attached)." (Illustrative example.) *Necessary* only repeats the claim.
+3. If your third answer is "everybody knows", go and count something. Ten minutes at the window with a pencil will do.
+:::
+
+**For your project:** Draw your argument as a tree. If a reason has nothing under it, either find something or take it away.
 
 ### Key takeaways
 - An argument is a claim supported by reasons; a claim without a reason is an assertion.
@@ -823,6 +964,34 @@ To the congregation of a partner church: "In Agan, girls as young as nine walk m
 
 The same facts appear in both, but the foundation letter leads with logos and track record, while the church appeal leads with pathos and invitation.
 
+### A finished appeal, sentence by sentence
+The project at the end of this course gives you the opening and close of a letter. Here is the whole of it.
+
+> Dear members of the Parish Council,
+>
+> I write as the coordinator of the Saturday literacy class, which has met in the church hall for two years. We began with seven adults. There are now twenty-six.
+>
+> Last month Mama Funke read the first lesson at our harvest service. She is sixty, and she had never read in public before. Afterwards she told me that for forty years she had held her Bible open in church so that nobody would know.
+>
+> The class has outgrown its furniture. We own fourteen chairs, so every Saturday twelve people stand, or sit on the platform steps. In October nine learners stopped coming. I visited all nine, and five told me that they could not stand for two hours. We write on the back of a cupboard door.
+>
+> I am asking the Council for ₦210,000: twelve chairs at ₦15,000 each, and a whiteboard at ₦30,000. Three quotations are attached, and this is the lowest. Our four teachers are members of this parish. They are not paid, and do not ask to be.
+>
+> You may ask why we do not use the chairs in the main church. We tried. They are needed for weddings on Saturdays, and twice we have had to give them back in the middle of a lesson. The warden has agreed that the new chairs may be used by any parish group on other days.
+>
+> The new term begins on 6 January. If the Council approves the sum at Thursday's meeting, the chairs can be in the hall by then.
+>
+> Come and see us, any Saturday at ten. Bring something to read. There are people who would like to read it to you.
+>
+> Yours sincerely,
+> Ruth Adewole
+
+(Illustrative example. The people and the parish are invented.)
+
+![The letter drawn as seven blocks, one for each paragraph, in order. 1 who I am: ethos. 2 Mama Funke: pathos. 3 fourteen chairs, twenty-six people: logos. 4 the sum and the quotations: logos and ethos. 5 the objection answered: logos and ethos. 6 the date: why now. 7 come and see: pathos.](/courses/foundations-of-rhetoric-ethos-pathos-logos/seven-paragraphs.svg "Trust, feeling, reasons, reasons, reasons, a date, and feeling again.")
+
+Do the sum: fourteen chairs and twelve more make twenty-six. A councillor who notices that will trust the rest. Look, too, at what Ruth does **not** say. She does not call the Council forgetful. She does not say that Mama Funke will weep if they refuse. She tells them about a woman holding up a book, and stops.
+
 ### Testing the balance before you send
 A simple test helps. Give your draft to one person who resembles your intended reader and ask three questions afterwards: Did you trust the writer? Did you care? Did the reasons convince you? If they hesitate on any one, that appeal needs work. If they say they felt pressured, pathos is too strong. If they say they understood but felt nothing, pathos is too weak. If they say it sounded like boasting, ethos is overdone. Their answers are more reliable than your own judgement, because you already believe your case.
 ### Common mistakes
@@ -832,7 +1001,19 @@ A simple test helps. Give your draft to one person who resembles your intended r
 - Changing the facts, rather than the emphasis, for different readers.
 
 ### Try it
-Choose a request (for funding, attendance, a change of policy). Write two short versions of about 120 words each, one for a sceptical official and one for supportive friends. Keep the facts identical; change only the balance and order of the appeals.
+**1. Spot it.** In Ruth's letter, which paragraph would you cut for a reader who is an accountant and has never met the class? Which would you move to the top?
+
+**2. Fix it.** The same request is to go on a poster for the congregation, in thirty words. Write it.
+
+**3. Write it.** Choose one of your own requests. Write the first sentence for a reader who trusts you, and then for a reader who does not.
+
+:::answers Try first, then open the answers
+1. You might cut the last paragraph, or shorten the story of Mama Funke, and begin with the request and the sum. Do not cut her altogether. Accountants have mothers.
+2. One good answer: "26 people are learning to read in our hall. 14 have chairs. ₦15,000 buys one chair. Speak to Ruth after the service, or come and hear them on Saturday at ten." (Thirty-one words.) The poster has kept the number, the price and the person.
+3. One good pair: "We need twelve chairs by January, and I have found them at a good price." "You do not know me, so I have attached the class register, three quotations and the warden's telephone number." (Illustrative examples.)
+:::
+
+**For your project:** Mark every sentence of your appeal E, P or L in the margin. Is the balance right for **this** reader?
 
 ### Key takeaways
 - No single balance of appeals suits every reader, purpose or genre.
@@ -872,6 +1053,31 @@ Text: "Beloved, our annual harvest thanksgiving takes place on Sunday 9 November
 
 Analysis: "This announcement, from a pastor to his congregation, aims to raise attendance and giving at the harvest service. It builds ethos by recalling last year's visible result, the new roof, which shows members that their gifts were used well. Its pathos is gentle and celebratory: phrases such as 'rejoice before the Lord' and the picture of 180 children under a canopy invite gratitude and care rather than guilt. Its logos is brief but sufficient for a friendly audience, giving a clear target and purpose. For members who already trust the leadership, it is likely to be effective; a more detailed budget would strengthen it for newer or doubtful members."
 
+### Study a complete speech: Abigail to David
+Nabal was rich and rude. David's men had protected his shepherds, and when they asked for food he insulted them. David set out with four hundred men to kill every male in the house. Nabal's wife, Abigail, heard of it. She loaded asses with food, rode out, met them on the hill, and bowed to the ground. This is all that she said.
+
+> "Upon me, my lord, upon me let this iniquity be: and let thine handmaid, I pray thee, speak in thine audience, and hear the words of thine handmaid. Let not my lord, I pray thee, regard this man of Belial, even Nabal: for as his name is, so is he; Nabal is his name, and folly is with him: but I thine handmaid saw not the young men of my lord, whom thou didst send.
+>
+> Now therefore, my lord, as the LORD liveth, and as thy soul liveth, seeing the LORD hath withholden thee from coming to shed blood, and from avenging thyself with thine own hand, now let thine enemies, and they that seek evil to my lord, be as Nabal. And now this blessing which thine handmaid hath brought unto my lord, let it even be given unto the young men that follow my lord.
+>
+> I pray thee, forgive the trespass of thine handmaid: for the LORD will certainly make my lord a sure house; because my lord fighteth the battles of the LORD, and evil hath not been found in thee all thy days. Yet a man is risen to pursue thee, and to seek thy soul: but the soul of my lord shall be bound in the bundle of life with the LORD thy God; and the souls of thine enemies, them shall he sling out, as out of the middle of a sling.
+>
+> And it shall come to pass, when the LORD shall have done to my lord according to all the good that he hath spoken concerning thee, and shall have appointed thee ruler over Israel; That this shall be no grief unto thee, nor offence of heart unto my lord, either that thou hast shed blood causeless, or that my lord hath avenged himself: but when the LORD shall have dealt well with my lord, then remember thine handmaid."
+>
+> *1 Samuel 25:24–31, King James Version.*
+
+![Abigail's speech measured in five parts. She takes the blame and asks to be heard: 28 words. Nabal is a fool, and I was not told: 47. God has held you back; here is the food: 72. Who you are, and what God will do for you: 91. When you are king you will be glad: 78.](/courses/foundations-of-rhetoric-ethos-pathos-logos/abigails-speech.svg "The longest parts of the speech are about David: who he is, and what he will feel one day.")
+
+Take it through the five steps.
+
+1. **Situation.** One reader, armed and angry. A few minutes. She wants him to turn round.
+2. **Ethos.** "Upon me." She takes the blame for a thing she did not do, and she has come herself, with food. She does not defend her husband, because nobody could. She tells the truth about what she knew: "I saw not the young men."
+3. **Pathos.** She does not say "Think of our children." She turns David's feeling from the insult behind him to the life before him. "Sling out, as out of the middle of a sling" is a picture chosen for the man who killed Goliath.
+4. **Logos.** Her reason is short and strong: one day you will be king, and on that day you will not want innocent blood on your mind.
+5. **Judgement.** It is honest. She praises him, but for things that were true and that he believed about himself, and she asks him to live up to them. She speaks as though God had already stopped him, and so gives him room to stop.
+
+David answered, "Blessed be thy advice, and blessed be thou, which hast kept me this day from coming to shed blood" (1 Samuel 25:33). Four hundred men went back.
+
 ### Analysing what is missing
 Good analysts notice absences as well as presences. An investment advert that promises high returns but names no licence, no address and no risk has a gap in ethos and logos that should warn the reader. A political speech full of feeling about "our great future" but with no figures or plans has thin logos. A health leaflet with accurate facts but no human picture may fail to motivate. Asking "what would I expect to see here that is not here?" often reveals more about a text's strategy than listing what it contains.
 ### Common mistakes
@@ -881,7 +1087,19 @@ Good analysts notice absences as well as presences. An investment advert that pr
 - Ignoring the intended audience when judging effectiveness.
 
 ### Try it
-Choose one persuasive text: an advert, a political speech extract, a church notice, a fundraising letter or a social-media campaign post. Apply the five-step method, then write a 200-word analysis paragraph using the pattern in this lesson.
+**1. Spot it.** Which appeal leads in each part of Abigail's speech: "Upon me, my lord"; "as out of the middle of a sling"; "that this shall be no grief unto thee"?
+
+**2. Fix it.** Suppose that she had begun, "My lord, you are behaving no better than my husband." It may have been true. What would have happened, and why?
+
+**3. Write it.** Write an analysis paragraph of eighty words on one sentence of the speech. Name the appeal, quote no more than six words, and say what it does to David.
+
+:::answers Try first, then open the answers
+1. Ethos, pathos and logos, though none of them is pure. The third is a reason (you will regret it), and it makes him feel the regret before it comes.
+2. He would probably have ridden on. A true thing said at the wrong moment, by somebody who has not yet been trusted, sounds like one more insult. She let him reach that thought by himself: "avenging thyself with thine own hand".
+3. One good answer: "Abigail's first words, 'Upon me, my lord', build ethos by taking the blame for an insult that was not hers. David has come to punish somebody, and she gives him a person who is bowing, unarmed and sorry. It is hard to be angry with someone who agrees that wrong was done. Because she has asked nothing for herself, he can listen to the request that follows." (67 words.)
+:::
+
+**For your project:** Write your self-analysis in the same five steps. Quote your own sentences as if somebody else had written them.
 
 ### Remember it
 ![Memory chart in rows and columns: The three appeals side by side. Columns: Ethos, Pathos, Logos. Speaks to, Trust, Feeling, Reason; Built with, Honesty, skill, Story, detail, Evidence, links; Reader asks, Who are you?, Why care?, Is it true?; Goes wrong, Boasting, Manipulation, Dry or false; In Acts 26, Paul's past, 'I would to God', The prophets.](/courses/foundations-of-rhetoric-ethos-pathos-logos/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -893,54 +1111,54 @@ Choose one persuasive text: an advert, a political speech extract, a church noti
 - A good analysis names the appeal, gives an example and judges its effect on the intended reader.
 
 ### Quiz
-? A claim without any reason is best described as:
-- A syllogism
-* An assertion
-- A piece of evidence
-- An analogy
-> Readers have nothing to examine except the claim itself.
-? Which is the best piece of evidence for "The gutter floods the food section"?
-- "Everyone knows the gutter is bad."
-- "I feel strongly about this gutter."
-- "Floods are terrible."
-* "The association's log records overflows on 11 days last July."
-> It is specific, relevant and checkable.
-? Reasoning from "the last four rainy seasons brought floods" to "floods are likely this year" is:
-* Inductive
-- Deductive
-- Emotional
-- Circular
-> It moves from specific cases to a general expectation.
-? For a hostile reader, which appeal often has to come first?
-- Pathos, especially fear
-- A long list of statistics
-* Ethos, especially goodwill and common ground
-- The final request
-> Hostile readers need to trust you before they will hear your reasons.
-? When writing the same request for two different readers, you should change:
-- The facts
-- The figures
-* The emphasis and order of the appeals
-- Nothing at all
-> Facts stay the same; emphasis adapts to the reader.
-? Too much pathos in a piece usually causes readers to:
-* Feel pushed and begin to resist
-- Trust the writer more
-- Understand the evidence better
-- Ask for more statistics
-> Excessive emotional pressure provokes resistance.
-? Rhetorical analysis mainly asks:
-- Whether you agree with the text
-- How long the text is
-- Who printed the text
-* How the text tries to persuade and how well
-> Analysis studies method and effect, not only agreement.
-? A soft-drink billboard showing young people laughing at a party relies mainly on:
-- Logos
-* Pathos
-- Detailed evidence
-- Borrowed expert testimony
-> It links the product with joy and belonging.
+? "The gate should be locked at ten because thefts happen after ten." Which part is the reason?
+- "The gate should be locked"
+- "at ten"
+* "thefts happen after ten"
+- There is none: both of the parts are claims without support
+> The reason follows because. It now needs evidence.
+? Which would best support it?
+- "Everybody is worried about thieves."
+- "Other streets lock their gates."
+* "The log shows five thefts since May, all after ten."
+- "It is a well-known fact that most thieves prefer to work at night."
+> It is relevant, exact, and can be checked.
+? Your survey has eight answers against you. What should you do with them?
+- Leave them out
+- Ask those eight again
+- Put them in a footnote, in the hope that they will not be read
+* Report them, and answer them
+> Logos and ethos meet here.
+? The reader is angry with your group. How should you begin?
+- With your strongest statistic
+- With a sad story
+- By pointing out, politely, that they have been misinformed
+* With something you both care about
+> Common ground first, then careful reasons.
+? In Ruth's letter, what does the answer about the church chairs do?
+* It meets an objection before it is raised
+- It fills space
+- It complains about weddings
+- It shows that the warden has been unfair to the class
+> The councillor was about to ask that very question.
+? An advert for an investment has happy families and no licence number. What do you conclude?
+- The families are investors
+* Pathos is hiding a gap in ethos and logos
+- It must be safe, or it would be banned
+- The advert is aimed at people who already have enough information
+> Ask what you would expect to see that is not there.
+? Why does Abigail begin with "Upon me"?
+- She had insulted David's men herself
+* It gives his anger somewhere to rest
+- It was the custom to begin every speech in that way
+- She wished to protect her servants
+> She takes the blame, and he can listen.
+? What is Abigail's main reason, in modern words?
+* "You will be king, and you will regret this."
+- "My husband is sorry."
+- "I have brought you a great deal of food."
+- "If you attack us, our friends will come and take revenge on you."
+> It looks forward, to who he is going to be.
 
 @assignment Capstone project: a balanced persuasive appeal and its analysis
 Show that you can use all three appeals honestly for a real reader and explain how they work. Choose a real need in your church, school, workplace or community that requires someone to act: give, attend, approve, change a rule or join an effort. Submit everything as one document.
@@ -961,90 +1179,90 @@ Do not use AI tools to write the appeal or analysis. Do not invent statistics, t
 "Dear members of the Parish Council, I write as the coordinator of our Saturday literacy class, which has met in the church hall for two years and now teaches 26 adults to read. Last month, Mama Funke read the first lesson aloud in our harvest service, from her own Bible, for the first time in her sixty years. … The class now needs twelve chairs and a whiteboard, which will cost ₦210,000 in total; quotations are attached. I am asking the Council to approve this sum at Thursday's meeting, so that the class can continue when the new term begins on 6 January." (Illustrative example.)
 
 @final
-? What is the best modern definition of rhetoric for writers?
-* The study and practice of using language to influence how people think, feel and act
-- The use of long and impressive words
-- The art of winning debates at any cost
-- The rules of correct grammar
-> Rhetoric is about influence through language.
-? Which question best tests whether you are persuading or manipulating?
-- Is my message long enough?
-- Did I use any emotion?
-* Would my reader feel respected if they saw my method?
-- Have I used Scripture?
-> Manipulation depends on concealment.
-? In the rhetorical triangle, logos is linked to:
+? Which is the best short definition of rhetoric in this course?
+- The use of long words
+- Winning arguments
+- The art of hiding what you want until the reader has agreed
+* Using language to influence how people think, feel and act
+> It can be used well or badly.
+? "Please send ₦5,000 now. I will explain later." What should make you careful?
+- The sum is small
+- The message is polite
+* It gives no reason, and asks you not to wait for one
+- The writer has not said which bank the money should be sent to
+> Honest requests can wait for a question.
+? Which corner of the triangle does pathos belong to?
 - The writer
-* The message
-- The audience
-- The moment
-> Logos is the reasoning within the message.
-? Which pair are Aristotle's sources of credibility alongside competence?
-- Wealth and fame
-- Age and title
-- Volume and gesture
-* Character and goodwill
-> Competence, character and goodwill make up ethos.
-? Ethos created by accuracy, fairness and courtesy within a text is called:
-- Prior ethos
-* Constructed ethos
-- Borrowed pathos
-- Inductive ethos
-> It is built on the page rather than brought from reputation.
-? After breaking a promise, the most persuasive first step is to:
-- Avoid mentioning the problem
-- Blame the economy
-- Promise something bigger
-* Admit specifically what went wrong
-> Specific admission begins to rebuild trust.
-? Pathos is honest when:
-* The feeling fits the facts and reasons are also given
-- It makes readers as emotional as possible
-- It replaces reasons
-- It pressures readers to decide immediately
-> Fitting feeling alongside reasons respects the reader.
-? Which is an example of concrete detail?
-- Poor sanitation
-- Financial hardship
-* An open gutter running past the market's food stalls
-- Community spirit
-> Concrete detail lets readers see the scene.
-? "Only three places left!" when many remain is an example of:
+- The message
+* The audience
+- The place where the message is delivered, and the time of day
+> It works with what the reader feels and values.
+? A young woman writes, "I have run a club for thirty pupils for eighteen months." What is she building?
+* Competence
+- Guilt
 - Kairos
-- Borrowed ethos
-* False urgency
-- Inductive reasoning
-> Invented scarcity is deception.
-? Which sentence adds a reason to a claim?
-* "We need a new generator because the old one fails during most services."
-- "We need a new generator."
-- "A new generator, please."
-- "Generators are important."
-> The word "because" introduces a reason.
-? For a sceptical committee deciding on funding, which appeal should usually lead?
-- Pathos through fear
-- Flattery
-- Kairos alone
-* Logos supported by ethos
-> Decision-makers need clear reasons, costs and evidence from a credible source.
-? When adapting one appeal for two readers, a writer should never change:
-- The order of the appeals
-* The facts
-- The opening sentence
-- The level of formality
-> Emphasis may change; facts may not.
-? The first step in the five-step method of rhetorical analysis is:
-* Situation: who wrote it, to whom, when and why
-- Judgement
-- Counting the words
-- Finding grammatical errors
-> Analysis begins with the rhetorical situation.
-? A good analysis paragraph should:
-- Summarise the text's content only
-- State whether you agree
-* Name an appeal, give an example and judge its effect
-- List every word with emotional colour
-> Analysis explains method and effect with evidence.
+- Pathos, because children are always a moving subject
+> She has done the thing she is proposing.
+? Which sentence is fair to an opposing view?
+- "Only a fool would wait."
+* "Some members want to clear the loan first, which is a responsible concern."
+- "Some people always oppose progress."
+- "Those who want to wait have clearly not understood the figures."
+> They would recognise themselves in it.
+? Your organisation has lost a donor's trust. What restores it best?
+* A promise kept, and then another
+- A new logo
+- A longer apology
+- A letter from someone important, which says how good you are
+> Trust returns in small steps that can be seen.
+? "The clinic is understaffed." What would make a reader feel it?
+* "One nurse, forty-one mothers, and it is not yet nine o'clock."
+- "The clinic is seriously understaffed."
+- "Understaffing is a serious national problem that affects us all."
+- "The clinic is not well staffed at all."
+> We can see the queue.
+? When does fear become manipulation?
+- Whenever it is used
+- When the danger is real
+- When it is mentioned more than once in the same piece of writing
+* When it is bigger than the danger, or sells the writer's cure
+> Fitting fear names the real size and a real response.
+? "Buy local rice because it is local." What is wrong?
+- It should say "Nigerian"
+* The reason only repeats the claim
+- Rice is not a subject for argument
+- It uses pathos where it ought to have made use of ethos
+> Ask, "And why does that matter?"
+? You have one page and a committee of accountants. Which appeal should lead?
+* Logos, with a little ethos
+- Pathos
+- Kairos
+- Flattery of the profession of accountancy, followed by a story
+> Reasons, costs and evidence first.
+? Which order would suit supporters who already trust you, and have little time?
+- Your history, your board, your awards, the need
+* A scene, the need, the sum, the request
+- The objections, the evidence, the method, the need
+- A definition of poverty, some statistics, and then your address
+> They trust you already. Move them, and tell them what to do.
+? A speech makes you cheer. Afterwards you cannot say what the speaker proposed. What was thin?
+- Ethos
+- Pathos
+- The microphone, or else the hall in which the speech was given
+* Logos
+> Feeling was offered in place of reasons.
+? You disagree with an article, but it is skilfully written. What should your analysis say?
+- That it is bad
+* How it works, and where it is weak
+- Nothing about the skill, as this would encourage the writer
+- That you agree after all
+> Analysis asks how it persuades, not only whether you agree.
+? What do Abigail's speech and Ruth's letter have in common?
+- Both use anger
+- Both quote Scripture
+* Both show the reader that they have come prepared
+- Both begin by explaining at length what they would like to be given
+> One brought food. The other brought three quotations.
 
 @reading
 - Aristotle, Rhetoric (translated by W. Rhys Roberts or George A. Kennedy)
