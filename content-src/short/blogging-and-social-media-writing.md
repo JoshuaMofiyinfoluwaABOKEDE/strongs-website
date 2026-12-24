@@ -3,9 +3,10 @@
 @category content-writing
 @level Foundation
 @effort 2–3 hours a week
-@hours 24
+@hours 12–15 hours
+@standard 2
 @summary Write blog posts and social media content that inform, encourage and point people to Christ: planning with purpose, writing headlines and posts people finish, captions, threads, short-video scripts and WhatsApp messages, and growing with integrity.
-@about Social media and blogs are where many people now read, learn and decide what to believe. This course teaches you to write for them with purpose and skill. You will define a mission for your content, understand your readers, choose platforms wisely and plan content pillars and a simple calendar. You will learn to set up a blog, write headlines and openings that earn attention honestly, and structure posts that are easy to read on a phone and easy for search engines to find. You will then write for social platforms: captions, short posts, threads, carousels, scripts for short videos, and messages for WhatsApp groups, status and channels, with images that are clear and accessible. The final module covers engaging with comments, handling criticism, honesty, copyright, privacy and safety online, and measuring growth without losing your peace or your integrity. Examples come from Nigerian churches, campus fellowships, small businesses and NGOs. The capstone is a finished blog post with a month's content plan and a set of platform posts.
+@about Social media and blogs are where many people now read, learn and decide what to believe. This course teaches you to write for them with purpose and skill. You will define a mission for your content, understand your readers, choose platforms wisely and plan content pillars and a simple calendar. You will learn to set up a blog, write headlines and openings that earn attention honestly, and structure posts that are easy to read on a phone and easy for search engines to find. You will then write for social platforms: captions, short posts, threads, carousels, scripts for short videos, and messages for WhatsApp groups, status and channels, with images that are clear and accessible. The final module covers engaging with comments, handling criticism, honesty, copyright, privacy and safety online, and measuring growth without losing your peace or your integrity. Examples come from Nigerian churches, campus fellowships, small businesses and NGOs. The capstone is a finished blog post with a month's content plan and a set of platform posts. Every lesson has a graph, plan or marked-up text, and three exercises with answers you open after trying. You will study a whole daily reading from 1865 that people still open on their phones, and take a finished blog post apart before you write your own.
 @audience Church and ministry media teams, campus fellowship publicity units, Christian writers, students, small business owners and anyone who wants to share faith and useful ideas online with skill and integrity.
 @prerequisites None: open to everyone. It builds on Introduction to Writing: Becoming a Writer and Christian Writing Foundations, and leads to Newsletter Writing.
 @objectives
@@ -58,6 +59,8 @@ Not every post needs a Bible verse. A Christian who writes honest posts about fa
 ### Worked example: from vague to clear
 Grace Chapel, a small church in Owerri, had a Facebook page with posts only when there was an event. Their media team wrote this mission: "We help families in Owerri live out their faith at home by sharing short Bible encouragements, practical family tips and news of church activities." (Illustrative example.) With that mission, they planned three kinds of post each week instead of waiting for events.
 
+![Two calendars of four weeks. In the first, before the mission, the page is empty except for three posts in the week of the harvest. In the second, after the mission, there are three posts in every week, twelve in all: a Bible encouragement on Monday, a family tip on Wednesday and church news on Saturday.](/courses/blogging-and-social-media-writing/before-and-after-the-mission.svg "Grace Chapel's page before the mission and after it. The mission told them what to do on an ordinary Monday. (Illustrative example.)")
+
 ### Personal account or ministry page?
 Decide whether you are writing as yourself or on behalf of an organisation. A personal account can share your own journey, opinions and family life (with care). A church, school or business page speaks for many people, so its tone should be agreed, its opinions should reflect the organisation's positions, and more than one person should be able to manage it. Many writers run both: a personal account for their own voice and an official page for the ministry. Keep them distinct, so readers know who is speaking. If you post on behalf of your church, check that your posts fit what its leaders have agreed, and ask before speaking for the church on new or sensitive issues.
 
@@ -69,7 +72,19 @@ Decide whether you are writing as yourself or on behalf of an organisation. A pe
 - Copying another page's mission instead of finding your own.
 
 ### Try it
-Write a one-sentence content mission for a blog, page or account you run or plan to start. Test it: does it say who, what and why? Then list five post ideas it would include and three it would exclude.
+**1. Spot it.** Who, what or why: which part is missing? "We share short videos about farming so that families can waste less of their harvest."
+
+**2. Fix it.** "Our page exists to be a blessing to everyone everywhere." Give it one kind of reader and one thing to offer.
+
+**3. Write it.** Write a content mission for a page you run or would like to run. Then list three post ideas that it includes, and two good ideas that it leaves out.
+
+:::answers Try first, then open the answers
+1. *Who* is only half there. "Families" could be anybody. "Tomato farmers around Gboko" would tell the writer which crop, which market and which month to write about.
+2. One good answer: "We help new mothers in Aba find an hour with God by sharing one short reading each evening." (Illustrative example.) Other people may still read it, and be blessed.
+3. If you could not think of a good idea to leave out, the mission is too wide. A page for tomato farmers leaves out a fine post about goats. That is what the sentence is for.
+:::
+
+**For your project:** Copy your mission on to the first line of your planning sheet. Every post has to answer to it.
 
 ### Key takeaways
 - Online writing is a place to let your light shine.
@@ -91,6 +106,8 @@ Write a simple **reader profile**. Answer:
 6. What do they already believe about your subject?
 
 A reader profile for a campus page might read: "Ada, 20, a 200-level student at UNN. She uses an Android phone with limited data, scrolls Instagram and WhatsApp between lectures, worries about grades and relationships, and goes to fellowship but feels her prayer life is weak." (Illustrative example.)
+
+![Ada's Tuesday drawn as a bar from six in the morning to midnight. Lectures, fellowship and sleep fill most of it. Four short pieces are marked as time on her phone: ten minutes on the bus at half past seven, fifteen minutes at one o'clock, ten minutes at five, and forty minutes from ten at night.](/courses/blogging-and-social-media-writing/adas-tuesday.svg "She gives her phone four short pieces of the day. Which one is your post for? (Illustrative example.)")
 
 ### Platforms and their strengths
 Platforms change, but each has a character. Choose by where your readers are.
@@ -129,7 +146,19 @@ Many readers buy small data bundles. Keep images compressed, offer short text ve
 - Ignoring readers' data costs with heavy videos and images.
 
 ### Try it
-Write a reader profile using the six questions. Then choose one or two platforms for your mission and explain your choice in three sentences.
+**1. Spot it.** Which reader profile would help you more? (a) "Nigerian youths, 15 to 35, who love God." (b) "Emeka, 26, sells phone parts in Aba. He opens WhatsApp Status when there is no customer, and never watches anything longer than a minute."
+
+**2. Fix it.** A women's fellowship posts its meeting times on LinkedIn, and nobody comes. Most members are traders over fifty. What would you advise?
+
+**3. Write it.** Write your own reader's Tuesday in five lines. Mark when the phone comes out, and for how long.
+
+:::answers Try first, then open the answers
+1. (b). It tells you the platform, the length and even the mood: he is waiting, and he may be interrupted. (a) is millions of people with nothing in common that you can use.
+2. One good answer: use the WhatsApp group that the women already read, in the evening, with a voice note for anyone who finds reading hard. And ask three of them first. It is their Tuesday, not yours.
+3. If you had to guess at every line, ring one real reader and ask. Ten minutes on the telephone will improve a year of posts.
+:::
+
+**For your project:** Finish your reader profile, and choose one platform. Write down the platform that you have decided to leave alone.
 
 ### Key takeaways
 - Know your readers: who they are, what they need and how they scroll.
@@ -197,8 +226,22 @@ At the end of each month, look back at your calendar. Which posts did you actual
 - Planning so much that you never write.
 - Forgetting seasons and important dates.
 
+![A table of four weeks with two posts in each. Faith at Home has posts in weeks 1, 2, 3 and 4. Church Life has posts in weeks 1, 2 and 4, and an added post for the surprise outreach in week 3. Family Tips has one post, in week 3. A note says: which pillar was forgotten?](/courses/blogging-and-social-media-writing/four-weeks-of-posts.svg "Colour in the calendar, and the neglected pillar shows at once. (Illustrative example.)")
+
 ### Try it
-Choose three to five content pillars for your mission. Then fill in a four-week calendar with at least two posts a week, showing pillar, type, platform and topic.
+**1. Spot it.** Look at the picture above. Which pillar has been neglected, and what would you ask the team to change?
+
+**2. Fix it.** Here is a month of posts: "Come on Sunday", "Come on Friday", "Don't miss Sunday", "We thank all who came". Replace two of them with posts that would help somebody who cannot come.
+
+**3. Write it.** Fill in one week of your calendar: two posts, with pillar, type, platform and topic.
+
+:::answers Try first, then open the answers
+1. Family Tips: one post in four weeks. Don't add a third post every week. Turn one Church Life post in each of the next few weeks into a family tip, so that the work stays the same size.
+2. One good pair: "Three questions to ask your children on the way home" and "A short prayer for people on night duty". Neither needs the reader to come anywhere.
+3. Read your two topics aloud. If both begin with "Join us", you have written two announcements. Turn one of them into something the reader could use tonight.
+:::
+
+**For your project:** Complete the four-week calendar, then colour each pillar. Move posts until no colour is missing for two weeks.
 
 ### Key takeaways
 - Content pillars are your three to five main topics.
@@ -207,54 +250,54 @@ Choose three to five content pillars for your mission. Then fill in a four-week 
 - Plan around seasons, and leave room for the unexpected.
 
 ### Quiz
-? What does a content mission state?
-- How many followers you want
-- Which phone you use
-* Who you serve, what you give them and why
-- The colours of your logo
-> A content mission guides what you post by naming readers, value and purpose.
-? Which is the strongest content mission?
-* "We help university students in Ibadan grow in faith and study habits through short reflections and study tips."
-- "To post about God."
-- "To be famous online."
-- "To post every day."
-> It names the readers, the benefit and the kind of content.
-? According to Colossians 4:5-6, how should Christians write for people outside the church?
-- Using as much church language as possible
-- Avoiding all disagreement
-- Only about religious topics
-* Wisely and graciously, seasoned with salt
-> Paul urges wisdom toward outsiders and gracious, seasoned speech.
-? What should guide your choice of platforms?
-- Which platform is newest
-* Where your readers already spend time
-- Which platform your friends prefer
-- Which platform has the most features
-> Choose platforms by where your intended readers are.
-? What is the difference between owned and rented spaces?
-- Owned spaces are free; rented ones cost money
-* You control an owned space like a blog; platforms set the rules for rented spaces
-- Rented spaces are always better
-- There is no difference
-> A blog or email list is under your control, while social media rules can change.
-? What are content pillars?
-- The posts with the most likes
-- The days you post
-- The platforms you use
-* The three to five main topics you write about
-> Pillars keep content focused and varied.
-? Why should most posts not be announcements?
-* Pages full of announcements feel like notice boards and give readers little value
-- Announcements are not allowed online
-- Readers never attend events
-- Announcements are too long
-> Most posts should teach, encourage, tell or ask, giving value to readers.
-? What is batching?
-- Posting the same message many times
-- Deleting old posts
-* Writing several posts in one session and scheduling them
-- Joining several platforms at once
-> Batching saves time and keeps posting regular.
+? "We help tomato farmers around Gboko waste less of their harvest by sharing one short video a week." What is this?
+- A headline
+- A reader profile
+- A list of the subjects that a page intends to cover
+* A content mission
+> It says who, what and why in one sentence.
+? A page for new mothers is offered a very good article about goats. What should the editor do?
+- Print it, because it is good
+- Print half of it
+* Leave it out
+- Ask readers to vote on whether the subject should be changed
+> A mission also tells you what to leave out.
+? A Christian writes an honest, useful post about storing yams. There is no Bible verse in it. What would this course say?
+- It is a waste of time
+* It can honour God
+- It must have a verse added before it may be published
+- It belongs on another platform
+> Truthful, useful and kind work is part of a Christian's witness.
+? "Emeka, 26, sells phone parts, and opens Status when there is no customer." What does this tell the writer?
+* To be short, and expect interruptions
+- What Emeka believes
+- That Emeka is lazy
+- That young men in Aba no longer read anything longer than a line
+> A good profile shows when, where and for how long the reader looks.
+? A choir has accounts on six platforms, and each was last used in May. What is the best advice?
+- Open a seventh
+* Keep one or two going
+- Post the same picture on all six every morning before work
+- Close them all
+> It is better to do one or two well than six poorly.
+? Why does this course call a blog "owned" and a social media page "rented"?
+* The platform can change its rules
+- Blogs cost more to run
+- Only a registered company is allowed to own a blog
+- Social media pages charge monthly rent
+> On a platform, somebody else decides who sees your work.
+? A month's posts are: "Come on Sunday", "Come on Friday", "Don't miss Sunday", "Thanks for coming". What is missing?
+- More exclamation marks
+- A photograph of the building, taken from the main road
+* Something for those who can't come
+- Another date
+> Too many announcements turn a page into a notice board.
+? You have coloured in your calendar, and one pillar has a single post in four weeks. What do you do?
+- Add a third post every week from now on
+- Drop the other pillars
+- Write nothing until you feel ready
+* Swap one post a week
+> Moving the balance keeps the work the same size.
 
 # Writing blog posts | Setting up, headlines, structure and action.
 ## Setting up a blog | Habakkuk 2:2; Proverbs 24:3-4
@@ -294,6 +337,8 @@ After: "Hi, I'm Tolu. I write for young Nigerian Christians who want to grow in 
 
 The rewrite speaks to the reader, explains what they will get and tells them where to start.
 
+![Tolu's second About page with four parts marked. I write for young Nigerian Christians: 1 who it is for. Every Tuesday, a short Bible reflection and a practical tip: 2 what you will get, and when. If you've ever felt that faith and ambition pull in different directions: 3 the reader recognises himself. Start with my most-read post: 4 one door to walk through.](/courses/blogging-and-social-media-writing/an-about-page.svg "The page is called About, and it is mostly about the reader.")
+
 ### Design for phone readers
 Most Nigerian readers will see your blog on a phone. Choose a simple theme with:
 
@@ -312,7 +357,19 @@ Before you announce your blog, write and publish three to five posts. A new visi
 - Collecting emails without saying how they will be used.
 
 ### Try it
-Choose a platform and a name for your blog. Write a 150-word About page that speaks to your reader, explains what you offer and points to where to start.
+**1. Spot it.** Say each name aloud to somebody, once. Which could they type correctly? (a) *Gr8Grace4U* (b) *The Kitchen Garden* (c) *Phos Hilaron Reflections*
+
+**2. Fix it.** "I am a dynamic, multi-talented writer, entrepreneur and motivational speaker." This is the first line of an About page. Write a first line for the reader.
+
+**3. Write it.** List your first three posts as three questions that a real reader has asked you.
+
+:::answers Try first, then open the answers
+1. (b). For (a) you would have to explain the 8, the 4 and the U. (c) is a lovely old name (the title of an ancient Greek hymn), but few people could spell it after hearing it once.
+2. One good answer: "If you run a small shop and hate doing the accounts, this blog is for you." (Illustrative example.) The reader knows in one line whether to stay.
+3. One good set: "How do I start a quiet time?" "What do I say to a friend who has lost her mother?" "Is it wrong to want a better job?" People have asked them, so people will search for them.
+:::
+
+**For your project:** Decide where your blog post would appear, and write the first two sentences of the About page.
 
 ### Key takeaways
 - A blog is your own lasting space online.
@@ -365,6 +422,30 @@ After:
 Headline: "How to Pray When Your Mind Keeps Wandering"
 Opening: "You kneel, close your eyes, begin to pray, and within a minute you are thinking about tomorrow's meeting. You're not alone, and you're not a failure. Here are four simple habits that have helped many believers focus." (Illustrative example.)
 
+![The slow opening printed with every word that tells the reader nothing in pale grey. Hello everyone, I hope you are all doing well. It has been a while since I posted. Today I want to share some of my thoughts on, and which is a very important topic, are all grey. One word is left in black: prayer.](/courses/blogging-and-social-media-writing/one-word-left.svg "Thirty-four words, and one of them is about the subject.")
+
+### A whole reading: one page a day since 1865
+Charles Spurgeon was a London preacher. In 1865 he published *Morning by Morning*, a book with one short reading for each day of the year. *Evening by Evening* followed. In many ways it is a blog on paper: a regular time, a regular length, one idea, one reader. Here is the whole reading for the morning of 30 November.
+
+> "And Amaziah said to the man of God, But what shall we do for the hundred talents which I have given to the army of Israel? And the man of God answered, The LORD is able to give thee much more than this." (2 Chronicles 25:9)
+>
+> A very important question this seemed to be to the king of Judah, and possibly it is of even more weight with the tried and tempted Christian. To lose money is at no times pleasant, and when principle involves it, the flesh is not always ready to make the sacrifice. "Why lose that which may be so usefully employed? May not the truth itself be bought too dear? What shall we do without it? Remember the children, and our small income!" All these things and a thousand more would tempt the Christian to put forth his hand to unrighteous gain, or stay himself from carrying out his conscientious convictions, when they involve serious loss. All men cannot view these matters in the light of faith; and even with the followers of Jesus, the doctrine of "we must live" has quite sufficient weight.
+>
+> *The Lord is able to give thee much more than this* is a very satisfactory answer to the anxious question. Our Father holds the purse-strings, and what we lose for his sake he can repay a thousand-fold. It is ours to obey his will, and we may rest assured that he will provide for us. The Lord will be no man's debtor at the last. Saints know that a grain of heart's-ease is of more value than a ton of gold. He who wraps a threadbare coat about a good conscience has gained a spiritual wealth far more desirable than any he has lost. God's smile and a dungeon are enough for a true heart; his frown and a palace would be hell to a gracious spirit. Let the worst come to the worst, let all the talents go, we have not lost our treasure, for that is above, where Christ sitteth at the right hand of God. Meanwhile, even now, the Lord maketh the meek to inherit the earth, and no good thing doth he withhold from them that walk uprightly.
+
+*C. H. Spurgeon,* Morning by Morning *(1865), 30 November. Public domain. We have divided it into two paragraphs, and left out a stray "O" that the online copy prints before "Christian".*
+
+**How it works, and what a writer online can learn:**
+
+1. **It opens with a question that somebody asked.** The king has paid for soldiers he must now send home. What about the money? You need not know the story to know the feeling.
+2. **It says who it is for:** "the tried and tempted Christian", who is about to lose money by doing right.
+3. **It prints the reader's own objections**, in the reader's own voice: "Remember the children, and our small income!" There is no scolding.
+4. **It gives one answer**, and gives it in the words of the verse.
+5. **It gives us something to see.** "A threadbare coat about a good conscience" is worth ten sentences on integrity.
+6. **It promises carefully.** It says that God *can* repay, and that the real treasure is above. It does not say that you will be rich by Friday.
+
+**What has changed?** On a phone, this would be one grey wall. The sentences are long, and some of the words are old. In *Try it* you will help it to reach a reader in our own time, without adding a single idea.
+
 ### Testing headlines
 Write several headlines for every post, then choose. Read each aloud and ask: is it clear what the post is about? Does it show a benefit? Would my reader click it if they saw it among ten others? Is every word true? You can also test headlines by sharing two options with a few readers or friends and asking which they would open. On some platforms you can see which version of a post gets more clicks over time. Keep a list of your best-performing headlines; their patterns will guide future ones.
 
@@ -379,7 +460,19 @@ When a blog post is shared on social media or WhatsApp, its headline often appea
 - Using all capital letters and many exclamation marks.
 
 ### Try it
-Write five headlines for one post idea, using five different patterns. Choose the best and write two different openings for it. Ask a friend which one makes them want to read on.
+**1. Spot it.** Which headline keeps its promise? The post gives four ways to save on cooking gas. (a) "The Gas Companies Don't Want You to Know This!" (b) "Four Ways to Make a Cylinder of Gas Last Longer" (c) "Some Thoughts on Energy"
+
+**2. Fix it.** Write a headline, and an opening of no more than thirty words, that would bring Spurgeon's reading to a clerk who has been offered a bribe. Do not promise anything that he does not promise.
+
+**3. Write it.** Write five headlines for one post of your own, in five different patterns. Cross out any that the post could not keep.
+
+:::answers Try first, then open the answers
+1. (b). You know what you will get, and you can count it. (a) invents an enemy. (c) could be about anything.
+2. One good answer: **"What If Doing Right Costs Me Money?"** "The envelope is on your desk. Your rent is due on Friday. Nobody would know. King Amaziah once asked a prophet the same question: what about the money?" The headline is the reader's own question. There is no promise that the rent will arrive.
+3. The numbers and the "how to" are usually the easiest to keep. The hardest is the "surprising statement". If you cannot support it in the post, it is only noise.
+:::
+
+**For your project:** Choose your headline and write two openings. Read both to somebody, and watch at which word they look away.
 
 ### Key takeaways
 - Headlines should be clear, specific, beneficial and honest.
@@ -430,6 +523,75 @@ One clear call to action works better than five.
 ### Worked example: restructuring a post
 A church blogger wrote 1,000 words on budgeting in four long paragraphs with no headings. Readers stopped halfway. The revision added a problem-based opening, four subheadings ("Know where your money goes", "Give first", "Plan for the month", "Save something, however small"), a short story under each, a numbered checklist, and a call to action: "Write down everything you spend this week. Next Tuesday we'll show you what to do with the list." (Illustrative example.)
 
+### A finished post, taken apart
+Here is a complete post of the kind you will write. (Illustrative example.)
+
+> **How to Study When You Share a Room with Three Siblings**
+>
+> It's 9 p.m. Your brother is watching football on his phone, your sister is singing, and your exam is in four days. You can't change your house, but you can change how you study.
+>
+> I know that house. In my final year, five of us slept in one room in Ajegunle, and I had nine subjects to read. These are the five habits that helped me most.
+>
+> **1. Find the quiet hour**
+>
+> Every house has one. For a week, look up at ten o'clock, at midnight and at five in the morning, and write down who is awake. In our house, the quiet hour was from five to six. I hated it for three days. Then I began to like it: cool air, a cup of tea, and nobody singing.
+>
+> **2. Make an agreement, not a complaint**
+>
+> "You people are too noisy!" has never yet produced silence. Try this:
+>
+> "I have Biology on Thursday. Could you use your earpiece from eight to nine? I'll wash the plates."
+>
+> Ask for one hour, not the whole night. Say when it will end. Give something back.
+>
+> **3. Decide before you sit down**
+>
+> If you have only forty minutes, don't spend ten of them looking for your notes. The night before, put the book on top of your bag, and write one small task on a slip of paper:
+>
+> - not "Study Chemistry"
+> - but "Balance the ten equations on page 64"
+>
+> A small task can be finished, even when somebody is frying plantain beside you.
+>
+> **4. Close the book and write**
+>
+> Reading the same page again and again feels like work. But in a noisy room, your eyes can reach the bottom of the page while your mind is still in the kitchen.
+>
+> So read for ten minutes. Close the book. Write down everything you remember. Then open it, and see what you missed. All you need is a pencil and the light of a phone.
+>
+> **5. Have a second place**
+>
+> Find one place outside the house: a church hall, a school library, a neighbour's veranda. Ask who holds the key, and which days it is free. Tell somebody at home where you'll be, and be back before dark.
+>
+> **When it all goes wrong**
+>
+> Some nights there will be no light, a visitor on your mattress and a baby with a fever. Help with the baby. Then do five minutes: one definition, or one sum. Five minutes will keep the habit alive until tomorrow.
+>
+> "He that is faithful in that which is least is faithful also in much" (Luke 16:10). That isn't a promise of an A. It is a reason to respect five small minutes.
+>
+> **Start tonight**
+>
+> Don't try all five. Take a sheet of paper, and at ten o'clock write down who is awake. Do the same tomorrow. By the weekend, you'll know where your quiet hour is.
+>
+> Tell me in the comments what time you found. I'll read every one.
+>
+> *Read next: How to Plan Your Revision in 20 Minutes*
+
+**How it works, part by part:**
+
+1. **The headline** names one reader, not all students. A boy with a room of his own will scroll past, and that is quite right.
+2. **The opening** is a scene, a problem and a promise, in three sentences. The promise is small enough to keep.
+3. **"I know that house"** says why we should listen. The writer claims no prizes, only nine subjects and a mattress.
+4. **The five subheadings** make sense by themselves. Read only the bold words, and you still have the post.
+5. **The paragraphs** are never longer than five short sentences. The one list is there because two things are being compared.
+6. **"When it all goes wrong"** answers the reader who is thinking, "You don't know my family."
+7. **The verse** is short and exact, and the writer says what it does *not* promise. No post can promise an exam result.
+8. **The ending** asks for one thing, tonight, and it costs a sheet of paper.
+
+It is about 500 words long. Yours will be 700 to 1,000, so you have room for one or two more examples.
+
+![Two phone screens side by side with the same words on each. On the left the words fill the screen in one grey block. On the right the same text is broken into a headline, short paragraphs, two subheadings and a list of two items.](/courses/blogging-and-social-media-writing/same-words-two-shapes.svg "Not a word has been changed. Which would you read on a bus?")
+
 ### Editing before publishing
 Before you publish, read the post once on your phone, as your readers will. Check that every subheading is accurate, every link works, and every paragraph is short enough to read comfortably. Cut any sentence that does not help the reader. Check names, dates and Bible references. Then read the opening and the call to action again: do they match the headline's promise? Self-Editing for Writers teaches a fuller method; even a ten-minute check catches most of the errors that make readers lose trust.
 
@@ -437,13 +599,13 @@ Before you publish, read the post once on your phone, as your readers will. Chec
 At the end of a post, link to one or two related posts: "If this helped, read next: How to Plan Your Week." Internal links keep readers learning and help search engines understand your blog.
 
 ### Midpoint review: share your work so far
-You are halfway to your final project, "A blog post, content plan and platform set". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main claim in one sentence, and your strongest section so far (200–400 words). Take out names and private details first.
+You are halfway to your final project, "A blog post, content plan and platform set". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your headline, your opening and your strongest section so far (200–400 words). Take out names and private details first.
 
 Then reply to two classmates with these three questions:
 
-1. What is the claim? Put it in your own words.
-2. Which reason persuaded you most, and what is it resting on?
-3. What is the best objection that has not been answered?
+1. Who is this for, and what does the headline promise? Put it in your own words.
+2. Where did you first want to stop reading?
+3. What will you do, or remember, because you read it?
 
 Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
 
@@ -455,7 +617,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Forgetting alt text for images.
 
 ### Try it
-Take a post you have written, or write a new one of 600–800 words. Give it a clear structure with subheadings, short paragraphs, one list and one call to action. Add alt text to any image.
+**1. Spot it.** Here are the bold words of two posts. In which can you follow the advice without reading the rest? (a) *Introduction / Main points / More points / Conclusion* (b) *Boil it first / Let it cool, covered / Keep it in a clean can*
+
+**2. Fix it.** "Kindly like, share, comment, subscribe, turn on notifications, join our group and invite ten friends." Leave one request, and give a reason for it.
+
+**3. Write it.** Take a long paragraph from something you have written. Break it into three, with one subheading. Do not change any of the words.
+
+:::answers Try first, then open the answers
+1. (b). It is a post about drinking water, and you have just read most of it. The headings in (a) would fit any post ever written, so they tell us nothing.
+2. One good answer: "If you know somebody who is sitting WAEC this year, send this to them tonight." One request, one person, and the reason is in the sentence.
+3. If you could not divide the paragraph, look for its ideas. Either it has only one, and it is too long, or it has three that are tangled together. Now you know what to repair.
+:::
+
+**For your project:** Write the full draft of your post. Then read only the bold words aloud. Would a stranger know what to do?
 
 ### Key takeaways
 - Use a simple structure: headline, opening, points with subheadings, examples, close.
@@ -464,54 +638,54 @@ Take a post you have written, or write a new one of 600–800 words. Give it a c
 - End with one clear call to action.
 
 ### Quiz
-? Why is a blog described as an "owned" space?
-- Because it is always free
-- Because nobody else can read it
-- Because it has no rules
-* Because you control it, and your writing stays findable
-> A blog stays under your control and its posts remain searchable.
-? What should an About page focus on?
-- The writer's complete CV
-- A list of the writer's hobbies
-* What the blog offers readers and where they should start
-- An apology for not posting often
-> An effective About page speaks to the reader's needs.
-? Which headline is clearest and most honest?
-- "My Thoughts"
-* "How to Pray When Your Mind Keeps Wandering"
-- "SHOCKING!!! You Won't Believe This"
-- "Update"
-> It is specific, shows a benefit and promises what the post can deliver.
-? What is clickbait?
-* A headline that tricks people into clicking and is not delivered by the post
-- A headline that uses a number
-- A question headline
-- A headline with the reader's problem
-> Clickbait breaks trust because it promises what the post does not deliver.
-? Which opening is likely to hold a reader?
-- "Hello everyone, I hope you are all well. It's been a while."
-- "Today I want to talk about prayer."
-* "You kneel to pray and within a minute you're thinking about tomorrow's meeting."
-- "This post is about prayer, as the title says."
-> It begins with a problem the reader recognises.
-? Why are short paragraphs recommended for blog posts?
-* They are easier to read on a phone
-- They are required by search engines
-- They make the post look longer
-- They use less data
-> Long blocks of text are hard to read on small screens.
-? What is alt text?
-- A second headline
-- A summary at the end of a post
-- A link to another post
-* A short description of an image for people using screen readers
-> Alt text makes images accessible and can help search engines understand them.
-? Which call to action is best?
-- "Do something."
-* "Write down everything you spend this week."
-- "Like, share, comment, subscribe, donate, follow and visit our shop."
-- "The end."
-> One clear, specific action works better than none or many.
+? Which name could a listener type after hearing it once?
+- Gr8Grace4U
+* The Kitchen Garden
+- Phos Hilaron Reflections
+- Th3 F4ithful Few
+> A name should be easy to spell when it is said aloud.
+? "I am a dynamic, multi-talented writer and speaker." Why is this a poor first line for an About page?
+* It says nothing about the reader
+- It is too short
+- It ought to mention the writer's university and year of graduation
+- It should be in capitals
+> The reader wants to know whether the blog is for them.
+? The post gives four ways to save gas. Which headline is best?
+- "You Won't BELIEVE Number 3!!!"
+- "Some Thoughts on the Difficult Question of Energy in the Modern Home"
+- "Gas"
+* "Four Ways to Make Your Gas Last Longer"
+> It is specific, useful and true.
+? "Hello everyone. It has been a while since I posted. Today I want to share some thoughts on prayer." What should the writer do first?
+* Cut to the reader's problem
+- Add a verse
+- Explain in more detail why there have been no posts lately
+- Say hello in three languages
+> The opening uses up the reader's patience before anything has begun.
+? In the reading from 1865, who says, "Remember the children, and our small income!"?
+- The king of Judah's wife
+- The prophet, speaking to the king about his duty to his soldiers
+- Spurgeon's publisher
+* The reader's own worried mind
+> Spurgeon states the objection before he answers it.
+? What does Spurgeon promise the person who loses money by doing right?
+- A larger sum by the end of the year, if he has enough faith
+* That God will provide
+- Nothing at all
+- A palace
+> He says that God can repay, and that the real treasure is above.
+? In the finished post, why does the writer say that Luke 16:10 "isn't a promise of an A"?
+- To show that he does not like examinations
+- The verse is not in the Bible
+* To avoid claiming too much
+- To make the post longer
+> No honest post can promise an exam result.
+? Read only the subheadings: "Introduction", "Main points", "More points", "Conclusion". What is wrong?
+- They are too long
+- There ought to be at least seven of them in a post of this length
+* They would fit any post
+- They need numbers
+> A subheading should carry part of the message.
 
 # Writing for social media | Captions, threads, video scripts, visuals and WhatsApp.
 ## Captions and short posts | Proverbs 10:19; Proverbs 15:23; Matthew 5:37
@@ -539,6 +713,8 @@ Start with 10 minutes:
 • 3 minutes writing one thing God showed you
 Try it this week. What time of day works best for you? 👇"
 (Illustrative example.)
+
+![Two captions as they appear before the reader taps for more. The first shows: Good morning everyone, happy new month! We thank God for, and is cut off. The second shows: One habit changed my mornings this year. It takes ten minutes, and is cut off. Under each is a pale area for the words that nobody has seen yet.](/courses/blogging-and-social-media-writing/before-the-tap.svg "This is all they see until they tap. (Where the cut comes depends on the app and the phone.)")
 
 ### Writing short posts
 On platforms that favour short text, such as X or Facebook updates:
@@ -574,7 +750,19 @@ When you quote Scripture in a caption, quote it exactly and give the reference. 
 - Posting sarcasm that readers may take literally.
 
 ### Try it
-Write three captions on the same topic, each with a different hook. Use the hook, value, action pattern. Then cut each one by a third without losing its meaning.
+**1. Spot it.** Which is the hook, which is the value and which is the action? "Put the phone in another room for the first ten minutes. Try it tomorrow, and tell me how it went. I used to check my messages before I said good morning to God."
+
+**2. Fix it.** "It is with great joy and gladness of heart that we wish to announce to the general public the commencement of our free computer training." Cut it to twelve words or fewer.
+
+**3. Write it.** Write one idea twice: once for Facebook, for readers of your mother's age, and once for X, in under thirty words.
+
+:::answers Try first, then open the answers
+1. The last sentence is the hook, the first is the value and the middle one is the action. The writer had everything, in the wrong order.
+2. One good answer: "Free computer training starts on Monday. Bring a friend, and a notebook." Twelve words. The joy can be heard without being announced.
+3. The Facebook version probably has a person and a story in it. The version for X probably has only the turn of the story. If they are the same words, one of them is on the wrong platform.
+:::
+
+**For your project:** Write the Facebook or Instagram caption for your blog post (80–150 words). Check what is left if it is cut off after the first line.
 
 ### Key takeaways
 - The first line decides whether people read on.
@@ -633,6 +821,29 @@ Many people watch videos without sound. Add **captions** (on-screen subtitles) t
 ### Preparing to record
 A good script still needs good recording. Film in natural light, facing a window if possible, and in a quiet place. Hold the phone steady or rest it on a stand. Look at the camera lens, not the screen, so viewers feel you are speaking to them. Speak a little slower than usual, and smile where it fits. Record two or three takes and choose the best. Keep the first frame interesting, because it often becomes the video's cover image.
 
+### One post, three sizes
+Here is the post about studying in a crowded room, cut to fit three places. (Illustrative examples.)
+
+**A five-post thread**
+
+1. Five of us slept in one room in my final year. I had nine subjects to read. Here is what helped. (1/5)
+2. Find the quiet hour. For a week, write down who is awake at ten, at midnight and at five. Ours was five in the morning. (2/5)
+3. Don't complain. Make an agreement: "Could you use your earpiece from eight to nine? I'll wash the plates." (3/5)
+4. Read for ten minutes. Close the book. Write down what you remember. Open it and see what you missed. (4/5)
+5. Start tonight: at ten o'clock, write down who is awake. That's all. The full post has two more habits: [link] (5/5)
+
+**A 45-second script**
+
+"Your brother is watching football. Your sister is singing. And your exam is in four days. *[hold up a pencil]* Try this. Read for ten minutes. Then close the book. *[close it]* Write down everything you remember, even if it's only three words. Now open it, and look for what you missed. *[point to the page]* That gap is what you study next. You don't need a quiet house for this. You need a pencil, and ten minutes. Do it once, tonight, and tell me what you missed. There are four more habits in the post."
+
+**A WhatsApp message**
+
+"Good evening, parents. If your child is preparing for exams in a busy house, here are five habits that may help. Number 2 is for the whole family: agree on one quiet hour, from eight to nine. It takes three minutes to read: [link]. Mrs Eze, Youth Department"
+
+The thread keeps the story. The video keeps only habit 4, because it is the one you can *show*. The WhatsApp message is not written to the student at all: it goes to the parents, and asks for the one thing that parents can give.
+
+![A bar of forty-five seconds. The first nine seconds, 16 words, are the scene: football, singing, an exam. Then twenty seconds and 37 words for the thing to do, with a pencil and a book. The last sixteen seconds, 33 words, are the reason and the request.](/courses/blogging-and-social-media-writing/forty-five-seconds.svg "The script, second by second. Only 86 words, because the pencil needs time too.")
+
 ### Reusing your best content
 One strong teaching can become a blog post, a thread, a carousel and a video. Plan this reuse when you write the original, and adapt each version to its format rather than pasting the same text everywhere.
 
@@ -644,7 +855,19 @@ One strong teaching can become a blog post, a thread, a carousel and a video. Pl
 - Uncorrected automatic captions.
 
 ### Try it
-Turn one blog post or teaching into (a) a five-post thread, (b) a six-slide carousel outline, and (c) a 45-second video script of about 100 words. Read the script aloud and time it.
+**1. Spot it.** Post 3 of a thread says: "And that is why the second one is even more important than what I said above." What is wrong with it?
+
+**2. Fix it.** One slide of a carousel reads: "It is very important that we should all endeavour to drink sufficient quantities of clean water at regular intervals throughout the day, especially during the hot season." Cut it to eight words or fewer.
+
+**3. Write it.** Write a 45-second script about one thing you can show with your hands. Read it aloud and time it.
+
+:::answers Try first, then open the answers
+1. Somebody will meet it alone, and it means nothing by itself. Name the thing: "Boil the water even if it looks clean."
+2. One good answer: "Hot day? Drink before you are thirsty." Seven words. The rest belongs in the caption.
+3. If it ran to a minute, don't read faster. Take out a point. People remember one thing that they saw you do.
+:::
+
+**For your project:** Make your five-post thread or six-slide carousel, and your script. Give each one a different first line.
 
 ### Key takeaways
 - Threads, carousels and short videos teach "line upon line".
@@ -677,6 +900,8 @@ A clear event flyer answers: **what, when, where, who and how**.
 
 (Illustrative example.) Check that the date and day match, and that the phone number is complete.
 
+![Two flyers for the same event, drawn small, as on a phone. The first is crowded: it has a motto, a theme, two verses, a list of hosts and guests, a dress code and sponsors, and the date is lost in the middle. The second has five lines: Youth Revival Night, Friday 14 August, 6pm, Grace Chapel, 12 Wetheral Road, Owerri, and a number for enquiries.](/courses/blogging-and-social-media-writing/two-flyers.svg "Hold the picture at arm's length. On which flyer can you still find the date?")
+
 ### Accessibility
 Accessible posts serve everyone:
 
@@ -694,7 +919,7 @@ Accessible posts serve everyone:
 | Broadcast lists | Sending the same message to many people individually | Only to people who have agreed; personal tone |
 | Channels | One-way updates to followers | Regular, valuable content; not constant adverts |
 
-WhatsApp messages can use simple formatting such as *bold* and _italics_. Use it to highlight key details, not whole paragraphs.
+WhatsApp messages can use simple formatting. Put an asterisk (the star on your keyboard) on each side of a word to make it bold, and an underscore on each side to make it italic. Use it to highlight key details, not whole paragraphs.
 
 ### Checking before forwarding
 False news, fake health cures and invented "prophecies" spread quickly on WhatsApp. Before you share anything:
@@ -722,7 +947,19 @@ Use your own photographs where possible: they show real people and places, and y
 - Forwarding unverified news, cures or warnings.
 
 ### Try it
-Design the text for an event flyer using the five elements, write alt text for it, and write a WhatsApp broadcast announcing the same event in under 60 words.
+**1. Spot it.** "Youth Picnic. Saturday 15 August. City Park. Come with your own cup." Which of the five things is missing, and why does it matter?
+
+**2. Fix it.** The alt text for a photograph reads: "image1.jpg". The picture shows six women planting vegetables behind a clinic. Write the alt text.
+
+**3. Write it.** A message says that a certain leaf cures diabetes. Your aunt has sent it to the family group. Write your reply. Keep her dignity.
+
+:::answers Try first, then open the answers
+1. The time. (There is also nobody to ring.) People will ask in the comments, one by one, and some will simply stay at home.
+2. One good answer: "Six women planting vegetables in rows behind the clinic." There is no need for "picture of": the phone says that it is an image.
+3. One good answer: "Thank you, Aunty. I know you are thinking of Uncle. I can't find any doctor or hospital that says this, so please let him not stop his medicine. Shall we ask the nurse on Friday?" She is corrected and she is not shamed. If somebody could be harmed, do not leave it for tomorrow.
+:::
+
+**For your project:** Write the WhatsApp message (under 60 words) and the alt text for one image.
 
 ### Key takeaways
 - Text on images needs few words, large type and strong contrast.
@@ -731,54 +968,54 @@ Design the text for an event flyer using the five elements, write alt text for i
 - Write for each WhatsApp format, and never forward what you cannot verify.
 
 ### Quiz
-? Why is the first line of a caption so important?
-- It is the only line that is spellchecked
-* Often only the first line or two show before readers tap "more"
-- Platforms delete the rest of the caption
-- It is the line that carries hashtags
-> The first line must make scrolling readers want to continue.
-? What is the caption pattern taught in this course?
-- Greeting, apology, request
-- Hashtags, emojis, link
-- Title, author, date
-* Hook, value, action
-> Hook stops the scroll, value serves the reader, action invites a response.
-? How should hashtags be used?
-* A few relevant ones
-- As many as possible, related or not
-- Never
-- Only in capital letters
-> A few relevant hashtags help discovery without cluttering the post.
-? Why should each post in a thread make sense on its own?
-- Threads are limited to one post
-- Platforms read threads backwards
-* Some people will see only one post from the thread
-- It makes threads shorter
-> Readers may meet any single post in their feed.
-? How many words does a 45-second video script need at a typical speaking pace?
-- About 20
-- About 300
-- About 500
-* About 100
-> At roughly 130–160 words a minute, 45 seconds is about 100 words.
-? Why should automatic video captions be checked?
-- They are always in the wrong language
-- They make videos longer
-* They often misspell names and local words
-- Platforms charge for them
-> Automatic captions are helpful but need correcting.
-? Which information must an event flyer include?
-- The designer's name
-* What, when, where, who and how
-- The full history of the church
-- A long Bible passage
-> These five elements tell readers everything they need to attend.
-? What should you do with a WhatsApp message you cannot verify?
-* Not forward it
-- Forward it with "Forwarded as received"
-- Forward it only to family
-- Add your own comment and share it
-> Sharing unverified claims can spread falsehood and harm.
+? Which first line is most likely to stay useful when the rest is cut off?
+* "I used to check my phone before I prayed."
+- "Good morning, everyone, and a happy new month to all our followers!"
+- "Please read to the end."
+- "Today's topic is prayer."
+> It is particular, honest and unfinished, so we want the next line.
+? "It is with great joy that we wish to announce to the general public the commencement of our free training." Which is the best rewrite?
+- "JOY! JOY! JOY!"
+- "The general public is hereby joyfully informed of our training's commencement."
+* "Free training starts on Monday."
+- "Training: details to follow."
+> The news comes first, in plain words.
+? A writer pastes the same 300 words on LinkedIn, X and WhatsApp. What is wrong?
+* It was made for none of them
+- Nothing: it is quicker
+- LinkedIn does not accept posts from churches or their members
+- 300 is an unlucky number
+> Keep the message; change the length, tone and opening.
+? Post 3 of a thread begins, "And the second one is even worse." What is the trouble?
+- It is too short to be of use
+* Alone, it means nothing
+- Threads should not have more than two posts
+- It has no hashtag
+> Some people will meet that post by itself.
+? In "One post, three sizes", why does the video use only habit 4?
+- The other habits are not true
+- It is the shortest of the five, and videos must be short
+* It is the one you can show
+- The writer had forgotten the rest
+> A video needs something to happen on the screen.
+? Your script for a 45-second video takes 70 seconds to read. What should you do?
+- Read it faster
+- Play loud music so that viewers do not notice the speed
+- Leave out the ending
+* Take out a point
+> One clear thing is remembered. A rush is not.
+? "Youth Picnic. Saturday 15 August. City Park. Bring a cup." What does the flyer still need?
+- A motto
+* The time, and a contact
+- A second colour
+- A photograph of last year's picnic with names underneath
+> What, when, where, who and how: check all five.
+? A message in the family group says that a leaf cures diabetes. You cannot confirm it. What is best?
+- Forward it, in case it is true
+- Say nothing, for the sake of peace in the family
+- Mock whoever sent it
+* Say so kindly, and don't forward it
+> Somebody could stop taking medicine. Correct the message, and keep the person's dignity.
 
 # Integrity and growth | Comments, honesty, safety and healthy growth.
 ## Engaging with readers and handling criticism | Proverbs 15:1; James 1:19; Romans 12:18
@@ -801,6 +1038,8 @@ Replying to readers:
 | Honest disagreement | Respectful engagement with the point |
 | Insult or abuse | Do not reply in kind; hide, delete or block if needed |
 | Spam or scams | Delete and, where possible, report |
+
+![A diagram that begins with: a comment arrives. First question: could somebody be in danger? If yes, tell the right person now, in private. If no: is it abuse or a scam? If yes, hide it, and do not argue. If no: is it private? If yes, thank them, and move to a private message. If no: answer it, kindly and to the point.](/courses/blogging-and-social-media-writing/when-a-comment-arrives.svg "Three questions, in this order. Most comments go all the way down to the last box.")
 
 ### Handling honest criticism
 "A soft answer turneth away wrath" (Proverbs 15:1). When someone disagrees:
@@ -840,7 +1079,19 @@ When replying from an official page, write as the organisation ("We are glad…"
 - Handling serious pastoral needs in public comment threads.
 
 ### Try it
-Write replies to five imagined comments on one of your posts: a thank-you, a question, a sensitive personal story, an honest disagreement and an insult. Then write five community guidelines for a page you manage or might manage.
+**1. Spot it.** Which comment needs an answer first? (a) "You spelt *receive* wrong." (b) "What time is the service?" (c) "Nice post. I don't think I can go on any more."
+
+**2. Fix it.** "If you had read the post properly, you would have seen the date." A reader has asked for the date. Write the reply again.
+
+**3. Write it.** Somebody writes: "You Christians only want people's money." Write a public reply of no more than forty words.
+
+:::answers Try first, then open the answers
+1. (c), at once. It may be tiredness, and it may be much more. Write privately, ask how they are and whether they are safe, and bring in your pastor or a counsellor straight away. If there is danger now, ring the emergency number where they live, or somebody who can go to them. Do not leave it until the page's next working day.
+2. One good answer: "It's Saturday 12 September at 4 p.m. I've moved it to the top, so it's easier to find. Thanks for asking!" (Illustrative example.) If one person missed it, others did.
+3. One good answer: "I'm sorry, because it sounds as though somebody gave you a reason to say that. Our accounts are read out every March, and you'd be welcome to come and hear them. If you'd like to talk, please message us." The reply is for him, and for the hundred people who are reading in silence.
+:::
+
+**For your project:** Write the reply that you would give to the hardest honest comment on your post.
 
 ### Key takeaways
 - Engagement builds community and teaches you what readers need.
@@ -857,6 +1108,8 @@ Write replies to five imagined comments on one of your posts: a thank-you, a que
 - **Do not edit photos** to mislead, for example to make an event look larger than it was.
 - **Correct mistakes** openly when you find them.
 - **Do not buy fake followers or likes**; they deceive others and do not build real readership.
+
+![A plan of a hall with one hundred and twenty chairs. Twenty-four people sit together at the front, and the other ninety-six chairs are empty. A frame has been drawn round the full seats only. Under it is the caption: The hall was packed.](/courses/blogging-and-social-media-writing/the-crop-that-lies.svg "Nothing in the photograph was changed. It was only cropped. (Illustrative example.)")
 
 ### Copyright and credit
 "Render therefore to all their dues" (Romans 13:7). Other people's words, images, music and videos usually belong to them.
@@ -899,7 +1152,19 @@ Everyone posts an error sometimes: a wrong date, a misquoted verse, a fact that 
 - Using weak passwords on ministry accounts.
 
 ### Try it
-Check the last ten posts from a page you manage or follow. For each, note whether honesty, credit, consent and privacy were handled well. Write a short checklist your team could use before every post.
+**1. Spot it.** Which of these may you do without asking anybody? (a) Post a photograph from a news site, with credit. (b) Post the whole of Spurgeon's reading for 30 November. (c) Post a friend's testimony without her name.
+
+**2. Fix it.** Look at the picture above. Twenty-four people came. Write a caption that is true, and still glad.
+
+**3. Write it.** Write the message that you would send to a mother, asking to use a photograph of her son at the holiday club.
+
+:::answers Try first, then open the answers
+1. (b). It is so old that it is in the public domain, though it is still right to say who wrote it. (a) Credit is not permission. (c) Her friends may recognise the story, and it belongs to her. Ask.
+2. One good answer: "Twenty-four of us met on Friday night, and nobody wanted to go home. There are plenty of chairs left: come next week!" The empty seats have become an invitation.
+3. One good answer: "Good afternoon, Mrs Bello. This is Joy from the holiday club. May we put this photograph of Sadiq on the church's Facebook page? We would not give his name or his school. It is quite all right to say no, and if you change your mind later, we will take it down." (Illustrative example.) She can see the picture, the place and the way out.
+:::
+
+**For your project:** Write your integrity note: what you checked, whom you credited and whose permission you have.
 
 ### Key takeaways
 - Be truthful: no invented stories, figures, reviews or misleading photographs.
@@ -922,6 +1187,8 @@ Numbers can show whether your writing serves readers. Useful measures include:
 | Email sign-ups | Whether readers want to keep hearing from you |
 
 **Saves and shares** often say more than likes: they show that readers found a post useful enough to keep or pass on.
+
+![Bars for four posts from one month, showing likes and saves. Photograph of the choir: 212 likes, 3 saves. Three questions to ask your children: 64 likes, 71 saves. Come on Sunday: 40 likes, 1 save. A budget for one salary: 58 likes, 96 saves.](/courses/blogging-and-social-media-writing/liked-or-kept.svg "The choir was liked. The budget was kept. (Illustrative figures.)")
 
 ### Using numbers wisely
 Look at your numbers monthly, not every hour. Ask:
@@ -970,7 +1237,19 @@ God built rest into creation. A regular day away from screens is not lost time; 
 - Letting online work crowd out rest, family and private prayer.
 
 ### Try it
-Look at the last month's posts on a page you manage. Note the three posts with the most saves or shares and what they had in common. Write three changes for next month and one boundary to protect your heart.
+**1. Spot it.** Look at the picture above. The team has time for only one new post. Which kind should they make, and what else would they want to know first?
+
+**2. Fix it.** "We reached 10,000 people this month!" In fact, 10,000 is the number of times that all the posts appeared on a screen. Write the sentence for the church council.
+
+**3. Write it.** Write one boundary that would protect your heart, with a time in it. Then write the name of somebody who will ask you about it.
+
+:::answers Try first, then open the answers
+1. Another like the budget: something to use, which people keep. But first ask who saved it. If they were mostly other page managers, and not families in Owerri, the number means something else. One month is also very little to go on.
+2. One good answer: "Our posts appeared on people's screens about 10,000 times this month. We can't tell how many different people that was. Ninety-six people saved the post about budgeting." (Illustrative figures.) It sounds smaller, and the council can trust it.
+3. One good answer: "No looking at the page between 9 p.m. and 7 a.m. Bisi will ask me on Fridays." Without a time, it is a wish. Without a name, it usually lasts a week.
+:::
+
+**For your project:** Read your whole set once more, as the one reader in your profile. Then give the phone to somebody else, and go for a walk.
 
 ### Remember it
 ![Memory chart drawn as a circle: One idea, a week of content. Note: what did a reader ask?; Post: answer it fully; Cut: one point for a caption; Show: a picture or short video; Reply: talk to those who answer; Measure: what helped?.](/courses/blogging-and-social-media-writing/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -982,54 +1261,54 @@ Look at the last month's posts on a page you manage. Note the three posts with t
 - Guard your heart: set limits, take breaks and remember your worth is in God.
 
 ### Quiz
-? How should you respond to a genuine question in the comments?
-- Ignore it, since comments do not matter
-- Delete it
-* With a clear answer or a link to a post that answers it
-- Reply with a long sermon
-> Answering questions serves readers and builds community.
-? What is the first step when someone criticises your post?
-* Pause before replying
-- Reply immediately
+? Under a post about exams, someone writes, "I don't think I can go on any more." What do you do first?
+- Hide the comment
+- Wait to see whether other readers reply over the next few days
+- Post a cheerful picture
+* Write to them privately, now
+> Ask whether they are safe, and bring in somebody who can help.
+? "If you had read the post properly, you would have seen the date." What does this reply do?
+- It keeps the page tidy
+* It shames a person for asking
+- It helps other readers find the date
+- It teaches careful reading, which is a kindness in the long run
+> Give the date, and make it easier to find.
+? Someone writes, "The verse you quoted is about something else," and they are right. What is best?
+* Thank them and add a note
 - Delete the comment
-- Block the person
-> Pausing prevents angry replies and allows you to consider the criticism.
-? Where should serious pastoral needs raised in comments be handled?
-- In the public comment thread
-- On a separate public post
-- They should be ignored
-* Privately, by the right person
-> Sensitive needs deserve private, appropriate care.
-? Which practice respects copyright?
-- Copying a full article to your blog with a credit
-* Sharing the link to someone's article instead of copying it
-- Using any image from a search engine
-- Using any song in your video
-> Linking respects the author's ownership while still sharing the work.
-? What should a church volunteer do before posting a member's testimony and photograph?
-- Post it, since testimonies glorify God
-* Ask the member's permission for the story, the photograph and any details
-- Post it without the name
-- Ask the pastor only
-> Consent is needed for both stories and images.
-? Which Nigerian law sets rules for handling personal data?
-- The Copyright Act 2022
-- The Cybercrimes Act 2015
-- The National Library Act
-* The Nigeria Data Protection Act 2023
-> The Nigeria Data Protection Act 2023 governs personal data.
-? Which measure often shows that readers found a post truly useful?
-* Saves and shares
-- The number of hashtags
-- The length of the post
-- The number of emojis
-> Readers save and share posts they want to keep or pass on.
-? Which habit helps guard your heart in online work?
-- Checking notifications every few minutes
-- Comparing your followers with larger pages
-* Setting times for creating and checking, and taking regular breaks
-- Posting every private prayer
-> Boundaries protect peace, rest and your relationship with God.
+- Quote three more verses that support your first thought
+- Ask who they think they are
+> Correct yourself openly and simply.
+? Twenty-four people came to a hall with 120 chairs. The photograph shows only the full rows, over the words "The hall was packed". What is this?
+- Good photography
+- A normal way to encourage those who could not come
+* A lie told with a true picture
+- A copyright problem
+> Nothing was altered, but the reader has been deceived.
+? "Photo: from the internet." Does this make it right to use the picture?
+- Yes, if the post is Christian
+- Yes, as long as the picture has been made smaller first
+* No: credit is not permission
+- Yes, if nobody complains
+> Use your own, ask, or use a licence that allows it.
+? Why may you post the whole of a reading by Spurgeon from 1865?
+- Sermons can never be copyrighted
+* It is in the public domain
+- He gave a general permission to all churches in his last will
+- It is about the Bible
+> Its copyright ended long ago. It is still right to name him.
+? A post has 58 likes and 96 saves. Another has 212 likes and 3 saves. What can you say?
+- The second one helped more people
+- The first one is a failure, because fewer people liked it
+- The numbers must be wrong
+* People kept the first to use
+> Saves and shares often show that a post was useful.
+? "Our posts appeared on a screen 10,000 times." What may you truthfully tell the council?
+* That they were shown 10,000 times
+- That 10,000 people read them
+- That a crowd which would fill the stadium has now heard the gospel
+- That 10,000 people came
+> One person may have seen many posts, and seeing is not reading.
 
 @assignment Capstone: a blog post, content plan and platform set
 Plan and write content for a real or realistic blog and social media presence.
@@ -1053,90 +1332,90 @@ Plan and write content for a real or realistic blog and social media presence.
 It's 9 p.m. Your brother is watching football on his phone, your sister is singing, and your exam is in four days. You can't change your house, but you can change how you study. Here are five habits that have helped students in crowded homes from Ajegunle to Aba." (Illustrative example.)
 
 @final
-? What three things does a content mission state?
-- Platform, time and colour
-- Followers, likes and shares
-- Title, date and author
-* Who you serve, what you give and why
-> The mission names readers, value and purpose.
-? Why should beginners usually start with one or two platforms?
-- Platforms do not allow more than two accounts
-- Other platforms have no readers
-* It is better to post well on a few than poorly on many
-- It saves on hashtags
-> Doing fewer platforms well builds quality and consistency.
-? Which is an example of a content pillar for a Christian student page?
-- Monday
-* Study habits
-- Instagram
-- 1,000 followers
-> A pillar is a main topic area that the content keeps returning to.
-? Which About page opening is most reader-focused?
-* "I write for young Nigerian Christians who want to grow in faith while building careers."
-- "My name is Tolu and I studied English."
-- "Welcome to my blog. Please read my posts."
-- "This blog was created in 2026."
-> It tells readers who the blog is for and what it offers.
-? What makes a headline honest?
-- It uses capital letters
-- It is shocking
-* The post delivers what the headline promises
-- It has exclamation marks
-> Honest headlines keep their promises to readers.
-? Which habit makes blog posts easier to read on phones?
-* Short paragraphs with subheadings
-- Long paragraphs
-- Small fonts
-- No lists
-> Short paragraphs and subheadings help readers scan on small screens.
-? What is a call to action?
-- The headline
-- The first sentence
-- A list of hashtags
-* A clear invitation telling readers what to do next
-> A call to action helps readers act on what they read.
-? What is the main job of the first three seconds of a short video?
-- To show the logo
-* To hook viewers with the point or promise
-- To greet viewers at length
-- To play music
-> A strong hook keeps viewers watching.
-? What should text on a flyer image be?
-- As detailed as possible
-* Few words, large type and strong contrast
-- In several decorative fonts
-- Placed over a busy photograph
-> Clear, simple text is readable on a phone.
-? Before forwarding a WhatsApp message, what should you check?
-- Whether it has many exclamation marks
-- Whether it is long
-- Whether it includes a prayer
-* Its source and whether it can be confirmed
-> Unverified messages can spread falsehood and harm.
-? How should you respond to an honest disagreement in comments?
-* Respond calmly to the point and correct yourself if you were wrong
-- Insult the person
-- Delete it immediately
-- Ignore all disagreement
-> Gracious, honest responses build trust.
-? What should you do before posting a child's photograph from a church event?
-- Post it with the child's full name and school
-- Post it without telling anyone
-* Get consent from the parent or guardian and avoid identifying details
-- Post it only on WhatsApp status
-> Children's privacy and safety need special care.
-? Why is buying followers wrong for a Christian writer?
-- It is too expensive
-- It makes pages load slowly
-- Platforms do not allow photographs
-* It deceives others and does not build real readership
-> Fake numbers mislead people and damage trust.
-? According to the course, where does a writer's worth come from?
-- Follower numbers
-- Viral posts
-* God, not online numbers
-- Comments from famous people
-> "Be still, and know that I am God": worth is not measured in followers.
+? Which sentence is a complete content mission?
+- "To bless the whole world."
+* "We help new mothers in Aba pray by sharing one short reading each evening."
+- "We post on Mondays, Wednesdays and Saturdays without fail."
+- "Quality content, every day."
+> It has a who, a what and a why.
+? Which question would help you most in choosing a platform?
+- Which one is newest?
+- Which one do the largest churches in the country use most?
+* Where do my readers already look?
+- Which has the nicest colours?
+> Start where the readers are.
+? A media team publishes five posts one week, and then nothing for a month. What would help most?
+- A better camera
+- Asking readers to forgive them at the start of every new post
+* A small plan they can keep
+- A new logo
+> A steady rhythm builds more trust than a burst.
+? "If you run a small shop and hate doing the accounts, this blog is for you." What does this line do?
+* Tells readers whether to stay
+- Insults shopkeepers
+- Promises that all their money troubles will soon be over
+- Hides the subject
+> It names one reader and one need.
+? The post is about asking questions before you sign a loan. Which headline is honest and interesting?
+* "Three Questions to Ask Before You Sign"
+- "SHOCKING!!! Read Before It's Too Late"
+- "Loans"
+- "Why Every Bank in Nigeria Is Secretly Hoping You Never See This Post"
+> It promises exactly what the post gives.
+? In the reading from 1865, what does "a threadbare coat about a good conscience" do for the reader?
+- It gives advice on clothes
+- It proves that poor people are always better than rich ones
+- It fills up the page
+* It lets us see the idea
+> A picture is easier to keep than a general statement.
+? What should you leave alone when you bring an old reading to a phone reader?
+* What it promises
+- The length of the paragraphs
+- The spelling of every single word, even if nobody can understand it
+- The type
+> You may change the layout. You may not add a promise that the writer never made.
+? In the finished post, what is the job of the part called "When it all goes wrong"?
+- To make the reader laugh at his own family
+* To answer "You don't know my family"
+- To apologise for the post
+- To bring in a second subject
+> It meets the reader's best objection.
+? "Like, share, comment, subscribe, join our group and invite ten friends." How would you improve this?
+- Add "God bless you"
+- Move it to the top, where everyone will be sure to see it
+* Ask for one thing
+- Use capitals
+> One clear request works better than five.
+? You are writing one idea for students on X and for parents on WhatsApp. What may stay the same?
+* The main message
+- The first line
+- The length
+- The request at the end, whatever the reader is able to do
+> Parents and students can do different things about it.
+? Which alt text is best for a photograph of six women planting vegetables behind a clinic?
+- "Photo"
+* "Six women planting vegetables behind the clinic"
+- "A beautiful picture of the amazing work that we are doing in our community"
+- "image1.jpg"
+> It says what somebody who cannot see it would want to know.
+? A stranger comments, "You people only want money." Who is your public reply for?
+- Only the stranger
+- Nobody: such comments should always be left alone or hidden
+- Your pastor
+* Him, and all who read in silence
+> A soft answer is overheard by many.
+? You posted a wrong date, and two hundred people have shared it. What should you do?
+- Quietly delete the post
+- Wait, because most people will find out the right date in time
+- Blame the printer
+* Post a clear correction
+> A significant error needs a correction as visible as the mistake.
+? A post was liked by only six people, and one of them wrote, "I needed this tonight." How should you judge it?
+- As a failure
+* It did its work
+- By comparing it with what other pages have managed this week
+- It should be deleted
+> Numbers do not measure everything. Remember the one sheep.
 
 @reading
 - Ann Handley, Everybody Writes
