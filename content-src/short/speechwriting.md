@@ -482,7 +482,7 @@ For the eye: "It is worthy of note that throughout the entirety of the clinic's 
 
 For the ear: "In twenty-five years, that bell has rung on Christmas night. / It has rung in the floods. / It has rung when the staff had not been paid. // And every time, somebody got up."
 
-(Illustrative example.) The first is one sentence of 30 words. The second is four short sentences, and an old woman at the back could repeat the last one.
+(Illustrative example.) The first is one sentence of 32 words. The second is four short sentences, and an old woman at the back could repeat the last one.
 
 ### Common mistakes
 - Writing for the newspaper that may print it.
