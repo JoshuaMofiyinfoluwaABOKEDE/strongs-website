@@ -4,8 +4,9 @@
 @level Intermediate
 @effort 3–4 hours a week
 @hours 32
+@standard 2
 @summary Take a book from idea to published copy: shaping the concept, outlining and writing a full manuscript, revising with editors and readers, choosing a publishing route, ISBN and legal deposit, design, printing, ebooks, launch and the long life of a book.
-@about Many believers carry a book in their hearts: a devotional, a teaching, a testimony, a Bible study, a practical guide or a novel. Few finish it, and fewer publish it well. This course walks you through the whole journey. You will clarify why the book should exist and who it is for, choose its form, build an outline and a proposal, and set up a writing rhythm that finishes manuscripts. You will learn to write chapters that hold readers, prepare front and back matter, handle research and permissions, revise in layers, and work with beta readers, editors and proofreaders. The later modules compare traditional, hybrid and self-publishing, warn against costly traps, and explain ISBNs from the National Library of Nigeria, legal deposit, copyright pages, cover and interior design, offset printing, print-on-demand, ebooks and audiobooks. Finally, you will plan pricing, distribution, an honest launch and the years of steady work that keep a book reaching readers. The capstone is a complete book proposal with a sample chapter and a publishing plan.
+@about Many believers carry a book in their hearts: a devotional, a teaching, a testimony, a Bible study, a practical guide or a novel. Few finish it, and fewer publish it well. This course walks you through the whole journey. You will clarify why the book should exist and who it is for, choose its form, build an outline and a proposal, and set up a writing rhythm that finishes manuscripts. You will learn to write chapters that hold readers, prepare front and back matter, handle research and permissions, revise in layers, and work with beta readers, editors and proofreaders. The later modules compare traditional, hybrid and self-publishing, warn against costly traps, and explain ISBNs from the National Library of Nigeria, legal deposit, copyright pages, cover and interior design, offset printing, print-on-demand, ebooks and audiobooks. Finally, you will plan pricing, distribution, an honest launch and the years of steady work that keep a book reaching readers. The capstone is a complete book proposal with a sample chapter and a publishing plan. Every lesson has a chart, plan or marked-up page, and three exercises with answers you open after trying. You will study Samuel Johnson's preface to *The History of the Yorubas* whole, follow the astonishing journey of his manuscript, and take a finished one-page proposal apart.
 @audience Pastors, ministers, teachers, professionals, missionaries and writers who want to write and publish a book, and church or ministry publications teams who help others publish.
 @prerequisites None: open to everyone. It builds on Christian Writing Foundations and Editing and Proofreading, and leads to Blogging and Social Media Writing and Newsletter Writing for building a reader platform.
 @objectives
@@ -63,6 +64,8 @@ Pastor Chukwu's notes began with a topic: "Forgiveness." After working through t
 
 The promise told her what to include and, just as important, what to leave out: marriage counselling and theology of the atonement would wait for another book. (Illustrative example.)
 
+![Pastor Chukwu's book promise with three parts marked. Christian women in their twenties and thirties who carry hurt from family members: 1 the reader. To forgive from the heart: 2 the change. Clear Bible teaching, honest stories shared with permission, and a short practical exercise: 3 what the book offers.](/courses/book-writing-and-self-publishing/a-promise-in-three-parts.svg "Take out any one of the three, and the book has nobody to talk to, or nothing to give. (Illustrative example.)")
+
 ### Testing the idea with real readers
 Before committing a year to a book, talk to five or six people who match your reader profile. Ask what they struggle with in your subject, what they have already read, and what they wish someone would explain. Listen more than you speak. Their answers may confirm your promise, sharpen it, or show you that the book they need is slightly different from the one you planned.
 
@@ -74,7 +77,19 @@ Before committing a year to a book, talk to five or six people who match your re
 - Trying to put everything you know into one volume.
 
 ### Try it
-Write answers to the three questions for a book you want to write. Then write a one-sentence book promise. Finally, list three books already published on your subject and one way your book will serve its reader differently.
+**1. Spot it.** Which of these is a promise? (a) "This book is about marriage." (b) "By the last page, a couple who have stopped talking about money will have talked about it six times." (c) "This book will bless you."
+
+**2. Fix it.** "Everyone should read this book, both young and old, Christian and non-Christian." Choose one of them, and write the promise for that one.
+
+**3. Write it.** Write the name of a real person who needs your book. Under it, write the question that they would type into a phone at midnight.
+
+:::answers Try first, then open the answers
+1. (b). We can see the couple, and we can count to six. (a) gives a subject. (c) may well be true, but only God can promise it.
+2. One good answer: "This book helps a new Christian who lives in a Muslim family to keep the faith without losing his mother." (Illustrative example.) Many other people may read it. He will feel that it was written for him, because it was.
+3. If your chapters do not answer that question, one of the two is wrong. It is usually the chapters.
+:::
+
+**For your project:** Finish your promise and reader profile. Put the reader's first name on a card above your desk.
 
 ### Key takeaways
 - The world does not lack books; yours needs a clear reason to exist.
@@ -123,6 +138,8 @@ Ask how your reader actually reads:
 ### Worked example: changing the form
 Mr Bayo Adekunle planned a 300-page teaching book on financial stewardship for young adults. His reader profile showed that most of his readers were in campus fellowships and youth groups that met weekly. He changed the form to a 12-session group study workbook of about 120 pages, with Scripture passages, teaching notes, discussion questions and a weekly practical task. The content was similar; the form now matched how his readers would actually use it. (Illustrative example.)
 
+![Two books drawn from the side, to scale. The first, 300 pages, is about 17 millimetres thick. The second, 120 pages, is about 7 millimetres thick.](/courses/book-writing-and-self-publishing/two-books-from-the-side.svg "The thin one will go in a student's bag, and it costs far less to print. (Thickness at an ordinary weight of paper.)")
+
 ### Series or single volume?
 Some authors plan a series from the start, such as a set of devotionals for each season or a three-part teaching on the family. A series can work well, but finish and publish the first book before announcing the rest. Readers trust an author who completes what they begin, and the first book's reception will teach you how to shape the next.
 
@@ -134,7 +151,19 @@ Some authors plan a series from the start, such as a set of devotionals for each
 - Writing fiction that lectures rather than tells a story.
 
 ### Try it
-Name the form of your book and three published books of the same form. For each, note the number of pages, the length of chapters and one feature you could learn from. Then write a 100-word note explaining why your chosen form suits your reader.
+**1. Spot it.** Match the material to a form: teaching book, workbook, devotional or memoir. (a) Forty short talks given at morning assembly. (b) Your ten years as the only nurse in a creek village. (c) A course that you have already taught to three groups, with questions.
+
+**2. Fix it.** "It will be half my life story and half a manual on church accounts." What would you say to this writer?
+
+**3. Write it.** Go to a shelf or a shop and find three books that your reader already buys. Write down the pages, the size, the price, and how long the chapters are.
+
+:::answers Try first, then open the answers
+1. (a) a devotional, (b) a memoir, (c) a workbook. The material often knows its own form. Trouble begins when we want it to be grander than it is.
+2. One good answer: "You have two books. Which one would somebody pay for this year? Put one good story from your life at the head of each chapter of the manual, and keep the rest for the other book."
+3. If the three books are all under 150 pages, and yours is planned at 400, your reader has already told you something.
+:::
+
+**For your project:** Decide the form, the size and the number of pages. Write one sentence saying why your reader will find it easy to use.
 
 ### Key takeaways
 - The form is the setting that shows the message at its best.
@@ -166,6 +195,8 @@ Luke "had perfect understanding of all things from the very first" and set out "
 
 Notice that each summary is a statement the reader will understand, not just a topic.
 
+![The six chapters of the forgiveness book as branches of one promise: from the wound to freedom. The wound that stays; what forgiveness is not; forgiven people forgive; forgiving family; when trust must be rebuilt; living free. A seventh, church discipline, is struck out and marked: another book.](/courses/book-writing-and-self-publishing/six-chapters-one-promise.svg "A good chapter can be in the wrong book. (Illustrative example.)")
+
 ### The book proposal
 Traditional publishers usually ask for a proposal before they will read a whole non-fiction manuscript. Even if you self-publish, writing one sharpens your thinking. A typical non-fiction proposal includes:
 
@@ -187,6 +218,40 @@ Before: "This book is about forgiveness. It is very important for Christians to 
 
 After: "Every week, young women sit in my office carrying wounds from the people who should have loved them most: a father who left, a mother who compared, a sister who betrayed. Most have heard sermons on forgiveness. Few have been shown how. *Free Indeed* is a six-chapter guide that takes them, step by step, from the wound to the freedom Christ offers, with honest stories shared with permission and a practical exercise after every chapter." (Illustrative example.)
 
+### A finished one-page proposal, taken apart
+A full proposal has many parts, but everything depends on the first page. Here is a complete one. (Illustrative example: the author, the book and the figures are invented.)
+
+> **KEEP THE SHOP OPEN**\
+> *A widow's first year in her husband's business*\
+> Practical guide · 140 pages · 12 short chapters
+>
+> On the ninth day after her husband was buried, a woman I shall call Rakiya unlocked his spare-parts shop in Jos and found eleven men waiting. Four had come to greet her. Seven said that he owed them money. She did not know which of them were telling the truth.
+>
+> I have sat with sixty-three women in that first year. I am an accountant, and I was the fourth.
+>
+> *Keep the Shop Open* takes a woman from the week of the funeral to her first set of accounts. It does not begin with theory. Chapter 1 is called "Say Nothing, Sign Nothing". Chapter 2 tells her how to count what is on the shelves. By chapter 6 she will know who really owed whom. By chapter 12 she will be able to decide, with figures in front of her, whether to keep the shop or sell it. Every chapter ends with one job for that week, and one psalm.
+>
+> There are good books for widows on grief, and good books for traders on accounts. I have not found one written for a woman who needs both on the same morning.
+>
+> **Who will buy it:** widows, and those who love them. I have asked nine churches and two traders' associations, and they have between them asked for 340 copies to give away.
+>
+> **What is ready:** chapters 1 to 4, tested with eleven women, whose corrections are in the text. The rest can be finished by 30 September.
+>
+> **What needs an expert:** chapter 5, on inheritance, will be read by a lawyer before it goes any further.
+>
+> *Ladi Pam, Jos. ACA. Widow.*
+
+**How it works, part by part:**
+
+1. **The title is a sentence that somebody might say to her.** The subtitle says exactly what the book is.
+2. **It opens on the ninth day,** with a door and eleven men. We have not been told that the need is great. We are standing in it.
+3. **The author's right to speak takes nine words:** "I am an accountant, and I was the fourth."
+4. **The chapters move.** Four are named, and each does something. We can feel the year going by.
+5. **It is fair to other books,** and shows the gap between them.
+6. **The figures are small and can be checked:** sixty-three women, eleven testers, 340 copies. She does not say "millions of widows".
+7. **It admits what it lacks.** One chapter needs a lawyer. An editor trusts the rest more because of that line.
+8. **The last line is a biography in four words.**
+
 ### Common mistakes
 - Outlining topics rather than what each chapter will achieve.
 - Including chapters that do not serve the book promise.
@@ -195,7 +260,19 @@ After: "Every week, young women sit in my office carrying wounds from the people
 - Overstating your platform or audience.
 
 ### Try it
-Create a chapter outline for your book with a one-sentence summary for each chapter. Then write a one-page overview for a proposal, opening with the reader's need.
+**1. Spot it.** Which chapter summary tells the reader what she will be able to do? (a) "Chapter 4: Budgeting." (b) "Chapter 4: By the end, you will know what is left on the 20th of the month, and why." (c) "Chapter 4 looks at various aspects of budgeting."
+
+**2. Fix it.** "There is no other book like mine." An editor has just stopped reading. Write a sentence about two books that *are* like yours.
+
+**3. Write it.** Write one sentence for each chapter of your book, and read them aloud in order. Do they tell a story, or do they only make a list?
+
+:::answers Try first, then open the answers
+1. (b). It has a date in it, and we could test it. (a) is a label for a drawer. (c) uses more words to say less.
+2. One good answer: "Readers who liked [a known book on family money] will find the same plain speaking here, written for people who are paid by the day and not by the month." Name real books, and be fair to them. It shows that you know the shelf on which yours will stand.
+3. Look for *so*, *but* and *therefore* between the sentences. If you can put only *and*, move the chapters about until one leads to the next.
+:::
+
+**For your project:** Write your chapter outline and your one-page overview. Take out any chapter that does not serve the promise.
 
 ### Key takeaways
 - Brainstorm, group, order, summarise and check each chapter against the promise.
@@ -204,54 +281,54 @@ Create a chapter outline for your book with a one-sentence summary for each chap
 - Count the cost before building: a proposal tests the book before years are spent on it.
 
 ### Quiz
-? What is a book promise?
-- A contract between author and publisher
-- The price printed on the back cover
-* A one-sentence statement of what the book will do for a specific reader
-- A prayer at the start of the book
-> The book promise states purpose, reader and change in one sentence and guides what is included.
-? According to the lesson, what does a book need most in a world with many books on the same subject?
-* A clear reason to exist for a particular reader
-- To be the first book ever written on that subject
-- To be longer than the others
-- An endorsement from a famous minister
-> You need not be first, but you must serve a particular reader in a fitting way.
-? A message would fill only about twenty pages. What form may serve readers best?
-- A full-length book with padding
-- A three-volume series
-- A novel
+? "This book will teach readers about prayer." What does it still need to be a promise?
+- A verse from the Bible about prayer
+* A reader, and what will change for her
+- The number of chapters that it will have
+- A longer description of prayer
+> A promise says who is helped, to do what, and how.
+? Everything you have to say fills twenty pages. What should you make?
+- A 150-page book, with many blank pages for notes
+- A 200-page book in larger type
 * A booklet
-> A short message is often better served by a booklet that costs less and respects the reader's time.
-? Which form suits a campus fellowship that will study a subject weekly in groups?
-- A memoir
-* A session-based study workbook with discussion questions
-- A biography
-- A collection of poems
-> A group study workbook matches how the readers will actually use the book.
-? How should an author decide the likely length of a book?
-- Always aim for exactly 300 pages
-* Compare with books of the same kind that the readers already buy
-- Write as much as possible
-- Let the printer decide
-> Comparable books show what readers in that category expect.
-? Which chapter summary is most useful in an outline?
-- Chapter 2: Forgiveness
-- Chapter 2: Some thoughts
-- Chapter 2: Various points
-* Chapter 2: Forgiveness is not pretending, excusing or instant trust
-> A summary that states what the reader will understand is far more useful than a topic.
-? What do traditional publishers usually want first for a non-fiction book?
-* A book proposal with sample chapters
-- The printed book
-- Only the cover design
-- A sermon recording
-> Non-fiction is often contracted on the strength of a proposal and sample chapters.
-? What is the purpose of listing comparable titles in a proposal?
-- To prove that no similar book exists
-- To criticise other authors
-* To show the market for the book and how it differs from similar books
-- To increase the word count
-> Comparable titles show that readers buy such books and how yours offers something distinct.
+- Nothing, until you have more to say
+> Choose the container that fits the message.
+? A reader profile shows that your readers meet every week in groups. Which form suits them?
+* A workbook with sessions and questions
+- A reference book with a full index
+- A long novel about a group of friends
+- A single essay without any chapters
+> Match the form to how the reader will use it.
+? Which chapter summary would help an editor most?
+- "Chapter 3 is about trust."
+- "Chapter 3: Trust, Hope and Other Important Matters"
+- "Chapter 3 will explore the theme of trust in more depth."
+* "Chapter 3: forgiving him does not mean lending to him again."
+> It says what the reader will understand by the end.
+? You have a fine chapter on tithing in a book for couples who have just lost a baby. What should you do with it?
+- Move it to the end, where fewer people will see it
+- Keep it, since it is well written
+- Shorten it, so that it does less harm
+* Take it out
+> A chapter that does not serve the promise belongs in another book.
+? In a proposal, you say that your book has "no competition". What will an editor think?
+- That you have found a gold mine
+* That you have not looked
+- That the subject must be too difficult for others
+- That she should offer you an advance at once
+> Name three to five similar books, and say fairly how yours differs.
+? In "Keep the Shop Open", why does the author say that chapter 5 must be read by a lawyer?
+* To be honest about what she cannot vouch for
+- To make the proposal look longer
+- To suggest that widows usually need to go to court
+- To excuse the chapter for being late
+> Admitting a gap makes the rest more believable.
+? Which opening for an overview draws an editor in?
+- "I have always had a passion for helping people."
+- "This proposal is submitted for your kind consideration."
+* "On the ninth day after the burial, she unlocked the shop."
+- "Widowhood is a serious issue in our society today."
+> It puts us inside the reader's need before anything is explained.
 
 # Writing the manuscript | Habits, chapters, and the parts around the text.
 ## The writing habit | Proverbs 6:6-8; Nehemiah 6:3; Galatians 6:9
@@ -269,6 +346,8 @@ Break the book into manageable pieces. Suppose your book will be about 40,000 wo
 (Illustrative example.)
 
 Choose a pace you can sustain alongside work, ministry and family. A modest target met every week beats an ambitious one abandoned after a month.
+
+![A line graph of three writers going towards 40,000 words. At 1,000 words four times a week the line reaches it in week 10. At 500 words five times a week, in week 16. At 300 words five times a week, in week 27.](/courses/book-writing-and-self-publishing/three-ways-to-forty-thousand.svg "The slow line gets there too. The one that stops does not.")
 
 ### Setting up your sessions
 - **Time:** the same time each day where possible, such as early morning before the household wakes, or after the evening meal.
@@ -304,7 +383,19 @@ Most Christian authors write while pastoring, teaching, running a business or ra
 - Telling nobody about the goal, so nobody helps you keep it.
 
 ### Try it
-Calculate your book's estimated length, choose a sustainable weekly target, and set a date for a finished first draft. Write your schedule on a single page and keep a log for the next two weeks.
+**1. Spot it.** Two writers each have six free hours this week. Ada plans to use all six on Saturday. Ben will write for an hour on six mornings. Who is more likely to have a book by next year? Why?
+
+**2. Fix it.** "I will write 2,000 words every day until it is finished." The writer has a job, three children and a generator that works on Tuesdays. Make him a plan that he will still be keeping in March.
+
+**3. Write it.** Write for twenty minutes now, on any chapter. Do not go back. Count the words. That is your true speed.
+
+:::answers Try first, then open the answers
+1. Usually Ben. If one of his mornings is lost, he has five left. If Ada's Saturday is taken by a funeral, a fortnight will have passed, and she will spend the first hour finding out where she was.
+2. One good answer: "300 words, five mornings, before six o'clock. A notebook for the days without light. Sunday off." That is 1,500 words a week, and a book of 40,000 words in about 27 weeks.
+3. Multiply by the number of sessions that you can really promise. Then look at a calendar and find the week when the draft will be finished. Write it down where someone else can see it.
+:::
+
+**For your project:** Fill in your plan: words, sessions, weeks, and the name of the person who will ask you about it.
 
 ### Key takeaways
 - Books are finished by steady, ordinary sessions.
@@ -359,6 +450,8 @@ After: "Chapter 3: When Heaven Seems Silent. For three years Mama Nkechi prayed 
 
 The rewrite opens with a person, a place and suspense, then names the reader's need.
 
+![The rewritten chapter opening with four parts marked. For three years Mama Nkechi prayed for her son in prison: 1 a person. On her knees on the cold floor of the church at Onitsha: 2 a place. Then, one Thursday in March, a letter came: 3 suspense. If you have ever prayed and heard only silence, this chapter is for you: 4 the reader.](/courses/book-writing-and-self-publishing/mama-nkechi-marked.svg "The subject of the chapter is prayer, and the word that catches us is Thursday. (Illustrative example.)")
+
 ### Using Scripture in chapters
 In Christian books, Scripture should carry weight, not decorate. Quote the verse that actually makes your point, give its context briefly, and explain how it applies. A chapter built on two or three well-explained passages usually teaches more than one that lists twenty references in brackets. Always check the wording against the version you name.
 
@@ -370,7 +463,19 @@ In Christian books, Scripture should carry weight, not decorate. Quote the verse
 - Making every chapter follow an identical, predictable pattern.
 
 ### Try it
-Write the opening 300 words of one chapter of your book using a story, question, surprising statement or scene. Then write a one-paragraph ending that applies the chapter and bridges to the next.
+**1. Spot it.** Read these two chapter endings. After which would you turn the page? (a) "In conclusion, we have seen that saving is important." (b) "She had saved for eleven months. She had not told her husband. That is the next chapter."
+
+**2. Fix it.** "Chapter 5: Hospitality. Hospitality is defined as the friendly reception of guests." Open it at a door.
+
+**3. Write it.** Take a chapter that you have drafted. Write its one point in the margin, in ten words. Cross out any story that does not lead there.
+
+:::answers Try first, then open the answers
+1. (b). It leaves a door open, and through it we can hear a quarrel coming. (a) has locked up and gone home.
+2. One good answer: "They came at ten at night, five of them, and there were two eggs." (Illustrative example.) The definition can come later, if anybody still wants it.
+3. It hurts to cross out a good story. Put it in the parking document. A story that is waiting there will sometimes turn out to be the opening of another chapter.
+:::
+
+**For your project:** Draft your sample chapter with a hook, a point, two to four steps and a close. Do not tidy it yet.
 
 ### Key takeaways
 - A useful chapter shape: hook, point, teaching, application, close.
@@ -432,6 +537,48 @@ ISBN: [13-digit number from the National Library of Nigeria]
 First edition 2027"
 (Illustrative example.)
 
+### A whole preface: *The History of the Yorubas*
+The Reverend Samuel Johnson was a pastor at Oyo. For more than twenty years he collected the history of his people from those who had seen it. This is his whole preface. (Samuel Johnson, *The History of the Yorubas*, 1921; public domain. "Natives" was then the ordinary word for people born in a place.)
+
+> What led to this production was not a burning desire of the author to appear in print – as all who are well acquainted with him will readily admit – but a purely patriotic motive, that the history of our fatherland might not be lost in oblivion, especially as our old sires are fast dying out.
+>
+> Educated natives of Yoruba are well acquainted with the history of England and with that of Rome and Greece, but of the history of their own country they know nothing whatever! This reproach it is one of the author's objects to remove.
+>
+> Whilst the author could claim to be a pioneer in an untrodden field, he can by no means pretend to have exhausted the subject; but he hopes by this to stimulate among his more favoured brethren the spirit of patriotism and enquiry into the histories of the less known parts of the country. It may be that oral records are preserved in them which are handed down from father to son, as in the case of the better known Royal bards in the Metropolis, such records though imperfect should surely not be under-rated.
+>
+> In the perusal of this feeble attempt, the author craves the forbearance of his readers; he deprecates the spirit of tribal feelings and petty jealousies now rife among us. In recording events of what transpired, good or bad, failures and successes, among the various tribes, he has endeavoured to avoid whatever would cause needless offence to anyone, or irritate the feelings of those specially interested in the narratives, provided only that the cause of truth, and of public benefit be faithfully served.
+>
+> With respect to the ancient and mythological period he has stated the facts as they are given by the bards, and with respect to the History of comparatively recent dates, viz., from the time of King Abiodun downwards, from eye-witnesses of the events which they narrate, or from those who have actually taken part in them. He has thus endeavoured to present a reliable record of events.
+>
+> He is greatly indebted especially to the honoured David Kukomi, the patriarch of the Ibadan Church, (the now sainted father of the Rev. R. S. Oyebode). Kukomi was a young man in the days of King Abiodun, and it was his fortune (or misfortune) to take part in the wars and other national movements of the period as a common soldier, and was thus able to give a clear and reliable account of the sayings, persons, and events of those stirring times, being a cool man of judgment, observant, and remarkably intelligent.
+>
+> Also to Josiah Oni, an intrepid trader in those days, an active and intelligent observer who was well acquainted with almost every part of the country, and took part in some of the most stirring events of a later period.
+>
+> And last though not least to his highness the venerable Lagunju, the renowned Timi of Ede, so well known all over the country as a gifted and trusty historian of the Yoruba Country.
+>
+> And to others also who are not here mentioned by name.
+>
+> The histories of all nations present many phases and divers features, which are brought out by various writers in the lines in which each is interested; the same method we hope will be pursued by writers in this country until we become possessed of a fuller History of the Yorubas.
+>
+> S. Johnson. Oyo, 1897.
+
+**Read it again as an author:**
+
+1. **The first sentence gives the reason for the book,** and the second half of it gives the hurry: "our old sires are fast dying out".
+2. **He names the gap.** They know the kings of England, and not their own.
+3. **He does not claim too much.** He is a pioneer who has not "exhausted the subject".
+4. **He tells you how far to trust him.** For ancient times he had the bards. For recent times he had eye-witnesses. A careful reader now knows how to read every chapter.
+5. **He says how he handled quarrels:** no needless offence, "provided only that the cause of truth... be faithfully served".
+6. **He thanks his sources by name,** and says what each man had seen.
+7. **He ends by inviting others to do better.**
+
+### And then the manuscript was lost
+The book is dated 1897. It was printed in 1921. A second preface, by his brother, Dr Obadiah Johnson, explains why.
+
+![A time line. 1897: Samuel Johnson signs his preface at Oyo. 1899: the manuscript is sent to a publisher in England. 1900: the publisher says that it cannot be found. 1901: Samuel Johnson dies. Many years follow. His brother writes the book again from notes and rough copies. January 1916: the new manuscript leaves Lagos on the ship Appam, which is captured at sea. Nearly two years later it reaches the printers, but paper is too dear because of the war. 1921: the book is published.](/courses/book-writing-and-self-publishing/the-journey-of-a-manuscript.svg "Twenty-four years from the preface to the book.")
+
+He rewrote "the whole history anew, from the copious notes and rough copies left behind by the author". There are two lessons for you in this. **Keep your notes.** They saved the book. And **never let the only good copy leave your hands.** You can do in one minute, on a phone, what would have saved Obadiah Johnson fifteen years.
+
 ### Common mistakes
 - Forgetting to record sources while writing, then failing to find them later.
 - Quoting song lyrics or long passages without permission.
@@ -440,7 +587,19 @@ First edition 2027"
 - Adding front and back matter that serves the author's pride rather than the reader.
 
 ### Try it
-List the front and back matter your book needs, with a reason for each. Draft your copyright page. Start a research file with at least ten entries for facts or quotations already in your draft.
+**1. Spot it.** Who writes each one? (a) the foreword (b) the preface (c) the endorsement on the back cover.
+
+**2. Fix it.** "My friend is a bishop. I'll write a nice foreword and put his name on it. He won't mind." What do you do instead?
+
+**3. Write it.** Write the first 60 words of your own preface: what led to this book? Leave out "I was inspired to".
+
+:::answers Try first, then open the answers
+1. (a) somebody else, usually better known than the author; (b) the author; (c) somebody who has really read the book. If you write (a) or (c) yourself under another person's name, you have borne false witness on your own cover.
+2. Send him the manuscript, and ask. If he is busy, offer him a page of facts that may help him: what the book is, who it is for, why you thought of him. He may ask you for a draft. Then every word must be his before it is printed.
+3. Look at how Johnson does it: "that the history of our fatherland might not be lost." One reason, one danger, and the old men are dying. What will be lost if *you* do not write?
+:::
+
+**For your project:** Draft your title page and copyright page. Begin a permissions list, even if it is empty.
 
 ### Key takeaways
 - Front matter introduces and identifies the book; back matter supports the reader.
@@ -449,54 +608,54 @@ List the front and back matter your book needs, with a reason for each. Draft yo
 - Endorsements and forewords must be honest and genuinely written by those named.
 
 ### Quiz
-? According to the lesson, what most often stops books being finished?
-- Lack of talent
-- Lack of a publisher
-- Lack of an editor
-* Irregular writing
-> Most unfinished books are stopped by irregular sessions, not lack of ability.
-? What is the best approach to a first draft?
-- Perfect each chapter before starting the next
-- Start with the index
-* Write forward and leave notes for things to check later
-- Write only when inspired
-> A first draft gets the material down; revision comes later.
-? Why does the lesson suggest keeping a progress log?
-- To report to the publisher daily
-* To encourage you and show honestly whether you keep your rhythm
-- To count punctuation marks
-- To replace backing up your work
-> A log makes progress visible and keeps the writer accountable.
-? Which chapter opening is likely to draw readers in?
-* "For three years Mama Nkechi prayed for her son in prison."
-- "In this chapter we will discuss prayer."
-- "Prayer is an important topic."
-- "This chapter is about several aspects of prayer."
-> A person, a place and suspense create interest; an announcement does not.
-? What makes an illustration effective?
-- It is always about the author
-- It is as long as possible
-* It is relevant, concrete, honest and connected to the point
-- It is always a joke
-> Effective illustrations shed light on the point and are truthful.
-? Which item belongs on the copyright page?
-* The ISBN and the Bible version credit
-- The dedication
-- The index
-- The discussion questions
-> The copyright page carries legal and identifying information, including ISBN and permissions.
-? What should an author do from the start of writing?
-- Wait until the end to find sources
-- Avoid all facts
-- Rely on memory for quotations
-* Record the source of every fact and quotation in a research file
-> Recording sources as you go prevents lost references and errors.
-? An author wants to quote several lines of a modern worship song. What should they do?
-- Quote it freely, since it is a Christian song
-* Seek permission from the copyright holder and credit it
-- Change a few words and claim it as their own
-- Quote it without credit
-> Song lyrics are protected by copyright, even when short, and need permission.
+? At 500 words a session, five sessions a week, how long will a draft of 40,000 words take?
+- 40 weeks
+* 16 weeks
+- 8 weeks
+- 27 weeks
+> That is 2,500 words a week, and 40,000 divided by 2,500 is 16.
+? A writer has polished chapter 1 for five months and has no chapter 2. What would you tell her?
+- To begin again with a different subject
+- To polish it for one more month and then show it to someone
+* To write forward, and leave chapter 1 alone
+- To hire an editor for chapter 1 before she goes on
+> A first draft gets the material down; the polishing comes later.
+? You need a date that you cannot remember, in the middle of a good morning's writing. What should you do?
+- Guess, and hope that somebody will notice
+- Stop, and look for it until you find it
+- Leave the whole paragraph out
+* Write [check date], and go on
+> Square brackets hold the place without breaking the session.
+? "In this chapter we will look at what the Bible says about work." What is weak about this opening?
+* It announces, when it could begin
+- It mentions the Bible too early
+- It should say "I" and not "we"
+- It ought to give the number of verses that will be discussed
+> Open with a person, a question or a scene, and the reader will find the subject.
+? A chapter quotes twenty-three verses in brackets and explains none of them. What would serve the reader better?
+- The same verses, printed out in full
+- No Scripture at all, so that the prose can flow
+- Forty verses, for completeness
+* Two or three passages, opened properly
+> Scripture should carry weight, and not decorate.
+? What does Samuel Johnson tell readers about his sources for ancient times?
+- That he found them in English books
+* That he had them from the bards
+- That he saw the events himself
+- That he would rather not say where they came from
+> He says what each part of the history rests on, so we know how far to trust it.
+? The publisher lost Johnson's manuscript. What made it possible to write the book again?
+- Money that the publisher paid to the family
+- A second copy which the publisher had kept
+* The author's notes and rough drafts
+- The memory of his readers in Ibadan
+> Keep everything, and keep copies in more than one place.
+? You want to print two lines of a living songwriter's chorus at the head of a chapter. What must you do first?
+* Get permission
+- Nothing, since two lines are always free to use
+- Change a word, so that it is not a quotation
+- Print her name in capitals under the lines
+> Even a few lines of a lyric may need permission.
 
 # Revising and editing | From rough draft to professional manuscript.
 ## Revising in layers | Jeremiah 36:28-32; Ecclesiastes 12:9-10
@@ -539,6 +698,8 @@ After resting her draft, Pastor Chukwu wrote this plan (Illustrative example.):
 5. Rewrite the opening of every chapter that begins with a definition.
 6. Check all 112 Scripture references against the KJV.
 
+![Two rows of numbered blocks. In the draft there are seven chapters. Chapter 2, what forgiveness is not, moves to the front. Chapter 7, church discipline, is taken out. The second row shows six chapters in the new order: 2, 1, 3, 4, 5, 6.](/courses/book-writing-and-self-publishing/one-out-and-one-moved.svg "She has not touched a sentence yet, and it is already a better book. (Illustrative example.)")
+
 ### Checking theology and sensitive content
 For Christian teaching books, ask a mature, theologically trained reader, such as a pastor or Bible college lecturer, to read for doctrine during revision. Ask them to mark anything unclear, overstated or out of context. If the book includes medical, legal or financial advice, ask a qualified professional to check those sections too. Errors in these areas can harm readers, not just embarrass the author.
 
@@ -553,7 +714,19 @@ Read key passages aloud, especially chapter openings, closings and any prayers o
 - Making changes without a written plan, and losing track.
 
 ### Try it
-Take your draft or a long piece you have written. Read it quickly in one or two sittings and write a revision plan of at least six numbered changes, ordered from largest to smallest.
+**1. Spot it.** Put these jobs in order: (a) change "utilise" to "use"; (b) take out chapter 7; (c) move the chapter on doubt before the chapter on prayer; (d) check John 11:35.
+
+**2. Fix it.** You have a beautiful chapter that took six weeks. Two readers have asked what it is doing there. What will you do with it?
+
+**3. Write it.** Read your whole draft, or your sample chapter, in one sitting with your pen lying on the table. When you have finished, write down three things that you remember.
+
+:::answers Try first, then open the answers
+1. (b), (c), (a), (d). First the book, then the order, then the words, then the facts. You may be spared (a) altogether if it happens to be in chapter 7.
+2. Take it out and save it under its own name. The six weeks were not wasted, since you now know what your book is not about. Many second books begin in this way.
+3. Your reader will remember those three things too, or fewer. If your promise is not among them, that is the first line of your revision plan.
+:::
+
+**For your project:** Write a revision plan with at least five numbered jobs, the largest first. Do them in that order.
 
 ### Key takeaways
 - Revision is how good books are made; rest before you revise.
@@ -604,6 +777,8 @@ Many self-publishing authors cannot afford every stage. If you must choose, a go
 ### Worked example: acting on beta readers
 Mr Adekunle's eight beta readers for his stewardship workbook reported: five found Session 4 on investment confusing; six said the weekly tasks were the most helpful part; three wanted more examples for students without income. He rewrote Session 4 with a simpler explanation and a worked example, kept the tasks, and added a box in each session titled "If you don't have an income yet". (Illustrative example.)
 
+![A grid of eight beta readers and three findings. Session 4 is confusing: five of the eight. The weekly tasks helped most: six. More examples for people with no income: three.](/courses/book-writing-and-self-publishing/eight-readers-three-messages.svg "One voice is a taste. Five are a message. (Illustrative example.)")
+
 ### Paying for editing fairly
 Editing is skilled work. Agree the fee before work begins, pay on time, and do not ask an editor to do extra rounds or extra chapters without discussing payment. If a friend or church member edits for free, still give a clear brief and a reasonable deadline, and acknowledge their help in the book. Fair treatment of editors is part of the integrity of the whole project.
 
@@ -618,7 +793,19 @@ Thank every beta reader personally, tell them what you changed because of their 
 - Responding defensively to an editor's comments.
 
 ### Try it
-Write a beta reader brief: who you will ask (by type, not name), the five questions you will ask, and the deadline. Then draft an email requesting a sample edit from an editor, stating your book's form, length, level of edit needed and timeline.
+**1. Spot it.** Which comment is most useful to you? (a) "I loved it!" (b) "I put it down on page 40 and didn't pick it up for a week." (c) "You should write about angels."
+
+**2. Fix it.** "Please read my book and tell me what you think." Write three questions that will bring you something better.
+
+**3. Write it.** Choose five possible beta readers. Beside each, write why they are like your reader. Cross out anyone who will be afraid to hurt you.
+
+:::answers Try first, then open the answers
+1. (b). Go and read page 39. (a) is pleasant. (c) describes a book that he would like to write himself.
+2. One good set: "Where did you stop, and what were you doing when you stopped?" "What did you tell somebody else about it?" "Which page would you tear out and keep?"
+3. If only two names are left, ask those two to suggest a stranger each. Strangers have nothing to lose.
+:::
+
+**For your project:** Give your sample chapter to at least three readers, with your questions. Write down the patterns, and one thing that you decided not to change, with the reason.
 
 ### Key takeaways
 - Beta readers show how real readers experience the book; look for patterns.
@@ -664,6 +851,8 @@ A print book, an ebook and an audiobook use the same text differently:
 
 If you plan several formats, write cross-references as "in Chapter 4" rather than "on page 87".
 
+![Three bars showing where the same paragraph comes in the same book. In print, it is on page 87 of 160. On a phone, it is screen 214 of 390. On a phone with large letters, screen 341 of 620.](/courses/book-writing-and-self-publishing/where-is-page-87.svg "“See page 87” means nothing to two of these three readers. “See chapter 4” helps them all. (Illustrative example.)")
+
 ### Worked example: tidying a manuscript
 Mrs Bello's manuscript had chapter titles in five different font sizes, made by hand, and indents made with spaces. Before sending it to the designer, she applied Heading 1 to every chapter title, removed all manual indents and used the paragraph setting, replaced 23 references to page numbers with chapter references, and listed her 14 photographs with captions and the names of the people who took them. The designer finished the layout a week faster than quoted. (Illustrative example.)
 
@@ -692,7 +881,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Sending images embedded at low resolution in a Word file.
 
 ### Try it
-Format one chapter of your book using heading styles and correct paragraph settings. Remove manual spacing. Replace any page-number cross-references. Then complete the eight-point final checklist for that chapter.
+**1. Spot it.** Find four things that will cause trouble: a chapter title made by pressing "bold" and choosing size 18; "see page 87"; "[find out who said this]"; a file called *book FINAL final2 NEW.docx*.
+
+**2. Fix it.** Rename that file so that you will know what it is in three years.
+
+**3. Write it.** Write the back-cover description of your book in 120 to 180 words. Read it to someone, and stop after two sentences. Do they want the rest?
+
+:::answers Try first, then open the answers
+1. The title has no style, so an ebook will not find it for the contents list. Page 87 will be somewhere else on every phone. The bracket will be printed one day, and people will photograph it. And nobody, including you, will know which file is the last one.
+2. One good answer: *KeepTheShopOpen_manuscript_2027-03-14.docx*. Name, stage, date. Put the year first, and the files will stand in the right order by themselves.
+3. If they said "Go on", stop polishing. If they were polite, look at your second sentence. The reader's trouble should be there.
+:::
+
+**For your project:** Go through the eight final checks with your sample chapter. Tick them on paper, and not in your head.
 
 ### Key takeaways
 - The final manuscript is the master copy for every edition.
@@ -701,54 +902,54 @@ Format one chapter of your book using heading styles and correct paragraph setti
 - Keep one master version, and after layout, change text only through proof corrections.
 
 ### Quiz
-? Why should an author rest before revising a draft?
-- Publishers require a waiting period
-* Distance helps them read it as a stranger would
-- The draft improves on its own
-- Resting replaces the need for revision
-> Time away makes it easier to see the draft as readers will.
-? Which revision layer should come first?
-- Checking every comma
-- Choosing the font
-- Proofreading the page numbers
-* Asking whether the whole book keeps its promise
-> Large decisions about the whole book come before sentence-level polish.
-? What is a revision plan?
-* A numbered list of changes, ordered from largest to smallest
-- A list of the author's favourite chapters
-- A schedule for printing
-- A publisher's contract
-> The plan turns notes into an ordered sequence of changes.
-? Who should most beta readers be?
-- The author's closest relatives
-- Professional editors only
-* People who match the book's intended readership
-- People who never read books
-> Beta readers show how real members of the readership experience the book.
-? Five of eight beta readers find one chapter confusing. What should the author do?
-- Ignore it, since three readers did not complain
-- Remove all beta reader comments
-- Add more technical terms
-* Treat it as a pattern and revise the chapter
-> When many readers report the same problem, it is a pattern worth acting on.
-? If a self-publishing author can afford only limited editing, what does the lesson suggest prioritising?
-- A cover designer only
-- A marketing campaign
-* A good copy-edit and a separate proofread
-- A foreword from a famous person
-> These protect readers from the most visible errors.
-? Why should headings be formatted with styles rather than by hand?
-- Styles are required by law
-* Styles keep formatting consistent and make conversion to ebook easier
-- Hand formatting is always invisible
-- Styles make the book longer
-> Heading styles give the designer and ebook converter a clear structure.
-? Why should an author avoid "see page 87" in a book that will also be an ebook?
-* Ebook pages change with screen size, so page numbers do not match
-- Page 87 may contain an image
-- Readers dislike numbers
-- Page references are illegal
-> Chapter references work across print, ebook and audio formats.
+? The draft was finished last night. When should revision begin?
+- When the cover has been designed
+* After at least a fortnight
+- As soon as a publisher has agreed to take it
+- This morning, while it is warm
+> Distance lets you read it as a stranger would.
+? Which job belongs to the first layer of revision?
+- Rewriting dull chapter openings
+- Changing passive verbs to active ones
+- Checking the spelling of names
+* Asking whether the book keeps its promise
+> Work from the whole book down to the sentence.
+? Five of eight beta readers were lost in session 4. One disliked the title of session 6. What should you do?
+- Find eight more readers and take an average of all sixteen
+- Change neither, since you know the subject best
+* Rewrite session 4, and think about session 6
+- Change both, because every reader matters equally
+> Look for patterns: one is a taste, and five are a message.
+? You can afford only two kinds of editing. Which does this course suggest?
+* A copy-edit, and a proofread by another person
+- A proofread before the layout, and another by yourself
+- Two structural edits by two different people
+- Whatever your cousin, who teaches English, offers to do
+> These protect the reader from the most visible errors; ask a sound reader to check doctrine too.
+? An editor's comments fill every page. You feel sick. What is the wisest first step?
+- Accept them all, and send the file back tonight
+- Reply to each comment while you remember it
+* Read them once, and rest for a day
+- Ask for a different editor who understands your style
+> "Faithful are the wounds of a friend" (Proverbs 27:6), but they still sting.
+? Why should chapter titles be given a heading style, and not made large by hand?
+- Styles use less ink
+* So that ebooks and contents lists can find them
+- Because hand-made headings are against the law
+- Printers charge more for bold type
+> Styles let one manuscript become print, ebook and more.
+? "See page 142" appears eleven times. The book will also be an ebook. What should you change it to?
+* "See chapter 6"
+- "See the page with the picture"
+- "See above"
+- "See page 142 of the printed book"
+> Page numbers move with the size of the screen; chapters do not.
+? The layout has been made, and you want to rewrite a paragraph in chapter 2. What is the proper way?
+- Leave it, because nothing may be altered after layout
+- Change your own file, and say nothing
+- Send the designer a completely new manuscript
+* Mark it as a proof correction for the designer
+> Keep your file and the designer's file from drifting apart.
 
 # Publishing routes and production | Choosing a route, and preparing ISBN, design and files.
 ## Traditional, hybrid and self-publishing | Luke 14:28-30; Proverbs 14:15; Proverbs 22:3
@@ -789,6 +990,8 @@ Self-publishing requires money and time. List every cost before you begin: editi
 ### Worked example: comparing two offers
 Mr Emeka Obi received two offers for his devotional. Company A asked for a large single payment for "full publishing", promising worldwide distribution and a "bestseller campaign", with no details and a ten-year contract on all rights. Company B, a small Christian press, offered a copy-edit, proofread, cover, layout and ISBN at itemised prices, printing quoted separately per copy, a contract for print rights only, and the files returned to him on request. He asked to speak to two of Company B's authors and chose B. (Illustrative example.)
 
+![A grid of six questions put to two companies. What exactly do you provide? A no, B yes. Is every price listed? A no, B yes. Which rights, and for how long? A all rights for ten years, B print only. Will the files come back to me? A no answer, B yes. May I speak to your authors? A no answer, B yes. What did they promise? A a bestseller, B a book.](/courses/book-writing-and-self-publishing/company-a-and-company-b.svg "He did not need to be clever. He needed only to ask. (Illustrative example.)")
+
 ### Submitting to a traditional publisher
 If you approach a traditional publisher, follow its submission guidelines exactly. Send only what it asks for, address the right person, and be patient: replies can take months. Submitting to several publishers at once is common, but say so if a publisher's guidelines ask. Rejection is normal and often says more about a publisher's list than the quality of your work.
 
@@ -800,7 +1003,19 @@ If you approach a traditional publisher, follow its submission guidelines exactl
 - Assuming traditional publishing is the only "real" publishing.
 
 ### Try it
-List every cost of self-publishing your book with a realistic estimate from local suppliers. Then write the seven questions above as an email to a publisher or printing company you might use.
+**1. Spot it.** An email says: "Congratulations! Our board has selected your manuscript for global publication. Pay $1,900 before Friday to secure your slot." You have not sent them a manuscript. What have you learnt, and how many warnings can you count?
+
+**2. Fix it.** "The Author hereby assigns all rights in the Work, in all formats now known or hereafter invented, for the full term of copyright." What does this mean in plain words, and what would you ask for instead?
+
+**3. Write it.** Write the seven questions from this lesson as an email to a real publisher or press. Send it if you are ready to.
+
+:::answers Try first, then open the answers
+1. There are at least four: praise for something they have not read, a "slot", a deadline and a fee that is payable to be chosen. A publisher who believes in a book pays for it. Delete the message.
+2. In plain words: "It is ours, for ever, in every form, including those that do not exist yet." One good request: "Print rights only, in English, for five years. They return to me if the book goes out of print." Ask a lawyer or an experienced author to look at it before you sign.
+3. An honest press will answer all seven without being offended. Silence is an answer too.
+:::
+
+**For your project:** Choose your route, and write a paragraph saying why. List every cost that will be yours.
 
 ### Key takeaways
 - Traditional, self- and hybrid publishing differ in who pays, who controls and what is provided.
@@ -839,6 +1054,8 @@ Readers do judge books by their covers. A good cover:
 
 Use a professional designer if you possibly can. Give a clear brief: title, subtitle, author name, reader, category, comparable covers you admire, and anything to avoid.
 
+![A book cover laid flat, with six parts marked. Back cover on the left, spine in the middle, front cover on the right. 1, the title, readable from far away. 2, the author's name. 3, the spine, which must read from top to bottom. 4, the description, 120 to 180 words. 5, two or three sentences about the author. 6, the barcode with the ISBN.](/courses/book-writing-and-self-publishing/the-cover-laid-flat.svg "The printer needs all of it as one sheet, and cannot begin until he knows the thickness of the spine.")
+
 ### Interior design
 Interior layout (typesetting) makes the text comfortable to read:
 
@@ -859,7 +1076,19 @@ Interior layout (typesetting) makes the text comfortable to read:
 - Using tiny fonts and narrow margins to save pages.
 
 ### Try it
-Find out the current ISBN and legal deposit procedure from your national library's official website or office. Write a cover design brief for your book using the example as a model. Choose a trim size by measuring two comparable books.
+**1. Spot it.** You are bringing out a paperback, an ebook and, later, a corrected reprint with six spelling mistakes put right. How many ISBNs do you need?
+
+**2. Fix it.** A cover brief says: "Make it nice and attractive, with a dove, a globe, an open Bible, praying hands and my picture." What would you keep?
+
+**3. Write it.** Take a photograph of any cover you admire. Shrink it on your phone until it is the size of a thumbnail. What can you still read?
+
+:::answers Try first, then open the answers
+1. Two: one for the paperback, one for the ebook. A reprint with small corrections keeps its number. If you had rewritten a third of it, it would be a new edition with a number of its own. Check the present rules with the National Library.
+2. One thing. Ask what the reader should feel, and choose the picture that gives it. The photograph can go on the back. A cover with five symbols is a drawer that somebody has emptied on to a table.
+3. On most good covers you can still read the title, and see one shape. Do the same test with yours before you pay the designer.
+:::
+
+**For your project:** Write your cover brief and your production checklist, with a name, a cost and a date against every line. Put a question mark where you are guessing, and ask.
 
 ### Key takeaways
 - Each format and new edition needs its own ISBN; in Nigeria, the National Library issues them.
@@ -891,6 +1120,8 @@ Avoid printing far more copies than you can sell or give away. Many authors' hom
 
 Many Nigerian authors combine the two: offset printing for local churches and launches, POD for readers abroad. Check each platform's current terms, supported countries and payment methods.
 
+![A line graph of the cost of one copy against the number printed. Offset, with 300,000 naira to set up and 900 naira for each copy: 6,900 naira each for 50 copies, 3,900 for 100, 1,900 for 300, 1,500 for 500 and 1,200 for 1,000. Print-on-demand stays at 4,500 naira each. The lines cross at about 83 copies.](/courses/book-writing-and-self-publishing/the-price-of-one-copy.svg "Below about eighty copies, printing on demand is cheaper. Above that, the press is. Neither line tells you how many you can sell. (Illustrative figures.)")
+
 ### Ebooks
 Ebooks reach readers who cannot get or afford print copies, and cost little to distribute. The standard format is **EPUB**, which reflows text to fit any screen. Retail platforms include Amazon Kindle, Google Play Books, Apple Books and African platforms such as Okadabooks. Some authors also sell PDFs or ebooks directly through their own websites or Nigerian digital-sales platforms.
 
@@ -921,7 +1152,19 @@ Ask for quotations from at least two printers, with the same specifications: tri
 - Recording an audiobook in a noisy room.
 
 ### Try it
-Get printing quotes for 200, 500 and 1,000 copies of your book from a local press, and compare the cost per copy. Then list which formats you will publish (print, POD, ebook, audio) and give a reason for each.
+**1. Spot it.** A printer quotes ₦1,900 a copy for 200 copies and ₦1,250 a copy for 2,000. The second is cheaper. Is it?
+
+**2. Fix it.** "We'll skip the proof copy; the file looked fine on my laptop." Give the author two reasons to wait a week.
+
+**3. Write it.** Ring or write to two printers with exactly the same specification: size, pages, paper, cover, binding, quantity. Put the answers side by side.
+
+:::answers Try first, then open the answers
+1. For each copy, yes. But the first costs ₦380,000 and the second ₦2,500,000, and you must sell or give away ten times as many. The question is not "What does each copy cost?" but "How many will leave my house?" (Illustrative figures.)
+2. A laptop cannot show you that the spine is upside down, that the last page is missing, or that the black photograph has printed as a black square. A mistake in one copy costs a week, and in 2,000 copies it costs a year.
+3. If one of them is far cheaper, look at the paper and the binding. Ask to hold a book that he printed last year. Open it flat. Do the pages stay in?
+:::
+
+**For your project:** Choose your first print run, and defend the number in three sentences to someone who is good with money.
 
 ### Key takeaways
 - Offset printing suits planned local sales; print-on-demand suits international online sales.
@@ -930,54 +1173,54 @@ Get printing quotes for 200, 500 and 1,000 copies of your book from a local pres
 - Always check a proof copy before release.
 
 ### Quiz
-? In traditional publishing, who usually pays for editing, design and printing?
+? Who normally pays for production in traditional publishing?
+- The first hundred readers
 - The author
 - The bookshop
 * The publisher
-- The reader
-> Traditional publishers invest in production and recover costs from sales.
-? Which is a warning sign of a vanity press?
-* Pressure to pay large upfront fees for vague services
-- Itemised prices for each service
-- A contract limited to print rights
-- Willingness to let you speak to its authors
-> Vanity presses profit from authors' fees rather than book sales.
-? Who should normally own the copyright in a book?
-- The printer
-- The cover designer
-- The first bookshop to sell it
-* The author, unless they knowingly agree otherwise
-> Authors should keep copyright unless they make a clear, informed agreement to transfer it.
+> If you are asked to pay, it is another kind of publishing; it may be honest, but know what it is.
+? A company praises your book before reading it, and wants payment by Friday. What is this?
+- A chance that may not come again
+* A warning
+- A sign that your subject is popular
+- The usual way in which large publishers work
+> Early praise and hurry are two marks of a vanity press.
+? A contract takes "all rights, in all formats, for ten years". You wanted help with one paperback. What should you ask for?
+* Print rights only, for a shorter time
+- A higher number of free copies
+- The same contract, with your name in larger letters
+- A promise to sell at least a thousand copies
+> Give only the rights that they will use, and say when they come back.
 ? Who issues ISBNs in Nigeria?
+- Any registered printer in the state where you live
 - The Nigerian Copyright Commission
 * The National Library of Nigeria
-- Amazon
-- Any printing press
-> The National Library of Nigeria is the national ISBN agency.
-? A paperback and its ebook edition need how many ISBNs?
-- One for both
-* Two, one for each format
-- None
-- Three
-> Each format needs its own ISBN.
-? When does copyright in an original book arise under Nigerian law?
-- Only when it is registered with the government
-- Only when it is printed
-- Only after 1,000 copies are sold
-* Automatically, once the work is written down
-> Copyright arises automatically when an original work is fixed in writing.
-? What is the main advantage of print-on-demand?
-* Little upfront printing cost, with copies printed and shipped as ordered
-- The lowest cost per copy in large runs
-- It requires no cover design
-- It replaces the need for editing
-> POD prints and ships each copy as it is ordered.
-? Why should an author always check a proof copy?
-- To count the pages
-- Because the law requires it
-* Errors caught in a proof cost little to fix compared with errors in a full print run
-- To decide the title
-> A proof copy reveals colour, trimming and layout problems before they are multiplied.
+- The Corporate Affairs Commission
+> Each country has its own agency.
+? Your paperback is also coming out as an audiobook. What does the audiobook need?
+- The same ISBN, followed by the letter A
+- A new title, so that buyers are not confused
+* An ISBN of its own
+- No ISBN, because it has no pages
+> Each format is identified separately.
+? When does copyright in your book begin, under Nigerian law?
+- When it is registered with the Commission
+* When you have written it down
+- When the first copy has been sold
+- When the ISBN is printed on the back cover
+> It is automatic; the notification scheme is voluntary and can help as evidence.
+? Your title cannot be read when the cover is the size of a stamp. Why does this matter?
+* That is how most people will see it online
+- Small covers cost more to print than large ones do
+- Stamps are often used to advertise books
+- The National Library needs a small copy for its records
+> Test the cover as a thumbnail before you approve it.
+? Which reason for printing 5,000 copies is a poor one?
+- A group of schools has ordered 4,200
+- You have distributed 4,800 of the last edition
+- A ministry has paid for 5,000 to give away
+* Each copy will cost less
+> A low price for each is no saving if the boxes never leave your house.
 
 # Reaching readers | Pricing, distribution, launch and the long life of a book.
 ## Pricing and distribution | Proverbs 21:5; Proverbs 11:1; 2 Corinthians 8:21
@@ -1002,6 +1245,8 @@ A simple calculation for each sales channel:
 (Illustrative example: actual discounts, costs and royalties vary; get real figures from your printer and each outlet.)
 
 If a channel leaves you nothing, either raise the price, lower the cost or decide the channel is part of your ministry giving.
+
+![Two bars of 4,000 naira. Sold at church: printing 1,800, left for the author 2,200. Sold in a bookshop: the shop's discount 1,600, printing 1,800, left for the author 600.](/courses/book-writing-and-self-publishing/where-four-thousand-naira-goes.svg "The same book and the same price. Only the door is different. (Illustrative figures.)")
 
 ### Distribution channels
 - **Direct sales:** at churches, conferences, schools and your own events. You keep the most, but must handle stock and money.
@@ -1034,7 +1279,19 @@ Many readers live far from bookshops. Consider sending parcels through reliable 
 - Keeping no records of stock and money.
 
 ### Try it
-Calculate what you would receive per copy through three channels for your book, using real quotes where possible. Choose your two main channels and write a one-paragraph plan for each.
+**1. Spot it.** A shop wants 40 per cent. Your price is ₦3,000, and each copy costs you ₦1,900 to print. What is left for you?
+
+**2. Fix it.** "I gave the shop some copies. I think it was about thirty. The owner is a brother." Write the record that should exist.
+
+**3. Write it.** Work out your own price for two channels, using a real quotation from a printer.
+
+:::answers Try first, then open the answers
+1. The shop keeps ₦1,200 and pays you ₦1,800. The copy cost ₦1,900. You lose ₦100 on every sale, and the better it sells, the more you lose. Raise the price, lower the cost, or decide with your eyes open that it is a gift.
+2. One good record: "Received from A. Musa, 14 June 2027: 30 copies of *Keep the Shop Open*, cover price ₦3,500, 35% discount, sale or return. To be counted on 14 September. Signed by both." (Illustrative example.) It protects the friendship as well as the money.
+3. If the sum left for you is nothing in one of the channels, do not hide it from yourself. Write "ministry" beside it, or cross it out.
+:::
+
+**For your project:** Complete the price table for your launch plan, and add bulk sales as a third line.
 
 ### Key takeaways
 - Price from cost per copy, market prices, discounts and purpose.
@@ -1087,6 +1344,8 @@ After: "For three years I've met young women carrying wounds from family. *Free 
 
 The second is specific, honest and gracious, and tells readers what they need to act.
 
+![The second announcement marked with five numbers. Forgiving from the heart: 1 what it is about. Six short chapters, with an exercise after each: 2 what you get. Grace Chapel, Enugu, on Saturday 12 June at 4 p.m.: 3 where and when. Copies are 4,000 naira, or 3,000 each for groups of ten: 4 the price. Details: 5 how to ask.](/courses/book-writing-and-self-publishing/what-a-reader-needs-to-know.svg "The first announcement had eighteen words and none of these. (Illustrative example.)")
+
 ### Media and interviews
 Christian radio programmes, television shows, podcasts and church magazines often welcome authors with something useful to say. Prepare a one-page media sheet with the book's description, three possible interview questions, a short biography and contact details. In an interview, give real help from the book rather than repeating the title; listeners who are helped will look for more.
 
@@ -1098,7 +1357,19 @@ Christian radio programmes, television shows, podcasts and church magazines ofte
 - Turning the launch into a fundraising event that forgets the readers.
 
 ### Try it
-Write a six-week launch plan for your book with at least three activities a week. Draft two honest announcements: one for WhatsApp and one for a church bulletin.
+**1. Spot it.** Which of these may you say? (a) "Bestselling author", because you sold 90 copies at church. (b) "Eleven women tested this book and corrected it." (c) "Life-changing!", from your own sister, who has not read it.
+
+**2. Fix it.** "My book is out! Buy! Buy!! Buy!!!" You are allowed one message to the group. Make it worth their while.
+
+**3. Write it.** Write three posts about your book that would help somebody who never buys it.
+
+:::answers Try first, then open the answers
+1. (b), if it is true. (a) uses a word that has a meaning. (c) should wait until she has read it, and she may then have something better to say.
+2. One good answer: "If you know a woman who has just been left with a shop to run, chapter 1 is free. Ask me, and I'll send it to her." (Illustrative example.) Nobody will leave the group. Several people will think of somebody.
+3. This is the best promotion there is, and there will be nothing to repent of afterwards.
+:::
+
+**For your project:** Write your six-week launch plan. For every activity, write who will be helped by it, apart from you.
 
 ### Key takeaways
 - Plan the launch two to three months ahead: date, early readers, materials, events and stock.
@@ -1116,6 +1387,8 @@ Sales of most books slow after the launch. That is normal. Plan ongoing activity
 - **Bulk and seasonal sales:** offer the book to churches for retreats, schools for graduation gifts, and organisations for staff development.
 - **Steady online presence:** a page on your website, occasional posts sharing ideas from the book, and an email list (see Newsletter Writing and Blogging and Social Media Writing).
 - **Reviews and recommendations:** gently encourage readers who found the book helpful to recommend it.
+
+![Bars showing copies sold each month for 24 months. Month 1, the launch: 210. Months 2 and 3: 60 and 25. After that most months are small, with a taller bar of 34 to 70 in each of the ten months when the author spoke somewhere.](/courses/book-writing-and-self-publishing/two-years-of-one-book.svg "The launch sold 210. The months when she went out and spoke sold more than twice as many. (Illustrative example.)")
 
 ### Building a reader platform
 A **platform** is the set of people who know and trust your work: church members, past students, email subscribers, social media followers. Platforms grow slowly through faithful service, not tricks. Ways to grow:
@@ -1153,7 +1426,19 @@ Moses prayed, "Let the beauty of the LORD our God be upon us: and establish thou
 - Rushing into a second book before the first has been served well.
 
 ### Try it
-Write a one-year plan for your book after its launch, with monthly activities. List the files you must keep and where you will store them. Note three reader questions that could become future writing.
+**1. Spot it.** Four months after the launch, nobody is buying. Which is the likeliest reason? (a) The book is bad. (b) The people who knew about it have bought it. (c) People do not read any more.
+
+**2. Fix it.** A reader writes: "On page 31 you say Peter, but it was John." You have 300 copies left. What do you do?
+
+**3. Write it.** Write a list of ten places, days or groups that will need your book in the next twelve months: a school term, a conference, Mothering Sunday, a book club.
+
+:::answers Try first, then open the answers
+1. (b), nearly always. The next readers have never heard of it. You must go where they are, and that is slower work than a launch, and lasts longer.
+2. Look it up. If she is right, thank her, correct your master file today, and correct the ebook this week. For the 300, a small printed slip is enough. If it alters a point of teaching, say so publicly as well.
+3. Put the ten into a calendar. You now have a one-year plan, and it did not contain the word "marketing".
+:::
+
+**For your project:** Finish your one-year plan, and put the whole package together. Keep one copy in your house and one in somebody else's. Remember the *Appam*.
 
 ### Remember it
 ![Memory chart: The road to a printed book. Promise: what will it do for readers?; Outline: every chapter serves the promise; Draft: small, regular sessions; Revise: in layers, after a rest; Readers: beta readers, then an editor; Permissions: quotations and pictures; ISBN and design: one for each format; Launch: two or three months ahead.](/courses/book-writing-and-self-publishing/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1165,54 +1450,54 @@ Write a one-year plan for your book after its launch, with monthly activities. L
 - Steward income and agreements honestly, and leave the fruit to God.
 
 ### Quiz
-? Which factors should shape a book's price?
-- Only the author's preference
-- Only the number of pages
-- The highest price any book has ever sold for
-* Cost per copy, comparable prices, discounts and the book's purpose
-> Pricing must cover costs, suit the market and reflect the book's purpose.
-? Why might a bookshop sale leave the author little money?
-- Bookshops never pay authors
-- Bookshops charge for ISBNs
-* Bookshop discounts take a large share of the cover price
-- Bookshops print their own copies
-> Retailers need a discount to cover their own costs and profit.
-? What is consignment?
-- Selling the copyright to a bookshop
-* An arrangement where the shop pays only for copies sold and may return the rest
-- Printing books on demand
-- A government licence to sell books
-> Consignment terms should be recorded in writing and followed up.
-? Which promotion practice breaks integrity?
-* Calling the book a bestseller without evidence
-- Sharing a short extract from the book
-- Telling the story of why you wrote it
-- Offering group discounts to churches
-> False claims damage trust and dishonour the author's witness.
-? How far ahead should a launch be planned?
-- The day before release
-- After the books are sold out
-* Two to three months ahead
-- Five years ahead
-> Early planning allows time for early readers, materials, events and stock.
-? What is an author's platform?
-* The people who know and trust the author's work
-- The stage at a book launch
-- A printing machine
-- An online store
-> A platform grows through faithful service to readers over time.
-? When does a revised book need a new ISBN?
-- Whenever one typo is corrected
-- Never
-- Only when the price changes
-* When it is a new edition with substantial changes
-> Minor corrections usually keep the ISBN; substantial new editions need a new one.
-? According to Psalm 90:17 as applied in the lesson, what is the author's attitude to results?
-- Results depend entirely on marketing skill
-* Do the work faithfully and trust God to establish it
-- Results do not matter
-- Results are guaranteed if the book is good
-> The author labours faithfully and prays for God to establish the work.
+? The cover price is ₦5,000, the shop takes 40 per cent, and printing costs ₦2,200. What is left for you?
+- ₦2,800
+- ₦2,000
+- ₦3,000
+* ₦800
+> The shop keeps ₦2,000, leaving ₦3,000; take away ₦2,200, and ₦800 is left.
+? A bookshop will take twenty copies on sale or return. What should you have before you leave?
+* A signed note of the copies, the discount and the date
+- The owner's promise as a Christian
+- Payment for all twenty copies in advance
+- A photograph of the books on the shelf
+> A clear record protects both the money and the friendship.
+? Which claim may honestly go on your cover?
+- "Bestseller", because the first printing has sold out
+- "As recommended by readers everywhere"
+* "Tested with eleven women in Jos", if it was
+- "The number one book on marriage", if nobody objects
+> Say only what is true and can be shown.
+? A friend offers to write ten glowing reviews under different names. What do you say?
+- "Not now. Wait until after the launch."
+* "No. Would you read it, and write one?"
+- "Yes, but make them all a little different."
+- "Only if you really do like the cover."
+> Invented reviews are false witness.
+? What is likely to sell the book in its second year?
+* Speaking, groups, and readers who tell others
+- A lower price, printed in red on the cover
+- Nothing, because books have only one year of life
+- A second launch, with a different chairman
+> Steady service keeps a book reaching people long after the launch.
+? A reader points out a mistake in a Scripture reference. What should you do first?
+- Ask her not to mention it to anyone
+- Explain that most readers will know what you meant
+* Check it, and correct your master file
+- Wait until enough mistakes have been found
+> Then the ebook, and then the next reprint.
+? Your book is to be translated into Hausa. What needs to be agreed in writing?
+- That no copy will be sold outside the north
+- That the translator's own opinions will go in the notes
+- That the translator will not change the title
+* The rights, the payment, and who will check it
+> Agree the rights and the quality checks before work begins.
+? You are asked how your first book has helped you to write a second. Which answer shows real learning?
+- "I shall keep the subject secret until it is printed."
+* "Readers kept asking me the same question."
+- "I shall print more copies, to lower the price."
+- "I now know that I don't need an editor."
+> The next book often begins in the questions that readers send.
 
 @assignment Capstone: a book proposal, sample chapter and publishing plan
 Prepare your book for publication by producing a complete proposal package and a realistic plan.
@@ -1236,90 +1521,78 @@ Prepare your book for publication by producing a complete proposal package and a
 "Every Saturday, thousands of Nigerian parents sit beside children who cannot read the homework in front of them. Many feel helpless; some feel ashamed. *Reading Together* is a practical, 30,000-word guide that shows parents with little formal education how to help their children read, using fifteen minutes a day, everyday materials and simple games. Each of its twelve short chapters ends with an activity a parent can try that evening. I have taught primary and secondary pupils in Kaduna for eighteen years and run reading clinics for parents in three churches." (Illustrative example.)
 
 @final
-? What three questions should an author answer before writing a book?
-- Price, length and font
-* Purpose, reader and promise
-- Title, cover and publisher
-- Launch date, venue and chairman
-> These define why the book exists and whom it serves.
-? Which statement about book length is most accurate?
-- Every book should be 300 pages
-- Longer books always sell better
-- Length does not affect printing cost
-* Compare with books of the same kind that the readers already buy
-> Comparable books show readers' expectations and help control cost.
-? What should each chapter summary in an outline state?
-* What the reader will understand or be able to do by the end of the chapter
-- The number of pages
-- The Bible verses to be used
-- The author's feelings while writing
-> Stating what the reader gains keeps each chapter tied to the promise.
-? What is the best way to deal with things to check while drafting?
-- Stop drafting until each is checked
-- Ignore them permanently
-* Leave notes in brackets and continue writing
-- Delete the sentence
-> Notes let the writer keep drafting and check details during revision.
-? Which is front matter?
-- The index
-- The bibliography
-- The discussion questions at the end
-* The copyright page
-> Front matter comes before the main text and includes the copyright page.
-? What should revision of a whole book begin with?
-- Correcting spelling
-- Choosing the cover colour
-* Asking whether the book keeps its promise and whether its structure serves the reader
-- Formatting headings
-> Big-picture decisions come before sentence-level work.
-? What makes beta reader feedback most useful?
-- Asking only "Did you like it?"
-* Asking specific questions and looking for patterns across readers
-- Choosing readers who will praise the book
-- Using a single reader's opinion as final
-> Specific questions and repeated responses reveal real problems.
-? Which is a sign of a vanity press?
-* It praises the manuscript quickly and pressures the author to pay large fees
-- It provides itemised prices
-- It lets authors speak to previous clients
-- It limits its contract to clearly defined rights
-> Vanity presses profit from authors rather than readers.
-? Who issues ISBNs for books published in Nigeria?
-- The Nigerian Copyright Commission
-- The printing press
-* The National Library of Nigeria
-- Each bookshop
-> The National Library of Nigeria is the national ISBN agency.
-? Why are offset printing and print-on-demand often combined?
-* Offset suits local sales and events; print-on-demand suits international online sales
-- Because the law requires both
-- Because ebooks need offset printing
-- Because print-on-demand is cheaper per copy in large runs
-> Each method suits different readers and channels.
-? What format do most ebook stores use for reflowable ebooks?
-- JPEG
-- MP3
-- Printed PDF only
-* EPUB
-> EPUB reflows text to fit different screen sizes.
-? Which promotional practice honours integrity?
-- Writing reviews under invented names
-* Sharing a short extract and the story of why the book was written
-- Claiming bestseller status without a list
-- Posting the same advert repeatedly in every group
-> Honest, purposeful sharing serves readers and protects the author's name.
-? What should an author keep for future editions?
-- Only the printed copies
-* The manuscript, cover and interior files, permissions and contracts, with backups
-- Only the launch photographs
-- Nothing, since the printer keeps everything
-> Organised files make reprints, new editions and translations possible.
-? What does a book's platform grow through, according to the course?
-- Buying followers
-- Repeated adverts
-- Exaggerated claims
-* Faithful service to readers over time
-> Trust is built by serving readers consistently.
+? What should come first?
+- The title
+- The cover
+- The acknowledgements
+* The promise
+> Purpose, reader and promise decide everything that follows.
+? A man has 300 pages on fishing, on his childhood and on the end times. What would you ask him?
+- "Have you thought of putting it all in one long chapter?"
+- "Could you add a chapter on farming, for balance?"
+* "Who is standing at the shelf, and what do they want?"
+- "Which printer are you going to use?"
+> A particular reader will show him which book it is.
+? Which plan is likeliest to end in a finished draft?
+- Waiting for a year off work, and then writing quickly
+* 400 words before work, four days a week
+- Ten hours on the last Saturday of every month
+- 3,000 words whenever the mood comes
+> Small and regular beats large and rare.
+? "Once upon a time in 1998, the roof fell in on our school. We held the lesson anyway." Where would you use this?
+* At the opening of a chapter
+- In the notes at the back
+- In the index
+- On the copyright page
+> A scene draws the reader in before the point is made.
+? A stranger's photograph is perfect for your cover. You found it on a website. What is true?
+- You may use it if the book is for ministry
+- You may use it, because it was free to look at
+- You may use it if you turn it to black and white
+* You need permission or a licence
+> Images on the internet belong to somebody.
+? You move chapter 5 to the front, and take out chapter 9. When is the time to correct commas?
+- Never, because the proofreader will do it all
+- Before you do either
+* After both
+- While you are moving the chapter
+> Structure first; you may be about to cut the sentence you are polishing.
+? What is the difference between a copy-edit and a proofread?
+- A copy-edit is for fiction, and a proofread for non-fiction
+* One is done on the manuscript, the other on the laid-out pages
+- A proofread is a cheaper name for the same work
+- One corrects the facts, and the other improves the story
+> The proofread is the last look before printing.
+? Which question protects you most, before you sign with a press?
+* "May I speak to three of your authors?"
+- "How many pages may I have?"
+- "Can the cover be blue?"
+- "Will my name be spelled correctly?"
+> Honest companies are glad to put you in touch.
+? A proof copy arrives, and page 64 comes before page 63. What did the proof cost, and what did it save?
+* It cost a week, and saved a print run
+- It cost a new ISBN and a new cover design
+- It cost a whole print run
+- It cost nothing, and saved nothing
+> Always see a proof before you release or print.
+? Which channel leaves the author with most from each copy, in the example in this course?
+- The bookshop
+* The table at the back of the church
+- The online store
+- The distributor
+> No discount is taken, though the author must handle stock and money.
+? What does Samuel Johnson's preface do in its last sentence?
+- Promises that he has made no mistakes
+- Thanks the publisher for his patience
+- Asks readers to buy a second copy
+* Hopes that others will write a fuller history
+> He opens the door for those who will come after him.
+? Which file name will still make sense in five years?
+- final_final_REAL_corrected2.docx
+- newest version (use this one).docx
+* FreeIndeed_manuscript_2027-03-14.docx
+- my book.docx
+> Name, stage and date, with copies in two places.
 
 @reading
 - Jane Friedman, The Business of Being a Writer
