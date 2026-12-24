@@ -95,56 +95,6 @@ Take a short argument from a newspaper letter, a WhatsApp group discussion or a 
 - The six elements are claim, grounds, warrant, backing, qualifier and rebuttal.
 - Most weak arguments leave out the warrant, qualifier and rebuttal.
 
-### Quiz
-? Stephen Toulmin set out his model in:
-* The Uses of Argument
-- Rhetoric: Discovery and Change
-- A Rulebook for Arguments
-- On Christian Doctrine
-> Toulmin published The Uses of Argument in 1958.
-? Toulmin designed his model mainly to describe:
-- Mathematical proofs
-- Poetic metaphors
-* Practical arguments that are probable rather than certain
-- Legal statutes only
-> Most real arguments move to probable conclusions.
-? Which model is especially suited to readers who begin opposed or defensive?
-- Formal syllogism
-* Rogerian argument
-- The six-part classical oration
-- Monroe's motivated sequence
-> Rogerian argument seeks understanding and common ground.
-? In the Toulmin model, the element that answers "How strongly am I claiming it?" is the:
-- Warrant
-- Backing
-- Grounds
-* Qualifier
-> Qualifiers such as "probably" show strength.
-? A weakness of formal logic as a model for everyday persuasive writing is that:
-- It cannot test validity
-- It was invented recently
-* Real arguments are rarely certain and often leave steps unstated
-- It has no place for premises
-> Practical arguments seldom fit strict forms.
-? The element that explains why evidence supports a claim is the:
-* Warrant
-- Claim
-- Rebuttal
-- Qualifier
-> The warrant links grounds to claim.
-? Using a model "mechanically" is a mistake because it:
-- Makes arguments too flexible
-- Removes the claim
-- Is forbidden in academic writing
-* Can make every paragraph stiff and identical
-> Models should guide, not imprison.
-? Proverbs 24:3–4 is used in this lesson to suggest that:
-- Houses are better than arguments
-* A writer, like a builder, needs a plan before building
-- Wisdom is unnecessary in writing
-- Only knowledge matters, not structure
-> Wisdom and understanding establish a house.
-
 ## Claim, grounds and warrant | Acts 17:2–3; Matthew 16:2–3
 Jesus said to the Pharisees and Sadducees: "When it is evening, ye say, It will be fair weather: for the sky is red. And in the morning, It will be foul weather to day: for the sky is red and lowring" (Matthew 16:2–3). Here is a perfect small argument. The grounds: the sky is red. The claim: fair weather tonight, or foul weather today. The warrant, unstated but understood: a red evening sky signals fair weather and a red, lowering morning sky signals storms. This lesson examines the three core elements every argument needs.
 
@@ -217,56 +167,6 @@ Choose a disagreement in your church, workplace or community. Write the claim of
 - The warrant is the general principle linking grounds to claim.
 - Many disagreements are about warrants, not facts.
 - State the warrant when your reader might not share it or the dispute turns on it.
-
-### Quiz
-? In Toulmin's Bermuda example, "Harry was born in Bermuda" is the:
-* Grounds
-- Claim
-- Warrant
-- Backing
-> It is the particular fact offered.
-? Warrants are usually:
-- Particular facts about one case
-- Statistics
-* General principles that link grounds to claim
-- Exceptions to the claim
-> Warrants state a general rule.
-? Two people agree on every fact but reach opposite conclusions. They most likely disagree about:
-- The grounds
-* The warrant
-- The spelling of the claim
-- The qualifier only
-> Different warrants lead from the same facts to different claims.
-? A good claim should be:
-- As broad as possible
-- Something no one could dispute
-- Stated only in the conclusion
-* Specific, arguable and appropriate in scope
-> Claims must be precise and debatable.
-? You should state a warrant when:
-- It is obvious to everyone
-- You want the paragraph to be shorter
-* Your reader might not share it
-- There is no evidence
-> Unshared warrants need stating.
-? In Matthew 16:2–3, the unstated warrant is that:
-* A red evening sky signals fair weather and a red, lowering morning sky signals storms
-- The Pharisees cannot see the sky
-- Weather cannot be predicted
-- Evening is better than morning
-> The people reasoned from a sign.
-? If the reader doubts your grounds, you must:
-- Move straight to the qualifier
-- Remove the claim
-- Change the warrant only
-* Support the grounds first, making them a claim in a smaller argument
-> Doubtful grounds need their own support.
-? "Universities exist mainly to prepare people for work" in the table is an example of a:
-- Ground
-* Warrant
-- Qualifier
-- Rebuttal
-> It is the principle linking unemployment to the call for practical skills.
 
 ## Backing, qualifier and rebuttal | 1 Corinthians 15:3–8; Acts 26:22–28
 When Paul defended the resurrection, he did not simply assert it. He gave grounds (Christ "was seen of Cephas, then of the twelve", then "of above five hundred brethren at once; of whom the greater part remain unto this present") and backing (it happened "according to the scriptures") (1 Corinthians 15:3–8). The remark that most of the five hundred were still alive invited his readers to check. This lesson covers the three elements that turn a bare argument into a mature one: backing, qualifier and rebuttal.
@@ -341,54 +241,12 @@ Take one claim you want to argue. Write all six Toulmin elements as numbered lin
 - A full six-part argument is more credible than a bare claim with evidence.
 
 ### Quiz
-? Backing supports the:
-* Warrant
-- Qualifier
-- Claim directly
-- Rebuttal
-> Backing answers "Why accept this principle?"
-? "Probably", "in most cases" and "for now" are examples of:
-- Warrants
-- Grounds
-* Qualifiers
-- Backing
-> They show how strongly a claim is made.
-? In Toulmin's model, a rebuttal is:
-- Any insult against an opponent
-* A statement of the conditions under which the claim would not hold
-- The writer's strongest evidence
-- The same as the warrant
-> It names exceptions.
-? A counter-argument differs from a Toulmin rebuttal because it is:
-- Always weaker
-- Part of the grounds
-- A type of backing
-* An objection raised by someone who disagrees
-> Counter-arguments come from the other side.
-? For a congregation that wants a biblical basis, suitable backing might be:
-- A tax regulation
-- An advertisement
-* A passage of Scripture applied accurately
-- A rumour
-> Backing must suit the audience.
-? Why are qualifiers a sign of strength rather than weakness?
-* They match the claim to the strength of the support honestly
-- They make claims longer
-- They remove the need for evidence
-- Readers dislike certainty
-> Precision builds credibility.
-? In 1 Corinthians 15:6, Paul's remark that most of the five hundred witnesses were still alive:
-- Weakens his argument
-- Is a qualifier
-- Is irrelevant
-* Invited readers to check the testimony
-> Living witnesses could be consulted.
-? Omitting obvious exceptions to a claim tends to:
-- Make the argument stronger
-* Lead readers to dismiss the whole argument
-- Improve the backing
-- Remove the need for a warrant
-> Readers notice what you ignore.
+? x
+* a
+- b
+- c
+- d
+> e
 
 # Toulmin in practice | Mapping others' arguments, the main kinds of warrant, and planning your own case.
 ## Mapping other people's arguments | Proverbs 18:13, 17; Acts 17:11
@@ -459,56 +317,6 @@ Choose an opinion piece of 400–800 words. Map it fully in a Toulmin table, eva
 - A Toulmin table shows exactly where an argument is strong or weak.
 - Focus your response on the weakest link.
 - Charitable mapping makes replies fairer and more persuasive.
-
-### Quiz
-? Proverbs 18:13 warns against:
-* Answering a matter before hearing it
-- Asking too many questions
-- Mapping arguments
-- Supplying warrants
-> Understanding must come before reply.
-? When supplying an unstated warrant, you should choose:
-- The weakest possible version
-- Any version that is easy to refute
-* The most reasonable version the writer would likely accept
-- Your own warrant instead
-> Charity avoids the straw man.
-? "Steelmanning" means:
-- Attacking an opponent's character
-* Reconstructing the strongest version of an argument before evaluating it
-- Using metal imagery
-- Ignoring the warrant
-> It is the opposite of a straw man.
-? In the okada example, the missing rebuttal concerns:
-- Hospital records
-- The writer's spelling
-- The newspaper's editor
-* Riders' livelihoods and commuters' needs
-> Obvious exceptions were ignored.
-? A response is usually most effective when it focuses on:
-- Every element equally
-- The writer's background
-* The weakest link in the argument
-- The length of the text
-> Target the element that fails.
-? In the sermon example, the key point of evaluation is:
-* The warrant about what Romans 13:8 forbids
-- The preacher's voice
-- The cost of the building
-- The number of verses quoted
-> The dispute turns on interpretation.
-? Which is the first step of the mapping method?
-- Evaluate each part
-- Supply the warrant
-- Write your reply
-* Read the whole text once without judging
-> Understand before you analyse.
-? A Toulmin map that shows "Backing: none given" points to:
-- A strong argument
-* A possible weak point if the warrant is contested
-- A missing claim
-- An irrelevant ground
-> Unsupported warrants may not persuade.
 
 ## Kinds of warrant and the questions that test them | Matthew 16:2–3; Luke 13:1–5
 Warrants come in recognisable families. When the people reasoned from a red sky to the weather (Matthew 16:2–3), they reasoned from a sign. When Jesus asked whether the Galileans killed by Pilate were "sinners above all the Galileans", and answered "I tell you, Nay" (Luke 13:1–5), he challenged a warrant about cause. Each family of warrant has its own typical strengths and its own typical questions. Scholars of argument, including Douglas Walton, call such patterns argument schemes. This lesson covers six common warrant types and the critical questions that test them.
@@ -583,56 +391,6 @@ Find three arguments in news reports, sermons or discussions this week. For each
 - Causal and analogical warrants are often overstated; test them carefully.
 - Ask the critical questions of your own warrants before readers do.
 
-### Quiz
-? "Dark clouds in the afternoon mean rain is coming" relies on a warrant from:
-* Sign
-- Authority
-- Analogy
-- Principle
-> A sign is taken to indicate something else.
-? A key critical question for an analogy is:
-- Is the source independent?
-- Is the sample random?
-* Are the cases similar in the ways that matter?
-- Did the cause come first?
-> Relevant similarity decides analogies.
-? "Could another factor cause Y?" tests a warrant from:
-- Sign only
-* Cause
-- Authority
-- Principle
-> Causal claims must rule out other causes.
-? Douglas Walton is associated with the study of:
-- Rogerian argument
-- Classical canons
-- Opinion journalism
-* Argument schemes and critical questions
-> Walton wrote widely on argument schemes.
-? When two good principles conflict, a wise argument:
-- Ignores one of them
-- Abandons all principles
-* Acknowledges both and argues which should weigh more here
-- Uses only statistics
-> Many disputes turn on competing principles.
-? In the livestreaming example, the discovery that the church had no online giving shows:
-* Another explanation for the fall in giving
-- The causal warrant was proven
-- Livestreaming should stop
-- Giving data are useless
-> Testing found a better explanation.
-? Copying Lagos's BRT system in a smaller city is questioned mainly because:
-- Lagos is too far away
-- Buses are unpopular
-- Analogies are always invalid
-* The cities may differ in density and commuting patterns that matter
-> Relevant differences weaken the analogy.
-? Psalm 85:10 is used to illustrate:
-- The weakness of principles
-* Holding good principles such as mercy and truth together
-- Arguments from sign
-- Generalisation from samples
-> Scripture joins principles that can seem to conflict.
-
 ## Planning and writing your own case with Toulmin | Luke 14:28–30; Habakkuk 2:2
 "For which of you, intending to build a tower, sitteth not down first, and counteth the cost, whether he have sufficient to finish it?" (Luke 14:28). Before writing an argument, count the cost: what will this case need to stand? The Toulmin model is not only for analysis. It is an excellent planning tool. This lesson shows how to plan an argument with Toulmin and turn the plan into clear paragraphs.
 
@@ -704,54 +462,12 @@ Choose a proposal you would like to make to a real group (a church, school, work
 - Use the model as a checklist, not a rigid formula.
 
 ### Quiz
-? In a long argument, each reason supporting the main claim is:
-* A smaller claim needing its own grounds and warrant
-- A qualifier
-- The same as the backing
-- Optional
-> Reasons are sub-claims.
-? Why might "a trial term of twelve weeks" be a wise qualifier?
-- It makes the proposal vague
-- It removes the need for evidence
-* It makes the claim more modest and more likely to be approved
-- It avoids all objections
-> Modest claims are easier to accept.
-? The six-step paragraph pattern should be used:
-- In exactly the same order every time
-* As a checklist, with order and elements varying as needed
-- Only in conclusions
-- Only for value claims
-> The model guides; it does not mould.
-? Luke 14:28 is applied to argument planning because:
-- Towers are like essays
-- Arguments are expensive
-- Only builders plan
-* A writer should count what the case will need before writing
-> Count the cost before building.
-? Which question belongs in the final check of the whole argument?
-- Did I use enough adjectives?
-- Did I avoid all qualifiers?
-* Is any warrant unstated that the reader would doubt?
-- Is every paragraph the same length?
-> Unstated doubtful warrants weaken arguments.
-? In the worked paragraph, "some people may have been reluctant to admit difficulty" functions as:
-* A qualifier on the evidence
-- A ground
-- A warrant
-- A topic sentence
-> It limits and refines the evidence honestly.
-? A mistake when planning is to:
-- Write several reasons
-- Add backing where needed
-- List objections
-* Make the main claim larger than the reasons can support
-> Claims must fit their support.
-? Listing objections before drafting helps because:
-- It makes the argument longer
-* You can prepare answers and place them well
-- Readers ignore objections
-- It replaces the need for evidence
-> Planning objections strengthens the case.
+? x
+* a
+- b
+- c
+- d
+> e
 
 # Counter-argument | Finding the strongest objections, answering them, and placing rebuttals well.
 ## Finding the strongest objections | Proverbs 18:17; Proverbs 27:17
@@ -831,56 +547,6 @@ For an argument you are working on, list at least five objections using the targ
 - Answer the strongest objections, not the easiest.
 - State objections fairly, in the form their holders would accept.
 
-### Quiz
-? Proverbs 27:17 is used to show that:
-* Objections can sharpen an argument
-- Arguments should be avoided
-- Friends never disagree
-- Iron is a good metaphor for evidence
-> Iron sharpens iron.
-? William McGuire's inoculation research suggested that:
-- People cannot be persuaded
-- Objections always weaken arguments
-* Exposure to weakened opposing arguments with answers can build resistance to them
-- Emotional appeals are useless
-> Answering objections in advance strengthens readers' resistance.
-? "Congestion is a reason to manage traffic, not to move traders" objects to the:
-- Grounds
-* Warrant
-- Backing
-- Spelling
-> It denies that the facts support the claim.
-? Answering only the weakest objections tends to:
-- Persuade opponents
-- Strengthen credibility
-- Shorten the essay without cost
-* Make the argument look evasive
-> Readers notice ignored objections.
-? Dennett's first guideline, credited to Rapoport, asks you to:
-- Attack the opponent's motives
-- Use Latin terms
-* Restate the other view so fairly its holder would be glad of your wording
-- Ignore the other side
-> Fair restatement comes first.
-? "Some lazy people say we can't afford it" is a poor statement of an objection because it:
-* Uses mocking, loaded language
-- Is too long
-- Is too fair
-- Names a source
-> Objections should be stated neutrally.
-? Which method helps find objections?
-- Reading only those who agree with you
-- Removing your warrants
-- Avoiding critical friends
-* Writing a paragraph arguing against yourself as strongly as you can
-> Role-playing the opponent reveals weaknesses.
-? If a strong objection shows your position is wrong, you should:
-- Hide the objection
-* Be willing to change or qualify your position
-- Mock it
-- Add more adjectives
-> Truth matters more than winning.
-
 ## Answering objections: concede, refute, outweigh, reframe | 1 Peter 3:15; Matthew 22:15–22
 Peter told believers to be "ready always to give an answer to every man that asketh you a reason of the hope that is in you with meekness and fear" (1 Peter 3:15). When the Pharisees tried to trap Jesus with the question of tribute to Caesar, he neither dodged nor fell into the trap. He asked for a coin, and answered in a way that reframed the whole question (Matthew 22:15–22). Answering objections well requires both readiness and wisdom. This lesson presents four main strategies.
 
@@ -953,56 +619,6 @@ Take the two strongest objections you listed in the previous lesson. For each, d
 - Refute arguments with evidence and reasoning, never by attacking people.
 - Outweighing compares costs and benefits openly.
 - Reframing must clarify the question honestly, not change the subject.
-
-### Quiz
-? Admitting that an objection is partly true is called:
-* Conceding
-- Refuting
-- Reframing
-- Evading
-> Concession grants what is true.
-? "The cost is real, but the losses we would prevent are much larger" is an example of:
-- Refuting
-- Reframing
-* Outweighing
-- Ad hominem
-> It admits the cost and shows a greater benefit.
-? Showing that "either evangelism or welfare" is a false choice is an example of:
-- Conceding
-* Reframing
-- Outweighing
-- Generalising
-> Reframing exposes a badly posed question.
-? "Mr Okafor is wrong because he is from the other ward" is:
-- A refutation
-- A concession
-- An outweighing move
-* An ad hominem, not a refutation
-> Refute arguments, not people.
-? Jesus's answer about tribute to Caesar (Matthew 22:15–22) illustrates:
-- Avoiding the question entirely
-- Conceding everything
-* Answering a trap by reframing the question
-- Mocking opponents
-> He neither dodged nor fell into the trap.
-? Changing the subject and calling it reframing is:
-* Evasion
-- Good strategy
-- A concession
-- Refutation
-> Honest reframing clarifies the same question.
-? 1 Peter 3:15 says answers should be given:
-- With sarcasm and boldness
-- Only to church members
-- Only in writing
-* With meekness and fear
-> Tone matters in answering.
-? A concession that destroys your claim should lead you to:
-- Hide it
-* Say so and modify or withdraw the claim
-- Add more evidence anyway
-- Attack the objector
-> Honesty requires adjusting the claim.
 
 ## Placing counter-arguments and writing rebuttal paragraphs | Proverbs 15:28; Ecclesiastes 3:7
 "The heart of the righteous studieth to answer" (Proverbs 15:28). There is "a time to keep silence, and a time to speak" (Ecclesiastes 3:7). Where you answer objections matters as much as how. A rebuttal in the wrong place can interrupt your case or come too late to help. This lesson covers placement and the language of counter-argument.
@@ -1101,54 +717,12 @@ Plan an argument for a specific audience you know. Decide whether it is sympathe
 - End on your strongest ground, not on an objection.
 
 ### Quiz
-? Early placement of the main objection suits an audience that is:
-* Strongly opposed and unwilling to listen until heard
-- Already in full agreement
-- Completely uninterested
-- Made up of experts only
-> Opposed audiences need their concern addressed first.
-? In the classical oration, refutation usually comes:
-- Before the introduction
-- Only in the conclusion
-* After the proof
-- Nowhere
-> Refutatio follows confirmatio.
-? Graff and Birkenstein describe writing as:
-- A list of facts
-* A conversation in which writers summarise what others say and respond
-- A private diary
-- A performance without an audience
-> They Say / I Say models writing as conversation.
-? Which phrase introduces a concession?
-- "This overlooks..."
-- "Some readers may object that..."
-- "Yet this ignores..."
-* "Admittedly, ..."
-> "Admittedly" grants a point.
-? Why should you signpost which voice is speaking?
-- To make the essay longer
-- To avoid citing sources
-* So readers do not mistake an objection for your own view
-- Because objections are always wrong
-> Clarity about voice prevents confusion.
-? An argument should usually end on:
-* Your strongest reason or a clear call to action
-- The strongest objection
-- An unanswered question
-- A list of sources
-> End on your own ground.
-? How much space should counter-argument take?
-- Always exactly one paragraph
-- More than the main case
-- None in persuasive writing
-* More when the audience is more opposed and the objection more serious
-> Proportion depends on audience and seriousness.
-? Proverbs 15:28 says the heart of the righteous:
-- Answers quickly
-* Studieth to answer
-- Keeps silent always
-- Argues loudly
-> Careful answers are studied answers.
+? x
+* a
+- b
+- c
+- d
+> e
 
 # Rogerian argument | Carl Rogers and the Rogerian approach, its structure, and common ground and invitation.
 ## Carl Rogers and the Rogerian approach | James 1:19; Proverbs 15:1
@@ -1218,56 +792,6 @@ Choose a dispute where you hold a firm view. Write a 150-word paragraph stating 
 - Rogerian argument reduces threat, shows understanding, finds common ground and seeks shared solutions.
 - It suits opposed, defensive or emotionally invested readers and continuing relationships.
 - It is a way of approaching people, not a compromise with wrong.
-
-### Quiz
-? Carl Rogers was best known as:
-* A psychologist associated with client-centred therapy
-- A classical orator
-- A newspaper editor
-- A debate coach
-> Rogers developed client-centred therapy.
-? Rogers's suggested experiment required each speaker to:
-- Speak as loudly as possible
-- Avoid all disagreement
-* Restate the previous speaker's ideas and feelings accurately before replying
-- Use only written arguments
-> Accurate restatement reduces defensiveness.
-? Who adapted Rogers's ideas into an approach to written argument in 1970?
-- Toulmin and Walton
-* Young, Becker and Pike
-- Graff and Birkenstein
-- Aristotle and Cicero
-> They wrote Rhetoric: Discovery and Change.
-? A Rogerian argument usually opens with:
-- The writer's claim
-- A strong refutation
-- A statistic
-* The other side's view, fairly stated
-> Understanding comes first.
-? Rogerian argument is especially useful when:
-- A formal debate demands a clear winner
-- The other side proposes something plainly unjust
-* Readers are opposed or defensive and relationships must continue
-- No decision is needed
-> It suits entrenched or emotional disputes.
-? Paul's speech at Athens (Acts 17:22–31) shows:
-* Beginning with what hearers valued before proclaiming Christ
-- Abandoning his message to please hearers
-- Refusing to speak to unbelievers
-- Using only adversarial argument
-> He found a point of contact without diluting the gospel.
-? Using a sympathetic opening as a trick before attacking is:
-- Good Rogerian practice
-- Required in academic writing
-- A form of backing
-* A misuse that destroys trust
-> Rogerian method must be sincere.
-? Rogerian argument is NOT:
-- A way of reducing threat
-* A compromise with what is plainly wrong
-- A search for common ground
-- A method suited to continuing relationships
-> It concerns approach, not abandoning conviction.
 
 ## Structuring a Rogerian argument | 1 Samuel 25:23–35; Acts 17:22–31
 When David was on his way to destroy Nabal's household, Abigail met him. She did not begin by condemning his anger. She took responsibility, acknowledged David's grievance and his calling, appealed to what he himself valued ("that this shall be no grief unto thee, nor offence of heart"), and proposed a way forward. David answered, "Blessed be thy advice, and blessed be thou" (1 Samuel 25:23–35). Her speech follows, in a remarkable way, the pattern that writing teachers now call Rogerian. This lesson sets out that structure step by step.
@@ -1344,56 +868,6 @@ Choose a real disagreement where cooperation is needed. Write a five-part Rogeri
 - The proposal should meet the main concerns of both sides.
 - Rogerian tone is gentle, but its content is concrete and evidenced.
 
-### Quiz
-? In the five-part Rogerian structure, the writer's own position comes:
-* Fourth, after showing understanding of the other side
-- First
-- Second
-- Not at all
-> Understanding precedes advocacy.
-? Part 3 of a Rogerian argument shows:
-- Why the other side is foolish
-- The writer's evidence only
-* The contexts in which the other side's view is valid
-- The final proposal
-> It acknowledges where they are right.
-? "The illegal demolition of traders' shops" is a poor Rogerian introduction because it:
-- Is too short
-* Uses loaded language one side would reject
-- States the proposal
-- Includes a statistic
-> Introductions should be neutral.
-? A Rogerian proposal might be:
-- A demand that the other side give up
-- A restatement of the writer's claim only
-- A list of the other side's mistakes
-* A third option, a compromise or a joint process
-> The proposal seeks a solution acceptable to both.
-? Abigail's speech to David (1 Samuel 25) is used to show:
-- How to win by force
-- How to avoid all speech
-* An approach that acknowledges grievance and values before proposing a way forward
-- Adversarial argument
-> Her approach resembles the Rogerian pattern.
-? Rogerian argument should still include:
-* Evidence, facts and reasons
-- Only feelings
-- No position of the writer's own
-- Sarcasm to keep attention
-> Gentleness is in tone and structure, not vagueness.
-? Ending a Rogerian argument with vague goodwill is a mistake because:
-- Readers dislike kindness
-- It is too specific
-- It reveals the writer's view
-* It offers no concrete way forward
-> The proposal should be concrete.
-? Which word should usually be avoided in Rogerian writing?
-- "Both"
-* "Ridiculous"
-- "We"
-- "Concern"
-> Absolute and contemptuous words raise defences.
-
 ## Common ground, invitation and dialogue | Romans 12:18; Ephesians 4:15
 "If it be possible, as much as lieth in you, live peaceably with all men" (Romans 12:18). "But speaking the truth in love, may grow up into him in all things, which is the head, even Christ" (Ephesians 4:15). Peace and truth belong together. This lesson explores how to find genuine common ground, introduces a related approach called invitational rhetoric, and considers the limits of common ground.
 
@@ -1467,54 +941,12 @@ Choose a dispute in your community or church. List each side's position, then th
 - Speak the truth in love: seek peace without calling evil good.
 
 ### Quiz
-? Fisher and Ury distinguish positions from:
-* Interests
-- Arguments
-- Warrants
-- Qualifiers
-> Positions are demands; interests are the reasons behind them.
-? Invitational rhetoric was proposed by:
-- Toulmin and Rogers
-- Young, Becker and Pike
-* Sonja Foss and Cindy Griffin
-- Aristotle
-> They proposed it in 1995.
-? A key feature of invitational rhetoric is:
-- Forcing others to change
-* Willingness to be changed oneself by what one hears
-- Avoiding all disagreement
-- Using only statistics
-> It seeks mutual understanding.
-? Inventing common ground that does not exist is:
-- Good Rogerian practice
-- Required for peace
-- A kind of backing
-* A form of deception readers soon detect
-> False agreement destroys trust.
-? Where a proposal would harm the vulnerable, the right response may be:
-- Pretending it is acceptable
-- Silence
-* Firm, clear opposition, even if the tone remains respectful
-- Inventing common ground
-> Rogerian tone does not require accepting wrong.
-? In the phone example, a shared interest of parents and students is:
-* Safety and learning
-- Banning all technology
-- Avoiding school
-- Winning the argument
-> Both sides want safety and learning.
-? Romans 12:18 says to live peaceably with all men:
-- At any cost, including truth
-- Only with fellow believers
-- Never
-* If it be possible, as much as lieth in you
-> Peace is sought within the limits of truth.
-? Why can "find common ground" be unjust where there is a power imbalance?
-- Because common ground never exists
-* It may pressure a weaker party to accept mistreatment
-- Because power is irrelevant
-- Because stronger parties never negotiate
-> Justice may need to come first.
+? x
+* a
+- b
+- c
+- d
+> e
 
 # Choosing and combining models | Matching model to audience, combining models in long arguments, and arguing with integrity.
 ## Choosing the right model for your audience | 1 Corinthians 9:19–22; Proverbs 25:11
@@ -1587,56 +1019,6 @@ Choose one claim you care about. Describe three different audiences for it (for 
 - Match the model and the backing to the audience.
 - Setting matters: debate, academic, policy, church and opinion writing have different expectations.
 - Changing approach is wise; changing the truth is not.
-
-### Quiz
-? For an opposed and deeply invested audience, the suggested approach is:
-* A Rogerian structure
-- A forceful classical case
-- No argument at all
-- A list of statistics only
-> They need to feel understood first.
-? A sympathetic audience mainly needs:
-- Persuasion from scratch
-- A Rogerian opening
-* Confirmation and motivation
-- Long counter-arguments
-> They already lean your way.
-? 1 Corinthians 9:22 shows Paul:
-- Changing his message for each audience
-* Changing his approach while keeping his message
-- Refusing to adapt
-- Avoiding Gentiles
-> He became all things to all men to save some.
-? In academic writing, a fitting approach is:
-- Purely Rogerian openings
-- Emotional appeals only
-- No counter-arguments
-* Toulmin-style claims, evidence and warrants with engagement with other scholars
-> Academic writing expects reasoned engagement.
-? Why does the continuing relationship matter in choosing a model?
-- It does not matter
-- It decides the word count
-* A forceful approach may damage relationships that must continue
-- It removes the need for evidence
-> Long-term relationships call for care.
-? Backing such as Proverbs 6:6–8 is most fitting for:
-* A church women's fellowship
-- A secondary-school economics class
-- A secular regulator
-- A formal debate on economics
-> Backing must suit what the audience trusts.
-? A sceptical audience usually needs:
-- No counter-argument
-- Only a call to action
-- A Rogerian structure always
-* Early counter-argument and strong backing
-> Doubts must be answered before they will listen.
-? The worked example chose a Rogerian approach for the elders because they were:
-- Undecided and uninterested
-* Opposed, invested and in a continuing relationship with the writer
-- Already in agreement
-- A formal debate panel
-> The situation called for understanding first.
 
 ## Combining models in a long argument | Nehemiah 2:1–8, 17–18; Acts 26:1–29
 When Nehemiah asked King Artaxerxes for help, he began with the king's own question, explained his sorrow, made a specific request, and supplied the details the king would need: time, letters, timber (Nehemiah 2:1–8). Then, to the people of Jerusalem, he spoke differently: "Ye see the distress that we are in... come, and let us build up the wall" (Nehemiah 2:17). Paul's defence before Agrippa combines courtesy, narrative, evidence and appeal (Acts 26). Long arguments rarely use one model alone. This lesson shows how to combine them.
@@ -1715,56 +1097,6 @@ Plan a long argument (1,500 words or more) for a mixed audience on a real issue.
 - Keep one main claim and a consistent, respectful tone.
 - Make the final proposal answer the concerns raised earlier.
 
-### Quiz
-? A combined argument is useful mainly because:
-* Audiences are often mixed and different sections do different tasks
-- It is always longer
-- It avoids the need for evidence
-- It hides the writer's position
-> Combination fits complex situations.
-? In the combined pattern, Toulmin reasoning is used mainly in the:
-- Opening only
-- Bibliography
-* Case, within each paragraph
-- Title
-> Toulmin structures the proof.
-? Nehemiah's different approaches to the king and to the people show:
-- Inconsistency
-* Adapting approach to different audiences within one cause
-- Refusal to persuade
-- Use of statistics only
-> He spoke fittingly to each audience.
-? For supporters in a mixed audience, the writer must:
-- Hide the position
-- Spend most space on opponents' views
-- Avoid any proposal
-* State the position clearly so they do not feel it has been given away
-> Supporters must not be lost.
-? "Beneath these disagreements, we share..." is a transition from:
-- Background to case
-- Proposal to opening
-* Objections to common ground
-- Case to background
-> It moves into Rogerian common ground.
-? A common mistake in combined arguments is:
-* Making the Rogerian acknowledgement so long that the case is buried
-- Using clear transitions
-- Keeping one main claim
-- Answering objections
-> Balance is needed.
-? In the road example, proposing speed bumps answers the objection about:
-- Cost
-- Farmers' produce
-- School registers
-* Speeding and safety
-> The proposal meets the concern raised.
-? Every section of a combined argument should:
-- Use a different tone
-* Serve the one main claim
-- Introduce a new claim
-- Avoid transitions
-> Coherence depends on one main claim.
-
 ## Arguing with integrity: winning people, not only points | 2 Timothy 2:24–26; Ephesians 4:29
 "And the servant of the Lord must not strive; but be gentle unto all men, apt to teach, patient, In meekness instructing those that oppose themselves; if God peradventure will give them repentance to the acknowledging of the truth" (2 Timothy 2:24–25). Paul wrote these words to a young leader facing real error and real opposition. He did not tell Timothy to stop teaching the truth. He told him how to hold it: gently, patiently, in meekness. This final lesson draws the course together around the character of the one who argues.
 
@@ -1827,54 +1159,12 @@ Take the conclusion of an argument you have written. Rewrite it so that it keeps
 - End arguments with something others can build on.
 
 ### Quiz
-? 2 Timothy 2:24–25 tells the Lord's servant to:
-* Be gentle, patient and meek in instructing opponents
-- Avoid teaching truth
-- Win every argument decisively
-- Refuse to speak with opponents
-> Truth is held with gentleness.
-? "Winning people" differs from "winning points" because it:
-- Ignores truth
-- Uses every available tactic
-* Aims to help others see what is true while leaving their dignity intact
-- Avoids all disagreement
-> The goal includes the person, not only the argument.
-? Using a fake concession to appear fair is:
-- Good counter-argument practice
-* Using an honest model dishonestly
-- A form of backing
-- Required in Rogerian writing
-> Concessions must be sincere.
-? Proverbs 15:32 teaches that:
-- Reproof should be refused
-- Instruction is unnecessary
-- Only the young need correction
-* Hearing reproof brings understanding
-> Willingness to be corrected is wisdom.
-? "I disagree with this proposal" rather than "This person is foolish" shows:
-- Weak argument
-- A Toulmin warrant
-* Separating the person from the position
-- A qualifier
-> Disagree with positions, respect persons.
-? The people-winning conclusion in the worked example:
-* Keeps the claim but honours opponents' contributions and opens a next step
-- Abandons the writer's claim
-- Ignores the objections
-- Uses statistics only
-> Confidence and generosity can go together.
-? Humility in argument means:
-- Having no convictions at all
-- Agreeing with whoever speaks last
-- Never making claims
-* Being willing to learn while holding settled matters firmly
-> Wisdom distinguishes settled and open questions.
-? Ephesians 4:29 asks that speech should:
-- Be clever above all
-* Be good to the use of edifying and minister grace to hearers
-- Always be brief
-- Avoid all disagreement
-> Speech should build up.
+? x
+* a
+- b
+- c
+- d
+> e
 
 @assignment Capstone project: one issue, three arguments
 Show that you can build, test and adapt arguments for different readers. Choose one real, contested question in your church, school, workplace, community or state on which you hold a considered view (for example, whether a church should hold services in more than one language, whether a market should be relocated, or whether a school should allow phones). Submit everything as one document.

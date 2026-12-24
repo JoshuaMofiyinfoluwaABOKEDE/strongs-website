@@ -4,8 +4,9 @@
 @level Intermediate
 @effort 3–4 hours a week
 @hours 10–12 hours
+@standard 2
 @summary Learn to form, state and defend positions in the documents organisations, institutions and public bodies actually use: position statements, position papers, organisational and church positions, Model United Nations papers, submissions to public consultations, argued responses and recommendation memos.
-@about Essays teach you to argue, but much of the argument in working life does not take the form of an essay. A professional association publishes its position on a new bill. A church council sets out its stance on a community controversy. A student delegate writes a country's position for Model United Nations. An NGO answers a ministry's call for comments. A manager sends a recommendation memo to a board that must decide. This course teaches the forms and disciplines of position writing. You will learn how to form a position responsibly before stating it, how to write a crisp position statement, and how to build a full position paper with background, arguments, counter-positions and recommendations. You will practise writing positions on behalf of organisations and churches, representing positions you may not personally hold, and making submissions to public bodies. Finally you will write argued responses and recommendation memos, and learn how to revise or defend a position over time with integrity. The course builds on the toolkit in Building Arguments and refers to Argumentative and Persuasive Essays for the essay form.
+@about Essays teach you to argue, but much of the argument in working life does not take the form of an essay. A professional association publishes its position on a new bill. A church council sets out its stance on a community controversy. A student delegate writes a country's position for Model United Nations. An NGO answers a ministry's call for comments. A manager sends a recommendation memo to a board that must decide. This course teaches the forms and disciplines of position writing. You will learn how to form a position responsibly before stating it, how to write a crisp position statement, and how to build a full position paper with background, arguments, counter-positions and recommendations. You will practise writing positions on behalf of organisations and churches, representing positions you may not personally hold, and making submissions to public bodies. Finally you will write argued responses and recommendation memos, and learn how to revise or defend a position over time with integrity. The course builds on the toolkit in Building Arguments and refers to Argumentative and Persuasive Essays for the essay form. Every lesson has a chart or a marked-up document, and three exercises with answers you open after trying. You will study a whole position letter from Acts 15, and take a finished two-page position paper apart before you write your own.
 @audience Intermediate writers, students, NGO and civil society staff, professional association members, church and ministry administrators, public servants, policy officers, student union and MUN delegates, and anyone who must state and defend a position in writing.
 @prerequisites None: open to everyone. Builds on: Building Arguments: Toulmin, Rogerian and Counter-Argument. Leads to: Opinion Writing: Op-Eds and Letters to the Editor. Related: Argumentative and Persuasive Essays; Evidence: Types, Quality and Use; Persuasive Writing and Rhetoric.
 @objectives
@@ -78,6 +79,8 @@ That last row matters. A position paper is a public commitment. Readers will quo
 
 Each step is more definite and more useful.
 
+![Bars showing pupils in each class, with a line at 50. JSS1 has 68 and JSS2 has 72, both above the line. After the recommended split into three arms each, the classes would have about 23 and 24.](/courses/argumentative-and-position-writing/where-the-line-is.svg "The stance was “We are worried”. The chart is why anybody listened. (Illustrative example.)")
+
 ### Position writing in Nigerian public life
 Nigeria offers many occasions for position writing. When the National Assembly considers a bill, its committees often hold public hearings and invite memoranda from interested groups. Professional bodies such as associations of lawyers, doctors, engineers and teachers regularly issue statements on matters affecting their fields. Religious bodies, from local church councils to national Christian and Muslim organisations, publish positions on ethics and public questions. Trade unions state positions in wage negotiations, and community development associations write to local governments about roads, water and markets. In each setting, the same disciplines apply: know exactly what you are responding to, say clearly where you stand, give reasons the reader can test, and tell the decision-maker what you want done. A position that is vague, angry or poorly evidenced is easily set aside, however strongly its writers feel.
 
@@ -89,7 +92,19 @@ Nigeria offers many occasions for position writing. When the National Assembly c
 - Ending without any recommendation when the reader needs to decide.
 
 ### Try it
-Think of an organisation you belong to: a church, association, school, union or workplace. Write a stance, a position and a recommendation on one current issue, as in the worked example. Note who would read each and what they would do with it.
+**1. Spot it.** Stance, position or recommendation? (a) "The Council should repair the culvert before June." (b) "We care deeply about our roads." (c) "The union opposes the new shift pattern, because it leaves four hours between two shifts."
+
+**2. Fix it.** "Our fellowship feels strongly about noise." Take it one step, to a position, and then another, to a recommendation.
+
+**3. Write it.** Write the stance of a group that you belong to, on something it argues about. Then write the question that would force it to take a position.
+
+:::answers Try first, then open the answers
+1. (a) recommendation, (b) stance, (c) position. Only (c) could be quoted against the union next year, and that is why it is worth something.
+2. One good answer. Position: "We hold that the loudspeakers outside the hall should be off by nine at night." Recommendation: "We ask the hall committee to fit a timer before the end of the month." (Illustrative example.)
+3. The question will usually begin "Should we..." and contain a number, a date or a name. If your group has never been asked it, you may have found your capstone.
+:::
+
+**For your project:** Choose your issue and your body. Write the question in one sentence that ends in a question mark.
 
 ### Key takeaways
 - A stance is general; a position is specific and reasoned; a recommendation proposes action.
@@ -111,6 +126,8 @@ Positions formed in the heat of a controversy, on a rumour or under pressure fro
 4. **Identify the principles at stake.** What values, mission statements, doctrines or laws bear on the question?
 5. **Weigh the options.** List possible positions (support, oppose, support with amendments, no position) and their consequences.
 6. **Decide and record reasons.** Agree the position and the reasons behind it, so that the written position reflects real reasoning.
+
+![A time line of Acts 15:5 to 29 showing who speaks before the letter is written. Verse 5, the other side is heard. Verse 7, much disputing. Verses 7 to 11, Peter tells what he saw. Verse 12, Barnabas and Paul. Verses 13 to 18, James and the prophets. Verse 19, the decision. Verses 23 to 29, the letter.](/courses/argumentative-and-position-writing/before-james-spoke.svg "The decision comes after “much disputing”, three witnesses and the Scriptures. It is not the first thing in the chapter.")
 
 ### Whose position is it?
 Ask early: is this position mine, my team's, or the organisation's? An organisational position usually needs approval by the proper body (an executive committee, a church council, a board). Writing before approval is fine, but the draft must be clearly marked as a draft, and the writer must not publish it as the body's position until it is adopted.
@@ -148,7 +165,19 @@ Not everyone in an organisation will agree with the position it finally adopts. 
 - Feeling that silence is never acceptable.
 
 ### Try it
-Choose a question your organisation might need to answer. Work through the six-step process in notes: define the question, list facts needed, name the people to consult, identify principles, list the options and their consequences. Do not decide yet; note what you still need to find out.
+**1. Spot it.** A new levy was announced this morning. By noon three members want a statement on social media. What can the secretary truthfully publish today?
+
+**2. Fix it.** "Should we support the new education policy?" The policy has 61 sections. Make the question one that a meeting could answer.
+
+**3. Write it.** For your issue, list three people who would be hurt or helped, and have not been asked. Write the one question that you would put to each.
+
+:::answers Try first, then open the answers
+1. One good answer: "We have asked for the full text of the levy, and are talking to our members. We will give our position by Friday the 14th." (Illustrative example.) It is honest and it is calm, and it has a date in it. Then keep the date.
+2. One good answer: "Should we support section 23, which ends free exercise books in Primary 1 to 3?" You may need three questions. You do not need sixty-one.
+3. The person who is hardest to reach usually knows most. "What happened the last time?" is a good question for all three.
+:::
+
+**For your project:** Work through the six steps, and write your process note while you do it, not afterwards.
 
 ### Key takeaways
 - Positions formed too quickly are often withdrawn, at a cost.
@@ -207,6 +236,8 @@ A position statement should be firm, courteous and free of insult. Even when opp
 
 The revision states who, what, where, why and what is asked, in about eighty words.
 
+![The revised statement of the Christian Teachers' Fellowship with five parts marked. The Christian Teachers' Fellowship: 1 who. The draft policy on religious instruction in public secondary schools: 2 on what. Supports with amendments, and opposes section 4: 3 where we stand. It would not allow either syllabus to be taught adequately: 4 why. Retain separate periods, and consult teachers: 5 what we ask.](/courses/argumentative-and-position-writing/five-answers-in-eighty-words.svg "Every sentence is doing one of the five jobs. (Illustrative example.)")
+
 ### Testing the statement on a stranger
 Before publishing, give your position statement to someone who knows nothing about the issue: a friend, a colleague from another department, a family member. Ask them three questions. What is the organisation's position? Why does it hold it? What does it want done? If they cannot answer all three after one reading, revise. This simple test catches buried positions, vague verbs and missing requests faster than any checklist. It also reveals jargon. Phrases that are familiar inside an organisation ("the 2019 framework", "Section C proposals") may mean nothing to a reader outside it, and must be explained or replaced.
 
@@ -218,7 +249,19 @@ Before publishing, give your position statement to someone who knows nothing abo
 - Insulting the authors of the proposal.
 
 ### Try it
-Write a one-sentence and a one-paragraph position statement for your organisation on the question you used in the previous lesson. Check that it answers who, on what, where, why and what is asked, and that a stranger could restate it after one reading.
+**1. Spot it.** Which verb commits the writer? "The association (a) notes with interest / (b) opposes / (c) is monitoring the proposal."
+
+**2. Fix it.** "It has come to our notice that certain developments have been observed regarding the borehole, and we are not entirely comfortable." You are the residents' association, and you want the borehole tested before it is used. Say so.
+
+**3. Write it.** Write your statement in one sentence. Cross out every word that somebody on the other side could also have written.
+
+:::answers Try first, then open the answers
+1. (b). The other two leave the door open so wide that nobody can tell which side of it you are on. Use them only if that is really where you stand.
+2. One good answer: "The Residents' Association asks the Council not to open the Church Street borehole until its water has been tested, and to paste the result on the pump." (Illustrative example.) It has 29 words, and the Council can answer yes or no.
+3. "We want the best for our children" always goes. Whatever is left is your position.
+:::
+
+**For your project:** Write the statement of 120–200 words, and give it to a stranger. Ask the three questions. Mend it until all three are answered.
 
 ### Key takeaways
 - A position statement says who, on what, where we stand, why and what we ask.
@@ -228,12 +271,54 @@ Write a one-sentence and a one-paragraph position statement for your organisatio
 - Be firm and courteous; criticise proposals, not people.
 
 ### Quiz
-? x
-* a
-- b
-- c
-- d
-> e
+? "The union is very concerned about safety." What is this?
+* A stance
+- A rejoinder
+- A recommendation
+- A position
+> It shows an attitude, but takes no definite view on a definite question.
+? Why does a position paper need more care than a school essay on the same subject?
+- It must use harder words
+* It can be quoted back to the body for years
+- It is always read by a judge or a lawyer
+- It has to be longer
+> It is a public commitment, made in many people's names.
+? A bill was published this morning, and nobody has read it. The press rings for your position. What should you say?
+- "We have no interest in this matter."
+- "No comment, now or at any time."
+* "We are reading it, and will answer by Friday."
+- "We oppose it in the strongest terms."
+> It is honest, it is calm, and it gives a date that you must then keep.
+? "What is our view on health?" What is wrong with this as a question?
+- It ought to be put to the government first
+- It is too short
+- Health is a matter for doctors only
+* No meeting could answer it
+> Define the question narrowly: which clause, which fee, which clinic?
+? Which group is most easily forgotten in a consultation?
+- The executive committee
+* Those who will be affected but have not asked to speak
+- Members who already agree with the draft position
+- Those who shout loudest
+> Their experience is evidence; go and find them.
+? A church is asked to endorse a candidate for governor. Which reply is clear and wise?
+* "We don't endorse candidates. We urge everyone to vote."
+- "Our members know what we think of the other man."
+- "We shall announce our choice after the crusade."
+- "We would rather not say anything about it at present."
+> Taking no position can be stated openly, with its reason.
+? "The council notes the proposal with interest." What does this tell the government?
+- That the council is strongly opposed
+- That the council wants two changes made
+* Nothing
+- That the council is in favour
+> Use a verb that commits you, unless there is really nothing more to say.
+? A stranger reads your statement and can say where you stand, but not what you want done. What is missing?
+- The history of the organisation
+- A more serious tone
+- A longer list of reasons
+* The request
+> Who, on what, where, why, and what we ask.
 
 # The position paper | Its anatomy, defining the issue fairly, and arguments, counter-positions and recommendations.
 ## The anatomy of a position paper | Acts 15:19–29; Proverbs 24:3–4
@@ -256,6 +341,8 @@ Position papers vary by organisation, but most include these sections.
 | References and appendices | Sources, data, supporting documents | As needed |
 
 Short position papers may combine some sections; longer ones may add sections on methodology, costs or implementation.
+
+![A bar of 2,000 words divided into sections. Summary 200, introduction 130, background 400, position 130, arguments 700, counter-positions 250, recommendations 140, conclusion 50.](/courses/argumentative-and-position-writing/two-thousand-words-shared-out.svg "The argument has the largest share, and the background no more than a quarter.")
 
 ### The summary comes first, written last
 Many readers, especially senior officials, read only the summary. It must stand alone: the position, the two or three strongest reasons and the key recommendations. Write it after the rest of the paper, when you know exactly what the paper says.
@@ -303,6 +390,27 @@ Positions change over time. Dates let readers know which version they are readin
 ### Citing sources in a position paper
 Position papers persuade best when readers can check their evidence. Cite laws by their full title and year, government documents by issuing body and date, and research by author, title and year. Footnotes or a short reference list both work; choose one style and use it consistently. Where you rely on your own organisation's data (a members' survey, case records), describe briefly how the data were collected, so that readers can judge their reliability. Never cite a document you have not seen. If you know a source only from a newspaper summary, either find the original or cite the newspaper honestly as your source.
 
+### A whole letter: the position of the church at Jerusalem
+You have seen how the decision was reached. Here is the document itself, all of it (Acts 15:23-29, KJV). It was carried by hand to Antioch, "Which when they had read, they rejoiced for the consolation" (Acts 15:31).
+
+> And they wrote letters by them after this manner; The apostles and elders and brethren send greeting unto the brethren which are of the Gentiles in Antioch and Syria and Cilicia:
+>
+> Forasmuch as we have heard, that certain which went out from us have troubled you with words, subverting your souls, saying, Ye must be circumcised, and keep the law: to whom we gave no such commandment:
+>
+> It seemed good unto us, being assembled with one accord, to send chosen men unto you with our beloved Barnabas and Paul, Men that have hazarded their lives for the name of our Lord Jesus Christ. We have sent therefore Judas and Silas, who shall also tell you the same things by mouth.
+>
+> For it seemed good to the Holy Ghost, and to us, to lay upon you no greater burden than these necessary things; That ye abstain from meats offered to idols, and from blood, and from things strangled, and from fornication: from which if ye keep yourselves, ye shall do well. Fare ye well.
+
+**Read it again as a writer of positions:**
+
+1. **It says who is speaking and to whom,** before anything else.
+2. **It corrects the record.** Some people had claimed to speak for Jerusalem. "To whom we gave no such commandment." A body has the right to say who does *not* speak for it.
+3. **It says how the decision was reached:** "being assembled with one accord". They had disputed first, and the letter does not hide behind one man's name.
+4. **It sends people as well as paper.** Judas and Silas "shall also tell you the same things by mouth". A position travels better with somebody who can answer questions.
+5. **It gives its ground:** "it seemed good to the Holy Ghost, and to us".
+6. **It asks for little,** and says so: "no greater burden than these necessary things". Then it lists them. You could count them on one hand.
+7. **It ends with a kind word,** and stops. The whole of it is about 175 words long, and it settled whether half the world would have to become Jewish in order to become Christian.
+
 ### Common mistakes
 - No summary, or a summary that does not state the position.
 - Generic headings that say nothing.
@@ -311,7 +419,19 @@ Position papers persuade best when readers can check their evidence. Cite laws b
 - Background that already argues one side.
 
 ### Try it
-Choose an issue on which your organisation might write a position paper. Draft a full outline with informative headings for each section and a three-sentence summary.
+**1. Spot it.** A commissioner reads only headings. Which heading gives her the argument? (a) "5.2 Further Considerations" (b) "5.2 A visit that costs ₦500 is a visit that a poor mother puts off" (c) "5.2 Fees"
+
+**2. Fix it.** "Summary: This paper discusses the issue of fees at primary health centres and makes several recommendations." What has the busiest reader learnt?
+
+**3. Write it.** Write the headings of your paper, and nothing else, on one page. Hand it to somebody. Can they argue your case?
+
+:::answers Try first, then open the answers
+1. (b). It could be spoken aloud in a meeting. (c) names a drawer, and (a) does not even do that.
+2. Only that a paper exists. One good answer: "We oppose fees at primary health centres. They keep the poorest away until they are very ill, and that costs the state more. We ask the Commissioner to withdraw the proposal and to seek the money from..." (Illustrative example.)
+3. If they can, you have a paper. The rest is evidence.
+:::
+
+**For your project:** Set out your paper with its headings and a word limit for each section. Write the summary last.
 
 ### Key takeaways
 - Standard sections: title, summary, introduction, background, position, arguments, counter-positions, recommendations, conclusion, references.
@@ -365,6 +485,8 @@ Background should give readers what they need, no more. A common fault is a long
 
 The fair version gives the reader more useful information, and its quiet facts (fewer stalls than traders, no transport yet) are more damaging to the plan than the angry adjectives of the biased version.
 
+![Twenty-five squares, each standing for 100 traders. Eighteen are filled, for the 1,800 stalls at the new market. Seven are empty: 700 traders with no stall.](/courses/argumentative-and-position-writing/a-quiet-fact.svg "“Fewer stalls than traders” makes less noise than “anti-people”. It is much harder to answer. (Illustrative example.)")
+
 ### Background for different readers
 The right amount of background depends on who will read the paper. Legislators and officials who drafted the proposal need little explanation of it, but they may need background on how it affects people they do not often hear from. General members of an association may need the proposal explained in plain terms. Readers outside the country, such as international partners, may need basic context on Nigerian institutions. Before writing, list what your main reader already knows and what they do not. Write only the background that fills the gap.
 
@@ -376,7 +498,19 @@ The right amount of background depends on who will read the paper. Legislators a
 - Writing a long history that delays the position.
 
 ### Try it
-Write a background section of 300–400 words for the issue you outlined in the previous lesson. Ask yourself whether someone who disagrees with your position would accept it as accurate. Mark any sentence that interprets rather than describes, and move it to your argument section.
+**1. Spot it.** Which word would the other side object to? "The government plans to *dump* 2,500 traders at a new site." Replace it.
+
+**2. Fix it.** "Everybody knows that the present market is perfectly good." There was a fire there in 2023, and it hurts your case. What should your background say?
+
+**3. Write it.** Write the other side's proposal in 60 words, giving its aims as *they* would give them. Show it to somebody who supports it.
+
+:::answers Try first, then open the answers
+1. *Dump*. One good answer: "plans to move 2,500 traders to a new site". You have lost nothing. If the site is bad, the facts about it will do the work in a moment.
+2. One good answer: "A fire in March 2023 destroyed 40 stalls. The state gives this as one of its reasons for the move." (Illustrative example.) If you leave it out, the first speaker on the other side will begin with it, and will ask what else you have left out.
+3. If they say "Yes, that's it", you may now disagree with them. If they say "That's not quite it", listen, because you were about to argue with something that nobody had said.
+:::
+
+**For your project:** Write your background. Take out every adjective that you would not accept from the other side.
 
 ### Key takeaways
 - Define the proposal, question, scope and key terms precisely.
@@ -448,6 +582,53 @@ Number recommendations so they can be discussed and tracked.
 
 The recommendation answers the argument directly.
 
+![Three arguments on the left joined by lines to three recommendations on the right. No bus reaches the new site: begin a bus route first. 1,800 stalls for 2,500 traders: build 700 more, or let some stay. Nobody knows how stalls will be given out: hold a public ballot.](/courses/argumentative-and-position-writing/every-argument-leads-somewhere.svg "No line is left hanging. (Illustrative example.)")
+
+### A finished position paper, taken apart
+Here is a complete short position paper of the kind that a commissioner might really read. (Illustrative example: the market, the association and the figures are invented.)
+
+> **MOVE THE MARKET WHEN THE BUS CAN REACH IT**\
+> *Position of the Oja Oba Traders' Association on the relocation to Aba-Ode*\
+> Adopted at a general meeting on 21 March 2026, by 412 votes to 57.
+>
+> **Summary.** We support the move to Aba-Ode, with three conditions: a bus, enough stalls, and a public ballot. Without them, traders will lose their customers, and the state will have an empty market. With them, we will help to make it work.
+>
+> **1. What is proposed**\
+> On 2 February the state announced that Oja Oba will close on 30 June and that its traders will move to a new market at Aba-Ode, 12 kilometres away. It gives three reasons: congestion, sanitation, and the fire of March 2023, which destroyed 40 stalls. We share all three concerns. The new market has water, drains and wide lanes. We have visited it twice, and it is better built than ours.
+>
+> **2. No bus goes there yet**\
+> The nearest stop is three kilometres from the gate. Of 600 customers whom we asked in one week, 488 came to Oja Oba on foot or by bus. They will not follow us to a place that they cannot reach.
+>
+> **3. There are 1,800 stalls for 2,500 traders**\
+> Seven hundred of us would have nowhere to go. Most of these sell from trays, and four in five of them are women.
+>
+> **4. Nobody has said who will get a stall**\
+> There is already a man at the bus park who says that he can arrange one for ₦80,000. We do not know whether this is true. A published ballot would end it in a day.
+>
+> **5. The case for moving at once**\
+> Officials tell us that every month of delay is another month of fire risk. They are right, and we take it seriously. So we have bought 30 extinguishers, and will close the two lanes that the fire service cannot enter. This can be done this week. A bus route can be ready by September.
+>
+> **6. We ask**\
+> 1. the Ministry of Transport to open a bus route to Aba-Ode, from 6 a.m. to 8 p.m., before any trader is moved;\
+> 2. the Ministry of Commerce to build 700 more stalls, or to keep one lane of Oja Oba open for tray sellers;\
+> 3. the Ministry of Commerce to give out stalls by a ballot held in public;\
+> 4. both Ministries to meet us on the first Monday of every month until the move is finished.
+>
+> **What we will do.** We will carry the ballot boxes, keep the list, and move in good order on the day that the first bus runs.
+
+**How it works, part by part:**
+
+1. **The title is the position.** Somebody who reads only that has understood it.
+2. **The vote is printed, with the 57.** Unanimity that did not exist would have been found out.
+3. **The summary commits.** "We support... with three conditions." It also says what each side stands to gain.
+4. **The background could have been written by the Ministry.** It even gives the fire.
+5. **Each heading is a sentence,** and most of them contain a number.
+6. **The figures say where they come from:** 600 customers, asked in one week.
+7. **A rumour is called a rumour.** "We do not know whether this is true."
+8. **The strongest view against them is given its due,** and answered with something that they have already done.
+9. **The requests name an office,** and a time or a number.
+10. **They promise something themselves.** A decision-maker is being offered help, and not only a complaint.
+
 ### Midpoint review: share your work so far
 You are halfway to your final project, "A position portfolio". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main claim in one sentence, and your strongest section so far (200–400 words). Take out names and private details first.
 
@@ -467,7 +648,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Recommendations that do not follow from the arguments.
 
 ### Try it
-For your position paper outline, write three argument sections (150–200 words each), one counter-position section (150–200 words), and three numbered recommendations that are specific, addressed, feasible and time-bound.
+**1. Spot it.** Which recommendation could be done, by somebody, by a date? (a) "Stakeholders should collaborate going forward." (b) "The Council should fit two street lamps at the footbridge before the rains." (c) "There must be light."
+
+**2. Fix it.** "Some misguided people think that fees are necessary." State their view so that they would sign it, and then answer it in one sentence.
+
+**3. Write it.** Take each of your arguments and draw a line from it to a recommendation. What do you notice?
+
+:::answers Try first, then open the answers
+1. (b). It has a person, a number, a place and a time. (a) contains nobody at all. (c) has been said before, by someone with more authority (Genesis 1:3).
+2. One good answer: "Those who support fees point out that some centres have had no gloves since January, and that the money must come from somewhere. They are right about the gloves. But a fee that keeps away the woman who needs them will not pay for many." (Illustrative example.)
+3. Most people find an argument that leads nowhere, and a recommendation that came from nowhere. Join them, or cut both.
+:::
+
+**For your project:** Write your arguments, the strongest view against you, and three to five numbered recommendations.
 
 ### Key takeaways
 - Present one argument per section under informative headings.
@@ -477,12 +670,54 @@ For your position paper outline, write three argument sections (150–200 words 
 - Number recommendations so they can be discussed and tracked.
 
 ### Quiz
-? x
-* a
-- b
-- c
-- d
-> e
+? When should the summary be written?
+- First, so that it can guide the rest
+- By another person, for the sake of fairness
+- After the decision has been made
+* Last, when you know what the paper says
+> It comes first on the page, and last from the pen.
+? Which heading persuades a reader who is only skimming?
+- "Section 5: Arguments"
+* "5.1 No bus goes there yet"
+- "5.1 Some considerations relating to access"
+- "5.1 Transport issues"
+> The heading is itself the point.
+? In the letter from Jerusalem, why does it say, "to whom we gave no such commandment" (Acts 15:24)?
+* To show that others had not spoken for them
+- To take back an order that they had given earlier
+- To complain that nobody listens
+- To warn Antioch against receiving visitors
+> A body may say plainly who has no authority to speak in its name.
+? "The government is forcing honest traders into the bush." Where does this sentence belong?
+- In the title, where it will be noticed
+- In the background
+* Nowhere in the paper
+- In the summary
+> It is an insult, and not a fact; give the distance, the transport and the number of stalls.
+? You find that the policy you oppose has really reduced accidents. What should your background do?
+- Say that the figures are probably not reliable
+- Mention it in an appendix, in small type
+* State it
+- Leave it out, and hope that nobody knows it
+> Facts that do not help you, honestly given, make the others believable.
+? How much of the paper should the background normally take?
+- A sentence
+- Half
+- As much as the history of the subject requires
+* No more than a quarter
+> Put the long history in an appendix.
+? "The Ministry should look into the matter." How could this recommendation be made stronger?
+- Say that all stakeholders agree with it
+* Say what, where and by when
+- Add "as a matter of urgency"
+- Print it in capital letters
+> Specific, addressed, feasible and dated.
+? In the finished paper, the traders say that they have bought 30 fire extinguishers. Why include this?
+* To answer the best argument for moving at once
+- To prove that the fire of 2023 was not serious
+- To show that they have money
+- To fill the space before the recommendations
+> They concede the danger, and show that they have already acted on it.
 
 # Positions in different settings | Organisations and churches, assigned positions and Model United Nations, and submissions to public bodies.
 ## Writing positions for organisations and churches | Acts 15:22–29; 2 Corinthians 8:20–21
@@ -505,6 +740,8 @@ Know who may speak for the organisation. Many constitutions give that power to a
 4. Keep a final, dated copy on file.
 
 Publishing an unapproved position can cause serious internal conflict and may expose the organisation legally.
+
+![A time line of a church position. 1 March, the draft is written and marked draft. 4 March, it goes to the council members. 11 March, changes are made. 14 March, it is adopted by vote and recorded in the minutes. A red line. 15 March, it is published, with the date and the name of the council. 16 March, one spokesman, with one page.](/courses/argumentative-and-position-writing/who-has-said-yes.svg "Nothing may cross the red line before the vote. (Illustrative example.)")
 
 ### Church and denominational positions
 Church positions have particular features:
@@ -545,7 +782,19 @@ Once a position is adopted, journalists may ask about it. Agree in advance who w
 - Neglecting the pastoral dimension in church statements.
 
 ### Try it
-Draft a short position (300–400 words) for a church, fellowship or association you know, on a real or realistic question, using the six-part church structure or an adapted organisational one. Add a line stating which body would adopt it and how.
+**1. Spot it.** What is wrong here? "The Synod has not met, but I am sure they would agree, so I have released the statement."
+
+**2. Fix it.** "I strongly believe that our church is against gambling, as the Bible clearly says in Matthew 27:35." (There the soldiers cast lots for the clothes of Jesus.) Mend the voice, and mend the use of Scripture.
+
+**3. Write it.** Write the "commitments" line for a position that your church or group already holds. What will the body itself do, that somebody could check?
+
+:::answers Try first, then open the answers
+1. He has spoken for a body that has not spoken. Even if they do agree, he has taken the decision away from them. Mark it "draft", send it to them, and wait.
+2. One good answer: "The Church teaches that we should earn by honest work and be content with what we have (Ephesians 4:28; Hebrews 13:5). We therefore ask our members not to bet, and we will not accept gifts from betting companies." The soldiers' dice prove nothing by themselves. These two verses reach the question.
+3. If the line was hard to find, the position may be only for other people. A reader outside the church will look for that line first.
+:::
+
+**For your project:** If your capstone speaks for a body, find out who has the authority to adopt it. Write "Draft: not adopted" at the top until they do.
 
 ### Key takeaways
 - Write in the organisation's voice and only what it has agreed.
@@ -593,6 +842,8 @@ Write as the country would, consistent with its stated policies and interests:
 
 Do not write your personal opinion into the country's mouth. A delegate representing a country whose policy you dislike should still present that policy accurately. The skill being learned is understanding how others reason, a skill that supports the Rogerian approaches in Building Arguments.
 
+![A table of two voices. The delegate as herself: I think that dams are wrong. The delegate for her country: The delegation supports small dams that have been agreed with those downstream. Herself: rich countries should pay for everything. For her country: we propose a shared fund, to which we will also contribute. Herself: I read somewhere that. For her country: in its statement to the General Assembly, my government said.](/courses/argumentative-and-position-writing/whose-voice-is-it.svg "The left-hand column would be ruled out of order. (Illustrative example.)")
+
 ### Worked example: extract from an MUN position paper
 **Committee:** Economic and Social Council. **Topic:** Access to clean water in rural areas. **Country:** a delegate assigned a West African state. (Illustrative example.)
 
@@ -613,7 +864,19 @@ Outside MUN, the most common assigned positions are in offices. A civil servant 
 - Deceiving in an assigned role, or accepting an assignment that requires deception.
 
 ### Try it
-Choose a country (not your own) and a current international issue. Research the country's actual stated position using official and reputable sources. Write a one-page position paper in the MUN pattern, in the country's voice.
+**1. Spot it.** You are the delegate for a country whose policy you dislike. Which is honest? (a) Presenting its policy badly, so that it loses. (b) Presenting it accurately and well. (c) Announcing in the hall that you do not agree.
+
+**2. Fix it.** "My country will give free water to every village on earth by next year." The country is small and in debt. Write a proposal that its ambassador could really have made.
+
+**3. Write it.** Take the side you *don't* hold on some small question at home, such as who should sweep. Argue it in 80 words, so well that its owner thanks you.
+
+:::answers Try first, then open the answers
+1. (b). (a) cheats everybody in the room, including those who came to learn. (c) forgets that you are there to help people to understand how that country reasons.
+2. One good answer: "We propose that twelve villages in each member state be chosen by need, and that each trains two people to repair the pump." It costs something, but not everything. A small country could stand up and say it.
+3. If they thanked you, you have understood them. You need not change your mind. But you will argue better about it from now on.
+:::
+
+**For your project:** If your body has members on both sides, write each side's best case in 60 words before you write your counter-positions.
 
 ### Key takeaways
 - Writing assigned positions is legitimate if done accurately and without deception.
@@ -668,6 +931,8 @@ Legislators and regulators often find section-by-section comments most useful, e
 
 Specific, worded amendments are much easier to adopt than general objections.
 
+![Clause 7(2) of the bill, marked. A cooperative shall register online within 30 days: online and 30 are struck out. Written in: online or in person at a local government office, within 90 days. Below: 31 of 46 cooperatives have no internet.](/courses/argumentative-and-position-writing/thirty-days-to-ninety.svg "A whole campaign, in two crossings-out. (Illustrative example.)")
+
 ### Tone and credibility
 - **Be respectful** of the committee or agency, even when strongly opposed.
 - **Show your standing**: explain whom you represent and what experience informs your view.
@@ -695,7 +960,19 @@ Specific comment on clause 7(2): The requirement to register online within 30 da
 - Partisan or abusive language.
 
 ### Try it
-Find a current or recent public consultation in your state or at federal level (a bill, regulation or plan). Read the document. Write a two-page submission with identification, summary, general comment, at least three specific comments in a table with proposed wording, and recommendations.
+**1. Spot it.** Two groups object to clause 7. Which will the clerk find it easier to use? (a) "Clause 7 is wicked, and must go." (b) "Clause 7(2): replace '30 days' with '90 days', because 31 of our 46 cooperatives have no internet."
+
+**2. Fix it.** "We, the concerned people of this area, are totally against this bill." Write the two sentences that should come first.
+
+**3. Write it.** Find a real notice, bill, rule or school policy. Choose one line of it. Write the words that you would take out, the words that you would put in, and the reason, in 20 words.
+
+:::answers Try first, then open the answers
+1. (b). She could paste it into the draft. Those who write laws are short of time and of words. Bring them words.
+2. One good answer: "We are 214 households on the east bank of the stream, and most of us have lived here for more than twenty years. We ask the Committee to change clauses 4 and 9 of the Bill." (Illustrative example.) Now they know who, how many, where, and which page to turn to.
+3. It is harder than complaining, and it is the most useful paragraph that you will write in this course.
+:::
+
+**For your project:** If you have chosen the submission for your applied document, make your table: clause, concern, new wording.
 
 ### Key takeaways
 - Legislatures and agencies invite written memoranda and comments before deciding.
@@ -705,12 +982,54 @@ Find a current or recent public consultation in your state or at federal level (
 - Be respectful, evidence-based, concise and non-partisan.
 
 ### Quiz
-? x
-* a
-- b
-- c
-- d
-> e
+? You are writing for the bar association. Which sentence has the right voice?
+- "I feel that the bill is unfair."
+- "It is widely felt in some quarters that clause 9 is unfair."
+* "The Association opposes clause 9."
+- "Everyone thinks that the bill is unfair."
+> Use the body's name or "we", and say what it has agreed.
+? The draft has not been voted on, and a journalist asks for a copy. What should you do?
+* Say that nothing has been adopted yet
+- Give it to her, and ask her to be careful
+- Tell her what is in it, but not on paper
+- Give it to her with the word "draft" removed
+> Until the body adopts it, there is no position to publish.
+? A church statement quotes a verse because it contains the word "tax". What is it doing?
+- Making its position easier to remember
+- Speaking to people outside the church
+- Giving a scriptural basis
+* Using Scripture as decoration
+> Show how the passage bears on the question, in its context.
+? You are drafting for a commissioner. The brief asks you to write that a test was done. It was not. What is your duty?
+- Write "tests were considered", which is safer
+* Tell him that you cannot put it in writing
+- Write it, and tell a friend at a newspaper
+- Write it, because the words are his
+> The best honest version is your duty; a false one is not.
+? A delegate for a landlocked country proposes a bigger navy. What has gone wrong?
+- She has spoken about it too early in the day
+* She has not found out what her country would want
+- She should have proposed an even larger one
+- Navies may not be discussed at a model conference
+> Research the country's real interests, speeches and votes.
+? The call for comments says "no more than three pages, by 5 p.m. on the 30th". You have written nine good pages. What will happen if you send them on the 31st?
+- They will be shortened by the clerk
+- They will be read, but not answered
+- They will be read first, because they are thorough
+* They may not be read at all
+> Read the call first, and obey it.
+? Which comment on a bill is most useful to the committee?
+* "Clause 12: after 'enterprise' insert 'with fewer than ten staff'."
+- "The bill is badly drafted throughout."
+- "Clause 12 is a disgrace to democracy."
+- "We would like a longer period, if the committee thinks that possible."
+> Give them words that they can use.
+? You are allowed three minutes at the hearing. What should you do with your nine-page memorandum?
+- Ask the chairman for another twenty minutes in which to read it
+- Read the first and last pages very quickly
+* Hand it in, and speak to the two points that matter most
+- Read as far as you can before the bell
+> The oral summary should highlight, and not recite.
 
 # Responding and revising | Argued responses and rejoinders, recommendation memos, and changing or defending positions with integrity.
 ## Argued responses and rejoinders | Proverbs 18:17; Galatians 2:11–14
@@ -767,6 +1086,8 @@ Difference 1: A 10% annual cap does not reflect cost pressures. Teacher salaries
 
 Alternative: We propose that schools publish fees for the full session before it begins, give one term's notice of any increase, and submit a brief justification to the Ministry for increases above an agreed threshold. We would welcome a meeting to discuss this."
 
+![Bars showing how much three costs rose in a year, with a line at the proposed cap of 10 per cent. Teachers' salaries rose by 22 per cent, textbooks by 31, diesel by 48. All three pass the line.](/courses/argumentative-and-position-writing/what-a-ten-per-cent-cap-leaves-out.svg "One chart, taken from audited accounts, does more than a page of protest. (Illustrative figures.)")
+
 ### Timing and channel
 A rejoinder is most useful when it appears while the original position is still being discussed. A reply published months later may find the decision already made. Respond within days for press statements and within the stated period for formal consultations. Choose the same channel and a similar audience: a reply to a newspaper statement belongs in that newspaper; a reply to a ministry's circular belongs in a letter to the ministry, perhaps copied to those who received the circular. Sending a private reply to a public statement, or a public reply to a private letter, can seem either timid or aggressive. Finally, send the original authors a copy of your response. It is courteous, and it invites dialogue rather than a contest conducted through the press.
 
@@ -778,7 +1099,19 @@ A rejoinder is most useful when it appears while the original position is still 
 - Retaliating when criticised.
 
 ### Try it
-Find a published position (a ministry statement, an association's press release, an opinion piece) on an issue you know. Write a 500–700-word response with identification, fair summary, points of agreement, at least two numbered points of difference with evidence, and an alternative.
+**1. Spot it.** Which sentence answers the argument, and which answers the man? (a) "The Ministry's figure leaves out diesel." (b) "The Ministry only wants to punish private schools."
+
+**2. Fix it.** "Your so-called report is a tissue of lies." You have found two wrong dates and one good point. Write the opening of your reply.
+
+**3. Write it.** Take a statement with which you disagree. Write three things in it that are true, and only then one that is not.
+
+:::answers Try first, then open the answers
+1. (a). The Ministry can check it and must reply. (b) is a guess about a motive, and they will answer the guess and forget about the diesel.
+2. One good answer: "We have read your report of 3 May with care. You are right that the accounts were late, and we should have said so. Two dates are wrong, and they matter." (Illustrative example.) They will read the next paragraph.
+3. If you could not find three, read it again tomorrow. There is nearly always one that you did not like finding.
+:::
+
+**For your project:** Draft a one-page rejoinder to the strongest view against your own position. Use what you learn in your paper.
 
 ### Key takeaways
 - A rejoinder shows understanding, identifies agreement and difference, and offers an alternative.
@@ -831,6 +1164,8 @@ Choose criteria the decision-maker cares about, and state them openly. Common cr
 
 The table lets the decision-maker see the trade-offs at a glance.
 
+![A line graph of total cost in millions of naira over eight years. Buying a bus begins at 9 and rises by 1.2 a year. Hiring begins at 0 and rises by 2.6 a year. The car pool rises by 0.3 a year. Buying and hiring meet at about six and a half years.](/courses/argumentative-and-position-writing/what-the-bus-costs-in-six-years.svg "Buying becomes cheaper only in the seventh year. The council can now decide with its eyes open. (Illustrative figures.)")
+
 ### Including the option you do not recommend fairly
 Do not make the other options look worse than they are. A memo that rigs the comparison will be noticed, and your future recommendations will be trusted less. Where an option has real strengths, say so.
 
@@ -858,7 +1193,19 @@ Think about how and when the memo will be read. A pastor reading on a phone betw
 - Omitting risks and next steps.
 
 ### Try it
-Identify a decision facing a group you belong to. Write a one-page recommendation memo with decision required, recommendation, three options, a comparison table against at least four criteria, risks and next steps.
+**1. Spot it.** A memo gives option A eleven advantages and no faults, and option B one advantage and nine faults. What does the board now know?
+
+**2. Fix it.** "After careful consideration of all the factors discussed on the preceding four pages, it is recommended that the bus be hired." Move this sentence, and shorten it.
+
+**3. Write it.** Take a decision that your household must make. Write down three options, and the three things that matter most. Fill in the nine boxes.
+
+:::answers Try first, then open the answers
+1. It knows which option the writer likes. It knows nothing about the bus. A comparison in which one side has no faults has been written by a salesman.
+2. At the top: "We recommend hiring a bus for six months." The four pages can follow, for anyone who wants to know why.
+3. If all three rows point to the same option, look for the option that you left out. "Do nothing for a month" is often one.
+:::
+
+**For your project:** If you have chosen the memo, write the recommendation first and the table second. Ask somebody who prefers another option whether you have been fair to it.
 
 ### Key takeaways
 - A recommendation memo helps a decision-maker choose between options.
@@ -902,6 +1249,8 @@ When you change a position, explain it:
 
 **Example:** "In March 2025 the association opposed the market relocation outright. Since then, the government has built an access road, agreed to a bus route and increased the number of stalls. The association therefore now supports the relocation, subject to the conditions in section 4." (Illustrative example.)
 
+![A time line. March 2025: we oppose the move. August 2025: the access road is built. January 2026: a bus route is agreed. March 2026: 700 more stalls. June 2026: we support the move, with conditions.](/courses/argumentative-and-position-writing/from-no-to-yes.svg "Three things changed on the ground, and only then did the words change. (Illustrative example.)")
+
 ### Defending a position under pressure
 Sometimes a position should not change, even under pressure. Defend it by:
 
@@ -937,7 +1286,19 @@ Sometimes review shows that a position was not merely overtaken by events but mi
 - Issuing documents that contradict each other.
 
 ### Try it
-Choose a position you or your organisation has held. Review it using the five questions. Write either a short notice explaining a revision (with earlier position, new position and reasons), or a short defence explaining why the position still stands despite a new objection.
+**1. Spot it.** Which is a good reason to change a position? (a) The chairman's friend has asked us to. (b) The state has built the road that we said was missing. (c) We are tired of being criticised.
+
+**2. Fix it.** A page on the association's website, "We reject the market", has quietly disappeared. What should have been done?
+
+**3. Write it.** Think of something on which you have changed your mind. Write four lines: what I held, what I hold now, what changed, and what I got wrong.
+
+:::answers Try first, then open the answers
+1. (b). The facts have moved, and the position moves with them. (a) is favour and (c) is tiredness, and people will be able to tell.
+2. Leave it where it was, with a line across the top: "Replaced on 4 July 2027. Our present position is here." Somebody has a copy of the old one. It is better that they should find it in your house.
+3. The fourth line is the hard one. An organisation that can write it will be believed about other things.
+:::
+
+**For your project:** Write your reflection. Name one fact which, if it changed, would change your position. Then put the whole portfolio together.
 
 ### Remember it
 ![Memory chart: A position paper in order. Issue: what exactly is the question?; Background: fair to both sides; Position: who, on what, where we stand; Reasons: one to a section; Other views: at their strongest; Recommendation: who should do what, by when.](/courses/argumentative-and-position-writing/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -950,12 +1311,54 @@ Choose a position you or your organisation has held. Review it using the five qu
 - Keep all documents consistent with the current position.
 
 ### Quiz
-? x
-* a
-- b
-- c
-- d
-> e
+? What should come first in a rejoinder, after you have named the document?
+- Your organisation's history
+- A list of the mistakes in spelling and grammar
+- Your strongest criticism
+* Their position, in words that they would accept
+> If they do not recognise it, you are answering somebody else.
+? "They want to close us down because they are jealous." Why leave this out?
+- It ought to be said to their faces
+* You are guessing at a motive
+- It is too short to be an argument
+- Jealousy is not mentioned in the regulations
+> Answer what was said; you cannot see into them.
+? A newspaper says that your clinic turned a child away. You find that it is true. What should your statement do first?
+- Give the number of children treated last year
+- Point out two small errors in the report
+* Say that it happened, and that it was wrong
+- Ask who gave the story to the newspaper
+> Admit what is true, and say what you will do (Proverbs 28:13).
+? Where should the recommendation stand in a memo?
+* In the first lines
+- At the end, after all the options
+- In a covering letter, and not in the memo
+- In an appendix, to avoid pressure
+> Bottom line up front: the reader may have one minute.
+? Your favourite option costs more. How should the table show this?
+- Leave out the row for cost
+- Put the cost of the others in larger type
+- Write "reasonable", with no figure
+* Show it, and explain why it is still worth it
+> A rigged comparison is noticed, and the next memo will be trusted less.
+? The proposal you opposed has been changed in the way you asked. What should you do?
+* Say that your position has changed, and why
+- Go on opposing it, for the sake of consistency
+- Say nothing until you are asked
+- Change your page, and hope that nobody notices
+> State the old position, the new one, and what moved.
+? The website says "we support with amendments", and the press release says "we reject". Who will notice first?
+- Your own members, at the next annual meeting
+* Those who oppose you
+- Nobody, because few people read both
+- The printer of the press release
+> Keep a register of positions, and check every new document against it.
+? Under pressure, your board wants to drop a position that is still true. What will help most?
+- A louder statement
+- A new logo and a change of name
+* The reasons, stated again, with the cost admitted
+- A promise to look at it again after the election
+> Daniel was firm and courteous, and offered a test.
 
 @assignment Capstone project: a position portfolio
 Show that you can form, state and use a position in the documents organisations actually use. Choose one real issue on which a body you know (a church, association, school, union, NGO, community group or workplace) needs to take a position or make a decision. Submit everything as one document.
@@ -980,90 +1383,78 @@ All work must be your own; do not use AI tools to write the documents or the ref
 4. The Association will encourage its members to register for the ballot and will report problems to the committee promptly." (Illustrative example.)
 
 @final
-? A position differs from a stance because it is:
-* Specific and reasoned on a defined question
-- Vaguer
-- Always an action
-- Personal only
-> A stance is general; a position is definite.
-? Which is the first step in forming a position responsibly?
-- Publish a press release
-- Write the recommendations
-* Define the question precisely
-- Choose the font
-> Precise questions can be answered.
-? A responsible reason for an organisation to take no position is that:
-- The issue is controversial
-* The question lies outside its mission or competence
-- The writer is unsure of grammar
-- Members are busy
-> Mission and competence limit positions.
-? A good position statement answers:
-- Only what the writer feels
-- Only the background
-- Only the recommendation
-* Who, on what, where we stand, why and what we ask
-> The five questions make it usable.
-? The summary of a position paper should be written:
-- First, before any research
-- By someone who has not read the paper
-* Last, when the paper is complete
-- Only if the paper is short
-> It distils the finished paper.
-? Fair background should be something that:
-* An opponent could accept as accurate
-- Only supporters accept
-- Argues the position strongly
-- Is longer than the arguments
-> Fair background builds trust.
-? A strong recommendation is:
-- Vague to avoid offence
-- Addressed to "everyone"
-- Unrelated to the arguments
-* Specific, addressed, feasible and time-bound
-> Decision-makers need actionable steps.
-? When writing for an organisation, you should:
-- Write your personal view as "I"
-* Write what the body has agreed, in its voice, after proper approval
-- Publish before approval to save time
-- Contradict earlier positions freely
-> Organisational voice and approval matter.
-? In Model United Nations, a delegate's position paper should:
-* Represent the assigned country's actual policies accurately
-- Express the student's personal opinion
-- Invent a policy that sounds good
-- Avoid proposals
-> Write in role from research.
-? In a consultation submission, the most useful part is usually:
-- The cover page
-- General complaints
-* Specific comments with proposed wording
-- Political commentary
-> Worded amendments are easy to adopt.
-? A rejoinder should begin by:
-- Attacking the other side's motives
-* Summarising the other position fairly
-- Stating your alternative only
-- Apologising
-> Understanding comes first.
-? "Bottom line up front" in a memo means:
-- Placing the budget first
-- Omitting the options
-- Using bold throughout
-* Stating the recommendation near the top
-> Busy readers see the recommendation first.
-? Changing a position because of new evidence, and explaining the change, is:
-- A sign of weakness to be hidden
-- Never acceptable
-* A mark of integrity
-- Unnecessary to record
-> Good reasons justify open change.
-? Superseded positions should be:
-* Marked clearly as replaced, with dates
-- Deleted
-- Republished as current
-- Kept secret
-> An honest record shows change.
+? Which sentence is a position?
+- "We are praying about the flooding."
+* "We oppose building on the flood plain at Oke-Ado."
+- "The Council should clear the drain by April."
+- "Flooding is a serious problem."
+> It takes a definite view on a definite question.
+? James gives his sentence in Acts 15:19. What had happened before it?
+* A dispute, three witnesses and the Scriptures
+- A letter from Antioch that asked for help
+- Nothing: the chapter opens with it
+- A vote, in which Peter was defeated
+> A position worth stating is worth forming carefully.
+? Your members are split almost evenly, and the matter is not part of your mission. What may be wisest?
+- To take the position of the larger group quietly
+- To publish both views without saying so
+- To publish the view of the president
+* To take no position, and say why
+> Declining can be stated openly and with respect.
+? "Supports in principle" tells the reader that the body
+- will certainly vote against it at the next meeting.
+- agrees with every line.
+* likes the aim and has doubts about the details.
+- has not read the proposal.
+> Choose the verb that says exactly how far you go.
+? What is the best test of a background section?
+* Whether an opponent would call it accurate
+- Whether it makes your supporters angry
+- Whether it leaves out anything unhelpful
+- Whether it is longer than the arguments
+> Fair background earns trust for all that follows.
+? A paper argues about noise, cost and safety, and recommends only a new sign. What is the fault?
+- Three arguments are too many for one paper
+- Signs are not a serious matter
+- The sign should have been described in more detail
+* The recommendation does not follow from the arguments
+> Each argument should lead to something that somebody can do.
+? "Adopted by the Executive Committee, 3 March 2026." Why print this line?
+- Because printers require a date
+- Because positions may not be changed after adoption
+* So that readers know whose view it is, and from when
+- To show that the committee works hard
+> Positions change; authority and date tell the reader which one he has.
+? A counter-position is given as "Some foolish people believe..." What should the writer do?
+- Leave the counter-position out altogether
+* Put it as its holders would
+- Move it to the background section
+- Name the foolish people
+> Answer the strongest form of the other view, courteously.
+? In "Move the Market When the Bus Can Reach It", the vote is given as 412 to 57. What does the 57 do?
+* It makes the 412 believable
+- It weakens the paper, and should be cut
+- It shows that the meeting was badly run
+- It proves that the traders are against the move
+> Do not claim a unanimity that did not exist.
+? You are to speak for a decision that you voted against. What does honesty require?
+- To describe the debate, and name those who were for it
+- To resign before you speak
+* To state it accurately, and claim no belief you don't have
+- To hint, by your tone, that you do not agree
+> Represent the body's position well; do not pretend, and do not undermine it.
+? Which reply to a public consultation has the best chance of changing the text?
+- One that tells the committee what the voters will do
+* One that offers better wording for two clauses
+- One that is delivered by a well-known person
+- One signed by a thousand people that says "No!"
+> Specific, worded amendments are the easiest to adopt.
+? A position proves to have been mistaken from the start. What should the notice say?
+- That it was written by a former member of staff
+- As little as possible, in the hope that it will be forgotten
+- That circumstances have changed
+* What it said, what was wrong, and what we hold now
+> "Whoso confesseth and forsaketh them shall have mercy" (Proverbs 28:13).
 
 @reading
 - Anthony Weston, A Rulebook for Arguments
