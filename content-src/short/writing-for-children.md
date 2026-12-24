@@ -4,8 +4,9 @@
 @level Foundation
 @effort 2–3 hours a week
 @hours 24
+@standard 2
 @summary Write stories, Bible retellings, picture books, poems and teaching materials that children love and that are true, safe and suited to their age: knowing young readers, faithful retelling, picture-book craft, language and readability, illustration and publishing.
-@about Children's books shape how young people see themselves, the world and God. Many of us still remember the stories we heard as children. Yet writing for children is often treated as easy; in fact, it is a demanding craft. This course teaches you to write for children well and faithfully. You will learn how children of different ages read and listen, what they love and what they need, and how to tell stories with humour, repetition, wonder and hope without preaching. You will learn to retell Bible stories faithfully and memorably, and to write simple teaching materials for Sunday schools and children's ministries. You will then write picture-book texts, create child characters who solve their own problems, and write poems and rhymes for young readers. The final module covers language and readability, including bilingual books in Nigerian languages, working with illustrators, protecting and respecting children, testing your writing with real children, and publishing. Examples are set in Nigerian homes, schools, churches and communities. The capstone is a finished picture-book text or short story with art notes and a reader-testing report.
+@about Children's books shape how young people see themselves, the world and God. Many of us still remember the stories we heard as children. Yet writing for children is often treated as easy; in fact, it is a demanding craft. This course teaches you to write for children well and faithfully. You will learn how children of different ages read and listen, what they love and what they need, and how to tell stories with humour, repetition, wonder and hope without preaching. You will learn to retell Bible stories faithfully and memorably, and to write simple teaching materials for Sunday schools and children's ministries. You will then write picture-book texts, create child characters who solve their own problems, and write poems and rhymes for young readers. The final module covers language and readability, including bilingual books in Nigerian languages, working with illustrators, protecting and respecting children, testing your writing with real children, and publishing. Examples are set in Nigerian homes, schools, churches and communities. The capstone is a finished picture-book text or short story with art notes and a reader-testing report. Every lesson has a chart or a marked-up text, and three exercises with answers you open after trying. You will study *The Tale of Peter Rabbit* whole, and take a finished picture-book text apart before you write your own.
 @audience Parents and grandparents, Sunday school and children's ministry teachers, primary and nursery teachers, aspiring children's authors, church publications teams, and anyone who wants to write for children.
 @prerequisites None: open to everyone. It builds on Christian Writing Foundations and Narrative and Descriptive Writing, and leads to the Writing for Children and Young People department courses.
 @objectives
@@ -58,6 +59,8 @@ Delightful: "Ada's goat, Ugo, had eaten Mama's best wrapper. Only the corner was
 
 The second draws children into the moment of choice with humour and suspense, and lets them feel what is at stake.
 
+![The story of Ada and the goat with four parts marked. Only the corner was left, chewed and green: 1 a thing we can see. Who did this, said Mama: 2 the question. Ugo looked at the ceiling, Ada looked at Ugo, Ugo looked at Ada: 3 the joke, in three short steps. Ada took a deep breath: 4 the choice, and there it stops.](/courses/writing-for-children/ada-and-the-goat.svg "Nobody has said a word about lying, and every child listening knows what this is about. (Illustrative example.)")
+
 ### Reading as a children's writer
 Read widely in children's books: classics, contemporary Nigerian and African books, and books from around the world. Read them aloud. Notice how few words they use, how they handle page turns, and what makes children ask for them again. Visit a library or bookshop's children's section and spend an hour reading picture books. Note which ones you want to read twice, and why.
 
@@ -72,7 +75,19 @@ Keep a notebook of your own childhood memories: games, fears, smells, songs, fri
 - Forgetting that children's books are often read aloud by adults.
 
 ### Try it
-Remember a story you loved as a child. Write 150 words on why it stayed with you: characters, humour, pictures, sounds, feelings. Then write a 150-word opening for a story set in a Nigerian home, school or market that would delight a six-year-old.
+**1. Spot it.** Which opening respects the child? (a) "Today, little ones, we shall learn why greed is wrong." (b) "There were six pieces of meat in the pot, and Bayo had counted them twice." (c) "Bayo was a greedy boy, and nobody liked him."
+
+**2. Fix it.** "Zara learnt that we must always be patient." Do not tell us. Put Zara in a queue, and begin.
+
+**3. Write it.** Write five sentences about something that frightened you, or made you laugh, before you were seven. Tell it as you knew it then.
+
+:::answers Try first, then open the answers
+1. (b). We know what he is thinking, and we are thinking it too. (a) announces the lesson. (c) has judged him before the story starts, and has told every greedy child in the room that nobody likes them.
+2. One good answer: "There were eleven people in front of Zara. Then there were ten. Then a woman remembered that she had a sister, and there were eleven." (Illustrative example.) Patience is happening, and it is funny.
+3. Read it to a child. If they say "And then?", you have a beginning. If they say "Is it finished?", you may have an ending.
+:::
+
+**For your project:** Begin a notebook of your own childhood. Write one memory a day for a week, however small. Your book is probably in there.
 
 ### Key takeaways
 - Writing for children is a high calling rooted in Scripture.
@@ -94,6 +109,8 @@ Remember a story you loved as a child. Write 150 words on why it stayed with you
 | Young adult | About 12–18 | Teenage protagonists; deeper themes (taught in the Writing for Children and Young People department) |
 
 These ranges vary by publisher and country; check the guidelines of the publishers you target.
+
+![A chart with ages from 0 to 18 along the bottom and a bar for each kind of book. Board books, 0 to 3. Picture books, 3 to 7. Early readers, 5 to 8. Chapter books, 7 to 10. Middle-grade novels, 8 to 12. Young adult, 12 to 18. The bars overlap.](/courses/writing-for-children/which-book-at-which-age.svg "Look down the line at age six. That child may be read one book and be reading another.")
 
 ### What children can understand
 **Ages 2–4:** Simple concepts, repetition, familiar routines (eating, sleeping, family). Short attention spans. Love of rhythm, sounds and naming.
@@ -137,7 +154,19 @@ Note how each publisher labels its age bands.
 - Picture-book texts far too long.
 
 ### Try it
-Choose one simple idea (a new baby, the first day of school, a lost pet). Write two short outlines: one for a picture book (ages 3–6) and one for a chapter book (ages 8–10). Note the main character's age, the problem, the length and the language level for each.
+**1. Spot it.** Which reader is each one for? (a) "Red cup. Blue cup. Where is baby's cup?" (b) "Chapter Three: The Key That Fitted Nothing." (c) "Pip can hop. Can Pip hop to the top?"
+
+**2. Fix it.** You have a story about a girl of four who worries whether her parents can pay the rent. It is for children of nine. What two things would you change?
+
+**3. Write it.** Take one idea, "a new baby in the house", and write the first two sentences for a child of three, and then for a child of nine.
+
+:::answers Try first, then open the answers
+1. (a) a board book, up to three years old. (b) a chapter book, about seven to ten. (c) an early reader, about five to eight: every word can be sounded out.
+2. Make her nine or ten, since children like to read about somebody a little older than themselves. And let the worry be about something a child of nine could *do*: "Could she sell the bicycle without anyone noticing?"
+3. One good pair: "Baby is asleep. Shhh. Baby is NOT asleep!" and "Nobody had asked Tari whether she wanted a brother. They had simply painted her room." (Illustrative examples.) The first is about noise. The second is about justice.
+:::
+
+**For your project:** Write your target age on a card and prop it where you write. Below it, write who will be reading: an adult aloud, or the child alone?
 
 ### Key takeaways
 - Children grow quickly; know the age you are writing for.
@@ -203,6 +232,90 @@ Children have a natural sense of wonder: at ants, rain, stars, seeds and their o
 ### Feelings children recognise
 Children feel jealousy when a baby arrives, fear on the first day of school, sadness when a friend moves away. Stories that name and show these feelings honestly help children understand themselves.
 
+### A whole story: Peter Rabbit
+In 1893 Beatrix Potter wrote a letter with pictures to a boy called Noel, who was ill in bed. Later she made it into a little book. Several publishers refused it, so she paid for 250 copies herself. In 1902 a publisher changed its mind. It has hardly been out of print since. Here is every word of it. (Project Gutenberg, eBook 14838. In the book, each few lines have a picture opposite.)
+
+> Once upon a time there were four little Rabbits, and their names were: Flopsy, Mopsy, Cotton-tail, and Peter.
+>
+> They lived with their Mother in a sand-bank, underneath the root of a very big fir-tree.
+>
+> 'Now my dears,' said old Mrs. Rabbit one morning, 'you may go into the fields or down the lane, but don't go into Mr. McGregor's garden: your Father had an accident there; he was put in a pie by Mrs. McGregor.'
+>
+> 'Now run along, and don't get into mischief. I am going out.'
+>
+> Then old Mrs. Rabbit took a basket and her umbrella, and went through the wood to the baker's. She bought a loaf of brown bread and five currant buns.
+>
+> Flopsy, Mopsy, and Cottontail, who were good little bunnies, went down the lane to gather blackberries:
+>
+> But Peter, who was very naughty, ran straight away to Mr. McGregor's garden, and squeezed under the gate!
+>
+> First he ate some lettuces and some French beans; and then he ate some radishes;
+>
+> And then, feeling rather sick, he went to look for some parsley.
+>
+> But round the end of a cucumber frame, whom should he meet but Mr. McGregor!
+>
+> Mr. McGregor was on his hands and knees planting out young cabbages, but he jumped up and ran after Peter, waving a rake and calling out, 'Stop thief!'
+>
+> Peter was most dreadfully frightened; he rushed all over the garden, for he had forgotten the way back to the gate.
+>
+> He lost one of his shoes among the cabbages, and the other shoe amongst the potatoes.
+>
+> After losing them, he ran on four legs and went faster, so that I think he might have got away altogether if he had not unfortunately run into a gooseberry net, and got caught by the large buttons on his jacket. It was a blue jacket with brass buttons, quite new.
+>
+> Peter gave himself up for lost, and shed big tears; but his sobs were overheard by some friendly sparrows, who flew to him in great excitement, and implored him to exert himself.
+>
+> Mr. McGregor came up with a sieve, which he intended to pop upon the top of Peter; but Peter wriggled out just in time, leaving his jacket behind him.
+>
+> And rushed into the tool-shed, and jumped into a can. It would have been a beautiful thing to hide in, if it had not had so much water in it.
+>
+> Mr. McGregor was quite sure that Peter was somewhere in the tool-shed, perhaps hidden underneath a flower-pot. He began to turn them over carefully, looking under each.
+>
+> Presently Peter sneezed–'Kertyschoo!' Mr. McGregor was after him in no time.
+>
+> And tried to put his foot upon Peter, who jumped out of a window, upsetting three plants. The window was too small for Mr. McGregor, and he was tired of running after Peter. He went back to his work.
+>
+> Peter sat down to rest; he was out of breath and trembling with fright, and he had not the least idea which way to go. Also he was very damp with sitting in that can.
+>
+> After a time he began to wander about, going lippity–lippity–not very fast, and looking all round.
+>
+> He found a door in a wall; but it was locked, and there was no room for a fat little rabbit to squeeze underneath.
+>
+> An old mouse was running in and out over the stone doorstep, carrying peas and beans to her family in the wood. Peter asked her the way to the gate, but she had such a large pea in her mouth that she could not answer. She only shook her head at him. Peter began to cry.
+>
+> Then he tried to find his way straight across the garden, but he became more and more puzzled. Presently, he came to a pond where Mr. McGregor filled his water-cans. A white cat was staring at some gold-fish, she sat very, very still, but now and then the tip of her tail twitched as if it were alive. Peter thought it best to go away without speaking to her; he had heard about cats from his cousin, little Benjamin Bunny.
+>
+> He went back towards the tool-shed, but suddenly, quite close to him, he heard the noise of a hoe–scr-r-ritch, scratch, scratch, scritch. Peter scuttered underneath the bushes. But presently, as nothing happened, he came out, and climbed upon a wheelbarrow and peeped over. The first thing he saw was Mr. McGregor hoeing onions. His back was turned towards Peter, and beyond him was the gate!
+>
+> Peter got down very quietly off the wheelbarrow; and started running as fast as he could go, along a straight walk behind some black-currant bushes.
+>
+> Mr. McGregor caught sight of him at the corner, but Peter did not care. He slipped underneath the gate, and was safe at last in the wood outside the garden.
+>
+> Mr. McGregor hung up the little jacket and the shoes for a scare-crow to frighten the blackbirds.
+>
+> Peter never stopped running or looked behind him till he got home to the big fir-tree.
+>
+> He was so tired that he flopped down upon the nice soft sand on the floor of the rabbit-hole and shut his eyes. His mother was busy cooking; she wondered what he had done with his clothes. It was the second little jacket and pair of shoes that Peter had lost in a fortnight!
+>
+> I am sorry to say that Peter was not very well during the evening.
+>
+> His mother put him to bed, and made some camomile tea; and she gave a dose of it to Peter!
+>
+> 'One table-spoonful to be taken at bed-time.'
+>
+> But Flopsy, Mopsy, and Cotton-tail had bread and milk and blackberries for supper.
+
+**Read it again as a writer:**
+
+1. **The rule comes first.** "Don't go into Mr. McGregor's garden." Every child now knows exactly what will happen, and cannot wait.
+2. **She tells the truth.** His father "was put in a pie". It is said in one calm sentence, as children themselves say such things, and it makes the danger real.
+3. **He is naughty, and we love him.** He is not wicked. He is hungry, and then greedy, and then sorry for himself.
+4. **Peter saves himself.** The sparrows encourage him, but he does the wriggling, the hiding and the running.
+5. **There are delicious words.** "Scr-r-ritch", "lippity", "Kertyschoo!" She does not avoid a hard word either: the sparrows "implored him to exert himself". A child can hear what it means.
+6. **There is no lecture.** He has camomile tea, and his sisters have blackberries. That is all. The reader does the sum.
+
+![A line graph of the danger to Peter through ten moments of the story. It begins low at home, is a little higher under the gate, jumps when he meets Mr. McGregor, is highest in the net, drops in the tool-shed, jumps at the sneeze, falls as he wanders, rises again at the scratching of the hoe, is high as he runs for the gate, and is low in bed.](/courses/writing-for-children/how-much-danger-is-peter-in.svg "Up, down, up, down: she lets the child breathe between one fright and the next.")
+
 ### Common mistakes
 - Stories with no humour or surprise.
 - Adults solving every problem.
@@ -211,7 +324,19 @@ Children feel jealousy when a baby arrives, fear on the first day of school, sad
 - Perfect, unbelievable child characters.
 
 ### Try it
-Write a 300-word story for ages 4–7 with a child protagonist who solves a problem, a repeated phrase, one moment of humour and a hopeful ending, without stating the lesson.
+**1. Spot it.** In which story does the child do the work? (a) Ife loses her shoe, and her uncle buys another pair. (b) Ife loses her shoe, and hops home by a different way, looking under everything. (c) Ife loses her shoe, and learns to be careful.
+
+**2. Fix it.** "And the moral of this story is that we should never tell lies." Cross it out. What could the liar *do* on the last page instead?
+
+**3. Write it.** Write a three-times pattern: a child asks three people, or tries three doors. Let the third be different.
+
+:::answers Try first, then open the answers
+1. (b). She has a problem and a plan. In (a) the uncle is the hero. In (c) nothing happens at all, and we are told what to think of it.
+2. One good answer: "Femi went back to the kitchen. The broken cup was still behind the stove. He carried it to Mama in both hands." We need not hear what she said.
+3. Read it aloud with a child. If they join in on the second time and shout on the third, you have found your pattern. Keep the first two exactly the same, word for word, so that they can.
+:::
+
+**For your project:** Write down what your character wants, the three things she tries, and which of them is hers alone.
 
 ### Key takeaways
 - Children love humour, repetition, surprise, rhythm, animals, adventure, familiar characters and wonder.
@@ -220,54 +345,54 @@ Write a 300-word story for ages 4–7 with a child protagonist who solves a prob
 - Use patterns such as the rule of three, and handle fear gently with hope.
 
 ### Quiz
-? According to Deuteronomy 6:6-7, how should God's words be passed to children?
-- Only in formal lessons once a year
-- Only by priests
-* Taught diligently and talked about in daily life
-- By avoiding conversation
-> Faith is passed on through everyday life and teaching.
-? Why do Nigerian settings matter in children's books?
-* Children who see their own lives in stories feel seen and valued
-- They are required by law
-- They make books shorter
-- Foreign settings are forbidden
-> Seeing themselves in stories builds children's identity.
-? What is the typical age range for picture books?
-- 0–1
-- 12–18
-- Adults only
-* About 3–7
-> Picture books are usually for young children, read aloud by adults.
-? Who usually reads a picture book?
-- The child alone, silently
-* An adult reading aloud to a child
-- Teachers only
-- Publishers only
-> Picture books are written to be read aloud.
-? What age should a main character usually be?
-- Much younger than readers
-* The same age as readers or slightly older
-- Always an adult
-- Always a baby
-> Children like characters slightly older than themselves.
-? What is child agency in stories?
-- Adults solving the child's problems
-- Children writing the book
-- Children choosing the illustrations
-* Child characters solving their own problems
-> Agency helps children believe they can face challenges.
-? Which ending is best for a children's story?
-* A satisfying moment that shows the value without stating it
-- "And the lesson is: always obey your parents."
-- A frightening punishment
-- No ending at all
-> Stories teach best when they show rather than lecture.
-? What is the rule of three?
-- Three pages per book
-- Three characters only
-* A pattern of three repetitions or attempts that children enjoy
-- Three lessons in each story
-> Patterns of three help children predict and remember.
+? "Children, you should always tell the truth, like Ada." What is wrong with this ending?
+- It is not true that we should tell the truth
+- It uses the word "children", which has too many syllables
+- It should be spoken by Ada's mother instead
+* It does the child's thinking for him
+> Let the story show the value and trust the child to find it.
+? "Ugo looked at the ceiling. Ada looked at Ugo. Ugo looked at Ada." Why does this work?
+* It is funny, and it makes us wait
+- It fills the page before the story can begin
+- It shows that Ada is too frightened to speak
+- It teaches children the names of the characters
+> Three short steps build the joke and the moment of choice.
+? You are writing a picture book for children of four. About how long should the text be?
+- About three thousand words
+* A few hundred words
+- Exactly thirty-two words, one for each page
+- As long as the story needs, since an adult will read it
+> Picture-book texts are usually under a thousand words and often much shorter.
+? A story for ten-year-olds has a hero aged six. What would most ten-year-olds feel?
+- Nothing, because children never notice a hero's age
+- That they would like to have a brother like him
+* That it is a book for babies
+- That the hero is braver than they are
+> Children usually prefer a hero a little older than themselves.
+? Kemi is lost in the market. Which ending gives her agency?
+* She follows the smell of oranges to the woman by the gate
+- She learns never to go to a market again by herself
+- She cries until her mother hears her and comes running
+- A kind policeman carries her home on his shoulders
+> She remembers what Mama said and acts on it; the adult she finds is a safe one.
+? What does "He was put in a pie by Mrs. McGregor" do for *The Tale of Peter Rabbit*?
+- It shows that the book was meant for adults
+* It makes the danger real, calmly
+- It is a mistake that later editions have taken out
+- It gives children a recipe that they will remember
+> Beatrix Potter tells the truth in one quiet sentence, and we fear for Peter.
+? After his adventure Peter has camomile tea, and his sisters have blackberries. What does the writer leave out?
+- What his sisters had for their supper
+- What happened to the jacket and the shoes
+- That Peter was not very well in the evening
+* What we ought to learn from it
+> There is no lecture; the reader draws the conclusion.
+? "The sparrows implored him to exert himself." Should this have been simplified for young children?
+- Yes, because children of that age cannot enjoy sparrows
+- No, because adults are the only people who will hear it
+* No: the story makes the meaning clear
+- Yes: no book for children should have a word of three syllables
+> A few rich words, understood from what is happening, are a gift.
 
 # Bible stories and teaching materials | Faithful retelling, memorable telling and lessons.
 ## Faithful retelling | Proverbs 30:5-6; Deuteronomy 4:2; 2 Timothy 3:15
@@ -314,6 +439,8 @@ Unfaithful: "Jonah was a naughty boy who didn't want to go to school. A big fish
 
 Faithful (ages 4–6): "God told Jonah, 'Go to Nineveh and tell the people to stop doing wrong.' But Jonah did not want to go. He got on a boat going the other way! A great storm came. The sailors threw Jonah into the sea. But God sent a big fish to swallow him and keep him safe. Inside the fish, Jonah prayed. The fish spat him out on dry land. This time, Jonah went to Nineveh. And when the people said sorry, God forgave them, because God is kind." (Illustrative example; based on Jonah 1–3.)
 
+![A simple map strip. Joppa is on the coast in the middle. Nineveh is far to the north-east, inland, marked God said go here. Tarshish is far away to the west across the sea, marked Jonah paid to go here. Tarshish was probably in Spain, though nobody is certain.](/courses/writing-for-children/the-wrong-way.svg "Children enjoy this more than anything about the fish. He was told to go one way, and he went the other.")
+
 ### Common mistakes
 - Changing events or outcomes.
 - Adding details presented as Scripture.
@@ -322,7 +449,19 @@ Faithful (ages 4–6): "God told Jonah, 'Go to Nineveh and tell the people to st
 - Copying other children's Bibles without checking the text.
 
 ### Try it
-Choose a Bible story (Daniel in the lions' den, the lost sheep, Joseph and his brothers). Read it in the Bible, then write two retellings: one for ages 3–5 (150–250 words) and one for ages 8–10 (400–500 words). Check each against the text.
+**1. Spot it.** Which addition is safe? (a) "David's hands were cold as he chose the stones." (b) "David thought, 'If I believe in myself, I can do anything.'" (c) "Goliath said sorry, and they became friends."
+
+**2. Fix it.** "God was very angry, so he drowned everybody except Noah." This is for five-year-olds. Keep it true, and make it bearable.
+
+**3. Write it.** Retell John 6:5-13 in eight sentences for a child of six. Then underline every detail that is not in the passage.
+
+:::answers Try first, then open the answers
+1. (a). It adds something small that does not alter the meaning, and nobody would call it Scripture if you say "I wonder whether his hands were cold". (b) changes what the story is about, since David said, "the battle is the LORD's" (1 Samuel 17:47). (c) changes what happened.
+2. One good answer: "The people had become very cruel, and it made God sad. A great flood was coming. God told Noah how to build a boat, and who should come in." The wickedness, the flood and the care are all still there.
+3. You may have added a basket, a colour or a feeling. Keep only what helps, and check the numbers: five barley loaves, two small fishes, about five thousand men, twelve baskets.
+:::
+
+**For your project:** Choose the passage for your retelling. Read it three times in the Bible before you write a word, and do not open another children's Bible until you have finished.
 
 ### Key takeaways
 - Retell Bible stories faithfully: keep events and meaning; simplify without distorting.
@@ -368,6 +507,8 @@ Choose short memory verses suited to the age, and help children learn them throu
 ### Worked example: a memorable telling
 "Let's all be sheep. Can you say 'baa'? (Children: 'Baa!') The shepherd had one hundred sheep. One, two, three... lots and lots! Every evening he counted them. One evening he counted: ninety-seven, ninety-eight, ninety-nine... Where was number one hundred? (Children gasp.) The shepherd left the ninety-nine safe in the fold, and he went out into the dark, calling, 'Where are you, little sheep?'" (Illustrative example; based on Luke 15:3-7.)
 
+![A hundred places in ten rows of ten. Ninety-nine have a dot, and one, in the seventh row, is an empty ring.](/courses/writing-for-children/ninety-and-nine.svg "It takes a child about ten seconds to find it. Give them the ten seconds.")
+
 ### Using objects
 A real object can anchor a Bible story in children's memory: a stone for David, a loaf for the feeding of the five thousand, a clay pot for Elisha and the widow's oil. Let children hold or see the object, then tell the story. After the lesson, the object can remind them of the truth. Choose safe, simple objects that are easy to find in your setting.
 
@@ -385,7 +526,19 @@ Children may hear the same Bible stories many times. Tell them from a new angle 
 - Forgetting to connect stories to children's lives.
 
 ### Try it
-Prepare a ten-minute telling of a Bible story for children aged 5–8, using at least three techniques from the table, two wonder questions, one clear truth and one response activity. Practise it aloud.
+**1. Spot it.** Which is a wonder question? (a) "How many days was Lazarus in the tomb?" (b) "Who can tell me why we should obey?" (c) "I wonder what his sisters said to each other that night."
+
+**2. Fix it.** "Now children, today's story is about the feeding of the five thousand and it is from John chapter 6." Begin with an object in your hand.
+
+**3. Write it.** Choose a Bible story. Write one line that the children will say together, and mark the four places where they say it.
+
+:::answers Try first, then open the answers
+1. (c). It has no wrong answer, so the quietest child can try. (a) is a good quiz question, and the answer is four. (b) sounds open, but everybody knows what the teacher wants to hear.
+2. One good answer: hold up a small loaf. "This is my lunch. There are... how many of us here? Do you think it will go round?" Then open John 6.
+3. One good line, for the lost sheep: "Where are you, little sheep?" Say it softly the first time and loudest the third time. The fourth time, let the sheep answer.
+:::
+
+**For your project:** Tell your Bible story aloud without notes, to one child or to a wall. Write down only the parts you remembered. The rest was not memorable yet.
 
 ### Key takeaways
 - Children remember stories that engage senses, emotions and participation.
@@ -417,6 +570,8 @@ Many Sunday school teachers are volunteers with little time to prepare. Lessons 
 | Memory verse | Learnt with actions or song | 5 minutes |
 | Prayer and response | Children pray or take an action | 5 minutes |
 | Take-home | Something to share with family | — |
+
+![A bar of 45 minutes divided into six parts: welcome and hook 5, Bible story 10, discussion 5, activity 15, memory verse 5, prayer and response 5.](/courses/writing-for-children/forty-five-minutes.svg "The story takes ten minutes. The other thirty-five help them to keep it.")
 
 ### Age adaptations
 A single lesson can include notes for different ages:
@@ -471,7 +626,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Unsafe or exclusive activities.
 
 ### Try it
-Write a complete 45-minute Sunday school lesson plan for ages 5–8 on one Bible story, using the structure above, with notes for under-5s and ages 9–12. Then write three children's devotionals following the five-part pattern.
+**1. Spot it.** What is wrong with this aim? "Children will learn about faith, prayer, obedience, courage and tithing from the story of Daniel."
+
+**2. Fix it.** "Do a suitable craft activity." A volunteer is reading this at ten minutes to nine. Rewrite it so that she can begin at once.
+
+**3. Write it.** Write a devotional of 120 words for a child of eight about something small, such as a lost pencil, a turn on the swing or a burnt supper. Follow the five-part pattern.
+
+:::answers Try first, then open the answers
+1. There are five aims, so there is none. One good answer: "Children will know that God was with Daniel in the den." The rest will keep for other Sundays.
+2. One good answer: "Give each child half a sheet of paper. Fold it once. Outside, draw the stone. Inside, draw who was with Daniel. (Ten minutes. You need: paper, pencils.)"
+3. Look at your question. "Will you be good this week?" can only be answered "yes". "What did you want to say when it happened?" can be answered truthfully.
+:::
+
+**For your project:** Write your Bible retelling or your three devotionals, and give them to a parent to try at home. Ask what the child said, not whether it was nice.
 
 ### Key takeaways
 - Children's materials serve both children and volunteer teachers.
@@ -480,54 +647,54 @@ Write a complete 45-minute Sunday school lesson plan for ages 5–8 on one Bible
 - Activities should reinforce the lesson and be safe and inclusive.
 
 ### Quiz
-? What does faithful retelling require?
-- Changing outcomes to make stories happier
-- Presenting invented details as Scripture
-- Removing God from the story
-* Keeping the events and meaning of the text while simplifying language
-> Faithfulness keeps the Bible's events and meaning intact.
-? How should imaginative details in Bible retellings be handled?
-- Presented as part of the Bible
-- Used to change the story's meaning
-* Kept consistent with the text and clearly imaginative
-- Avoided entirely in all cases
-> Imaginative details must not distort Scripture.
-? Who is the main character of Bible stories, according to the lesson?
-- The human hero
-* God
-- The narrator
-- The child reader
-> Keeping God at the centre honours the Bible's purpose.
-? How should difficult Bible stories be told to young children?
-* Honestly, gently, age-appropriately and with hope
-- With graphic detail
-- By pretending they did not happen
-- Only to adults
-> Children deserve truth told with care.
-? What is a wonder question?
-- A question with one right answer
-- A question about wonders of the world
-* An open question inviting children to think and feel
-- A trick question
-> Wonder questions deepen engagement.
-? Which memory verse suits young children best?
-* "The LORD is my shepherd; I shall not want" (Psalm 23:1)
-- A whole chapter of Leviticus
-- A verse with many difficult words and no explanation
-- A verse chosen at random
-> Short, clear verses suit young learners.
-? What should a Sunday school lesson plan state at the top?
-- The teacher's name only
-- The church's history
-- The list of all children's names
-* The aim: one truth children should learn
-> A clear aim guides the whole lesson.
-? What is the purpose of activities in a lesson?
-- To fill time
-* To reinforce the lesson's truth
-- To keep children quiet only
-- To replace the Bible story
-> Activities should support learning.
+? A retelling says, "Jonah was swallowed because he didn't go to school." What is wrong?
+* It changes what happened, and leaves God out
+- It is too short to be a proper retelling of a book
+- Nothing: it makes the story fit a child's world
+- It should say that he was swallowed by a whale
+> Simplify the language, but keep the events, and keep God at the centre.
+? You add a girl watching from a tree while Jesus feeds the crowd. What should you do?
+- Give her a name from the Bible, so that she fits in
+* Make it clear that she is imagined
+- Take her out, because no detail may ever be added
+- Let her bring the loaves, to make her more important
+> Imaginative details must fit the text and must not be passed off as Scripture.
+? What should be at the centre of David and Goliath for a class of six-year-olds?
+- How a small stone can travel at a great speed
+- How brave we can be if we believe in ourselves
+- That bullies always lose in the end if we stand up to them
+* That "the battle is the LORD's"
+> 1 Samuel 17:47 tells us whose victory it was.
+? Which of these is a wonder question?
+- "Can anyone remember what we said last Sunday?"
+- "Was it right for the crowd to be hungry?"
+* "I wonder what the boy told his mother that night."
+- "How many loaves did the boy have?"
+> It has no single right answer, so every child can enter the story.
+? A lesson for children aged five has six aims. What will most help the teacher?
+- A longer lesson, so that all six can be covered
+- A prize for the child who remembers all six of them
+- Six shorter lessons on the same morning
+* One aim
+> One truth, clearly told, is more than enough for a Sunday.
+? "Activity: something creative." Who will this fail?
+- The person who wrote the lesson, who knows what is meant
+- The children who are good at drawing
+* The volunteer who has ten minutes to prepare
+- The parents who come to collect their children
+> Say what to do, how long it takes and what is needed.
+? A nursery class is given small beads to thread while the story is told. What should worry you?
+* That a small child may swallow one
+- That some of the children will finish before the others
+- That beads are not mentioned in the passage
+- That the thread may be the wrong colour
+> No small objects for very young children.
+? Which memory verse suits a class of four-year-olds?
+- Romans 8:28 to 30, with every long word explained
+* "The LORD is my shepherd; I shall not want."
+- The whole of Psalm 23, if it is learnt slowly
+- A verse from Leviticus about offerings of grain
+> It is short and it has a picture in it.
 
 # Stories, picture books and poems | Picture-book craft, characters and verse.
 ## Writing picture books | Habakkuk 2:2; Proverbs 15:23; Psalm 19:1
@@ -589,6 +756,56 @@ Many beloved picture books end with a small twist, a final joke, or an echo of t
 ### Revising picture books
 Picture-book texts often go through many drafts. Each time, ask: Can I cut a word? Does each spread move the story? Is there a page turn with suspense? Does the ending satisfy? Would I enjoy reading this aloud for the twentieth time?
 
+### A finished picture-book text, taken apart
+You have seen how this story begins. Here is all of it, for ages three to six. (Illustrative example.)
+
+> **Grandma Ronke's Puff-Puff**
+>
+> **1** Every morning, Grandma Ronke sold puff-puff at the school gate.
+>
+> **2** Every morning, Dayo bought one. Just one. "For energy," he said.
+>
+> **3** One morning, Grandma Ronke was not there. *[Art note: an empty stool at the gate.]*
+>
+> **4** Not on Monday. Not on Tuesday. Not on Wednesday.
+>
+> **5** On Thursday, Dayo had an idea. He drew Grandma Ronke a card. It was the best card he had ever drawn, and...
+>
+> **6** ...a goat ate it.
+>
+> **7** So Dayo drew another. Amina helped with the sun. It was the second-best card he had ever drawn, and the wind took it.
+>
+> **8** So Dayo drew another. Amina helped. Chidi helped. All of Primary One helped. And Musa stood at the door, to watch for goats.
+>
+> **9** After school they walked to Grandma Ronke's house with Miss Bello. Past the tap. Past the tailor. Past the goat. *(Quickly.)*
+>
+> **10** Knock, knock.
+>
+> **11** "Who is it?" said a very small voice.
+>
+> **12** "It's energy!" said Dayo.
+>
+> **13** Grandma Ronke laughed until she coughed, and coughed until she laughed. She put the card where she could see it from her pillow. "I am getting better," she said. "I can feel it."
+>
+> **14** And every morning after that, Grandma Ronke sold puff-puff at the school gate. And every morning, Dayo bought two. "One for energy," he said. *[Art note: the goat, waiting.]*
+
+**How it works, part by part:**
+
+1. **Two spreads set up the world,** and both begin "Every morning". When the third begins "One morning", even a child of three knows that something is wrong.
+2. **One art note does what words should not.** The empty stool is sad enough.
+3. **"Not on Monday..."** is there for the children to say. They will be saying it by the second reading.
+4. **The biggest page turn** is between 5 and 6. The sentence is broken in the middle on purpose.
+5. **There are three cards.** The first two fail in the same words, and the third is different because everybody helped.
+6. **Dayo solves it.** The teacher walks with them, because small children should not cross a town alone, but the idea and the joke are his.
+7. **Spread 10 has two words.** After a long walk we need to stand still at a door.
+8. **"It's energy!"** goes back to spread 2. A joke that was planted early belongs to the child, who remembers it.
+9. **Nobody says "we should visit the sick".** It would be true (Matthew 25:36), and it would spoil it.
+10. **The goat has the last picture,** and the words do not mention him. A child will find him, and will want to tell you.
+
+![Bars showing the number of words on each of the fourteen spreads. Spread 6 has only four words and spread 10 has only two. The longest is spread 13. A mark between 5 and 6, and another between 11 and 12, show the two page turns that hold a question.](/courses/writing-for-children/words-on-each-spread.svg "The shortest pages, 6 and 10, are the ones the children wait for. (Illustrative example.)")
+
+The whole text is 200 words. Yours may be longer, but read it aloud against this one.
+
 ### Common mistakes
 - Texts that are far too long.
 - Describing what illustrations will show.
@@ -597,7 +814,19 @@ Picture-book texts often go through many drafts. Each time, ask: Can I cut a wor
 - Stories that are not pleasurable to read aloud.
 
 ### Try it
-Write a picture-book text of 300–800 words. Divide it into 12–14 spreads, mark page turns and add no more than five art notes. Make a simple dummy and read it aloud to someone.
+**1. Spot it.** Which words could the picture carry? "It was raining hard. Sade, in her yellow boots, stood at the window. 'I am not going,' she said."
+
+**2. Fix it.** Put a page turn in the best place: "Uncle opened the drum and inside was a sleeping cat."
+
+**3. Write it.** Take a sheet of paper and fold it until you have eight small pages. Write a story on it, with no more than ten words to a page.
+
+:::answers Try first, then open the answers
+1. The rain, the boots and the window. Keep: "'I am not going,' said Sade." The picture will show the rain, and the child will understand why.
+2. "Uncle opened the drum, and inside was... (turn) ...a sleeping cat." The hand goes to the corner of the page, and that is the best moment in the book.
+3. If a page has nothing new to look at, it is not a page. Join it to its neighbour.
+:::
+
+**For your project:** Make a dummy of your book with paper and staples, however ugly. Turn the pages while you read aloud. Move the turns until you want to turn them.
 
 ### Key takeaways
 - Picture books are short, read aloud, and tell stories through words and pictures together.
@@ -632,6 +861,8 @@ Children's plots are usually simple and clear:
 
 Keep subplots few or none in picture books; chapter books can include a few.
 
+![The three attempts in Grandma Ronke's Puff-Puff drawn as steps. First card: Dayo alone; the goat eats it. Second card: Dayo and Amina; the wind takes it. Third card: all of Primary One, and Musa at the door; it arrives.](/courses/writing-for-children/three-cards.svg "Two failures, and then it is different. (Illustrative example.)")
+
 ### Voice
 **Voice** is how the story sounds. Children's books may be warm, funny, gentle, lively or wondering. A narrator's voice can address the reader directly ("You will never guess what happened next!") or stay in the background. Choose a voice that suits the age and the story, and keep it consistent.
 
@@ -663,7 +894,19 @@ Choose names that are easy to say aloud and suit the setting. Avoid giving two c
 - Dated slang or stereotyped animals.
 
 ### Try it
-Create a child character with a want, personality, flaw and setting. Write a 500–700 word story for ages 6–9 in which the character tries three times to solve a problem and succeeds on the third try, using what they learnt.
+**1. Spot it.** Which child would you like to meet again? (a) "Kunle was kind, clever, neat and helpful." (b) "Kunle had eleven bottle tops, and he knew the name of every one." (c) "Kunle was a very naughty boy."
+
+**2. Fix it.** "Halima was shy, but in the end she became confident." Give her three attempts at one thing that shy people find hard.
+
+**3. Write it.** Write a character in two sentences: one thing she can do better than anybody, and one thing she cannot do at all.
+
+:::answers Try first, then open the answers
+1. (b). He is interested in something, and so we are interested in him. Which one is his favourite? The Kunle in (a) is a school report.
+2. One good answer: she must ask the bread seller for change. The first day, she walks past. The second day, she says it to the bread. The third day, she says it, too loudly, and everyone turns round. She gets the change. She may still be shy, but she has the change.
+3. Now put the two sentences together: she needs the thing that she cannot do, and must use the thing that she can. That is your plot.
+:::
+
+**For your project:** Fill in your character profile. Under *struggle*, write something that you yourself found hard at that age.
 
 ### Key takeaways
 - Child characters need wants, personalities, struggles and agency.
@@ -705,6 +948,8 @@ Read your verse aloud and tap the beat. If you stumble, revise.
 Forced: "The goat did eat the yam so sweet, / and then it danced upon its feet."
 Better: "The goat ate Mama's yam for lunch. / Crunch, crunch, crunch!"
 (Illustrative examples.)
+
+![Two lines of verse with a large dot above each beat. The GOAT ate MAma's YAM for LUNCH has four beats with small dots between them. CRUNCH, CRUNCH, CRUNCH has three beats with nothing between them.](/courses/writing-for-children/crunch-crunch-crunch.svg "Four beats, and then three that you can bite.")
 
 ### Unrhymed poems for children
 Children's poems need not rhyme. Short, vivid, rhythmic free verse can delight:
@@ -763,7 +1008,19 @@ Read poems to children and notice which lines they repeat afterwards.
 - Changing Scripture words to fit a tune.
 
 ### Try it
-Write three short poems for children aged 3–7: an action rhyme, a nature poem and a praise poem using call-and-response. Read each aloud, tapping the beat, and revise any line where you stumble.
+**1. Spot it.** Where does it stumble? "The hen is in the yard, / the duck is in the pond, / and the extremely large brown cow is standing in the field beyond."
+
+**2. Fix it.** "To the river ran Bisi, / because it was so breezy." The word order has been bent and the reason is weak. Write two lines that a child would really say.
+
+**3. Write it.** Write six lines of sounds: a kitchen in the morning, a street in the rain, or a class before the teacher comes in.
+
+:::answers Try first, then open the answers
+1. In the third line. Two lines have three beats each, and then the cow walks through the fence. One good answer: "the cow is in the lane / and will not move along." It has three beats, and a cow with a character.
+2. One good answer: "Bisi ran to the river. / The river ran too." It does not rhyme, and it is better. Rhyme only if the rhyme brings a gift.
+3. Read it to children, and let them do the noises. Whichever line they do twice is the best one.
+:::
+
+**For your project:** Even if your book is in prose, find one line that could be chanted. Put it in three times.
 
 ### Key takeaways
 - Poems and songs help children learn language, memorise and praise.
@@ -772,54 +1029,54 @@ Write three short poems for children aged 3–7: an action rhyme, a nature poem 
 - Keep Scripture accurate, respect copyright and learn from Nigerian rhymes and play songs.
 
 ### Quiz
-? How many printed pages does a typical picture book have?
-- 8
-* 32
-- 100
-- 200
-> Many picture books are 32 printed pages.
-? What should picture-book text avoid?
-- Rhythm
-- Repetition
-- Page turns
-* Describing everything the illustrations will show
-> Words and pictures work together; the text leaves room for illustration.
-? What is an art note?
-* A brief bracketed note telling the illustrator something the text does not say
-- A note about the author's favourite colour
-- A list of illustrators
-- A caption under each picture
-> Art notes should be used sparingly.
-? What is a dummy?
-- An unfinished story
-- A puppet
-* A mock-up of the book's pages showing text placement and page turns
-- A first draft without characters
-> Dummies help writers test pacing and page turns.
-? What should a child protagonist do in a story?
-- Wait for adults to fix everything
-- Stay silent
-- Be perfect from the start
-* Act to solve the problem
-> Child agency is central to strong children's stories.
-? Who is Ijapa in Yoruba folk tradition?
-- A lion king
-- An elephant
-* Tortoise, often clever but tricky
-- A river spirit
-> Tortoise tales are common across many African traditions.
-? Which rhyming line is strongest?
-- "To the market went I, with my mother nearby."
-* "The goat ate Mama's yam for lunch. Crunch, crunch, crunch!"
-- "The goat did eat the yam so sweet, and then it danced upon its feet."
-- "The yam was eaten by the goat, which wore a coat."
-> Natural word order, rhythm and sound make it work.
-? What should writers avoid when writing children's songs?
-* Copying copyrighted lyrics
-- Short lines
-- Repetition
-- Actions
-> Original songs must not copy others' protected lyrics.
+? "Ada wore a yellow dress with blue flowers." In a picture book, what would you usually do with this?
+- Add her shoes, her hair and the colour of her bag to it
+- Move it to an art note, with the shade of yellow
+- Keep it, since children like to hear about clothes
+* Cut it, and trust the illustrator
+> The picture will show her dress; the text should do what the picture cannot.
+? Where would you turn the page? "He lifted the lid, and there was nothing inside but a note."
+- After the whole sentence, so as not to break it
+- Before "He lifted the lid"
+* After "and there was"
+- After "nothing inside", to make them sad
+> The turn holds the question; the next page holds the answer.
+? In "Grandma Ronke's Puff-Puff", spread 10 has only two words, "Knock, knock." Why?
+- Children of that age can only read two words at once
+* We stop with them, and listen
+- The illustrator needed more room for the door
+- The writer had used up the words that were allowed
+> After a long walk the story stands still, and the next turn brings the answer.
+? "It's energy!" says Dayo at the door. Why do children enjoy this?
+* They remember it from the second page
+- It is the only word in the book that is hard to spell
+- It teaches them to say who they are when they knock
+- They know that puff-puff is full of energy
+> A joke planted early and picked up later belongs to the listener.
+? "Amina was a nice girl. She went to school." What does she need?
+- A friend who is not as nice as she is
+- A nicer school
+- A surname, so that she sounds more real to us
+* Something she is good at, and something she can't do
+> A strength and a struggle bring a character to life.
+? A story has nine named children, two dogs and a flashback. It is for ages three to five. What is your advice?
+- Put the flashback at the beginning, where it is clearer
+- Give the dogs names as well, to be fair
+* Keep one child, one problem
+- Print a list of characters inside the front cover for parents
+> Plots for young children are simple and clear.
+? "To the market went I, / with a basket held high." What is the fault?
+* No child would say it like that
+- There is no such thing as a rhyme for "high"
+- The second line has a different number of words from the first
+- A market is not a subject for poetry
+> Natural word order matters more than the rhyme.
+? A Christian writer includes a tortoise who is clever and tricky. What should she avoid?
+- Letting the tortoise be cleverer than the lion
+* Linking the animal to a tribe or a group
+- Using any animal from an African folk tale at all
+- Letting children laugh at something the tortoise has done
+> Animal characters let children think about behaviour; they must never stand for a people.
 
 # Craft, care and publishing | Language, illustration, safety and getting books to children.
 ## Language and readability | Nehemiah 8:8; 1 Corinthians 14:9; Isaiah 28:10
@@ -869,6 +1126,8 @@ Before (for ages 4–6): "Subsequently, the diminutive goat experienced consider
 
 After: "The little goat was scared. Thunder was coming." (Illustrative example.)
 
+![Two sets of bars. Before: one sentence of 11 words and 33 syllables. After: two sentences of 5 and 3 words, 11 syllables in all.](/courses/writing-for-children/count-the-mouthfuls.svg "The goat is just as frightened. The child can now tell you so.")
+
 ### Sound and texture of words
 Children love words that feel good in the mouth: "squelch", "gobble", "flip-flop", "kpakpakpa", "tiny", "enormous". Choose words for sound as well as meaning, especially in books read aloud. Onomatopoeia, alliteration and repetition all help young listeners enjoy language and remember stories.
 
@@ -889,7 +1148,19 @@ Simple language is not babyish language. Respect children's intelligence.
 - Local-language text not checked by fluent speakers.
 
 ### Try it
-Take a children's story you have written. Underline every word a child of the target age might not know, and decide whether to replace it or keep it as a "delicious" new word. Check sentence lengths. Then write a short bilingual version of two pages, with help from a fluent speaker if needed.
+**1. Spot it.** Which of these hard words would you keep for a child of six, and why? (a) "The puppy was *exhausted* and slept in the bucket." (b) "She felt a sense of *responsibility*." (c) "The *aforementioned* goat came back."
+
+**2. Fix it.** Rewrite for a child of five: "Due to heavy rainfall, the journey was postponed until the following day."
+
+**3. Write it.** Take a page of your own text. Count the words in each sentence. Then read it to somebody in one breath for each sentence.
+
+:::answers Try first, then open the answers
+1. (a). The bucket and the sleeping explain it, and it is a fine word to own. (b) is an idea with nothing to look at. (c) belongs in a solicitor's letter.
+2. One good answer: "Rain, rain, rain! 'Not today,' said Papa. 'Tomorrow.'" There are eight words, and we can hear him.
+3. If you ran out of breath, so will a tired parent at bedtime. Cut the sentence, or put in a place to stop.
+:::
+
+**For your project:** Underline the three hardest words in your text. Keep one, explain one with the picture, and replace one.
 
 ### Key takeaways
 - Use mostly familiar, concrete words, with a few delicious new ones.
@@ -909,6 +1180,8 @@ In picture books, illustrations:
 - Pace the story across pages.
 
 The writer should trust the illustrator to bring their own creativity.
+
+![A table of three spreads from Grandma Ronke's Puff-Puff. Spread 3: the words say she was not there; only the picture says that there is an empty stool. Spread 6: the words say a goat ate it; only the picture says that a corner of blue paper is still in its mouth. Spread 14: the words say one for energy; only the picture says who the second one is for.](/courses/writing-for-children/what-the-picture-knows.svg "Half of this story is not in the text, and the child is the one who finds it. (Illustrative example.)")
 
 ### How collaboration works
 - **Traditional publishing:** the publisher usually chooses and contracts the illustrator. Writers often have limited direct contact. Do not submit your own illustrations unless you are a professional illustrator; publishers prefer to choose.
@@ -965,7 +1238,19 @@ Credit illustrators properly and pay them fairly and on time.
 - Changing major details after final art is complete.
 
 ### Try it
-Write art notes (no more than five) for your picture-book text. Then write a one-page illustration brief as if commissioning an illustrator, covering style, characters, settings, deliverables, schedule, rights and credit.
+**1. Spot it.** Which art note should stay? (a) "[Art note: she has a red dress with white buttons.]" (b) "[Art note: the key is on the hook behind her. She has not seen it.]" (c) "[Art note: a beautiful, colourful picture.]"
+
+**2. Fix it.** "I know a boy who can draw. He'll do it for the exposure." Write the message you should send to him instead.
+
+**3. Write it.** Take one spread of your text. Make two lists: what the words say, and what only the picture will say.
+
+:::answers Try first, then open the answers
+1. (b). The story depends on it, and the text cannot mention it without spoiling the joke. (a) is the illustrator's business. (c) tells a professional to do her job.
+2. One good answer: "I have a text of fourteen spreads and I like your work. I can pay ₦______, half at sketches and half at the end. Your name will be on the cover. May I send you the text?" (Illustrative example.) If you have no money, say so plainly at the start and let him decide.
+3. If your second list is empty, you have written everything, and the illustrator has nothing to do but repeat you. Cut some words.
+:::
+
+**For your project:** Write your one-page brief. Remove every instruction about colours and clothes unless the story breaks without it.
 
 ### Key takeaways
 - Illustrators are equal creative partners in picture books.
@@ -1006,6 +1291,8 @@ Children are honest critics. Testing your work with real children of the target 
 
 Do this with parents' consent and in a safe setting.
 
+![Bars for the fourteen spreads of a picture book, showing how many of eight children were still looking at the page. Most bars show seven or eight. At spread 10, which had three long sentences, only three were looking.](/courses/writing-for-children/who-was-still-listening.svg "They will not tell you that spread 10 is dull. They will look at the window. (Illustrative example.)")
+
 ### Testing with adults
 Also ask parents, teachers and children's ministry leaders: Is the content suitable? Is the theology sound? Would they read it aloud again and again?
 
@@ -1038,7 +1325,19 @@ Many Nigerian and African publishers now publish children's books set in African
 - Submitting without reading publishers' guidelines.
 
 ### Try it
-Test one of your children's stories with children of the target age (with consent and in a safe setting). Write a testing report of 200–300 words and revise your story in response. Then identify two publishers or channels suitable for it.
+**1. Spot it.** In a draft, a kind uncle gives a girl sweets and says, "Don't tell your mother. It's our secret." What must you change, and why?
+
+**2. Fix it.** "Did you like my story, children?" They all say yes. Ask three questions that will teach you something.
+
+**3. Write it.** Write the consent note that you would send to parents before reading your story to a group. Keep it under 80 words.
+
+:::answers Try first, then open the answers
+1. Take out the secret. A story must never teach a child to keep an adult's secret from a parent, however kind he is. Let him say, "Take some for your mother."
+2. One good set: "Which part should I read again?" "Was there a word you didn't know?" "What did the goat do?" The last one tells you whether they were still listening.
+3. One good answer: "Dear parent, On Sunday 14 March I would like to read a story I am writing to the children in the crèche. Two teachers will be there. I shall write down what the children enjoy, but not their names, and I shall take no photographs. May your child join in? Please tick YES or NO. Thank you. Ngozi Eze." (Illustrative example.)
+:::
+
+**For your project:** Test your story twice, with consent and another adult in the room. Between the two readings, change something. Write your report on the same day.
 
 ### Remember it
 ![Memory chart in rows and columns: Writing for each age. Columns: Sentences, They love. 2 to 4, Very short, under 8 words, Repetition, sounds; 4 to 7, Short, with some variety, Surprise, animals; 7 to 10, Longer, clear and direct, Adventure, jokes; 10 to 12, Varied, some complex, Friends, fairness.](/courses/writing-for-children/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1050,54 +1349,54 @@ Test one of your children's stories with children of the target age (with consen
 - Choose publishing routes wisely, considering cost, durability, distribution and languages.
 
 ### Quiz
-? Which vocabulary choice suits a story for ages 4–6?
-- "Subsequently, considerable apprehension"
-- "The diminutive caprine animal"
-* "The little goat was scared."
-- "Experienced trepidation"
-> Simple, concrete words suit young children.
-? What do early readers need?
-* Short sentences, decodable words, repetition and supporting pictures
-- Long chapters and no pictures
-- Complex vocabulary
-- Small print
-> Early readers support children learning to read.
-? What is a bilingual children's book?
-- A book in two volumes
-- A book read by two people
-- A book with two authors
-* A book with text in two languages, such as English and Yoruba
-> Bilingual books support mother-tongue reading.
-? In traditional publishing, who usually chooses the illustrator?
-- The writer
-* The publisher
-- The printer
-- The children
-> Publishers usually select and contract illustrators.
-? What should a written agreement with a commissioned illustrator include?
-- Only the illustrator's name
-* Brief, payment, schedule, rights and credit
-- The writer's life story
-- Nothing; agreements are unnecessary
-> Clear agreements prevent misunderstandings.
-? Which content should children's writing never include?
-- Humour
-- Brave child characters
-- Animals
-* Encouragement to keep secrets from parents or trusted adults
-> Normalising secrecy can put children at risk.
-? What is the best way to test a children's story?
-* Read it to children of the target age, with consent, and watch their responses
-- Ask only adult friends if it is good
-- Run it through a readability formula only
-- Publish it and see
-> Children are honest critics; their reactions guide revision.
-? Which practical consideration matters for Nigerian children's books?
-- Using only foreign settings
-- Making books as expensive as possible
-* Cost, durability, distribution and language
-- Avoiding schools and churches
-> Practical factors decide whether books reach children.
+? Which sentence is best for a child of four?
+- "It should be noted that rain had now begun to fall upon the frog."
+- "The commencement of the rain was noticed by the frog."
+* "Plop! A raindrop sat on the frog."
+- "Subsequently, precipitation commenced."
+> It is short and concrete, and it has a sound.
+? A readability tool says that your text is perfect for age six. Two groups of six-year-olds were bored. Whom do you believe?
+* The children
+- Neither, since both are only opinions
+- The tool, because it is based on research
+- The tool, unless the children were tired on the day
+> Formulas count words and syllables; they cannot measure interest.
+? You want to print your story in English and Igbo. Who should check the Igbo?
+- A friend who once spent a year in Enugu
+* A fluent speaker who can edit
+- A free translation tool, and then the printer
+- Nobody, as children will not notice a wrong tone mark
+> Spelling, tone marks and natural expression need a fluent editor.
+? Which art note is needed?
+- "[Art note: please make this picture as big as possible.]"
+- "[Art note: Mama looks happy.]"
+- "[Art note: the sky is blue, with four or five clouds.]"
+* "[Art note: the frog is in his bag, and he doesn't know.]"
+> The story depends on something the words do not say.
+? You send a text to a children's publisher, with pictures drawn by your cousin. Why might this harm your chances?
+* Publishers prefer to choose the illustrator
+- Publishers do not accept picture books from new writers at all
+- A cousin is not allowed to work on a family member's book
+- Pictures make a parcel too heavy to post
+> Send the text alone unless the guidelines ask for pictures or you are a professional illustrator.
+? A story's friendly shopkeeper tells a boy, "Let's keep this between us." Why must it go?
+- It is not the way that a shopkeeper would speak
+- It makes the story longer than it needs to be
+* It teaches children to keep adults' secrets
+- Shopkeepers would complain about it
+> Never make secrecy between a child and an adult seem normal.
+? At the test reading, the children look at the window during spread 10. What is the most useful thing to do?
+- Close the curtains before you try the story again
+* Cut spread 10, or shorten it
+- Ask them to sit properly and pay attention
+- Read that spread more loudly than the ones before it
+> Where they stop looking is where the text needs work.
+? You would like to post a video of the children laughing at your story. What comes first?
+- The name of each child, so that parents can find it
+- The best music to put under it
+- The permission of the older children in the group
+* The consent of their parents or guardians
+> Never share children's images without consent, and follow the safeguarding rules of the church or school.
 
 @assignment Capstone: a children's book text with art notes and testing
 Write a finished picture-book text or short children's story, test it with children, and prepare it for publication.
@@ -1125,90 +1424,78 @@ Spread 4: Not on Monday. Not on Tuesday. Not on Wednesday."
 (Illustrative example.)
 
 @final
-? Why is writing for children described as a high calling?
-- Because it is easy
-- Because children's books are short
-- Because it pays well
-* Scripture places children at the heart of passing on faith, and Jesus welcomed them
-> Deuteronomy 6 and Matthew 19 show God's care for children.
-? Which age group are picture books usually written for?
-- 0–1
-- 12–18
-* About 3–7
-- Adults
-> Picture books are usually read aloud to young children.
-? What do children love in stories?
-- Lectures
-* Humour, repetition, surprise and characters like themselves
-- Long words
-- Stories without endings
-> Delight engages children.
-? What is child agency?
-* The child character playing the key part in solving the problem
-- Adults solving the problem
-- The child choosing the book
-- The child illustrating the book
-> Agency builds children's confidence.
-? What does faithful retelling of Bible stories require?
-- Changing outcomes
-- Adding details presented as Scripture
-* Keeping events and meaning while simplifying language
-- Removing God
-> Faithfulness honours Scripture.
-? How should a Bible story such as the flood be told to young children?
-* Honestly and gently, focusing on God's care and promise
-- With graphic detail
-- By leaving out the flood
-- As a funny story only
-> Difficult stories need honesty with care.
-? What is a wonder question?
-- A quiz question with one answer
-- A question about magic
-- A rhetorical question
-* An open question inviting children to think and feel
-> Wonder questions deepen engagement.
-? What should a Sunday school lesson always have?
-- A long lecture
-* A clear aim
-- An expensive craft
-- A test
-> The aim guides the whole lesson.
-? What should picture-book text leave to the illustrator?
-- The story's problem
-* Details the pictures can show, such as clothes and colours
-- The page turns
-- The ending
-> Words and pictures work together.
-? What is a page turn used for in picture books?
-- Saving paper
-- Changing the font
-- Adding art notes
-* Creating suspense or surprise
-> Page turns are moments of drama.
-? Which rhyming line has the most natural word order?
-* "The goat ate Mama's yam for lunch."
-- "To the market went I."
-- "The yam so sweet did the goat eat."
-- "Eaten was the yam by goat."
-> Natural word order makes rhyme sound right.
-? Why are books in Nigerian languages valuable?
-- They are cheaper to print
-- They are required by every school
-* They help children read in their mother tongue and connect with their culture
-- They avoid the need for illustrations
-> Mother-tongue books support literacy and identity.
-? What must happen before testing a story with real children?
-- Nothing
-- Payment to the children
-- Publication of the story
-* Parents' consent and a safe setting with other adults present
-> Safeguarding protects children.
-? What should Christian children's writing do with fears about spirits and witchcraft?
-- Add frightening detail
-- Present the occult as harmless
-* Avoid adding to fear and point to God's care
-- Ignore the subject completely in all cases
-> Writing should comfort and point to God, not frighten.
+? Jesus said, "Suffer little children, and forbid them not, to come unto me" (Matthew 19:14). What does this suggest to a children's writer?
+- That a book for children must be about Jesus on every page
+- That children should suffer a little in every good story
+* That children are worth our best work
+- That children's writing is practice for real writing
+> Writing for children is a high calling, not a lesser one.
+? Which first line would you follow?
+- "This is a story that will teach you about forgiveness."
+* "The goat was not supposed to be in the choir."
+- "Once there was a good boy, and he was always good."
+- "Obedience is very important, as we shall see."
+> Something is wrong and funny, and we want to know how it happened.
+? A text for ages five to eight will be read by the child alone. What must you watch most closely?
+* That the child can work out the words
+- That every sentence is a different length
+- That the story takes at least half an hour
+- That there is plenty for the adult to enjoy
+> Early readers need short sentences and words they can sound out.
+? Three doors: the first is locked, the second is locked. What should the third be?
+- Locked as well, to be fair to the others
+- Left out, since two are enough to make a pattern
+- Locked, with a longer description of the lock and key
+* Different
+> The rule of three sets up a pattern and then breaks it.
+? A picture-book text says: "Bola was sad. She was so sad that she cried sad tears." The picture will show her crying. What would you keep?
+* Nothing, or one word that she says
+- "She cried sad tears"
+- "Bola was sad", printed in larger letters
+- All of it, because repetition helps children
+> The picture shows the sadness; the words should add something.
+? In Peter Rabbit, how does the writer let a child rest between frights?
+- By telling the child that Peter will be safe
+* By letting the danger rise and fall
+- By leaving out the most frightening part
+- By bringing Peter's mother to look for him in the garden
+> He is chased, he hides, he sneezes, he wanders: it goes up and down.
+? A mother asks for a Bible story for a boy of four who has nightmares. Which way of telling the flood is best?
+- Refuse, and wait until he is twelve
+- Say that there was no flood, only a boat with animals
+* Tell of the flood, and stay near God's care
+- Describe the drowning, so that he fears sin
+> Be honest and gentle: keep the event, and dwell on rescue and promise.
+? Your character's grandmother is Grandma on page 1, Granny on page 5 and Mama Ngozi on page 9. What will a young reader think?
+- That the writer has a wide vocabulary
+- That Grandma has a great many friends
+- That it is polite to change how you address a person
+* That there are three women
+> Use one name throughout.
+? Which is the best thing to do when a child says, "I didn't like that part"?
+- Tell him that the other children liked it
+- Take the part out before you have asked anybody else
+- Explain what you were trying to do
+* Write it down, and thank him
+> Look for patterns across several children before you change it.
+? An illustrator has finished the paintings, and you decide that Dayo should be a girl. What have you got wrong?
+* The time to say so was at the sketches
+- Boys and girls may not be changed in a story
+- The illustrator should have guessed that you might
+- Dayo is a name that cannot be used for a girl
+> Changes are easy at sketch stage and costly at the end.
+? "Kpa kpa kpa! went the slippers." What does this give a listening child?
+- A reason to ask for new slippers of his own
+* A sound that he can make himself
+- The correct spelling of a local word
+- A lesson about noise in the house
+> Sound words delight young listeners and invite them to join in.
+? Your story ends with the lost hen found and everyone at supper. A friend wants you to add, "So let us care for our animals." What do you say?
+- "Yes, but only in small letters at the bottom."
+- "Yes, or nobody will see the point."
+* "No. They saw her look for the hen until dark."
+- "No, because hens are not worth caring for."
+> The story has already shown it.
 
 @reading
 - Mem Fox, Reading Magic
