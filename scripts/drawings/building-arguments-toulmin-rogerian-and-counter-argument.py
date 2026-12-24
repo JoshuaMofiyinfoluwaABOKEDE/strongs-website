@@ -67,7 +67,7 @@ end(d, y - 6, "Words before each opening disagrees.")
 
 d = D("when-your-view-arrives", "When does your view arrive?"); y = d.y; k = .3
 for n, v, c in (("The issue, in words both would use", 130, STEEL), ("Their position", 280, CREAM), ("Where they are right", 180, CREAM), None, ("Your position", 330, GOLD), ("Common ground, and a proposal", 280, STEEL)) if 0 else (("The issue, in words both would use", 130, STEEL), ("Their position", 280, CREAM), ("Where they are right", 180, CREAM), ("", 0, RED), ("Your position", 330, GOLD), ("Common ground, and a proposal", 280, STEEL)):
-    if not v: d.add(P(f"M12 {y}H388", s=RED, sw=3)); d.text(384, y - 9, "your view begins here", 13.5, 1, RED, 200, "end"); continue
+    if not v: d.add(P(f"M12 {y}H388", s=RED, sw=3)); d.text(384, y + 20, "your view begins here", 13.5, 1, RED, 200, "end"); continue
     d.add(R(20, y, 90, v * k, c, 0, NAVY, 1.2)); d.text(65, y + v * k / 2 + 5.5, str(v), 15, 1, NAVY, 60, "middle"); d.text(126, y + v * k / 2 + (5 if width(n, 14.5) < 250 else -3), n, 14.5, 0, INK, 254); y += v * k
 end(d, y + 22, "Words, in a letter of 1,200.")
 
@@ -80,7 +80,7 @@ d.add(R(132, w + 26, 136, 158, GOLD, 0, NAVY, 1.4)); d.text(200, w + 54, "both",
 end(d, w + 230, "Above the line: what they demand. Below it: why.")
 
 d = D("from-friend-to-foe", "How far must you walk?"); y = d.y + 10
-d.add(P(f"M20 {y+92}L380 {y+20}V{y+92}z", CREAM, NAVY, 1.2)); d.text(372, y + 80, "about them, first", 13.5, 1, OCHRE, 150, "end")
+d.add(P(f"M20 {y+92}L380 {y+20}V{y+92}z", CREAM, NAVY, 1.2)); d.text(372, y + 66, "about them, first", 13.5, 1, OCHRE, 150, "end")
 d.add(P(f"M20 {y+92}H380", s=NAVY, sw=2)); y += 92
 for x, n in ((40, 1), (146, 2), (252, 3), (358, 4)): d.dot(x, y, n)
 y = y + 44
@@ -88,6 +88,6 @@ for n, a, s in ((1, "On your side", "Say it, and ask them to act."), (2, "Not de
 end(d, y)
 
 d = D("one-road-three-models", "One road, three models"); y = d.y
-for n, s, h, c in (("Opening", "Thanks for the culvert; we know that money is short", 58, CREAM), ("Background", "Eleven kilometres, and the rains", 46, STEEL), ("The case", "Crops, patients, pupils", 96, GOLD), ("Objections", "Cost, and speeding lorries", 58, GOLD), ("Common ground", "A safe town, and money well spent", 52, CREAM), ("Proposal", "The first five kilometres, this year", 52, STEEL)):
+for n, s, h, c in (("Opening", "Thank you; and money is short", 58, CREAM), ("Background", "Eleven kilometres, and the rains", 46, STEEL), ("The case", "Crops, patients, pupils", 96, GOLD), ("Objections", "Cost, and speeding lorries", 58, GOLD), ("Common ground", "A safe town, and money well spent", 52, CREAM), ("Proposal", "The first five kilometres, this year", 52, STEEL)):
     d.add(R(20, y, 26, h, c, 0, NAVY, 1.2)); d.text(60, y + h / 2 - 3, n, 14.5, 1, NAVY, 300); d.text(60, y + h / 2 + 15, s, 14, 0, INK, 326); y += h
 end(d, key(d, y + 24, (STEEL, "Classical"), (GOLD, "Toulmin"), (CREAM, "Rogerian")) - 8)

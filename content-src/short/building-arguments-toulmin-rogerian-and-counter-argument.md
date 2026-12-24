@@ -6,7 +6,7 @@
 @hours 15–20 hours
 @standard 2
 @summary Master the working tools of argument: Toulmin's six-part model for building and testing cases, the main kinds of warrant, the craft of finding and answering the strongest objections, and Rogerian argument for persuading readers who start out opposed, then learn to choose and combine these models for any audience.
-@about Many writers know they should "support their points" and "address the other side", but have never been shown how. This course gives you the tools. You will begin with the model developed by the British philosopher Stephen Toulmin, which breaks a practical argument into claim, grounds, warrant, backing, qualifier and rebuttal. You will use it to map other people's arguments, expose hidden assumptions and plan your own cases paragraph by paragraph. You will learn the common kinds of warrant (sign, cause, analogy, authority, principle and generalisation) and the questions that test each. Next you will practise counter-argument: finding the strongest objections, answering them by conceding, refuting, outweighing or reframing, and placing rebuttals where they do most good. Then you will study Rogerian argument, adapted from the psychologist Carl Rogers, which seeks understanding and common ground with readers who disagree. Finally you will learn to choose and combine models for sympathetic, neutral and hostile audiences, and to argue in a way that wins people and not merely points. Examples come from Nigerian churches, councils, campuses, workplaces and families. Every lesson has a chart or a marked-up text, and three exercises with answers you open after trying. You will study Gamaliel's whole speech to the council, and take a finished Rogerian letter apart before you write your own.
+@about Many writers know they should "support their points" and "address the other side", but have never been shown how. This course gives you the tools. You will begin with the model developed by the British philosopher Stephen Toulmin, which breaks a practical argument into claim, grounds, warrant, backing, qualifier and rebuttal. You will use it to map other people's arguments, expose hidden assumptions and plan your own cases paragraph by paragraph. You will learn the common kinds of warrant (sign, cause, analogy, authority, principle and generalisation) and the questions that test each. Next you will practise counter-argument: finding the strongest objections, answering them by conceding, refuting, outweighing or reframing, and placing rebuttals where they do most good. Then you will study Rogerian argument, adapted from the psychologist Carl Rogers, which seeks understanding and common ground with readers who disagree. Finally you will learn to choose and combine models for sympathetic, neutral and hostile audiences, and to argue in a way that wins people and not merely points. Examples come from Nigerian churches, councils, campuses, workplaces and families. Every lesson has a chart or a marked-up text, and three exercises with answers you open after trying. You will study Gamaliel's whole speech to the council, and take a finished Rogerian letter apart before you write your own. Every lesson has a chart or a marked-up text, and three exercises with answers you open after trying. You will study Gamaliel's whole speech to the council, and take a finished Rogerian letter apart before you write your own.
 @audience Intermediate writers, students, debaters, advocates, NGO and policy staff, church and ministry leaders, mediators, journalists and anyone who must make a case to readers who may not agree.
 @prerequisites None: open to everyone. Builds on: Evidence: Types, Quality and Use. Leads to: Argumentative and Position Writing. Related: Logic, Reasoning and Fallacies in Argument; Argumentative and Persuasive Essays; Debate Writing: Cases, Rebuttals and Parliamentary Formats.
 @objectives
@@ -67,6 +67,8 @@ Toulmin's model has six elements. The next two lessons explain each in detail.
 (Illustrative example.)
 
 Notice how much is normally left unsaid. Many writers would write only the claim and one piece of evidence. The model shows what else the reader may need.
+
+![The six elements drawn as Toulmin laid them out. Grounds, 18 of 25 failed Mathematics, with an arrow to the claim, start a Saturday class. Beneath the arrow, holding it up, the warrant: help your young where you can. Beneath that, the backing: Galatians 6:10. On the arrow, the qualifier: for a trial term. Beside the claim, the rebuttal: unless we cannot find tutors.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/an-argument-laid-out.svg "Most of us say only what is in the two dark boxes. (Illustrative example.)")
 
 ![The six elements drawn as Toulmin laid them out. Grounds, 18 of 25 failed Mathematics, with an arrow to the claim, start a Saturday class. Beneath the arrow, holding it up, the warrant: help your young where you can. Beneath that, the backing: Galatians 6:10. On the arrow, the qualifier: for a trial term. Beside the claim, the rebuttal: unless we cannot find tutors.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/an-argument-laid-out.svg "Most of us say only what is in the two dark boxes. (Illustrative example.)")
 
@@ -152,6 +154,8 @@ When an argument stalls, ask: do we disagree about the grounds, or about the war
 
 ![One box at the foot: many graduates are unemployed. Two roads lead up from it. The left road is marked: universities exist to prepare people for work, and it leads to: teach more practical skills. The right road is marked: universities exist to form minds, and it leads to: leave the courses as they are.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/same-facts-two-roads.svg "Bring as many more unemployed graduates as you like. The quarrel is at the fork.")
 
+![One box at the foot: many graduates are unemployed. Two roads lead up from it. The left road is marked: universities exist to prepare people for work, and it leads to: teach more practical skills. The right road is marked: universities exist to form minds, and it leads to: leave the courses as they are.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/same-facts-two-roads.svg "Bring as many more unemployed graduates as you like. The quarrel is at the fork.")
+
 ### Stating or leaving the warrant unstated
 You do not need to state every warrant. State it when:
 
@@ -223,6 +227,8 @@ Qualifiers are not signs of weakness. They are signs of honesty and precision. C
 - "Moving the service to 10 a.m. will probably raise youth attendance, at least during the school term." (Qualified, and more credible.)
 
 A useful rule: make your claim exactly as strong as your grounds, warrant and backing can bear.
+
+![A ruler from not at all sure to certain. Along it are the words: possibly, perhaps, probably, very likely, almost certainly. Under possibly: one man told me. Under probably: a survey of three streets. Under almost certainly: ten years of registers, and two other studies.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/how-sure-are-you.svg "Stand where your evidence is, and not where your feelings are.")
 
 ![A ruler from not at all sure to certain. Along it are the words: possibly, perhaps, probably, very likely, almost certainly. Under possibly: one man told me. Under probably: a survey of three streets. Under almost certainly: ten years of registers, and two other studies.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/how-sure-are-you.svg "Stand where your evidence is, and not where your feelings are.")
 
@@ -363,6 +369,8 @@ The map shows exactly where to respond. A reply might accept the safety concern,
 
 ![Six boxes showing how much of each element the letter supplies. Claim: full. Grounds: half, two crashes and a remark. Warrant: half, it is never said. Backing: empty. Qualifier: empty. Rebuttal: empty, the riders' living is not mentioned.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/the-okada-letter-tested.svg "One full box, two half-full, and three empty. Now you know where to answer. (Illustrative example.)")
 
+![Six boxes showing how much of each element the letter supplies. Claim: full. Grounds: half, two crashes and a remark. Warrant: half, it is never said. Backing: empty. Qualifier: empty. Rebuttal: empty, the riders' living is not mentioned.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/the-okada-letter-tested.svg "One full box, two half-full, and three empty. Now you know where to answer. (Illustrative example.)")
+
 ### Charitable reconstruction
 When supplying an unstated warrant, avoid choosing the weakest or silliest version. If you attack a warrant the writer never held, you commit the straw man fallacy. Philosophers sometimes call the opposite approach "steelmanning": reconstructing the strongest version of an argument before evaluating it. Charity is not only fair; it makes your reply far more persuasive, because the writer and their supporters recognise their own view in it.
 
@@ -475,6 +483,8 @@ These two are especially common in policy writing. Causal warrants are easily ov
 
 ![A line graph of monthly giving over twelve months. It falls gently from month 1. The livestream begins in month 7. The line goes on falling at the same rate, before and after.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/was-it-the-livestream.svg "It was falling already. The livestream arrived in the middle of the slope. (Illustrative figures.)")
 
+![A line graph of monthly giving over twelve months. It falls gently from month 1. The livestream begins in month 7. The line goes on falling at the same rate, before and after.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/was-it-the-livestream.svg "It was falling already. The livestream arrived in the middle of the slope. (Illustrative figures.)")
+
 ### Common mistakes
 - Not recognising which kind of warrant your argument depends on.
 - Treating a sign as a certain cause.
@@ -520,6 +530,8 @@ Longer arguments have a main claim supported by several reasons. Each reason is 
 
 ![The main claim, run a weekly literacy class, standing on three columns. Need: 37 neighbours cannot read. Means: five teachers, and a free hall on Thursdays. Mission: it is what we said we were for.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/three-legs-under-one-claim.svg "Cut any leg, and see whether the claim still stands. (Illustrative example.)")
 
+![The main claim, run a weekly literacy class, standing on three columns. Need: 37 neighbours cannot read. Means: five teachers, and a free hall on Thursdays. Mission: it is what we said we were for.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/three-legs-under-one-claim.svg "Cut any leg, and see whether the claim still stands. (Illustrative example.)")
+
 ### Step 2: check each warrant and add backing where needed
 Ask, for each row: would my reader accept this warrant? If not, add backing. For a church audience, the third warrant may be backed by Scripture (Galatians 6:10; Matthew 5:16). For a funding body, it may be backed by the group's constitution.
 
@@ -558,6 +570,38 @@ Read the draft and ask:
 - Are the claims qualified honestly?
 - Have I acknowledged exceptions and answered the obvious objections?
 - Is the order logical, building from the most basic reason to the most decisive?
+
+### A whole argument: Gamaliel in the council
+The council at Jerusalem had the apostles in front of them, and "took counsel to slay them" (Acts 5:33). Then one old teacher asked for the prisoners to be taken outside. This is everything he said (Acts 5:34-39, KJV).
+
+> Then stood there up one in the council, a Pharisee, named Gamaliel, a doctor of the law, had in reputation among all the people, and commanded to put the apostles forth a little space; And said unto them, Ye men of Israel, take heed to yourselves what ye intend to do as touching these men.
+>
+> For before these days rose up Theudas, boasting himself to be somebody; to whom a number of men, about four hundred, joined themselves: who was slain; and all, as many as obeyed him, were scattered, and brought to nought.
+>
+> After this man rose up Judas of Galilee in the days of the taxing, and drew away much people after him: he also perished; and all, even as many as obeyed him, were dispersed.
+>
+> And now I say unto you, Refrain from these men, and let them alone: for if this counsel or this work be of men, it will come to nought: But if it be of God, ye cannot overthrow it; lest haply ye be found even to fight against God.
+
+**Lay it out in six parts:**
+
+| Element | Gamaliel's words |
+| --- | --- |
+| Claim | "Refrain from these men, and let them alone." |
+| Grounds | Theudas had four hundred men, and Judas of Galilee many more. Both leaders died, and their followers were scattered. |
+| Warrant | What is only of men "will come to nought". |
+| Backing | Two cases that everyone in the room remembered. |
+| Qualifier | "*If* this counsel or this work be of men..." |
+| Rebuttal | "But if it be of God, ye cannot overthrow it." |
+
+**What makes it work:**
+
+1. **He knows his room.** They were "cut to the heart" with anger. He does not say that the apostles are right. He could not have carried that.
+2. **He begins with *them*:** "take heed to yourselves". Before he says a word about the prisoners, he has made it a question of the council's own safety.
+3. **The *if* does the work.** There are two possibilities, and in both of them the same thing should be done. An angry man and a believing man could both vote for it.
+4. **He saves the strongest for the end:** "lest haply ye be found even to fight against God".
+5. **It won:** "And to him they agreed." It did not win everything. The apostles were beaten before they were let go (verse 40). A good argument may save lives without curing the room.
+
+**And test it.** Is the warrant sound? Not everything that lasts is of God, and not everything that is crushed is of men. It was good advice for that afternoon. It would make a poor rule for every question.
 
 ### A whole argument: Gamaliel in the council
 The council at Jerusalem had the apostles in front of them, and "took counsel to slay them" (Acts 5:33). Then one old teacher asked for the prisoners to be taken outside. This is everything he said (Acts 5:34-39, KJV).
@@ -733,6 +777,8 @@ The writer chooses the first three to address, and plans to answer the scriptura
 
 ![Bars showing how strong four objections are for this audience. God looks on the heart: 9 out of 10. Some cannot afford new clothes: 8. It may feel controlling: 5. Other churches don't have one: 1.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/answer-the-tall-ones.svg "“Other churches don't have one” may be left alone. The other three may not. (Illustrative example.)")
 
+![Bars showing how strong four objections are for this audience. God looks on the heart: 9 out of 10. Some cannot afford new clothes: 8. It may feel controlling: 5. Other churches don't have one: 1.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/answer-the-tall-ones.svg "“Other churches don't have one” may be left alone. The other three may not. (Illustrative example.)")
+
 ### Common mistakes
 - Including no counter-arguments at all.
 - Answering only weak objections.
@@ -810,6 +856,8 @@ Reframing must be honest. Changing the subject is not reframing; it is evasion.
 **Objection:** "A youth dress code will drive young people away." (Illustrative example.)
 
 "Some members fear that a dress code will drive young people away, and that fear deserves to be taken seriously: young people are quick to feel controlled, and the youth leader tells us that two members have already said they would leave. (Concede.) But the proposal is not a list of rules for the youth fellowship; it covers only the choir when it ministers in the main service, and the choir members themselves proposed it at their last meeting. (Refute a misunderstanding.) Even if one or two members are unhappy, a simple, shared standard will help the choir minister with unity and without distraction, which is what the whole congregation has asked for. (Outweigh.) And the question is not really whether young people will be controlled, but whether those who choose to minister publicly are willing to serve together in an orderly way. (Reframe.)"
+
+![The dress-code paragraph with four parts marked. Two members have already said that they would leave: 1 concede. It covers only the choir, and the choir proposed it: 2 refute. A simple, shared standard will help the choir minister with unity: 3 outweigh. Whether those who choose to minister are willing to serve together: 4 reframe.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/one-paragraph-four-answers.svg "It begins by agreeing. That is why the rest is heard. (Illustrative example.)")
 
 ![The dress-code paragraph with four parts marked. Two members have already said that they would leave: 1 concede. It covers only the choir, and the choir proposed it: 2 refute. A simple, shared standard will help the choir minister with unity: 3 outweigh. Whether those who choose to minister are willing to serve together: 4 reframe.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/one-paragraph-four-answers.svg "It begins by agreeing. That is why the rest is heard. (Illustrative example.)")
 
@@ -916,6 +964,8 @@ After answering objections, return to your own case. Do not end an argument on a
 5. Conclusion and request for a vote.
 
 The content is similar; the order is chosen for the audience.
+
+![Two rows of blocks. For a neutral audience: claim, safety, running cost, reliability, objections, vote. For an opposed audience: the cost objection comes first, then cost compared, safety, reliability, theft, vote.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/first-or-last.svg "The same five blocks. Only the audience has changed. (Illustrative example.)")
 
 ![Two rows of blocks. For a neutral audience: claim, safety, running cost, reliability, objections, vote. For an opposed audience: the cost objection comes first, then cost compared, safety, reliability, theft, vote.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/first-or-last.svg "The same five blocks. Only the audience has changed. (Illustrative example.)")
 
@@ -1063,6 +1113,8 @@ The second opening is far more likely to keep landlords reading.
 
 ![Bars showing the number of words before each opening disagrees. Adversarial: 9 words, and then greedy. Rogerian: 53 words of understanding before our concern is.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/how-soon-is-the-blow.svg "The second opening also says no. It says it to somebody who is still reading. (Illustrative example.)")
 
+![Bars showing the number of words before each opening disagrees. Adversarial: 9 words, and then greedy. Rogerian: 53 words of understanding before our concern is.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/how-soon-is-the-blow.svg "The second opening also says no. It says it to somebody who is still reading. (Illustrative example.)")
+
 ### Common mistakes
 - Treating Rogerian argument as surrender or compromise on everything.
 - Stating the other view in a way its holders would not recognise.
@@ -1110,6 +1162,8 @@ Notice that your own position comes only after the reader has seen you understan
 
 ![A bar of 1,200 words divided into the five parts. Introduction 130. Their position 280. Where they are right 180. A line: here your own view begins. Your position 330. Common ground and proposal 280.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/when-your-view-arrives.svg "More than a third of the letter is theirs before you speak.")
 
+![A bar of 1,200 words divided into the five parts. Introduction 130. Their position 280. Where they are right 180. A line: here your own view begins. Your position 330. Common ground and proposal 280.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/when-your-view-arrives.svg "More than a third of the letter is theirs before you speak.")
+
 ### Part 1: a neutral introduction
 Describe the issue in terms both sides would accept. Avoid loaded words.
 
@@ -1145,6 +1199,44 @@ This is the heart of the argument. Identify shared goals (safety, fairness, the 
 5. **Common ground and proposal**: Both groups want every member to worship fully and the church to reach its city. Proposal: two services, or alternating primary languages each week, with excellent interpretation in both directions, and Yoruba hymns kept in every service; review after six months.
 
 Each side can find its concerns honoured in the proposal.
+
+### A finished Rogerian letter, taken apart
+You have read the opening of the tenants' letter. Here is the whole of it. (Illustrative example: the estate, the people and the figures are invented.)
+
+> *To the Landlords' Association, Gbagi Estate*
+>
+> Dear friends,
+>
+> On Sunday we shall all sit in the same hall to talk about the rents. We would like to write to you first.
+>
+> You have proposed a rise of 30 per cent. We have tried to understand why. Mr Oyewole showed us his receipts. The iron sheets that cost him ₦4,200 two years ago cost ₦9,000 in January. Mrs Bassey has a wall that will not last another rainy season, and she has not raised her rent since 2022. Four of you told us that you lie awake over it.
+>
+> You are right that these houses must be kept up. Some of us have sat under the leaks. You are right, too, that rents which stand still while prices double are not fair to anybody, and that several of us have paid late and have not said why. We are sorry for that.
+>
+> What troubles us is the speed. We asked every household. For 61 of the 90, a rise of 30 per cent in March would come before any rise in pay. Eleven families told us that they would have to leave. Six of these have children in their last year at the school on the corner. An empty house does not leak any less, and it pays for no iron sheets.
+>
+> None of us wants to see the estate fall down, and none of us wants to see it empty. So we would like to suggest this:
+>
+> 1. a rise of 12 per cent in March, and another of 15 per cent the March after;\
+> 2. from each house, a tenth of the rise put into a repair fund, with two of you and two of us to look after it;\
+> 3. Mrs Bassey's wall first.
+>
+> If this will not do, tell us which part of it will not do, and we shall try again. We will bring the tea.
+>
+> *Sade Akande, for the Tenants' Group*
+
+**How it works, part by part:**
+
+1. **"We shall all sit in the same hall."** They will go on being neighbours after Sunday.
+2. **The other side comes first, with names and receipts.** The writer went and asked.
+3. **"You are right... You are right, too..."** It gives way on two real points, and apologises for a third.
+4. **There is no *but*.** "What troubles us is the speed." The disagreement is as narrow as it can honestly be made.
+5. **It still has teeth.** Sixty-one of ninety, eleven families, six children. Gentle does not mean vague.
+6. **"An empty house does not leak any less."** Their own interest is shown to them, without a threat.
+7. **The proposal is made of both sides' worries.** The repair fund is the landlords' answer as much as the tenants'.
+8. **It invites a correction.** The door is open, and there is tea.
+
+Compare it with the adversarial version: "greedy and unjustified". The figures would have been the same. Nobody would have read as far as the wall.
 
 ### A finished Rogerian letter, taken apart
 You have read the opening of the tenants' letter. Here is the whole of it. (Illustrative example: the estate, the people and the figures are invented.)
@@ -1276,6 +1368,8 @@ Both positions have changed, but both sets of interests are largely met.
 
 ![A line drawn like the surface of water. Above it, two boxes: Ban phones completely, and Let us keep them. Below the line, on the parents' side: attention, no harmful content. On the students' side: research, being trusted. In the middle, shared by both: safe on the way home, and learning.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/under-the-phone-quarrel.svg "Above the line there is no room to move. Below it there is plenty. (Illustrative example.)")
 
+![A line drawn like the surface of water. Above it, two boxes: Ban phones completely, and Let us keep them. Below the line, on the parents' side: attention, no harmful content. On the students' side: research, being trusted. In the middle, shared by both: safe on the way home, and learning.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/under-the-phone-quarrel.svg "Above the line there is no room to move. Below it there is plenty. (Illustrative example.)")
+
 ### Common mistakes
 - Looking only for shared positions instead of shared values and interests.
 - Inventing common ground that does not exist.
@@ -1378,6 +1472,8 @@ Before choosing a model, ask:
 | Mixed | Combined approach (next lesson) | Different readers need different moves |
 
 These are starting points, not rules.
+
+![A line running from sympathetic to opposed. Along it stand four marks. Sympathetic: say it, and call them to act. Neutral: the full case, objections late. Sceptical: their doubts first, then the case. Opposed: their side first, then yours. A shaded wedge under the line grows wider to the right, showing how much is said about them before you state your view.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/from-friend-to-foe.svg "The further they are from you, the longer you must walk before you speak.")
 
 ![A line running from sympathetic to opposed. Along it stand four marks. Sympathetic: say it, and call them to act. Neutral: the full case, objections late. Sceptical: their doubts first, then the case. Opposed: their side first, then yours. A shaded wedge under the line grows wider to the right, showing how much is said about them before you state your view.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/from-friend-to-foe.svg "The further they are from you, the longer you must walk before you speak.")
 
@@ -1492,6 +1588,8 @@ Moving between modes needs clear signposting:
    - Speeding and safety (concede and propose: speed bumps near the school and market).
 5. **Common ground (Rogerian)**: All want a safe, prosperous community and wise use of public funds.
 6. **Proposal and close**: Tar the first five kilometres this year, with speed control near the school; the association will contribute labour and monitor the work.
+
+![The outline of the road argument as a stack of six blocks in three colours. Opening: classical and Rogerian. Background: classical. Case, three reasons: Toulmin. Objections, cost and speed: answered. Common ground: Rogerian. Proposal, the first five kilometres: classical.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/one-road-three-models.svg "Nobody will notice the joints, if the road is still the subject of every part. (Illustrative example.)")
 
 ![The outline of the road argument as a stack of six blocks in three colours. Opening: classical and Rogerian. Background: classical. Case, three reasons: Toulmin. Objections, cost and speed: answered. Common ground: Rogerian. Proposal, the first five kilometres: classical.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/one-road-three-models.svg "Nobody will notice the joints, if the road is still the subject of every part. (Illustrative example.)")
 
