@@ -33,7 +33,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 9 | Conversion Copywriting | conversion-copywriting | upgraded, waiting for review |
 | 10 | Direct Response Copywriting | direct-response-copywriting | upgraded, waiting for review |
 | 11 | Copywriting for Ministry and Business | copywriting-for-ministry-and-business | upgraded, waiting for review |
-| 12 | Storytelling and Testimony Writing | storytelling-and-testimony-writing | to do |
+| 12 | Storytelling and Testimony Writing | storytelling-and-testimony-writing | upgraded, waiting for review |
 | 13 | Nigerian English: Usage, Variation and International Communication | common-errors-in-nigerian-english | to do |
 | 14 | Composition for Secondary School Leavers (WAEC, NECO, JAMB) | composition-for-secondary-school-leavers-waec-neco-jamb | to do |
 | 15 | English Grammar: Parts of Speech and Sentence Structure | english-grammar-i-parts-of-speech | to do |

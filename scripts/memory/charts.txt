@@ -88,7 +88,7 @@ End with | How to come | How to give | How to order
 Never | Hide the cost | Pressure | False "last one"
 foot: Learn the left column. It works for any piece you are asked to write.
 === storytelling-and-testimony-writing | grid | One testimony, three lengths
-cols: 1 minute | 300 words | 3 minutes
+cols: 1 minute | 300 words | 700 or more
 Before | One line | One scene | Two scenes
 Meeting Christ | Two lines | The moment | What led to it
 After | One line | One change | Change and struggle
