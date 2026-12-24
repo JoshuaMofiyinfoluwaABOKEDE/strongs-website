@@ -4,8 +4,9 @@
 @level Intermediate
 @effort 3–4 hours a week
 @hours 32
+@standard 2
 @summary Write essays, literature reviews, research proposals and project reports that meet university standards: clear theses, critical argument, academic style, sound use of sources, honest reporting of results, correct referencing and full academic integrity.
-@about Academic writing is how knowledge is tested, shared and built upon. Students, researchers, lecturers and professionals all need to write it well, yet many are never taught how. This course takes you from the academic essay to the research report. You will learn what academic writing expects of you, how to build a thesis and an argument, and how to structure essays and paragraphs so readers can follow. You will develop an academic style that is precise, cautious where it should be, and still clear, and you will learn to think and write critically rather than merely describe. The middle modules teach you to find and judge sources, quote, paraphrase and synthesise them, and write a literature review that leads to a research gap. The later modules cover research questions, proposals, methods, results, discussion, abstracts and the five-chapter project format common in Nigerian universities. The final module covers referencing styles, reference managers, academic integrity in an age of AI tools, research ethics, supervision and publishing. The capstone is a research proposal with a short literature review.
+@about Academic writing is how knowledge is tested, shared and built upon. Students, researchers, lecturers and professionals all need to write it well, yet many are never taught how. This course takes you from the academic essay to the research report. You will learn what academic writing expects of you, how to build a thesis and an argument, and how to structure essays and paragraphs so readers can follow. You will develop an academic style that is precise, cautious where it should be, and still clear, and you will learn to think and write critically rather than merely describe. The middle modules teach you to find and judge sources, quote, paraphrase and synthesise them, and write a literature review that leads to a research gap. The later modules cover research questions, proposals, methods, results, discussion, abstracts and the five-chapter project format common in Nigerian universities. The final module covers referencing styles, reference managers, academic integrity in an age of AI tools, research ethics, supervision and publishing. The capstone is a research proposal with a short literature review. Every lesson has a graph, diagram or marked-up text, and three exercises with answers you open after trying. You will study the whole of a short paper from 1856, in which Eunice Foote reported what sunlight does to different gases, and take a finished one-page proposal apart.
 @audience Undergraduate and postgraduate students, final-year project students, lecturers and researchers, theological and Bible college students, and professionals who write reports or papers for academic readers.
 @prerequisites None: open to everyone. It builds on Revising for Structure and Argument, and leads to Grant and Proposal Writing.
 @objectives
@@ -72,8 +73,22 @@ The revision states a focused claim, limits its scope, signals evidence and ackn
 - Ignoring your department's guidelines and examples.
 - Mistaking long words for academic style.
 
+![The revised opening marked up with four numbered notes. This essay argues that: a claim, not a topic. Heavy daily social media use, and undergraduates: who and what, exactly. Is associated with: no stronger than the evidence. But the relationship depends on how students use the platforms: the matter is not simple.](/courses/academic-and-research-writing/four-academic-moves.svg "Four moves in one sentence. None of them is a long word.")
+
 ### Try it
-Find one good journal article and one good student essay in your discipline. For each, note: the main claim, the kinds of evidence used, how other scholars are mentioned, and how the piece is structured. Write a 150-word summary of what academic writing looks like in your field.
+**1. Spot it.** Which is academic, and why? (a) "Boarding schools are the best thing that ever happened to education." (b) "In the three schools studied, boarders spent more evening hours reading than day pupils did, though the difference was small."
+
+**2. Fix it.** "Everybody knows that uniforms make students behave well." Write a sentence that a sceptical lecturer would accept as the start of an essay.
+
+**3. Write it.** Write one sentence on your own subject that a well-informed person could disagree with.
+
+:::answers Try first, then open the answers
+1. (b). It says where, compares two groups, and tells you the size of the difference even though a large one would have been more exciting. (a) is a feeling.
+2. One good answer: "This essay asks whether uniforms change how pupils behave, and argues that the evidence usually offered shows only that well-run schools tend to have both." The first version had an answer before it had a question.
+3. Test it by saying the opposite aloud. If the opposite sounds foolish ("Education is not important"), nobody disagrees with you, and there is nothing to argue.
+:::
+
+**For your project:** Write down the field and the place you might study. You will narrow them in the next lesson.
 
 ### Key takeaways
 - Academic writing is a disciplined way of seeking, testing and sharing knowledge.
@@ -95,6 +110,8 @@ Many weak essays start with a topic and never reach a thesis.
 | Thesis | Graduate underemployment in south-west Nigeria reflects a mismatch between university curricula and employers' skill needs more than a simple shortage of jobs. |
 
 (Illustrative example.) A good thesis is an answer to a real question.
+
+![Four boxes, one inside another. The largest is youth unemployment in Nigeria. Inside it, graduates in the south-west. Inside that, why do they not find work? In the smallest, dark box: courses teach what employers do not need.](/courses/academic-and-research-writing/four-boxes.svg "A book for the first box. An essay for the last.")
 
 ### What makes a strong thesis
 A strong thesis is:
@@ -147,7 +164,19 @@ This is specific, arguable, tied to evidence and honest about debate. (Illustrat
 - Stating opinions as if they need no support.
 
 ### Try it
-Choose a topic in your field. Move it through the four stages: topic, narrower topic, question and thesis. Test your thesis against the five qualities. Then write one counter-argument and a two-sentence response.
+**1. Spot it.** Topic, question or thesis? (a) "Child marriage in northern Nigeria" (b) "Girls' secondary schools delay marriage chiefly by keeping girls in school past sixteen, and less by what they teach." (c) "Why do some villages keep girls in school longer than others?"
+
+**2. Fix it.** "This essay is about the effects of radio on farmers." Turn it into a thesis. You may invent the finding, for practice only.
+
+**3. Write it.** Write the best objection to your own thesis, in one fair sentence. Then answer it in two.
+
+:::answers Try first, then open the answers
+1. (a) topic, (b) thesis, (c) question. You can tell a thesis by asking, "Is that true?" You cannot ask it of a topic.
+2. One good answer: "Farm radio changes what farmers know, but changes what they plant only where they can buy the seed nearby." (Invented for practice.) It has a limit in it, *only where*, and the limit is what makes it interesting.
+3. If you found it easy to answer, you probably did not choose the best objection. Ask a friend who disagrees with you to write it instead.
+:::
+
+**For your project:** Take your topic through the four stages, and stop at the question. A proposal does not have an answer yet.
 
 ### Key takeaways
 - A thesis is a clear, testable answer to a real question.
@@ -209,6 +238,8 @@ A good conclusion:
 
 It should not introduce new evidence or end with an unsupported sermon.
 
+![Two versions of one 2,500-word essay drawn as bars. First version: introduction 500 words, five sections of 360 words, each about one source, and a conclusion of 200. Second version: introduction 200 words, three arguments of 650, 700 and 650 words, and a conclusion of 300.](/courses/academic-and-research-writing/one-essay-twice.svg "The malaria essay before and after. The research is the same. Only the plan has changed. (Illustrative figures.)")
+
 ### Headings
 Reports, dissertations and many longer essays use headings. Short essays in some disciplines do not. Follow your department's guidance. Where headings are used, they should be informative ("Curriculum and employer needs") rather than vague ("Discussion 1").
 
@@ -223,7 +254,19 @@ A student's 2,500-word essay on malaria prevention in Kano had a one-page introd
 - Conclusions that only repeat or introduce new material.
 
 ### Try it
-Outline an essay on your thesis from the previous lesson: introduction (five elements), three body sections with topic sentences, and a conclusion. Then write one full PEEL paragraph of 150–200 words.
+**1. Spot it.** Which part of PEEL is missing? "Class size affects teaching. In one school, 94 pupils shared a room (Musa, 2022). Teachers' pay is also a problem." (Illustrative example.)
+
+**2. Fix it.** Write the missing part, in one or two sentences.
+
+**3. Write it.** Write only the topic sentences of three body paragraphs for an essay of yours. Read them one after another. Do they tell the argument by themselves?
+
+:::answers Try first, then open the answers
+1. The explanation. We are told that there were 94 pupils, and then the writer runs off to pay.
+2. One good answer: "In a class of that size, a teacher who gave each pupil one minute would need more than an hour and a half, so most pupils' errors are never seen." Now the number means something.
+3. Good topic sentences can be read as a short paragraph. If yours read like a list of headings ("Causes", "Effects", "Solutions"), put a verb in each.
+:::
+
+**For your project:** Plan your literature review as three or four topic sentences, one for each theme.
 
 ### Key takeaways
 - Introduction, body and conclusion each have distinct jobs and proportions.
@@ -232,54 +275,54 @@ Outline an essay on your thesis from the previous lesson: introduction (five ele
 - Conclusions restate, draw together, note implications and limits, and add no new evidence.
 
 ### Quiz
-? Which feature most clearly distinguishes academic writing from general writing?
-- It always uses long words
-- It begins with a proverb
-* It makes and defends claims with evidence others can check
-- It avoids any mention of other writers
-> Academic writing is built on supported argument and transparency.
-? Who is the typical reader of academic writing?
-* An informed, sceptical expert
-- A beginner who needs everything explained
-- A child
-- A customer deciding whether to buy
-> Academic readers know the field and test the writer's claims.
-? Which structure is common in scientific reports?
-- Hook, story, moral
-- Problem, agitation, solution
-- Chronological narrative only
-* Introduction, Methods, Results and Discussion
-> IMRaD is a standard structure for scientific research reports.
-? Which is the strongest thesis?
-- This essay will discuss corruption in Nigeria.
-* Electronic salary payment has reduced payroll fraud but not procurement corruption.
-- Corruption is a big problem.
-- Everybody knows corruption is bad.
-> It is arguable, specific and supportable.
-? Why should academic writers engage counter-arguments?
-- To fill space
-* Because answering them fairly makes the thesis more convincing
-- To show they are unsure of their thesis
-- Because lecturers require exactly two counter-arguments
-> Fair engagement with opposing views strengthens an argument.
-? In the PEEL pattern, which part is most often missing in student paragraphs?
-- Point
-- Evidence
-- Link
-* Explanation
-> Students often present evidence without explaining how it supports the point.
-? How should body paragraphs usually be organised?
-* By the points of the argument, drawing on several sources
-- One paragraph per source
-- Alphabetically by author
-- By date of publication
-> Organising by argument shows synthesis and keeps the thesis central.
-? What should a conclusion avoid?
-- Restating the thesis in fresh words
-- Noting limitations
-* Introducing new evidence
-- Suggesting further research
-> New evidence belongs in the body, where it can be discussed.
+? A lecturer writes, "Where is your argument?" What is missing?
+- More quotations
+- A longer introduction, with some history of the topic
+* A claim that the essay sets out to defend
+- Longer words
+> Information alone is not an argument.
+? Which could be the thesis of an essay?
+- "The history of the talking drum"
+- "What is the talking drum?"
+- "The talking drum is a drum that is used in many parts of the south-west."
+* "The talking drum survived in cities because churches took it up."
+> Someone could disagree with it, and evidence could decide.
+? "Since time immemorial, man has always sought knowledge." What should the writer do?
+- Add a source for it
+- Move it to the conclusion, where it will be remembered
+* Delete it and begin with the subject
+- Put it in quotation marks
+> It could stand at the head of any essay, so it says nothing about this one.
+? An essay has five body paragraphs, and each describes one book. What is the best advice?
+- Add a sixth book
+* Group them by idea, and let the books speak to each other
+- Put the books in order of date
+- Give each of the books its own heading and a short biography of the author
+> Order the essay by argument, not by source.
+? "Attendance fell from 90 to 54 in the rainy season (school register)." What should come next in the paragraph?
+* What the fall suggests, and why
+- Another figure
+- A proverb about rain
+- A new topic
+> Evidence needs explaining. That is the part most often left out.
+? How should you treat the best argument against your thesis?
+* State it fairly, then answer it
+- Hope that the reader does not think of it
+- Mention it in a footnote, without saying who has made it
+- Show that the people who hold it are ignorant
+> A thesis that has met its objection is stronger.
+? Your department's guide and a general textbook disagree about headings. Which do you follow?
+- The textbook, since it is published
+* The department's guide
+- Neither
+- Whichever makes the essay look longer
+> Conventions differ, and your examiner follows the local ones.
+? In a conclusion, which sentence does not belong?
+- "These findings apply only to urban schools."
+- "The evidence supports the first explanation more than the second."
+- "Future work could compare private and public schools in the same towns."
+* "A further study, not mentioned above, found the opposite."
+> New evidence in a conclusion has not been argued for.
 
 # Academic style and critical thinking | Tone, caution, criticism and clarity.
 ## Academic tone and caution | Proverbs 17:27; Proverbs 29:20; James 3:2
@@ -315,6 +358,8 @@ Common hedging words: *suggests, indicates, appears, may, might, is associated w
 
 But do not over-hedge: "It might perhaps possibly be suggested that..." Hedge once, in the right place.
 
+![A graph with the strength of the evidence along the bottom and the strength of the claim up the side. A diagonal line marks claims that match their evidence. "Bed nets eliminate malaria" stands high above the line, over-claimed. "Is associated with fewer cases, in this survey" stands on the line, low down. "Trials have consistently shown fewer cases" stands on the line, high up. "It might perhaps be that nets could help" stands well below the line, under-claimed.](/courses/academic-and-research-writing/claim-and-evidence.svg "Stay on the line. As the evidence grows, so may the claim.")
+
 ### Boosting where evidence is strong
 Where evidence is strong and widely accepted, say so clearly: "Randomised trials have consistently shown..." or "It is well established that..." Under-claiming strong evidence is also inaccurate.
 
@@ -340,7 +385,19 @@ Some academic tasks, such as reflective journals in nursing or education, or min
 - Attacking scholars personally.
 
 ### Try it
-Take 200 words of your own academic writing. Underline every claim. For each, decide whether it is overclaimed, appropriately hedged or over-hedged, and revise. Replace any inflated phrases with plain, precise ones.
+**1. Spot it.** One survey of 60 traders in one market found that 41 had never borrowed from a bank. Which sentence stays on the line? (a) "Nigerian traders do not borrow from banks." (b) "Most of the 60 traders surveyed had never borrowed from a bank." (c) "It may possibly be that some traders might not have borrowed."
+
+**2. Fix it.** "It is crystal clear that the abysmal failure of Dr Eze's so-called study is due to his bias."
+
+**3. Write it.** Write the strongest sentence you honestly can about something you saw with your own eyes this week. Then hedge it for a reader who was not there.
+
+:::answers Try first, then open the answers
+1. (b). (a) turns 60 people into two hundred million. (c) is so careful that it says nothing.
+2. One good answer: "Eze's study relies on respondents chosen by the author, which may have affected its results." (Illustrative example.) The fault is named, and Dr Eze can answer it. *May* is right, because we do not know that it did.
+3. One good pair: "The clinic was empty at noon on Tuesday." "On the one occasion I visited, at noon on a Tuesday, no patients were waiting." (Illustrative example.) The second has become smaller and safer.
+:::
+
+**For your project:** Go through your draft and circle every *proves*, *all*, *never* and *clearly*. Keep the ones you could defend in front of a panel.
 
 ### Key takeaways
 - Academic tone is formal, precise and measured, not inflated.
@@ -406,8 +463,22 @@ Numbers can mislead. Ask what was counted, who was counted, over what period, an
 - Ignoring the limits of studies you agree with.
 - Treating critical thinking as disrespect.
 
+![Two pairs of columns. In the first, cases rise from 2 to 4, an increase of 100 per cent. In the second, cases rise from 200 to 220, an increase of 10 per cent. The columns are drawn on one scale. The first pair can hardly be seen.](/courses/academic-and-research-writing/one-hundred-per-cent.svg "Up by 100 per cent, and up by 10 per cent. Which would worry you?")
+
 ### Try it
-Choose one research article in your field. Write a 250-word critical summary: two sentences describing it, then analysis using at least four of the eight questions. End with one sentence on what it means for a project you might do.
+**1. Spot it.** Description or analysis? (a) "Yusuf interviewed 15 midwives." (b) "Because Yusuf interviewed only midwives, we do not hear from the mothers, who might explain the delays differently."
+
+**2. Fix it.** "The study found that 80% of the students liked the new method, so it should be used in all schools." There were ten students, and their own teacher asked them. Write two sentences of analysis.
+
+**3. Write it.** Take a number from today's news. Write the four questions you would need answered before you put it in an essay.
+
+:::answers Try first, then open the answers
+1. (a) description, (b) analysis. Notice how (b) uses the description. It begins with *because* and asks what is missing.
+2. One good answer: "Eight of the ten students said that they liked the method, but they were answering their own teacher, and may have wished to please her. The study does not report whether they learned more." Liking and learning are two things.
+3. Yours should be close to these: What exactly was counted? How many, and who chose them? Over what period? Compared with what? If the report answers none of them, it is not yet evidence.
+:::
+
+**For your project:** For each of your sources, write one sentence that begins "This matters for my study because …"
 
 ### Key takeaways
 - Critical writing weighs evidence and shows judgement; description should serve analysis.
@@ -426,6 +497,8 @@ Choose one research article in your field. Write a 250-word critical summary: tw
 | Distance between subject and verb | "The study, which was conducted over two years in three states with funding from..., found..." | "The study found... It was conducted over two years in three states." |
 | Unnecessary passive | "It was decided by the committee that..." | "The committee decided that..." |
 | Empty openers | "It is important to note that..." | Delete; state the point |
+
+![Two sentences drawn as lines with the subject and verb marked. In the first, 17 words stand between study and found. In the second, study and found stand next to each other.](/courses/academic-and-research-writing/subject-meets-verb.svg "The reader has to hold the subject in mind until the verb arrives. Seventeen words is a long time.")
 
 ### When the passive is right
 The passive voice is not wrong. It is useful when the doer is unknown, unimportant or obvious, and it is standard in many methods sections: "Samples were collected in the morning." Use the passive deliberately, not by habit.
@@ -466,7 +539,19 @@ Many academic readers, including examiners and international reviewers, read Eng
 - Paragraphs without a clear point.
 
 ### Try it
-Take a 250-word paragraph from your own writing or a textbook. Revise it for clarity using the table above, without losing any ideas. Count the words before and after, and read both versions aloud.
+**1. Spot it.** Find the three verbs hidden inside nouns: "The provision of training led to an improvement in the management of waste."
+
+**2. Fix it.** Set the verbs free, and write the sentence in ten words or fewer.
+
+**3. Write it.** Explain the main idea of your subject in three sentences to a bright fourteen-year-old. Then look at your last assignment. Which version is clearer?
+
+:::answers Try first, then open the answers
+1. *provision* (provide or train), *improvement* (improve), *management* (manage).
+2. One good answer: "Trained staff managed waste better." Five words. If it matters who trained them, say so: "After the council trained them, staff managed waste better."
+3. The version for the fourteen-year-old is nearly always clearer, because you were thinking about a reader. Keep its sentences. Put back only the terms and the sources.
+:::
+
+**For your project:** Find the longest gap between a subject and its verb in your draft. Close it.
 
 ### Key takeaways
 - Clarity serves the ideas; difficulty is not a mark of scholarship.
@@ -475,54 +560,54 @@ Take a 250-word paragraph from your own writing or a textbook. Revise it for cla
 - Define technical terms and check clarity by reading aloud and reverse outlining.
 
 ### Quiz
-? Which revision is formal and clear rather than inflated?
-- "It is pertinent to note that a plethora of investigations exist."
-- "Lots of people have looked into this."
-- "This thing has been studied a lot!"
-* "Many studies have examined this issue."
-> It is formal and precise without inflated or casual language.
-? What is hedging in academic writing?
-- Avoiding any claim
-- Using long words
-* Expressing claims with caution that matches the evidence
-- Repeating the thesis
-> Hedging is an honest match between the strength of claims and the strength of evidence.
-? Which sentence is appropriately hedged?
-- "This proves bed nets eliminate malaria."
-* "These findings suggest consistent bed-net use is associated with fewer malaria cases."
-- "It might perhaps possibly be suggested that bed nets may help."
-- "Bed nets never fail."
-> It is cautious without being excessively tentative.
-? What is the main difference between descriptive and critical writing?
-* Critical writing weighs evidence and shows judgement; descriptive writing reports
-- Critical writing criticises every source
-- Descriptive writing uses more references
-- There is no difference
-> Critical writing evaluates and draws conclusions rather than only reporting.
-? A survey of 40 students in one university is used to describe all Nigerian students. What is the problem?
-- The sample is too recent
-- Surveys are never valid
-* The sample is too small and narrow to represent the wider group
-- The study should have been a novel
-> Generalising from a small, narrow sample overstates the evidence.
-? According to Acts 17:11, what did the Bereans do?
-* They searched the Scriptures to test whether things were so
-- They rejected Paul's teaching
-- They accepted everything without question
-- They wrote academic essays
-> Testing claims carefully was commended as noble.
-? What is nominalisation?
-- Using the first person
-- Naming the author of a source
-- Writing a title
-* Turning verbs into nouns, which often buries the action
-> "Implementation of the policy resulted in reduction" is clearer as "Implementing the policy reduced".
-? When is the passive voice appropriate?
-- Never in academic writing
-* When the doer is unknown, unimportant or obvious, as often in methods
-- In every sentence
-- Only in conclusions
-> The passive is a deliberate choice for certain contexts, such as methods sections.
+? A survey of 38 nurses in one hospital found that 30 felt tired. Which sentence is best?
+- "Nigerian nurses are exhausted."
+- "This proves that nursing causes tiredness in developing countries."
+* "Thirty of the 38 nurses surveyed reported tiredness."
+- "Nurses might perhaps sometimes be tired."
+> It claims what was found, and no more.
+? "Trials in several countries have consistently shown it." How strongly may you write?
+- As cautiously as for one small survey
+* Firmly: the evidence is strong
+- With at least three words such as may, might and perhaps
+- You may not mention it
+> Under-claiming is inaccurate too.
+? "I feel very strongly that the policy is wicked." What would suit an essay?
+- "I feel strongly that the policy is not nice."
+- "It is felt by the present writer that the policy is wicked."
+- "The policy is wicked, as every reasonable person knows."
+* "The policy has raised costs for the poorest families."
+> Show what it does, and let the reader feel.
+? Complaints about a bus company rose by 50 per cent, from 2 to 3. What should you write?
+* "Complaints rose from 2 to 3."
+- "Complaints rose by half, which is alarming."
+- "Complaints have risen sharply."
+- "Half of the passengers complained about the company during that year."
+> Percentages of tiny numbers mislead.
+? Which sentence is analysis?
+- "The author is a professor at Zaria."
+- "The book has nine chapters and was published in Lagos in 2017."
+- "The second chapter is about wages."
+* "He interviewed only owners, so the workers' view is missing."
+> It judges what the method could not show.
+? "The conducting of an examination of the records was carried out." What is the clearest version?
+- "The records' examination was conducted."
+* "We examined the records."
+- "An examination of the records was done by the conducting of it."
+- "Records were subjected to an examination process."
+> Put the action back into the verb.
+? "Samples were collected at dawn." Should this passive be changed?
+* No, who collected them does not matter here
+- Yes, the passive is always wrong
+- Yes, because the reader needs to know the collector's name
+- No, since every sentence in a report must be passive
+> Use the passive on purpose, when the doer is unimportant.
+? You use "learners" on page 1, "pupils" on page 2 and "students" on page 3 for the same children. What will the reader think?
+- That your vocabulary is rich
+- That the children are growing up
+* That you may mean three groups
+- Nothing, because all of the words mean the same thing
+> In academic writing, one thing should keep one name.
 
 # Working with sources | Finding, judging, using and synthesising scholarship.
 ## Finding and evaluating sources | Proverbs 18:17; Luke 1:1-3; Proverbs 25:2
@@ -554,6 +639,8 @@ Most academic work relies mainly on peer-reviewed secondary sources and appropri
 4. Use filters for date, document type and subject.
 5. Keep a **search log**: where you searched, what terms you used and what you found. This saves time and is required for systematic reviews.
 
+![Three overlapping circles for the search on community health workers. Community health worker, or CHW, or village health worker: 41,000 results. Vaccination, or vaccine: 260,000. Nigeria: 380,000. Where all three overlap: 212.](/courses/academic-and-research-writing/where-three-meet.svg "OR makes each circle wider. AND keeps only the place where they meet. (Illustrative figures.)")
+
 ### Evaluating sources: the CRAAP test
 A widely used checklist, developed by librarians at California State University, Chico, asks:
 
@@ -584,7 +671,19 @@ Log: Google Scholar, AJOL, university library database; results noted with dates
 - Citing references suggested by AI tools without checking they exist.
 
 ### Try it
-Write a search plan for a question in your field: concepts, synonyms, a search string and three places to search. Run the search, choose five sources and evaluate each with the CRAAP test in two or three sentences.
+**1. Spot it.** You are writing about cassava prices since 2020. Which source would you use first, and which would you not cite at all? (a) A blog called *Farm Tips*. (b) Price tables from the National Bureau of Statistics. (c) A 1998 article on cassava markets. (d) A reference given to you by a chatbot.
+
+**2. Fix it.** A search for *students stress* gives 90,000 results, mostly from America. Write a better search string for final-year nursing students in Nigeria.
+
+**3. Write it.** Choose one source you have used before. Write a sentence for each of the five parts of the CRAAP test, and give a verdict.
+
+:::answers Try first, then open the answers
+1. (b) first: official figures for the right years. (c) may be useful for comparing then and now. Do not cite (a). Do not cite (d) until you have found the thing itself, and read it. Quite often, it does not exist.
+2. One good answer: ("nursing students" OR "student nurses") AND (stress OR anxiety OR burnout) AND Nigeria. The quotation marks keep the two words together.
+3. A verdict is more than a score. "Old, but it is the only study of this district, so I will use it and say how old it is" shows better judgement than five ticks.
+:::
+
+**For your project:** Begin a search log today: the date, the place, the exact words, the number of results, and what you kept. Find your eight sources.
 
 ### Key takeaways
 - Use primary and peer-reviewed secondary sources at the heart of your work.
@@ -639,6 +738,8 @@ A **synthesis matrix** is a table that helps you see connections. List sources i
 
 (Illustrative example.) Reading down a column shows how sources compare on one theme, which is what you write about.
 
+![A grid with six sources down the side and four themes across the top: awareness, cost, distance and trust. Filled squares show which source speaks about which theme. Awareness has five filled squares, cost four, distance two and trust one. An arrow points down the trust column.](/courses/academic-and-research-writing/read-down.svg "Read across to understand one source. Read down to write a paragraph. The thin column may be your gap. (Illustrative example.)")
+
 ### Reporting verbs
 Choose verbs that reflect what the source does and how strongly:
 
@@ -657,7 +758,19 @@ Choose verbs that reflect what the source does and how strongly:
 - Misrepresenting a source to fit your argument.
 
 ### Try it
-Choose three sources on the same topic. Build a synthesis matrix with at least four columns. Then write a 200-word paragraph that synthesises them around one theme, using varied reporting verbs and correct citations.
+**1. Spot it.** Is this synthesis? "Ade (2018) studied Lagos. Bello (2020) studied Oyo. Both are important studies."
+
+**2. Fix it.** Make one sentence of these (invented) findings: Ade: 82% of people in Lagos had heard of the scheme. Bello: 79% in Oyo. Chukwu: 34% in rural Kano.
+
+**3. Write it.** Paraphrase this sentence without looking back at it: "Market women save money in groups because the group will notice if one of them stops."
+
+:::answers Try first, then open the answers
+1. No. Two sources stand side by side, and the writer has not introduced them to each other. What do they show together? Where do they differ?
+2. One good answer: "About four in five people surveyed in two south-western states had heard of the scheme (Ade, 2018; Bello, 2020), but only about one in three in rural Kano (Chukwu, 2021), so distance from a city may matter more than time." One claim, three sources, and a careful *may*.
+3. One good answer: "Saving together puts gentle pressure on each trader: an absence is seen (Author, Year)." If yours still has *in groups because the group will notice*, close the page and try again.
+:::
+
+**For your project:** Build your matrix with all eight sources. Shade the squares, and look for the thin column.
 
 ### Key takeaways
 - Quote sparingly, paraphrase mostly, summarise for overviews, and cite every use.
@@ -666,7 +779,7 @@ Choose three sources on the same topic. Build a synthesis matrix with at least f
 - Use a synthesis matrix and choose reporting verbs carefully.
 
 ## Writing a literature review | Ecclesiastes 1:9-10; Proverbs 15:22; Hebrews 12:1
-"Is there any thing whereof it may be said, See, this is new? it hath been already of old time" (Ecclesiastes 1:10). Most research builds on what others have done. A **literature review** surveys and evaluates existing research on a topic, showing what is known, what is debated and what is missing. It locates your work within that "great cloud of witnesses" (Hebrews 12:1) and shows why your study is needed.
+"Is there any thing whereof it may be said, See, this is new? it hath been already of old time" (Ecclesiastes 1:10). Most research builds on what others have done. A **literature review** surveys and evaluates existing research on a topic, showing what is known, what is debated and what is missing. It places your work in good company, for we are all "compassed about with so great a cloud of witnesses" (Hebrews 12:1), and it shows why your study is needed.
 
 ### Purposes of a literature review
 1. **Show understanding** of the field and its key debates.
@@ -694,6 +807,8 @@ Organise by **themes**, not by source. Common patterns:
 - **Conceptual or theoretical:** concepts, then the theoretical framework, then empirical studies (common in Nigerian project chapters).
 
 A typical Chapter Two in a Nigerian undergraduate or master's project may include: conceptual review, theoretical framework, empirical review, and a summary of the review showing the gap. Follow your department's template.
+
+![Two literature reviews drawn as pages of coloured lines, each colour a source. On the first page every paragraph is a single colour. On the second page every paragraph mixes three or four colours.](/courses/academic-and-research-writing/by-source-by-theme.svg "Each colour is one source. On the left, eight summaries. On the right, four conversations.")
 
 ### Moving towards the gap
 A good review moves from what is known, through what is debated or uncertain, to what is missing. The linguist John Swales described how research introductions "create a research space" by establishing the territory, identifying a niche (a gap) and occupying it. Reviews often follow a similar logic.
@@ -731,7 +846,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Relying on very old sources without explanation.
 
 ### Try it
-Using your synthesis matrix, write an outline for a literature review with three or four themes. Then write the closing summary paragraph (150–200 words) stating the gap your study would fill.
+**1. Spot it.** Which sentence states a gap that is worth filling? (a) "No study has been done on this topic in my local government area." (b) "Studies agree that distance matters, but all of them measured kilometres, and none asked what the journey costs in the rainy season."
+
+**2. Fix it.** "In a study by Danladi (2019), it was found that … In another study by Ojo (2020), it was found that …" You have four such paragraphs, all about cost. Write the topic sentence that would replace the four openings.
+
+**3. Write it.** Finish these three sentences for your topic: "We know that …" "It is not agreed whether …" "Nobody seems to have asked …"
+
+:::answers Try first, then open the answers
+1. (b). It says what is known, what was overlooked and why it could change the answer. (a) may be true, but a new place is only a reason if you can say why it might be different there.
+2. One good answer: "Cost is the barrier most often reported, though the studies count it in different ways (Danladi, 2019; Ojo, 2020; …)." (Illustrative example.) The sources go into the brackets, and the idea comes to the front.
+3. The third is hard to write honestly. "Nobody seems to have asked" is safer than "nobody has asked", because you have not read everything. If you cannot finish it, read more. Do not invent a gap.
+:::
+
+**For your project:** Write the last paragraph of your review first: what is known, what is debated, what is missing. Then build the sections that lead to it.
 
 ### Key takeaways
 - A literature review shows understanding, synthesises, evaluates, identifies a gap and justifies the study.
@@ -740,54 +867,54 @@ Using your synthesis matrix, write an outline for a literature review with three
 - Claim gaps carefully, supported by a thorough search.
 
 ### Quiz
-? Which is a primary source?
-- A textbook chapter
-* Original interview transcripts from a study
+? Which is a primary source for a study of a church's early years?
 - An encyclopaedia entry
-- A literature review
-> Primary sources provide direct evidence such as original data.
-? What does AJOL provide?
-- A referencing style
-- A plagiarism checker
-- A citation manager
-* Access to many peer-reviewed journals published in Africa
-> African Journals Online hosts many African peer-reviewed journals.
-? What does the "A" for Authority in the CRAAP test ask?
-* Who wrote and published the source and their qualifications
-- Whether the source is recent
-- Whether it is relevant
-- Why it was written
-> Authority concerns the expertise and standing of the author and publisher.
-? Why must references suggested by AI tools be checked?
-- They are always in the wrong style
-- They are always too old
-* They may be plausible but non-existent
-- They are copyrighted
-> AI tools can produce references that do not exist.
-? What is patchwriting?
-- Quoting with correct citation
-- Writing a summary of a whole book
-- Using a synthesis matrix
-* Swapping some words for synonyms while keeping the source's structure
-> Patchwriting is not acceptable paraphrase because it keeps too much of the original.
-? Which sentence shows synthesis?
-- "Ade found X. Bello found Y. Chukwu found Z."
-- "Ade (2018) says awareness is high."
-* "Studies in the south-west report high awareness, but uptake appears lower in northern states."
-- "Many people have written about this."
-> It combines several sources to show a pattern and a contrast.
-? How should a literature review usually be organised?
-- One paragraph per source in alphabetical order
-* By themes, methods, concepts or chronology
-- By the length of each source
-- By the year the reviewer read each source
-> Organising by theme or concept enables synthesis.
-? Which is a methodological gap?
-* A topic studied only through surveys, never through interviews
-- A topic studied in Lagos but not in Kano
-- A topic studied among men but not women
-- A topic studied before 2010 but not since
-> A methodological gap concerns the methods used to study a topic.
+- A textbook on church history in West Africa, published last year
+* The church's minute book from 1931
+- A lecture you attended
+> It comes from the time and the people themselves.
+? You want more results on "teacher absence". What should you add?
+* OR absenteeism
+- AND punishment
+- NOT teacher
+- A full stop after each of the words in the search box
+> OR widens a search with another word for the same thing.
+? A chatbot gives you a perfect reference. You cannot find it in any library or database. What should you do?
+- Cite it, with the note "source: AI"
+- Cite it, because it looks genuine and has a volume number
+* Leave it out
+- Change the year and search again until something comes up
+> It may not exist. Cite only what you have found and read.
+? "Rural clinics often lack trained staff" becomes "Countryside clinics frequently lack skilled staff". What is this?
+- A good paraphrase
+- A quotation
+- Synthesis of two sources into one
+* Patchwriting
+> The skeleton of the sentence is unchanged.
+? When should you quote and not paraphrase?
+- When you do not understand the passage
+- When the paragraph is too short
+- Whenever the author is famous or has won a prize
+* When the exact words matter
+> A definition, a law or a striking claim may need its own words.
+? "Okoro proves", "Okoro claims". What is the difference?
+- None
+* The first accepts his conclusion, the second stands back from it
+- The second is more polite
+- The first is used for books, and the second is used only for articles
+> The reporting verb carries your judgement.
+? A review has 30 paragraphs, each beginning "In a study by…". What is the first repair?
+- Change "study" to "investigation"
+* Sort them by theme
+- Put the studies in alphabetical order of the authors' names
+- Cut every second one
+> Themes let the studies be compared.
+? "There is no research on this topic." When may you write that?
+* Hardly ever: say where you searched and what you did not find
+- Whenever your first search gives nothing
+- When your supervisor has not heard of any
+- In every review, because the examiners expect to see a gap
+> You can only speak for what you looked for.
 
 # Research reports | Questions, proposals, methods, results and discussion.
 ## Research questions and proposals | Luke 14:28-30; Proverbs 16:9; Proverbs 24:27
@@ -849,6 +976,36 @@ Revised objectives:
 3. To compare these factors between male and female farmers.
 (Illustrative example.) Each objective now names an action, a population and a setting, and can be answered with data.
 
+### A finished proposal, on one page
+Before you write four thousand words, write three hundred. If the idea does not stand up on one page, more pages will not help it.
+
+> **Left on the Desk: why first-year students do not collect their marked essays**
+>
+> **Problem.** Lecturers in one college of education spend many hours writing comments on first-year essays. Last semester, 214 essays were marked in one course and only 129 were collected (departmental record). If the comments are not read, the time is lost, and so is the chance to improve.
+>
+> **What is known.** Studies of feedback elsewhere report that students often look for the mark and ignore the comments, especially when the next task is different. I have found no study in a Nigerian college of education that counted uncollected work.
+>
+> **Aim.** To find out how many first-year essays go uncollected in this college, and why.
+>
+> **Questions.**
+> 1. What proportion of marked essays in four first-year courses is not collected within four weeks?
+> 2. Does the proportion differ according to the mark given?
+> 3. What reasons do students give?
+>
+> **Method.** I will count collected and uncollected essays in four courses for one semester (Questions 1 and 2). I will invite 12 students to a short interview, six who collected their essays and six who did not (Question 3).
+>
+> **Ethics.** The college will be asked for written permission. Marks will be recorded without names. Interviews will be voluntary, and lecturers will not be told who took part.
+>
+> **Limits.** One college and one semester cannot speak for all colleges. Students may give the reasons they think I wish to hear.
+>
+> **What it could change.** If most students do not collect because the mark is already on the notice board, one small change would save many hours of comments.
+
+(Illustrative example. The college and its figures are invented, and a real proposal would name the studies.)
+
+![A chart that joins each question to its data and to what the answer will look like. Question 1, how many: count of essays in four courses, a percentage. Question 2, does the mark matter: the same count, sorted by mark, a comparison. Question 3, why: 12 interviews, themes. No question is without data, and no data is without a question.](/courses/academic-and-research-writing/question-to-answer.svg "Every question has its data, and every piece of data has its question.")
+
+Why does it work? It begins with something you can see: a pile of paper on a desk. Every question can be answered with the method beside it. The limits are stated before anybody asks. And the last line tells us what would be different.
+
 ### Choosing a design that fits the question
 The question decides the design. Questions about "how many" or "how much" usually need quantitative methods such as surveys. Questions about "how" and "why" people experience something often need qualitative methods such as interviews or focus groups. Questions that need both breadth and depth may call for mixed methods. Choose the design because it fits, not because it is familiar.
 
@@ -860,7 +1017,19 @@ The question decides the design. Questions about "how many" or "how much" usuall
 - Not following the institution's template.
 
 ### Try it
-Write a problem statement (100–150 words), an aim, three research questions and matching objectives for a study in your field. Test each question against FINER.
+**1. Spot it.** Which question could a student answer in one semester with no money? (a) "What causes poverty in Africa?" (b) "What do 15 okada riders in Uyo say about wearing helmets?" (c) "How many people in Nigeria wear helmets?"
+
+**2. Fix it.** Question: "Why do pupils miss school on market days?" Method: "The attendance register will be counted." What is wrong? Repair it without changing the question.
+
+**3. Write it.** Write your own proposal in one sentence: "I will ask/count/compare … in … in order to find out …"
+
+:::answers Try first, then open the answers
+1. (b). (a) would need a lifetime and (c) an army. (b) will not tell us about all riders, and it does not claim to.
+2. A register can show **that** they are absent, and when. It cannot say **why**. Keep the register to show that the pattern is real, and add interviews with pupils and parents, with consent.
+3. One good answer: "I will compare the registers of three schools on market days and other days, and interview ten parents, in order to find out what the children are needed for." (Illustrative example.) If yours needs a second sentence, your study may be two studies.
+:::
+
+**For your project:** Write your own one-page proposal in the same nine parts. Show it to somebody before you go further.
 
 ### Key takeaways
 - A proposal counts the cost of a study before it begins.
@@ -907,6 +1076,54 @@ The discussion interprets the results:
 - Distinguish **statistical significance** from practical importance.
 - Keep your **raw data** safely; supervisors and examiners may ask to see it.
 
+### Study a complete paper: Eunice Foote, 1856
+Eunice Foote was an American with no university post, working with simple equipment. She filled glass cylinders with different kinds of air, put thermometers inside, and set them in the sun. On 23 August 1856 her report was read for her at a meeting of scientists in Albany, New York. *Carbonic acid gas* is now called carbon dioxide. Her temperatures are in degrees Fahrenheit. The words are complete. Of her three tables, only the last is shown, in the graph.
+
+> **Circumstances affecting the Heat of the Sun's Rays; by Eunice Foote**
+>
+> "My investigations have had for their object to determine the different circumstances that affect the thermal action of the rays of light that proceed from the sun.
+>
+> Several results have been obtained.
+>
+> First. The action increases with the density of the air, and is diminished as it becomes more rarified.
+>
+> The experiments were made with an air-pump and two cylindrical receivers of the same size, about four inches in diameter and thirty in length. In each were placed two thermometers, and the air was exhausted from one and condensed in the other. After both had acquired the same temperature they were placed in the sun, side by side, and while the action of the sun's rays rose to 110° in the condensed tube, it attained only 88° in the other. I had no means at hand of measuring the degree of condensation or rarefaction.
+>
+> The observations taken once in two or three minutes, were as follows: [table]
+>
+> This circumstance must affect the power of the sun's rays in different places, and contribute to produce their feeble action on the summits of lofty mountains.
+>
+> Secondly. The action of the sun's rays was found to be greater in moist than in dry air.
+>
+> In one of the receivers the air was saturated with moisture—in the other it was dried by the use of chlorid of calcium.
+>
+> Both were placed in the sun as before and the result was as follows: [table]
+>
+> The high temperature of moist air has frequently been observed. Who has not experienced the burning heat of the sun that precedes a summer's shower? The isothermal lines will, I think, be found to be much affected by the different degrees of moisture in different places.
+>
+> Thirdly. The highest effect of the sun's rays I have found to be in carbonic acid gas.
+>
+> One of the receivers was filled with it, the other with common air, and the result was as follows: [table]
+>
+> The receiver containing the gas became itself much heated—very sensibly more so than the other—and on being removed, it was many times as long in cooling.
+>
+> An atmosphere of that gas would give to our earth a high temperature; and if as some suppose, at one period of its history the air had mixed with it a larger proportion than at present, an increased temperature from its own action as well as from increased weight must have necessarily resulted.
+>
+> On comparing the sun's heat in different gases, I found it to be in hydrogen gas, 104°; in common air, 106°; in oxygen gas, 108°; and in carbonic acid gas, 125°."
+>
+> *American Journal of Science and Arts, second series, volume 22, 1856, pages 382–383 (public domain).*
+
+![Foote's third table drawn as a line graph. Both tubes stand in the sun and begin at 90 degrees. Common air rises to 94, 99 and 100. Carbonic acid gas rises to 100, 110 and 120.](/courses/academic-and-research-writing/foote-1856.svg "Two tubes, one sun, four readings.")
+
+**Learn from her**
+1. **She says what she wanted to know** in one sentence, and never leaves it.
+2. **The method can be repeated.** You have the size of the glass, the number of thermometers and how often she read them.
+3. **She confesses what she could not measure:** "I had no means at hand of measuring the degree of condensation or rarefaction."
+4. **Result first, then meaning.** In each part we get the finding, the method, the figures and only then the mountains or the weather.
+5. **She sees what it could mean.** If the air once held more of this gas, the earth would have been hotter. Three years later John Tyndall began the experiments that explained why. Today her paper is read as one of the first steps in the science of climate.
+
+**Read her critically as well.** Her "must have necessarily resulted" is stronger than two glass tubes can carry. She did not separate the sun's light from the heat given off by warm things, which later proved to be the heart of the matter. And she names nobody who had worked on the question before her. A reviewer today would ask for all three, and would still be right to publish it.
+
 ### Worked example: a discussion paragraph
 "Contrary to expectations, female farmers reported higher awareness of crop insurance than male farmers (Table 4). One possible explanation is that women's cooperative groups in the study area hosted information sessions by insurance agents, a pattern also noted in a study from a neighbouring state. However, higher awareness did not translate into higher uptake, as female farmers more often cited cost and lack of land title as barriers. This suggests that information campaigns alone are unlikely to raise uptake among women unless cost and land-tenure barriers are also addressed. Because the sample was drawn from three local government areas, these findings may not apply across the whole state." (Illustrative example.)
 
@@ -926,7 +1143,19 @@ Some departments combine results and discussion in one chapter; others separate 
 - No limitations, or limitations written as excuses.
 
 ### Try it
-Take a set of findings, real or from a published study. Create one well-labelled table and write a 150-word results paragraph. Then write a 250-word discussion paragraph using the seven steps.
+**1. Spot it.** In Foote's paper, find one sentence that is result, one that is method and one that is discussion.
+
+**2. Fix it.** "The high temperature of moist air has frequently been observed." What would a lecturer write beside that sentence today? How would you answer?
+
+**3. Write it.** Look at the graph. Write two sentences of results, with no meaning in them. Then write one sentence of discussion, carefully hedged.
+
+:::answers Try first, then open the answers
+1. Result: "The highest effect of the sun's rays I have found to be in carbonic acid gas." Method: "One of the receivers was filled with it, the other with common air." Discussion: "An atmosphere of that gas would give to our earth a high temperature."
+2. "By whom? Reference?" You would name the observers, or write "I have noticed", or measure it yourself. "Frequently observed" with no source is a way of asking to be believed.
+3. One good answer: "Both tubes began at 90 degrees. After four readings the tube of common air stood at 100 and the tube of carbonic acid gas at 120. These readings suggest that the gas gains more warmth in sunlight than common air does, although only one trial is reported."
+:::
+
+**For your project:** Write the limits of your study as plainly as Foote wrote hers: "I had no means at hand of …"
 
 ### Key takeaways
 - Results report findings clearly, organised by question, with well-labelled tables and figures.
@@ -973,6 +1202,8 @@ Avoid citations, undefined abbreviations and vague phrases such as "results are 
 
 Example (illustrative): "Crop insurance could protect smallholder farmers from climate shocks, yet uptake in Nigeria remains low. This study examined awareness of and barriers to crop insurance among smallholder farmers in three local government areas of Benue State. A cross-sectional survey of 360 farmers, selected by multistage sampling, was analysed using descriptive statistics and chi-square tests, supported by 12 interviews. Most farmers (61%) were aware of crop insurance, but only 9% had taken it up. Cost, distrust of insurers and lack of land title were the most cited barriers; women more often cited land title. Awareness campaigns alone are unlikely to raise uptake; premium support and simpler land documentation should accompany them."
 
+![The crop insurance abstract drawn as bars by the number of words. Why it matters: 15 words. Aim: 21. Methods: 22. Results: 35. What it means: 17.](/courses/academic-and-research-writing/an-abstract-measured.svg "Every part has a turn. The largest share goes to what was found.")
+
 ### Conclusions and recommendations
 - **Conclusions** answer the research questions, based only on your findings.
 - **Recommendations** should follow from the findings, be specific and name who should act. "Government should do more" is weak; "The state Ministry of Agriculture should pilot premium subsidies for farmers with under two hectares" is stronger.
@@ -991,7 +1222,19 @@ Preliminary pages are small but often marked. Check the required wording of the 
 - Ignoring the department's required format.
 
 ### Try it
-Write a 200–250 word structured abstract for a study you have done or plan. Then write a title, a problem statement (150 words) and three recommendations that name who should act.
+**1. Spot it.** What is missing from this abstract? "Lateness is a serious problem. This study examined lateness in three schools using questionnaires. The results are discussed, and recommendations are made."
+
+**2. Fix it.** "Government should create awareness, and parents should do more." Write one recommendation that would tell somebody what to do on Monday. The finding was that most latecomers live more than four kilometres from school.
+
+**3. Write it.** Write a title for your study with the topic, the people and the place. No "A Study of", and no "An Investigation into".
+
+:::answers Try first, then open the answers
+1. The findings, which are the only thing we came for. "The results are discussed" tells us that the report has a chapter called Discussion. How many were late? Why? What should be done?
+2. One good answer: "The head teachers of the three schools should ask the transport union for one bus from Gyel junction at 6.45am, and compare lateness before and after one month." It names who, what, where and how they will know.
+3. One good answer: "Four Kilometres Before Eight: Distance and Lateness in Three Secondary Schools in Bukuru". (Illustrative example.) The part before the colon can be interesting, as long as the part after it is exact.
+:::
+
+**For your project:** Write the abstract of your proposal last. Use the future tense for what you will do.
 
 ### Key takeaways
 - Follow your department's format; many Nigerian projects use five chapters.
@@ -1000,54 +1243,54 @@ Write a 200–250 word structured abstract for a study you have done or plan. Th
 - Conclusions answer the questions; recommendations are specific, evidence-based and name who acts.
 
 ### Quiz
-? What does the parable in Luke 14:28 suggest about research proposals?
-- Begin immediately without planning
-- Ask others to build for you
-* Plan and count the cost before beginning
-- Avoid ambitious projects
-> A proposal plans the study and tests whether it can be completed.
-? Which research question is best?
-* What factors do smallholder farmers in three Benue LGAs report as influencing crop insurance uptake?
-- What about farmers and insurance?
-- Is farming important?
-- Why is everything wrong with agriculture?
-> It is focused, answerable and specifies the population and setting.
-? What does the "E" for Ethical in FINER require?
-- That the study is expensive
-- That the study is easy
-- That the study uses English only
-* That the study can be done without harming participants
-> Research questions must be answerable ethically.
-? Where should most interpretation of findings appear?
-- In the abstract only
-* In the discussion
-- In the results section
-- In the references
-> The results report findings; the discussion interprets them.
-? Which table title is best?
-- Table 3: Data
-* Table 3: Reasons for not taking up crop insurance, by sex
-- Table 3
-- Results
-> It tells the reader exactly what the table shows.
-? A study finds an association between two variables. What should the writer avoid?
-- Reporting it
-- Comparing it with other studies
-- Mentioning the sample size
-* Claiming that one causes the other without further evidence
-> Association does not prove causation.
-? What should an abstract include?
-* Background, methods, main results and conclusion
-- Only the background
-- Several citations
-- A list of acknowledgements
-> A structured abstract summarises the whole study.
-? Which recommendation is strongest?
-- Government should do more.
-- Something should be done about insurance.
-* The state Ministry of Agriculture should pilot premium subsidies for farmers with under two hectares.
-- Farmers should be encouraged.
-> It is specific, based on findings and names who should act.
+? Question: "How do widows in Ikom describe their first year alone?" Which method fits?
+- A test of arithmetic
+* Long interviews with a few women
+- A count of widows in the census
+- A questionnaire with yes and no boxes, sent by email
+> "How do they describe" needs their own words.
+? In the one-page proposal, which data answer the question "why"?
+* The twelve interviews
+- The count of essays
+- The marks
+- The permission letter from the college and its date
+> Counting shows how many. Asking shows why.
+? What did Foote admit that she could not measure?
+- The temperature
+* How far the air had been thinned or condensed
+- The size of the tubes
+- The time that passed between one reading and the next
+> Stating a limit makes the rest more believable.
+? Which sentence of Foote's goes furthest beyond her tubes?
+- "In each were placed two thermometers."
+- "The result was as follows."
+* "An atmosphere of that gas would give to our earth a high temperature."
+- "The other was filled with common air", which describes what she did
+> It moves from a glass cylinder to the whole earth. That is discussion.
+? You expected women to use the service less. They use it more. What should you do?
+- Report only the men
+- Check whether the data can be changed
+* Report it, and ask why
+- Say in the introduction that this was what you had expected
+> The unexpected result may be the best thing in the study.
+? Table 4 stands in your report, and the text never mentions it. What is wrong?
+- It should be in colour
+- Four tables are too many
+- The number should come after the title and not before it
+* The reader is not told what to see in it
+> Refer to every table, and say what it shows.
+? Which abstract sentence is useful?
+* "Of the 360 farmers, 9 per cent were insured."
+- "The findings are discussed in detail."
+- "Useful recommendations were made to all the stakeholders concerned."
+- "Data were collected and analysed."
+> An abstract should carry the finding itself.
+? "Government should do more." How would you improve this recommendation?
+- Add "urgently"
+- Write "all tiers of government"
+- Move it to the abstract, where more people will read it
+* Name the office, the action and the reason
+> Somebody must be able to act on it.
 
 # Integrity, referencing and publishing | Citation, honesty, ethics, supervision and journals.
 ## Referencing styles and tools | Romans 13:7; 1 Corinthians 14:40; Luke 16:10
@@ -1083,6 +1326,8 @@ A reference usually needs: author(s), year, title, source (journal name, volume,
 
 Example in APA 7th edition style (illustrative): Okafor, C. A., & Bello, H. (2021). Barriers to crop insurance among smallholder farmers. *Journal of Agricultural Studies, 14*(2), 45–60. https://doi.org/...
 
+![One reference in APA style with its parts numbered. 1 Okafor, C. A., and Bello, H.: who. 2 (2021): when. 3 Barriers to crop insurance among smallholder farmers: the article, in ordinary letters. 4 Journal of Agricultural Studies, 14: the journal and volume, in italics. 5 (2): the issue. 6 45 to 60: the pages. 7 https://doi.org: where to find it.](/courses/academic-and-research-writing/a-reference-taken-apart.svg "Who, when, what, where. Learn the four questions, and any style becomes a matter of commas. (An invented reference.)")
+
 ### Citing Scripture
 Bible references are usually cited in the text (John 3:16, KJV) and, in many styles, need not appear in the reference list. Name the version on first use. Theology departments often have specific rules; follow them.
 
@@ -1110,7 +1355,19 @@ Cite whenever you use a specific idea, finding, figure, quotation or argument fr
 - Citing sources you have not read as if you had.
 
 ### Try it
-Choose the style required in your department. Format five references of different types (journal article, book, chapter in an edited book, website, government report) correctly, with matching in-text citations. Set up a reference manager and import three sources.
+**1. Spot it.** Which of these needs a citation? (a) "Rice is eaten in many countries." (b) "Rice imports fell by a third between 2015 and 2018." (c) "In my interviews, four traders mentioned rice."
+
+**2. Fix it.** In the text: "(Garba & Eze, 2020)". In the list: "Eze, P. and Garba, M. 2019. Water use in Kebbi. Water Journal." Find what does not match, and what is missing.
+
+**3. Write it.** Take a book from your shelf. Write its reference in the style your department uses, then the citation that would stand in the text.
+
+:::answers Try first, then open the answers
+1. (b). It is a precise claim that somebody measured. (a) is common knowledge, and (c) is your own data.
+2. The order of the names and the year do not match. Volume, issue, pages and DOI are missing. Go back to the article itself. Do not repair a reference from memory, because you do not know which of the two years is right.
+3. Check the title page and not the cover, for the publisher and the year. The commonest slip is to give the year of printing for the year of the edition.
+:::
+
+**For your project:** Make sure that every name in your text is in your list, and every name in your list is in your text. Do it with a pencil, not with your eyes.
 
 ### Key takeaways
 - Referencing credits others, lets readers check sources and avoids plagiarism.
@@ -1138,6 +1395,8 @@ Choose the style required in your department. Format five references of differen
 - Keep careful notes, marking clearly which words are copied and from where.
 - Allow enough time; plagiarism often happens under deadline pressure.
 - Use similarity-checking tools, where available, to check your own drafts, but remember that a low similarity score does not guarantee integrity.
+
+![One sentence in three versions, with every word that also stands in the original shaded. The original: 21 words. The patchwork: 12 of 22 words are still shaded, and every one is in its old place. The true paraphrase: 9 of 21 words are shaded, nearly all of them terms that cannot be avoided, in a new order, and a citation is added.](/courses/academic-and-research-writing/too-close.svg "The second version changed the words and kept the skeleton. The third began again from the idea.")
 
 ### AI tools and academic work
 Rules on AI tools vary between institutions and courses, and they are changing. Good practice:
@@ -1174,7 +1433,19 @@ In research teams, authorship should reflect real contribution to designing the 
 - Believing that integrity is only about not getting caught.
 
 ### Try it
-Read your institution's academic integrity and AI policies. Write a 200-word personal integrity statement for your next project: how you will take notes, cite, use or avoid AI tools, protect participants and manage time.
+**1. Spot it.** Which of these is misconduct? (a) Two friends read each other's drafts and mark unclear sentences. (b) A student leaves out four questionnaires because "they spoil the pattern". (c) A student thanks her brother for typing.
+
+**2. Fix it.** A researcher tells pupils, "Your principal has agreed, so please fill this in and write your name at the top." Find two ethical faults and repair them.
+
+**3. Write it.** A friend asks you to write her literature review for ₦15,000. Write the message you would send. Be kind, and be clear.
+
+:::answers Try first, then open the answers
+1. (b). It is falsification, and it may destroy the very thing worth finding. (a) and (c) are normal and good, though some courses have rules about how much help is allowed.
+2. The pupils have not been asked: the principal's permission is not theirs, nor their parents'. And their names are not needed. One good repair: "You may say no, and nobody will be told. Please do not write your name." Parents' consent comes before the day itself.
+3. One good answer: "I can't write it, because it would be your name on my work, and they could take your degree away. But I'm free on Saturday. Bring your eight articles, and we'll make the table together. Once you have the table it writes itself." (Illustrative example.)
+:::
+
+**For your project:** Write your ethics paragraph: permission, consent, names, risk, and where the data will be kept.
 
 ### Key takeaways
 - Integrity applies "Thou shalt not steal" and "Thou shalt not bear false witness" to scholarship.
@@ -1218,6 +1489,8 @@ Good projects, dissertations and theses can often be turned into journal article
 5. **Expect peer review:** reviewers may ask for changes. Respond to every point politely in a response letter.
 6. **Accept rejection as normal:** revise and submit elsewhere.
 
+![A dissertation of 18,000 words and the article of 6,000 words that came from it, drawn as bars. Introduction 2,500 becomes 700. Literature review 5,500 becomes 1,100. Methods 3,000 becomes 900. Results 4,000 becomes 1,700. Discussion 3,000 becomes 1,600.](/courses/academic-and-research-writing/thesis-to-article.svg "The review shrinks most. The discussion shrinks least. (Illustrative figures.)")
+
 ### Avoiding predatory journals
 Be wary of journals that:
 
@@ -1243,7 +1516,19 @@ Departmental seminars and academic conferences let you test your research before
 - Publishing in predatory journals.
 
 ### Try it
-Take feedback you have received on a piece of academic writing. Build a response table of at least six comments and your actions. Then choose one reputable journal in your field and list five points from its author guidelines.
+**1. Spot it.** Which email is from a journal to avoid? (a) "Dear Esteemed Researcher, submit in any field. Acceptance in 72 hours. Fee $120." (b) "Your paper is outside our scope. You might try a journal of rural health."
+
+**2. Fix it.** A supervisor's comment says, "This chapter is confusing." The student replies, "I will correct it sir." Write a better reply.
+
+**3. Write it.** Write the note you would send with your next draft: what it is, what you have changed, and the one thing you want help with.
+
+:::answers Try first, then open the answers
+1. (a). Any field, any week, any paper, for a fee. (b) is a refusal, but it comes from somebody who read your work and tried to help.
+2. One good answer: "Thank you. I think the trouble starts on page 14, where I bring in two theories at once. If I moved the second to section 2.4, would that be clearer, or is it something else?" You have done half of the thinking, so the supervisor can do the other half in one line.
+3. One good answer: "Dear Dr Umar, here is Chapter Two (22 pages). I have regrouped the studies under three themes, as you asked. My question is whether the third theme belongs here or in Chapter One. I am free on Tuesday and Thursday." (Illustrative example.)
+:::
+
+**For your project:** Before you submit, make a response table for the comments you received at the midpoint review.
 
 ### Remember it
 ![Memory chart in rows and columns: Chapter by chapter. Columns: Question it answers, Tense. Introduction, Why this study?, Present; Literature review, What is known?, Present, past; Method, What did I do?, Past; Results, What did I find?, Past; Discussion, What does it mean?, Present; Conclusion, So what?, Present.](/courses/academic-and-research-writing/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1255,54 +1540,54 @@ Take feedback you have received on a piece of academic writing. Build a response
 - Expect peer review and rejection, and avoid predatory journals.
 
 ### Quiz
-? Why do academic writers reference sources?
-- To make the essay longer
-- Because every sentence needs a citation
-- To impress the reader with names
-* To credit authors, let readers check sources and avoid plagiarism
-> Referencing gives credit, supports claims and allows checking.
-? Which style uses numbered citations and is common in medicine?
-- MLA
-- APA
-* Vancouver
-- OSCOLA
-> Vancouver is a numbered style widely used in medicine and health sciences.
-? What must be true of in-text citations and the reference list?
-- They should use different styles
-* Each citation must match an entry, and each entry must be cited
-- Only half need to match
-- The reference list is optional
-> Citations and references must correspond exactly.
-? What should you do with references formatted by a reference manager?
-* Check them against the style guide
-- Trust them completely
-- Delete them
-- Convert them all to footnotes
-> Reference managers often make errors in capitalisation and missing details.
-? Which is fabrication?
-- Citing a source correctly
-- Paraphrasing properly
-* Inventing data that was never collected
-- Reporting an unexpected result
-> Fabrication means inventing data, sources or results.
-? What should a student do before using an AI tool on an assessed project?
-* Check the institution's and lecturer's rules
-- Use it freely, since everyone does
-- Submit its output as their own
-- Ask the AI whether it is allowed
-> Rules on AI vary, so students must check what is permitted.
-? What is the purpose of a response table after feedback?
-- To list the supervisor's mistakes
-- To replace revising the draft
-- To count the number of comments
-* To record each comment and what was done about it
-> A response table shows that every comment has been considered and addressed.
-? Which is a warning sign of a predatory journal?
-- Detailed author guidelines
-* A promise to publish within days after payment
-- Rigorous peer review
-- A known editorial board
-> Predatory journals often promise fast publication for a fee without real review.
+? An entry is in your reference list, but you never cite it in the text. In most styles, what should you do?
+- Leave it, to show how much you have read
+- Put a star beside it
+* Remove it, or cite it where you used it
+- Move it to the top of the list so that it will be noticed
+> In most styles the text and the list must match one another.
+? You read about Musa's idea in a book by Lar. You have not seen Musa's work. How should you cite it?
+- As if you had read Musa
+* Musa, as cited in Lar
+- Lar only, as Lar's own idea
+- Neither, because the idea has now become common knowledge
+> Be honest about what you actually read.
+? You reuse four pages from last year's essay in a new one without saying so. What is it?
+* Self-plagiarism
+- Good use of time
+- Nothing, since the words are yours
+- Collusion with yourself, which is allowed in the final year only
+> Ask first, and acknowledge it.
+? A participant withdraws after the interview. What should you do?
+- Keep it, because she had signed
+* Remove what she told you
+- Use it without her name
+- Ask her to give you a good reason in writing before you decide
+> Consent can be taken back, as the participant was promised.
+? "Accepted within two days! Pay today." What should you think?
+* No honest review can happen in two days
+- The editor admires your work
+- Your supervisor must have written to them on your behalf
+- The fee is a sign of quality
+> Speed and flattery are signs of a predatory journal.
+? A reviewer misunderstood your second table. How should you respond?
+- Say that he should read more carefully
+- Ignore it, since he was wrong
+- Withdraw the paper and send it to another journal that same evening
+* Thank him, and make the table clearer
+> If one careful reader was lost, others will be.
+? A lecturer who did nothing for the study asks to be named as an author. What is right?
+- Add him, out of respect
+- Add him, but put him last
+* Explain that authors are those who did the work
+- Thank him in the acknowledgements for all of the work that he did
+> Naming someone who did not contribute misrepresents the research.
+? Which part shrinks most when a thesis becomes an article?
+- The results
+- The title
+- The discussion, because reviewers do not usually read as far as that
+* The literature review
+> An article needs only the studies that lead to its one question.
 
 @assignment Capstone: a research proposal with a literature review
 Write a research proposal of 3,000–4,500 words (excluding references) for a study you could realistically carry out in your field.
@@ -1330,96 +1615,90 @@ Write a research proposal of 3,000–4,500 words (excluding references) for a st
 "Taken together, these studies show that awareness of crop insurance in Nigeria has grown since the mid-2010s, particularly where cooperatives and extension agents are active. They agree less on why uptake remains low: survey-based studies emphasise cost, while the few qualitative studies point to distrust of insurers. None of the studies reviewed examined differences between male and female farmers, and none was conducted in Benue State. The proposed study addresses both gaps." (Illustrative example.)
 
 @final
-? What does academic writing require that general opinion writing often lacks?
-- Long words and complex sentences
-* Claims supported by evidence that others can check
-- A personal story in every paragraph
-- A moral lesson at the end
-> Supported argument and transparency define academic writing.
-? Which is an arguable thesis?
-- Malaria is a disease.
-- This essay will discuss malaria.
-- Malaria exists in Nigeria.
-* Community health workers have done more than bed-net distribution to reduce child malaria deaths in rural Kano.
-> It makes a specific claim that could be disputed and tested.
-? In a PEEL paragraph, what does the Explanation do?
-* Shows how the evidence supports the point
-- States the topic
-- Gives the citation
-- Links to the next chapter only
-> The explanation connects evidence to claim, which is the heart of analysis.
-? Which sentence overclaims?
-- "These findings suggest an association."
-- "Most respondents in this sample preferred blended learning."
-* "This study proves that all Nigerian students prefer online learning."
-- "The effect appears modest."
-> It generalises far beyond the evidence and claims proof.
-? What is critical writing?
-- Criticising every source harshly
-- Writing without sources
-- Summarising each source in turn
-* Weighing evidence and arguments and showing judgement
-> Critical writing evaluates and interprets rather than only describing.
-? Which revision removes a nominalisation?
-- "The implementation of the policy resulted in reduction of costs."
-- "Cost reduction implementation resulted."
-* "Implementing the policy reduced costs."
-- "There was an implementation."
-> Turning the nouns back into verbs makes the action clear.
-? Which source is usually most suitable at the centre of an academic argument?
-- An encyclopaedia entry
-* A peer-reviewed journal article
-- A blog post
-- An AI chatbot's answer
-> Peer-reviewed research is the main evidence base for academic work.
-? What is a synthesis matrix used for?
-* Comparing sources across themes to see patterns and gaps
-- Calculating statistics
-- Formatting references
-- Recording interview audio
-> It helps writers combine sources around themes.
-? Which literature review structure is weakest?
-- Thematic
-- Methodological
-* One paragraph per source in the order they were read
-- Conceptual, theoretical, then empirical
-> Listing sources one by one prevents synthesis.
-? What should a methods section allow readers to do?
-* Judge and, in principle, repeat the study
-- Skip the results
-- Learn the researcher's biography
-- Avoid ethics questions
-> Methods should be transparent and detailed enough to be evaluated and replicated.
-? What should a discussion do with unexpected findings?
-- Delete them
-- Ignore them
-- Change them to match expectations
-* Report and try to explain them
-> Honest reporting includes unexpected results and possible explanations.
-? Which belongs in an abstract?
-- Long quotations from sources
-* The main results with key figures
-- The acknowledgements
-- Undefined abbreviations throughout
-> Abstracts must summarise results as well as background and methods.
-? Which is contract cheating?
-- Asking a librarian for search help
-* Paying someone to write your project
-- Discussing ideas with classmates where allowed
-- Using a reference manager
-> Submitting work produced by someone else for payment is contract cheating.
-? What does informed consent mean in research?
-- Participants are paid
-- Participants are anonymous only
-- The supervisor approves the questionnaire
-* Participants understand the study and freely agree, and may withdraw
-> Consent must be informed, voluntary and revocable.
-? What is the best response when a journal rejects an article?
-* Use the feedback to revise and submit to another suitable journal
-- Publish it in the first journal that accepts payment
-- Abandon the research
-- Resubmit the same article to the same journal unchanged
-> Rejection is normal; revision and resubmission to a suitable journal is the usual path.
+? Which title is most useful to a reader searching for studies?
+- "An Investigation into Some Issues in Farming"
+- "Farming: Yesterday, Today and Tomorrow, with Recommendations"
+- "Tomatoes"
+* "Why Tomato Farmers in Kadawa Sell at Harvest, When Prices Are Lowest"
+> The topic, the people and the place are all in it.
+? "Radio is popular." How would you turn this into a research question?
+- "Is radio not popular?"
+- "Why is radio the best medium of all?"
+- "Who invented radio, and in which year did it first come to Nigeria?"
+* "What do farmers in Tiga do differently after a farm programme?"
+> It can be answered by asking and observing particular people.
+? "It has been shown that prayer helps students to pass." No source is given. What should you write in the margin?
+- "Amen"
+* "Shown by whom, and how?"
+- "Too short"
+- "This is a matter of religion and must be removed from the essay"
+> The question is about evidence, not about faith.
+? Which pair would tell you most, read together?
+* Two studies of one question that disagree
+- Two copies of the same report
+- Two textbooks by the same author
+- Two studies that have the same number of pages and of tables
+> Disagreement makes you ask what was different: the place, the people or the method.
+? What does the smallest box in "four boxes" contain?
+- The topic
+* An answer that can be tested
+- The title
+- A list of all the books that will be used in the essay
+> You narrow until you reach a claim.
+? 41 of 60 traders is about what proportion?
+- Half
+* Two thirds
+- Nine in ten
+- Forty-one per cent
+> 41 divided by 60 is 0.68.
+? "The study by Ada shows interesting results." What is weak here?
+- Ada's surname should come first
+- "Shows" should be "showed"
+* It does not say what the results were
+- The sentence is too short for a piece of academic writing
+> Say the thing. Let the reader find it interesting.
+? A student writes the introduction last. Is this sensible?
+* Yes: now she knows what she is introducing
+- No, the introduction must be written first
+- No, because the page numbers will be wrong
+- Yes, since nobody except the supervisor will read that part of it
+> Many writers draft it early and rewrite it at the end.
+? In Foote's graph both lines begin at 90 degrees. Why does that matter?
+- It makes the graph tidy
+- It shows that the thermometers were new
+* The comparison is fair only from an equal start
+- It proves that the sun was equally hot on every day of the year
+> "After both had acquired the same temperature they were placed in the sun."
+? Which reporting verb suits a writer who offers an idea without proof?
+* suggests
+- demonstrates
+- confirms
+- establishes
+> Suggests is tentative, and so is he.
+? Your notes contain a perfect sentence, but you cannot remember whether you wrote it. What should you do?
+- Use it, since you probably did
+- Change two words and use it
+- Ask a friend whether it sounds like something you would write
+* Search for it, and leave it out if you are not sure
+> Mark copied words in your notes, with the source, from the first day.
+? What is the best use of a synthesis matrix?
+- To show the examiner that you worked hard
+* To see where sources agree, differ or are silent
+- To put the sources in order of date
+- To make sure that every source is given the same number of words
+> Read down the columns.
+? "The interviews lasted 20 minutes each." In which part does this belong?
+- Results
+- Discussion
+* Method
+- Literature review
+> It tells the reader what was done.
+? A friend wants to add twenty invented questionnaires to reach the number in the proposal. What should you say?
+* "Report the number you really have, and say why it is lower."
+- "Invent only ten."
+- "Copy some of the real ones, so that the answers will look natural."
+- "Ask the supervisor to change the proposal first, and then invent them."
+> A small honest sample is research. An invented one is not.
 
 @reading
 - Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams and others, The Craft of Research
