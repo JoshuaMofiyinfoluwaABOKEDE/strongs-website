@@ -4,8 +4,9 @@
 @level Intermediate
 @effort 3–4 hours a week
 @hours 32
+@standard 2
 @summary Report the news truthfully and well: news values, finding stories, interviewing, documents and data, verification, news leads and structure, attribution and balance, features, broadcast and online writing, ethics, media law and the journalist's safety.
-@about Journalism tells communities what is happening, holds power to account and gives voice to people who are seldom heard. In a time of rumours, propaganda and forwarded falsehoods, careful reporting matters more than ever. This course trains you to report truthfully and well, whether for a newspaper, radio station, news website, campus press, church magazine or community newsletter. You will learn what makes news, how to find stories and build a beat, and how to interview, use documents and data, and verify information before it is published. You will then write news stories with strong leads and clear structure, attribute and quote fairly, and write features that bring people and issues to life. Later modules cover writing for radio, television and online audiences, the difference between news and opinion, and community and church journalism. The final module covers ethics codes, the law of defamation and privacy in Nigeria, and the journalist's safety and wellbeing. The capstone is a verified news story and a feature on the same issue, with a source log.
+@about Journalism tells communities what is happening, holds power to account and gives voice to people who are seldom heard. In a time of rumours, propaganda and forwarded falsehoods, careful reporting matters more than ever. This course trains you to report truthfully and well, whether for a newspaper, radio station, news website, campus press, church magazine or community newsletter. You will learn what makes news, how to find stories and build a beat, and how to interview, use documents and data, and verify information before it is published. You will then write news stories with strong leads and clear structure, attribute and quote fairly, and write features that bring people and issues to life. Later modules cover writing for radio, television and online audiences, the difference between news and opinion, and community and church journalism. The final module covers ethics codes, the law of defamation and privacy in Nigeria, and the journalist's safety and wellbeing. The capstone is a verified news story and a feature on the same issue, with a source log. Every lesson has a chart, time line or marked-up text, and three exercises with answers you open after trying. You will study the telegram that announced the first aeroplane flight in 1903, and the newspaper report that got almost everything wrong. You will also take a finished news story apart, fact by fact.
 @audience Student and campus journalists, church and ministry media teams, community and citizen reporters, aspiring and early-career journalists, NGO communicators, and writers who want to report events accurately.
 @prerequisites None: open to everyone. It builds on Christian Writing Foundations and Writing Clear Sentences, and leads to Newsletter Writing and the Journalism and Media department courses.
 @objectives
@@ -55,6 +56,8 @@ Christians in journalism serve God by telling the truth, treating people with di
 
 Christian journalists work in secular media, church media and everywhere between. In each, the same standards of truth, fairness and care apply.
 
+![A line graph of how many people had received each message by each hour. The false message about dozens of deaths climbs from 6am, reaching about 9,000 by noon. The reporter's checked message starts at 9am, after she had gone to look, and reaches about 1,200 by noon.](/courses/journalism-and-news-reporting/three-hours-behind.svg "The truth left home three hours late, because somebody had to go and look. (Illustrative figures.)")
+
 ### Verification as the heart of the craft
 The difference between a journalist and a rumour-spreader is verification. Before reporting, a journalist asks:
 
@@ -76,7 +79,19 @@ Trust is built or lost in details: a misspelt name, a wrong age, a mistaken date
 - Believing that Christian journalism means avoiding hard truths.
 
 ### Try it
-Find two reports of the same recent event: one from a professional news outlet and one forwarded on social media. Compare them: what is claimed, who is named as the source, what evidence is shown and what is missing. Write 200 words on which is more trustworthy and why.
+**1. Spot it.** Journalism, public relations or opinion? (a) "Our bank is delighted to announce its award-winning service." (b) "The council should be ashamed of itself." (c) "The bridge has been closed since Monday, the council engineer said."
+
+**2. Fix it.** "It is confirmed that armed men have taken over the market." The only source is a voice note from a stranger. What, if anything, should be published, and what should be done first?
+
+**3. Write it.** Think of something you forwarded that turned out to be false. Write the message you could send to put it right, in three sentences.
+
+:::answers Try first, then open the answers
+1. (a) public relations, (b) opinion, (c) journalism. (a) may be news one day, if somebody checks what the award was and who gave it.
+2. Publish nothing yet. Call the market chairman, the police and two traders you know. *Confirmed* means that you have confirmed it. A false message of this kind can get people killed in the rush.
+3. One good answer: "The message I sent this morning about the bridge was wrong. Part of a culvert gave way, two cars were damaged and nobody died (Radio reporter, 9am, at the scene). I should have checked first, and I am sorry." (Illustrative example.) Send it to every group that received the first one.
+:::
+
+**For your project:** Choose a real issue near you. Write down what people are saying about it, and beside each statement write how they know.
 
 ### Key takeaways
 - Journalism finds and tells the truth to the public, and verification is its heart.
@@ -106,6 +121,8 @@ A national newspaper, a campus magazine and a church bulletin apply news values 
 
 ### News values and truth
 News values guide selection, but they can be misused. Conflict and novelty attract attention, so outlets may exaggerate them. "The Athenians... spent their time in nothing else, but either to tell, or to hear some new thing" (Acts 17:21). A responsible journalist does not inflate conflict, manufacture drama or ignore important but undramatic stories, such as slow changes in school results or health services.
+
+![A grid scoring three campus stories against eight news values. The hostel water failure has four squares filled: impact, timeliness, proximity and usefulness. The student's incubator has two: human interest and novelty. The dinner speech has one: prominence.](/courses/journalism-and-news-reporting/which-story-leads.svg "Count the squares, and the front page almost decides itself.")
 
 ### Hard news and soft news
 - **Hard news:** timely reports on events and issues of public importance: politics, crime, economy, disasters, public services.
@@ -139,7 +156,19 @@ The reporter leads with story 2, runs story 3 as a feature, and mentions story 1
 - Choosing an angle the facts do not support.
 
 ### Try it
-List ten things that happened in your community, campus or church this month. Score each against the eight news values. Choose the top three and write one sentence for each explaining its angle.
+**1. Spot it.** Name the strongest news value in each: (a) "All banks in the town will be closed on Thursday." (b) "A 71-year-old man has passed WAEC." (c) "The bishop has resigned."
+
+**2. Fix it.** "The youth president attended a wedding on Saturday." Is there a news story anywhere near this? What would you ask him?
+
+**3. Write it.** Take one event from this week. Write three angles on it, one line each, for three readers: a parent, a trader and a student.
+
+:::answers Try first, then open the answers
+1. (a) usefulness, with impact. (b) novelty and human interest. (c) prominence. Most stories have more than one, and the angle follows the strongest.
+2. Not in the wedding. But he promised a scholarship fund in January. Ask him how much is in it. An event is where you meet people. The news is often in the question you came with.
+3. One good set, for a strike by bus drivers: "How to get your child to school on Monday." "Tomatoes are rotting at the park." "Final-year examinations will go on, says the Registrar." (Illustrative examples.) One event, three stories, and all of them true.
+:::
+
+**For your project:** Score your issue against the eight values. Write the angle in one sentence.
 
 ### Key takeaways
 - News values help judge what readers need to know.
@@ -213,8 +242,22 @@ Many of the best stories come from returning to earlier ones. Keep a follow-up d
 - Starting to report without a plan.
 - Vague pitches with no angle or deadline.
 
+![A time line of one promise. January: the council says that a clinic will open in June, a story of 200 words. March: the reporter returns and photographs a foundation. June: she returns on the promised day and finds a locked door. August: she reports that the drugs were never ordered. September: the clinic opens.](/courses/journalism-and-news-reporting/one-promise.svg "One promise, four visits. The third was the shortest, and the most useful. (Illustrative example.)")
+
 ### Try it
-Choose a beat relevant to your community or campus. Map 15 possible sources across officials, workers, users, experts and critics. Then write a story plan and a three-sentence pitch for one story.
+**1. Spot it.** You are waiting in a clinic. Which of these could be a story? (a) The nurse writes on the back of old forms. (b) A baby is crying. (c) A notice says "No injections until further notice", and it is dated last May.
+
+**2. Fix it.** "Pitch: I want to write something about education in our area, because it is very important." Turn it into a pitch of forty words.
+
+**3. Write it.** Open your calendar. Enter one promise made by somebody in authority near you, on the day that it falls due.
+
+:::answers Try first, then open the answers
+1. (a) and (c). Why has the clinic no paper? What has happened to people who needed injections since May? (b) is a clinic.
+2. One good answer: "Pitch: St Paul's Primary has 412 pupils and one toilet. The state promised six more in 2025. I'll count, talk to pupils and parents, and ask the Ministry what happened to the money. 500 words and a photograph by Thursday." (Illustrative example.) Forty words.
+3. That entry is worth more than a hundred ideas. On the day, all you have to do is go and look.
+:::
+
+**For your project:** Write your story plan, with at least six people to speak to. Two of them should be people who will not agree with each other.
 
 ### Key takeaways
 - Stories are found by going out, observing, reading and listening.
@@ -223,54 +266,54 @@ Choose a beat relevant to your community or campus. Map 15 possible sources acro
 - Pitch stories briefly, with angle, method and delivery date.
 
 ### Quiz
-? According to Kovach and Rosenstiel, what is journalism's first obligation?
-- To the advertisers
-- To the government
-* To the truth
-- To entertainment
-> They argue that journalism's first obligation is to the truth and its essence is verification.
-? What distinguishes journalism from public relations?
-* Journalism is independent and verifies for the public; PR promotes an organisation
-- Journalism is always negative
-- PR never uses facts
-- There is no difference
-> PR serves its clients; journalism serves the public through independent verification.
-? Which news value asks how many people are affected and how seriously?
-- Novelty
-- Prominence
-- Human interest
-* Impact
-> Impact measures the scale and seriousness of effects on people.
-? Why might a fire in a university hostel be front-page news for the campus press but a brief item nationally?
-- National newspapers ignore fires
-* Proximity and relevance differ for different readers
-- Campus papers are less accurate
-- Fires are not news
-> News values depend on who the readers are.
-? What is the danger of inflating conflict in news?
-- Stories become too short
-* It distorts reality and misleads readers
-- It makes stories less interesting
-- It is required by law
-> Exaggerated conflict misrepresents events to attract attention.
+? A forwarded message says "CONFIRMED!!!" What does that word tell you?
+- That two sources agreed
+- That an official has spoken
+* Nothing about whether it is true
+- That it must have come from somebody inside the police or the army
+> Ask who confirmed it, and how.
+? A company sends you a press release about its new factory. When does it become news?
+- When you have corrected the grammar
+- When the company pays for the space
+- When it has been on the company's website for a whole day
+* When you have checked it for yourself
+> A press release is one side's account.
+? Which story has the greatest impact for readers in a farming town?
+- The Governor's daughter is getting married
+- A film star was seen at an airport
+- A football club in another country has bought a new striker
+* Fertiliser will cost twice as much from Monday
+> It touches most of the people who will read it.
+? "Chairman attends dinner." What would turn this into news?
+- A photograph of the food
+- A longer list of the guests
+* Something he said there that affects readers
+- The full text of the chairman's opening prayer and toast
+> Attending is not news. Deciding might be.
+? A slow fall in school results over six years is not dramatic. What should a good reporter do?
+- Leave it until there is a scandal
+* Report it: it matters
+- Make it sound like a sudden collapse
+- Mention it at the end of a story about something more exciting
+> Important stories are not always loud.
 ? What is a beat?
-- A deadline
-- A headline style
-- A type of interview
-* An area a reporter covers regularly
-> A beat lets reporters build knowledge and sources in one area.
-? Which is the best source map for a story on hostel water failure?
-* Students, wardens, the Works Department, the Dean of Students and water vendors
-- The student union president only
-- A press release only
-- Social media comments only
-> A good map includes those affected, those responsible and those with expertise.
-? What should a pitch include?
-- The reporter's biography
-- The full story text
-* The angle, why it matters now, how it will be reported and when it will be delivered
-- Only a headline
-> A good pitch is brief and specific about story, method and deadline.
+* An area that a reporter covers regularly
+- The rhythm of a sentence
+- A payment made to a reporter
+- The time between a story being written and being published
+> Regular visits build knowledge and trust.
+? In January the council promised a clinic by June. It is June. What do you do?
+* Go and look
+- Write that the council has failed
+- Wait until December, to be fair to them
+- Telephone the council and print what they say
+> Then ask, then write.
+? Which pitch would an editor choose?
+- "Something on education, as it is the key to success"
+* "412 pupils, one toilet: what happened to the six promised in 2025?"
+- "I would like to write for you, please"
+- "A long and serious article about all the problems of our schools"
+> It has a number, a place and a question.
 
 # Gathering and verifying | Interviews, documents, data and verification.
 ## Interviewing | Proverbs 18:13; Proverbs 20:5; James 1:19
@@ -311,6 +354,8 @@ Many interviewees are not used to journalists. Explain clearly how their words w
 - **Victims of crime, violence or disaster:** be gentle, do not push, and respect their right to say no.
 - **People who may face retaliation:** think carefully about whether naming them could put them at risk.
 
+![Two interviews of ten minutes drawn as bars. In the first the reporter speaks for 6 minutes and the source for 4. In the second the reporter speaks for 1 minute and a half, the source for 8, and there is half a minute of silence, after which came the best quotation.](/courses/journalism-and-news-reporting/who-is-talking.svg "The best quotation came after the silence. (Illustrative example.)")
+
 ### Interviewing officials
 Officials may give prepared statements or avoid questions. Prepare well, ask clear questions, and politely press for answers. If they decline to answer, you can report that: "The Works Department did not respond to questions about the delay." Always give people a fair chance to respond to claims about them before publication.
 
@@ -332,7 +377,19 @@ Many interviews in Nigeria take place in Yoruba, Hausa, Igbo, Pidgin or another 
 - Failing to give people a chance to respond to claims about them.
 
 ### Try it
-Prepare ten questions for an interview on a local issue: three open, three closed, two follow-up, one clarifying and one polite challenge. Conduct a 15-minute practice interview with a friend or community member and write down three direct quotations accurately.
+**1. Spot it.** Which question is open, and which is leading? (a) "What did you see when you opened the store?" (b) "You must have been furious with the council?" (c) "How many bags were there?"
+
+**2. Fix it.** Rewrite (b), so that she can give her own answer.
+
+**3. Write it.** Ask somebody at home about their first day at work. Speak for no more than one minute in every five. Write down one sentence exactly as it was said.
+
+:::answers Try first, then open the answers
+1. (a) is open. (b) is leading: it hands her the word *furious*, and she may be too polite to give it back. (c) is closed, and it is a good question.
+2. One good answer: "What did you do after you had closed the door?" She may tell you that she sat down and laughed. You would never have guessed it, and that is why you ask.
+3. Compare what you wrote with what you remember. Memory makes people speak better than they did. If you were not sure of the exact words, you have a paraphrase and not a quotation.
+:::
+
+**For your project:** Write your ten questions. Then cross out every one that could be answered by reading.
 
 ### Key takeaways
 - Prepare: research, know what you need, write questions and agree terms.
@@ -385,6 +442,8 @@ A state budget allocates ₦500 million for "rehabilitation of primary health ce
 
 Each question points to a document or a visit. (Illustrative example.)
 
+![Bars that shrink from paper to ground. In the budget for ten clinics: 500 million naira. Released: 310 million. Paid to contractors: 290 million. Work that can be seen at the clinics: 120 million.](/courses/journalism-and-news-reporting/from-paper-to-ground.svg "Each step has its own document. The last step has only your shoes. (Illustrative figures.)")
+
 ### Data journalism basics
 Data journalism uses datasets to find and tell stories. Basic steps:
 
@@ -409,7 +468,19 @@ Store copies of every document you rely on, with a note of where and when you ob
 - Publishing data analysis without checking it with someone else.
 
 ### Try it
-Find one public document or dataset relevant to your beat (a budget, a report, statistics). Write five story questions it raises. Draft a specific FOI request for one further document you would need.
+**1. Spot it.** "Cholera cases doubled last week, from 1 to 2." Accurate? Useful?
+
+**2. Fix it.** "Dear Sir, kindly give us all information concerning roads in the state since 1999." Rewrite the request so that it can be answered.
+
+**3. Write it.** Look at any public notice, budget or price list. Write three questions beginning "How many", "Who" and "What happened to".
+
+:::answers Try first, then open the answers
+1. Accurate, and misleading. Say "Two cases of cholera were reported last week; there was one the week before." If there is more to say, ask the health officer whether two is unusual for the month.
+2. One good answer: "Under the Freedom of Information Act 2011, please provide the contract sum, the contractor's name and the completion date for the repair of the Tudun Wada to Gyel road, awarded in 2025." One road, one year, three facts. An officer can find that in an afternoon.
+3. One good set, from a school's list of fees: "How many pupils paid the computer levy? Who keeps the money? What happened to the computers?"
+:::
+
+**For your project:** Find one document that nobody in your story has mentioned to you.
 
 ### Key takeaways
 - Documents and data provide a firmer foundation than claims alone.
@@ -448,6 +519,34 @@ Images and videos are often old, edited or from elsewhere. Basic checks:
 
 The Verification Handbook, published by the European Journalism Centre, explains these and more advanced techniques.
 
+### Study a famous mistake: the first flight, 1903
+On 17 December 1903, on a cold beach in North Carolina, Orville and Wilbur Wright flew. That afternoon Orville sent a telegram to his father. Here is the whole of it.
+
+> "Success four flights thursday morning all against twenty one mile wind started from Level with engine power alone average speed through air thirty one miles longest 57 seconds inform Press home Christmas. Orevelle Wright"
+
+Even the telegram had two errors. The operators wrote 57 seconds for 59, and could not spell Orville. But the news was in it.
+
+On its way the message passed through an office in Norfolk, Virginia. The operator asked whether he might tell a friend at the newspaper. The brothers said no. He told him anyway. The *Virginian-Pilot* had almost no facts, and printed a long front-page report all the same, under a headline that began "Flying Machine Soars Three Miles in Teeth of High Wind". The Associated Press passed a version on, and newspapers across the country printed it.
+
+| The newspaper said | What happened |
+|---|---|
+| It flew for three miles | The longest flight covered 852 feet over the ground |
+| It "soared sixty feet above the ground" | It flew close to the sand, a few feet up |
+| A "little crowd of fisher folk and coast guards" ran after it | Five people were there |
+| "'Eureka,' he cried" | Nobody reports that he said any such thing |
+
+Now read how the brothers told it themselves, some years later:
+
+> "The first flight lasted only 12 seconds, a flight very modest compared with that of birds, but it was, nevertheless, the first in the history of the world in which a machine carrying a man had raised itself by its own power into the air in free flight, had sailed forward on a level course without reduction of speed, and had finally landed without being wrecked. The second and third flights were a little longer, and the fourth lasted 59 seconds, covering a distance of 852 feet over the ground against a 20-mile wind."
+>
+> *Orville and Wilbur Wright, The Early History of the Airplane (public domain). The telegram is in the Library of Congress.*
+
+![Two bars drawn to the same scale. Three miles, as printed, is 15,840 feet and fills the whole width. What the longest flight covered, 852 feet, is a thin strip about one nineteenth as long.](/courses/journalism-and-news-reporting/three-miles.svg "The distance in the newspaper, and the distance on the sand.")
+
+In January 1904 the brothers gave the Associated Press a true account, and said that the first report was "incorrect in almost every detail". Some papers printed it, but the invented story had been running for nearly three weeks.
+
+**What went wrong?** One source, who was not there. Nobody telephoned the beach. Each gap was filled with what *ought* to have happened: a crowd, a cheer, a great height. And the true story was better. "A flight very modest compared with that of birds" would have been the best line in the paper, if anyone had asked.
+
 ### Fact-checking organisations
 Organisations such as Africa Check and Dubawa (from the Premium Times Centre for Investigative Journalism) publish fact-checks of claims circulating in Nigeria and the region. Their methods and reports are useful models, and their published fact-checks can help you check viral claims.
 
@@ -481,7 +580,19 @@ Quotations circulating online are often invented or misattributed. Look for the 
 - Hiding or delaying corrections.
 
 ### Try it
-Choose three claims circulating on social media this week: one statistic, one image and one quotation. Try to verify each using the methods above. Write up what you found and how confident you are, in 100 words each.
+**1. Spot it.** In the newspaper's report, which detail should have made an editor stop at once, and why?
+
+**2. Fix it.** All you have is the telegram. Write the two-sentence report that the *Virginian-Pilot* could honestly have printed.
+
+**3. Write it.** Take a dramatic post from today. List everything in it that somebody would have had to **see**. For each, write who could have seen it.
+
+:::answers Try first, then open the answers
+1. *Eureka* is a good answer. Who heard it, over an engine and a twenty-mile wind? Words between quotation marks need somebody who was there. Another good answer is *three miles*: the message says 57 seconds, and nobody can fly three miles in a minute at thirty-one miles an hour.
+2. One good answer: "Two brothers from Dayton, Ohio, say that they flew an engine-driven machine four times on the North Carolina coast yesterday morning. The longest flight lasted 57 seconds, according to a telegram sent to their father." It says who claims it and how the paper knows. (It would also have to explain how the paper came by a private telegram.)
+3. If there is a detail that nobody could have seen, such as what a dead man was thinking, somebody made it up.
+:::
+
+**For your project:** Start your source log. For every fact write one of these: I saw it; a record shows it; so-and-so said it. If you cannot write any of the three, take the fact out.
 
 ### Key takeaways
 - Confirm by observation, documents or independent sources; do not publish unconfirmed claims as fact.
@@ -490,54 +601,54 @@ Choose three claims circulating on social media this week: one statistic, one im
 - Check names, numbers, dates, quotations, attribution and right of reply before publishing, and correct errors openly.
 
 ### Quiz
-? Which is a leading question?
-- "When did the water supply stop?"
-- "What have you done since then?"
-- "Who else should I speak to?"
-* "Don't you think the management has failed?"
-> A leading question suggests the answer the reporter wants.
-? What should a journalist do before publishing claims about a person or organisation?
-- Nothing, if the source is reliable
-- Publish first and ask later
-* Give them a fair chance to respond
-- Only ask if the claims are positive
-> Right of reply is a basic requirement of fairness.
-? What extra care is needed when interviewing a child?
-- None
-* Consent from a parent or guardian and consideration of the child's interests
-- Interview without adults present
-- Use the child's full name and school
-> Children need protection and adult consent.
-? What does Nigeria's Freedom of Information Act 2011 provide?
-* A right to request information held by public institutions, subject to exemptions
-- Free newspapers for all citizens
-- Protection from all lawsuits
-- Licences for journalists
-> The FOI Act gives a right of access to public information with some exceptions.
-? Which FOI request is best?
-- "Send me information about water."
-- "Everything about your budget."
-* "The 2025 maintenance log for the university water pumps."
-- "Tell me what you are hiding."
-> Specific requests are easier to answer and harder to refuse.
-? Why should journalists be careful with small numbers?
-* Large percentage changes from small numbers may mean little
-- Small numbers are always false
-- Readers dislike numbers
-- Small numbers cannot be verified
-> A rise from two to four is 100% but may not be significant.
-? Two people repeat the same rumour they heard from a third person. How many independent sources is that?
-- Two
+? Which question will get the fullest answer?
+- "Were you afraid?"
+* "What did you do when the lights went out?"
+- "Was it on Tuesday?"
+- "You were afraid when the lights went out, weren't you?"
+> It is open, and it asks about one moment.
+? An official says, "We will look into it soon." What do you ask?
+- "Thank you, sir. Is that all?"
+- "Why are you all so slow?"
+- "Do you not think that the people are tired of hearing this?"
+* "By what date?"
+> A follow-up turns fog into a fact.
+? She speaks in Hausa, and you write in English. What must you do with her quotation?
+- Make it sound more educated
+- Leave out whatever is hard to translate
+* Translate it faithfully, and have it checked
+- Put it in Hausa, since readers will be able to find someone to help
+> Keep the recording as well.
+? "₦500 million has been spent on clinics," says a spokesman. The document says "allocated". What is the difference?
+- None: both are official words
+- "Allocated" is the more formal word
+- The spokesman has given the figure in a different currency
+* Allocated money may never have been spent
+> Follow it from the budget to the ground.
+? A photograph of a fire is labelled "Jos, today". What should you try first?
+* A reverse image search
+- Ask your friends whether it looks like Jos
+- Print it, with "allegedly"
+- Look at how many people have shared it since the morning
+> It may be years old, or from another country.
+? Three websites carry the same claim in the same words. How many sources do you have?
 - Three
-- One documentary source
-* None that independently confirm the claim
-> They rely on the same person, so they do not independently confirm anything.
-? What is a reverse image search used for?
-- Making images clearer
-* Finding whether an image appeared earlier or elsewhere
-- Adding captions
-- Removing watermarks
-> Reverse image search helps reveal an image's origin.
+- Six, with their editors
+* One, probably
+- As many as there are people who have read it and not complained
+> Copies are not independent.
+? Where did the *Virginian-Pilot* get its first news of the flight?
+* From an operator who had seen a private telegram
+- From a reporter on the beach
+- From the Wright brothers' father
+- From one of the five people who had watched the flights
+> One source, who was not there and had been asked not to tell.
+? The telegram said 57 seconds. The report said three miles. What should have worried the editor?
+- The number 57 is unlucky
+* The two could not both be true
+- Miles are not used at sea
+- Telegrams are always shorter than the letters which people write
+> At about 31 miles an hour, three miles takes nearly six minutes.
 
 # Writing the news | Leads, structure, attribution, balance and features.
 ## Leads and the inverted pyramid | Habakkuk 2:2; Luke 1:1-4; Proverbs 25:11
@@ -589,6 +700,8 @@ Example structure:
 5. Background: accidents on the stretch; history of the market plan.
 6. Details: fee amounts, registration dates.
 
+![A news story drawn as a column that can be cut. After the first 27 words the reader knows that three hostels have had no water for nine days. After 70 words, why, and when it will return. After 113 words, what it costs a student. After 171 words, who asked, who paid and who did not reply. After 199 words, the background.](/courses/journalism-and-news-reporting/where-you-may-stop.svg "Cut at any line, and what is left is still a story.")
+
 ### News style
 - **Short paragraphs**, often one or two sentences.
 - **Plain words** and active voice.
@@ -613,7 +726,19 @@ When a story is still developing, publish what you have confirmed, say clearly w
 - Headlines that overstate the story.
 
 ### Try it
-Take a recent event and write three leads: a summary lead, an anecdotal lead and a weak lead that starts with the date. Then write the first five paragraphs of the story using the inverted pyramid, and a headline of no more than eight words.
+**1. Spot it.** Where is the news in this lead? "The Commissioner for Education, Dr Mrs Rhoda Pam, in the company of the Permanent Secretary, on Wednesday paid a visit to Government Secondary School, Bokkos, where she disclosed that all boarding fees have been abolished."
+
+**2. Fix it.** Write the lead again in 25 words or fewer.
+
+**3. Write it.** Write a lead of one sentence for something that happened in your own family this week. Put the most important fact first.
+
+:::answers Try first, then open the answers
+1. In the last five words. Thirty words of titles and travel stand in front of it.
+2. One good answer: "Parents will no longer pay boarding fees in state secondary schools, the Commissioner for Education, Dr Rhoda Pam, said on Wednesday." (Illustrative example.) Twenty-one words. You must also check whether *all* means all, and from when.
+3. One good answer: "The family goat has eaten a Physics textbook that was borrowed from the school library, Mrs Okon said last night." (Illustrative example.) If yours starts with the day, turn it round.
+:::
+
+**For your project:** Write three leads for your news story. Read them to somebody and ask which one they would go on reading.
 
 ### Key takeaways
 - The inverted pyramid puts the most important facts first.
@@ -675,6 +800,33 @@ After: "A borehole commissioned in Oke-Ode village in January has not produced w
 
 The revision attributes each claim, removes the unproven accusation from the reporter's voice, and gives the company and council a chance to respond.
 
+### A finished news story, fact by fact
+Here is the water story, written for a student newspaper that came out on Friday 12 March.
+
+> **Hostel taps dry for nine days**
+>
+> Students in three hostels at Kadawa Polytechnic have had no running water for nine days, and some are paying five times the usual price for a jerrycan.
+>
+> The pump motor burned out on 3 March, according to the maintenance log seen by this newspaper. A new one was fitted on Thursday, said the head of the Works Department, Mr Aliyu Garba. He expected water in all three hostels by Saturday.
+>
+> A 25-litre jerrycan that cost ₦100 in February was selling for ₦500 outside Block C on Tuesday. "The day I buy water, I don't buy lunch," said Joy Adamu, a second-year student of nursing. She said that she now bathes every other day.
+>
+> The log shows two requests for a new motor, on 4 and 7 March. Mr Garba said that payment was approved on 9 March. "I cannot fit a motor that has not been paid for," he said.
+>
+> The Bursar, Mrs Hadiza Lawan, who approves such payments, did not answer two calls and a text message by Thursday evening.
+>
+> About 1,100 students live in the three hostels. The 2025 budget listed ₦1.8 million for a spare motor. This newspaper has asked the polytechnic whether it was bought.
+
+(Illustrative example. The polytechnic and its people are invented.)
+
+![The facts in the water story sorted by how the reporter knows them. A record shows it: 4. A named person said it: 5. The reporter saw it: 1, the price on Tuesday. No source is given: 2.](/courses/journalism-and-news-reporting/how-do-you-know.svg "How do you know? Ten facts can answer. Two cannot.")
+
+Notice four things.
+- **Nobody is called slow, careless or corrupt.** The dates stand side by side: burned out on the 3rd, asked for on the 4th, paid for on the 9th. The reader can count.
+- **The Bursar is treated fairly.** We learn how many times she was called and by when. If she telephones tomorrow, her answer will be printed.
+- **The last paragraph is a new story.** Where is the spare motor?
+- **Two facts have no source.** Who says that a jerrycan cost ₦100 in February? Where does the figure of 1,100 students come from? They are probably right, and a careful editor would still send the story back with two questions in the margin.
+
 ### Representing several sides fairly
 Many issues have more than two sides. A market relocation affects traders, customers, transport workers, residents near the new site and the council. Map the parties affected and give each a fair hearing in proportion to their stake, not in proportion to how loudly they speak or how powerful they are.
 
@@ -686,7 +838,19 @@ Many issues have more than two sides. A market relocation affects traders, custo
 - Calling one side and not the other.
 
 ### Try it
-Rewrite a short news story, real or invented, so that every claim is attributed, all attribution verbs are neutral unless accuracy requires otherwise, and each person criticised has a response. Add one well-chosen direct quotation.
+**1. Spot it.** In the water story, find one fact from a document, one from a person and one the reporter saw for herself.
+
+**2. Fix it.** "The chairman finally admitted that the hall was not insured." He said it in answer to your first question. Rewrite the sentence.
+
+**3. Write it.** Write the message you would send to somebody who is criticised in your story. It must say what is alleged, ask for a reply and give a time.
+
+:::answers Try first, then open the answers
+1. Document: "burned out on 3 March, according to the maintenance log". Person: "said the head of the Works Department". Seen: the jerrycans "selling for ₦500 outside Block C on Tuesday".
+2. "The chairman said that the hall was not insured." *Finally* and *admitted* make him look as if he had been hiding it. He was asked once, and he answered.
+3. One good answer: "Dear Mrs Lawan, I am writing for *Campus Voice* about the water failure. The Works Department says that it asked for a motor on 4 March and that payment was approved on 9 March. Could you tell me what caused the delay? I need to have your reply by 5pm on Thursday. My number is below." (Illustrative example.) She knows exactly what will be printed, and when.
+:::
+
+**For your project:** Send your request for a reply today. A fair chance to answer means time to answer.
 
 ### Key takeaways
 - Attribute claims, opinions, estimates and accusations; "said" is usually best.
@@ -730,6 +894,8 @@ Features use description and detail:
 
 Use the senses, specific names and numbers, and people's actions and words. But every detail must be true. Do not invent scenes, composite characters or dialogue.
 
+![A line showing how close the writer stands to one person through a feature of 1,000 words. It begins very close, on Mama Risikat's table, for 100 words. It draws back to all 300 traders in the nut graf, further to accidents on the whole road, comes close again when she counts her money, and ends beside her.](/courses/journalism-and-news-reporting/near-and-far.svg "Near, far, near. The numbers matter because we have met her.")
+
 ### Dignity in human-interest stories
 Human-interest stories often feature people in hardship. Write with respect:
 
@@ -770,7 +936,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Features that are all quotations with no structure.
 
 ### Try it
-Choose a recent news story in your community. Write a feature opening (150 words) with a scene or person, and a nut graf (60–80 words). Then outline the rest of the feature in five sections.
+**1. Spot it.** News story or feature? (a) "Two people were rescued from a well in Kafanchan on Monday." (b) "Every morning, before it is light, Danladi lets a bucket down into the dark and listens."
+
+**2. Fix it.** "She was a very hard-working and determined woman who suffered a lot." Replace this with something the reader could see. Ask yourself what you would have to go and find out.
+
+**3. Write it.** Watch one person at work for ten minutes, with their permission. Write sixty words with no adjectives of praise.
+
+:::answers Try first, then open the answers
+1. (a) news, (b) feature. Both could be about the same well.
+2. One good answer: "Her hands smell of pepper even on Sundays. She has washed them twice before she shakes mine." (Illustrative example.) You could not write that from the office. If you did not see it, you may not use it.
+3. Read it to somebody who does not know the person, and ask what kind of person it is. If they say *careful* or *proud* and you never used the word, you have written a feature.
+:::
+
+**For your project:** Write your opening scene and your nut graf. Then check every detail of the scene with the person who is in it.
 
 ### Key takeaways
 - Features explore people, places, trends and issues in depth.
@@ -779,54 +957,54 @@ Choose a recent news story in your community. Write a feature opening (150 words
 - Write about people in hardship with dignity and consent.
 
 ### Quiz
-? What is the inverted pyramid?
-- A feature structure that saves the news for the end
-* A structure that places the most important information first
-- A type of headline
-- An interview technique
-> Readers and editors can stop or cut from the bottom without losing the essentials.
-? Which lead is strongest?
-- "A meeting was held on Tuesday at the council secretariat."
-- "On Tuesday, many things happened at the council."
-- "It was a busy day at the council."
-* "Ikire traders will move to a new market on 1 May after the council voted on Tuesday to close the roadside stalls."
-> It states the news outcome clearly and concisely.
-? Why is "said" usually the best attribution verb?
-* It is neutral and does not imply judgement
-- It is the shortest word
-- It is required by law
-- It sounds more formal
-> Loaded verbs like "admitted" or "claimed" can unfairly colour a report.
-? What does "off the record" usually mean?
-- The source may be named
-- The information may be published without naming the source
-* The information may not be published
-- The interview is recorded
-> Off-the-record information guides reporting but is not published.
-? What is false balance?
-- Ignoring all opposing views
-- Quoting only officials
-- Paraphrasing quotations
-* Presenting fringe views as equal to well-established evidence
-> Fairness means being true to the evidence, not splitting every story 50–50.
-? What is a nut graf?
-- The headline
-- The last paragraph
-* A paragraph explaining what a feature is about and why it matters now
-- A list of sources
-> The nut graf tells readers why they are reading the feature.
-? Which detail is acceptable in a feature?
-- A scene the reporter imagined
-* An accurately observed description of a market at dawn
-- A composite character made from several people
-- Invented dialogue that sounds realistic
-> Features may describe vividly, but every detail must be true.
-? How should a feature treat people in hardship?
-* As people with names, views and choices, with consent and dignity
-- As examples of suffering only
-- Without asking permission, to keep the story authentic
-- Using the most distressing images available
-> Respect and consent are essential in human-interest writing.
+? Which lead puts the news first?
+- "On Friday, at a well-attended ceremony, the Vice-Chancellor spoke."
+- "Education is the bedrock of any society."
+* "Tuition will rise by a fifth in September, the university said on Friday."
+- "The Vice-Chancellor, who was accompanied by all of his deputies, arrived at 10."
+> The reader learns what will change, and who says so.
+? The editor cuts your last two paragraphs. The story still makes sense. What does that show?
+* You built it well
+- You wrote too much
+- The editor dislikes you
+- The last two paragraphs should have been at the top of the story
+> The least important details belonged at the end.
+? "The minister insisted that the money was safe." When is "insisted" fair?
+- Whenever he said it
+- When you do not believe him
+- When you have already used the word "said" twice in the paragraph
+* When he said it again, against doubt
+> Otherwise use "said".
+? A source says, "This is off the record", after telling you. What should you have done earlier?
+- Hidden the recorder
+- Promised to print it
+* Agreed the terms before the interview began
+- Changed the subject before he could finish what he was saying
+> Settle it first, and use words that you both understand.
+? In the water story, how is the delay shown?
+* By three dates
+- By calling the Bursar careless
+- By a quotation from an angry student
+- By an editorial comment in the second paragraph of the story
+> The 3rd, the 4th and the 9th. The reader can count.
+? You called somebody you criticise at 4.55pm for a 5pm deadline. Is that fair?
+- Yes, five minutes is enough for a yes or no
+- Yes, if you called twice
+- No, but it is enough to say that she "refused to comment"
+* No, she had no real chance to answer
+> And if she did not refuse, do not say that she did.
+? What does a nut graf do?
+- Gives the writer's opinion
+* Says what the feature is about, and why now
+- Lists the people interviewed
+- Describes the weather and the place in as much detail as possible
+> It comes after the opening scene.
+? You need a taxi driver for your feature, and did not find one. May you create "Musa, 41"?
+- Yes, if his views are typical
+* No
+- Yes, if you change his age
+- Yes, as long as the rest of the feature is entirely true
+> Every person and detail in journalism must be real.
 
 # Broadcast, online and community journalism | Radio, television, digital and church media.
 ## Writing for radio, television and online | Romans 10:17; Proverbs 15:23; Habakkuk 2:2
@@ -848,6 +1026,8 @@ Listeners cannot reread. Broadcast writing must be understood the first time.
 "Traders on the Ikire roadside will move to a new market on the first of May. The local council voted on Tuesday to close the roadside stalls, after a series of accidents on the expressway. Council chairman, Alhaji Musa Lawal, says the new market has four hundred stalls. But the traders' association says stall fees are too high for many of its members. Our reporter, Bisi Adeyemi, has more..." (Illustrative example.)
 
 Notice the short sentences, rounded numbers written in words, and attribution placed first.
+
+![The market story measured sentence by sentence. In print, the lead has 26 words. In the radio script, the sentences have 16, 19, 13 and 15 words.](/courses/journalism-and-news-reporting/for-the-ear.svg "A listener cannot go back to the beginning of the sentence.")
 
 ### Writing for television
 Television combines words and pictures. Write to the pictures, not against them: if viewers see a crowded market, your words should add information the picture does not show (how many traders, why they are moving), not describe what is already visible. Keep scripts brief and leave space for natural sound and interviews.
@@ -888,7 +1068,19 @@ Mark the pronunciation of difficult names and places in broadcast scripts, and c
 - Lower verification standards on social media.
 
 ### Try it
-Take a news story you have written. Rewrite it as a 45–60 second radio script and as a social media post with a headline and a two-sentence summary. Read the script aloud and time it.
+**1. Spot it.** What would trouble a listener here? "₦4,872,500 was allocated, 62.4% of which had been disbursed as at 31/08, the LGA's DPM, Mr T. A. Bako, disclosed."
+
+**2. Fix it.** Write it for radio, in three sentences.
+
+**3. Write it.** Read any newspaper paragraph aloud to somebody, once. Ask them to tell you what happened. Write it again, using what they remembered.
+
+:::answers Try first, then open the answers
+1. Three numbers, three abbreviations, and the speaker's name at the very end. The listener is still working out the first number when the sentence is over.
+2. One good answer: "Mr T. A. Bako is the head of personnel for the local government. He says the council set aside nearly five million naira. By the end of August, about three million of it had been spent." (62.4 per cent of ₦4,872,500 is about ₦3.04 million.) Who, then how much, then how far.
+3. People remember a person, an action and perhaps one number. That is roughly what a radio sentence can carry.
+:::
+
+**For your project:** Write your script. Time it. Ninety words are about forty-five seconds, if you do not hurry.
 
 ### Key takeaways
 - Write for the ear: short sentences, attribution first, rounded numbers, explained terms.
@@ -919,6 +1111,8 @@ In news copy, avoid:
 - **Unattributed judgements:** "The move is likely to anger residents."
 
 Replace them with facts and attributed views: "Residents interviewed by this newspaper said the move would raise their transport costs."
+
+![The market fees paragraph marked up. Struck out: in yet another display of insensitivity, hiked, shocking, leaving struggling traders devastated. Kept and shaded: the council, by 50 per cent, from 2,000 to 3,000 naira a month. Added in bold: Mrs Ngozi Okeke, chair of the traders' association, said many members would struggle to pay.](/courses/journalism-and-news-reporting/take-yourself-out.svg "Take yourself out, and put in somebody who will pay the fee.")
 
 ### Writing analysis
 Analysis explains causes, consequences and context. It should:
@@ -959,7 +1153,19 @@ Opinion writers must correct factual errors just as reporters do. An argument bu
 - Personal attacks in columns.
 
 ### Try it
-Find a news story that includes opinion. Rewrite three sentences to remove the reporter's judgement while keeping the facts and attributed views. Then write a 250-word labelled analysis of the same issue.
+**1. Spot it.** News, analysis or opinion? (a) "The fee will rise in June." (b) "The fee has risen in each of the last three election years." (c) "The fee is wicked."
+
+**2. Fix it.** "Sadly, only 40 people bothered to attend the poorly organised town hall." Turn it into news.
+
+**3. Write it.** Write three sentences on one local matter: one that is news, one that is analysis and one that is opinion. Label them.
+
+:::answers Try first, then open the answers
+1. (a) news. (b) analysis: it sets one fact beside others, and it must be checked against three years of records. (c) opinion.
+2. One good answer: "About 40 people attended the town hall, which began an hour and ten minutes late." The reader may now think it was sad and badly organised. That is the reader's right.
+3. Try exchanging the labels. If your *analysis* could be printed as opinion without changing a word, it needs evidence.
+:::
+
+**For your project:** Go through your news story with a pencil. Strike out every word that tells the reader what to feel.
 
 ### Key takeaways
 - News, analysis, editorials, columns, reviews and letters serve different purposes.
@@ -993,6 +1199,8 @@ Church magazines, bulletins, websites and media teams report on church life, mis
 - Get consent for testimonies and photographs (see Storytelling and Testimony Writing).
 - Report difficult news, such as leadership changes or problems, truthfully and with care, in line with the church's leadership and processes.
 - Remember that "whatsoever things are true... honest... just" (Philippians 4:8) applies to church media.
+
+![Bars for a three-day crusade. People at the meetings, estimated: about 2,600. Decision cards completed: 412. People visited so far: 97. The proposed headline, thousands saved, matches none of the bars.](/courses/journalism-and-news-reporting/four-hundred-and-twelve.svg "The bars count people, cards and visits. Nobody can count what only God sees. (Illustrative figures.)")
 
 ### Community and citizen journalism
 Community radio stations, local websites and citizen reporters cover towns and villages. Citizen journalists should:
@@ -1031,7 +1239,19 @@ Where a campus or church outlet is funded by the institution it covers, agree in
 - Ignoring consent for photographs and testimonies.
 
 ### Try it
-Plan one issue of a campus, church or community newsletter: six stories with news values, sources and formats. Write one 300-word news story from the plan, applying all the standards of this course.
+**1. Spot it.** You edit a church magazine. Which of these is news, which is testimony and which is promotion? (a) "The roof was finished on 3 May at a cost of ₦2.1 million." (b) "The Lord healed my marriage." (c) "Don't miss our life-changing convention!"
+
+**2. Fix it.** "The programme was well attended by a mammoth crowd, and souls were saved in their numbers." You were there. Write what you should have written down.
+
+**3. Write it.** Your campus paper has a story against the hostel manager, who is your cousin. Write the two sentences you would say to your editor.
+
+:::answers Try first, then open the answers
+1. (a) news, (b) testimony, which needs consent, perhaps from two people, (c) promotion. All three may appear in one magazine, as long as readers can tell which is which.
+2. One good answer: "About 300 people came each night to the school field, which has 280 chairs. Thirty-one filled in decision cards. The follow-up team began visiting on Monday." (Illustrative example.) Counting chairs is the oldest trick there is.
+3. One good answer: "The manager is my cousin, so I should not write or edit this. Please give it to somebody else, and I will not discuss it at home." You do not need to resign, and you must not keep quiet.
+:::
+
+**For your project:** If you belong to the group you are reporting on, say so in your source log.
 
 ### Key takeaways
 - Local, campus and church journalism serve people national media overlook.
@@ -1040,54 +1260,54 @@ Plan one issue of a campus, church or community newsletter: six stories with new
 - Citizen and community journalists must verify and protect people, even with limited resources.
 
 ### Quiz
-? Where should attribution usually go in a radio script?
-- At the end of the sentence
-- In a footnote
-* At the start of the sentence
-- It is not needed on radio
-> Listeners need to know who is speaking before they hear the claim.
-? How should ₦4,872,500 usually be written in a radio script?
-* As "nearly five million naira"
-- Exactly as written
-- In Roman numerals
-- Left out
-> Rounded numbers in words are easier for listeners to grasp.
-? What does "write to the pictures" mean in television?
-- Describe exactly what viewers can see
-- Write without any pictures
-- Write captions only
-* Add information the pictures do not show
-> Words should complement pictures rather than repeat them.
-? Which sentence belongs in a news story?
-- "In yet another display of insensitivity, the council hiked fees."
-* "The council raised stall fees from ₦2,000 to ₦3,000 a month."
-- "This shocking decision will devastate traders."
-- "The so-called council has failed again."
-> It states facts without the reporter's judgement.
-? What must a review include?
-- Only the reviewer's feelings
-* Description, evaluation with reasons and examples, and fairness
-- A summary of the ending only
-- The reviewer's personal life
-> Reviews should help readers decide, with fair and reasoned judgement.
-? Why must campus journalists take special care?
-- They are not real journalists
-- They should only write positive stories
-- They cannot interview officials
-* They report on people and authorities close to them and need professional standards
-> Proximity creates pressures that professional standards help manage.
-? How should a church magazine report crusade results?
-* With accurate, sourced numbers and consented testimonies
-- With the largest possible estimate
-- Without any numbers
-- With numbers from another crusade
-> Accuracy honours God and readers.
-? What should citizen journalists do before posting?
-- Post as quickly as possible
-- Add dramatic language
-* Verify and distinguish what they saw from what they heard
-- Share only photographs
-> Verification applies to everyone who reports news.
+? Which sentence is best for radio?
+- "4,212 of 6,018 applicants, or 69.99%, were unsuccessful."
+* "Seven out of ten applicants were turned away."
+- "Applicants (4,212) were turned away."
+- "Of the applicants, a number in excess of four thousand were not successful."
+> One simple figure, heard once and remembered.
+? In a television report, viewers can see the flooded street. What should the words add?
+- "As you can see, the street is flooded."
+- Nothing at all
+- A careful description of the colour and the depth of the water
+* How many homes are affected, and when help will come
+> Tell them what the picture cannot.
+? "You won't believe what this pastor did!" He opened a library. What is wrong with the headline?
+- It is too short
+- Libraries are not news
+* It hides the news to win a click
+- It should have given the name of the library and its postal address
+> Say what he did. It is good news.
+? "The government's disastrous policy" appears in a news report. What should happen to "disastrous"?
+* Take it out, and report what has happened
+- Move it to the headline
+- Change it to "very bad"
+- Leave it, if most of the readers would agree with the word
+> The reporter's judgement does not belong in news copy.
+? A columnist's argument rests on a wrong figure. She still holds her view. What must the paper do?
+- Nothing, since it is opinion
+- Remove the column quietly
+* Correct the figure openly
+- Publish a second column by somebody who takes the opposite view
+> Opinion is free. Facts are not.
+? 412 cards were completed. Which headline is honest?
+* "More than 400 respond at Ilorin crusade"
+- "Thousands saved in Ilorin"
+- "Whole city turns to God"
+- "Unprecedented harvest of souls as heaven comes down to Ilorin"
+> It says what was counted.
+? The newspaper is paid for by the school it reports on. What helps most?
+- Never writing about the school
+- Writing only good news until the end of the session
+- Hiding who pays
+* A written agreement on who decides what is printed
+> Settle it before the first difficult story.
+? Which is analysis?
+- "The council met on Tuesday."
+* "The vote follows two years of falling market income."
+- "The council is a disgrace."
+- "The council will meet again next month, according to the clerk."
+> It explains an event by setting other facts beside it.
 
 # Ethics, law and safety | Codes, harm, defamation, privacy and wellbeing.
 ## Ethics codes and minimising harm | Micah 6:8; Matthew 7:12; Proverbs 31:8-9
@@ -1113,6 +1333,8 @@ Journalists in many countries follow written codes. In Nigeria, the Code of Ethi
 | Grieving families | Approach gently; respect refusals |
 | Suicide | Follow responsible reporting guidance: avoid method details and sensational headlines, and include sources of help |
 | Ethnic and religious conflict | Avoid inflammatory language and unverified claims that could provoke violence |
+
+![Bars that shrink as details are added. Girls in the town: 9,000. Aged fifteen: 1,100. At the school named: 64. On the street named: 2.](/courses/journalism-and-news-reporting/two-girls.svg "Her name was never printed. Three details did it instead. (Illustrative figures.)")
 
 ### Acting independently
 - **Refuse gifts and payments** from people you cover. In Nigeria, the practice of journalists receiving cash at events (sometimes called "brown envelopes") is widely criticised for compromising independence.
@@ -1141,7 +1363,19 @@ Journalists, including Christians, should report on religious groups, their own 
 - Reporting sensitive conflicts in inflammatory language.
 
 ### Try it
-Read the Code of Ethics for Nigerian Journalists or another professional code. Choose three principles and, for each, describe a situation in your community where it would guide a reporter's decision.
+**1. Spot it.** Which detail would you leave out, and why? "The girl, 15, an SS2 student of Queen's College, whose father sells tyres at the junction, was attacked on Friday near the market."
+
+**2. Fix it.** Write that sentence so that nobody could find her.
+
+**3. Write it.** An organiser hands you an envelope "for transport" after his event. Write exactly what you would say to him.
+
+:::answers Try first, then open the answers
+1. The class, the school and the father's trade. Each looks harmless. Together they lead to one door.
+2. One good answer: "A teenage girl was attacked near the market on Friday, police said. A man has been arrested." The public needs to know that it happened, where, and what is being done. It does not need to know who she is.
+3. One good answer: "Thank you, sir, but I can't take it. My paper pays my transport. If I took it, your friends would say you paid for the story, and they would be right to wonder. Could you give me the figures you mentioned, instead?" (Illustrative example.) It is polite, it is final, and it moves the talk back to the work.
+:::
+
+**For your project:** Read your story as if you were the person who comes out of it worst. Is it true? Is it needed? Is it fair?
 
 ### Key takeaways
 - Ethics codes guide journalists to seek truth, minimise harm, act independently and be accountable.
@@ -1176,6 +1410,8 @@ The key practical point: you must be able to **prove** what you publish. "Everyo
 5. **Keep records:** notes, recordings, documents and correspondence.
 6. **Ask your editor or a lawyer** to review high-risk stories.
 
+![The sentence Fraudulent contractor Tunde Ajayi pocketed 5 million naira meant for the borehole, marked in three places. Fraudulent: 1 says that he is a criminal; has a court said so? Pocketed: 2 says that he stole it; what does the record show? Meant for the borehole: 3 which record, and what does he say?](/courses/journalism-and-news-reporting/three-dangerous-words.svg "Three places where a lawyer would put a finger.")
+
 ### Privacy
 Section 37 of the Constitution of the Federal Republic of Nigeria protects the privacy of citizens, their homes, correspondence, telephone conversations and telegraphic communications. The Nigeria Data Protection Act 2023 governs the handling of personal data. Journalists should:
 
@@ -1208,7 +1444,19 @@ The revision states verifiable facts, attributes the residents' claim, removes t
 - Publishing private information without public-interest justification.
 
 ### Try it
-Take a draft story containing allegations. Mark every statement that could be defamatory. Rewrite each to reduce the risk using the six steps, and list the evidence you would need to publish it.
+**1. Spot it.** Which sentence could you defend with a document in your hand? (a) "The principal stole the examination money." (b) "The audit found that ₦640,000 of examination money was not accounted for." (c) "Everybody knows what the principal did with the money."
+
+**2. Fix it.** A man was arrested yesterday for the theft of a generator. Your draft headline says, "Generator thief caught". Write a headline that is safe and still clear.
+
+**3. Write it.** Write a list of the evidence you would want on your desk before you printed sentence (b).
+
+:::answers Try first, then open the answers
+1. (b), if you have the audit, if it says so, and if you report what the principal answers. (a) is a crime that nobody has proved. (c) is (a) with a wink, and it is no safer.
+2. "Man held over missing generator", or "Man, 34, arrested over generator theft". He has been arrested and not convicted. If the court frees him, your first headline will still be calling him a thief.
+3. The audit report itself, and proof that it is genuine; the page and the exact words; the date; a note of when you asked the principal, and his full reply; and the opinion of your editor, or a lawyer. This is general guidance, not legal advice.
+:::
+
+**For your project:** Mark every sentence in your story that could damage somebody. Beside each, write what you would show a judge.
 
 ### Key takeaways
 - Defamation is a false statement that harms an identifiable reputation; you must be able to prove what you publish.
@@ -1229,6 +1477,8 @@ When covering protests, conflicts, disasters or crime:
 - **Avoid taking sides** visibly in tense situations.
 
 Many outlets and press organisations offer safety training; take it if you can.
+
+![A time line of one day. 8.00 leaves the office, route given to the editor. 10.15 calls on arrival. 12.30 calls again. 13.50 a crowd gathers in the second village and she uses the code word. 14.05 they have left. 16.20 calls to say she is home. The editor's rule is written below: if no call comes within thirty minutes of the time, he begins to telephone.](/courses/journalism-and-news-reporting/four-calls-home.svg "Four calls home, and one code word. The last interviews were done by telephone. (Illustrative example.)")
 
 ### Digital safety
 - Use strong passwords and two-step verification.
@@ -1277,7 +1527,19 @@ Decline assignments you are not trained or equipped for, and say so honestly. As
 - Letting pressure or reward compromise integrity.
 
 ### Try it
-Write a one-page safety plan for covering a public protest or disaster in your area. Then list three habits you will adopt to protect your wellbeing as a writer or journalist.
+**1. Spot it.** Which part of this plan is missing? "I'll go to the protest tomorrow with Bala. We'll take the camera and be back in the evening."
+
+**2. Fix it.** Add four sentences that would make it a safety plan.
+
+**3. Write it.** Write down the name of one person you could talk to after a hard assignment. Then ask them whether you may.
+
+:::answers Try first, then open the answers
+1. Nearly all of it: the place, the route, the time of return, who will be called and when, and what will make them leave.
+2. One good answer: "We'll stand at the pharmacy, which has a back door to Lagos Street. I'll call the office at eleven and at one. If there is tear gas or stone-throwing, we leave at once, without discussion. If you have not heard from us by half past one, call Bala's brother." (Illustrative example.)
+3. It is easier to ask before you need it. If you find that you cannot sleep, or keep seeing what you saw, tell that person, and see a doctor or a counsellor. It is an ordinary result of seeing terrible things, and no sign of weakness.
+:::
+
+**For your project:** Before you go out to report, tell somebody where you will be and when you will call.
 
 ### Remember it
 ![Memory chart in levels: The inverted pyramid. Lead: who, what, when, where, why, how; Key facts: numbers, names, consequences; Voices: quotations and the other side; Background: how we got here; Extra detail: may be cut.](/courses/journalism-and-news-reporting/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1289,54 +1551,54 @@ Write a one-page safety plan for covering a public protest or disaster in your a
 - Care for your emotional wellbeing, keep learning and guard your integrity.
 
 ### Quiz
-? Which is one of the four principles in the US Society of Professional Journalists' code?
-- Maximise profit
-- Avoid all controversy
-- Report only positive news
-* Minimise harm
-> The code's principles are seek truth, minimise harm, act independently, and be accountable and transparent.
-? How should journalists treat the identity of a child victim of assault?
-- Publish the name to expose the crime
-- Publish a photograph with the face blurred and the school named
-* Protect it, avoiding details that could identify the child
-- Ask the attacker for permission
-> Children and victims need strong protection from identification.
-? Why is accepting cash from people you cover a problem?
-- It is too little money
-* It compromises the journalist's independence
-- It must be shared with the editor
-- It is only a problem if it is large
-> Payments from sources create obligations that undermine independent reporting.
-? What is defamation?
-* A false statement that harms an identifiable person's or organisation's reputation
-- Any criticism of a public official
-- A true report of a court case
-- Any opinion piece
-> Defamation involves falsity, identification and harm to reputation.
-? Which is a common defence to a defamation claim?
-- The writer was in a hurry
-- Everyone already believed it
-* The statement is substantially true and can be proved
-- The writer did not mean it
-> Justification (truth) is a standard defence if it can be proved.
-? Which section of the Nigerian Constitution protects privacy?
-* Section 37
-- Section 1
-- Section 145
-- Section 300
-> Section 37 guarantees the privacy of citizens, their homes and communications.
-? What is the best response if danger rises while covering a story?
-- Stay until the story is complete
-- Take sides to gain protection
-- Switch off your phone
-* Leave; no story is worth your life
-> Safety comes before any story.
-? Which is a sign that a journalist may be affected by covering trauma?
-- Increased interest in the beat
-* Trouble sleeping, numbness or intrusive memories
-- Writing longer stories
-- Meeting more sources
-> These are common signs of strain that deserve attention and care.
+? A code of ethics tells you to minimise harm. A true story will embarrass a corrupt official. What does the code ask?
+- That you drop the story
+- That you leave out his name in every case
+* That you weigh the public interest, and be fair to him
+- That you wait until he has retired and can no longer be embarrassed
+> Minimising harm is not hiding wrong.
+? Which details could identify a child who was attacked?
+- The day of the week
+- The name of the state
+- The number of police officers who went to the scene afterwards
+* Her school, her class and her street
+> Small details add up to a name.
+? How should suicide be reported?
+- With the full method, for accuracy
+- On the front page, with a photograph
+* Without the method, and with sources of help
+- With a simple explanation of why the person did it
+> Follow responsible reporting guidance. Details of method can lead to more deaths.
+? "Suspected thief" and "thief": why does the difference matter?
+* Only a court can decide that he is one
+- The first is longer
+- The second is not a formal word
+- It does not, once the police have made their arrest and spoken
+> Report what he is accused of.
+? You can prove a damaging statement. What else should you do before printing it?
+- Make it stronger
+- Print it without a name
+- Send it first to other newspapers, so that you will not be alone
+* Ask the person for a response
+> It is fair, and it may show that you have missed something.
+? A politician's medical file reaches you. What is the first question?
+- How soon can we print it?
+* Is there a real public interest?
+- Who else has it?
+- Which of the pages would be most surprising to our readers?
+> Privacy may be set aside only for good reason.
+? Your code word is used at the second village. What do you do?
+* Leave
+- Finish the interview
+- Take one more photograph
+- Ask what the matter is, and decide together whether to stay
+> That is what a code word is for.
+? A colleague has covered three fatal accidents in a week and says he is fine. What is a good editor's next step?
+- Praise him, and send him to a fourth
+* Give him other work, and make time to talk
+- Leave him alone, since he has said that he is fine
+- Tell him that real journalists do not feel such things
+> People often say they are fine.
 
 @assignment Capstone: a verified news story, a feature and a source log
 Report on a real issue in your community, campus or church using the methods of this course.
@@ -1362,90 +1624,90 @@ Report on a real issue in your community, campus or church using the methods of 
 The university's Works Department said on Wednesday that a burnt pump motor had been replaced and supply would resume by Friday. Hall wardens said they reported the fault on 3 March." (Illustrative example.)
 
 @final
-? What is the heart of journalism, according to Kovach and Rosenstiel?
-- Entertainment
-* A discipline of verification
-- Opinion
-- Speed above all
-> Verification is what distinguishes journalism from rumour.
-? Which story has the strongest news values for a campus newspaper?
-- A dinner speech with no news content
-- A list of the student union's plans for next year
-- A press release about the union's new logo
-* A nine-day hostel water failure forcing students to buy water at high prices
-> It combines impact, proximity, timeliness and usefulness.
-? What should a reporter do to build a beat?
-* Learn the basics, map sources, visit regularly, read documents and keep contacts
-- Wait for press releases
-- Interview only officials
-- Write only opinion pieces
-> Regular, informed coverage builds knowledge and trusted sources.
-? Which interview question is best for getting a story?
-- "Don't you agree the management failed?"
-- "Yes or no: was it bad?"
-* "When did the water stop, and what have you done since then?"
-- "Can you tell me everything?"
-> It is open, specific and invites a factual account.
-? What is the main use of Nigeria's Freedom of Information Act 2011 for journalists?
-- Obtaining press accreditation
-- Protecting journalists from all lawsuits
-- Licensing newspapers
-* Requesting information held by public institutions
-> It provides a right of access to public information, with exemptions.
-? Before publication, what should a reporter check?
-- Only the headline
-- Only the spelling of the reporter's name
-* Names, numbers, dates, quotations, attribution and right of reply
-- The number of words
-> Final checks prevent errors and unfairness.
-? What does the inverted pyramid do?
-- Saves the main point for the end
-* Puts the most important information first
-- Arranges facts alphabetically
-- Places quotations before facts
-> Readers who stop early still get the essentials.
-? Which attribution is most neutral?
-* "The chairman said the contract was late."
-- "The chairman admitted the contract was late."
-- "The chairman confessed the contract was late."
-- "The chairman was forced to reveal the contract was late."
-> "Said" reports without implying guilt.
-? What makes a feature different from a news story?
-- Features may invent details
-- Features never use quotations
-* Features explore a subject in depth with a narrative or thematic structure
-- Features are always shorter
-> Features go beyond the event to people, context and meaning.
-? How should a radio script handle numbers?
-* Round them and write them in words
-- Give exact figures with decimals
-- Use only percentages
-- Avoid all numbers
-> Listeners grasp rounded figures more easily.
-? Which sentence keeps opinion out of news?
-- "The disastrous policy shocked everyone."
-- "This shameful decision will hurt traders."
-- "The so-called reform has failed."
-* "Traders interviewed said the new fees would be hard to pay."
-> It reports attributed views rather than the reporter's judgement.
-? How should a suspect be described before trial?
-- As guilty
-* As accused or alleged, with the charges reported accurately
-- As a criminal
-- Not at all
-> The presumption of innocence requires careful wording.
-? Which reduces defamation risk most?
-- Using a strong label such as "fraudster"
-* Verifying claims, attributing allegations and publishing the response
-- Publishing quickly before the person can respond
-- Quoting anonymous social media posts
-> Evidence, attribution and right of reply are key protections.
-? What should a journalist do when covering a dangerous event?
-- Go alone to avoid attracting attention
-- Take sides for protection
-- Ignore warnings to get the best pictures
-* Plan, tell the editor, travel with others and leave if danger rises
-> A safety plan protects the journalist and the story.
+? What is the difference between a reporter and someone who forwards messages?
+- A reporter has a card
+* A reporter checks
+- A reporter writes better English
+- A reporter is paid, and forwards messages only during office hours
+> Verification is the heart of the craft.
+? A flood has closed one road in your town and a hundred in another country. Your readers are local. Which leads?
+- The other country, because a hundred is more
+- Neither, since floods are common
+* The road in your town
+- Both, joined together in one long sentence at the top of the page
+> Proximity: which one will change their morning?
+? "How do you know?" Which answer is strongest?
+- "Everybody is saying it."
+* "I counted them."
+- "I read it in a group which has over a thousand members."
+- "My cousin told me."
+> Direct observation, by the person who is telling you.
+? Which is a fair question to a head teacher?
+- "Why do you not care about the children?"
+- "You must be ashamed, mustn't you?"
+* "Parents say that the roof leaked for a term. What was done, and when?"
+- "Do you know what people in this town are saying about you?"
+> It puts the claim, and leaves him free to answer it.
+? A record shows ₦5 million paid. Villagers say that the borehole is dry. What do you still need?
+- Nothing: the story is complete
+- A stronger headline
+- The opinion of a rival contractor about the quality of the work
+* To see the borehole, and to ask the contractor
+> Look for yourself, and hear the other side.
+? What made the 1903 report spread so far?
+- It was carefully checked
+- It was printed in colour
+* Each paper trusted the one before
+- The Wright brothers paid for it to be printed in every state
+> A claim copied many times is still one claim.
+? Which correction is best?
+* "We said the hall cost ₦15 million. It cost ₦5 million. We are sorry."
+- "We regret any inconvenience."
+- "Some figures have been updated."
+- "An error may have occurred in one of our stories earlier this week."
+> What was wrong, what is right, and an apology.
+? "Residents were outraged." You spoke to two. What should you write?
+* "Two residents said they were angry", with their words
+- "Residents were outraged."
+- "Many residents were outraged."
+- "The whole of the community has expressed its deep outrage"
+> Do not turn two people into a town.
+? A feature opens with Mama Risikat carrying her table. What comes next?
+- A list of the council's members
+- The end of the story
+- Another market woman, with another table, in another town
+* Why her table matters to the reader now
+> The nut graf joins one person to the larger story.
+? Why do radio reporters put the speaker before the statement?
+- It sounds more respectful
+- It saves time
+- It is a rule of the National Broadcasting Commission in Abuja
+* The listener needs to know who is talking
+> "The police say…" prepares the ear.
+? You are offered an exclusive if you let the source read the story and change it. What do you say?
+- "Yes, if you are quick."
+* "I will check your quotations with you, but not the rest."
+- "Yes, but do not tell anybody."
+- "Only if you allow us to put your photograph on the front page."
+> Checking facts is good practice. Giving away control is not.
+? Which headline is safest and clearest after an arrest?
+- "Killer behind bars"
+* "Man held after Jos killing"
+- "Evil man caught at last"
+- "Justice for the victim as the murderer is finally in the hands of the law"
+> He is held. He has not been tried.
+? Your best source could lose her job if she were named. What should you do first?
+* Decide with your editor whether you can protect her
+- Name her, since readers have a right to know
+- Print her first name only
+- Leave her out, without telling her that you have done so
+> If you promise, you must be able to keep the promise.
+? You leave a dangerous place early, without the last interview. What have you lost?
+* One interview, which you may get by telephone
+- The story
+- Your reputation as a reporter who is not afraid of anything
+- Your editor's trust
+> No story is worth your life.
 
 @reading
 - Bill Kovach and Tom Rosenstiel, The Elements of Journalism

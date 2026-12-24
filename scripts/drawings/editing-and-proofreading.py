@@ -19,7 +19,7 @@ d.save(y + 510)
 
 d = D("where-the-reader-woke", "Where the reader woke up"); y = d.y + 16
 z, X, Y = line(d, y, [(1, 58), (4, 30), (8, 40), (12, 22), (18, 16), (22, 96), (30, 62), (45, 54), (60, 60)], [(1, "1"), (12, "12"), (22, "22"), (40, "40"), (60, "60")], h=220, yr=(0, 104), x0=30, x1=372)
-d.text(18, y - 6, "interest", 12.5, 0, MUTED, 70); d.text(X(22) + 10, Y(96) + 3, "p. 22: the best story", 14, 1, NAVY, 180); d.text(X(22) + 10, Y(96) + 20, "in the book", 14, 1, NAVY, 180); d.text(X(4) - 2, Y(30) + 46, "p. 4: who is", 13, 0, INK, 120); d.text(X(4) - 2, Y(30) + 62, "Mr Okafor?", 13, 0, INK, 120); d.text(X(20), Y(16) + 6, "pp. 12\u201318: a list of donations", 13, 0, INK, 220)
+d.text(18, y - 6, "interest", 12.5, 0, MUTED, 70); d.text(X(22) + 12, Y(96) + 1, "p. 22: the best story in it", 14, 1, NAVY, 220); d.text(X(4) - 2, Y(30) + 46, "p. 4: who is", 13, 0, INK, 120); d.text(X(4) - 2, Y(30) + 62, "Mr Okafor?", 13, 0, INK, 120); d.text(X(20), Y(16) + 6, "pp. 12\u201318: a list of donations", 13, 0, INK, 220)
 end(d, z + 2, "Pages of a 60-page manuscript.")
 
 d = D("better-or-different", "Better, or only different?"); y = d.y
@@ -31,7 +31,7 @@ A = ("Reflections", "Staff changes", "Sports", "Exam results", "Fees"); B = ("Su
 for i, s in enumerate(A): d.rect(20, y + 24 + i * 46, 124, 34, GOLD if i in (3, 4) else MIST); d.text(82, y + 46 + i * 46, s, 14, 0, NAVY, 118, "middle")
 for i, s in enumerate(B): d.rect(232, y + i * 46, 148, 34, GOLD if i in (1, 2) else WHITE if i == 0 else MIST); d.text(306, y + 22 + i * 46, s, 14, 0, NAVY, 140, "middle")
 for i, s in enumerate(A): d.add(P(f"M144 {y+41+i*46:g}L232 {y+17+B.index(s)*46:g}", s=OCHRE if i in (3, 4) else GREY, sw=2.4 if i in (3, 4) else 1.5))
-end(d, y + 290, "Numbered from the top of the report to the end.")
+end(d, y + 290, "Gold: what parents most want to know.")
 
 d = D("the-hatters-sign", "The hatter\u2019s sign"); y = d.y + 14
 for ls, n in ((("John Thompson, Hatter,", "makes and sells hats", "for ready money"), 10), (("John Thompson makes", "and sells hats", "for ready money"), 9), (("John Thompson sells hats", "for ready money"), 7), (("John Thompson sells hats",), 4), (("John Thompson",), 2)):
@@ -62,14 +62,14 @@ d = D("four-on-one-page", "Four errors on one page"); y = d.y; h = 352
 d.rect(40, y, 320, h, PALE, NAVY, sw=1.6); d.text(200, y + 30, "SUNDAY WORSHIP", 16.5, 1, NAVY, 300, "middle"); d.text(200, y + 52, "Sunday 15 March 2025", 14.5, 0, INK, 300, "middle"); hline(d, 60, y + 66, 340, NAVY, 1)
 for i, s in enumerate(("Opening hymn", "First reading: Isaiah 55", "Second reading: Psalm 23", "Sermon")): d.text(62, y + 92 + i * 24, s, 14.5, 0, INK, 280)
 d.text(62, y + 196, "Offerring and thanksgiving", 15.5, 1, NAVY, 280); d.rect(62, y + 214, 276, 62, WHITE, NAVY); d.text(76, y + 236, "Reading: Psalm 32", 14.5, 1, NAVY, 250); d.text(76, y + 258, "\u201cBlessed is he\u2026\u201d", 14, 0, INK, 250); d.text(62, y + 304, "Counselling desk:", 14.5, 0, INK, 250); d.text(62, y + 326, "0803 456 789", 14.5, 1, NAVY, 250)
-for x, q, w, hh, n in ((58, 181, 90, 23, 1), (178, 125, 64, 22, 2), (144, 221, 66, 22, 2), (57, 311, 112, 22, 3), (118, 37, 164, 22, 4)): d.add(f'<rect x="{x}" y="{y+q:g}" width="{w}" height="{hh}" rx="11" fill="none" stroke="{RED}" stroke-width="2"/>'); d.add(C(x + w + 11, y + q + 11, 9, WHITE, RED)); d.text(x + w + 11, y + q + 15, str(n), 12, 1, RED, 20, "middle")
+for x, q, w, hh, n in ((58, 181, 82, 23, 1), (178, 125, 64, 22, 2), (144, 221, 66, 22, 2), (57, 311, 112, 22, 3), (118, 37, 164, 22, 4)): d.add(f'<rect x="{x}" y="{y+q:g}" width="{w}" height="{hh}" rx="11" fill="none" stroke="{RED}" stroke-width="2"/>'); k = x - 6 if n == 1 else x + w + 11; d.add(C(k, y + q + 11, 9, WHITE, RED)); d.text(k, y + q + 15, str(n), 12, 1, RED, 20, "middle")
 end(d, notes(d, y + h + 30, "Offering has one r", "Psalm 23, or Psalm 32?", "Ten digits: one is missing", "15 March 2025 was a Saturday") - 4)
 
 d = D("two-places-for-each-mark", "Two places for each mark"); y = d.y + 6
 d.rect(20, y, 360, 210, WHITE, NAVY, sw=1.4); d.add(P(f"M268 {y:g}v210", s="#b8c0ca", sw=1.2)); d.text(280, y + 24, "margin", 13, 0, MUTED, 90); d.text(34, y + 24, "text", 13, 0, MUTED, 90)
 q = y + 66; d.text(34, q, "The history of church", 17, 0, INK, 230); x = 34 + width("The history of", 17) + 2; d.add(P(f"M{x-6:g} {q+13:g}L{x:g} {q+3:g}L{x+6:g} {q+13:g}", s=RED, sw=2)); d.text(282, q, "the /", 18, 1, RED, 90)
 q = y + 122; d.text(34, q, "in three seperate rooms", 17, 0, INK, 230); x = 34 + width("in three sep", 17); d.add(P(f"M{x+1:g} {q+4:g}L{x+9:g} {q-14:g}", s=RED, sw=2.2)); d.text(282, q, "a /", 18, 1, RED, 90)
-q = y + 178; d.text(34, q, "This is is the first page", 17, 0, INK, 230); x = 34 + width("This is ", 17); d.add(P(f"M{x-1:g} {q-6:g}h{width('is',17)+2:g}", s=RED, sw=2.2)); d.add(P(f"M296 {q-14:g}C288 {q-18:g} 284 {q-6:g} 290 {q-1:g}C296 {q+3:g} 301 {q-4:g} 299 {q-10:g}C297 {q-17:g} 291 {q-20:g} 304 {q-19:g}C314 {q-18:g} 308 {q-6:g} 304 {q+4:g}", s=RED, sw=2)); d.text(320, q, "/", 18, 1, RED, 20)
+q = y + 178; d.text(34, q, "This is is the first page", 17, 0, INK, 230); x = 34 + width("This is ", 17); d.add(P(f"M{x-1:g} {q-6:g}h{width('is',17)+2:g}", s=RED, sw=2.2)); d.text(282, q, "\u2202 /", 21, 0, RED, 60)
 end(d, y + 228, "Insert, change a letter, delete. The stroke shows where each margin note ends.")
 
 d = D("sunday-the-seventeenth", "Sunday the 17th?"); y = d.y; d.text(200, y + 8, "October 2026", 16, 1, NAVY, 200, "middle"); y += 22
@@ -95,5 +95,5 @@ end(d, key(d, y + 4, (GOLD, "Teaching"), (STEEL, "Stories"), (WHITE, "Phrases sa
 
 d = D("before-and-after", "Before and after"); y = d.y
 y = bars(d, y, (("Before", 97, STEEL, "97 words"), ("After", 73, GOLD, "73 words")), w=250) + 6
-for n, s in (("10", "corrections"), ("4", "questions for the author"), ("0", "facts lost, and none invented")): d.text(52, y + 8, n, 23, 1, NAVY, 60, "end"); d.text(66, y + 6, s, 15.5, 0, INK, 300); y += 36
+for n, s in (("10", "corrections"), ("4", "questions for the author"), ("0", "facts invented")): d.text(52, y + 8, n, 23, 1, NAVY, 60, "end"); d.text(66, y + 6, s, 15.5, 0, INK, 300); y += 36
 d.save(y - 16)
