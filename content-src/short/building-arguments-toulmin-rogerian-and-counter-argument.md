@@ -4,8 +4,9 @@
 @level Intermediate
 @effort 3–4 hours a week
 @hours 15–20 hours
+@standard 2
 @summary Master the working tools of argument: Toulmin's six-part model for building and testing cases, the main kinds of warrant, the craft of finding and answering the strongest objections, and Rogerian argument for persuading readers who start out opposed, then learn to choose and combine these models for any audience.
-@about Many writers know they should "support their points" and "address the other side", but have never been shown how. This course gives you the tools. You will begin with the model developed by the British philosopher Stephen Toulmin, which breaks a practical argument into claim, grounds, warrant, backing, qualifier and rebuttal. You will use it to map other people's arguments, expose hidden assumptions and plan your own cases paragraph by paragraph. You will learn the common kinds of warrant (sign, cause, analogy, authority, principle and generalisation) and the questions that test each. Next you will practise counter-argument: finding the strongest objections, answering them by conceding, refuting, outweighing or reframing, and placing rebuttals where they do most good. Then you will study Rogerian argument, adapted from the psychologist Carl Rogers, which seeks understanding and common ground with readers who disagree. Finally you will learn to choose and combine models for sympathetic, neutral and hostile audiences, and to argue in a way that wins people and not merely points. Examples come from Nigerian churches, councils, campuses, workplaces and families.
+@about Many writers know they should "support their points" and "address the other side", but have never been shown how. This course gives you the tools. You will begin with the model developed by the British philosopher Stephen Toulmin, which breaks a practical argument into claim, grounds, warrant, backing, qualifier and rebuttal. You will use it to map other people's arguments, expose hidden assumptions and plan your own cases paragraph by paragraph. You will learn the common kinds of warrant (sign, cause, analogy, authority, principle and generalisation) and the questions that test each. Next you will practise counter-argument: finding the strongest objections, answering them by conceding, refuting, outweighing or reframing, and placing rebuttals where they do most good. Then you will study Rogerian argument, adapted from the psychologist Carl Rogers, which seeks understanding and common ground with readers who disagree. Finally you will learn to choose and combine models for sympathetic, neutral and hostile audiences, and to argue in a way that wins people and not merely points. Examples come from Nigerian churches, councils, campuses, workplaces and families. Every lesson has a chart or a marked-up text, and three exercises with answers you open after trying. You will study Gamaliel's whole speech to the council, and take a finished Rogerian letter apart before you write your own.
 @audience Intermediate writers, students, debaters, advocates, NGO and policy staff, church and ministry leaders, mediators, journalists and anyone who must make a case to readers who may not agree.
 @prerequisites None: open to everyone. Builds on: Evidence: Types, Quality and Use. Leads to: Argumentative and Position Writing. Related: Logic, Reasoning and Fallacies in Argument; Argumentative and Persuasive Essays; Debate Writing: Cases, Rebuttals and Parliamentary Formats.
 @objectives
@@ -67,6 +68,8 @@ Toulmin's model has six elements. The next two lessons explain each in detail.
 
 Notice how much is normally left unsaid. Many writers would write only the claim and one piece of evidence. The model shows what else the reader may need.
 
+![The six elements drawn as Toulmin laid them out. Grounds, 18 of 25 failed Mathematics, with an arrow to the claim, start a Saturday class. Beneath the arrow, holding it up, the warrant: help your young where you can. Beneath that, the backing: Galatians 6:10. On the arrow, the qualifier: for a trial term. Beside the claim, the rebuttal: unless we cannot find tutors.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/an-argument-laid-out.svg "Most of us say only what is in the two dark boxes. (Illustrative example.)")
+
 ### Worked example: seeing the gaps
 **Draft:** "Our estate should hire private security guards. There were four burglaries last year." (Illustrative example.)
 
@@ -86,7 +89,19 @@ The model has turned a two-sentence assertion into a plan for a serious argument
 - Treating models as tricks for winning rather than tools for thinking clearly.
 
 ### Try it
-Take a short argument from a newspaper letter, a WhatsApp group discussion or a recent paper of your own. Identify the claim and the evidence. Then write down, in one sentence each, the missing warrant, a possible backing, a fitting qualifier and one rebuttal.
+**1. Spot it.** Which of the six elements is missing? "Thirty of our members are over seventy, so the service should end by noon."
+
+**2. Fix it.** "We need a new roof. It leaks." Give it a warrant and a qualifier.
+
+**3. Write it.** Write down the last argument that you lost, in two lines: what you wanted, and what you said. Which of the six did you leave out?
+
+:::answers Try first, then open the answers
+1. The warrant. Why should age decide the hour? "People over seventy find it hard to sit for three hours" would do. You could look for backing, a qualifier and an exception too, but the link between thirty people and noon comes first.
+2. One good answer: "Rain through the roof is ruining the piano and the floor, and what we must pay for later will cost more than what we mend now. So we should probably re-roof the north side before April." (Illustrative example.) "The north side" and "probably" have made it easier to agree with.
+3. For most people it is the warrant. We say what we want and what has happened, and think that the rest is obvious. It was not obvious to the person who said no.
+:::
+
+**For your project:** Choose your contested question. Write your claim in one sentence, and rate how sure you are out of ten.
 
 ### Key takeaways
 - Models of argument help writers build, test and read arguments.
@@ -135,6 +150,8 @@ Warrants are the most frequently unstated part of an argument, and the most comm
 
 When an argument stalls, ask: do we disagree about the grounds, or about the warrant? The answer tells you where to argue.
 
+![One box at the foot: many graduates are unemployed. Two roads lead up from it. The left road is marked: universities exist to prepare people for work, and it leads to: teach more practical skills. The right road is marked: universities exist to form minds, and it leads to: leave the courses as they are.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/same-facts-two-roads.svg "Bring as many more unemployed graduates as you like. The quarrel is at the fork.")
+
 ### Stating or leaving the warrant unstated
 You do not need to state every warrant. State it when:
 
@@ -159,7 +176,19 @@ Leave it unstated when it is obvious and shared ("If the bridge has collapsed, p
 - Assuming that people who disagree with you must doubt your facts, when they really doubt your warrant.
 
 ### Try it
-Choose a disagreement in your church, workplace or community. Write the claim of each side, the grounds each offers, and the warrant each relies on. Decide whether the real disagreement is about grounds or warrants, and write two sentences on what each side would need to argue to move forward.
+**1. Spot it.** Two people agree that the bus is always late. One says, "Buy another bus." The other says, "Leave home earlier." Do they disagree about the grounds, or the warrant?
+
+**2. Fix it.** "He should not lead the choir. He is only nineteen." Write the warrant, and then decide whether you believe it.
+
+**3. Write it.** Take a headline or a remark that annoyed you this week. Write its hidden warrant as kindly as you can.
+
+:::answers Try first, then open the answers
+1. The warrant. Both have the same facts. One thinks that whoever runs the bus must solve it, and the other that whoever rides it must. More evidence about lateness will not help them.
+2. "Nobody under twenty can lead well." Written out, it is hard to defend. Paul told Timothy, "Let no man despise thy youth" (1 Timothy 4:12). There may be a better warrant: "A choir leader needs a year's experience." Then ask whether he has it.
+3. If your annoyance has shrunk a little, that is quite usual. If the kindest version still seems wrong to you, you now know exactly what to answer.
+:::
+
+**For your project:** Write the grounds and the warrant for your strongest reason. Read the warrant to somebody who disagrees with you. Would they accept it?
 
 ### Key takeaways
 - The claim is the conclusion; make it specific, arguable and appropriately scoped.
@@ -194,6 +223,8 @@ Qualifiers are not signs of weakness. They are signs of honesty and precision. C
 - "Moving the service to 10 a.m. will probably raise youth attendance, at least during the school term." (Qualified, and more credible.)
 
 A useful rule: make your claim exactly as strong as your grounds, warrant and backing can bear.
+
+![A ruler from not at all sure to certain. Along it are the words: possibly, perhaps, probably, very likely, almost certainly. Under possibly: one man told me. Under probably: a survey of three streets. Under almost certainly: ten years of registers, and two other studies.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/how-sure-are-you.svg "Stand where your evidence is, and not where your feelings are.")
 
 ### Rebuttal
 In Toulmin's model, the **rebuttal** (sometimes called reservation) states the conditions under which the claim would not hold: the exceptions. In his Bermuda example, Harry is presumably a British subject *unless* both his parents were foreigners or he has become a naturalised citizen elsewhere.
@@ -231,7 +262,19 @@ The writer has added grounds, a warrant (Christians should avoid needless distur
 - Omitting obvious exceptions, so that readers dismiss the whole argument.
 
 ### Try it
-Take one claim you want to argue. Write all six Toulmin elements as numbered lines, then combine them into a single paragraph of 150–200 words. Check that the qualifier matches the strength of your support.
+**1. Spot it.** Which word is the qualifier, and which is the rebuttal? "The path is usually dry by nine, unless it has rained in the night."
+
+**2. Fix it.** "Drinking water cures headaches." Make the claim as strong as the evidence, and no stronger.
+
+**3. Write it.** Take your claim. Write it three times: too strong, too weak, and just right.
+
+:::answers Try first, then open the answers
+1. *Usually* is the qualifier. "Unless it has rained in the night" is the rebuttal, or exception. The speaker has told you when to bring your boots.
+2. One good answer: "A headache that comes from thirst often eases when you drink." If headaches keep coming, or if one is sudden and severe, it is a matter for a clinic, and not for a glass of water.
+3. The strong one is the easiest to write and the easiest to knock down. The weak one cannot be knocked down, since it is lying on the floor already.
+:::
+
+**For your project:** Fill in backing, qualifier and rebuttal for each of your three reasons. Leave a blank where you have nothing yet.
 
 ### Key takeaways
 - Backing supports the warrant; choose backing your audience accepts.
@@ -241,12 +284,54 @@ Take one claim you want to argue. Write all six Toulmin elements as numbered lin
 - A full six-part argument is more credible than a bare claim with evidence.
 
 ### Quiz
-? x
-* a
-- b
-- c
-- d
-> e
+? "The estate should hire guards. There were four burglaries." What has been left for the reader to supply?
+* The warrant
+- Nothing at all
+- The grounds
+- The claim
+> Why do four burglaries mean guards, and not a mended fence?
+? Which claim is specific and can be argued about?
+- "Something must be done for our schools."
+* "The state should post two teachers to every rural school."
+- "Education has many advantages and disadvantages."
+- "Education is very important."
+> Reasonable people could disagree, and you could tell whether it had been done.
+? They agree that sermons last ninety minutes. One wants them shorter, and one does not. Where is the disagreement?
+- Nowhere, since they agree on the facts
+- In the qualifier
+* In the warrant
+- In the grounds
+> One thinks that attention should set the length, and the other that depth should.
+? "Probably", "for a trial term", "in most cases". What are these?
+- Weaknesses
+- Backing for the warrant
+- Rebuttals
+* Qualifiers
+> They show exactly how strongly the claim is made.
+? "Unless another agency has already paid for the work." Which element is this?
+- The claim, in another form
+- The grounds
+* The rebuttal
+- The warrant
+> It names the case in which the claim would not hold.
+? You are writing to a government regulator about noise. Which backing will carry weight?
+* The state's own rules on noise at night
+- The opinion of your grandmother
+- Romans 12:18
+- A story about a noisy church in another country
+> Choose backing that this audience accepts.
+? "Moving the service will double attendance." You have asked eleven people. What should you do?
+- Ask no more, in case they change their minds
+* Say "may raise attendance", and ask more people
+- Keep it, because confidence is persuasive
+- Say "triple", since people always discount a little
+> Make the claim as strong as the evidence can bear.
+? Why does Paul mention that most of the five hundred witnesses are still alive (1 Corinthians 15:6)?
+- To show how long ago it happened
+- Because the number would otherwise seem small
+- To prove that Christians live longer
+* Because his readers could go and ask them
+> His grounds are open to checking.
 
 # Toulmin in practice | Mapping others' arguments, the main kinds of warrant, and planning your own case.
 ## Mapping other people's arguments | Proverbs 18:13, 17; Acts 17:11
@@ -275,6 +360,8 @@ Take one claim you want to argue. Write all six Toulmin elements as numbered lin
 | Rebuttal | No mention of riders' livelihoods or commuters' needs | Major gap |
 
 The map shows exactly where to respond. A reply might accept the safety concern, question the evidence, offer a different warrant ("dangerous transport should be made safer before it is banned") and raise the omitted rebuttal (livelihoods and access).
+
+![Six boxes showing how much of each element the letter supplies. Claim: full. Grounds: half, two crashes and a remark. Warrant: half, it is never said. Backing: empty. Qualifier: empty. Rebuttal: empty, the riders' living is not mentioned.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/the-okada-letter-tested.svg "One full box, two half-full, and three empty. Now you know where to answer. (Illustrative example.)")
 
 ### Charitable reconstruction
 When supplying an unstated warrant, avoid choosing the weakest or silliest version. If you attack a warrant the writer never held, you commit the straw man fallacy. Philosophers sometimes call the opposite approach "steelmanning": reconstructing the strongest version of an argument before evaluating it. Charity is not only fair; it makes your reply far more persuasive, because the writer and their supporters recognise their own view in it.
@@ -309,7 +396,19 @@ A preacher argues: "We must not borrow money for the new church building. Script
 - Ignoring backing, so that you miss what really drives the argument.
 
 ### Try it
-Choose an opinion piece of 400–800 words. Map it fully in a Toulmin table, evaluate each element in one sentence, and identify the weakest link. Then write two sentences describing how you would respond.
+**1. Spot it.** A letter says: "Scrap the uniform. In Finland children do not wear one, and Finland's schools are excellent." What is the hidden warrant, and what kind is it?
+
+**2. Fix it.** "What he is really saying is that he hates the poor." You are mapping a letter that asks for a car park fee. Supply a warrant that its writer would accept.
+
+**3. Write it.** Map one short letter or post, in six rows. Mark the weakest row with a star.
+
+:::answers Try first, then open the answers
+1. "What excellent schools do in Finland will make our schools excellent." It is an analogy, with a cause hidden inside it. Finland's schools differ from ours in a hundred ways, and the uniform may be the least of them.
+2. One good answer: "Those who use a thing should help to pay for its upkeep." You may still think that the poor will suffer. Now you can say so as an answer to *his* argument.
+3. Reply to the starred row and leave the other five alone. A reply that attacks everything is read as anger.
+:::
+
+**For your project:** Map the best argument you can find *against* your own position. You will need it for your objection analysis.
 
 ### Key takeaways
 - Mapping an argument is a form of careful listening.
@@ -374,6 +473,8 @@ These two are especially common in policy writing. Causal warrants are easily ov
   - Do other churches with livestreams show the same pattern?
 - **Result**: The writer discovers that the church never set up online giving. The better claim is: "Our giving may have fallen partly because online worshippers have no easy way to give; we should set up a secure online giving option and review the figures in six months."
 
+![A line graph of monthly giving over twelve months. It falls gently from month 1. The livestream begins in month 7. The line goes on falling at the same rate, before and after.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/was-it-the-livestream.svg "It was falling already. The livestream arrived in the middle of the slope. (Illustrative figures.)")
+
 ### Common mistakes
 - Not recognising which kind of warrant your argument depends on.
 - Treating a sign as a certain cause.
@@ -382,7 +483,19 @@ These two are especially common in policy writing. Causal warrants are easily ov
 - Ignoring competing principles.
 
 ### Try it
-Find three arguments in news reports, sermons or discussions this week. For each, name the kind of warrant, ask its critical questions, and write one sentence saying whether the warrant survives the test.
+**1. Spot it.** Sign, cause, analogy, authority, principle or generalisation? (a) "The dog is barking; somebody is at the gate." (b) "The engineer says that it will fall." (c) "It worked in Kaduna, and we are the same size."
+
+**2. Fix it.** "Since the new vicar came, attendance has fallen. He must go." Ask three questions before anybody packs his bags.
+
+**3. Write it.** Name the kind of warrant that your main reason depends on. Then ask yourself its critical questions, and write down the one you could not answer.
+
+:::answers Try first, then open the answers
+1. (a) sign, (b) authority, (c) analogy. For (a), ask whether he also barks at goats.
+2. One good set: "Was it falling before he came?" "What else changed that month?" "Has it fallen in other churches?" In one real sort of case, the answer to all three is the fuel price.
+3. That question is your next piece of research. It is far better that you should find it than that your reader should.
+:::
+
+**For your project:** Beside each warrant on your planning sheet, write its kind. If all three are of the same kind, look for a different one.
 
 ### Key takeaways
 - Common warrants argue from sign, cause, analogy, authority, principle and generalisation.
@@ -404,6 +517,8 @@ Longer arguments have a main claim supported by several reasons. Each reason is 
 | There is a real need | A door-to-door survey by fellowship members found 37 adults in the street who said they cannot read | Where many neighbours lack a basic skill we can teach, we should consider teaching it |
 | We can meet it | Five members are trained teachers and volunteered; the hall is free on Thursdays | A ministry should be started only where people and resources are available |
 | It fits our mission | The fellowship's stated aim includes "serving our community" | Activities should fit the group's mission |
+
+![The main claim, run a weekly literacy class, standing on three columns. Need: 37 neighbours cannot read. Means: five teachers, and a free hall on Thursdays. Mission: it is what we said we were for.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/three-legs-under-one-claim.svg "Cut any leg, and see whether the claim still stands. (Illustrative example.)")
 
 ### Step 2: check each warrant and add backing where needed
 Ask, for each row: would my reader accept this warrant? If not, add backing. For a church audience, the third warrant may be backed by Scripture (Galatians 6:10; Matthew 5:16). For a funding body, it may be backed by the group's constitution.
@@ -444,6 +559,38 @@ Read the draft and ask:
 - Have I acknowledged exceptions and answered the obvious objections?
 - Is the order logical, building from the most basic reason to the most decisive?
 
+### A whole argument: Gamaliel in the council
+The council at Jerusalem had the apostles in front of them, and "took counsel to slay them" (Acts 5:33). Then one old teacher asked for the prisoners to be taken outside. This is everything he said (Acts 5:34-39, KJV).
+
+> Then stood there up one in the council, a Pharisee, named Gamaliel, a doctor of the law, had in reputation among all the people, and commanded to put the apostles forth a little space; And said unto them, Ye men of Israel, take heed to yourselves what ye intend to do as touching these men.
+>
+> For before these days rose up Theudas, boasting himself to be somebody; to whom a number of men, about four hundred, joined themselves: who was slain; and all, as many as obeyed him, were scattered, and brought to nought.
+>
+> After this man rose up Judas of Galilee in the days of the taxing, and drew away much people after him: he also perished; and all, even as many as obeyed him, were dispersed.
+>
+> And now I say unto you, Refrain from these men, and let them alone: for if this counsel or this work be of men, it will come to nought: But if it be of God, ye cannot overthrow it; lest haply ye be found even to fight against God.
+
+**Lay it out in six parts:**
+
+| Element | Gamaliel's words |
+| --- | --- |
+| Claim | "Refrain from these men, and let them alone." |
+| Grounds | Theudas had four hundred men, and Judas of Galilee many more. Both leaders died, and their followers were scattered. |
+| Warrant | What is only of men "will come to nought". |
+| Backing | Two cases that everyone in the room remembered. |
+| Qualifier | "*If* this counsel or this work be of men..." |
+| Rebuttal | "But if it be of God, ye cannot overthrow it." |
+
+**What makes it work:**
+
+1. **He knows his room.** They were "cut to the heart" with anger. He does not say that the apostles are right. He could not have carried that.
+2. **He begins with *them*:** "take heed to yourselves". Before he says a word about the prisoners, he has made it a question of the council's own safety.
+3. **The *if* does the work.** There are two possibilities, and in both of them the same thing should be done. An angry man and a believing man could both vote for it.
+4. **He saves the strongest for the end:** "lest haply ye be found even to fight against God".
+5. **It won:** "And to him they agreed." It did not win everything. The apostles were beaten before they were let go (verse 40). A good argument may save lives without curing the room.
+
+**And test it.** Is the warrant sound? Not everything that lasts is of God, and not everything that is crushed is of men. It was good advice for that afternoon. It would make a poor rule for every question.
+
 ### Common mistakes
 - Planning only the main claim and leaving reasons vague.
 - Forgetting that each reason needs its own grounds and warrant.
@@ -452,7 +599,19 @@ Read the draft and ask:
 - Skipping the final check of the whole argument.
 
 ### Try it
-Choose a proposal you would like to make to a real group (a church, school, workplace, family or association). Build a Toulmin planning table with at least three reasons, then write the first two paragraphs of the argument from your plan.
+**1. Spot it.** This paragraph has a topic sentence, evidence and a verse, and it does not convince. What is missing? "We should visit the prison. There are 300 men in it. The Bible is important."
+
+**2. Fix it.** Turn this row of a plan into three sentences: "Reason: we can do it. Grounds: two members have permission to enter. Warrant: start only what you have people for."
+
+**3. Write it.** Write one full paragraph from your plan. Then label each sentence in the margin: topic, grounds, warrant, backing, explanation, qualifier.
+
+:::answers Try first, then open the answers
+1. The link. "I was in prison, and ye came unto me" (Matthew 25:36) would have joined the men, the visit and the Bible. "The Bible is important" is true, and stands there doing nothing.
+2. One good answer: "And we can do it. Mr Ajibola and Sister Grace already have permission to go in. We should not begin what we have nobody to carry on, but here we have two people, and a gate that opens." (Illustrative example.)
+3. If two sentences next to each other have the same label, one of them may be able to go.
+:::
+
+**For your project:** Finish your planning sheet. Then write a first draft of your direct argument, one row to a paragraph.
 
 ### Key takeaways
 - Plan the main claim and several reasons, each with its own grounds and warrant.
@@ -462,12 +621,54 @@ Choose a proposal you would like to make to a real group (a church, school, work
 - Use the model as a checklist, not a rigid formula.
 
 ### Quiz
-? x
-* a
-- b
-- c
-- d
-> e
+? You are mapping a letter whose warrant is not stated. Which version should you supply?
+* The best that its writer would accept
+- None, because it is not your business
+- The silliest that would fit
+- The one that is easiest to answer
+> A straw man is easy to knock down and convinces no one who held the real view.
+? "Two okadas crashed outside my shop last month." How strong are these grounds for a ban across the state?
+- Very strong, because he saw it himself
+* Weak: two cases, and one street
+- Strong, if both riders were hurt
+- Of no value, since shopkeepers may not give evidence
+> Vivid is not the same as representative.
+? "It worked in Lagos, so it will work here." What must you ask?
+- Whether Lagos is larger than people think
+- Whether anyone here has been to Lagos
+* Whether the two places are alike in what matters
+- Whether Lagos would mind being copied
+> This is an analogy; look for the differences that count.
+? Giving has fallen since the livestream began. It had been falling for six months already. What does this do to the argument?
+- It makes no difference to the argument
+- It shows that people should give more
+- It proves that the livestream is to blame
+* It weakens the claim about cause
+> If the fall came first, something else may be causing it.
+? "The doctor says that this bridge is unsafe." What is the trouble with this authority?
+- Bridges cannot be judged by anybody
+- Doctors are often mistaken
+- He did not say it in writing
+* It is not his field
+> Ask whether the source is an expert in this subject.
+? A plan has three reasons: need, need and need. What would you advise?
+* Find a reason of another kind
+- Add a fourth reason about need
+- Write each of them in stronger language
+- Put the greatest need last
+> Can we do it? Does it fit? Is there a better way? Different questions need different reasons.
+? In Gamaliel's speech, what does the word "if" allow?
+- The apostles to escape while they are talking
+* People who disagree to vote for the same thing
+- Gamaliel to show that he believes in Jesus
+- The council to avoid the question for ever
+> Whether it is of men or of God, the advice is the same: let them alone.
+? Every paragraph in a draft has the same six steps in the same order. What is wrong?
+- The steps are in the wrong order
+- There should be seven of them
+* The model has become a mould
+- Nothing: this is what the model is for
+> It is a checklist; use what each paragraph needs.
 
 # Counter-argument | Finding the strongest objections, answering them, and placing rebuttals well.
 ## Finding the strongest objections | Proverbs 18:17; Proverbs 27:17
@@ -530,6 +731,8 @@ Proposal: "The church should introduce a dress code for choir members." (Illustr
 
 The writer chooses the first three to address, and plans to answer the scriptural objection most carefully, perhaps by showing that the proposal concerns order and unity in public worship (1 Corinthians 14:40) rather than judging the heart, and by offering support for those who cannot afford the clothing.
 
+![Bars showing how strong four objections are for this audience. God looks on the heart: 9 out of 10. Some cannot afford new clothes: 8. It may feel controlling: 5. Other churches don't have one: 1.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/answer-the-tall-ones.svg "“Other churches don't have one” may be left alone. The other three may not. (Illustrative example.)")
+
 ### Common mistakes
 - Including no counter-arguments at all.
 - Answering only weak objections.
@@ -538,7 +741,19 @@ The writer chooses the first three to address, and plans to answer the scriptura
 - Refusing to let a strong objection change your position.
 
 ### Try it
-For an argument you are working on, list at least five objections using the target table (grounds, warrant, backing, alternatives, consequences, values). Rate each as strong, moderate or weak. Write the strongest two in fair, neutral language.
+**1. Spot it.** You want the church to buy a bus. Which objection should you answer first? (a) "I don't like the colour." (b) "The last bus stood for two years without tyres." (c) "Paul walked."
+
+**2. Fix it.** "Some people who hate progress say that we can't afford it." State the objection so that they would nod.
+
+**3. Write it.** Write 80 words against your own position. Do it properly, as though you were paid.
+
+:::answers Try first, then open the answers
+1. (b). It is the one that everybody is thinking of, and it is true. (c) is charming, and may be answered with a smile. If you answer only (a) and (c), people will remember (b) all the way home.
+2. One good answer: "The treasurer reminds us that we ended last year ₦240,000 short, and that a bus eats money even when it is standing still." (Illustrative example.) He may now listen to what you have to say about it.
+3. If it frightened you a little, it was done well. Keep it beside you. Your final version should be able to look it in the face.
+:::
+
+**For your project:** Make your objection list: five, each with its target and its strength. Choose the three that would cost you most.
 
 ### Key takeaways
 - Counter-arguments build credibility, persuade the undecided and test your own position.
@@ -596,6 +811,8 @@ Reframing must be honest. Changing the subject is not reframing; it is evasion.
 
 "Some members fear that a dress code will drive young people away, and that fear deserves to be taken seriously: young people are quick to feel controlled, and the youth leader tells us that two members have already said they would leave. (Concede.) But the proposal is not a list of rules for the youth fellowship; it covers only the choir when it ministers in the main service, and the choir members themselves proposed it at their last meeting. (Refute a misunderstanding.) Even if one or two members are unhappy, a simple, shared standard will help the choir minister with unity and without distraction, which is what the whole congregation has asked for. (Outweigh.) And the question is not really whether young people will be controlled, but whether those who choose to minister publicly are willing to serve together in an orderly way. (Reframe.)"
 
+![The dress-code paragraph with four parts marked. Two members have already said that they would leave: 1 concede. It covers only the choir, and the choir proposed it: 2 refute. A simple, shared standard will help the choir minister with unity: 3 outweigh. Whether those who choose to minister are willing to serve together: 4 reframe.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/one-paragraph-four-answers.svg "It begins by agreeing. That is why the rest is heard. (Illustrative example.)")
+
 ### Tone in answering objections
 Answer with "meekness and fear" (1 Peter 3:15). Avoid sarcasm, exaggeration and contempt. Use phrases that respect the other view:
 
@@ -611,7 +828,19 @@ Answer with "meekness and fear" (1 Peter 3:15). Avoid sarcasm, exaggeration and 
 - Answering objections in a mocking or angry tone.
 
 ### Try it
-Take the two strongest objections you listed in the previous lesson. For each, decide which strategy or combination fits best. Write one rebuttal paragraph of 120–180 words for each, labelling the moves (concede, refute, outweigh, reframe) in brackets as in the worked example.
+**1. Spot it.** Which strategy is each? (a) "You're right: it will be noisy for a month." (b) "It is not two million; here is the invoice." (c) "It is not a question of drums *or* reverence."
+
+**2. Fix it.** Objection: "The class will take our teachers away from their families on Thursdays." Answer it with a concession and one other strategy.
+
+**3. Write it.** Write a full rebuttal paragraph on your strongest objection. Label the strategies in brackets, and then take the labels out.
+
+:::answers Try first, then open the answers
+1. (a) concede, (b) refute, (c) reframe. If the speaker of (a) went on to say, "but the road will last for twenty years", he would be outweighing.
+2. One good answer: "It will, and we should not pretend that it won't. So no one will teach more than one Thursday in three, and there are five of them to share it." (Illustrative example.) The concession is real, and the plan has been improved by the objection.
+3. Read it without the labels. If it still sounds like four steps, smooth the joints. If it sounds like a person who has listened, stop there.
+:::
+
+**For your project:** Decide on a strategy for each of your three strongest objections. If you have conceded nothing, look again.
 
 ### Key takeaways
 - The four main strategies are concede, refute, outweigh and reframe.
@@ -688,6 +917,8 @@ After answering objections, return to your own case. Do not end an argument on a
 
 The content is similar; the order is chosen for the audience.
 
+![Two rows of blocks. For a neutral audience: claim, safety, running cost, reliability, objections, vote. For an opposed audience: the cost objection comes first, then cost compared, safety, reliability, theft, vote.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/first-or-last.svg "The same five blocks. Only the audience has changed. (Illustrative example.)")
+
 ### Midpoint review: share your work so far
 You are halfway to your final project, "One issue, three arguments". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main claim in one sentence, and your strongest section so far (200–400 words). Take out names and private details first.
 
@@ -707,7 +938,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Overusing a single template phrase.
 
 ### Try it
-Plan an argument for a specific audience you know. Decide whether it is sympathetic, neutral or opposed, and choose early, integrated or late placement for the main objection. Write an outline showing where each objection goes, and draft the paragraph that answers the most important one, using at least two of the phrases above.
+**1. Spot it.** Everyone at the meeting has already whispered "too expensive". Where should you deal with cost: first, last, or not at all?
+
+**2. Fix it.** "It costs too much. Many experts agree that solar lights fail." In a speech in favour of solar lights, whose voice is this? Put in the signposts.
+
+**3. Write it.** Take your draft and move your main objection to a different place. Read both versions aloud. Which would you rather have listened to?
+
+:::answers Try first, then open the answers
+1. First. Until it has been answered they will hear nothing else. If nobody has thought of it, though, there is no need to begin by teaching it to them.
+2. One good answer: "Some of us will say that it costs too much, and that they have seen solar lights fail. So have I. The ones that failed had no..." Now the listener can tell which voice is yours.
+3. There is a correct place only for a particular audience. If you could not choose, picture one person in the front row, and decide for her.
+:::
+
+**For your project:** Fix the order of your direct argument. End on your own ground, and not on theirs.
 
 ### Key takeaways
 - Place objections early, integrated or late according to the audience.
@@ -717,12 +960,54 @@ Plan an argument for a specific audience you know. Decide whether it is sympathe
 - End on your strongest ground, not on an objection.
 
 ### Quiz
-? x
-* a
-- b
-- c
-- d
-> e
+? Your proposal has one serious weakness, and everybody knows it. Where should it appear?
+- In a footnote
+- Nowhere; someone else may forget it
+- In the last sentence, as a surprise
+* In your argument, stated fairly and answered
+> An argument that ignores what all are thinking looks evasive.
+? "Some lazy people say that we can't afford it." How should this objection be put?
+- "Lazy people say that we can't afford it."
+* "The treasurer points out that we were short last year."
+- "It is sometimes said, wrongly, that we can't afford it."
+- "Nobody serious says that we can't afford it."
+> Put it as its holder would, with his reason.
+? "It is true that the levy will be hard on pensioners. So we suggest that they pay nothing." What has the writer done?
+* Conceded, and improved the plan
+- Refuted the objection
+- Changed the subject
+- Surrendered
+> A true objection can make the proposal better.
+? "You can't trust his figures: he is from the other ward." What is this?
+- An outweighing
+- A reframing of the question
+* An attack on the man
+- A refutation
+> Check the figures; the ward has nothing to do with them.
+? "Either we feed people or we preach to them." Which strategy fits best?
+- Concede: we must choose one
+- Outweigh: preaching costs less than food
+* Reframe: show that it is a false choice
+- Refute: nobody in this town is hungry
+> The early church did both; the question is how to balance them.
+? "Is it right to cut trees? Well, what about our school fees?" Is this reframing?
+* No: it runs away from the question
+- No: a question cannot be answered by another question
+- Yes, because it looks at the matter in a new way
+- Yes, because fees matter more than trees
+> Reframing shows the same matter more truly; evasion changes it.
+? The audience has already made up its mind that your plan is too dear. Where will you deal with cost?
+- At the end, if there is time
+* At the start
+- In a paper handed out after the meeting
+- Only if somebody brings it up
+> They will hear nothing else until it has been answered.
+? What should the last paragraph of an argument stand on?
+- An apology for its length
+- A new reason that was kept back
+- The strongest objection
+* Your own best ground, or the action that you want
+> Do not end in the other side's territory.
 
 # Rogerian argument | Carl Rogers and the Rogerian approach, its structure, and common ground and invitation.
 ## Carl Rogers and the Rogerian approach | James 1:19; Proverbs 15:1
@@ -776,6 +1061,8 @@ Many Christian writers find Rogerian principles close to Scripture's teaching on
 
 The second opening is far more likely to keep landlords reading.
 
+![Bars showing the number of words before each opening disagrees. Adversarial: 9 words, and then greedy. Rogerian: 53 words of understanding before our concern is.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/how-soon-is-the-blow.svg "The second opening also says no. It says it to somebody who is still reading. (Illustrative example.)")
+
 ### Common mistakes
 - Treating Rogerian argument as surrender or compromise on everything.
 - Stating the other view in a way its holders would not recognise.
@@ -784,7 +1071,19 @@ The second opening is far more likely to keep landlords reading.
 - Forgetting that the aim is a real solution, not only politeness.
 
 ### Try it
-Choose a dispute where you hold a firm view. Write a 150-word paragraph stating the opposing view so fairly that someone who holds it would say, "Yes, that is what I think, and why." Ask someone on the other side to read it if you can.
+**1. Spot it.** Which of these is a Rogerian sentence, and which only looks like one? (a) "I hear what you're saying, but." (b) "If I have understood you, you are afraid that the shop will close before the road is finished. Is that right?"
+
+**2. Fix it.** "The landlords are greedy." Say what a landlord would recognise as true about himself.
+
+**3. Write it.** With a friend, try Rogers's experiment on a small disagreement. Neither may answer until the other says, "Yes, that's what I mean." Write down what happened.
+
+:::answers Try first, then open the answers
+1. (b). It gives back the fear, and asks to be corrected. (a) uses the words as a man uses a door handle: on his way through.
+2. One good answer: "Cement has doubled in two years, and three of you have told us that the roof cannot wait." (Illustrative example.) It would be harder to write if you had not first gone and asked.
+3. Most people report two things. It is very slow. And about half of the disagreement disappears before anybody has argued.
+:::
+
+**For your project:** Write to, or sit down with, somebody who holds the other view. Ask one question, and write down the answer in their words.
 
 ### Key takeaways
 - Carl Rogers stressed understanding the other person's view before evaluating it.
@@ -808,6 +1107,8 @@ Writing textbooks present Rogerian argument in slightly different ways, but most
 | 5. Common ground and proposal | Show how your position serves concerns both sides share, and propose a solution that meets both | 250–300 words |
 
 Notice that your own position comes only after the reader has seen you understand theirs.
+
+![A bar of 1,200 words divided into the five parts. Introduction 130. Their position 280. Where they are right 180. A line: here your own view begins. Your position 330. Common ground and proposal 280.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/when-your-view-arrives.svg "More than a third of the letter is theirs before you speak.")
 
 ### Part 1: a neutral introduction
 Describe the issue in terms both sides would accept. Avoid loaded words.
@@ -845,6 +1146,44 @@ This is the heart of the argument. Identify shared goals (safety, fairness, the 
 
 Each side can find its concerns honoured in the proposal.
 
+### A finished Rogerian letter, taken apart
+You have read the opening of the tenants' letter. Here is the whole of it. (Illustrative example: the estate, the people and the figures are invented.)
+
+> *To the Landlords' Association, Gbagi Estate*
+>
+> Dear friends,
+>
+> On Sunday we shall all sit in the same hall to talk about the rents. We would like to write to you first.
+>
+> You have proposed a rise of 30 per cent. We have tried to understand why. Mr Oyewole showed us his receipts. The iron sheets that cost him ₦4,200 two years ago cost ₦9,000 in January. Mrs Bassey has a wall that will not last another rainy season, and she has not raised her rent since 2022. Four of you told us that you lie awake over it.
+>
+> You are right that these houses must be kept up. Some of us have sat under the leaks. You are right, too, that rents which stand still while prices double are not fair to anybody, and that several of us have paid late and have not said why. We are sorry for that.
+>
+> What troubles us is the speed. We asked every household. For 61 of the 90, a rise of 30 per cent in March would come before any rise in pay. Eleven families told us that they would have to leave. Six of these have children in their last year at the school on the corner. An empty house does not leak any less, and it pays for no iron sheets.
+>
+> None of us wants to see the estate fall down, and none of us wants to see it empty. So we would like to suggest this:
+>
+> 1. a rise of 12 per cent in March, and another of 15 per cent the March after;\
+> 2. from each house, a tenth of the rise put into a repair fund, with two of you and two of us to look after it;\
+> 3. Mrs Bassey's wall first.
+>
+> If this will not do, tell us which part of it will not do, and we shall try again. We will bring the tea.
+>
+> *Sade Akande, for the Tenants' Group*
+
+**How it works, part by part:**
+
+1. **"We shall all sit in the same hall."** They will go on being neighbours after Sunday.
+2. **The other side comes first, with names and receipts.** The writer went and asked.
+3. **"You are right... You are right, too..."** It gives way on two real points, and apologises for a third.
+4. **There is no *but*.** "What troubles us is the speed." The disagreement is as narrow as it can honestly be made.
+5. **It still has teeth.** Sixty-one of ninety, eleven families, six children. Gentle does not mean vague.
+6. **"An empty house does not leak any less."** Their own interest is shown to them, without a threat.
+7. **The proposal is made of both sides' worries.** The repair fund is the landlords' answer as much as the tenants'.
+8. **It invites a correction.** The door is open, and there is tea.
+
+Compare it with the adversarial version: "greedy and unjustified". The figures would have been the same. Nobody would have read as far as the wall.
+
 ### Writing style for Rogerian argument
 - Use "we" and "both" where honest: "We all want...".
 - Avoid absolute words: "always", "never", "obviously", "ridiculous".
@@ -859,7 +1198,19 @@ Each side can find its concerns honoured in the proposal.
 - Dropping evidence because the tone is gentle.
 
 ### Try it
-Choose a real disagreement where cooperation is needed. Write a five-part Rogerian outline with two or three sentences for each part. Then draft Part 5 in full (about 250 words), including a specific proposal.
+**1. Spot it.** In a Rogerian letter of 1,200 words about church music, the writer's own view is in the first sentence. What will the reader do with the other 1,199?
+
+**2. Fix it.** "I understand that the older members like old songs, but we must move with the times." Rewrite the first half so that an older member would keep the letter.
+
+**3. Write it.** Write part 3 of your Rogerian argument: "Where they are right". Aim for 150 words. Do not use the word *but*.
+
+:::answers Try first, then open the answers
+1. Look for the mistakes in it. He knows where it is going, and everything kind that follows will look like wrapping paper.
+2. One good answer: "When Mama Folake sings the old hymns, she is singing what she sang when her husband was in hospital, and I would not take one verse of it away from her." (Illustrative example.) *Like* has gone. It was never a matter of liking.
+3. Leaving out *but* is hard, and it shows you how often you were about to take it all back.
+:::
+
+**For your project:** Write parts 1 to 3 of your Rogerian argument, and show them to somebody on the other side before you write part 4.
 
 ### Key takeaways
 - The five parts are introduction, the other side's position, where they are right, your position, and common ground with a proposal.
@@ -923,6 +1274,8 @@ Scripture holds together a readiness for peace and a refusal to call evil good (
 
 Both positions have changed, but both sets of interests are largely met.
 
+![A line drawn like the surface of water. Above it, two boxes: Ban phones completely, and Let us keep them. Below the line, on the parents' side: attention, no harmful content. On the students' side: research, being trusted. In the middle, shared by both: safe on the way home, and learning.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/under-the-phone-quarrel.svg "Above the line there is no room to move. Below it there is plenty. (Illustrative example.)")
+
 ### Common mistakes
 - Looking only for shared positions instead of shared values and interests.
 - Inventing common ground that does not exist.
@@ -931,7 +1284,19 @@ Both positions have changed, but both sets of interests are largely met.
 - Forgetting to name the common ground explicitly for readers.
 
 ### Try it
-Choose a dispute in your community or church. List each side's position, then the interests and values beneath it. Identify at least two genuine points of common ground and write a paragraph naming them and proposing one step forward.
+**1. Spot it.** Positions or interests? (a) "Close the road." (b) "I want my children to cross it alive." (c) "No bumps!" (d) "My lorry's springs cost me ₦180,000."
+
+**2. Fix it.** "We both want what is best for the community, so you should agree with me." What is wrong with this common ground?
+
+**3. Write it.** Choose a quarrel in which you are not involved. Write each side's position in six words, and then three interests under each. Underline any that are the same.
+
+:::answers Try first, then open the answers
+1. (a) and (c) are positions, (b) and (d) are interests. The positions cannot both win. The interests can: two low, wide bumps by the school gate, and none anywhere else.
+2. It is so wide that nobody is standing on it, and it is being used as a rope. Real common ground is narrow and particular: "We both have children at that school."
+3. There is nearly always one. If you really found none, say so. It may be a case in which someone must simply be protected from someone else.
+:::
+
+**For your project:** Write part 5 of your Rogerian argument. Your proposal should contain at least one thing that they thought of.
 
 ### Key takeaways
 - Common ground can exist at the level of facts, values, goals, identity or problems.
@@ -941,12 +1306,54 @@ Choose a dispute in your community or church. List each side's position, then th
 - Speak the truth in love: seek peace without calling evil good.
 
 ### Quiz
-? x
-* a
-- b
-- c
-- d
-> e
+? What did Carl Rogers suggest that each person do before replying?
+- Count slowly to ten
+- Write down the other's mistakes
+* Say back what the other meant, until he agrees
+- Ask a third person to decide who is right
+> Understanding first; judgement can wait.
+? When is Rogerian argument a poor choice?
+- When the reader's living is at stake
+- When the reader is a relative
+- When both sides will have to live together afterwards
+* When someone must be protected from a clear wrong
+> It is not a compromise with evil; some things must be named and opposed.
+? In a Rogerian letter, when does your own view appear?
+- In a separate letter, a week later
+* After their view, and after where they are right
+- In the first line, for honesty
+- Never
+> They must first see that you have understood.
+? "I fully understand your feelings. However, you are being ridiculous." What is this?
+* A sympathetic opening used as a trick
+- Invitational rhetoric at its most direct
+- A fair summary followed by a concession
+- Rogerian argument, in two sentences
+> The second sentence shows that the first was not true.
+? In the tenants' letter, what does "What troubles us is the speed" achieve?
+* It makes the disagreement as small as it honestly is
+- It gives the tenants more time to pay
+- It hides the fact that they disagree at all
+- It accuses the landlords of being in a hurry
+> They have agreed that the houses need money; they differ about how fast.
+? "Ban phones!" "Let us keep them!" Where should you look for a solution?
+- In a vote, so that one side has clearly won
+- Half way between: phones on alternate days
+- In the rules of another school
+* Under the demands, at what each side needs
+> Fisher and Ury call these interests, as distinct from positions.
+? "We all love this community, so you must agree with me." Why is this poor common ground?
+- Because it mentions love in an argument
+- Because it should have been said at the end
+* Because it is vague, and used as pressure
+- Because some people do not love the community
+> Real common ground is particular and is not a trap.
+? A strong company is mistreating a poor family, and suggests that they "find common ground". What should you notice?
+- That the company is being generous
+* That justice may have to come first
+- That the family should be grateful for the offer
+- That common ground is always the best place to begin
+> Power matters; the weak must not be talked out of what is right.
 
 # Choosing and combining models | Matching model to audience, combining models in long arguments, and arguing with integrity.
 ## Choosing the right model for your audience | 1 Corinthians 9:19–22; Proverbs 25:11
@@ -971,6 +1378,8 @@ Before choosing a model, ask:
 | Mixed | Combined approach (next lesson) | Different readers need different moves |
 
 These are starting points, not rules.
+
+![A line running from sympathetic to opposed. Along it stand four marks. Sympathetic: say it, and call them to act. Neutral: the full case, objections late. Sceptical: their doubts first, then the case. Opposed: their side first, then yours. A shaded wedge under the line grows wider to the right, showing how much is said about them before you state your view.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/from-friend-to-foe.svg "The further they are from you, the longer you must walk before you speak.")
 
 ### Matching model to setting
 - **Formal debate** expects direct clash; Rogerian openings may seem weak, though respect remains essential. (The course Debate Writing: Cases, Rebuttals and Parliamentary Formats covers this setting.)
@@ -1011,7 +1420,19 @@ A forceful adversarial letter, however logical, would probably fail with this au
 - Forgetting the continuing relationship.
 
 ### Try it
-Choose one claim you care about. Describe three different audiences for it (for example, sympathetic friends, a neutral public, and an opposed group). For each, choose a model and a kind of backing, and write the first two sentences you would use.
+**1. Spot it.** Which approach for each? (a) A debate final. (b) Your brother, who has stopped speaking to your father. (c) A committee that has never thought about the matter.
+
+**2. Fix it.** You have written a fine Toulmin case for women on the council. The council is nine men who feel accused. What will you change first?
+
+**3. Write it.** Describe the audience for each of your two capstone arguments in 40 words: where they stand, what they trust, and what they are afraid of.
+
+:::answers Try first, then open the answers
+1. (a) a direct case, with clash. (b) Rogerian, or only listening. (c) a full Toulmin case, with the main objection late.
+2. The order, before the evidence. Begin with what these men have built, and with what they fear will be lost. Bring in the case when they know that you have seen it. The case itself need not be made any weaker.
+3. The third thing is the most useful, and nobody will tell you unless you ask kindly.
+:::
+
+**For your project:** Check that your two versions would each annoy the other audience a little. If they are the same letter with different greetings, one of them is not finished.
 
 ### Key takeaways
 - Map your audience by stance, investment, trust, relationship and setting.
@@ -1072,6 +1493,8 @@ Moving between modes needs clear signposting:
 5. **Common ground (Rogerian)**: All want a safe, prosperous community and wise use of public funds.
 6. **Proposal and close**: Tar the first five kilometres this year, with speed control near the school; the association will contribute labour and monitor the work.
 
+![The outline of the road argument as a stack of six blocks in three colours. Opening: classical and Rogerian. Background: classical. Case, three reasons: Toulmin. Objections, cost and speed: answered. Common ground: Rogerian. Proposal, the first five kilometres: classical.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/one-road-three-models.svg "Nobody will notice the joints, if the road is still the subject of every part. (Illustrative example.)")
+
 ### Keeping coherence
 A combined argument must still read as one piece with one main claim. Check that:
 
@@ -1088,7 +1511,19 @@ A combined argument must still read as one piece with one main claim. Check that
 - Using every model in every piece whether needed or not.
 
 ### Try it
-Plan a long argument (1,500 words or more) for a mixed audience on a real issue. Write a combined outline like the worked example, showing which model each section draws on, and draft the transitions between sections.
+**1. Spot it.** In the outline for the road, the association thanks the council for past projects. Is this flattery?
+
+**2. Fix it.** "In conclusion, tar the road. Also, some residents are worried about speeding." What has gone wrong with the ending?
+
+**3. Write it.** Take your direct argument. Add one Rogerian paragraph where it will do most good, and mark the place. Did anything have to be cut to make room?
+
+:::answers Try first, then open the answers
+1. Not if it is true and particular. "Thank you for the culvert at Iyana, which held last August" is a fact. "Thank you for your visionary leadership" is not.
+2. The objection has been left lying on the doorstep. Answer it earlier, with the speed bumps, and let the last words be the first five kilometres.
+3. If you had to cut a reason, it was probably the third of its kind. A long argument is improved more often by one fair paragraph than by one more proof.
+:::
+
+**For your project:** Read both of your versions aloud. Does each have one main claim that a listener could repeat?
 
 ### Key takeaways
 - Long arguments often combine classical arrangement, Toulmin reasoning, counter-argument and Rogerian moves.
@@ -1146,7 +1581,19 @@ The second conclusion makes the same claim and shows the same confidence. It als
 - Mistaking gentleness for lack of conviction, or conviction for harshness.
 
 ### Try it
-Take the conclusion of an argument you have written. Rewrite it so that it keeps your claim and confidence but also honours those who disagree, names something they contributed or a value you share, and opens a next step.
+**1. Spot it.** Which sentence leaves the door open? (a) "I hope you now see how wrong you were." (b) "Your question about the drains has changed the plan; look at page 3."
+
+**2. Fix it.** "Their fears are baseless and their figures are confused." Keep your confidence, and give them back their dignity.
+
+**3. Write it.** Write a note to someone who once lost an argument to you. Thank them for one thing that they were right about.
+
+:::answers Try first, then open the answers
+1. (b). It is also the better boast: the plan is stronger, and he can see his own mark on it.
+2. One good answer: "I have checked the figures again, and I still believe that we can afford it. The question about theft was a good one. We have now moved the panels to the hall roof." (Illustrative example.)
+3. If you cannot think of one thing, ask them. If the note is hard to post, it is probably overdue.
+:::
+
+**For your project:** Write your reflection. Say honestly which part of your position moved.
 
 ### Remember it
 ![Memory chart in rows and columns: Three models, three readers. Columns: Toulmin, Classical, Rogerian. Best for, Testers, Undecided, Opponents; Starts with, A claim, The case, Their view; Main tool, The warrant, Proof, rebuttal, Common ground; Aim, Sound, Persuasive, Trusted.](/courses/building-arguments-toulmin-rogerian-and-counter-argument/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1159,12 +1606,54 @@ Take the conclusion of an argument you have written. Rewrite it so that it keeps
 - End arguments with something others can build on.
 
 ### Quiz
-? x
-* a
-- b
-- c
-- d
-> e
+? The elders are opposed, and love the old ways deeply. A youth leader must write to them. How should he begin?
+- With a reminder that the church is losing its youth
+- With Psalm 150, printed in full
+* With what the elders have guarded, and why it matters
+- With a survey of what young people prefer
+> They are opposed and invested: honour, and understand, before you ask.
+? Your readers already agree with you. What do they need most?
+- A Rogerian introduction
+- Six kinds of evidence
+- A long account of the other side's view
+* Something to do
+> They want confirmation and a call to act, and not to be persuaded from the start.
+? Which claim about saving suits a cooperative's annual meeting best?
+* "Look at what these twelve members saved last year."
+- "Economists have developed several models of saving."
+- "Saving is discussed in the third chapter of the textbook."
+- "Saving was practised in ancient Egypt."
+> Its own records are the backing that this audience trusts.
+? A report will be read by supporters, neutral officials and opponents. What must stay the same for all of them?
+- The reasons why it was written
+* What it says
+- The amount of evidence that they are shown
+- The length of each section
+> Do not tell different readers contradictory things.
+? "Several serious objections deserve an answer." What is this sentence doing in a long argument?
+- Introducing the main claim for the first time
+* Telling the reader where he is
+- Weakening the case that has gone before
+- Apologising for the length of the report
+> Clear signposts let you move from one kind of argument to another.
+? A combined argument honours its opponents for five pages and proves its case in half a page. What is the fault?
+* The case has been buried
+- It is too respectful
+- Opponents should never be mentioned
+- The proof ought to have come after the proposal
+> Acknowledgement should make room for the case, and not take its place.
+? You find that an objection is right, and that it defeats your main claim. What should you do?
+- State it badly, so that it can be answered
+- Leave the objection out
+- Finish the essay, and think about it afterwards
+* Change your claim
+> Argument is a search for the truth, and you have just found some.
+? What does "winning people, and not only points" ask of you?
+- To let the other person have the last word
+- To avoid subjects that cause disagreement
+* To leave the other person able to work with you
+- To agree with everyone in the end
+> "The servant of the Lord must not strive; but be gentle unto all men" (2 Timothy 2:24).
 
 @assignment Capstone project: one issue, three arguments
 Show that you can build, test and adapt arguments for different readers. Choose one real, contested question in your church, school, workplace, community or state on which you hold a considered view (for example, whether a church should hold services in more than one language, whether a market should be relocated, or whether a school should allow phones). Submit everything as one document.
@@ -1184,96 +1673,78 @@ All work must be your own; do not use AI tools to write the arguments or the ref
 "Those who want our Sunday service to remain in Yoruba are not resisting change for its own sake. Many of them came to Christ in this very building, in their own language, and they pray, weep and sing best in it. When they hear that English might become the main language, they hear that the church they built may no longer be fully theirs. That fear deserves respect. I share their love for the heart language of worship. I also see, every Sunday, young people and newcomers from other states who sit at the back and follow only half of what is said. We all want every member to worship with understanding (1 Corinthians 14:15). Could we try, for six months, alternating the main language each week, with excellent interpretation both ways and Yoruba hymns in every service?" (Illustrative example.)
 
 @final
-? Stephen Toulmin's model was designed mainly for:
-* Practical arguments that are probable rather than certain
-- Formal mathematical proofs
-- Poetry analysis
-- Statutory drafting
-> Toulmin studied everyday reasoning.
-? In the Toulmin model, the warrant is:
-- The evidence
-- The exception to the claim
-* The general principle that links the grounds to the claim
-- The strength of the claim
-> Warrants license the step from grounds to claim.
-? Backing supports the:
-- Qualifier
-* Warrant
-- Rebuttal only
-- Title
-> Backing answers why the warrant should be accepted.
-? A Toulmin rebuttal is:
-- An insult against the opponent
-- Another word for evidence
-- The conclusion of the argument
-* A statement of conditions under which the claim would not hold
-> It names exceptions.
-? Two people who agree on all the facts but reach opposite conclusions most likely disagree about:
-- The grounds
-- The spelling
-* The warrant
-- The qualifier only
-> Different principles lead to different conclusions.
-? "Are the cases similar in the ways that matter?" tests a warrant from:
-* Analogy
-- Sign
-- Authority
-- Generalisation
-> Relevant similarity is the key question.
-? When supplying an unstated warrant in someone else's argument, you should choose:
-- The weakest version
-- Your own preferred principle
-- Any version that is easy to defeat
-* The most reasonable version the writer would accept
-> Charity avoids the straw man.
-? Answering the strongest objections rather than the weakest:
-- Makes an argument look weaker
-* Builds credibility with undecided and opposed readers
-- Is unnecessary
-- Always requires conceding the claim
-> Readers notice what you avoid.
-? "The cost is real, but the benefits are greater" is an example of:
-* Outweighing
-- Refuting
-- Reframing
-- Conceding only
-> It admits the cost and shows a greater gain.
-? Showing that an either-or question is a false choice is:
-- Conceding
-- Generalising
-* Reframing
-- Ad hominem
-> Reframing clarifies a badly posed question.
-? Early placement of counter-argument suits an audience that is:
-- Already convinced
-* Strongly opposed and unwilling to listen until heard
-- Neutral and uninterested
-- A debate adjudicator only
-> Opposed readers need their concern addressed first.
-? Rogerian argument was adapted from the ideas of:
-- Stephen Toulmin
-- Aristotle
-- Gerald Graff
-* Carl Rogers
-> Rogers was a psychologist who stressed understanding.
-? In a Rogerian argument, the writer's own position comes:
-- First
-- Not at all
-* After the other side's view and its valid contexts have been stated
-- Only in the title
-> Understanding precedes advocacy.
-? Fisher and Ury's distinction between positions and interests helps writers:
-* Find common ground beneath opposing demands
-- Avoid stating a claim
-- Write formal syllogisms
-- Choose a citation style
-> Interests can often both be met.
-? Which statement best fits this course's view of arguing with integrity?
-- Win every point by any means available
-- Avoid all disagreement to keep peace
-- Never change your mind
-* Seek truth and right action, persuading honestly and leaving others' dignity intact
-> Integrity aims to win people, not only points.
+? "It is red in the evening, so tomorrow will be fair." What is the warrant?
+- People have always looked at the sky
+- Tomorrow will be fair
+* A red evening sky is a sign of fair weather
+- The sky is red
+> It is the general rule that joins the sign to the claim.
+? Which part answers the question, "Why should I accept that general rule?"
+- The qualifier
+* The backing
+- The rebuttal
+- The claim
+> Backing holds up the warrant: research, law, Scripture, long experience.
+? A writer says "all", "must" and "never", and has three examples. What would you change first?
+- The order of the sentences
+- The title of the piece
+- The examples
+* The strength of the claim
+> Three examples cannot carry "all".
+? Which reply shows that you have mapped the other person's argument?
+* "I accept your figures. I doubt that a ban is the only answer."
+- "You would not say that if you lived where I live."
+- "That is nonsense from beginning to end."
+- "I disagree with everything that you have said."
+> It separates the grounds from the warrant, and answers one of them.
+? "Everybody on our street wants the wall." You asked the three houses beside yours. What kind of warrant is failing?
+- An argument from authority
+- A principle that nobody shares
+* A generalisation from too few
+- A sign that points both ways
+> Is the sample large enough, and fair?
+? A friend reads your draft and says, "But what about the tenants?" You had not thought of them. What has he given you?
+* The objection that you most needed
+- A proof that he has not read it carefully
+- A reason to give up
+- A distraction
+> Critical friends find what the opponent would have found.
+? "Yes, it costs ₦600,000. The last flood cost us five times that." Which strategy is this?
+- Refute
+* Outweigh
+- Concede, and nothing more
+- Reframe
+> The cost is admitted, and set against something greater.
+? Which opening would keep an angry landlord reading?
+- "We reject your proposal completely."
+- "Let us first look at what the law says about rents."
+- "With all due respect, you are mistaken."
+* "Three of you showed us what the roof will cost."
+> His own trouble is in the first line.
+? Your reader will not grant that the other side has any point. You are writing in a Rogerian way. What must part 3 contain?
+- Your strongest evidence
+* A real case in which their view is right
+- A polite sentence that commits you to nothing
+- An apology for disagreeing with them
+> If you can find no such case, another model may suit you better.
+? Mothers want a crossing. Drivers want no delay. What is the best next question?
+- "Could the children learn to run faster?"
+- "Who has lived here for longer?"
+* "At what times do the children cross?"
+- "Which of the two groups is larger?"
+> It looks beneath the demands for something that can meet both.
+? A paper answers eleven objections, and gives two reasons for its own plan. What does the reader remember?
+- The author's courtesy
+- The number of pages
+- The two reasons
+* The objections
+> Keep counter-argument in proportion; do not let it swamp your case.
+? "And to him they agreed" (Acts 5:40). Then the apostles were beaten. What may a writer learn from this?
+* That a good argument may win much, and not all
+- That arguments are useless
+- That Gamaliel should have shouted
+- That the council had not been listening
+> They lived. It is worth arguing well even when you cannot win everything.
 
 @reading
 - Stephen E. Toulmin, The Uses of Argument
