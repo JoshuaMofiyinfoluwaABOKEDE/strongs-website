@@ -4,8 +4,9 @@
 @level Intermediate
 @effort 3–4 hours a week
 @hours 32
+@standard 2
 @summary Tell true stories with the craft of fiction and the honesty of fact: memoir, personal essays, profiles, biography and place writing, built from memory and research, shaped with scene, detail, voice and reflection, and written with care for the real people in them.
-@about Some of the most powerful writing is true: a memoir of growing up in a mission house, an essay about a father's silence, a profile of a market woman who built a school, a portrait of a city in the rainy season. Creative nonfiction uses the tools of storytelling, such as scene, character, dialogue and structure, to tell true stories with depth and beauty. This course teaches the form and its ethics. You will learn what creative nonfiction is, the contract of truth it makes with readers, and how to mine memory, journals and research for material. You will learn the craft of memoir: choosing a focus, balancing the self who lived the story with the self who reflects on it, and structuring a life into a shaped narrative. You will practise scene, detail, voice and reflection, and the reporting skills that nonfiction needs. Later modules cover the personal essay, biography and profiles, and writing about place. The final module addresses writing about real people, writing about pain with care, and revising and publishing. The capstone is a finished memoir chapter or personal essay.
+@about Some of the most powerful writing is true: a memoir of growing up in a mission house, an essay about a father's silence, a profile of a market woman who built a school, a portrait of a city in the rainy season. Creative nonfiction uses the tools of storytelling, such as scene, character, dialogue and structure, to tell true stories with depth and beauty. This course teaches the form and its ethics. You will learn what creative nonfiction is, the contract of truth it makes with readers, and how to mine memory, journals and research for material. You will learn the craft of memoir: choosing a focus, balancing the self who lived the story with the self who reflects on it, and structuring a life into a shaped narrative. You will practise scene, detail, voice and reflection, and the reporting skills that nonfiction needs. Later modules cover the personal essay, biography and profiles, and writing about place. The final module addresses writing about real people, writing about pain with care, and revising and publishing. The capstone is a finished memoir chapter or personal essay. Every lesson has a chart, plan or marked-up text, and three exercises with answers you open after trying. You will study a complete chapter by Helen Keller beside a letter about the same day, and take a finished short memoir apart before you write your own.
 @audience Writers who want to tell true stories, people writing family histories or memoirs, ministers and missionaries recording their journeys, journalists moving into longer forms, and anyone who wants to write personal essays and profiles well.
 @prerequisites None: open to everyone. It builds on Storytelling and Testimony Writing and Narrative and Descriptive Writing, and leads to the Creative Nonfiction, Memoir, Biography and Essay department courses.
 @objectives
@@ -67,6 +68,8 @@ Creative nonfiction: "Every morning for forty years, my grandmother walked to It
 
 Both are true. The second uses scene, detail, character and image to make readers feel the life.
 
+![The grandmother passage with four parts marked. Every morning for forty years: 1 a habit, not a date. A basin of kola nuts on her head: 2 a picture. She said the nuts paid for school fees and the Bible paid for everything else: 3 her own voice. Its cover held together with a strip of the same scarf: 4 the scarf comes back.](/courses/creative-nonfiction-and-memoir/basin-and-bible.svg "Every number marks something a camera or a tape recorder could have caught. (Illustrative example.)")
+
 ### Who writes it
 Anyone with a true story and the willingness to learn the craft can write creative nonfiction: a retired teacher, a nurse, a farmer, a pastor, a student.
 
@@ -78,7 +81,19 @@ Anyone with a true story and the willingness to learn the craft can write creati
 - Ignoring the craft because "it really happened".
 
 ### Try it
-Write two versions (150 words each) of a true event from your life or family: a factual record and a creative nonfiction version using scene and detail. Then list which forms of creative nonfiction you are most drawn to and why.
+**1. Spot it.** Read these three openings. Which one is creative nonfiction, and what are the other two? (a) "The bridge at Lokoja was opened to traffic." (b) "My father drove us over the bridge at Lokoja with both hands on the wheel, and nobody was allowed to speak until we reached the other side." (c) "The bridge sighed as the dragon passed beneath it."
+
+**2. Fix it.** "Record: My uncle was a tailor in Kano. He worked hard. He was generous." Ask him three questions that would turn this record into a story. (You are writing questions, not answers: the answers must come from him.)
+
+**3. Write it.** Write four sentences about something a relative does every week. Use only what you have seen with your own eyes.
+
+:::answers Try first, then open the answers
+1. (b). It is true, and it is shaped: two hands on the wheel, and a rule about silence, let us feel how afraid he was. (a) is a news record. It is true, but nobody is in it. (c) is fiction.
+2. One good set: "What was the first thing you did when you opened the shop?" "Who could not pay you, and what did you do?" "What is the oldest thing in the shop?" Each one asks for an action or an object. "Were you generous?" would only have given you the word back.
+3. Read your four sentences again and underline every word that only *you* could have written, because you were there. If nothing is underlined, go and watch again this week.
+:::
+
+**For your project:** List three true stories you might tell. Beside each, write one thing you can still see when you think of it.
 
 ### Key takeaways
 - Creative nonfiction is true writing that uses literary techniques.
@@ -106,6 +121,8 @@ Creative nonfiction is not a transcript. Writers must select, shape and remember
 - **Exaggerating** to make the story more dramatic.
 
 Some writers and publishers differ on the edges of these rules. When in doubt, disclose: a short author's note explaining what has been changed keeps faith with readers.
+
+![A ruler running from top to bottom. At the top, allowed: choosing what to leave out. Below it, allowed if you say so: a changed name, dialogue rebuilt from memory, three years told in a page. Then a thick line. Below the line, never: an event that did not happen, words nobody said, two people made into one and passed off as real.](/courses/creative-nonfiction-and-memoir/how-far-can-you-go.svg "The further down you go, the more the reader needs to be told. Past the line, telling is not enough.")
 
 ### Memory and uncertainty
 Memory is imperfect. Two siblings may remember the same event differently. Honest writers acknowledge uncertainty:
@@ -146,7 +163,19 @@ Spiritual memoirs carry a special responsibility. Do not exaggerate answered pra
 - Hiding changes made to protect people.
 
 ### Try it
-Write a 300-word remembered scene that includes dialogue. Mark every place where your memory is uncertain, and add an honest signal of uncertainty. Then list three facts in the scene you could check, and how.
+**1. Spot it.** Three writers changed something. Which change breaks the contract? (a) Funmi changed her neighbour's name and said so in a note. (b) Bala moved his father's death from March to Christmas Day because it was more moving. (c) Ene left out a cousin who was in the room but said nothing.
+
+**2. Fix it.** "At exactly 6.42 a.m. on 9 June 1987, my grandfather said, 'Child, the river does not drink its own water, and neither should you.'" The writer was five. Make the sentence honest without losing the river.
+
+**3. Write it.** Write two sentences about a childhood memory you are not sure of. Let the reader see where you are sure and where you are not.
+
+:::answers Try first, then open the answers
+1. (b). A death on Christmas Day is a different event, and a reader who found out would feel cheated. (a) is a protection, and it is disclosed. (c) is selection: every true story leaves people out. If the cousin's silence mattered, though, she should be there.
+2. One good answer: "I was five or six. My grandfather said something about a river that does not drink its own water. My mother says he told all the children that, so perhaps I have her memory and not mine." The proverb is still there, and now we trust the person who carries it.
+3. Check for one honest signal: "I think", "my sister says", "I remember only". One is usually enough. Six in a paragraph will make the reader doubt everything.
+:::
+
+**For your project:** Begin a page headed "What I have changed". Write there every name, date or detail you alter. It will become your author's note.
 
 ### Key takeaways
 - Readers assume nonfiction is true; that assumption is a contract.
@@ -166,6 +195,8 @@ Write a 300-word remembered scene that includes dialogue. Mark every place where
 | Maps | Draw a map of a childhood home or neighbourhood and label memories |
 | Timelines | Mark key events, then look for clusters and turning points |
 | First lines | Begin with "I remember..." and write without stopping for ten minutes |
+
+![A simple floor plan of a childhood compound with five numbers. 1, the tap, where the quarrels were. 2, the kitchen, where the radio stood. 3, the parlour, for visitors only. 4, the back step, where grandmother told stories. 5, the locked room, which nobody explained.](/courses/creative-nonfiction-and-memoir/plan-of-a-childhood-home.svg "Draw the walls first. The stories come when you try to put the doors in. (Illustrative example.)")
 
 ### Journals and letters
 If you have kept journals, letters, diaries or old messages, they are treasures. They preserve details memory loses: exact words, dates, feelings at the time. Read them with care; they may surprise you about who you were.
@@ -205,7 +236,19 @@ Store notes, recordings and scanned documents in at least two places. Label ever
 - Treating journals and letters carelessly, especially those of others.
 
 ### Try it
-Make three memory lists of at least ten items each. Choose one object connected to your past and write 300 words from it. Then interview one family member or friend for 20 minutes about a shared memory and note at least three details you had forgotten.
+**1. Spot it.** Which question is most likely to bring back a scene? (a) "Was life hard in Maiduguri?" (b) "What did you cook on the day the power came back?" (c) "How would you summarise your childhood?"
+
+**2. Fix it.** "My notes: talked to Aunty, she remembered a lot, very interesting." In two years this will be useless. What should the note have said?
+
+**3. Write it.** Draw a plan of the first home you remember. Put a number on four places where something happened. Then write one sentence for each number.
+
+:::answers Try first, then open the answers
+1. (b). It asks about one day and one pot. (a) can be answered with "yes". (c) asks for a conclusion, and she has not told you the story yet.
+2. It needs who, when, where, and her exact words. One good answer: "Aunty Rifkatu, 14 Feb 2026, her kitchen in Bukuru. Recorded, 40 min. Said the lorry was 'green, with a door that was tied with rope'. Ask Uncle Dung about the driver." (Illustrative example.)
+3. Most people find that the fourth number surprises them. Begin with that one. The first three are probably the stories you have already told many times.
+:::
+
+**For your project:** Open a memory file with three headings: *I remember*, *Others remember*, *Papers and pictures*. Put one thing under each this week.
 
 ### Key takeaways
 - Unlock memory with lists, objects, senses, maps, timelines and free writing.
@@ -214,54 +257,54 @@ Make three memory lists of at least ten items each. Choose one object connected 
 - Research context and keep an organised memory file.
 
 ### Quiz
-? What is creative nonfiction?
-- Fiction based loosely on real events
-- Academic writing with footnotes
-* Factual writing that uses literary techniques such as scene, character and voice
-- News reporting only
-> Creative nonfiction tells true stories with the craft of storytelling.
-? How does memoir differ from a full autobiography?
-* Memoir focuses on a theme or period rather than a whole life from birth
-- Memoir is always fictional
-- Memoir is shorter than a tweet
-- Autobiography is never true
-> Memoir selects and focuses; autobiography usually covers a whole life.
-? Which practice breaks the contract of truth?
-- Changing names to protect people, with a note
-- Compressing three years into a sentence with a clear signal
-- Reflecting on what an event means
-* Inventing an event to make the story more dramatic
-> Invented events presented as fact deceive readers.
-? What is a composite character?
-- A character with many traits
-* Several real people combined into one figure
-- A fictional character in a novel
-- A character who appears in many chapters
-> Composites presented as single real people break the contract unless disclosed.
-? How should a writer handle uncertain memories?
-- Present them as certain
-* Acknowledge uncertainty honestly in the text
-- Leave them out entirely
-- Ask readers to guess
-> Honest signals of uncertainty build trust.
-? When is reconstructed dialogue acceptable?
-- Never
-- Whenever it improves the story
-- Only when recorded word for word
-* When it reflects the substance of what was said and how the person spoke
-> Honest reconstruction is widely accepted in memoir.
-? Which is a method for unlocking memory?
-* Drawing a map of a childhood home and labelling memories
-- Waiting for inspiration
-- Copying another writer's memoir
-- Avoiding photographs
-> Maps, lists, objects and senses help recover memories.
-? Why research the context of a personal story?
-- To replace personal memory entirely
-- To make the story longer
-* To add accuracy, depth and perspective
-- Because memoirs must be academic
-> Context places personal experience in its wider world.
+? A writer describes her grandmother's forty years in the market through one basin and one Bible. What has she added to the bare record?
+* Details that can be seen
+- A longer list of dates and achievements
+- Events that she had to imagine for herself
+- Her opinion of the way markets are run
+> Both versions are true; the second lets us see the life.
+? Which of these is a memoir and not a testimony, a report or a novel?
+- An invented tale about a boy who runs away from a boarding school in Jos
+- A newspaper account of a new hostel, with figures from the principal
+* A true story of one year at boarding school, and what it did to the writer
+- A two-minute account in church of an answered prayer
+> Memoir is true, belongs to the writer's own life, and has a focus.
+? "I remember it as a Sunday, though my mother says it was a Saturday." What does this sentence do for the reader?
+- It should be removed, since readers dislike uncertainty in a true story
+* It earns trust by showing the doubt
+- It proves that the mother is the more reliable of the two
+- It shows that the writer has not done enough research to publish
+> Honest signals of uncertainty strengthen a true story.
+? Bala joins two cousins into one character called Tunde and says nothing about it. What should he do?
+- Nothing: memoir writers do this all the time
+- Change the name again so that neither cousin can complain
+- Keep Tunde, but give him fewer lines of dialogue
+* Separate them, or tell the reader
+> A composite passed off as one real person breaks the contract.
+? Which change needs no disclosure at all?
+- Moving an argument from a car to a church
+* Leaving out a dull journey
+- Rebuilding a conversation from thirty years ago in quotation marks
+- Giving a real neighbour a different name and trade
+> Selection is part of all true storytelling; the others alter what the reader believes happened.
+? You want your grandfather to remember the day the family left the farm. Which question is best?
+* "What was on the lorry?"
+- "Was it a very sad day for everyone?"
+- "Would you agree that leaving was the right decision?"
+- "How has leaving the farm shaped your view of life?"
+> A question about objects brings back a scene; the others ask for conclusions.
+? A note in your memory file reads: "Uncle told me about the strike." What is the most serious thing missing?
+- His full name and all his titles
+- Your opinion on whether the strike was justified
+- A photograph of him, taken with his permission
+* When he said it, and his own words
+> Without a date and his words you cannot check or quote it later.
+? A writer cannot confirm the name of the ship on which her father sailed. What should she write?
+- A likely name, because a detail makes the scene vivid
+- The name of a famous ship of the period, so readers can picture it
+* That she could not find out its name
+- Nothing about the voyage, since one fact is missing
+> An honest gap can be as moving as a fact, and it keeps the contract.
 
 # The craft of memoir | Focus, the reflecting narrator and structure.
 ## Focus: memoir is not autobiography | Ecclesiastes 3:1-8; Psalm 90:12; Galatians 1:11-24
@@ -310,6 +353,8 @@ Focused plan: "The three years I spent as a young teacher in a village school in
 
 The focused plan gives a clear setting, period and question, and an arc of change.
 
+![A life drawn as a line from 1975 to 2025. The whole line is marked Draft plan, my life story, 50 years. A short band from 1998 to 2001 is marked Focused plan, the village school, 3 years. Below, the same 200-page book is divided: 4 pages for each year in the first plan, 66 pages for each year in the second.](/courses/creative-nonfiction-and-memoir/three-years-of-fifty.svg "Three years, and room to stay in them. (Illustrative example.)")
+
 ### Testing your focus
 Tell a friend in two sentences what your memoir is about. If they can repeat it back and ask a genuine question, your focus is clear. If they look confused, or if you need several minutes, keep narrowing.
 
@@ -321,7 +366,19 @@ Tell a friend in two sentences what your memoir is about. If they can repeat it 
 - Memoirs that are really sermons with personal illustrations.
 
 ### Try it
-Write three possible focus statements for memoirs you could write: one on a period, one on a relationship and one on a question. Choose the strongest and list ten scenes that would belong in it, and three interesting events you would leave out.
+**1. Spot it.** Which plan is a memoir? (a) "My life and ministry, 1961 to the present." (b) "The nine months I spent learning to walk again, and the ward sister who would not feel sorry for me." (c) "Lessons for young people."
+
+**2. Fix it.** "This memoir is about my childhood, my marriage, my calling, my travels and my views on education." Choose one, and write a focus statement with a period, a question and a change.
+
+**3. Write it.** Finish this sentence three different ways: "I used to think ______, until ______."
+
+:::answers Try first, then open the answers
+1. (b). It has edges: nine months, two people and one question. (a) is an autobiography. (c) is a book of advice, and the story would only be there to serve the lessons.
+2. One good answer: "This memoir follows my first year as a pastor's wife in Gboko, when I was twenty-three and could not cook for forty people, and asks why I was too proud to say so." (Illustrative example.) The other four subjects are not lost. They are other books.
+3. The best of the three is usually the one you would rather not show anybody yet. It has a real change in it. You need not publish it, but do not throw it away.
+:::
+
+**For your project:** Write your focus statement in 50 words or fewer. Read it to someone, and ask them to tell it back to you tomorrow.
 
 ### Key takeaways
 - Memoir focuses on a period, theme or relationship, not a whole life.
@@ -374,6 +431,53 @@ Reflection can come at different points: after a scene, as a short paragraph; wo
 ### The danger of hindsight
 The reflecting self knows how things turned out. Be careful not to let that knowledge flatten the experiencing self's uncertainty. Let readers feel what you did not yet know.
 
+### A whole chapter: the most important day
+Helen Keller lost her sight and hearing at nineteen months old, after an illness. She grew up in Alabama in the United States, with no language except the signs she made up. This is the whole of Chapter IV of *The Story of My Life*, published in 1903, when she was a student of twenty-two. (Project Gutenberg, eBook 2397. "Dumb" was then the ordinary word for a person who did not speak; we no longer use it.)
+
+> The most important day I remember in all my life is the one on which my teacher, Anne Mansfield Sullivan, came to me. I am filled with wonder when I consider the immeasurable contrasts between the two lives which it connects. It was the third of March, 1887, three months before I was seven years old.
+>
+> On the afternoon of that eventful day, I stood on the porch, dumb, expectant. I guessed vaguely from my mother's signs and from the hurrying to and fro in the house that something unusual was about to happen, so I went to the door and waited on the steps. The afternoon sun penetrated the mass of honeysuckle that covered the porch, and fell on my upturned face. My fingers lingered almost unconsciously on the familiar leaves and blossoms which had just come forth to greet the sweet southern spring. I did not know what the future held of marvel or surprise for me. Anger and bitterness had preyed upon me continually for weeks and a deep languor had succeeded this passionate struggle.
+>
+> Have you ever been at sea in a dense fog, when it seemed as if a tangible white darkness shut you in, and the great ship, tense and anxious, groped her way toward the shore with plummet and sounding-line, and you waited with beating heart for something to happen? I was like that ship before my education began, only I was without compass or sounding-line, and had no way of knowing how near the harbour was. "Light! give me light!" was the wordless cry of my soul, and the light of love shone on me in that very hour.
+>
+> I felt approaching footsteps, I stretched out my hand as I supposed to my mother. Some one took it, and I was caught up and held close in the arms of her who had come to reveal all things to me, and, more than all things else, to love me.
+>
+> The morning after my teacher came she led me into her room and gave me a doll. The little blind children at the Perkins Institution had sent it and Laura Bridgman had dressed it; but I did not know this until afterward. When I had played with it a little while, Miss Sullivan slowly spelled into my hand the word "d-o-l-l." I was at once interested in this finger play and tried to imitate it. When I finally succeeded in making the letters correctly I was flushed with childish pleasure and pride. Running downstairs to my mother I held up my hand and made the letters for doll. I did not know that I was spelling a word or even that words existed; I was simply making my fingers go in monkey-like imitation. In the days that followed I learned to spell in this uncomprehending way a great many words, among them pin, hat, cup and a few verbs like sit, stand and walk. But my teacher had been with me several weeks before I understood that everything has a name.
+>
+> One day, while I was playing with my new doll, Miss Sullivan put my big rag doll into my lap also, spelled "d-o-l-l" and tried to make me understand that "d-o-l-l" applied to both. Earlier in the day we had had a tussle over the words "m-u-g" and "w-a-t-e-r." Miss Sullivan had tried to impress it upon me that "m-u-g" is mug and that "w-a-t-e-r" is water, but I persisted in confounding the two. In despair she had dropped the subject for the time, only to renew it at the first opportunity. I became impatient at her repeated attempts and, seizing the new doll, I dashed it upon the floor. I was keenly delighted when I felt the fragments of the broken doll at my feet. Neither sorrow nor regret followed my passionate outburst. I had not loved the doll. In the still, dark world in which I lived there was no strong sentiment or tenderness. I felt my teacher sweep the fragments to one side of the hearth, and I had a sense of satisfaction that the cause of my discomfort was removed. She brought me my hat, and I knew I was going out into the warm sunshine. This thought, if a wordless sensation may be called a thought, made me hop and skip with pleasure.
+>
+> We walked down the path to the well-house, attracted by the fragrance of the honeysuckle with which it was covered. Some one was drawing water and my teacher placed my hand under the spout. As the cool stream gushed over one hand she spelled into the other the word water, first slowly, then rapidly. I stood still, my whole attention fixed upon the motions of her fingers. Suddenly I felt a misty consciousness as of something forgotten–a thrill of returning thought; and somehow the mystery of language was revealed to me. I knew then that "w-a-t-e-r" meant the wonderful cool something that was flowing over my hand. That living word awakened my soul, gave it light, hope, joy, set it free! There were barriers still, it is true, but barriers that could in time be swept away.
+>
+> I left the well-house eager to learn. Everything had a name, and each name gave birth to a new thought. As we returned to the house every object which I touched seemed to quiver with life. That was because I saw everything with the strange, new sight that had come to me. On entering the door I remembered the doll I had broken. I felt my way to the hearth and picked up the pieces. I tried vainly to put them together. Then my eyes filled with tears; for I realized what I had done, and for the first time I felt repentance and sorrow.
+>
+> I learned a great many new words that day. I do not remember what they all were; but I do know that mother, father, sister, teacher were among them–words that were to make the world blossom for me, "like Aaron's rod, with flowers." It would have been difficult to find a happier child than I was as I lay in my crib at the close of that eventful day and lived over the joys it had brought me, and for the first time longed for a new day to come.
+
+**Read it again, and watch the two selves:**
+
+1. **The writer begins.** "The most important day I remember in all my life" can only be said by someone who has lived the rest.
+2. **Then the child stands on the porch.** She knows only what her hands and face tell her: sun, leaves, footsteps. There is no sight or sound in the chapter, because she had none.
+3. **"I did not know that I was spelling a word."** One sentence holds both selves. The child moves her fingers, and the writer knows what the child was missing.
+4. **She is honest about herself.** She broke the doll, and was "keenly delighted".
+5. **The doll comes back.** After the pump she tries to mend it, and for the first time is sorry. Nobody tells us that language gave her a conscience. We watch it happen on the hearth.
+
+![Bars showing the number of words in each of the nine paragraphs of Helen Keller's chapter, coloured by which self is speaking. Paragraphs 1 and 3 belong mostly to the writer looking back. Paragraphs 2, 4, 6 and 7 to the child. Paragraphs 5, 8 and 9 are shared.](/courses/creative-nonfiction-and-memoir/keller-two-selves.svg "The longest paragraph belongs to the broken doll, not to the famous pump.")
+
+### The same day, in a letter
+Her teacher, Anne Sullivan, wrote to a friend on that same day, 5 April 1887. Part of her letter says:
+
+> We went out to the pump-house, and I made Helen hold her mug under the spout while I pumped. As the cold water gushed forth, filling the mug, I spelled "w-a-t-e-r" in Helen's free hand. The word coming so close upon the sensation of cold water rushing over her hand seemed to startle her. She dropped the mug and stood as one transfixed. A new light came into her face.
+
+Put the two side by side:
+
+| | The letter, that day | The memoir, sixteen years later |
+|---|---|---|
+| Who worked the pump? | "I pumped" | "Some one was drawing water" |
+| What was in her hand? | A mug, which she dropped | The water itself |
+| The broken doll | Not mentioned | At the centre |
+| What we see | Her face, from outside | Her mind, from inside |
+
+Nobody is lying. The teacher could see a face light up. Helen could not see her own face, or who was pumping. She wrote "some one", and did not pretend to know. A memoir is allowed to remember differently from a letter. It is not allowed to hide that a letter exists.
+
 ### Common mistakes
 - Only scenes, with no insight.
 - Only reflection, with no scenes.
@@ -382,7 +486,19 @@ The reflecting self knows how things turned out. Be careful not to let that know
 - Neat spiritual conclusions that skip real struggle.
 
 ### Try it
-Write a 300-word scene from your past in the experiencing self's voice, limited to what you knew then. Then add 150 words of reflection from your present self, specific and honest.
+**1. Spot it.** Mark each sentence L (the one who lived it) or W (the one who writes). (a) "I counted the tiles on the clinic floor and started again." (b) "It was years before I asked why nobody had told me." (c) "The nurse had a pen behind each ear."
+
+**2. Fix it.** "I was only seven, but I understood that my parents were struggling with the economic effects of structural adjustment." Give the sentence back to a child of seven.
+
+**3. Write it.** Write three sentences about a day you were afraid as a child, with only what you knew then. Add one sentence from today.
+
+:::answers Try first, then open the answers
+1. L, W, L. In (a) and (c) we know only what the child could see. In (b) somebody older is looking back.
+2. One good answer: "I was seven. We had stopped buying bread, and when I asked, my mother said that bread was not good for the teeth." The reader understands the economy perfectly well, and the child does not. That gap is where the feeling is.
+3. Cover the last sentence. If the first three still work alone, the scene is strong. If your fourth sentence begins "I learnt that", try beginning with a fact instead: "The dog had been dead for a year."
+:::
+
+**For your project:** Take one page of your draft. Underline the living self in one colour and the writing self in another. If a page has only one colour, you know what to add.
 
 ### Key takeaways
 - Memoir has an experiencing self and a reflecting self.
@@ -401,6 +517,8 @@ Paul told his conversion story several times in Acts, shaping it differently for
 | Braided | Two or more threads alternate (for example, a present journey and a past childhood) | Memoirs connecting different times or themes |
 | Thematic | Chapters or sections organised by theme rather than time | Memoirs exploring an idea through many experiences |
 | Collage or mosaic | Short fragments arranged for effect | Experimental memoirs; essays |
+
+![Three small graphs. Across: the order in which scenes are read, one to seven. Up: the year each happened. Chronological: a line that climbs steadily. Frame: it starts at the present, drops to the past, climbs, and ends at the present. Braided: it jumps between the present and the past, and both threads climb until they meet.](/courses/creative-nonfiction-and-memoir/three-orders.svg "Read each graph from left to right, as a reader turns the pages. (Illustrative example.)")
 
 ### Beginning
 Memoirs often begin:
@@ -450,7 +568,19 @@ Structure is often discovered in revision. After a first draft, ask whether anot
 - Endings that tie everything up too neatly.
 
 ### Try it
-Take the ten scenes from your memoir focus list. Arrange them in two different structures (for example, chronological and frame or braided). Write a short note on which works better and why. Then draft an opening paragraph for the stronger structure.
+**1. Spot it.** A writer has these four cards. Which one would you open with, and why? (a) "I was born in Warri in 1980." (b) "The phone rang at 2 a.m. and my brother said my name, and then nothing." (c) "Our family has always valued education." (d) "The history of the port."
+
+**2. Fix it.** "Then we moved to Benin. Then my sister fell ill. Then I started work. Then she got better." Every sentence starts with "then". Rearrange it as a frame: begin and end in the hospital corridor.
+
+**3. Write it.** Write six scene titles for your piece, each on a scrap of paper. Lay them in time order. Then find a second order that you like better.
+
+:::answers Try first, then open the answers
+1. (b). Something has happened, and we do not know what. (a) may be needed later, in half a sentence. (c) has no scene in it, and (d) belongs wherever the port begins to matter.
+2. One good answer: "I am in the corridor with her shoes in a plastic bag. / Two years earlier: Benin, the new house, my first salary, her first headache. / The corridor again. A door opens, and somebody asks whose shoes those are." The events are the same. Now they are all leaning towards one door.
+3. Ask of the second order: does it show something the calendar hid? If all it does is confuse, go back to time order. Chronology is a perfectly good choice when you have chosen it.
+:::
+
+**For your project:** Write your scene list in the order the reader will meet it, with the year beside each scene. If the years jump, note the words that will tell the reader.
 
 ### Key takeaways
 - Choose a structure that brings out meaning: chronological, frame, braided, thematic or collage.
@@ -459,54 +589,54 @@ Take the ten scenes from your memoir focus list. Arrange them in two different s
 - End with change and resonance, not false neatness.
 
 ### Quiz
-? What is the main difference between memoir and autobiography?
-- Memoir is fictional
-- Autobiography is always shorter
-- Memoir must begin with birth
-* Memoir focuses on a period, theme or relationship rather than a whole life
-> Memoir selects and focuses for depth.
-? What does a memoir focus statement do?
-- Lists every event in the writer's life
-- Names the publisher
-* States the period or thread, the question explored and what changed
-- Summarises the reviews
-> It guides what belongs in the memoir.
-? Is leaving out unrelated events dishonest in memoir?
-- Yes, every event must be included
-* No, provided what is included is not distorted
-- Only if the events were happy
-- Only in Christian memoirs
-> Selection is necessary in all memoir.
-? What are the two selves in memoir?
-* The experiencing self who lived events and the reflecting self who writes now
-- The author and the publisher
-- The narrator and the reader
-- The child and the parent
-> Good memoir balances immersion and perspective.
-? What is the problem with too much reflection and too few scenes?
-- The memoir becomes too exciting
-- It becomes fiction
-* It becomes thoughtful but distant; readers do not feel it
-- It breaks the contract of truth
-> Readers need scenes to enter the experience.
-? Which reflection is strongest?
-* "I did not understand then that the neighbour's children had not eaten meat in a month; it took me twenty years."
-- "Life is a journey, and we all learn."
-- "God works in mysterious ways."
-- "Everything happens for a reason."
-> Specific, honest reflection grows from the scene.
-? What is a braided structure?
-- Telling events strictly in time order
-- Writing only in fragments
-- Beginning with birth
-* Alternating two or more threads, such as a present and a past story
-> Braided memoirs connect different times or themes.
-? Which memoir ending is weakest?
-- A final scene that echoes the beginning
-* Tying up every thread too neatly with a general lesson
-- An image that holds the memoir's meaning
-- Honest acknowledgement of what remains unresolved
-> Endings should show change without false neatness.
+? Which of these focus statements is strongest?
+- "How God has blessed me in my education, marriage, work and ministry."
+- "Everything that my family went through between 1970 and today."
+- "My journey through life, with its ups and downs."
+* "The year I taught at Kafanchan and found I could not teach."
+> It has a period, a place, and a change.
+? Ngozi won a national prize during the year her memoir covers. The memoir is about her father's illness. Should the prize go in?
+- Yes, because readers like to see a writer succeed
+* Only if it touches the illness
+- No, because modest people do not mention prizes
+- Yes, because leaving it out would be dishonest
+> Selection is honest, and the focus decides.
+? "I thought the soldiers were angry with my father." "Years later, I learnt that he was carrying the building fund." How do these sentences work together?
+- Both belong to the child, who guessed the truth at the time
+- Both belong to the adult, who is looking back from a distance
+* The child sees; the adult explains
+- The second corrects a mistake that should have been cut
+> Memoir moves between the self who lived it and the self who writes.
+? Helen Keller writes that "some one was drawing water". Her teacher's letter says, "I pumped." What is the best explanation?
+* Keller could not see who it was
+- Keller changed the fact to make a better story
+- One of the two accounts must have been written by an editor
+- The teacher wanted to take the credit for the discovery
+> She wrote only what she knew, and did not pretend to more.
+? In Keller's chapter, why does she go back to the broken doll after the pump?
+- To fill the space before the end of the chapter
+- To prove that she had always loved the doll very much
+* To show, in an action, that she can now be sorry
+- To show that her teacher had been careless with it
+> She was "keenly delighted" before; now she tries to mend it.
+? "I was six, and I realised that my parents' marriage reflected wider social pressures." What is wrong?
+- It needs a date and the name of the town where they lived
+- It is too short to carry such a serious subject
+- A memoir should never mention a parent's marriage
+* A child of six did not think this
+> The writer's knowledge has been put into the child's head.
+? A memoir alternates between a hospital in Enugu today and a mother's student days. What is this structure called?
+- Chronological, because both stories are told in order
+* Braided
+- Collage, since the two times are placed next to each other
+- Thematic, because illness and study are both themes
+> Two threads take turns until they meet.
+? Which ending is most honest for a memoir about a long quarrel that has not healed?
+* "He rang at Christmas. We talked about the rain."
+- "The lesson for every reader is that forgiveness always wins."
+- "And from that day to this, we have never had a cross word."
+- "One day, I am quite certain, he will understand that I was right."
+> It shows a small true change and leaves the rest open.
 
 # Scene, voice and research | Bringing true stories to life accurately.
 ## True scenes and vivid detail | John 20:1-8; 2 Samuel 18:24-33; Mark 5:25-34
@@ -552,6 +682,8 @@ Sometimes you remember only fragments of an event. You can honestly build a scen
 ### Worked example: building a true scene
 A writer remembered only that her family left Kano in a hurry in the 1980s. She asked her older brother and mother, found a photograph of the car, and checked newspaper archives for the period. Her scene included the car's colour (from the photograph), what her mother packed (from her mother), the radio news (confirmed in the archive) and her own memory of a doll left behind. Where her brother's memory differed from her mother's, she included both. (Illustrative example.)
 
+![A table of the Kano scene. The colour of the car: a photograph. What mother packed: mother. The news on the radio: a newspaper archive. The doll left behind: the writer's own memory. Which day they left: brother and mother disagree, so both versions are given.](/courses/creative-nonfiction-and-memoir/who-vouches-for-what.svg "Only one of the five details rests on the writer's memory alone. (Illustrative example.)")
+
 ### Dialogue in true scenes
 Use reconstructed dialogue sparingly and honestly. A few remembered lines, clearly in the person's manner of speaking, can bring a scene to life. Signal uncertainty where it matters, and never put significant words in someone's mouth that they did not say.
 
@@ -569,7 +701,19 @@ Objects anchor scenes: a radio, a school bag, a pot. Begin with one and let the 
 - Filling gaps in memory with invention rather than honest acknowledgement.
 
 ### Try it
-Choose a remembered event. List twenty details you recall, using all five senses. Mark which you are sure of, which you could check, and which are uncertain. Write a 350-word scene using the best details, with honest signals for uncertain ones.
+**1. Spot it.** Which detail tells you most about the man? (a) "He was a very disciplined person." (b) "He folded his newspaper back along its own creases before he gave it to the next man." (c) "He wore a shirt."
+
+**2. Fix it.** "The church was small but full of love." Replace "full of love" with something a visitor could have seen.
+
+**3. Write it.** Choose an object from your own house. Write five true sentences about it: what it weighs, sounds, smells like, where it lives, and who may not touch it.
+
+:::answers Try first, then open the answers
+1. (b). We work out the discipline for ourselves, and we also learn that he thinks of the next man. (a) tells us what to think. (c) is a detail, but it would fit anybody.
+2. One good answer: "The church was small. When Mama Sikirat's roof went, eleven people arrived with nails." (Illustrative example.) In your own piece it must be what really happened.
+3. The last one, "who may not touch it", usually opens a door. An object with a rule round it has a story in it.
+:::
+
+**For your project:** Choose the most important scene in your piece. Make a list of its details, and write beside each where it came from: my memory, another person, a photograph, a record.
 
 ### Key takeaways
 - Nonfiction scenes are built from memory, others' memories, documents and research.
@@ -613,6 +757,8 @@ Borrowed voice: "It was a period of immense trial and tribulation in my life, du
 
 Honest voice: "That year I lost my job, my car and, for about four months, any interest in praying. I still went to church. I sat at the back and sang the hymns I knew by heart and left before the benediction so no one would ask how I was." (Illustrative example.)
 
+![Two sets of bars showing sentence length. The borrowed voice is one sentence of 31 words. The honest voice is three sentences of 17, 5 and 26 words. Beneath each, the things you could check: in the borrowed voice, none; in the honest voice, a job, a car, four months, the back row, the benediction.](/courses/creative-nonfiction-and-memoir/two-voices-measured.svg "The honest voice has shorter breaths, and things in it that you could check.")
+
 ### Voice and language
 Many Nigerian writers think and speak in more than one language. Let that richness appear where it is natural: a Yoruba proverb your grandmother used, a Pidgin phrase from the market, an Igbo greeting. Explain or translate briefly where readers need it. Your multilingual voice is a strength, not something to hide.
 
@@ -627,7 +773,19 @@ Some experiences call for a calm, plain tone even when the events are intense; t
 - Inconsistent voice that shifts without reason.
 
 ### Try it
-Write 300 words about a difficult time in your life as if telling a trusted friend. Read it aloud. Then revise it, cutting any phrase that sounds borrowed or preachy, while keeping your natural voice.
+**1. Spot it.** Two people describe the same Sunday. Which one would you go on listening to, and which words decide it? (a) "We were gloriously privileged to partake of a soul-lifting ministration." (b) "The preacher stopped in the middle and drank water, and I think he was crying, but he turned round."
+
+**2. Fix it.** "I give God all the glory for seeing me through the storms and vicissitudes of life." You were in debt for two years. Say what happened.
+
+**3. Write it.** Tell somebody a short true story aloud and record it on your phone. Write down exactly what you said, then tidy it as little as you can.
+
+:::answers Try first, then open the answers
+1. (b). "I think", and "he turned round": somebody was there, was watching, and is being careful. In (a) every word has been used before by somebody else.
+2. One good answer: "For two years I crossed the road when I saw the man from the cooperative. I paid the last of it in August. I went into the church and nobody was there, so I just sat." The thanks to God has not gone. It is on that empty bench.
+3. You will find little words that you never write: "you know", "so", "and me I just". Cut most of them. Keep the order in which you told it, because that is your voice.
+:::
+
+**For your project:** Read one page of your draft aloud to a person who knows you. Ask them to raise a hand whenever it stops sounding like you.
 
 ### Key takeaways
 - Voice is your personality on the page: words, rhythm, tone, perspective and honesty.
@@ -678,6 +836,8 @@ When sources disagree, note the disagreement. You can present both versions, exp
 ### Worked example: research changes a story
 A writer remembered that his grandfather founded the first church in their village in 1952. Church records showed that the church was founded in 1948 by a group of six families, his grandfather among them, and that his grandfather became its first elder in 1952. The writer revised his essay to tell the fuller story of the six families, which turned out to be richer and more moving. (Illustrative example.)
 
+![Two time lines, one under the other. What the grandson remembered: 1952, Grandfather founds the church. What the register says: 1948, six families found the church, and Grandfather's is one of them; 1952, Grandfather becomes its first elder.](/courses/creative-nonfiction-and-memoir/the-register-and-the-memory.svg "Four years, and five more families. (Illustrative example.)")
+
 ### Oral history
 In many Nigerian families and communities, history is kept in memory and speech: stories told by elders, praise poetry, songs and proverbs. Recording oral history is valuable work. Ask elders' permission, record carefully, note the date and place, and transcribe accurately. Treat these recordings with respect, and consider sharing copies with the family or community.
 
@@ -709,7 +869,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Not recording sources.
 
 ### Try it
-Plan research for a nonfiction piece: list three people to interview, three documents or archives to consult and one place to visit. Conduct one interview using the questions above and write a 300-word scene from it.
+**1. Spot it.** You remember that your school was closed by a flood in 1999. Which source would you look for first? (a) A friend who also remembers a flood. (b) The school log book or a newspaper from that year. (c) A general website about floods.
+
+**2. Fix it.** Your question to an elder was: "The old days were better, weren't they?" Ask it again so that he can tell you something you do not expect.
+
+**3. Write it.** Choose one "fact" in your family that everyone repeats. Write down how you would check it, and who would be unhappy if it turned out to be wrong.
+
+:::answers Try first, then open the answers
+1. (b). It was written at the time by somebody who had no story to tell. The friend is worth asking too, but two memories can share one mistake, especially if you have talked about it.
+2. One good answer: "Tell me about a day when you were about twelve. What did you do first in the morning?" The first question had the answer inside it. This one leaves the door open.
+3. That second question matters. If somebody would be hurt, speak to them before you go to the records, not after you have printed them.
+:::
+
+**For your project:** Choose the three facts in your piece that a stranger could check. Check them this week, and write the source beside each one.
 
 ### Key takeaways
 - Creative nonfiction often needs reporting: interviews, documents, visits and checking.
@@ -718,54 +890,54 @@ Plan research for a nonfiction piece: list three people to interview, three docu
 - Cross-check, record sources and let evidence correct memory.
 
 ### Quiz
-? What details make John's account of the empty tomb vivid?
-- General statements about the resurrection
-* Precise details such as the time, who ran faster and how the cloths lay
-- Long descriptions of the weather
-- Quotations from other writers
-> Specific true details make scenes credible and memorable.
-? Where do true scenes in creative nonfiction come from?
-- The writer's imagination alone
-- Other memoirs
-- Fiction techniques only
-* Memory, others' memories, documents and research
-> Scenes must be built from true sources.
-? Which is a telling detail?
-* "My father inspected our school shoes every Sunday night, holding each one up to the light."
-- "My father was strict."
-- "My father was a good man."
-- "My father worked hard."
-> Specific, surprising details reveal character.
-? How should gaps in memory be handled?
-- Filled with invention
-- Hidden from readers
-* Acknowledged honestly, sometimes presented as fragments
-- Ignored completely
-> Honest acknowledgement preserves the contract of truth.
-? What makes a voice sound borrowed?
-- Writing honestly
-- Using natural phrases
-- Reading aloud
-* Inflated, churchy or imitated language the writer would not naturally use
-> Borrowed voices sound false; honest voices draw readers in.
-? How should Scripture appear in a Christian memoir?
-- As frequent quotations unconnected to the story
-- Only in the introduction
-* Where it truly shaped the writer's experience
-- Never
-> Scripture that was part of the lived story carries real weight.
-? What should a nonfiction interviewer ask for beyond facts?
-- Payment
-* Scenes, sensory details and feelings
-- The interviewee's opinions about other writers
-- A written essay
-> Scenes and feelings bring true stories to life.
-? What should a writer do when evidence contradicts their memory?
-* Let the evidence correct the memory and revise
-- Ignore the evidence
-- Publish both without comment
-- Stop writing
-> Honest research corrects memory and often enriches the story.
+? Which detail shows, without saying so, that a ward was poor?
+- "Conditions there were frankly unacceptable by any standard."
+- "The hospital was seriously under-funded at that time."
+- "It was among the poorest hospitals I had ever seen."
+* "The nurses moved the one fan from bed to bed."
+> One fan, moved to whoever needs it most, tells us about the money and about the nurses.
+? A writer remembers rain at a wedding held in January in Kano. What should she do first?
+* Ask others, because rain then would be rare
+- Remove the wedding, because the memory is clearly false
+- Move the wedding to July so that the rain makes sense
+- Keep it, since a memory cannot be wrong
+> Check what can be checked; January is the dry season there.
+? She remembers only torchlight and her brother's sticky hand. How can she write the scene honestly?
+- Leave it out until she remembers the whole evening
+- Ask her brother, and present his memory as her own
+* Give us the torch and the hand, and say that is all
+- Fill the gaps with what probably happened that night
+> Fragments, honestly presented, can be powerful.
+? "In the furnace of affliction, the Lord in His infinite mercy saw fit to test my faith." Why does this feel weak in a memoir?
+- It is far too honest about a painful time in the writer's life
+* We learn nothing that happened
+- It mentions God, which memoir should avoid
+- It breaks a rule of grammar that readers will notice
+> The words are borrowed; a job, a car and four months without prayer would tell us more.
+? A verse helped the writer in hospital. How should it enter the memoir?
+- In a separate chapter that explains its doctrine
+- At the top of every page, so that no one misses it
+- At the end, with three lessons for the reader to learn
+* Where it came to him, on the ward
+> Let Scripture appear where it truly appeared in the life.
+? Church records show that six families founded the church, and not Grandfather alone. The writer should
+- remove Grandfather, who can no longer be trusted.
+- print the family version and mention the records to nobody.
+* tell the story of the six families, his among them.
+- keep the family version, out of respect for the dead.
+> Correct your memory when the evidence shows it was wrong; the story is often richer.
+? Which question belongs in an interview for creative nonfiction?
+- "Can you confirm that the fire began at 9 p.m.?"
+* "What did you pick up when you ran?"
+- "What would you advise young people about fire safety?"
+- "You must have been terrified, weren't you?"
+> It asks for an object and an action. The time matters too, but it will not make a scene.
+? Two cousins disagree about who sold the land. The records are lost. What is the honest course?
+* Give both versions, and say the papers are lost
+- Leave the sale out and hope that nobody notices the gap
+- Take the middle of the two stories and print that as fact
+- Choose the cousin you know better
+> Say what you know, what you infer and what remains unknown.
 
 # Essays, lives and places | Personal essays, profiles, biography and place writing.
 ## The personal essay | Ecclesiastes 1:13; Psalm 8:3-4; Proverbs 25:2
@@ -811,11 +983,50 @@ A personal essay shows the writer thinking. It can include questions, changes of
 Opening: "My mother kept a cooking pot so old that its handle was wrapped in cloth from three different wrappers. She would not replace it. 'It knows how to cook,' she said."
 Turn (later in the essay): "I used to think she kept it from stubbornness, or poverty. When she moved in with us and I bought her a new pot, she used it once, politely, and then asked where the old one was. I began to wonder whether some things are kept not for what they do but for whom they remember." (Illustrative example.)
 
+![A line graph of the essay about the old pot. Across: opening, exploration, complication, insight, return. Up: from one particular thing to a thought about everyone. The line begins low, with the pot, rises through memories, dips at the new pot she would not use, reaches its height at the thought that some things are kept for whom they remember, and comes down again to the pot.](/courses/creative-nonfiction-and-memoir/the-path-of-an-essay.svg "The essay goes up to the thought, and comes back down to the pot.")
+
 ### Titles for essays
 An essay title can be an object ("My Mother's Pot"), a question ("What Do We Keep?"), a place, or a phrase from the essay. It should intrigue without giving everything away. Try several titles before choosing.
 
 ### Essays and faith
 Faith essays can explore Scripture through life: what Psalm 23 meant during a hospital stay, how a parable looked different after a loss, why a hymn still brings tears. They work best when honest about doubt and struggle, and specific about the experience. Writing Devotionals and Articles covers shorter devotional forms; personal essays allow longer, more searching reflection.
+
+### A finished short memoir, taken apart
+Here is a whole piece of the kind you will write, though much shorter than your own will be. (Illustrative example: the people and places are invented. In your piece they must be real.)
+
+> **The Register**
+>
+> On Saturday nights my father filled his pen. He did it at the dining table, on a sheet of the *Daily Times*, and we were not to run while he did it.
+>
+> He was the church secretary at Oke-Ola for twenty-six years. Every Sunday he sat by the door with the attendance register open on his knees and wrote down who came. He did not call names. He only looked up, and wrote. I sat beside him, because my mother was in the choir and could not hold me and a hymn book.
+>
+> When I was nine I asked him why he wrote it. God could see who was there.
+>
+> "God can see," my father said. "It is we who forget."
+>
+> I thought that was a poor answer. I had hoped for something about judgement.
+>
+> The year I turned sixteen, I stopped going. I don't remember deciding. There was a football match, and then there were other things. My father never spoke about it. He filled his pen on Saturdays, and I went out while he did it.
+>
+> I was away for eleven years. My sister says it was nine. She may be right; I was not counting.
+>
+> He died in the rains of 2011. When we cleared the vestry the new secretary gave me the registers, twenty-six of them, tied in fours with raffia. I sat on the floor and looked for the year I left.
+>
+> My name was there in May. It was there in June. I turned the pages through to December, and then I opened the next book, and the next. Every Sunday for the rest of his time he had written it in its place, between my mother and my sister. In the column for *Present* there was nothing. He had not marked me absent, either. He had left the box open.
+>
+> I still have the pen. It leaks. On Saturday nights I fill it, over a newspaper, and my son knows not to run.
+
+**How it works, part by part:**
+
+1. **It opens with a habit and a rule.** "We were not to run" tells you how the house felt.
+2. **The focus is narrow.** One man, one book, one question. We never learn what he did for a living, and we do not miss it.
+3. **The child gets the wrong idea.** "I had hoped for something about judgement" is the living self, aged nine, and it is funny. The writer does not correct him.
+4. **The writer admits doubt.** "My sister says it was nine." Readers believe the rest because of that line.
+5. **He is honest about himself.** He gives no good reason for leaving, because there was none.
+6. **The turning point is something he can touch.** Nobody says "my father never gave up on me". There is an open box in a column.
+7. **The last paragraph goes back to the first.** The pen, the newspaper and the rule about running return, and a different man is sitting at the table.
+
+It is 330 words long. Your piece will have room for more scenes, but not for more explaining.
 
 ### Common mistakes
 - Treating the personal essay as an academic argument.
@@ -825,7 +1036,19 @@ Faith essays can explore Scripture through life: what Psalm 23 meant during a ho
 - Preaching rather than exploring.
 
 ### Try it
-Choose an object from your life. Write a 700–1,000 word personal essay that begins with the object, explores memories and reflections, meets a complication and arrives at an honest insight, returning to the object at the end.
+**1. Spot it.** Which one opens a personal essay? (a) "This essay will discuss three causes of loneliness." (b) "There are four chairs in my kitchen, and I live alone." (c) "Loneliness is a terrible thing that affects many people."
+
+**2. Fix it.** An essay about a mother's sewing machine ends: "In conclusion, we should all value our mothers." Give it an ending that goes back to the machine.
+
+**3. Write it.** Take the word *enough*. Write for ten minutes about one time you had it, or did not. Do not explain what you mean until the last line, and then cut the last line.
+
+:::answers Try first, then open the answers
+1. (b). We see the chairs and begin to wonder. (a) opens an academic essay, and does it properly. (c) says something that nobody would argue with, and so nobody leans forward.
+2. One good answer: "I have had it serviced twice. I can't sew." The reader will supply the rest, and will feel it more for having done so.
+3. Read it without the last line. Nine times out of ten the piece already said it, and said it better.
+:::
+
+**For your project:** Write down the question your piece is really asking. It should be one that you cannot answer yet.
 
 ### Key takeaways
 - A personal essay is an attempt to understand through experience and reflection.
@@ -861,6 +1084,8 @@ A **biography** tells the story of a person's life at greater length. It require
 ### Christian biography
 Biographies of missionaries, ministers and believers can inspire readers. But hagiography, which presents subjects as flawless saints, does not help readers. Scripture itself records the failures of Abraham, Moses, David and Peter alongside their faith. Honest biography shows God's grace at work in real, flawed people.
 
+![A table with three columns: the person, what Hebrews 11 says, and what an earlier book records. Noah: prepared an ark, verse 7; lay drunk in his tent, Genesis 9:21. Abraham: obeyed and went out, verse 8; said that Sarah was his sister, Genesis 12:13. Sarah: judged him faithful who had promised, verse 11; laughed within herself, Genesis 18:12. Moses: forsook Egypt, not fearing the king, verse 27; struck the rock twice in anger, Numbers 20:11.](/courses/creative-nonfiction-and-memoir/faith-and-failure.svg "The same Bible that praises them wrote the right-hand column too.")
+
 ### Consent and collaboration
 For profiles of living people:
 
@@ -892,7 +1117,19 @@ Read quotations back to subjects to check accuracy.
 - Putting words in a subject's mouth.
 
 ### Try it
-Interview someone you admire for 30 minutes, with their permission. Write a 600–800 word profile with a vivid opening, a clear angle, at least three quotations, one other person's view, and telling details. Offer to check facts with them before sharing it.
+**1. Spot it.** Which question will give you the best line for a profile of a midwife? (a) "How long have you worked here?" (b) "What do you keep in that bag that nobody told you to carry?" (c) "Would you say that you are dedicated?"
+
+**2. Fix it.** "Chief Mrs Ebiere Dokubo is an astute, seasoned and God-fearing matriarch who has impacted lives." Every word is praise, and none of it can be seen. What would you ask her neighbours?
+
+**3. Write it.** Watch someone at work for fifteen minutes, with their permission. Write down only what they do with their hands.
+
+:::answers Try first, then open the answers
+1. (b). She must open the bag, and you will see it. Ask (a) too, because you need the fact. (c) puts your word in her mouth.
+2. Ask for one occasion: "Tell me about a time she helped, and it cost her something." "What does she do when she is angry?" The second question is not unkind. A person with no faults is a statue.
+3. You will have more than you expected. Three of those movements, in the right order, would make an opening paragraph.
+:::
+
+**For your project:** Even in a memoir, somebody else is at the centre of a scene. Choose that person, and write down two things about them that do not fit together.
 
 ### Key takeaways
 - Profiles portray living people through scenes, quotations and details.
@@ -916,6 +1153,8 @@ When Jacob woke at Bethel, he said, "Surely the LORD is in this place; and I kne
 3. **Notice people:** what they do, how they move, what they say.
 4. **Learn the history:** how the place came to be, what has happened there.
 5. **Find the details others miss:** the hand-painted sign, the tree everyone sits under, the route the children take to school.
+
+![A time line of one hour at a motor park, from half past five to half past six in the morning. 5.31: only a broom. 5.40: the tea seller lights her stove. 5.52: the first conductor calls, Ore, Ore. 6.04: the sun reaches the roofs of the buses. 6.10: a woman counts four children on to a bus, then counts again. 6.27: nobody can hear the broom, but the sweeper is still working.](/courses/creative-nonfiction-and-memoir/an-hour-on-one-bench.svg "Nothing here is dramatic. All of it was missed by the people who walked past. (Illustrative example.)")
 
 ### Respect and accuracy
 Place writing about Nigeria and Africa has often been distorted by outsiders who saw only poverty, chaos or exoticism. Write places truthfully and respectfully:
@@ -953,7 +1192,19 @@ Many place pieces are really about belonging: who is at home here, who is an out
 - Hiding the writer's own position and perspective.
 
 ### Try it
-Spend an hour in one place you know: a market, church, bus park, campus or village square. Take notes on all five senses, people and changes. Write a 700-word place piece that includes history, people's voices and your own relationship to the place.
+**1. Spot it.** Which sentence could only be about one town? (a) "The city is a melting pot of cultures." (b) "The market is colourful and noisy." (c) "On Fridays the bread sellers move to the north side of the road, because that is where the mosque's shade falls."
+
+**2. Fix it.** "Africa is a land of contrasts." Write something true about one street that you know, at one hour of the day.
+
+**3. Write it.** Sit in one place for an hour with your phone off. Write down the time whenever something changes.
+
+:::answers Try first, then open the answers
+1. (c). Somebody stood there on a Friday and noticed the shade. You could move (a) and (b) to any city in the world and nobody would object.
+2. One good answer: "By six the generator at the pharmacy is the only one still running, and the barber has moved his chair to sit in its light." (Illustrative example.) A street is big enough. Leave the continent alone.
+3. Look at the second half of the hour. The first twenty minutes usually give you what you expected to see.
+:::
+
+**For your project:** If your piece happens in one place, visit it, or telephone someone who is there. Correct three things.
 
 ### Key takeaways
 - Place writing includes essays, travel, nature, community and historical writing.
@@ -962,54 +1213,54 @@ Spend an hour in one place you know: a market, church, bus park, campus or villa
 - Be honest about your relationship to the place, and write creation with wonder and accuracy.
 
 ### Quiz
-? What did Montaigne mean by calling his pieces "essais"?
-- Formal academic arguments
-- Short stories
-* Attempts or trials to understand something
-- Sermons
-> The personal essay is an attempt to understand through reflection.
-? How does a personal essay differ from an academic essay?
-* It explores a question through experience and reflection rather than proving a thesis
-- It has no structure at all
-- It never uses the first person
-- It cannot include research
-> Personal essays follow the writer's thinking towards insight.
-? What is the role of complication in a personal essay?
-- To end the essay
-- To add more characters
-- To confuse readers deliberately
-* To challenge the first understanding and lead to deeper insight
-> Complication moves the essay beyond the obvious.
-? What should a profile include beyond achievements?
-- Only the subject's CV
-* Scenes, quotations, others' views and telling details
-- The writer's opinions about unrelated topics
-- A list of the subject's family members' addresses
-> Profiles show who a person is, not just what they did.
-? Why is hagiography unhelpful in Christian biography?
-- It is too critical
-* It presents subjects as flawless, unlike Scripture's honest portraits
-- It uses too many sources
-- It is too short
-> Honest biography shows grace in real, flawed people.
-? What should a writer do before profiling a living person?
-- Publish first and ask later
-- Avoid speaking to them
-- Invent quotations to save time
-* Explain the purpose, seek permission and agree how facts will be checked
-> Consent and fact-checking respect the subject.
-? Which place description is strongest?
-* "In Jos, even in March, you need a sweater at dawn, and the rocks rise like the backs of sleeping animals."
-- "Jos is a beautiful city with nice weather."
-- "It is a typical African town."
-- "There are many people in Jos."
-> Specific, sensory, accurate details bring places to life.
-? What should place writing about Nigeria avoid?
-- Specific details
-- People's voices
-* Stereotypes and exotic distortions
-- History
-> Truthful, respectful place writing shows complexity.
+? What makes a personal essay different from an academic one?
+- It avoids serious subjects such as death or doubt
+* It explores a question and does not set out to prove an answer
+- It must be shorter than a thousand words
+- It needs no evidence of any kind
+> Montaigne's word *essais* means "attempts".
+? "There are four chairs in my kitchen, and I live alone." Why is this a good opening?
+- It states the thesis clearly in the first line
+- It tells readers exactly what the essay will conclude
+* It gives us an object and a question
+- It proves that the writer is a lonely person
+> We see the chairs, and wonder who they were for.
+? In "The Register", what does the open box in the column show?
+* That the father had not given his son up
+- That the secretary was too old to keep proper records
+- That the son had secretly been attending all the time
+- That the church had stopped counting its members by then
+> He was marked neither present nor absent; the writer lets us work it out.
+? In the same piece, "My sister says it was nine" is there because
+- the sister asked to be mentioned in the piece.
+- the writer wants us to see that his sister is always correcting him.
+- it makes the paragraph long enough to balance the next.
+* it is honest about a doubt.
+> A small admitted doubt makes the rest easier to believe.
+? A profile of a school owner lists eleven awards and quotes nobody. What does it need most?
+- A stronger headline and a larger photograph
+- A paragraph on the history of education in the state
+* The woman herself, doing or saying something
+- A twelfth award, and the dates of the others
+> A profile shows who the person is through scenes and voice.
+? Hebrews 11 praises Abraham, and Genesis 12 records that he passed Sarah off as his sister. What can a Christian biographer learn?
+- That a biography ought to begin with the person's worst moment
+* That faith and failure can be told about one man
+- That Genesis was written by someone who disliked him
+- That failures should be left for other writers to mention
+> Scripture does not hide the faults of the people it honours.
+? Before a profile is printed, what do you owe the person you interviewed?
+* To check your quotations and facts with them
+- To send them a share of whatever the magazine pays you
+- To let them rewrite any passage they dislike
+- To show it to their employer before anyone else sees it
+> Offer to check facts; you need not hand over the interpretation.
+? "Lagos is a vibrant city full of energy and contrasts." How could a writer improve this?
+- By adding the population and the date it was founded
+- By replacing "vibrant" with a more unusual adjective
+- By comparing it with three other large cities in the world
+* By showing one corner at one hour
+> Generic description fits anywhere; a particular street does not.
 
 # Ethics, care and publishing | Real people, painful stories, revision and readers.
 ## Writing about real people | Exodus 20:16; Ephesians 4:15; Proverbs 10:12
@@ -1051,6 +1302,8 @@ Unfair: "My uncle was a drunkard who ruined our family."
 
 Fairer: "My uncle drank, and when he drank he was cruel, and my mother bore most of it. He was also the man who carried me on his shoulders to the stream every Saturday, who taught me to fish, and who wept at my baptism. I have never been able to fit these men together, and I no longer try." (Illustrative example; the writer would also consider changing names and consulting family.)
 
+![The fair portrait of the uncle, marked in two colours. Red: he drank, and when he drank he was cruel, and my mother bore most of it. Blue: he carried me on his shoulders to the stream every Saturday, taught me to fish, and wept at my baptism. Underlined: I have never been able to fit these men together.](/courses/creative-nonfiction-and-memoir/one-uncle-two-columns.svg "“I have never been able to fit these men together” is the truest line in the paragraph. (Illustrative example.)")
+
 ### When others object
 Sometimes a person who appears in your story objects to how they are portrayed. Listen carefully: they may remember differently, or show you something you missed. You may revise, add their perspective, change identifying details, or, after careful thought, keep your account as it is. Decide prayerfully, considering truth, love and the consequences for all involved.
 
@@ -1065,7 +1318,19 @@ Families sometimes feel exposed by a relative's memoir. Prepare them where possi
 - Ignoring legal risks of serious accusations.
 
 ### Try it
-Choose a real person who appears in your writing. Answer the five questions above in writing. Then revise a passage about them for fairness, and decide whether to change their name, consult them, or leave anything out.
+**1. Spot it.** Your sister told you in private that her first engagement was broken. Your memoir is about your own faith. Does her secret belong in it?
+
+**2. Fix it.** "My stepmother was a wicked woman." Suppose she once walked four kilometres to bring you your forgotten lunch. Write two sentences that hold both.
+
+**3. Write it.** Write one paragraph about somebody who hurt you, as they might have told it themselves. Do not publish it.
+
+:::answers Try first, then open the answers
+1. Almost certainly not. It is her story, it was told to you in trust, and your memoir works without it. If it really does touch yours, ask her, and let her answer be no.
+2. One good answer: "My stepmother did not speak to me for most of 1996. Once, in that same year, she walked four kilometres in the sun with the lunch I had left on the table, put it on my desk, and did not speak then either." "Wicked" has gone, and the reader is thinking harder.
+3. If you could not finish it, wait. You may be too close to write about that person fairly yet. If you could, one sentence from it probably belongs in the piece.
+:::
+
+**For your project:** List every living person in your draft. Beside each name write *tell them*, *show them*, *change the name* or *leave out*.
 
 ### Key takeaways
 - Others did not choose to appear in your story; treat them with truth and love.
@@ -1104,6 +1369,8 @@ Painful stories often involve other people: family members, those who caused har
 ### Lament and hope
 The Psalms of lament usually move from complaint to trust, but not always quickly, and Psalm 88 ends in darkness. Christian writers may honestly portray seasons where God seemed silent. Hope that passes through real lament is more convincing than easy cheerfulness.
 
+![Psalm 13 drawn as a line over its six verses. Verse 1, how long wilt thou forget me: low. Verse 2, sorrow in my heart daily: lower. Verse 3, lighten mine eyes: a little higher. Verse 4, lest mine enemy say: still low. Verse 5, but I have trusted in thy mercy: a sharp rise. Verse 6, I will sing unto the LORD: high.](/courses/creative-nonfiction-and-memoir/psalm-13-verse-by-verse.svg "Four verses of complaint and asking come first. The trust in verse 5 is not cheap.")
+
 ### Worked example: restraint
 Graphic and overwhelming: a long, detailed description of injuries after an accident.
 
@@ -1125,7 +1392,19 @@ If you write about someone else's suffering, such as a friend's illness or a com
 - Forcing quick, neat resolution onto real grief.
 
 ### Try it
-Choose a difficult (but not overwhelming) experience you are ready to write about. Write privately first for 20 minutes. Then write a 400-word version for readers using restraint, care for others and honest hope or honest lament.
+**1. Spot it.** Two writers describe a mother after a bereavement. Which one trusts the reader? (a) "She was utterly devastated, shattered and destroyed beyond words." (b) "She laid five plates, and then took one away."
+
+**2. Fix it.** "But God is faithful, and by the next Sunday I was rejoicing!" It was not true: it took a year. Write the honest sentence.
+
+**3. Write it.** Choose a small, ordinary thing from a hard time: a cup, a queue, a form you had to fill in. Write five sentences about it, and stop. If this is not the week for it, choose something lighter. That is a good decision, not a failed exercise.
+
+:::answers Try first, then open the answers
+1. (b). A plate is a small thing, and we cannot stop looking at it. (a) tells us how much to feel, and we feel less.
+2. One good answer: "I sang the next Sunday because people were looking. It was the following June before I noticed that I was singing and nobody was." God is no less faithful in this version, and a reader who is still waiting will be able to believe it.
+3. If it stirred up more than you expected, put it away and speak to somebody you trust. Nothing in this course has to be written now.
+:::
+
+**For your project:** Read the hardest page of your draft and ask two questions: Am I ready for strangers to read this? Is anyone in it put at risk? If either answer is no, write the piece around it.
 
 ### Key takeaways
 - Writing about pain can bring understanding, witness, comfort and meaning.
@@ -1191,7 +1470,19 @@ Before sending a piece out, ask: is it true, is it fair, and is it well told? If
 - Giving up after early rejections.
 
 ### Try it
-Revise a creative nonfiction piece using the layer table. Write an author's note if needed. Find two publications suitable for it and note their guidelines.
+**1. Spot it.** Here are three tasks for a second draft. Which comes first? (a) Correct the commas. (b) Cut the scene that has nothing to do with the focus. (c) Choose a better word for "walked".
+
+**2. Fix it.** "All names, places, dates and events in this true story have been altered." What is wrong with this author's note? Write a better one for a piece in which two names were changed.
+
+**3. Write it.** Write the note that will go at the end of your own piece. Tell the reader where it came from.
+
+:::answers Try first, then open the answers
+1. (b). If the scene goes, its commas go with it. Work from the largest thing to the smallest.
+2. If everything was altered, it is not a true story. One good answer: "Two names have been changed. Conversations are written from memory, and my brother has read them." It is short, it is exact, and it gives the reader a second witness.
+3. A good note names its sources and admits its gaps. If you had nothing to write, go back to your page headed "What I have changed".
+:::
+
+**For your project:** Revise in this order: focus, structure, scenes, people, sentences, commas. Give each its own day.
 
 ### Remember it
 ![Memory chart in rows and columns: The two selves in memoir. Columns: The one who lived it, The one who writes. Knows, Only that moment, What came after; Gives us, Scene, Reflection; Tense, Then, Now; Danger, No meaning, Too much meaning; Owes readers, True detail, Honest doubt.](/courses/creative-nonfiction-and-memoir/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1203,54 +1494,54 @@ Revise a creative nonfiction piece using the layer table. Write an author's note
 - Use an author's note to disclose changes, and persevere.
 
 ### Quiz
-? What should a writer ask before including another person's private details?
-- Whether it will make the story more dramatic
-- Whether the person will ever read it
-- Whether it is funny
-* Whether the detail is necessary to the writer's own story and what the consequences might be
-> Others' privacy and dignity deserve careful consideration.
-? Which portrayal of a difficult relative is fairest?
-- "He was a drunkard who ruined our family."
-- Leaving out all his faults
-* An account of his cruelty alongside his kindness and the writer's struggle to understand
-- Exaggerating his faults to make the story stronger
-> Fairness sees whole people without excusing wrongs.
-? Is truth relevant to defamation?
-- No, defamation is about tone only
-* Yes; truth is generally a defence, but the writer must be able to show it
-- Only for fiction
-- Only for the dead
-> Serious accusations require evidence.
-? What does "write from a scar rather than an open wound" mean?
-* Some painful experiences need time and distance before being shaped for readers
-- Only write about physical injuries
-- Never write about pain
-- Write about pain immediately
-> Distance often allows clearer, safer writing.
-? Which detail should writers avoid when writing about suicide or self-harm?
-- That it happened
-- The grief of those affected
-* Descriptions of methods
-- Where readers can find help
-> Method details can endanger vulnerable readers.
-? What makes restraint powerful in writing about suffering?
-* It conveys weight without overwhelming or sensationalising, trusting readers to feel
-- It hides the truth
-- It makes writing shorter
-- It removes all emotion
-> Restraint often moves readers more than graphic detail.
-? Which belongs in the "truth" layer of revision?
-- Choosing the font
-- Adding more adjectives
-- Changing the title
-* Checking facts, signalling uncertainty and disclosing changes
-> Truth is central to creative nonfiction.
-? What is an author's note for?
-- To thank the publisher
-* To disclose changes such as altered names or reconstructed dialogue
-- To explain the moral
-- To list the author's other books
-> An author's note keeps faith with readers.
+? Your brother's old conviction is not part of your story, but it is dramatic. Where does it belong?
+- In the story, with his name changed to your cousin's
+- In a footnote, where fewer people will see it
+- In an early chapter, to hold the reader
+* Outside your memoir
+> It is his story, and yours works without it.
+? "My uncle was a drunkard who ruined our family." What would make this fairer, if it is true that he also taught you to fish?
+- Adding that drinking is wrong, with a verse
+- Saying that nobody is perfect, and leaving it there
+* Putting both men on the page
+- Taking out the drinking, so as to honour him
+> Fairness does not excuse a wrong; it shows a whole person.
+? A living person in your memoir says, "It didn't happen like that." What should you do first?
+- Remove every mention of her from the piece
+* Listen, and check
+- Publish quickly, before she can object again
+- Explain that memoir allows you your own truth
+> She may remember something you missed; afterwards you can decide.
+? You accuse a named contractor of theft in your memoir. What is the risk?
+* Defamation, unless you can show it is true
+- None, because a memoir contains only opinion
+- None, provided that the book is sold only to friends and family
+- Only that he may ask to be paid for appearing in the book
+> Truth is generally a defence, but you must be able to show it; take legal advice.
+? Which sentence about a death uses restraint?
+- "The horror of those injuries will haunt me until I die."
+- "I will now describe exactly what the accident had done to him."
+* "The doctor spoke. I watched my father's shoes."
+- "Words cannot express the agony, the torment and the despair."
+> It gives us something small to look at and trusts us with the rest.
+? A friend writes about her loss and is overwhelmed each time. What is the kindest advice?
+- "Publish it now, and the readers' replies will heal you."
+* "Stop for now, and don't carry it alone."
+- "Give it up. Some subjects should never be written about."
+- "Push on: the best writing comes from an open wound."
+> Some things need time and company before they can be shaped for readers.
+? In Psalm 13, where does trust come in?
+* In verse 5, after the complaint and the asking
+- In every verse, since the psalmist never truly doubts
+- Nowhere: the psalm ends as it began, in sorrow
+- In the first verse, before any complaint
+> "But I have trusted in thy mercy" comes after four honest verses.
+? You changed two names and rebuilt some conversations. What should the piece carry?
+- A list of everybody's real names, for the record
+- No mention of it, as it would only spoil the reader's trust
+- A warning that nothing in it should be believed
+* A short author's note
+> An author's note keeps faith with the reader.
 
 @assignment Capstone: a memoir chapter or personal essay
 Write a finished piece of creative nonfiction of 3,000–4,500 words: either a memoir chapter or a personal essay, drawn from your own life and true in every respect.
@@ -1274,90 +1565,78 @@ Write a finished piece of creative nonfiction of 3,000–4,500 words: either a m
 "The year my father lost his job, we moved into two rooms in Mushin with a single window that looked onto a mechanic's yard. My mother hung a white sheet over the window, and every evening the welding sparks showed through it like small, angry stars. I was eleven and ashamed of everything: the sheet, the yard, the bucket we carried to the tap. It took me years to notice that my mother sang while she carried hers." (Illustrative example.)
 
 @final
-? What is creative nonfiction's main commitment alongside craft?
-- Entertainment only
-* Truth
-- Invention
-- Academic referencing
-> Creative nonfiction holds truth and craft together.
-? Which is allowed under the contract of truth?
-- Inventing a dramatic scene
-- Presenting a composite character as one real person
-- Inventing quotations
-* Changing names to protect people, with a note saying so
-> Protective changes are acceptable when disclosed.
-? What should a writer do when memories are uncertain?
-* Signal the uncertainty honestly
-- Present them as certain
-- Invent details to fill the gaps
-- Remove all dialogue from the memoir
-> Honest signals build trust.
-? What is the focus of a memoir?
-- The writer's entire life from birth
-- A list of achievements
-* A particular period, thread or question
-- A summary of world history
-> Memoirs select and focus for depth.
-? What does the reflecting self contribute to memoir?
-- Vivid sensory detail only
-- Fictional events
-- Dialogue only
-* Perspective and insight from the present
-> The reflecting self interprets what the experiencing self lived.
-? Which structure alternates two or more threads?
-- Chronological
-- Thematic
-* Braided
-- Frame
-> Braided structures interweave threads, often from different times.
-? What makes a detail "telling"?
-- It is long
-* It is specific, surprising and connected to meaning
-- It is about the weather
-- It is invented
-> Telling details reveal character or meaning.
-? How should research affect memory in nonfiction?
-* It should correct memory when evidence shows it was wrong
-- It should be ignored if it disagrees
-- It should replace memory entirely
-- It is not needed in memoir
-> Honest writers let evidence correct their recollections.
-? What does a personal essay aim to do?
-- Prove a thesis with academic sources
-- Sell a product
-* Understand something through experience and reflection
-- Report breaking news
-> Essays are attempts to understand.
-? What should profiles include?
-* Scenes, quotations, others' views and telling details
-- Only achievements
-- Invented dialogue
-- Private details without consent
-> Profiles reveal people, not just records.
-? Which place writing should be avoided?
-- Specific, sensory descriptions
-- Descriptions including people's voices
-- Descriptions with accurate history
-* Stereotyped portrayals of a place as backward or exotic
-> Respectful, truthful place writing avoids stereotypes.
-? What should a writer consider before publishing about living people?
-- Nothing; it is their own story
-* Necessity, fairness, consequences, consent and legal risk
-- Only whether it is interesting
-- Only the publisher's opinion
-> Others' rights and wellbeing matter.
-? Why should writers about painful experiences have support?
-- Publishers require it
-* Writing can bring back strong emotions that need care
-- It makes writing faster
-- To avoid all difficult subjects
-> Self-care is part of writing responsibly about pain.
-? What is the purpose of an author's note in memoir?
-- To praise the author
-- To summarise the plot
-- To list sources in academic style
-* To tell readers about changes such as altered names or reconstructed dialogue
-> Disclosure keeps faith with readers.
+? Lee Gutkind describes creative nonfiction as "true stories, well told". Which writer has kept only the second half?
+- One who prints the minutes of a meeting word for word
+- One who leaves a dull cousin out of a true wedding scene
+* One who invents a fire to give a true story a strong ending
+- One who says that she is unsure of the exact year
+> The story may be well told, but it is no longer true.
+? Which sentence comes from the self who lived it, and not from the self who writes?
+* "The bell had a crack in it, and I put my finger in."
+- "Looking back, I think that we were happier than we knew."
+- "It would be a long time before I forgave him."
+- "I see now that he was frightened of us."
+> It stays inside the moment and knows nothing of what came after.
+? A memoir opens in a taxi today, tells of a childhood in Sokoto, and ends as the taxi arrives. What structure is this?
+- Collage, because the times are not in order
+- Thematic, because the journey stands for a life
+- Braided
+* A frame
+> The present opens and closes the piece, with the past inside it.
+? Your draft says that the bread cost ten kobo in 1984. Your aunt laughs at this. What next?
+- Keep it, because memoir is about feelings and not prices
+* Look for a receipt or a newspaper
+- Change the figure to whatever your aunt says it was
+- Take the price out and write that bread was cheap
+> Check what can be checked; a paper from the time beats two memories.
+? Which line of dialogue is most honestly presented, forty years on?
+- "School," he said, and I have a perfect memory of every word since birth.
+- He said something wise about school that I shall make up here, to help the reader.
+- He said, on 4 May at 9.15 p.m., "You shall go to school, my son, come what may."
+* I have lost his exact words, but school was settled that night.
+> The substance is kept, and the doubt is shown.
+? "She was generous." Which detail could replace it?
+- "She was generous, kind, warm, giving and open-handed."
+* "She cooked for eight. There were five of us."
+- "Her generosity was one of her most outstanding qualities."
+- "Everyone who knew her agreed that she was generous."
+> We can count the plates and draw the conclusion ourselves.
+? A writer adds two pages on the history of the railway in the middle of her father's farewell. What would you advise?
+* Keep the two facts the scene needs
+- Move the farewell to the end of the railway history
+- Take out the father, whose story interrupts the history
+- Add a third page, so that the history is complete
+> Research should support the story, not swamp it.
+? A personal essay ends: "Therefore, as I have proved, patience is important." What has gone wrong?
+- It has mentioned patience too late for readers to notice
+- It should have been written in the third person
+* It closes a question that it was meant to explore
+- It should have proved the point with more sources
+> A personal essay ends in insight, often tentative, and often in an image.
+? You plan to describe a neighbour's child who is ill. Which is the first question?
+* Have the family agreed, and is the child protected?
+- Is the illness rare enough to be interesting?
+- Will the scene move readers to tears?
+- Can the hospital confirm the diagnosis in writing?
+> Children and people who are ill need particular protection.
+? "Everything here happened, though I have moved the last conversation from a bus to a kitchen." Where should this sentence go?
+- In an email to the editor only
+- Nowhere, because it was a small change
+* In the author's note
+- In the writer's diary, where it cannot do harm
+> Some would not make the change at all; if you do, the reader should know.
+? Which order of revision wastes the least work?
+- Scenes, commas, focus, sentences
+- Commas, sentences, scenes, focus
+- Sentences, commas, focus, scenes
+* Focus, scenes, sentences, commas
+> Work from the largest question to the smallest; a cut scene takes its commas with it.
+? A Christian memoir says that the writer "never doubted for a moment". Her diary for that month says otherwise. What serves the reader best?
+- A mixture, in which the doubt is given to a friend instead
+* The diary, used with care
+- The first version, because it gives God the glory
+- Neither: the month should be left out without comment
+> God is not honoured by embellishment, and a doubting reader will be helped by the truth.
 
 @reading
 - Augustine, Confessions (public-domain translations)
