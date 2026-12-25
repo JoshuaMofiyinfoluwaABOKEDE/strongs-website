@@ -1131,19 +1131,19 @@ Fill it in, sign it and date it. Keeping the plan to one page makes it easy to s
 ### Two weeks of somebody's log
 Here is a real sort of fortnight. Nkem has a job, two children, and a memoir about her father's bicycle shop. Her plan says: four sessions a week, twenty-five minutes, after the children have gone to bed. (Illustrative example.)
 
-| Day | Min. | Words | Closing note, or excuse |
-|---|---|---|---|
-| Mon | 25 | 310 | Next: the smell of the glue |
-| Tue | 25 | 280 | Next: Mr Lawal and the wheel |
-| Wed | 0 | 0 | Tunde had a fever |
-| Thu | 10 | 90 | So tired. But I sat down |
-| Fri | – | – | Rest |
-| Sat | 40 | 520 | Next: the day he shut the shop. *Not looking forward to it* |
-| Mon | 25 | 0 | Rewrote Saturday's first line nine times |
-| Tue | 25 | 15 | Stuck. Asked the six questions. Stopped at 5: **my brother will read this** |
-| Wed | 25 | 400 | Wrote it as a letter to Papa. Not for my brother. Next: what he said when he turned the key |
-| Thu | 25 | 350 | Rang my brother. He remembered the glue as well |
-| Sat | 30 | 410 | The shop is shut. I cried, and I counted: 2,375 |
+| Day | Minutes, words | Closing note, or excuse |
+|---|---|---|
+| Mon | 25 min, 310 | Next: the smell of the glue |
+| Tue | 25 min, 280 | Next: Mr Lawal and the wheel |
+| Wed | 0 min, 0 | Tunde had a fever |
+| Thu | 10 min, 90 | So tired. But I sat down |
+| Fri | – | Rest |
+| Sat | 40 min, 520 | Next: the day he shut the shop. *Not looking forward to it* |
+| Mon | 25 min, 0 | Rewrote Saturday's first line nine times |
+| Tue | 25 min, 15 | Stuck. Asked the six questions. Stopped at 5: **my brother will read this** |
+| Wed | 25 min, 400 | Wrote it as a letter to Papa. Not for my brother. Next: what he said when he turned the key |
+| Thu | 25 min, 350 | Rang my brother. He remembered the glue as well |
+| Sat | 30 min, 410 | The shop is shut. I cried, and I counted: 2,375 |
 
 **From the page that she wrote on Wednesday:**
 

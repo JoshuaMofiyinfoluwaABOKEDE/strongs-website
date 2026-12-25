@@ -639,8 +639,8 @@ When extra information comes in the middle of a sentence, it needs a comma **bef
 
 If the extra information comes at the start or end of the sentence, only one comma is needed, because the full stop or capital letter takes the place of the other:
 
-- "Our new principal**,** Mrs Okonkwo**,** addressed the parents." (middle)
-- "The parents were addressed by our new principal**,** Mrs Okonkwo." (end)
+- "Our new principal, Mrs Okonkwo, addressed the parents." (middle)
+- "The parents were addressed by our new principal, Mrs Okonkwo." (end)
 
 A common error is to put only one comma of the pair: "My uncle, who lives in Jos is a pharmacist."
 
