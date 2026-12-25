@@ -1,11 +1,12 @@
 @slug punctuation-i-full-stops-commas-and-capitals
+@standard 2
 @title Punctuation Essentials: Full Stops, Commas and Capitals
 @category foundations
 @level Foundation
 @effort 2–3 hours a week
 @hours 12–15 hours
 @summary Learn to punctuate with confidence: full stops, question and exclamation marks, every main use of the comma, when not to use a comma, and the rules for capital letters in Nigerian and international writing.
-@about Punctuation is the set of signals that tells a reader where to pause, where to stop and how words group together. A missing comma can change who is being addressed; a misplaced full stop can cut a sentence in half; a stray capital letter can make a letter look careless. This first punctuation course in the STRONGS School of Writing covers the three marks you use most: the full stop (with its partners, the question mark and exclamation mark), the comma and the capital letter. You will learn exactly when each is required, when each is optional and when each is wrong. You will punctuate lists, joined clauses, introductory words, extra information, numbers, dates, addresses and letters, and avoid the comma errors that most often appear in Nigerian school, office and church writing. You will also master capital letters for names, titles, institutions, religious terms, headings and more, and learn to proofread your work for punctuation. Punctuation for Possession, Quotation and Compound Words and Advanced Punctuation: Colons, Semicolons, Dashes and Brackets continue with apostrophes, quotation marks, semicolons, colons and other marks.
+@about Punctuation is the set of signals that tells a reader where to pause, where to stop and how words group together. A missing comma can change who is being addressed; a misplaced full stop can cut a sentence in half; a stray capital letter can make a letter look careless. This first punctuation course in the STRONGS School of Writing covers the three marks you use most: the full stop (with its partners, the question mark and exclamation mark), the comma and the capital letter. You will learn exactly when each is required, when each is optional and when each is wrong. You will punctuate lists, joined clauses, introductory words, extra information, numbers, dates, addresses and letters, and avoid the comma errors that most often appear in Nigerian school, office and church writing. You will also master capital letters for names, titles, institutions, religious terms, headings and more, and learn to proofread your work for punctuation. Punctuation for Possession, Quotation and Compound Words and Advanced Punctuation: Colons, Semicolons, Dashes and Brackets continue with apostrophes, quotation marks, semicolons, colons and other marks. Every lesson has a chart or a marked-up text, and three exercises with answers you open after trying. You will meet Timothy Dexter, who in about 1802 published a book with no punctuation at all, and study one finished report in which every mark is named and explained.
 @audience Students, job seekers, workers, church and ministry secretaries, media teams, writers and anyone who wants to punctuate clearly and correctly.
 @prerequisites None: open to everyone. English Grammar: Parts of Speech and Sentence Structure is helpful, because many punctuation rules depend on clauses and phrases. Recommended next: Punctuation for Possession, Quotation and Compound Words.
 @objectives
@@ -58,12 +59,35 @@ Punctuation has firm rules (a sentence ends with a full stop, question mark or e
 ### Punctuation in messages and social media
 Many people write messages with no punctuation at all, or with strings of marks ("!!!!" or "???"). Among friends this may be acceptable, but habits formed in messages easily slip into applications, reports and letters, where they look careless. Practise correct punctuation even in short messages to colleagues, teachers and leaders. It costs a second and builds a reputation for care.
 
+![Two grids of forty squares. With the commas, all forty squares are gold: everyone votes. Without the commas, only twenty-six are gold, and fourteen are white.](/courses/punctuation-i-full-stops-commas-and-capitals/who-may-vote.svg "Forty members, of whom twenty-six have paid. Two commas give the vote to everyone. (Illustrative example.)")
+
 ### Worked example: one notice, two meanings
 A church secretary in Makurdi drafted this notice: "The members, who have paid their dues, will vote on Sunday."
 
 With those two commas, the clause "who have paid their dues" becomes extra information about all the members. The notice now says that every member has paid and every member will vote.
 
 But the secretary meant that only paid-up members could vote. Without the commas, the clause identifies which members: "The members who have paid their dues will vote on Sunday." Clearer still: "On Sunday, only members who have paid their dues may vote." Two small commas decided who could vote. (Illustrative example.)
+
+### The man who left the stops out: Timothy Dexter
+Timothy Dexter was a rich and eccentric merchant in Newburyport, Massachusetts. In about 1802 he published a little book about himself, *A Pickle for the Knowing Ones*. He could hardly spell, and he used no punctuation from the first page to the last. Here is a taste. Read it aloud, without preparing.
+
+> mister printter I must goue sum fourder I have got one good pen my fortin has bin hard very hard that is I have hard Noks on my head 4 difrent times from A boy to this Day twice taken up for dead
+
+His readers complained. So the next edition had a whole page of commas, full stops and question marks at the back, printed in rows, with this message, which is complete:
+
+> fouder mister printer the Nowing ones complane of my book the fust edition had no stops I put in A Nuf here and thay may peper and solt it as they plese
+
+*Source: Timothy Dexter, A Pickle for the Knowing Ones, from a public-domain reprint. The book was first published in about 1802.*
+
+In modern spelling, with the pepper and salt put in:
+
+> Further, Mister Printer: the knowing ones complain of my book. The first edition had no stops. I put in enough here, and they may pepper and salt it as they please.
+
+**What it teaches us:**
+
+1. **You did the work.** When you read the first passage, you had to try each word twice, to find out where one thought ended. That is what we ask of our readers when we leave out the stops.
+2. **The words were never the trouble.** "I have had hard knocks on my head four different times" is a fine sentence. It was in there all the time, and nobody could see it.
+3. **His joke is not true.** Stops are not pepper. If each reader shook them on as he pleased, the notice about the vote would have a different meaning at every table. The writer must put them in, because only the writer knows what he meant.
 
 ### Common mistakes
 - Treating punctuation as optional decoration.
@@ -72,7 +96,19 @@ But the secretary meant that only paid-up members could vote. Without the commas
 - Leaving punctuation until the very end and then rushing it.
 
 ### Try it
-Find three examples (from WhatsApp messages, flyers, notices or signs) where punctuation is missing or misused. For each, write the possible meanings a reader could take and then rewrite it with correct punctuation so only one meaning is possible.
+**1. Spot it.** How many people are in the room? (a) "Mary, the nurse and I waited." (b) "Mary, the nurse, and I waited."
+
+**2. Fix it.** Put the stops into this, so that it has one meaning: "the driver said the policeman was asleep".
+
+**3. Write it.** Take a message that you sent this week, and remove every mark. Give it to a friend to read aloud. What happens?
+
+:::answers Try first, then open the answers
+1. (a) is probably three: Mary, a nurse, and I. (b) could be three, or it could be two, if Mary *is* the nurse. If it matters, write, "Mary, who is a nurse, waited with me."
+2. There are two: "The driver said the policeman was asleep." Or: "The driver," said the policeman, "was asleep." Somebody is going to lose his job, and the commas decide who.
+3. Listen for the places where your friend goes back. Each of them is a place where a mark had been working, and nobody had thanked it.
+:::
+
+**For your project:** Begin your style sheet. Write one line for each choice that this lesson mentions, and leave the answers blank for now.
 
 ### Key takeaways
 - Punctuation gives the sense of written words, as a reader's voice does in speech.
@@ -123,6 +159,8 @@ Do not use "etc." after a list introduced by "e.g." or "such as"; it repeats the
 4. **After a question mark or exclamation mark:** "Have you paid?" (not "Have you paid?.").
 5. **Inside a sentence, in place of a comma**, which creates a fragment: "We arrived late. Because of traffic." (Should be one sentence.)
 
+![Bars for two versions of the letter to Mr Bello. The first has one bar of 36 words before its last full stop. The second has four short bars of 8, 11, 9 and 10 words.](/courses/punctuation-i-full-stops-commas-and-capitals/one-breath-or-five.svg "How many words the reader must carry before she may rest. (Illustrative example.)")
+
 ### Full stops for clarity
 Professional writers rely on the full stop. Long, comma-filled sentences are a common weakness. When a sentence carries more than one main idea, a full stop is often the best mark you can use.
 
@@ -138,7 +176,19 @@ Professional writers rely on the full stop. Long, comma-filled sentences are a c
 - Using "e.g." and "etc." together.
 
 ### Try it
-Take a paragraph of at least 120 words from a message or letter you wrote recently. Mark every place where a full stop is needed and remove any that are wrong. Then write five sentences using e.g., i.e., Mr, Dr and Prof. correctly in British style.
+**1. Spot it.** Which are right in British style? (a) "Dr Ade", (b) "etc..", (c) "Prof. Eze", (d) "She asked if we were ready?"
+
+**2. Fix it.** Mend this: "Bring a mat, i.e. a raffia one or a plastic one. If it rains. We will use the hall."
+
+**3. Write it.** Write a four-sentence message to a landlord. Then try to join it into one sentence. Which would you rather receive?
+
+:::answers Try first, then open the answers
+1. (a) and (c). *Doctor* loses its middle, and keeps its last letter, so there is no stop. *Professor* is cut off short, so there is one. In (b) one stop is enough, and (d) tells us about a question without asking one.
+2. "Bring a mat, **e.g.** a raffia one or a plastic one. If it **rains, we** will use the hall." *E.g.* gives examples. *I.e.* would mean "in other words". "If it rains" cannot stand alone.
+3. The long one usually needs three *ands* and a *which*. The full stop is the cheapest tool that you own.
+:::
+
+**For your project:** Write the body of your formal letter. Then put a ring round every full stop. If there are fewer than ten in 250 words, look for the long ones.
 
 ### Key takeaways
 - A full stop ends statements, commands and indirect questions.
@@ -177,6 +227,8 @@ In a tag question, a comma separates the statement from the tag, and the questio
 - A series of short questions may each take a question mark: "Who will lead the prayer? the reading? the announcements?"
 - When a direct question is quoted within a sentence, the question mark goes with the question: "The visitor asked, 'Where is the toilet?'" (Punctuation for Possession, Quotation and Compound Words covers quotation marks.)
 
+![A table with three rows. The bus has gone with a full stop: a clerk, telling you. The bus has gone with a question mark: a passenger, hoping that he heard wrongly. The bus has gone with an exclamation mark: the same passenger, one second later.](/courses/punctuation-i-full-stops-commas-and-capitals/three-marks-three-voices.svg "The words are the same. Only the last mark has changed. (Illustrative example.)")
+
 ### The exclamation mark
 Use an exclamation mark after:
 
@@ -206,7 +258,19 @@ The direct question now has a question mark, the indirect question has none, and
 - Using exclamation marks to show anger in complaints, which weakens them.
 
 ### Try it
-Write ten direct questions and rewrite each as an indirect question beginning "She asked…" or "I wonder…". Then take an advert or flyer you have seen and rewrite it with at most one exclamation mark, letting strong words do the work.
+**1. Spot it.** Which need a question mark? (a) "I wonder where he lives"; (b) "Where does he live"; (c) "Tell me where he lives"; (d) "He lives here, doesn't he".
+
+**2. Fix it.** Calm this down: "PLEASE!!! We need the results TODAY!!! Why is it taking so long??!!"
+
+**3. Write it.** Write one sentence that has earned an exclamation mark. What happened just before it was said?
+
+:::answers Try first, then open the answers
+1. (b) and (d). (a) is a statement about my own wondering, and (c) is an order. Both are about a question, and neither of them asks one.
+2. One good answer: "Could we please have the results today? The clinic cannot begin treatment without them." The reason does the shouting for you, and nobody can be offended by it.
+3. "Fire!" has earned it. "Come to our sale!" very seldom has. If you can take the mark away and lose nothing, it was only noise.
+:::
+
+**For your project:** Look at your notice or flyer. Choose the one place that deserves an exclamation mark. Perhaps there is none.
 
 ### Key takeaways
 - Use a question mark after a direct question, including tag questions.
@@ -214,40 +278,40 @@ Write ten direct questions and rewrite each as an indirect question beginning "S
 - Use exclamation marks for genuine strong feeling, commands and interjections, and use them sparingly.
 - Never double end marks or combine them in formal writing.
 ### Quiz
-? According to Nehemiah 8:8, what did the readers of the law do?
-- Read quickly so the people would not get tired
-* Read distinctly, gave the sense and caused the people to understand
-- Read only to the priests
-- Read without pausing
-> Punctuation helps written words give the sense, as clear reading does aloud.
-? Why does "Let's eat, Grandma" differ from "Let's eat Grandma"?
-- One has a capital letter
-- One is a question
-- They mean the same thing
-* The comma shows that Grandma is being addressed, not eaten
-> A single comma changes the meaning completely.
+? You read a notice aloud and have to go back twice to find the sense. What is the likeliest cause?
+- The words are too short
+- The writer used too many capitals at the beginnings of sentences
+- You are reading too slowly
+* The stops are missing or wrong
+> Stops give the sense, as the readers did in Nehemiah 8:8.
+? "Let's eat Grandma." What does the missing comma do here?
+* It turns the guest into the meal
+- It makes the sentence sound more formal
+- It turns an invitation into a question for Grandma
+- Nothing, since readers will understand
+> A name in direct address needs a comma.
 ? Which is correct in British style?
-* Mr and Mrs Okafor
 - Mr. and Mrs. Okafor
+* Mr and Mrs Okafor
 - Mr and Mrs. Okafor
 - Mr. and Mrs Okafor
 > British style omits full stops in contractions such as Mr and Mrs.
 ? Which sentence uses "e.g." correctly?
+* Bring a fruit, e.g. an orange or a banana
 - Bring a fruit e.g. an orange, a banana, etc.
 - Bring your ID, e.g. your school identity card only
-* Bring a fruit, e.g. an orange or a banana
 - Bring a fruit, i.e. an orange or a banana or anything
 > "E.g." introduces examples; do not add "etc."
-? Where should a full stop not be used?
-- At the end of a command
-- After an indirect question
-* After a heading such as "Annual Report 2026"
-- At the end of a statement
-> Headings and titles do not take full stops.
+? Which of these should lose its full stop?
+- "Please switch off the pump."
+* The heading "Annual Report 2026."
+- "She asked if the road was open."
+- "The meeting ended before four o'clock."
+> Headings take no full stop.
 ? Which sentence is correctly punctuated?
-* I asked where she lives.
 - I asked where she lives?
 - I asked, where does she live.
+* I asked where she lives.
 - I asked where she lives?!
 > An indirect question ends with a full stop.
 ? Which tag question is correctly punctuated?
@@ -256,12 +320,12 @@ Write ten direct questions and rewrite each as an indirect question beginning "S
 - You are coming? aren't you
 * You are coming, aren't you?
 > A comma separates the tag, and the question mark comes at the end.
-? What is the best advice about exclamation marks in a formal complaint?
-- Use several to show how serious you are
-* Use almost none; let calm, strong words carry the point
-- Combine them with question marks
-- Put one after every sentence
-> Exclamation marks in formal writing weaken the effect and sound unprofessional.
+? A complaint to the water board has nine exclamation marks. What would help it most?
+- Two more marks at the end
+- Changing half of them into question marks
+* Calm words and exact facts
+- Putting it all in capitals
+> Strong, exact words carry more force than marks.
 
 # Commas I | Lists, joined clauses and introductory elements.
 ## Commas in lists
@@ -275,6 +339,8 @@ Use commas to separate three or more items in a series:
 - "The programme will include prayers, songs, a drama and a short sermon."
 
 The items may be single words, phrases or clauses, but they should be parallel (in the same grammatical form), as English Grammar: Parts of Speech and Sentence Structure explained.
+
+![Two sentences with figures under them. I thanked my parents, Pastor Ade and Mrs Ade: two figures, because it could mean that the parents are the Ades. I thanked my parents, Pastor Ade, and Mrs Ade: four figures.](/courses/punctuation-i-full-stops-commas-and-capitals/two-people-or-four.svg "One small mark puts two more people in the room.")
 
 ### The serial (Oxford) comma
 The **serial comma** (also called the Oxford comma) is a comma before "and" or "or" at the end of a list: "rice, beans, palm oil, and pepper."
@@ -327,7 +393,19 @@ Problems: "music evangelism" may look like one item; commas separate adjectives 
 - Mixing serial and non-serial comma styles in one document.
 
 ### Try it
-Write five lists of three or more items, using British style (no serial comma) unless a serial comma is needed for clarity. Write one list where the serial comma prevents confusion. Then write five noun phrases with coordinate adjectives (with commas) and five with cumulative adjectives (without commas).
+**1. Spot it.** Comma or none? (a) "a long ___ tiring journey"; (b) "three ___ old ___ wooden benches"; (c) "rice ___ and beans".
+
+**2. Fix it.** How many dishes are there? Make it clear that there are four: "We served rice and stew, yam and egg sauce and fruit."
+
+**3. Write it.** List five things that are on the table in front of you, in one sentence. Then add an adjective to each. Did any new comma appear?
+
+:::answers Try first, then open the answers
+1. (a) one comma: "long *and* tiring" sounds natural. (b) none: nobody says "three and old". (c) none, because two things need only *and*.
+2. One good answer: "We served rice and stew, yam, egg sauce, and fruit." Or, if yam and egg sauce were one dish, there were only three. The commas are doing the counting.
+3. The list needs the same commas as before. A new one comes only if you gave one thing two equal adjectives, as in "a small, battered radio".
+:::
+
+**For your project:** Write the two lists for your report. Decide about the serial comma, enter it on your style sheet, and keep to it.
 
 ### Key takeaways
 - Separate three or more list items with commas.
@@ -374,6 +452,8 @@ The rules for dependent clauses are different:
 - **Dependent clause last:** usually no comma. "Call me **if** you need help." "The hall was full **because** the speaker was popular."
 - **Exception:** clauses of contrast beginning with **although, though, whereas** or **while** (meaning "whereas") often take a comma even when they come last: "The north is dry, **whereas** the south is wet."
 
+![Two sentences with the first half covered by a grey block. They left the hall is in gold: it stands, so put a comma. Left the hall is in white: it cannot stand, so no comma.](/courses/punctuation-i-full-stops-commas-and-capitals/cover-the-and.svg "Cover everything up to the word and. Can what is left stand on its own feet?")
+
 ### A quick test for "and"
 When you are unsure whether to put a comma before "and," cover everything before the "and." Read what follows it. Does it have its own subject and verb, so that it could stand as a sentence? "and they left the hall" could ("They left the hall"), so a comma is right. "and left the hall" could not, so no comma is needed. This test takes three seconds and settles most cases.
 
@@ -389,7 +469,19 @@ When you are unsure whether to put a comma before "and," cover everything before
 - No comma after an introductory dependent clause.
 
 ### Try it
-Write ten sentences: five with two independent clauses joined by comma + FANBOYS, and five with one subject and a compound verb (no comma). Then write four sentences with dependent clauses, two at the start and two at the end, and punctuate each correctly.
+**1. Spot it.** Which one is a splice? (a) "The tap broke, and the floor was flooded." (b) "The tap broke, the floor was flooded." (c) "When the tap broke, the floor was flooded."
+
+**2. Fix it.** Mend this: "She locked the shop, and went home, however she had left the key inside."
+
+**3. Write it.** Write one sentence about this morning with *and*, and no comma. Then change it, so that it needs one.
+
+:::answers Try first, then open the answers
+1. (b). Two full sentences are leaning on one small comma, and it cannot hold them. (a) and (c) show two ways to mend it.
+2. One good answer: "She locked the shop and went home. However, she had left the key inside." The first comma goes, because *she* does both things. The second becomes a full stop, because *however* cannot join.
+3. One good answer: "I washed and went out." "I washed, and my sister made the tea." A new person arrives, and she brings the comma with her.
+:::
+
+**For your project:** Find every comma before *and* or *but* in your report. Do the cover test on each.
 
 ### Key takeaways
 - Use a comma before for, and, nor, but, or, yet, so when they join two independent clauses.
@@ -417,6 +509,8 @@ As you learned in the last lesson, a dependent clause at the start of a sentence
 - **Transitional words and phrases:** however, therefore, moreover, meanwhile, finally, first, secondly, in addition, as a result, for example, on the other hand. "**However**, the results were encouraging." "**For example**, the price of rice doubled."
 - **Comment adverbs:** fortunately, unfortunately, surprisingly, clearly, honestly. "**Unfortunately**, the bus broke down."
 - **Yes, no, well, oh:** "**Yes**, I will come." "**Well**, that is a surprise." "**No**, thank you."
+
+![Three sentences with their openings in gold and the first word of the main clause marked. After eating, the children went to bed. Tired from the journey, the guests slept early. Unfortunately, the bus broke down. Above, in red, the first one without its comma: After eating the children.](/courses/punctuation-i-full-stops-commas-and-capitals/where-the-sentence-really-begins.svg "The gold part sets the scene. The comma says: now it begins.")
 
 ### Commas to prevent misreading
 Sometimes a comma is needed even after a short introduction, because without it the reader stumbles:
@@ -464,7 +558,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Putting a comma after a long subject, separating it from its verb.
 
 ### Try it
-Write twelve sentences, each beginning with a different kind of introductory element from this lesson (two dependent clauses, two long prepositional phrases, two participle phrases, two transitional words, two comment adverbs, two with yes/no/well). Then write five greetings or thank-you messages using direct address correctly.
+**1. Spot it.** What do these seem to say before you have finished them? (a) "While we were washing the baby fell asleep." (b) "Before leaving the church locked its doors."
+
+**2. Fix it.** Put in the commas: "Yes sir. To be honest the drums were too loud but as you know the young people enjoyed them."
+
+**3. Write it.** Write a birthday message to somebody, by name. Then write the same message with the name in the middle.
+
+:::answers Try first, then open the answers
+1. In (a), somebody is washing the baby. In (b), somebody is leaving the church. A comma after *washing*, and one after *leaving*, saves the reader from going back.
+2. "Yes, sir. To be honest, the drums were too loud, but, as you know, the young people enjoyed them." The first one is the one that people forget: *Yes* and *sir* are two different things.
+3. "Happy birthday, Chioma." "May God keep you, Chioma, for many more." At the end, one comma. In the middle, two, because she has the sentence on both sides of her.
+:::
+
+**For your project:** Mark the introductory parts of your report in one colour. Is there a comma at the end of each? Are there too many sentences that begin in this way?
 
 ### Key takeaways
 - Put a comma after introductory dependent clauses, participle phrases and long prepositional phrases.
@@ -482,7 +588,7 @@ Write twelve sentences, each beginning with a different kind of introductory ele
 - Never
 - Always
 * When it prevents confusion, for example when an item already contains "and"
-- Only in Bible quotations
+- Only in quotations from the Bible and in other formal religious writing
 > "Bread and butter, eggs, and tea" needs the final comma for clarity.
 ? Which phrase is correctly punctuated?
 - A beautiful, red dress
@@ -492,33 +598,33 @@ Write twelve sentences, each beginning with a different kind of introductory ele
 > "Long" and "tiring" are coordinate adjectives; the others are cumulative.
 ? Which sentence is correctly punctuated?
 - The students finished the test, and left the hall
+* The students finished the test and left the hall
 - The students finished the test and, left the hall
 - The students, finished the test and left the hall
-* The students finished the test and left the hall
 > One subject with two verbs needs no comma.
 ? Which sentence is a comma splice?
 - The rain stopped, and the children ran out
-* The rain stopped, the children ran out
 - When the rain stopped, the children ran out
 - The rain stopped. The children ran out
+* The rain stopped, the children ran out
 > A comma alone cannot join two independent clauses.
 ? Which sentence is correctly punctuated?
+* Although the hall was small, the meeting went well
 - Although the hall was small the meeting went well
 - Although, the hall was small the meeting went well
 - Although the hall, was small the meeting went well
-* Although the hall was small, the meeting went well
 > Put the comma after the whole introductory dependent clause.
 ? Which greeting is correct?
-* Thank you, sir
 - Thank you sir
 - Thank, you sir
+* Thank you, sir
 - Thank you sir,
 > A comma separates the person addressed.
 ? Which sentence is correct?
 - The members who paid their dues early, will receive a gift
 - The members, who paid their dues early will receive a gift
-* The members who paid their dues early will receive a gift
 - The members who paid, their dues early will receive a gift
+* The members who paid their dues early will receive a gift
 > Do not separate a subject from its verb with a comma.
 
 # Commas II | Extra information, conventions and when not to use a comma.
@@ -537,6 +643,8 @@ If the extra information comes at the start or end of the sentence, only one com
 - "The parents were addressed by our new principal**,** Mrs Okonkwo." (end)
 
 A common error is to put only one comma of the pair: "My uncle, who lives in Jos is a pharmacist."
+
+![Two sentences. In the first, who lives in Jos is raised out of the sentence My uncle is a pharmacist, and the sentence closes: true still. In the second, who arrive late is raised out of Students will not be admitted, in red: now nobody gets in.](/courses/punctuation-i-full-stops-commas-and-capitals/lift-it-out.svg "Lift the words out. If the sentence closes over the gap, they were extra, and they need a comma on each side.")
 
 ### Test: can you remove it?
 Read the sentence without the words. If the meaning that matters remains, and the words simply add detail, they are extra and take commas. If removing them changes which person or thing is meant, they are essential and take no commas.
@@ -576,7 +684,19 @@ Note: "the traders who sell fabrics" is essential (it identifies which traders),
 - Leaving out commas around "however" and other asides in the middle of a sentence.
 
 ### Try it
-Write ten sentences, five with essential information (no commas) and five with extra information (commas), using people and places you know. Then add a parenthetical expression (I believe, of course, in fact, however, for example) to five other sentences, with commas on both sides.
+**1. Spot it.** How many brothers has the writer? (a) "My brother Sani is a tailor." (b) "My brother, Sani, is a tailor."
+
+**2. Fix it.** One of the pair is missing. Put it back: "The new bridge, which cost two million naira was closed on Monday."
+
+**3. Write it.** Write one sentence about your mother or father, with a *who* clause in it. Does it take commas? Why?
+
+:::answers Try first, then open the answers
+1. In (a), more than one: *Sani* tells us which. In (b), only one, and his name is a small gift to the reader.
+2. "The new bridge, which cost two million naira**,** was closed on Monday." Commas like these are a pair of handles. With only one, the thing cannot be lifted out.
+3. It takes them. You have only one mother, so the clause cannot be choosing between mothers.
+:::
+
+**For your project:** Write your two non-defining clauses and your two appositives. Lift each one out, and read what is left.
 
 ### Key takeaways
 - Extra (non-essential) information takes commas; essential information does not.
@@ -586,6 +706,8 @@ Write ten sentences, five with essential information (no commas) and five with e
 
 ## Commas in numbers, dates, addresses and letters
 Some commas follow fixed conventions rather than grammar. They appear in every invoice, letter, form, report and invitation, so getting them right makes your documents look professional at a glance. This lesson gives the British conventions, which are standard in Nigeria, and notes American differences.
+
+![An invitation with numbered marks. Dear Mrs Bello with a comma; Saturday 14 March 2026 with no comma; Civic Hall, Offa, Kwara State, with commas; 1,200 guests; 2.30pm with a stop; Yours sincerely with a comma.](/courses/punctuation-i-full-stops-commas-and-capitals/an-invitation-marked.svg "Seven places where a convention decides, and not a pause. (Illustrative example.)")
 
 ### Numbers
 - Use commas to separate thousands in numbers of four or more digits: 1,500; 25,000; ₦1,250,000; 3,400,000 people. Some styles omit the comma in four-digit numbers (1500); be consistent.
@@ -647,7 +769,19 @@ Separate a town from its state or country with a comma, and in the middle of a s
 - Forgetting the comma after the state or country in the middle of a sentence.
 
 ### Try it
-Write the following in British style: today's date; your full address as a block and in a sentence; five amounts of money above ₦10,000; a letter opening and closing. Then convert three British dates into American style and explain the comma differences.
+**1. Spot it.** Which are right in British style? (a) "12 March 2026"; (b) "the year 2,026"; (c) "₦25,000"; (d) "12th, March 2026".
+
+**2. Fix it.** Punctuate this: "she moved from Kaduna Kaduna State to Jos Plateau State on 3 june 2019 and paid ₦350000 in rent"
+
+**3. Write it.** Write your own address in one line, and then as a block. Where did the commas go?
+
+:::answers Try first, then open the answers
+1. (a) and (c). A year is a name, and not an amount, so it never takes a comma. (d) has one where nothing is being separated.
+2. "She moved from Kaduna, Kaduna State, to Jos, Plateau State, on 3 June 2019 and paid ₦350,000 in rent." There is a comma on *both* sides of each state.
+3. In the block, the ends of the lines have taken over the work of the commas. You do not need both.
+:::
+
+**For your project:** Set out the address block, date, greeting and close of your formal letter. Check the day of the week on a calendar.
 
 ### Key takeaways
 - Use commas to separate thousands, but never in years, house numbers or phone numbers.
@@ -694,6 +828,8 @@ A comma never comes between a subject and its verb, however long the subject:
 - **Wrong:** "We stayed at home, because it was raining."
 - **Right:** "We stayed at home because it was raining."
 
+![A stacked bar and list for 31 commas: lists 8, joined clauses 5, introductions 6, extra information 6, direct address 1, and in red, no rule at all, 5.](/courses/punctuation-i-full-stops-commas-and-capitals/thirty-one-commas.svg "One page of writing, with a rule asked of every comma. (Illustrative example.)")
+
 ### The habit of the "breath comma"
 Many writers insert a comma wherever they would breathe when reading aloud. This produces commas between subject and verb, after conjunctions and before "that." The cure is to check every comma against a rule from this course: list, joined clauses, introductory element, extra information, direct address or convention. If no rule applies, remove the comma.
 
@@ -712,7 +848,19 @@ Sometimes a writer adds unnecessary commas because the sentence is too long and 
 - Commas between pairs of nouns or verbs joined by "and."
 
 ### Try it
-Take a page of your own writing and circle every comma. For each one, name the rule that justifies it (list, joined clauses, introductory element, extra information, direct address, convention). Remove every comma for which you cannot name a rule. Count how many you removed.
+**1. Spot it.** Which commas have no work to do? "The oldest member of the choir, arrived early, because she wanted, a seat near the front."
+
+**2. Fix it.** Mend this: "I believe, that the committee, will accept items such as, clothes, books, and shoes."
+
+**3. Write it.** Copy out one long sentence of your own. Read it aloud, and tap the table at every breath. Do the taps and the commas agree?
+
+:::answers Try first, then open the answers
+1. All three. The first divides the subject from its verb, the second stands before *because*, and the third comes between *wanted* and what she wanted. "The oldest member of the choir arrived early because she wanted a seat near the front."
+2. "I believe that the committee will accept items such as clothes, books and shoes." Five commas went in, and one came out.
+3. They will agree in some places, and not in others. Breath is about lungs, and commas are about grammar. If you need a breath where no comma can go, the sentence is too long.
+:::
+
+**For your project:** Do the comma justification now, while the rules are fresh. Fifteen commas, and one rule for each.
 
 ### Key takeaways
 - Never put a comma between subject and verb or between verb and object.
@@ -724,13 +872,13 @@ Take a page of your own writing and circle every comma. For each one, name the r
 ? Which sentence is correctly punctuated?
 - My uncle, who lives in Jos is a pharmacist
 - My uncle who lives in Jos, is a pharmacist
-* My uncle, who lives in Jos, is a pharmacist
 - My uncle, who lives, in Jos is a pharmacist
+* My uncle, who lives in Jos, is a pharmacist
 > Extra information in the middle of a sentence needs a pair of commas.
 ? Which sentence correctly treats the clause as essential?
-* Students who arrive late will not be admitted
 - Students, who arrive late, will not be admitted
 - Students, who arrive late will not be admitted
+* Students who arrive late will not be admitted
 - Students who arrive late, will not be admitted
 > The clause identifies which students, so it takes no commas.
 ? Which sentence correctly uses commas around a parenthetical expression?
@@ -753,26 +901,28 @@ Take a page of your own writing and circle every comma. For each one, name the r
 > Use commas for thousands in amounts, not in years, phone numbers or house numbers.
 ? Which sentence is correctly punctuated?
 - She was born in Kumasi Ghana in 1998
-- She was born in Kumasi, Ghana in 1998
 * She was born in Kumasi, Ghana, in 1998
+- She was born in Kumasi, Ghana in 1998
 - She was born, in Kumasi Ghana, in 1998
 > In mid-sentence, the country needs a comma on both sides.
 ? Which sentence has an unnecessary comma?
 - The choir sang and danced
-* The doctor said, that the patient was improving
 - We need more volunteers
+* The doctor said, that the patient was improving
 - I believe that God will provide
 > Do not put a comma before "that" in a noun clause.
 ? What should you do with a comma when no rule justifies it?
+* Remove it
 - Keep it, because it marks a breath
 - Replace it with a semicolon
 - Add another comma beside it
-* Remove it
 > Every comma should be justified by a rule.
 
 # Capital letters | Names, titles, institutions, religious terms and headings.
 ## The basic rules of capitalisation
 Capital letters (also called upper-case letters) signal two things: the start of a sentence and a name. They are among the first things a reader notices. A letter with "lagos," "monday" and "i" in lower case looks careless; a letter with Capitals Scattered Everywhere for Importance looks untrained. This lesson gives the basic rules that cover most situations.
+
+![A table of two columns. Any one: a river, a month, a language, a festival, a school. The one with a name: the River Benue, June, Igbo, Easter, Unity Model School. In red beneath: the Rainy Season, which has no proper name.](/courses/punctuation-i-full-stops-commas-and-capitals/a-river-or-the-benue.svg "Any one of a kind takes a small letter. The one that has a name takes a capital.")
 
 ### Always capitalise
 | Rule | Examples |
@@ -820,7 +970,19 @@ Nigerian personal and place names follow the same rule: capitalise the first let
 - Forgetting capitals on languages and nationalities: "english," "nigerian."
 
 ### Try it
-Write a 150-word account of a journey or event, then check every word that begins with a capital and every word that does not, against the tables above. Finally, write a list of ten proper nouns from your town (streets, markets, churches, schools, landmarks) with correct capitals.
+**1. Spot it.** Which capitals are wrong? "In June, during the Rainy Season, my Uncle taught Biology and French in Kano."
+
+**2. Fix it.** Mend this: "on friday i met chief okoro at a Hotel near the river niger. he speaks ibibio and english."
+
+**3. Write it.** Write six facts about your town. Underline every capital, and say aloud what it is the name of.
+
+:::answers Try first, then open the answers
+1. *Rainy Season*, *Uncle* and *Biology*. Seasons, relations and most school subjects are kinds of thing. *French* is the name of a language, so it keeps its capital.
+2. "On **Friday I** met **Chief Okoro** at a **hotel** near the **River Niger**. **He** speaks **Ibibio** and **English**." Ten capitals went in, and one came out.
+3. If you cannot finish the sentence "This is the name of…", the capital probably has no business there.
+:::
+
+**For your project:** Check every capital in your report. Ask of each one: is this a name, or the start of a sentence? There is hardly any third reason.
 
 ### Key takeaways
 - Capitalise the first word of a sentence, I, and the names of people, places, days, months, festivals, peoples and languages.
@@ -830,6 +992,8 @@ Write a 150-word account of a journey or event, then check every word that begin
 
 ## Titles, institutions and religious terms | Philippians 2:9-10; Psalm 138:2
 The trickiest capitalisation questions involve titles (Pastor or pastor?), institutions (Government or government?) and religious words (He or he? Church or church?). The principle is simple: capitalise when the word is used as part of a name or in place of a particular name; use lower case when it is used as an ordinary description. Applying it takes practice.
+
+![Four sentences about one man. Pastor Musa spoke: capital, part of his name. Musa, the pastor, spoke: small, his work. Thank you, Pastor: capital, in place of his name. She wants to be a pastor: small, any one.](/courses/punctuation-i-full-stops-commas-and-capitals/pastor-or-pastor.svg "The same man, and the same word. Its place in the sentence decides. (Illustrative example.)")
 
 ### Titles and ranks
 - **Before a name, as part of it:** capitalise. "**P**astor Ade," "**D**octor Bello," "**G**overnor Musa," "**C**hief Okafor," "**P**rofessor Eze," "**A**lhaji Sani," "**D**eaconess Ruth."
@@ -876,7 +1040,19 @@ Capitalise "Mum," "Dad," "Mother," "Father," "Grandma" when they are used as nam
 - Mixing capitalised and lower-case divine pronouns in one document.
 
 ### Try it
-Write a short report (150–200 words) of a church, school or community event mentioning at least four people with titles, three institutions and at least three religious terms. Capitalise according to this lesson, and add a note stating which style you chose for divine pronouns and second references to institutions.
+**1. Spot it.** Capital or small? (a) "Thank you, ___octor." (b) "My sister is a ___octor." (c) "___octor Bello is late."
+
+**2. Fix it.** Mend this: "Our Bishop asked Bishop ade to read from the holy bible, and Mum told my Mum to sit down."
+
+**3. Write it.** Write two sentences about somebody who leads you. In one, the title must have a capital, and in the other a small letter.
+
+:::answers Try first, then open the answers
+1. (a) capital: it stands in for the name. (b) small: it is her work. (c) capital: it is part of the name.
+2. "Our **bishop** asked Bishop **Ade** to read from the **Holy Bible**, and Mum told my **mum** to sit down." (If those are the same woman, something odd has happened, but the capitals are right.)
+3. One good answer: "Principal Eze opened the gate herself. She had been a principal for three weeks." The capital belongs to the name, and not to the respect. We can honour someone in small letters.
+:::
+
+**For your project:** Finish the religious terms and the institutions on your style sheet. Then check the four people with titles in your report.
 
 ### Key takeaways
 - Capitalise titles before names and in direct address; use lower case when they describe.
@@ -920,6 +1096,8 @@ For emphasis in sentences, use **bold** or rewording, not capitals.
 ### Capitals after a full stop, not after a comma
 A capital follows a full stop, question mark or exclamation mark, not a comma or semicolon (except for proper nouns and I). "We arrived late, The bus broke down" is wrong twice: it is a comma splice, and the capital after the comma is incorrect.
 
+![Bars for the passes over the notice. Ends of sentences 1, splices 1, commas needed 1, commas not needed 5, capitals 10, consistency 1.](/courses/punctuation-i-full-stops-commas-and-capitals/six-passes-one-notice.svg "What each pass found in the notice above. No single reading would have found them all. (Illustrative example.)")
+
 ### A proofreading routine for this course
 Proofread in separate passes, each looking for one thing:
 
@@ -938,6 +1116,32 @@ Read slowly, ideally on paper or aloud, and a day after writing if possible.
 > **After:** "Notice to all members
 > The annual general meeting of the association will take place on Saturday 14 March 2026 at 10am at the Town Hall, Owerri. All members are expected to attend. Members who have not paid their dues should do so before the meeting. Thank you." (Illustrative example.)
 
+### A finished report, with every mark explained
+Here is a short report, complete, with its marks named. (Illustrative example: the event and the people are invented.)
+
+> **[1] New well opened at Ikot Abasi Road**
+>
+> **[2]** On Saturday 7 March 2026, about two hundred people walked down Ikot Abasi Road to see a tap turned on. **[3]** Mrs Edet, the oldest resident, was given the first cup. **[4]** She tasted it, looked at the crowd and asked for salt.
+>
+> **[5]** The well, which is forty metres deep, replaces a stream that dried up in 2023. **[6]** Women who had walked two miles for water will now walk two hundred steps. **[7]** "Who will mend it when it breaks?" asked a boy at the front, and Chief Udoh laughed. **[8]** Three residents, he said, had been trained as mechanics, and each street would pay ₦1,500 a month.
+>
+> **[9]** After a short prayer, the children ran home to fetch buckets. **[10]** The adults followed, more slowly, with theirs.
+
+| Mark | What to look at | The rule |
+|---|---|---|
+| 1 | no full stop; one capital for the first word, and three for the name | headings, in sentence case |
+| 2 | "7 March 2026," | British date; then a comma to close a long introduction |
+| 3 | ", the oldest resident," | extra information: a pair |
+| 4 | "tasted it, looked at the crowd and asked" | a list of three; no serial comma in this style |
+| 5 | ", which is forty metres deep," but "a stream **that** dried up" | extra, and then essential |
+| 6 | "Women who had walked…" with no commas | only *those* women |
+| 7 | the question mark inside; the comma before "and Chief Udoh laughed" | direct question; two clauses, with two subjects |
+| 8 | ", he said," and "₦1,500" | an aside takes a pair; thousands take a comma |
+| 9 | "After a short prayer," | an introduction |
+| 10 | ", more slowly," | extra: lift it out, and the sentence still stands |
+
+**What is not there** matters as much. There is no exclamation mark, although it was a happy day: the salt and the buckets do that work. Nobody is "The Oldest Resident". And there is no comma after "Women who had walked two miles for water", though many readers would take a breath there.
+
 ### Common mistakes
 - Capitalising words to show importance.
 - Writing whole notices or messages in capitals.
@@ -945,7 +1149,19 @@ Read slowly, ideally on paper or aloud, and a day after writing if possible.
 - Proofreading everything in one quick read rather than in passes.
 
 ### Try it
-Choose a real notice, flyer, letter or report (from your workplace, school or church, removing private details) of at least 200 words. Proofread it using the six passes. Produce a corrected version and a short list of every change, grouped by pass.
+**1. Spot it.** Which heading is in sentence case? (a) "How To Mend A Net"; (b) "How to mend a net"; (c) "How to Mend a Net".
+
+**2. Fix it.** Find six faults: "All Members, should bring their Dues. The meeting will start at 10am, Please be early. Thank you sir."
+
+**3. Write it.** Cover the table under the finished report. Choose any four commas in it, and name the rule for each.
+
+:::answers Try first, then open the answers
+1. (b). (c) is title case, and (a) is neither: it has given capitals to the small words as well.
+2. *Members* and *Dues* need small letters; the comma after *Members* must go; "10am, Please" is a splice, with a capital where none is wanted; and "Thank you, sir" has lost its comma. "All members should bring their dues. The meeting will start at 10am. Please be early. Thank you, sir."
+3. If you named the rule and not the breath, you have finished the course in the way that it was meant to be finished.
+:::
+
+**For your project:** Run the six passes over the whole pack, one at a time. Keep the error log as you go.
 
 ### Remember it
 ![Memory chart. The first letters spell a word: Commas have a LIFE. L Lists: rice, beans and yam; I Introductions: After church, we ate; F FANBOYS: It rained, but we went; E Extras: My uncle, a tailor, came.](/courses/punctuation-i-full-stops-commas-and-capitals/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -958,28 +1174,28 @@ Choose a real notice, flyer, letter or report (from your workplace, school or ch
 ### Quiz
 ? Which sentence is correctly capitalised?
 - On monday i travelled to ibadan
-* On Monday I travelled to Ibadan
 - On Monday i travelled to Ibadan
 - on Monday I Travelled to Ibadan
+* On Monday I travelled to Ibadan
 > Capitalise the first word, I, days and place names.
 ? Which should not normally be capitalised?
-- Easter
+* the rainy season
+- Easter Monday in Ibadan
 - Yoruba
 - Kano
-* the rainy season
 > Seasons are not capitalised.
 ? Which is correct?
-* Pastor Musa is the pastor of our church
 - pastor Musa is the Pastor of our church
+* Pastor Musa is the pastor of our church
 - Pastor Musa is the Pastor of our Church
 - pastor musa is the pastor of our church
 > Capitalise the title before the name; use lower case when it describes.
-? Which statement about divine pronouns is accurate?
-- They must always be lower case in every style
-- They must always be capitalised in every style
-* Capitalising them is a style choice; be consistent, and keep the King James Version's capitals when quoting
-- They should be written in full capitals
-> The King James Version uses lower case; many publishers capitalise.
+? A bulletin has "He" for God on page 1, and "he" on page 2. What should the editor do?
+- Leave it, since both are correct
+* Choose one, and keep to it
+- Put every pronoun in the bulletin into capitals
+- Remove the pronouns altogether
+> It is a style choice, and must be consistent.
 ? Which sentence correctly uses a family word?
 - I told my Mum about it
 - I told my MUM about it
@@ -995,15 +1211,15 @@ Choose a real notice, flyer, letter or report (from your workplace, school or ch
 ? Which sentence avoids overcapitalisation?
 - All Members should bring their Dues to the Meeting
 - All members should bring their Dues to the meeting
-- All Members should bring their dues to the Meeting
 * All members should bring their dues to the meeting
+- All Members should bring their dues to the Meeting
 > Capitals are not used to show importance.
-? Why is proofreading in separate passes recommended?
-- It is faster than one reading
-* Looking for one kind of error at a time catches more errors
-- It avoids reading aloud
-- It removes the need for a dictionary
-> Focusing on one thing per pass makes errors easier to see.
+? Bola reads her report once for everything, and misses six commas. What should she try?
+- Reading it faster, but twice as often
+- Reading only the first and last pages
+- Asking a friend to count the commas
+* One pass for each kind of mark
+> Looking for one thing at a time finds more.
 
 @assignment Capstone project: a punctuation-perfect document pack
 Show that you can punctuate and capitalise accurately and consistently. Submit everything as one document.
@@ -1023,17 +1239,17 @@ All work must be your own; do not use AI tools to write or correct any part of i
 **Model extract (report):** "On Saturday 7 March 2026, the youth fellowship of a church in Ikot Ekpene held its first career day. Mrs Edet, a chartered accountant, spoke about money management, and Dr Akpan, who works at the general hospital, explained careers in health. After the talks, the students asked questions, shared their plans and received free textbooks. Thank you, volunteers, for making the day a success." (Illustrative example.)
 
 @final
-? What is the main job of punctuation?
-* To signal meaning and structure so the reader understands
-- To decorate writing
-- To show where the writer breathed
-- To make writing longer
-> Punctuation gives the sense of written words.
+? Which of these tells you why we punctuate?
+- So that a page looks properly finished
+- So that readers know where the writer took a breath
+* So that readers get the meaning at once
+- So that sentences can be made longer
+> Punctuation signals meaning and structure.
 ? Which sentence ends correctly?
 - She asked whether the bus had left?
 - She asked whether the bus had left?.
-* She asked whether the bus had left.
 - She asked whether the bus had left!?
+* She asked whether the bus had left.
 > An indirect question ends with a full stop.
 ? Which list is correctly punctuated?
 - For breakfast we served bread, and butter, eggs and tea
@@ -1042,39 +1258,39 @@ All work must be your own; do not use AI tools to write or correct any part of i
 - For breakfast we served bread and butter eggs, and tea
 > The serial comma prevents "eggs and tea" from looking like one item.
 ? Which sentence needs a comma before "and"?
+* The students finished the test and they left the hall
 - The students finished the test and left
 - My father and mother came
-- She sang and danced
-* The students finished the test and they left the hall
+- She sang and danced all evening at the wedding
 > Two independent clauses joined by "and" take a comma.
 ? Which is the correct way to fix "We were tired, however we continued"?
-- We were tired, however, we continued
 * We were tired; however, we continued
+- We were tired, however, we continued
 - We were tired however we continued
 - We were tired however, we continued
 > "However" needs a semicolon or full stop before it when it begins a new clause.
 ? Which sentence is correctly punctuated?
 - After eating the children went to bed
 - After, eating the children went to bed
-- After eating the children, went to bed
 * After eating, the children went to bed
+- After eating the children, went to bed
 > The comma prevents a misreading.
 ? Which message is correctly punctuated?
-* Happy birthday, Chioma
 - Happy birthday Chioma
+* Happy birthday, Chioma
 - Happy, birthday Chioma
 - Happy birthday Chioma,
 > The person addressed is set off with a comma.
 ? Which sentence means that you have only one sister?
 - My sister Ngozi is a nurse
 - My sister Ngozi, is a nurse
-* My sister, Ngozi, is a nurse
 - My, sister Ngozi is a nurse
+* My sister, Ngozi, is a nurse
 > Commas mark the name as extra information about the only sister.
 ? Which date is in correct British style?
+* 12 March 2026
 - March 12, 2026
 - 12th, March, 2026
-* 12 March 2026
 - 12 March, 2026
 > British style: day month year, no commas.
 ? Which sentence has an unnecessary comma?
@@ -1085,9 +1301,9 @@ All work must be your own; do not use AI tools to write or correct any part of i
 > A comma must not separate a subject from its verb.
 ? Which sentence is correctly capitalised?
 - The Bible teaches that god is love
+* The Bible teaches that God is love
 - the bible teaches that God is love
 - The bible teaches that God is Love
-* The Bible teaches that God is love
 > Capitalise the Bible and God.
 ? Which is correct?
 - The Governor, governor Musa, spoke
@@ -1095,17 +1311,17 @@ All work must be your own; do not use AI tools to write or correct any part of i
 - governor Musa, the Governor of the State, spoke
 - GOVERNOR MUSA, the Governor, spoke
 > Capitalise the title before the name; lower case for the description (or follow a consistent official style).
-? Why should long notices not be written in all capitals?
-* Word shapes disappear and the text reads as shouting
-- Capitals use more ink
-- Capitals are only for poetry
-- Capitals are against the law
-> All capitals reduce readability and seem aggressive.
+? A notice of two hundred words is printed entirely in capitals. What will most readers do?
+- Read it with special care, because it must matter
+- Read it faster
+* Give up early
+- Admire its confidence
+> Word shapes disappear, and it reads as shouting.
 ? Which phrase is correctly punctuated?
 - A big, Nigerian, wedding
 - A hard-working, treasurer
-* A warm, friendly welcome
 - A beautiful, red, dress
+* A warm, friendly welcome
 > "Warm" and "friendly" are coordinate adjectives; the others are cumulative or misplaced.
 
 @reading
@@ -1115,3 +1331,4 @@ All work must be your own; do not use AI tools to write or correct any part of i
 - Michael Swan, Practical English Usage
 - The Economist Style Guide
 - Judith Butcher, Caroline Drake and Maureen Leach, Butcher's Copy-editing
+- Timothy Dexter, A Pickle for the Knowing Ones (about 1802)

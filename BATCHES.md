@@ -105,7 +105,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 79 | Paraphrasing Without Plagiarism | paraphrasing-without-plagiarism | upgraded, waiting for review |
 | 80 | Plain English and Concise Writing | plain-english-and-clear-writing | upgraded, waiting for review |
 | 81 | Punctuation for Possession, Quotation and Compound Words | punctuation-for-possession-quotation-and-compound-words | upgraded, waiting for review |
-| 82 | Punctuation Essentials: Full Stops, Commas and Capitals | punctuation-i-full-stops-commas-and-capitals | to do |
+| 82 | Punctuation Essentials: Full Stops, Commas and Capitals | punctuation-i-full-stops-commas-and-capitals | upgraded, waiting for review |
 | 83 | Reading Critically as a Writer | reading-critically-as-a-writer | to do |
 | 84 | Revising for Structure and Argument | revising-for-structure-and-argument | to do |
 | 85 | Self-Editing for Writers | self-editing-for-writers | to do |
