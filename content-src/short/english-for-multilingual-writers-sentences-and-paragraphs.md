@@ -1,11 +1,12 @@
 @slug english-for-multilingual-writers-sentences-and-paragraphs
+@standard 2
 @title English for Multilingual Writers: Sentences and Paragraphs
 @category foundations
 @level Foundation
 @effort 2–3 hours a week
 @hours 8–10 hours
 @summary For writers who speak English alongside other languages: build English sentences with confidence, master articles, countable nouns and verb forms, mark sentence boundaries clearly, choose words that fit together, and shape paragraphs the way English readers expect, with tools and checklists for editing your own work.
-@about Most of the world's English writers speak other languages too. In Nigeria, a writer may think in Yoruba, speak Pidgin with friends and write reports in English; elsewhere, a writer may move between French, Arabic, Hindi or Mandarin and English. Being multilingual is a strength: it gives you a wider vocabulary of ideas and a sharper ear for meaning. But it also brings predictable challenges when writing in English. Articles, countable nouns, verb endings, prepositions and sentence boundaries work differently in many languages, and English paragraphs follow conventions that are not universal. This course is written for you. It does not treat your other languages as problems; it shows how English differs, so that you can write it accurately and confidently. You will practise building clear English sentences, using articles and nouns correctly, keeping verbs consistent, joining ideas, choosing natural word combinations and organising paragraphs. You will also learn to use dictionaries, corpora, grammar checkers and translation tools wisely, and to edit your own writing with a personal checklist.
+@about Most of the world's English writers speak other languages too. In Nigeria, a writer may think in Yoruba, speak Pidgin with friends and write reports in English; elsewhere, a writer may move between French, Arabic, Hindi or Mandarin and English. Being multilingual is a strength: it gives you a wider vocabulary of ideas and a sharper ear for meaning. But it also brings predictable challenges when writing in English. Articles, countable nouns, verb endings, prepositions and sentence boundaries work differently in many languages, and English paragraphs follow conventions that are not universal. This course is written for you. It does not treat your other languages as problems; it shows how English differs, so that you can write it accurately and confidently. You will practise building clear English sentences, using articles and nouns correctly, keeping verbs consistent, joining ideas, choosing natural word combinations and organising paragraphs. You will also learn to use dictionaries, corpora, grammar checkers and translation tools wisely, and to edit your own writing with a personal checklist. Every lesson has a chart or a marked-up text, and three exercises with answers you open after trying. You will study a whole fable of Aesop, sentence by sentence, and a finished paragraph that is mended in five passes.
 @audience Writers whose first language is not English, in Nigeria and worldwide: students, professionals, teachers, church and NGO workers, and anyone who wants to write English more accurately and naturally.
 @prerequisites None: open to everyone. Builds on: English Grammar: Parts of Speech and Sentence Structure. Leads to: English for Multilingual Writers: Essays and Longer Texts. Related: Writing for Speakers of Nigerian Languages: Avoiding Transfer Errors; Idioms, Phrasal Verbs and Collocations.
 @objectives
@@ -49,6 +50,8 @@ Other order rules:
 - **Adverbs of frequency** usually go before the main verb but after "be": "She often travels"; "She is often late", not "She often is late".
 - **Questions invert subject and auxiliary:** "Where does she live?", not "Where she lives?" But in reported questions there is no inversion: "I asked where she lived."
 
+![Two rows of three boxes. Row one: The dog, bit, the boy. Row two: The boy, bit, the dog. The first box in each row is gold and labelled who did it. The last is labelled who suffered it.](/courses/english-for-multilingual-writers-sentences-and-paragraphs/same-words-new-meaning.svg "The words have not changed. Their places have, and so has the meaning.")
+
 ### Worked example: a translated paragraph
 **Before:** "In my village, very important is the farming. All the people they go to farm early morning. Me, I like farm because is peaceful."
 **After:** "In my village, farming is very important. Almost everyone goes to the farm early in the morning. I like farming because it is peaceful." (Illustrative example.)
@@ -65,7 +68,19 @@ There are many recognised varieties of English: British, American, Nigerian, Ind
 - Inverting subject and verb in reported questions.
 
 ### Try it
-Write five sentences about your daily routine directly in English, without translating. Then check each one for subject + verb + object order, adjective order and the presence of a subject.
+**1. Spot it.** Which follow English order? (a) "She often is late." (b) "He bought a small red bag." (c) "I asked where does she live."
+
+**2. Fix it.** "In our street, very noisy are the generators. My father he hates them."
+
+**3. Write it.** Write three sentences about this morning. Do not write them in another language first, not even in your head.
+
+:::answers Try first, then open the answers
+1. Only (b). The others should be "She **is often** late" and "I asked where she **lives**." After *I asked*, the question has become a statement.
+2. One good answer: "In our street, the generators are very noisy. My father hates them." In many languages *My father he* is perfectly good. English lets the father stand alone.
+3. Look at the first word of each. If it is not a person or a thing, check that one follows soon, before the verb.
+:::
+
+**For your project:** Write your language profile now, while it is easy: which languages, how you learnt each, and where you use them.
 
 ### Key takeaways
 - Multilingualism is a strength; transfer explains predictable errors.
@@ -121,6 +136,8 @@ Some nouns are countable in one meaning and uncountable in another. "Paper" is u
 ### A practical routine
 When you are unsure about an article, ask three questions in order: Is the noun countable here? Is it singular or plural? Does the reader know exactly which one I mean? The answers lead you to "a/an", "the" or no article in almost every case.
 
+![A path of three questions. Can you count it? No leads to no article or the. Is it one or many? Does the reader know which one? Yes leads to the; no leads to a or an for one, and no article for many.](/courses/english-for-multilingual-writers-sentences-and-paragraphs/three-questions-to-an-article.svg "Three questions, asked in the same order every time.")
+
 ### Articles with institutions
 Note a few fixed patterns: "go to school", "go to church", "in hospital" (British) and "in prison" use no article when the focus is the institution's purpose. With "the", the focus is the building: "She went to the school to meet the head teacher."
 
@@ -131,7 +148,19 @@ Note a few fixed patterns: "go to school", "go to church", "in hospital" (Britis
 - Choosing "a" or "an" by spelling rather than sound.
 
 ### Try it
-Write a 100-word paragraph describing a market, using at least five countable and five uncountable nouns. Then mark every noun C or U and check its article.
+**1. Spot it.** Which nouns take no *-s* in English? *chair, furniture, advice, suggestion, equipment, tool*
+
+**2. Fix it.** "She is nurse. She gave me an advice and two informations about malaria."
+
+**3. Write it.** Look round the room. Write one sentence with *a*, one with *the* and one with no article at all.
+
+:::answers Try first, then open the answers
+1. *Furniture*, *advice* and *equipment*. Each has a neighbour that you can count: *chair*, *suggestion*, *tool*. When the number matters, use the neighbour.
+2. "She is **a** nurse. She gave me **some** advice and two **pieces of information** about malaria."
+3. One good answer: "There is **a** lizard on **the** wall. Lizards eat mosquitoes." The first time, the reader does not know which lizard. The wall is the one that we can both see. In the last sentence we mean all lizards.
+:::
+
+**For your project:** Take any page that you have written. Put a small C or U over each noun. Do only that. Correct the articles tomorrow.
 
 ### Key takeaways
 - Articles depend on countability and specificity.
@@ -156,6 +185,8 @@ English changes verbs to show time and aspect: "walk", "walked", "is walking", "
 | Future with will | Predictions, decisions | "I will call you tomorrow." |
 
 A common error is using the present perfect with a finished time: "I have seen him yesterday" (correct: "I saw him yesterday").
+
+![A time line with now near the right. A dot last Monday is labelled we met. An arrow reaching from the past up to now is labelled we have finished. Small dots all along the line are labelled the office opens at eight. A dot after now is labelled I will call.](/courses/english-for-multilingual-writers-sentences-and-paragraphs/tenses-on-a-line.svg "One line, with *now* marked on it. Look for *now* before you choose the verb.")
 
 ### Stative verbs
 Some verbs describe states, not actions, and are rarely used in continuous forms: know, believe, understand, want, own, need, belong, seem. "I am knowing the answer" should be "I know the answer"; "I am having two brothers" should be "I have two brothers".
@@ -197,7 +228,19 @@ Stative verbs describe states (possession, knowledge, feeling, belonging) rather
 - Forgetting the third-person "-s".
 
 ### Try it
-Write a 120-word account of something you did last week, using the past simple, then add two sentences about what you have achieved this year (present perfect) and one about what you plan to do next (future). Check each verb's form and pattern.
+**1. Spot it.** Which has a finished time in it? (a) "We have met." (b) "We met in June." (c) "We have met since June."
+
+**2. Fix it.** "I have seen her yesterday. She is having three children, and she suggested to visit them."
+
+**3. Write it.** Write one sentence with *last year* and one with *this year so far*. What happened to the verb?
+
+:::answers Try first, then open the answers
+1. (b). June is over, so English wants the past simple. In (c) the time runs from June up to now, and *have met* is right.
+2. "I **saw** her yesterday. She **has** three children, and she **suggested visiting** them." Three different rules are here: a finished time, a verb of state, and a verb that likes *-ing*.
+3. One good answer: "Last year we **trained** twenty teachers. This year so far we **have trained** thirty." The first box is shut. The second is still open. (Illustrative example.)
+:::
+
+**For your project:** Find a story that you have written about the past. Underline every verb. Is each one in the past? If not, had you a reason?
 
 ### Key takeaways
 - English marks time on the verb; time words do not replace verb endings.
@@ -206,53 +249,53 @@ Write a 120-word account of something you did last week, using the past simple, 
 - Learn which verbs take "to" and which take "-ing".
 
 ### Quiz
-? What is language transfer?
-- Translating a book
-* The influence of one language on how we use another
-- Moving between countries
-- A type of grammar error found only in children
-> Transfer explains many predictable errors in multilingual writing.
+? A Yoruba speaker writes "Yesterday I go to market." Her first language does not change the verb for time. What has happened?
+- She was careless with her work
+- She does not know when yesterday was
+- She has translated from English
+* One language has shaped another
+> Linguists call this influence transfer.
 ? Which sentence follows English word order?
-* Farming is very important.
 - Very important is the farming.
 - The farming very important is.
+* Farming is very important.
 - Is very important the farming.
 > English uses subject + verb + complement order.
 ? Which sentence is correct?
+* My brother is a doctor.
 - My brother he is a doctor.
 - My brother is doctor.
 - Is doctor my brother.
-* My brother is a doctor.
 > Do not repeat the subject, and include the article.
-? Which noun is uncountable in English?
-- book
-- chair
-* information
-- teacher
-> "Information" has no plural and does not take "a".
+? "The office sent us three ___." Which word cannot fill the gap?
+- letters
+* informations
+- reminders
+- messages
+> "Information" has no plural in English.
 ? Which sentence uses articles correctly?
 - She is nurse at the hospital.
-* She is a nurse at the hospital.
-- The life is hard in the city.
+- The life is hard in the city, and the rents are high.
 - I bought an phone.
+* She is a nurse at the hospital.
 > Singular countable nouns need an article.
 ? Which is correct?
-* an hour
 - a hour
+* an hour
 - an university
 - a MBA
 > Choose by sound: "hour" begins with a vowel sound.
 ? Which sentence is correct?
+* I saw him yesterday.
 - I have seen him yesterday.
 - I am seeing him yesterday.
 - I see him yesterday.
-* I saw him yesterday.
 > Use the past simple with a finished time.
 ? Which verb pattern is correct?
 - We enjoy to sing.
 - She suggested to go early.
 * We decided to postpone the meeting.
-- I look forward to meet you.
+- I look forward to meet you at the office on Monday.
 > "Decide" takes the to-infinitive.
 
 # Sentence boundaries and word choice | Joining ideas and choosing natural English.
@@ -297,6 +340,8 @@ Only a few marks can end or divide independent clauses in English: the full stop
 ### Checking long sentences
 When a sentence runs past about 30 words, read it again slowly. Count the independent clauses and check how each is joined. Often the cure is simply a full stop in the middle.
 
+![Two sentences as boxes: The road was bad; We arrived late. Between them, one at a time: a full stop, a semicolon, a comma with so. Each holds. Last, a comma alone, with a red gap: this one breaks.](/courses/english-for-multilingual-writers-sentences-and-paragraphs/four-ways-to-join.svg "A comma is not strong enough to hold two sentences by itself.")
+
 ### Four ways to join two sentences
 | Method | Example | Effect |
 | --- | --- | --- |
@@ -314,7 +359,19 @@ Each method is correct. Choose according to how closely the ideas are linked and
 - Writing very long sentences chained with "and" and "which".
 
 ### Try it
-Take a paragraph of at least 150 words you have written. Underline every independent clause. Mark any comma splices, run-ons or fragments, and correct each using one of the four methods.
+**1. Spot it.** Splice, run-on, fragment, or correct? (a) "The rain stopped we went out." (b) "Because the shop was shut." (c) "It was late, we slept." (d) "It was late, so we slept."
+
+**2. Fix it.** "The proposal is good, I like it. Especially the budget."
+
+**3. Write it.** Write two short sentences about your work. Join them in two different ways. Which do you prefer, and why?
+
+:::answers Try first, then open the answers
+1. (a) run-on; (b) fragment; (c) comma splice; (d) correct.
+2. One good answer: "The proposal is good, and I like it, especially the budget." The last three words were lonely. They only needed to move in with their neighbours.
+3. There is no single right answer. A full stop makes each fact stand up by itself. *Because* tells the reader which one is the reason.
+:::
+
+**For your project:** Go through one page and put your finger on every comma. Is there a whole sentence on each side of it? Then the comma needs help.
 
 ### Key takeaways
 - Every English sentence needs at least one independent clause.
@@ -373,6 +430,8 @@ Three small prepositions cause many errors: at, on and in.
 
 These patterns are not perfectly logical, so learn common phrases as wholes: "in the morning" but "at night"; "on the bus" but "in the car".
 
+![Three rows. At: a single dot; at the gate, at four o'clock. On: a line with a dot resting on it; on the table, on Monday. In: a box with a dot inside; in the room, in June.](/courses/english-for-multilingual-writers-sentences-and-paragraphs/at-on-in.svg "From a point, to a surface or a day, to a space or a stretch of time.")
+
 ### Linking words and sentence length
 Linking words help, but they can also create very long sentences. If a sentence already contains two linking words, consider splitting it. "Although the cost was high and because we had no other choice, we bought it, but it broke within a week" is clearer as "The cost was high, but we had no other choice, so we bought it. It broke within a week."
 
@@ -395,7 +454,19 @@ Notice that "however" and "therefore" normally link sentences, not clauses: "The
 - Adding prepositions where English has none: "discuss about".
 
 ### Try it
-Write six sentences about a decision you made recently. Use "because", "although", "however", "despite", "so" and "therefore" once each, correctly punctuated. Then list five verb + preposition combinations you often get wrong, with the correct forms.
+**1. Spot it.** One of the two joining words must go. Which? "Although he was tired, but he finished."
+
+**2. Fix it.** "We discussed about the plan in Monday. It was good, however it cost too much."
+
+**3. Write it.** Write one sentence with *although*, and say the same thing again with *despite*.
+
+:::answers Try first, then open the answers
+1. Either. "Although he was tired, he finished." Or: "He was tired, but he finished." In many languages the two work as a pair. In English, one is enough.
+2. "We **discussed the plan on** Monday. It was good**; however,** it cost too much." *Discuss* already has *about* inside it.
+3. One good answer: "Although the hall was hot, they stayed." "Despite the heat, they stayed." After *although* came a verb. After *despite* came only a thing.
+:::
+
+**For your project:** Search your page for *about*, *on* and *in*. Check each with the word before it in a learner's dictionary.
 
 ### Key takeaways
 - Know the three kinds of linking words and how each is punctuated.
@@ -415,6 +486,8 @@ Collocations are words that naturally go together. English speakers say "make a 
 | open the light | switch on the light |
 | big traffic | heavy traffic |
 | give an exam | sit an exam (British), take an exam |
+
+![A grid. Across the top: heavy, strong, big. Ticks show heavy rain, heavy traffic, strong coffee, strong wind, big mistake and big decision. The other squares are empty.](/courses/english-for-multilingual-writers-sentences-and-paragraphs/words-that-keep-company.svg "Which words may stand together? Tradition decides, and not logic.")
 
 ### False friends
 False friends are words that look similar in two languages but have different meanings. For example:
@@ -459,7 +532,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Relying only on bilingual dictionaries.
 
 ### Try it
-Choose ten words you use often in your writing. Look each one up in a learner's dictionary and note its countability, typical prepositions and two collocations. Write one sentence for each using what you found.
+**1. Spot it.** Which pairs sound natural? (a) "make a decision"; (b) "do a mistake"; (c) "strong rain"; (d) "tell a lie".
+
+**2. Fix it.** "The big rain made a big traffic, and I could not give my exam."
+
+**3. Write it.** Take a phrase from another language that you love. Write what it says, word by word, and then what an English speaker would say.
+
+:::answers Try first, then open the answers
+1. (a) and (d). English *makes* a mistake, and its rain is *heavy*.
+2. "The **heavy** rain caused **heavy** traffic, and I could not **take** my exam" (or *sit*). The teacher gives the exam.
+3. Keep both versions. The first shows how another people sees the world, and it may belong in a story. The second is for the report.
+:::
+
+**For your project:** Start your notebook. Write five whole phrases today, and not five single words.
 
 ### Key takeaways
 - Collocations are words that naturally go together; learn them in combinations.
@@ -469,8 +554,8 @@ Choose ten words you use often in your writing. Look each one up in a learner's 
 
 ### Quiz
 ? Which is a comma splice?
-- The road was bad, so we arrived late.
 * The road was bad, we arrived late.
+- The road was bad, so we arrived late.
 - Because the road was bad, we arrived late.
 - The road was bad; we arrived late.
 > Two independent clauses joined by a comma alone form a comma splice.
@@ -481,10 +566,10 @@ Choose ten words you use often in your writing. Look each one up in a learner's 
 - The decision made everyone angry.
 > A relative clause cannot stand alone.
 ? Which sentence uses "however" correctly?
-- It rained, however the match continued.
+- It rained, however the match continued until the end.
+* It rained. However, the match continued.
 - It rained however, the match continued.
 - However it rained the match continued.
-* It rained. However, the match continued.
 > "However" begins a new sentence or follows a semicolon.
 ? Which sentence is correct?
 - Although the price was high, but we bought it.
@@ -499,9 +584,9 @@ Choose ten words you use often in your writing. Look each one up in a learner's 
 - Although the rain, we went.
 > "Despite" is followed by a noun or -ing form.
 ? Which is correct English?
-* We discussed the plan.
 - We discussed about the plan.
 - We discussed on the plan.
+* We discussed the plan.
 - We discussed for the plan.
 > "Discuss" takes a direct object.
 ? Which is a natural collocation?
@@ -513,8 +598,8 @@ Choose ten words you use often in your writing. Look each one up in a learner's 
 ? Which tool best shows whether a noun is countable and which prepositions follow it?
 - A bilingual pocket dictionary
 - A thesaurus
-* A learner's dictionary
 - A spell checker
+* A learner's dictionary
 > Learner's dictionaries give grammar and usage information.
 
 # Building English paragraphs | Shape, cohesion and self-editing.
@@ -547,6 +632,8 @@ Support can include:
 
 Aim for at least three supporting sentences in an academic paragraph. Avoid lists of claims with no explanation.
 
+![Two paragraphs as rows of bars. In the first, bars about elders, an uncle, corruption and education hang apart with no line joining them. In the second, the topic sentence is gold, and four bars are joined to it by a line: skills, professions, my uncle, summing up.](/courses/english-for-multilingual-writers-sentences-and-paragraphs/a-paragraph-weighed.svg "Every sentence in the second paragraph is tied to the first line.")
+
 ### Paragraph length
 In academic writing, paragraphs often run from 100 to 200 words. In emails, websites and reports for busy readers, shorter paragraphs of two to four sentences are common. Very long paragraphs tire readers; one-sentence paragraphs used too often make writing feel fragmented.
 
@@ -559,6 +646,23 @@ The revision opens with a clear topic sentence, gives two reasons with an exampl
 ### Paragraphs in different kinds of writing
 Not every paragraph follows the topic-sentence pattern. Narrative paragraphs often move through events in time order; descriptive paragraphs may move through space; dialogue in stories starts a new paragraph for each speaker. But in essays, reports, proposals and most professional writing, the topic-sentence pattern is what readers expect, and it is the safest choice when you are unsure.
 
+### A whole fable, sentence by sentence
+Aesop's fables have been told in Greek, Latin, Arabic, Hausa, English and hundreds of other tongues. They suit us well, because the sentences must do everything: there is no room for decoration. Here is a complete one in George Townsend's English version of 1867.
+
+> A FATHER had a family of sons who were perpetually quarreling among themselves. When he failed to heal their disputes by his exhortations, he determined to give them a practical illustration of the evils of disunion; and for this purpose he one day told them to bring him a bundle of sticks. When they had done so, he placed the faggot into the hands of each of them in succession, and ordered them to break it in pieces. They tried with all their strength, and were not able to do it. He next opened the faggot, took the sticks separately, one by one, and again put them into his sons' hands, upon which they broke them easily. He then addressed them in these words: "My sons, if you are of one mind, and unite to assist each other, you will be as this faggot, uninjured by all the attempts of your enemies; but if you are divided among yourselves, you will be broken as easily as these sticks."
+
+*Source: "The Father and His Sons", in "Three Hundred Aesop's Fables", translated by George Fyler Townsend (1867), public domain. A "faggot" here is an old word for a tied bundle of firewood.*
+
+**What a multilingual writer can take from it:**
+
+1. **Subject, then verb.** *A father had. He placed. They tried. He addressed.* Every main clause has its subject in front, where an English reader looks for it.
+2. ***A*, and then *the*.** "Bring him **a** bundle of sticks." Two sentences later: "He next opened **the** faggot." The first time it is new. After that we know which one.
+3. **One idea in each sentence.** He gives them the bundle. They try, and fail. He unties it. They succeed. He explains. You could draw a picture for each.
+4. **Small words do the joining.** *When, for this purpose, next, then, but.* There is no *furthermore*.
+5. **The point comes last.** This is a *story*, and a story may keep you waiting. In a report, the father would have begun: "I recommend that you stay united, for the following reason."
+
+Tell the fable in your first language. Then shut the book, and write it in English in five sentences. Nobody owns this story. It has been waiting for your version.
+
 ### Common mistakes
 - Delaying the main point until the end of the paragraph.
 - Including several unrelated ideas in one paragraph.
@@ -566,7 +670,19 @@ Not every paragraph follows the topic-sentence pattern. Narrative paragraphs oft
 - Writing paragraphs that are far too long or too short for the genre.
 
 ### Try it
-Write a paragraph of 150–200 words on the topic "One change that would improve my town". Start with a clear topic sentence, give two reasons with an example, and end with a concluding sentence. Then check that every sentence supports the topic sentence.
+**1. Spot it.** Which is the best topic sentence? (a) "Water is important." (b) "Our well is nine metres deep." (c) "The new well has saved the women of our street two hours a day."
+
+**2. Fix it.** One sentence does not belong: "The new well saves time. Women no longer walk to the river. My aunt sells cloth. Girls arrive at school before the bell." Which?
+
+**3. Write it.** Write a topic sentence about your street that somebody could ask you to prove.
+
+:::answers Try first, then open the answers
+1. (c). We want to know how, and the paragraph can tell us. After (a) you could say anything. After (b) there is nothing left to say.
+2. The aunt. She may be a fine woman, but she has walked in from another paragraph.
+3. One good answer: "Our street is safer since the shops began to leave a light on." You will now need a reason and an example, and there is your paragraph.
+:::
+
+**For your project:** Write the topic sentences for your three paragraphs. Show them to a friend, and ask, "What do you expect me to say next?"
 
 ### Key takeaways
 - Paragraph expectations are partly cultural; English readers expect directness.
@@ -594,6 +710,8 @@ English readers find it easiest when each sentence starts with something familia
 - **Weak:** "Malaria is a serious disease. Mosquitoes carry the parasite that causes it. Nets treated with insecticide reduce bites."
 - **Stronger:** "Malaria is a serious disease. It is caused by a parasite carried by mosquitoes. These mosquitoes bite mostly at night, so sleeping under a treated net greatly reduces the risk."
 
+![Three sentences set one under another. The end of the first, a parasite, is joined by an arrow to It at the start of the second. The end of the second, mosquitoes, is joined to These insects at the start of the third.](/courses/english-for-multilingual-writers-sentences-and-paragraphs/the-chain-from-old-to-new.svg "What was new in one sentence is known in the next.")
+
 ### Pronoun reference
 Make sure every pronoun clearly refers to one noun. "The manager told the officer that he would be transferred" is ambiguous: who will be transferred? Rewrite: "The manager told the officer, 'You will be transferred.'" Also check "this" at the start of a sentence: "This shows…" is clearer as "This increase shows…".
 
@@ -619,7 +737,19 @@ Read your paragraph aloud and listen for jumps: places where you pause and think
 - Putting new information at the start of sentences and familiar information at the end.
 
 ### Try it
-Take a paragraph you have written and highlight every reference word, repeated key word and transition. Check that each pronoun is clear. Rewrite two sentences using given–new order, and remove at least two unnecessary transitions.
+**1. Spot it.** What does *it* mean? "Take the lid off the pot and wash it."
+
+**2. Fix it.** Join these so that each begins with something we know: "The town has a new library. Two thousand books are in the library. A retired teacher gave the books."
+
+**3. Write it.** Write three sentences about a tool that you use. Do not use *furthermore*, *moreover* or *in addition*.
+
+:::answers Try first, then open the answers
+1. The lid, or the pot? We cannot tell. "Take off the lid, and wash the pot."
+2. One good answer: "The town has a new library. It holds two thousand books, which were given by a retired teacher." *It* looks back to the library. *Which* looks back to the books.
+3. If the sentences hold together without the heavy words, the ideas are doing the work. That is real cohesion.
+:::
+
+**For your project:** Take one of your three paragraphs. Draw an arrow from the start of each sentence to something in the sentence before. No arrow? Then mend that sentence.
 
 ### Key takeaways
 - Cohesion is the network of links that ties sentences together.
@@ -659,6 +789,8 @@ Do not try to find everything at once. Read several times, each time looking for
 
 Reading aloud slowly helps you hear missing words and unnatural phrases.
 
+![Bars: meaning and order 2; sentences 4; grammar 8, in gold; words 3; mechanics 2.](/courses/english-for-multilingual-writers-sentences-and-paragraphs/which-pass-caught-it.svg "Nineteen errors in one page, sorted by the pass that found them. (Illustrative example.)")
+
 ### Using tools wisely
 - **Grammar checkers** catch many surface errors, such as missing articles and agreement problems, but they also miss errors and sometimes suggest wrong changes. Accept a suggestion only when you understand why it is right.
 - **Translation tools** can help you understand a source or find a word, but whole texts translated by machine often contain errors and unnatural phrasing. In academic and professional work, submitting machine-translated text as your own writing may also break rules on integrity; check what your institution or employer allows.
@@ -674,6 +806,30 @@ A first draft: "In my opinion the government should invest on the education, bec
 - **Pass 4 (words):** "invest on" → "invest in"; "key of" → "key to"; "lacking of" → "lack".
 **Final:** "In my opinion, the government should invest in education, because it is the key to development. Many schools lack teachers, and pupils sit on the floor."
 
+### A finished paragraph, from first draft to last
+Here is one paragraph on its whole journey. The writer is Musa, who speaks Hausa at home, learnt Arabic as a boy, and writes his reports in English. (Illustrative example: Musa and the school are invented.)
+
+> **First draft.** Me I think that the reading club is good. In our school we started reading club in last year, the pupils they come on Thursday. Many book was given by one woman. Before they are reading slow but now they are improve. One boy, he was not speaking in class, now he is reading for everybody. So we should to have more club.
+
+**Pass 1, meaning and order.** What is the point? It is hiding in the last line. He moves it up and makes it exact: *the club should be extended to every class.*
+
+**Pass 2, sentences.** He finds two comma splices, and takes out the doubled subjects (*Me I*, *the pupils they*, *One boy, he*).
+
+**Pass 3, grammar.** His own checklist has three items: articles, past tense, plural *-s*. All three are here: *a reading club*, *were reading*, *many books were*.
+
+**Pass 4, words.** *Reading slow* becomes *read slowly*. *Should to have* loses its *to*.
+
+**Pass 5, mechanics.** He checks the day, the name and every full stop.
+
+> **Final.** Our reading club should be extended to every class. We started it last year for one class only, with books given by a retired nurse. Before that, most of the pupils read slowly and disliked reading aloud. Now they read faster, and they ask for more. One boy, who had not spoken in class for a whole term, read a page to the entire school in June. If one hour on a Thursday can do this for thirty pupils, it can do it for three hundred.
+
+**What to notice:**
+
+1. **The boy is still there.** He was the best thing in the first draft, and no pass touched him except to make him clearer. Correction should never take out the life.
+2. **The order changed first, and the commas last.** If Musa had begun with the grammar, he would have corrected a sentence that he later cut.
+3. **It got a little longer.** Mending is not always cutting. "With books given by a retired nurse" is a fact that the reader needed.
+4. **It is still Musa.** He did not reach for *furthermore* or *it is pertinent to note*. The last sentence is a man counting on his fingers, and it is the strongest thing in the paragraph.
+
 ### Common mistakes
 - Editing everything at once and missing your typical errors.
 - Accepting every grammar checker suggestion without understanding it.
@@ -681,7 +837,19 @@ A first draft: "In my opinion the government should invest on the education, bec
 - Asking others to correct everything instead of learning to find errors yourself.
 
 ### Try it
-Gather at least three pieces of your writing that someone has corrected. Build your personal five-point checklist. Then use it, in passes, to edit a new 300-word piece of writing, and note how many errors you found for each item.
+**1. Spot it.** Which pass would catch each? (a) "alot"; (b) the main point comes last; (c) "She is teacher."
+
+**2. Fix it.** "In my opinion the government should to build more road, because the people they are suffering."
+
+**3. Write it.** Write down the three mistakes that you make most often. Beside each, write one correct sentence that you will remember.
+
+:::answers Try first, then open the answers
+1. (a) mechanics; (b) meaning and order; (c) grammar.
+2. One good answer: "In my opinion, the government should build more **roads**, because **people are** suffering." There were four slips: *to* after *should*, the plural, the article and the doubled subject.
+3. Your three will not be your friend's three. That is why a general rule book helps less than a card in your own handwriting.
+:::
+
+**For your project:** Edit your weakest paragraph in five passes. Keep the first draft beside the last, as Musa did. That is your editing record.
 
 ### Remember it
 ![Memory chart in rows and columns: Which article?. Columns: One, counted, Many, Not counted. First mention, a book, books, water; Known to both, the book, the books, the water; In general, a dog is loyal, dogs are loyal, water is life; Names, Lagos, the Alps, –.](/courses/english-for-multilingual-writers-sentences-and-paragraphs/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -693,54 +861,54 @@ Gather at least three pieces of your writing that someone has corrected. Build y
 - Ask skilled readers to mark errors so that you learn to fix them yourself.
 
 ### Quiz
-? Which is usually the first sentence of a typical English expository paragraph?
-- A proverb
-* The topic sentence
-- The conclusion
-- A list of sources
-> English readers expect the main point early.
+? A busy reader looks only at the first sentence of each paragraph in a report. What should she find there?
+- A proverb that catches her eye
+* The main point
+- A question that will be answered later
+- The date on which it was written
+> Put the topic sentence first in a report.
 ? Which topic sentence is most effective?
-* "Free school meals have improved attendance in our district's primary schools."
 - "Education is important."
 - "Our school has 600 pupils."
-- "There are many things to say about schools."
+* "Free school meals have improved attendance in our district's primary schools."
+- "There are many different things that one could say about schools in our district."
 > It is specific and can guide the paragraph.
-? What did later researchers say about Kaplan's 1966 diagrams of paragraph organisation?
-- They were perfect
-- They applied only to English
-- They proved all cultures write the same way
-* They were too simple, though the idea that organisation is partly cultural remains useful
-> His work was influential but much debated.
-? What is cohesion?
-- The length of a paragraph
-- The number of transition words
-* The network of links that ties sentences together
-- Correct spelling
-> Cohesion connects sentences so readers move smoothly.
-? Which sentence order follows the given–new principle?
-- Begin each sentence with new information
-* Begin with familiar information and end with new information
-- Put all new information in the last sentence
-- Repeat the same information in each sentence
-> Given–new order helps readers follow ideas.
+? Someone tells you, "All writers from the East go round in circles." What would later researchers say?
+- It is proved by the diagrams of 1966
+* It is too simple
+- It is true of writers from the West as well
+- It is true, but only of poets
+> Kaplan's diagrams started a useful debate, but they were far too neat.
+? "The council built a clinic. It opened in March. The staff live nearby." Which word ties the second sentence to the first?
+- March
+- opened
+- in
+* It
+> A reference word points back and joins the two.
+? "The town has a new library." Which sentence should come next?
+* It holds two thousand books.
+- Two thousand books are held in it.
+- A retired teacher once lived in Kano.
+- Books are now very expensive to buy.
+> It begins with what we know and ends with what is new.
 ? Which sentence has an unclear pronoun?
-* The manager told the officer that he would be transferred.
 - The council built a clinic. It opened in March.
 - The pupils finished their work.
 - Amina said she was ready.
+* The manager told the officer that he would be transferred.
 > "He" could refer to the manager or the officer.
-? What is the best way to use a grammar checker?
-- Accept every suggestion
-- Never use one
-- Use it instead of reading your work
-* Accept suggestions only when you understand why they are right
-> Grammar checkers help but are not always right.
-? Why build a personal error checklist?
-- To memorise every rule of English
-- To impress your teacher
-* To check specifically for the errors you most often make
-- To avoid writing
-> Focused checking is the most efficient way to improve.
+? A grammar checker wants to change "The staff are" to "The staff is". You are not sure. What should you do?
+* Look it up, then decide
+- Accept it, because the machine knows more grammar
+- Turn the checker off for good
+- Delete the sentence
+> Both can be right, so understand the reason first.
+? You have three essays covered in red ink. What will help you most?
+- Learning every rule in the grammar book
+- Copying the essays out again neatly
+* Counting which errors come back
+- Writing less, so that there is less to correct
+> A short list of your own errors is worth more than a long list of rules.
 
 @assignment Capstone project: a polished paragraph portfolio
 Show that you can write accurate, natural English sentences and well-organised paragraphs, and edit your own work.
@@ -761,87 +929,87 @@ All work must be your own. You may use dictionaries and corpora; record any gram
 "Making garri takes patience and teamwork. First, freshly harvested cassava is peeled and washed to remove dirt. The clean cassava is then grated into a wet pulp, which is packed into sacks and pressed for two or three days to drain the liquid. After pressing, the pulp is sieved to remove fibres and roasted in a wide pan, with constant stirring, until it becomes dry and crisp. Finally, the garri is cooled and sieved again before it is packed for sale." (Illustrative example.)
 
 @final
-? Which statement about multilingual writers is most accurate?
-- Their other languages are only a problem
-* Their languages are a strength, though transfer causes predictable errors
-- They should stop using their first languages
-- They cannot learn English articles
-> Multilingualism is an asset; transfer explains some errors.
+? "My other languages are the reason that my English is poor." What is the fairest reply?
+* They cause some errors and give you many gifts
+- You should stop speaking them at home for one year
+- They have no effect on your English at all
+- You are right
+> Transfer causes predictable errors, but knowing more tongues is a strength.
 ? Which sentence is correct?
-* It is raining.
 - Is raining.
 - It raining.
 - Raining it is.
+* It is raining.
 > English clauses need a subject and a verb.
-? Which noun phrase is correct?
-- some advices
-- an information
-- three furnitures
-* a piece of equipment
-> Uncountable nouns are counted with "a piece of".
+? "The clinic needs a new ___." Which can fill the gap?
+- equipment
+* thermometer
+- furniture
+- luggage
+> The other three cannot follow "a new".
 ? Which sentence uses the article correctly?
+* Life in the village is peaceful.
 - The life in the village is peaceful.
 - A life in a village is peaceful in the village.
-* Life in the village is peaceful.
 - Life in village is peaceful.
 > General abstract nouns take no article; specific "the village" does.
 ? Which sentence is correct?
 - She is knowing the answer.
-* She knows the answer.
 - She know the answer.
 - She has knew the answer.
+* She knows the answer.
 > "Know" is stative, and the third person needs "-s".
 ? Which verb pattern is correct?
-* She enjoys teaching children.
 - She enjoys to teach children.
 - She enjoys teach children.
 - She enjoy teaching children.
+* She enjoys teaching children.
 > "Enjoy" is followed by the -ing form.
 ? Which corrects the comma splice "The bus broke down, we walked home"?
+* The bus broke down, so we walked home.
 - The bus broke down, and, we walked home.
 - The bus broke down we walked home.
 - The bus broke down, however we walked home.
-* The bus broke down, so we walked home.
 > A conjunction after the comma joins the clauses correctly.
-? What is a fragment?
-- A sentence with two clauses
-- A very short sentence that is complete
-* A group of words punctuated as a sentence but lacking an independent clause
-- A paragraph with one sentence
-> Fragments lack a subject, finite verb or independent clause.
+? "Which are double last year's." Why does this sentence limp?
+- It has no verb in it
+- It is too long for an email
+* It has no main clause
+- It should end with a comma
+> It must be joined to the sentence before it.
 ? Which sentence is correct?
 - Although he was tired, but he finished.
-* Although he was tired, he finished.
 - Despite he was tired, he finished.
+* Although he was tired, he finished.
 - Although tired he was, but finished.
 > One conjunction only; "although" takes a clause.
 ? Which is correct?
-* married to a nurse
 - married with a nurse
+* married to a nurse
 - married for a nurse
 - married at a nurse
 > The fixed combination is "married to".
-? What is a false friend?
+? A French speaker writes "He is very sensible" and means that he cries easily. What is this?
+- A comma splice
+* A false friend
 - A collocation
-- A synonym
-- A word with no translation
-* A word that looks similar in two languages but has a different meaning
-> False friends mislead writers because of their similar form.
-? What should a paragraph's supporting sentences do?
-- Introduce unrelated new topics
-- Repeat the topic sentence word for word
-* Give reasons, evidence, examples and explanation for the topic sentence
-- List proverbs only
-> Support develops the main point.
+- A fragment
+> The words look alike, but the meanings differ.
+? Topic sentence: "The new well saves time." Which sentence supports it?
+- The well was painted blue by the youth group.
+- Time is a gift from God to everyone.
+* Women no longer walk to the river.
+- My aunt sells cloth.
+> It shows how the time is saved.
 ? Which tool helps cohesion most directly?
 - Changing key terms often for variety
 * Clear reference words and given–new order
-- Starting every sentence with "Moreover"
+- Starting every sentence in the paragraph with "Moreover"
 - Making paragraphs longer
 > Reference and given–new order connect sentences naturally.
 ? What is the honest way to use translation tools in assessed writing?
 * Use them to understand or check words, following your institution's rules
-- Translate the whole text and submit it as your own
+- Translate the whole text by machine, correct a few words and submit it as your own work
 - Never look up any word
 - Ask the tool to write the essay
 > Tools may help understanding, but the writing must be yours.
@@ -853,3 +1021,4 @@ All work must be your own. You may use dictionaries and corpora; record any gram
 - Michael McCarthy and Felicity O'Dell, English Collocations in Use
 - Ilona Leki, Understanding ESL Writers
 - Dana R. Ferris, Treatment of Error in Second Language Student Writing
+- Aesop, translated by George Fyler Townsend, Three Hundred Aesop's Fables (1867)

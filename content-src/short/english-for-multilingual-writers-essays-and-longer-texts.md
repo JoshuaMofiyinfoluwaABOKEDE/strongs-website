@@ -1,11 +1,12 @@
 @slug english-for-multilingual-writers-essays-and-longer-texts
+@standard 2
 @title English for Multilingual Writers: Essays and Longer Texts
 @category foundations
 @level Intermediate
 @effort 3–4 hours a week
 @hours 10–12 hours
 @summary For multilingual writers moving beyond the paragraph: understand what English academic and professional readers expect, plan and signpost longer texts, build arguments with the right degree of confidence, use academic vocabulary and sources honestly, and revise essays, reports and proposals for international readers.
-@about Many multilingual writers can write a correct paragraph but find that their essays, reports and proposals still disappoint English-speaking readers. The problem is often not grammar but expectation. English academic and professional writing has conventions about where the main point goes, how arguments are built, how confident claims should sound, how sources are used and how a long text guides its reader. These conventions are not universal: writers schooled in other traditions may have learnt to approach a point indirectly, to show respect through elaborate language, or to rely on the reader to make connections. This course explains the English conventions clearly and without treating other traditions as wrong. You will learn to plan and signpost longer texts, write introductions and conclusions that do their job, build arguments with claims, evidence and counterarguments, hedge and boost claims appropriately, use academic vocabulary and reporting verbs, avoid patchwriting, and revise from the whole text down to the sentence. Examples come from Nigerian universities, offices and NGOs and from international settings.
+@about Many multilingual writers can write a correct paragraph but find that their essays, reports and proposals still disappoint English-speaking readers. The problem is often not grammar but expectation. English academic and professional writing has conventions about where the main point goes, how arguments are built, how confident claims should sound, how sources are used and how a long text guides its reader. These conventions are not universal: writers schooled in other traditions may have learnt to approach a point indirectly, to show respect through elaborate language, or to rely on the reader to make connections. This course explains the English conventions clearly and without treating other traditions as wrong. You will learn to plan and signpost longer texts, write introductions and conclusions that do their job, build arguments with claims, evidence and counterarguments, hedge and boost claims appropriately, use academic vocabulary and reporting verbs, avoid patchwriting, and revise from the whole text down to the sentence. Examples come from Nigerian universities, offices and NGOs and from international settings. Every lesson has a chart or a marked-up text, and three exercises with answers you open after trying. You will study the whole of Paul's address to the thinkers of Athens, a speech built for hearers from another tradition, and a finished short essay explained part by part.
 @audience Multilingual students in universities and colleges, postgraduate researchers, professionals writing reports and proposals, NGO and church workers writing for international partners, and teachers of writing.
 @prerequisites None: open to everyone. Builds on: English for Multilingual Writers: Sentences and Paragraphs. Leads to: Academic and Research Writing. Related: Expository Writing; Writing from Sources; Argumentative and Persuasive Essays.
 @objectives
@@ -44,6 +45,8 @@ The linguist John Hinds proposed in 1987 that languages and writing cultures dif
 
 These are tendencies, not rules about any particular culture, and good writers in every tradition vary. But knowing the tendencies helps you understand comments such as "unclear focus", "get to the point" or "where is your argument?"
 
+![Two bars, each an essay of ten paragraphs. In the first, only the ninth paragraph is gold: the point comes at the end. In the second, the first paragraph is gold, and every later one is pale gold, because it serves the point.](/courses/english-for-multilingual-writers-essays-and-longer-texts/when-the-point-arrives.svg "Where a reader meets the main point in two essays of the same length. (Illustrative example.)")
+
 ### Keeping your own voice
 Adapting to English conventions does not mean losing yourself. A Nigerian writer can open a reflective essay with a proverb, use examples from her own community and write with warmth. The adaptation is structural: make the point clear, organise visibly and support claims. Many of the most respected writers in English, including African novelists and essayists, have shown that local voice and English conventions can work together.
 
@@ -72,7 +75,19 @@ If a comment is unclear, ask the reader for an example from your text.
 - Thinking that adapting to English conventions means giving up one's own voice.
 
 ### Try it
-Find an essay or report you wrote in the past. Mark where your main point first appears. If it is not in the first paragraph, rewrite the introduction so that the point is clear within the first three sentences.
+**1. Spot it.** In which sentence does the point arrive? "Water is life. Our people have always respected water. Many things affect water today. The new borehole at Oke-Ado should be moved, because it stands beside a latrine."
+
+**2. Fix it.** Turn that paragraph round for an English-speaking engineer. Keep one local touch.
+
+**3. Write it.** Write the first two sentences of an essay on something you know well. Put your answer in one of them.
+
+:::answers Try first, then open the answers
+1. The fourth. Three sentences pass before the reader learns why she is reading. In a speech to elders, that slow approach may be good manners. In a report, the engineer has stopped at the second.
+2. One good answer: "The new borehole at Oke-Ado should be moved, because it stands beside a latrine. Our people say that water is life; this water may carry disease." The proverb has not been thrown away. It now has work to do.
+3. Test it on a friend. Read the two sentences aloud, stop, and ask, "What am I going to say?" If your friend can tell you, you have written for an English reader.
+:::
+
+**For your project:** Choose Option A or Option B in the capstone now. Write your main point in one sentence, and put it at the top of a clean page.
 
 ### Key takeaways
 - Writing traditions differ in structure, directness and how authority is shown.
@@ -105,6 +120,8 @@ A thesis statement should be arguable or specific: "Mobile banking has helped ru
 ### Making an outline
 An outline shows the main point of each section and paragraph, with evidence. For a 1,500-word essay, aim for an introduction of about 150 words, three or four body sections of 250 to 350 words, and a conclusion of about 150 words. Write a one-sentence summary of each body paragraph before drafting. If you cannot summarise a paragraph in one sentence, it probably contains more than one idea.
 
+![A tall column divided in proportion: introduction 150 words, benefit one 280, benefit two 270, limit one 250, limit two 250, objection and reply 150, conclusion 150. The four body sections take most of the column.](/courses/english-for-multilingual-writers-essays-and-longer-texts/an-essay-in-paragraphs.svg "The outline from this lesson, drawn to scale: 1,500 words. (Illustrative example.)")
+
 ### Signposting the structure
 Writer-responsible texts tell readers where they are:
 - In the introduction: "This essay first examines…, then considers…, and finally…"
@@ -136,7 +153,19 @@ For an assessed essay with a deadline two weeks away, a sensible division might 
 - No signposts, so readers cannot see the structure.
 
 ### Try it
-Choose an essay question from your field or one of these: "Discuss the benefits and risks of social media for young Christians" or "Evaluate a government programme you know." Analyse the instruction word, write a thesis statement and produce a full outline with one-sentence summaries for each paragraph.
+**1. Spot it.** What does each word ask for: *describe*, *evaluate*, *compare*?
+
+**2. Fix it.** Mend this thesis: "This essay is about mobile banking and its many effects."
+
+**3. Write it.** Write a thesis for "Should secondary schools ban phones?" Give your answer and one reason.
+
+:::answers Try first, then open the answers
+1. *Describe*: say what it is like. *Evaluate*: judge how good it is, with reasons. *Compare*: show what is alike and what is different. Many good essays fail because they describe when they were asked to judge.
+2. One good answer: "Mobile banking has made trade safer for rural sellers, but it helps least where the network is weakest." The first version names a subject. The second says something about it, and somebody could disagree.
+3. One good answer: "Schools should limit phones to set hours, and not ban them, because pupils who never practise self-control at school must learn it later alone." Yours may say the opposite. It must say *something*.
+:::
+
+**For your project:** Write your outline: one sentence for each paragraph. Beside each, write how many words it will have.
 
 ### Key takeaways
 - Planning separates deciding what to say from saying it in English.
@@ -154,6 +183,8 @@ A typical English academic introduction does three things, often in this order:
 3. **Thesis and plan:** the writer's position or main finding, and how the text is organised.
 
 This pattern resembles a model described by the applied linguist John Swales for research article introductions: establish the territory, identify a niche, occupy the niche. You do not need the terminology, but the movement from general to specific to "what this text does" is widely expected.
+
+![A shape like an hourglass. At the top, wide, the context: small traders and cash. It narrows to the problem, then to the thesis. Below the body, it widens from the answer, to what it means, to what should be done.](/courses/english-for-multilingual-writers-essays-and-longer-texts/the-shape-of-both-ends.svg "An introduction narrows. A conclusion opens out again. The thesis stands where the two are narrowest.")
 
 ### What to avoid in introductions
 - **Overly broad openings:** "Since the dawn of time…", "In this modern world…".
@@ -198,6 +229,23 @@ In research papers and reports, an abstract or executive summary comes before th
 
 Many multilingual writers spend too long on the first move. In most essays of 2,000–3,000 words, all five moves fit in one paragraph of 150–250 words.
 
+### A whole address to readers from another tradition: Paul at Athens
+Paul was at least bilingual, and he knew two worlds. In a synagogue he began from the Scriptures. In Athens his hearers did not know the Scriptures at all. Read how he opens, how he moves, and where he puts his point.
+
+> **22** Then Paul stood in the midst of Mars' hill, and said, Ye men of Athens, I perceive that in all things ye are too superstitious. **23** For as I passed by, and beheld your devotions, I found an altar with this inscription, TO THE UNKNOWN GOD. Whom therefore ye ignorantly worship, him declare I unto you. **24** God that made the world and all things therein, seeing that he is Lord of heaven and earth, dwelleth not in temples made with hands; **25** Neither is worshipped with men's hands, as though he needed any thing, seeing he giveth to all life, and breath, and all things; **26** And hath made of one blood all nations of men for to dwell on all the face of the earth, and hath determined the times before appointed, and the bounds of their habitation; **27** That they should seek the Lord, if haply they might feel after him, and find him, though he be not far from every one of us: **28** For in him we live, and move, and have our being; as certain also of your own poets have said, For we are also his offspring. **29** Forasmuch then as we are the offspring of God, we ought not to think that the Godhead is like unto gold, or silver, or stone, graven by art and man's device. **30** And the times of this ignorance God winked at; but now commandeth all men every where to repent: **31** Because he hath appointed a day, in the which he will judge the world in righteousness by that man whom he hath ordained; whereof he hath given assurance unto all men, in that he hath raised him from the dead.
+
+*Source: Acts 17:22–31, King James Version. In verse 22, "too superstitious" translates a Greek word that can also mean "very religious", and many readers take it as a courteous opening.*
+
+**How it is built:**
+
+1. **It opens on common ground (verses 22–23).** He does not open with Abraham. He opens with something that they can all see from where they stand: an altar in their own city.
+2. **The point comes early (verse 23).** "Him declare I unto you." That is a thesis statement, in five words. Everything that follows explains it.
+3. **It quotes sources that the hearers respect (verse 28).** "As certain also of your own poets have said." He might have quoted a prophet. He chose evidence that would count *for them*.
+4. **It uses visible links (verse 29).** "Forasmuch then as we are the offspring of God, we ought not to think…" In modern English: *since this is so, that cannot be so*. The reasoning is on the surface.
+5. **It ends with what the argument demands (verses 30–31).** The conclusion does not repeat. It says what follows, and what the hearers must now do.
+
+**What he did not change:** the message. The next verse tells us that some mocked, and that others wished to hear more. He had adapted the road, and kept the destination. That is the whole of this course in one speech.
+
 ### Common mistakes
 - Opening with very general statements or dictionary definitions.
 - Introductions with no thesis or plan.
@@ -205,7 +253,19 @@ Many multilingual writers spend too long on the first move. In most essays of 2,
 - Ending academic essays with prayers or slogans not connected to the argument.
 
 ### Try it
-Take an essay you have written. Label the context, focus and thesis-and-plan in its introduction, and the restatement, synthesis and significance in its conclusion. Rewrite whichever is weaker, keeping it within 15 per cent of the essay's length.
+**1. Spot it.** Context, focus, or thesis? (a) "This report recommends two smaller clinics." (b) "Over half the ward lives more than an hour's walk from a nurse." (c) "The question is where the new money should go."
+
+**2. Fix it.** Cut this opening to one sentence: "Since the beginning of the world, health has been important to man. Oxford Dictionary defines health as being well. It is in this light that this essay will discuss clinics."
+
+**3. Write it.** Write a last sentence for an essay on school phones. Do not begin with "In conclusion".
+
+:::answers Try first, then open the answers
+1. (a) thesis, (b) context, (c) focus. Put them in the order b, c, a, and you have an introduction.
+2. One good answer: "In much of the ward, a sick child must be carried for an hour to reach a nurse." Everything that was cut could have opened any essay on earth. This could open only one.
+3. One good answer: "A school that teaches a child when to put the phone down has taught something that no ban can." It looks back at the argument, and then forward.
+:::
+
+**For your project:** Draft a working introduction of about 120 words. Mark the context, the focus and the thesis in the margin.
 
 ### Key takeaways
 - Introductions move from context to focus to thesis and plan.
@@ -214,17 +274,17 @@ Take an essay you have written. Label the context, focus and thesis-and-plan in 
 - Match the ending to the genre: restrained in academic work, appeals in sermons.
 
 ### Quiz
-? What does "writer-responsible" mean?
-- The reader must work out the connections
-* The writer must make the point, structure and connections explicit
-- The writer is legally responsible for errors
-- Only the writer may read the text
-> English academic writing expects the writer to make things clear.
-? Where should the main point of an English academic essay usually appear?
-* In the introduction
-- Only in the conclusion
-- In the middle of the body
-- In the bibliography
+? A Kenyan reader writes "Where is your point?" on your essay. It is there, in the last paragraph. What went wrong?
+* You left the reader to wait for it
+- You should have put it in a footnote
+- You used too many paragraphs before the ending
+- You should not have had a point
+> English readers expect the writer to state it early.
+? An essay opens with three sentences about the history of the world. Its thesis is on page 3. What should the writer do first?
+- Add a fourth sentence about the history of the world
+* Move the thesis to the first paragraph
+- Put the thesis in capital letters
+- Take the thesis out
 > Readers expect the thesis early.
 ? Which opening is most suitable for an English academic essay?
 - "Since time immemorial, man has sought knowledge."
@@ -233,33 +293,33 @@ Take an essay you have written. Label the context, focus and thesis-and-plan in 
 * "Employers report that new graduates lack practical skills; this essay argues for compulsory placements."
 > It states the problem and argument directly.
 ? Why is planning especially helpful when writing in a second language?
-- It removes the need for grammar
+- It removes the need to think about grammar until the text is finished
 - It makes the essay longer
 * It separates deciding what to say from expressing it in English
 - It allows copying from sources
 > Planning reduces the mental load during drafting.
-? If you cannot summarise a paragraph in one sentence, what does that suggest?
-- The paragraph is too short
-* It probably contains more than one main idea
-- It needs more quotations
-- It is perfect
+? You try to sum up a paragraph, and need two sentences joined by "and also". What should you do?
+- Add a third idea to balance it
+- Leave it, since long paragraphs look learned
+* Split it, or choose one idea
+- Put it in the conclusion
 > One paragraph should develop one main idea.
-? What is a signpost?
-* A phrase that tells readers where they are in the text's structure
-- A heading in capitals
-- A citation
-- A footnote
-> Signposts guide readers through the structure.
-? What should a conclusion NOT do?
-- Restate the main point
-- Show significance
-- Draw together the findings
-* Introduce major new evidence
+? Which of these is a useful signpost?
+* The second cost is time.
+- I am now going to write another sentence.
+- This is a very important essay about costs and time.
+- Here is a paragraph.
+> It shows where we are and what is coming.
+? In the last paragraph of an essay on market fees, which sentence does not belong?
+- The bag should go, and the desk should stay.
+- A three-month trial would show whether the change was wise.
+- Safety and clear records both point the same way.
+* A new survey, not yet mentioned, shows that fees doubled.
 > New evidence belongs in the body.
 ? About what share of a 1,500-word essay do introduction and conclusion usually take together?
 - Half
-- 5 per cent
 * About 15–20 per cent
+- 5 per cent
 - 40 per cent
 > They frame the body without dominating it.
 
@@ -281,6 +341,8 @@ A useful pattern for argumentative paragraphs is sometimes taught as PEEL:
 | Evidence | Support it | "In a survey of 200 employers, most rated placement graduates as more work-ready. (Illustrative example.)" |
 | Explanation | Show how evidence supports the claim | "This suggests that experience in real workplaces develops skills employers value." |
 | Link | Connect to thesis or next point | "These skills, however, depend on the quality of supervision, discussed below." |
+
+![A claim at the top: evening classes should start at six. Evidence below: 41 of 60 parents close their shops at half past five. Between them, a gold band holds the explanation: at five they must choose between the shop and the class; at six they need not.](/courses/english-for-multilingual-writers-essays-and-longer-texts/the-missing-link.svg "The third row is the one that multilingual writers most often leave out. Without it, the reader must build the bridge.")
 
 ### Counterarguments
 English academic readers expect writers to consider other views. Acknowledging a counterargument and responding to it shows fairness and strengthens your case:
@@ -321,7 +383,19 @@ Not all evidence carries equal weight. A peer-reviewed study or official statist
 - Avoiding any disagreement with established writers.
 
 ### Try it
-Write one argumentative paragraph of about 200 words using the PEEL pattern on a topic from your field. Then write a second paragraph that presents a counterargument and your response.
+**1. Spot it.** Which sentence is the explanation? "Evening classes should start at six. In our survey, 41 of 60 parents close their shops at half past five. At five, they must choose between the shop and the class." (Illustrative example.)
+
+**2. Fix it.** Something is missing: "Boreholes should have a paid caretaker. In Aba Village, three of the five pumps are broken." Add it.
+
+**3. Write it.** Write an objection to one of your own opinions. Then answer it, and give away one point as you do.
+
+:::answers Try first, then open the answers
+1. The third. It tells us why the figure matters. Take it out, and the reader must work out the connection alone.
+2. One good answer: "Nobody was responsible for oiling them, and each failed within a year of its last service." Now the broken pumps *prove* something about caretakers. Before, they were only broken.
+3. One good answer: "Some say that caretakers cost too much. For a village with one pump, that may be true. Where there are five, one small wage protects them all." You gave a point away, and your case grew stronger.
+:::
+
+**For your project:** Take the weakest paragraph in your outline. Write its claim, its evidence and the sentence that joins them.
 
 ### Key takeaways
 - Arguments combine claims, evidence and explicit explanation.
@@ -349,6 +423,8 @@ Writers from different traditions often misjudge the expected level of confidenc
 | Weak or early evidence | "may", "might", "it is possible that" |
 | Your own interpretation | "This could be explained by…", "One interpretation is…" |
 | Well-established facts | State plainly, without hedges: "Water boils at 100 °C at sea level." |
+
+![Four bars that grow longer. One school, one term: may help. Six schools, one year: suggests that it helps. Forty schools, three years: shows that it helped there. No bar at all reaches the last line: proves that it always helps.](/courses/english-for-multilingual-writers-essays-and-longer-texts/how-far-will-the-evidence-go.svg "Match the verb to the evidence, and not to your feelings. (Illustrative example.)")
 
 ### Hedging devices
 1. **Modal verbs:** may, might, could, would.
@@ -394,7 +470,19 @@ Choose the row that matches your evidence. A single small survey can usually "su
 - Hedging well-established facts unnecessarily.
 
 ### Try it
-Find five claims in an essay or report you have written. For each, decide how strong the evidence is and rewrite it with suitable hedging or boosting. Remove any "all", "always" or "never" that the evidence does not support.
+**1. Spot it.** Too strong, too weak, or about right? You asked thirty students in one hostel. (a) "Nigerian students sleep badly." (b) "It might perhaps be possible that some may sleep badly." (c) "Most of the thirty students we asked slept under six hours."
+
+**2. Fix it.** "This proves that prayer meetings always increase attendance." The evidence is one church, for two months. Mend it.
+
+**3. Write it.** Write one thing that you are certain of, one that you think likely, and one that you only suspect. Do not use the same verb twice.
+
+:::answers Try first, then open the answers
+1. (a) is too strong: thirty people are not a nation. (b) has four hedges, and says nothing. (c) is about right. Notice that the best cure is often a *number*, and not a "perhaps".
+2. One good answer: "In the two months after the prayer meetings began, attendance at our church rose. Other causes, such as the end of the rains, may have helped." It claims less, and we believe more of it.
+3. If all three sentences sound equally sure, look at the verbs again. *Is*, *tends to* and *may* are three different promises.
+:::
+
+**For your project:** Underline every *all*, *always*, *never* and *proves* in your draft. Change each one, or defend it.
 
 ### Key takeaways
 - Hedging softens and boosting strengthens claims; both are normal in academic English.
@@ -439,6 +527,8 @@ Critical evaluation can feel disrespectful, especially toward senior scholars or
 ### Questions that build critical voice
 When reading a source, ask: What is the main claim? What evidence supports it? How was the evidence gathered? What does the source leave out? Does it agree with other sources? Who might disagree, and why? Write brief answers in your notes. These answers become the evaluative sentences in your essay.
 
+![Two paragraphs drawn as rows of bars, one bar for each sentence. In the first, five blue bars: Adebayo says, Musa says, Chukwu says, and so on. In the second, the first, third and last bars are gold, for the writer's own sentences.](/courses/english-for-multilingual-writers-essays-and-longer-texts/whose-voice.svg "Count the gold. In the first paragraph the writer has not yet spoken. (Illustrative example.)")
+
 ### Balancing your voice and your sources
 A useful check: in each body paragraph, are your own sentences (claims, explanations, evaluations) at least as many as your sentences reporting sources? If most sentences begin with an author's name, your voice is probably too quiet. Start paragraphs with your own point, and bring sources in as support.
 
@@ -460,7 +550,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Avoiding all critique out of misplaced deference.
 
 ### Try it
-Choose three sources on a topic you are studying. Write a paragraph of about 200 words that synthesises them by idea, evaluates at least one, and states your own position.
+**1. Spot it.** Reporting or evaluating? (a) "Eze (2021) interviewed forty nurses." (b) "Eze's forty nurses all worked in cities, so her findings may not hold for village clinics." (c) "Eze says that nurses are tired."
+
+**2. Fix it.** "Bello says phones harm sleep. Okafor says phones help study." Join them into one sentence that shows *you* thinking.
+
+**3. Write it.** Write one respectful sentence that disagrees with a writer, a teacher or a book.
+
+:::answers Try first, then open the answers
+1. Only (b) evaluates. It gives a judgement, and then a reason. (a) is useful, and you will need it first.
+2. One good answer: "Bello and Okafor seem to disagree, but they are watching different hours: he studied phones at midnight, and she studied them in class." The names have moved into the middle. The first word on the matter is yours. (Illustrative example.)
+3. One good answer: "The author's account of the harvest is careful, but it leaves out the women who did most of the threshing." It praises what is good, and names one gap. No one is insulted.
+:::
+
+**For your project:** Mark every sentence in one body paragraph S (source) or M (mine). If there are more S than M, write two more of your own.
 
 ### Key takeaways
 - Move from reporting sources to evaluating them.
@@ -475,48 +577,48 @@ Choose three sources on a topic you are studying. Write a paragraph of about 200
 - Thesis, outline and draft
 - Quotation, paraphrase and summary
 > Claims need evidence and explicit explanation.
-? In PEEL, what does the second E stand for?
-* Explanation
-- Evidence
-- Example
-- Evaluation
-> Point, Evidence, Explanation, Link.
-? Why include a counterargument?
-- To weaken your thesis
-- To fill space
-- Because it is required in every sentence
-* To show fairness and strengthen your case
-> Considering other views shows judgement.
+? "Fees should be paid by phone. The bag was stolen in March." What is missing between the claim and the evidence?
+- A second claim
+- A definition of the word "fees"
+* The explanation
+- A quotation
+> The writer must say why the evidence supports the claim.
+? A writer adds, "This is a fair concern. Twenty-seven traders have no phone." What does this do for her case?
+* It shows that she is fair
+- It weakens her thesis beyond repair
+- It proves that her opponents were right
+- It fills space before the conclusion
+> An honest concession makes a reader trust the reply.
 ? Which claim is appropriately hedged?
 - This study proves the method is the best for all schools.
-- It might perhaps possibly be somewhat helpful.
+- It might perhaps be possible that the method could possibly be somewhat helpful to some.
 * The results suggest the method improved reading in the six schools studied.
 - Everybody knows the method works.
 > The claim matches limited evidence.
-? Which word is a booster?
-- may
-* clearly
-- suggest
-- possibly
-> "Clearly" strengthens a claim.
+? You asked twenty people on one street. Which sentence is honest?
+- Most Nigerians buy their water from tankers.
+* Fourteen of the twenty we asked buy water.
+- It is clear that everybody now buys water.
+- Water is always bought.
+> It claims what was counted, and no more.
 ? Which is a sign of over-generalisation?
-* always
 - many
 - some
-- often
+- sometimes
+* always
 > "Always" is easy to disprove.
-? What does a "too descriptive" comment usually mean?
-- The essay has too many adjectives
-- The essay is too short
-- The essay has too many headings
-* The essay reports sources but does not evaluate them
-> Evaluation shows the writer's critical voice.
-? How should paragraphs synthesising sources be organised?
-- One paragraph per source
-- Alphabetically by author
-* By idea, showing where sources agree and differ
-- By publication date only
-> Synthesis brings sources into conversation.
+? Your tutor writes "too descriptive". What should you add?
+- More adjectives in every sentence
+- More headings between the paragraphs
+- Longer summaries of each of the sources
+* Your own judgements, with reasons
+> The essay reports, but does not yet evaluate.
+? A paragraph begins "Adebayo says", then "Musa says", then "Chukwu says". What would improve it?
+* Grouping the three by idea
+- Putting the three names in alphabetical order
+- Giving each writer a separate page
+- Replacing "says" with "claims" three times
+> Synthesis is arranged by idea, not by author.
 
 # Academic language and sources | Vocabulary, reporting and guiding the reader.
 ## Academic vocabulary and style | Ecclesiastes 12:9–10; Daniel 1:4, 17
@@ -539,6 +641,8 @@ Nominalisation helps academic writing to be concise and to connect ideas across 
 
 A good rule: use nominalisation where it helps connect ideas, and prefer verbs where they make the sentence clearer. Plain English and Concise Writing gives more practice.
 
+![Three versions of one sentence with the abstract nouns in gold. Light: They cut the subsidy and prices rose. Balanced: The cut in the subsidy raised prices. Heavy: The implementation of the reduction of the subsidy resulted in an escalation of prices. The heavy version has four gold nouns.](/courses/english-for-multilingual-writers-essays-and-longer-texts/verbs-turned-into-nouns.svg "The same fact in three weights. The middle one is easiest to lift. (Illustrative example.)")
+
 ### Avoiding over-formality
 Some multilingual writers, wanting to sound academic, choose the rarest words they can find, or use phrases from older textbooks and legal documents. "It is pertinent to note that the aforementioned phenomenon is a sine qua non" is harder to read than "This factor is essential." Academic writing should be precise and formal, not obscure. If a common word is just as precise, use it.
 
@@ -555,26 +659,14 @@ Some multilingual writers, wanting to sound academic, choose the rarest words th
 
 Not every phrasal verb is too informal ("carry out" research is normal), but check whether a single verb is more precise.
 
+Use the right-hand column with care. "The marks increased" may be less clear than "The marks improved". The aim is precision, and not length. *Show up*, *kind of* and *sort of* usually need no academic twin at all: *appear* will do for the first, and the other two can simply go.
+
 ### Worked example: revising for academic style
 **Before:** "A lot of farmers in the north are facing big problems because the rains are not coming on time, and the government is not doing anything to help them get better seeds. So they are getting poorer."
 **After:** "Many farmers in northern Nigeria face serious difficulties because of increasingly irregular rainfall. Limited government support for improved seed varieties has reduced their ability to adapt, contributing to declining household incomes." (Illustrative example.)
 
 ### Learning vocabulary in context
 Lists alone rarely build usable vocabulary. When you meet an Academic Word List word in your reading, copy the whole sentence into your vocabulary notebook, note its grammar (countable or uncountable, preposition that follows), and write one sentence of your own on a topic from your field.
-
-### Informal and academic equivalents
-| Informal or spoken | More academic |
-| --- | --- |
-| a lot of | many, much, a large number of, considerable |
-| get | obtain, receive, become |
-| find out | discover, determine, establish |
-| look at | examine, consider, analyse |
-| go up / go down | increase, rise / decrease, fall |
-| big | large, substantial, significant |
-| show up | appear, emerge |
-| kind of / sort of | somewhat, rather (or omit) |
-
-Use the right-hand column naturally, not mechanically. "The results increased" is less clear than "The results improved". The aim is precision, not long words.
 
 ### Common mistakes
 - Using informal words such as "a lot of", "big" and "thing" in academic work.
@@ -583,7 +675,19 @@ Use the right-hand column naturally, not mechanically. "The results increased" i
 - Ignoring word families: "an analyse", "the economic of".
 
 ### Try it
-Find the Academic Word List online. Choose 15 words from it that are useful in your field. For each, write the word family and one sentence from your field. Then revise one paragraph of your own writing to replace at least five informal words.
+**1. Spot it.** Which nouns were once verbs? "The committee's *decision* on the *provision* of *books* followed a long *discussion*."
+
+**2. Fix it.** Bring this down to earth: "The utilisation of the aforementioned facility by the populace is on the increase."
+
+**3. Write it.** Take a sentence that you would say to a friend about your field. Write it for a journal. Then write it again, five words shorter.
+
+:::answers Try first, then open the answers
+1. *Decision* (decide), *provision* (provide) and *discussion* (discuss). Books were always books.
+2. One good answer: "More people are using the clinic." Six words for thirteen, and we have learnt that it is a clinic. Nothing academic was lost.
+3. Compare the second and the third. Most readers prefer the third, and so do most editors.
+:::
+
+**For your project:** Choose five words from the Academic Word List that your subject truly needs. Use three of them in your draft, and no more than one in a sentence.
 
 ### Key takeaways
 - Academic English uses precise vocabulary, nominalisation, formality and objectivity.
@@ -605,6 +709,8 @@ The writing scholar Rebecca Moore Howard used the term **patchwriting** for copy
 5. **Cite** the source, even though the words are yours.
 
 If a phrase is so specific that you cannot rephrase it, quote it with quotation marks and a citation.
+
+![The source sentence about farmers, then two versions. In the patchwritten version most of the words are gold, because they are the source's. In the paraphrase only two are gold: cooperatives and weather.](/courses/english-for-multilingual-writers-essays-and-longer-texts/how-much-was-copied.svg "The gold words are the source's own. A citation does not turn the second version into the third.")
 
 ### Reporting verbs
 Reporting verbs introduce what sources say and show your attitude to it. Many multilingual writers use only "says". English academic writing uses a range:
@@ -634,14 +740,6 @@ APA is common in education, psychology and many social sciences; Harvard (author
 ### Common knowledge
 You do not need to cite facts that are common knowledge in your field and widely available, such as "Abuja is the capital of Nigeria". When unsure whether something is common knowledge, cite it.
 
-### Reporting verbs by meaning
-| Writer's stance | Neutral | Agreeing | Questioning |
-| --- | --- | --- | --- |
-| Verbs | states, notes, describes, reports | shows, demonstrates, establishes | claims, asserts, alleges |
-| Example | "Okonkwo (2024) notes that ..." | "Okonkwo (2024) shows that ..." | "Okonkwo (2024) claims that ..." |
-
-The verb you choose tells the reader whether you accept the source. "Shows" signals agreement; "claims" signals doubt. Choose deliberately, and do not use "claims" merely for variety, since readers will take it as criticism.
-
 ### Common mistakes
 - Changing a few words of a source and calling it your own.
 - Using only "says" to report sources.
@@ -649,7 +747,19 @@ The verb you choose tells the reader whether you accept the source. "Shows" sign
 - Inserting quotations without introduction or explanation.
 
 ### Try it
-Choose a 60–80-word passage from a reliable source in your field. Write a patchwritten version, then a true paraphrase using the five steps, with a citation. Then write three sentences reporting the source with three different reporting verbs.
+**1. Spot it.** Honest or not? (a) You change every fourth word and add a citation. (b) You close the book, write the idea, and cite it. (c) You copy nine striking words inside quotation marks, and cite them.
+
+**2. Fix it.** Choose the fairer verb: "Dr Ibe *claims / reports* that 14 of her 20 patients recovered." You have no reason to doubt her.
+
+**3. Write it.** Close this lesson. Write what patchwriting is, in one sentence of your own. Then open it and compare.
+
+:::answers Try first, then open the answers
+1. (b) and (c). In (a), the citation says where the idea came from, but the reader will think that the *sentence* is yours.
+2. *Reports*. "Claims" would whisper that she may not be telling the truth, and you did not mean to whisper it.
+3. If five words in a row are the same as ours, try again without looking. The second attempt is nearly always freer.
+:::
+
+**For your project:** Take the source that you use most. Write its idea with the source shut, and put the citation in at once, before you forget.
 
 ### Key takeaways
 - Patchwriting keeps a source's structure and much of its wording; avoid it.
@@ -700,8 +810,39 @@ Key terms are also guides. Define each important term once and then use it consi
 ### Testing your guidance
 Ask a reader to look only at your introduction, headings and the first sentence of each section. Can they explain your argument from these alone? If so, your guidance is working. If not, strengthen the plan, headings or section openings.
 
+![A report with the body greyed out as thin lines. Still readable: This report recommends moving the market gate. 1 The present gate is blocked by nine each day. 2 A north gate would clear the road. 3 The cost can be met from stall fees.](/courses/english-for-multilingual-writers-essays-and-longer-texts/the-skeleton-test.svg "Only the introduction, the headings and the first sentences are left. The argument can still be followed. (Illustrative example.)")
+
 ### Guidance in presentations of long texts
 When you present a long report orally, use the same guiding language aloud: announce the parts, mark transitions and summarise as you go. Listeners need even more guidance than readers.
+
+### A finished short essay, part by part
+Here is a complete essay, small enough to hold in one hand. The task was: "Should our market association accept payment by phone for stall fees?" (Illustrative example: the market, the people and the figures are invented.)
+
+> **[1]** Each Friday, two men walk through Oja-Tuntun market with a bag of cash. In March the bag was stolen. This essay argues that the association should accept stall fees by phone, while keeping one cash desk for those who need it. It looks first at safety, then at records, and lastly at the traders who may be left behind.
+>
+> **[2]** The strongest reason is safety. The collectors carry about ₦400,000 through a crowd, at the same hour, every week. Anyone who watches for a month can learn the route. When fees move by phone, there is no bag to steal, and no one has to risk a beating to protect it.
+>
+> **[3]** Phone payment would also settle a quarrel that is older than the theft. At present, a trader who has lost her paper receipt cannot show that she paid. The secretary's book records eleven such disputes last year. A payment message carries the date, the amount and the name, and both sides hold a copy.
+>
+> **[4]** Some traders object that they have no phone, or do not trust one. This is a fair concern. In a count of 180 stalls, 27 owners said that they could not pay by phone. That is too many to ignore, but it is not a reason to keep 153 others carrying cash. One desk, open on Friday mornings, would serve them at little cost.
+>
+> **[5]** The bag, then, should go, and the desk should stay. If the association tries both for three months and counts the disputes again, it will know from its own book whether the change was wise.
+
+**How it works:**
+
+| Part | Its job | Look at |
+|---|---|---|
+| 1 | context, thesis, plan | The thesis is the third sentence. The last sentence is the map. |
+| 2 | first reason | It opens with the point: "The strongest reason is safety." Then evidence, then the link. |
+| 3 | second reason | "Also" and "older than the theft" tie it to what came before. |
+| 4 | objection and reply | It counts the objectors, gives them a point ("a fair concern"), and answers. |
+| 5 | conclusion | "The bag, then, should go." It answers the question, and adds a next step that can be tested. |
+
+**Three choices to notice:**
+
+1. **It hedges only where it must.** *May be left behind*, *would serve*. The theft is stated plainly, because it happened.
+2. **The local world stays in.** The bag, the Friday walk, the secretary's book. The *structure* is English. The market is ours.
+3. **The end does not say "In conclusion".** The small word *then* does the work of both.
 
 ### Common mistakes
 - Long texts with no plan, headings or transitions.
@@ -710,7 +851,19 @@ When you present a long report orally, use the same guiding language aloud: anno
 - Referring to tables and figures without explaining them.
 
 ### Try it
-Take a long text you have written (at least 1,500 words). Add or improve: a plan in the introduction, informative headings, an opening and closing sentence for each major section, and at least three references back or forward. Remove any empty announcements.
+**1. Spot it.** Is the guidance useful or empty? (a) "I will now move to the next point." (b) "The second cost is harder to see: lost time." (c) "This section contains information."
+
+**2. Fix it.** Make this heading carry news: "Section 4: Results".
+
+**3. Write it.** Write the first sentences only, one for each section of a text you are planning. Read them in order. Is there an argument?
+
+:::answers Try first, then open the answers
+1. Only (b). It says *second*, and it also says what is coming. The other two spend words and tell us nothing.
+2. One good answer: "Results: fees paid by phone led to three disputes, not eleven". A busy reader has now read your fourth section. (Illustrative example.)
+3. If the sentences could be shuffled without harm, you have a list. Put *because*, *but* or *so* between them, and see which order makes sense.
+:::
+
+**For your project:** Do the skeleton test on your own draft. Show somebody the introduction, the headings and the first sentences, and ask what you are arguing.
 
 ### Key takeaways
 - Long texts need explicit guidance; this language is called metadiscourse.
@@ -719,52 +872,52 @@ Take a long text you have written (at least 1,500 words). Add or improve: a plan
 - Balance guidance to the text's length and readers, and make every guiding sentence informative.
 
 ### Quiz
-? What is nominalisation?
-- Using names in writing
-* Turning verbs and adjectives into nouns
-- Writing in the first person
-- Using nicknames
-> "Reduce" becomes "reduction", for example.
-? What is the Academic Word List?
-* A list of 570 word families common across academic subjects
-- A list of difficult literary words
-- A spelling list for primary schools
-- A list of banned words
-> Averil Coxhead published it in 2000.
+? Which sentence is overloaded with nouns made from verbs?
+- The clinic closed, and patients walked further.
+- Prices rose after the subsidy was cut last June.
+- Fewer nurses came.
+* The implementation of the reduction led to a deterioration in provision.
+> Turn some of the nouns back into verbs.
+? You want words that are common in every academic subject. What will help most?
+- A book of old proverbs
+- A list of the longest English words
+* The Academic Word List
+- A legal dictionary from the last century
+> It holds 570 word families common across subjects.
 ? Which is the academic equivalent of "look into"?
 - find out
-- go up
-- get
 * investigate
+- take a good look round
+- get
 > "Investigate" is a precise single verb.
-? What is patchwriting?
-- Writing in short patches of time
-- Writing in two languages
-* Copying a source and changing some words while keeping its structure and much of its wording
-- Quoting correctly
-> Patchwriting can be treated as plagiarism in assessed work.
-? What is the first step to avoid patchwriting?
-- Copy the passage
-* Read until you understand, then close the source
-- Use a thesaurus on each word
-- Change the order of words
-> Writing from understanding prevents patchwriting.
+? A student swaps every fourth word of a source, keeps its sentences in order and adds a citation. What is this?
+- A fair paraphrase, because it is cited
+- A direct quotation
+- A synthesis of several sources
+* Patchwriting
+> The sentences still belong to the source.
+? You have read a passage and understood it. What should you do before you write?
+* Close the source
+- Copy the passage into your draft
+- Look up a synonym for each word
+- Change the order of its sentences
+> With the book shut, the sentences must be yours.
 ? Which reporting verb suggests the writer doubts the source?
-* claims
 - demonstrates
+* claims
 - notes
 - shows
 > "Claims" can signal doubt.
-? What is metadiscourse?
-- Discussion of metaphysics
-- A footnote style
-- A summary of sources
-* Language about the text itself that guides the reader
-> It tells readers where they are and where they are going.
+? Which sentence is about the text itself?
+- Costs rose in the third year.
+- The market has three gates.
+* Section 3 turns to cost.
+- Traders pay on Fridays, before the gates are opened.
+> Language that guides the reader is called metadiscourse.
 ? Which heading is most informative?
-- Findings
-- Section 3
 * Findings: attendance rose in four of six schools
+- Findings
+- Section 3: some further findings that were made during the survey
 - Other things
 > Informative headings guide readers.
 
@@ -804,6 +957,8 @@ Avoid both excessive deference ("We humbly beg your esteemed organisation…") a
 **Before:** "We wish to humbly present this proposal to your noble organisation for consideration. Our NGO which is located in Ogbomoso has been doing great things since inception. The project will be a game changer and will put smiles on the faces of all the women in our LGA."
 **After:** "Summary. Hope Women's Cooperative, a registered NGO in Ogbomoso, Oyo State (Nigeria), requests US$18,000 over 12 months to train 120 women in food processing and business skills. Participants will form four cooperatives with shared equipment. We expect at least 80 participants to increase their monthly income within a year; progress will be measured through quarterly income surveys." (Illustrative example.)
 
+![A paragraph from a report with six numbered circles: our LGA; NYSC members; since inception; next tomorrow; N2.5m; the go-slow. Notes beneath give what the reader needs, such as the full name, a date or a plain word.](/courses/english-for-multilingual-writers-essays-and-longer-texts/read-it-from-geneva.svg "A first page read by someone who has never been to Nigeria. Every number marks a question that she cannot ask you. (Illustrative example.)")
+
 ### Numbers and evidence for international readers
 International readers and funders expect claims to be supported with specific, verifiable figures: how many people, over what period, with what result. Give sources for all statistics. Where data are unavailable, say so and explain how you will gather them. Honest gaps are better than impressive guesses.
 
@@ -832,7 +987,19 @@ Readers who handle many reports often read only the summary and recommendations 
 - Ignoring the funder's template.
 
 ### Try it
-Take a report or proposal written for a local audience. Rewrite its first page for an international reader: add or improve the summary, explain local context, expand acronyms, replace local idioms and adjust the tone.
+**1. Spot it.** Which would puzzle a reader in Nairobi? (a) "3 May 2027"; (b) "The officer was not on seat"; (c) "the WAEC results"; (d) "a town in Oyo State, south-west Nigeria".
+
+**2. Fix it.** "We humbly beg your esteemed organisation to kindly assist us with any amount." Write it as a partner.
+
+**3. Write it.** Explain one Nigerian institution to a foreign reader in a single sentence.
+
+:::answers Try first, then open the answers
+1. (b) and (c). Write "was not in the office", and "the West African Examinations Council (WAEC) results". The other two were written with her in mind.
+2. One good answer: "We request US$4,000 to complete the clinic roof before the rains begin in April." It is polite *because* it is clear. She can now say yes. (Illustrative example.)
+3. One good answer: "The National Youth Service Corps (NYSC) places most new graduates in another part of the country for a year of service." Read it to someone abroad, if you can, and ask what is still dark.
+:::
+
+**For your project:** Give your first page to a reader from outside your town or your field. Ask for a circle round every word that slowed them down.
 
 ### Key takeaways
 - International readers may not know local context, acronyms or idioms.
@@ -861,6 +1028,8 @@ After drafting, make a **reverse outline**: write one sentence summarising each 
 - Does each summary connect to the thesis?
 
 Reverse outlining reveals structural problems that are hard to see in the full text.
+
+![Five rows, each narrower than the one above. Whole text: does it answer the question? Section and paragraph: one idea each? Sentence: clear and complete? Word: exact? Surface: spelling, commas, references.](/courses/english-for-multilingual-writers-essays-and-longer-texts/five-passes.svg "Go from the top. There is no use in polishing a sentence that the first pass will cut.")
 
 ### Using feedback
 When you receive feedback from a teacher, supervisor or colleague:
@@ -906,7 +1075,19 @@ Revision can go on forever. Stop when the text answers the task, the argument is
 - Cutting evidence and counterarguments to meet word limits.
 
 ### Try it
-Take an essay or report of at least 1,500 words. Make a reverse outline, then revise in the five passes, keeping a revision log like the example above.
+**1. Spot it.** Which would you mend first? (a) a missing comma; (b) a paragraph that answers a different question; (c) "alot".
+
+**2. Fix it.** Your reverse outline reads: 1 thieves; 2 records; 3 thieves again; 4 phones cost money. What will you do?
+
+**3. Write it.** Make a reverse outline of the finished essay in Guiding the Reader Through a Long Text. Use five sentences.
+
+:::answers Try first, then open the answers
+1. (b). The comma may be inside the paragraph that you are about to cut.
+2. Join 1 and 3. Then ask what 4 is doing: if it is an objection, it needs an answer. You could not have seen this by reading for grammar.
+3. One good answer: Fees should be paid by phone, with one cash desk. Phones are safer. They also give a record. Some cannot use them, so keep a desk. Try it for three months and count. If your five sentences make an argument by themselves, so did the essay.
+:::
+
+**For your project:** Make a reverse outline of your draft. Start your revision log with one change from each of the five passes.
 
 ### Key takeaways
 - Revise globally first, then locally.
@@ -943,6 +1124,8 @@ Accuracy improves with study; fluency improves with volume. Ways to build fluenc
 - **Imitate good models:** analyse a well-written paragraph and write one of your own in the same structure on a different topic.
 - **Join a writing group** where members give each other feedback.
 
+![A four-week chart. Bars show words written in twenty minutes: week one 140, week two 165, week three 190, week four 230. Beneath, a line of five empty boxes for each week.](/courses/english-for-multilingual-writers-essays-and-longer-texts/four-weeks-of-small-writing.svg "Twenty minutes, five days a week. The dates are blank for you to fill. (Illustrative example.)")
+
 ### Confidence and identity
 Many multilingual writers feel that their English will never be "good enough". Remember that many of the world's English writers are multilingual, and that clarity, organisation and honest argument matter more than a native-like accent on the page. Celebrate progress: compare your writing now with your writing a year ago.
 
@@ -968,7 +1151,19 @@ Keep copies of your essays, reports and the feedback you receive in a single fol
 - Expecting fluency without regular reading and writing.
 
 ### Try it
-Write a short personal policy (150–200 words) on how you will use translation tools, grammar checkers and AI assistants in your writing, consistent with your institution's or employer's rules. Then plan a four-week fluency routine with specific reading and writing activities.
+**1. Spot it.** Which of these must be declared, or may be forbidden? (a) looking up one word in a dictionary; (b) translating your whole essay by machine; (c) asking an AI tool for a conclusion.
+
+**2. Fix it.** "I used some software to help me a little." Make this tool statement honest and useful.
+
+**3. Write it.** Write for ten minutes without stopping about your street. Count the words. Write the number and today's date where you will find it again.
+
+:::answers Try first, then open the answers
+1. (b) and (c), nearly everywhere. (a) is what dictionaries are for. If you are not sure, ask before you use it, and not after.
+2. One good answer: "I used a translation tool to check eleven words in my field notes, and a grammar checker on the final draft. I wrote every sentence myself, and I refused about a third of the checker's suggestions." (Illustrative example.) A reader can now judge.
+3. The number does not matter today. It will matter in a month, when you do it again.
+:::
+
+**For your project:** Write your tool statement while you still remember what you used. Then finish your revision record and submit the capstone.
 
 ### Remember it
 ![Memory chart: How sure are you?. might, could: one possibility; may, suggests: some evidence; is likely to: good evidence; shows, is: strong evidence; proves, always: almost never right.](/courses/english-for-multilingual-writers-essays-and-longer-texts/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -980,52 +1175,52 @@ Write a short personal policy (150–200 words) on how you will use translation 
 - Clarity, organisation and honest argument matter more than native-like polish.
 
 ### Quiz
-? What should come first in a report for busy international readers?
-- Acknowledgements
-* An executive summary with the main findings and recommendations
-- Detailed method
-- Appendices
-> Busy readers need the main message first.
+? A donor has two minutes for your forty-page report. Which part must be complete on its own?
+* The executive summary
+- The appendices
+- The method, with every form that was used
+- The list of people to thank
+> Many readers will see nothing else.
 ? Which phrase should be replaced for an international reader?
-* "next tomorrow"
 - 3 May 2027
+* "next tomorrow"
 - "Oyo State, south-west Nigeria"
 - "US$18,000"
 > Local idioms may not be understood abroad.
 ? Which tone suits a proposal to an international donor?
-- "We humbly beg your noble organisation."
+- "We humbly beg your noble and highly esteemed organisation to kindly consider us."
 - "This project will eradicate all poverty."
-- Casual and humorous
 * Respectful, clear and honest about needs and risks
+- Casual and humorous
 > Write as a capable, honest partner.
-? In what order should you revise?
-- Spelling first, then argument
-- Only grammar
-* Global issues first, then paragraphs, sentences, words and surface
-- Randomly
-> Fix the big things first.
-? What is a reverse outline?
-- An outline written backwards before drafting
-* One-sentence summaries of each paragraph, written after drafting
-- A list of references
-- A summary of the conclusion
-> It reveals structural problems in a draft.
-? What should you cut first to meet a word limit?
-* Repetition and unnecessary background
-- The counterargument
-- Evidence for main claims
+? You have one evening left. The argument wanders, and there are some comma errors. Where do you begin?
+- With the commas, since they are quick
+* With the argument
+- With the font and the margins
+- With the title page
+> Fix the largest problems first.
+? You write one sentence for each paragraph of a finished draft, and read them in order. What have you made?
+- An executive summary for the donor
+- A bibliography
+- A second draft
+* A reverse outline
+> It shows whether the paragraphs make an argument.
+? You are 200 words over the limit. Which goes first?
+- The reply to the main objection
+- The survey that supports your thesis
 - The thesis
-> Protect evidence and counterarguments.
-? Which use of translation tools is honest in assessed work?
-- Translating a whole essay and submitting it
-- Translating a source and presenting it as your own words
-- Asking a tool to write the conclusion
-* Checking individual terms while writing your own English text
-> Tools may support understanding, not replace your writing.
+* A paragraph that repeats page 1
+> Cut repetition before evidence.
+? Which student has used translation honestly?
+- Ben translated his essay by machine and handed it in.
+- Chi translated a French article and put her own name on it.
+* Ada checked two terms from her Igbo field notes.
+- Dan had a tool write his last page.
+> The English sentences must be the writer's own.
 ? How is fluency best built?
-- By memorising grammar rules only
-- By avoiding writing until perfect
 * Through wide reading, regular writing and timed practice
+- By memorising grammar rules until no mistake is ever possible
+- By avoiding writing until perfect
 - By using AI to write for you
 > Fluency grows with volume and practice.
 
@@ -1054,93 +1249,93 @@ All writing must be your own. Do not invent sources, data or quotations; use inv
 @final
 ? In John Hinds's terms, English academic writing is mainly:
 - reader-responsible
-* writer-responsible
 - teacher-responsible
+* writer-responsible
 - publisher-responsible
 > The writer must make the point and connections explicit.
-? Which opening best suits an English academic essay?
-* "This essay argues that compulsory placements would improve graduate employability."
-- "Since the dawn of time, man has sought wisdom."
-- "I want to thank God and my lecturer."
-- "Webster defines education as follows."
-> It states the argument directly.
-? What should a thesis statement contain?
-- A list of all sources
-- A proverb
-- A definition from a dictionary
-* The main point and often the main reasons
-> The thesis states the position the text will support.
+? You must write on phones in schools. Which first sentence is best?
+- "Since the dawn of time, man has sought to communicate."
+- "Webster's dictionary defines a phone as an instrument."
+* "Schools should limit phones, not ban them."
+- "I thank my teacher for this great opportunity."
+> It gives the position at once.
+? Which is a thesis, and not only a subject?
+* Phone payment is safer, but one cash desk should stay.
+- This essay is about phone payment in markets.
+- The effects of phone payment on traders today.
+- What is phone payment?
+> It makes a claim that can be argued.
 ? What should a conclusion do?
-- Introduce a new argument
+- Introduce a new and stronger argument that the body did not have room to discuss
 - Repeat the introduction word for word
-* Restate the main point, draw findings together and show significance
 - End with a list of thanks
+* Restate the main point, draw findings together and show significance
 > Conclusions synthesise and show implications.
 ? In the PEEL pattern, what follows the evidence?
 - The point
-* The explanation
 - The bibliography
+* The explanation
 - The title
 > Explanation links evidence to the claim.
-? Why include and answer a counterargument?
-* To show fairness and strengthen the argument
-- To confuse the reader
-- To meet the word count
-- To avoid taking a position
-> Engaging other views shows judgement.
+? A reader is likely to object that your plan costs too much. What should you do?
+- Hope that nobody in the audience thinks of it
+* Raise the objection yourself and answer it
+- Mention it only if someone complains
+- Say that everybody supports the plan
+> It shows fairness and strengthens the case.
 ? Which claim is best matched to limited evidence?
-- "This proves the method always works."
+- "This proves beyond any doubt that the method will always work in every school."
 - "It might perhaps possibly maybe help."
 - "Everyone agrees it works."
 * "These results suggest the method may help in similar schools."
 > One or two hedges fit limited evidence.
-? What does it mean to evaluate a source rather than report it?
-- To copy it accurately
-- To list its title
-* To judge its strengths and weaknesses with reasons
-- To ignore it
-> Evaluation shows critical voice.
+? Which sentence evaluates a source?
+- Her study was published in 2021.
+- She interviewed forty nurses in Lagos and Ibadan.
+- She says that nurses are tired.
+* Her sample was small and came from one city.
+> It judges a strength or a weakness.
 ? Which sentence shows appropriate academic vocabulary?
 - A lot of farmers have big problems with the thing.
+- It is pertinent to note that the aforementioned rainfall is a sine qua non of farming.
 * Many farmers face significant difficulties with irregular rainfall.
-- It is pertinent to note the aforementioned sine qua non.
 - Farmers are facing a lot of very bad things.
 > It is precise and formal without being obscure.
-? Which is patchwriting?
-* Keeping a source's structure and much of its wording with a few words changed
-- Writing the idea from memory in your own structure, with a citation
-- Quoting exactly with quotation marks and a citation
-- Summarising several sources by idea
-> Patchwriting stays too close to the original.
+? Source: "Farmers have adapted by diversifying crops and joining cooperatives." Which version is patchwriting?
+* "Farmers have adjusted by diversifying crops and joining cooperatives (Eze)."
+- "Eze finds two responses: new crops, and shared knowledge."
+- "Eze notes that farmers no longer rely on a single crop or on themselves alone."
+- "Farmers 'have adapted', Eze writes, in two ways."
+> One word has changed. The sentence is still Eze's.
 ? Which reporting verb shows strong agreement with a source?
-- claims
+* demonstrates
+- alleges without evidence
 - alleges
 - suggests
-* demonstrates
 > "Demonstrates" signals the writer accepts the evidence.
 ? What is the main purpose of metadiscourse in long texts?
-- To add words
-- To replace evidence
+- To add enough words to reach the limit that was set
 * To guide readers through structure and connections
+- To replace evidence
 - To show off vocabulary
 > Guiding language orients readers.
-? What should a report for international readers do with local acronyms?
-- Use them without explanation
-* Expand them on first use or avoid them
-- Translate them into Pidgin
-- Put them in an appendix only
-> International readers may not know local acronyms.
-? In revision, what should you address first?
-* Whether the text answers the question and has a clear structure
-- Spelling
-- Punctuation
-- Font size
-> Global issues come before surface issues.
+? A report for Geneva mentions "the LGA" on page 1. What should the writer do?
+- Leave it, since readers can search for it
+* Write it in full the first time
+- Explain it in the last appendix
+- Put it in bold
+> An acronym should be expanded on first use.
+? You have finished a first draft. What do you ask before anything else?
+* Does it answer the question?
+- Is every comma in the right place?
+- Is the font the one that was asked for?
+- Is it long enough?
+> Begin with the whole text.
 ? Which statement about AI writing tools is correct?
-- Their facts and references are always reliable
+- Their facts and references can be trusted if the sentences sound confident
+* You should check the rules, declare use where required and verify their facts
 - They may always be used to write assessed work
 - They make learning unnecessary
-* You should check the rules, declare use where required and verify their facts
 > Integrity and verification are essential.
 
 @reading
@@ -1150,3 +1345,4 @@ All writing must be your own. Do not invent sources, data or quotations; use inv
 - Ilona Leki, Understanding ESL Writers
 - Averil Coxhead, Academic Word List (online)
 - Gerald Graff and Cathy Birkenstein, They Say / I Say
+- The Bible (KJV), Acts 17:16–34
