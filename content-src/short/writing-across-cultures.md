@@ -1,11 +1,12 @@
 @slug writing-across-cultures
+@standard 2
 @title Writing Across Cultures
 @category foundations
 @level Intermediate
 @effort 3–4 hours a week
 @hours 10–12 hours
 @summary Write clearly and respectfully for readers from other cultures: understand context, directness, politeness and persuasion across cultures, adapt professional correspondence, write for translation, avoid cultural traps in humour and images, and represent other peoples fairly.
-@about Nigerians write across cultures every day. A Yoruba manager emails an Igbo supplier, a Hausa student writes to a professor in Canada, a church in Enugu corresponds with partners in Korea, and an NGO in Maiduguri reports to donors in Europe. Writing that is perfectly clear and polite in one culture can seem rude, vague or strange in another. This course helps you understand why. You will explore how cultures differ in the amount they say directly, in politeness and respect, in how they organise and support arguments, and in what they expect from letters, emails and reports. You will learn to write for translation and for readers of English as an additional language, to avoid misunderstandings with idioms, humour, colours and images, and to write about other peoples fairly, without stereotypes or a single story. Throughout, the course draws on research in intercultural communication and on the Bible's own picture of a gospel that crosses every culture. It does not teach varieties of English, which World Englishes and International Style Consistency covers; it focuses on culture.
+@about Nigerians write across cultures every day. A Yoruba manager emails an Igbo supplier, a Hausa student writes to a professor in Canada, a church in Enugu corresponds with partners in Korea, and an NGO in Maiduguri reports to donors in Europe. Writing that is perfectly clear and polite in one culture can seem rude, vague or strange in another. This course helps you understand why. You will explore how cultures differ in the amount they say directly, in politeness and respect, in how they organise and support arguments, and in what they expect from letters, emails and reports. You will learn to write for translation and for readers of English as an additional language, to avoid misunderstandings with idioms, humour, colours and images, and to write about other peoples fairly, without stereotypes or a single story. Throughout, the course draws on research in intercultural communication and on the Bible's own picture of a gospel that crosses every culture. It does not teach varieties of English, which World Englishes and International Style Consistency covers; it focuses on culture. Every lesson has a chart, a map or a marked-up text, and three exercises with answers you open after trying. You will read the page in which Jonathan Swift's tiny Lilliputians describe a watch that they have never seen before, and a finished profile of a weaving group, with every choice of word explained.
 @audience Professionals, students, church and mission workers, NGO staff, diaspora writers and anyone who writes for readers from other cultures or ethnic groups, in Nigeria or internationally.
 @prerequisites None: open to everyone. Builds on: World Englishes and International Style Consistency. Leads to: Linguistics for Writers: Syntax, Semantics and Pragmatics. Related: Inclusive and Respectful Language; Tone, Voice, Register and Audience; Introduction to Writing Studies: Theory and Practice.
 @objectives
@@ -28,6 +29,8 @@
 
 ### Defining culture
 Researchers define culture in many ways, but most agree that it includes the shared values, beliefs, habits, norms and ways of communicating that a group learns and passes on. Culture is learned, not inherited biologically. It is shared, though individuals differ within it. And much of it is unconscious: we notice our own culture mainly when we meet another.
+
+![A horizontal waterline. Above it, small: dress, food, greetings, date formats. Below it, much larger, in blue: how to say no; who speaks first; what late means; who may disagree; what counts as proof.](/courses/writing-across-cultures/above-and-below-the-water.svg "What you can see from the boat, and what you hit.")
 
 ### The iceberg image
 Writers on intercultural communication often describe culture with the image of an iceberg.
@@ -65,6 +68,31 @@ John saw "a great multitude ... of all nations, and kindreds, and people, and to
 ### Culture in organisations
 Organisations also have cultures. A bank, a mission agency, a federal ministry and a technology start-up in Lagos may all be Nigerian, yet each has its own expectations about formality, speed, hierarchy and tone. When you join a new organisation or write to one for the first time, study its existing documents and ask colleagues how things are usually written. Organisational culture often matters as much as national or ethnic culture in shaping what readers expect.
 
+### Something that he worships: a watch, seen from outside
+In 1726 Jonathan Swift published *Gulliver's Travels*. Gulliver is shipwrecked on an island called Lilliput, where the people are six inches high. Two officers are ordered to search his pockets, and to write down for the emperor everything that they find. They are honest, careful and intelligent men. Here is what they say about one object:
+
+> Out of the right fob hung a great silver chain, with a wonderful kind of engine at the bottom. We directed him to draw out whatever was at the end of that chain; which appeared to be a globe, half silver, and half of some transparent metal; for, on the transparent side, we saw certain strange figures circularly drawn, and thought we could touch them, till we found our fingers stopped by the lucid substance. He put this engine into our ears, which made an incessant noise, like that of a water-mill: and we conjecture it is either some unknown animal, or the god that he worships; but we are more inclined to the latter opinion, because he assured us, (if we understood him right, for he expressed himself very imperfectly) that he seldom did any thing without consulting it. He called it his oracle, and said, it pointed out the time for every action of his life.
+
+*Source: Jonathan Swift, Gulliver's Travels (1726), part 1, chapter 2. A "fob" is a small pocket. "Lucid" means "clear".*
+
+It is his watch.
+
+| What they wrote | What it is | How they did |
+|---|---|---|
+| "a globe, half silver, and half of some transparent metal" | A silver case with a glass face | **Good observation.** They have no word for it, and so they describe it |
+| "certain strange figures circularly drawn" | The numbers | Strange to them. They do not say so. They say *strange* |
+| "an incessant noise, like that of a water-mill" | Tick, tick, tick | They compare it with something from home, as we all do |
+| "either some unknown animal, or the god that he worships" | — | **The leap.** From what it does to what it must mean |
+| "because he assured us, (if we understood him right…)" | He had said that he looked at it before doing anything | They asked, and they admit that they may have misunderstood |
+
+**Three things to learn:**
+
+1. **Every fact is right, and the conclusion is wrong.** This is what most misunderstandings between cultures are like. Nobody has lied.
+2. **They did two things that many writers forget to do.** They asked him, and they wrote down their doubt.
+3. **Now turn it round.** He *does* consult it before every action. Swift is smiling at his own readers. Perhaps the little men had seen something that we do not see.
+
+**Try it at home.** What would a careful stranger write about the thing that you look at a hundred times a day, that you stroke with your thumb, and that you cannot bear to leave in another room?
+
 ### Common mistakes
 - Assuming that good grammar guarantees clear communication across cultures
 - Treating your own culture's habits as "normal" and others as strange
@@ -72,7 +100,19 @@ Organisations also have cultures. A bank, a mission agency, a federal ministry a
 - Ignoring cultural differences within Nigeria
 
 ### Try it
-Describe a time when a written or spoken message between you and someone from another culture or ethnic group was misunderstood. In 250–350 words, explain what each person probably expected and which "below the surface" assumptions were involved.
+**1. Spot it.** Above the water or below it? (a) eating with the right hand; (b) thinking that a guest who refuses food is proud.
+
+**2. Fix it.** The Dutch supplier did nothing. What did Mr Babatunde think that his silence meant? What did it really mean?
+
+**3. Write it.** Describe something ordinary in your house as a careful stranger might. Do not name it.
+
+:::answers Try first, then open the answers
+1. (a) above; (b) below. The second causes the quarrels. Nobody has ever said it aloud.
+2. He thought that he was being ignored. It meant that the supplier was waiting to be asked. Both were being perfectly polite.
+3. One good answer: "Each evening the family sits in a half circle before a lighted box. They do not speak to it. When it goes dark they cry out together, and look at the ceiling." (Illustrative example.) You may find that you have written something true.
+:::
+
+**For your project:** Choose the misunderstanding that you will analyse. Write down what each side *saw*, before you write what it meant.
 
 ### Key takeaways
 - Culture is learned, shared and largely unconscious.
@@ -102,6 +142,8 @@ Many Nigerian letters and emails show high-context features: elaborate greetings
 
 ### Low-context features that offend
 The reverse problem also happens. A low-context writer may write: "Your report is late. Send it by Friday." A reader from a high-context culture may find this cold, even insulting, because it skips the relationship and the respect that should come first. The writer meant only to be efficient.
+
+![Three tall bars like pages. In the first, the gold line is near the bottom, after greetings. In the second, at the very top with nothing before it. In the third, near the top after one short courtesy, with a warm close.](/courses/writing-across-cultures/where-is-the-request.svg "Three emails, and the place where the reader finds out what is wanted. (Illustrative example.)")
 
 ### Adjusting for the reader
 | Writing for a lower-context reader | Writing for a higher-context reader |
@@ -133,7 +175,19 @@ Both refusals are clear. The second adds relationship, respect and softening sui
 - Treating high-context communication as dishonest or low-context communication as rude
 
 ### Try it
-Take a request or refusal you have written recently. Rewrite it twice in 100–150 words each: once for a lower-context reader and once for a higher-context reader. Note what you changed.
+**1. Spot it.** Which part carries the message? "Ah, Friday. Friday is a very busy day in our town."
+
+**2. Fix it.** Write it for a reader who needs the words: that Friday is not possible.
+
+**3. Write it.** Think of somebody who is "too blunt", and somebody who "never says what he means". Where did each of them grow up?
+
+:::answers Try first, then open the answers
+1. The part that is not there. In a high-context town everybody has now heard *no*, and nobody has had to say it.
+2. One good answer: "I am sorry, we cannot do Friday. Could we do Monday?" In Oslo this is warm. The other sentence would have been taken for a remark about traffic.
+3. It is worth asking *them* how you sound.
+:::
+
+**For your project:** Write your request or refusal twice, for two named readers. Mark the line where the request comes.
 
 ### Key takeaways
 - Edward T. Hall described a spectrum from high-context to low-context communication.
@@ -154,6 +208,8 @@ The Dutch researcher Geert Hofstede, from studies of employees in many countries
 | Uncertainty avoidance | Preference for rules, detail and certainty | Comfort with ambiguity and flexibility | How much detail and how many procedures to include |
 
 Hofstede's work has been widely used and also widely criticised, for example for treating nations as uniform and relying on data from one company. Use it as a set of questions, not as fixed labels for nations.
+
+![Four horizontal scales. Titles: first names to full titles. Whose good: mine to ours. Detail: outline to every step. Time: flexible to to the minute. Gold points for the chief, blue for the foundation, far apart on titles and time, close on detail.](/courses/writing-across-cultures/two-readers-four-dials.svg "Two readers whom the school must write to on the same day. (Illustrative example.)")
 
 ### Other useful dimensions
 Other researchers have highlighted further differences that affect writing:
@@ -194,7 +250,19 @@ Cultural differences also appear between generations and between urban and rural
 - Ignoring different attitudes to time and deadlines
 
 ### Try it
-Choose two readers or organisations from different cultures that you write to or might write to. For each, write 150–200 words predicting their likely expectations on power distance, individualism–collectivism, uncertainty avoidance and time, and how you would adapt a request accordingly.
+**1. Spot it.** Which dimension? "She will not decide until her brothers have met."
+
+**2. Fix it.** Change the appeal: "Your donation will make *you* feel proud." The reader is the chairman of a town union.
+
+**3. Write it.** Which of the four scales would your own children place differently from you?
+
+:::answers Try first, then open the answers
+1. The group, and not the individual. If you press her for an answer today, you are asking her to insult her brothers.
+2. One good answer: "The whole town will pass that school on the way to market." The pride is still there. It has been shared out.
+3. It is probably titles, or time. You did not need to go abroad to find another culture. It lives in the back bedroom.
+:::
+
+**For your project:** Fill in the four scales for your two readers. Put a question mark wherever you are only guessing.
 
 ### Key takeaways
 - Hofstede's dimensions include power distance, individualism–collectivism and uncertainty avoidance.
@@ -203,54 +271,54 @@ Choose two readers or organisations from different cultures that you write to or
 - Frameworks suggest tendencies; always adjust to the actual reader.
 
 ### Quiz
-? Where do most written misunderstandings across cultures arise?
-- In visible features such as date formats only
-* In hidden assumptions about respect, directness, time and authority
-- In spelling mistakes
-- In the choice of font
-> The iceberg's hidden part causes most problems.
-? How should cultural knowledge be used when writing to an individual?
-* As a starting hypothesis, adjusted to the actual reader
-- As a fixed description of that person
-- It should be ignored entirely
-- Only for readers outside Nigeria
-> Individuals differ within every culture.
+? "He never even asked about my mother," says one. "She talked for ten minutes before she got to the point," says the other. What are they really disagreeing about?
+- The mother
+* What respect looks like
+- The length of the call, and its cost
+- Grammar
+> The quarrel is below the surface.
+? You have read that people in Hiroshi's country are indirect. Hiroshi writes, "No. Send it again." What do you do?
+- Believe the book
+* Believe Hiroshi
+- Assume that he is angry
+- Ask whether he is really from there
+> Culture is a first guess, and he is a person.
 ? Who described the spectrum from high-context to low-context communication?
 - Geert Hofstede
 - Erin Meyer
-- Robert Kaplan
 * Edward T. Hall
+- Robert Kaplan
 > Hall described it in *Beyond Culture* (1976).
-? Which is typical of high-context writing?
-- The main request in the first sentence
-- Very short greetings
-* Meaning implied through relationship, courtesy and what is left unsaid
-- Agreements relying only on written contracts
-> High-context communication relies on shared context.
-? A low-context reader ignores a long, indirect request. What is the best revision?
-- Add more courtesies
-* Keep a brief courtesy and state the request and deadline clearly near the start
-- Remove all politeness
-- Send the same message again
-> Combine courtesy with explicit clarity.
-? Which Hofstede dimension concerns acceptance of hierarchy and status?
-* Power distance
+? "It is a very long way," says your host, when you say that you will walk home. What may he mean?
+* "Let me drive you."
+- "It is 4.2 kilometres."
+- "Goodbye."
+- "You are not very strong, and you are not used to walking in the evening."
+> In high-context talk, the offer may be left for you to find.
+? Your careful, courteous letter to Rotterdam has had no answer. What would you change first?
+- Add another greeting, and ask after his family
+- Take out "please"
+* Put the request where he will see it
+- Send it again, in capitals
+> Keep the courtesy short, and the request clear.
+? Letters to a certain office must go to the director, and nobody else will open them. Which dimension is this?
+- Attitude to time
 - Uncertainty avoidance
-- Individualism–collectivism
-- Long-term orientation
-> Power distance affects titles and deference.
-? Why should Hofstede's dimensions be used with caution?
-- They have never been studied
-- They apply only to Nigeria
-- They are about grammar
-* They describe broad national tendencies and have been criticised for treating nations as uniform
-> Use them as questions, not fixed labels.
-? Which appeal would usually suit readers with strongly collectivist values?
-- "This will boost your personal career."
-- "Act now for your own benefit."
-* "Together we can lift our whole community."
-- "Only you can decide."
-> Collectivist readers often value group welfare.
+- Persuasion style
+* Power distance
+> Hierarchy decides who may answer.
+? Hofstede's figures give one score to each country. Why be careful in Nigeria?
+- He never went there
+- Numbers are not much used in Nigerian offices
+- The figures are in Dutch
+* One number cannot fit so many peoples
+> Nations are not all of one piece.
+? Which line would you use in a letter to a town union?
+* "Every family has put in a day's work."
+- "Be the first to benefit."
+- "This will look very good on your own personal record."
+- "Think of yourself for once."
+> It appeals to what they have done together.
 
 # Rhetoric across cultures | Organising ideas, politeness and face, and persuasion that crosses borders.
 ## How cultures organise writing | Acts 2:8; 1 Corinthians 9:20–22; Isaiah 28:10
@@ -285,6 +353,8 @@ The linguist John Hinds proposed a distinction between "writer-responsible" and 
 ### Nigerian writing conventions
 Nigerian writers often draw on rich traditions of oratory, proverbs and formal courtesy. A speech or letter may open with acknowledgements of dignitaries, proverbs or Scripture, and build to its main point. These features can be powerful for Nigerian audiences. In international academic or business writing, readers often expect the main point earlier and fewer preliminaries. A skilled writer can keep the warmth and wisdom of their tradition while placing the main point where the reader expects it.
 
+![Two columns of blocks. Before: from time immemorial, proverb in gold, our history, our labours, results in blue at the bottom. After: results in blue at the top, how we did it, proverb in gold with our history, plans.](/courses/writing-across-cultures/the-proverb-has-moved.svg "The same report, with the same proverb. (Illustrative example.)")
+
 ### Worked example: reorganising a report introduction
 **Original** (for an international donor):
 "From time immemorial, education has been the bedrock of societal development. As our elders say, a child who is not taught by his parents will be taught by the world. Since the founding of our organisation in 2015, we have laboured tirelessly ... [three paragraphs later] ... This report presents the results of our literacy programme in 12 schools."
@@ -304,7 +374,19 @@ Nigerian writers often draw on rich traditions of oratory, proverbs and formal c
 - Keeping the main point hidden from readers who expect it early
 
 ### Try it
-Find a text written in a Nigerian context for a Nigerian audience (a speech, letter or report). In 250–350 words, describe how it is organised. Then outline how you would reorganise it for an international reader who expects the main point first.
+**1. Spot it.** Main point first, or last? (a) an email to an engineer in Hamburg; (b) a toast at your uncle's seventieth birthday.
+
+**2. Fix it.** Rearrange: "As our people say, one hand cannot tie a bundle. We have worked for nine years. We need a second nurse."
+
+**3. Write it.** Look at the last report that you wrote. On which line does the news come?
+
+:::answers Try first, then open the answers
+1. (a) first; (b) last. If you began the toast with your conclusion, there would be nothing left to do but drink.
+2. One good answer, for a funder: "We need a second nurse. In nine years our one nurse has seen the clinic grow from ten patients a day to sixty. As our people say, one hand cannot tie a bundle." The proverb now has something to tie.
+3. If it is below line 10, some of your readers have never seen it.
+:::
+
+**For your project:** Outline your document as it is, one line for each paragraph. Move one thing.
 
 ### Key takeaways
 - Kaplan (1966) proposed cultural patterns of organisation; his work was influential but strongly criticised.
@@ -347,6 +429,8 @@ Refusals and criticism threaten face most. Across many cultures, these strategie
 - Offer an alternative or next step.
 - Close warmly.
 
+![A marked message. Mark 1: thank you, and a true praise. Mark 2: the reason, their readers. Mark 3, gold: the change itself, stated plainly. Mark 4: an offer of help.](/courses/writing-across-cultures/four-moves-of-a-kind-criticism.svg "The balanced message, with its four moves marked. (Illustrative example.)")
+
 ### Worked example: feedback to an international partner
 A Nigerian editor must tell a Korean partner organisation that its article needs major revision. (Illustrative example.)
 
@@ -371,7 +455,19 @@ Cultures differ on when and how to apologise. Some expect frequent apology as a 
 - Over-apologising or refusing to apologise at all
 
 ### Try it
-Write two short messages of 100–150 words: one refusing a partner's request, and one giving critical feedback on a colleague's work. Write each for a reader from a culture different from your own, using the strategies above.
+**1. Spot it.** Which has hidden the problem? (a) "The totals do not match on page 3." (b) "It is a most beautiful report, and perhaps one day page 3 could be looked at."
+
+**2. Fix it.** Refuse, and keep the friend: a partner has asked for your membership list.
+
+**3. Write it.** When did somebody last correct you so well that you thanked them? What exactly did they say?
+
+:::answers Try first, then open the answers
+1. (b). It was meant kindly, and the report will be printed with the wrong totals in it.
+2. One good answer: "I am sorry, we cannot share members' names: we have promised them that we will not. But if you send me your invitation, I will read it to them on Sunday." It is a clear no, with its reason, and a door beside it.
+3. Most people remember one exact thing that was good, one exact thing that was wrong, and the word *let's*.
+:::
+
+**For your project:** Write the note that goes with your paired letters. Say what you softened, and what you refused to soften.
 
 ### Key takeaways
 - Face is a person's public self-image; criticism, refusals and commands threaten it.
@@ -399,6 +495,8 @@ Aristotle described persuasion through character (ethos), emotion (pathos) and r
 
 ### Honesty across cultures
 Adapting evidence to readers must never mean changing the facts. A writer may lead with a story for one audience and with statistics for another, but both must be true. Persuading one group with a claim you would hide from another is deception. The STRONGS content standard rules this out.
+
+![Two stacks of four blocks with lines crossing between them. For the elders: the imam's support, Hauwa's story, clinic births, cost. For the funder: clinic births, cost, Hauwa's story, the imam's support.](/courses/writing-across-cultures/one-set-of-facts.svg "The same four facts, in two orders. Nothing has been added, and nothing has been hidden. (Illustrative example.)")
 
 ### Worked example: one proposal, two audiences
 A health NGO in Sokoto proposes a programme to encourage clinic births. (Illustrative example.)
@@ -447,7 +545,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Presenting different facts, not just different emphases, to different audiences
 
 ### Try it
-Choose a cause you support. Write two short persuasive paragraphs of 120–180 words each, one for a community audience in Nigeria and one for an international professional audience, using the same true facts but different evidence order and appeals.
+**1. Spot it.** Is this honest? You tell the elders that the clinic is their own, and tell the funder that it is his.
+
+**2. Fix it.** Lead with the right thing: you want a village to use mosquito nets. Your facts: a study; a respected midwife who uses one; the price.
+
+**3. Write it.** What kind of evidence convinces *you*? What kind do you quietly distrust?
+
+:::answers Try first, then open the answers
+1. No. The order of the facts may change with the reader. The facts may not. Imagine the two of them at the opening ceremony.
+2. One good answer: begin with the midwife, then the price, and keep the study for whoever asks. If you were writing to the Ministry, you would turn it round.
+3. Whatever you distrust, some of your readers believe in it. They think that you are strange, too.
+:::
+
+**For your project:** List the facts in your persuasive piece. Number them in two orders, for two readers. Then share a draft on the forum, as above.
 
 ### Key takeaways
 - What counts as convincing evidence varies across cultures.
@@ -456,54 +566,54 @@ Choose a cause you support. Write two short persuasive paragraphs of 120–180 w
 - Adapt order and emphasis, never the facts.
 
 ### Quiz
-? What did Robert Kaplan's 1966 article propose?
-- That all cultures organise writing identically
-* That writers from different language backgrounds showed different patterns of organisation
-- That English writing is always circular
-- That culture has no effect on writing
-> His article launched contrastive rhetoric.
+? A student from Seoul writes an essay that comes slowly to its point. Kaplan had noticed such things in 1966. What would scholars add today?
+- She cannot think clearly
+- Her language has no words for a main point
+- She should give up
+* Her teachers may have taught her so
+> Education, genre and purpose all shape writing, and none is a weakness.
 ? What is a major criticism of Kaplan's original article?
-* It treated differences as weaknesses and linked them too directly to ways of thinking
 - It studied too many expert writers
 - It ignored English writing
+* It treated differences as weaknesses and linked them too directly to ways of thinking
 - It was about speech, not writing
 > Later scholars developed intercultural rhetoric without ranking cultures.
-? A report for an international donor opens with three paragraphs of proverbs and history. What is the best revision?
-- Delete all cultural material
-- Add more proverbs
-- Translate it into another language
-* State the main point first and move cultural material to where it supports the argument
-> Keep richness, but place it well.
-? What does "face" refer to in politeness research?
-- A person's appearance
-- The front page of a document
-* A person's public self-image and the respect they want recognised
-- A type of greeting
-> Criticism and refusals can threaten face.
-? Which request is most widely understood as clear and polite in international business?
-- "You must send the report."
-* "Could you please send the report by Friday?"
-- "It would be lovely if reports were sometimes sent."
-- "Kindly do the needful."
-> Clear request, reason or deadline, and "please".
-? Which sequence helps when giving critical feedback across cultures?
-* Acknowledge the work, state the issue clearly, suggest a way forward, close warmly
-- State the problem harshly and end
-- Praise vaguely and never mention the problem
-- Ask someone else to tell the reader
-> Clarity and face-saving can work together.
-? Which kind of evidence might be especially persuasive for readers who value ancestral wisdom?
-- Only statistics
-- Graphs without explanation
-- Anonymous online comments
-* Proverbs and tradition
-> Evidence should fit the readers' values.
-? What must never change when adapting persuasion for different audiences?
-- The order of points
-- The examples chosen
+? The report has a fine proverb on line 1, and its results on line 30. The donor is in Geneva. What do you do?
+* Change them round
+- Cut the proverb
+- Add a second proverb
+- Print the results in red
+> Put the point first, and let the proverb support it.
+? You correct a colleague's figures in front of the whole meeting. What has he lost?
+- Time
+* Face
+- Money
+- His figures
+> Face is the standing that we want others to recognise.
+? Which could you send almost anywhere?
+* "Could you please send it by Friday?"
+- "Do the needful."
+- "Send it."
+- "It would be so lovely if things were sometimes sent."
+> It is clear, courteous and dated.
+? You must tell a partner that his article will not do. Which part must you not leave out?
+- That you liked it
+- That you will help
+- That the readers will be glad
+* That it needs changing
+> Kindness must not hide the message.
+? An elder has listened to all your percentages. "And what did our fathers do?" he asks. What kind of evidence does he want?
+- Statistics
+* Tradition
+- A graph
+- An expert from the capital
+> He trusts what has been handed down.
+? You tell the village that the well will be free, and tell the funder that users will pay. What have you changed?
+- The order
+- The tone
 * The facts
-- The length
-> Emphasis may change; truth may not.
+- The emphasis
+> That is deception, and not adaptation.
 
 # Writing for international and multicultural readers | Correspondence, translation and cultural traps.
 ## Professional correspondence across cultures | Acts 15:23; Romans 16:1–2; 3 John 1:2
@@ -522,6 +632,8 @@ When unsure, use the reader's title and surname. It is easier to become more inf
 
 ### Names and titles
 Names are ordered and used differently across cultures. In some cultures the family name comes first; in others, people have no family name in the European sense. Some Nigerian names include titles such as "Alhaji", "Chief" or "Engr." that readers abroad may not recognise. Check how people sign their own messages and follow their lead. Spell names exactly; a misspelled name signals carelessness.
+
+![Four clocks in a row. Lagos 3.00 p.m., in gold; London 3.00 p.m.; Oslo 4.00 p.m.; New York 10.00 a.m. Underneath: say whose three o'clock it is.](/courses/writing-across-cultures/three-oclock-in-four-cities.svg "One meeting in July. (Clocks change with the season in many countries, so check the time on the day.)")
 
 ### The body: clear and organised
 For international readers, especially those reading English as an additional language:
@@ -560,7 +672,19 @@ Paul wrote, "I commend unto you Phebe our sister ... That ye receive her in the 
 - Burying the request in courtesy phrases
 
 ### Try it
-Write an email of 150–250 words to a potential partner in another country, introducing your organisation and requesting a meeting. Include an unambiguous date, time zone and clear next step.
+**1. Spot it.** What will she do on Monday morning? "Kindly revert at your earliest convenience regarding the above."
+
+**2. Fix it.** Give her something that she can do.
+
+**3. Write it.** Find the last email that nobody answered. Did it contain a question mark?
+
+:::answers Try first, then open the answers
+1. Look for *the above*, wonder what *revert* means (elsewhere it means "go back to what one was"), and open something else.
+2. One good answer: "Could you tell me by Thursday whether you can come? Yes or no is enough." She can answer that from the bus.
+3. Often it did not. We had thought that it was obvious.
+:::
+
+**For your project:** Write your email to a new partner. Check the date, the time zone, the currency and the question.
 
 ### Key takeaways
 - Combine courtesy and clarity, as the Jerusalem council's letter did.
@@ -603,6 +727,8 @@ When a text will be translated, by people or machines:
 ### Machine translation
 Machine translation tools are widely used and improving, but they can still produce errors, especially with idioms, Nigerian languages, religious terms and ambiguous sentences. Texts written in clear global English translate better. For important documents, have a fluent human check the translation.
 
+![Two sheets. The first, in red: going all out, beef up, WASH, IDP, over the moon, govt, come on board. The second has none of them: working hard, improve, water, sanitation and hygiene, very pleased, has agreed to support.](/courses/writing-across-cultures/the-moon-and-the-beef.svg "Red: what a dictionary will not help with. (Illustrative example.)")
+
 ### Worked example: revising for global readers
 **Before:** "Our NGO has been going all out to beef up WASH in IDP camps, and we're over the moon that the state govt has come on board."
 
@@ -623,7 +749,19 @@ When a professional translator handles your text, support them. Send the final v
 - Relying on unchecked machine translation for important documents
 
 ### Try it
-Take a paragraph of 150–250 words you have written for a local audience. Revise it for global readers and translation using the guidelines, then list the changes you made.
+**1. Spot it.** Find the word with two meanings: "He left the bank and walked to the right."
+
+**2. Fix it.** Make this fit for translation: "We ran out of gas halfway through, but the show must go on."
+
+**3. Write it.** Take one paragraph of yours, and give each thing one name. How many names had it had?
+
+:::answers Try first, then open the answers
+1. There are two: *bank* (money, or river) and *right* (not left, or correct). *Left* might be a third. A translator would have to telephone you.
+2. One good answer: "The fuel for our generator finished in the middle of the meeting. We continued without electricity." Nothing about a show, and it is a better story.
+3. If *the training* was also *the workshop*, *the seminar* and *the programme*, somebody abroad thinks that you did four things.
+:::
+
+**For your project:** Revise your document for global readers. Make a glossary of the five terms that a translator would ask about.
 
 ### Key takeaways
 - Writing for English-as-additional-language readers removes unnecessary obstacles.
@@ -646,6 +784,8 @@ Humour depends on shared knowledge, values and language. Wordplay, sarcasm and i
 
 ### Idioms and proverbs
 Idioms ("break the ice", "under the weather") and proverbs carry cultural meaning that outsiders may miss. Nigerian proverbs can be powerful for Nigerian readers but puzzling for others. If you use a proverb for a wider audience, add a brief explanation or make sure the context explains it. Never assume that an idiom familiar in Nigerian English is understood internationally; expressions such as "on seat", "to off the light" or "I'm coming" (meaning "I'll be right back") are understood differently or not at all elsewhere.
+
+![A table with three columns: the sign, here it may say, there it may say. White cloth: a wedding; a funeral. An owl: wisdom; bad news. A thumb up: good; an insult. Red: danger; good fortune.](/courses/writing-across-cultures/same-sign-two-messages.svg "What it may say in one place, and what it may say in another. Ask somebody from there.")
 
 ### Colours, numbers and symbols
 | Element | Possible meanings vary by culture |
@@ -677,7 +817,19 @@ The surest way to find cultural traps is to show your draft to people from the i
 - Using images that stereotype or diminish people
 
 ### Try it
-Review a flyer, presentation or post you have produced. List every idiom, joke, colour choice, symbol and image. For each, write one sentence on how readers from another culture might interpret it, and revise at least two elements.
+**1. Spot it.** Which joke would travel? (a) one about your own bad cooking; (b) one about how *they* drive.
+
+**2. Fix it.** Explain this proverb in six words, for a stranger: "One finger cannot pick up a louse."
+
+**3. Write it.** Look at the pictures on your organisation's wall, or its page. Who is standing, and who is sitting? Who has a name?
+
+:::answers Try first, then open the answers
+1. (a). You are allowed to laugh at your own soup.
+2. One good answer: "Some jobs need more than one." Then give him the proverb as well. He will like it better than the explanation.
+3. If the visitors have names and the villagers do not, the caption has said something that nobody meant to say.
+:::
+
+**For your project:** Check every idiom, joke, colour and picture in your revised document. Put right two.
 
 ### Key takeaways
 - Humour, especially sarcasm and wordplay, rarely travels well.
@@ -686,54 +838,54 @@ Review a flyer, presentation or post you have produced. List every idiom, joke, 
 - Images should represent people fairly and with consent.
 
 ### Quiz
-? When unsure how formally to address an international reader, what should you do?
-- Use their first name
-* Use the reader's title and surname
-- Use "Dear Sir/Madam" always
-- Use a nickname
-> It is easier to become informal later than to repair disrespect.
-? Why is "12/06/27" a problem in international writing?
-* Readers in different countries interpret the order of day and month differently
-- It is too long
-- It uses the wrong year
-- Dates should never be written
-> Write "12 June 2027" to avoid ambiguity.
+? You are writing to a professor in Seoul for the first time. How do you begin?
+* "Dear Professor Kim"
+- "Hi Min-jun!"
+- "Dear Sir/Madam"
+- "Greetings, my friend"
+> Title and family name, until you are invited to change.
+? The visa letter says 04/05/2027. Two officers read it on two different days. What should it have said?
+- 4/5/27
+- 04.05.2027
+* 4 May 2027
+- The first week of May
+> Write the month as a word.
 ? Which closing is most widely understood internationally?
 - "Thanks in anticipation"
 - "Hoping for your favourable consideration, I remain"
-- "Do the needful"
 * "Kind regards"
+- "Do the needful"
 > Some Nigerian English closings sound unusual elsewhere.
-? Which change makes a text easier for readers of English as an additional language?
-- Adding more idioms
-- Using longer sentences
-* Replacing phrasal verbs such as "look into" with single verbs such as "investigate"
-- Using several words for the same thing
-> Single verbs are easier to understand and translate.
-? What is localisation?
-- Writing only for local readers
-* Adapting a text's language and cultural features, such as examples, images and units, for another culture
-- Translating word for word
-- Using local slang
-> Localisation goes beyond translation.
-? Why should abbreviations such as "NYSC" be explained for international readers?
-* Readers outside Nigeria may not know what they mean
-- They are always wrong
-- Translators prefer longer texts
-- Abbreviations are rude
-> Explain them at first use.
-? Which kind of humour is most likely to be misunderstood across cultures?
-- Gentle self-directed humour
-- No humour at all
-- A smile in a photograph
-* Sarcasm and irony
-> They are easily read literally.
-? Why should colours and symbols be checked when designing materials for another culture?
-- They have the same meaning everywhere
-- Only text matters
-* Their meanings vary, and some may suggest mourning, danger or bad luck
-- It is a legal requirement
-> Cultural meanings of visual elements differ.
+? "We'll look into it" goes to a reader whose English is new. What might he think?
+- That you have refused, and are angry
+- That you are pleased
+- That it is finished
+* That you will look inside something
+> "Investigate" has only one meaning.
+? The booklet for Lagos shows a traffic jam. The one for Yauri shows a river landing. What is this called?
+- Translation
+* Localisation
+- A mistake
+- Plagiarism
+> The example has moved to where its readers live.
+? "The NYSC and the LGA met the CDA." How many readers in Toronto are still with you?
+- Most of them
+- All of them
+- Those who like puzzles, and have a good deal of time
+* Hardly any
+> Give abbreviations in full the first time.
+? "Oh, brilliant," writes your friend, when his bus is cancelled. Why may this go wrong abroad?
+- It is too short
+* It says the opposite of what he means
+- It is bad grammar
+- It is about a bus
+> Irony is easily taken literally.
+? Before printing 2,000 white and gold flyers for another country, what would you do?
+* Ask somebody from there
+- Print one more colour
+- Look at last year's
+- Nothing, for everybody likes gold
+> Colours do not mean the same everywhere.
 
 # Writing about other cultures | Fair representation, cross-cultural ministry and intercultural competence.
 ## Representing other peoples fairly | Proverbs 18:13; Exodus 23:1; Matthew 7:12
@@ -761,6 +913,8 @@ Fair writing about another culture rests on research and listening:
 4. Check facts about history, religion and customs with knowledgeable insiders.
 5. Where possible, ask someone from the culture to read your draft.
 
+![Two sheets. The first is full of red: primitive, darkness and ignorance, knowing nothing, brought them light. The second is full of gold: 1,400 residents, three hours from the road, millet and sorghum, a church led by local believers since 2019, at the invitation of its leaders.](/courses/writing-across-cultures/two-villages-one-place.svg "One village, and two reports on it. Red: a judgement. Gold: something you could check. (Illustrative example.)")
+
 ### Worked example: revising a mission report
 **Before:** "The primitive villagers of this remote area live in darkness and ignorance, worshipping idols and knowing nothing of the modern world. Our team brought them light."
 
@@ -780,6 +934,33 @@ Fair representation includes the details of how people appear in your text. Spel
 ### Who benefits from the story?
 Ask who benefits when you publish a story about another community. If a fundraising report uses a family's hardship to raise money, the family should benefit, should consent to being described, and should be presented with dignity. Some organisations now share drafts with the people described before publication. This practice builds trust and accuracy.
 
+### A finished profile
+This is a short profile of the kind that the capstone asks for. The writer is Yoruba, from Ibadan, and the people whom she describes are not. (Illustrative example: the group, its members and the figures are invented.)
+
+> **Thursday Under the Mango Tree**
+>
+> **[1]** I had been told to look for a mango tree behind the primary school. There were three. The right one was the one with the noise.
+>
+> **[2]** The Ogoja Women's Weavers' Cooperative has twenty-three members. The youngest is nineteen, and the oldest, Madam Grace Agbor, is seventy-one, and says that she has stopped counting. **[3]** They call what they make *cloth*. I had written "traditional textile" in my notebook. "Traditional is for the museum," Madam Agbor told me. "I am making it now."
+>
+> **[4]** They weave to sell. Last year they sold for the first time in Calabar and in Abuja, and the money went, by agreement, to school fees first. "We do not weave only cloth," she said. "We weave our children's school fees." **[5]** Not everybody agrees with the rule. Two of the younger women would like to put some of it into a second loom, and they said so, in front of me and in front of her, and there was a good deal of laughing.
+>
+> **[6]** I asked what I ought not to leave out. They talked it over in their own language. Then Blessing, who is nineteen, answered for them. "Say that we were busy," she said.
+>
+> *[7] Madam Agbor and Miss Blessing Odey read this before it was printed, and corrected the number of members.*
+
+| Mark | The choice | What it avoids |
+|---|---|---|
+| 1 | She is lost, and says so | The visitor who knows everything |
+| 2 | Names, ages, and a joke that is *hers* | "The women" |
+| 3 | She lets herself be corrected, in print | Exoticism. *Traditional* had put them in a glass case |
+| 4 | What they do with the money, in their own words | The single story, of need |
+| 5 | They disagree, and enjoy it | Speaking as if a group had only one opinion |
+| 6 | She asks what matters to *them* | Deciding it for them |
+| 7 | They read it first | A false report, and a true one that hurts |
+
+**Look at what she does not say.** She does not say that they are poor, or strong, or an inspiration. She says that they were busy.
+
 ### Common mistakes
 - Relying on one source or one informant
 - Using terms that the people themselves find offensive
@@ -787,7 +968,19 @@ Ask who benefits when you publish a story about another community. If a fundrais
 - Describing other faiths with contempt or caricature
 
 ### Try it
-Find a short published text about a culture or region other than your own (a news story, report or travel piece). In 300–400 words, analyse how fairly it represents the people, using the table of distortions, and suggest specific revisions.
+**1. Spot it.** Which distortion is it? (a) "These simple, happy people…" (b) "Our team gave them hope." (c) "In Africa they believe that…"
+
+**2. Fix it.** Mend (b).
+
+**3. Write it.** Describe your own street as an unkind visitor might, using only true facts. Now look back at the last thing that you wrote about somebody else's.
+
+:::answers Try first, then open the answers
+1. (a) exoticism; (b) the saviour; (c) a stereotype, and rather a large one. More than fifty countries have been given one belief.
+2. One good answer: "The health committee had already dug two latrines when we came. We helped with the third." It is a better story, because there are more people in it.
+3. It is uncomfortable. It is also the quickest cure there is.
+:::
+
+**For your project:** Talk to two members of the community that you have chosen. Ask them what you ought not to leave out.
 
 ### Key takeaways
 - Writing about other cultures shapes readers' whole picture of them.
@@ -820,6 +1013,8 @@ A Lagos-based ministry prepared a tract for distribution among a rural community
 ### Cultural humility
 Writers from one Nigerian culture working among another, or Nigerian missionaries working abroad, must guard against assuming their own customs are the Christian standard. "Who art thou that judgest another man's servant?" (Romans 14:4). Humility and willingness to learn are part of faithful cross-cultural writing.
 
+![Two columns. Must stay, in gold: Christ died for our sins and rose; repent and believe; Scripture, quoted truly. May change, in blue: city to farm, office to harvest; the proverb that opens it; the language; the order; pictures and names.](/courses/writing-across-cultures/what-may-change.svg "Two hands: one that holds, and one that is open. (Illustrative example, from the tract.)")
+
 ### Contextualisation and its limits
 Missiologists use the term **contextualisation** for presenting the gospel in forms that make sense within a culture. Most Christian traditions accept some contextualisation; the debate concerns how far it should go. Writers can use a simple test: does this adaptation help readers understand the biblical message more truly, or does it change the message to fit the culture? Using a local proverb to illustrate forgiveness helps understanding. Implying that the gospel is compatible with practices Scripture forbids changes the message. When unsure, seek counsel from mature believers both inside and outside the culture.
 
@@ -833,7 +1028,19 @@ Cross-cultural ministry also involves writing to supporters in other cultures. M
 - Producing materials without testing them with local believers
 
 ### Try it
-Choose a short gospel text or devotional you know. Write 250–350 words explaining how you would adapt it for a specific cultural group you know or can research, distinguishing what must stay the same from what may change.
+**1. Spot it.** May it change? (a) the parable's sheep, for a people who keep goats; (b) the resurrection, because it is hard to explain.
+
+**2. Fix it.** A tract for fishermen begins, "Are you stressed at the office?" Write a better first line.
+
+**3. Write it.** What in your own church is the gospel, and what is only how we do things here? Make two lists.
+
+:::answers Try first, then open the answers
+1. (a) No, but explain it: the Bible says *sheep*, and a sentence about goats will help. (b) No. It is what the tract is for.
+2. One good answer: "You know what it is to work all night, and pull up an empty net." Peter knew it too (Luke 5:5), and now you have your text.
+3. Most people find that the second list is the longer. It is not a bad list. It is only not for export.
+:::
+
+**For your project:** Say how you would adapt one page of ministry writing. Name what may not be touched.
 
 ### Key takeaways
 - Ministry writing across cultures must be both faithful and fitting.
@@ -876,6 +1083,8 @@ Before sending or publishing a text for readers from another culture, check:
 ### Learning from feedback and mistakes
 Everyone who writes across cultures makes mistakes. The important thing is to learn from them. When a reader responds unexpectedly, ask politely what they understood. Keep notes on what you learn about particular readers and cultures. Build relationships with people from other cultures who can advise you.
 
+![A table with three rows. Bremen: say it straight; reply today; asks for the figures. Nakuru: greet first; reply this week; asks after the family. Recife: warm, and by first name; ring rather than write; asks who else is coming.](/courses/writing-across-cultures/one-page-for-each-friend.svg "Ifeoma's notes, after a year of asking. (Illustrative example.)")
+
 ### Worked example: a growing writer
 Ifeoma, a communications officer for a Port Harcourt NGO, began working with partners in Germany, Kenya and Brazil. (Illustrative example.) At first, her German partner found her emails vague, and her Kenyan partner found her German-style replies cold. She began keeping a one-page note for each partner: preferred forms of address, how direct to be, how quickly they expected replies, and topics to handle carefully. After a year, her partners described her emails as "clear and warm". Her competence grew not from a single course but from attention, feedback and practice.
 
@@ -899,7 +1108,19 @@ Over time, these habits make you not only a better writer but a better neighbour
 - Assuming one success means no further learning is needed
 
 ### Try it
-Use the nine-point checklist to review an important text you are about to send to a reader from another culture. Then write 200–300 words reflecting on which points required changes and what you learned about your own cultural habits.
+**1. Spot it.** Which question teaches you most? (a) "Was my email all right?" (b) "What did you think I was asking for?"
+
+**2. Fix it.** Your message offended somebody, and you do not know why. Write the first line of the next one.
+
+**3. Write it.** Which of your own habits would you explain to a foreign friend, so that he did not mistake it?
+
+:::answers Try first, then open the answers
+1. (b). To (a) she will say "Yes, of course", in whatever way people say it where she lives.
+2. One good answer: "I think that I put something badly last week. Would you tell me how it sounded?" Very few people, anywhere, are offended by that.
+3. "When I say that I'm coming, I am going out. I shall be back." It is a kindness to warn him.
+:::
+
+**For your project:** Do your nine-point check. Finish your reflection with one thing that you now know about your *own* culture.
 
 ### Remember it
 ![Memory chart: How much do you say outright?. The hint: 'It may be difficult.'; The softened no: 'Perhaps another time.'; The clear no: 'We cannot attend.'; The full no: 'We cannot attend, because…'.](/courses/writing-across-cultures/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -911,48 +1132,48 @@ Use the nine-point checklist to review an important text you are about to send t
 - Competence grows through feedback, relationships and practice.
 
 ### Quiz
-? What did Chimamanda Ngozi Adichie warn against in her 2009 talk?
-- Writing in English
-* "The danger of a single story" about a people
-- Reading foreign novels
-- Using proverbs
-> Repeating one kind of story makes it the only story readers know.
-? Which is an example of saviour framing?
-* Presenting outsiders as heroes and local people as passive recipients
-- Showing local leaders organising a project
-- Quoting local residents
-- Reporting accurate figures
-> Fair writing shows local agency.
-? What is the best way to learn what terms a people use for themselves?
-- Use the terms in old books
-- Invent neutral terms
-- Use the terms your own group uses
-* Ask members of that community
-> People's own terms show respect.
-? What does it mean for ministry writing to be both faithful and fitting?
-- Adjusted to please every culture
-- Written only in English
-* True to Scripture and suited to the culture of the readers
-- Free of any cultural references
-> Paul at Athens shows the balance.
+? Every photograph of a certain country in your magazine shows a queue for food. What is the danger?
+* That is all your readers will ever see
+- The photographs may be old, or badly printed
+- The queue is too long
+- The magazine will cost more
+> It has become a single story.
+? "We came, and for the first time the children smiled." What is this writer doing?
+- Reporting a fact that he had checked
+- Thanking the children
+* Making himself the hero
+- Localising
+> They had been smiling before he came.
+? You are not sure what a people call themselves. What do you do?
+- Use the name on an old map
+- Use the name your grandfather used
+- Make up something polite
+* Ask them
+> People are the authority on their own name.
+? The proverb has been changed, and the picture, and the language. The cross is still there. What kind of writing is this?
+* Faithful, and fitting
+- Faithful only, and not fitting
+- Fitting only
+- Neither
+> The message has stayed, and its clothes have changed.
 ? Which scholar argued that translating Scripture honoured and strengthened local languages and cultures?
 - Geert Hofstede
-* Lamin Sanneh
 - Edward T. Hall
 - Robert Kaplan
+* Lamin Sanneh
 > Sanneh wrote *Translating the Message* (1989).
-? Why should ministry materials be tested with local believers?
-* Because local believers know how the words will be heard
-- To delay distribution
-- Because outsiders are always wrong
-- To avoid translation
-> Testing prevents misunderstanding.
-? Which is an attitude in Deardorff's model of intercultural competence?
-- Fluency in ten languages
-- Avoiding all uncertainty
-- Following one culture's rules everywhere
-* Respect, openness and curiosity
-> Attitudes underlie knowledge and skills.
+? Three believers from the village want to change a line in your tract. You like the line. What do you do?
+- Keep it
+* Listen to them
+- Print both
+- Ask your friends in the city
+> They know how it will be heard.
+? "I wonder why they do it that way?" Which of Deardorff's attitudes is this?
+- Respect
+* Curiosity
+- Tolerance of uncertainty
+- Knowledge
+> Competence begins with a question.
 ? What should a writer do after a cross-cultural misunderstanding?
 - Avoid that reader in future
 - Blame the reader's culture
@@ -974,90 +1195,90 @@ Show that you can write clearly, respectfully and effectively across cultures.
 **Model extract (fair profile):** "The Ogoja Women's Weavers' Cooperative meets every Thursday under a mango tree behind the primary school. Its 23 members range in age from 19 to 71. 'We do not weave only cloth,' said the chairwoman, Mrs Agbor, 'we weave our children's school fees.' Last year the cooperative sold cloth in Calabar and Abuja for the first time." (Illustrative example.)
 
 @final
-? What does the iceberg image of culture suggest for writers?
-- All cultural differences are visible
-* Most misunderstandings arise from hidden assumptions below the surface
-- Culture does not affect writing
-- Only food and dress differ
-> Respect, directness and time lie below the surface.
-? In high-context communication, where does much of the meaning lie?
-* In shared context, relationships and what is left unsaid
-- Only in explicit words
-- In numbers and data
-- In headings
-> Hall's high-context communication relies on context.
+? Swift's little men saw the watch, described it well, and decided that it was a god. Where did they go wrong?
+- In their description
+- In their spelling
+* Between what they saw and what it meant
+- They had not looked carefully
+> Good observation can still lead to a wrong conclusion.
+? "We shall see," says the headman, and changes the subject. In a high-context setting, what has he probably said?
+- Yes
+* No
+- Tomorrow
+- Nothing
+> The meaning is in the context, and not in the words.
 ? Which revision best suits a low-context reader?
+* Keep a short courtesy and state the request and deadline early
 - Add more greetings before the request
 - Hint at the request
 - Remove the deadline
-* Keep a short courtesy and state the request and deadline early
 > Clarity comes first for low-context readers.
-? Which Hofstede dimension relates to preference for rules and detailed procedures?
-- Power distance
-- Individualism–collectivism
+? "Please send all nineteen forms, and a plan for if it rains." Which dimension is strong in this office?
 * Uncertainty avoidance
+- Power distance
+- Collectivism
 - High context
-> Readers high in uncertainty avoidance value detail and rules.
-? What is intercultural rhetoric?
-- A ranking of cultures by writing quality
-* The study of how writers from different backgrounds communicate in specific genres and situations
-- A style of preaching
-- A type of translation software
-> It developed from and corrected contrastive rhetoric.
-? Which strategy best protects face when refusing a request?
-* Acknowledge, give a reason, refuse clearly, offer an alternative and close warmly
-- Refuse without explanation
-- Avoid replying
-- Blame the reader
-> Clarity and courtesy can work together.
-? A writer gives community leaders stories and endorsements, and a funder data first, using the same true facts. Is this acceptable?
-- No, the same text must be used for all audiences
-- Yes, and the facts may also change
-- No, stories are never acceptable evidence
-* Yes, because order and emphasis may change but facts do not
-> Adapt emphasis, never truth.
-? Which is the clearest date format for international readers?
-- 12/06/27
-- 06.12.27
-* 12 June 2027
-- Next Friday
-> Writing the month in words avoids ambiguity.
-? Which is good practice when writing for translation?
-- Use puns to make the text memorable
-* Use complete sentences and provide a glossary of key terms
-- Leave abbreviations unexplained
-- Use ambiguous pronouns
-> Clear, unambiguous text translates better.
-? Why might "I'm coming" confuse an international reader?
-* In Nigerian usage it can mean "I'll be right back", which others may read differently
-- It is grammatically wrong
-- It is too formal
-- It is offensive everywhere
-> Local idioms do not always travel.
-? Which image choice is most respectful in a fundraising brochure?
-- Showing only one group as needy and another as givers
-- Using photographs without consent
-- Using cartoons of traditional dress
-* Showing people with dignity, with their consent, including local leadership
-> Images should represent people fairly.
-? What is "the danger of a single story"?
-- Writing too many stories
-- Writing fiction
-* When one kind of story about a people becomes the only story readers know
-- Using one source in a bibliography
-> Adichie warned against reducing a people to one narrative.
-? In cross-cultural ministry writing, what must not change?
-- Images and examples
-* The essential gospel message
-- Language
-- Proverbs
-> The form may adapt; the message must remain faithful.
-? Which is usually the first step in building intercultural competence?
-* Cultural self-awareness of your own habits and assumptions
-- Memorising facts about every country
-- Avoiding readers from other cultures
-- Using only formal language
-> Knowing your own culture helps you understand others.
+> It wants rules, detail and no surprises.
+? A scholar studies how grant proposals are written in Finland and in Kenya, and ranks neither. What is her field?
+- Translation from one language to another
+* Intercultural rhetoric
+- Geography
+- Spelling reform
+> It studies writers from different backgrounds in real genres.
+? Which refusal keeps the friendship and the truth?
+- "We shall see what can be done."
+* "We cannot, because the hall is booked. Would the 12th do?"
+- "No."
+- "What a wonderful idea! We are so honoured, and we shall pray about it."
+> Clear, with a reason and an alternative.
+? The elders hear a story first, and the ministry hears a figure first. Both hear both. Is this fair?
+- No, both must get the same letter
+- No, since stories are not evidence
+* Yes, the facts are the same
+- Yes, because the elders cannot read figures
+> Order may change, and truth may not.
+? Which date could nobody mistake?
+- 09/10/27
+- 10.09.27
+* 9 October 2027
+- Saturday week
+> The month is a word, and the year is in full.
+? Your text will be put into Hausa. Which line will give the translator trouble?
+- "The clinic opens at eight."
+- "Bring your card."
+- "The nurse will see each child, one after another."
+* "He's all mouth and no trousers."
+> Idioms do not cross.
+? "I'm coming," says your host in Ibadan, and leaves the room. What should a visitor from Leeds do?
+* Wait
+- Follow him
+- Leave
+- Call the police
+> He means that he will be back directly.
+? Which caption would you print?
+- "A grateful villager."
+- "Our donor, Mr Hill, with some of the many poor women whom he has helped."
+- "Local colour."
+* "Mrs Hauwa Sule, who chairs the water committee, tests the new pump."
+> She has a name, a role and something to do.
+? You have read four books about a country, and all of them are about its war. What do you need now?
+* A fifth, about something else
+- A map
+- A newer and longer book on the war
+- Nothing
+> One kind of story is not a people.
+? Your team argues about whether to change "Lamb of God" for people who keep no sheep. What must be kept, whatever they decide?
+- The English word
+- The picture on the cover
+- The length of the line
+* What it tells us about Christ
+> The gospel stays, and the help around it may change.
+? "Why do I always apologise first?" Ifeoma asks herself. What is she beginning to learn?
+- Another culture
+* Her own culture
+- Grammar
+- How to be ruder
+> Cultural self-awareness comes first.
 
 @reading
 - Edward T. Hall, Beyond Culture
@@ -1067,3 +1288,4 @@ Show that you can write clearly, respectfully and effectively across cultures.
 - Lamin Sanneh, Translating the Message: The Missionary Impact on Culture
 - Andrew F. Walls, The Missionary Movement in Christian History
 - Duane Elmer, Cross-Cultural Connections
+- Jonathan Swift, Gulliver's Travels (1726)
