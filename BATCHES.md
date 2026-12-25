@@ -85,10 +85,10 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 59 | English for Multilingual Writers: Sentences and Paragraphs | english-for-multilingual-writers-sentences-and-paragraphs | upgraded, waiting for review |
 | 60 | English Grammar: Clauses, Voice and Mood | english-grammar-clauses-voice-and-mood | upgraded, waiting for review |
 | 61 | English Grammar: Tense, Agreement and Reference | english-grammar-iii-tense-and-time | upgraded, waiting for review |
-| 62 | Narrative and Descriptive Writing | essay-writing-i-narrative-and-descriptive-essays | to do |
-| 63 | Exam Writing Skills: Comprehension, Short Answers and Legible Handwriting | exam-writing-skills-comprehension-short-answers-and-legible-handwriting | to do |
-| 64 | Expository Writing | expository-writing | to do |
-| 65 | Fact-Checking Your Own Writing | fact-checking-your-own-writing | to do |
+| 62 | Narrative and Descriptive Writing | essay-writing-i-narrative-and-descriptive-essays | upgraded, waiting for review |
+| 63 | Exam Writing Skills: Comprehension, Short Answers and Legible Handwriting | exam-writing-skills-comprehension-short-answers-and-legible-handwriting | upgraded, waiting for review |
+| 64 | Expository Writing | expository-writing | upgraded, waiting for review |
+| 65 | Fact-Checking Your Own Writing | fact-checking-your-own-writing | upgraded, waiting for review |
 | 66 | Formal and Informal Letters | formal-and-informal-letters | to do |
 | 67 | Formatting Documents in Word and Google Docs | formatting-documents-in-word-and-google-docs | to do |
 | 68 | Foundations Capstone: The Complete Writer | foundations-capstone-the-complete-writer | to do |

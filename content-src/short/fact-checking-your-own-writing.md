@@ -1,11 +1,12 @@
 @slug fact-checking-your-own-writing
+@standard 2
 @title Fact-Checking Your Own Writing
 @category foundations
 @level Intermediate
 @effort 3–4 hours a week
 @hours 10–12 hours
 @summary Check your own writing before readers do: identify every checkable claim, plan a fact-check by risk, find and judge sources using lateral reading, verify numbers, names, quotations, images and viral claims, avoid defamation and unfairness, and correct mistakes openly when they happen.
-@about Every writer makes factual mistakes: a wrong date, a misspelt name, a percentage calculated backwards, a quotation remembered rather than checked, a figure copied from a WhatsApp forward. Some mistakes are merely embarrassing. Others mislead readers, damage reputations, cost money, or lead to legal claims. Newspapers, publishers and serious organisations employ fact-checkers, but most writers check their own work. This course teaches you to do that systematically. You will learn to spot every checkable claim in a draft and rank claims by risk; to tell primary from secondary sources and judge reliability with lateral reading and the SIFT method; to use Nigerian and international official sources; to check statistics, percentages and averages; to verify names, titles and quotations; to investigate images, social media posts and viral claims; to write fairly about real people and avoid defamation; and to correct errors openly when they slip through. Examples come from Nigerian journalism, church and school communications, NGO reports, business writing and academic work. The skills apply equally to work drafted by you, by colleagues or with AI tools.
+@about Every writer makes factual mistakes: a wrong date, a misspelt name, a percentage calculated backwards, a quotation remembered rather than checked, a figure copied from a WhatsApp forward. Some mistakes are merely embarrassing. Others mislead readers, damage reputations, cost money, or lead to legal claims. Newspapers, publishers and serious organisations employ fact-checkers, but most writers check their own work. This course teaches you to do that systematically. You will learn to spot every checkable claim in a draft and rank claims by risk; to tell primary from secondary sources and judge reliability with lateral reading and the SIFT method; to use Nigerian and international official sources; to check statistics, percentages and averages; to verify names, titles and quotations; to investigate images, social media posts and viral claims; to write fairly about real people and avoid defamation; and to correct errors openly when they slip through. Examples come from Nigerian journalism, church and school communications, NGO reports, business writing and academic work. The skills apply equally to work drafted by you, by colleagues or with AI tools. Every lesson has a chart, a checking sheet or a marked-up text, and three exercises with answers you open after trying. You will study how Bede, writing in 731, told his king exactly where each part of his history came from, and a finished fact-check of a church notice, claim by claim.
 @audience Journalists and content writers, report writers in NGOs, government and business, students and researchers, church and school communicators, editors, and anyone who publishes facts for others to rely on.
 @prerequisites None: open to everyone. Builds on: Writing Responsibly with AI Tools. Leads to: Critical Thinking and Clear Reasoning for Writers. Related: Writing from Sources; Reading Critically as a Writer; Editing and Proofreading.
 @objectives
@@ -69,6 +70,8 @@ The checked sentence is less dramatic, but it is true, and it states its source.
 ### Accuracy as a matter of character
 Scripture repeatedly links truthful speech with righteousness: "A faithful witness will not lie" (Proverbs 14:5). For a Christian writer, fact-checking is not only a professional skill but an act of honesty towards readers and of love towards the people written about.
 
+![A tree of copies. Monday: a target, 12,000, is typed as a result. Tuesday: annual report. Wednesday: website and donor letter. Thursday: a radio interview. Friday: three newspapers. Beside Monday, in gold: 4 minutes to check. Beside Friday, in red: 9 letters of apology.](/courses/fact-checking-your-own-writing/one-wrong-figure-travels.svg "One figure, copied five times. The check would have taken four minutes on Monday. (Illustrative example.)")
+
 ### The cost of correction versus the cost of checking
 Checking a fact before publication usually takes minutes: a phone call, a search of an official website, a look at the original document. Correcting it afterwards can take days and may never fully succeed, because the error has already been shared, quoted and screenshotted. Some errors lead to formal complaints, retractions or legal threats. Seen this way, fact-checking is not a delay but an investment. Build the time into every schedule, especially for documents that will be widely read.
 
@@ -80,7 +83,19 @@ Checking a fact before publication usually takes minutes: a phone call, a search
 - Checking facts that support your view less carefully than others.
 
 ### Try it
-Find a piece of your own writing published or submitted in the last year. Choose five factual claims in it and check each against a reliable source. Record how many were correct, slightly wrong, seriously wrong, or impossible to verify. Write three sentences on what the result tells you about your habits.
+**1. Spot it.** Which would a proofreader miss? (a) "recieve"; (b) "the 2006 cencus"; (c) "Lokoja, the capital of Benue State".
+
+**2. Fix it.** "Our programme reached 5,000 farmers." The 5,000 comes from the plan. The registers show 3,150. Write the sentence.
+
+**3. Write it.** Write down one thing that you have put in print and never checked. Check it now.
+
+:::answers Try first, then open the answers
+1. (c). Every word is spelt correctly. Lokoja is the capital of Kogi State, and Makurdi is the capital of Benue. Spelling has a red line. Truth has none.
+2. "Our programme reached 3,150 farmers, out of the 5,000 we had planned for (attendance registers, 2026)." (Illustrative example.) It is smaller, and a donor will trust the next figure that you send.
+3. If it was right, you have lost two minutes. If it was wrong, you are the first to know, and that is the best person.
+:::
+
+**For your project:** Choose the piece that you will check for the capstone. Do not improve it yet.
 
 ### Key takeaways
 - Errors range from embarrassing to harmful, unfair and costly.
@@ -142,6 +157,8 @@ Checkable claims marked by the editor:
 
 The revised version dropped claim 8, changed claim 1 to "one of the oldest secondary schools in Anambra State", and confirmed the rest from school records and the principal.
 
+![The school magazine paragraph with eight numbered marks: oldest; 75th; on Saturday; Rev. Sister Mary Okeke; principal; said; doubled in five years; most popular.](/courses/fact-checking-your-own-writing/eight-claims-in-two-sentences.svg "Two sentences, eight claims. The dangerous ones are the small words. (Illustrative example.)")
+
 ### A colour-coding method
 A practical way to find every checkable claim is to mark a printed copy or a digital copy with highlights:
 
@@ -162,7 +179,19 @@ Then check each colour in a separate pass. Colour-coding makes it visible when a
 - Presenting opinions as facts.
 
 ### Try it
-Take 300 words of your own writing or a local news report. Underline every checkable claim, including hidden ones in adjectives and small words. Number them and label each by type from the table. Mark any superlatives and decide whether to verify, soften or remove them.
+**1. Spot it.** Find the hidden claim: (a) "Despite his illness, the chief attended." (b) "Prices rose again." (c) "Only forty people came."
+
+**2. Fix it.** "Our choir is the best and the oldest in the whole state." Keep the pride, and lose the risk.
+
+**3. Write it.** Take three sentences from a notice near you. How many claims can you count?
+
+:::answers Try first, then open the answers
+1. (a) he was ill; (b) they had risen before; (c) more were expected. Each is one small word, and each could be wrong.
+2. One good answer: "Our choir has sung every Sunday since 1961." (Illustrative example.) It can be checked, and it is a better boast.
+3. Most people find four, look again, and find seven. The second look is where the hidden ones are.
+:::
+
+**For your project:** Number every claim in your piece. When you think that you have finished, read only the adjectives.
 
 ### Key takeaways
 - A checkable claim is any statement that evidence could prove true or false.
@@ -204,6 +233,8 @@ Always check high-risk claims, even under deadline. If you cannot check a high-r
 
 Allow time in your schedule. A rough guide is to plan checking time of at least a quarter of your writing time for factual pieces, more for investigative or technical work.
 
+![Three bars. High risk, 4 claims: 34 minutes, in gold. Medium risk, 12 claims: 22 minutes. Low risk, 6 claims: 4 minutes.](/courses/fact-checking-your-own-writing/where-to-spend-an-hour.svg "One hour, twenty-two claims. The minutes go where the harm could be. (Illustrative example.)")
+
 ### Two-source rule and independence
 For high-risk claims, newsrooms often use a two-source rule: confirm the claim with two independent sources. Independent means the second source did not get its information from the first. Two websites repeating the same press release are one source, not two. An original document, such as a court judgment or official statistics release, may be enough on its own when you have read it yourself.
 
@@ -220,7 +251,19 @@ He checked all names, figures and quotations, and removed the allegation from th
 - Not keeping a record of what was checked.
 
 ### Try it
-Choose a draft of at least 600 words that contains facts. Build a full fact-check sheet using the columns in this lesson. Rank each claim by risk. Check all high-risk and medium-risk claims, record sources and results, and make any corrections. Note how long the process took.
+**1. Spot it.** High, medium or low? (a) "The matron was dismissed for theft." (b) "The matron, Mrs Hannah Bot." (c) "Jos is in Plateau State."
+
+**2. Fix it.** Three websites say that a minister has resigned. All of them name the same blog. How many sources have you?
+
+**3. Write it.** You can check only one claim before the printer shuts. How will you choose it?
+
+:::answers Try first, then open the answers
+1. (a) high, (b) medium, (c) low. If (a) is false, you have taken away a woman's name. Without two strong sources it does not go in.
+2. One. It has three mouths.
+3. Ask, "If this is wrong, who is hurt, and how badly?" Check that one. If you cannot, take it out.
+:::
+
+**For your project:** Build your sheet from the finished draft. Mark each claim H, M or L, and begin at H.
 
 ### Key takeaways
 - A fact-check sheet lists every claim with its type, risk, source, result and action.
@@ -230,47 +273,47 @@ Choose a draft of at least 600 words that contains facts. Build a full fact-chec
 - If a high-risk claim cannot be checked, leave it out.
 
 ### Quiz
-? What is the main difference between proofreading and fact-checking?
-- Proofreading is done first
-* Proofreading checks language and presentation; fact-checking checks whether claims are true
-- Fact-checking only applies to journalism
-- They are the same task
-> A perfectly spelt sentence can still be false.
-? An NGO copies a target figure from a proposal into its results report. This is an example of which weakness?
-- Familiarity
-- Hidden claims
-- Superlatives
-* Copying from another document without checking
-> Figures and their errors pass between documents unless checked.
+? "The Governor, Mr Ade Bello, opened the bridge in 2019." The spelling is perfect. The bridge opened in 2021. Who should have caught it?
+- A proofreader, reading for spelling and commas
+- A designer
+* A fact-checker
+- Nobody could have
+> Proofreading looks at language, and fact-checking looks at truth.
+? A report gives 12,000 as the number reached. It is the target from the proposal. How did the error get in?
+* By copying
+- By a mistake in the adding up
+- By a wrong name
+- By a superlative that nobody checked
+> Figures pass from one document to another, and errors go with them.
 ? Which phrase contains a hidden claim?
-* Despite rising costs, the clinic stayed open.
 - The meeting began at noon.
 - The clinic has five nurses.
-- The report has twelve pages.
+- The report has twelve pages, with a map and two tables
+* Despite rising costs, the clinic stayed open.
 > "Despite rising costs" assumes costs are rising.
-? How should you handle "the first female principal in the state" if you cannot verify it?
-- Publish it; it sounds positive
-- Change "first" to "best"
-* Verify it from a strong source, or soften or remove it
-- Attribute it to "sources"
-> Superlatives are among the most often wrong claims.
-? What does attribution do?
-* Tells readers who is responsible for a claim
-- Proves a claim true
-- Makes checking unnecessary
-- Turns an opinion into a fact
-> Attribution identifies the source, but does not make a claim true.
-? Which claim is highest risk?
-- That Abuja is Nigeria's capital
-- The time a church service began
-* An allegation that a named official diverted funds
-- The number of pages in a report
-> Allegations about named people can do serious harm.
+? "She is the first female principal in the state." You can find no proof. What will you print?
+- "the first, sources say"
+- "the very first, as far as anyone knows, in the history of the state"
+* "one of the first"
+- "the best"
+> Verify a "first", soften it or take it out.
+? "The contractor says that rain caused the delay." What do the first three words do?
+- Prove that rain was the cause
+- Turn an opinion into a fact
+- Make any further checking unnecessary, even for a serious claim
+* Show whose claim it is
+> Attribution tells us who is responsible.
+? You have ten minutes. Which claim do you check?
+* "He diverted the funds."
+- "The service began at ten."
+- "Abuja is Nigeria's capital."
+- "The report, which is bound in blue, has forty pages."
+> An allegation about a person can do the most harm.
 ? Two websites repeat the same government press release. How many independent sources is that?
 - Two
+* One
 - Three
 - None
-* One
 > Copies of one release are not independent of each other.
 ? From what should you build your fact-check sheet?
 - Your research notes
@@ -306,6 +349,8 @@ Tertiary sources such as Wikipedia and encyclopaedias are useful for orientation
 | News reports | Timely; sometimes original reporting | Haste; single sources; errors copied from others |
 | Social media posts | Immediate; may include original images | Anonymous; easily faked or taken out of context |
 
+![Three boxes. The report: 23 per cent of children aged 6 to 11, in rural areas, in the 2023 survey. The newspaper: about a quarter of rural children are out of school. The post: 1 in 4 children are out of school. What was lost is struck through in red beneath each.](/courses/fact-checking-your-own-writing/what-was-lost-on-the-way.svg "Each step from the original dropped something. (Illustrative example.)")
+
 ### When the primary source is a person
 Interviews are primary sources for what someone saw, did, said or believes. They are less reliable for facts outside the person's direct knowledge. A market leader can tell you what traders in her section are paying for rent; she is not a reliable source for national inflation figures. Ask: "How do you know that?" and note the answer.
 
@@ -317,6 +362,36 @@ She searched for the UN report and could not find one with that figure. She then
 ### Recording where each fact came from
 For every fact you check, note the source you used, as precisely as possible: the document name, page, date or link, and the date you checked. Keep these notes in a simple table alongside your draft. If an editor or reader later questions a fact, you can answer quickly and confidently. Writers who skip this step often find themselves unable to remember where a figure came from, and must check it again from the beginning.
 
+### A writer who showed his sources: Bede, 731
+Thirteen hundred years ago, a monk in the north of England finished a history of his people and sent it to his king. In the preface he did something that very few writers of his time did. He said where he had got it. Here are three parts of that preface.
+
+> But to the end that I may remove all occasion of doubting what I have written, both from yourself and other readers or hearers of this history, I will take care briefly to show you from what authors I chiefly learned the same.
+>
+> But what was done in the Church in the different parts of the province of Northumbria from the time when they received the faith of Christ till this present, I received not on the authority of any one man, but by the faithful testimony of innumerable witnesses, who might know or remember the same; besides what I had of my own knowledge. Wherein it is to be observed, that what I have written concerning our most holy father, Bishop Cuthbert, either in this volume, or in my account of his life and actions, I partly took from what I found written of him by the brethren of the Church of Lindisfarne, accepting without reserve the statements I found there; but at the same time took care to add such things as I could myself have knowledge of by the faithful testimony of trustworthy informants.
+>
+> And I humbly entreat the reader, that if he shall find in these our writings anything not delivered according to the truth, he will not lay the blame of it on me, for, as the true rule of history requires, withholding nothing, I have laboured to commit to writing such things as I could gather from common report, for the instruction of posterity.
+
+*Source: Bede, "Ecclesiastical History of the English People", preface, in an English translation edited by A. M. Sellar (1907), public domain (extracts). The third part is addressed to every reader.*
+
+**Set his words beside ours:**
+
+| Bede wrote | We would say |
+|---|---|
+| "remove all occasion of doubting" | why I am giving you my sources |
+| "not on the authority of any one man" | more than one source |
+| "innumerable witnesses, who might know or remember" | people with direct knowledge |
+| "what I had of my own knowledge" | what I saw for myself |
+| "I partly took from what I found written" | documents |
+| "such things as I could gather from common report" | some of this is only what people say |
+
+**Two things to admire, and one to notice.**
+
+1. **He keeps the kinds apart.** What he read, what he was told, and what he knew himself are not stirred together. A reader can weigh each one.
+2. **He admits the weak place.** Some of it is "common report", and he says so. He asks that the blame should not fall on him if it is wrong.
+3. **He accepted one source "without reserve"**: the brothers of Lindisfarne, on their own bishop. He loved and trusted them. We all have a Lindisfarne, a source that we never question. Write down what yours is.
+
+In another part of the same preface he tells how one friend went to Rome and searched the archives there for letters, and brought them home to be put into the book. There was no telephone, and there was no search engine. There was a man who went and looked.
+
 ### Common mistakes
 - Citing a blog or news report when the primary source is available.
 - Treating Wikipedia as the final source rather than a starting point.
@@ -325,7 +400,19 @@ For every fact you check, note the source you used, as precisely as possible: th
 - Using an organisation's promotional material as independent evidence about itself.
 
 ### Try it
-Choose three facts from a recent news article or report in your field. For each, identify whether the article is a primary, secondary or tertiary source for that fact. Then try to trace each fact to its primary source. Record what you found, including any differences between the original and the article.
+**1. Spot it.** Primary or secondary? (a) the minutes of the meeting; (b) a newspaper's report of the meeting; (c) your aunt, who was in the room; (d) your aunt, who heard about it.
+
+**2. Fix it.** "According to Wikipedia, the bridge was opened in 1965." How would you improve this?
+
+**3. Write it.** Take one fact that you believe about your family. Who would be the primary source? Can you still ask?
+
+:::answers Try first, then open the answers
+1. (a) and (c) are primary. (b) is secondary. (d) is secondary, however sure she is.
+2. Look at the foot of the article for *its* source, read that, and cite it. If there is no source there, you have found a sentence that nobody can stand behind.
+3. If you can still ask, ask this week, and write it down with the date. You will have made a primary source.
+:::
+
+**For your project:** For your three key claims, draw the path back to the original. How many steps away were you?
 
 ### Key takeaways
 - Primary sources are original evidence; secondary sources interpret them; tertiary sources summarise.
@@ -367,6 +454,8 @@ Mike Caulfield, a researcher on digital literacy, developed a four-step method c
 
 No single sign proves reliability. Look at the whole picture, and always check important claims against other sources.
 
+![A time line of ten minutes. Minute 0: stop. Minutes 1 to 3: who runs the site? A shop. Minutes 3 to 7: who else says so? No health body. Minutes 7 to 10: where is the study? Cannot be found.](/courses/fact-checking-your-own-writing/four-doors-out-of-the-page.svg "Funke's ten minutes. She was out of the page before the second minute. (Illustrative example.)")
+
 ### Fact-checking organisations
 Independent fact-checkers publish checks of viral claims and public statements. In Nigeria these include Africa Check, which has an office in Lagos, Dubawa, and the FactCheckHub. International fact-checkers include Full Fact in the United Kingdom and Reuters Fact Check. Search their sites for claims you are checking. Treat their work as strong secondary sources, and still look at the evidence they cite.
 
@@ -383,7 +472,19 @@ She stopped before posting. Investigating the source, she found the message came
 - Treating one fact-checker's verdict as final without looking at its evidence.
 
 ### Try it
-Choose a claim circulating on social media or in a messaging group. Apply SIFT step by step, spending no more than ten minutes. Record what you found at each step, which sources you used, and your conclusion: true, false, misleading, or unproven. Then search one Nigerian fact-checking organisation's site for the claim.
+**1. Spot it.** Reading down or reading across? (a) admiring the site's logo; (b) searching for the owner's name; (c) reading the "About us" page twice.
+
+**2. Fix it.** "Studies show that this tea melts fat." Ask three questions of it.
+
+**3. Write it.** Think of the last thing that you forwarded. What did you *feel* just before you pressed the button?
+
+:::answers Try first, then open the answers
+1. Only (b) goes across. A thief can buy a good logo.
+2. Which studies? Who paid for them? Who is selling the tea? You can stop at the first one that has no answer.
+3. Anger, fear or delight, most likely. That feeling is the best alarm that you have. It is the moment for the S in SIFT.
+:::
+
+**For your project:** Put one of your online sources through SIFT, with a clock beside you. Write down what you found at each letter.
 
 ### Key takeaways
 - Vertical reading judges a site from within; lateral reading checks what others say about it.
@@ -432,6 +533,8 @@ Official data comes with details that matter. Before using a figure, note:
 
 Write figures with their context: "According to the National Bureau of Statistics, the headline inflation rate for March 2026 was…" is better than "Inflation is…".
 
+![A figure, 38.4 per cent, in the middle of a tag with six numbered labels: 1 of what; 2 where; 3 when it was measured; 4 how; 5 by whom; 6 how sure. Beneath, a sentence that carries them all.](/courses/fact-checking-your-own-writing/what-a-figure-should-carry.svg "Six labels to look for before you lift a figure out of a report. (Illustrative example.)")
+
 ### When official sources disagree or are missing
 Sometimes official sources disagree, are out of date, or do not exist for local matters. Then:
 - Say which source you used and why.
@@ -463,7 +566,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Giving false precision.
 
 ### Try it
-Choose a statistic about Nigeria or your state that is relevant to your writing (for example, inflation, school enrolment, population or a disease rate). Find it on the official source's own website. Record the figure, the date of the data, the definition, the area covered and the method. Then write one sentence presenting the figure accurately with its source.
+**1. Spot it.** What is missing? "Inflation is 18 per cent, says the government."
+
+**2. Fix it.** A report came out in 2026. Its survey was done in 2023. Which year do you print?
+
+**3. Write it.** Find one figure about your town. Write it in a sentence with its date and its source.
+
+:::answers Try first, then open the answers
+1. When, which measure, and which office? "Official figures put headline inflation at 18 per cent in March" is on the way. The month and the office matter most, because next month it will be different.
+2. Both, if you can: "a 2023 survey, published in 2026". If only one, then the year of the *survey*. The people were counted then.
+3. If you could not find one, say so in your piece. "No official count exists" is a fact too, and often an important one.
+:::
+
+**For your project:** Give every official figure in your piece its six labels in the sheet, even if only two of them reach the reader.
 
 ### Key takeaways
 - Know the official sources for statistics, finance, elections, health, laws and companies.
@@ -476,50 +591,50 @@ Choose a statistic about Nigeria or your state that is relevant to your writing 
 ? Which is a primary source for the result of a court case?
 - A blog post about the case
 - A Wikipedia article on the case
-* The court's judgment
 - A friend's account of the news report
+* The court's judgment
 > The judgment is the original record of the decision.
-? How should Wikipedia be used in fact-checking?
-* As a starting point to find primary and reliable secondary sources
-- As the final source for any fact
-- Never at all
-- Only for dates
-> Use its references to reach better sources.
-? What is lateral reading?
-- Reading a page from top to bottom carefully
-* Leaving a site to see what other reliable sources say about it
-- Reading only headlines
-- Reading the same article twice
-> Professional fact-checkers judge sources by checking them from outside.
-? What does the "T" in SIFT stand for?
-- Trust the source
-- Type the claim into a search engine
-- Tell your friends
-* Trace claims, quotes and media to the original context
-> Tracing to the original shows whether a claim is accurately reported.
+? You find the date you need on Wikipedia. What next?
+* Follow its reference
+- Copy the date and cite the page in your list
+- Assume that it is wrong
+- Average it with another date
+> Use it to find a better source.
+? You land on a health site that you do not know. What would a professional do first?
+- Read the page slowly from the top to the bottom
+- Count the adverts
+- Look for spelling errors
+* Leave it and search for its owner
+> Reading across is quicker and safer than reading down.
+? A post quotes "a Harvard study". You go and look for the study. Which letter of SIFT is that?
+- S, for stop, since you did not share it
+- I, for investigate
+* T, for trace
+- F, for find
+> You are going back to the original.
 ? Which is a warning sign about an online source?
 - Named authors with expertise
-- Published corrections
-- Linked sources
 * Vague references such as "studies show"
+- Published corrections, with a date and a clear apology
+- Linked sources
 > Vague references cannot be checked.
-? Why must current Nigerian population figures be treated as estimates?
-* The last national census was held in 2006, so later figures are projections
-- Population figures are secret
-- The NBS does not publish population data
-- Population never changes
-> Figures after 2006 are estimates or projections, not counts.
-? Which detail of an official figure is most often overlooked?
+? A website gives your town's population "today" as 214,387. What would you suspect?
+- It was counted by hand last week by local officials
+- It is a secret figure that was leaked
+* It is a projection, made to look exact
+- It must be right, since it is so exact
+> Nigeria's last census was in 2006, so later figures are estimates.
+? A 2026 report says, "30 per cent of homes have a tap." What will you look for?
+- The number of pages in the report
+* The year of the survey
 - The colour of the chart
-- The length of the report
-* The date the data was collected
-- The name of the printer
-> Publication dates and data dates can differ by years.
+- The printer's name
+> The data may be much older than the cover.
 ? What should you do when sources disagree on a figure?
-- Pick the most dramatic figure
 * Report the source you used, or the range, honestly
+- Pick the most dramatic figure
 - Average them without explanation
-- Leave the figure out and say nothing
+- Leave the figure out, and do not tell the reader that there is any doubt
 > Honest reporting of disagreement is better than false certainty.
 
 # Checking the hard cases | Numbers, names and quotations, and images and viral claims.
@@ -543,6 +658,8 @@ Choose a statistic about Nigeria or your state that is relevant to your writing 
 | Something triples | A 200% increase |
 
 To calculate a percentage change: (new − old) ÷ old × 100. Always divide by the **original** figure.
+
+![Two bars, 45 and 60. The extra piece on the second is gold: 15 points. Beside it, the same gold piece laid against the first bar covers a third of it: 33 per cent of 45.](/courses/fact-checking-your-own-writing/points-and-per-cent.svg "From 45 to 60. The same rise, measured in two ways. (Illustrative example.)")
 
 ### Averages and what they hide
 The mean (add all values and divide by how many) can be pulled up or down by a few extreme values. The median (the middle value when values are listed in order) is often better for incomes, house prices and similar figures. If a company's ten workers earn ₦80,000 a month and its director earns ₦2,000,000, the mean is about ₦254,500, but the median is ₦80,000. Say which average you use.
@@ -575,7 +692,19 @@ The bursar checked:
 - Giving numbers without base, comparison or time frame.
 
 ### Try it
-Find three figures in your own writing or a recent report. For each, check copying, units, date, totals and plausibility. Recalculate any percentage change. Rewrite one figure with a base or comparison that helps readers understand it. Then calculate both the mean and the median for a small set of figures from your work, and explain which is more honest to report.
+**1. Spot it.** A price went from ₦500 to ₦750, and then back to ₦500. Give both changes as percentages.
+
+**2. Fix it.** "Enrolment rose 100 per cent, from 40 to 60." Correct it.
+
+**3. Write it.** Write down five numbers from your own life: the minutes of your last five journeys. Which is fairer, the mean or the median?
+
+:::answers Try first, then open the answers
+1. Up 50 per cent; down 33 per cent. It is the same ₦250, divided by a different start. This is why "it went up by half and came down by half" never adds up.
+2. It rose by 20, which is **50 per cent** of 40. To rise 100 per cent it would have had to reach 80.
+3. If one of the five was a terrible day, the median is fairer. If they were all much the same, it hardly matters.
+:::
+
+**For your project:** Show your working for every percentage and average. Leave it in the sheet, where a stranger can follow it.
 
 ### Key takeaways
 - Check every number for copying errors, units, dates, totals and plausibility.
@@ -620,6 +749,8 @@ Many famous quotations circulating online were never said by the people they are
 ### Worked example: a misattributed quotation
 An invented student in Owerri opened an essay with "'Education is the most powerful weapon which you can use to change the world' – Nelson Mandela." His lecturer asked for the source. The student found that the quotation is widely linked to a speech Mandela gave in 2003, but versions of the wording vary. He traced a reliable account of the speech, confirmed the wording he used, and added the occasion and year to his reference. For a second quotation, attributed online to Chinua Achebe, he could find no reliable source at all, so he removed it. (Illustrative example.)
 
+![Four lines from a draft with the names marked: Alh. Abubakar Sani; Mr Abubakr Sani; Alhaji Sanni; Chief Sani. Beneath, from his card, in gold: Alhaji Abubakar S. Sani, Secretary.](/courses/fact-checking-your-own-writing/one-man-four-spellings.svg "One man, four names in one draft. Only he can say which is right. (Illustrative example.)")
+
 ### Names in Nigerian contexts
 Nigerian names raise particular checking issues. The same person may be known by a first name, a church or Islamic name, a title such as "Chief", "Alhaji" or "Engr.", and a family name that may be written differently by different relatives. Yoruba and Igbo names may carry diacritics in careful writing. When you write about a person, ask how they prefer to be named and titled, confirm the spelling in writing (for example, from a business card or official list), and use the same form consistently throughout the document.
 
@@ -634,7 +765,19 @@ When a quotation comes from a recording, listen to the passage again before publ
 - Using famous quotations found online without tracing them.
 
 ### Try it
-Choose a piece of your writing that mentions at least five people and includes at least two quotations. Check each name's spelling and each title against a recent official or personal source. Check each quotation against your recording, notes or the original text, including context. Record every correction you make.
+**1. Spot it.** What must you check in this line, besides the spelling? "'I will resign,' said Dr Ama Osei, the vice-chancellor."
+
+**2. Fix it.** She said, "Well, em, I suppose we could, you know, look at it again next year." May you print: "'We will look at it again next year,' she said"?
+
+**3. Write it.** Ring or message somebody whose name you often write. Ask how it is spelt, and what title is right.
+
+:::answers Try first, then open the answers
+1. That she said it, and in those words; that she meant it (was it a joke? an answer to "What if…?"); that she is *Dr*; and that she still holds the office. One line, five checks.
+2. No. *I suppose we could* has become *we will*. You may tidy an *em*. You may not tidy a doubt. Paraphrase: "She suggested that they might look at it again next year."
+3. Were you right? Many people have been spelling a friend's name wrongly for years, and the friend has been too polite to say so.
+:::
+
+**For your project:** List every person in your piece with name, title and office. Tick each one only when you have seen it in a source from this year.
 
 ### Key takeaways
 - Ask people to spell their names and use their own spelling.
@@ -673,6 +816,8 @@ For videos, take screenshots of key frames and reverse-search them. Check the ac
 - Has the person or organisation confirmed the claim on their official website or other channels?
 - Screenshots of posts can be faked; find the actual post.
 
+![A plain drawing of a photograph: a bridge, water, a car, a sign. Five numbered marks: the bridge has round arches, ours is flat; the sign is in another language; the number plate is not Nigerian; the trees are bare; the earliest copy is dated six years ago.](/courses/fact-checking-your-own-writing/does-the-picture-fit-the-place.svg "What an editor looked for in one flood photograph. Every mark could be checked in a minute. (Illustrative example.)")
+
 ### Breaking news and emergencies
 In emergencies, false information spreads fastest and does the most harm. Writers should:
 1. Wait for confirmation from official or reliable sources before reporting casualties, causes or blame.
@@ -693,7 +838,19 @@ A reverse image search showed the same photograph in news reports from another c
 - Using images without the creator's permission.
 
 ### Try it
-Find an image or video currently circulating with a claim attached. Run a reverse image search, examine the details, look for the original source and check official channels. Write a short report (150–250 words) on your method and conclusion: genuine and accurately described, genuine but misdescribed, edited or generated, or unproven.
+**1. Spot it.** Genuine and accurate, genuine but misdescribed, edited, or unproven? A real picture of a crowd in Accra, captioned "Lagos today".
+
+**2. Fix it.** "BREAKING! Bridge collapses, hundreds dead!! Share before they delete it!" Which words would make you stop?
+
+**3. Write it.** Take a photograph on your own phone. Write a caption with who, where, when and who took it.
+
+:::answers Try first, then open the answers
+1. Genuine but misdescribed. The camera told the truth, and the caption lied. It is the commonest kind of false picture, and the easiest to catch.
+2. Nearly all of them: *breaking*, the marks, *hundreds* with no source, *share before*. A true report does not need to push you.
+3. If you could not remember one of the four, your own album is already full of unproven pictures. Begin today.
+:::
+
+**For your project:** Do the image check for your piece. Write down where the earliest copy was found, who took it, and who said you might use it.
 
 ### Key takeaways
 - Images and videos can be old, misplaced, edited, staged, mis-captioned or AI-generated.
@@ -704,7 +861,7 @@ Find an image or video currently circulating with a claim attached. Run a revers
 
 ### Quiz
 ? A pass rate rises from 40% to 50%. Which description is accurate?
-- A 10% increase
+- A 10% increase on the rate for the year before
 * A rise of 10 percentage points
 - A 50% increase
 - A 20 percentage point rise
@@ -715,38 +872,38 @@ Find an image or video currently circulating with a claim attached. Run a revers
 - 20%
 * 50%
 > Divide the rise (200) by the original (400) and multiply by 100.
-? Why might the median be more honest than the mean for salaries?
-* A few very high salaries can pull the mean up
-- The median is always higher
-- The mean is never used in reports
-- The median includes more people
-> Extreme values distort the mean but not the median.
-? What is the best way to confirm the spelling of an interviewee's name?
-- Guess the common spelling
-- Copy it from a colleague's notes
-* Ask the person to spell it and check a printed source
-- Use the spelling in a search engine's first result
-> People's own spellings are the correct ones.
-? What must you check besides the exact words of a quotation?
-* The speaker, the context, and the time and place
-- Its length
-- Whether it rhymes
-- Its font
-> A correctly worded quotation can still mislead without context.
-? A famous quotation cannot be traced to any reliable source. What should you do?
-- Use it with the famous name; everyone knows it
-- Change the wording slightly
-* Not use it, or describe it carefully as "often attributed to"
-- Attribute it to a different person
-> Untraceable quotations are often misattributed.
+? Ten workers earn ₦80,000 and the director earns ₦2 million. Which figure describes a worker's pay best?
+* The median, ₦80,000
+- The mean, about ₦254,500, since it includes everybody
+- The total
+- The director's pay
+> One very high salary pulls the mean up.
+? You are writing about Mrs "Aisha" or "Aishat" Lawal. What do you do?
+* Ask her
+- Use the spelling that is most common in your state
+- Use both, to be safe
+- Write "Mrs Lawal" and hope
+> The person's own spelling is the right one.
+? "'Close the school,' said the bishop." He was repeating what a critic had said. What has gone wrong?
+- The spelling of his title
+- The number of words
+- The punctuation of the speech
+* The context
+> Exact words can still mislead if we do not know how they were meant.
+? You love a saying by "Chinua Achebe", but no book or speech has it. What is honest?
+- Use it, since the internet is almost sure about it
+- Change two words
+* Leave it out
+- Give it to somebody else
+> If it cannot be traced, drop it or say "often attributed to".
 ? What is the first practical step in checking a suspicious photograph?
-- Sharing it to ask what others think
+- Sharing it with your friends, to ask them what they think of it
 - Enlarging it on a phone
-- Adding a caption
 * A reverse image search to find its earliest appearance
+- Adding a caption
 > Reverse searching often reveals the original time and place.
 ? A voice note claims to be from a state governor announcing a curfew. What should you do?
-- Report it at once
+- Report it at once, because people must be warned in good time
 * Confirm through the governor's or government's official channels
 - Share it with a warning
 - Ignore all government announcements
@@ -791,6 +948,8 @@ Use precise terms and do not get ahead of the facts.
 
 Calling someone a "fraudster" because they are under investigation is unfair and risky. Remember the presumption of innocence: the Constitution of the Federal Republic of Nigeria provides that a person charged with a criminal offence is presumed innocent until proved guilty.
 
+![A staircase of five steps: complaint, accused of; police, under investigation; court, charged with; trial, denies the charge; verdict, convicted or cleared. In red beside the first four: not thief, not fraudster.](/courses/fact-checking-your-own-writing/the-ladder-of-the-law.svg "Each step has its own words. Do not climb ahead of the court. (Illustrative example.)")
+
 ### Fairness beyond legal risk
 Even when nothing is defamatory, ask whether your writing is fair. Have you quoted a critic at length and the defender in one line? Have you used loaded words ("admitted", "claimed", "notorious")? Have you included a person's tribe, religion or family details when they are irrelevant? Have you named a private person, such as a victim or a child, who should be protected? Christian writers are called to speak "the truth in love" (Ephesians 4:15).
 
@@ -807,7 +966,19 @@ Before publishing, the editor checked the association's bank statements and minu
 - Naming victims, children or private people unnecessarily.
 
 ### Try it
-Find a news story or report that makes a serious allegation about a named person or organisation. Analyse it: what evidence is given, how many sources, whether the person had a right of reply, and whether the wording matches the legal stage. Rewrite two sentences to make them fairer and more accurate.
+**1. Spot it.** Which is fair? The police have questioned Mr Bala about missing cement. (a) "Cement thief questioned." (b) "Police question man over missing cement." (c) "Bala admits meeting police."
+
+**2. Fix it.** "The notorious contractor finally claimed that he had been paid late." Take out the poison.
+
+**3. Write it.** Think of a quarrel that you have heard from one side only. Write the question that you would put to the other side.
+
+:::answers Try first, then open the answers
+1. (b). In (a) he has already been tried and found guilty. In (c), *admits* makes an ordinary meeting sound like a crime.
+2. "The contractor **said** that he had been paid late." Three words went, *notorious*, *finally* and *claimed*, and each was a verdict.
+3. One good answer: "What would you want people to know that they have not been told?" It is short, and it opens more doors than "Is it true?"
+:::
+
+**For your project:** Read your piece as the person in it who comes out worst. Is there a sentence that you would call unfair? Then so may he.
 
 ### Key takeaways
 - Defamation is a false, damaging statement about an identifiable person or organisation.
@@ -853,6 +1024,8 @@ Experienced editors know that errors cluster in certain places:
 
 Use Find to search for each key name and figure, so that every mention is checked, not only the first.
 
+![Bars: names and titles 14, in gold; captions 11; figures and totals 9; late changes 8; headlines 5; body text 3.](/courses/fact-checking-your-own-writing/where-errors-hide.svg "Fifty errors found by one editor in a year, and where they were hiding. (Illustrative example.)")
+
 ### Working with a second checker
 Wherever possible, have someone else check high-stakes work. Give them your fact-check sheet and sources. Ask them to challenge, not merely confirm. A colleague in another department, a subject expert or an editor can see errors you cannot. For AI-assisted drafts, the second checker should know which parts came from AI, as these need closer verification.
 
@@ -867,6 +1040,34 @@ Never hide uncertainty behind confident wording.
 ### Worked example: a church anniversary brochure
 An invented church in Ilorin produced a 40th anniversary brochure. In the final pass, the editor found: the founding pastor's name spelt two ways; the headline said "40 Years of Service (1986–2026)" when the church was founded in 1987; a caption named the wrong choir leader; the total in the building fund table did not match the sum of its rows after one entry was corrected; and a scripture reference in a pull quote was wrong. None had been noticed in three earlier proofreads, which had focused on spelling. (Illustrative example.)
 
+### A finished fact-check: one notice, claim by claim
+Here is a notice that was ready for the printer. (Illustrative example: the church, the people and the figures are invented.)
+
+> **40 YEARS OF GRACE!** St Mark's, the oldest church in Oke-Ado, will celebrate its 40th anniversary on Sunday 15 March 2027. The church was founded in 1988 by Revd. Samuel Ojo with just 12 members. Today it has over 600, a 500% increase. The guest speaker is Dr Grace Etim, Commissioner for Health. "Everyone in Oke-Ado is invited," said the vicar.
+
+**The sheet:**
+
+| No. | Claim | Risk | Source checked | Result | Action |
+|---|---|---|---|---|---|
+| 1 | "oldest church in Oke-Ado" | M | The town's history; the priest at Holy Trinity | False: Holy Trinity dates from 1931 | Cut |
+| 2 | 40th anniversary; founded 1988 | H | Foundation stone; first register | The stone says 1987 | Date corrected; now it adds up |
+| 3 | Sunday 15 March 2027 | H | A calendar | 15 March 2027 is a Monday | Asked the vicar: Sunday **14** March |
+| 4 | "Revd. Samuel Ojo" | M | His widow; the stone | He was *Samson* Ojo | Corrected |
+| 5 | "just 12 members" | L | First register | 12 names | Keep |
+| 6 | "over 600" | M | Current register | 624 | Keep |
+| 7 | "a 500% increase" | M | (624 − 12) ÷ 12 × 100 | 5,100% | Cut: "from 12 to more than 600" says it better |
+| 8 | Dr Grace Etim, Commissioner | H | The ministry; her office | She left the post in January | "former Commissioner" |
+| 9 | The vicar's words | M | The vicar | "Everybody is welcome" | Exact words used |
+
+> **40 YEARS OF GRACE.** St Mark's, Oke-Ado, will celebrate its 40th anniversary on Sunday 14 March 2027. The church was founded in 1987 by the Revd Samson Ojo with 12 members. Today it has more than 600. The guest speaker is Dr Grace Etim, a former Commissioner for Health. "Everybody is welcome," says the vicar.
+
+**What the sheet teaches:**
+
+1. **Seven of the nine were wrong**, and there was not one spelling mistake. The notice had been proofread twice.
+2. **The errors were kind ones.** Nobody had lied. Somebody had been proud, somebody had remembered, and somebody had not looked at a calendar.
+3. **The founder's widow noticed only one of them.** It was his name. For her it was the only one that mattered.
+4. **It is a better notice.** It is shorter, and "from 12" needs no percentage to help it.
+
 ### Common mistakes
 - Fact-checking with a writer's trust instead of a sceptic's doubt.
 - Checking the body but not headlines, captions and tables.
@@ -875,7 +1076,19 @@ An invented church in Ilorin produced a 40th anniversary brochure. In the final 
 - Using confident wording for claims you could not confirm.
 
 ### Try it
-Take a piece you have finished but not yet published or submitted. Read it four times, once in each of the four sceptical roles. Then work through the twelve-point checklist. Use Find to check every mention of each name and key figure. Record every error found and where it was hiding.
+**1. Spot it.** Which of the four sceptics would catch it? (a) "the injection cures malaria in an hour"; (b) the founder's name is wrong; (c) *LGA* is never explained.
+
+**2. Fix it.** You corrected ₦1.2 million to ₦1.4 million in paragraph two. What must you do next?
+
+**3. Write it.** Read the last thing that you sent out, backwards, looking only at capitals and numbers. What do you see?
+
+:::answers Try first, then open the answers
+1. (a) the expert; (b) the person named, or the family; (c) the reader who knows nothing.
+2. Use Find. It may still be ₦1.2 million in the headline, the table, the caption and the last line. A figure that is right once and wrong three times is worse than before.
+3. Capitals and numbers are where the facts live. Reading backwards stops the story from carrying you past them.
+:::
+
+**For your project:** Read your piece four times, as four different people. Then give your sheet, and not only your piece, to a second checker.
 
 ### Key takeaways
 - The final fact-check is a separate pass, read with a sceptic's eyes.
@@ -918,6 +1131,8 @@ For errors about people, include their correct name or title, and an apology whe
 ### Do not quietly delete
 Silently changing an online article or deleting a post may seem easier, but screenshots last for ever, and readers who notice the change will distrust you more. Leave a clear note: "This article was updated on 15 March 2027 to correct the date of the meeting."
 
+![A table of four errors. A missing comma: mend it. Wrong fee: mend it, and add a dated note. Wrong name under a photograph: note, apology, a call. A false charge of theft: withdraw, publish as widely as before, apologise, call a lawyer.](/courses/fact-checking-your-own-writing/four-corrections.svg "The bigger the harm, the louder the correction. (Illustrative example.)")
+
 ### Learning from errors
 Keep a simple error log: date, piece, error, cause and change made. After a few months, patterns appear: perhaps most errors are in names, or in captions written at the last minute, or in figures copied from old documents. Change your workflow to address the pattern: add names to your checklist, write captions earlier, always check figures at their original source. This is the habit the course has aimed to build: checking not as a burden but as part of writing truthfully.
 
@@ -934,7 +1149,19 @@ The head teacher sent a correction to all parents the same afternoon: "Correctio
 - Correcting the error but not the process that caused it.
 
 ### Try it
-Write a short corrections policy (150–250 words) for yourself or an organisation you write for: how errors are reported, who decides, how corrections are published and how people affected are informed. Then write two model corrections: one for a wrong figure and one for a misspelt name and wrong title of a named person. Start an error log with any errors you found during this course.
+**1. Spot it.** Which is a real correction? (a) "We regret any inconvenience." (b) "The meeting is at 4 p.m., not 2 p.m. as we wrote on Monday. We are sorry." (c) "Please disregard."
+
+**2. Fix it.** "Correction: we wrongly said that Mr Danladi had stolen the generator, that he was a thief, and that everyone knew it." What is wrong here?
+
+**3. Write it.** Write a correction for something that you once got wrong, however long ago.
+
+:::answers Try first, then open the answers
+1. (b). It says what was wrong, what is right, and that somebody is sorry. (a) is sorry for something, but will not say what.
+2. It says the lie all over again. "Our March notice about the generator was wrong. Mr Danladi had nothing to do with its loss. We apologise to him." Nobody needs to hear the word twice.
+3. Is the person still there to receive it? "First be reconciled to thy brother" (Matthew 5:24) has no time limit.
+:::
+
+**For your project:** Write your corrections policy and your model correction. Then finish the sheet, and start your error log with the first line.
 
 ### Remember it
 ![Memory chart. The first letters spell a word: Stop and SIFT. S Stop: do not share or write it yet; I Investigate the source: who is behind it?; F Find better coverage: who else reports it?; T Trace it: go back to the original.](/courses/fact-checking-your-own-writing/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -947,54 +1174,54 @@ Write a short corrections policy (150–250 words) for yourself or an organisati
 - Keep an error log and change your process to prevent repeats.
 
 ### Quiz
-? What is defamation, in broad terms?
-- Any criticism of a public figure
-- A spelling error in a name
-* A false statement about an identifiable person or organisation that harms their reputation
-- A true but unpopular opinion
-> Defamation involves falsehood and harm to reputation.
+? "Mr Bala of Ward 3 stole the funds." It is false, and it is in print. What is this?
+- Fair comment on a man in public life
+* Defamation
+- A simple misprint
+- A superlative
+> It is a false statement that harms a named person.
 ? A man has been charged with fraud. Which wording is accurate?
-* The man charged with fraud appeared in court
 - The fraudster appeared in court
-- The man guilty of fraud appeared in court
+- The man guilty of fraud appeared in court on Monday morning
+* The man charged with fraud appeared in court
 - The convicted man appeared in court
 > A charge is not a conviction; the presumption of innocence applies.
-? Which step is part of a fair right of reply?
-- Contacting the person after publication
-* Telling them what you plan to publish and giving reasonable time to respond
-- Placing their response at the very end in one line
-- Asking only their critics
-> Fairness requires a real opportunity to respond before publication.
-? Where do errors often hide in a finished piece?
-- Only in the longest paragraphs
-- Only in the conclusion
-- In the page numbers alone
-* In headlines, captions, tables and late edits
-> These parts are often written fast or checked less.
+? You mean to print a serious charge against a man on Friday. When should he hear of it?
+- On Friday, when he buys his copy
+- A week later
+* Before Friday, with time to answer
+- Never, in case he is upset by it
+> The right of reply comes before publication.
+? The body is right, but the photograph names the wrong woman. Where had nobody looked?
+- The third paragraph, in the middle
+- The page number
+- The editor's name
+* The caption
+> Captions are written last, and checked least.
 ? What should you give a second checker?
 - Only the final PDF
-- A deadline and nothing else
-- The first draft only
 * Your fact-check sheet and sources
+- A deadline, and a warning not to change anything
+- The first draft only
 > Sources let the checker test your claims.
-? What should you do with a central claim you still cannot confirm before deadline?
-* Delay publication, or remove or honestly soften it
-- Publish it with confident wording
-- Attribute it to "experts"
-- Move it to the end
-> Never hide uncertainty behind confident wording.
+? The whole story rests on one claim, and you cannot confirm it tonight. What now?
+* Hold the story
+- Print it, but with very confident wording
+- Put the claim near the end
+- Say "experts agree"
+> A central and serious claim is worth waiting for.
 ? Which correction is best?
-- Some errors appeared. We regret any inconvenience.
-- Please ignore our last newsletter.
 * Correction: the camp fee is ₦15,000, not ₦25,000 as stated in our March newsletter. We apologise.
+- Some errors appeared in our last newsletter, and we regret any inconvenience that they may have caused.
+- Please ignore our last newsletter.
 - Errors happen to everyone.
 > Good corrections state what was wrong and what is right.
-? Why should you not quietly change an online article to fix an error?
-- It is technically impossible
-* Readers who notice will distrust you more; a dated note shows honesty
-- It changes the word count
-- Search engines forbid it
-> Open, dated corrections preserve trust.
+? You find an error in an article on your site. Why add a note, and not simply change it?
+- The law forbids any change to a web page
+- It makes the page longer
+- Search engines prefer notes
+* Readers can trust what they see
+> A dated note is honest, and a silent change looks like hiding.
 
 @assignment Capstone project: a fully fact-checked piece
 Show that you can fact-check your own writing thoroughly, fairly and transparently. Choose a factual piece of 1,000–1,500 words that you have written or will write: a news story, feature, report, newsletter article, essay or brochure. It must include at least ten checkable claims, including numbers, names and titles, at least one quotation and at least one image. Remove or invent names of private individuals where needed, and do not publish allegations against real people for this assignment.
@@ -1012,90 +1239,91 @@ Show that you can fact-check your own writing thoroughly, fairly and transparent
 **Model extract (fact-check sheet row):** "Claim 7: 'Enrolment rose by 40% between 2024 and 2026.' Type: number. Risk: high (headline figure). Source: school admissions register, 2024 (350 pupils) and 2026 (455 pupils). Calculation: (455 − 350) ÷ 350 × 100 = 30%. Result: incorrect. Action: changed to 'rose by 30%', and corrected the same figure in the summary and caption." (Illustrative example.)
 
 @final
-? Why is fact-checking necessary even for experienced writers?
-- Experienced writers make more errors
-* Writers miss their own errors through familiarity, memory, copying, haste and bias
-- Editors no longer exist
-- It improves spelling
-> Everyone is vulnerable to these weaknesses.
+? A writer of thirty years says, "I don't need to check. I know my facts." What is his weakness?
+* He trusts his memory
+- He writes too slowly for his age
+- He has no editor
+- He has too many sources
+> Knowing where you learnt it is not the same as being right.
 ? Which is a checkable claim?
 - I believe the plan is wise.
-- The music was beautiful.
-- We should pray more.
 * The bridge was opened in 2019.
+- The music was beautiful.
+- We should pray more, and complain a good deal less.
 > A date can be shown true or false by evidence.
 ? Which word most often signals a risky superlative?
-* First
 - Meeting
 - Report
 - Market
+* First
 > "First", "only", "largest" and similar words are often wrong.
 ? Which claim should be checked first under time pressure?
 - The weather on the day
-- A widely known stable fact
 * A quotation in the headline about a named official
+- A widely known fact, such as the name of the country's capital
 - The number of chairs in the hall
 > High-risk claims come first.
-? What makes two sources independent?
-* The second did not get its information from the first
-- They are on different websites
-- They use different fonts
-- They were published on different days
-> Repeats of one source are not independent.
+? Paper A and website B both report a fire. B copied it from A. How many sources is that?
+- Two, since they have different names
+- Three
+* One
+- None
+> Independent means that the second did not get it from the first.
 ? Which is a secondary source on government spending?
+* A newspaper analysis of the budget
 - The official budget document
 - The Auditor-General's report itself
-* A newspaper analysis of the budget
 - The Appropriation Act
 > A newspaper interprets the primary documents.
-? What do professional fact-checkers do when they meet an unfamiliar website?
-- Read its "About us" page closely
-- Judge it by its design
-- Trust it if it has many pictures
-* Leave the page and check what other reliable sources say about it
-> Lateral reading is quicker and more reliable.
+? Which habit is most likely to fool you?
+- Searching for its owner on another page
+- Looking for the original study
+- Asking who paid
+* Judging a site by its design
+> A good design costs little, and proves nothing.
 ? Where should you find Nigeria's official inflation figures?
-- A WhatsApp forward
 * The National Bureau of Statistics or Central Bank of Nigeria
-- A random blog
+- A WhatsApp forward
+- A blog by an economist whose name you do not know
 - A social media trend
 > Official figures come from official sources.
 ? Something doubles from 300 to 600. What is the percentage increase?
+* 100%
 - 200%
 - 50%
-* 100%
 - 300%
 > (600 − 300) ÷ 300 × 100 = 100%.
-? What does a number need to be meaningful to readers?
-* A base, a comparison and a time frame
-- More decimal places
-- Bold type
-- A larger font
-> Context helps readers judge whether a figure is large or small.
+? "The clinic treated 500 patients." What would help the reader most?
+- "a truly amazing number, as all agree"
+- "500.0"
+* "in May, twice as many as in April"
+- "approximately, more or less, 500"
+> A period and a comparison give the figure its meaning.
 ? A translated quotation from a Hausa speaker should be:
-- Presented as if spoken in English
-* Marked as translated and checked by a fluent speaker
+- Presented as if she had spoken in English all along
 - Left out of all writing
 - Paraphrased without attribution
+* Marked as translated and checked by a fluent speaker
 > Readers should know it is translated, and the translation must be accurate.
 ? An image shows a flood captioned as today's event in your town. A reverse search finds it in an older report from another country. What is it?
 - Genuine and accurately described
+* Genuine but misdescribed
 - Proven AI-generated
 - Unimportant
-* Genuine but misdescribed
 > The photograph is real, but the claim about time and place is false.
-? Why does the right of reply matter?
-- It guarantees the story will not be published
-- It is only needed for celebrities
-- It replaces the need for evidence
-* It is fair to the person and helps ensure accuracy
-> Hearing the other side protects both truth and fairness.
-? What should an error log help you do?
-* Spot patterns in your errors and change your process
-- Hide errors from editors
-- Count your words
-- Delete old articles
-> Learning from patterns prevents repeated mistakes.
+? The accused man sends you a receipt that proves you wrong. What has the right of reply just done?
+- Wasted a day that you could not spare
+* Saved him, and you
+- Ruined a good story
+- Shown that he is hiding something
+> It is fair, and it also makes you accurate.
+? Your log shows that eight of your last ten errors were in captions. What should you do?
+- Hide the log from your editor
+- Stop using photographs in your work altogether
+* Write captions earlier, and check them
+- Write longer captions
+> The log shows a pattern so that you can change the habit.
+
 @reading
 - Bill Kovach and Tom Rosenstiel, The Elements of Journalism
 - Sarah Harrison Smith, The Fact Checker's Bible
@@ -1104,3 +1332,4 @@ Show that you can fact-check your own writing thoroughly, fairly and transparent
 - Tim Harford, How to Make the World Add Up (published in the United States as The Data Detective)
 - Craig Silverman (ed.), Verification Handbook
 - Africa Check, Guides and fact-sheets
+- Bede, Ecclesiastical History of the English People (731), preface
