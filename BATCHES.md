@@ -102,7 +102,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 76 | Note-Taking for Writers | note-taking-for-writers | upgraded, waiting for review |
 | 77 | Openings and Closings | openings-and-closings | upgraded, waiting for review |
 | 78 | Outlining and Structuring Longer Pieces | outlining-and-structuring-longer-pieces | upgraded, waiting for review |
-| 79 | Paraphrasing Without Plagiarism | paraphrasing-without-plagiarism | to do |
+| 79 | Paraphrasing Without Plagiarism | paraphrasing-without-plagiarism | upgraded, waiting for review |
 | 80 | Plain English and Concise Writing | plain-english-and-clear-writing | to do |
 | 81 | Punctuation for Possession, Quotation and Compound Words | punctuation-for-possession-quotation-and-compound-words | to do |
 | 82 | Punctuation Essentials: Full Stops, Commas and Capitals | punctuation-i-full-stops-commas-and-capitals | to do |
