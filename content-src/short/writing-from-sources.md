@@ -1,11 +1,12 @@
 @slug writing-from-sources
+@standard 2
 @title Writing from Sources
 @category foundations
 @level Intermediate
 @effort 3–4 hours a week
 @hours 10–12 hours
 @summary Build your own writing on other people's work with skill and integrity: choose sources for a purpose, weave quotations and paraphrases smoothly into your sentences, write paragraphs where your voice leads, synthesise several sources, handle conflicting evidence, and use sources well in essays, reports, articles and sermons.
-@about Most serious writing draws on sources. An essay answers other scholars, a report builds on data and earlier studies, a feature article quotes experts and witnesses, a policy brief cites research, and a sermon draws on commentaries and history. Writers who use sources badly either disappear behind them, stringing together quotations with no thought of their own, or ignore them and write unsupported opinion. Writers who use them well join a conversation: they show what others have said and then add something of their own. This course teaches that skill. You will learn the roles sources play, how to find and choose sources for a writing task, and how to integrate quotations and paraphrases smoothly with accurate signal verbs. You will write paragraphs in which your voice leads and sources support, synthesise several sources around a theme, handle conflicting evidence, and enter the conversation with a clear contribution. Finally, you will use data and visuals from sources, adapt source use to reports, journalism, sermons and policy writing, and complete reference lists and permissions correctly.
+@about Most serious writing draws on sources. An essay answers other scholars, a report builds on data and earlier studies, a feature article quotes experts and witnesses, a policy brief cites research, and a sermon draws on commentaries and history. Writers who use sources badly either disappear behind them, stringing together quotations with no thought of their own, or ignore them and write unsupported opinion. Writers who use them well join a conversation: they show what others have said and then add something of their own. This course teaches that skill. You will learn the roles sources play, how to find and choose sources for a writing task, and how to integrate quotations and paraphrases smoothly with accurate signal verbs. You will write paragraphs in which your voice leads and sources support, synthesise several sources around a theme, handle conflicting evidence, and enter the conversation with a clear contribution. Finally, you will use data and visuals from sources, adapt source use to reports, journalism, sermons and policy writing, and complete reference lists and permissions correctly. Every lesson has a chart, a map or a marked-up text, and three exercises with answers you open after trying. You will read the letter in which a young man who had watched Vesuvius erupt told a historian exactly how much of his story he had seen for himself, and a finished page of writing from sources, with every join explained.
 @audience Undergraduates and postgraduates, senior secondary students preparing for higher study, researchers, journalists, NGO and policy officers, preachers and Bible teachers, and professionals who write reports and articles that rely on evidence.
 @prerequisites None: open to everyone. Builds on: Reading Critically as a Writer. Leads to: Plain English and Concise Writing. Related: Paraphrasing Without Plagiarism; Academic and Research Writing; Fact-Checking Your Own Writing.
 @objectives
@@ -60,6 +61,8 @@ A common weakness in source-based writing is the "source parade": paragraph afte
 
 The principles of honesty and purposeful use are the same in all of them.
 
+![Two columns of stripes, one for each sentence. The parade: three blue stripes, Okoro, Bello, the ministry. The led paragraph: gold, blue and gold mixed, blue, gold: her point first, her conclusion last.](/courses/writing-from-sources/who-is-talking.svg "Two paragraphs on the same boreholes. Gold: the writer. Blue: the sources. (Illustrative example.)")
+
 ### Worked example: a source parade and a led paragraph
 Source parade: "Okoro (2020) says many boreholes fail within five years. Bello (2021) says communities often lack maintenance committees. The water ministry (2022) says repair funds are limited." (Illustrative example.)
 
@@ -70,6 +73,34 @@ The second paragraph has a point of its own, uses the sources to support it and 
 ### Sources and your own experience
 Your own observation and experience are also evidence, and in many settings they are valuable: a teacher writing about classroom discipline, a nurse about clinic queues, a pastor about youth ministry. Use them honestly: say what you observed, where and when, and do not generalise beyond it. Combined with published sources, first-hand experience can show how a general finding plays out on the ground, or where it does not fit.
 
+### "A letter is one thing, a history another": Pliny writes to Tacitus
+In the year 79 the mountain called Vesuvius exploded, and buried several Roman towns. Pliny was seventeen, and he saw it from across the bay. His uncle, who commanded the fleet, sailed towards it to rescue people, and died. About twenty-five years later the historian Tacitus was writing about those times. He asked Pliny for an account. Here is some of the reply. First, what they saw in the sky:
+
+> A cloud, from which mountain was uncertain, at this distance (but it was found afterwards to come from Mount Vesuvius), was ascending, the appearance of which I cannot give you a more exact description of than by likening it to that of a pine tree, for it shot up to a great height in the form of a very tall trunk, which spread itself out at the top into a sort of branches; occasioned, I imagine, either by a sudden gust of air that impelled it, the force of which decreased as it advanced upwards, or the cloud itself being pressed back again by its own weight, expanded in the manner I have mentioned; it appeared sometimes bright and sometimes dark and spotted, according as it was either more or less impregnated with earth and cinders.
+
+He tells the whole story of his uncle's last day. Then he ends:
+
+> I will end here, only adding that I have faithfully related to you what I was either an eye-witness of myself or received immediately after the accident happened, and before there was time to vary the truth. You will pick out of this narrative whatever is most important: for a letter is one thing, a history another; it is one thing writing to a friend, another thing writing to the public. Farewell.
+
+*Source: Pliny the Younger, Letters, book 6, letter 16, in the translation by William Melmoth (1746), revised by F. C. T. Bosanquet (1900). In the second passage only his closing words are given.*
+
+**He is being a source, and he is the best kind there is.** Look at how he helps the historian:
+
+| His words | What he is telling Tacitus |
+|---|---|
+| "from which mountain was uncertain, at this distance (but it was found afterwards…)" | **What we knew then, and what we learnt later.** He keeps them apart |
+| "likening it to that of a pine tree" | He describes what it looked like, before he says what it was |
+| "occasioned, *I imagine*, either by a sudden gust…" | **This is a guess.** He marks it |
+| "what I was either an eye-witness of myself or received immediately after" | Two kinds of evidence: *I saw*, and *I was told* |
+| "before there was time to vary the truth" | He knows that stories change as they are told |
+| "You will pick out of this narrative whatever is most important" | **The choice is yours.** You are the writer, and I am only the source |
+
+**Three things to learn:**
+
+1. **Ask your sources the question that he answers without being asked:** did you see it, or did somebody tell you?
+2. **Do what Tacitus was told to do.** Pick out. A source gives you everything it has. You are not obliged to use it.
+3. **Keep his *I imagine* when you repeat him.** If you write "The shape was caused by a gust of air", you have turned a careful man into a careless one.
+
 ### Common mistakes
 - Stringing sources together without your own analysis.
 - Using sources only to decorate a conclusion you had already reached.
@@ -77,7 +108,19 @@ Your own observation and experience are also evidence, and in many settings they
 - Assuming that more sources automatically make better writing.
 
 ### Try it
-Take a piece of your own writing that uses sources. Label each source use B, E, A or M (BEAM). Then highlight your own analysis in one colour and source material in another. Is your voice leading? Rewrite one paragraph to strengthen it.
+**1. Spot it.** BEAM: which is it? (a) a map of the town; (b) the speech that you are taking to pieces; (c) a writer who you think is wrong.
+
+**2. Fix it.** Give this parade a leader: "Ade says that fees rose. Bala says that girls left. Chidi says that the school closed a class."
+
+**3. Write it.** Colour one page of your own: gold for you, blue for them. Which colour is winning?
+
+:::answers Try first, then open the answers
+1. (a) background; (b) exhibit; (c) argument.
+2. One good answer: "When fees rise, it is girls who go first. Ade and Bala show the two happening in the same year (…), and by the next, Chidi reports, the school had one class fewer." (Invented sources.) They are all still there. They have been given something to do.
+3. If a whole paragraph is blue, ask what it is *for*. The answer is your missing first sentence.
+:::
+
+**For your project:** Write your question, and why it matters. List your sources with a letter beside each: B, E, A or M.
 
 ### Key takeaways
 - Sources support, explain, show fairness, lend authority, join a conversation and help readers.
@@ -120,6 +163,8 @@ Apply the evaluation skills from Reading Critically as a Writer: currency, relev
 ### How many sources?
 There is no fixed number. A 1,500-word undergraduate essay might use five to ten sources well; a thesis chapter many more; a feature article several interviews and documents. Follow your assignment's guidance. Depth of engagement with a few good sources is better than passing mention of many.
 
+![A funnel of three layers. Eight found. Two refused: a blog with no sources, and a report twenty years old, in red. Six kept, in gold: a table of statistics, two studies, an NGO's report, two interviews that settle nothing alone and much together.](/courses/writing-from-sources/six-went-in.svg "Eight sources found, and what became of them. (Illustrative example.)")
+
 ### Worked example: from topic to sources
 Topic: youth unemployment. Question: "What skills-training approaches have helped young people in Nigerian cities find work?" (Illustrative example.)
 A student finds: a national statistics report on unemployment (background data); two journal articles evaluating training programmes (arguments and evidence); an NGO report on a Lagos programme (case study); and interviews with three graduates of a local programme (primary voices). She rejects a blog post with no sources and an outdated report from twenty years ago, except for historical comparison.
@@ -134,7 +179,19 @@ Much valuable material on Nigerian communities is not online: local government r
 - Choosing sources only because they agree with you.
 
 ### Try it
-Turn a topic you need to write about into a focused question. Find six possible sources of at least three different types. For each, write one line on its likely role (BEAM) and why it is or is not suitable. Choose the best four.
+**1. Spot it.** Topic, or question? (a) "Okada accidents in Aba." (b) "Did the helmet rule in Aba change who gets hurt?"
+
+**2. Fix it.** Which source would you want first for (b)? The hospital's record book; a newspaper column; your uncle.
+
+**3. Write it.** Turn your topic into three questions. Which of them could you answer by June?
+
+:::answers Try first, then open the answers
+1. (b). You can tell when you have answered it.
+2. The record book. Then your uncle, if he rides one. Then the column, to see what people *believe*.
+3. That is the one to take. The best question is not the largest. It is the largest that you can finish.
+:::
+
+**For your project:** Find two sources that disagree. If you cannot, you have only asked one side.
 
 ### Key takeaways
 - Turn your topic into a question before searching.
@@ -164,6 +221,8 @@ An annotated bibliography lists your sources with a short paragraph on each. It 
 ### Worked example: an annotation
 "Bello, F. (2021). Community Ownership and Rural Water Supply in North-Central Nigeria. Jos: Highland Press. (Illustrative example; author and book invented.)
 Bello studies twenty village water projects and argues that those with active maintenance committees lasted much longer than those without. The study is based on interviews and project records and is clearly reported, though it covers only one region and does not measure cost. I will use it as the main evidence for my argument that ownership, not engineering, explains borehole failure, and compare it with Okoro's findings from the South-West."
+
+![Four boxes: Okoro, Bello, the ministry, the villagers. Solid gold lines join them all round the words nobody looks after them. A dashed red line runs between Okoro and the ministry: who should pay?](/courses/writing-from-sources/who-agrees-with-whom.svg "Four sources on failing boreholes. Where they pull together, and where they part. (Illustrative example.)")
 
 ### Mapping your sources
 Once you have several sources, map how they relate:
@@ -201,7 +260,19 @@ Before you begin drafting, arrange your source base around your outline rather t
 - Searching endlessly instead of beginning to write.
 
 ### Try it
-For a current or planned writing project, write an annotated bibliography of four to six sources, with a 100–150-word annotation for each covering summary, evaluation and use. Then write a short paragraph (100–150 words) mapping how the sources agree, disagree and leave gaps.
+**1. Spot it.** Which annotation is the more useful? (a) "A very good and interesting book about water." (b) "Twenty projects, one region, no costs. Use for causes, and not for prices."
+
+**2. Fix it.** Your base has five sources, and all of them work for the same company. What is missing?
+
+**3. Write it.** Write one sentence on the source that you *like least*. Why is it still on the list?
+
+:::answers Try first, then open the answers
+1. (b). In three months you will still know what to do with it.
+2. Somebody who does not. A customer, a rival, or a man from the ministry would do.
+3. Often because it says something that you cannot answer. That is an excellent reason.
+:::
+
+**For your project:** Write your annotated bibliography. In the *use* line, name the paragraph that each source will go into.
 
 ### Key takeaways
 - A source base holds full references, notes, quotations, evaluations and planned roles.
@@ -210,54 +281,54 @@ For a current or planned writing project, write an annotated bibliography of fou
 - Stop searching when your points are supported and new sources mostly repeat.
 
 ### Quiz
-? In Bizup's BEAM scheme, what is an "exhibit" source?
-- A source giving background facts
-* A source you analyse or interpret, such as a speech or a policy
-- A source providing a method or framework
-- A source you disagree with
-> Exhibits are the material under analysis.
-? What is a "source parade"?
-* A series of summaries of what sources say, with little of the writer's own analysis
-- A list of references at the end
-- A presentation of sources to a class
-- Using sources from many countries
-> The writer's voice disappears behind the sources.
-? What should you do before searching for sources?
-- Decide how many sources to use
-- Write the conclusion
-* Turn your topic into a focused question
-- Choose a citation style
-> A question tells you what to look for and when you have enough.
-? Which source type is best for official statistics?
-- A personal blog
-- A novel
-* A government statistics agency's publications
-- An advertisement
-> Official data comes from official bodies.
-? What is "following the citation trail"?
-- Checking spelling in citations
-* Using a good source's references to find other relevant sources
-- Following an author on social media
-- Copying another writer's reference list
-> References lead to further sources.
-? What three things does a good annotation in an annotated bibliography cover?
-- Title, author and date only
-- Summary, quotations and page numbers
-* Summary, evaluation and how you will use the source
-- Price, publisher and availability
-> Annotations summarise, evaluate and explain use.
-? Which is a sign that you have enough sources?
-- You have reached twenty sources
-* New sources mostly repeat what you already have
-- Your deadline is tomorrow
-- All your sources agree with you
-> Repetition suggests the main ground is covered.
-? Why include primary as well as secondary sources?
-- Primary sources are always shorter
-* Primary sources give first-hand evidence that secondary sources only interpret
-- Secondary sources are not allowed in essays
-- Examiners prefer older sources
-> First-hand evidence lets you check and interpret for yourself.
+? You take a chief's speech apart, line by line, to see how it persuades. In BEAM, what is the speech?
+* An exhibit
+- Background
+- A method
+- An argument
+> It is the thing that you analyse.
+? "Ade says… Bala says… Chidi says…" What does the reader want to know by now?
+- Who Dapo is
+- What Eze says
+- How old the studies are
+* What you say
+> Without your own point it is only a parade.
+? "I want to write about farming." What would a good librarian ask?
+- "How many books do you need?"
+- "Which style do you use?"
+* "What do you want to know about it?"
+- "Do you want large books, or small ones, or a mixture of the two?"
+> A question tells you what to look for.
+? You need the number of people living in Bauchi State. Whom do you ask?
+* The statistics office
+- A man from Bauchi
+- A travel writer
+- The first page that comes up
+> Official figures come from official counts.
+? At the end of an excellent article there are forty references. What do you do with them?
+- Copy them all into your list
+- Count them
+- Skip them, for the article is enough
+* Look for the next thing to read
+> A good source leads you to others.
+? "Interesting. Well written. Blue cover." What is missing from this annotation?
+- The price
+* How you will use it
+- The colour of the back
+- Another adjective
+> Say what it argues, how far to trust it, and what it is for.
+? The last three things that you read told you nothing new. What does that suggest?
+- You need twenty more
+* You may begin to write
+- Your question is wrong
+- You have been reading too fast
+> The base is probably full.
+? Pliny writes, "what I was either an eye-witness of myself or received immediately after". What is he separating?
+- The truth, and lies
+- His uncle, and his mother
+* What he saw, and what he was told
+- Letters, and books
+> A good source knows which is which.
 
 # Integrating sources | Quotations that fit, signal phrases and verbs, and paragraphs your voice leads.
 ## Quotations that fit | Proverbs 25:11; Proverbs 30:5–6
@@ -293,6 +364,8 @@ Conventions vary between British and American styles and between style guides. C
 ### Long (block) quotations
 Many style guides require quotations of more than about 40 words (or four lines) to be set off as an indented block without quotation marks, introduced by a colon. Use block quotations rarely, and always follow them with your own discussion of what they show.
 
+![A marked paragraph. Mark 1, plain: who is speaking, and about what. Mark 2, gold: the heartbeat of a water project, with page number. Mark 3, bold: the writer explains why the image is right. Mark 4: so what.](/courses/writing-from-sources/a-quotation-in-its-place.svg "The sandwich, cut open. (Illustrative example, with an invented source.)")
+
 ### Explaining every quotation
 A quotation never speaks for itself. After quoting, explain what it means for your point. A useful pattern is the "quotation sandwich":
 1. **Introduce** the source and context.
@@ -315,7 +388,19 @@ When quoting the Bible, give the book, chapter and verse, and name the translati
 - Using an ellipsis that changes the meaning.
 
 ### Try it
-Choose three short quotations from a source you are using. Integrate one with a signal phrase, one as a woven phrase and one after a colon. Make at least one fit with square brackets or an ellipsis. Write a full quotation sandwich for one of them.
+**1. Spot it.** Which has kept faith? The source says, "It works, but only in towns." (a) "It works" (Bala, p. 9). (b) "It works… only in towns" (Bala, p. 9).
+
+**2. Fix it.** Weave in the best three words: Mama Ebun said, "That pump was a stranger in our village, and nobody greeted it."
+
+**3. Write it.** Find a quotation of yours that stands alone, with nothing after it. Add two sentences. What did you find yourself saying?
+
+:::answers Try first, then open the answers
+1. (b). In (a) every word is hers, and the sentence is a lie.
+2. One good answer: "The pump was never theirs. It was, as one woman put it, 'a stranger in our village', and nobody had been told how to look after it." You might take her other half too. It is very good.
+3. Perhaps the point of the whole paragraph. It often hides behind a quotation, because we hope that the quotation has said it for us.
+:::
+
+**For your project:** Choose your best quotation. Build the sandwich. Check every word against the page.
 
 ### Key takeaways
 - Quote only when exact words matter, and quote briefly.
@@ -332,6 +417,8 @@ A signal phrase introduces source material and tells the reader:
 - **Their authority** where relevant ("the health economist Ada Nwosu").
 - **What kind of statement** it is (finding, argument, suggestion, admission).
 - **Where the source material begins**, so that the reader can tell it from your own words.
+
+![A dial or scale of verbs: suggests, finds, claims, proves. Under each, what the reader now believes: it may be so; they measured it; the writer doubts it; nobody may argue. Suggests is gold, because the study was small.](/courses/writing-from-sources/how-hard-does-it-push.svg "The same study, and four ways to introduce it.")
 
 ### Attribution verbs and their meanings
 | Function | Verbs | Use when the source… |
@@ -376,7 +463,19 @@ The first time you use a source, a brief description of its author or origin hel
 - Failing to mark where the source's ideas end and yours begin.
 
 ### Try it
-Take a paragraph of yours that uses at least three sources. Underline every signal phrase and verb. For each verb, check the source: does it match what the source does? Replace any inaccurate or repetitive verbs, and add a clear marker where your own voice returns.
+**1. Spot it.** What has the verb done? "The minister *admitted* that the road was open."
+
+**2. Fix it.** The survey asked nineteen people. Choose: *proves, suggests, reveals*.
+
+**3. Write it.** Underline every *says* and *states* in your draft. What was each writer really doing: arguing, guessing, counting?
+
+:::answers Try first, then open the answers
+1. It has made him sound guilty of something. Opening a road is not usually a crime.
+2. *Suggests*. Nineteen people can suggest a great deal. They cannot prove anything about the twentieth.
+3. When you know that, the verb will come by itself.
+:::
+
+**For your project:** Check every signal verb in your draft against its source.
 
 ### Key takeaways
 - Signal phrases tell readers who is speaking, with what authority and what kind of statement.
@@ -386,6 +485,8 @@ Take a paragraph of yours that uses at least three sources. Underline every sign
 
 ## Paragraphs your voice leads | Habakkuk 2:2; 1 Corinthians 14:8
 "For if the trumpet give an uncertain sound, who shall prepare himself to the battle?" (1 Corinthians 14:8). A paragraph that only reports sources gives an uncertain sound: the reader cannot tell what the writer thinks. A strong source-based paragraph sounds a clear note of the writer's own and calls the sources to support it.
+
+![A marked paragraph. Main idea, bold: training works best when tied to real jobs. Evidence, with citations. Analysis, gold: this is why the Lagos apprentices were hired by the people who taught them. Link: plan the two together.](/courses/writing-from-sources/meal-in-one-paragraph.svg "A paragraph on skills training, with its four parts. (Illustrative example, with invented sources.)")
 
 ### The MEAL plan
 A widely taught structure for source-based paragraphs is the MEAL plan, used in university writing centres:
@@ -444,7 +545,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Packing too many sources into one paragraph.
 
 ### Try it
-Choose two paragraphs from your own source-based writing. Label each sentence M, E, A or L. Revise each paragraph so that it opens with your main idea, includes at least two sentences of analysis and ends with a link.
+**1. Spot it.** Which letter is missing? "Bello found that committees matter (2021). Okoro found that money matters (2020). The next section is about pumps."
+
+**2. Fix it.** Turn it into *your* first sentence: "Bello (2021) studied twenty projects."
+
+**3. Write it.** Make a reverse outline of one page: a line for each paragraph. How many of the lines begin with somebody else's name?
+
+:::answers Try first, then open the answers
+1. M and A. We have been given two stones, and nobody has said that he is building a wall.
+2. One good answer: "A borehole needs somebody to belong to." Bello can come in the second sentence, with all twenty.
+3. Begin each of those again, with *because*, *although*, or the name of the *thing*. The surnames can wait in brackets.
+:::
+
+**For your project:** Write two MEAL paragraphs. Then share one on the forum, as above.
 
 ### Key takeaways
 - Use the MEAL plan: main idea, evidence, analysis, link.
@@ -455,52 +568,52 @@ Choose two paragraphs from your own source-based writing. Label each sentence M,
 ### Quiz
 ? Which integration of a quotation is a "woven phrase"?
 - Bello writes, "Ownership outlasts engineering."
-* Bello calls a committee "the heartbeat of a water project".
 - Bello's conclusion is clear: "Ownership outlasts engineering."
+* Bello calls a committee "the heartbeat of a water project".
 - "Ownership outlasts engineering."
 > A woven phrase fits a short quotation into your own sentence.
-? What are square brackets used for in a quotation?
-- Words you have omitted
-* Words you have added or changed for clarity or grammar
-- Your citation
-- Errors in the original
-> Brackets mark your changes inside a quotation.
-? What is a "quotation sandwich"?
-- A quotation placed between two other quotations
-* Introducing a source, quoting, then explaining what the quotation shows
-- A block quotation with a citation above and below
-- Two paraphrases around one quotation
-> Introduce, quote, explain.
+? The council wrote, "We have repaired them." You write: The council says that it has "repaired [the classrooms]". Why the brackets?
+* Those words are yours
+- Those words are important
+- Those words are wrong
+- Those words are the council's
+> They show what you have changed.
+? A quotation ends your paragraph. Your teacher writes, "And…?" What does she want?
+- Another quotation
+* What it shows
+- The page number
+- The author's full name
+> A quotation cannot explain itself.
 ? Which ellipsis use is wrong?
 - Removing a non-essential clause from the middle of a quotation
-* Removing "not" from a quotation
 - Removing a list of examples that does not change the meaning
+* Removing "not" from a quotation
 - Shortening a long quotation to its key part
 > Omissions must never change the meaning.
-? A cautious study reports a small improvement. Which verb is most accurate?
-- proves
-- claims
-* suggests
-- refutes
-> "Suggests" matches tentative findings.
-? Why is "claims" not a neutral attribution verb?
-- It is too formal
-* It can suggest that the writer doubts the source
-- It can only be used for laws
-- It is grammatically incorrect
-> "Claims" carries a hint of doubt.
-? In the MEAL plan, what does the "A" stand for?
-- Attribution
+? "In our small trial, results were a little better." How would you report it?
+- The authors prove that it helps.
+* The authors suggest that it may help.
+- The authors admit that it helps.
+- The authors insist that it helps.
+> A cautious study needs a cautious verb.
+? "She claims that she was at home." What does the reader hear?
+- She owns the house
+- She was certainly at home
+- She is a careful person
+* You are not sure that you believe her
+> "Claims" lets in a doubt.
+? "Half the pumps were dry. Half the pumps in Ore, that is, in the driest month." Which part of MEAL is the second sentence?
 * Analysis
-- Argument
-- Appendix
-> Analysis explains how evidence supports the point.
-? Which topic sentence keeps the writer's voice leading?
-- Bello (2021) studied twenty water projects.
-- According to Okoro, boreholes fail.
-* Ownership, more than engineering, explains why boreholes last.
-- This paragraph is about boreholes.
-> The writer's own claim leads; sources support it.
+- Main idea
+- Evidence
+- Link
+> It tells us how to read the figure.
+? Which would you choose to begin a paragraph?
+- Bello wrote a book in 2021.
+- There are many views about ownership.
+- According to Bello (2021), Okoro (2020), and the ministry (2022), pumps break.
+* Nobody mends what nobody owns.
+> It is a claim, and it is yours.
 
 # Synthesis | What synthesis is, writing synthesis paragraphs, and handling conflicting evidence.
 ## What synthesis is | Acts 15:6–21; Proverbs 15:22
@@ -522,6 +635,8 @@ A source-by-source structure ("Okoro says… Bello says… The ministry says…"
 - Theme 3: What has worked (NGO report, Bello).
 
 Each theme becomes a paragraph or section, drawing on several sources.
+
+![A grid with four sources down the side and three themes across the top: how many fail, why, who should pay. The why column is outlined in gold, and every cell says a version of nobody in charge. The who pays column has two different colours.](/courses/writing-from-sources/down-the-column.svg "Read down a column, and the sources begin to talk to one another. (Illustrative example, with invented sources.)")
 
 ### The synthesis matrix
 A synthesis matrix is a table with sources as rows and themes as columns (or the reverse). Fill each cell with the source's point on that theme, with page numbers.
@@ -560,7 +675,19 @@ A thesis that grows from synthesis is usually more interesting than one decided 
 - Filling a matrix but not reading down its columns.
 
 ### Try it
-For a topic with at least four sources, build a synthesis matrix with three or four themes. Write three sentences: one on where the sources agree, one on where they disagree and one on a gap. Then write a one-sentence thesis that grows from these.
+**1. Spot it.** Summary, comparison or synthesis? (a) "Ade and Bala both write about fees." (b) "Ade counts the girls who left, and Bala tells us where they went."
+
+**2. Fix it.** Three witnesses to a fire: one saw smoke at six, one smelt petrol, and one heard a quarrel at five. Write the sentence that needs all three.
+
+**3. Write it.** Look at your matrix. Which cell is empty? What does that tell you?
+
+:::answers Try first, then open the answers
+1. (a) comparison; (b) synthesis. In (b) neither of them would do without the other.
+2. One good answer: "There had been a quarrel, and then petrol, and then smoke, all within the hour." You have not accused anybody. You have put them in order, and that is already more than any of them knew.
+3. Either you have more reading to do, or *nobody has asked*. If it is the second, sit down. You have found your essay.
+:::
+
+**For your project:** Fill in your matrix, with page numbers. Write one sentence for each column.
 
 ### Key takeaways
 - Synthesis combines sources around ideas to produce new understanding.
@@ -601,6 +728,8 @@ In synthesis, it is easy for sources to crowd out the writer. Check that:
 - Sources are connected by your reasoning, not just by "also".
 - You explain disagreements, not just record them.
 
+![Two diagrams. Above, three separate blue lines, Okoro, Bello, the ministry, joined by the word also in grey. Below, the three lines twisted into one gold rope, with the words what those lacked, exactly, and explains why between them.](/courses/writing-from-sources/three-strands-one-rope.svg "“Also” puts things beside one another. These words tie them together. (Illustrative example.)")
+
 ### Revising a list into a synthesis
 List: "Okoro found failures. Also, Bello found committees mattered. Also, the ministry found limited funds."
 
@@ -618,7 +747,19 @@ Synthesis also works at the level of the whole essay or report. The introduction
 - Losing the theme by following one source's interests.
 
 ### Try it
-Using your synthesis matrix from the previous lesson, write two synthesis paragraphs (150–220 words each), one on a theme where sources agree and one where they differ. Use at least three synthesis phrases from the table and end each with your own combined conclusion.
+**1. Spot it.** Which joins, and which only adds? *Also. This may be why. In addition. Only where. Furthermore.*
+
+**2. Fix it.** Make one sentence of these: "Rain has not increased. The drains are full of plastic. The floods are worse."
+
+**3. Write it.** Find an *also* in your draft. Take it out. What is the real relation between the two things?
+
+:::answers Try first, then open the answers
+1. *This may be why* and *only where* join. The other three are a man putting shopping on a table.
+2. One good answer: "The floods are worse although the rain is not, and the plastic in the drains may be why." There are three facts in it, and an idea.
+3. If you cannot say, the reader cannot either.
+:::
+
+**For your project:** Write your two synthesis paragraphs. Do not allow yourself a single *also*.
 
 ### Key takeaways
 - A synthesis paragraph moves from your claim, through connected sources and differences, to your combined conclusion.
@@ -628,6 +769,8 @@ Using your synthesis matrix from the previous lesson, write two synthesis paragr
 
 ## Handling conflicting evidence and joining the conversation | Proverbs 18:17; Acts 15:7
 "And when there had been much disputing, Peter rose up" (Acts 15:7). Disagreement among sources is not a problem to hide but an opportunity: it shows where the questions are, and where a writer has something to contribute.
+
+![A graph. Horizontal: how far the family lives from the school. Vertical: pupils out of a hundred who come each day. A falling line. On the left, near the school, a cluster in gold: study A, in town, 90. On the right, far away, a cluster in blue: study B, in the villages, 55.](/courses/writing-from-sources/why-do-they-disagree.svg "Two honest studies, and two answers. Look at where each of them was standing. (Illustrative figures.)")
 
 ### Why sources conflict
 Sources may disagree because they:
@@ -672,7 +815,7 @@ You need not overturn the field. Contributions include:
 Graff and Birkenstein offer sentence templates such as "X argues… In my view, however,…". Templates can help you learn the moves of academic writing, especially when English is not your first language. Use them as scaffolding, then vary and personalise them as your confidence grows, so that the reader hears your voice and not a formula.
 
 ### Disagreeing with grace
-Disagreement with a source should be firm about ideas and respectful towards people. Prefer "This argument does not account for…" to "The author foolishly ignores…". Acknowledge what is right in a view before showing what is wrong. Christian writers in particular are called to "speak the truth in love" (Ephesians 4:15). Readers are more persuaded by fair, courteous disagreement than by contempt, and the writer you answer may one day answer you.
+Disagreement with a source should be firm about ideas and respectful towards people. Prefer "This argument does not account for…" to "The author foolishly ignores…". Acknowledge what is right in a view before showing what is wrong. Christian writers in particular are called to go on "speaking the truth in love" (Ephesians 4:15). Readers are more persuaded by fair, courteous disagreement than by contempt, and the writer you answer may one day answer you.
 
 ### Common mistakes
 - Hiding disagreements among sources.
@@ -681,7 +824,19 @@ Disagreement with a source should be firm about ideas and respectful towards peo
 - Claiming a contribution that the sources already make.
 
 ### Try it
-Find two sources that disagree on a question in your field or community. Write a paragraph (200–250 words) that summarises both fairly, explains why they might differ and states your own position with a reason and a "so what?".
+**1. Spot it.** Study A says that the vaccine week worked. Study B says that it failed. What would you look at first?
+
+**2. Fix it.** Disagree with this kindly: "Dr Bala foolishly forgets that girls also fetch water."
+
+**3. Write it.** On what point do you now disagree with something that you used to believe? Which source changed your mind?
+
+:::answers Try first, then open the answers
+1. Where, when, and whom they asked. Look for two good studies of two different things before you look for a fool.
+2. One good answer: "Dr Bala's account explains the boys well. It leaves out the water, which is girls' work, and an hour of it before school may matter more than the fees." He might even thank you.
+3. If there is no such point, you may have been collecting friends, and not sources.
+:::
+
+**For your project:** Write your *they say, I say, so what?* paragraph. Let the other side have its best sentence.
 
 ### Key takeaways
 - Sources conflict for reasons: evidence, setting, definitions, values or quality.
@@ -690,58 +845,58 @@ Find two sources that disagree on a question in your field or community. Write a
 - Contributions can be modest: new settings, new connections, new evidence or practical implications.
 
 ### Quiz
-? What distinguishes synthesis from summary?
-- Synthesis is longer
-* Synthesis combines several sources around an idea to produce new understanding
-- Synthesis uses more quotations
-- Synthesis covers only one source
-> Synthesis connects sources to reach a combined insight.
-? How should a synthesis be organised?
-- Source by source, in alphabetical order
-- By the date of each source
-* By themes or ideas, drawing on several sources in each
-- By the length of each source
-> Theme-by-theme structure does the work of connecting sources.
-? What does reading down a column of a synthesis matrix show?
-- The full reference for each source
-* How different sources treat the same theme
-- The page numbers of each source
-- The number of sources you have
-> Columns compare sources on one theme.
-? Which phrase signals qualification in a synthesis paragraph?
-- "Similarly,"
-* "X's finding holds, but only in…"
-- "Both… and…"
-- "Taken together,"
-> Qualification limits a claim's scope.
-? When is a cluster citation such as (Okoro, 2020; Bello, 2021) appropriate?
-* When the sources genuinely support the same point
-- Whenever you have several sources
-- When the sources disagree
-- Only in the conclusion
-> Clusters must not hide real differences.
-? Two studies disagree because one studied the North and the other the South. Which approach fits?
-- Ignore one study
-- Choose the more recent one automatically
-* Explain the difference by setting
-- Cite both as if they agreed
-> Differences in setting can explain conflicting findings.
-? In "they say, I say, so what?", what does "so what?" ask?
-- Whether the sources are recent
-* Why your contribution matters
-- Whether you agree with your teacher
-- How long the essay should be
-> It explains the significance of your contribution.
-? Which is a valid modest contribution?
-- Restating what every source says
-* Applying an established idea to a place where it has not been studied
-- Agreeing with the first source you found
-- Listing the sources in a table
-> New settings, connections or evidence count as contributions.
+? "Ade counted the empty desks. Bala visited the homes. Together they show that it was the bridge, and not the fees." What is this?
+- Summary
+* Synthesis
+- Quotation
+- Comparison
+> The conclusion belongs to neither of them alone.
+? Your headings are "Okoro", "Bello" and "The Ministry". What would be better?
+- "Book 1", "Book 2", "Report"
+* "How many fail", "Why", "Who should pay"
+- "2020", "2021", "2022"
+- "Good sources", "Fairly good sources"
+> Arrange it by ideas.
+? In your matrix the column "What did it cost?" is empty from top to bottom. What have you found?
+- A mistake in the table
+- A bad topic
+- Proof that it cost nothing
+* Something that nobody has asked
+> A gap may be the best place for your own work.
+? "This holds, but only where there is a tarred road." What has the second writer done to the first?
+* Qualified him
+- Refuted him
+- Agreed with him
+- Quoted him
+> The claim is still true, in a smaller place.
+? "(Ade, 2019; Bala, 2020; Chidi, 2021)." Chidi in fact says the opposite. What is wrong?
+* They have been made to agree
+- The dates are in order
+- Three is too many
+- The brackets are round
+> A cluster must share one point.
+? One study found 90 pupils out of 100 in class, and another found 55. The first was in town, and the second was in the hills. What will you write?
+- The first is right
+- The average is 72.5
+- Nobody knows how many children go to school in this state
+* Both are right, and the road explains it
+> Explain the difference by the setting.
+? You have shown that nine of your twelve graduates found work through a friend. "So what?" asks your sister. What does she mean?
+- "I do not believe you."
+- "Who were they?"
+* "Why should we care?"
+- "Is that all of them?"
+> Tell her what ought to change because of it.
+? It has been studied in Kano, Accra and Leeds, and never in Ekiti. You live in Ekiti. What have you got?
+- A problem
+- An excuse
+* A contribution
+- Nothing new, since others have done it
+> A known idea in a new place is worth having.
 
 # Sources in practice | Data and visuals, sources beyond the academy, and references and permissions.
 ## Using figures, data and visuals from sources | Deuteronomy 25:15; Luke 14:28
-"A perfect and just weight shalt thou have, a perfect and just measure shalt thou have" (Deuteronomy 25:15). Numbers carry special authority with readers, so they carry special responsibility for writers. A figure taken from a source must be measured justly: exact, in context and fairly presented.
+"Thou shalt have a perfect and just weight, a perfect and just measure shalt thou have" (Deuteronomy 25:15). Numbers carry special authority with readers, so they carry special responsibility for writers. A figure taken from a source must be measured justly: exact, in context and fairly presented.
 
 ### Reporting figures accurately
 When you use a figure from a source:
@@ -775,6 +930,8 @@ If you redraw a chart from a source's data:
 ### Statistics and their limits
 Report the limits that the source itself states: sample size, margin of error, date, region. "A survey of 200 parents in one local government" supports a different claim from "a national survey". If a source gives no information on how figures were gathered, treat them with caution and say so.
 
+![Three nested boxes. The smallest, gold: 150 boreholes in three districts, 45 dry. Around it, pale: the whole state, not asked. Around that, paler: the whole country, nobody has looked. A red arrow from the smallest to the largest is crossed out.](/courses/writing-from-sources/forty-five-of-what.svg "One number from one survey. How far will it stretch? (Illustrative example.)")
+
 ### Worked example: a figure used well and badly
 Source: a state ministry survey of 150 boreholes in three local governments in 2022 found 45 not working. (Illustrative example.)
 - Badly used: "A third of Nigeria's boreholes do not work."
@@ -798,7 +955,19 @@ Many readers find numbers hard to absorb. After a key figure, translate it into 
 - Redrawing charts with distorted axes or selected years.
 
 ### Try it
-Find a report or article with at least three statistics. Write a paragraph using two of them accurately, with full context and citation, and one sentence of analysis for each. Then sketch a simple chart from one data set, with labelled axes and a source line.
+**1. Spot it.** What has gone missing? "Thirty per cent are dry, says survey."
+
+**2. Fix it.** Help a reader to see this: "Attendance rose from 62% to 81% in a school of 100."
+
+**3. Write it.** Take the largest number in your draft. Out of what? When? Who counted?
+
+:::answers Try first, then open the answers
+1. Thirty per cent of *what*, *where* and *when*. It may be wells, or it may be goats.
+2. One good answer: "In March, thirty-eight desks were empty on an ordinary morning. By July there were nineteen." We can walk in and look.
+3. If any of the three is missing, find it, or take out the number.
+:::
+
+**For your project:** Use one figure in your essay with its whole family: the base, the place, the date and the page.
 
 ### Key takeaways
 - Copy figures exactly, keep their context, units and base, round honestly and cite them.
@@ -841,6 +1010,8 @@ Preachers and Christian writers draw on Scripture, commentaries, church history,
 ### Websites and social media
 Online writing can link directly to sources, which helps readers check. Link to the original source rather than to someone else's summary of it, and make link text descriptive ("the 2023 unemployment report", not "click here").
 
+![Four sheets. Report: (Adebayo, 2021, p. 14). News: according to researchers at a Nigerian university. Policy brief: a small raised number, 1, and the action first. Sermon: researchers have found, and then the Scripture.](/courses/writing-from-sources/one-finding-four-doors.svg "The same study goes through four doors. Look at how it gives its name at each. (Illustrative example.)")
+
 ### Worked example: one finding, four genres
 Finding: a study shows that pupils who eat breakfast at school attend more regularly. (Illustrative example.)
 - **Report**: "Evidence from school feeding programmes suggests improved attendance (Adebayo, 2021, p. 14)."
@@ -861,7 +1032,19 @@ Writers in churches, NGOs and local journalism often rely on people rather than 
 - Using anonymous sources casually.
 
 ### Try it
-Take one finding from a source you trust. Write it up for three genres (for example, a report paragraph, a news paragraph and a sermon or devotional paragraph), each with the conventions of attribution or citation appropriate to that genre.
+**1. Spot it.** Which kind of writing is it? (a) "…, a copy of which has been seen by this newspaper." (b) "Expand it.¹" (c) "As Matthew Henry observes…"
+
+**2. Fix it.** Put this into a sermon, honestly and without a footnote: Adebayo (2021, p. 14) found that fed children come to school more often.
+
+**3. Write it.** A story that you heard in a sermon has moved you. How would you find out whether it is true?
+
+:::answers Try first, then open the answers
+1. (a) news; (b) a policy brief; (c) a sermon, or a study guide.
+2. One good answer: "A few years ago somebody in one of our universities took the trouble to count, and found that children who are given breakfast come back. 'Give ye them to eat.'" You need not give the page. Keep it in your notes, for the lady who will ask you at the door.
+3. Search for its best sentence, in quotation marks. If the story has three different heroes, you have your answer.
+:::
+
+**For your project:** Rewrite one finding for your second genre. Check how that genre says thank you.
 
 ### Key takeaways
 - The principles of honest, purposeful source use apply in every genre.
@@ -912,11 +1095,37 @@ Before submitting or publishing source-based writing:
 7. Images, tables and long extracts are credited and, where needed, permitted.
 8. The style is consistent throughout.
 
+![Two columns. In the text: Bello 2021, Eze 2020, Okoro 2020, ministry 2022. In the list: Adeyemi 2018, Bello 2021, ministry 2022, Okoro 2020. Lines join the three pairs. Eze and Adeyemi stand alone in red.](/courses/writing-from-sources/every-name-twice.svg "Two lists, laid side by side. Every name should have a partner. (Illustrative example.)")
+
 ### Worked example: a reference list check
 Ifeoma checks her report. She finds one citation (Eze, 2020) with no reference entry, one reference (Adeyemi, 2018) never cited, a quotation missing its page number, and two entries in different formats. She adds the missing entry, removes the unused one (moving it to "further reading" at her supervisor's suggestion), adds the page number and reformats the entries consistently. (Illustrative example.)
 
 ### Using AI tools with sources
 AI tools can help find sources or format references where your institution allows it, but they can also invent references that do not exist, misstate what a real source says or attach the wrong page numbers. Never cite a source you have not seen and read. Check every reference against the actual source. Writing Responsibly with AI Tools covers this in full.
+
+### A finished page from sources
+Here is part of a short report for a parish council. It uses four sources. (Illustrative example: the place, the people and every source are invented.)
+
+> **[1]** The pump at Oke-Agbo has broken three times in four years, and each time the council has paid for a new part. It has never asked who was looking after the old one.
+>
+> **[2]** That is the question that matters. Of the 150 boreholes that the ministry visited in our three districts, 45 were dry (Ministry of Water, 2022, p. 8). **[3]** Okoro, who followed a smaller number for five years, found that they seldom failed because they had been badly drilled. They failed because a two-thousand-naira washer had gone, and it was nobody's job to buy one (2020, pp. 41–2). **[4]** Bello's twenty villages show the other side of it. Where there was a committee, "even a quarrelsome one", the pumps went on working (2021, p. 34).
+>
+> **[5]** The two of them do not agree about money. Okoro wants a state fund. Bello thinks that a pump which nobody has paid for is a pump which nobody will mend. **[6]** Oke-Agbo suggests that both may be half right. "They gave it to us on a Friday," the caretaker of the school told me, "and on Monday they had gone. Whose was it?" **[7]** The people whom I spoke to were willing to pay. They had not been asked, and they did not know whom they would give it to.
+>
+> **[8]** I therefore recommend that before the council buys a fourth part, it should hold one meeting.
+
+| Mark | What the writer is doing | Whose voice? |
+|---|---|---|
+| 1 | Begins with the place, and with a point | Hers |
+| 2 | Main idea, and then a figure with its whole family: 150, three districts, 2022, the page | Hers, and then the ministry's |
+| 3 | A paraphrase, with one unforgettable detail | Okoro's, in her words |
+| 4 | Four woven words. She has kept "even a quarrelsome one" because it is Bello's, and funny, and true | Bello's |
+| 5 | The conflict, put fairly, in two short sentences | Both |
+| 6 | Her own evidence. "Suggests", and "may be half right" | The caretaker's |
+| 7 | What she found, and no more than she found | Hers |
+| 8 | So what? | Hers |
+
+**Count the voices.** There are five in it, and you were never in doubt about who was speaking. Then look at the last line. None of the four sources says it. It could not have been written without all of them.
 
 ### Common mistakes
 - Citations without reference entries, or entries never cited.
@@ -925,7 +1134,19 @@ AI tools can help find sources or format references where your institution allow
 - Assuming that anything online may be reproduced freely.
 
 ### Try it
-Take a piece of your source-based writing. Run the eight final checks. Make a list of every problem found and fixed. Format your reference list in one style, checking at least three entries against your style guide.
+**1. Spot it.** In the page above, which sentence would you check first, if you were the council's treasurer?
+
+**2. Fix it.** Mend it: "Bello (2021) states that committees are important [Bello, F. Community Ownership. 2012]."
+
+**3. Write it.** Run the first two of the final checks on one page of yours. How many did you find?
+
+:::answers Try first, then open the answers
+1. "Three times in four years." It is the only fact with no source, and it is the one that he paid for. The writer should have cited the council's own accounts.
+2. The two dates do not match. Go and look at the title page. Do not choose the one that you like.
+3. Most writers find at least one. It is far pleasanter to find it now.
+:::
+
+**For your project:** Do all eight checks, and write your report on them. Say what you found, and not only that you looked.
 
 ### Remember it
 ![Memory chart. The first letters spell a word: Let your voice lead with MEAL. M Main idea: yours, in your words; E Evidence: from the source, cited; A Analysis: what it shows; L Link: back to your question.](/courses/writing-from-sources/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -937,54 +1158,54 @@ Take a piece of your source-based writing. Run the eight final checks. Make a li
 - Run the final checks: quotations, paraphrases, figures, verbs, voice, matching references, permissions and consistency.
 
 ### Quiz
-? A survey of three local government areas found 30% of boreholes not working. Which statement is accurate?
-- 30% of Nigeria's boreholes do not work
-* In a survey of three local government areas, 30% of boreholes were not working
-- Most boreholes fail
-- A third of all water projects fail
-> Keep the figure's context and base.
-? What should a caption for a chart from a source include?
-- Only the chart's title
-* A credit to the source, noting if it has been adapted
-- The writer's name
-- A disclaimer that the chart may be wrong
-> Credit and adaptation must be shown.
-? In news writing, how is source material usually credited?
-- Formal citations in brackets
-- Footnotes
-* Attribution in the text, such as "said" or "according to"
-- A bibliography at the end
-> Journalists attribute rather than cite.
-? What should preachers do with popular sermon illustrations from history?
-- Use them freely, since everyone does
-* Check them, as many are inaccurate or misattributed
-- Avoid all stories
-- Attribute them to a famous preacher
-> Verify before you tell.
+? "One in three of the 150 we visited." The headline says, "ONE IN THREE NATIONWIDE." What did the headline do?
+- Rounded the figure
+- Explained the figure
+* Stretched the figure
+- Quoted the figure
+> The survey never left its three districts.
+? You have taken a table from a report, and left out two columns. What should stand beneath it?
+* "Adapted from", and the source
+- Nothing
+- Your own name
+- "Two columns were not interesting"
+> Say where it came from, and that you have changed it.
+? Which belongs in a news story?
+- "The road will open in May (Engineer, 2027, p. 3)."
+* "The road will open in May, the engineer said."
+- "The road will open in May.¹²"
+- "It is submitted that the road may be opened."
+> News attributes in the sentence.
+? A preacher finds the same touching story told of three different missionaries. What should he do with it?
+- Choose the best-known missionary
+- Tell it of all three
+- Add a date, so that it sounds more certain
+* Leave it out, or say that it is a story
+> Check it. Many such stories cannot be traced.
 ? What is the difference between a reference list and a bibliography?
 - There is no difference
 * A reference list includes only cited works; a bibliography may include works consulted
 - A bibliography includes only books
 - A reference list is only for websites
 > Check which your institution requires.
-? What should you do with references generated by a reference manager?
-- Use them without checking
-* Check them, as imported details are often incomplete or wrongly formatted
-- Rewrite them by hand from memory
-- Delete the ones in different styles
-> Software saves time but needs checking.
+? The software has given you "BELLO, f.. (2021) community OWNERSHIP". What now?
+- Leave it, for software is accurate
+- Delete Bello
+* Correct it by hand
+- Make all the others match it
+> Such tools are helpful, and not reliable.
 ? Which use most likely needs permission?
+* Reproducing a full poem in a published book
 - A short quotation with credit in a book review
 - A paraphrase with citation in an essay
-* Reproducing a full poem in a published book
 - Citing a statistic with its source
 > Reproducing whole works usually needs permission.
-? Which is one of the final source checks?
-- Every paragraph begins with a quotation
-* In-text citations and the reference list match exactly
-- Every source is from the last year
-- The reference list is longer than the essay
-> Citations and references must correspond.
+? You cite Eze on page 4. Eze is not in your list. Who will notice?
+- Nobody
+- Only Eze
+- Only the printer
+* Whoever wants to read Eze
+> Every name in the text needs a partner in the list.
 
 @assignment Capstone project: a source-based essay or report
 Show that you can write from sources with skill and integrity. Choose a question that matters to your studies, profession, church or community, on which at least five credible sources exist, including at least one primary source and at least two that disagree in some way.
@@ -1006,84 +1227,84 @@ All work must be your own; do not use AI tools to write or to find sources you h
 "Research on rural water supply points again and again to ownership as the factor that decides whether boreholes last. Okoro's study in the South-West found that many fail within five years where no one has planned their maintenance (2020, p. 41), and Bello's twenty projects in the North-Central zone show why: those with active committees, able to collect small levies and call a mechanic, lasted far longer (2021, p. 34). The two studies differ on who should pay, with Okoro favouring a state fund and Bello community levies, but they agree that responsibility must sit with someone close to the pump. That agreement, across different regions and methods, gives the finding unusual weight." (Illustrative example; sources invented.)
 
 @final
-? Which BEAM role does a source play when it supplies a framework you apply?
+? "I shall use Bizup's four letters to sort my own sources." In that case, what is Bizup?
+- An exhibit
+* A method source
 - Background
-- Exhibit
-- Argument
-* Method
-> Method sources provide concepts or approaches.
-? What is the main weakness of a "source parade"?
-- It uses too few sources
-* The writer's own analysis is missing
-- It uses too many quotations from one source
-- It is always plagiarism
-> Readers need the writer's thinking, not only the sources.
+- An opponent
+> He supplies the tool.
+? A page is blue from top to bottom: nothing but sources. What would you add first?
+- A fifth source
+- A longer quotation
+- A map
+* Your own first sentence
+> Let your voice lead.
 ? What should guide your search for sources?
 - The number of sources required
-* A focused question
 - The first website in the results
+* A focused question
 - Your preferred conclusion
 > A question tells you what to look for.
-? What does [sic] indicate in a quotation?
-- Words you added
-- Words you left out
-* An error in the original, quoted exactly
-- Your disagreement with the source
-> [sic] shows the error is not yours.
-? Which signal verb should be reserved for strong, conclusive evidence?
-- suggests
-- notes
-* demonstrates
-- proposes
-> "Demonstrates" implies the source has established the point.
-? In the MEAL plan, which parts are the writer's own?
-- Evidence only
-* Main idea and analysis, with the link
-- Evidence and citations
-- Only the link
-> Sources supply evidence; the writer supplies the rest.
-? What is a synthesis matrix?
-- A list of references in alphabetical order
-* A table of sources against themes, showing each source's point on each theme
-- A chart of statistics from one source
-- A diagram of the essay's structure
-> Matrices reveal agreement, disagreement and gaps.
-? Which sentence shows synthesis rather than summary?
-- Okoro says boreholes fail within five years.
-- Bello studied twenty water projects.
-* Okoro's failure rates and Bello's committee findings together suggest that failure is a problem of ownership.
-- The ministry published a survey in 2022.
-> Synthesis combines sources into a new understanding.
-? Two good studies disagree. What should a writer do first?
-- Choose the one that supports the thesis
-- Leave both out
-* Ask why they disagree, and represent each fairly
-- Cite them together as if they agreed
-> Understanding the disagreement comes before judging it.
-? What does "they say, I say" describe?
-- A method of interviewing
-* Summarising existing views, then stating your own response with reasons
-- Quoting two sources side by side
-- A citation style
-> It frames writing as joining a conversation.
-? What is wrong with "The survey proves a third of Nigeria's boreholes fail" if the survey covered three local governments?
-- The figure is rounded
-* It turns a local finding into a national claim
-- It uses the word "survey"
-- It is too short
-> A figure must keep its context.
-? In a sermon, how should a commentator's distinctive insight be credited?
-- It need not be credited
-* With a spoken credit, such as "As Matthew Henry observes…"
-- With a full reference list read aloud
-- By putting it on the church notice board
-> Spoken settings use spoken credit.
-? Which situation usually requires permission?
-- Quoting a sentence with credit in a critical review
-* Reproducing a copyrighted photograph in a published magazine
-- Paraphrasing a study with a citation in an essay
-- Citing official statistics with their source
-> Reproducing images in publications usually needs permission.
+? The poster says "No smoking aloud". You quote it. How do you show that the mistake is not yours?
+- "No smoking allowed"
+* "No smoking aloud [sic]"
+- "No smoking aloud"!!!
+- "No smoking (they mean allowed)"
+> It means "so it stands in the original".
+? For which would you use "demonstrates"?
+* Forty years of records, from nine countries
+- One letter to a newspaper
+- A survey of eleven friends
+- A chief's opinion, given with great confidence at a wedding
+> It takes strong evidence.
+? You cross out everything on the page that came from a source. What ought to be left?
+- Nothing
+- The conclusion only
+- The page numbers
+* Your point, and your reasoning
+> M, A and L are yours.
+? Sources down the side, and themes across the top. What will you write in the boxes?
+- A tick, if it is good
+- The publisher
+* What each one says on that theme
+- Your own opinion of the author
+> Give the page number too.
+? Which sentence could not have been written by somebody who had read only Bello?
+* Okoro shows what breaks, and Bello shows who mends it.
+- Bello visited twenty villages.
+- Bello values committees.
+- Bello's book is about water.
+> It needs both of them.
+? Two careful people disagree, and you do not know why. What do you do first?
+- Believe the older one
+- Leave them both out
+* Compare how each of them found out
+- Print them side by side, and say nothing
+> The method often explains the quarrel.
+? "Many blame the parents. I think that we should look at the bus." What move is this?
+* They say, I say
+- A quotation sandwich
+- A source parade
+- An annotation
+> You report a view, and answer it.
+? "Forty-five of 150" becomes "Most". What is wrong with it?
+* It is not even half
+- It has lost the 150
+- "Most" is informal
+- Nothing much
+> Check the word against the number.
+? Your sermon outline came from a book. What would be enough?
+- Nothing, for it is a sermon
+- A list of references, read aloud after the benediction
+- "Somebody has said…"
+* "I found these three points in a book by Ruth Bala."
+> One honest sentence.
+? For which would you write to somebody first?
+- A line from a report, with its author
+* A photograph for the cover of your book
+- A paraphrase, in an essay
+- The population of Jos
+> Pictures usually need permission.
 
 @reading
 - Gerald Graff and Cathy Birkenstein, They Say / I Say: The Moves That Matter in Academic Writing
@@ -1092,3 +1313,4 @@ All work must be your own; do not use AI tools to write or to find sources you h
 - Diana Hacker and Nancy Sommers, A Writer's Reference
 - Colin Neville, The Complete Guide to Referencing and Avoiding Plagiarism
 - Stella Cottrell, Critical Thinking Skills
+- Pliny the Younger, Letters, translated by William Melmoth, revised by F. C. T. Bosanquet

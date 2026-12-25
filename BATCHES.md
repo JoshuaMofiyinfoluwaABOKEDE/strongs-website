@@ -124,7 +124,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 98 | Writing Clear Sentences | writing-clear-sentences | upgraded, waiting for review |
 | 99 | Writing Ethics: Truth, Credit and Plagiarism | writing-ethics-truth-credit-and-plagiarism | upgraded, waiting for review |
 | 100 | Writing for Speakers of Nigerian Languages: Avoiding Transfer Errors | writing-for-speakers-of-nigerian-languages-avoiding-transfer-errors | upgraded, waiting for review |
-| 101 | Writing from Sources | writing-from-sources | to do |
+| 101 | Writing from Sources | writing-from-sources | upgraded, waiting for review |
 | 102 | Writing Habits, Productivity and Beating Writer's Block | writing-habits-productivity-and-beating-writers-block | to do |
 | 103 | Writing Responsibly with AI Tools | writing-responsibly-with-ai-tools | to do |
 
