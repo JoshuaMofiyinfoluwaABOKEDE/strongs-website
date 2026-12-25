@@ -68,7 +68,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 42 | Petitions, Open Letters and Manifestos | petitions-open-letters-and-manifestos | upgraded, waiting for review |
 | 43 | Political Rhetoric | political-rhetoric | upgraded, waiting for review |
 | 44 | Persuasive Writing and Rhetoric | rhetoric-and-persuasive-writing | upgraded, waiting for review |
-| 45 | Rhetorical Analysis Essays | rhetorical-analysis-essays | to do |
+| 45 | Rhetorical Analysis Essays | rhetorical-analysis-essays | upgraded, waiting for review |
 | 46 | The Rhetorical Situation: Audience, Purpose, Context | the-rhetorical-situation-audience-purpose-context | to do |
 | 47 | Visual Rhetoric | visual-rhetoric | to do |
 | 48 | A Christian View of Words and Writing | a-christian-view-of-words-and-writing | to do |
