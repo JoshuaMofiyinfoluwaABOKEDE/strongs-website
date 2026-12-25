@@ -4,8 +4,9 @@
 @level Intermediate
 @effort 2–3 hours a week
 @hours 10–12 hours
+@standard 2
 @summary Move beyond description to analysis: write essays that compare and contrast on meaningful grounds, trace causes and effects with care, avoid confusing correlation with causation, and reach insightful, well-supported conclusions about events, texts, policies and choices.
-@about Many of the most demanding writing tasks ask you to analyse: to break a subject into its parts, see how they relate and explain what that reveals. Two of the most common analytical tasks are comparison (how are these alike and different, and why does it matter?) and causal analysis (why did this happen, and what followed?). Examination boards, universities, employers and policy makers all set them. This course teaches you to write both well. You will learn what analysis is and how it differs from summary and description, how to frame an analytical thesis that says something worth saying, and how to work closely with evidence. You will then learn to compare and contrast on meaningful grounds, organise comparisons by block or by point, and draw significance from them. You will learn to distinguish kinds of causes, trace causal chains, test causal claims and avoid common errors. Finally, you will combine the patterns, write in an analytical voice and revise analytical essays. Examples come from Nigerian history, schools, churches, markets, health and public policy, alongside international cases.
+@about Many of the most demanding writing tasks ask you to analyse: to break a subject into its parts, see how they relate and explain what that reveals. Two of the most common analytical tasks are comparison (how are these alike and different, and why does it matter?) and causal analysis (why did this happen, and what followed?). Examination boards, universities, employers and policy makers all set them. This course teaches you to write both well. You will learn what analysis is and how it differs from summary and description, how to frame an analytical thesis that says something worth saying, and how to work closely with evidence. You will then learn to compare and contrast on meaningful grounds, organise comparisons by block or by point, and draw significance from them. You will learn to distinguish kinds of causes, trace causal chains, test causal claims and avoid common errors. Finally, you will combine the patterns, write in an analytical voice and revise analytical essays. Examples come from Nigerian history, schools, churches, markets, health and public policy, alongside international cases. Every lesson has a chart or diagram that does some of the thinking, and three exercises with answers you open after trying. You will study two short, complete analyses from Scripture, the two builders and the field of the slothful, and see a finished essay on two village boreholes explained part by part.
 @audience Senior secondary students, undergraduates, teachers, researchers, journalists, policy and NGO staff, church leaders and anyone who must compare options or explain causes in writing.
 @prerequisites None: open to everyone. Builds on: Argumentative and Persuasive Essays. Leads to: The Advanced Essay. Related: Expository Writing; Writing from Sources.
 @objectives
@@ -48,6 +49,8 @@ A useful test for analysis is to ask "So what?" after every main point.
 
 Each "so what" pushes the writer from observation towards insight.
 
+![Three steps leading down. At the top, a fact: both choirs practise on Saturday. First so what: they share a day, but one leads by the hymnbook and the other by the drum. Second so what: each draws in members whom the other does not reach.](/courses/analytical-essays-compare-and-contrast-and-cause-and-effect/three-steps-down.svg "Each question goes one step further down.")
+
 ### The tools of analysis
 Analysis usually involves one or more of these moves:
 1. **Breaking down**: dividing the subject into parts (causes, features, stages, groups).
@@ -77,7 +80,19 @@ Analysis needs some description: readers cannot follow your interpretation of a 
 - Treating analysis as a matter of length rather than depth.
 
 ### Try it
-Take a short descriptive paragraph you have written, or write one (100 words) describing two places, people or products. Ask "So what?" at least twice and rewrite it (150–200 words) as analysis that explains a relationship and states its significance.
+**1. Spot it.** Describe or analyse? (a) "The choir has forty members." (b) "The choir grew when rehearsals moved to Saturday, which suggests that it was the time and not the music that kept people away." (c) "The hall was built in 1994."
+
+**2. Fix it.** "The market opens at six and closes at four. There are many traders." Ask *So what?* twice, and write the answers. Invent what you need, and say that you have.
+
+**3. Write it.** Write two sentences about a shop that you know: one to describe it, and one to say why it is still open.
+
+:::answers Try first, then open the answers
+1. Only (b) is analysis. It joins two facts together, and it says what the join may mean.
+2. One good answer: "It closes at four, so people with office jobs never see it. That may be why the new supermarket, which has poorer tomatoes, is full at six." (Illustrative example.) The second *so what* has found something out.
+3. If your second sentence begins with *because*, you are on the way. If it could be true of any shop, look at this one again.
+:::
+
+**For your project:** Write down your two cases. Under each, one fact and one *so what*.
 
 ### Key takeaways
 - Description tells what is there; analysis explains how parts relate and why it matters.
@@ -103,6 +118,8 @@ An analytical thesis:
 | "Online and classroom learning both have advantages." | "For self-motivated adult learners, online courses can match classroom learning, but for young pupils the loss of daily supervision outweighs the gain in flexibility." |
 
 (Illustrative examples, to be supported with checked evidence in a real essay.) The strong theses make claims a reader could question and that evidence could test.
+
+![A thesis on flooding with four numbered parts: although heavy rainfall triggers the floods; building on natural drainage channels; is the main reason; ordinary rains now cause damage that they once did not. Beneath: what it grants, what it claims, how it weighs, and why it matters.](/courses/analytical-essays-compare-and-contrast-and-cause-and-effect/a-thesis-in-four-parts.svg "One sentence that does four things. (Illustrative example.)")
 
 ### The comparison thesis
 A comparison thesis should say more than "X and Y are similar and different". Useful patterns:
@@ -147,7 +164,19 @@ In most analytical essays the thesis comes at the end of the introduction, after
 - Choosing a thesis too broad for the essay's length.
 
 ### Try it
-Write one comparison thesis and one causal thesis on subjects you know well. Test each with the four questions. Revise each until a thoughtful reader could disagree with it.
+**1. Spot it.** Which could a thoughtful person disagree with? (a) "Two clinics serve our town." (b) "The smaller clinic is trusted more, because the same nurse has been there for eleven years." (c) "Health is important."
+
+**2. Fix it.** "There are many reasons why the football club closed." Turn this into a thesis that weighs two reasons.
+
+**3. Write it.** Write "Although…, the main reason…, because…" about something that has ended in your area.
+
+:::answers Try first, then open the answers
+1. (b). Someone could reply, "No, it is because it is cheaper." Then there is something to find out.
+2. One good answer: "Although the club lost its field to a filling station, it closed mainly because nobody under thirty had ever been asked to run it." (Illustrative example.)
+3. The *although* half should be a real reason, and not a silly one. A thesis is strong when it has beaten something strong.
+:::
+
+**For your project:** Write your thesis today, although you have not finished your research. Put the date on it. It is allowed to be wrong.
 
 ### Key takeaways
 - An analytical thesis names a relationship, makes a non-obvious claim and says why it matters.
@@ -194,6 +223,8 @@ When your evidence is numerical:
 
 Module 3 returns to this when testing causal claims.
 
+![A line graph of school enrolment over nine years. It rises slowly from 310 to 420, except in 2022, when it falls to 205. The 2022 point is marked: the bridge was down. By 2023 the number is 385.](/courses/analytical-essays-compare-and-contrast-and-cause-and-effect/one-year-or-nine.svg "Cover all the years but one. Then uncover them. (Illustrative example.)")
+
 ### Avoiding distortion
 Analysis must be faithful to its evidence:
 - Do not quote out of context.
@@ -221,7 +252,19 @@ Interviews and conversations are valuable evidence for local subjects, such as w
 - Presenting inferences as if they were facts.
 
 ### Try it
-Choose a short text (a paragraph from a speech, a church notice or a newspaper editorial) or a small table of figures. Write one evidence-sandwich paragraph (150–200 words): a claim, brief evidence and analysis at least twice as long as the evidence.
+**1. Spot it.** Your friend says, "Enrolment fell by half in 2022! The school is finished." What two questions would you ask before you believed it?
+
+**2. Fix it.** "The chairman said, 'We hear you.' This shows that he listens to the people." Analyse the three words instead.
+
+**3. Write it.** Take one sentence from a notice near you. Write three sentences on what it says, what it does not say, and to whom.
+
+:::answers Try first, then open the answers
+1. *What were the years before and after?* and *Why 2022?* Perhaps the road was closed that year. One striking number is a question, and not an answer.
+2. One good answer: "'We hear you' promises nothing. It says that a sound has arrived, and it does not say what will be done." (Illustrative example.)
+3. The most useful of the three is usually the second: what a notice leaves out is where the analysis begins.
+:::
+
+**For your project:** Fill in one cell of your grid with evidence. Beside it, write where the evidence came from and what it does *not* show.
 
 ### Key takeaways
 - Analysis depends on close attention to evidence.
@@ -231,52 +274,52 @@ Choose a short text (a paragraph from a speech, a church notice or a newspaper e
 
 ### Quiz
 ? Which sentence is analysis rather than description?
-- School A has 1,200 pupils
-- School B was founded in 1985
-* School B's smaller classes may explain why its results rose while School A's fell
 - Both schools have uniforms
+- School A has 1,200 pupils
+- School B has 450 pupils, and it was founded in the year 1985
+* School B's smaller classes may explain why its results rose while School A's fell
 > It relates features and explains a pattern.
 ? What does the "so what" test help a writer do?
-- Shorten the essay
-- Find more quotations
-* Push from observation towards insight
 - Choose a title
+- Shorten the essay
+* Push from observation towards insight
+- To find more quotations that may be used
 > Asking "So what?" reveals why a point matters.
 ? Which is a strong analytical thesis?
-- Lagos and Kano are different cities
 * Lagos and Kano both grew through trade, but by different routes, which still shapes what each trades today
+- Lagos and Kano are two large cities that differ from each other in many interesting ways
 - This essay compares Lagos and Kano
 - Lagos and Kano are both in Nigeria
 > It states a non-obvious relationship and its significance.
 ? What should a causal thesis do with causes?
+- Put them into the order in which they are found in the sources
+* Weigh them, showing which mattered most
 - List as many as possible
 - Avoid naming any
-* Weigh them, showing which mattered most
-- Put them in alphabetical order
 > Analysis judges the relative importance of causes.
-? In the evidence sandwich, what comes after the evidence?
-- Another quotation
-* Analysis of what the evidence shows
-- The conclusion of the essay
-- A new topic
-> Evidence must be explained, not left alone.
+? "The governor promised to 'leave no community behind'." Which next sentence is analysis?
+- "The governor was speaking to a large and cheerful crowd that day."
+* "The phrase sounds generous but sets no measure that could be checked."
+- "He also promised new roads, new schools and a new hospital."
+- "The governor made this promise in March at the state capital."
+> It says what the wording does and does not commit him to.
 ? How should you treat evidence that complicates your thesis?
-- Leave it out
-- Change it slightly to fit
-* Acknowledge and explain it
 - Put it in a footnote only
+- Leave it out
+* Acknowledge and explain it
+- Leave it out, so that the reader is not confused by it
 > Honest analysis deals with inconvenient evidence.
 ? Which word is suitably measured when evidence is limited?
-- Proves
-- Certainly
 * Suggests
 - Always
+- Proves
+- Certainly
 > Measured verbs show the limits of the evidence.
 ? What is the main difference between analysis and argument?
-* Analysis explains relationships; argument urges a position or action
-- Analysis uses evidence; argument does not
-- Argument is always longer
 - Analysis never reaches a conclusion
+- Analysis makes use of evidence from sources; argument depends on opinions instead
+- Argument is always longer
+* Analysis explains relationships; argument urges a position or action
 > Analysis may lead to argument but its main work is explaining.
 
 # Comparing and contrasting | Meaningful grounds, clear structures and drawing significance.
@@ -325,6 +368,8 @@ Before drafting, draw a grid like the one above. It shows at once:
 - Whether you have evidence for each cell.
 - What pattern is emerging for your thesis.
 
+![A grid of the two builders. Both heard the words: the same. Both built a house: the same. Rain, floods and winds came to both: the same. What each did with the words: one did them, one did them not. The ground: rock, sand. The end: it fell not; it fell.](/courses/analytical-essays-compare-and-contrast-and-cause-and-effect/the-two-builders-in-a-grid.svg "Find the rows that differ. (Matthew 7:24–27)")
+
 ### Similarities, differences or both?
 You need not give equal space to similarities and differences. Choose according to your thesis:
 - If two things look different, an essay showing their hidden similarities may be most interesting.
@@ -336,6 +381,24 @@ A student comparing two Bible translations for a new believers' class in Owerri 
 
 Her teacher asked: "Which of these matter for new believers?" She replaced them with: readability of the language, accuracy to the original texts as judged by published reviews, helpful notes for beginners, and availability locally. Her comparison became useful because the bases served the purpose.
 
+### A complete comparison: the two builders
+This is one of the shortest and strongest comparisons ever made. It ends the Sermon on the Mount. Here is the whole of it.
+
+> (24) Therefore whosoever heareth these sayings of mine, and doeth them, I will liken him unto a wise man, which built his house upon a rock: (25) And the rain descended, and the floods came, and the winds blew, and beat upon that house; and it fell not: for it was founded upon a rock. (26) And every one that heareth these sayings of mine, and doeth them not, shall be likened unto a foolish man, which built his house upon the sand: (27) And the rain descended, and the floods came, and the winds blew, and beat upon that house; and it fell: and great was the fall of it.
+
+**How it is made:**
+
+| What he does | Where | What we can learn |
+|---|---|---|
+| **He chooses two men who are alike in almost everything** | Both hear, both build, and both meet the same weather | When only one thing is different, we know where to look |
+| **He keeps the same order and the same words** | "And the rain descended, and the floods came, and the winds blew…" appears twice, word for word | In a comparison, repeating yourself is a virtue. The reader can lay one half on top of the other |
+| **He changes one word at the end** | "and it fell not" / "and it fell" | The difference is as small as it can be on the page, and as great as it can be in life |
+| **He uses the block pattern** | All of the first man, and then all of the second | It works because each block has only one verse or two, and because the second refers at every step to the first |
+| **He names the cause** | "*for* it was founded upon a rock" | One small word turns a comparison into an explanation |
+| **He says what it means before he begins** | "whosoever heareth these sayings of mine, and doeth them" | The rock is not simply hearing. That is what a hasty reader misses |
+
+**The hidden point.** A hasty reader says, "One man listened to Jesus, and the other did not." Look again. *Both of them heard.* The comparison is not between the church and the street. It is between two people on the same bench. You see it only if you fill in the row where the two are *alike*.
+
 ### Common mistakes
 - Comparing subjects with no meaningful common ground.
 - Choosing trivial bases that do not serve the purpose.
@@ -343,7 +406,19 @@ Her teacher asked: "Which of these matter for new believers?" She replaced them 
 - Assuming similarities and differences must receive equal space.
 
 ### Try it
-Choose two options you might really need to compare (two courses, two phones, two routes to work, two ministries to join). State your purpose. Draw a comparison grid with four or five bases that serve that purpose, and fill in each cell with evidence.
+**1. Spot it.** Which basis would help you to choose between two schools for your niece? (a) the colour of the uniform; (b) how long the teachers stay; (c) the year of foundation; (d) the walk home.
+
+**2. Fix it.** "Compare a village clinic with a teaching hospital." This is unfair on "number of operations". Find a basis on which it would be fair.
+
+**3. Write it.** Draw a grid of three rows for two ways of getting to work or to church. Which row decides it?
+
+:::answers Try first, then open the answers
+1. (b) and (d). (a) and (c) apply to both, and they are easy to find out. That is why weak essays are full of them.
+2. One good answer: "How long a frightened mother waits before somebody speaks to her." Now the clinic might win.
+3. The row that decides it is often the one you almost left out: *what happens when it rains*.
+:::
+
+**For your project:** Make your grid. Four bases, two cases, and evidence in all eight cells. An empty cell tells you whom to visit.
 
 ### Key takeaways
 - Know the purpose of the comparison: explain, evaluate, reveal or decide.
@@ -361,6 +436,8 @@ Choose two options you might really need to compare (two courses, two phones, tw
 | Best for | Short essays; few bases; subjects the reader knows | Longer essays; many bases; close comparison |
 | Strength | Each subject is presented whole | Similarities and differences are seen side by side |
 | Risk | Reads like two separate essays; the reader must remember A while reading B | Can become a mechanical back-and-forth if not well linked |
+
+![Two pages drawn as strips. In the block pattern, three strips of A stand above three strips of B, and an arrow from A1 to B1 crosses three strips. In the point-by-point pattern, A and B strips alternate, and the arrow is one strip long.](/courses/analytical-essays-compare-and-contrast-and-cause-and-effect/block-and-alternating.svg "How far must the eye travel from A to B?")
 
 ### The block pattern
 1. Introduction with thesis.
@@ -412,7 +489,19 @@ Tell the reader early which arrangement you are using. In a block essay, a sente
 - Overusing "on the other hand" until it loses meaning.
 
 ### Try it
-Using your comparison grid from the previous lesson, write two versions of one body section (150–200 words each): one in block form and one point by point. Decide which suits your purpose and reader, and explain why in two sentences.
+**1. Spot it.** Block or point by point? (a) A 300-word answer on two hymns. (b) A 2,000-word report on two suppliers, with six bases. (c) A letter to an uncle on two cars.
+
+**2. Fix it.** Join these with *whereas*, and then with *although*: "The bus is cheap. The train is on time." What has changed?
+
+**3. Write it.** Write four sentences on two people in your family, point by point, on two bases. No names.
+
+:::answers Try first, then open the answers
+1. (a) block, or one paragraph that mixes them; (b) point by point, since nobody can hold six things in mind for four pages; (c) point by point: he wants to know about the fuel.
+2. "The bus is cheap, whereas the train is on time" sets them side by side. "Although the bus is cheap, the train is on time" has already chosen the train.
+3. If a reader could tell which of them you are fonder of, look for the *although* that gave you away.
+:::
+
+**For your project:** Choose your arrangement. Write the topic sentence of each body paragraph, and nothing else yet. Read them in order.
 
 ### Key takeaways
 - Block arrangement presents each subject whole; point by point sets features side by side.
@@ -434,6 +523,8 @@ Not all bases are equal. In the church-site example, "room to expand" may outwei
 "Although Site B costs less, cost matters less than access for a congregation in which most members travel by bus." (Illustrative example.)
 
 A simple weighted table can help a planning committee, but in an essay the reasoning must be written out.
+
+![Bars for two churches choosing between the same sites. For a church whose members come by bus, access counts most: town centre 30, new estate 28. For a church that is growing fast, room counts most: town centre 20, new estate 41.](/courses/analytical-essays-compare-and-contrast-and-cause-and-effect/the-weights-decide.svg "Same two sites and same marks. Only the weights have changed. (Illustrative example.)")
 
 ### Evaluative comparison
 When comparing to evaluate, state your criteria openly, judge each subject against them and reach a verdict:
@@ -479,7 +570,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Giving a verdict without stating the criteria.
 
 ### Try it
-Using your earlier grid, write a concluding paragraph (150–200 words) that weighs the bases explicitly and reaches either a verdict (for an evaluative comparison) or an insight (for a revealing one).
+**1. Spot it.** Which sentence has a verdict in it? (a) "Both sites have their strengths and weaknesses." (b) "For a church whose members come by bus, the town site is better, although it costs more."
+
+**2. Fix it.** "Programme A has 40 members and meets weekly. Programme B has 120 and meets monthly." Say what this might mean for a shy boy of fifteen.
+
+**3. Write it.** Finish this about the two cases of your project: "The difference that matters most is…, because…"
+
+:::answers Try first, then open the answers
+1. (b). It names the people for whom it is better, and what the choice will cost. (a) could be written without visiting either site.
+2. One good answer: "In A somebody would notice if he did not come. In B he could stand at the back until he was ready. He may need B first and A afterwards." (Illustrative example.)
+3. If you cannot finish it, you have not chosen the wrong subject. You have not finished looking.
+:::
+
+**For your project:** Put your bases in order of weight, heaviest first. Write one sentence to defend the order.
 
 ### Key takeaways
 - Interpret every comparison; never leave readers with only a list.
@@ -489,52 +592,52 @@ Using your earlier grid, write a concluding paragraph (150–200 words) that wei
 
 ### Quiz
 ? Which pair is most worth comparing?
-- A mango and a motorcycle
-- Two identical phone models
 * Two secondary schools in the same town
 - A primary school and a university on results alone
+- Two identical phone models
+- A mango and a motorcycle
 > They share enough to be fair and differ enough to be interesting.
-? What is a basis of comparison?
-* A feature examined in both subjects
-- The essay's title
-- The first subject discussed
-- A quotation from a source
-> Each basis is applied to both subjects.
+? You are comparing two schools for your niece. Which basis is most useful?
+- The number of letters in the motto
+- The year the school was founded
+* How long the teachers stay
+- The colour of the uniform
+> A basis must matter for the purpose of the comparison.
 ? What is the main risk of the block pattern?
-- It cannot be used in short essays
-* It can read like two separate essays if the second block never refers to the first
 - It requires too many bases
-- It makes comparison language unnecessary
+* It can read like two separate essays if the second block never refers to the first
+- It cannot be used in short essays
+- It takes up a great deal more space than the other pattern, whatever the subject may be
 > The second block must refer back to the first.
 ? When is point-by-point arrangement usually best?
+- For very short answers on two subjects that the reader already knows well
+- When the writer has no thesis
 - For very short essays with one basis
 * For longer essays with several bases needing close comparison
-- When the subjects have nothing in common
-- When the writer has no thesis
 > It sets each feature side by side.
 ? Which word places both subjects in one contrasting sentence?
-- Likewise
-- Similarly
 - Also
+- Similarly
 * Whereas
+- Likewise
 > "Site A is central, whereas Site B is on the edge of town."
-? What does "false balance" mean in a comparison?
-- Giving more space to differences
-* Pretending two subjects are equal when the evidence shows one is better
-- Using a weighted table
-- Comparing more than two subjects
-> Fairness does not require pretending they are equal.
+? "Both sites have strengths and weaknesses," writes a student, although one is plainly better for the purpose. This is:
+- Close reading
+* False balance
+- A weighted verdict
+- Synthesis
+> Fairness means presenting both honestly, not pretending that they are equal.
 ? What does an evaluative comparison need?
-- A list of features only
-- Equal space for every basis
 * Stated criteria, judgements against them and a verdict
+- An equal amount of space for each one of the bases
 - No conclusion
+- A list of features only
 > Readers must see the criteria behind the verdict.
 ? What is the commonest weakness in comparison essays?
+- Making a grid before the first draft has been written
 - Too much interpretation
-* Listing features without saying what they mean
-- Using a grid during planning
 - Ordering bases purposefully
+* Listing features without saying what they mean
 > Interpretation turns a list into analysis.
 
 # Tracing causes and effects | Kinds of causes, testing causal claims and structuring causal essays.
@@ -552,6 +655,8 @@ Most events have several causes, operating at different levels and over differen
 | Contributing | Factors that made the outcome worse | Fire trucks delayed by traffic; no water hydrant nearby |
 
 (Illustrative example.) Essays that name only the trigger miss the conditions that a reader could actually change.
+
+![A section through the causes of a market fire, like layers of ground. At the surface, thin: the spark. Beneath: no fire lanes; stalls packed with cloth; no extinguishers; and at the bottom, nobody whose job it was to look.](/courses/analytical-essays-compare-and-contrast-and-cause-and-effect/beneath-the-spark.svg "What the newspaper saw, and what was there already. (Illustrative example.)")
 
 ### Necessary and sufficient causes
 - A **necessary** cause must be present for the effect to occur, but may not be enough on its own. Oxygen is necessary for fire.
@@ -592,7 +697,19 @@ Causal analysis of human events often involves both personal causes (choices, ch
 - Blaming people's character ("laziness", "wickedness") without examining conditions.
 
 ### Try it
-Choose an event you know well (a local flood, a business closing, a church's growth, a team's victory). Identify its immediate, underlying and contributing causes, and draw a causal chain of four or five links for one of them.
+**1. Spot it.** Immediate, underlying or contributing? A wall falls on a parked car: (a) a lorry had brushed it that morning; (b) there was no cement in the lower half; (c) the car was parked there because the car park was full.
+
+**2. Fix it.** "He failed because he is lazy." Write three questions that you would ask before you agreed.
+
+**3. Write it.** Think of something that broke in your house. Write the trigger in one line, and what lay beneath it in two.
+
+:::answers Try first, then open the answers
+1. (a) immediate; (b) underlying; (c) contributing: it did not make the wall fall, but it made the damage worse. If you mend only (a), you will be warning lorries for ever.
+2. One good answer: "When did it begin? Did others in the class fail? What is it like at home in the evening?" He may be lazy. You will know after the third question.
+3. The trigger is what people quarrel about. What lay beneath is what somebody could have mended.
+:::
+
+**For your project:** Draw your causal map: one trigger, two underlying causes and one contributing cause, for *each* of your two cases.
 
 ### Key takeaways
 - Most events have several causes at different levels.
@@ -613,6 +730,8 @@ Two things that happen together are correlated. That does not mean one causes th
 | Coincidence | Two unrelated trends happen to rise together |
 
 (Illustrative examples.) Before writing "A causes B", rule out the others or acknowledge them.
+
+![Four small diagrams with circles and arrows. 1, A causes B. 2, B causes A. 3, C causes both A and B. 4, A and B with no arrow: chance. An example is beside each: revising and marks; marks and enjoying revision; a quiet home; two unrelated trends.](/courses/analytical-essays-compare-and-contrast-and-cause-and-effect/four-stories-of-two-facts.svg "A and B go up together. There are four possible stories.")
 
 ### "After this, therefore because of this"
 The Latin phrase *post hoc, ergo propter hoc* names a common error: assuming that because B followed A, A caused B. "The new governor took office in May, and in June inflation rose; so the governor caused inflation." Prices may have been rising for reasons long in motion. Timing alone proves nothing.
@@ -660,7 +779,19 @@ Historical events invite large causal claims: why a kingdom rose, why a war bega
 - Using "causes" and "proves" where "may contribute to" is accurate.
 
 ### Try it
-Find a causal claim in a news report, advert, sermon or social media post. Test it with the six questions. Write a paragraph (150–200 words) evaluating the claim and rewriting it with appropriate certainty.
+**1. Spot it.** What else could explain it? "Children who eat breakfast do better at school. So breakfast makes children clever."
+
+**2. Fix it.** "Since we changed the bulbs, nobody has been robbed on our street. The bulbs did it." Write it with the right amount of certainty.
+
+**3. Write it.** Find a headline that says one thing *causes*, *cures* or *prevents* another. Put two of the six questions to it.
+
+:::answers Try first, then open the answers
+1. Homes with breakfast may also have books, light and somebody at the table. That is a third factor. Breakfast may still help. We only know that this fact by itself does not show it.
+2. One good answer: "There has been no robbery in the four months since the lights were mended. The new police post opened in the same week, and so we cannot be sure which of them helped." (Illustrative example.)
+3. The most useful question is often the shortest: *How would that work?*
+:::
+
+**For your project:** Write your claim test now, before you draft. If your main cause fails it, you have saved yourself fifteen hundred words.
 
 ### Key takeaways
 - Correlation is not causation; consider reverse causation, third factors and coincidence.
@@ -727,8 +858,32 @@ Thesis: "Falling crop prices weakened the cooperative, but it collapsed mainly b
 
 Note paragraph 5: comparing with cooperatives that survived the same prices tests whether price was the decisive cause. Comparison and causal analysis work together.
 
+![A graph over six seasons. The price of maize falls in the third and fourth seasons and recovers. The loan fund with written records dips and recovers. The loan fund without records keeps falling and is empty by the sixth season.](/courses/analytical-essays-compare-and-contrast-and-cause-and-effect/same-price-two-funds.svg "One line is the price. The other two are the loan funds. (Illustrative example.)")
+
 ### Intended and unintended effects
 When analysing effects, distinguish those that were intended from those that were not. A new tax may raise revenue as intended but also push some traders into informal trading, which was not intended. Unintended effects are often the most interesting part of the analysis, because they reveal how a system really works.
+
+### A complete causal study: the field of the slothful
+Here is a whole piece of causal thinking in five verses. The writer walks past a field, and he works backwards from what he sees.
+
+> (30) I went by the field of the slothful, and by the vineyard of the man void of understanding; (31) And, lo, it was all grown over with thorns, and nettles had covered the face thereof, and the stone wall thereof was broken down. (32) Then I saw, and considered it well: I looked upon it, and received instruction. (33) Yet a little sleep, a little slumber, a little folding of the hands to sleep: (34) So shall thy poverty come as one that travelleth; and thy want as an armed man.
+
+**Follow his steps:**
+
+| Verse | The step | In your essay |
+|---|---|---|
+| 30 | He says whose field it was | The subject |
+| 31 | He gives the **evidence**: thorns, nettles, a broken wall. Three things that anybody could go and check | The effect, described exactly and briefly |
+| 32 | "Then I saw, and considered it well" | Analysis begins. He *stops walking* |
+| 33 | He names the **cause**, and how it works: "a little sleep, a little slumber, a little folding of the hands" | The mechanism |
+| 34 | He traces the chain on to its end: poverty, as one that travelleth | The effects that have not arrived yet |
+
+**Two things worth stealing:**
+
+1. **The word "little".** He says it three times. He does not say that the man slept for a year. The cause was too small to be noticed each time, and that is *how it worked*. This is what we mean by a mechanism.
+2. **"As one that travelleth."** A traveller is a long way off, and he does not stop walking. In five words he has explained why nobody was afraid.
+
+**Now test it.** A careful reader may ask: could something else explain a field like this? The owner might be ill, or widowed, or robbed. That is a fair question to ask of any *single* field, and you must ask it of your neighbour's. The writer is not reporting on one farmer. He is teaching us to recognise a pattern, and he calls the man "void of understanding", so that we know which case he means. In your essay you will be writing about real people. Ask first.
 
 ### Common mistakes
 - Listing causes without explaining mechanisms.
@@ -737,7 +892,19 @@ When analysing effects, distinguish those that were intended from those that wer
 - Turning the conclusion into a long new proposal.
 
 ### Try it
-Choose an event and write a full outline for a causal essay of 1,000 words: thesis, order principle, one paragraph per cause or effect with evidence and mechanism, a weighing paragraph and a conclusion.
+**1. Spot it.** A cooperative failed when prices fell. Next door, another met the same prices and survived. What do you now know about prices?
+
+**2. Fix it.** Put these in order, from the least to the most important, for the thesis "It failed because the records were poor": the officer left; prices fell; no loan was written down.
+
+**3. Write it.** Write one paragraph with all four steps: name the cause, show that it was there, explain how it worked, weigh it.
+
+:::answers Try first, then open the answers
+1. They were not enough by themselves. The survivor is the most valuable witness that you have, and most essays never interview him.
+2. Prices fell; the officer left; no loan was written down. The officer's going was the *trigger*, but it did harm only because everything was in his head.
+3. If you left one out, it was probably the fourth. "Without this, the others would not have…" is an easy way to begin it.
+:::
+
+**For your project:** Find your "survivor": a case like yours that turned out differently. It is probably your second case.
 
 ### Key takeaways
 - Choose a structure: causes of one effect, effects of one cause, or a causal chain.
@@ -747,52 +914,52 @@ Choose an event and write a full outline for a causal essay of 1,000 words: thes
 
 ### Quiz
 ? In a market fire, the spark from an illegal connection is the:
-* Immediate cause
-- Underlying cause
-- Necessary condition only
 - Effect
+* Immediate cause
+- Necessary condition only
+- Underlying cause
 > It is the trigger that set things off.
 ? Why is "Poverty causes crime" an overstatement?
-- Poverty is not related to crime at all
 * It treats poverty as a sufficient cause, though many poor people never commit crimes
 - It uses the present tense
 - It names a cause
+- Nobody has ever shown that there is any link at all between poverty and crime
 > A careful claim treats poverty as one contributing factor.
-? What does correlation show?
-- That A causes B
-- That B causes A
-* That A and B occur together
-- That A and B are unrelated
-> Correlation alone does not show which, if either, causes the other.
-? A hidden third factor explanation means:
-- A causes B
-- B causes A
-* Something else causes both A and B
-- A and B are the same thing
-> Rule out third factors before claiming causation.
+? In the parable of the two builders, what is the same for both men?
+- They built upon the same kind of ground
+- They heard, they obeyed, and they were safe
+* They heard, they built, and the storm came
+- They ended with the same kind of house
+> Only what they did with the words, and so the ground, was different.
+? Children who eat breakfast do better at school. Homes with breakfast may also have books and light. This suggests:
+- A causal chain
+- A coincidence
+- A reversed cause
+* A third factor
+> Something else may be producing both.
 ? "Inflation rose after the governor took office, so he caused it" commits:
-- Straw man
 * Post hoc, ergo propter hoc
 - False dilemma
-- Appeal to tradition
+- The mistake of quoting an authority
+- Straw man
 > Timing alone does not prove cause.
 ? Which wording suits suggestive but incomplete evidence?
 - Proves
-- Causes
 * May contribute to
 - Always results in
+- Causes
 > Measured wording matches the strength of evidence.
 ? What turns a list of causes into analysis?
-- Adding more causes
 - Using longer paragraphs
+- Adding more causes
 * Explaining mechanisms and weighing the causes
-- Ordering causes alphabetically
+- Putting them in the order in which they took place
 > Weighing shows which causes mattered most.
 ? How can comparison help test which cause was decisive?
-- It cannot
 - By listing more causes
+- It cannot
+- By choosing the case about which the most has been written, and leaving out all the others
 * By examining similar cases where one factor was present but the effect did not follow
-- By choosing the longest example
 > Cases that survived the same conditions show what made the difference.
 
 # Integrating and polishing | Combining patterns, the analytical voice and revision.
@@ -816,6 +983,8 @@ One powerful combination compares cases to find causes. Historians, social scien
 Example: two similar towns received the same state grant for primary schools; in one, enrolment rose, in the other it did not. The analyst looks for differences: in one town, the grant paid for teachers' housing so teachers stayed; in the other, it was spent on a building that stood empty for lack of staff. (Illustrative example.)
 
 The method is persuasive but not proof: other differences may matter too, and a careful writer says so.
+
+![A grid of four towns and five rows. All four had the grant. The new road was in towns 1, 2 and 3. The experienced head was in 2 and 4. Housing for teachers was in 1 and 4. Enrolment rose in 1 and 4. Only the row for teachers' housing matches the last row.](/courses/analytical-essays-compare-and-contrast-and-cause-and-effect/which-row-matches.svg "Which row has the same pattern as the last one? (Illustrative example.)")
 
 ### Comparing effects
 To compare the effects of two causes, policies or decisions, use point-by-point bases that are themselves effects: cost, reach, speed, side effects, sustainability.
@@ -855,7 +1024,19 @@ Comparing two cases is suggestive, but cases in real life rarely differ in only 
 - Leaving key terms such as "success" undefined.
 
 ### Try it
-Find two cases you know that began alike but ended differently (two shops, two choirs, two classmates' careers, two community projects). Write a combined thesis and a five-part plan like the one above.
+**1. Spot it.** Two towns had the same grant. In one, enrolment rose. Which question comes first: (a) "Which town worked harder?" or (b) "What was different before the grant came?"
+
+**2. Fix it.** "We gave both classes the new book, and Class A improved. The book works." What about Class B?
+
+**3. Write it.** Take two similar things that turned out differently: two trees, two shops, two brothers. List three things that were alike and three that were not.
+
+:::answers Try first, then open the answers
+1. (b). If the towns were not alike to begin with, the grant may have had nothing to do with it.
+2. Class B had the book too. If it did not improve, then the book is not enough, and the interesting question is what else Class A had.
+3. The list of differences is always longer than you expected. That is why two cases can suggest a cause and cannot prove it.
+:::
+
+**For your project:** Add a row to your grid called "What else was different?" Fill it in truthfully.
 
 ### Key takeaways
 - Real questions often need comparison and causal analysis together.
@@ -891,6 +1072,8 @@ Choose the verb that says exactly what the relationship is. "Shows" is not wrong
 ### Hedging without hiding
 Hedging means signalling uncertainty: "may", "appears", "is likely to". Use it where the evidence is limited, but do not hedge every sentence. Over-hedged writing ("It could perhaps possibly be argued that this may suggest…") hides the writer's view. A good rule: be confident about what the evidence shows, measured about what you infer from it.
 
+![A rising wedge with four steps. Weak or disputed: some argue that. Suggestive: may contribute to. Good but incomplete: is a major factor in. Strong and well explained: causes, leads to.](/courses/analytical-essays-compare-and-contrast-and-cause-and-effect/from-suggests-to-causes.svg "Let the word be as strong as the evidence, and no stronger.")
+
 ### Synthesis
 Synthesis means bringing ideas together into a new understanding. It is the highest form of analysis and the mark of a strong conclusion. Signals of synthesis include:
 - "Taken together, these differences suggest…"
@@ -919,7 +1102,19 @@ When analysing a novel, poem or speech, use the present tense for what happens i
 - Confusing a summary of the paragraphs with synthesis.
 
 ### Try it
-Take a paragraph from your analytical writing. Replace every vague verb and noun, check that certainty matches evidence, and add one sentence of synthesis. Underline the changes.
+**1. Spot it.** Which is right for a survey of thirty people in one village? (a) "This proves that Nigerians prefer radio." (b) "Most of those we asked preferred radio." (c) "It could perhaps be possible that some may prefer radio."
+
+**2. Fix it.** "Things got worse, and it was all because of the new man."
+
+**3. Write it.** Write one sentence of synthesis for your essay, beginning "Taken together…"
+
+:::answers Try first, then open the answers
+1. (b). It is confident about what was found, and it goes no further. (a) runs on to the whole country, and (c) will not come out of the house.
+2. One good answer: "Attendance fell from 80 to 52 in the months after the new coordinator arrived; the change of time in the same month may also have played a part." (Illustrative example.)
+3. If your sentence could be cut in half and each half put back into a paragraph, it is a summary. Synthesis is what neither half could say.
+:::
+
+**For your project:** Mark every *shows* and *proves* in your draft. Change at least three to the verb that you really mean.
 
 ### Key takeaways
 - The analytical voice is calm, precise and measured.
@@ -943,6 +1138,8 @@ Take a paragraph from your analytical writing. Replace every vague verb and noun
 
 ### The descriptive-ratio test
 Highlight in one colour every sentence that describes or summarises, and in another every sentence that analyses (explains, relates, weighs, interprets). If description dominates, you have not finished. As a rough guide, most body paragraphs should contain at least as much analysis as description.
+
+![Two columns of eighteen strips. In the first draft fifteen are pale, for description, and three gold, for analysis, all at the end. In the revision nine are pale and nine gold, and they are mixed from the beginning.](/courses/analytical-essays-compare-and-contrast-and-cause-and-effect/two-essays-in-strips.svg "Each strip is one sentence. Which essay will get the comment “too descriptive”? (Illustrative example.)")
 
 ### Reverse outlining
 After drafting, write one line summarising each paragraph's point. Then check:
@@ -981,6 +1178,43 @@ Before submitting, read the essay as a sceptical reader would. At every causal c
 ### Titles for analytical essays
 A good title tells the reader the subject and hints at the analysis. "Two Cooperatives" says little; "Why One Cooperative Survived: Records, Trust and Hard Seasons in Oyo State" names the subject, the question and the key idea. In examinations, use the title the question gives, or none if none is required.
 
+### A finished essay, taken apart
+Here is a short essay that combines comparison with cause and effect. It is about a third of the length that your capstone asks for. (Illustrative example: the villages, the people and the figures are invented.)
+
+> **Same Pump, Same Year: Why One Village Still Has Water**
+>
+> (1) In March 2019 a charity drilled two boreholes four kilometres apart, at Oke-Afa and at Idi-Iroko. The pumps were the same model and the same drillers sank them. Today a queue forms at Oke-Afa every morning at six. At Idi-Iroko the handle has been tied down with wire since 2021. Although a worn seal stopped the pump at Idi-Iroko, what kept it stopped was that nobody there had been given the right to mend it.
+>
+> (2) The two villages were not very different to begin with. Each has about six hundred people, a primary school and a market once in five days. Neither has a mechanic. Both had been promised that "the community will maintain the facility".
+>
+> (3) The pumps failed in the same way. The seals wore out at Oke-Afa after nineteen months, and at Idi-Iroko after twenty-two. A seal costs ₦6,500. The part, therefore, cannot explain the difference: both villages needed it, and either could have bought it.
+>
+> (4) The difference is in who was asked to do something. At Oke-Afa the women who sell beside the pump had begun, without telling the charity, to collect ₦50 a week from each house. When the seal went, Mrs Rebecca Olajide had ₦41,000 in a tin and a telephone number. The water was off for nine days. At Idi-Iroko the committee of seven had been chosen on the day that the charity took its photographs. It had never met. Three of its members told me, separately, that they had been waiting for one of the others.
+>
+> (5) It might be said that Oke-Afa was simply luckier in its people. That may be part of it, and two villages cannot prove a rule. But Idi-Iroko has a burial society which has kept perfect accounts for thirty years. It did not lack honest treasurers. It lacked anyone who had been told that the pump was hers.
+>
+> (6) Taken together, the two cases suggest that "the community" is not a person, and cannot buy a seal. The charity left both villages a pump. Only one of them happened to supply what the charity forgot: a name.
+
+**How it is built:**
+
+| Paragraph | Its job | Look at |
+|---|---|---|
+| 1 | Two cases, two endings, thesis | The thesis *weighs*: the seal *stopped* it, and the lack of a right to mend it *kept* it stopped. That is the trigger and the underlying cause, in one sentence |
+| 2 | What was alike | It is short, and it matters. If the villages had been different, the comparison would be worth nothing |
+| 3 | Rules out the obvious cause | "The part, therefore, cannot explain the difference." This is the survivor test |
+| 4 | The deciding difference | Description and analysis are mixed. "Waiting for one of the others" is the mechanism, in the committee's own words |
+| 5 | The strongest objection | She admits that two villages prove nothing, and then she uses a *third* fact, the burial society, to answer |
+| 6 | Synthesis | "The community is not a person." No earlier paragraph says this, and all of them lead to it |
+
+**Four things to notice:**
+
+1. **The bases are compared point by point,** and Oke-Afa always comes first. The reader never has to ask which village this is.
+2. **She counts things:** nineteen months and twenty-two, ₦6,500, nine days. She counts only what bears on the question.
+3. **She talked to people "separately".** One word tells us that the three answers are three pieces of evidence, and not one.
+4. **Her certainty changes.** The part "cannot explain" it; two villages "cannot prove a rule"; the cases "suggest". Each word is as strong as what stands behind it.
+
+**A question for her.** We are not told what happened to the ₦41,000 afterwards, or whether Mrs Olajide will go on for ever. A sceptic would ask what happens when she moves away. It would make a good last sentence, or a good second essay.
+
 ### Common mistakes
 - Revising only grammar while leaving description unchanged.
 - Ignoring the command word in an examination question.
@@ -988,7 +1222,19 @@ A good title tells the reader the subject and hints at the analysis. "Two Cooper
 - Ending without synthesis.
 
 ### Try it
-Take an analytical essay or a long paragraph you have written. Apply the descriptive-ratio test and a reverse outline. Write a revision plan of five specific changes, then carry out at least two of them.
+**1. Spot it.** Which command word asks for a verdict? *Describe, account for, to what extent, contrast.*
+
+**2. Fix it.** "Two Boreholes". Give this essay a title that has the question in it.
+
+**3. Write it.** Take a paragraph of yours. Underline the sentences that *describe* once, and those that *analyse* twice. Count them.
+
+:::answers Try first, then open the answers
+1. *To what extent*. *Account for* asks for causes, weighed. *Contrast* asks for differences. *Describe* asks for no judgement at all.
+2. One good answer: "Same Pump, Same Year: Why One Village Still Has Water".
+3. If there are five single lines and one double, you have done the hard part, for you have the facts. Now give each of them a *because*.
+:::
+
+**For your project:** Do the reverse outline of your draft: one line for each paragraph. Give the lines alone to a friend, and ask what the essay argues.
 
 ### Remember it
 ![Memory chart in pairs: Before you say 'caused'. Columns: It may be, Ask. Real cause, How does A produce B?; Reverse, Could B produce A?; Third factor, Could C produce both?; Coincidence, Does it happen again?; Only one cause, What else was needed?; Trigger, not root, What made it possible?.](/courses/analytical-essays-compare-and-contrast-and-cause-and-effect/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1000,53 +1246,53 @@ Take an analytical essay or a long paragraph you have written. Apply the descrip
 - Read examination command words carefully and answer exactly what is asked.
 
 ### Quiz
-? What is comparative causal analysis?
-- Listing causes in order of time
-* Comparing similar cases with different outcomes to find the factor that explains the difference
-- Comparing two quotations
-- Describing one case in detail
-> The differing factor may explain the different outcome.
+? Two villages got the same pump. One pump still works. What is the best first question?
+- "Who made the pump, and in which year?"
+- "Which village has the kinder people?"
+* "What was different between the villages?"
+- "How many litres does the pump give?"
+> Similar cases with different outcomes point to the factor that differs.
 ? Why should "success" be defined before judging a programme?
-- Definitions make essays longer
-- Examiners require a dictionary definition
 * The judgement depends on what counts as success
+- Definitions make essays longer
 - Success cannot be measured
+- Examiners will always expect to see a definition copied from a dictionary
 > Different definitions can lead to different verdicts.
 ? Which sentence uses the most precise analytical verb?
-- The novel talks about change
+- The novel talks a good deal about change and what it does to people
 - The novel deals with change
-* The novel dramatises the strain change places on families
 - The novel is about change
+* The novel dramatises the strain change places on families
 > "Dramatises the strain" states exactly what the novel does.
 ? Which is over-hedged?
-- This suggests the policy fell short
-- The evidence indicates a decline
+- This evidence suggests that the policy fell well short of its main aim
 * It could perhaps possibly be argued that this may suggest a change
 - Attendance fell by a third
+- The evidence indicates a decline
 > Too many hedges hide the writer's view.
-? What is synthesis?
-- Repeating each paragraph's main point
-* Bringing ideas together into a new understanding drawn from the whole
-- Adding a quotation at the end
-- Introducing a new topic
-> Synthesis states what no single paragraph could show alone.
+? Which sentence is synthesis?
+- "The first village is Oke-Afa, and the second village is Idi-Iroko."
+- "In conclusion, I have now compared the two villages on all four bases."
+* "Taken together, the cases suggest that 'the community' cannot buy a seal."
+- "As stated above, the first pump works and the second pump does not work."
+> It says something new that no single paragraph had said.
 ? What does the descriptive-ratio test check?
-* Whether analysis or description dominates the essay
-- The number of words per paragraph
-- The ratio of quotations to sources
+- How many quotations have been taken from each of the sources
 - The essay's reading level
+- The number of words per paragraph
+* Whether analysis or description dominates the essay
 > Analytical essays need more analysis than description.
 ? An examination question begins "Account for…". What does it ask?
-- Describe the subject
-- List the facts
 * Give and weigh the causes
+- List the facts
 - Summarise a text
+- Describe the subject fully
 > "Account for" asks why something happened.
 ? What is reverse outlining?
-- Writing the conclusion first
-- Outlining the essay backwards from the end
+- Writing the outline of an essay from its last paragraph back to its first
 * Summarising each drafted paragraph in one line to check relevance and order
 - Removing the outline before submission
+- Writing the conclusion first
 > It reveals gaps, repetition and weak order.
 
 @assignment Capstone project: an analytical essay combining comparison and causal analysis
@@ -1069,88 +1315,88 @@ All work must be your own; do not use AI tools to write or revise the essay. Mar
 
 @final
 ? Which sentence is analysis rather than summary?
-- The report covers five years of results
-- Both schools are in Kaduna
 * The rise in one school's results coincided with smaller classes, which may explain the difference
+- The report covers five years of results in the two secondary schools of the town
 - The report has four chapters
+- Both schools are in Kaduna
 > It relates features and suggests an explanation.
 ? A strong analytical thesis should:
-- Name a topic only
-- State an obvious fact
-* State a relationship and its significance in a way a reader could question
 - Avoid any claim
+* State a relationship and its significance in a way a reader could question
+- State a fact that everybody who has read about the subject will already accept
+- Name a topic only
 > It must say something worth demonstrating.
 ? Which basis is most meaningful for comparing two Bible translations for new believers?
 - Cover colour
+- Weight and size of the book
 * Readability of the language
-- Weight of the book
 - Number of pages
 > The basis must serve the purpose of the comparison.
 ? In a block comparison, what must the second block do?
-- Use different bases from the first
 - Ignore the first subject
-* Refer back to the first subject on the same bases
+- Introduce new bases, so that it does not repeat the first
 - Be shorter than the first block
+* Refer back to the first subject on the same bases
 > Without reference back, no comparison takes place.
-? What is false balance?
-* Presenting two options as equal when the evidence shows one is better
-- Giving equal space to every basis
-- Comparing only similarities
-- Using a comparison grid
-> Fairness requires honesty about clear differences.
+? "Since we changed the bulbs, nobody has been robbed." The police post opened in the same week. What is honest?
+- "The bulbs have put an end to robbery here."
+- "Neither of the two can have made any difference."
+- "The police have put an end to robbery here."
+* "We cannot be sure which of the two helped."
+> Two things changed at once, so the claim must be measured.
 ? Crowded stalls and no fire lanes in a market fire are:
+- Coincidences
 - The immediate cause
 * Underlying causes
 - Effects
-- Coincidences
 > They are conditions that made the fire likely and serious.
 ? A necessary cause is one that:
-- Is enough by itself to produce the effect
-* Must be present for the effect to occur, though it may not be enough alone
-- Happened just before the effect
 - Is always the most important cause
+* Must be present for the effect to occur, though it may not be enough alone
+- Is enough by itself to produce the effect, whatever else may or may not be present
+- Happened just before the effect
 > Oxygen is necessary for fire but not sufficient.
 ? Pupils with supportive parents both revise more and score higher. This illustrates:
-- Reverse causation
 * A third factor causing both
 - Coincidence
-- A sufficient cause
+- Reverse causation
+- One cause that is sufficient
 > Home support may explain both revision and results.
 ? Which wording suits strong, consistent and well-explained evidence?
-- It has been suggested that
 - May possibly contribute to
 * Leads to
+- It has been suggested that
 - Some people think
 > Strong evidence supports confident wording.
 ? In a causal essay, each body paragraph should:
-- List as many causes as possible
 * Name a cause, give evidence, explain the mechanism and weigh its importance
 - Repeat the thesis word for word
 - Avoid evidence
+- List as many different causes as there is room for in a single paragraph
 > Weighing turns a list into analysis.
 ? What is the purpose of comparing a failed cooperative with one that survived the same low prices?
+- To avoid discussing causes
 - To make the essay longer
 * To test whether low prices were the decisive cause
-- To praise the surviving cooperative
-- To avoid discussing causes
+- To show that the members of the second cooperative worked harder
 > If both faced the same prices, another factor must explain the difference.
 ? Which examination word asks you to focus on differences?
 - Compare
-* Contrast
 - Account for
 - Describe
+* Contrast
 > "Contrast" asks for differences.
 ? What does synthesis add to a conclusion?
-- A list of every point
 - A new piece of evidence
 * A new understanding drawn from the analysis as a whole
-- An apology for the essay's length
+- An apology for whatever the essay has had to leave out of account
+- A list of every point
 > Synthesis shows what the whole analysis reveals.
 ? How should certainty be handled in analytical writing?
-- Always use "proves"
-- Hedge every sentence
-* Be confident about what evidence shows and measured about what you infer
+- Put "may" or "perhaps" into every sentence, so that nothing can be said to be wrong
 - Avoid any judgement
+- Always use "proves"
+* Be confident about what evidence shows and measured about what you infer
 > Matching certainty to evidence builds trust.
 
 @reading

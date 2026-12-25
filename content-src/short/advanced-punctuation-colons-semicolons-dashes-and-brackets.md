@@ -4,8 +4,9 @@
 @level Intermediate
 @effort 2–3 hours a week
 @hours 10–12 hours
+@standard 2
 @summary Use the marks that give writing structure and subtlety: semicolons that balance ideas, colons that introduce and explain, dashes that interrupt or emphasise, brackets that add asides, and ellipses and slashes used with care.
-@about Commas and full stops will carry you through most sentences, but longer and more careful writing needs a wider set of tools. A semicolon can hold two closely linked ideas in balance; a colon can promise an explanation and then deliver it; a dash can sharpen a point or break off a thought; brackets can add a quiet aside without disturbing the sentence. Used well, these marks make reports, essays, sermons, articles and letters clearer and more elegant. Used badly, they confuse readers or make writing look fussy. This course teaches each mark thoroughly: the semicolon between clauses, with linking adverbs and in complex lists; the colon before lists, explanations and quotations, and in conventions such as times, ratios and Bible references; the en dash and em dash; round and square brackets; and the ellipsis and slash. It shows British conventions with American differences, uses examples from Nigerian offices, churches, schools and newsrooms, and teaches you to choose between marks for the effect you want.
+@about Commas and full stops will carry you through most sentences, but longer and more careful writing needs a wider set of tools. A semicolon can hold two closely linked ideas in balance; a colon can promise an explanation and then deliver it; a dash can sharpen a point or break off a thought; brackets can add a quiet aside without disturbing the sentence. Used well, these marks make reports, essays, sermons, articles and letters clearer and more elegant. Used badly, they confuse readers or make writing look fussy. This course teaches each mark thoroughly: the semicolon between clauses, with linking adverbs and in complex lists; the colon before lists, explanations and quotations, and in conventions such as times, ratios and Bible references; the en dash and em dash; round and square brackets; and the ellipsis and slash. It shows British conventions with American differences, uses examples from Nigerian offices, churches, schools and newsrooms, and teaches you to choose between marks for the effect you want. Every lesson has a chart or a marked-up text, and three exercises with answers you open after trying. You will study the whole of Francis Bacon's essay "Of Studies", which is built on the semicolon, and see a finished article with every advanced mark explained.
 @audience Students in higher education, writers, editors, secretaries, communications officers, teachers, ministers and anyone who already punctuates basic sentences correctly and wants greater control.
 @prerequisites None: open to everyone. Builds on Punctuation for Possession, Quotation and Compound Words. Recommended next: Writing Clear Sentences, and Sentence Style: Variety, Rhythm, Emphasis and Elegance.
 @objectives
@@ -63,6 +64,8 @@ A semicolon must have an independent clause on **both** sides (except in lists, 
 - **Wrong:** "We need three things; prayer, planning and people." (A colon introduces a list.)
 - **Right:** "We need three things: prayer, planning and people."
 
+![Three sentences, each split at the mark, with the word stands or falls under each half. The rain stopped, stands; by two the road was dry, stands: use a semicolon. Although the rain stopped, falls; the road stayed flooded, stands: use a comma. We need three things, stands; prayer, planning and people, falls: use a colon.](/courses/advanced-punctuation-colons-semicolons-dashes-and-brackets/cover-one-side.svg "Cover one side with your hand, and then the other. Both must stand.")
+
 ### Semicolons in Nigerian formal writing
 Some writers avoid semicolons entirely; others scatter them as decoration. In Nigerian schools the semicolon is often taught only briefly, so many official letters and reports either run sentences together with commas or break every thought into separate short sentences. A well-placed semicolon in a report shows control: "Revenue rose by 12 per cent; expenditure rose by 20 per cent." The balance invites the reader to compare the two figures. One or two such sentences in a page are usually enough.
 
@@ -78,7 +81,19 @@ Some writers avoid semicolons entirely; others scatter them as decoration. In Ni
 - Using a semicolon and a coordinating conjunction together where a comma is enough: "The rain stopped; and we went out."
 
 ### Try it
-Write five pairs of closely related sentences about your community or work, and join each with a semicolon. Then write three balanced contrasts in the style of Proverbs ("Some...; others..."). Finally, correct: "When the bell rang; the pupils left," "We have two options; wait or leave," "The exam was hard, many failed."
+**1. Spot it.** Which semicolon is right? (a) "The generator failed; and the choir sang on." (b) "When the generator failed; the choir sang on." (c) "The generator failed; the choir sang on."
+
+**2. Fix it.** "The first bus was full, the second did not stop, we walked." There are two good repairs. Give both.
+
+**3. Write it.** Write a sentence in which two halves balance on a semicolon: something your mother says, and something your father says.
+
+:::answers Try first, then open the answers
+1. (c). In (a) there is already an *and*, and so a comma is enough. In (b) the first half cannot stand up by itself.
+2. "The first bus was full; the second did not stop; we walked." Or: "The first bus was full and the second did not stop, so we walked." The first is drier, and a little funnier. That is a choice, not a rule.
+3. One good answer: "My mother says that we shall see; my father says that we shall not." (Illustrative example.) The halves should be about the same weight.
+:::
+
+**For your project:** Find two short sentences in your article that lean towards each other. Try a semicolon. If you do not feel the lean, put the full stop back.
 
 ### Key takeaways
 - A semicolon joins two closely related independent clauses.
@@ -118,6 +133,8 @@ Linking adverbs can sit in the middle or at the end of a clause. Then they are s
 
 Short adverbs such as "then", "thus", "also" and "hence" often need no comma after them: "The meeting ended late; **thus** many members missed the last bus."
 
+![Three versions of one sentence set out in columns. The road was flooded, semicolon, however comma we arrived on time; we arrived comma however comma on time; we arrived on time comma however. The semicolon is in the same place in all three.](/courses/advanced-punctuation-colons-semicolons-dashes-and-brackets/however-moves.svg "The word walks about. The semicolon stays where it is.")
+
 ### However as an ordinary adverb
 "However" can also mean "in whatever way" or "to whatever degree". Then it takes no semicolon or comma: "**However** you travel, arrive before eight." "**However** hard he tried, he could not lift it." Read the sentence aloud: if "however" means "but", it is a linking adverb.
 
@@ -136,7 +153,19 @@ If you are unsure whether a linking word is a conjunction or an adverb, try movi
 - Using "however" in the sense of "but" at the start of a sentence with no comma: "However the plan failed."
 
 ### Try it
-Take a report, essay or set of minutes you have written. Find every "however", "therefore", "moreover" and "consequently". Check the punctuation around each, correcting comma splices. Then rewrite one paragraph so that it uses no more than two linking adverbs, letting the logic carry the rest.
+**1. Spot it.** In which sentence can the word be moved? (a) "We called, but nobody came." (b) "We called; however, nobody came."
+
+**2. Fix it.** "The road was closed therefore we went by boat, nevertheless we arrived first."
+
+**3. Write it.** Write three sentences beginning "The tap ran dry;" with *consequently*, *nevertheless* and *meanwhile*. See how the story changes.
+
+:::answers Try first, then open the answers
+1. (b): "nobody, however, came". That is how you know that it is an adverb, and that it cannot hold two sentences together by itself.
+2. "The road was closed; therefore, we went by boat. Nevertheless, we arrived first." Two linking words in one sentence are tiring, and so the second begins a new one.
+3. One good answer: "…; consequently, the school closed at noon." "…; nevertheless, she washed every cup." "…; meanwhile, the bill arrived." (Illustrative example.)
+:::
+
+**For your project:** Search your article for *however* and *therefore*. Look at the mark in front of each. If it is a comma, look again.
 
 ### Key takeaways
 - Linking adverbs show logic but cannot join clauses with a comma alone.
@@ -155,6 +184,8 @@ How many delegations? Four or eight? With semicolons:
 > "The delegates came from Ilorin, Kwara State; Ibadan, Oyo State; Osogbo, Osun State; and Akure, Ondo State."
 
 Now there are clearly four.
+
+![Above, eight equal boxes separated by commas: Ilorin, Kwara State, Ibadan, Oyo State, Osogbo, Osun State, Akure, Ondo State. Below, the same words in four boxes separated by semicolons, each a town with its state.](/courses/advanced-punctuation-colons-semicolons-dashes-and-brackets/eight-or-four.svg "The same eight names. How many delegations?")
 
 ### When to use semicolons in a list
 Use semicolons between list items when:
@@ -197,7 +228,19 @@ Before you finalise a sentence with a semicolon list, read each item on its own.
 - Punctuating vertical lists inconsistently within one document.
 
 ### Try it
-Write a list of five people with their roles and towns (invented names) for a programme, punctuated with semicolons. Then rewrite a set of meeting decisions as a vertical list in both of the styles shown, and decide which suits your organisation.
+**1. Spot it.** How many people are coming? "Mrs Bello, the matron, Dr Yusuf, a dentist from Zaria and the driver." Can you be certain?
+
+**2. Fix it.** Mend that sentence, so that nobody has to ring you up.
+
+**3. Write it.** Write a line for a programme with three speakers, each with a role and a town.
+
+:::answers Try first, then open the answers
+1. It could be three, four or five. Is Mrs Bello the matron, or is the matron somebody else? The commas do not know.
+2. "Mrs Bello, the matron; Dr Yusuf, a dentist from Zaria; and the driver." Three plates of rice.
+3. One good answer: "Speakers: Mrs Ada Eze, midwife, Nsukka; Mr Sani Garba, farmer, Funtua; and Dr Tola Ajayi, Ibadan." (Illustrative example.)
+:::
+
+**For your project:** Write the list of ministers or speakers for your programme. Then read out one person at a time, and make sure that each is whole.
 
 ### Key takeaways
 - Semicolons separate list items that contain commas or are long and complex.
@@ -207,53 +250,53 @@ Write a list of five people with their roles and towns (invented names) for a pr
 
 ### Quiz
 ? Which sentence uses a semicolon correctly?
-- Although the rain stopped; the road stayed flooded
+- The rain stopped; and we went out
 * The rain stopped at noon; by two o'clock the road was dry
 - We need three things; prayer, planning and people
-- The rain stopped; and we went out
+- Although the rain stopped at noon; the road was still flooded at two o'clock
 > Both sides are independent and closely related.
 ? What is wrong with "The exam was hard, many failed"?
+- It is a fragment
+- It needs a colon after "hard", since a reason follows
 - Nothing
 * It is a comma splice
-- It needs a colon
-- It is a fragment
 > Two independent clauses cannot be joined by a comma alone.
 ? Which sentence is correctly punctuated?
-- The road was flooded, however we arrived on time
 - The road was flooded however; we arrived on time
+- The road was flooded, however we arrived on time
 * The road was flooded; however, we arrived on time
 - The road was flooded; however we, arrived on time
 > Semicolon before the linking adverb, comma after it.
 ? In which sentence does "however" need no comma or semicolon?
-- The fees rose however enrolment held steady
 * However hard he tried, he could not lift the box
-- The bus was late however we waited
 - Attendance was low however the offering was high
+- The fees rose however enrolment held steady
+- The bus was late however we waited
 > Here "however" means "to whatever degree," not "but."
 ? Why are semicolons used in "Ilorin, Kwara State; Ibadan, Oyo State; and Akure, Ondo State"?
-- To introduce the list
-- Because the items are sentences
-* Because the items already contain commas
 - To show contrast
+* Because the items already contain commas
+- Because each of the items could stand alone as a complete sentence
+- To introduce the list
 > Semicolons act as super-commas between items containing commas.
 ? Which list is punctuated consistently?
-- Mrs Obi, chair; Mr Bello, secretary, and Dr Ade, treasurer
-* Mrs Obi, chair; Mr Bello, secretary; and Dr Ade, treasurer
-- Mrs Obi; chair, Mr Bello; secretary, and Dr Ade; treasurer
 - Mrs Obi, chair: Mr Bello, secretary: and Dr Ade, treasurer
+- Mrs Obi; chair, Mr Bello; secretary, and Dr Ade; treasurer
+* Mrs Obi, chair; Mr Bello, secretary; and Dr Ade, treasurer
+- Mrs Obi, chair; Mr Bello, secretary, and Dr Ade, treasurer
 > Each item is separated by a semicolon, including before "and."
-? Which mark should introduce a list after a complete clause?
-- Semicolon
-* Colon
-- Dash only
-- Comma only
-> A colon introduces a list; a semicolon does not.
-? Which word is a linking adverb, not a conjunction?
-- and
+? "At the bottom of the box she found it_ her own handwriting." Which mark makes a promise and keeps it?
+- A slash
+- A semicolon
+- A hyphen
+* A colon
+> The words before are complete, and what follows tells us what "it" is.
+? "We called; nobody, ____, came." Which word can stand there?
+* however
 - but
-* therefore
-- so
-> "Therefore" shows logic but cannot join clauses with a comma alone.
+- and
+- although
+> A linking adverb can move inside its clause; a conjunction cannot.
 
 # The colon | Introducing, explaining and following conventions.
 ## Colons before lists, explanations and examples | Luke 10:27
@@ -275,6 +318,8 @@ Use a colon after an **independent clause** to introduce:
 - **Right:** "The speakers are Dr Obi, Mrs Musa and Mr Ade." / "There are three speakers: Dr Obi, Mrs Musa and Mr Ade."
 
 Do not put a colon after "include", "such as", "for example", "are" or "consists of" in running text.
+
+![A table of four openings and whether each is a full sentence. The kit contains: no, no colon. The kit contains three items: yes, colon. The speakers are: no, no colon. The rule is simple: yes, colon.](/courses/advanced-punctuation-colons-semicolons-dashes-and-brackets/stop-at-the-colon.svg "Stop at the colon. Could you go home?")
 
 ### Capital letter after a colon?
 - **British style:** use a lower-case letter after a colon unless the next word is a proper noun, a quotation, or (in some guides) when several full sentences follow.
@@ -303,7 +348,19 @@ Colons are also useful in short headings and notices, where they work as labels:
 - Capitalising after colons inconsistently.
 
 ### Try it
-Write five sentences with colons, one for each use in the list above, about a project in your church, school or workplace. Then correct: "The committee members are: the chairman, the secretary and the treasurer" and "We need two things; patience and prayer."
+**1. Spot it.** Which colon keeps its promise? (a) "Bring: a pen, a ruler and water." (b) "Bring three things: a pen, a ruler and water." (c) "The reason is: that we were late."
+
+**2. Fix it.** "There is only one rule in this kitchen, wash what you use." Mend it with one mark.
+
+**3. Write it.** Write a sentence that makes the reader wait, and then tells her. Use a colon at the moment of telling.
+
+:::answers Try first, then open the answers
+1. (b). In (a), delete the colon. In (c), delete the colon or write "The reason is simple: we were late."
+2. "There is only one rule in this kitchen: wash what you use." If you put a dash there, somebody is shouting.
+3. One good answer: "At the bottom of the box she found what she had been looking for: her own handwriting." (Illustrative example.) The words before the colon are a promise.
+:::
+
+**For your project:** Find the three places in your article where a colon will do most: one list, one explanation, one quotation.
 
 ### Key takeaways
 - A colon introduces a list, explanation, example, conclusion or quotation.
@@ -351,6 +408,8 @@ Numerical dates cause confusion between British and American readers: 03/04/2026
 
 The repeated colon in the theme line is acceptable here because the label "Theme:" is a form convention, separate from the title.
 
+![A church programme with five numbered places: the colon after Date; the full stop in 9.30 a.m.; the en dash in a time range; the colon in John 3:16 with the semicolon that follows it; the colon before a subtitle.](/courses/advanced-punctuation-colons-semicolons-dashes-and-brackets/a-programme-marked.svg "Five places to look on one small programme. (Illustrative example.)")
+
 ### Checking conventions against house style
 Conventions for times, ratios, Bible references and titles vary between style guides. A church bulletin may write 10.30 a.m. while a school uses 10:30am. Choose one style, record it on a style sheet (see Editing and Proofreading), and apply it to every page.
 
@@ -361,7 +420,19 @@ Conventions for times, ratios, Bible references and titles vary between style gu
 - Using a colon after "Dear Sir" in British letters (use a comma or nothing).
 
 ### Try it
-Prepare the programme for a real or imagined event (a seminar, thanksgiving service or school prize-giving) with date, time, venue, theme with subtitle, Bible reading and speakers. Apply colon conventions consistently.
+**1. Spot it.** Find the five slips: "Date; 5th May. Time: 9:30 a.m.-1.00 p.m. Text: Romans 8 v 28, 12:1."
+
+**2. Fix it.** Two readings, Psalm 23 verses 1 to 4 and John 10 verse 11, must go on one line of a programme. Write the line.
+
+**3. Write it.** Copy the date, time and address from a real invitation. Now write them as you would for a reader in another country.
+
+:::answers Try first, then open the answers
+1. *Date;* needs a colon; *5th May* is better as *5 May*; *9:30* and *1.00* do not match; the hyphen between the times should be a spaced en dash; and *8 v 28, 12:1* should be *8:28; 12:1*.
+2. "Readings: Psalm 23:1–4; John 10:11". The colon stands inside each reference, and the semicolon stands between them.
+3. One good answer: "Saturday 3 April 2027, 10.00 a.m. WAT, Ilorin, Kwara State, Nigeria". The month is a word, the time has a zone, and the town has a country.
+:::
+
+**For your project:** Write the heading lines of your programme. Choose one time style, and write it at the top of your style sheet before you begin.
 
 ### Key takeaways
 - Colons separate chapter and verse, hours and minutes (in digital style), and ratios.
@@ -396,6 +467,8 @@ Think of the marks as a scale, from the lightest pause to the strongest break:
 5. **Semicolon** and **colon**: a strong pause between complete clauses, with balance (semicolon) or explanation (colon).
 6. **Full stop**: a complete break.
 
+![Bars counting the punctuation in Bacon's essay as printed below: 47 commas, 30 semicolons, 19 full stops and 2 colons. There are more semicolons than full stops.](/courses/advanced-punctuation-colons-semicolons-dashes-and-brackets/the-marks-in-of-studies.svg "One essay of 504 words, sorted by its marks.")
+
 ### Matching the mark to the genre
 | Genre | Prefer | Use sparingly |
 |---|---|---|
@@ -410,6 +483,31 @@ Read your sentence aloud. Where you pause briefly, a comma may belong; where you
 
 ### When punctuation changes meaning
 In some documents, the choice of mark changes what is promised or required. Compare: "Members may bring guests: children under 12 are free" (children are free as guests) with "Members may bring guests; children under 12 are free" (two separate facts, possibly unrelated to guests). In a constitution, "The secretary shall keep the minutes, the register and the seal; the treasurer shall keep the accounts" assigns duties clearly; replacing the semicolon with a comma blurs who keeps what. When you draft rules, resolutions or terms and conditions, read each sentence as a doubtful reader would and ask whether any punctuation could be read two ways. If it could, rewrite the sentence rather than relying on a single mark.
+
+### A complete essay on semicolons
+Francis Bacon (1561–1626) was a lawyer, and it shows. "Of Studies" is one of the most famous short essays in English, and nearly every sentence in it is balanced on a semicolon. Read it aloud, and pause for each one.
+
+> STUDIES serve for delight, for ornament, and for ability. Their chief use for delight, is in privateness and retiring; for ornament, is in discourse; and for ability, is in the judgment, and disposition of business. For expert men can execute, and perhaps judge of particulars, one by one; but the general counsels, and the plots and marshalling of affairs, come best, from those that are learned. To spend too much time in studies is sloth; to use them too much for ornament, is affectation; to make judgment wholly by their rules, is the humor of a scholar. They perfect nature, and are perfected by experience: for natural abilities are like natural plants, that need proyning, by study; and studies themselves, do give forth directions too much at large, except they be bounded in by experience. Crafty men contemn studies, simple men admire them, and wise men use them; for they teach not their own use; but that is a wisdom without them, and above them, won by observation. Read not to contradict and confute; nor to believe and take for granted; nor to find talk and discourse; but to weigh and consider. Some books are to be tasted, others to be swallowed, and some few to be chewed and digested; that is, some books are to be read only in parts; others to be read, but not curiously; and some few to be read wholly, and with diligence and attention. Some books also may be read by deputy, and extracts made of them by others; but that would be only in the less important arguments, and the meaner sort of books, else distilled books are like common distilled waters, flashy things. Reading maketh a full man; conference a ready man; and writing an exact man. And therefore, if a man write little, he had need have a great memory; if he confer little, he had need have a present wit: and if he read little, he had need have much cunning, to seem to know, that he doth not. Histories make men wise; poets witty; the mathematics subtile; natural philosophy deep; moral grave; logic and rhetoric able to contend. Abeunt studia in mores. Nay, there is no stond or impediment in the wit, but may be wrought out by fit studies; like as diseases of the body, may have appropriate exercises. Bowling is good for the stone and reins; shooting for the lungs and breast; gentle walking for the stomach; riding for the head; and the like. So if a man's wit be wandering, let him study the mathematics; for in demonstrations, if his wit be called away never so little, he must begin again. If his wit be not apt to distinguish or find differences, let him study the Schoolmen; for they are cymini sectores. If he be not apt to beat over matters, and to call up one thing to prove and illustrate another, let him study the lawyers' cases. So every defect of the mind, may have a special receipt.
+
+*Source: Francis Bacon, "Of Studies", from the Essays (1625 version), public domain, in the Project Gutenberg edition. The spelling and the commas are those of the edition. "Proyning" is pruning; "contemn" is despise; "stond" is an obstacle; "the stone and reins" are kidney troubles. "Abeunt studia in mores" means that what we study passes into our character. "Cymini sectores" are splitters of cumin seeds: people who make very fine distinctions.*
+
+**How the marks do the work:**
+
+| His words | The mark | Why it is there |
+|---|---|---|
+| "Crafty men contemn studies, simple men admire them, and wise men use them; for they teach not their own use" | Commas, then a semicolon | Three light steps, and then a rest before the reason |
+| "Reading maketh a full man; conference a ready man; and writing an exact man." | Two semicolons | A list of clauses. *Maketh* is left out of the second and third, and the semicolon holds its place |
+| "Read not to contradict and confute; nor to believe and take for granted; nor to find talk and discourse; but to weigh and consider." | Three semicolons | Three wrong ways on one side, and the right way on the other. We are made to wait for it |
+| "Some books are to be tasted, others to be swallowed, and some few to be chewed and digested; that is, …" | A semicolon before *that is* | Today we might use a colon, for he is about to explain |
+| "Their chief use for delight, is in privateness" | A comma between subject and verb | **Do not copy this one.** It marked a pause for the voice, and we no longer allow it |
+
+**Three things to learn:**
+
+1. **A semicolon is a hinge, and a hinge needs two sides of much the same weight.** Look at how alike his halves are: *for delight… for ornament… for ability*.
+2. **After many long sentences, a short one.** "To spend too much time in studies is sloth" could have been a proverb. Our ears are glad of it.
+3. **We could not write a whole page like this now.** Thirty semicolons in 504 words would make a modern reader feel that he was climbing stairs. Take *one* sentence of yours, and let it swing on a hinge as his do.
+
+**"Writing an exact man."** He means that when we have to put a thing on paper, we find out whether we know it. The marks are part of the exactness.
 
 ### Worked example
 > **Before:** "The audit (which took six weeks) found three problems; – missing receipts, unapproved payments, and a lack of signatures: the treasurer resigned – immediately!"
@@ -436,7 +534,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Putting important information in brackets.
 
 ### Try it
-Take one pair of related facts from your work or community and write it in all six ways shown in the first table. Under each, write one sentence describing the effect. Then choose the version you would use in a report, a social media post and a speech.
+**1. Spot it.** Three people have written the same news. Which is a lawyer, which is a brother, and which is frightened? (a) "The gate was open; nobody was at home." (b) "The gate was open – nobody was at home!" (c) "The gate was open (nobody was at home)."
+
+**2. Fix it.** "He paid – at last – the fees: all of them; in coins (!)." Give each mark one job, or no job.
+
+**3. Write it.** Take one sentence of two halves from your own work. Punctuate it in all six ways, and read each aloud. Which one is *true to what happened*?
+
+:::answers Try first, then open the answers
+1. One good answer: (a) the lawyer, laying two facts side by side; (b) the frightened one; (c) the brother, who thinks that it does not matter much. The facts are the same in all three.
+2. "At last he paid all the fees – in coins." One mark is left, and it is holding up the joke.
+3. If the full stop won, that is not a failure. It wins more often than any of the others.
+:::
+
+**For your project:** Choose the one sentence in your article that matters most. Decide its mark last of all.
 
 ### Key takeaways
 - Several marks can be correct at the same point; each gives a different effect.
@@ -446,52 +556,52 @@ Take one pair of related facts from your work or community and write it in all s
 
 ### Quiz
 ? Which sentence uses a colon correctly?
-- The kit contains: a Bible, a notebook and a pen
-- The speakers are: Dr Obi and Mrs Musa
-* The kit contains three items: a Bible, a notebook and a pen
 - We need: prayer and planning
+- The speakers are: Dr Obi and Mrs Musa
+- The kit contains: a Bible that belongs to the church, a notebook and a pen
+* The kit contains three items: a Bible, a notebook and a pen
 > The words before the colon form a complete statement.
 ? What is the difference between a colon and a semicolon?
-- There is no difference
 * A colon points forward to an explanation or list; a semicolon balances two related clauses
-- A semicolon introduces lists; a colon joins clauses
 - A colon is only used in times
+- There is no difference
+- A semicolon points forward to a list or an explanation; a colon joins two clauses that are equal
 > The colon introduces; the semicolon balances.
 ? Which Bible reference is correctly written for a verse range?
-- John 3 v 16-18
-* John 3:16–18
-- John 3; 16-18
 - John 3vs16 – 18
+* John 3:16–18
+- John 3 v 16-18
+- John 3; 16-18
 > Chapter and verse are separated by a colon, and a range by an en dash.
 ? Which word should NOT be followed by a colon in running text?
 - "three items" in "We need three items"
-* "include" in "Our needs include"
 - "one goal" in "We have one goal"
+* "include" in "Our needs include"
 - "the reason" in "The reason is clear"
 > "Our needs include" is incomplete, so no colon follows it.
 ? How are two separate Bible references in different chapters best separated?
-- With a comma: John 3:16, 4:14
+- With a dash: John 3:16 – 4:14
+- With a comma and the word "and": John 3:16, and 4:14
 * With a semicolon: John 3:16; 4:14
 - With a colon: John 3:16: 4:14
-- With a dash: John 3:16 – 4:14
 > A semicolon separates distinct references.
 ? In British letters, what follows "Dear Dr Obi"?
-- A colon
 * A comma or no punctuation
-- A semicolon
 - A dash
+- A semicolon, as in the older style of letters
+- A colon
 > The colon after a salutation is American style.
 ? Which version presents the reason as a quiet aside?
 - The meeting was postponed: the hall was double-booked
+- The meeting was postponed; the hall was double-booked
 - The meeting was postponed – the hall was double-booked
 * The meeting was postponed (the hall was double-booked)
-- The meeting was postponed; the hall was double-booked
 > Brackets present information quietly.
 ? Which genre should generally use dashes and exclamation marks most sparingly?
-- Blog posts
 - Speeches
 * Formal reports and minutes
-- Personal letters
+- Letters and messages to members of your own family
+- Blog posts
 > Formal documents favour restrained punctuation.
 
 # Dashes, brackets and other marks | Interruptions, asides and omissions.
@@ -506,6 +616,8 @@ Take one pair of related facts from your work or community and write it in all s
 | — | em dash | sentence dash (unspaced) in American style and some British publishers |
 
 On a keyboard, the en dash and em dash are often inserted automatically by word processors, or through "Insert symbol". On phones, press and hold the hyphen key.
+
+![Three horizontal strokes drawn large to show their relative widths. Hyphen, the shortest: well-known. En dash, about as wide as a letter n: pages 45 to 60. Em dash, about as wide as a letter m: the sentence dash of many American publishers.](/courses/advanced-punctuation-colons-semicolons-dashes-and-brackets/three-widths.svg "The same height, and three different lengths.")
 
 ### The en dash for ranges and connections
 - Numbers and dates: **2019–2023**, **pages 45–60**, **Monday–Friday**, **9.00–11.00 a.m.**
@@ -539,7 +651,19 @@ British publishers usually use a **spaced en dash** – like this – for senten
 - Scattering dashes through formal writing.
 
 ### Try it
-Write a 150-word paragraph about a journey you made, using a pair of dashes for an interruption, a single dash for an emphatic ending, and an en dash for a range of dates or times. Then rewrite it for a formal report, replacing the dashes with other marks.
+**1. Spot it.** Hyphen, en dash or neither? (a) "a two_day visit" (b) "pages 40_52" (c) "the Kano_Kaduna road" (d) "from 8_10 a.m."
+
+**2. Fix it.** "The hall-which we had cleaned-was locked-again." Repair it, and keep only one real dash.
+
+**3. Write it.** Write a sentence that ends in a surprise, after one dash. Then replace the dash with a comma, and see whether the surprise survives.
+
+:::answers Try first, then open the answers
+1. (a) hyphen; (b) and (c) en dash; (d) neither: "from 8 to 10 a.m." *From* needs *to*.
+2. "The hall, which we had cleaned, was locked – again." The cleaning is information. *Again* is the sigh.
+3. One good answer: "She had packed the Bible, the charger, the jollof – and left the tickets on the table." (Illustrative example.)
+:::
+
+**For your project:** Count the dashes in your article. If there are more than three on a page, choose the best one and give the others a comma or a full stop.
 
 ### Key takeaways
 - A hyphen joins words; an en dash marks ranges and connections; dashes mark breaks in sentences.
@@ -569,6 +693,8 @@ All three can set off extra information. Their strength differs:
 
 Choose by how much attention you want the extra information to get.
 
+![The same sentence three times. With commas the aside is in ordinary type: spoken in the same voice. With dashes the aside is large, bold and red: the voice is raised. With brackets the aside is small and grey: the voice is lowered.](/courses/advanced-punctuation-colons-semicolons-dashes-and-brackets/three-voices.svg "One aside, said in three voices. (Illustrative example.)")
+
 ### Punctuation with brackets
 - If the bracketed words are part of a sentence, the sentence's punctuation goes **outside** the closing bracket: "The meeting ended at noon (later than planned)."
 - If the bracketed words are a complete sentence on their own, put the full stop **inside**: "The meeting ended at noon. (It had been planned to end at ten.)"
@@ -595,7 +721,19 @@ Official letters and reports often use brackets to introduce abbreviations at fi
 - Putting the full stop inside the bracket when the bracket ends a longer sentence.
 
 ### Try it
-Write a short news item (120–150 words) about a local event that introduces an organisation with its abbreviation in brackets, adds one quiet aside, gives one figure in words and numerals, and cites a Bible reference or source in brackets.
+**1. Spot it.** What does each writer think of the information? (a) "The bursar, who is new, signed it." (b) "The bursar – who is new – signed it." (c) "The bursar (who is new) signed it."
+
+**2. Fix it.** "All members, (including visitors) must sign the register (this is important (please))."
+
+**3. Write it.** Write a sentence for a receipt with a sum in words and in figures. Ask someone to check that they are the same.
+
+:::answers Try first, then open the answers
+1. (a) simply mentions it. (b) thinks that it is the reason for the trouble. (c) says it behind his hand.
+2. "All members and visitors must sign the register." If it is important, take it out of the brackets.
+3. One good answer: "Received from Mr T. Ige the sum of forty-five thousand naira (₦45,000), being rent for June." (Illustrative example.)
+:::
+
+**For your project:** Read your article with every bracket left out. Does each sentence still stand? Has anything that matters disappeared?
 
 ### Key takeaways
 - Round brackets add quiet, non-essential information.
@@ -625,6 +763,8 @@ Points of style:
 - If an omission comes after a complete sentence, keep the sentence's full stop and add the ellipsis.
 - Do not use ellipses to make writing sound mysterious in formal documents, and avoid them at the start or end of a quotation unless the omission matters.
 
+![A council statement in full: The council will not, in any circumstances, sell the land on which the school stands. An honest cut: The council will not dot dot dot sell the land. A dishonest cut, in red: The council will dot dot dot sell the land.](/courses/advanced-punctuation-colons-semicolons-dashes-and-brackets/honest-and-dishonest-cuts.svg "Every word was hers. Only one of these cuts was fair. (Illustrative example.)")
+
 ### The slash
 The **slash** (/) is common in forms and informal writing but has limited use in formal prose:
 
@@ -643,6 +783,38 @@ In WhatsApp and social media messages, many people use ellipses (or long rows of
 
 > **After:** "The principal said, "We will resume on Monday." The bursar added, "All fees ... must be paid before then." Parents should bring receipts or other evidence of payment to the office." (Illustrative example.)
 
+### A finished article, mark by mark
+Here is a short article with all the marks that your capstone asks for. (Illustrative example: the school, the people and the report are invented. Yours will be two or three times as long.)
+
+> **The Bell at Ajebandele**
+>
+> The bell of Ajebandele Community Primary School (ACPS) weighs as much as two teachers. It came by lorry in 1962; nobody remembers who paid for it.
+>
+> For sixty years it has had three duties: to begin the day, to end it, and to call for help. The third is the one that people talk about. In 2009 a fire broke out in the yam barn beside the school. Mrs Comfort Alade, the cook, could not find the key of the office – so she took the pestle from her kitchen and beat the bell until the whole town came.
+>
+> "I was not brave," she says. "I was angry: that pestle was new."
+>
+> Last year the district proposed an electric siren. The letter was polite; however, it did not ask what the town thought. "A siren … can be heard further than [the bell]," it explained, "and does not require a person." The parents replied in one line: "That is what we have against it."
+>
+> The bell is still there (so, by the way, is the pestle). At ten to eight each morning a child from Primary Six – chosen for punctuality, not for size – climbs on a box and pulls.
+
+**Mark by mark:**
+
+| Mark | Where | What it does |
+|---|---|---|
+| Round brackets, for an abbreviation | "(ACPS)" | It is defined once. In so short a piece it is never used again, and so an editor would cut it |
+| Semicolon | "in 1962; nobody remembers who paid for it" | Two facts lean together. A little regret comes in between them |
+| Colon before a list | "three duties: to begin the day…" | "It has had three duties" could stand by itself |
+| Emphatic single dash | "the key of the office – so she took the pestle" | The turn of the story, and the only dash of its kind |
+| Colon before an explanation | "I was angry: that pestle was new." | *Angry* makes a promise. The colon keeps it |
+| Semicolon and linking adverb | "The letter was polite; however, it did not ask" | Both sides stand alone |
+| Ellipsis and square brackets | "A siren … can be heard further than [the bell]" | Words have been left out, and *it* has been explained. The sense has not changed |
+| Colon before a quotation | "replied in one line: …" | A formal introduction, for the best line in the piece |
+| Round brackets, for an aside | "(so, by the way, is the pestle)" | She lowers her voice. Try it with dashes, and the joke is spoiled |
+| A pair of dashes | "– chosen for punctuality, not for size –" | We see the child, and then we see the box |
+
+**What would you change?** Two things are open to argument. The abbreviation is there only because the task asked for one. And there are three dashes in under two hundred words. If this were a report, one would be plenty.
+
 ### Common mistakes
 - Using round brackets instead of square brackets for insertions in quotations.
 - Using two, four or many dots for an ellipsis.
@@ -650,7 +822,19 @@ In WhatsApp and social media messages, many people use ellipses (or long rows of
 - Overusing slashes in formal prose.
 
 ### Try it
-Choose a 100-word passage from a speech or article. Quote it in a paragraph of your own, omitting one phrase with an ellipsis and adding one clarification in square brackets, without changing the meaning. Then rewrite three sentences from a form or notice that overuse slashes.
+**1. Spot it.** The report says: "The borehole, which was dug in haste, will not serve the village beyond June." Which quotation is honest? (a) "The borehole … will not serve the village beyond June." (b) "The borehole … will … serve the village".
+
+**2. Fix it.** Use her words in your sentence: *"I told them that it would fall." (She means the wall by the market.)* Begin: The engineer said that she…
+
+**3. Write it.** Quote one sentence from a newspaper. Shorten it with an ellipsis, and then ask whether its author would sign what is left.
+
+:::answers Try first, then open the answers
+1. (a). In (b) three dots have swallowed the word *not*. It is a lie, and every word in it is genuine.
+2. One good answer: The engineer said that she "told them that it [the market wall] would fall".
+3. If the author would not sign it, put the words back, or paraphrase. An ellipsis is a promise that nothing important has gone.
+:::
+
+**For your project:** Check the quotation in your article against the source, word by word, with a finger on each line.
 
 ### Remember it
 ![Memory chart in rows and columns: What does each mark say?. Columns: It says, Example. ; semicolon, and also, equally, It rained; we stayed.; : colon, here it is, One rule: be kind.; – dash, look at this, He came – late.; ( ) brackets, by the way, Ada (my aunt) sang.;   square, I added this, 'He Paul wrote'; … ellipsis, words left out, 'In the beginning …'; - hyphen, one idea, a two-day visit.](/courses/advanced-punctuation-colons-semicolons-dashes-and-brackets/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -663,40 +847,40 @@ Choose a 100-word passage from a speech or article. Quote it in a paragraph of y
 
 ### Quiz
 ? Which phrase is correct?
-- from 2019–2023
-* from 2019 to 2023
-- from 2019-to-2023
 - from 2019 : 2023
+- from 2019-to-2023
+* from 2019 to 2023
+- from 2019–2023
 > Use "from ... to" or a dash alone, not both.
 ? Which mark is correct in "the Lagos___Ibadan expressway"?
-- a hyphen
-* an en dash
+- a hyphen, as in "well-known"
 - a colon
 - a slash
+* an en dash
 > An en dash connects two equal places.
 ? Which sentence punctuates brackets correctly?
-- The hall, (completed in May) seats 500
 * The hall (completed in May) seats 500
-- The hall (completed in May,) seats 500
 - The hall (completed in May). seats 500
+- The hall (completed in May,) seats 500
+- The hall, (completed in May) seats 500
 > No comma before the opening bracket; the sentence continues after it.
-? In a quotation, what do square brackets show?
-- Words omitted
-* Words added by the writer
-- The original author's emphasis
-- A footnote
-> Square brackets mark insertions that are not in the original.
-? How many dots does an ellipsis have?
-- Two
-* Three
-- Four
-- As many as needed
-> An ellipsis is always three dots.
+? The engineer said that "it [the market wall] would fall". Who wrote the words in square brackets?
+- The owner of the wall
+* The person quoting her
+- Nobody can tell from this
+- The engineer herself
+> Square brackets mark what the quoter has added.
+? A report says that a borehole "will not, we fear, last". Which quotation is dishonest?
+- The report fears for the borehole
+- The borehole "will not, we fear, last"
+* The borehole "will … last"
+- The borehole "will not … last"
+> The three dots have swallowed "not" and turned the meaning round.
 ? Which sentence uses a single dash for an emphatic ending?
-- The pastor – a former engineer – spoke
 * We waited three hours for the bus – and then it broke down
-- Pages 10–15 cover the topic
 - The Lagos–Ibadan expressway was busy
+- Pages 10–15 cover the topic
+- The pastor – who had once been an engineer – spoke for an hour
 > A single dash introduces an emphatic or surprising ending.
 ? Where should the full stop go when a complete sentence stands alone in brackets?
 - Outside the closing bracket
@@ -705,10 +889,10 @@ Choose a 100-word passage from a speech or article. Quote it in a paragraph of y
 - It is left out
 > A free-standing bracketed sentence keeps its full stop inside.
 ? Which is the best formal replacement for "₦500/day" in a sentence?
-- ₦500 / day
-* ₦500 a day
-- ₦500-day
 - ₦500: day
+- ₦500 / day
+- ₦500-day
+* ₦500 a day
 > In prose, words are clearer than a slash.
 
 @assignment Capstone project: punctuating for structure and effect
@@ -730,88 +914,88 @@ All work must be your own; do not use AI tools to write or correct any part.
 
 @final
 ? Which sentence uses a semicolon correctly?
+* Some members paid in cash; others paid by transfer
+- Although the match had been stopped at half-time; nobody went home
 - Because it rained; the match was stopped
 - We need three things; time, money and people
-* Some members paid in cash; others paid by transfer
-- The match was stopped; and everyone went home
 > Two closely related independent clauses are joined.
 ? Which is correct?
+- The fees rose; consequently enrolment, fell
+- The fees rose consequently; enrolment fell
 - The fees rose, consequently enrolment fell
 * The fees rose; consequently, enrolment fell
-- The fees rose consequently; enrolment fell
-- The fees rose; consequently enrolment, fell
 > Semicolon before the linking adverb, comma after it.
 ? When should semicolons separate items in a list?
-- Always
+- Whenever a list is found in a formal report, whether or not it is long
 - Never
 * When the items contain commas or are long and complex
-- Only in the first item
+- Always
 > They act as super-commas where commas alone would confuse.
 ? Which sentence is correct?
-- Our needs include: chairs and tables
 - Our needs are: chairs and tables
 * We have two needs: chairs and tables
+- Our needs include: chairs and tables
 - We have two needs; chairs and tables
 > A complete clause comes before the colon that introduces the list.
 ? Which use of the colon is a convention rather than grammar?
-- Introducing an explanation
-- Introducing a list
 * Separating chapter and verse in John 3:16
+- Introducing a list
 - Introducing a conclusion
+- Introducing an explanation, as in "The reason is clear: we were late"
 > Bible references use the colon by convention.
 ? How should a title and subtitle be separated?
-* With a colon: Leading Small Groups: A Practical Guide
-- With a semicolon: Leading Small Groups; A Practical Guide
 - With a comma: Leading Small Groups, A Practical Guide
 - With a slash: Leading Small Groups / A Practical Guide
+* With a colon: Leading Small Groups: A Practical Guide
+- With a semicolon: Leading Small Groups; A Practical Guide
 > A colon separates title from subtitle.
-? Which mark joins "well" and "known" in "a well-known writer"?
-* A hyphen
-- An en dash
-- An em dash
-- A colon
-> Hyphens join words; dashes separate or mark ranges.
+? Which one needs a hyphen and not a dash?
+- the years 2019_2023
+- pages 40_52
+- the Kano_Kaduna road
+* a two_day visit
+> The hyphen joins two words into one idea; ranges and links take an en dash.
 ? Which sentence uses a pair of dashes correctly?
 - The new pastor – a former engineer, spoke for an hour
 * The new pastor – a former engineer – spoke for an hour
-- The new pastor, a former engineer – spoke for an hour
 - The new pastor – a former engineer spoke – for an hour
+- The new pastor, a former engineer – spoke for an hour
 > A pair of dashes must open and close the interruption.
 ? Which of these sets off extra information most quietly?
+* Round brackets
+- A pair of dashes
 - Commas
 - Dashes
-* Round brackets
-- A colon
 > Brackets present an aside without drawing attention.
 ? Which sentence is correct?
-* The meeting ended at noon (later than planned).
-- The meeting ended at noon (later than planned.)
 - The meeting ended at noon, (later than planned).
 - The meeting ended at noon. (later than planned).
+- The meeting ended at noon (later than planned.)
+* The meeting ended at noon (later than planned).
 > The bracketed words are part of the sentence, so the full stop goes outside.
 ? What is "[sic]" used for?
-- To show the writer's emphasis
-* To show that an error comes from the original source
+- To show that the writer wishes to give special weight to that word
 - To mark an omission
+* To show that an error comes from the original source
 - To introduce a list
 > It tells readers the error is in the source, not a misquotation.
-? Which is the correct ellipsis?
-- ..
-* ...
-- ....
-- .......
-> An ellipsis is three dots.
+? Which sentence leaves words out of a quotation correctly?
+- "The new market – – will open in June."
+* "The new market … will open in June."
+- "The new market.. will open in June."
+- "The new market....... will open in June."
+> An ellipsis is exactly three dots, usually with a space on each side.
 ? Which is the best formal version of "Students/staff must sign in"?
-- Students / staff must sign in
 * Students and staff must sign in
-- Students-staff must sign in
 - Students: staff must sign in
+- All students/staff who enter must sign in/out
+- Students-staff must sign in
 > Words are clearer than a slash in formal prose.
 ? Which sentence correctly introduces an abbreviation?
 - The National Youth Service Corps, (NYSC) begins in May
-* The National Youth Service Corps (NYSC) begins in May
 - The National Youth Service Corps [NYSC] begins in May
 - The National Youth Service Corps – NYSC begins in May
+* The National Youth Service Corps (NYSC) begins in May
 > Round brackets after the full name introduce the abbreviation.
 
 @reading
