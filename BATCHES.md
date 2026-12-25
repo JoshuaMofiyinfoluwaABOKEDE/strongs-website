@@ -101,7 +101,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 75 | Mechanics and Style Conventions: Numbers, Capitals and Abbreviations | mechanics-and-style-conventions-numbers-capitals-and-abbreviations | upgraded, waiting for review |
 | 76 | Note-Taking for Writers | note-taking-for-writers | upgraded, waiting for review |
 | 77 | Openings and Closings | openings-and-closings | upgraded, waiting for review |
-| 78 | Outlining and Structuring Longer Pieces | outlining-and-structuring-longer-pieces | to do |
+| 78 | Outlining and Structuring Longer Pieces | outlining-and-structuring-longer-pieces | upgraded, waiting for review |
 | 79 | Paraphrasing Without Plagiarism | paraphrasing-without-plagiarism | to do |
 | 80 | Plain English and Concise Writing | plain-english-and-clear-writing | to do |
 | 81 | Punctuation for Possession, Quotation and Compound Words | punctuation-for-possession-quotation-and-compound-words | to do |

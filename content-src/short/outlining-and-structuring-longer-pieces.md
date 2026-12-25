@@ -1,11 +1,12 @@
 @slug outlining-and-structuring-longer-pieces
+@standard 2
 @title Outlining and Structuring Longer Pieces
 @category foundations
 @level Intermediate
 @effort 2–3 hours a week
 @hours 10–12 hours
 @summary Plan and organise writing of 3,000 words and more, such as reports, long essays, project chapters, booklets and long-form articles: turning notes into a structure, building a heading hierarchy, choosing and combining organising patterns, budgeting words, signposting for readers and keeping the outline alive while drafting.
-@about A one-page letter can be held in the mind; a forty-page report cannot. As writing grows longer, the risk grows that it will sprawl, repeat itself, lose its thread or bury its main point, and that readers will get lost. Structure is the answer, and the outline is where structure is made. The Writing Process introduced short outlines for everyday tasks. This course goes further, into the planning of long pieces. You will learn to find the controlling idea that holds a long piece together, to turn a heap of notes into clusters and then into a map, and to build an outline as a tree of headings with clear levels. You will learn the organising patterns used in reports, essays, booklets and long articles, and how to combine them; how to budget words so that each section gets its due; and how to guide readers with headings, previews, summaries and tables of contents. Finally, you will outline real long pieces from start to finish and learn to draft from an outline that stays flexible. Examples come from Nigerian offices, NGOs, universities, churches and newsrooms.
+@about A one-page letter can be held in the mind; a forty-page report cannot. As writing grows longer, the risk grows that it will sprawl, repeat itself, lose its thread or bury its main point, and that readers will get lost. Structure is the answer, and the outline is where structure is made. The Writing Process introduced short outlines for everyday tasks. This course goes further, into the planning of long pieces. You will learn to find the controlling idea that holds a long piece together, to turn a heap of notes into clusters and then into a map, and to build an outline as a tree of headings with clear levels. You will learn the organising patterns used in reports, essays, booklets and long articles, and how to combine them; how to budget words so that each section gets its due; and how to guide readers with headings, previews, summaries and tables of contents. Finally, you will outline real long pieces from start to finish and learn to draft from an outline that stays flexible. Examples come from Nigerian offices, NGOs, universities, churches and newsrooms. Every lesson has a chart, a plan or a marked-up outline, and three exercises with answers you open after trying. You will study the plan of a whole book, Florence Nightingale's *Notes on Nursing* of 1859, and see how one report grew from its outline, part by part.
 @audience Students writing long essays, projects and theses; report writers in government, NGOs, churches and companies; writers of booklets, manuals and long-form articles; and anyone who has started a long piece and lost the thread.
 @prerequisites None: open to everyone. Builds on: Openings and Closings. Leads to: Revising for Structure and Argument. Related: The Writing Process: Plan, Draft, Revise.
 @objectives
@@ -40,6 +41,8 @@ In a short piece the writer can hold the whole thing in mind. In a long piece th
 
 Each of these is a structural problem. Better sentences will not fix it. Only a better plan will.
 
+![Two rows of twenty-four squares, each a page. In the first draft the finding about four schools at risk is in gold on page 22, after histories and buildings. In the second draft it is in gold on page 1, and the pages after it are shaded because they serve it.](/courses/outlining-and-structuring-longer-pieces/page-of-the-main-point.svg "One report, before and after its writer found the controlling idea. Each square is a page. (Illustrative example.)")
+
 ### The controlling idea
 Every long piece needs one controlling idea: the single statement that the whole piece serves. In an argument it is the thesis; in a report, the main finding or recommendation; in a manual, what the reader will be able to do; in a long feature, the angle. Write it as one sentence before you outline. Every section must earn its place by serving it.
 
@@ -66,7 +69,19 @@ She stopped and wrote a controlling idea: "Most of our schools are sound, but fo
 - Trying to fix structural problems by polishing sentences.
 
 ### Try it
-Choose a long piece you need to write (at least 3,000 words), or one you wrote that went wrong. Write its controlling idea in one sentence. Then write a one-paragraph summary of five to eight sentences. Underline the main parts you can see in the summary.
+**1. Spot it.** Which is a controlling idea, and which are only topics? (a) "Street trading in our town"; (b) "Moving the traders to the old motor park would clear the road without costing them their customers"; (c) "The history, causes and effects of street trading".
+
+**2. Fix it.** Mend this controlling idea: "This report is about the church library and will discuss many important issues."
+
+**3. Write it.** Think of the last long thing you wrote. Write its controlling idea now, in one sentence, from memory.
+
+:::answers Try first, then open the answers
+1. Only (b). You could disagree with it, and you could test each section against it. (a) and (c) name a subject, and a subject has no edges: anything about traders could go in.
+2. One good answer: "Few members use the church library because it is locked on the days when they come, and a Sunday rota would open it." (Illustrative example.) It now says what is wrong, why, and what to do. Three sections have appeared by themselves.
+3. If it came at once, your reader probably found it too. If you needed three sentences, or could not remember, you have just learnt what was wrong with the piece.
+:::
+
+**For your project:** Write the controlling idea of your long piece on a card, and keep the card where you work. When you are not sure whether something belongs, read the card.
 
 ### Key takeaways
 - Length brings sprawl, repetition, drift, buried points, lost readers and imbalance.
@@ -82,6 +97,8 @@ Keep gathering and sorting as separate activities. While you gather, record ever
 
 ### One idea per note
 Sorting is easiest when each note holds one idea, fact or quotation, with its source. This is the principle behind index cards and sticky notes, and it works equally well in a notebook (one line per idea, numbered) or in a document (one paragraph per idea). A note that holds five ideas cannot be moved to five places.
+
+![Horizontal bars for eight piles of notes: how the schools began 8, teachers 10, fees and funding 9, what children learn 8, policy 5, parents' views 7, flooding 2, and the spare pile 11. The flooding bar is marked in gold as thin, and the spare pile is white.](/courses/outlining-and-structuring-longer-pieces/sixty-notes-sorted.svg "What became of the journalist's sixty notes. (Illustrative example.)")
 
 ### Clustering
 Lay out your notes (on a table, a wall, or a screen) and move them into groups of related ideas. Do not decide the groups in advance; let them emerge. Then:
@@ -111,7 +128,19 @@ Two notes on a single teacher's life story fitted three clusters; she chose to o
 - Keeping every note because it took effort to collect.
 
 ### Try it
-Take at least 30 notes for a long piece (or make them from three sources on one topic). Rewrite any note that holds more than one idea. Cluster them, name each cluster with a phrase, set aside a spare pile and list any gaps. Then draw a rough map and put the clusters in a provisional order.
+**1. Spot it.** How many ideas are in this note? "Mrs Bello pays her teachers from fees; the roof leaked in June; her school began with nine children."
+
+**2. Fix it.** Give these cluster names a better form: "Money", "Teachers", "Water".
+
+**3. Write it.** Take five notes of your own. Write on each one the source, and the one question that it helps to answer.
+
+:::answers Try first, then open the answers
+1. Three: how teachers are paid, the state of the building, and how the school began. They will be needed in three different places, so they need three cards.
+2. One good answer: "Why fees arrive late", "Who the teachers are, and why they stay", "What the floods do to a school year". A name of one word tells you where to put the note. A name with a verb begins to tell you what the section will *say*.
+3. A note that answers no question belongs in the spare pile, however hard it was to get. That is not waste. It is how you know that the others were chosen.
+:::
+
+**For your project:** Cluster your notes. Photograph the table before you clear it, and list the clusters that have fewer than three notes.
 
 ### Key takeaways
 - Gather and sort as separate activities.
@@ -151,6 +180,8 @@ Faulty (Illustrative example):
    2.3 Piped water
 3. Recommendations
 
+![An outline marked with four numbered circles. 1 Introduction. 2 Water supply. 3 Boreholes, marked 1. 4 Health, with 4.1 Clinic visits, marked 2. 5 How traders suffer, marked 3, beside headings that are noun phrases. 6 Others, marked 4. The notes name each fault.](/courses/outlining-and-structuring-longer-pieces/outline-with-four-faults.svg "A report outline with four faults, numbered. Find each one before you read the notes. (Illustrative example.)")
+
 ### Two rules that catch most errors
 1. **No single subheading:** if a section has a 2.1, it needs at least a 2.2. A single subsection means either the heading above is the same thing, or another part is missing.
 2. **Parallel headings:** headings at the same level should have the same grammatical form. "Causes of flooding", "Effects on traders", "Possible solutions" are parallel. "Causes of flooding", "How traders suffer", "Solve it" are not.
@@ -184,7 +215,19 @@ Each level is coordinate, each subheading belongs to the one above, there is no 
 - Too many levels, making the structure harder to follow than the content.
 
 ### Try it
-Turn your clustered notes from the last lesson into a three-level topic outline with decimal numbering. Check every level for coordination, subordination, single subheadings and parallel form. Add one point sentence under each level-1 heading.
+**1. Spot it.** Which heading sits at the wrong level? "1 School fees; 2 School attendance; 3 Late fees; 4 Recommendations".
+
+**2. Fix it.** Make these parallel: "Causes of the delay", "What it costs us", "Fix the gate".
+
+**3. Write it.** Write three headings of the same level for a guide to something that you know how to do. Read them aloud together.
+
+:::answers Try first, then open the answers
+1. "Late fees". It is part of "School fees", so it belongs beneath it, with at least one companion.
+2. One good answer: "Causes of the delay", "Costs of the delay", "Cures for the delay". Another: "Why we are late", "What it costs us", "How we can mend it". Either will do. What the reader notices is the change of pattern half-way.
+3. If one of them sounds like a stranger at the table, it is usually a different kind of thing: an action among subjects, or a part among wholes.
+:::
+
+**For your project:** Test your outline for the four faults in the picture. Write one point sentence under every main heading.
 
 ### Key takeaways
 - Long pieces need three or four levels of structure, rarely more.
@@ -193,38 +236,38 @@ Turn your clustered notes from the last lesson into a three-level topic outline 
 - Point sentences under main headings turn a topic outline into a plan for drafting.
 
 ### Quiz
-? What is a controlling idea?
-* The single statement that the whole long piece serves
-- The title of the piece
-- The longest section
-- A list of sources
-> Every section must earn its place by serving it.
-? Which is a controlling idea rather than a topic?
-- The cooperative
-- Payments and losses
-* The cooperative's losses come mainly from late payments by three large buyers
-- A report on the cooperative's finances
-> It states something specific the piece will establish.
-? Why should each note hold only one idea?
-- Because notes must be short to save paper
-* So that each idea can be moved to the place where it serves best
-- Because examiners require it
-- So that the spare pile is empty
-> A note with five ideas cannot go to five places.
-? What should you do with notes that fit no cluster?
-- Force them into the nearest cluster
-- Make each one its own chapter
-- Put them all in the introduction
-* Put them in a spare pile; most will not be used
-> Selection is part of structure.
+? Which of these could be the controlling idea of a report?
+- The clinic and its many problems
+- An overview of clinics in our town and beyond
+* Evening clinics would halve the Monday queue
+- Clinics: past, present and future
+> It is a full statement that every section can serve.
+? A writer cannot sum up her planned report in one paragraph. What does this suggest?
+- She should begin drafting at once and see
+- She should make the report longer
+- She should write the title in capitals
+* She needs to think or read more
+> If the paragraph will not come, the parts are not yet clear.
+? One note reads, "Fees rose; roof leaks; 40 pupils left." What should you do with it?
+- Put it in the largest cluster
+- Throw it away, since it is untidy
+* Make three notes of it
+- Use it as the opening sentence of the report
+> Each idea must be free to move to its own place.
+? You have eleven good notes that fit nowhere. What is best?
+* Put them in a spare pile
+- Add a section called "Others" to hold them
+- Squeeze two into every section of the report
+- Rewrite the controlling idea so that it covers them all
+> Most spare notes will not be used, and that is normal.
 ? In an outline, "Boreholes" appears at the same level as "Water supply". What is wrong?
-- The headings are too short
+- The headings are too short to tell a reader what each section says
+* A part has been placed at the same level as the whole
 - There is no numbering
 - Boreholes should come first
-* A part has been placed at the same level as the whole
 > Boreholes belong under water supply.
 ? Section 4 has a subsection 4.1 but no 4.2. What does this usually show?
-- The outline is perfect
+- Nothing is wrong, since every section may have one, two or several subsections
 * Either 4.1 is the same as section 4, or another part is missing
 - Section 4 should be deleted
 - Every section must have exactly one subsection
@@ -232,15 +275,15 @@ Turn your clustered notes from the last lesson into a three-level topic outline 
 ? Which set of headings is parallel?
 - Causes of flooding; How traders suffer; Solve it
 - Flooding causes; Traders are suffering; To solve
-* Causes of flooding; Effects on traders; Possible solutions
 - Why floods; Effects; We recommend solving
+* Causes of flooding; Effects on traders; Possible solutions
 > Same-level headings share one grammatical form.
-? What is the advantage of a point sentence under a main heading?
-* It tells the drafter what the section must establish
-- It replaces the need for paragraphs
-- It makes the heading longer
-- It hides the section's purpose
-> Point sentences turn headings into a plan.
+? Under "4 Staffing" you write, "Point: two nurses cannot cover four wards." How will this help you?
+* It says what the section must prove
+- It makes the outline look complete to a supervisor
+- It means that the section needs no evidence
+- It fills the space until the draft is ready
+> A point sentence tells the drafter what to establish.
 
 # Patterns, proportion and navigation | Organising patterns at scale, word budgets and guiding the reader.
 ## Organising patterns at scale | Ecclesiastes 3:1
@@ -274,6 +317,8 @@ Your university department, funder or organisation may set its own version. Alwa
 ### Combining patterns
 A feasibility study may be problem–solution overall, use compare and contrast inside the "options" section, and chronological order inside the "implementation" section. Choose the overall pattern by the reader's main question; choose inner patterns by what each section must do.
 
+![Two plans side by side. By option: a block headed Ilorin with access, rent, partners, security, then a block headed Offa with the same four; an arrow shows the reader turning back four times. By criterion: a table with four rows, access, rent, partners, security, and both towns in each row.](/courses/outlining-and-structuring-longer-pieces/by-option-by-criterion.svg "The same facts about two towns. In the second plan, the reader never has to turn back. (Illustrative example.)")
+
 ### Comparing options: two ways
 When comparing options at length, you can go **option by option** (all about A, then all about B) or **criterion by criterion** (cost of A and B, then time for A and B, then risk). Option by option is easier to write but harder to compare; criterion by criterion makes comparison easier for the reader and suits decisions. A summary table at the end helps in either case.
 
@@ -292,7 +337,19 @@ Revised: summary and recommendation; why a move is being considered (problem); c
 - Using one pattern rigidly when sections need different inner orders.
 
 ### Try it
-For the long piece you are planning, write the reader's main question. Choose the overall pattern that answers it, then choose an inner pattern for each level-1 section. Check whether your form has an expected structure and adjust your outline to match.
+**1. Spot it.** Which pattern would you choose? (a) a manual for a new cashier; (b) a proposal for a footbridge; (c) a review of thirty articles on malaria nets.
+
+**2. Fix it.** A report on three generators has the headings "Generator A", "Generator B", "Generator C". The committee keeps turning back. Give it better headings.
+
+**3. Write it.** Write your reader's main question, as she would say it. Name the pattern that answers it.
+
+:::answers Try first, then open the answers
+1. (a) step by step, in the order of the working day; (b) problem and solution; (c) by theme. If you gave a different answer with a good reason, ask what the reader would do first with the piece in her hand.
+2. One good answer: "What each costs to buy", "What each costs to run", "Who can repair it here". The committee is choosing, and it chooses by questions such as these, not by letters of the alphabet.
+3. "Should we move?" asks for problem and solution. "How do I do it?" asks for steps. "What is known?" asks for themes. If you cannot hear the question, you may not yet know who the reader is.
+:::
+
+**For your project:** Write the pattern of the whole piece at the top of your outline, and the pattern of each main section in the margin.
 
 ### Key takeaways
 - Long pieces combine an overall pattern with inner patterns.
@@ -326,6 +383,8 @@ A 10,000-word final-year project (Illustrative example; your department's rules 
 
 The discussion gets the largest share because it is where the student shows what the findings mean, and that is what examiners most need to see.
 
+![Horizontal bars for the thirteen chapters of Nightingale's book, in hundreds of words. Observation of the sick is the longest, at about 7,300 words, in gold. Noise follows with 4,700, ventilation 3,900, health of houses 3,600. The shortest is personal cleanliness, at about 800.](/courses/outlining-and-structuring-longer-pieces/a-real-books-proportions.svg "The thirteen chapters of *Notes on Nursing* (1859), with their approximate lengths. The longest is the skill that she thought mattered most.")
+
 ### Proportion inside sections
 Budgets apply inside sections too. In a literature review, the studies closest to your question deserve the most space. In a findings section, the main findings deserve more space than minor ones. If a minor point needs a great deal of explanation, consider whether it belongs in an appendix.
 
@@ -348,7 +407,19 @@ A state ministry desk officer drafted a 5,000-word briefing on rural roads (Illu
 - Keeping detailed data in the body when an appendix would serve better.
 
 ### Try it
-Add a word budget to the outline you are building, for every level-1 and level-2 heading. Mark the section that matters most to your reader and check that it has the largest or second-largest share. List two items you could move to an appendix.
+**1. Spot it.** A report of 5,000 words gives 2,400 to history, 600 to findings and 500 to advice, with the rest on method. Who has been served, the reader or the writer?
+
+**2. Fix it.** Repair that budget. Keep the total at 5,000.
+
+**3. Write it.** Guess the share of each section in the last long thing that you wrote. Then count.
+
+:::answers Try first, then open the answers
+1. The writer. History was the easiest part to write, because it was already in the files. The reader opened the report to learn what to do.
+2. One good answer: summary 300, history 500, method 400, findings 1,900, options and advice 1,900. Any budget is good if you can say why the largest share is the largest.
+3. Most people are wrong by a good deal, and nearly always in the same direction: the introduction is longer than they thought. Counting takes five minutes. Do it before every final draft.
+:::
+
+**For your project:** Put a number beside every heading in your outline. Then cover the headings, and look only at the numbers. Do they show what matters most?
 
 ### Key takeaways
 - Give each section space in proportion to its importance to the reader.
@@ -370,6 +441,8 @@ Add a word budget to the outline you are building, for every level-1 and level-2
 | Transitions between sections | link the end of one section to the next | all long pieces |
 | Cross-references | point to related sections | reports, manuals |
 | Lists of tables and figures, glossaries | help readers find and decode | technical and academic work |
+
+![Two contents pages for one report. The first has labels: Introduction, Findings, Discussion, Others. The second has informative headings: Most delays occur at the registration desk; A second desk would halve the wait; The cost is one salary. Under the first: she knows nothing yet. Under the second: she could decide now.](/courses/outlining-and-structuring-longer-pieces/from-the-headings-alone.svg "What a hurried reader learns from the contents page alone. (Illustrative example.)")
 
 ### Informative headings
 A label heading names a topic: "Findings". An informative heading states what the section shows: "Most delays occur at the registration desk". In reports and briefings, informative headings let a reader grasp your argument by reading the headings alone. In theses and formal academic work, conventions may require standard chapter titles; you can still make section headings inside chapters informative.
@@ -409,7 +482,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Sections that never connect to each other.
 
 ### Try it
-For the long piece you are planning, rewrite every level-1 and level-2 heading as an informative heading (or note where your institution requires standard titles). Draft a one-sentence preview and a one-sentence summary for two main sections. Draft the table of contents.
+**1. Spot it.** Label or news? (a) "Staffing"; (b) "Two nurses now cover four wards"; (c) "Section 5: Further matters".
+
+**2. Fix it.** Turn these labels into headings that inform: "Attendance", "Cost". Invent the facts.
+
+**3. Write it.** Write one sentence that ends a section on a problem and opens a section on its cure.
+
+:::answers Try first, then open the answers
+1. Only (b) brings news. (a) tells you what the section is about, and (c) does not even do that.
+2. One good answer: "Attendance fell after the fee rose", "The new roof would cost less than two years of repairs". (Illustrative example.) Each could be denied, and that is a good test of a heading that says something.
+3. One good answer: "The drums fail in June because nobody is paid to oil them; the next section shows what one part-time caretaker would cost." The first half closes a door, and the second half opens one.
+:::
+
+**For your project:** Give your headings to a friend with nothing else. Ask what the piece will say. Rewrite each heading that produced a guess.
 
 ### Key takeaways
 - Long pieces need devices that show readers where they are.
@@ -418,12 +503,12 @@ For the long piece you are planning, rewrite every level-1 and level-2 heading a
 - Transitions between sections make the piece one connected whole.
 
 ### Quiz
-? A reader must decide between two sites. Which comparison structure helps most?
-* Criterion by criterion, with a summary table
-- Option by option, with no table
-- Chronological history of each site
-- Alphabetical order of site names
-> Side-by-side criteria make the decision easier.
+? A committee must choose between three sites and keeps turning back to compare rents. What was the report's mistake?
+- It used a summary table
+- It put the rents of all three together
+* It went site by site
+- It gave its advice on the first page
+> Criterion by criterion puts like beside like.
 ? What does IMRaD stand for in research writing?
 - Ideas, Material, Reading and Drafting
 - Introduction, Main points, Review and Decision
@@ -436,40 +521,42 @@ For the long piece you are planning, rewrite every level-1 and level-2 heading a
 - Always chronologically
 - By the longest section
 > The overall pattern answers what the reader most needs to know.
-? A project's literature review takes half the word count and the discussion a tenth. What is the problem?
-- Too few sources
-- The discussion is too long
-- Nothing; this is ideal
-* Proportion: space is not matched to importance to the reader
-> Readers and examiners need most on what findings mean.
+? History has 2,400 words, and recommendations have 500. What should the writer ask first?
+- Can the history be made more interesting?
+* What did the reader come for?
+- Is there a smaller font that would fit it all?
+- Which part took me longest to write?
+> Space should match importance to the reader.
 ? What is the quickest way to restore proportion when detailed data swamps the body?
+* Move the detailed data to an appendix
 - Delete the conclusion
 - Use a smaller font
-- Add more background
-* Move the detailed data to an appendix
+- Add more background, so that the data seems a smaller part of the whole
 > Appendices hold what only some readers need.
-? Which is an informative heading?
-- Findings
-* Most delays occur at the registration desk
-- Others
-- Section three
+? Which heading would tell a hurried director the most?
+- Pumps
+- Some further findings about the pumps
+- Section 4: Technical matters arising
+* Two pumps failed for lack of oil
 > It states what the section shows.
 ? When are section previews and summaries most useful?
-- After every single paragraph
-- Only in text messages
 * For chapters and major sections
+- After every single paragraph, so that no reader can ever be lost
+- Only in text messages
 - Never in reports
 > Used everywhere, they become repetitive.
-? What does a section called "Others" usually signal?
-* Material that has not been sorted into the sections where it belongs
-- A well-organised document
-- The most important findings
-- A required heading in all reports
-> Break it up and move its contents.
+? A booklet ends with a section called "Others". What has probably happened?
+- The most important advice was kept for last
+- The writer followed a rule for booklets
+- Readers asked for a section of that name
+* Some material was never sorted
+> Its contents belong in the sections where readers will look.
 
 # Outlining real long pieces | Reports, essays, chapters and long-form articles, and keeping the outline alive.
 ## Outlining a report or booklet | Nehemiah 2:12-13
 Before Nehemiah rebuilt the walls of Jerusalem, he went out by night "and viewed the walls of Jerusalem" (Nehemiah 2:13), surveying the whole before telling anyone his plan. A writer outlining a report or booklet surveys the whole in the same way: purpose, readers, material and required form, before writing a single section. This lesson takes a workplace report from brief to full outline.
+
+![A grid with the report's seven sections down the side and four readers across the top. A member reads the summary and the recommendations. The executive reads summary, losses, options and recommendations. The auditor reads method, losses and appendices. The new treasurer reads everything.](/courses/outlining-and-structuring-longer-pieces/the-four-routes.svg "Four readers, one report. Each takes a different route. (Illustrative example.)")
 
 ### Step 1: The brief and the readers
 Write down who commissioned the report, who will read it, what decision or action it should support, the deadline and the length. A report for a board that meets once a quarter is different from a report for project staff who will use it daily. If different readers need different things, note each group and what it needs; the summary may serve one, the detailed sections another.
@@ -511,6 +598,27 @@ Booklets and manuals are organised by what the reader must do, in the order they
 ### What the worked example shows
 Notice three choices. The controlling idea names both the cause and the remedy, so the report has a clear direction. The longest section is the explanation of the losses, because that is what members most need to understand before they will accept the recommendations. The treasurer's history was not thrown away; it was reduced to what readers needed and placed where it served.
 
+### The plan of a whole book: *Notes on Nursing*
+In 1859 Florence Nightingale published a short book for ordinary women who had to look after the sick at home. Here is its table of contents, complete:
+
+> Ventilation and warming · Health of houses · Petty management · Noise · Variety · Taking food · What food? · Bed and bedding · Light · Cleanliness of rooms and walls · Personal cleanliness · Chattering hopes and advices · Observation of the sick · Conclusion · Appendix
+
+And here is the third paragraph of her preface, which gives the controlling idea:
+
+> I do not pretend to teach her how, I ask her to teach herself, and for this purpose I venture to give her some hints.
+
+*Source: Florence Nightingale, Notes on Nursing: What It Is, and What It Is Not (1859). Public domain.*
+
+**What an outliner can learn from it:**
+
+1. **There is one pattern.** Begin with the air, then the house, then the running of it. Come in to what the patient hears and sees, what she eats, where she lies. End with what the nurse says, and what she notices. We travel from the outside of the house to the inside of the nurse's mind.
+2. **The first chapter is the most urgent.** Nightingale believed that fresh air mattered before everything else, and she would not let a reader reach the bedding first.
+3. **The longest chapter is the most important skill.** "Observation of the sick" is more than twice the average length, and it comes last, where everything before it can be used.
+4. **The levels are honest.** "Taking food" (how and when) and "What food?" are two chapters because they are two jobs. "Light" is short, because there is less to say, and she did not pad it.
+5. **One heading makes you look twice.** "Chattering hopes and advices" is about visitors who tell a sick man that he will soon be well. A heading can inform and also have a voice.
+
+**And one thing to question:** the headings are labels. A busy reader today might be better served by "Open the window before you make the bed". Would the book be better? Decide, and be ready to say why.
+
 ### Common mistakes
 - Outlining before knowing who will read the report and what it is for.
 - Starting with background because "that is how reports begin".
@@ -518,7 +626,19 @@ Notice three choices. The controlling idea names both the cause and the remedy, 
 - Organising a manual by topic when readers need it in the order of tasks.
 
 ### Try it
-Choose a real report or booklet you need to write. Work through the five steps and produce a full outline with headings, point sentences and a word budget. Then ask someone from the intended audience to read only the outline and tell you what they expect each section to say.
+**1. Spot it.** In Nightingale's contents, which two chapters could a careless editor merge, and what would be lost?
+
+**2. Fix it.** A treasurer insists on four pages of history at the front of a report on losses. What will you do with them?
+
+**3. Write it.** Write a contents page of six to eight headings for a small book of hints on work that you know well. Put them in an order that you can defend.
+
+:::answers Try first, then open the answers
+1. "Taking food" and "What food?" The loss would be the first of them. *What* to cook is easy to remember; *when and how* a weak patient can eat is the part that people forget, so she gave it a chapter of its own, and put it first.
+2. One good answer: keep one paragraph in the section on purpose, put the rest in an appendix, and tell him where it is. He needs to know that it was respected. The members need to know where the money went.
+3. Say the reason for your order aloud, in one sentence that begins "First, because…". If you cannot, try asking what the learner would do wrong on the first morning. That is usually chapter 1.
+:::
+
+**For your project:** Mark the route of each of your readers through your outline, as in the picture. If somebody's route is broken in five places, move a section.
 
 ### Key takeaways
 - Survey the whole first: brief, readers, purpose, deadline and length.
@@ -561,6 +681,8 @@ In narrative non-fiction, the order of telling need not be the order of events, 
 ### Worked example
 A master's student's literature review chapter was organised study by study, in the order she read them (Illustrative example). Her supervisor said it read like a list. She re-outlined it by themes tied to her research question: what is known about the problem; how earlier studies measured it; where results conflict; the gap her study fills. Each theme became a section with a point sentence, and studies were discussed where they served each theme.
 
+![A tree. Thesis: the market should open a night shelter for porters. Three claims below. Claim 1, porters sleep in the open: evidence, a count of 64 on one night. Claim 2, this harms the market too: evidence, the thefts book. Claim 3, members will pay for it: marked in red, no evidence yet.](/courses/outlining-and-structuring-longer-pieces/the-claims-alone.svg "The thesis, the claims and what holds them up. One claim is standing on nothing. (Illustrative example.)")
+
 ### Testing an argument outline
 Read your claims alone, in order, with the thesis above them. Ask: if a reader accepted every claim, would they have to accept the thesis? If not, a claim is missing or a claim is irrelevant. Then look under each claim: is there real evidence, or only assertion? Finally, ask whether the order of claims builds understanding, so that each prepares for the next. These three tests catch most structural weaknesses in argument before drafting begins.
 
@@ -571,7 +693,19 @@ Read your claims alone, in order, with the thesis above them. Ask: if a reader a
 - Long-form articles that are all scene or all exposition.
 
 ### Try it
-Write an argument outline (thesis, main claims as sentences, evidence, objection, conclusion) for a long essay or chapter you need to write. Or, for a long-form article, write a scene-and-exposition plan of six to ten parts with an opening and closing scene.
+**1. Spot it.** Thesis: "The library should open on Saturdays." Which claim does not help? (a) "Pupils are free on Saturdays." (b) "The library was opened by a famous governor." (c) "The librarian is willing to change her day off."
+
+**2. Fix it.** A chapter is ordered "Ade (2015), Bala (2017), Chidi (2020)". Give it three headings by theme. The subject is why girls leave school early.
+
+**3. Write it.** Plan a feature of six parts on somebody at work near you. Mark each part S (scene) or E (explanation).
+
+:::answers Try first, then open the answers
+1. (b). It may be true and interesting, and a reader could accept it completely without moving one step towards Saturdays.
+2. One good answer: "What families say about cost", "What happens on the road to school", "What the studies did not ask". Ade, Bala and Chidi may now appear in all three, wherever each of them is useful.
+3. If you have written S E S E S E, look at the last one. A feature that ends with an explanation often feels unfinished. Try to keep one small scene for the end.
+:::
+
+**For your project:** Write out your claims with nothing beneath them. Give them to someone who does not agree with you, and ask which one they would attack first.
 
 ### Key takeaways
 - Argument-based pieces are outlined as claims supporting a thesis.
@@ -605,8 +739,38 @@ When several people write one document (a ministry report, a proposal, a jointly
 ### Worked example
 A team of four was writing a 12,000-word proposal for a rural literacy project (Illustrative example). Each member drafted one section from a shared topic outline. Two sections repeated the needs analysis; the budget section assumed a different number of communities from the activities section. The lead writer rebuilt the shared outline with point sentences ("Section 4 states that the project will serve 12 communities in two LGAs"), budgets and owners, and the team agreed it before redrafting. The second draft needed editing, not rewriting.
 
+![Three columns, versions 1, 2 and 3 of an outline, with lines joining the same section across them. History shrinks and moves to an appendix. Losses rises to the top. Options appears for the first time in version 3. A dated note under each version gives the reason.](/courses/outlining-and-structuring-longer-pieces/outline-versions.svg "Three versions of one outline. What moved, and why. (Illustrative example.)")
+
 ### Keeping versions
 Keep dated versions of the outline as it changes ("Outline v3, 14 May"). If a new structure fails, you can return to the old one. Versions also help supervisors and team members see what changed and why. A short note at the top of each version ("Moved costs before options; merged 4 and 5") saves long explanations later.
+
+### From outline to page: one finished section
+Here is section 3.2 of the cooperative's report from Outlining a Report or Booklet, first as the outline had it, and then as it was written. (Illustrative example: the cooperative and its figures are invented.)
+
+**The outline:** *3.2 Loans without guarantors. Point: most of the loss came from loans that nobody had guaranteed. About 180 words. Evidence: loans book, 2025. Hand over to 3.3, late repayments.*
+
+**The section:**
+
+> **3.2 Most of the loss came from loans that nobody had guaranteed**
+>
+> **[1]** Of the ₦2.6 million that the fund lost in 2025, ₦2.1 million had been lent without a guarantor. **[2]** Until December 2024, every borrower had to bring two members who would repay if she could not. In January 2025 the executive set the rule aside, to help traders whose shops had been burnt.
+>
+> **[3]** The loans book shows what followed. Fifty-two loans were given that year. Of the twenty with guarantors, one was not repaid. Of the thirty-two without, fourteen were not.
+>
+> **[4]** This does not mean that the fourteen were dishonest. Nine of them told us that they had meant to pay, but that school fees and rent had come first. With a guarantor waiting, the loan might have come first. **[5]** Nor was every late payment lost. The next section looks at those that came in slowly, and at what the delay cost.
+
+**How the outline is still doing its work:**
+
+| Mark | What it does | Where it came from |
+|---|---|---|
+| Heading | tells the news | the point sentence, a little shorter |
+| 1 | gives the point and the figure | the first line of the outline |
+| 2 | gives just enough history | the treasurer's four pages, now two sentences |
+| 3 | gives the evidence | "loans book, 2025" |
+| 4 | is fair to the people concerned | *not* in the outline: the writer found it in the interviews |
+| 5 | hands the reader on | "hand over to 3.3" |
+
+Mark 4 is the one to think about. The outline did not ask for it. While she was drafting, the writer saw that members would read the figures as an accusation, and she added three sentences. Then she went back and put them in the outline too, so that the recommendations could speak of the same nine people. That is what it means to keep an outline alive.
 
 ### Common mistakes
 - Treating the outline as fixed when the draft has found something better.
@@ -615,7 +779,19 @@ Keep dated versions of the outline as it changes ("Outline v3, 14 May"). If a ne
 - Team writing without an agreed outline and one responsible editor.
 
 ### Try it
-Begin drafting one section of your long piece from your outline, using the point sentence as its first sentence. Keep a note of every place where the draft disagrees with the outline. When you finish the section, update the outline and the controlling idea if needed.
+**1. Spot it.** You are drafting section 2 and think of something excellent for section 5. What do you do?
+
+**2. Fix it.** Your draft of section 3 is 900 words, and its budget was 400. Name two possible causes, and a cure for each.
+
+**3. Write it.** Write a version note of fewer than twelve words for a change that you have made to a plan this month.
+
+:::answers Try first, then open the answers
+1. Write it in section 5 of the outline, in six words, and go back to section 2. If you follow it now you will have two half-written sections. If you trust your memory, you will have one, and a regret.
+2. One good answer: either the section holds two ideas, and should be split; or it holds material that no reader asked for, and that material should go to an appendix. A third is possible: it truly matters more than you thought. Then something else must shrink.
+3. One good answer: "v3, 14 May: options before costs; history to appendix." Next month you will be grateful to the person who wrote that.
+:::
+
+**For your project:** Draft your sample section with its outline entry pasted above it. When you have finished, change whichever of the two was wrong.
 
 ### Remember it
 ![Memory chart in rows and columns: Six ways to order a long piece. Columns: Good for, Test. Time, Histories, reports, What came next?; Place, Surveys, travel, Where next?; Theme, Books, reviews, Is each one distinct?; Problem, solution, Proposals, Does it answer?; Cause, effect, Analysis, What produced it?; Importance, Briefings, Could I stop here?.](/courses/outlining-and-structuring-longer-pieces/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -627,54 +803,54 @@ Begin drafting one section of your long piece from your outline, using the point
 - In team writing, the agreed outline and one editor hold the piece together.
 
 ### Quiz
-? What is the first step in outlining a report?
-* Write down the brief, the readers, the purpose, the deadline and the length
-- Write the conclusion
-- Choose a font
-- Collect all possible background
-> Survey the whole before planning the parts.
-? Why test an outline before drafting?
-- Testing is only for examinations
-- Outlines cannot be changed later
-* It is cheaper to fix a plan than a draft
-- It makes the outline longer
-> Problems found early save hours of rewriting.
-? How should a manual for new staff usually be organised?
-- Alphabetically by topic
-* By what the reader must do, in the order they will do it
-- By the date each rule was made
-- By the writer's preference
-> Readers use manuals to do tasks.
-? In an argument outline, what are the main sections?
-- Topics in alphabetical order
-- Sources in the order they were read
-- Quotations from experts
-* Claims, each stated as a sentence, that together support the thesis
-> Main sections are claims, not topics.
-? How should a literature review usually be organised?
-- Source by source in the order read
-- By the authors' surnames
-- By the year of publication only
-* By themes tied to the research question
-> Themes show what is known and where the gap lies.
+? You are asked for a report. Which question comes first?
+- Which typeface do they like?
+- How many appendices can I find?
+* What will it help someone decide?
+- What did the last report say about the history of the place?
+> Begin with the brief: readers, purpose, length and date.
+? Why ask a member to read your outline before you draft?
+* A plan is cheap to mend
+- A member will correct your spelling
+- After that, the outline may never change
+- The outline can then be sent in place of the report
+> Faults in structure cost far more to fix in a draft.
+? A new cashier opens her manual on Monday at eight. What should chapter 1 be?
+- The history of the company since 1974
+* Opening the till
+- Every form, in alphabetical order
+- The duties of the board of directors
+> Order a manual by what the reader must do first.
+? Thesis: "The road needs a bridge." Which main heading belongs in an argument outline?
+- Bridges
+- Some interesting facts about rivers in the region
+* Children miss school when the river rises
+- Chapter two
+> Main sections are claims that support the thesis.
+? A supervisor says, "Your literature review reads like a list." What is the likeliest cure?
+- Arrange it by the authors' surnames
+- Add ten more studies to the end
+- Give each study a page of its own
+* Arrange it by theme
+> Themes let the studies speak to one another.
 ? A long feature alternates two kinds of material. What are they?
 - Headlines and captions
 * Scene and exposition
 - Facts and fiction
 - Questions and quizzes
 > Scenes engage; exposition explains.
-? Your draft reveals that the controlling idea has changed. What should you do?
-- Ignore it and keep drafting
-- Delete the draft
-* Update the controlling idea and the outline, then check every section against it
-- Change only the title
-> Otherwise early and late sections serve different ideas.
-? Why use proper heading styles rather than bold text?
-* So word-processor tools can show, move and list the structure
-- Bold text is not allowed
-- Heading styles are always larger
-- Readers cannot see bold text
-> Navigation views and automatic contents depend on styles.
+? Halfway through, you find that late fees, not theft, caused the loss. What comes first?
+- Finish the draft, and mention it in the conclusion
+- Leave out the evidence about the fees
+- Change the title, and leave everything else as it is
+* Mend the controlling idea and the outline
+> Early and late sections must serve the same idea.
+? You must move section 5 before section 3 in a sixty-page report. What makes this easy?
+* Real heading styles
+- Bold type for all of the headings
+- A blank line above each of the sections
+- Printing it out and using scissors and glue
+> The outline view can move a heading and all beneath it.
 
 @assignment Capstone project: a complete plan for a long piece
 Plan a real long piece of writing of at least 4,000 words (a report, project chapter, long essay, booklet, manual, proposal or long-form article) from controlling idea to a tested outline, ready to draft. Submit everything as one document.
@@ -704,90 +880,90 @@ All work must be your own; do not use AI tools to plan or draft the piece.
 (Illustrative example.)
 
 @final
-? What problem appears when a report spends half its length on background and a page on recommendations?
-* Imbalance: space is not in proportion to what readers need
-- Repetition
+? "By page 20 I still did not know what she wanted." Which fault is this?
 - Too many headings
-- A strong controlling idea
-> Readers usually need most on findings and actions.
-? What should you write before you outline a long piece?
-- The table of contents
-- The appendices
-* A one-sentence controlling idea and a one-paragraph summary
+- A bad choice of appendix
+- Too short a summary at the end
+* A buried main point
+> The most important finding came too late.
+? You have your notes and a deadline. What should you write before the outline?
 - The acknowledgements
-> If you cannot write the summary, you are not ready to outline.
-? Why keep gathering and sorting separate?
-- Sorting is not necessary
-* Doing both at once usually means stopping research too soon or sorting too early
-- Gathering is only for journalists
-- They must be done by different people
-> Each activity needs its own attention.
-? Which pair of headings breaks the rule of coordination?
-- "Causes" and "Effects" at the same level
-- "Boreholes" and "Wells" under "Water supply"
-- "Findings" and "Recommendations" at level 1
-* "Water supply" and "Boreholes" at the same level
-> A part sits at the same level as the whole.
+* One sentence that the whole piece will serve
+- The introduction, polished until it is perfect
+- The first two chapters, to see where they lead
+> Every section must earn its place under the controlling idea.
+? A student sorts each note as she finds it, and stops reading after six. What went wrong?
+- She used too many sources
+* She sorted too soon
+- She wrote down where each came from
+- She kept her own ideas apart from other people's
+> Gather first, and sort second.
+? Which pair breaks the rule of coordination?
+* "Transport" beside "Buses"
+- "Causes" beside "Effects"
+- "Buses" and "Trains" beneath "Transport"
+- "Findings" beside "Recommendations"
+> Buses are part of transport, not equal to it.
 ? What rule does an outline with section 2.1 but no 2.2 break?
-- Parallel headings
+- The rule that headings of the same level share a form
+* No single subheading
 - Proportion
 - Front-loading
-* No single subheading
 > A single subsection signals a problem.
-? Which is the best overall pattern for a report recommending whether to relocate an office?
-- Purely chronological
-* Problem–solution, with criterion-by-criterion comparison of the options
-- Alphabetical
-- Option by option with no comparison
-> The pattern should answer the decision-maker's question.
+? The board asks, "Should we move the office?" Which plan fits?
+* Why move, the options compared, our advice
+- The history of the office since it opened
+- Office A in full, then office B in full, with no comparison
+- All the facts, in the order in which we found them
+> The reader's question calls for problem and solution.
 ? Which statement about word budgets is true?
 - Budgets must never change
 - Budgets are only for journalists
+- The introduction should always be the longest section, because it comes first
 * A section far over budget should prompt you to ask why
-- The introduction should always be the longest section
 > Over-budget sections often hold misplaced material.
-? What belongs in an appendix?
-* Material some readers need but most do not, such as raw data and questionnaires
-- The main recommendations
-- The controlling idea
-- The executive summary
-> Appendices restore proportion in the body.
+? Where does the full questionnaire belong?
+* In an appendix
+- In the summary
+- In the middle of the findings, where all can see it
+- In the first paragraph of the introduction
+> Some readers need it, but most do not.
 ? What is an informative heading?
-* A heading that states what the section shows
 - A heading in capital letters
 - A heading with a number only
-- A heading that names a topic in one word
+* A heading that states what the section shows
+- A heading that names the topic of the section in one or two general words
 > Readers can follow the argument from the headings.
-? What does a section summary do?
-- Repeats the table of contents
-- Adds a new argument
-* States what the section showed and hands over to the next
-- Lists all the sources
-> Previews and summaries frame major sections.
-? How should a booklet for new choir members begin?
-- With the full history of the choir
-* With what members need first, such as a one-page "at a glance" summary
-- With a section called "Others"
-- With the appendix
-> Front-load what readers need first.
-? In narrative non-fiction, what must remain true if you tell events out of order?
-- Every event must be told twice
-- The ending must come first
-- Dates must be removed
-* Readers can follow the time, and the facts are unchanged
-> Order of telling may vary; truth may not.
-? What holds a team-written document together?
-- Each writer's personal style
-- Writing all sections at the same time
-- A longer deadline
-* An agreed outline with point sentences, budgets, owners and one responsible editor
-> The outline is the team's agreement.
-? When the draft finds a better structure than the outline, what should you do first?
-- Ignore it
-* Update the outline, then continue drafting
-- Start again from nothing
-- Change the font
-> Updating keeps the whole piece consistent.
+? "Offa is cheaper, but less safe; section 5 considers that risk." What is this sentence doing?
+- Repeating the table of contents
+- Bringing in a claim that has no evidence
+* Closing one section and opening another
+- Apologising to the reader for the length
+> A summary states what was shown, and hands over.
+? How should a booklet for new choir members open?
+* With what to do in the first month
+- With the life of the first choirmaster
+- With a section called "General"
+- With the appendix, so that it is not forgotten
+> Begin with what the reader needs on day one.
+? A feature begins with a flood, and then goes back twenty years. What does the writer owe us?
+- The whole story again in the right order
+- An apology for beginning in the middle
+* A clear sign that the time has changed
+- A list of dates before the first scene
+> The reader must follow the time, and the facts must not change.
+? Four people drafted four sections, and two repeat each other. What was missing?
+- A longer deadline for all of the writers
+- A more colourful cover
+- More freedom for each writer to choose a subject
+* An agreed outline with a point for each section
+> The outline is a team's agreement.
+? In Notes on Nursing, the longest chapter is on observing the patient. What does that suggest?
+- She had forgotten to divide it
+* She thought it the skill that mattered most
+- It was the first chapter that she wrote
+- The publisher had asked for a longer book
+> Space shows what a writer thinks important.
 
 @reading
 - Barbara Minto, The Pyramid Principle
@@ -795,3 +971,4 @@ All work must be your own; do not use AI tools to plan or draft the piece.
 - Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams and others, The Craft of Research
 - Patrick Dunleavy, Authoring a PhD
 - William Zinsser, On Writing Well
+- Florence Nightingale, Notes on Nursing (1859)
