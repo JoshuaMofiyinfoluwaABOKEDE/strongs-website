@@ -51,7 +51,7 @@ d.add(R(20, y + 72, 210, 46, WHITE, 0, RED, 1.6)); d.text(125, y + 92, "RECEIVED
 end(d, y + 144, "Ask for the stamp on your own copy. It is your only witness.")
 
 d = D("where-the-news-begins", "Where does the news begin?"); y = d.y + 6; k = 5
-for h, g, s in (("\u201cHow are you? How is your mum? How\u2026\u201d", 33, "33 words, and no news yet"), ("\u201cI hope you and your family are well.\u201d", 12, "then: \u201cI passed my driving test.\u201d")):
+for h, g, s in (("\u201cHow are you? How is your mum? How\u2026\u201d", 27, "27 words before any news"), ("\u201cI hope you and your family are well.\u201d", 8, "then: \u201cI passed my driving test.\u201d")):
     y = d.text(20, y + 8, h, 14.5, 0, INK, 360) - 6
     for i in range(33): d.add(R(20 + i * 10.9, y, 9.4, 30, MIST if i < g else GOLD, 0, NAVY, .8))
     d.text(20, y + 52, s, 14.5, 1, OCHRE); y += 84

@@ -91,8 +91,8 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 65 | Fact-Checking Your Own Writing | fact-checking-your-own-writing | upgraded, waiting for review |
 | 66 | Formal and Informal Letters | formal-and-informal-letters | upgraded, waiting for review |
 | 67 | Formatting Documents in Word and Google Docs | formatting-documents-in-word-and-google-docs | upgraded, waiting for review |
-| 68 | Foundations Capstone: The Complete Writer | foundations-capstone-the-complete-writer | to do |
-| 69 | Giving and Receiving Feedback on Writing | giving-and-receiving-feedback-on-writing | to do |
+| 68 | Foundations Capstone: The Complete Writer | foundations-capstone-the-complete-writer | upgraded, waiting for review |
+| 69 | Giving and Receiving Feedback on Writing | giving-and-receiving-feedback-on-writing | upgraded, waiting for review |
 | 70 | Idioms, Phrasal Verbs and Collocations | idioms-phrasal-verbs-and-collocations | to do |
 | 71 | Inclusive and Respectful Language | inclusive-and-respectful-language | to do |
 | 72 | Introduction to Writing: Becoming a Writer | introduction-to-writing-becoming-a-writer | to do |

@@ -653,7 +653,7 @@ Specific: "Aunty Bisi danced so much at the wedding that she lost her headtie, a
 
 Specific details let the reader share the moment.
 
-![Two bars of words. First letter: 33 words of greetings before any news. Second letter: 12 words of greeting, then the news, in gold.](/courses/formal-and-informal-letters/where-the-news-begins.svg "Count the words before the first news. (Illustrative example.)")
+![Two bars of words. First letter: 27 words of greetings before any news. Second letter: 8 words of greeting, then the news, in gold.](/courses/formal-and-informal-letters/where-the-news-begins.svg "Count the words before the first news. (Illustrative example.)")
 
 ### Advice in a personal letter
 Examination questions often ask you to write to a younger relative or friend giving advice. Give advice warmly, with reasons and examples, not as a list of commands:

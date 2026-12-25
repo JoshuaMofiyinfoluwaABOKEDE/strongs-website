@@ -1,11 +1,12 @@
 @slug foundations-capstone-the-complete-writer
+@standard 2
 @title Foundations Capstone: The Complete Writer
 @category foundations
 @level Advanced
 @effort 4–6 hours a week
 @hours 30–40 hours
 @summary Bring together everything the Foundations department teaches: audit your own writing, plan and research a major piece, write a range portfolio across expository, persuasive, narrative and professional forms, revise to publication standard, and present it all with a reflective commentary.
-@about This is the closing course of the Foundations of Writing department. It does not teach new rules. Instead, it asks you to show that you can use the rules together, on real work, at length. You will begin by auditing your own writing against the foundations: grammar, punctuation, sentences, paragraphs, structure, tone, research, ethics and process. You will then choose a substantial capstone project of 2,500–4,000 words that matters to a real audience, such as a feature article, a research-based report, a long essay, a chapter of a book or a substantial ministry resource. Alongside it, you will write three shorter range pieces in different modes. The course guides you through research, structure, sustained drafting, structural revision, line editing, feedback and presentation. It ends with a reflective commentary on how you have grown and a plan for your next stage. The finished portfolio is the evidence that you have become a complete writer at foundation level, ready for the specialist departments of the School of Writing.
+@about This is the closing course of the Foundations of Writing department. It does not teach new rules. Instead, it asks you to show that you can use the rules together, on real work, at length. You will begin by auditing your own writing against the foundations: grammar, punctuation, sentences, paragraphs, structure, tone, research, ethics and process. You will then choose a substantial capstone project of 2,500–4,000 words that matters to a real audience, such as a feature article, a research-based report, a long essay, a chapter of a book or a substantial ministry resource. Alongside it, you will write three shorter range pieces in different modes. The course guides you through research, structure, sustained drafting, structural revision, line editing, feedback and presentation. It ends with a reflective commentary on how you have grown and a plan for your next stage. The finished portfolio is the evidence that you have become a complete writer at foundation level, ready for the specialist departments of the School of Writing. Every lesson has a chart, a plan or a marked-up text, and three exercises with answers you open after trying. You will study Frederick Douglass telling how he learnt to read, a page in which every foundation skill is at work, and a finished short feature marked against the six marks of a complete writer.
 @audience Learners who have completed several Foundations of Writing courses and want to prove their skill on substantial work; writers preparing a portfolio for further study, employment or publication; teachers and editors who want a structured way to produce and assess a major piece.
 @prerequisites None: open to everyone. Builds on: The Advanced Essay; Revising for Structure and Argument; Writing Habits, Productivity and Beating Writer's Block. Leads to: Foundations of Rhetoric: Ethos, Pathos, Logos. Related: Building a Writer's Portfolio; Giving and Receiving Feedback on Writing; A Christian View of Words and Writing.
 @objectives
@@ -49,6 +50,8 @@ The aim of this course is to bring you firmly into the third stage and give you 
 ### Why a major piece matters
 Short exercises test skills in isolation. Only a long piece shows whether a writer can keep control over many pages: whether the argument holds, the voice stays steady, the terms stay consistent, and errors do not creep back as tiredness grows. Employers, editors and examiners know this, which is why they ask for substantial samples. A finished piece of 2,500–4,000 words is evidence that cannot easily be faked.
 
+![Two sets of six bars out of five. Aisha: clarity 5, structure 3, reader 2, sources 5, process 4, integrity 5. Daniel: clarity 3, structure 2, reader 5, sources 3, process 2, integrity 5. The lowest bars are gold.](/courses/foundations-capstone-the-complete-writer/two-writers-six-marks.svg "Aisha and Daniel on the day they began. Neither shape is wrong. Both have work to do. (Illustrative example.)")
+
 ### Why range matters
 A complete writer is not limited to one mode. The capstone therefore also asks for three shorter pieces in contrasting modes, chosen from expository, persuasive, narrative, descriptive and professional writing. Range shows that your skills transfer: that you can explain, argue, tell and serve practical needs, adjusting your style each time.
 
@@ -72,7 +75,19 @@ Paul urged Timothy to be "a workman that needeth not to be ashamed" (2 Timothy 2
 - Aiming at a vague standard instead of the six marks above
 
 ### Try it
-Write 200–300 words describing yourself as a writer today against the six marks of a complete writer. For each mark, give yourself a rating from 1 to 5 and one sentence of evidence.
+**1. Spot it.** Which stage is each writer in? (a) She finds her comma splices only when she looks for them. (b) His report of forty pages is as clean at the end as at the beginning.
+
+**2. Fix it.** "I am a good writer, and I like words." Make this self-description worth reading.
+
+**3. Write it.** Name one thing that you do well on a page, without modesty. Then name one that you avoid.
+
+:::answers Try first, then open the answers
+1. (a) applying; (b) integrating. She will reach the next stage when the splices stop coming, and not only when she catches them.
+2. One good answer: "My sentences are clear, but my reports have no shape: two readers last year asked me what the main point was." (Illustrative example.) It gives evidence, and it hurts a little.
+3. What we avoid is usually the next lesson. Write it at the top of your audit.
+:::
+
+**For your project:** Rate yourself on the six marks today, in ink. You will look at that page again at the end.
 
 ### Key takeaways
 - A complete writer integrates separate skills on substantial work for real readers.
@@ -126,6 +141,8 @@ Funmilayo, a graduate in Akure, audited 3,400 words of her writing. (Illustrativ
 
 Her development plan: revisit sentence boundaries, practise one-topic paragraphs, and check and cite every number.
 
+![A graph with four points. Across: how often it happens. Up: how much harm it does. Comma splices 14 times, middling harm. Long paragraphs 9, high harm, gold. Statistics with no source 4, highest harm, gold. Spelling 2, low harm.](/courses/foundations-capstone-the-complete-writer/counts-and-weights.svg "How often, and how serious. The place to start is where both are high. (Illustrative example.)")
+
 ### Getting a second opinion
 Self-audits have blind spots. "Iron sharpeneth iron" (Proverbs 27:17). Ask a trusted reader, such as a teacher, editor or experienced writer, to read 1,000 words of your sample and name your two greatest strengths and two greatest needs. Compare their view with yours. Where they differ, trust the evidence on the page.
 
@@ -140,7 +157,19 @@ Self-audits have blind spots. "Iron sharpeneth iron" (Proverbs 27:17). Ask a tru
 - Treating the audit as a judgement on your worth rather than a tool for growth
 
 ### Try it
-Carry out the full audit on at least 3,000 words of your writing. Produce a one-page summary table like Funmilayo's, with three priority areas and a short development plan.
+**1. Spot it.** A writer has 11 spelling slips and 2 invented statistics in 3,000 words. Which comes first?
+
+**2. Fix it.** "My weakness is vocabulary." She has counted nothing. What would you ask her to do?
+
+**3. Write it.** Take one page of your own. Count only one thing: sentences of more than thirty words.
+
+:::answers Try first, then open the answers
+1. The statistics. The slips are untidy. The statistics are untrue. Count first, and then weigh.
+2. To mark 3,000 words, one area at a time. Many people who ask for longer words need shorter sentences.
+3. A number surprises us more than an opinion does. Write it down, with the date. Next year you will be glad of it.
+:::
+
+**For your project:** Do the whole audit, one area at a time. Choose three priorities, by count *and* by harm.
 
 ### Key takeaways
 - An evidence-based audit shows your real strengths and weaknesses.
@@ -210,6 +239,8 @@ A proposal of 400–600 words makes your plan visible to you and to any tutor or
 **Research:** interviews with four farmers and an extension officer; agricultural reports from reliable sources; rainfall information from official sources where available.
 **Risks:** farmers may be busy in planting season; plan interviews early and by phone if needed. (Illustrative example.)
 
+![A grid. Topics: Education in Nigeria; My uncle's secret court case; The Lenten phone fast; Rice prices worldwide. Tests: readers, size, research, care, stretch. The phone fast has five ticks and is in gold. The others fail on size or on research.](/courses/foundations-capstone-the-complete-writer/can-it-be-done.svg "Four topics, tried against the five tests. Only one of them passes every test. (Illustrative example.)")
+
 ### Committing the work
 "Commit thy works unto the LORD, and thy thoughts shall be established" (Proverbs 16:3). Planning and prayer go together. Write the vision plain, as Habakkuk was told, so that you can run with it. Then begin.
 
@@ -221,7 +252,19 @@ A proposal of 400–600 words makes your plan visible to you and to any tutor or
 - Leaving the timeline vague
 
 ### Try it
-Write your full proposal of 400–600 words using the eight headings. Then test it against the five tests in the first table and revise any weak section.
+**1. Spot it.** Which test does each fail? (a) "The history of Africa", in 3,000 words. (b) "What the governor really thinks." (c) "Something about water, for anybody."
+
+**2. Fix it.** Cut this to size: "Farming in Nigeria today."
+
+**3. Write it.** Write the name of one real person who would read your major piece to the end. Why would they?
+
+:::answers Try first, then open the answers
+1. (a) size; (b) research, unless he is your brother; (c) readers.
+2. One good answer: "How six women in Gboko kept their yams through the floods of one season." (Illustrative example.) It has a place, a number, a crop and a time.
+3. If you cannot find one, change the topic, and not the reader.
+:::
+
+**For your project:** Write your proposal under the eight headings. Give it to that one person first.
 
 ### Key takeaways
 - A good project has real readers, the right size, feasible research, personal stake and a skill stretch.
@@ -230,48 +273,48 @@ Write your full proposal of 400–600 words using the eight headings. Then test 
 - A clear proposal, with timeline and risks, makes the project manageable.
 
 ### Quiz
-? What distinguishes a complete writer from one who only knows the rules?
-- Knowing more grammar terms
-* Using many skills together, without strain, on substantial work for real readers
-- Writing faster than others
-- Avoiding long pieces
-> Integration on real work is the mark of the complete writer.
+? Which of these shows a writer who is *integrating* skills?
+- She scores full marks in a quiz about commas
+- She can name all of the parts of speech
+* Her fortieth page is as clear as her first
+- She avoids long pieces
+> Integration shows when many skills hold together over a long piece.
 ? Why does the capstone require a long piece?
+- Long pieces are always better than short ones, whatever the subject may be
 * Only a long piece shows sustained control of argument, voice and accuracy
-- Long pieces are always better than short ones
 - Examiners prefer to read more
 - Short pieces cannot contain errors
 > Control over many pages is the key test.
-? What is the purpose of the range pieces?
-- To make the portfolio longer
-- To repeat the major piece in shorter form
-- To practise only one mode thoroughly
-* To show that skills transfer across different modes and audiences
-> Range shows you can explain, argue, tell and serve practical needs.
-? In the self-audit, why should you count problems in each area?
-- Counts are required by law
-- Counting replaces correction
-* Counts reveal patterns that impressions can miss
-- Counts make the audit longer
-> Feelings about weaknesses are often inaccurate.
+? Your major piece is a story. Which would show most range?
+- A second story, with a happier ending than the first
+- A longer version of the same story
+- A poem about the story
+* A letter to a bank
+> A different mode and reader show that your skills transfer.
+? You feel that spelling is your weakness. Your count finds 2 slips and 14 comma splices. What do you do first?
+* Work on the splices
+- Work on spelling, since feelings are usually right
+- Count again until the numbers agree with you
+- Buy a dictionary
+> Counts show patterns that impressions miss.
 ? Which writing sample is best for an honest audit?
-- Only your most heavily edited essay
+- Only your best essay, after a teacher has corrected every line of it
 * At least 3,000 words of recent work from different settings
 - Writing from many years ago
 - A paragraph copied from a textbook
 > A varied, recent sample shows your real habits.
-? A proposed topic is "Education in Nigeria". What is the main problem?
-* It is far too broad for 2,500–4,000 words
-- It has no audience
-- It is too narrow
-- It cannot be researched
-> Narrow by place, time, group or angle.
-? Which should a capstone proposal include?
-- Only the title
-- Only the research plan
-- A complete first draft
-* Audience and purpose, main question, research plan, range pieces, timeline and risks
-> A clear proposal makes the project manageable.
+? "Education in Nigeria", 3,000 words. What is the first thing to do?
+- Ask for permission to write a longer piece
+- Begin at once, and see how far you get
+- Choose a smaller font
+* Narrow it to one place and one question
+> It is far too broad for the space.
+? A proposal has a title, a main question and a timeline. What important thing is missing?
+* Who will read it
+- The first draft of the opening section
+- A list of typefaces
+- The final word count
+> Readers and purpose come before everything else.
 ? What does Luke 14:28 suggest for a writing project?
 - Never start large projects
 - Work without a plan and trust inspiration
@@ -332,6 +375,8 @@ Note-Taking for Writers and Writing from Sources cover these methods in more det
 ### Knowing when to stop
 Research can become a way of avoiding writing. Stop gathering when you can answer each research question with evidence, you have more good material than you can use, and new sources mostly repeat what you already know. Note any remaining gaps and decide whether they matter. If they do not, start drafting.
 
+![A tall bar divided. Gathered: 46 pages of notes. Read again and marked: 21. Used in the draft: 9. In the final piece: 6 pages, in gold.](/courses/foundations-capstone-the-complete-writer/more-than-you-will-use.svg "What Bisi gathered, and what the reader saw. (Illustrative example.)")
+
 ### Worked example: one research question, three sources
 For the question "What support exists from government, NGOs or churches?", Bisi, a student in Ogbomoso, used three different sources. (Illustrative example.) She telephoned the local agricultural extension office and noted what services they said were available. She read the published annual report of a development NGO working in the area. She interviewed the coordinator of a church farmers' cooperative. The three accounts did not fully agree: the extension office described regular visits, while farmers said visits were rare. Rather than choosing one version, Bisi reported both and explained the gap. Her final piece was fairer and more useful because she had tested one account against the others.
 
@@ -343,7 +388,19 @@ For the question "What support exists from government, NGOs or churches?", Bisi,
 - Continuing to research to avoid starting the draft
 
 ### Try it
-Write four to six research questions for your major piece. Then create your research log and enter at least five sources, including at least two different kinds.
+**1. Spot it.** Which question will open him up? (a) "Were the rains late?" (b) "What did you do on the day you knew that they would not come?"
+
+**2. Fix it.** Two farmers say that the officer never comes. The officer says that he comes every month. What do you print?
+
+**3. Write it.** Write the three questions that you are most afraid to ask.
+
+:::answers Try first, then open the answers
+1. (b). The first can be answered with a nod.
+2. Both, and the visitors' book if there is one. "The office describes monthly visits. The two farmers we met could not remember one this year." The gap *is* the story.
+3. They are probably the ones that the reader will want answered. Ask them last, gently, when you have been given a chair.
+:::
+
+**For your project:** Open the log with five entries. Write the exact words of at least one person, and check them with that person.
 
 ### Key takeaways
 - Turn the main question into specific research questions.
@@ -396,6 +453,8 @@ Add up the word counts. If the total is far above your limit, cut sections now r
 ### Signposting for the reader
 Long pieces need signposts: headings where the form allows them, clear topic sentences, short transitions between sections, and an opening that tells readers what to expect. In a feature, signposts can be subtle; in a report, they should be explicit. Test your outline by reading only the headings and main-point sentences. If the logic is clear from those alone, the structure is sound.
 
+![A column of eight blocks: opening scene 300, the change 450, why it matters 400, adapting 600, what helps 600, what does not 350, what readers can do 300, closing scene 200. The two longest are gold.](/courses/foundations-capstone-the-complete-writer/the-weight-of-each-part.svg "The outline for *When the Rains Fail*, drawn to scale: 3,200 words.")
+
 ### Beginning and ending
 Plan your opening and closing at this stage, because they shape everything between. The opening should engage and orient; the closing should complete, not simply repeat. Openings and Closings covers the options; for the capstone, choose one approach for each and note it in your outline. Many features open and close with the same person or scene, which gives a satisfying sense of return.
 
@@ -410,7 +469,19 @@ Plan your opening and closing at this stage, because they shape everything betwe
 - Leaving the opening and closing to chance
 
 ### Try it
-Write a working outline for your major piece with six to ten sections, main-point sentences, material references and word budgets. Test it by reading only the main-point sentences aloud.
+**1. Spot it.** Which pattern? (a) "We lost the bridge. Here is why, and here is what to do." (b) "She was born in 1931, and she is still selling cloth." (c) "Should fees be paid monthly?"
+
+**2. Fix it.** Your outline adds up to 5,900 words, and the limit is 4,000. When should you cut?
+
+**3. Write it.** Write only the main-point sentences of your outline. Read them to somebody. Where do they frown?
+
+:::answers Try first, then open the answers
+1. (a) problem and solution; (b) by time; (c) argument, or led by a question.
+2. Now. To cut a line from an outline costs you a second. To cut a finished section costs you a week, and you will not do it.
+3. A frown means a step is missing between two sentences. It is the cheapest correction that you will ever make.
+:::
+
+**For your project:** Finish the outline, with a word count for each section. Look at the two largest. Are they the two that matter most?
 
 ### Key takeaways
 - Choose one main organising pattern that fits your purpose.
@@ -450,6 +521,8 @@ Each piece connects to her interest in youth employment, but each uses a differe
 ### Studying models
 Before drafting each range piece, read two or three good examples of the same form. Note their length, structure, opening and closing, tone and level of detail. This is not copying. It is learning the conventions readers expect, as apprentices learn by watching masters.
 
+![A table of four pieces on youth and work in Aba. Report for the board, exact. Profile for a church magazine, warm. Column for a newspaper, firm. Letter to a bank, brief. Below, the length of each as a bar: 3,000, 900, 800, 600 words.](/courses/foundations-capstone-the-complete-writer/one-subject-four-voices.svg "Grace's plan. One subject runs through all four pieces, but each has its own reader and its own voice. (Illustrative example.)")
+
 ### Scheduling the range pieces
 Range pieces are short, but they still need the full process: plan, draft, rest, revise, edit. Schedule them so they do not crowd out the major piece. Many writers find it helps to draft one range piece while the major piece rests between drafts. That way, the major piece gets fresh eyes and the range pieces get steady progress.
 
@@ -466,7 +539,19 @@ Range pieces may draw on the same research as the major piece, as Grace's did, b
 - Leaving all three range pieces until the final week
 
 ### Try it
-Complete a range plan table for your three pieces, with mode, form, audience and length. For each, find and read two model texts and write three sentences on what you learned from them.
+**1. Spot it.** Which three make the best range? (a) three stories; (b) a story, a letter and a column; (c) two letters and an email.
+
+**2. Fix it.** "A persuasive essay on libraries." Give it a reader, a place and a purpose.
+
+**3. Write it.** Say the same fact three ways: "The library shuts at four." Tell it, argue it, report it.
+
+:::answers Try first, then open the answers
+1. (b). Three stories show that you can write a story.
+2. One good answer: "A column of 800 words in the state newspaper, asking the council to keep the Ring Road library open until seven."
+3. One good answer: "At four, Musa was still on page nine when the lights went out." "A library that shuts at four is a library for people who do not work." "The library closes at 4 p.m. We request an extension to 7 p.m." (Illustrative example.)
+:::
+
+**For your project:** Fill in your range table. Then read two good models of each form, with a pencil.
 
 ### Key takeaways
 - Range pieces must cover three different modes, distinct from the major piece.
@@ -476,54 +561,54 @@ Complete a range plan table for your three pieces, with mode, form, audience and
 - Range is about fitting words to reader, purpose and form.
 
 ### Quiz
-? Why should you write research questions for a major piece?
-- To make the proposal longer
-* To focus research on the information you actually need
-- To avoid interviewing people
-- To replace the outline
-> Research questions keep you from wandering.
+? Your question is, "How do farmers near Saki manage when the rain fails?" You find a fine article on rice in China. What now?
+* Set it aside
+- Use it, since it was hard to find
+- Change your question to fit the article
+- Copy it into the draft
+> Research questions tell you what you can leave.
 ? Which is the best way to keep track of research for a long project?
-* A single research log with source, key points, exact quotations and reliability notes
 - Notes spread across phone, notebook and memory
 - Relying on search history
-- Copying whole articles into the draft
+- Copying whole articles into the draft, and sorting them out at the end
+* A single research log with source, key points, exact quotations and reliability notes
 > One log prevents lost material and misquotation.
-? What does Proverbs 18:17 suggest for researchers?
-- The first account is always correct
-- Ignore critics
-- Avoid interviews
-* Test first accounts against other views
-> "His neighbour cometh and searcheth him."
-? When is it time to stop researching?
-- When you have found one good source
-- Only when the deadline has passed
-* When your research questions are answered and new sources mostly repeat what you know
-- Never; research should continue during final editing
-> Research can become a way of avoiding writing.
+? The first man you interview is completely convincing. What does Proverbs 18:17 tell you to do?
+- Print what he said before he can change his mind
+* Hear his neighbour
+- Trust him, for the first word is the best
+- Interview nobody else
+> The first account always sounds right until another searches it.
+? Your last four sources told you nothing new. What does that mean?
+- Look for four more, to be on the safe side
+- Change your subject at once
+- Your sources are bad
+* Start writing
+> When sources repeat what you know, stop gathering.
 ? What should a working outline for a long piece include?
 - Only the title and conclusion
+- Full paragraphs for every section, already polished and ready to print
 * Section labels, main points, material and approximate word counts
-- Full paragraphs for every section
 - A list of topics without points
 > Points, material and budgets make the outline useful.
 ? Which organising pattern best suits a report recommending action on a community problem?
-* Problem–solution
 - Chronological
+* Problem–solution
 - Descriptive
 - Question-led only
 > Problem, causes, options and recommendation fit a report.
 ? Which set of range pieces best meets the capstone requirement?
-- Three persuasive essays on different topics
+- Three persuasive essays on three quite different topics of the day
 - Two stories and one poem
-- Three reports for different companies
 * A narrative profile, a persuasive column and a professional letter
+- Three reports for different companies
 > Range pieces must cover different modes.
-? Why study model texts before drafting a range piece?
-- To copy their sentences
-- To avoid writing original work
-* To learn the conventions readers expect for that form
-- Because it is required by copyright law
-> Apprentices learn by studying good examples.
+? Why read two good profiles before you write one?
+* To see what readers expect of the form
+- To borrow their best sentences for your own piece
+- To put off the writing for another week
+- To find the same people
+> We learn the conventions, and write our own words.
 
 # Drafting at length | Sustaining a long draft, keeping voice and register, and drafting the range pieces.
 ## Sustaining a long draft | Galatians 6:9; Nehemiah 6:3; Ecclesiastes 9:10
@@ -563,6 +648,8 @@ Most long drafts sag in the middle. Signs include repetition, wandering from the
 ### Worked example: rescuing a stalled draft
 Kunle, a teacher in Ilorin, stalled at 1,400 words of a 3,000-word essay on reading culture in secondary schools. (Illustrative example.) He had rewritten his introduction five times. His mentor told him to stop editing, set a rule of no deletions until the draft was complete, and write 500 words three evenings a week. He also moved straight to his strongest section, about a school library club, which restored his confidence. Three weeks later he had a complete rough draft of 3,300 words, ready for structural revision.
 
+![A line graph of words. Weeks one to five: about 1,400, almost flat, marked polishing. Weeks six, seven and eight: 2,000, 2,700, 3,300, marked no deleting, in gold.](/courses/foundations-capstone-the-complete-writer/kunles-three-weeks.svg "Kunle's draft. For five weeks he polished one page. Then he stopped polishing. (Illustrative example.)")
+
 ### "I am doing a great work"
 When Nehemiah's enemies tried to distract him, he answered, "I am doing a great work, so that I cannot come down" (Nehemiah 6:3). Distractions will come: messages, demands, other projects, doubts. Protect your drafting sessions. Turn off notifications, tell others when you are writing, and keep your commitment. "Whatsoever thy hand findeth to do, do it with thy might" (Ecclesiastes 9:10).
 
@@ -577,7 +664,19 @@ Drafting often reveals gaps: a fact you thought you had, a quotation you cannot 
 - Allowing constant interruptions during writing sessions
 
 ### Try it
-Draft your major piece section by section, keeping a session log. Do not delete or polish until the whole draft is complete. Record your total words and number of sessions.
+**1. Spot it.** What should Kunle do with a clumsy sentence in the third week of drafting? (a) mend it; (b) mark it [FIX] and go on; (c) delete the page.
+
+**2. Fix it.** "I shall write the whole thing on Saturday." What would you say to him?
+
+**3. Write it.** Write the note that you will leave yourself at the end of today: "Next: …"
+
+:::answers Try first, then open the answers
+1. (b). It may stand in a paragraph that will not be there next month.
+2. Four thousand words is eight sittings of five hundred. One Saturday will give him a headache and an introduction.
+3. One good answer: "Next: why Mr Lamidi changed his seed. Begin with what his wife said." (Illustrative example.) You will sit down tomorrow already knowing the first line.
+:::
+
+**For your project:** Draft to the end. Keep a log of days and words. You may not delete until there is a last line.
 
 ### Key takeaways
 - Separate drafting from editing; mark problems and keep going.
@@ -631,6 +730,8 @@ Each range piece needs its own voice and register, suited to its form. A profess
 ### Clear sound
 "For if the trumpet give an uncertain sound, who shall prepare himself to the battle?" (1 Corinthians 14:8). Inconsistent voice and terminology create uncertain sound. Readers wonder whether "smallholders" and "rural producers" are different groups, or why the writer suddenly sounds like a textbook. Consistency is a courtesy to the reader and a mark of control.
 
+![Three short passages. Page 1: Mr Lamidi looks at the sky before he looks at his phone. Page 7, marked in red: Stakeholder engagement within the agrarian value chain remains suboptimal. Page 14: He planted on a Tuesday, after the second rain.](/courses/foundations-capstone-the-complete-writer/where-the-voice-went.svg "Three pages from one draft. In the middle somebody else has sat down in the chair. (Illustrative example.)")
+
 ### Reading aloud to hear drift
 Drift is often easier to hear than to see. Read three pages aloud: the opening, a page from the middle and the closing. Listen for changes in the sound of the prose. Does the middle suddenly sound like a government report? Does the ending sound like a sermon when the opening sounded like a conversation? Mark the places where the voice changes, then compare them with your style sheet. Reading aloud also catches long sentences that leave you out of breath and repeated words that the eye skips over.
 
@@ -642,7 +743,19 @@ Drift is often easier to hear than to see. Read three pages aloud: the opening, 
 - Writing all range pieces in the same voice as the major piece
 
 ### Try it
-Create a style sheet for your major piece. Then read your draft and highlight every place where voice, register, person, tense or terminology drifts. Revise five of the worst examples.
+**1. Spot it.** What has drifted? (a) "You plant early. One must weed by June." (b) "She walked in. She sits down." (c) "Folks need to leverage synergies."
+
+**2. Fix it.** Bring this back to a church magazine: "Beneficiaries were sensitised regarding hygiene modalities."
+
+**3. Write it.** Describe the voice of your piece in three words. Then find one sentence that is not in that voice.
+
+:::answers Try first, then open the answers
+1. (a) person, (b) tense, (c) register: *folks* is at the gate, and *synergies* is in the boardroom.
+2. One good answer: "The women were shown how to keep the water clean." You can see them now.
+3. The sentence that does not fit was probably written on a tired evening, or borrowed from a report. Say it aloud to your one reader, and write down what you *said*.
+:::
+
+**For your project:** Make your style sheet. Read pages one, seven and the last aloud, in one sitting.
 
 ### Key takeaways
 - Long pieces drift in voice, register, person, tense, terminology and assumed knowledge.
@@ -686,6 +799,8 @@ Topic: a community water borehole repaired after months of failure in a village 
 
 Each opening serves its mode. The facts are the same; the form, voice and purpose differ.
 
+![Three opening lines marked up. Narrative: For seven months, a time and a woman. Persuasive: Seven months is not an inconvenience, a judgement. Professional: Dear Chairman, I write to report, a purpose.](/courses/foundations-capstone-the-complete-writer/one-borehole-three-openings.svg "The same borehole, on the same morning. What does each first word promise?")
+
 ### Doing it heartily
 "Whatsoever ye do, do it heartily, as to the Lord" (Colossians 3:23). Short pieces are tempting to rush. Treat each as a finished piece that someone will actually read, because in practice short pieces often reach more readers than long ones.
 
@@ -712,6 +827,30 @@ Then reply to two classmates with these three questions:
 
 Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
 
+### Every skill on one page: Frederick Douglass learns to read
+Frederick Douglass was born a slave in Maryland in about 1818. When he was a boy in Baltimore, his master forbade anybody to teach him. This is what he did. It comes from the first book that he wrote, seven years after his escape.
+
+> The plan which I adopted, and the one by which I was most successful, was that of making friends of all the little white boys whom I met in the street. As many of these as I could, I converted into teachers. With their kindly aid, obtained at different times and in different places, I finally succeeded in learning to read. When I was sent of errands, I always took my book with me, and by going one part of my errand quickly, I found time to get a lesson before my return. I used also to carry bread with me, enough of which was always in the house, and to which I was always welcome; for I was much better off in this regard than many of the poor white children in our neighborhood. This bread I used to bestow upon the hungry little urchins, who, in return, would give me that more valuable bread of knowledge. I am strongly tempted to give the names of two or three of those little boys, as a testimonial of the gratitude and affection I bear them; but prudence forbids;—not that it would injure me, but it might embarrass them; for it is almost an unpardonable offence to teach slaves to read in this Christian country. It is enough to say of the dear little fellows, that they lived on Philpot Street, very near Durgin and Bailey's ship-yard. I used to talk this matter of slavery over with them. I would sometimes say to them, I wished I could be as free as they would be when they got to be men. "You will be free as soon as you are twenty-one, *but I am a slave for life!* Have not I as good a right to be free as you have?" These words used to trouble them; they would express for me the liveliest sympathy, and console me with the hope that something would occur by which I might be free.
+
+*Source: Frederick Douglass, "Narrative of the Life of Frederick Douglass, an American Slave" (1845), chapter 7, public domain.*
+
+**The six marks, all in one paragraph:**
+
+| Mark | Look at |
+|---|---|
+| Clarity | "I always took my book with me." There is hardly a word that a child would not know. |
+| Structure | plan → how he did it → the bread → the boys → the question he put to them |
+| Reader | He explains why he will not name the boys. He knows who is reading, and what they might do. |
+| Sources | He gives a street and a shipyard. Anyone in Baltimore could have gone to look. |
+| Process | One picture, the bread, is prepared early, and used late: "that more valuable bread of knowledge". |
+| Integrity | He gives thanks to those who helped, and protects them. |
+
+**Three modes at once.** It tells a story. It explains a method. And, without raising its voice, it argues. "Have not I as good a right to be free as you have?" The argument is put as a question from one boy to others, and we find that we have to answer it.
+
+**He never tells us that he was clever.** He says that he ran half of the errand, in order to have time for a lesson on the way back.
+
+**Something to carry with you.** This was a man who was not allowed to have a teacher. He made teachers out of bread. If you ever feel that you have not had enough help to become a writer, read this page again.
+
 ### Common mistakes
 - Treating range pieces as less important than the major piece
 - Writing every piece in the same mode with different labels
@@ -720,7 +859,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Submitting range pieces without a rest and revision
 
 ### Try it
-Draft all three range pieces using the compact method. For each, write its one-sentence purpose at the top and check that its opening clearly signals its mode.
+**1. Spot it.** Which mode does each opening promise? (a) "To register, you will need three things." (b) "The council must act before June." (c) "Nobody spoke on the way home."
+
+**2. Fix it.** An opinion column begins with four sentences on the history of libraries. Mend it.
+
+**3. Write it.** Write the first sentence of all three of your range pieces, one below another. Could you mix them up?
+
+:::answers Try first, then open the answers
+1. (a) expository, (b) persuasive, (c) narrative.
+2. Begin with the claim: "The Ring Road library should stay open until seven." History may have one line, later, if it helps.
+3. If you could mix them up, two of them are the same piece in different clothes. Change the reader of one.
+:::
+
+**For your project:** Draft your three range pieces, each in one or two sittings. Write the purpose of each at the top, and take it off at the end.
 
 ### Key takeaways
 - Each range piece must meet the full standard of its form.
@@ -729,53 +880,53 @@ Draft all three range pieces using the compact method. For each, write its one-s
 - The same facts can serve very different modes.
 
 ### Quiz
-? What is the main reason long drafts stall?
-- Too much research
-* Constant editing before the draft is complete
-- Writing too quickly
-- Using an outline
-> Aim for completeness during drafting; mark problems for later.
-? What should you do at the end of each drafting session?
-* Write a short note on where the next section begins
-- Delete anything weak
-- Rewrite the introduction
-- Start a new project
-> A note makes the next session easy to begin.
+? Kunle has rewritten his first page five times and has no page two. What should he do?
+- Rewrite it a sixth time, and this time with care
+- Give up the essay
+* Leave page one alone
+- Write a new outline each evening
+> Constant editing stops a draft from being finished.
+? You must stop in the middle of a section. Which last line will help you most tomorrow?
+- "This is terrible. Start again from the beginning."
+* "Next: what his wife said about the seed."
+- "To be continued."
+- "Word count: 1,412."
+> A note on where to begin makes the next session easy.
 ? A draft sags in the middle. Which remedy is recommended?
-- Start again from the beginning
+- Start again from the beginning, with a better first sentence
 - Abandon the outline
 - Stop until inspiration returns
 * Return to the outline's main points or skip to a section you are eager to write
 > Practical remedies keep the draft moving.
-? A feature calls the same people "smallholders", "peasant farmers" and "rural producers". What is the problem?
-- Too much variety in sentence length
-- Incorrect spelling
-* Inconsistent terminology that may confuse readers
-- Wrong tense
-> One thing should have one name throughout.
+? On page 2 they are "smallholders", and on page 6 "rural producers". What may the reader think?
+- That the writer has a large and pleasing vocabulary
+- That page 4 is missing
+* That these are two different groups
+- Nothing at all
+> Keep one name for one thing.
 ? What is a style sheet for a piece of writing?
-- A list of fonts and colours
+- A list of the fonts, colours and margins that the publisher wants
 * A one-page record of reader, voice, register, person, tense, terms and conventions
 - A summary of the argument
 - A reading list
 > It keeps choices steady and becomes a revision checklist.
-? Which is a sign of register drift?
-* A conversational piece suddenly using dense technical jargon
-- A consistent warm tone throughout
-- Using headings in a report
-- Short paragraphs in a professional letter
-> Formality should not change without reason.
+? Which sentence does not belong in a warm church feature?
+* "Beneficiaries were sensitised."
+- "She took off her shoes and called her daughter in."
+- "The rain came on a Tuesday."
+- "He laughed."
+> The register has jumped from the kitchen to the ministry.
 ? Which opening best suits a professional range piece?
-- A vivid scene of a woman carrying water
+* A direct statement of purpose and request to a named official
+- A vivid scene in which a woman carries water home before dawn
 - A rhetorical question about justice
 - A poem about rain
-* A direct statement of purpose and request to a named official
 > Professional writing puts purpose first.
 ? What standard applies to persuasive range pieces?
-- Effectiveness at any cost
+- Effectiveness at any cost, since the aim is to win the reader
 - Avoiding all evidence
-* Effective argument with integrity: no invented statistics or misrepresentation
 - Emotional appeal only
+* Effective argument with integrity: no invented statistics or misrepresentation
 > Persuasion must remain honest.
 
 # Revising to a professional standard | Structural revision, line editing, proofreading and feedback.
@@ -821,6 +972,8 @@ Structural revision usually means cutting material you worked hard to find or wr
 ### Worked example: a structural decision
 Ngozi's capstone essay on reading culture spent its first 700 words on the history of printing in Nigeria before reaching her actual argument about school libraries. (Illustrative example.) Her reverse outline showed that only two sentences of that history were needed. She cut the section to 80 words and moved a vivid scene from a school library club to the opening. The essay became shorter, clearer and far more engaging.
 
+![Two long bars. Before: history of printing 700 in red, argument 1,400, library club scene 300, conclusion 300. After: library club scene 350 in gold, history 80, argument 1,700, conclusion 270.](/courses/foundations-capstone-the-complete-writer/seven-hundred-to-eighty.svg "Ngozi's essay, before and after the reverse outline. (Illustrative example.)")
+
 ### Checking transitions after moving material
 Moving paragraphs breaks connections. A sentence that began "This problem ..." may now follow a paragraph about something else. After every structural change, read the paragraph before and after each move. Rewrite opening sentences so that each new neighbour connects logically. Check also that terms are introduced before they are used: a person mentioned by surname in section 2 may now appear first in section 4, and needs their full introduction there. Structural revision is complete only when the piece reads smoothly in its new order.
 
@@ -832,7 +985,19 @@ Moving paragraphs breaks connections. A sentence that began "This problem ..." m
 - Ending with a summary that adds nothing
 
 ### Try it
-Rest your major piece, then read it straight through and answer the four questions. Make a reverse outline of every paragraph and apply the structural checklist. Produce a revised second draft.
+**1. Spot it.** Keep, cut, move or merge? (a) Paragraph 9 says again what paragraph 2 said. (b) The best scene is on page 11. (c) A page on your methods, in a church magazine.
+
+**2. Fix it.** You have spent a week on the history of printing, and it does not belong. What will you do with it?
+
+**3. Write it.** Say what your draft is about in one sentence. Does the first page say so?
+
+:::answers Try first, then open the answers
+1. (a) merge; (b) move it forward, perhaps to the very beginning; (c) cut, or keep it for your commentary.
+2. Put it in a file called *Cut*. Nothing is lost, and the reader is free. The week was not wasted: it is why you know that two sentences are enough.
+3. If you needed three sentences, there may be two pieces in there.
+:::
+
+**For your project:** Rest the draft. Read it through without a pen. Then make the reverse outline, and be brave.
 
 ### Key takeaways
 - Structural revision comes first: change the shape before the sentences.
@@ -869,7 +1034,9 @@ Plain English and Concise Writing and Sentence Style give more techniques.
 
 **After:** "More farmers now plant early-maturing maize, because the rains have become less predictable."
 
-(Illustrative example.) The revision cuts 44 words to 15 without losing meaning.
+(Illustrative example.) The revision cuts 44 words to 13 without losing meaning.
+
+![The long sentence about maize with most of its words struck through in red, and beneath it the sentence of thirteen words.](/courses/foundations-capstone-the-complete-writer/forty-four-to-thirteen.svg "Red goes. What is left was there all the time. (Illustrative example.)")
 
 ### Copy editing with your audit priorities
 Return to the three priority areas from your self-audit. For each, do a dedicated search through the whole piece. If comma splices were your main weakness, read every sentence with a comma joining clauses. If unattributed statistics were a problem, check every number for a source. This targeted approach uses your audit to make editing efficient. Also check every quotation against your research log, every name and title, and every Scripture reference.
@@ -899,6 +1066,32 @@ Writers cannot see their own errors easily, because the brain reads what it expe
 
 Print the checklist and tick it for each piece. A checklist protects against the tiredness that sets in at the end of a long project, when writers are most likely to miss errors.
 
+### A finished piece against the six marks
+Here is a complete short feature, of the kind that a range piece might be. It was written for a church magazine. (Illustrative example: the village, the people and the figures are invented.)
+
+> **The Second Rain**
+>
+> **[1]** Baba Lamidi looks at the sky before he looks at his phone. It is the third week of April, and his neighbours have already planted. He has not. "We no longer trust the first rain," he says.
+>
+> **[2]** Two years ago, he trusted it. He put four bags of maize into the ground on the seventh of April, after a single storm. No more rain came until May. He dug up a handful of seed to see, and it had gone soft. That year his second daughter stayed at home from school.
+>
+> **[3]** Now he waits for the second rain, and he plants a kind of maize that ripens three weeks sooner. The seed costs more. He could not have paid for it alone. Eleven families in the parish put ₦2,000 a month into one box, and in March they buy together, in bulk, from a dealer whom they know.
+>
+> **[4]** Not everybody is convinced. Mrs Adeoti, who farms the next field, planted early again this year. "If you wait and the rain stops in August, what will you eat?" she asks. It is a fair question. The extension office in the town says that there is no safe date, only a safer one.
+>
+> **[5]** The second rain came on the twenty-ninth. I was there. He did not say anything. He took off his shoes, and called his daughter, who had just come in from school.
+
+| Mark | Where it can be seen |
+|---|---|
+| Clarity | The first sentence has twelve short words in it, and a man. |
+| Structure | Now; two years ago; what changed; a doubt; now again. The daughter goes out of school in [2], and comes home from it in [5]. |
+| Reader | No *early-maturing varieties*. It "ripens three weeks sooner". |
+| Sources | Two farmers who disagree, and an office. Nobody is made to look foolish. |
+| Process | The first draft had 610 words and a paragraph on world weather. It has gone. |
+| Integrity | "It is a fair question." The writer does not hide what might spoil the story. |
+
+**Try the three passes on it.** You will find little to do. Then ask what the writer had to do so that you would find little to do.
+
 ### Common mistakes
 - Proofreading before the line edit, then changing sentences and creating new errors
 - Doing all passes at once
@@ -907,7 +1100,19 @@ Print the checklist and tick it for each piece. A checklist protects against the
 - Failing to check quotations and facts against sources
 
 ### Try it
-Apply the three passes to your major piece and each range piece. During the copy edit, do one dedicated search for each of your three priority areas. Keep a list of the changes you made in each pass.
+**1. Spot it.** Line edit, copy edit or proofread? (a) "Lamidi" is spelt "Lamedi" once. (b) A sentence must be read twice. (c) There are two spaces before a full stop.
+
+**2. Fix it.** "It should be noted that a decision was made by the committee to effect the closure of the gate."
+
+**3. Write it.** Read your last page first. What did you see that you had not seen before?
+
+:::answers Try first, then open the answers
+1. (a) copy edit; (b) line edit; (c) proofread.
+2. "The committee closed the gate", or "decided to close" it, if it is still open. Which is it? Padding often hides a fact that is missing.
+3. We write our last pages tired, and we read them tired. Give them the first hour of the morning.
+:::
+
+**For your project:** Do three passes on every piece, on three different days if you can. In the copy edit, hunt for your three priorities by name.
 
 ### Key takeaways
 - Line edit, copy edit and proofread are separate passes, done in that order.
@@ -961,6 +1166,8 @@ Not all feedback should be accepted. Sort comments into three groups:
 ### The final revision
 After feedback, make one final revision of each piece. Then do a last proofread, because every revision can introduce new errors. Check the word counts against the requirements, confirm that every invented example is labelled, and make sure every source is credited.
 
+![Three groups of boxes: act now, 9, of which five in gold were said by two readers; consider, 5; set aside, 4.](/courses/foundations-capstone-the-complete-writer/what-became-of-the-comments.svg "Eighteen comments from three readers. (Illustrative example.)")
+
 ### Receiving criticism graciously
 Feedback on long work can sting, because so much effort has gone into it. Read all the comments once, then put them aside for a day before responding. Thank every reader, even when you disagree; they gave their time. Avoid arguing with comments or explaining what you meant, since the reader's confusion is itself the information you need. If you are unsure what a comment means, ask a short, specific question. "A wise man will hear, and will increase learning" (Proverbs 1:5). Writers who receive criticism well tend to keep receiving it, and they grow faster as a result.
 
@@ -975,7 +1182,19 @@ Range pieces benefit most from a target reader in each mode. Ask a newspaper rea
 - Forgetting a final proofread after the last revision
 
 ### Try it
-Ask two or three readers to review your work using specific questions. Keep a feedback log with your decisions, then make a final revision and proofread of every piece.
+**1. Spot it.** Act now, consider or set aside? (a) Two readers were lost in section 5. (b) "I would have used blue." (c) "This figure is wrong."
+
+**2. Fix it.** "What do you think of it?" you ask. "It is nice," she says. Ask again.
+
+**3. Write it.** Write down the comment that you are most afraid of hearing. Is it true?
+
+:::answers Try first, then open the answers
+1. (a) act now; (b) set aside, with thanks; (c) act now, and check it before lunch.
+2. One good answer: "Where did you stop, or want to?" People who would never say that it was dull will tell you *where* they put it down.
+3. If it is, you need not wait for somebody to say it.
+:::
+
+**For your project:** Send your pieces to two or three readers, with questions. Log every comment. Then make your last revision, and proofread again.
 
 ### Key takeaways
 - Choose two or three readers with different strengths.
@@ -985,54 +1204,54 @@ Ask two or three readers to review your work using specific questions. Keep a fe
 - Proofread again after the final revision.
 
 ### Quiz
-? What should come first in revising a long piece?
-- Proofreading for typing errors
-* Structural revision of the whole piece
-- Changing the font
-- Adding more quotations
-> Fix the shape before the sentences.
+? The draft is finished and rested. The commas are bad, and section 3 may not belong. Where do you begin?
+- With the commas, since they can be mended quickly
+* With section 3
+- With the title and the font
+- With the reading list
+> Why mend the commas of a section that may go?
 ? What is a reverse outline?
 * A record of what each paragraph of the draft actually says and does
-- An outline written backwards
+- An outline that is written from the last section back to the first
 - A summary of the conclusion
 - A list of sources
 > It shows the draft's real structure.
-? Why save cut material in a separate file?
-- To add it back during proofreading
-- Because cutting is forbidden
-- To increase the word count
-* So that nothing is lost while the piece is freed of it
-> Saving cut passages makes cutting easier.
+? You love a paragraph that does not belong. What makes it easier to cut?
+- Reading it aloud three times before you delete it
+- Asking your mother
+* A file where cut pieces are kept
+- Making it shorter instead
+> Nothing is lost, and the piece is free of it.
 ? What is the correct order of the three editing passes?
 - Proofread, copy edit, line edit
 - Copy edit, proofread, line edit
 * Line edit, copy edit, proofread
 - All three together
 > Each pass prepares for the next.
-? How should the self-audit be used during copy editing?
-- It should be ignored
-* As a guide for dedicated searches on your priority weaknesses
-- Only in the reflective commentary
-- To choose the topic
-> Targeted searches make editing efficient.
+? Your audit found 4 figures with no source. What do you do in the copy edit?
+- Read the whole piece once more, looking for everything
+* Check every number in the piece
+- Take out all of the numbers
+- Mention it in the commentary only
+> Search on purpose for your own known faults.
 ? Which proofreading method helps you see errors you would otherwise miss?
-* Reading aloud slowly or changing the format
-- Reading silently at normal speed
+- Reading silently, at your normal speed, on the evening when you finish it
 - Relying only on a grammar checker
 - Proofreading immediately after writing
+* Reading aloud slowly or changing the format
 > Slowing down defeats the brain's tendency to read what it expects.
 ? A peer suggests making a general-readership feature "more academic". What should you do?
 - Rewrite it at once
 - Remove the peer from your readers
-- Add academic citations to every paragraph
+- Add academic citations to every paragraph, to be on the safe side
 * Consider whether the suggestion fits the audience, and set it aside if it does not
 > Feedback that changes the audience should usually be set aside.
-? Why proofread again after the final revision?
-- It is a tradition
-- To increase the word count
-* Because every revision can introduce new errors
-- To check the reading list
-> New changes need a final check.
+? You made ten changes after the last proofread. What must you do now?
+* Proofread again
+- Send it off quickly, before you change anything else
+- Undo five of them
+- Ask for more feedback
+> New changes bring new slips.
 
 # Presenting and reflecting | Assembling the portfolio, writing the reflective commentary and planning the road ahead.
 ## Presenting your portfolio | Proverbs 22:29; 1 Corinthians 14:40; Habakkuk 2:2
@@ -1072,6 +1291,8 @@ List every source you used in the major piece and range pieces, in a consistent 
 ### Making it plain
 "Write the vision, and make it plain upon tables, that he may run that readeth it" (Habakkuk 2:2). A well-presented portfolio lets the reader run: find what they need, read without obstruction, and judge fairly.
 
+![A time line of five minutes. Half a minute on the cover, one on the contents, one on the introduction, half on the audience note, two on the first page of the major piece, in gold.](/courses/foundations-capstone-the-complete-writer/the-portfolio-as-a-path.svg "The assessor's first five minutes with your PDF. (Illustrative example.)")
+
 ### Checking the portfolio as an assessor would
 Before submitting, take the assessor's position. Open the PDF on a phone and a computer, and time how long it takes to find each item from the contents page. Check that the cover word count matches the total of the pieces. Read the introduction and ask whether it prepares the reader for what follows. Check that file names are clear, such as "Adeyemi_Foundations_Capstone_Portfolio.pdf", rather than "final final 2.pdf". If you submit online, confirm that the upload is complete and the file opens. These small checks prevent a strong portfolio from being judged by a weak first impression.
 
@@ -1086,7 +1307,19 @@ Your capstone portfolio can later become part of a professional writing portfoli
 - Sending an editable file whose formatting breaks on other devices
 
 ### Try it
-Assemble your complete portfolio using the table of contents above. Write the introduction and an audience note for each piece. Export it as a PDF and check every page on a phone and on a computer.
+**1. Spot it.** Which file will be found again? (a) "capstone FINAL2.pdf"; (b) "Bello_Foundations_Capstone_2027.pdf".
+
+**2. Fix it.** "This is a piece that I wrote about farming." Make an audience note of it.
+
+**3. Write it.** Give your portfolio to a friend, and say only, "Find the letter." Time it.
+
+:::answers Try first, then open the answers
+1. (b), by you and by everybody else.
+2. One good answer: "Feature, 1,400 words, for a church magazine. The readers know little about farming. It aims to make them ask how they can help the seed fund."
+3. If it took more than ten seconds, the contents page is not doing its work.
+:::
+
+**For your project:** Assemble the whole portfolio. Open it on somebody else's phone.
 
 ### Key takeaways
 - Presentation is the final courtesy to the reader.
@@ -1125,6 +1358,8 @@ Avoid exaggeration ("I have mastered writing") and false modesty ("My work is te
 ### Reflection before God
 "Search me, O God, and know my heart ... and lead me in the way everlasting" (Psalm 139:23–24). For a Christian writer, reflection is not only professional. It can include gratitude for growth, honesty about pride or impatience, and renewed commitment to serve readers. You may include a short section on what the capstone taught you about your calling, if it fits your setting.
 
+![Two columns. Left, three claims in grey: my punctuation has improved a lot; I worked very hard; I learnt so much. Right, in gold, evidence for each: 14 splices in the first draft and none now; nine sessions, 4,100 words, 800 cut; I put my best scene on page 11, and now it opens the piece.](/courses/foundations-capstone-the-complete-writer/claims-and-evidence.svg "What an assessor can do with each sentence. (Illustrative example.)")
+
 ### Drafting and revising the commentary
 Write the commentary after the pieces are finished, but gather material for it throughout the course: keep your audit, early drafts, outline, style sheet and feedback log. Start by listing the five to eight most important decisions you made, then choose two or three to discuss in depth. Draft the commentary in one or two sittings so that its voice is consistent. Then revise it as carefully as any other piece: check that every claim is supported by evidence, cut general statements, and make sure quotations from your drafts are exact. A careless commentary undercuts the claims it makes about your growth.
 
@@ -1139,7 +1374,19 @@ Assessors usually look for three things in a reflective commentary: accurate sel
 - Leaving out what still needs improvement
 
 ### Try it
-Write your reflective commentary of 1,000–1,500 words, following the five sections. Include at least three before-and-after examples from your own drafts and one reference to your feedback log.
+**1. Spot it.** Which is evidence? (a) "I have grown as a writer." (b) "My average paragraph fell from 190 words to 110." (c) "Everyone loved it."
+
+**2. Fix it.** "I have now mastered punctuation." Make it honest.
+
+**3. Write it.** Write three sentences that begin: "I chose…", "At first I…", "I am still not satisfied with…".
+
+:::answers Try first, then open the answers
+1. (b). It could be checked. It might even be wrong, and that is why it is worth something.
+2. One good answer: "I no longer write comma splices. I still guess with semicolons."
+3. The third is the hardest, and assessors read it first. It shows whether you can see your own work.
+:::
+
+**For your project:** Write your commentary with the audit, the first draft and the feedback log open beside you. Quote from all three.
 
 ### Key takeaways
 - The commentary explains decisions and growth; it does not summarise.
@@ -1179,6 +1426,8 @@ Specialist work does not replace the foundations; it rests on them. Keep your st
 ### Worked example: a twelve-month plan summary
 Emeka, a youth pastor in Onitsha, plans to focus on Christian writing and speechwriting. (Illustrative example.) He will take Christian Writing Foundations, Writing Devotionals and Articles, and Speechwriting; read one book on preaching and one on writing each quarter; write a monthly devotional for his church's WhatsApp channel and submit two articles to a Christian magazine; and meet monthly with a retired editor in his congregation who has agreed to mentor him.
 
+![Twelve boxes for the months. Along them run four lines: study, two courses; reading, one book each quarter; writing, a devotional every month; company, a meeting with his mentor every month. Months 3, 6 and 9 are gold, for review.](/courses/foundations-capstone-the-complete-writer/the-year-ahead.svg "Emeka's year, with three dates on which he must look at it. (Illustrative example.)")
+
 ### Finishing the course
 "I have fought a good fight, I have finished my course, I have kept the faith" (2 Timothy 4:7). Paul's words were about his whole life, not a writing course, but they remind us that finishing well matters. Many writers start projects; fewer finish them. By completing the capstone, you have shown that you can see substantial work through to the end. "The path of the just is as the shining light, that shineth more and more unto the perfect day" (Proverbs 4:18). Keep growing.
 
@@ -1195,7 +1444,19 @@ Growth as a writer is not only for your own benefit. Look for ways to serve: edi
 - Letting foundation skills slip under the pressure of specialist work
 
 ### Try it
-Write your twelve-month development plan, with specialist focus, reading, practice and publication, and community. Include three review dates.
+**1. Spot it.** Which plan will still be alive in June? (a) "Write more." (b) "One article a month, sent to Mrs Eze by the last Friday." (c) "Become a better person."
+
+**2. Fix it.** "I shall read forty books this year." He read three last year.
+
+**3. Write it.** Whose writing could you help this month, and with what?
+
+:::answers Try first, then open the answers
+1. (b). It has a number, a date and a person who will be waiting.
+2. "I shall read five, and write a page on each." A small plan that is kept does more than a large one that is admired.
+3. One good answer: "My cousin's application letter." The surest way to keep these skills is to give them away.
+:::
+
+**For your project:** Write your twelve-month plan. Then look at the page that you wrote in ink on the first day.
 
 ### Remember it
 ![Memory chart drawn as a circle: How the skills fit together. Think: question and reader; Find: sources and facts; Shape: outline and order; Draft: steadily, not perfectly; Revise: large to small; Share: listen, then finish.](/courses/foundations-capstone-the-complete-writer/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1207,54 +1468,54 @@ Write your twelve-month development plan, with specialist focus, reading, practi
 - Keep the foundations strong through regular self-audit.
 
 ### Quiz
-? Why include an audience note before each piece in the portfolio?
-- To increase the word count
-* To help the reader judge each piece against its real purpose
-- To replace the introduction
-- Because every publication requires one
-> Audience notes show what each piece set out to do.
+? An assessor finds a letter with no salutation in your portfolio. Your audience note says, "WhatsApp message to a class group." What has the note done?
+* Saved you from being misjudged
+- Added words that nobody needed to read
+- Shown that the letter is a failure
+- Nothing
+> It tells the reader what the piece was for.
 ? Why save the final portfolio as a PDF?
-* Formatting stays fixed on every device
-- PDFs are always shorter
+- A PDF is always much shorter than the file from which it was made
 - PDFs cannot be read on phones
 - It is required by copyright law
+* Formatting stays fixed on every device
 > A fixed format protects your presentation.
-? Which sources should appear in the portfolio's source list?
-- Every source you looked at
-- Only books
-- Sources you intend to read later
-* Every source you actually used, and only those
-> Listing unused sources is misleading.
+? You read twenty articles and used seven. How many go in the list of sources?
+- Twenty, to show how hard you worked on it
+- Only the best three
+* Seven
+- None, if you changed the words
+> List what you used, and nothing that you did not.
 ? What is the main purpose of the reflective commentary?
-- To summarise each piece
-- To praise your own work
 * To explain your decisions and growth with evidence
+- To summarise each of your pieces, so that they need not be read
+- To praise your own work
 - To list your future courses
 > Reflection explains, with evidence, what you did and learned.
-? Which statement is the strongest evidence in a reflective commentary?
-- "My punctuation has improved a lot."
-* "My first draft had 14 comma splices; the final portfolio has none that I could find."
-- "I worked very hard."
-- "My friends liked it."
-> Specific, measurable evidence is most convincing.
+? Which sentence would an assessor believe?
+- I have grown in ways that words cannot express.
+* I cut 700 words of history to 80.
+- I worked very hard on this portfolio.
+- My friends all liked it.
+> It is specific, and it could be checked.
 ? Which tone suits reflective writing?
-* Measured, honest first person
 - Exaggerated confidence
 - Constant self-criticism
+* Measured, honest first person
 - Impersonal and passive throughout
 > Avoid both exaggeration and false modesty.
 ? Which is a sensible next step after the Foundations capstone for most writers?
 - Stopping study altogether
 - Repeating the same course
-- Choosing courses at random
+- Choosing courses at random, to see what turns up
 * Foundations of Rhetoric: Ethos, Pathos, Logos
 > Persuasion runs through most specialist fields.
-? What should a twelve-month development plan include?
-- Only a list of courses
-- Only publication targets
-* Specialist focus, reading, practice and publication, and community
-- Only reading
-> A balanced plan sustains growth.
+? "This year I will write more." What does this plan most need?
+- A stronger verb, such as "strive" or "endeavour"
+* A piece, a date and a reader
+- A larger notebook
+- A longer year
+> Plans live by specific pieces, dates and people.
 
 @assignment Capstone portfolio: the complete writer
 Produce a complete portfolio that shows you can integrate the foundations of writing on substantial work for real readers.
@@ -1274,86 +1535,86 @@ Produce a complete portfolio that shows you can integrate the foundations of wri
 @final
 ? Which best describes the aim of the Foundations capstone?
 - To learn new grammar rules
+- To write as many short pieces as you can in the time that you have
 * To show integrated foundation skills on substantial work for real readers
-- To write as many short pieces as possible
 - To replace all earlier courses
 > The capstone tests integration, not new rules.
 ? Which is one of the six marks of a complete foundation-level writer?
-* Responsible use of sources
 - Using difficult vocabulary
 - Writing only long pieces
 - Avoiding feedback
+* Responsible use of sources
 > Accurate facts, honest quotation and credit are essential.
-? What is the main value of an evidence-based self-audit?
-- It proves the writer is talented
-- It replaces revision
-- It is a summary for the reader
-* It shows real strengths and weaknesses through counts and examples
-> Evidence corrects mistaken impressions.
+? Two friends say that you write beautifully. Your audit finds nine paragraphs with three topics each. Which should guide you?
+- The friends, since they know you far better
+* The audit
+- Neither
+- Whichever is kinder
+> Evidence on the page is a better guide than praise.
 ? Which proposed topic is best sized for a 3,000-word capstone?
-- The history of Nigerian literature
+- The history of Nigerian literature, from its beginnings until this morning
 - Technology in Africa
-* How one church youth group in Ibadan kept a month-long phone fast
 - Climate change worldwide
+* How one church youth group in Ibadan kept a month-long phone fast
 > Narrow topics allow depth within the limit.
 ? Which combination of sources is strongest for a feature article?
-- Only internet articles
+- Only articles from the internet, as long as there are more than ten of them
 * Interviews, documents and reliable published information together
 - Only one interview
 - Only the writer's opinions
 > Combining kinds of source gives depth and balance.
-? What should each entry in a working outline include?
-* A label, a main-point sentence, material and a word budget
-- Only a topic word
-- A complete paragraph
-- The final title
-> Points and budgets make the outline a real plan.
-? Why should drafting and editing be kept separate?
-- Editing is unnecessary
-- Drafting must be perfect
-- Editors do not like drafts
-* Constant editing prevents the draft from being completed
-> Aim for completeness first.
+? A line of an outline says only "Farmers". What does it need?
+* A main point, material and a word count
+- A better title, with a colon in the middle of it
+- A quotation from the Bible
+- A paragraph
+> An outline says what each section will *do*.
+? Why mark a doubtful fact [CHECK], and keep writing?
+- Because facts are of little importance in a first draft
+- Because readers like brackets
+* So that the draft gets finished
+- To raise the word count
+> Stopping to check breaks the draft; the mark keeps the doubt alive.
 ? A piece shifts from "you" to "one" and from past to present tense. What is the problem?
+* Drift in person and tense
 - Too much research
 - An unclear audience note
-* Drift in person and tense
 - A weak conclusion
 > Consistency is a mark of control.
 ? Which opening best signals a narrative range piece?
 - "I write to request funding for ..."
 * "For seven months, Mama Doosuur walked two kilometres before dawn with a basin on her head."
-- "Local governments must fund borehole maintenance."
+- "Local governments must fund the repair of boreholes, and they must do it now."
 - "This guide explains how boreholes work."
 > Narrative opens with a scene, person and time.
-? What is a reverse outline used for?
-* Recording what each paragraph of a draft actually does, to guide structural revision
-- Planning before research
-- Listing sources
-- Writing the conclusion first
-> It reveals the draft's real structure.
+? You write beside paragraph 5, "repeats paragraph 1". What are you making?
+- A style sheet, with one line for every paragraph
+* A reverse outline
+- A feedback log
+- A proposal
+> It records what each paragraph really does.
 ? What is the correct order of editing passes?
+* Line edit, copy edit, proofread
 - Proofread, line edit, copy edit
 - Copy edit, line edit, proofread
 - All passes together
-* Line edit, copy edit, proofread
 > Each pass builds on the one before.
 ? Two readers independently say section 5 is confusing. What should you do?
+* Treat it as an "act now" comment and revise the section
 - Ignore them
 - Delete the section without thought
-* Treat it as an "act now" comment and revise the section
-- Ask more readers until someone disagrees
+- Ask more readers, one after another, until you find one who disagrees
 > Repeated comments usually point to real problems.
 ? What should the reflective commentary include?
-- A summary of each piece only
-* Decisions, evidence of growth and honest limits
+- A summary of each piece, with the best sentences copied out in full
 - Praise from friends
 - A list of grammar rules
+* Decisions, evidence of growth and honest limits
 > Reflection explains and evaluates with evidence.
 ? Why is the capstone described as a milestone rather than a finish line?
-* Because it opens the way to specialist study while foundations must be maintained
-- Because writers stop learning after it
+- Because most writers stop learning once they have finished it
 - Because it has no assessment
+* Because it opens the way to specialist study while foundations must be maintained
 - Because it is optional
 > Specialist work rests on the foundations.
 
@@ -1365,3 +1626,4 @@ Produce a complete portfolio that shows you can integrate the foundations of wri
 - Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams, Joseph Bizup and William T. FitzGerald, The Craft of Research
 - Peter Elbow, Writing with Power
 - Leland Ryken, The Christian Imagination
+- Frederick Douglass, Narrative of the Life of Frederick Douglass, an American Slave (1845)
