@@ -108,7 +108,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 82 | Punctuation Essentials: Full Stops, Commas and Capitals | punctuation-i-full-stops-commas-and-capitals | upgraded, waiting for review |
 | 83 | Reading Critically as a Writer | reading-critically-as-a-writer | upgraded, waiting for review |
 | 84 | Revising for Structure and Argument | revising-for-structure-and-argument | upgraded, waiting for review |
-| 85 | Self-Editing for Writers | self-editing-for-writers | to do |
+| 85 | Self-Editing for Writers | self-editing-for-writers | upgraded, waiting for review |
 | 86 | Sentence Style: Variety, Rhythm, Emphasis and Elegance | sentence-style-variety-rhythm-emphasis-and-elegance | to do |
 | 87 | Spelling for Writers: Rules, Patterns and Problem Words | spelling-for-writers-rules-patterns-and-problem-words | to do |
 | 88 | Summary and Precis Writing | summary-and-precis-writing | to do |
