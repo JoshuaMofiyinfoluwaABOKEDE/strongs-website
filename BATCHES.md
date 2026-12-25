@@ -64,7 +64,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 38 | Figurative Language and Rhetorical Style | figurative-language-and-rhetorical-style | upgraded, waiting for review |
 | 39 | Logic, Reasoning and Fallacies in Argument | logic-reasoning-and-fallacies-in-argument | upgraded, waiting for review |
 | 40 | Opinion Writing: Op-Eds and Letters to the Editor | opinion-writing-op-eds-and-letters-to-the-editor | upgraded, waiting for review |
-| 41 | Persuasive Speeches | persuasive-speeches | to do |
+| 41 | Persuasive Speeches | persuasive-speeches | upgraded, waiting for review |
 | 42 | Petitions, Open Letters and Manifestos | petitions-open-letters-and-manifestos | to do |
 | 43 | Political Rhetoric | political-rhetoric | to do |
 | 44 | Persuasive Writing and Rhetoric | rhetoric-and-persuasive-writing | to do |
