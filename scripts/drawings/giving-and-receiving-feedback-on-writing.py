@@ -33,7 +33,7 @@ d = D("two-reads", "Twenty minutes with one page"); y = d.y + 10; x = 20
 for n, s, c in ((6, "read", MIST), (2, "", GOLD), (9, "read again", STEEL), (3, "choose", CREAM)): b = n * 18; d.add(R(x, y, b, 50, c, 0, NAVY, 1.2)); s and d.text(x + b / 2, y + 30, s, 14, 1, NAVY, b, "middle"); x += b
 for m in (0, 6, 8, 17, 20): d.text(max(20 + m * 18, 24), y + 68, str(m), 13, 0, MUTED, 24, "middle")
 y += 100
-for h, s, c in (("No pen.", "Where was I moved? Where was I lost?", MIST), ("One sentence.", "\u201cI think it is trying to \u2026\u201d", GOLD), ("With a pen.", "Large things first.", STEEL), ("Three only.", "Which matter most?", CREAM)): d.add(R(20, y - 12, 14, 14, c, 0, NAVY, 1)); d.text(42, y, h, 14.5, 1, NAVY, 110); d.text(150, y, s, 14, 0, INK, 232); y += 26
+for h, s, c in (("No pen.", "Where was I moved, or lost?", MIST), ("One sentence.", "\u201cI think it is trying to \u2026\u201d", GOLD), ("With a pen.", "Large things first.", STEEL), ("Three only.", "Which matter most?", CREAM)): d.add(R(20, y - 12, 14, 14, c, 0, NAVY, 1)); d.text(42, y, h, 14.5, 1, NAVY, 110); d.text(150, y, s, 14, 0, INK, 232); y += 26
 end(d, y + 6)
 
 d = D("ten-comments-not-fifty", "Which would you rather get back?"); y = d.y + 4
@@ -64,7 +64,7 @@ end(d, y - 6, "The readers were the same ten people. Only the question changed. 
 
 d = D("a-day-between", "A day between"); y = d.y + 40
 pts = ((0, 9), (1, 7), (2, 5), (3, 2)); y1, X, Y = line(d, y, pts, ((0, "at once"), (1, "an hour"), (2, "supper"), (3, "morning")), 170, (-.25, 3.3), (0, 10), (), RED, 36, 372)
-for (a, b), s, dx, w in zip(pts, ("\u201cIt is unfair!\u201d", "\u201cWho is she?\u201d", "\u201cSome of it\u2026\u201d", "\u201cShe is right about the dates.\u201d"), (8, 8, 8, -30), (120, 120, 120, 120)): d.text(X(a) + dx, Y(b) - 12 if a < 3 else Y(b) - 34, s, 14, 1 if a == 3 else 0, NAVY if a == 3 else INK, w)
+for (a, b), s, dx, w in zip(pts, ("\u201cIt is unfair!\u201d", "\u201cWho is she?\u201d", "\u201cSome of it\u2026\u201d", "\u201cShe is right.\u201d"), (8, 8, 8, -44), (120, 120, 120, 120)): d.text(X(a) + dx, Y(b) - 12 if a < 3 else Y(b) - 34, s, 14, 1 if a == 3 else 0, NAVY if a == 3 else INK, w)
 end(d, y1 + 6, "Height: how much it hurt. The comment did not change all night.")
 
 d = D("from-guardian-angel-to-better-angels", "Seward\u2019s words, Lincoln\u2019s voice"); y = d.y

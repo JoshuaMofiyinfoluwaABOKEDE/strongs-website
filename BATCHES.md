@@ -93,9 +93,9 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 67 | Formatting Documents in Word and Google Docs | formatting-documents-in-word-and-google-docs | upgraded, waiting for review |
 | 68 | Foundations Capstone: The Complete Writer | foundations-capstone-the-complete-writer | upgraded, waiting for review |
 | 69 | Giving and Receiving Feedback on Writing | giving-and-receiving-feedback-on-writing | upgraded, waiting for review |
-| 70 | Idioms, Phrasal Verbs and Collocations | idioms-phrasal-verbs-and-collocations | to do |
-| 71 | Inclusive and Respectful Language | inclusive-and-respectful-language | to do |
-| 72 | Introduction to Writing: Becoming a Writer | introduction-to-writing-becoming-a-writer | to do |
+| 70 | Idioms, Phrasal Verbs and Collocations | idioms-phrasal-verbs-and-collocations | upgraded, waiting for review |
+| 71 | Inclusive and Respectful Language | inclusive-and-respectful-language | upgraded, waiting for review |
+| 72 | Introduction to Writing: Becoming a Writer | introduction-to-writing-becoming-a-writer | upgraded, waiting for review |
 | 73 | Introduction to Writing Studies: Theory and Practice | introduction-to-writing-studies-theory-and-practice | to do |
 | 74 | Linguistics for Writers: Syntax, Semantics and Pragmatics | linguistics-for-writers-syntax-semantics-and-pragmatics | to do |
 | 75 | Mechanics and Style Conventions: Numbers, Capitals and Abbreviations | mechanics-and-style-conventions-numbers-capitals-and-abbreviations | to do |

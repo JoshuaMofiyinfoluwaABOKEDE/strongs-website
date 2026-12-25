@@ -1,4 +1,5 @@
 @slug introduction-to-writing-becoming-a-writer
+@standard 2
 @title Introduction to Writing: Becoming a Writer
 @category foundations
 @level Foundation
@@ -6,7 +7,7 @@
 @hours 12–15 hours
 @featured
 @summary Start your journey as a writer: what writing is for, how to think about readers, how to build a daily habit, where ideas come from, and how to grow through feedback and honest work.
-@about Everyone writes: messages, reports, essays, posts, letters, sermons and stories. Few people are ever taught how to think like a writer. This course is the front door of the STRONGS School of Writing. It shows you what writing really is and why it matters, how every piece of writing is shaped by its reader, purpose and setting, and how the main families of writing differ. You will learn to read like a writer, build a writing habit that lasts, collect ideas so you never face an empty page, and move a piece from first idea to finished draft. You will also learn how voice, tone and register change with the occasion, how to receive feedback without losing heart, which tools serve a writer well, and why honesty and originality matter. Every lesson has worked examples from Nigerian homes, schools, churches and offices, common mistakes, a short exercise and key takeaways. By the end you will have a personal writing plan and a small portfolio of finished pieces.
+@about Everyone writes: messages, reports, essays, posts, letters, sermons and stories. Few people are ever taught how to think like a writer. This course is the front door of the STRONGS School of Writing. It shows you what writing really is and why it matters, how every piece of writing is shaped by its reader, purpose and setting, and how the main families of writing differ. You will learn to read like a writer, build a writing habit that lasts, collect ideas so you never face an empty page, and move a piece from first idea to finished draft. You will also learn how voice, tone and register change with the occasion, how to receive feedback without losing heart, which tools serve a writer well, and why honesty and originality matter. Every lesson has worked examples from Nigerian homes, schools, churches and offices, common mistakes, a short exercise and key takeaways. By the end you will have a personal writing plan and a small portfolio of finished pieces. Every lesson has a chart or a marked-up text, and three exercises with answers you open after trying. You will study the page on which Benjamin Franklin tells how he taught himself to write, and a finished short article, taken apart from its opening to its last line.
 @audience Complete beginners, secondary school leavers, university students, workers who want to write better, church media and publications teams, and anyone who has always wanted to write but did not know where to begin.
 @prerequisites None. You only need to read and write simple English.
 @objectives
@@ -31,6 +32,8 @@ Writing matters because it lets words travel where your voice cannot go. A spoke
 
 ### Writing helps you think
 Many people believe they must know exactly what they think before they write. In practice, writing is one of the best ways to find out what you think. When you put an idea on paper, gaps and confusions become visible. A student who "understands" photosynthesis often discovers, while writing an explanation, which step she cannot actually explain. A manager who "knows" why sales fell discovers, while drafting the report, that he has two causes mixed together.
+
+![Two rows of forty small squares, one for each family. Announced once in church: 17 gold. Written, and passed on: 38 gold.](/courses/introduction-to-writing-becoming-a-writer/how-far-words-travel.svg "One notice about a change of time. Who heard it, and who read it? (Illustrative example.)")
 
 ### Writing builds trust and opportunity
 In school, writing decides grades. At work, it decides how colleagues judge your competence: a clear email gets action, a muddled one gets ignored. Job applications, proposals, grant requests and scholarship essays are all judged on paper long before anyone meets you. In church and ministry, writing carries teaching, testimony and invitation far beyond the building.
@@ -57,7 +60,19 @@ The second note answers every question a parent would ask: which programme, what
 - Treating everyday writing (messages, notices, emails) as not worth care.
 
 ### Try it
-List ten things you wrote in the past week, however small. Beside each, write who it was for and what you wanted them to know or do. Circle the one that was least clear, and rewrite it so that a stranger could understand it.
+**1. Spot it.** Which of these is writing? (a) a shopping list; (b) a message to your landlord; (c) a novel.
+
+**2. Fix it.** "Meeting tomorow. Be there!!" What will your readers ask you? Write it so that they need not ask.
+
+**3. Write it.** Write two sentences to somebody who will read them twenty years from now.
+
+:::answers Try first, then open the answers
+1. All three. You are not beginning to write today. You are beginning to do it on purpose.
+2. They will ask *which meeting, where, when* and *why*. One good answer: "The choir will meet tomorrow, Tuesday, at 5 p.m. in the vestry, to choose the Easter songs. It will take an hour."
+3. One good answer: "Today the road to our house was tarred. For two days nobody could stop walking on it." Your grandchildren cannot telephone you to ask. You must put it in.
+:::
+
+**For your project:** Open a folder called *My first portfolio*. Put in it the message that you rewrote. It is your first piece.
 
 ### Key takeaways
 - You are already a writer; this course helps you write on purpose.
@@ -90,6 +105,8 @@ Inside these purposes, writers use four basic modes, sometimes all in one piece:
 
 A school report on a flood in a Lagos community might describe the scene, narrate the night it happened, explain the causes and argue for better drainage.
 
+![Four sheets. Inform: The annual science fair was held on 12 March. Persuade: Parents, come and see. Express: I had never felt so proud. Tell a story: Kemi stared at the dead circuit board.](/courses/introduction-to-writing-becoming-a-writer/four-doors-into-one-event.svg "One science fair, and four ways in. Each opening makes a different promise. (Illustrative example.)")
+
 ### Forms and genres
 A **form** is the shape a piece takes: a letter, an email, an essay, a report, a poem, a script, a press release. A **genre** is a recognised type with its own expectations, such as a mystery story, an obituary or a scientific paper. Readers bring expectations to each form. A formal letter is expected to have an address and a date; a news report is expected to put the most important fact first. Meeting those expectations makes your writing easier to read; breaking them should be a deliberate choice.
 
@@ -113,7 +130,19 @@ Same event, four completely different pieces, because the purpose changed.
 - Ignoring the expectations readers bring to a familiar form.
 
 ### Try it
-Choose one event from your life this month. Write four short paragraphs about it (60–100 words each): one to inform, one to persuade, one to express, one to tell a story. Label each and note which mode (narration, description, exposition or argument) you used most.
+**1. Spot it.** What is the main purpose? (a) a recipe for egusi soup; (b) "Vote for Bola!"; (c) a letter to a friend about your first week at university.
+
+**2. Fix it.** "The generator was old. It was noisy. It was in the corner." Which mode is this? Turn it into narration.
+
+**3. Write it.** Take this morning. Write one sentence to inform, and one to tell a story.
+
+:::answers Try first, then open the answers
+1. (a) to inform, (b) to persuade, (c) to express, and very likely to tell a story too.
+2. It is description. One good answer: "The old generator coughed twice, shook the whole corner, and went out in the middle of the hymn." In narration, something happens.
+3. One good answer: "The bus left at 6:40." And: "I could see the bus, and the bus could see me, and it left." The facts are the same. The second one wants you to feel them.
+:::
+
+**For your project:** Choose the thing that you will explain in your informative piece. Is it a thing that people already ask you about? That is a very good sign.
 
 ### Key takeaways
 - Every piece of writing has a leading purpose: inform, persuade, express or tell a story.
@@ -148,6 +177,8 @@ A doctor explaining malaria prevention to fellow doctors can use technical terms
 ### Words fitly spoken
 "A word fitly spoken is like apples of gold in pictures of silver" (Proverbs 25:11). A fitting word is not the grandest word; it is the right word for this reader at this moment. Paul adds that speech should be "with grace, seasoned with salt," so that we know "how ye ought to answer every man" (Colossians 4:6). Every man, not every crowd: good writing is shaped for real people.
 
+![Two sheets. First draft, with hard words in red: comprehensive medical screening exercise, undertaken in collaboration with healthcare partners. Final notice, with useful words in gold: Free health check, this Sunday after service, bring your family.](/courses/introduction-to-writing-becoming-a-writer/one-notice-one-reader.svg "Ngozi's two notices, and the woman who has to read them. (Illustrative example.)")
+
 ### Writing for more than one reader
 Sometimes several people read the same document. A project report may be read by a manager who wants the conclusion, an accountant who wants the figures and a technician who wants the details. Good writers serve each reader by putting a summary first, using clear headings and placing detailed material where those who need it can find it.
 
@@ -168,7 +199,19 @@ Her first draft said: "A comprehensive medical screening exercise shall be under
 - Explaining what the reader already knows while skipping what they do not.
 
 ### Try it
-Choose a real writing task you face this month. Draw the four-part table (reader, purpose, context, form) and fill it in carefully. Then write the first paragraph of the piece and check every sentence against your table.
+**1. Spot it.** Which question belongs to *context*? (a) "Who will read it?" (b) "Will they read it standing at a gate, in the rain?" (c) "What do I want them to do?"
+
+**2. Fix it.** "Kindly avail yourselves of the opportunity to participate in the sanitation exercise." It is for boys of eleven.
+
+**3. Write it.** Think of one person you know who finds reading hard. Write her a notice about Sunday.
+
+:::answers Try first, then open the answers
+1. (b). It will tell you to use large letters and few words, and to put the time at the top.
+2. "Come and help us sweep the field on Saturday at 8. Bring a broom. There will be buns." The last sentence has understood its readers.
+3. When you write for one real person, you will find that you know what to leave out. Do this even when there are a thousand readers. Choose one of them.
+:::
+
+**For your project:** Fill in the four boxes, reader, purpose, context and form, for the first piece in your portfolio.
 
 ### Key takeaways
 - Analyse every task by reader, purpose, context and form before you write.
@@ -176,18 +219,18 @@ Choose a real writing task you face this month. Draw the four-part table (reader
 - The fitting word is the right word for the reader, not the grandest word.
 - When several people will read, use summaries and headings so each can find what they need.
 ### Quiz
-? Which of these best describes the role of writing in thinking?
-- Writing only records thoughts that are already complete
-* Writing helps you discover gaps and confusions in your own thinking
-- Writing should only begin after every idea is perfect
-- Writing has nothing to do with thinking
-> Putting ideas on paper reveals what you understand and what you do not yet understand.
-? Why was the "after" note to parents better than the "before" note?
-- It used more advanced vocabulary
-- It was shorter
-- It used capital letters for emphasis
-* It answered every question a parent would have: what, when, why, what to do and who to contact
-> Good writing anticipates the reader's questions and answers them.
+? You try to explain to your son how a well is dug, and find that you do not know why it stays full. What has writing it down done?
+- Proved that you should not write until you are an expert
+* Shown you a gap
+- Wasted your time
+- Taught your son
+> Writing shows us where our thinking stops.
+? "Pls note its now by 2 instead, come early." What will parents have to ask?
+- Whether the writer has been to a good school or not
+- How to spell "please"
+- Nothing
+* Which event, which day, and why
+> A clear note answers a reader's questions before they are asked.
 ? A sermon inviting listeners to repentance mainly aims to do what?
 * Persuade
 - Inform
@@ -196,34 +239,34 @@ Choose a real writing task you face this month. Draw the four-part table (reader
 > A call to act or believe is persuasive, even when it also informs or tells stories.
 ? Which mode of writing gives a claim supported by reasons and evidence?
 - Narration
-- Description
 * Argument
+- Description
 - Exposition
 > Argument states a position and supports it; exposition explains without necessarily taking a side.
-? What is the difference between a form and a purpose?
-- They mean exactly the same thing
-- A purpose is the font; a form is the paper
-* A form is the shape of the writing; a purpose is what it is trying to achieve
-- Form is only used in poetry
-> A letter (form) can inform, persuade or express (purposes).
+? "It is a letter, and it is meant to get my deposit back." Which part is the form?
+* "a letter"
+- "to get my deposit back", because that is what matters most
+- "my deposit"
+- "meant to"
+> The form is the shape, and the purpose is what it is for.
 ? Which four parts make up the writing situation in this course?
-* Reader, purpose, context and form
 - Grammar, spelling, punctuation and handwriting
 - Title, introduction, body and conclusion
+* Reader, purpose, context and form
 - Author, publisher, printer and seller
 > Analysing reader, purpose, context and form before writing settles many decisions early.
-? Why did Ngozi rewrite her health screening notice?
-- The pastor asked for more formal language
-- Notices must always be in Igbo only
-- The first draft was too short
-* Her readers, many elderly and some with limited English, needed simple, direct words
-> She matched her words to her real readers and context.
-? How should a report serve several different readers at once?
-- By writing three separate reports every time
-* By putting a summary first and using clear headings so each reader finds what they need
-- By leaving out the figures
-- By using only technical terms
-> Structure lets different readers go straight to the parts that matter to them.
+? "A comprehensive screening exercise shall be undertaken." Mama Nneka, who is seventy, reads it twice and goes home. What went wrong?
+- The notice was not long enough to explain everything
+- She was careless
+* The words did not fit the reader
+- It had no picture
+> Choose words for the person who must act on them.
+? The chairman has one minute, and the treasurer wants every figure. How can one report serve both?
+- Two reports, one with the figures and one without
+- Smaller print
+- No figures at all
+* A summary first, then headings
+> Each reader can find his own part.
 
 # The writer's habits | Reading, practising and collecting ideas every day.
 ## Reading like a writer
@@ -248,6 +291,8 @@ Read in the families you want to write in, and also outside them. A business wri
 ### Learning by imitation
 Benjamin Franklin describes in his autobiography how, as a young man, he taught himself to write by taking essays he admired, making short notes on each sentence, putting the original away and then rewriting the essay from his notes. Afterwards he compared his version with the original and corrected his faults. This method still works. Imitation is not copying for publication; it is private practice, like a music student playing scales written by a master.
 
+![A track with seven numbered stops: read it over and over; make short hints; lay them by a few days; write it again without looking; compare; correct the faults; jumble the hints, and put them in order. Compare, in gold.](/courses/introduction-to-writing-becoming-a-writer/franklins-seven-steps.svg "What Franklin did with one good essay, in seven steps.")
+
 ### Keep a reading log
 A reading log is a page or file where you record what you read and what you learned from it as a writer. Each entry needs only four things: the title and author, the date, one technique you noticed, and one way you could use it. Over a year, a reading log becomes your own textbook of writing techniques, drawn from the writers you most admire. Reread it when you feel stuck.
 
@@ -258,6 +303,31 @@ Chidi reads a short newspaper feature about a woman who runs a roadside library 
 
 That single entry gives Chidi a technique he can use in his own writing for years.
 
+### How a boy taught himself: Benjamin Franklin
+When he was about sixteen, Benjamin Franklin was working in his brother's printing shop in Boston. He had been to school for only two years. One day he bought a volume of essays from London. Here is what he did with it, as he told it many years later:
+
+> About this time I met with an odd volume of the *Spectator*. It was the third. I had never before seen any of them. I bought it, read it over and over, and was much delighted with it. I thought the writing excellent, and wished, if possible, to imitate it. With this view I took some of the papers, and, making short hints of the sentiment in each sentence, laid them by a few days, and then, without looking at the book, try'd to compleat the papers again, by expressing each hinted sentiment at length, and as fully as it had been expressed before, in any suitable words that should come to hand. Then I compared my *Spectator* with the original, discovered some of my faults, and corrected them. But I found I wanted a stock of words, or a readiness in recollecting and using them, which I thought I should have acquired before that time if I had gone on making verses; since the continual occasion for words of the same import, but of different length, to suit the measure, or of different sound for the rhyme, would have laid me under a constant necessity of searching for variety, and also have tended to fix that variety in my mind, and make me master of it. Therefore I took some of the tales and turned them into verse; and, after a time, when I had pretty well forgotten the prose, turned them back again. I also sometimes jumbled my collections of hints into confusion, and after some weeks endeavored to reduce them into the best order, before I began to form the full sentences and compleat the paper. This was to teach me method in the arrangement of thoughts. By comparing my work afterwards with the original, I discovered many faults and amended them; but I sometimes had the pleasure of fancying that, in certain particulars of small import, I had been lucky enough to improve the method of the language, and this encouraged me to think I might possibly in time come to be a tolerable English writer, of which I was extremely ambitious.
+
+*Source: Benjamin Franklin, Autobiography. "Hints of the sentiment" are short notes on the idea. The spelling (try'd, compleat) is his own.*
+
+**What he did, in our words:**
+
+| He | Why it works |
+|---|---|
+| read it "over and over" | You cannot learn from a thing that you have met only once. |
+| made "short hints" and laid them by | After a few days he had forgotten the words, but he still had the ideas. Now he had to find words himself. |
+| wrote it again, and compared | The master was sitting beside him, and never grew tired. |
+| found that he "wanted a stock of words" | He saw exactly *what* was weak. And so he knew what to practise. |
+| jumbled the hints, and sorted them | He practised *order* by itself, without worrying about sentences. |
+
+**Three things to notice:**
+
+1. **He had no teacher, and very little time.** He goes on to say that he did it at night, after work, or before work in the morning.
+2. **He found his faults, and was glad.** "Discovered some of my faults, and corrected them." There are no tears in that sentence.
+3. **Now and then he beat the book.** He had "the pleasure of fancying" that some small thing was better in his. That is what kept him going. Let it keep you going too.
+
+A tolerable English writer! He became one of the best-known writers of his century.
+
 ### Common mistakes
 - Reading only for information and never studying how the writing works.
 - Reading only one kind of material, such as social media posts.
@@ -265,7 +335,19 @@ That single entry gives Chidi a technique he can use in his own writing for year
 - Reading without a pen or a notebook, so lessons are forgotten.
 
 ### Try it
-Choose one short piece of writing you admire (an article, a chapter, a psalm or a speech). Answer the six questions above in a reading log entry of 150–200 words. Then try Franklin's method on one paragraph: make notes, put it away for a day, rewrite it from the notes and compare.
+**1. Spot it.** Which is reading like a writer? (a) "It was a lovely story." (b) "She tells us about the key on page one, and we have forgotten it when the door is locked." (c) "I finished it in a day."
+
+**2. Fix it.** Here are three hints: *old man / same bench every day / today it is empty*. Write the paragraph. Do not look for a perfect one.
+
+**3. Write it.** Find a sentence that you wish you had written. What does it do that yours do not?
+
+:::answers Try first, then open the answers
+1. (b). She has seen *how it was done*. Next time, she can hide a key herself.
+2. One good answer: "Every evening the old man sat on the bench by the tailor's. The children knew the time by him. Today the bench is empty, and nobody can say what time it is."
+3. Be exact. "It is beautiful" will not help you. "The shortest word comes last" will.
+:::
+
+**For your project:** Do Franklin's exercise on one paragraph that you admire. Put your version and the correction into your notebook, and not into your portfolio. It is practice, and the ideas belong to someone else.
 
 ### Key takeaways
 - Writers are made by reading, especially by reading like a writer.
@@ -292,6 +374,8 @@ The writing teacher Peter Elbow made freewriting widely known as a way to beat f
 ### Journaling
 A journal is a private place to record events, observations, prayers, questions and feelings. Because nobody else reads it, you can write honestly and freely. Over months, a journal becomes a store of memories and ideas for later writing. (STRONGS also offers a full course on journaling.)
 
+![A graph over eight weeks. The line for 200 words a day climbs steadily to 11,200, in gold. The line for a free Saturday rises to 3,000 in week two and stays flat, with one small step to 4,500 in week six.](/courses/introduction-to-writing-becoming-a-writer/two-hundred-words-a-day.svg "Two writers, eight weeks. One waited for a free day. (Illustrative figures.)")
+
 ### Dealing with dry days
 Every writer has days when nothing seems to come. On those days, lower the target but keep the appointment. Copy out a passage you admire, list ten things you saw today, describe the room you are sitting in, or freewrite about why writing feels hard. Showing up on dry days is what turns practice into a habit. If you miss a day, do not punish yourself or try to "catch up" with a double target; simply write again the next day. The rule many writers follow is never to miss twice in a row.
 
@@ -309,7 +393,19 @@ Her plan is flexible about time but firm about the daily target and the weekly r
 - Letting one missed day become a missed month.
 
 ### Try it
-Write your personal writing plan: time, place, daily target, how you will track it and how you will protect it. Then freewrite for ten minutes every day for the next seven days and record your word count each day.
+**1. Spot it.** Which plan will still be alive in March? (a) "I will write a chapter every weekend." (b) "I will write ten lines after supper." (c) "I will write when I feel inspired."
+
+**2. Fix it.** "I have missed four days, so I must write 800 words tonight." What would you say to him?
+
+**3. Write it.** Set a clock for five minutes, and write without stopping. Begin with "The last time it rained…"
+
+:::answers Try first, then open the answers
+1. (b). It is so small that you will be ashamed not to do it.
+2. "Write ten lines tonight." The four days are gone. If tonight becomes a punishment, tomorrow will be the fifth.
+3. Do not read it for a day. Then underline one good phrase. There nearly always is one, and it is often near the end, after you had run out of the sensible things.
+:::
+
+**For your project:** Choose your ten minutes. Write down *after what* you will do it: after supper, after the news, after the children are asleep.
 
 ### Key takeaways
 - Writers grow through small, regular practice, not occasional bursts.
@@ -346,6 +442,8 @@ An idea is often too broad. "Education in Nigeria" is a subject for a library, n
 ### Respecting people in your notebook
 Your notebook may contain other people's words and stories. Write them down with respect, never use private details publicly without permission, and change names and identifying details when you turn notes into published work. Writing that wounds or exposes people breaks trust.
 
+![A notebook page with four numbered lines: the conductor's shout, the corn seller's thirty years, why friends fear public speaking, Moses slow of speech. Below, four pieces: a sketch, a profile, an article, a devotional.](/courses/introduction-to-writing-becoming-a-writer/one-page-four-pieces.svg "One page of Emeka's notebook, and what could grow out of it. (Illustrative example.)")
+
 ### Reviewing your notebook
 A notebook only helps if you return to it. Once a week, read through the week's entries. Mark the ideas that still interest you, link entries that belong together (an overheard phrase might suit a story you noted on Tuesday), and move the strongest ideas to an "Ideas to write" list at the back. Many writers find that an idea that seemed small on Monday looks rich by Saturday, once it has had time to grow.
 
@@ -374,7 +472,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Copying quotations without noting where they came from.
 
 ### Try it
-Start a writer's notebook today. Over the next seven days, record at least 30 entries using all six categories above. At the end of the week, choose one idea and narrow it into a specific topic using the questions "which part, for whom, and why now?"
+**1. Spot it.** Which entry is ready to use? (a) "Nice day." (b) "Man at the bank with three umbrellas. Why three?" (c) "Think about society."
+
+**2. Fix it.** "I want to write about corruption." Make it small enough for one page.
+
+**3. Write it.** Look round the room that you are in. Write down one thing that has a story, and the question that you would ask it.
+
+:::answers Try first, then open the answers
+1. (b). It has a thing in it, and a question. (Has he two wives? Does he sell them? Is he only very careful?)
+2. One good answer: "What happened when our school began to write the fees on a board by the gate." It is one school, one board, and one change.
+3. One good answer: "The chair with the new leg. Who broke it, and who is not saying so?"
+:::
+
+**For your project:** Fill a page of your notebook today, from what you hear and see and not from what you think. Mark the entry that you keep going back to.
 
 ### Key takeaways
 - Ideas come from attention; a notebook keeps what you notice.
@@ -382,54 +492,54 @@ Start a writer's notebook today. Over the next seven days, record at least 30 en
 - Use listing, clustering, the senses and questions to generate more ideas.
 - Narrow broad ideas into specific topics, and treat people's stories with respect.
 ### Quiz
-? What is the main difference between reading for pleasure and reading like a writer?
-* Reading like a writer means also asking how the writer achieved the effect
-- Reading like a writer means reading faster
-- Reading like a writer means only reading textbooks
-- There is no difference
-> A writer studies technique: openings, structure, sentences, words and endings.
-? What did Benjamin Franklin do to teach himself to write?
-- He memorised the dictionary
-- He published other writers' essays under his name
-* He made notes on essays he admired, rewrote them from his notes and compared his versions with the originals
-- He only wrote poetry
-> Franklin's method uses imitation as private practice, then honest comparison.
+? Musa enjoyed the story, and then went back to see how the writer had frightened him. What was he doing the second time?
+- Reading for pleasure, since he had enjoyed it the first time
+- Proofreading
+* Reading like a writer
+- Wasting time
+> He asked how it was done.
+? Franklin put the essay away for some days before he wrote it again from his notes. Why did he wait?
+- So that his brother should not find out what he was doing
+- The book was borrowed
+* So that he must find his own words
+- He was busy with poetry
+> When the words are forgotten and the ideas are not, you have to write.
 ? Which target is best for a beginner starting a writing habit?
-- 5,000 words a day
-* A small daily target, such as 15–20 minutes or 200 words
+- 5,000 words every single day, starting on Monday morning
 - Writing only when inspired
 - One long session each year
+* A small daily target, such as 15–20 minutes or 200 words
 > A small, achievable target builds a habit that survives busy and difficult days.
-? What is the key rule of freewriting?
-- Correct every spelling mistake immediately
-- Only write in complete paragraphs
-- Write only about one approved topic
-* Write without stopping, correcting or rereading for a set time
-> Freewriting separates creating from judging so ideas can flow.
-? What does Ecclesiastes 11:4 teach that applies to writing?
-- Writers should only write in good weather
-* Whoever waits for perfect conditions never gets the work done
-- Farming is better than writing
-- Writing is a waste of time
-> "He that observeth the wind shall not sow": waiting for ideal conditions stops progress.
-? What should a writer do on a dry day when nothing seems to come?
-- Stop writing for a month
-- Delete all earlier work
-- Wait until inspiration returns
-* Lower the target but keep the writing appointment
-> Keeping the appointment, even with a smaller task, keeps the habit alive.
+? You are freewriting, and you see that you have spelt "necessary" wrongly. What do you do?
+- Stop, and look it up at once before you forget it
+* Go on writing
+- Cross out the line
+- Begin again
+> The rule is not to stop, correct or look back.
+? "I will start my book when the children have grown up and the house is quiet." What would Ecclesiastes 11:4 say?
+* He is watching the wind
+- He is wise to wait for the right season to sow in
+- He should write about the weather
+- He has no talent
+> Whoever waits for perfect conditions never sows.
+? It is ten at night, and there is nothing in your head. What will keep the habit alive?
+- A promise to write twice as much tomorrow evening
+- An early night
+- A new notebook
+* Three poor lines
+> Lower the target, but keep the appointment.
 ? Which of these turns a broad idea into a usable topic?
 * Asking which part, for whom, and why now
 - Making the title longer
 - Adding more general words
-- Choosing the biggest possible subject
+- Choosing the biggest subject that you can possibly think of
 > Narrowing makes a topic specific enough to write about well.
-? How should a writer treat other people's stories recorded in a notebook?
-- Publish them exactly as heard, with full names
-- Never write anything about other people
-* With respect, changing names and details and seeking permission for private matters
-- Use them to embarrass people who wronged you
-> Writing should never expose or wound people unfairly.
+? Your neighbour's quarrel with her sister is in your notebook. May it go into your story?
+- Yes, because you heard it with your own ears through the wall
+* With names and details changed, and her leave
+- Yes, if it is funny
+- No story may use real life
+> Treat people's stories with respect.
 
 # From idea to finished piece | The process, clear sentences, and voice, tone and register.
 ## An overview of the writing process | Jeremiah 36:28
@@ -461,6 +571,8 @@ For most short pieces, a plan can be a few lines:
 ### Drafting without fear
 A first draft has one job: to exist. Write it quickly, from start to finish, leaving gaps if you must ("[add date here]"). You cannot revise a blank page. When the prophet Jeremiah's scroll was burned by King Jehoiakim, God told him, "Take thee again another roll, and write in it all the former words" (Jeremiah 36:28), and the second scroll had "many like words" added (Jeremiah 36:32). Even inspired writing went through more than one version.
 
+![A bar of 180 minutes. Prepare 35; plan 15; draft 40, in gold; revise 60; edit 30.](/courses/introduction-to-writing-becoming-a-writer/where-bisis-time-went.svg "One article of 510 words, and three hours. Look how little of it was drafting. (Illustrative example.)")
+
 ### Revising and editing
 Revision means seeing your work again. Does it fulfil its purpose? Is anything missing, repeated or in the wrong place? Editing and proofreading come last: grammar, spelling, punctuation and layout. STRONGS has full courses on each stage, including The Writing Process: Plan, Draft, Revise and Self-Editing for Writers; this lesson gives you the overview you need now.
 
@@ -481,7 +593,19 @@ Bisi wants to write a 500-word article for her church bulletin in Ilorin on help
 - Spending all your time on commas while the structure is still weak.
 
 ### Try it
-Take the topic you narrowed in the previous module. Write its main point in one sentence, make a five-line plan, then draft 300–400 words in one sitting without stopping to correct. Keep the draft; you will revise it in Module 4.
+**1. Spot it.** Which stage is it? (a) "I moved the story to the top." (b) "I corrected *recieve*." (c) "I asked three mothers what they wanted to know."
+
+**2. Fix it.** "I have been working on my first sentence since Monday."
+
+**3. Write it.** Think of a piece that you must write. Put its main point into one sentence of no more than fifteen words.
+
+:::answers Try first, then open the answers
+1. (a) revise, (b) edit, (c) prepare. The third is the one that people leave out, and readers can tell.
+2. "Leave it. Write *Dear all*, and go on to the second." You cannot know how to open the door until you have built the house. Come back on Friday.
+3. If it will not go into fifteen words, you may have two pieces there. Choose one, and keep the other for next month.
+:::
+
+**For your project:** Plan your informative piece in five lines. Then draft it to the end, badly if necessary, in one sitting.
 
 ### Key takeaways
 - Writing passes through five stages: prepare, plan, draft, revise, edit.
@@ -514,6 +638,8 @@ Abstract words such as "situation," "aspect," "factor" and "issue" make writing 
 ### Cut what does no work
 Many sentences carry dead words. "At this point in time" means "now." "Due to the fact that" means "because." "In order to" usually means "to." "Each and every" means "every." Cutting such phrases makes your writing faster and stronger.
 
+![Two sheets. The old notice, with most of its words struck out in red and the few useful ones in gold: students, misuse, library, borrowing, identity cards. The new notice, in two short sentences.](/courses/introduction-to-writing-becoming-a-writer/what-each-word-did.svg "The library notice. In red, the words that did no work. (Illustrative example.)")
+
 ### Vary length, but keep most sentences moderate
 A page of very long sentences is tiring; a page of very short ones sounds choppy. Most clear writing uses sentences of moderate length, with an occasional short sentence for emphasis. Read your writing aloud: where you run out of breath, the sentence is probably too long. Many editors suggest that sentences in everyday writing should average around 15 to 20 words, though this is a guide, not a law.
 
@@ -525,7 +651,7 @@ Some writers believe big words show intelligence. Usually they only slow the rea
 
 > **After:** "Some students have misused the library. From Monday, you must show your ID card to borrow a book."
 
-The second version is a quarter of the length and impossible to misunderstand.
+The second version has 18 words in place of 43, and it is impossible to misunderstand.
 
 ### Common mistakes
 - Joining many ideas into one long sentence with "which," "and" and "because."
@@ -534,7 +660,19 @@ The second version is a quarter of the length and impossible to misunderstand.
 - Choosing long words to impress rather than short words to communicate.
 
 ### Try it
-Find a notice, letter or email that is hard to read (from school, work or church). Rewrite it using the habits in this lesson: one idea per sentence, doer first, concrete words, dead words cut, plain vocabulary. Count the words before and after.
+**1. Spot it.** Which sentence tells you who did it? (a) "A decision was reached." (b) "The choir chose blue."
+
+**2. Fix it.** "Due to the fact that there was an absence of electricity, the programme was subject to a delay."
+
+**3. Write it.** Find the longest sentence that you wrote this week. Where could you put a full stop?
+
+:::answers Try first, then open the answers
+1. (b). In (a) nobody is there. If the robes turn out to be ugly, we shall need to know whom to thank.
+2. "There was no light, so we started late." Ten of the words have gone, and nobody will miss them.
+3. Look for *and*, *which* and *because*. A full stop is often hiding behind one of them.
+:::
+
+**For your project:** Go through your draft, and change three sentences so that the doer comes first.
 
 ### Key takeaways
 - Give each sentence one main idea.
@@ -564,6 +702,8 @@ Nigerian writers also move between Standard English, Nigerian Pidgin and Nigeria
 ### Tone and the reader's feelings
 Tone carries emotion. The same facts can sound cold, warm, angry or kind. When writing to someone who is grieving, anxious or upset, tone matters as much as content. Paul wrote that he was "made all things to all men," that he "might by all means save some" (1 Corinthians 9:22). He did not change the gospel; he changed his approach to reach people. A writer keeps the truth constant and adapts the delivery.
 
+![Three phone or paper messages. To the principal: I regret to inform you. To the class teacher: I'm sorry I won't be at prize-giving. To a friend: Hey! Can't make prize-giving. The same clash, WAEC practical, is marked in gold in each.](/courses/introduction-to-writing-becoming-a-writer/the-same-news-to-three-people.svg "Adaeze has one piece of news, and three people to tell. (Illustrative example.)")
+
 ### Finding your voice
 Your voice grows as you write more, read widely and stop imitating any one writer too closely. It is the sum of the words you naturally reach for, the rhythm of your sentences, what you notice and what you care about. You do not need to force it. Write honestly and often, and it will emerge.
 
@@ -583,7 +723,19 @@ All three are correct. Each would be wrong if sent to the wrong reader.
 - Copying another writer's voice so closely that your own never develops.
 
 ### Try it
-Choose one piece of news (a change of plan, an achievement, an apology). Write it three times: formally to an authority, neutrally to a colleague or teacher, and informally to a friend. Then write two sentences explaining what you changed and why.
+**1. Spot it.** Voice, tone or register? (a) "He always sounds as if he is smiling." (b) "This is a letter to a ministry, so there should be no *don't*." (c) "The letter was cold."
+
+**2. Fix it.** "Hey Commissioner, just checking on that borehole thing!" Put it right.
+
+**3. Write it.** You are ten minutes late. Write the message to your mother, and to your new boss.
+
+:::answers Try first, then open the answers
+1. (a) voice, (b) register, (c) tone.
+2. "Dear Sir, I write to ask about the borehole that was promised to Ogbor village in March." You may still sound like yourself. You are only wearing shoes.
+3. What did you give your boss that you did not give your mother? It was probably a reason, and a time.
+:::
+
+**For your project:** Write your news three times, for an authority, a colleague and a friend. Keep the facts the same in all three.
 
 ### Key takeaways
 - Voice is your stable personality; tone is the attitude of a piece; register is its level of formality.
@@ -597,21 +749,21 @@ Choose one piece of news (a change of plan, an achievement, an apology). Write i
 * Prepare, plan, draft, revise, edit and proofread
 - Think, worry, wait, write, stop
 > Separating the stages stops you from trying to do everything at once.
-? Why should you write your main point in one sentence before drafting?
-* To check that you are clear about what you are trying to say
-- To make the piece shorter
-- Because teachers require it
-- So you can use it as the title
-> If you cannot state the main point simply, you are not yet ready to draft.
+? "My article is about farming, and prices, and also my uncle." What does she need before she drafts?
+- More paragraphs, so that there is room for all three subjects
+* One main point
+- A better title
+- A dictionary
+> One sentence will show her which of the three it is.
 ? What is the one job of a first draft?
 - To be perfect in grammar and spelling
 - To be shorter than the final version
-- To impress the reader immediately
 * To exist, so that it can be revised
+- To impress the reader immediately
 > You cannot improve a blank page; revision begins once a draft exists.
 ? Which sentence puts the doer first?
-- The budget was approved by the committee
 * The committee approved the budget
+- The budget was approved by the committee
 - Approval of the budget was given
 - There was budget approval
 > Doer-first sentences tell the reader who did what, quickly and clearly.
@@ -622,23 +774,23 @@ Choose one piece of news (a change of plan, an achievement, an apology). Write i
 - Unless
 > Cutting wordy phrases makes writing faster and clearer.
 ? What is register?
-- The list of students in a class
+- The list of the students in a class, which is called each morning
 - A writer's handwriting
-* The level of formality suited to the reader and occasion
 - The number of words in a piece
+* The level of formality suited to the reader and occasion
 > Formal, neutral and informal registers suit different readers and settings.
-? Which situation calls for formal register?
-- A text to a close friend about lunch
-* A letter to a state commissioner requesting a meeting
-- A funny caption on a family photo
-- A note on the fridge for your siblings
-> Official letters to authorities need formal, careful language.
-? What does 1 Corinthians 9:22 suggest about writing for different readers?
-- Change the truth to please each reader
-- Write only for people like yourself
-- Avoid writing for unbelievers
-* Keep the message true but adapt the approach to reach different people
-> Paul adapted his approach without changing the gospel.
+? Which of these needs a formal register?
+- A note to your sister about what is in the cooking pot
+* A letter to the Commissioner for Works
+- A birthday card
+- A message to a friend
+> The register fits the reader and the occasion.
+? You must explain the gospel to a fisherman and to a lawyer. What may change, and what may not?
+- The truth may, as long as both of them are pleased with it
+- Neither may
+- Both may
+* The words may, and the truth may not
+> Paul changed his approach, and not his message.
 
 # Growing as a writer | Feedback, tools, integrity and your path ahead.
 ## Feedback and revision | Proverbs 27:17; Proverbs 12:15
@@ -668,11 +820,42 @@ When you comment on others' work, start with what works and be specific ("Your o
 ### Revising with feedback
 Gather all the comments, look for patterns (if two readers stumbled at the same place, that place needs work), decide on your three most important changes and make those first. Then reread the whole piece as if you were a new reader.
 
+![A page of six paragraphs with marks down each side. Reader one stopped at paragraphs 1 and 3. Reader two stopped at paragraphs 1, 3 and 5. Paragraphs 1 and 3 are in gold.](/courses/introduction-to-writing-becoming-a-writer/what-two-readers-saw.svg "Tolu's essay, and where two friends stopped. Where the marks meet, the trouble is real. (Illustrative example.)")
+
 ### Joining a writing group
 Many writers grow fastest in a small group of three to six people who meet weekly or monthly, in person or on WhatsApp, to share work and give feedback. Agree on simple rules: everyone shares, everyone comments, comments are specific and kind, and nobody shares a member's work outside the group. A church writers' fellowship, a campus press club or a few colleagues can form one easily.
 
 ### Worked example: using feedback well
 Tolu, a university student in Nsukka, shares a draft essay on youth unemployment with two classmates. Both say the opening is slow and that the third paragraph repeats the second. One suggests adding statistics; the other says the essay needs a real example. Tolu cuts the first paragraph, merges paragraphs two and three, and adds an interview with a graduate who started a small poultry business. She checks the figures she adds from a reliable published source rather than guessing. Her lecturer later comments that the essay is "focused and convincing." (Illustrative example.)
+
+### A finished short article, taken apart
+This is what one learner's informative piece looked like after two readers and three drafts. (Illustrative example.)
+
+> **[1]** **How to Read to a Child When You Are Tired**
+>
+> **[2]** It is nine o'clock. You have been on your feet since five. A small person is standing by your chair with a book, and it is the one about the goat again.
+>
+> **[3]** You do not need to read the whole of it. Five minutes is enough. What matters to a child is not how much you read, but that it happens tonight, and tomorrow, and the day after.
+>
+> **[4]** Here are three ways to make it easy.
+>
+> **[5]** **Let the child turn the pages.** Then it is his turn to work. He will also stop where he likes to look, and so you will learn what he likes.
+>
+> **[6]** **Leave out the last word of a line.** If he knows the book by heart, he will shout it. You have now read half a book between you.
+>
+> **[7]** **Read the same book.** We think that they should be bored. They are not. They are finding out that the words on a page stay where they are, and that is where reading begins.
+>
+> **[8]** If you fall asleep before he does, it still counts. Ask any grandmother. And the goat will be there tomorrow.
+
+**Why it works:**
+
+1. **The title names the reader.** She is tired. She knows at once that somebody has understood her.
+2. **It opens with a moment, and not with a statement.** The first draft began, "Reading is very important for child development." Both readers had stopped there.
+3. **The main point is in paragraph 3**, and it is one sentence long.
+4. **We are told how many.** *Three ways.* A tired person can manage three.
+5. **Each tip begins with something to do**, and then gives the reason. The second reader had asked, "But why?" in the margin of each one.
+6. **There is one idea in each paragraph**, and hardly a word that a child of twelve would not know.
+7. **It ends where it began**, with a chair, a child and a goat. The writer took this from the entry in her reading log.
 
 ### Common mistakes
 - Asking for feedback only from people who will praise everything.
@@ -681,7 +864,19 @@ Tolu, a university student in Nsukka, shares a draft essay on youth unemployment
 - Giving harsh or vague feedback to others ("It's boring").
 
 ### Try it
-Take the draft you wrote in Module 3. Give it to two readers with three specific questions. Record their answers, identify any patterns and make your three most important revisions. Write a short note (100 words) on what you changed and why.
+**1. Spot it.** Which question will bring you the best answer? (a) "Do you like it?" (b) "Where did you stop reading?" (c) "Are there any mistakes?"
+
+**2. Fix it.** A reader says, "Your second paragraph is confusing. Put in a joke." What will you do?
+
+**3. Write it.** Tell a friend one thing that is good in something she has written. Be exact enough for her to do it again.
+
+:::answers Try first, then open the answers
+1. (b). It asks for a fact, and she can put her finger on the place.
+2. Believe the first half. Mend the paragraph. You may not need the joke, but she was certainly lost.
+3. One good answer: "You told me that the soup was cold, and then I knew how long he had waited." Now she knows what she can do.
+:::
+
+**For your project:** Give your draft to two readers, with three questions. Put their marks side by side. Begin where the two meet.
 
 ### Key takeaways
 - You cannot fully see your own work; other readers show you what you cannot.
@@ -697,6 +892,8 @@ A good dictionary tells you a word's meaning, spelling, pronunciation, grammar a
 
 ### The thesaurus
 A thesaurus lists words of similar meaning. It is useful when you need a more exact word, but dangerous when you pick a word you do not fully understand. Synonyms are rarely identical: "thin," "slim," "skinny" and "gaunt" give very different pictures. Always check an unfamiliar word in the dictionary before using it.
+
+![Five words on a scale from kind to unkind: slim, slender, thin, skinny, gaunt; each with a line of meaning. Slim, in gold: you may say it to her face. Gaunt: thin from hunger, illness or grief.](/courses/introduction-to-writing-becoming-a-writer/five-words-for-thin.svg "A thesaurus puts these five together. A reader does not.")
 
 ### British or American English
 Nigerian schools, examinations and official writing traditionally follow British spelling: "colour," "programme," "organise," "centre," "travelled." Many international and digital publications use American spelling: "color," "program," "organize," "center," "traveled." Choose one for each piece and stay consistent. Set your word processor's language to English (UK) or English (US) to match.
@@ -723,7 +920,19 @@ Ifeanyi writes: "The pastor's sermon was very verbose and the congregation enjoy
 - Presenting text produced by a tool as your own original writing.
 
 ### Try it
-Set up your toolkit: choose a dictionary (print or online), set your word processor to UK or US English, and write a personal style guide with at least ten decisions. Then look up five words you use often but are not sure about, and record their exact meanings.
+**1. Spot it.** What will help you most? (a) You are not sure if it is *principal* or *principle*. (b) You have used *big* four times. (c) You cannot find the draft of last Tuesday.
+
+**2. Fix it.** "The bride looked gaunt in her white dress." The writer meant to be kind.
+
+**3. Write it.** Write down five decisions of your own about spelling, dates and capitals. Then look in your last piece. Did you keep them?
+
+:::answers Try first, then open the answers
+1. (a) a dictionary; (b) a thesaurus, and *then* the dictionary; (c) a good name for the file.
+2. "Slim", if you must; but why not say what she did? "The bride laughed all the way up the aisle." Her family will forgive you for *laughed*.
+3. If you had already broken two of them, be glad that you looked. That is what the list is for.
+:::
+
+**For your project:** Check every word in your draft that you chose because it looked fine. Look at the example sentences, and not only at the meaning.
 
 ### Key takeaways
 - A good dictionary is a writer's most important tool; read its example sentences.
@@ -742,6 +951,8 @@ Write what is true. Do not invent facts, figures, quotations or sources. If you 
 
 ### Respect for readers and subjects
 Write about people fairly. Do not mock any tribe, ethnicity, sex, disability, class or faith. Do not reveal private details that would harm someone. Where you criticise, criticise ideas and actions, and give evidence. Writing that tears people down for entertainment may gain attention, but it does not build anything.
+
+![Four rows. Copied, no name: theft, red. A few words changed, no name: theft, red. In quotation marks, with the name: honest, gold. In my own words, with the name: honest, gold.](/courses/introduction-to-writing-becoming-a-writer/whose-words-are-these.svg "Four ways of using somebody's sentence. Two are honest. (Illustrative example.)")
 
 ### Excellence as worship
 "Whatsoever ye do, do it heartily, as to the Lord" (Colossians 3:23). A Christian writer does not write carelessly because "it's only a notice" or "nobody will check." Every piece, from a WhatsApp announcement to a book, can be done with care. Excellence in small writing prepares you for larger work.
@@ -769,7 +980,19 @@ Samuel, a 24-year-old graduate in Jos, writes his plan:
 - Taking courses without practising between them.
 
 ### Try it
-Write your personal writing plan (200–300 words) with a goal, a daily habit, a reading plan, the next five courses you will take, a portfolio target and an integrity commitment. Put it where you will see it every week.
+**1. Spot it.** Honest, or not? (a) You use your cousin's story, and change the names, and she has said yes. (b) You use a paragraph from a website, and change every fourth word. (c) You write "about 80 per cent", because it sounds right.
+
+**2. Fix it.** "Experts say that reading makes children cleverer." You do not know which experts.
+
+**3. Write it.** Write down one sentence of your own from three months ago. Now make it better.
+
+:::answers Try first, then open the answers
+1. Only (a). In (b) the paragraph is still somebody else's, wearing your hat. In (c) you have made up a fact.
+2. "Our teachers have noticed that the children who are read to ask more questions." Say only what you know, and say who saw it. If you know nobody who saw it, leave it out.
+3. If you can see what is wrong with it, you have grown. That is the only race there is.
+:::
+
+**For your project:** Put your portfolio together. Read all of it aloud, once. Then write your plan for the next three months, and pin it where you brush your teeth.
 
 ### Remember it
 ![Memory chart: Five stages, five questions. Prepare: who is it for, and why?; Plan: what is my one point?; Draft: can I get it all down?; Revise: does it say what I mean?; Edit: is it correct?.](/courses/introduction-to-writing-becoming-a-writer/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -780,52 +1003,52 @@ Write your personal writing plan (200–300 words) with a goal, a daily habit, a
 - Treat readers and subjects with fairness and respect.
 - Plan your growth: foundations, a direction, a portfolio and a daily habit.
 ### Quiz
-? Why do writers need feedback from others?
-- Because they cannot spell
-* Because they read what they meant rather than what they wrote
-- Because feedback replaces revision
-- Because every suggestion must be accepted
-> Other readers see gaps and confusions the writer cannot see.
-? When is line feedback on grammar and word choice most useful?
-- On the very first plan
-- Before any draft exists
+? You have read your letter six times. A friend sees at once that you never said which Friday. How did you miss it?
+* You knew which Friday
+- You had not read it often enough to see a mistake like that
+- You cannot spell
+- He is cleverer
+> We read what we meant to write.
+? Your friend's plan is on the back of an envelope. When should you talk about her commas?
+- Now, while there are still only a few of them to correct
+* At the end, when the order is settled
+- After the second line
 - Never
-* Near the end, after the structure is settled
-> Polishing sentences that may later be cut wastes effort.
-? A reader says a paragraph confused them but suggests a fix you think is wrong. What should you do?
-* Take the confusion seriously and find your own way to fix it
-- Ignore the comment completely
-- Accept the suggested fix anyway
-- Argue until they agree with you
-> The reaction shows a real problem even if the suggested solution is not the best one.
-? Why is a thesaurus risky for beginners?
-- It contains too many words
-- It only works for poetry
-* Synonyms rarely mean exactly the same thing, so an unfamiliar word may give the wrong meaning
-- It is always out of date
-> Check unfamiliar words in a dictionary before using them.
+> Line feedback comes last.
+? "I was lost in the middle. Add some poetry." What should you take from this?
+- Poetry should be added, since a reader has asked you for it
+- He cannot read
+* The middle needs mending
+- Nothing
+> Trust the reaction, and find your own cure.
+? A thesaurus offers "notorious" for "famous", and you want to praise your headmaster. What is the danger?
+- It is too long a word for a speech at a prize-giving
+- It is American
+- It is out of date
+* It means famous for something bad
+> Look up the word before you use it.
 ? Which spelling is traditionally used in Nigerian schools and official writing?
 - American spelling
-- Any spelling, mixed freely
 * British spelling
+- Any spelling, mixed freely
 - Phonetic spelling
 > British forms such as "colour," "programme" and "organise" are traditional in Nigeria.
-? How should spelling and grammar checkers be treated?
-* As helpful assistants whose suggestions you check
-- As final authorities that are never wrong
-- As useless tools to avoid
-- As replacements for learning grammar
-> Checkers miss some errors and sometimes suggest wrong corrections.
-? Which of these is plagiarism?
-- Quoting a sentence in quotation marks and naming its source
-- Using your own words and your own ideas
-- Thanking a friend for feedback
-* Copying a paragraph from a website, changing a few words and presenting it as your own
-> Changing a few words does not make copied writing your own.
+? The spell-checker is happy with "Their will be a meeting." What does this teach?
+* It is a helper, and not a judge
+- It should be switched off, because it is of no use at all
+- The sentence must be right
+- Meetings are plural
+> Checkers miss real mistakes.
+? He took a paragraph from a website and changed nine words. His teacher calls it plagiarism. Is she right?
+- No, because nine words is more than enough to make it his
+- Only if it is long
+- Only if the website finds out
+* Yes
+> The words and the thought still belong to someone else.
 ? What does Colossians 3:23 teach about everyday writing?
-- Only important books deserve effort
-* Every piece of work, however small, should be done heartily as to the Lord
+- Only important books, sermons and reports deserve real effort
 - Writing is less important than speaking
+* Every piece of work, however small, should be done heartily as to the Lord
 - Excellence is only for professionals
 > Care in small writing honours God and prepares you for larger work.
 
@@ -848,89 +1071,89 @@ All writing must be your own. Do not use AI tools to write any part of it, and c
 
 @final
 ? A writer analysing a task asks, "What does my reader already know, need and feel?" Which part of the writing situation is this?
-* Reader
 - Form
 - Context
 - Purpose
+* Reader
 > Understanding the reader shapes vocabulary, detail and tone.
-? A church notice about a health check is read aloud and posted on a board for elderly members. Which choice best fits this context?
-- Long technical sentences in small print
-- A formal legal letter
-* Short, simple sentences in large print, with a version in the local language if needed
-- A single line of abbreviations
-> Context and readers determine form, length and wording.
-? Which purpose leads in a testimony that tells what God did and invites the reader to trust Him?
-- Inform only
-* It mixes purposes, but expression and persuasion lead
-- Instruct the reader in grammar
-- Entertain only
-> Most writing mixes purposes; a testimony expresses experience and often persuades.
-? What is the main benefit of reading like a writer?
-- You finish books faster
-- You avoid having to write
-- You can quote whole books in your work
-* You learn techniques you can use in your own writing
-> Studying how writing works turns reading into training.
+? "The hall. Sunday. After service. Free." It is printed large, and pinned beside the church door. Why is this better than a long letter?
+* It suits people who are walking past
+- A long letter would certainly have had mistakes in it
+- Old people do not read
+- It has no verbs
+> Context decides length and size.
+? "I was blind with anger for six years. Let me tell you who opened my eyes. He can open yours." Which two purposes lead?
+- To inform, and to teach the reader about the human eye
+* To express, and to persuade
+- To delight only
+- To instruct
+> Most real writing mixes purposes, but one or two lead.
+? You notice that a good article begins with one child, and not with a figure. What have you gained?
+- A sentence that you may copy into your own next article
+- Nothing
+* A tool that you may use
+- A fact about children
+> Techniques belong to everybody.
 ? Which writing habit plan is most likely to last?
-- Write 10,000 words every Saturday
-* Write 200 words every day at a set time, tracked on a calendar
+- Write 10,000 words every Saturday, from six until midnight
 - Write whenever inspiration comes
+* Write 200 words every day at a set time, tracked on a calendar
 - Write only during holidays
 > Small, regular, tracked practice builds a lasting habit.
-? What should a writer's notebook mainly be used for?
-- Writing finished essays only
-- Keeping other people's private secrets
-- Recording only grammar rules
-* Collecting observations, words, questions, ideas and sources
-> A notebook is a collecting box that prevents ideas from being lost.
+? "Woman at the clinic, holding two left shoes." Why put that in a notebook?
+- It is a complete story as it stands, and needs no more work
+* It may become something
+- To report her
+- To practise spelling
+> A notebook collects things before you know their use.
 ? In which stage of the writing process should you correct commas and spelling?
 * Edit and proofread
-- Prepare
+- Prepare, before any ideas have been gathered
 - Plan
 - Draft
 > Surface corrections come last, once content and structure are settled.
 ? Which revision of "Approval was given to the proposal by the board" is clearest?
 - The proposal's approval was given by the board
-- There was approval of the proposal
 * The board approved the proposal
+- There was approval of the proposal
 - Approval was board-given
 > Doer-first sentences are clearest.
 ? Which word is the plainest replacement for "commence"?
+* Start
 - Initiate
 - Inaugurate
-* Start
 - Effectuate
 > Prefer the plain word unless a longer one is more exact.
-? A student writes "Can't come, sorry, exam clash!" to her school principal. What is wrong?
-* The register is too informal for the reader
-- The spelling is wrong
-- The message is too long
-- It should have been sent in Pidgin
-> Writing to an authority calls for formal register.
-? What is the best way to receive critical feedback on your writing?
-- Defend every sentence
-- Delete the draft and start again immediately
-- Only accept praise
-* Listen, thank the reader, note the reactions and decide calmly what to change
-> Humble listening and calm decisions turn feedback into improvement.
-? A thesaurus suggests "verbose" for a sermon you want to praise. What should you do?
-- Use it, because the thesaurus suggested it
-* Check the dictionary, find that it is a criticism, and choose a fitting word
-- Use it twice for emphasis
-- Avoid all describing words
-> Synonyms differ in meaning; verify before using.
-? Which is the correct way to use another writer's exact words?
-* Put them in quotation marks and name the source
-- Copy them without comment
-- Change a few words and present them as yours
-- Use them only if no one will notice
-> Quotation marks and credit keep your writing honest.
-? Why should a writer never invent statistics or quotations?
-- Because readers do not like numbers
-- Because statistics are only for academics
-* Because it is false witness and destroys readers' trust
-- Because quotations make writing too long
-> Truthfulness is the foundation of a writer's credibility and a matter of conscience.
+? "Can't come, sorry, exam clash!" It is addressed to the principal. What needs to change?
+- The facts, because the principal may not believe in the clash
+* The register
+- The spelling
+- Nothing
+> The news is right, and the clothes are wrong.
+? "It is a bit slow at the start," says your friend. What is the best thing to say?
+- "You were probably tired when you were reading it, you know."
+- "I shall throw it away."
+- "Nobody else said so."
+* "Thank you. Where did it begin to move?"
+> Listen, thank the reader, and find out more.
+? You want to praise a sermon that was full of good words. The thesaurus says "verbose". The dictionary says "using too many words". What do you write?
+* "rich and vivid"
+- "verbose", because a thesaurus is written by experts in words
+- "very verbose"
+- "wordy"
+> A synonym is not always a compliment.
+? You wish to use one fine sentence by a Nigerian novelist. How?
+- With three words changed, so that it is no longer hers
+- Without comment
+* In quotation marks, with her name
+- Only at the end
+> Exact words need marks, and a name.
+? "Nine out of ten mothers agree," he wrote. He had asked nobody. What is the best name for this?
+- A figure of speech that readers will easily understand
+- A round number
+- A small mistake
+* False witness
+> Invented figures destroy trust.
 
 @reading
 - William Zinsser, On Writing Well
