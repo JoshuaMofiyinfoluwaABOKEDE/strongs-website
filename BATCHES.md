@@ -115,7 +115,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 89 | The Advanced Essay | the-advanced-essay | upgraded, waiting for review |
 | 90 | The Paragraph: Unity, Coherence and Flow | the-paragraph-unity-coherence-and-flow | upgraded, waiting for review |
 | 91 | The Writing Process: Plan, Draft, Revise | the-writing-process-plan-draft-revise | upgraded, waiting for review |
-| 92 | Timed Writing Under Pressure | timed-writing-under-pressure | to do |
+| 92 | Timed Writing Under Pressure | timed-writing-under-pressure | upgraded, waiting for review |
 | 93 | Tone, Voice, Register and Audience | tone-voice-register-and-audience | to do |
 | 94 | Vocabulary Building for Writers | vocabulary-building-for-writers | to do |
 | 95 | Word Choice: Precision, Concision and Connotation | word-choice-precision-concision-and-connotation | to do |
