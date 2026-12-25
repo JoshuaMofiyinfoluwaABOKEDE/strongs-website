@@ -106,8 +106,8 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 80 | Plain English and Concise Writing | plain-english-and-clear-writing | upgraded, waiting for review |
 | 81 | Punctuation for Possession, Quotation and Compound Words | punctuation-for-possession-quotation-and-compound-words | upgraded, waiting for review |
 | 82 | Punctuation Essentials: Full Stops, Commas and Capitals | punctuation-i-full-stops-commas-and-capitals | upgraded, waiting for review |
-| 83 | Reading Critically as a Writer | reading-critically-as-a-writer | to do |
-| 84 | Revising for Structure and Argument | revising-for-structure-and-argument | to do |
+| 83 | Reading Critically as a Writer | reading-critically-as-a-writer | upgraded, waiting for review |
+| 84 | Revising for Structure and Argument | revising-for-structure-and-argument | upgraded, waiting for review |
 | 85 | Self-Editing for Writers | self-editing-for-writers | to do |
 | 86 | Sentence Style: Variety, Rhythm, Emphasis and Elegance | sentence-style-variety-rhythm-emphasis-and-elegance | to do |
 | 87 | Spelling for Writers: Rules, Patterns and Problem Words | spelling-for-writers-rules-patterns-and-problem-words | to do |

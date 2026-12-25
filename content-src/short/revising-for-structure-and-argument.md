@@ -1,11 +1,12 @@
 @slug revising-for-structure-and-argument
+@standard 2
 @title Revising for Structure and Argument
 @category foundations
 @level Advanced
 @effort 3–4 hours a week
 @hours 14–18 hours
 @summary Revise long drafts at the level that matters most: diagnose the whole with reverse outlines, find and sharpen the real thesis, test claims, reasons, evidence and objections, reorder, cut and reconnect sections, use feedback well and carry out a complete structural revision under real deadlines and word limits.
-@about Most writers revise by correcting sentences. Yet the problems that most weaken long writing are larger: a thesis that shifted during drafting, claims without enough evidence, an objection ignored, sections in the wrong order, a discussion buried under background, two chapters that contradict each other. No amount of sentence polishing fixes these. This advanced course teaches structural and argumentative revision, the work editors call developmental or substantive editing, applied to your own drafts. You will learn to step back from a draft and see it whole, using reverse outlines and the real-thesis test. You will learn to examine an argument as a reader would: its claims, reasons, warrants and evidence; its qualifiers and its answers to objections; and the fallacies that slip in unnoticed. You will learn to reorder, merge, split and cut sections, to restore proportion and to make a long piece cohere. Finally, you will learn to use feedback from supervisors, editors and reviewers, to revise under deadlines and word limits, and to carry out a complete structural revision from diagnosis to final draft. Examples come from Nigerian universities, ministries, NGOs, churches and newsrooms, alongside international practice.
+@about Most writers revise by correcting sentences. Yet the problems that most weaken long writing are larger: a thesis that shifted during drafting, claims without enough evidence, an objection ignored, sections in the wrong order, a discussion buried under background, two chapters that contradict each other. No amount of sentence polishing fixes these. This advanced course teaches structural and argumentative revision, the work editors call developmental or substantive editing, applied to your own drafts. You will learn to step back from a draft and see it whole, using reverse outlines and the real-thesis test. You will learn to examine an argument as a reader would: its claims, reasons, warrants and evidence; its qualifiers and its answers to objections; and the fallacies that slip in unnoticed. You will learn to reorder, merge, split and cut sections, to restore proportion and to make a long piece cohere. Finally, you will learn to use feedback from supervisors, editors and reviewers, to revise under deadlines and word limits, and to carry out a complete structural revision from diagnosis to final draft. Examples come from Nigerian universities, ministries, NGOs, churches and newsrooms, alongside international practice. Every lesson has a chart, a map or a marked-up draft, and three exercises with answers you open after trying. You will take apart a complete argument that changed how a nation was governed, Jethro's advice to Moses, and read the finished opening of the report in the case study, explained line by line.
 @audience Final-year and postgraduate students, researchers, report and policy writers, editors, NGO and church communication staff, writers of long articles and books, and anyone whose long drafts feel weaker than their ideas.
 @prerequisites None: open to everyone. Builds on: Outlining and Structuring Longer Pieces. Leads to: The Advanced Essay. Related: The Writing Process: Plan, Draft, Revise; Self-Editing for Writers.
 @objectives
@@ -65,6 +66,8 @@ A revision plan lists the large problems, the changes you will make and the orde
 ### Structural revision and developmental editing
 In publishing, the work this course teaches is often done by a developmental or substantive editor, who reads a whole manuscript and advises on its structure, argument and proportion before any copyediting begins. Few writers in schools, offices or churches have such an editor. This course teaches you to be your own developmental editor, and to recognise and use that kind of help when you can get it.
 
+![A grid of twenty-five squares, one for each page. Pages 1 to 4 and 19 to 25 are blue: kept. Pages 5 to 18 are crossed out in red: corrected, and then thrown away when the argument was rebuilt.](/courses/revising-for-structure-and-argument/two-days-of-polish.svg "The planning officer's twenty-five pages. Two days of careful grammar went into all of them. (Illustrative example.)")
+
 ### Worked example
 A planning officer in a state ministry spent two days correcting the grammar of a 25-page policy draft (Illustrative example). When the director read it, his comment was that it argued for a policy the ministry had already rejected and buried the new proposal in section 6. All the grammar work in sections 2 to 5 was lost when they were rewritten. On her next draft she began with a diagnostic read and a revision plan, rebuilt the structure around the new proposal, and only then edited the sentences.
 
@@ -75,7 +78,19 @@ A planning officer in a state ministry spent two days correcting the grammar of 
 - Revising without a written plan, and losing track of large changes.
 
 ### Try it
-Take a long draft of your own (at least 2,000 words). Leave it for a day. Read it once, fast, without changing anything, noting only large problems. Then write a revision plan of three to six items in top-down order.
+**1. Spot it.** In what order would you deal with these? (a) "recieve"; (b) the report never says who should act; (c) page 6 repeats page 2.
+
+**2. Fix it.** A friend's first note on your draft is "Comma missing, line 3". What will you ask him to do instead?
+
+**3. Write it.** Think of a piece that you worked on for too long. Which level were you working on, and which level was wrong?
+
+:::answers Try first, then open the answers
+1. (b), (c), (a). If nobody is to act, the report has no purpose. A page that will be cut does not need its spelling mended.
+2. One good answer: "Please put the pen down. Read it to the end, and then tell me in one sentence what I am asking for." He will have to read as a reader, and you will learn something that no comma can tell you.
+3. Very often we polish what we can see because we are afraid of what we suspect. If that sentence made you uncomfortable, look at the argument first.
+:::
+
+**For your project:** Put your draft away until tomorrow. Write on the envelope the one thing about it that worries you.
 
 ### Key takeaways
 - Revision works on several levels; revise from the top down.
@@ -103,6 +118,8 @@ For each paragraph, write two short notes:
 | 5 | Traders also blame the new road | gives evidence for a second cause |
 
 (Illustrative example.)
+
+![Two rows of blocks. Before: eleven sections, of which three are background, three Scripture, three stories and only two, in gold, practical steps, with a conclusion. After: Scripture, why it matters, then six gold practical sections and a closing encouragement.](/courses/revising-for-structure-and-argument/reading-the-does-column.svg "The pastor's booklet as its own outline showed it, before and after. The young parents had come for the gold. (Illustrative example.)")
 
 ### What reverse outlines reveal
 Once the table is complete, read down the "says" column as if it were a summary of the piece. Then look for patterns:
@@ -135,7 +152,19 @@ A pastor writing a 4,000-word booklet on family devotions made a reverse outline
 - Reverse outlining a 20,000-word thesis paragraph by paragraph before checking section level.
 
 ### Try it
-Make a says-and-does reverse outline of your long draft (section level first, then paragraph level for two sections). Mark every paragraph that needs splitting, merging, moving or cutting. Add the changes to your revision plan.
+**1. Spot it.** Write the "does" note: "Take the clinic at Ede. It opened in 2021, and by last June it was seeing sixty patients a day."
+
+**2. Fix it.** A "says" note reads: "The bridge is old, and the council has changed, and buses are dear." What will you do with the paragraph?
+
+**3. Write it.** Take a page by a writer whom you admire. Make a "does" column only. Is there any paragraph with no job?
+
+:::answers Try first, then open the answers
+1. *Gives an example that supports a claim.* Which claim? If you cannot find it nearby, the paragraph is in the wrong place, or the claim was never written.
+2. Split it into three, and then ask which of the three belong in the piece at all. An *and* in a "says" note is nearly always a join.
+3. In good writing you will often find a paragraph whose only job is to let the reader breathe. That is a job. "I found this out and did not want to waste it" is not.
+:::
+
+**For your project:** Make your reverse outline. Colour the "does" column, stand back two metres, and look at it.
 
 ### Key takeaways
 - A reverse outline records what the draft actually says and does.
@@ -145,6 +174,8 @@ Make a says-and-does reverse outline of your long draft (section level first, th
 
 ## Finding the real thesis | Proverbs 4:25-26
 "Let thine eyes look right on, and let thine eyelids look straight before thee. Ponder the path of thy feet, and let all thy ways be established" (Proverbs 4:25-26). A long draft often wanders off the path it set out on. The thesis in the introduction says one thing; the evidence and the conclusion say another. This lesson shows you how to find the thesis your draft actually supports, and how to bring the whole piece back into line with it.
+
+![A line graph over twenty pages. It stays near zero until page 6, climbs steadily, and is highest at pages 17 to 20. A gold point on page 17 is labelled the sentence that she really meant.](/courses/revising-for-structure-and-argument/where-the-thesis-was-hiding.svg "How far each page stands from the thesis on page 1. The real one turned up on page 17. (Illustrative example.)")
 
 ### Thesis drift
 Thesis drift happens because writing is thinking. You begin with one idea, and the research or the act of writing teaches you something better. The draft's last pages often contain the clearest statement of what you really think, while the introduction still states what you thought when you began. This is normal in a first draft and fatal in a final one.
@@ -191,7 +222,19 @@ A final-year student's project on mobile money among market traders in Aba had t
 - Claiming more than the evidence shows.
 
 ### Try it
-Apply the real-thesis test to your long draft. Write the three sentences and compare them. Write a revised thesis that names its scope, position and main reason. List the sections that must change to support it.
+**1. Spot it.** Which mismatch is it? (a) The introduction promises "Nigerian schools", and the study was done in two of them. (b) The introduction says "The scheme failed", and the last page says "It failed where nobody was paid to run it".
+
+**2. Fix it.** Sharpen this thesis: "Poultry farming has many benefits and also some challenges." Invent the facts.
+
+**3. Write it.** Without looking, write down the thesis of your draft. Now find it on the page. How many words are the same?
+
+:::answers Try first, then open the answers
+1. (a) is broader than the evidence, and should be narrowed. (b) has changed direction, and for the better: the last page knows *why*. Move that sentence to the front.
+2. One good answer: "In the twelve homes that we followed, keeping hens paid the school fees of one child a year, but only where someone in the family could give them an hour each morning." (Illustrative example.) It names the place, takes a position and gives its reason.
+3. If the sentence in your head is better than the one on the page, trust your head. It has had longer to think.
+:::
+
+**For your project:** Do the real-thesis test, and write all three sentences one beneath the other. Which would you defend in front of a room of people?
 
 ### Key takeaways
 - Thesis drift is normal in first drafts and must be fixed in final ones.
@@ -200,54 +243,54 @@ Apply the real-thesis test to your long draft. Write the three sentences and com
 - When the thesis changes, realign every section to it.
 
 ### Quiz
-? In what order should you revise a long draft?
-* Purpose and thesis, argument, structure, paragraphs, sentences, correctness
-- Correctness first, then sentences, then structure
-- Sentences, then thesis, then spelling
-- Any order; it makes no difference
-> Revising from the top down avoids wasted work.
-? Why should you change nothing on your first diagnostic read?
-- Because changes are not allowed
-- Because the first read is only for spelling
-* To see and note the large problems without being distracted by small ones
-- To save ink
-> Diagnosis comes before treatment.
-? What does a reverse outline record?
-- What you planned to write before drafting
-* What each part of the draft actually says and does
-- The references in order
-- The word count of each sentence
-> It is made after drafting, from the draft itself.
-? A paragraph's "says" note needs three sentences. What does this suggest?
-- The paragraph is perfect
-- The paragraph should become the conclusion
-- The paragraph needs more adjectives
-* The paragraph has more than one point and may need splitting
-> One paragraph, one main point.
-? Your introduction claims something about all Nigerian churches, but you studied four in Ibadan. What is the usual repair?
-- Remove the evidence
-- Make the thesis vaguer
-- Add a longer conclusion
-* Narrow the thesis to match the evidence
-> The thesis should not claim more than the evidence shows.
-? Where is the clearest statement of a first draft's real thesis often found?
-- In the title page
-* Near the end, in the conclusion or last sections
-- In the acknowledgements
-- In the first sentence of the introduction
-> Writing is thinking; the draft's end often knows more than its start.
-? After revising the thesis, what must you do?
-- Change only the title
-- Leave the body as it is
-* Check every section against the new thesis and realign or cut
-- Add the old thesis to the conclusion
-> Every part must serve the new thesis.
-? For a 20,000-word thesis, where should reverse outlining begin?
-* At section level, then paragraph level for the weakest sections
-- At sentence level throughout
-- With the reference list
-- With the appendices only
-> Section level shows order and proportion first.
+? You find a weak thesis, a clumsy sentence and a spelling mistake. Where do you begin?
+- With the spelling, since it is quick
+- With the sentence, for practice
+- With whichever comes first on the page
+* With the thesis
+> Work from the top level down.
+? On her first read, Halima mends eleven commas. What may she have missed?
+- A twelfth comma on the last page
+* That chapter 2 repeats chapter 1
+- Nothing, if she was careful
+- The colour of the cover
+> Small repairs hide large problems.
+? You write, "Says: waste blocks the drain. Does: gives evidence." What are you making?
+- A plan for a new chapter
+* A reverse outline
+- A list of references
+- A response to a reviewer
+> It records what the draft actually does.
+? A paragraph's "says" note is: "The road is bad and the school is old and rents are rising." What now?
+- Add a fourth point to balance it
+- Move it to the conclusion
+* Split it, or choose one
+- Leave it, because it is full of information
+> More than one point means more than one paragraph.
+? "Nigerian teachers are underpaid," says the draft. The data come from one town. What is the honest repair?
+* Name the town in the claim
+- Leave the town out of the report
+- Use the word "very"
+- Add that many people agree with it
+> Narrow the thesis to the evidence.
+? You think that your first draft has lost its real thesis. Where should you look first?
+- In the title
+- In the list of references
+* In the last page or two
+- In the first sentence, for that is where a thesis belongs
+> Writers often find out what they mean as they finish.
+? You have a new and better thesis. What must happen to section 3, which served the old one?
+- Keep it, since it took a week
+- Give it a new number
+- Move it to the end, where few will notice
+* Recast it or cut it
+> Every section must be checked against the new thesis.
+? How would you begin to outline, in reverse, a thesis of 20,000 words?
+* One line for each section
+- One line for each sentence
+- Start from the references
+- Only the first chapter, in full
+> Section level first, and then the weak places.
 
 # Revising the argument | Claims and reasons, evidence, objections, qualifiers and fallacies.
 ## Claims, reasons and warrants | Isaiah 1:18
@@ -264,6 +307,8 @@ The philosopher Stephen Toulmin, in The Uses of Argument, described the parts of
 | Backing | support for the warrant | experience from other towns, traffic studies |
 | Qualifier | how strongly you claim it | "probably", "in most cases", "on market days" |
 | Rebuttal | conditions or objections that limit the claim | "unless the new site is too far for passengers" |
+
+![Two river banks. On the left, families visited the clinic more often. On the right, so expand the scheme. Between them a gap with a dashed red plank: more visits mean better health? Beneath, the mended bridge with two gold planks: they came earlier for malaria; fewer sold goods to pay.](/courses/revising-for-structure-and-argument/the-plank-that-was-missing.svg "The report's readers were asked to step from one bank to the other. Nobody had mentioned the gap. (Illustrative example.)")
 
 ### Why warrants matter
 Writers usually state claims and grounds but leave warrants unstated, because the connection seems obvious to them. A reader who does not share the warrant will not be persuaded, however strong the grounds. If you argue "Our church should start a school because many children in the area are out of school", the unstated warrant is that the church is able and called to meet that need. A reader may agree that children are out of school and still doubt that the church is the right body to respond. Stating and supporting the warrant ("The church already runs a successful nursery and has trained teachers among its members") closes that gap.
@@ -287,6 +332,36 @@ An NGO report argued that a community health insurance scheme in a group of Benu
 
 A reviewer pointed out that more visits might mean more illness, or simply easier access, not better health. The writers revised: they added evidence that enrolled families sought treatment earlier for malaria in children, and that fewer reported selling assets to pay for care. They stated the warrant explicitly: earlier treatment and less financial hardship are the scheme's aims. The argument became both more honest and more convincing.
 
+### A whole argument taken apart: Jethro and Moses
+Moses is worn out. His father-in-law has watched him for one day. Here is what he says about it, complete, with the result.
+
+> **13** And it came to pass on the morrow, that Moses sat to judge the people: and the people stood by Moses from the morning unto the evening. **14** And when Moses' father in law saw all that he did to the people, he said, What is this thing that thou doest to the people? why sittest thou thyself alone, and all the people stand by thee from morning unto even? **15** And Moses said unto his father in law, Because the people come unto me to enquire of God: **16** When they have a matter, they come unto me; and I judge between one and another, and I do make them know the statutes of God, and his laws. **17** And Moses' father in law said unto him, The thing that thou doest is not good. **18** Thou wilt surely wear away, both thou, and this people that is with thee: for this thing is too heavy for thee; thou art not able to perform it thyself alone. **19** Hearken now unto my voice, I will give thee counsel, and God shall be with thee: Be thou for the people to God-ward, that thou mayest bring the causes unto God: **20** And thou shalt teach them ordinances and laws, and shalt shew them the way wherein they must walk, and the work that they must do. **21** Moreover thou shalt provide out of all the people able men, such as fear God, men of truth, hating covetousness; and place such over them, to be rulers of thousands, and rulers of hundreds, rulers of fifties, and rulers of tens: **22** And let them judge the people at all seasons: and it shall be, that every great matter they shall bring unto thee, but every small matter they shall judge: so shall it be easier for thyself, and they shall bear the burden with thee. **23** If thou shalt do this thing, and God command thee so, then thou shalt be able to endure, and all this people shall also go to their place in peace. **24** So Moses hearkened to the voice of his father in law, and did all that he had said. **25** And Moses chose able men out of all Israel, and made them heads over the people, rulers of thousands, rulers of hundreds, rulers of fifties, and rulers of tens. **26** And they judged the people at all seasons: the hard causes they brought unto Moses, but every small matter they judged themselves.
+
+*Source: Exodus 18:13–26, King James Version.*
+
+**The argument, mapped:**
+
+| Part | Where | In our words |
+|---|---|---|
+| Evidence | verses 13–14 | "The people stand by thee from morning unto even." He has *seen* it, and he asks before he judges |
+| The other side | verses 15–16 | Moses gives his reasons: they need God's answer, and I give it |
+| Main claim | verse 17 | "The thing that thou doest is not good" |
+| Grounds | verse 18 | Both of you will be worn out, for it is too heavy for one man |
+| Warrant | not stated | A leader's work must be such that he and the people can bear it |
+| What stays | verses 19–20 | Moses must still speak to God for them, and teach them |
+| The proposal | verses 21–22 | Choose able men, over thousands, hundreds, fifties and tens; bring only the great matters to Moses |
+| Qualifier | verse 23 | "If thou shalt do this thing, *and God command thee so*" |
+| The benefit | verse 23 | You will endure, and they will go home in peace |
+
+**What a reviser can learn from it:**
+
+1. **The question comes before the verdict.** "What is this thing that thou doest?" Moses has a chance to explain, and so Jethro is answering his real reason and not an imagined one.
+2. **The objection is conceded, and then built in.** Moses is right that the people need him. So the plan keeps him for exactly that, and for the hard cases. This is "concede and adjust" at its best.
+3. **The proposal can be carried out on Monday.** It says who should be chosen, what kind of people they must be, how many each will serve, and which cases come up to Moses. Compare "more support is needed".
+4. **It ends with what the *listener* will gain.** "Thou shalt be able to endure."
+
+Now test it as you would test your own draft. Is one day of watching enough evidence? Jethro might answer that Moses did not dispute the fact. Where a fact is not disputed, a little evidence will do.
+
 ### Common mistakes
 - Treating a claim as if stating it were proving it.
 - Leaving a warrant unstated that the reader does not share.
@@ -294,7 +369,19 @@ A reviewer pointed out that more visits might mean more illness, or simply easie
 - Confusing a qualifier with weakness; honest limits strengthen trust.
 
 ### Try it
-Map the argument of your long draft: main claim, supporting claims, grounds and warrants. Mark every warrant your reader might not accept, and note what backing you could add. Identify the weakest link in the chain.
+**1. Spot it.** Find the warrant in this: "The new head teacher is only thirty-one, so the parents will not respect her."
+
+**2. Fix it.** Supply backing for it, or admit that you cannot.
+
+**3. Write it.** In Jethro's argument, which one sentence would you remove last? Why?
+
+:::answers Try first, then open the answers
+1. That parents respect only older people. Written down, it begins to look thin. That is the use of writing it down.
+2. One good answer: "I know of no evidence for it. At our last school the parents trusted the youngest teacher, because she telephoned them." (Illustrative example.) If the backing will not come, the claim has to go.
+3. Many people keep verse 18: "for this thing is too heavy for thee". Without it, the plan is a scheme for tidier offices. With it, it is a kindness.
+:::
+
+**For your project:** Map your own argument, and write out every warrant. Put a cross beside each one that you were surprised to find there.
 
 ### Key takeaways
 - An argument has a claim, grounds, a warrant, backing, a qualifier and rebuttals.
@@ -314,6 +401,8 @@ The Bereans "received the word with all readiness of mind, and searched the scri
 
 ### Kinds of evidence
 Different claims need different evidence. Statistics show scale; examples and case studies show what something looks like; testimony shows experience; expert opinion shows informed judgement; documents show what was decided or said. Strong arguments often combine kinds: a figure for scale, a case for meaning, a quotation for voice.
+
+![Three pairs of bars. Claim: most traders oppose the levy; evidence: eight interviews. Claim: the method raises results; evidence: one school. Claim: borrowing at the library has fallen; evidence: the library's own records, and here the two bars are the same length.](/courses/revising-for-structure-and-argument/cut-the-claim-to-fit.svg "The upper bar is what the draft claimed. The lower bar is what it had. (Illustrative example.)")
 
 ### Matching the claim to the evidence
 When evidence is too weak for a claim, you have two honest choices: find stronger evidence, or reduce the claim. Reducing the claim is often the better choice.
@@ -350,7 +439,19 @@ A newspaper feature claimed that "young people in Nigeria no longer read books",
 - Presenting evidence without interpreting it.
 
 ### Try it
-List every main claim in your draft with the evidence for it. Test each for relevance, sufficiency and reliability. For any that fail, write either the stronger evidence you will seek or the reduced claim you will make instead. Check three important figures against their original sources.
+**1. Spot it.** Which test does it fail? (a) A figure from 2009 for "today's" population. (b) National rainfall used to show that one village is dry. (c) "Three drivers told us that nobody uses the bridge."
+
+**2. Fix it.** You have eight interviews, and you wrote "Traders oppose the levy." You cannot do any more. What will you write?
+
+**3. Write it.** Take the figure in your draft that you are proudest of. Where exactly did it come from? Open the source, and look.
+
+:::answers Try first, then open the answers
+1. (a) reliable: it is out of date. (b) relevant: it is true, and about somewhere else. (c) sufficient: three is not everybody.
+2. One good answer: "All eight of the traders we interviewed opposed the levy, and six gave the same reason." It is smaller than the first claim. It is also the first one that nobody can knock down.
+3. If it took you more than five minutes to find, your reader will never find it. Put the page number in.
+:::
+
+**For your project:** Make a table of your main claims with the evidence beside each. Cut every claim that hangs over the edge.
 
 ### Key takeaways
 - Evidence must be relevant, sufficient and reliable.
@@ -375,6 +476,8 @@ Readers who disagree will ask "But what about...?" If your draft does not answer
 | Concede and adjust | the objection reveals a real problem | "Passengers with heavy loads will struggle, so we propose a shuttle on market days." |
 
 Treat objections fairly. State them in a form their holders would recognise, not as a weak version easily knocked down.
+
+![Two rows of twenty squares. In both, nineteen are blue and one is gold. Beside the first, the claim all traders oppose the levy is struck out in red: one square has defeated it. Beside the second, the claim almost all the traders we asked oppose it, still standing.](/courses/revising-for-structure-and-argument/one-exception.svg "Twenty traders were asked. One of them likes the levy. (Illustrative example.)")
 
 ### Qualifiers
 Qualifiers state how far your claim reaches: "usually", "in most cases", "in the schools studied", "probably", "on current evidence". Unqualified claims ("always", "never", "all", "proves") are easy to attack, because one exception defeats them. Honest qualifiers make claims more believable. But do not hedge everything; a draft where every sentence says "perhaps" suggests the writer believes nothing. Qualify where the evidence is limited, and state firmly what the evidence shows firmly.
@@ -417,7 +520,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Hedging every sentence until the argument disappears.
 
 ### Try it
-Write down the three strongest objections to your draft's thesis. For each, choose a response (refute, concede and outweigh, concede and adjust) and write it. Then search your draft for "all", "always", "never", "proves" and "everyone", and check each one. Look for at least one fallacy from the table and rewrite it.
+**1. Spot it.** Refute, outweigh or adjust? The objection to your night bus is: "Women will not feel safe on it." Two assaults were reported last year.
+
+**2. Fix it.** Name the fallacy, and then mend it: "Those who oppose the new building simply do not care about children."
+
+**3. Write it.** Write the objection to your thesis that you hope nobody will raise.
+
+:::answers Try first, then open the answers
+1. Adjust. The danger is real, so to refute it would be false, and to outweigh it would be heartless. Change the plan: a conductor on every bus, and stops under the lights.
+2. It attacks the people, and it puts words into their mouths. One good answer: "Those who oppose the new building fear that it will take money from the teachers' pay. The figures in section 4 show that it need not."
+3. That is the one to answer on the page. If you have found it, so will your first critic, and he will not say that you had thought of it already.
+:::
+
+**For your project:** Answer your three objections. Show the answers to somebody who agrees with the objections, and not with you.
 
 ### Key takeaways
 - Anticipate the strongest objections and answer them fairly.
@@ -426,54 +541,54 @@ Write down the three strongest objections to your draft's thesis. For each, choo
 - Catch fallacies in revision and replace them with honest reasoning.
 
 ### Quiz
-? In Toulmin's model, what is the warrant?
-* The assumption that connects the grounds to the claim
-- The claim itself
-- The list of references
-- The conclusion
-> Unstated warrants are a common hidden weakness.
-? Why can an argument with strong grounds still fail to persuade?
-- Grounds are never needed
-- The claim is too short
-* The reader may not share an unstated warrant
-- The argument has no title
-> State and support warrants readers might doubt.
-? One interview is used to support a claim about "most traders". Which test does the evidence fail?
+? "He is tall, so he will be good at football." What joins the two halves?
+- The word "so"
+- The fact that he is tall
+* A belief that height helps in football
+- The evidence of last season's matches
+> The warrant links the grounds to the claim.
+? Your readers accept every fact, and are still not persuaded. What have you probably left out?
+- More facts of the same kind
+* The warrant
+- A stronger title
+- The word "clearly"
+> They may not share the unstated assumption.
+? "Most parents agree," says the report. Two parents were asked. Which test has failed?
 - Relevance
+- Reliability
 * Sufficiency
-- Spelling
-- Length
-> One case cannot support a claim about most.
+- None, since both agreed
+> Two is not enough for "most".
 ? Your evidence is too weak for your claim. What are the two honest choices?
 - Round up the figures or hide the source
 - Remove the evidence or add adjectives
 - Repeat the claim or move it to the conclusion
 * Find stronger evidence or reduce the claim
 > Never strengthen a case by inventing evidence.
-? What is a common weakness in paragraphs of evidence?
-- Using too few full stops
-- Naming the source
-- Giving the date of a figure
-* Presenting evidence without interpreting what it shows
+? A paragraph gives four percentages and stops. What does it still need?
+- A fifth percentage
+* A sentence that says what they show
+- A larger typeface
+- A list of everyone who was counted
 > Evidence does not speak for itself.
 ? "Crime rose after the cinema opened, so the cinema caused it." Which fallacy is this?
-- Straw man
 * False cause
+- Straw man
 - Circular reasoning
 - Appeal to popularity
 > Coming first does not prove causing.
-? What is "concede and adjust"?
-- Ignoring the objection
-- Attacking the person who objected
-* Admitting an objection reveals a real problem and changing the proposal to meet it
-- Repeating the claim more strongly
-> It turns an objection into an improvement.
-? Why should you not hedge every sentence?
-* Too much hedging suggests you believe nothing; be firm where evidence is strong
-- Qualifiers are never allowed
-- Hedging makes sentences too short
-- Examiners do not read hedged sentences
-> Qualify where evidence is limited, and only there.
+? "You are right that the hill is steep for old people, so we have added a rail." What kind of reply is this?
+- Refute
+- Straw man
+- Concede and outweigh
+* Concede and adjust
+> A real problem has changed the plan.
+? "It may perhaps be possible that some might benefit." What is wrong with this?
+* It promises nothing at all
+- It is far too confident
+- It has no adjectives
+- It has not been polite to the reader
+> Be firm where the evidence is firm.
 
 # Revising the structure | Reordering and regrouping, cutting for proportion, and coherence across the whole.
 ## Reordering and regrouping | 1 Corinthians 14:40
@@ -511,6 +626,8 @@ Large moves can break a draft. After each move:
 ### When the order is fixed
 Some forms prescribe the order of sections: a university's project template, a funder's proposal form, a government report format. You cannot reorder the main sections, but you can still revise order inside them: which finding comes first in the findings chapter, which objective leads the objectives, which option is compared first. Where the template forces material into an unhelpful place, a short cross-reference ("The costs of each option are set out in section 7") keeps the reader on track without breaking the required format.
 
+![Two columns joined by crossing lines. Before: introduction, history, findings, literature, methods with discussion. After: introduction, literature with history, methods, findings, discussion. Findings, in gold, moves from third to fourth, below the methods that explain it.](/courses/revising-for-structure-and-argument/five-chapters-find-their-places.svg "The dissertation's chapters before and after. Follow the gold line. (Illustrative example.)")
+
 ### Worked example
 A master's dissertation on church-run primary schools in Osun State had five chapters (Illustrative example): 1 Introduction; 2 History of mission education; 3 Findings from interviews; 4 Literature review; 5 Methodology, discussion and conclusion. Using a reverse outline, the student saw that the findings came before readers knew how the data was gathered or what earlier studies had found. She moved the literature review to chapter 2 and merged the history into it as one section; split chapter 5 so that methodology became chapter 3; and kept findings and discussion as chapters 4 and 5. The new order followed the expected structure of her discipline and let each chapter build on the last.
 
@@ -521,7 +638,19 @@ A master's dissertation on church-run primary schools in Osun State had five cha
 - Forgetting to update cross-references and numbering.
 
 ### Try it
-Write the main point of each section of your draft on a separate line or card. Try at least two alternative orders and test each for dependency, reader priority, build and known-to-new. Choose the best, then list every move, merge, split or promotion needed to achieve it.
+**1. Spot it.** Move, merge, split or promote? (a) "Costs" is a small part of section 5, but it is what the board will vote on. (b) "Aims" and "Objectives" say the same thing. (c) Section 2 uses a term that is defined in section 4.
+
+**2. Fix it.** Put these into an order for a reader who knows only that the taps are dry: our plan; why the old pump keeps failing; the dry taps; the cost.
+
+**3. Write it.** Write the headings of your draft on slips of paper. Shuffle them. Can you put them in a *better* order than the one you had?
+
+:::answers Try first, then open the answers
+1. (a) promote it; (b) merge them; (c) move the definition up, to the place where it is first needed.
+2. The dry taps; why the pump keeps failing; our plan; the cost. It goes from what she knows to what she does not. Each step raises the question that the next one answers.
+3. If every order seems equally good, your sections are not yet depending on one another. That is a fault in the argument, and not in the order.
+:::
+
+**For your project:** Test two orders for your draft against the four questions. Save the old version before you move anything.
 
 ### Key takeaways
 - Drafts follow the writer's order; revision creates the reader's order.
@@ -542,6 +671,8 @@ Long drafts are almost always longer than they need to be. Common reasons:
 - Several examples where one strong one would do.
 
 Every extra page asks more of the reader and hides what matters.
+
+![Two stacked bars. Before, 8,700 words: background 3,100, methods 1,400, findings 2,900, discussion and recommendations 1,300. After, 8,600 words: background 1,200, methods 1,400, findings 2,900, discussion and recommendations 3,100.](/courses/revising-for-structure-and-argument/same-length-different-weight.svg "The table in this lesson, before and after. The gold part is what the readers came for. (Illustrative example.)")
 
 ### Measuring proportion
 List each section with its word count and its importance to the reader (high, medium or low). Compare:
@@ -584,7 +715,19 @@ An NGO's annual report to donors was 18 pages; the donor's template allowed 10 (
 - Forgetting to expand the sections that are too thin.
 
 ### Try it
-Make a proportion table for your draft with word counts and importance. Mark sections to cut, keep, sharpen or expand. Start a cuts file and remove at least one whole section or long passage that does not serve the thesis.
+**1. Spot it.** You must lose 800 words by noon. Which is quicker? (a) Take eight words out of each of a hundred sentences. (b) Take out section 3, which nobody has mentioned.
+
+**2. Fix it.** You have three good stories about three patients. The point needs only one. How will you choose, and what will become of the others?
+
+**3. Write it.** Find the paragraph in your draft that cost you the most work. Does it earn its place, or did *you* earn it?
+
+:::answers Try first, then open the answers
+1. (b), and the piece will be better for it. (a) will take all morning, and leave a hundred sentences slightly out of breath.
+2. One good answer: keep the one that shows the *main* point, even if another is more exciting. Put the other two in the cuts file, with a note of where they came from. One of them may be your next article.
+3. This is the most painful question in the course. The reader cannot see how long you spent. She can see only whether she needed it.
+:::
+
+**For your project:** Make the proportion table, and start the cuts file. Move at least one whole passage into it today.
 
 ### Key takeaways
 - Cut material that does not serve the reader, even when it is true and hard-won.
@@ -606,6 +749,8 @@ A coherent long piece:
 
 ### Consistent key terms
 In a long piece, readers assume that a change of term means a change of meaning. If chapter 2 speaks of "beneficiaries", chapter 3 of "participants" and chapter 4 of "clients", readers wonder whether these are different groups. Choose one term for each key idea, define it once, and use it throughout. Keep a short list of key terms and their definitions beside you as you revise.
+
+![A table. Summary: beneficiaries, 1,200, struck in red. Chapter 2: trainees, no number. Chapter 3: trainees, 1,150, in gold. Chapter 4: graduates, no number, in red. Below, the record book: trainees, 1,150.](/courses/revising-for-structure-and-argument/one-group-three-names.svg "The same young people, as a reader meets them in three chapters. How many groups are there? (Illustrative example.)")
 
 ### Consistent claims and figures
 Moving and cutting can leave contradictions: a figure of 240 households in the summary and 250 in chapter 4; a claim in section 2 that the problem is mainly financial and in section 5 that it is mainly managerial. Check:
@@ -640,7 +785,19 @@ After restructuring her 9,000-word report on youth employment programmes in Kadu
 - Headings that no longer match their sections.
 
 ### Try it
-Make a list of the key terms in your draft and check each for consistency. Check every repeated figure. Read only your headings and rewrite any that do not tell the story. Rewrite the transitions at the start of each main section.
+**1. Spot it.** Which of these is a fault? (a) "Farmers" in every chapter; (b) "farmers", "growers", "rural producers" and "smallholders", for the same forty people; (c) "farmers", and then "the twelve women among them".
+
+**2. Fix it.** Two sections meet like this: "…and so the pump failed. / The history of the parish goes back to 1911." Write a joining sentence, or say what else is needed.
+
+**3. Write it.** Read out only the headings of your draft to somebody. What do they think happens in it?
+
+:::answers Try first, then open the answers
+1. (b). The reader will look for four groups, and may find them. (c) has changed the word because it has changed the people.
+2. Perhaps there is no honest join, because the history does not belong there. A transition can show a link. It cannot make one.
+3. If they ask "And then?", good. If they ask "What has that to do with it?", you have found the place.
+:::
+
+**For your project:** Check every figure that appears more than once. Write the correct one, with its source, on a card, and correct all of them from the card.
 
 ### Key takeaways
 - Coherence means one thesis, consistent terms, consistent claims and figures, and clear joints.
@@ -649,54 +806,54 @@ Make a list of the key terms in your draft and check each for consistency. Check
 - After restructuring, rewrite transitions, headings, introduction and conclusion.
 
 ### Quiz
-? Why do drafts often end up in the wrong order?
-* They follow the order of the writer's thinking and research, not the reader's needs
-- Writers always write the conclusion first
-- Readers prefer random order
-- Word processors change the order
-> Revision creates the reader's order.
+? Why did Ibrahim put his findings before his methods?
+- Readers prefer it that way
+- His sources were in that order
+- It is the usual order in his subject
+* He wrote in the order in which he remembered
+> Drafts follow the writer's thinking.
 ? Two sections, "Background" and "Context", cover the same ground. Which move fits?
 - Split
 - Promote
 * Merge
 - Leave both
 > Merging removes repetition.
-? What does the "dependency" test ask?
-- Does each section have the same length?
-* Does each section have what it needs from earlier sections?
-- Does each section use the same font?
-- Does each section have a quotation?
-> A section cannot rely on what comes later.
-? After moving a section, what must you check?
-- Only the title page
-- Only the spelling of the section heading
-- Nothing; moving is safe
-* Transitions, cross-references, definitions and numbering
-> Large moves can break a draft.
-? A report must lose a quarter of its length. What should you cut first?
-- Ten words from every paragraph
-- All the recommendations
-- The executive summary
-* Whole sections or long passages that do not serve the thesis
-> Cut by structure first, then words.
-? What is a "cuts file" for?
-- Listing spelling errors
-* Keeping removed material so you can cut boldly without destroying it
-- Storing the final draft
-- Recording reviewers' names
-> Nothing is lost, so cutting is easier.
-? Chapter 2 says "beneficiaries", chapter 3 "participants" and chapter 4 "clients" for the same group. What is the problem?
-- There is no problem; variety is always good
-- All three words are wrong
-* Readers may think these are different groups; use one term throughout
-- The chapters should be merged
-> In long documents, a change of term suggests a change of meaning.
-? Why read only your headings after revision?
-* To check that they still tell the story of the argument
-- To count the words
-- To check the spelling of the body
-- Because readers never read the body
-> Headings should match the revised content.
+? Section 2 uses "yield gap". The term is explained in section 6. Which test does this fail?
+* Dependency
+- Reader priority
+- Build
+- Proportion
+> Each section needs what it depends on beforehand.
+? You have moved section 5 to the front. What might now be broken?
+- The spelling of the headings
+* "As we saw in section 4"
+- The facts in section 5
+- The names of the authors
+> Check cross-references, terms, transitions and numbers.
+? A 12,000-word report must lose 3,000. What do you look for first?
+* A section that the thesis does not need
+- Three words to cut in every line
+- A smaller margin
+- Quotations, since they are not your own
+> Cut by structure before you cut by sentence.
+? Why does keeping a cuts file make people braver?
+- Nobody will see what they removed
+- It counts the words for them
+- Editors insist on it
+* Nothing is really lost
+> You can always bring a passage back.
+? "Clients" on page 4, "users" on page 9, and "patients" on page 15 are the same people. What will a reader think?
+- That the writer has a rich vocabulary
+* That there are three groups
+- That the report is well researched
+- Nothing, as the meaning is plain
+> A change of term suggests a change of meaning.
+? You read your headings aloud: "Background. Findings. Other matters." What do they tell you?
+- The report is in good order
+- The body must be too long
+* They do not tell the story
+- There should be more background
+> Headings alone should carry the main line.
 
 # Revision in practice | Using feedback, revising under constraints, and a complete structural revision.
 ## Using feedback on structure and argument | Proverbs 12:15
@@ -747,6 +904,8 @@ For supervisors, journal reviewers, examiners and funders, a response table show
 ### Disagreeing respectfully
 You need not accept every suggestion. When you disagree, say so politely, give your reason and, where possible, address the underlying concern another way, as in the third row above. Never ignore a comment silently; reviewers notice.
 
+![A stacked bar: 9 on structure in gold, 31 on sentences, 18 on correctness, 6 disagreed with. Below, the sentence comments again: 12 of the 31 are struck out, because the passages that they were about had been cut.](/courses/revising-for-structure-and-argument/sixty-four-comments.svg "The supervisors' sixty-four comments, sorted before a word was changed. (Illustrative example.)")
+
 ### Worked example
 A PhD candidate in Zaria received 64 comments from her two supervisors on a draft chapter (Illustrative example). Her first reaction was to start correcting from comment 1. Instead she sorted them: 9 structural, 31 sentence-level, 18 correctness, 6 she disagreed with. Two structural comments made the same point: the chapter's argument changed direction halfway. She revised the thesis and order first, which made 12 of the sentence-level comments unnecessary because those passages were cut. She sent the revised chapter with a response table.
 
@@ -757,7 +916,19 @@ A PhD candidate in Zaria received 64 comments from her two supervisors on a draf
 - Ignoring comments silently instead of responding.
 
 ### Try it
-Give your draft to two readers with the five questions above. Sort their comments into the four groups. Write a response table for at least the structural and argumentative comments.
+**1. Spot it.** Which question will bring you feedback on structure? (a) "Did you like it?" (b) "Where did you stop believing me?" (c) "Any typos?"
+
+**2. Fix it.** A reviewer writes, "Delete chapter 3." You think that chapter 3 is essential. What might the *real* problem be?
+
+**3. Write it.** Write the most useful comment that anybody has ever made on your work. What made it useful?
+
+:::answers Try first, then open the answers
+1. (b). It assumes that he stopped somewhere, so he is free to say so. (a) can only be answered politely.
+2. One good answer: perhaps he cannot see what it is *for*. Then do not delete it. Say in its first paragraph what would fall down without it, and tell him that you have done so.
+3. It was probably short, and about one place, and it told you what had happened to the *reader* there. Try to give comments of the same kind.
+:::
+
+**For your project:** Send your draft to two readers with the five questions. While you wait, do not touch it.
 
 ### Key takeaways
 - Ask specific questions to get feedback on structure and argument.
@@ -767,6 +938,8 @@ Give your draft to two readers with the five questions above. Sort their comment
 
 ## Revising under deadlines and word limits | Proverbs 21:5
 "The thoughts of the diligent tend only to plenteousness; but of every one that is hasty only to want" (Proverbs 21:5). Real writing has deadlines and limits. Haste produces poor revision; diligence plans the time. This lesson shows how to plan structural revision so that it fits the time and space you actually have.
+
+![Two stacked bars of thirty days. Usual: research 11, drafting 17, revision 2. Planned: research 10, drafting 10, revision 10, in gold.](/courses/revising-for-structure-and-argument/where-the-time-went.svg "Thirty days for one long report: how most of us spend them, and how the lesson suggests that we should. (Illustrative example.)")
 
 ### Planning revision time
 Writers often spend nearly all their time drafting and leave a few hours for "checking". For long pieces this is a mistake. A rough guide for an important long document:
@@ -820,7 +993,19 @@ A communications officer at a state agency had three days to turn a 40-page eval
 - Overwriting drafts with no versions or change log.
 
 ### Try it
-Make a revision schedule for your long draft that fits your real deadline, with time for structural revision, feedback, editing and proofreading. Then write a triage list: the five changes you would make if you had only one day.
+**1. Spot it.** One hour is left. Which do you mend? (a) the figure in the summary, which does not match the table; (b) two adjectives that you dislike; (c) the missing recommendation; (d) the spacing on page 9.
+
+**2. Fix it.** A forty-page report must become two pages for a chief. What is the first sentence that you will write? Not "This is a summary of…".
+
+**3. Write it.** Look at a deadline that you have. Count back from it, and mark on a calendar the day on which drafting has to stop.
+
+:::answers Try first, then open the answers
+1. (c), and then (a). Without (c) there was no reason to send it. With (a) wrong, no reason to believe it. The other two will embarrass nobody but you.
+2. One good answer: "The council is asked to approve ₦600,000 for a second pump before the dry season." (Illustrative example.) Begin with what the chief must decide, and take from the forty pages only what helps him to decide it.
+3. Write "stop drafting" on that day in ink. Everything after it belongs to the reader.
+:::
+
+**For your project:** Make your revision schedule. Give structure the first half of it, while you are fresh.
 
 ### Key takeaways
 - Plan revision time from the start and protect it.
@@ -860,6 +1045,8 @@ The reverse outline showed that section 1 was mostly background the board alread
 ### Revised thesis and argument
 Thesis: "Between 2024 and 2026 the outreach programme planted lasting fellowships in the four villages where local believers led follow-up, but not in the five that depended on monthly visits from the city; the board should shift resources to training local leaders." Argument map: claim 1, outcomes differed between the two groups (evidence: attendance records, fellowship reports); claim 2, local follow-up explains the difference (evidence: interviews; objection considered: the four villages were closer to town, answered by two distant villages that succeeded with local leaders); claim 3, training local leaders is affordable (evidence: costed plan).
 
+![Two stacked bars. Before, 6,000 words: history 1,800, activities 2,400, challenges 900, conclusion 600, recommendations 300 in gold, at the very end. After, 5,400 words: summary and recommendations 400 in gold at the start, aims 500, where it worked 1,400, why 1,500, other factors 600, recommendations 1,000 in gold.](/courses/revising-for-structure-and-argument/the-report-rebuilt.svg "The report of the case study, before and after. In the second, the board can vote on the first page. (Illustrative example.)")
+
 ### The revised structure
 | Section | Words |
 |---|---|
@@ -876,6 +1063,36 @@ The medical mission idea went into the cuts file, noted for a separate proposal.
 ### Feedback and finish
 Two board members and a village fellowship leader read the revised draft with the five feedback questions. All three summarised the thesis accurately. The fellowship leader pointed out that "local leaders" needed defining; the writer added a definition in section 4. Only then did the writer line edit and proofread.
 
+### The finished first page, line by line
+Here is section 1 of the rebuilt report, complete. (Illustrative example: the church, the villages and the figures are invented.)
+
+> **1 Summary and recommendations**
+>
+> **[1]** The board asked us whether to continue the rural outreach programme. We recommend that it should, but in a different form.
+>
+> **[2]** Between 2024 and 2026 the programme worked in nine villages. In four of them a fellowship is still meeting each week. In five there is none. **[3]** We visited all nine, and spoke with 71 people. The four had one thing in common: a believer who lived there had led the follow-up. The five had depended on a monthly visit from the city.
+>
+> **[4]** Distance does not explain the difference. Two of the four are the farthest from town. **[5]** Nor can we say that local leadership is the only cause. Two of the five lost most of their young people to work in the south, and that would have tested any programme.
+>
+> **[6]** We therefore ask the board to approve three things:
+> 1. to train two local leaders in each village, at a cost of ₦85,000 each;
+> 2. to end the monthly visits by December, and to spend the fuel money on that training;
+> 3. to count again, in the same nine villages, in two years' time.
+>
+> **[7]** Section 3 describes the nine villages. Section 4 explains why we believe what we do about them. The list of activities, year by year, is in the annex.
+
+| Mark | What it does | Which lesson |
+|---|---|---|
+| 1 | Answers the board's own question in the second sentence | the real thesis, moved to the front |
+| 2 | Gives the finding in numbers that can be checked | claim |
+| 3 | Shows how they know, and names the cause | evidence, and warrant |
+| 4 | Meets the objection that a board member would raise first | objections: refute |
+| 5 | Says how far the claim reaches, and admits another cause | qualifier |
+| 6 | Three things that can be voted on, one of which costs nothing new | proportion: this is what they came for |
+| 7 | A map for those who want more | coherence |
+
+**What happened to the old first page?** It had begun, "The missionary work of our church dates back to 1964." That sentence is in the cuts file. It is a good sentence, and one day it will open a history.
+
 ### Common mistakes
 - Skipping the diagnosis and going straight to restructuring.
 - Restructuring without a clear revised thesis.
@@ -883,7 +1100,19 @@ Two board members and a village fellowship leader read the revised draft with th
 - Editing sentences before the structural tests pass.
 
 ### Try it
-Apply the full ten-step method to your long draft. Keep a record of each step: the reverse outline, the revised thesis, the argument map, the revision plan, before-and-after structure tables, and the response table. This record is the core of your capstone project.
+**1. Spot it.** In the finished page, which mark would you have to change if the count of villages turned out to be ten?
+
+**2. Fix it.** The treasurer says, "You have not proved that it was the local leaders." Which sentence has already answered him, and what does it concede?
+
+**3. Write it.** Name the step in the ten-step method that you would be most tempted to leave out. Why?
+
+:::answers Try first, then open the answers
+1. Marks 2, 3 and 6 at least, and then the annex and sections 3 and 4. That is why you keep one card for each figure.
+2. Mark 5. It concedes that something else was at work in two villages. He was going to say it, and now he can only nod.
+3. Many people say feedback, because it is slow and it stings. It is also the only step that you cannot do alone, and so the only one that can show you what you did not know.
+:::
+
+**For your project:** Lay out your record of the ten steps. Then write your new first page, and mark it as this one has been marked.
 
 ### Remember it
 ![Memory chart: Revise from the top down. Thesis: what am I really saying?; Reasons: does each one support it?; Order: is this the reader's order?; Proportion: is the most space on what matters?; Links: does each part lead on?; Cuts: what can go?.](/courses/revising-for-structure-and-argument/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -895,54 +1124,54 @@ Apply the full ten-step method to your long draft. Keep a record of each step: t
 - Edit sentences only when the structure stands.
 
 ### Quiz
-? What is the most important feedback a reader can give on structure?
-* A one-sentence summary that differs from your intended thesis
-- A list of spelling errors
-- A comment on your font
-- Praise for the title
-> It shows the piece is not saying what you meant.
-? Why ask readers specific questions?
-- Readers dislike general questions
-- Specific questions are shorter
-* General questions tend to produce comments on sentences rather than structure
-- It avoids all criticism
-> Specific questions direct readers to the big picture.
-? A reviewer's suggested solution seems wrong. What should you do?
-- Ignore the comment silently
-* Look for the real problem behind the comment and address it, perhaps another way
-- Accept the solution anyway
-- Remove the reviewer's name
-> The problem noticed may be real even if the fix is not.
-? What is a response table?
-- A table of contents
-- A list of references
-- A budget for the project
-* A record of each comment, how you responded, and where in the draft
-> It shows reviewers their comments were taken seriously.
-? With one day left before a deadline, what should you fix first?
-- Every minor sentence issue
-- The colour of the headings
-- The acknowledgements
-* Whether the main point is clear and the key claims supported and correct
-> Fix what matters most to the reader.
-? A 6,000-word report must become a 1,500-word article. What is the right approach?
-- Shorten every paragraph by three quarters
-* Build a new outline for the new reader and take only the material that serves it
-- Delete the last 4,500 words
-- Use a smaller font
-> Reducing length is restructuring.
-? When should structural revision stop?
-- When the writer is tired
-- After exactly three drafts
-* When the thesis is clear and supported, structure and proportion are sound, and readers can summarise it accurately
-- Never
-> Then move to editing and proofreading.
-? In the case study, what happened to the idea of partnering with a medical mission?
-* It went into the cuts file for a separate proposal
-- It became the new thesis
-- It was added to every section
-- It was placed in the summary
-> New ideas in a conclusion belong elsewhere.
+? Your thesis is about cost. Three readers say that the piece is "about corruption". What have you learnt?
+- They did not read with enough care
+* They have read another argument from yours
+- The title is too short
+- You need more figures on cost
+> It is the most important feedback that you can get.
+? Which request will bring you the best help with structure?
+* "Where did you get lost?"
+- "What do you think?"
+- "Be honest, is it good?"
+- "Could you just look it over for me when you have time?"
+> Specific questions bring specific answers.
+? A reviewer tells you to cut your best example. What should you ask yourself?
+- How long has he been a reviewer?
+- Can I hide it in a footnote?
+- Does he dislike me?
+* What went wrong for him there?
+> The cure may be wrong, and the problem real.
+? "Comment 12: sample too small. Response: claim narrowed to three LGAs. Where: 1.3." What is this from?
+- A reverse outline
+- A proportion table
+* A response table
+- A list of contents
+> It shows how each comment was handled.
+? It is ten at night, and the report goes at midnight. What do you check?
+- That every sentence is elegant
+* That the main point is clear and right
+- That the headings are the same shade of blue
+- That the acknowledgements leave nobody out
+> Triage: fix what matters most to the reader.
+? How do you turn a 6,000-word report into a 1,500-word article?
+- Cut every paragraph to a quarter
+- Keep the first 1,500 words
+- Remove the evidence, and keep the claims
+* Plan a new piece for the new reader
+> It is restructuring, and not trimming.
+? Three readers now sum up your report correctly, and nothing is repeated. What should you do?
+* Go on to the sentences
+- Try one more order, to be safe
+- Ask a fourth and a fifth reader
+- Begin again with a fresh outline
+> The structural tests have been passed.
+? The case study's conclusion brought in a new idea, a medical mission. Why was it taken out?
+- It was a bad idea
+- It would have cost too much
+* It belonged to another proposal
+- The board had already rejected it
+> A conclusion completes, and should not begin.
 
 @assignment Capstone project: a complete structural revision
 Carry out a complete structural and argumentative revision of a long piece of your own writing (at least 3,000 words): a report, long essay, project chapter, proposal, booklet, policy paper or long-form article. Submit everything as one document.
@@ -969,90 +1198,90 @@ Revised thesis: "Between 2024 and 2026 the programme planted lasting fellowships
 (Illustrative example.)
 
 @final
-? Why should structural revision come before line editing?
-* Polishing sentences that are later cut or moved wastes work
-- Line editing is not important
-- Structure cannot be changed after editing
-- Editors require it by law
-> Revise from the top down.
-? What does the "does" column of a reverse outline show?
-- The number of words in each paragraph
-- The sources each paragraph cites
-* The job each paragraph performs in the piece
-- The spelling errors in each paragraph
-> It reveals the structure of the draft.
-? What is thesis drift?
-- A thesis that is too short
-* The draft's real point moving away from the thesis stated in the introduction
-- A thesis placed in the title
-- A thesis written in the past tense
-> It is normal in first drafts and must be fixed in final ones.
-? Which revised thesis is strongest?
-- Community radio is important
-- Radio and development
-- This project is about radio
-* In the three Kwara LGAs studied, radio in local languages reached more farmers than extension visits did
-> It names scope, position and reason.
-? In Toulmin's model, which part states how strongly the claim is made?
-- The warrant
-- The backing
-- The grounds
-* The qualifier
-> Qualifiers such as "usually" set the reach of a claim.
-? A claim about national reading habits rests on one library's borrowing figures. What is the best revision?
-- Keep the claim and remove the source
-* Reduce the claim to what the evidence shows and add better evidence if possible
-- Make the claim stronger
-- Move the claim to the conclusion
-> Match the claim to the evidence.
+? Obi polishes chapter 2 for a week. Then it is cut. What should he have done first?
+- Polished it faster
+* Checked that it belonged
+- Polished chapter 1 as well
+- Asked for more time
+> Structure comes before sentences.
+? In a reverse outline, which of these goes in the "does" column?
+- Traders blame the road
+- 240 words
+- Bello, 2019, page 14
+* Answers an objection
+> It names the job that a paragraph performs.
+? Page 1 says "The policy failed." Page 30 says "It failed only in villages." What has happened?
+- Circular reasoning
+* Thesis drift
+- A false dilemma
+- A printing error
+> The draft has learnt something since page 1.
+? Which is the strongest thesis?
+* In the six schools studied, breakfast raised attendance on Mondays.
+- School breakfasts are very important for children everywhere.
+- School breakfasts: a study.
+- This report will look at school breakfasts.
+> It has a scope, a position and something to test.
+? "On market days, the road is usually blocked." Which words are the qualifiers?
+- The road; blocked
+- Market; road
+* On market days; usually
+- Is; blocked
+> They say how far the claim reaches.
+? One library lends fewer books than before. The draft says, "Nobody reads now." What would you write?
+- Nobody in this town reads now.
+* Lending at this library has fallen.
+- Reading is dying, as this library proves.
+- It is well known that nobody reads now.
+> Reduce the claim to what the evidence shows.
 ? "Either we close the school or we lose the church." Which fallacy is this?
+* False dilemma
 - Hasty generalisation
 - Straw man
-* False dilemma
 - Circular reasoning
 > It offers two options when there are more.
-? How should you state an opposing view?
-* In a form its holders would recognise
-- In the weakest possible form
-- Not at all
-- With mockery
-> Fairness strengthens your answer.
-? Which order test asks whether the reader meets what matters most early enough?
-* Reader priority
+? You must describe a view that you reject. Who should be able to accept your description?
+- Somebody who already agrees with you
+- Your editor
+- Nobody, since the view is wrong
+* Somebody who holds it
+> State it as its holders would.
+? A board has ten minutes. The recommendation is on page 14. Which test does the order fail?
 - Dependency
-- Build
-- Numbering
-> Readers should not have to wait for what matters most.
-? A section of 3,100 words of background is of medium importance; the discussion of high importance has 900 words. What should you do?
-- Expand the background
-- Delete the discussion
-* Cut the background and expand the discussion
-- Leave both as they are
-> Proportion should follow importance to the reader.
-? Why keep one term for each key idea in a long document?
-- Synonyms are grammatically wrong
-* Readers assume a change of term means a change of meaning
-- It shortens the document
-- It is required only in fiction
-> Consistency prevents confusion.
-? What should you do after several readers stumble at the same place?
-- Ignore it as coincidence
-- Remove those readers' comments
-- Add a footnote apologising
-* Treat it as a real problem and revise that place
-> Shared stumbling shows a real weakness.
-? What is the right way to turn a 40-page evaluation into a 4-page brief?
-- Copy the first four pages
-- Summarise every chapter in a few lines
-- Reduce the font size
-* Write the brief's thesis and key points, outline the new form, and use only material that serves it
-> A shorter form needs a new structure.
-? Which step comes first in the complete structural revision method?
-- Line editing
-* Distance and a diagnostic read
-- Proofreading
-- Formatting the headings
-> Diagnose before you treat.
+* Reader priority
+- Known to new
+- Consistency of terms
+> What matters most must come early enough.
+? Background 3,000 words; discussion 700. The readers are experts in the subject. What would you do?
+- Leave both, since the facts are right
+- Add a longer history
+* Shrink the first, and grow the second
+- Remove the discussion, as they can work it out
+> Space should match importance to the reader.
+? Why should a report call one group by one name throughout?
+- So that the report will be shorter
+- Because synonyms are bad grammar
+- So that translators are not needed
+* So that readers do not look for a second group
+> A new term suggests a new meaning.
+? Four readers out of five stumble at page 7. The fifth is your brother. What do you do?
+- Trust your brother
+- Explain page 7 to the four
+* Rewrite page 7
+- Put a note at the top of page 7
+> Where several stumble, there is a hole.
+? A commissioner wants four pages from your forty. Which comes first?
+* The decision that he must make
+- The first four pages of the report
+- One line about each of the chapters
+- The method, so that he can trust the rest
+> Outline the new piece for its reader.
+? You have finished a long draft tonight. What is the first step of the method?
+* Leave it alone for a while
+- Correct the spelling while it is fresh
+- Format the headings
+- Send it to the board
+> Distance first, and then a fast diagnostic read.
 
 @reading
 - Stephen Toulmin, The Uses of Argument
