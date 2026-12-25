@@ -76,7 +76,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 50 | Advanced Punctuation: Colons, Semicolons, Dashes and Brackets | advanced-punctuation-colons-semicolons-dashes-and-brackets | upgraded, waiting for review |
 | 51 | Analytical Essays: Compare-and-Contrast and Cause-and-Effect | analytical-essays-compare-and-contrast-and-cause-and-effect | upgraded, waiting for review |
 | 52 | Argumentative and Persuasive Essays | argumentative-and-persuasive-essays | upgraded, waiting for review |
-| 53 | Building a Writer's Portfolio | building-a-writers-portfolio | to do |
+| 53 | Building a Writer's Portfolio | building-a-writers-portfolio | upgraded, waiting for review |
 | 54 | Confusing Words and Common Usage Errors | confusing-words-and-common-usage-errors | to do |
 | 55 | Copyright Basics for Every Writer | copyright-basics-for-every-writer | to do |
 | 56 | Critical Thinking and Clear Reasoning for Writers | critical-thinking-and-clear-reasoning-for-writers | to do |
