@@ -1,11 +1,12 @@
 @slug reading-critically-as-a-writer
+@standard 2
 @title Reading Critically as a Writer
 @category foundations
 @level Intermediate
 @effort 3–4 hours a week
 @hours 10–12 hours
 @summary Read with a writer's eye and a careful mind: question a text's purpose and context, map and test its arguments and evidence, notice how it is built and written, learn from models without copying, check claims online, and write a fair, critical response.
-@about Good writers are good readers. Before you can argue well, you must be able to see how others argue; before you can write a clear report, you must recognise what makes one clear. Critical reading is not fault-finding. It is reading actively, with questions: What is this writer trying to do? For whom? On what evidence? With what assumptions? How is it built, and why does it work or fail? This course teaches you to read in two ways at once. As a critical reader, you will preview and annotate texts, identify purpose, audience and context, map arguments, evaluate evidence and sources, and recognise weak reasoning and manipulative language. As a writer, you will read for structure and style, and learn from model texts through imitation without copying. Finally, you will read across perspectives with fairness, check claims you meet online, and write a critical response that summarises fairly and evaluates thoughtfully. Examples come from Nigerian newspapers, reports, sermons, textbooks and social media, and from international writing.
+@about Good writers are good readers. Before you can argue well, you must be able to see how others argue; before you can write a clear report, you must recognise what makes one clear. Critical reading is not fault-finding. It is reading actively, with questions: What is this writer trying to do? For whom? On what evidence? With what assumptions? How is it built, and why does it work or fail? This course teaches you to read in two ways at once. As a critical reader, you will preview and annotate texts, identify purpose, audience and context, map arguments, evaluate evidence and sources, and recognise weak reasoning and manipulative language. As a writer, you will read for structure and style, and learn from model texts through imitation without copying. Finally, you will read across perspectives with fairness, check claims you meet online, and write a critical response that summarises fairly and evaluates thoughtfully. Examples come from Nigerian newspapers, reports, sermons, textbooks and social media, and from international writing. Every lesson has a chart, a map or a marked-up text, and three exercises with answers you open after trying. You will read the parable of the prodigal son as a writer reads it, sentence by sentence, and study one finished critical response beside the short article that it answers.
 @audience Senior secondary students, undergraduates and postgraduates, teachers, journalists, preachers and Bible teachers, researchers, policy and NGO officers, and writers who want to learn from what they read.
 @prerequisites None: open to everyone. Builds on: Note-Taking for Writers. Leads to: Writing from Sources. Related: Critical Thinking and Clear Reasoning for Writers; Fact-Checking Your Own Writing.
 @objectives
@@ -51,6 +52,8 @@ Writers read critically for three reasons:
 2. **To answer other writers.** Essays, editorials, reports and sermons often respond to other views; you must understand those views fairly.
 3. **To learn the craft.** Every text you read is a lesson in what works and what does not. Module 3 teaches this "reading like a writer".
 
+![Three bars stacked like floors. Is it sound, reached first by 41 readers. What does it mean, 12. What does it say, 7. The lowest floor, in gold, is the narrowest.](/courses/reading-critically-as-a-writer/three-floors.svg "Sixty people who left comments under one article, sorted by the first question that they answered. (Invented figures, to show a pattern.)")
+
 ### Levels of reading
 It helps to think of three levels of question:
 | Level | Question | Example (an editorial on fuel prices) |
@@ -79,7 +82,19 @@ Critical reading needs humility as well as boldness. A reader may misunderstand 
 - Reading every text, from a poem to a policy, in the same way.
 
 ### Try it
-Choose an opinion article, editorial or blog post of 600–1,000 words. Write three questions at each level: literal, interpretive and evaluative. Answer the literal questions first, then the others.
+**1. Spot it.** Which level is each question on? (a) "How many clinics does she say have closed?" (b) "Why does she never mention the nurses' strike?" (c) "Is one clinic enough to prove it?"
+
+**2. Fix it.** Mend this comment, so that a fair-minded person would answer it: "Rubbish. This man has never been to a village."
+
+**3. Write it.** Think of something that you read this week and agreed with at once. Write one question that you did not ask it.
+
+:::answers Try first, then open the answers
+1. (a) literal, (b) interpretive, (c) evaluative. You could not have asked (b) or (c) properly without (a).
+2. One good answer: "The article says that villagers prefer to walk. In my own village they walk because the bus stopped in 2019. Did the writer ask them?" He may well be wrong. Now we know *where*.
+3. It is much easier to question what we dislike. If your question begins "How does she know…", you have started well.
+:::
+
+**For your project:** Choose the text for your dossier. Read it twice before you write a single mark on it, and then write down what it *says*, in two sentences.
 
 ### Key takeaways
 - Critical reading is discerning reading, not fault-finding.
@@ -125,6 +140,8 @@ Do not highlight everything; a page painted yellow shows nothing. If you cannot 
 - How does the writer want me to feel or act?
 - Do I agree, disagree or need more information? Why?
 
+![The paragraph about libraries on a sheet, with numbered circles. 1, every serious nation: which ones? 2, not one library in five years: key evidence, source? 3, knowledge that built other nations: strong feeling. 4, the government must act, in gold: the claim.](/courses/reading-critically-as-a-writer/a-page-with-its-questions.svg "The library paragraph after a second reading. The marks are few, and each has a job. (Illustrative example.)")
+
 ### Worked example: an annotated paragraph
 Paragraph from a newspaper column: "Every serious nation invests in its libraries. Yet in our state, not one public library has received new books in five years. Our children are growing up without access to the knowledge that built other nations. The government must act before it is too late." (Illustrative example.)
 
@@ -157,7 +174,19 @@ When you read a source you plan to use in your own writing, add a third kind of 
 - Writing reactions ("Rubbish!") without reasons.
 
 ### Try it
-Preview and annotate a feature article, report section or textbook chapter of 800–1,500 words using the mark system above. At the end, write a 100-word note: the main claim, the structure, your two most important questions and your initial response.
+**1. Spot it.** Which margin note will be the most use in a month? (a) "Interesting!"; (b) "!!!"; (c) "One school only. Is that enough?"
+
+**2. Fix it.** A student has highlighted fourteen lines out of sixteen. What would you ask her to do with the same page?
+
+**3. Write it.** Preview the next article that you mean to read, and write your prediction. Then read. How far out were you?
+
+:::answers Try first, then open the answers
+1. (c). It will still be asking its question when you have forgotten the article. (a) and (b) record that you were awake.
+2. One good answer: "Take a pencil, and choose the *one* line that the rest depends on. Then write in the margin why." To choose is to read.
+3. A wrong prediction is often more useful than a right one. It shows you what you had taken for granted about the writer, or the subject.
+:::
+
+**For your project:** Annotate your text with the system in this lesson. No more than twelve marks to a page.
 
 ### Key takeaways
 - Preview title, author, source, date and structure, and predict the main claim.
@@ -194,6 +223,8 @@ Context includes:
 ### The writer's stance
 Every writer stands somewhere. Stance includes the writer's position on the issue, interests (financial, political, religious, professional) and attitude to the reader. Stance is not automatically bias. A doctor writing on health has a professional stance; a company writing about its own product has a financial interest. Knowing the stance helps you weigh the text.
 
+![A grid. Rows: road repairs, cost to drivers, cost to passengers, where the money goes, what traders say. Columns: ministry, union, newspaper. The ministry covers only repairs. The union covers cost to drivers and where the money goes. The newspaper covers repairs, drivers and passengers. The row for traders is empty in all three.](/courses/reading-critically-as-a-writer/three-tellers-one-gate.svg "What each of three texts about the toll gate has room for. (Illustrative example.)")
+
 ### Worked example: one topic, three texts
 Topic: a new toll gate on a state road. (Illustrative example.)
 | Text | Purpose | Audience | Stance |
@@ -217,7 +248,19 @@ Context also helps you notice absences. Ask who is not quoted, which places are 
 - Confusing a writer's stance with dishonesty, or ignoring a clear financial interest.
 
 ### Try it
-Find three texts on one current issue from different sources (for example, a government statement, a newspaper article and a social media post). Complete a table like the one above for each, and write 150 words on what each emphasises and what each leaves out.
+**1. Spot it.** What does the writer want? (a) "Seven signs that your roof is tired", on the website of a firm that sells roofs. (b) "How to change a tyre". (c) "Why I left the bank".
+
+**2. Fix it.** A blog says, "Everybody knows that fuel has never been dearer." You find that it was written in 2016. What will you do with it?
+
+**3. Write it.** Take one of the three texts on your table. Who is not quoted in it, and ought to have been?
+
+:::answers Try first, then open the answers
+1. (a) to sell you a roof, although it is dressed as advice. The advice may still be good. (b) to instruct. (c) to express something, and perhaps to persuade. Ask what she would like you to *do* next.
+2. Use it, if you like, as evidence of how people felt in 2016. It can tell you nothing about today. Give the date in your own sentence.
+3. The person who is missing is very often the one who carries the load: the pupil in an article on schools, or the patient in one on hospitals.
+:::
+
+**For your project:** Write the purpose, audience and context of your text. End with one sentence on what it leaves out.
 
 ### Key takeaways
 - Identify the purpose: inform, persuade, instruct, move, sell or express, and watch for disguised purposes.
@@ -226,54 +269,54 @@ Find three texts on one current issue from different sources (for example, a gov
 - Note the writer's stance and interests, without assuming dishonesty.
 
 ### Quiz
-? What does "critical" mean in critical reading?
-- Negative and fault-finding
-* Discerning: understanding, questioning and judging fairly
-- Reading only difficult texts
-- Disagreeing with the writer
-> Critical reading weighs a text fairly; it may end in agreement.
+? Musa reads an article, checks its figures and ends by agreeing with all of it. Has he read critically?
+* Yes, he had reasons
+- No, because he found no fault
+- Only if he also wrote to the editor about it
+- No, since critics never agree
+> The agreement is reasoned, and not automatic.
 ? Which question belongs to the literal level of reading?
-* What does the text say?
 - Is the evidence sufficient?
 - What is the writer implying?
 - Is the argument fair to opponents?
+* What does the text say?
 > Literal questions establish what the text actually says.
-? What is the purpose of previewing a text?
-- To avoid reading it fully
-* To grasp its source, structure and likely claim before reading
-- To find spelling mistakes
-- To decide whether you like the author
-> Previewing prepares you to read purposefully.
-? In SQ3R, what does the "Q" step involve?
-- Quoting the text
-* Turning headings into questions to guide reading
-- Querying the author by email
-- Quickly skimming the conclusion
-> Questions give reading a purpose.
-? What is the main problem with highlighting most of a page?
-- It damages the book
-* Nothing stands out, so the marking shows nothing
-- It takes too long
-- It is not allowed in examinations
-> Selective marking is what makes annotation useful.
+? You have three minutes with a ten-page report before a meeting. What should you look at?
+* Title, author, date, headings, conclusion
+- The first page only, and very slowly
+- Every fifth sentence, from beginning to end
+- The longest paragraph
+> Previewing shows source, structure and likely claim.
+? A chapter has the heading "Causes of the 1983 Drought". What does the Q in SQ3R tell you to do with it?
+- Quote it in your notes, word for word
+- Query it with the author or with your teacher
+* Ask, "What caused the drought?"
+- Quickly pass over it to the summary
+> Turn headings into questions.
+? Ruth has painted the whole page yellow. What has she learnt about it?
+- That every sentence is important
+- That yellow helps the memory
+* Not which part matters
+- The structure of the argument
+> When everything is marked, nothing stands out.
 ? A company-sponsored "article" praises its own product. What is its real purpose?
 - To inform neutrally
 * To sell or persuade
 - To entertain
 - To instruct
 > Sponsored content may disguise a commercial purpose.
-? Why does the date of a text matter?
-- Older texts are always wrong
-- Newer texts are always right
-* Facts and circumstances may have changed since it was written
-- Dates show the writer's stance
-> Context of time affects how far a text applies now.
-? Which statement about a writer's stance is correct?
-- Every stance is bias
-- Only political writers have a stance
-* Knowing the stance and interests helps you weigh the text
-- Stance should be ignored by fair readers
-> Stance is information for weighing, not proof of dishonesty.
+? An article says that a phone call costs forty naira a minute. It is dated 2004. What should a writer do?
+- Use the figure, because it was printed
+- Ignore everything else in the article
+- Use it, but leave out the date
+* Look for today's price
+> Facts and circumstances change.
+? A drug company praises its own tablet. How should this affect your reading?
+- Dismiss every claim as false
+* Weigh the claims with that in mind
+- Take no notice, since a stance is private
+- Trust them more, as they know it best
+> An interest is a reason to check, and not a disproof.
 
 # Reading arguments | Mapping arguments, evaluating evidence and sources, and spotting weak reasoning.
 ## Mapping an argument | Isaiah 1:18; Acts 26:24–26
@@ -315,6 +358,8 @@ Drawing the map shows at once where the argument is strong and where it is thin.
 ### Hidden assumptions
 Assumptions are where many arguments are weakest, because they are not stated and so not defended. To find them, ask: "What must the writer believe for this reason to support this claim?" Then ask whether that belief is reasonable, and whether the intended reader shares it.
 
+![A map. At the top the claim, ban okada from the city centre. Three reasons below: accidents, riders break rules, other cities are safer. Under each a dashed red box: no figures, none, which cities? At the side a box for what is missing: what will riders live on?](/courses/reading-critically-as-a-writer/the-map-with-holes.svg "The okada editorial, mapped. The claim is standing on three reasons, and the reasons are standing on air. (Illustrative example.)")
+
 ### Worked example: mapping a short editorial
 Editorial: "Okada riders must be banned from the city centre. Accidents involving motorcycles fill our hospitals, and riders frequently disobey traffic rules. Other cities have banned them and become safer." (Illustrative example.)
 - Claim: Ban okada from the city centre.
@@ -336,7 +381,19 @@ Spoken arguments follow the same pattern but are harder to map because they repe
 - Judging an argument only by whether you like its conclusion.
 
 ### Try it
-Choose an editorial or opinion piece of 500–900 words. Draw a map of its argument: claim, reasons, evidence, assumptions, counter-arguments answered and not answered. Then write two sentences on its strongest and weakest parts.
+**1. Spot it.** Claim, reason or evidence? (a) "Last June, eleven children missed the exam." (b) "The ferry must run on Sundays." (c) "Children cannot reach the school."
+
+**2. Fix it.** Find the hidden assumption: "She speaks good English, so she will be a good teacher."
+
+**3. Write it.** Write out one opinion that you hold strongly. Draw its map. Which box is empty?
+
+:::answers Try first, then open the answers
+1. (a) evidence, (b) claim, (c) reason. Join them from the bottom: this happened, *because* of that, *so* we ask for this.
+2. That to speak well is to teach well. Say it aloud, and you will think of somebody who does the one and not the other.
+3. Nearly everyone finds an empty box. It does not mean that you are wrong. It means that nobody has yet asked you the question.
+:::
+
+**For your project:** Draw the argument map of your text. Use one colour for what is on the page, and another for what the writer has only assumed.
 
 ### Key takeaways
 - Arguments have claims, reasons, evidence, assumptions, counter-arguments and qualifiers.
@@ -358,6 +415,8 @@ Choose an editorial or opinion piece of 500–900 words. Draw a map of its argum
 | Documents and records | Direct evidence of what was said or decided | May be incomplete or open to interpretation |
 
 No kind of evidence is automatically good or bad. Ask whether this evidence, in this case, is enough to support this claim.
+
+![Bars for the claim that evening classes help. My cousin passed: 1 person. A teacher's opinion: about 30 pupils she has known. One school's records: 212 pupils. A study in nine schools: 1,900 pupils, in gold.](/courses/reading-critically-as-a-writer/how-many-witnesses.svg "The same claim, resting on four kinds of evidence. The more that stands under it, the more it can carry. (Illustrative example.)")
 
 ### Questions to ask of evidence
 1. **Is it relevant?** Does it actually support the reason it is attached to?
@@ -403,7 +462,19 @@ A WhatsApp message says: "Studies show that drinking bitter leaf water every mor
 - Trusting a source because it agrees with you, or rejecting it because it does not.
 
 ### Try it
-Choose a news article or report that uses at least three pieces of evidence. For each, note its kind and answer the six evidence questions. Then evaluate the article's main source with the CRAAP criteria and write a 150-word judgement.
+**1. Spot it.** Which source would you trust for the price of cement today? (a) a government report of 2021; (b) two sellers, asked this morning; (c) a professor of history.
+
+**2. Fix it.** "Since the new choir robes came, attendance has grown. The robes did it." What else would you want to know?
+
+**3. Write it.** Take one figure from a newspaper. Try for five minutes to find out where it was first published.
+
+:::answers Try first, then open the answers
+1. (b). The report has more authority, and it is out of date. The professor has more learning, and it is about something else. Good evidence is good *for this question*.
+2. One good answer: what else changed at about the same time? A new school term, a new bus, the end of the rains? And did other churches grow in that month as well?
+3. If you found it, write down how. If you could not, neither could the writer's other readers, and that is worth a line in your evaluation.
+:::
+
+**For your project:** Test three pieces of evidence from your text. Use the six questions, and give each a verdict in one sentence.
 
 ### Key takeaways
 - Different kinds of evidence have different strengths and weaknesses.
@@ -447,6 +518,8 @@ Loaded language is not always dishonest; writers are allowed to have views. But 
 - **Vague authority**: "Experts agree", "Science has proven", "Sources say".
 - **Misused Scripture**: verses quoted out of context to support a claim they do not make.
 
+![Two sheets. The first is the post, with the heated words struck out in red: BREAKING, seize all, has warned us, share, before they delete this. The second shows what is left: Government plans; church lands; Pastor X. No document, no date, no place.](/courses/reading-critically-as-a-writer/what-is-left-when-the-feeling-goes.svg "The viral post, with everything taken out that is only heat. (Illustrative example.)")
+
 ### Emotion is not the enemy
 Good arguments may move the heart. Paul wept as he warned (Acts 20:31); great sermons and speeches stir feeling. The question is whether emotion accompanies sound reasons or replaces them. Ask: if I took away the emotional language, what reasons and evidence would remain?
 
@@ -479,7 +552,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Accepting Scripture quoted in a text without checking its context.
 
 ### Try it
-Collect three persuasive texts: an advertisement, a political or social media post, and an editorial. In each, find at least one weakness in reasoning or technique of manipulation, name it, quote the words (briefly), and rewrite the sentence as a fair argument.
+**1. Spot it.** Name the trick: (a) "Only a coward would disagree." (b) "She wants shorter school days, so she wants children to be ignorant." (c) "My uncle smoked for sixty years and never coughed."
+
+**2. Fix it.** Rewrite this fairly: "These so-called experts are destroying our schools."
+
+**3. Write it.** Find one loaded word in something that you *agree* with. What would a neutral reader have written?
+
+:::answers Try first, then open the answers
+1. (a) attacks the person before he has spoken; (b) is a straw man; (c) is a hasty generalisation, from one lucky uncle.
+2. One good answer: "The panel's plan would cut two hours of reading each week, and I believe that this would harm our schools." The anger has turned into something that can be answered.
+3. This is the hardest exercise in the lesson. We smell the other side's loaded words at once, and we hardly notice our own.
+:::
+
+**For your project:** List the loaded words in your text. Beside each, write a neutral one. Does the argument still stand?
 
 ### Key takeaways
 - Watch for hasty generalisation, false dilemmas, personal attacks, straw men, popularity, slippery slopes, post hoc reasoning and misplaced authority.
@@ -488,54 +573,54 @@ Collect three persuasive texts: an advertisement, a political or social media po
 - Emotion is legitimate when it accompanies sound reasons, not when it replaces them.
 
 ### Quiz
-? In an argument, what is the claim?
-* What the writer wants the reader to accept
-- The evidence the writer gives
-- A fact everyone knows
-- The title of the text
-> The claim is the conclusion the argument supports.
-? What is a hidden assumption?
-- A fact the writer forgot to cite
-* An unstated belief needed to link a reason to the claim
-- A counter-argument the writer ignored
-- A secret purpose of the writer
-> Assumptions connect reasons to claims without being stated.
-? "Students who attend extra lessons score higher, so extra lessons raise scores." What is the weakness?
-- An attack on the person
-- A false dilemma
-* Treating correlation as causation
-- An appeal to popularity
-> Other factors could explain the link.
+? "The road floods each June. Children cannot cross. We need a footbridge." Which is the claim?
+- The road floods each June
+* We need a footbridge
+- Children cannot cross
+- All three equally
+> The claim is what the reader is asked to accept.
+? "He is a pastor, so his accounts must be in order." What is being assumed?
+- That he has shown his accounts to somebody
+* That good men keep good accounts
+- That churches have money
+- That pastors are paid
+> The unstated belief joins the reason to the claim.
+? "Villages with a bank have fewer sick children, so banks cure sickness." What else might explain it?
+- Banks sell medicine to their customers
+- Sick children cannot open accounts
+- Nothing, since the figures agree
+* Richer villages have both
+> Two things can go together because a third causes both.
 ? Which CRAAP question concerns why a source was written?
 - Currency
 - Authority
-- Relevance
 * Purpose
+- Relevance
 > Purpose asks whether a source aims to inform, persuade or sell.
-? Why check a secondary source against the primary source?
-- Primary sources are always shorter
-* Errors spread when writers copy one another's summaries without checking the original
-- Secondary sources are never reliable
-- Examiners require it in every essay
-> Going to the original catches errors and distortions.
+? A textbook says that a law "bans" street trading. Where should you look before you repeat it?
+- In a second textbook, since two are better than one
+- In the newspaper
+* In the law itself
+- In your own memory of the lesson
+> Summaries are often copied without being checked.
 ? "Either we ban okada or accept daily deaths." Which weakness is this?
-- Straw man
 * False dilemma
+- Straw man
 - Post hoc
 - Hasty generalisation
 > Only two options are offered when others exist.
 ? Which word is the most neutral?
+* protesters
 - rioters
 - freedom fighters
-* protesters
 - hooligans
 > "Protesters" describes without judging.
-? What question helps you judge emotional language?
-- Did the writer use exclamation marks?
-* If the emotional language were removed, what reasons and evidence would remain?
-- Is the writer famous?
-- Does the text make me angry?
-> Emotion should accompany reasons, not replace them.
+? A leaflet makes you furious. What should you ask before you share it?
+- How many of my friends will be furious too?
+- Can I make it any stronger?
+- Who else is likely to see that I shared it?
+* What is left if I take out the hot words?
+> Look for the reasons and evidence beneath.
 
 # Reading like a writer | Reading for structure, reading for style, and learning from models.
 ## Reading for structure | Proverbs 24:27; Luke 14:28–30
@@ -588,6 +673,38 @@ Two texts cover the same flood. (Illustrative example.)
 
 Same event, two structures, two purposes: the report informs quickly; the feature helps readers understand and feel. A writer who sees both patterns can choose the right one for each task.
 
+### A story read by a writer: the two sons
+You may have known this story all your life. Read it now as a builder looks at a house. It is complete here, and it takes about three minutes.
+
+> **11** And he said, A certain man had two sons: **12** And the younger of them said to his father, Father, give me the portion of goods that falleth to me. And he divided unto them his living. **13** And not many days after the younger son gathered all together, and took his journey into a far country, and there wasted his substance with riotous living. **14** And when he had spent all, there arose a mighty famine in that land; and he began to be in want. **15** And he went and joined himself to a citizen of that country; and he sent him into his fields to feed swine. **16** And he would fain have filled his belly with the husks that the swine did eat: and no man gave unto him. **17** And when he came to himself, he said, How many hired servants of my father's have bread enough and to spare, and I perish with hunger! **18** I will arise and go to my father, and will say unto him, Father, I have sinned against heaven, and before thee, **19** And am no more worthy to be called thy son: make me as one of thy hired servants. **20** And he arose, and came to his father. But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him. **21** And the son said unto him, Father, I have sinned against heaven, and in thy sight, and am no more worthy to be called thy son. **22** But the father said to his servants, Bring forth the best robe, and put it on him; and put a ring on his hand, and shoes on his feet: **23** And bring hither the fatted calf, and kill it; and let us eat, and be merry: **24** For this my son was dead, and is alive again; he was lost, and is found. And they began to be merry.
+
+> **25** Now his elder son was in the field: and as he came and drew nigh to the house, he heard musick and dancing. **26** And he called one of the servants, and asked what these things meant. **27** And he said unto him, Thy brother is come; and thy father hath killed the fatted calf, because he hath received him safe and sound. **28** And he was angry, and would not go in: therefore came his father out, and intreated him. **29** And he answering said to his father, Lo, these many years do I serve thee, neither transgressed I at any time thy commandment: and yet thou never gavest me a kid, that I might make merry with my friends: **30** But as soon as this thy son was come, which hath devoured thy living with harlots, thou hast killed for him the fatted calf. **31** And he said unto him, Son, thou art ever with me, and all that I have is thine. **32** It was meet that we should make merry, and be glad: for this thy brother was dead, and is alive again; and was lost, and is found.
+
+*Source: Luke 15:11–32, King James Version.*
+
+![A line that starts high at verse 12, falls through verses 13 to 16, when he is feeding pigs, touches the bottom at verse 16, turns at verse 17, when he came to himself, and climbs to its highest point at verses 22 to 24, the robe and the feast. A second dashed line for the elder brother begins at verse 25 and falls.](/courses/reading-critically-as-a-writer/the-shape-of-the-story.svg "The younger son's fortunes, verse by verse. The story turns on five words in verse 17.")
+
+### The parable, drawn
+**Says and does:**
+
+| Verses | Says | Does |
+|---|---|---|
+| 11–12 | A younger son asks for his share, and gets it | Starts at once. We are told no names, and no ages |
+| 13–16 | He spends it, and ends among pigs | Lets him fall in four short steps |
+| 17–19 | "When he came to himself…" | Turns the story, *inside* his head |
+| 20–24 | The father runs; robe, ring, shoes, feast | Gives him far more than he had rehearsed |
+| 25–30 | The elder brother will not go in | Opens a second story, when we thought that it was over |
+| 31–32 | The father answers, and the story stops | Leaves the last question with us |
+
+**What a writer can learn here:**
+
+1. **Details do the judging.** Nobody tells us that he was desperate. We are told that he "would fain have filled his belly with the husks that the swine did eat". To a Jewish hearer, a job among pigs was already the bottom.
+2. **The turn is tiny.** "He came to himself." Five hundred words hang on four.
+3. **A speech is prepared, and then cut short.** He rehearses a speech in three parts (verses 18–19). In verse 21 he gets through two. The father will not let him reach "make me as one of thy hired servants". We feel the welcome because a sentence is *missing*.
+4. **The verbs run.** In verse 20 the father "saw him, and had compassion, and ran, and fell on his neck, and kissed him". One man does all that before the son has opened his mouth.
+5. **One word tells us everything.** The elder brother says "this **thy son**". The father answers, "this **thy brother**". He has corrected him by changing one noun.
+6. **The end is left open.** Did the elder brother go in? A lesser writer would have told us. Remember who was listening: the chapter begins with religious men complaining about the company that Jesus kept.
+
 ### Common mistakes
 - Reading only for content, never for construction.
 - Noticing that a text "flows" without analysing why.
@@ -595,7 +712,19 @@ Same event, two structures, two purposes: the report informs quickly; the featur
 - Studying only texts in one genre.
 
 ### Try it
-Choose a well-written article or essay of 800–1,500 words that you admire. Write a "says and does" outline for every paragraph. Then write 150 words on the structure: what pattern it follows, how it opens and ends, and one technique you could use in your own writing.
+**1. Spot it.** In the parable, which verse does each job? (a) shows how low he has sunk; (b) begins the second story; (c) lets the father explain.
+
+**2. Fix it.** Tell the story in "does" language only, in one sentence, with no son, no father and no pigs in it.
+
+**3. Write it.** Think of a true story of your own in which somebody came back. Where is its verse 17? Write that sentence.
+
+:::answers Try first, then open the answers
+1. (a) verse 16, the husks; (b) verse 25, "Now his elder son was in the field"; (c) verses 31–32.
+2. One good answer: "It gives a character what he asks for, lets him lose it, turns him with a single thought, rewards him beyond what he expects, and then brings in somebody who objects." You could write ten new stories on that frame.
+3. If your sentence has the words "I realised that" in it, try it without them. "He came to himself" is stranger, and better.
+:::
+
+**For your project:** Make the "says and does" outline of your own text. Then give each paragraph a mark for how well it does its job.
 
 ### Key takeaways
 - Read first for meaning, then again for craft.
@@ -639,6 +768,8 @@ Keep a notebook of sentences and passages you admire, with the source and a note
 ### Style across genres
 Different genres have different style norms: a legal contract values precision over grace; a children's story values rhythm and simplicity; an academic article values caution and exactness; a sermon values clarity and memorability. Judge style by its fitness for purpose and audience, not by a single standard.
 
+![Bars for four sentences. You cannot buy it, 4 words. You cannot earn it, 4. You cannot inherit it from your father, 7. Salvation is a gift, 4, in gold.](/courses/reading-critically-as-a-writer/long-long-long-short.svg "The number of words in each sentence of the sermon extract. The pattern is broken only once, and that is where the news is. (Illustrative example.)")
+
 ### Worked example: reading a sermon extract for style
 Extract (invented for this lesson): "You cannot buy it. You cannot earn it. You cannot inherit it from your father. Salvation is a gift." (Illustrative example.)
 
@@ -651,7 +782,19 @@ Style analysis: three short parallel sentences, each beginning "You cannot", bui
 - Ignoring how a text sounds.
 
 ### Try it
-Choose two short passages (150–250 words each) on similar topics but in different styles, for example a news report and a feature, or a textbook and a sermon. Analyse each using the style table. Write 200 words comparing their effects on the reader.
+**1. Spot it.** What does each choice do to the reader? (a) "Rain. Rain. Rain." (b) "It was, one might perhaps suggest, not wholly satisfactory." (c) "You have a sister. Think of her."
+
+**2. Fix it.** Make this concrete: "The facility was in a state of considerable disrepair."
+
+**3. Write it.** Copy into your notebook one sentence that you wish you had written. Under it, write *why* in fewer than fifteen words.
+
+:::answers Try first, then open the answers
+1. (a) makes us feel the length of the day; (b) keeps us at arm's length, and perhaps makes us smile; (c) turns to look at us. The same three effects would be wrong in a tenancy agreement.
+2. One good answer: "The clinic had two beds, and rain had come in on both of them." (Illustrative example.) *Considerable* tells us what to feel. The beds make us feel it.
+3. If your reason was "because it is beautiful", look for the part that you could borrow: its length, its last word, its verb, or something that it leaves out.
+:::
+
+**For your project:** Write the style note on your text. For each feature that you name, say what it does to a reader.
 
 ### Key takeaways
 - Style includes word choice, sentence length and structure, voice and tone, figurative language and rhythm.
@@ -669,6 +812,8 @@ Writers have long learnt by imitation. Benjamin Franklin described in his autobi
 1. **Structure imitation**: Take a model's "says and does" outline and write a new piece on a different subject following the same structure.
 2. **Sentence imitation**: Take a sentence you admire and write a new sentence on a different subject with the same grammatical pattern.
 3. **Reconstruction**: Like Franklin, note a passage's ideas, put it aside, rewrite it from your notes, then compare with the original to learn what the model did better.
+
+![A frame of four slots: place, verb with comparison, first thing, second thing, third and longest thing. Above it the market sentence: The market wakes before the town, lanterns first, then voices, then the long complaint of the first lorry. Below it the school sentence.](/courses/reading-critically-as-a-writer/borrow-the-bones.svg "Two sentences on one frame. Not a word of the content has been borrowed. (Invented sentences.)")
 
 ### Worked example: sentence imitation
 Model sentence (invented for this lesson): "The market wakes before the town: lanterns first, then voices, then the long complaint of the first lorry." (Illustrative example.)
@@ -707,7 +852,19 @@ Not every lesson comes from excellent writing. Reading a confusing circular or a
 - Imitating style while ignoring whether the model's content is true and good.
 
 ### Try it
-Choose a model paragraph of 120–200 words that you admire. Do one structure imitation (a new paragraph on a different topic with the same moves) and two sentence imitations. Write a short note on what you learnt from each.
+**1. Spot it.** Honest practice, or plagiarism? (a) You use an essay's order of points for an essay on a different subject. (b) You keep its best sentence, because you could not better it. (c) You rewrite it from your notes, compare, and put your version in a drawer.
+
+**2. Fix it.** Here is a frame: "Not the ___, not the ___, but the ___ was what he remembered." Fill it in, for someone coming home from hospital.
+
+**3. Write it.** Take one verse of Proverbs that has *but* in the middle. Write a sentence about your own work on the same frame.
+
+:::answers Try first, then open the answers
+1. (a) and (c) are honest. (b) is somebody else's sentence, unless it wears quotation marks and a name.
+2. One good answer: "Not the needles, not the noise, but the hand of the night nurse was what he remembered." The frame saves its strength for the third thing. Did you?
+3. One good answer: "A quick clerk pleaseth the queue, but a careful one keepeth his job." You will feel the frame holding you up. When it begins to feel too tight, you are ready to do without it.
+:::
+
+**For your project:** Write one technique that you will borrow from your text, and one paragraph of your own that tries it.
 
 ### Key takeaways
 - Imitation is an old, honourable way to learn writing.
@@ -716,54 +873,54 @@ Choose a model paragraph of 120–200 words that you admire. Do one structure im
 - Choose varied, sound models, and keep your own voice.
 
 ### Quiz
-? What is the purpose of a "says and does" outline?
-- To count the words in each paragraph
-* To show what each paragraph contains and what job it performs
-- To summarise only the conclusion
-- To find spelling mistakes
-> It reveals both content and function.
+? Beside a paragraph a student writes, "Tells of one farmer; makes us care before the figures arrive." What is this?
+- A summary of the whole article
+- A fact-check
+* A "says and does" note
+- A complaint about the use of stories
+> It gives the content, and then the job.
 ? Which structure puts the most important information first?
+* Inverted pyramid
 - Chronological
 - Compare–contrast
-* Inverted pyramid
 - Claim–counter-argument–rebuttal
 > News reports use the inverted pyramid.
 ? When reading for style, what should you explain beyond naming a feature?
-* Its effect on the reader
 - Its dictionary definition
 - How often it appears in other books
 - Whether the writer is famous
+* Its effect on the reader
 > Analysing effect is what makes style analysis useful.
-? Why read a passage aloud when studying style?
-- It is faster
-* It reveals rhythm, sentence length and clumsiness the eye can miss
-- It helps memorise the passage
-- It is required for poetry only
-> Sound shows aspects of style that silent reading misses.
+? What are you most likely to notice when you read a page aloud?
+- A date that is wrong
+- A source that cannot be trusted
+- An assumption that the writer has not defended
+* A sentence that will not breathe
+> The ear hears rhythm and clumsiness.
 ? Which sentence is more concrete?
 - There is inadequate water infrastructure in numerous communities
-* In Oke-Ola, the women walk forty minutes each way for water
 - Water-related challenges persist
+* In Oke-Ola, the women walk forty minutes each way for water
 - Access to water remains a significant issue
 > Named places, people and times make writing concrete.
-? What did Benjamin Franklin describe doing to improve his writing?
-- Copying Spectator essays and publishing them
-* Rewriting essays from his notes and comparing his versions with the originals
-- Memorising the dictionary
-- Writing only letters
-> Reconstruction from notes trained his judgement.
-? Which is honest imitation?
-- Copying a model's sentences into your essay
-* Using a model's sentence pattern for new content of your own
-- Submitting a reconstruction exercise as original work
-- Taking a model's distinctive ideas without credit
-> Patterns and techniques may be borrowed; words and ideas need credit.
-? What is a sign that you are imitating badly?
-- You use several different models
-- You practise sentence patterns
-* Your own voice disappears into one writer's style
-- You study structure before style
-> The aim is to widen your range, not to lose your voice.
+? Which of these did Franklin do with essays that he admired?
+- He printed them under his own name
+* He rebuilt them from his notes, and compared
+- He learnt them all by heart and recited them
+- He listed their mistakes
+> He compared his version with the original to learn.
+? You admire "Lanterns first, then voices, then the lorry." Which is honest?
+- "Lanterns first, then voices, then the bus," in your own story
+* "Spades first, then seed, then rain."
+- Using it as it is, since it is short
+- Using it, and telling nobody but your teacher
+> Borrow the pattern, and bring your own content.
+? Friends say that everything you write now sounds like one famous author. What should you do?
+* Study some other writers too
+- Take it as proof that you have arrived
+- Stop reading that author's books altogether
+- Copy a more famous one
+> Models should widen your voice, not replace it.
 
 # Responding as a critical reader | Reading across perspectives, checking claims online, and writing a critical response.
 ## Reading across perspectives fairly | Proverbs 18:17; Matthew 7:12
@@ -774,6 +931,8 @@ Choose a model paragraph of 120–200 words that you admire. Do one structure im
 - **To test your own view**: a view that has met the best objections is stronger.
 - **To write fairly**: readers trust writers who show they understand opponents.
 - **To avoid echo chambers**: social media and habit tend to show us only what we already believe.
+
+![Two pairs of bars. Articles she agreed with: 6 read, 41 minutes, 1 question written in the margin. Articles she disagreed with: 2 read, 5 minutes, 9 questions in the margin.](/courses/reading-critically-as-a-writer/the-reading-that-leans.svg "How long one reader spent on each side of the question. She thought that she had been fair. (Illustrative example.)")
 
 ### Confirmation bias
 Confirmation bias is the tendency to notice, believe and remember information that supports what we already think, and to dismiss what does not. Everyone has it. Signs of it in your reading:
@@ -813,7 +972,19 @@ When your writing describes a view you disagree with, test your summary by askin
 - Ignoring the voices of those most affected.
 
 ### Try it
-Choose a current issue on which you have a view. Find the two strongest sources you can on the other side. Write a 200-word summary of the opposing case that a supporter of it would accept as fair, then 100 words on what, if anything, it changed in your thinking.
+**1. Spot it.** Which summary would a supporter accept? (a) "She thinks that girls are too weak for football." (b) "She argues that the pitch is unsafe for anybody after the rains." The writer had said: "Until the pitch is mended, no team should play, and the girls play first."
+
+**2. Fix it.** Rewrite this opening fairly: "The so-called traditionalists claim that the old hymns are somehow better."
+
+**3. Write it.** Think of a view that you cannot stand. Write the best reason that anybody could give for it.
+
+:::answers Try first, then open the answers
+1. (b). (a) has invented a quarrel that she never started. Notice how *easy* it would have been to believe it.
+2. One good answer: "Those who prefer the old hymns argue that the words teach doctrine, and that three generations can sing them together." Now you have something worth answering.
+3. If you felt a little uncomfortable as you wrote it, you were doing it properly. You have not agreed. You have only looked.
+:::
+
+**For your project:** Write the fair summary of the other side. Show it to somebody who holds that view, and ask, "Is this what you think?"
 
 ### Key takeaways
 - Read more than one side to understand, test your view and write fairly.
@@ -830,6 +1001,8 @@ Choose a current issue on which you have a view. Find the two strongest sources 
 - Messages are forwarded through trusted friends and family groups, lending them credibility they have not earned.
 - Some content is designed to deceive, sell or provoke.
 - Generated images, video and text can now look convincing.
+
+![Two timelines. Reader A spends all ten minutes on the site itself, and decides that it looks professional. Reader B spends one minute on it, then three searching for who runs it, three looking for the claim elsewhere and three at the official source, and finds that it sells the tablets it recommends.](/courses/reading-critically-as-a-writer/leave-the-page.svg "Two readers check one website for ten minutes. The second hardly looks at it. (Illustrative example.)")
 
 ### Lateral reading
 Researchers at Stanford University who studied how professional fact-checkers evaluate websites found that fact-checkers often leave a site quickly to see what other sources say about it, rather than studying the site itself at length. This is called lateral reading. To read laterally:
@@ -872,7 +1045,19 @@ Save time by building your own list of reliable starting points: official govern
 - Repeating quotations without checking that the person actually said them.
 
 ### Try it
-Find three claims circulating online or in messaging groups (a statistic, a quotation and a photo or news item). Check each using lateral reading and the quick checks. Write a short report (150–250 words) of what you found and whether each claim could be used in your writing.
+**1. Spot it.** What would you check first? (a) a photograph of a flooded market; (b) "Lincoln said, 'Never trust the internet.'" (c) "The government has cancelled the examination."
+
+**2. Fix it.** Your aunt has sent the family a cure for diabetes. Write a kind reply of two sentences.
+
+**3. Write it.** Take one thing that you have forwarded in the last month. Check it now.
+
+:::answers Try first, then open the answers
+1. (a) Where the picture first appeared, by a reverse image search. (b) His dates: he died in 1865. (c) The examination body's own website. Each kind of claim has its own shortest road.
+2. One good answer: "Thank you for thinking of us, Auntie. I looked it up and could not find any doctor who recommends it, so please don't stop your tablets, and let us ask at the clinic on Monday." Nobody has been made to look foolish, and somebody may have been kept safe.
+3. If it was false, say so to the same people. That is not embarrassing. It is what they will remember when you send them something true.
+:::
+
+**For your project:** Check one claim from your text by leaving the page. Write down each step, so that somebody else could follow it.
 
 ### Key takeaways
 - Online claims need extra care because anyone can publish and content spreads without context.
@@ -889,6 +1074,8 @@ A critical response (also called a critique, response paper or reaction paper) d
 2. **Responds** to it: evaluating its argument, evidence and writing, and adding your own reasoned view.
 
 It is common in schools and universities, in book reviews, in editorials responding to other editorials, and in workplace reviews of proposals and reports.
+
+![A bar in four parts for the finished response: introduction 41 words, summary 47, response 115, conclusion 42. The response, in gold, takes about half.](/courses/reading-critically-as-a-writer/where-the-words-went.svg "The finished response in this lesson, measured against the structure.")
 
 ### A basic structure
 | Section | Content | Approximate share |
@@ -930,6 +1117,35 @@ The paragraph acknowledges a strength, identifies specific weaknesses with refer
 
 In every setting, fairness to the original is the foundation of a response others will trust.
 
+### A short article, and a finished response to it
+First, the article. (Illustrative example: the paper, the writer and the figures are invented.)
+
+> **Close the Night Market** · *by T. Adewole, The Valley Post, 6 May*
+>
+> [1] Every night, two hundred stalls block Station Road until one in the morning. [2] In April, thieves robbed three shops within sight of them. Night brings thieves, and the market brings the night. [3] A decent town sleeps after dark. The council should close the market at eight, as other towns have done, before somebody is killed.
+
+And now the response, complete:
+
+> **[A]** In "Close the Night Market" (*The Valley Post*, 6 May), T. Adewole argues that the market on Station Road should shut at eight. He is right that the road is unsafe. He has not shown that the market is the reason.
+>
+> **[B]** His case has three parts. Two hundred stalls block the road until one in the morning. Three shops were robbed in April, close to the stalls. And other towns, he says, have closed their night markets. He concludes that ours must close before a life is lost.
+>
+> **[C]** The first point is strong. An ambulance could not pass at ten o'clock, and no trader's income is worth that. **[D]** The second is weaker. The shops were robbed *near* the market, but the article does not say when. If it was at four in the morning, the stalls had been gone for three hours, and an empty road may have been the danger. **[E]** The third cannot be tested, because no town is named. **[F]** Nor does he mention the people behind the stalls. Two hundred families eat from that market. A reader needs to know what would become of them, and whether moving the stalls to the old motor park would clear the road as well.
+>
+> **[G]** Adewole has pointed to a real danger, and the council should act on it. But his evidence supports a clear road. It does not yet support an empty one. Before we close anything, let us find out what time the thieves came.
+
+| Mark | What it does |
+|---|---|
+| A | Names the text, gives its claim, and gives a verdict that is half yes and half no |
+| B | Summarises in the writer's own order. Adewole could sign it. |
+| C | Begins with what is right, and adds a reason of its own |
+| D | Finds the hidden step (*near* is not *because of*), and offers another explanation |
+| E | One sentence is enough for a point that cannot be checked |
+| F | Shows what is missing, and brings an alternative |
+| G | Ends with something that somebody could go and do |
+
+**Notice the tone.** There is not one word about what sort of man Adewole is. The strongest sentence in the response is a question of fact: what time did they come?
+
 ### Common mistakes
 - Spending most of the response on summary.
 - Responding with feelings ("I loved it") instead of reasons.
@@ -937,7 +1153,19 @@ In every setting, fairness to the original is the foundation of a response other
 - Making claims about the text without pointing to where it says them.
 
 ### Try it
-Write a critical response of 600–800 words to an editorial, opinion article or book chapter, using the structure above. Include a fair summary, at least two points of evaluation with references to the text, and a clear overall judgement.
+**1. Spot it.** Which sentence belongs in a response? (a) "I found it boring." (b) "The writer names three shops but no times." (c) "People like him should not be allowed to write."
+
+**2. Fix it.** The finished response gives Adewole's best point first. What would have been lost if it had come last?
+
+**3. Write it.** Write a two-sentence verdict on the last sermon, film or book that you met. Put one strength in it, and one doubt.
+
+:::answers Try first, then open the answers
+1. (b). It is about the text, it can be checked, and it matters to the argument.
+2. Our trust. If the praise comes last, it sounds like good manners. When it comes first, we believe the criticism that follows.
+3. One good answer: "The film shows the flood so well that I looked at my own feet. I still do not know why nobody had built the wall." (Illustrative example.) A doubt with a reason is not an insult.
+:::
+
+**For your project:** Write your critical response. Then underline every sentence that points to a place in the text. There should be one in each paragraph.
 
 ### Remember it
 ![Memory chart in rows and columns: Read three times. Columns: Ask, Mark. First: what?, What does it claim?, The main point; Second: is it so?, How do they know?, Evidence, gaps; Third: how?, How was it built?, Moves to borrow.](/courses/reading-critically-as-a-writer/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -949,50 +1177,50 @@ Write a critical response of 600–800 words to an editorial, opinion article or
 - Write about the text, not the person, with firmness and grace.
 
 ### Quiz
-? What is confirmation bias?
-- Checking a source twice
-* The tendency to favour information that supports what we already believe
-- Confirming a quotation with its author
-- A bias against new information only
-> Everyone has it; deliberate fairness counters it.
-? What does the principle of charity ask you to do?
-- Agree with every view
-- Donate to the writer's cause
-* Interpret an opposing view in its strongest reasonable form before criticising it
-- Ignore weak arguments
-> Answering the strongest version is fair and more convincing.
-? What is lateral reading?
-- Reading a page from left to right
-- Reading only the side columns of a newspaper
-* Leaving a site to see what other reliable sources say about it and its claim
-- Reading two books at once
-> Fact-checkers check sources against other sources.
+? Joy reads six articles that agree with her, and stops. What is at work?
+- The principle of charity
+- Lateral reading
+* Confirmation bias
+- Correlation
+> We favour what we already believe.
+? You must answer an article that you dislike. What does charity ask of you?
+- To say that you agree with some of it
+* To state its case at its strongest
+- To leave out its weakest sentence
+- To be gentle, and avoid criticism
+> Interpret it fairly, and then respond.
+? An unknown website says that a bridge is about to fall. What would a fact-checker do first?
+- Read every page of the site with care
+- Judge it by its design and its spelling
+- Write to the address at the bottom
+* Leave it, and search elsewhere
+> Lateral reading looks at what others say.
 ? Which is the best way to check where a photo first appeared?
+* Use a reverse image search
 - Ask the person who forwarded it
 - Look at its colours
-* Use a reverse image search
 - Count how many times it was shared
 > Reverse image search finds earlier appearances.
-? Why should a strong emotional reaction to a post make you slow down?
-- Emotional posts are always false
-* Content designed to provoke often spreads before it is checked
-- Emotions make reading impossible
-- It shows the post is from a friend
-> Strong feelings are a signal to check before sharing.
-? In a critical response, what should the largest part be?
-- The summary
-* The response and evaluation
-- The introduction
-- The list of references
-> The response, supported by reasons, is the heart of the critique.
-? Which sentence is better for a critical response?
-- The writer clearly knows nothing about education
-* The article gives no figures for the cost of its proposal (para. 4)
-- I did not like this article at all
-- This is the worst article I have read
-> Specific, reasoned reference to the text persuades.
+? A post makes you want to shout. Why is that a reason to wait?
+- Angry people cannot read
+- Anything that makes us angry is false
+* Such posts often travel faster than the truth
+- Your friends will be asleep
+> Strong feeling is a signal to slow down and check.
+? A critical response has 500 words of summary and 100 of evaluation. What is wrong?
+* It has hardly responded
+- The summary should have been even longer
+- It needs a longer list of references
+- Nothing, for fairness comes first
+> About half or more should be evaluation.
+? Which sentence belongs in a critical response?
+- The writer obviously failed mathematics.
+- I could not finish it, and nor will you.
+- It is a wonderful article in every possible way.
+* Paragraph 4 gives a cost, but no source for it.
+> It is specific, and it is about the text.
 ? Which statement about "balance" is correct?
-- Balance means every view has equal evidence
+- Balance means that every view must be treated as if its evidence were equally strong
 * Balance means representing views fairly while still weighing the evidence for each
 - Balance means never stating your own view
 - Balance means giving every view exactly the same number of words
@@ -1018,84 +1246,84 @@ All work must be your own; do not use AI tools to analyse or write. Quote briefl
 "The ministry's circular makes a persuasive case for continuous assessment as a fairer measure of steady work, and its step-by-step instructions to teachers are admirably clear (sections 2–3). Yet it assumes that every school has reliable internet access for the new online portal, an assumption the circular never examines. For rural schools without steady power or data, the one-week deadline for uploading scores may be impossible to meet, and the policy's fairness may be undermined by the very tool chosen to deliver it." (Illustrative example.)
 
 @final
-? A reader agrees with an article after testing its evidence and reasoning. Is this critical reading?
-* Yes, because critical reading can end in reasoned agreement
-- No, critical reading must find faults
-- Only if the reader writes a rebuttal
-- Only if the article is academic
-> Critical means discerning, not negative.
-? What should you do before interpreting or evaluating a text?
-- Decide whether you like the author
-* Make sure you understand what it literally says
-- Look for fallacies
-- Read the comments below it
-> Understanding comes before judgement.
-? Which is a good annotation?
-- Highlighting every sentence
-- Writing "Rubbish!" in the margin
-* Writing "Evidence? Which nations?" beside a sweeping claim
-- Copying the paragraph onto a separate sheet
-> Annotations that question with reasons are most useful.
-? A "report" is published by a campaign group. What should a critical reader consider?
-- That it must be false
-* That its purpose may be persuasion, so its selection of evidence needs checking
-- That it is neutral because it is called a report
-- That campaign groups never use evidence
-> Knowing the purpose helps you weigh the text.
+? Which reader is reading critically?
+* One who asks how the writer knows
+- One who dislikes everything
+- One who trusts the paper that his father read
+- One who reads only the difficult books
+> Critical means discerning, not hostile.
+? You are about to write, "This argument is unfair." What must you have done first?
+- Found out the writer's age and background
+* Made sure you understood it
+- Read the comments underneath
+- Decided on your own view
+> Understand before you judge.
+? Which is the most useful annotation?
+- "Rubbish!"
+- "Very good point, nicely made!"
+- A yellow line through every sentence
+* "Only one village. Enough?"
+> It asks a question that can be answered.
+? "A Report on Fuel" is published by a group that is campaigning for lower prices. How should you read it?
+- As neutral, since it says "report"
+- As false from beginning to end
+* With care for what it leaves out
+- Only if a second group agrees with it
+> Its purpose may be to persuade.
 ? Which part of an argument is often unstated?
-- The claim in the title
-- The evidence in a table
 * The assumption linking reasons to the claim
+- The claim in the title
+- The evidence that is given in a table or a chart
 - The writer's name
 > Assumptions are frequently implicit.
-? What is the main weakness of an anecdote as evidence for a general claim?
-- It is too long
-* One case may not represent the whole
-- It cannot be quoted
-- It is always invented
-> Anecdotes are vivid but may be unrepresentative.
+? "My neighbour never went to school, and he is rich." What does this prove about schooling?
+- That schooling is a waste of money
+- That most rich people did not go to school
+- Nothing, because neighbours always exaggerate
+* Very little
+> One case may not represent the whole.
 ? "He failed his own business, so ignore his budget plan." What is this?
 - Slippery slope
-- Appeal to popularity
 * Attacking the person
+- Appeal to popularity
 - False dilemma
 > It criticises the speaker rather than the plan.
 ? Which pair shows loaded language?
-- "tax" and "levy"
-* "investment in our future" and "punishing levy"
+- "tax", used by one writer, and "levy", used by another
 - "protest" and "demonstration"
+* "investment in our future" and "punishing levy"
 - "change" and "alteration"
 > Both are loaded, in opposite directions.
-? What does reading for structure ask?
-- What the text says only
-* How the text is built: opening, order, connections and ending
-- Who published it
-- How many words it has
-> Structure is about how parts are arranged and joined.
-? Which is the honest use of a model text?
-- Copying its best sentences into your essay
-* Imitating its structure or sentence patterns with new content
-- Submitting a reconstruction of it as original work
-- Using its ideas without credit
-> Borrow techniques, not words or ideas.
-? What is the remedy for confirmation bias?
-- Reading only trusted sources
-* Seeking the strongest opposing sources and testing every side by the same standard
-- Avoiding controversial topics
-- Trusting your first impression
-> Deliberate fairness counters bias.
-? A quotation attributed to a famous preacher cannot be found in his works and first appeared on social media recently. What should a writer do?
-- Use it, because it sounds like him
-- Use it with "I think he said"
-* Drop the attribution and use a verified quotation instead
-- Attribute it to another preacher
-> Unverified attributions should not be repeated.
-? In a critical response, how should points of evaluation be supported?
-- With strong feelings
-- With the writer's reputation
-* With specific reference to the text and reasons
-- With long quotations only
-> Specific references and reasons make evaluation persuasive.
+? You ask of an essay, "Why is the story here, and not at the end?" What are you reading for?
+* Structure
+- Accuracy
+- Spelling
+- The author's opinions on the subject
+> You are looking at how it is built.
+? Which use of a fine article is honest?
+- Borrowing its opening, slightly altered
+- Handing in your rebuilt version of it
+* Borrowing its order for a new subject
+- Borrowing its main idea, since ideas are free
+> Imitate techniques, not words or ideas.
+? What is the best cure for reading only your own side?
+* Look for the best case against you
+- Read less about the subject
+- Read only writers whom you already trust
+- Trust your first feeling, and move on
+> Test every side by the same standard.
+? A splendid saying by a famous preacher appears nowhere in his books. What should you do?
+- Use it, for he might have said it
+- Use it, with "as the great man once said"
+- Give it to a preacher who is less well known
+* Use a different quotation
+> Never attribute words that you cannot verify.
+? "The evidence is weak." What must come next?
+- A stronger adjective
+* Which evidence, and where
+- The writer's reply
+- A long quotation from another author
+> Points need specific reference to the text.
 
 @reading
 - Mortimer J. Adler and Charles Van Doren, How to Read a Book

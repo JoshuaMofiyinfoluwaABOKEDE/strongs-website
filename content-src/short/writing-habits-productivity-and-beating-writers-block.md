@@ -1,11 +1,12 @@
 @slug writing-habits-productivity-and-beating-writers-block
+@standard 2
 @title Writing Habits, Productivity and Beating Writer's Block
 @category foundations
 @level Foundation
 @effort 2–3 hours a week
 @hours 12–15 hours
 @summary Build a steady writing life: find regular time even in a busy Nigerian week, set goals you can keep, plan sessions, guard your focus, track progress, understand and overcome writer's block, face perfectionism and fear, rest well, and write with others for accountability.
-@about Most people who want to write do not lack talent. They lack time, focus or courage, or they start well and stop. Unfinished books, half-written reports and abandoned blogs are common, and so is the feeling of sitting before a blank page with nothing coming. This course treats these as practical problems with practical answers. You will learn why small regular sessions usually produce more than occasional long ones; how to find writing time around work, school, family, church, traffic and power cuts; how to set goals you can keep; how to plan a session so that you start quickly; how to manage phones and other distractions; how to track progress and finish what you start. You will study writer's block, its common causes and tested remedies, and the perfectionism, fear and comparison that feed it. The course closes with rest, community and a personal writing plan. It suits students, professionals, ministers and anyone who wants to write more and finish more.
+@about Most people who want to write do not lack talent. They lack time, focus or courage, or they start well and stop. Unfinished books, half-written reports and abandoned blogs are common, and so is the feeling of sitting before a blank page with nothing coming. This course treats these as practical problems with practical answers. You will learn why small regular sessions usually produce more than occasional long ones; how to find writing time around work, school, family, church, traffic and power cuts; how to set goals you can keep; how to plan a session so that you start quickly; how to manage phones and other distractions; how to track progress and finish what you start. You will study writer's block, its common causes and tested remedies, and the perfectionism, fear and comparison that feed it. The course closes with rest, community and a personal writing plan. It suits students, professionals, ministers and anyone who wants to write more and finish more. Every lesson has a chart, a timetable or a marked-up page, and three exercises with answers you open after trying. You will read how Anthony Trollope, who had a full-time job in the Post Office, wrote by the clock before breakfast, and look over a writer's shoulder at two weeks of her log, the bad days included.
 @audience Students, professionals who write at work, ministers and church workers, aspiring authors and bloggers, and anyone who struggles to start, continue or finish writing.
 @prerequisites None: open to everyone. Builds on: The Writing Process: Plan, Draft, Revise. Leads to: Building a Writer's Portfolio. Related: Timed Writing Under Pressure; Note-Taking for Writers; Digital Tools and Workflows for Writers; Giving and Receiving Feedback on Writing.
 @objectives
@@ -57,11 +58,42 @@ A habit forms when a cue (a time, place or event) leads to a routine (the writin
 
 Linking writing to something you already do daily makes it easier to remember.
 
+![A graph over fifteen months. The first year is a staircase: flat during three terms, with three jumps in the holidays, reaching 9,000. After month twelve the gold line climbs steadily every week to 26,000 by month fifteen.](/courses/writing-habits-productivity-and-beating-writers-block/holidays-or-weekdays.svg "Chiamaka's words, before and after she changed her habit. (Illustrative example.)")
+
 ### Worked example: from bursts to a habit
 Chiamaka, a secondary school teacher in Owerri, wanted to write a devotional book. For two years she wrote only during holidays, producing a few chapters each time and losing momentum during term. She changed her approach: 20 minutes every weekday after her morning devotion, with a target of 200 words. In the first month she missed six days but wrote 3,400 words, more than in the previous holiday. By the end of the term she had a complete first draft of twelve chapters. (Illustrative example.)
 
 ### Linking writing to an existing habit
 One of the easiest ways to start a new habit is to attach it to something you already do every day. Write for fifteen minutes immediately after morning devotions, after breakfast, or after the evening news. The existing habit becomes the cue. Over time, the link becomes automatic: you finish your devotion and reach for your notebook without deciding to. Choose a habit that happens at a consistent time, and keep your writing materials where you will see them at that moment.
+
+### 250 words every quarter of an hour: Anthony Trollope
+Anthony Trollope wrote forty-seven novels. For most of that time he also had a full-time job in the Post Office. In his autobiography he explained how it was done, and many readers were shocked, because they had thought that novels came from inspiration. Here he is on the years from 1859 to 1871:
+
+> It was my practice to be at my table every morning at 5.30 A.M.; and it was also my practice to allow myself no mercy. An old groom, whose business it was to call me, and to whom I paid £5 a year extra for the duty, allowed himself no mercy. During all those years at Waltham Cross he was never once late with the coffee which it was his duty to bring me. I do not know that I ought not to feel that I owe more to him than to any one else for the success I have had. By beginning at that hour I could complete my literary work before I dressed for breakfast.
+
+> All those I think who have lived as literary men,—working daily as literary labourers,—will agree with me that three hours a day will produce as much as a man ought to write. But then he should so have trained himself that he shall be able to work continuously during those three hours,—so have tutored his mind that it shall not be necessary for him to sit nibbling his pen, and gazing at the wall before him, till he shall have found the words with which he wants to express his ideas. It had at this time become my custom,—and it still is my custom, though of late I have become a little lenient to myself,—to write with my watch before me, and to require from myself 250 words every quarter of an hour. I have found that the 250 words have been forthcoming as regularly as my watch went. But my three hours were not devoted entirely to writing. I always began my task by reading the work of the day before, an operation which would take me half an hour, and which consisted chiefly in weighing with my ear the sound of the words and phrases. I would strongly recommend this practice to all tyros in writing. That their work should be read after it has been written is a matter of course,—that it should be read twice at least before it goes to the printers, I take to be a matter of course. But by reading what he has last written, just before he recommences his task, the writer will catch the tone and spirit of what he is then saying, and will avoid the fault of seeming to be unlike himself.
+
+*Source: Anthony Trollope, An Autobiography (1883), chapter 15. A "groom" is a servant who looks after horses. "Tyros" are beginners.*
+
+**What was in the habit?**
+
+| His words | The part of a habit |
+|---|---|
+| "every morning at 5.30 A.M." | The **cue.** Always the same |
+| "to allow myself no mercy" | The decision is made once, and not again every morning |
+| "An old groom, whose business it was to call me" | **Another person.** He says that he owes more to him than to anybody |
+| "with my watch before me" | A **measure** |
+| "I always began my task by reading the work of the day before… half an hour" | A gentle **start** |
+| "But then he should so have trained himself" | He had not been born able to do it |
+| "I have become a little lenient to myself" | He was human, and he was getting older |
+
+**Three things to learn:**
+
+1. **Three hours is the whole of it.** "Three hours a day will produce as much as a man ought to write." Everybody else sees the forty-seven novels. He saw a watch.
+2. **He read before he wrote,** and he read with his ear. It is the best cure for a cold start that anybody has found.
+3. **The coffee mattered.** Somebody else had to get up earlier still to bring it. Behind most regular writers there is somebody who ought to be thanked.
+
+**And something to question.** He had a house, a servant and a salary. You may have a shared room, a baby and a generator. What can you take from him? Not the three hours, perhaps. Take the watch, the same time each day, and the half-page read aloud.
 
 ### Common mistakes
 - Waiting to feel inspired before writing.
@@ -71,7 +103,19 @@ One of the easiest ways to start a new habit is to attach it to something you al
 - Treating habits as a matter of willpower alone rather than design.
 
 ### Try it
-Write down how often you have written (outside required work or study) in the last month, and how much. Then design a small writing habit with a cue, a routine and a reward. Keep it for one week and note what happened each day.
+**1. Spot it.** Which will last? (a) "From tomorrow, three hours every night!" (b) "Fifteen minutes, after I have locked the shop."
+
+**2. Fix it.** Find the cue, the routine and the reward: "When the children have gone to school I write until the kettle has boiled twice, and then I have the tea."
+
+**3. Write it.** What do you already do every day, without fail? What could you hang fifteen minutes on?
+
+:::answers Try first, then open the answers
+1. (b). It is small, and it has a hook to hang on. (a) will last until Thursday.
+2. The cue: the children have gone. The routine: two kettles. The reward: tea. She has not needed a clock, or any will-power, or a book about habits.
+3. Teeth, prayers, the bus, the late news. If it happens every day, it will carry something for you.
+:::
+
+**For your project:** Choose the project for your twelve weeks. Write one line: *after ___, I will write for ___ minutes, at ___.*
 
 ### Key takeaways
 - Writers are made by steady habits more than sudden inspiration.
@@ -118,6 +162,8 @@ The point is not perfect conditions. Very few writers have them.
 ### Protecting the time
 Once chosen, treat writing time like an appointment. Tell family or housemates. Put your phone in another room or on silent. If someone asks for that time, say, "I have a commitment until 6.30; can it wait till then?" Protecting the time is not selfish when it is reasonable and agreed; it is good stewardship of a gift.
 
+![A week as seven columns from 5 a.m. to 10 p.m. Work, travel, family and church are blue and pale. On four evenings a gold block stands at 9.15 to 9.45, where the phone used to be.](/courses/writing-habits-productivity-and-beating-writers-block/the-hour-that-was-there.svg "Ibrahim's evenings, and the gap that he found. (Illustrative example.)")
+
 ### Worked example: a busy officer's timetable
 Ibrahim works in a government office in Kaduna and wants to write articles for a professional magazine. His audit shows that he spends about 45 minutes each night on social media after the children sleep. He moves his writing to 9.15–9.45 p.m., four nights a week, keeps his phone charging in the sitting room, and writes in a notebook when there is no power. On Saturdays he types up the week's work. In two months he finishes and submits two articles. (Illustrative example.)
 
@@ -144,7 +190,19 @@ Save deep drafting for longer sessions, and use pockets to keep the project movi
 - Trying to write daily when weekly targets suit your life better.
 
 ### Try it
-Audit one full week of your time using the table format above. Identify two possible writing slots. Choose one, plan how to deal with your main obstacle (power, noise, data or interruptions), and tell one person in your household about it.
+**1. Spot it.** Where is the half hour? "I'm up at five, at work by eight, home by six; we eat at seven, and by nine the children are asleep. Then I look at my phone until eleven."
+
+**2. Fix it.** The power goes at eight each evening. What will you do?
+
+**3. Write it.** Guess how long you spent on your phone yesterday. Now look: it has been counting.
+
+:::answers Try first, then open the answers
+1. He has just told us, and he has two hours of it. You need not be unkind to yourself. Take one quarter.
+2. One good answer: write by hand, from a page of notes made at lunch. Or write at six in the morning, and let the power do as it likes.
+3. It is nearly always more. Do not be ashamed of it. You have just found your writing time.
+:::
+
+**For your project:** Do the audit for one week. Choose your slot, and name the thing that will try to take it.
 
 ### Key takeaways
 - Writing time is made, not found.
@@ -189,6 +247,8 @@ Big projects stall because the next step is unclear. Break them down:
 
 Each session then has a clear task, such as "Draft Chapter 4, section 2," instead of "work on the book".
 
+![A chart of twelve weeks across, with six bars stepping down: read 1 to 2; chapter 2, 3 to 4; chapter 3, 5 to 6; data and chapter 4, 7 to 9; chapters 1 and 5, week 10; revise and format, 11 to 12, in gold.](/courses/writing-habits-productivity-and-beating-writers-block/twelve-weeks-on-a-wall.svg "Tolu's project, on one sheet of paper. (Illustrative example.)")
+
 ### Worked example: a goal plan
 Tolu, an undergraduate in Ile-Ife, must write a 10,000-word final-year project in twelve weeks while attending lectures. (Illustrative example.)
 
@@ -217,7 +277,19 @@ Some goals describe results you want ("publish an article in a national newspape
 - Abandoning the plan after falling behind instead of adjusting it.
 
 ### Try it
-Choose one writing project. Write one process goal and one outcome goal in SMART form. Break the project into at least eight tasks with estimated times, and put the first three into your calendar for the coming week.
+**1. Spot it.** Process, or outcome? (a) "Win the prize." (b) "Four mornings a week." (c) "Send one story to one magazine each month."
+
+**2. Fix it.** Turn this wish into something you could tick: "I ought to write down Mama's stories."
+
+**3. Write it.** Take your outcome goal, and divide it by the weeks. Is the answer possible?
+
+:::answers Try first, then open the answers
+1. (b) and (c) are process: they need nobody's permission. (a) belongs to the judges.
+2. One good answer: "Every Sunday after lunch I will record one story, and type it by Wednesday, until there are ten." You may have to ask Mama. She has probably been waiting.
+3. If it comes to 900 words a night, change the goal, and not the night.
+:::
+
+**For your project:** Write your two goals. Break the project into ten tasks, with times. Put three in the calendar.
 
 ### Key takeaways
 - Turn wishes into specific, measurable, time-bound goals.
@@ -227,54 +299,54 @@ Choose one writing project. Write one process goal and one outcome goal in SMART
 - When you fall behind, adjust the plan rather than abandon it.
 
 ### Quiz
-? According to this course, what usually produces more finished writing?
-- Waiting for strong inspiration
-* Brief, regular sessions kept over time
-- Occasional long sessions during holidays
-- Writing only under deadline pressure
-> Steady habits create the conditions for ideas and skill to grow.
-? What is the best way to start a new writing habit?
-* Start small, with a fixed time and amount you can keep
-- Promise to write two hours every night
-- Wait for a free month
-- Write only when you feel like it
-> A small habit kept beats a large habit abandoned.
-? In habit design, what is a cue?
-- The reward after writing
-- The amount of writing done
-- A deadline set by an editor
-* A time, place or event that triggers the writing routine
-> Linking writing to a daily cue makes it easier to remember.
-? What is the purpose of a time audit?
-- To prove you have no time
-- To plan holidays
-* To see where your time actually goes and find usable writing slots
-- To measure your writing speed
-> Most audits reveal at least one usable slot.
-? A writer has frequent power cuts. What is the most practical response?
-- Stop writing until power is stable
-* Charge devices when power is available and keep a notebook for handwritten sessions
-- Write only at a business centre
-- Buy a new laptop
-> Plan around conditions rather than waiting for perfect ones.
-? Which is a SMART goal?
-* I will publish one 700-word blog post every Friday for twelve weeks
-- I want to write more
-- I will become a famous author
-- I should finish my book someday
-> It is specific, measurable, achievable, relevant and time-bound.
-? Why are process goals especially useful?
-- They guarantee publication
-- They replace outcome goals entirely
-- They need no time limit
-* They are fully within your control
-> You control the habit even when results vary.
-? What should you do when you fall behind your writing plan?
-- Abandon the project
-- Start a new project
-* Adjust the plan: move the deadline, reduce the scope or add sessions
-- Wait for inspiration to return
-> Delay is not defeat.
+? Ada writes for twenty minutes most days. Bala writes for nine hours at Christmas. Who will probably finish first?
+- Bala
+- Neither
+- Whoever has more talent
+* Ada
+> Little and often usually wins.
+? Which promise would you trust?
+- "I'll write whenever I feel strong enough to do it properly."
+* "Ten minutes, after breakfast, on weekdays."
+- "A chapter a night."
+- "More than last year."
+> It is small, and it has a time.
+? The kettle boils. Funmi opens her notebook. What is the kettle?
+- The reward
+- The routine
+* The cue
+- The goal
+> It is the event that starts the habit.
+? You write down everything that you did last week, hour by hour. What are you looking for?
+- A person to blame
+- Proof that you are busy
+- The best day for a holiday
+* A slot that could hold your writing
+> The audit shows where the time goes.
+? "I can't write. There's no light." What would you give this writer?
+* A notebook and a pencil
+- A new telephone
+- Sympathy, and nothing else
+- A date when the light may return
+> Plan round the power cuts.
+? Which of these could you tick on Friday?
+- A better writer
+* Three posts written
+- More confidence
+- As much as possible, if there is time
+> A good goal can be measured.
+? "Send one article a month to an editor." The editor says no. Has the writer failed?
+- Yes
+- Yes, unless he tries another editor
+* No, he has done what he could
+- Only if he had promised his friends
+> It is a process goal, and it was in his hands.
+? Tolu is a week behind. What should she do with her plan?
+* Change it
+- Burn it
+- Hide it
+- Work all night until it is true again
+> Move a date, cut something, or add a session.
 
 # Working productively | Planning sessions, guarding focus and finishing what you start.
 ## Planning a writing session | Proverbs 16:3; Proverbs 21:5
@@ -308,6 +380,8 @@ Match the task to the slot. Do not waste a fresh morning on formatting reference
 ### Drafting versus editing
 Separate drafting from editing. When drafting, keep moving: mark problems with a symbol such as [CHECK] or [BETTER WORD] and continue. When editing, slow down and fix. Mixing them, rewriting the first sentence ten times, is one of the commonest reasons sessions produce little. The courses The Writing Process: Plan, Draft, Revise and Self-Editing for Writers explore each stage further.
 
+![Two bars. Session A: 5 finding the file, 15 rereading and editing, 10 on messages, then a little writing: 120 words. Session B: 2 reading the note, 25 writing in gold, 3 closing: 480 words.](/courses/writing-habits-productivity-and-beating-writers-block/two-evenings.svg "Emeka's two evenings. The same man, the same desk and nearly the same length of time. (Illustrative example.)")
+
 ### Worked example: two sessions compared
 **Session A:** Emeka opens his laptop at 8 p.m. to work on his church history booklet. He looks for the file (5 minutes), rereads the last chapter and edits it (15 minutes), checks a WhatsApp message (10 minutes), and writes 120 new words before bed. (Illustrative example.)
 
@@ -329,7 +403,19 @@ Time lost searching for files adds up. Keep one folder per project, name files c
 - Leaving no closing note.
 
 ### Try it
-Plan your next three writing sessions using the three-part structure. At the end of each, write a closing note for the next. After three sessions, compare how quickly you started each one.
+**1. Spot it.** Which closing note will help tomorrow? (a) "Continue." (b) "Next: why she would not sell the goat. Begin with the rope."
+
+**2. Fix it.** It is ten at night, and you are tired. Which job will you give yourself?
+
+**3. Write it.** Write a closing note for whatever you were doing before you opened this lesson.
+
+:::answers Try first, then open the answers
+1. (b). Tomorrow's first sentence is already in it. (a) is a man waving from a departing bus.
+2. One good answer: the reference list, or typing up yesterday's page. Do not ask a tired head for something new. It will tell you that the whole book is bad.
+3. If you did it, you will see tomorrow how much it was worth.
+:::
+
+**For your project:** Plan three sessions. Close each of them with a note. Time how long it takes you to begin.
 
 ### Key takeaways
 - A short plan turns wasted starting minutes into writing.
@@ -371,6 +457,8 @@ Before a session:
 
 A prepared environment removes small excuses to stop.
 
+![Two strips of time. The first is cut into slivers by more than forty thin red lines. The second has three solid gold blocks of forty-five minutes with ten-minute gaps between them.](/courses/writing-habits-productivity-and-beating-writers-block/forty-little-cuts.svg "Blessing's mornings, from eight until twelve. Each thin line is a switch. (Illustrative example.)")
+
 ### Worked example: a focus routine
 Blessing, a content writer in Port Harcourt, kept missing deadlines although she "worked all day". She tracked one day and found she switched between writing, WhatsApp, Instagram and email more than forty times. She set a new routine: three 45-minute writing blocks each morning, phone in her bag on silent, WhatsApp checked only in the 10-minute breaks, email after lunch. Within two weeks she was finishing each day's articles before 2 p.m. (Illustrative example.)
 
@@ -388,7 +476,19 @@ Not everyone has a private room. In a busy house, an office or a hostel, signal 
 - Blaming lack of willpower instead of changing the environment.
 
 ### Try it
-For one writing session, record every time you stop or switch to something else, and why. Then design a focus routine with at least three remedies from the table, and use it for your next three sessions. Compare the number of interruptions.
+**1. Spot it.** Which is the interruption that costs most? (a) a neighbour, who greets you and goes; (b) a message that says "We need to talk".
+
+**2. Fix it.** What do you do with this thought, in the middle of a paragraph? "I haven't paid for the light."
+
+**3. Write it.** Try one session with your phone in another room. What did your hand do?
+
+:::answers Try first, then open the answers
+1. (b). It takes four seconds to read, and it will write the rest of your paragraph for you.
+2. One good answer: write *light* on the paper beside you, and finish the sentence. It has waited for a week, and it can wait until six.
+3. It probably went to look for it. That is only a habit too. You may give the hand a pen.
+:::
+
+**For your project:** Choose three remedies. Count your switches in one session before, and in one after.
 
 ### Key takeaways
 - Interruptions cost more time than they appear to.
@@ -441,6 +541,8 @@ Once a week, read your log and ask three questions: How many sessions did I keep
 ### Forgetting what is behind
 Paul wrote of "forgetting those things which are behind" (Philippians 3:13). For writers this includes past failures to finish. An abandoned project in the past does not decide the present one. Start your log today and press on.
 
+![A grid of twenty boxes, five days by four weeks. Fifteen are gold and filled with the number of words; five are empty, with small words in them: visitors, fever, no light, exam, forgot. The last box says: draft done.](/courses/writing-habits-productivity-and-beating-writers-block/one-box-for-each-session.svg "A month on the inside of a notebook. (Illustrative example.)")
+
 ### Visual progress
 Many writers find visual tracking motivating. Draw a simple grid on paper with one box for each planned writing session in a month, and fill in a box each time you write. Or make a bar for a project's target length and shade it as the word count grows. Seeing a chain of filled boxes encourages you not to break it. Keep the chart where you will see it daily, such as inside your notebook cover or on the wall above your desk.
 
@@ -466,7 +568,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Failing to celebrate and learn from finished work.
 
 ### Try it
-Start a progress log today and use it for two weeks. Write a one-sentence definition of "finished" for your current project. Start a "future projects" list and move any distracting ideas onto it.
+**1. Spot it.** Is it finished? "I'll know when it feels right."
+
+**2. Fix it.** Write a finishing line for a booklet of recipes.
+
+**3. Write it.** How many things have you begun, and not finished? Which one still comes to mind when you cannot sleep?
+
+:::answers Try first, then open the answers
+1. No, and it never will be. Feelings do not come with a date.
+2. One good answer: "Twenty recipes, each cooked once by somebody else, typed, and in the printer's hands by 1 November." You could tick each part of it.
+3. Go back to that one. Be sorry about the others for one minute, and put them on the list.
+:::
+
+**For your project:** Start your log today. Then post your two-week plan in the forum, as above, with your finishing line.
 
 ### Key takeaways
 - Tracking makes small progress visible and motivating.
@@ -476,54 +590,54 @@ Start a progress log today and use it for two weeks. Write a one-sentence defini
 - Celebrate completed work.
 
 ### Quiz
-? What is the purpose of a closing note at the end of a session?
-- To summarise the whole project
-* To record what comes next, so that the next session starts quickly
-- To list errors to correct later
-- To report to a supervisor
-> Reading the note lets you continue at once.
-? What should you do with a fact you need to check while drafting?
-* Mark it with a note such as [CHECK] and keep drafting
-- Stop and research it immediately
-- Leave it out of the project
-- Guess and forget about it
-> Separate drafting from research and editing.
-? Which task suits a low-energy period?
-- Drafting a difficult new argument
-- Writing a key creative passage
-- Planning the whole book
-* Formatting references or organising notes
-> Match tasks to your time and energy.
-? What is the Pomodoro Technique?
-- A method of outlining books
-- A way of writing without punctuation
-* Working in timed focus blocks, such as 25 minutes, followed by short breaks
-- A citation style
-> Timed blocks make focus manageable and breaks planned.
-? Which is the most effective response to phone distraction?
-- Keeping the phone face up so you can see messages
-* Silencing it and moving it out of reach during the session
-- Replying quickly to every message
-- Writing on the phone instead
-> Change the environment rather than rely on willpower.
-? Why is tracking progress useful?
-* It makes small gains visible, which motivates and shows patterns
-- It replaces writing
-- It guarantees publication
-- It removes the need for goals
-> Visible progress encourages persistence.
-? What should you do with exciting new ideas while finishing a project?
-- Start each one immediately
-- Forget them
-- Replace the current project with the best one
-* Write them on a "future projects" list and continue the current work
-> Parking ideas protects the current project.
-? What is a sensible definition of "finished"?
-- Perfect in every sentence
-- Whenever you feel tired of it
-* A clear standard decided in advance, such as revised, checked and ready by a deadline
-- When someone else says it is excellent
-> Perfection is not a finishing line.
+? "Next: what he said at the gate." Where would you find this line?
+- On the cover
+- In the bibliography
+* At the end of a session
+- In a rejection letter
+> It is a closing note, for tomorrow.
+? In the middle of a scene you need the name of a river. What do you type?
+* [RIVER?]
+- The first river that you can think of, for good
+- Nothing; you go and look it up
+- The end
+> Mark it, and keep moving.
+? You have a fresh head and a quiet hour. Which job should get them?
+- The page numbers
+- The emails
+- The desk drawer
+* The hardest page
+> Give your best time to new drafting.
+? The timer has rung, and you are in the middle of a good sentence. What would Hemingway's habit suggest?
+- Go on until you are stuck
+- Throw the timer away
+- Begin the next chapter
+* Stop; you know how to begin tomorrow
+> Stop where the next step is clear.
+? Where should your phone be while you write?
+* In another room
+- Beside you, face down
+- In your hand
+- Beside you, face up, in case somebody needs you urgently
+> What is out of reach is out of mind.
+? A log says: "Tue 0. Visitors." Why write that down?
+- To shame yourself
+- To blame the visitors
+* To see what stops you
+- To fill the page
+> Honest records show patterns.
+? In the middle of chapter 6 you have a wonderful idea for another book. What do you do with it?
+- Begin it
+* Put it on a list
+- Forget it
+- Put it into chapter 6
+> Park it, and finish what you are doing.
+? "Eight chapters, revised once, read by an elder, at the printer's by May." What has this writer got?
+- A dream
+* A finishing line
+- A publisher
+- A difficult elder
+> He has decided what "finished" means.
 
 # Understanding and beating writer's block | Causes, practical remedies, perfectionism and fear.
 ## What writer's block is and why it happens | 1 Kings 19:4–8; Psalm 42:5
@@ -541,6 +655,8 @@ Writer's block is the experience of wanting or needing to write and being unable
 | Loss of interest | The topic no longer matters to you, or never did |
 
 Most blocks have more than one cause. Naming the causes is the first step to removing them.
+
+![A ladder of six questions going down, each with a small arrow to its remedy at the right. Can I say what it is for? Ask. Do I know enough? Go and find out. Do I know the next step? Make it smaller. Can I leave a bad sentence alone? Write one on purpose. Am I afraid of somebody? Do not show him. Am I well, and rested? Sleep.](/courses/writing-habits-productivity-and-beating-writers-block/ask-in-this-order.svg "Six questions. Stop at the first “no”.")
 
 ### Diagnosing your block
 Ask yourself:
@@ -582,7 +698,19 @@ Practical causes usually have practical fixes: more research, a clearer plan, re
 - Facing a block alone when talking it through would help.
 
 ### Try it
-Think of a time you were blocked, or a piece you are avoiding now. Answer the six diagnostic questions in writing. Name the two most likely causes and one action for each.
+**1. Spot it.** What is the cause? (a) "I have read nine books and I can't begin." (b) "I have read nothing and I can't begin." (c) "I sleep four hours."
+
+**2. Fix it.** "I'm blocked," says your friend. She has written six emails and a poem this morning. What do you ask her?
+
+**3. Write it.** Answer the six questions about the piece that you are avoiding. Where did you stop?
+
+:::answers Try first, then open the answers
+1. (a) no plan, or fear; (b) no material; (c) no sleep. They would all say the same three words, "I am blocked", and they need three different things.
+2. One good answer: "What is it about *that* one?" She can write. There is something in it that she does not want to meet.
+3. Begin there. You need not deal with the questions below it until you have dealt with that one.
+:::
+
+**For your project:** When you are next stuck, write down the hour, the sentence, and the cause. It is for your unblocking record.
 
 ### Key takeaways
 - Writer's block is common and does not mean you lack ability.
@@ -618,6 +746,8 @@ A gentle technique for formal writing: begin "Dear [friend's name], I am trying 
 ### Movement, rest and prayer
 Many writers find that walking, washing dishes or other simple physical tasks free the mind. Elijah was strengthened by rest and food before he travelled forty days (1 Kings 19:8). A short walk, a nap or a meal can do more than an hour of staring at the screen. Prayer, too, is practical: committing the work to God and asking for clarity often loosens the anxious grip that blocks thought.
 
+![A graph over ten days. For seven days the line lies flat along the bottom with only a title. Then three steps up, in gold: voice note 1,100; the part he knew best 2,300; a letter to his director 3,400.](/courses/writing-habits-productivity-and-beating-writers-block/a-week-of-nothing-and-then.svg "Uche's words, day by day. (Illustrative example.)")
+
 ### Worked example: unblocking a report
 Uche, a programme officer at an invented NGO in Calabar, had to write a 3,000-word annual report and had produced only a title in a week. He tried three techniques. First, he recorded a ten-minute voice note explaining the year's work as if to a new colleague, and transcribed it: 1,100 rough words. Second, he skipped the introduction and wrote the "Activities" section, which he knew best. Third, he wrote the "Lessons learnt" section as a letter to his director. By the end of the week he had a complete rough draft of 3,400 words to revise. (Illustrative example.)
 
@@ -635,7 +765,19 @@ If a piece will not come in its intended form, try writing it in a different one
 - Forgetting that rest and movement can unlock thought.
 
 ### Try it
-Choose a piece you are stuck on, or a new topic. Use three different techniques from the menu, ten minutes each. Afterwards, note which produced the most usable material and why you think it worked.
+**1. Spot it.** Match the cure to the complaint: (a) "The beginning won't come." (b) "I don't know what I think." (c) "It's too big."
+
+**2. Fix it.** Write the first two lines of a "Dear friend" letter about the report that you have been putting off.
+
+**3. Write it.** Freewrite for ten minutes. Underline one sentence that surprised you.
+
+:::answers Try first, then open the answers
+1. One good answer: (a) begin in the middle; (b) tell somebody, aloud; (c) one paragraph, about one thing, before supper.
+2. One good answer: "Dear Sade, I am supposed to be writing about our year, and what I really want to say is that we nearly closed." There is your report. The rest is tables.
+3. There is usually one. The other nineteen were carrying it.
+:::
+
+**For your project:** Try three techniques on your project, ten minutes each. Put the best of them in your block plan.
 
 ### Key takeaways
 - When stuck, act in a smaller, easier or different way.
@@ -669,6 +811,8 @@ Writers fear many critics: teachers, supervisors, editors, readers, family membe
 ### Comparison
 Social media shows other writers' book launches, prizes and large followings, rarely their rejections and struggles. Comparing your rough draft with someone else's finished book is unfair to you. "Let every man prove his own work, and then shall he have rejoicing in himself alone, and not in another" (Galatians 6:4). Compare your work with your own earlier work, and ask whether you are growing.
 
+![Two rows of small pages. Above, eleven copies of page 1, each struck through, and nothing after them. Below, four pages in gold for four sessions, pages 1 to 9, untidy, ending with the words The End.](/courses/writing-habits-productivity-and-beating-writers-block/eleven-first-pages.svg "Grace's fortnight, before and after her rule. (Illustrative example.)")
+
 ### Worked example: loosening perfectionism
 Grace wanted to write a short story for a church magazine competition. After two weeks she had rewritten the first page eleven times and had nothing else. She set a rule: draft the whole story in four sessions without rereading, using freewriting where needed, and only then revise. She also chose a friend from her choir as her first reader. The rough draft was messy but complete at 2,200 words; after two revisions it was a strong 1,800-word story, submitted on time. (Illustrative example.)
 
@@ -689,7 +833,19 @@ When comparison with other writers discourages you, change the comparison. Find 
 - Letting fear of some readers silence writing that could help many others.
 
 ### Try it
-Write down your own most common perfectionist thought, fear and comparison. For each, write a truer statement to replace it. Then draft one short piece (300–500 words) from start to finish in a single session without rereading, and only then revise it.
+**1. Spot it.** Which is a healthy standard? (a) "Nobody must see it until it is perfect." (b) "It goes to Ruth on Friday, with its mistakes."
+
+**2. Fix it.** Answer this voice, in one sentence: "Who do you think you are, to write a book?"
+
+**3. Write it.** Find something that you wrote two years ago. Name three things that you do better now.
+
+:::answers Try first, then open the answers
+1. (b). It has a person in it, and a day.
+2. One good answer: "I am the only one who was there." You need not win the argument. You need only go on typing while it talks.
+3. If you can see its faults, you have grown. If it still seems perfect to you, look again.
+:::
+
+**For your project:** Draft one part of your project from beginning to end, without going back. Do not mend it until tomorrow.
 
 ### Key takeaways
 - Perfectionism, fear and comparison lie behind many blocks.
@@ -699,54 +855,54 @@ Write down your own most common perfectionist thought, fear and comparison. For 
 - God's grace frees writers to offer their best today and grow tomorrow.
 
 ### Quiz
-? Which statement about writer's block is true?
-- It only affects beginners
-* It is common and usually has identifiable causes
-- It proves a person lacks talent
-- It always passes if you wait
-> Naming the causes is the first step to removing them.
-? A writer cannot say in one sentence what the piece must do. What is the likely cause of the block?
-* An unclear task
-- Fatigue
-- Comparison
-- Too many sources
-> Clarify the purpose before drafting.
-? What did God first provide for Elijah under the juniper tree?
-- A rebuke for his weakness
-- A new prophecy to write
-- A long sermon
-* Food, water and rest, and then a fresh task
-> Practical care often comes first.
-? What is freewriting?
-- Writing without paying for software
-- Writing only about free topics
-* Writing non-stop for a set time without correcting or judging
-- Copying from sources freely
-> It separates producing from judging.
-? A writer is stuck on the opening of a report. Which technique fits best?
-- Rewrite the opening again
-* Write the section you know best first and return to the opening later
-- Stop writing for a month
-- Research more sources
-> Writing the easy part first creates momentum.
-? What does the "dear friend" letter technique help you find?
-* Your main point, stated plainly in your own words
-- The right citation style
-- The correct word count
-- A publisher
-> Plain explanation often reveals the main point.
-? How do healthy standards differ from perfectionism?
-- They accept poor work
-- They require no revision
-- They avoid all feedback
-* They aim to serve the reader well by the deadline and allow drafts to be rough
-> Drafts are meant to be rough; revision improves them.
-? According to Galatians 6:4, what should a writer compare their work with?
-- Famous authors' books
-- Friends' social media posts
-* Their own work, proving it and seeing their growth
-- Prize-winning entries
-> Comparing drafts with others' finished work is unfair to yourself.
+? "Real writers never get stuck," says your cousin. What would you tell him?
+- He is right
+* They do, and they look for the cause
+- They do, and then they give up
+- They hide it
+> Blocks are common, and most have causes.
+? "It's for… well, it's about… it's sort of a report." Why can't she begin?
+- She is tired
+- She is afraid
+* She does not know what it is for
+- She has too many sources
+> The task is not clear yet.
+? Elijah lay down under a tree and gave up. What did the angel bring him first?
+- A sharp rebuke
+- A pen
+* A cake and some water
+- A list of his faults
+> Care for the body came before the next task.
+? "nothing comes nothing comes the goat nothing the goat was tied to the" … What is this?
+- A bad draft, and it should be deleted
+- A poem
+- A sign of illness
+* Freewriting, and it is working
+> Keep going. The goat has just arrived.
+? You have been staring at line 1 for an hour. What would you try?
+* Line 40
+- Line 1
+- A longer line 1
+- A new pen, a new notebook and a new desk
+> Begin with the part that you know.
+? "Dear Sade, what I really want to say is…" What usually comes next?
+* Your main point
+- A complaint
+- The weather
+- An apology for not writing
+> We tell a friend plainly what we have been hiding from the page.
+? Two writers are asked, "Is it ready?" One says, "It will never be good enough." The other says, "It will do its job by Friday." Which of them has high standards?
+- The first
+- Neither
+- The second has none
+* Both, but only one can finish
+> Healthy standards serve a reader, by a date.
+? Your friend has just published her third book. You have half of a first draft. What is the fair comparison?
+- Your draft, and her third book
+* Your draft, and your last year's draft
+- Your draft, and her first book
+- Your age, and hers
+> Prove your own work.
 
 # Sustaining a writing life | Rest, community and a personal writing plan.
 ## Rest, health and avoiding burnout | Exodus 20:9–10; Mark 6:31
@@ -785,6 +941,8 @@ These are general good practices; if pain or strain persists, see a health profe
 ### Seasons of writing
 Life has seasons: examinations, a new baby, a demanding job, illness, bereavement. In heavy seasons, reduce writing goals instead of abandoning them completely; even one short session a week keeps the habit alive. In lighter seasons, increase. "To every thing there is a season" (Ecclesiastes 3:1). A flexible plan survives seasons; a rigid plan breaks.
 
+![A graph over eleven months. Red line: 4, 6, 8, 9, 9, 7, then falling to 0 in month seven. Gold line after the new plan: 3, 5, 5, 5, level. A dashed line shows that by the end the steady line has overtaken.](/courses/writing-habits-productivity-and-beating-writers-block/six-months-without-a-sunday.svg "Segun's year, in finished jobs. (Illustrative example.)")
+
 ### Worked example: recovering from burnout
 Segun, a freelance writer in Lagos, accepted every job for six months and wrote late every night. He became exhausted, missed two deadlines and could not face his laptop for three weeks. He restarted with a new plan: no writing on Sundays, no sessions after 9 p.m., a maximum of three client projects at once, and a rest week after every large job. Over the next three months his output was steadier, his clients happier and his own writing returned. (Illustrative example.)
 
@@ -805,7 +963,19 @@ Long writing sessions can strain the body. A few simple adjustments help: sit so
 - Taking on more work than can be done well.
 
 ### Try it
-Review your current writing plan or habits and add three rest practices: a weekly rest day, a rule about breaks, and one health habit. Write down what you will do in your next heavy season to keep a small habit alive.
+**1. Spot it.** Is it laziness, or tiredness? "I used to love this. Now I look at the screen and want to cry."
+
+**2. Fix it.** Say no, kindly, in two sentences, to a friend who wants a speech by tomorrow.
+
+**3. Write it.** When was your last day with no work in it at all? What did you do?
+
+:::answers Try first, then open the answers
+1. It is tiredness, and it wants looking after. If it goes on for weeks, or spreads to everything else, talk to a doctor or a counsellor. It is not a matter of trying harder.
+2. One good answer: "I can't do it well by tomorrow, and I would rather not do it badly for you. If you write down your three points tonight, I will ring at seven and listen to them."
+3. If you cannot remember, that is your answer.
+:::
+
+**For your project:** Put your rest day into the plan first. Build the week round it.
 
 ### Key takeaways
 - Rest is part of productivity, not its enemy.
@@ -846,6 +1016,8 @@ Some writers meet, in a library, a church hall or a video call, simply to write 
 - Agree on kind, honest feedback. The course Giving and Receiving Feedback on Writing teaches how.
 - Keep confidentiality about members' personal writing.
 
+![A bar divided into three: 10 goals, 50 silent writing in gold, 30 reading and feedback. Below, five small figures' names with their goals ticked, and one, Uju, not ticked, with the words: next week.](/courses/writing-habits-productivity-and-beating-writers-block/ninety-minutes-on-saturday.svg "One Saturday in Nsukka: ninety minutes. (Illustrative example.)")
+
 ### Worked example: a fellowship writing circle
 Five members of a campus fellowship in Nsukka wanted to write devotionals for their fellowship's monthly bulletin but kept missing deadlines. They formed a writing circle: a 90-minute meeting every Saturday, beginning with prayer, then 10 minutes of goal-setting, 50 minutes of silent writing, and 30 minutes of reading and feedback. Each member sent a WhatsApp update on Wednesdays. In one semester the bulletin was never late, and two members began writing longer booklets. (Illustrative example.)
 
@@ -866,7 +1038,19 @@ Accountability works best when it is mutual. If you ask a friend to check on you
 - Sharing members' private writing outside the group.
 
 ### Try it
-Identify one or two people who could be your accountability partners or members of a small writing group. Write a short message inviting them, with a proposed format, frequency and first meeting date. If you are ready, send it.
+**1. Spot it.** Which question would you like to be asked every Friday? (a) "Are you still writing that book?" (b) "Did you do your three?"
+
+**2. Fix it.** Write a message asking one person to be your partner. Offer something in return.
+
+**3. Write it.** Who is the person whom you would *not* like to disappoint? Would they mind being asked?
+
+:::answers Try first, then open the answers
+1. (b). It can be answered with one word, and it does not raise its eyebrows.
+2. One good answer: "I'm trying to write three mornings a week until Easter. Would you ask me every Friday whether I did? I'll ask you about your running."
+3. Most people are pleased. Nobody had thought that they would be useful in this way.
+:::
+
+**For your project:** Send the message. Put the first Friday in your calendar.
 
 ### Key takeaways
 - Writers flourish in community, even though much writing is done alone.
@@ -911,6 +1095,8 @@ Spend 15 minutes each week, perhaps on Saturday or Sunday evening:
 
 The weekly review keeps the plan alive and stops small delays from becoming abandoned projects.
 
+![A one-page form with eight rows filled in: Why; What; When; How I begin; When I stick; Rest; Who asks me; Look again. The When row is gold.](/courses/writing-habits-productivity-and-beating-writers-block/the-plan-on-one-page.svg "Ngozi's plan, on the inside of a cupboard door. (Illustrative example.)")
+
 ### Worked example: a personal plan summary
 Ngozi, a nurse in Enugu who wants to write health articles for a church magazine, writes this plan. (Illustrative example.)
 - **Purpose:** to give church members clear, accurate health information that honours God and serves families.
@@ -942,6 +1128,36 @@ A plan in a forgotten folder helps nobody. Print it, stick it near your writing 
 
 Fill it in, sign it and date it. Keeping the plan to one page makes it easy to see and easy to revise.
 
+### Two weeks of somebody's log
+Here is a real sort of fortnight. Nkem has a job, two children, and a memoir about her father's bicycle shop. Her plan says: four sessions a week, twenty-five minutes, after the children have gone to bed. (Illustrative example.)
+
+| Day | Minutes, words | Closing note, or excuse |
+|---|---|---|
+| Mon | 25 min, 310 | Next: the smell of the glue |
+| Tue | 25 min, 280 | Next: Mr Lawal and the wheel |
+| Wed | 0 min, 0 | Tunde had a fever |
+| Thu | 10 min, 90 | So tired. But I sat down |
+| Fri | – | Rest |
+| Sat | 40 min, 520 | Next: the day he shut the shop. *Not looking forward to it* |
+| Mon | 25 min, 0 | Rewrote Saturday's first line nine times |
+| Tue | 25 min, 15 | Stuck. Asked the six questions. Stopped at 5: **my brother will read this** |
+| Wed | 25 min, 400 | Wrote it as a letter to Papa. Not for my brother. Next: what he said when he turned the key |
+| Thu | 25 min, 350 | Rang my brother. He remembered the glue as well |
+| Sat | 30 min, 410 | The shop is shut. I cried, and I counted: 2,375 |
+
+**From the page that she wrote on Wednesday:**
+
+> "Papa, you did not say anything. You turned the key, and then you turned it back, and opened the door again, and went in. I thought that you had forgotten something. You had gone to put the cover on Mr Lawal's wheel."
+
+**What the log shows:**
+
+1. **The missing days are in it.** She has not explained them away, and she has not written "failed". A child was ill.
+2. **Ten minutes on Thursday.** It is only ninety words. But on Friday she was a person who had written on Thursday.
+3. **Monday is a warning.** Saturday's note said *not looking forward to it*, and on Monday she was polishing. She could see the hard part coming, and was hiding from it.
+4. **She asked, and she stopped at a question.** It was not that she could not write. She was afraid of one reader.
+5. **She changed the form.** It became a letter, and the best sentence of the fortnight was in it.
+6. **Eleven rows, and 2,375 words.** In twelve weeks, at that rate, with two bad weeks, she will have more than eleven thousand. That is most of a small book, and nobody in the house has missed her.
+
 ### Common mistakes
 - Writing a plan so long and detailed that it is never read.
 - Planning without including rest and community.
@@ -950,7 +1166,19 @@ Fill it in, sign it and date it. Keeping the plan to one page makes it easy to s
 - Holding the plan so rigidly that it breaks when life changes.
 
 ### Try it
-Write your own personal writing plan using the eight sections in the table, for the next twelve weeks. Put your first weekly review in your calendar. Share the plan with your accountability partner.
+**1. Spot it.** In Nkem's log, which was the most useful session? Defend your choice.
+
+**2. Fix it.** Write next week's plan for somebody who has just written nothing for a month.
+
+**3. Write it.** Fill in the first line of your own log. Do it before you shut this page.
+
+:::answers Try first, then open the answers
+1. Many would say Wednesday, with 400 words. But look at Tuesday: fifteen words, and one honest answer. Wednesday was made on Tuesday.
+2. One good answer: "Two sessions. Ten minutes each. Read an old page first." There is nothing about making up for lost time. You cannot, and it does not matter.
+3. The date will do.
+:::
+
+**For your project:** Write your plan. Keep the log for two weeks, bad days and all. Hand in your first fruits with a closing note.
 
 ### Remember it
 ![Memory chart in pairs: Stuck? Find the cause. Columns: What it feels like, Try. 'I do not know what to say', Gather more; ask someone; 'I do not know where to start', Start in the middle; 'It is not good enough', Write a bad draft on purpose; 'It is too big', One paragraph today; 'I am afraid of readers', Write to one kind person; 'I am exhausted', Rest, and set a time to return.](/courses/writing-habits-productivity-and-beating-writers-block/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -963,54 +1191,54 @@ Write your own personal writing plan using the eight sections in the table, for 
 - Plan carefully and hold the plan humbly, returning to it after setbacks.
 
 ### Quiz
-? Why is rest important in a writing life?
-- It replaces planning
-* It sustains energy and prevents burnout, so writing can continue over time
-- It is only for beginners
-- It guarantees inspiration
-> Rest is part of productivity, not its enemy.
-? Which is a sign of writing burnout?
-* Dreading every session and feeling constantly tired
-- Finishing a project on time
-- Keeping a progress log
-- Taking a weekly rest day
-> Several signs together call for reduced load and rest.
-? What should a writer do in a very busy season of life?
-- Abandon writing completely
-- Keep the full schedule regardless of cost
-- Start several new projects
-* Reduce goals but keep a small habit alive
-> Flexible plans survive seasons; rigid plans break.
-? What makes accountability work best?
-- Harsh criticism for missed goals
-- Vague promises
-* Specific commitments, regular honest check-ins and encouragement
-- Avoiding any discussion of progress
-> The aim is progress, not guilt.
-? What happens in a write-along session?
-- Members edit each other's work silently
-* People write at the same time, often in silence, after stating goals
-- One person writes for everyone
-- Members read published books aloud
-> Others' presence reduces distraction and helps starting.
-? What is a realistic planning horizon recommended in this course?
-* Twelve weeks
-- One day
-- Five years
-- Whenever inspiration lasts
-> Long enough to finish something, short enough to plan realistically.
-? What is the weekly review for?
-- To punish missed sessions
-- To start a new project each week
-- To rewrite the whole plan weekly
-* To check progress, learn what helped or hindered and plan next week's sessions
-> It stops small delays becoming abandoned projects.
-? How should a writer respond to a bad week?
-- Abandon the plan
-- Double the next week's goals
-* Return to the plan as soon as possible, without guilt
-- Wait for a better month
-> Faithfulness over months matters more than any single week.
+? "I'll rest when it's finished," says Segun. It is a long book. What will probably happen?
+- He will finish early
+* He will stop before it does
+- Nothing
+- He will write better and better, for he is getting plenty of practice
+> Rest is what keeps you going.
+? Which of these sounds like burnout?
+- "I had a bad Tuesday."
+- "I finished early, and slept."
+- "This chapter is difficult."
+* "I dread even the parts that I chose."
+> Dread and tiredness that do not lift are a warning.
+? There is a new baby in the house. What happens to four sessions a week?
+- It stays at four
+- It becomes seven
+* It becomes one
+- It stops, until the baby goes to school
+> Shrink the habit, and keep it alive.
+? Which partner would help you most?
+- One who shouts
+- One who says that it is all wonderful
+* One who asks, listens, and turns up
+- One who has always meant to write something, and will begin soon
+> Be regular, honest and kind.
+? Six people sit in a church hall for fifty minutes, and nobody says a word. At the end they are all smiling. What have they been doing?
+- Quarrelling
+- Waiting for the seventh
+- Marking one another's work
+* Writing along
+> The company makes it easier to begin.
+? How far ahead does this course ask you to plan?
+* About three months
+- Until tomorrow
+- Ten years
+- Until you feel like stopping
+> Twelve weeks is long enough to finish something, and short enough to see.
+? On Saturday you look at the log for a quarter of an hour. What do you want at the end of it?
+* Next week's sessions
+- A feeling of guilt
+- A new project
+- A total for the year
+> Look back, and then plan the next step.
+? Nkem wrote nothing on Wednesday, because her son was ill. What did she do on Thursday?
+- Two hours, to make up
+* Ten minutes
+- Nothing, for the week was spoilt
+- She began a new plan
+> Return, quietly, as soon as you can.
 
 @assignment Capstone project: a twelve-week writing plan and first fruits
 Show that you can build and begin a sustainable writing life. Choose one real writing project that matters to you: a book chapter, a series of articles or blog posts, a final-year project chapter, a devotional series, a report or a collection of stories.
@@ -1028,90 +1256,90 @@ Show that you can build and begin a sustainable writing life. Choose one real wr
 **Model extract (unblocking record):** "On day six I could not begin the section on my grandmother's farm. Diagnosis: I knew the story but feared my aunt would disagree with my version (fear), and I was trying to write the whole section in one sitting (overwhelm). I recorded a voice note telling the story to my sister, transcribed 600 rough words, and decided to write only the first scene that night. I wrote 420 words. I will show the finished section to my aunt before publishing." (Illustrative example.)
 
 @final
-? What usually matters more for finishing writing projects?
-- Waiting for inspiration
-* Steady, regular habits
-- Long sessions during holidays
-- Natural talent alone
-> Habits create the conditions for ideas and skill to grow.
-? What is the first step in making writing time?
-* Auditing how your week is actually spent
-- Buying a new laptop
-- Quitting other commitments
-- Waiting for a free month
-> Audits usually reveal usable slots.
-? Which is a process goal?
-- Publish a bestselling book
-- Win a writing prize
-- Finish the novel by December
-* Write for 25 minutes on four weekdays each week
-> Process goals describe the habit and are fully in your control.
-? Why break a project into small tasks?
-- To make it look larger
-- To avoid setting deadlines
-* So that every session has a clear, manageable job
-- To delay starting
-> Unclear next steps cause projects to stall.
-? What should a session's closing note contain?
-- A summary of the whole project
-* What to write next, so the next session starts quickly
-- A list of distractions
-- Your word count for the year
-> Clear next steps speed up starting.
-? What should you avoid while drafting?
-* Rewriting the same sentences again and again
-- Writing quickly
-- Marking facts to check
-- Following your plan
-> Separate drafting from editing.
-? Which is an effective focus practice?
-- Keeping WhatsApp open for quick replies
-- Researching every fact during drafting
-- Writing while watching television
-* Working in timed blocks with the phone silenced and out of reach
-> Single-task focus produces more.
-? What is the most useful first response to writer's block?
-- Pushing harder for longer
-- Giving up the project
-* Diagnosing its likely causes
-- Waiting for it to pass
-> Different causes need different remedies.
-? Which technique best addresses perfectionism?
-- Polishing the first sentence until perfect
-* Freewriting or drafting the whole piece before revising
-- Showing the draft to the harshest critic
-- Comparing your draft with published books
-> Producing must be separated from judging.
-? What is a helpful way to handle fear of judgement?
-* Separate drafting from sharing and choose a kind, honest first reader
-- Never let anyone read your work
-- Write only what everyone will like
-- Ignore all feedback
-> Fear is reduced when sharing is controlled.
+? Trollope wrote forty-seven novels, and had a job. What does he give the credit to?
+- His genius
+- His wife
+* Early hours, and his groom
+- Long holidays
+> A habit, and the person who woke him.
+? "I've no time at all." What would you ask this person to do first?
+- Give up his job
+- Buy a planner
+- Try harder
+* Write down one week
+> See where the hours go.
+? Which of these depends on nobody but you?
+* Two pages on Monday
+- A good review
+- A prize
+- A publisher's contract
+> A process goal is in your own hands.
+? "Work on the book" has been on the list for a year. What would you write instead?
+* Describe the gate, half a page
+- WORK ON THE BOOK
+- Work on the book soon
+- Finish the whole book this month
+> A task must be small enough to begin.
+? You stop at ten. Which would help you most at nine tomorrow?
+- The number of words
+* One line, saying what comes next
+- A tidy desk
+- A strong resolution to do better
+> The closing note opens the next session.
+? On the ninth version of line 1, what ought you to do?
+- Write a tenth
+- Ask your family to vote
+* Write line 2
+- Take a course in first lines
+> Drafting and polishing are two different jobs.
+? Three blocks of 45 minutes, or four hours with the phone beside you: which gives more pages?
+* The three blocks
+- The four hours
+- They are the same
+- It depends on the phone
+> Attention counts for more than time.
+? "I'm stuck." What is the kindest question that you can ask yourself?
+- "What is wrong with me?"
+* "Why, exactly?"
+- "Shall I give up?"
+- "How long will this last, and what will people think?"
+> Name the cause, and the cure is often beside it.
+? Grace had rewritten page 1 eleven times. What rule set her free?
+- Write only page 1
+* Do not go back until the end
+- Ask a stern critic
+- Read more novels first
+> She drafted the whole of it, and then revised.
+? Whom should you show your first draft to?
+* Somebody kind and honest
+- The sternest person you know
+- Everybody
+- Nobody, ever
+> A good first reader helps you to go on.
 ? According to this course, rest is:
 - A reward only after finishing
 - A sign of laziness
 - Unnecessary for experienced writers
 * Part of a productive and sustainable writing life
 > Writers who never rest often burn out and stop.
-? What does an accountability partner do?
-- Writes your work for you
-- Grades your writing
-* Checks your progress regularly and encourages you to keep commitments
-- Publishes your work
-> One reliable partner can transform your habits.
+? "Did you do your three?" asks Bisi, every Friday. What is Bisi?
+- An editor
+* An accountability partner
+- A nuisance
+- A ghostwriter
+> She asks, and that is enough.
 ? What is the purpose of a weekly review?
 - To punish missed sessions
-* To check progress and plan next week's sessions
 - To change projects every week
+* To check progress and plan next week's sessions
 - To count every word written
 > It keeps the plan alive.
-? What should you do after a week in which you wrote nothing?
-* Return to the plan without guilt and continue
-- Abandon the plan
-- Make next week's goals impossible
-- Wait for ideal conditions
-> Faithfulness over time matters more than any single week.
+? It is the first Monday after a month of nothing. How long should the session be?
+- Four hours
+- All day, with no lunch
+- As long as last month's sessions, added together
+* Ten minutes
+> Begin small, and begin.
 
 @reading
 - Paul J. Silvia, How to Write a Lot: A Practical Guide to Productive Academic Writing
@@ -1120,3 +1348,4 @@ Show that you can build and begin a sustainable writing life. Choose one real wr
 - Cal Newport, Deep Work
 - William Zinsser, On Writing Well
 - Francesco Cirillo, The Pomodoro Technique
+- Anthony Trollope, An Autobiography (1883)

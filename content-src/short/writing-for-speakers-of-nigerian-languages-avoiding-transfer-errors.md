@@ -1,11 +1,12 @@
 @slug writing-for-speakers-of-nigerian-languages-avoiding-transfer-errors
+@standard 2
 @title Writing for Speakers of Nigerian Languages: Avoiding Transfer Errors
 @category foundations
 @level Foundation
 @effort 2–3 hours a week
 @hours 8–10 hours
 @summary Understand how Yoruba, Igbo, Hausa, Pidgin and other Nigerian languages shape your written English, and use that knowledge to avoid predictable errors in spelling, word meaning, nouns, pronouns, verbs and sentence patterns, while keeping the richness of your languages where it belongs.
-@about Nigerian writers carry several languages in their heads. Yoruba, Igbo, Hausa, Pidgin and hundreds of other languages give them proverbs, humour and ways of seeing the world that English alone cannot supply. They also shape how Nigerians write English, sometimes in ways that confuse readers. A writer whose first language does not distinguish "he" from "she" may mix them up in English; a writer whose language marks the plural before the noun may forget the English "-s"; a writer who pronounces "th" as "t" may write "tink" for "think". These are not signs of poor intelligence. They are signs of transfer: patterns carried from one language into another. This course explains the most common transfer patterns from Nigerian languages into English, so that you can recognise and correct them in your own writing. It complements Common Errors in Nigerian English, which lists and corrects errors, by showing where many of them come from. You will also learn which Nigerian usages are acceptable in Nigerian English, which to adapt for international readers, and how to build a personal transfer checklist.
+@about Nigerian writers carry several languages in their heads. Yoruba, Igbo, Hausa, Pidgin and hundreds of other languages give them proverbs, humour and ways of seeing the world that English alone cannot supply. They also shape how Nigerians write English, sometimes in ways that confuse readers. A writer whose first language does not distinguish "he" from "she" may mix them up in English; a writer whose language marks the plural before the noun may forget the English "-s"; a writer who pronounces "th" as "t" may write "tink" for "think". These are not signs of poor intelligence. They are signs of transfer: patterns carried from one language into another. This course explains the most common transfer patterns from Nigerian languages into English, so that you can recognise and correct them in your own writing. It complements Common Errors in Nigerian English, which lists and corrects errors, by showing where many of them come from. You will also learn which Nigerian usages are acceptable in Nigerian English, which to adapt for international readers, and how to build a personal transfer checklist. Every lesson has a chart, a map or a marked-up text, and three exercises with answers you open after trying. You will read what a bishop wrote in 1852 when he discovered that Yoruba has a different word for "very" with almost every adjective, meet proverbs that Samuel Crowther collected and translated, and follow one student's letter from first draft to final copy.
 @audience Nigerian students, teachers, civil servants, church and NGO workers, journalists, business owners and anyone whose first language is a Nigerian language and who writes in English.
 @prerequisites None: open to everyone. Builds on: Common Errors in Nigerian English. Leads to: Nigerian English: Usage, Variation and International Communication. Related: English for Multilingual Writers: Sentences and Paragraphs; Spelling for Writers: Rules, Patterns and Problem Words.
 @objectives
@@ -50,6 +51,8 @@ Lists of common errors are useful, but they are long and hard to remember. When 
 ### Different languages, different patterns
 Speakers of different Nigerian languages make partly different transfer errors, because their languages differ. A Hausa speaker and a Yoruba speaker may not make the same pronoun error, since Hausa distinguishes "he" and "she" and Yoruba does not. Throughout this course, examples name the language where a pattern is clear. Check what applies to your own languages; ask speakers of other languages about theirs.
 
+![A marked sentence: My senior brother he went to Lagos yesterday, she said she will come back next tomorrow with plenty book for me. Five numbered marks with notes: Nigerian English; speech; one pronoun for he and she; Nigerian English; Pidgin.](/courses/writing-for-speakers-of-nigerian-languages-avoiding-transfer-errors/where-each-one-came-from.svg "One sentence, and where each part of it came from. (Illustrative example.)")
+
 ### Worked example: diagnosing transfer
 A student writes: "My senior brother he went to Lagos yesterday, she said she will come back next tomorrow with plenty book for me." (Illustrative example.)
 | Feature | Likely source | Correction for formal writing |
@@ -71,7 +74,19 @@ For many Nigerians, Pidgin is a daily language even when it is not their first. 
 - Feeling ashamed of transfer instead of learning from it.
 
 ### Try it
-Write down your first language (or languages). List three ways you think it might affect your English, in sounds, words or grammar. Keep the list; you will test it as the course goes on.
+**1. Spot it.** Which is an error for every reader, and which only for some? (a) "We met a go-slow at Ojota." (b) "He have three wives, his grandfather."
+
+**2. Fix it.** What might have caused this? "I have two brother."
+
+**3. Write it.** Say a sentence in your first language. Translate it word by word. What sounds strange in English?
+
+:::answers Try first, then open the answers
+1. (a) will be understood by anybody in Nigeria, and will puzzle a reader in Leeds. (b) is wrong everywhere: *has*, and he is standing in the sentence twice.
+2. The word *two* has already said that there is more than one, and in many of our languages that is enough. English wants to be told again.
+3. What you have just found is transfer, in the act. The strange places are the ones where your two languages do not touch.
+:::
+
+**For your project:** Write your language profile. List the languages in the order in which you met them.
 
 ### Key takeaways
 - Transfer means patterns from one language affect another; it is natural.
@@ -95,6 +110,8 @@ English spelling is not fully phonetic, but writers still spell partly by sound,
 | "p" (often realised as "f" by some Hausa speakers) | "f" | "fen" for "pen" in informal writing |
 
 These patterns vary between speakers and languages; many Nigerians pronounce these sounds clearly. The point is to know which ones affect you.
+
+![Four pairs of sentences, each with a tick from the machine. We live at noon and we leave at noon; the pot is fool and the pot is full; a big sheep at the port and a big ship; he was hit by the heat. The correct word in each pair is gold.](/courses/writing-for-speakers-of-nigerian-languages-avoiding-transfer-errors/the-checker-sees-nothing.svg "The right word and the wrong word. The spell-checker is happy with both. (Illustrative examples.)")
 
 ### Vowels
 English has more vowel sounds than most Nigerian languages, so pairs that sound the same to many Nigerian speakers may be confused in spelling:
@@ -141,7 +158,19 @@ Be especially careful with words that sound the same even in standard accents: t
 - Carrying Pidgin or chat spellings into formal writing.
 
 ### Try it
-Read a paragraph of your own writing aloud slowly. Underline words containing "th", "v", "z", "p" and the vowel pairs in this lesson. Check each spelling in a dictionary. Note any patterns that affect you.
+**1. Spot it.** Which has a mistake that a machine will not find? (a) "We recieved the form." (b) "The bus will live at six."
+
+**2. Fix it.** Correct: "Tank you for the ship. Please live it by the gate, and it will eat the grass."
+
+**3. Write it.** Read a page of yours aloud to somebody from another part of the country. Which words did they ask you to repeat?
+
+:::answers Try first, then open the answers
+1. (b). *Live* is a perfectly good word. It is only somebody else's.
+2. "Thank you for the *sheep*. Please *leave* it by the gate…" We could only tell because of the grass. Where there is no grass in the sentence, the reader has to guess.
+3. Those are the words to look up. What your ear cannot hear, your eye must learn.
+:::
+
+**For your project:** Go through three pieces of your writing for spelling that follows sound. Put each in your analysis, with its cause.
 
 ### Key takeaways
 - Sounds missing from your first language can lead to spelling errors.
@@ -163,6 +192,8 @@ A **calque** is an expression translated word for word from another language. Ni
 | "Sorry" (to someone who trips) | Nigerian usage | Sympathy, not apology | "Are you all right?" |
 
 These expressions are normal among Nigerians, and "sorry" as sympathy is warm and kind. In formal writing for Nigerian readers, many are acceptable. For international readers, use the alternatives.
+
+![A family tree: grandparents at the top; their two children, my father and my uncle; below, me, my father's other son, my uncle's son, and his daughter. In English the word brother covers only one box, in gold. In many Nigerian homes brother or sister covers all three, shown by a dashed line round them.](/courses/writing-for-speakers-of-nigerian-languages-avoiding-transfer-errors/who-is-my-brother.svg "Who is “my brother”? The answer depends on which language you are standing in.")
 
 ### Kinship words
 English kinship terms are narrower than those of many Nigerian languages. In many Nigerian languages, words for "brother" and "sister" cover cousins and others of the same generation, and relationships are often expressed by age: "senior" or "junior". In English:
@@ -194,6 +225,25 @@ Proverbs translated from Nigerian languages can bring wisdom and colour to writi
 ### Expressions from other Nigerian languages
 Every Nigerian language contributes its own calques. Writers from the North may carry over Hausa courtesies; writers from the South-East may carry over Igbo expressions; writers from the Niger Delta may carry over expressions from Ijaw, Urhobo or other languages. Notice the expressions you use that other English speakers question, and ask yourself whether they come from your first language.
 
+### Three proverbs that crossed over: Samuel Crowther, 1852
+Samuel Ajayi Crowther, who became the first African Anglican bishop, was a speaker of Yoruba, and one of the first people to write a grammar and vocabulary of it. He collected proverbs, and translated them into English himself. Here are three of his translations:
+
+> "Ashes always fly back in the face of him that throws them."
+>
+> "He who sees another's faults knows well how to talk about them; / But he covers his own with a potsherd."
+>
+> "Ordinary people are as common as grass; / But good people are dearer than an eye."
+
+*Source: S. Crowther, A Vocabulary of the Yoruba Language, with introductory remarks by O. E. Vidal (London: Seeleys, 1852), introduction.*
+
+| Proverb | Why it needs no help | What he did |
+|---|---|---|
+| Ashes | Everybody has a fire, and has been careless near it | He kept the picture. He did not write "slander returns to the slanderer" |
+| The potsherd | We may not have covered a fault with a broken pot, but we can see the hand doing it | He kept the pot |
+| The eye | **"Dearer than an eye"** is not an English expression. It is Yoruba, in English words, and it is better | He let it be strange |
+
+**What to learn.** He was not trying to hide that these came from another language. He chose the ones whose pictures would travel, and he made the English plain enough to carry them. That is transfer too. It is the kind that we call *style*.
+
 ### Common mistakes
 - Using calques with international readers who will not understand them.
 - Using "brother" and "sister" for cousins in precise documents.
@@ -201,7 +251,19 @@ Every Nigerian language contributes its own calques. Writers from the North may 
 - Using translated proverbs without making their meaning clear.
 
 ### Try it
-List ten expressions you use that may come from your first language or from Nigerian English. For each, write its meaning and an international alternative. Mark which you would keep for Nigerian readers.
+**1. Spot it.** Keep it, explain it, or change it, for a partner in Canada? *I am coming. Well done. My senior brother.*
+
+**2. Fix it.** Translate a proverb of your own people into English. Keep its picture.
+
+**3. Write it.** "Sorry," you say, when a stranger drops her bag. What would she think in Lagos? What might she think in London?
+
+:::answers Try first, then open the answers
+1. One good answer: change *I am coming* (she will wait at the door); explain *well done*, or keep it, since it can do no harm; change *senior* to *older*.
+2. If your English version needs two lines of explanation, it is not finished, or it does not wish to travel. Try another.
+3. In Lagos, that you are kind. In London, she may wonder what you did to her bag. "Oh, let me help you" is understood in both.
+:::
+
+**For your project:** Choose your short piece in your first language, or in Pidgin. Translate it, and make a note of the expression that would not come.
 
 ### Key takeaways
 - Calques are word-for-word translations; many are normal Nigerian English.
@@ -210,58 +272,60 @@ List ten expressions you use that may come from your first language or from Nige
 - Proverbs enrich writing when their meaning is clear to the reader.
 
 ### Quiz
-? What is language transfer?
-- Moving to another country
-* The influence of patterns from one language on another
-- Translating a document
-- Learning grammar rules
-> Transfer explains predictable patterns in multilingual writing.
-? Which is accepted Nigerian English rather than an error in all writing?
-* "go-slow" for a traffic jam
-- "He have gone."
-- "She is my brother, he is kind."
-- "The informations are ready."
-> "Go-slow" is established Nigerian English, though international readers may need "traffic jam".
-? Why does understanding the cause of errors help?
-- It removes the need to check work
-- It makes errors acceptable
-- It replaces spelling rules
-* It turns many separate errors into a few patterns
-> Knowing the pattern tells you what to check.
-? A writer spells "think" as "tink". What is the likely cause?
-- A typing error
-- British spelling
-* The "th" sound is absent from the writer's first language
-- A grammar rule
-> Many Nigerian languages lack the "th" sounds.
-? Why will a spell checker not catch "full" written for "fool"?
-- It is a grammar error
-* Both are real English words
-- Spell checkers ignore vowels
-- It is Nigerian English
-> Real-word errors pass spell checks.
-? What is a calque?
-* An expression translated word for word from another language
-- A spelling error
-- A proverb
-- A type of punctuation
-> "Next tomorrow" is a calque.
-? In international English, what does "cousin" mean?
-- Any person of your age
-- A sibling
-- A family friend
-* A child of your aunt or uncle
-> English kinship terms are narrower.
-? Which is the best international alternative to "Please flash me"?
-- Please branch me.
-- Please on me.
-* Please send me a quick message.
-- Please follow me.
-> "Flash" for a missed call is Nigerian usage.
+? "In our language we say it this way, and so I wrote it this way in English." What is the writer describing?
+- Translation
+- Laziness
+* Transfer
+- Bad spelling
+> A pattern has come across from one language to another.
+? Which of these would an editor in Ibadan leave alone?
+- He have gone to Sango.
+* We met a go-slow at Sango.
+- Sango is far, she is a big town.
+- We buy many informations at Sango.
+> It is accepted Nigerian English.
+? Your teacher has marked eleven mistakes, and nine are missing "-ed" endings. How many things have you got to learn?
+- Nine
+- Eleven
+- None
+* One
+> One pattern explains nine of them.
+? "Tree people came to de meeting." What has the writer's ear not given him?
+* The "th" in "three" and "the"
+- The plural
+- The past tense
+- The number of people
+> He has spelt what he says.
+? "The jug is fool." The machine says that there are no errors. Why?
+* "Fool" is a real word
+- The machine is broken
+- The machine is British
+- "Fool" and "full" mean the same
+> It checks spelling, and not sense.
+? "Dearer than an eye." Crowther put a Yoruba expression into English, word for word. What is that called?
+- An error
+- A pun
+* A calque
+- A slang word
+> It is a translation of the parts, and sometimes it is beautiful.
+? In a will, "my brother Musa" is your father's brother's son. What should the lawyer write?
+- brother
+* cousin
+- senior brother
+- friend
+> English uses a narrower word, and in a will it matters.
+? You want a lady in Oslo to telephone and hang up. What do you write?
+- "Flash me."
+- "Branch me."
+- "Beep, and on your phone."
+* "Ring once, and then hang up."
+> Say exactly what you want her to do.
 
 # Grammar transfer | Plurals, articles, pronouns and verbs.
 ## Plurals and articles | John 6:9; Genesis 1:16
 "There is a lad here, which hath five barley loaves, and two small fishes" (John 6:9). English marks plurals on nouns (loaves, fishes) and uses articles ("a lad"). Many Nigerian languages do neither in the same way, which is why plurals and articles are among the most common transfer areas.
+
+![Three rows of blocks. Yoruba: àwọn, gold, then ọmọ. Pidgin: di pikin, then dem, gold. English: the boy, then s, gold, joined to the word. Below, two boys, with two in gold and s in gold as well: English says it twice.](/courses/writing-for-speakers-of-nigerian-languages-avoiding-transfer-errors/where-does-the-many-go.svg "Three ways to say that there is more than one. Gold is the part that says “many”.")
 
 ### How some Nigerian languages mark plurals
 In Yoruba, plural is commonly shown by a word placed before the noun (for example, "àwọn" with a noun) or by number words, not by an ending on the noun. In Igbo, most nouns do not change their form for plural; context and number words show it. In Hausa, many nouns have plural forms, though the patterns differ from English. Nigerian Pidgin generally does not mark plural on the noun: "plenty book", "two pikin", or "di book dem".
@@ -318,7 +382,19 @@ These nouns are uncountable in standard English, so they take no plural "s" and 
 - Omitting "a" with singular countable nouns, or adding "the" to general statements.
 
 ### Try it
-Write a 120-word description of your church, school or market, including at least six plural nouns and four uncountable nouns. Then circle every noun and check its plural ending and article.
+**1. Spot it.** Which needs an *s*? "One of the teacher has brought six pen and some chalk."
+
+**2. Fix it.** Put in *a*, *an*, *the*, or nothing: "___ honesty is ___ good thing in ___ treasurer."
+
+**3. Write it.** Look at the last page that you wrote. Circle every number, and every *many* and *all*. What comes after each?
+
+:::answers Try first, then open the answers
+1. *Teachers* and *pens*. *Chalk* is a quantity, like water, and stays as it is.
+2. Nothing; *a*; *a*. "Honesty is a good thing in a treasurer." General ideas go bare, and single things wear a hat.
+3. That is the place where the *s* goes missing. You can check a whole page in a minute if you look only there.
+:::
+
+**For your project:** Check every noun in your two texts. Enter in your list the patterns that you find.
 
 ### Key takeaways
 - Many Nigerian languages and Pidgin show plural with separate words, not endings.
@@ -328,6 +404,8 @@ Write a 120-word description of your church, school or market, including at leas
 
 ## Pronouns: he, she, they and respect | Genesis 1:27; Romans 13:7
 "Male and female created he them" (Genesis 1:27). English pronouns distinguish male and female in the third person singular. Some Nigerian languages do not. And many Nigerian languages use plural pronouns to show respect. Both patterns transfer into English writing.
+
+![Three rows. Yoruba: one box, ó, for he, she and it. Igbo: one box, ọ, for all three. Hausa: two boxes, shi for he and ita for she. English: three boxes, he, she, it. An arrow from the single box splits in three as it reaches English.](/courses/writing-for-speakers-of-nigerian-languages-avoiding-transfer-errors/how-many-for-he-and-she.svg "How many boxes does your language have?")
 
 ### One pronoun for "he", "she" and "it"
 Yoruba and Igbo, among other Nigerian languages, use a single third-person singular pronoun regardless of sex. Hausa, by contrast, distinguishes masculine and feminine pronouns. Writers whose first language has one pronoun often mix "he" and "she" in English, especially in speech, and sometimes in writing:
@@ -368,7 +446,19 @@ Check reflexive pronouns too: "myself", "himself", "herself", "themselves". Use 
 - Writing "which" instead of "who" for people.
 
 ### Try it
-Write a paragraph of 100–150 words about three people in your family or community, at least one man and one woman, including an elder. Then highlight every pronoun and check that each matches its person in sex and number, without repeated subjects.
+**1. Spot it.** Who came? "My mother travelled with the doctor, and he gave a speech."
+
+**2. Fix it.** Show respect without *they*: "My grandfather, they are sleeping."
+
+**3. Write it.** Search your last two pages for *he* and *she*. How long did it take? Were they all who you meant?
+
+:::answers Try first, then open the answers
+1. The doctor, one hopes. If it was your mother, she has every right to be annoyed.
+2. One good answer: "Grandfather is sleeping." English shows its respect in the name, and in how softly you say it.
+3. It takes under two minutes. Of all the checks in this course, it is the cheapest, and it saves the most embarrassment.
+:::
+
+**For your project:** Do the pronoun pass on both of your texts. Write the count beside it.
 
 ### Key takeaways
 - Some Nigerian languages, such as Yoruba and Igbo, have one third-person pronoun; check "he" and "she" carefully.
@@ -378,6 +468,8 @@ Write a paragraph of 100–150 words about three people in your family or commun
 
 ## Verbs, tense and questions | Ecclesiastes 1:9–10; Hebrews 13:8
 "The thing that hath been, it is that which shall be" (Ecclesiastes 1:9). English verbs change their form to show whether something has been, is or shall be. Many Nigerian languages show time differently, which is why tense is a major transfer area.
+
+![A table of four rows. I dey go, I am going; I don go, I have gone; I bin go, I went; I go go, I will go. In Pidgin the word go never changes and the small word before it is gold. In English the verb changes: going, gone, went are gold.](/courses/writing-for-speakers-of-nigerian-languages-avoiding-transfer-errors/who-carries-the-time.svg "One journey, in Pidgin and in English. Gold: the part that tells us when.")
 
 ### How time is shown
 In Yoruba, verbs do not change their form for past, present or future; time is shown by particles and context. Igbo uses suffixes and auxiliaries that differ from English patterns. Nigerian Pidgin uses particles before the verb: "I dey go" (I am going), "I don go" (I have gone), "I go go" (I will go), "I bin go" (I went or had gone). These systems work well in their own languages. In English, though, the verb itself must change.
@@ -428,7 +520,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Using "isn't it?" as a fixed question tag.
 
 ### Try it
-Write a 150-word account of an event last week, then check every verb: is it in the past where needed, with "-ed" or the correct irregular form? Rewrite any serial verbs as single English verbs, and remove any question tags.
+**1. Spot it.** Find every verb that should have changed: "Last night the rain fall, and we carry the chairs go inside."
+
+**2. Fix it.** Turn it into English for a report: "The driver take the money run."
+
+**3. Write it.** Which tag do you use? "It's hot today, ___?" Say it aloud, without thinking.
+
+:::answers Try first, then open the answers
+1. *Fall* should be *fell*. *Carry… go* should be one verb: "Last night the rain fell, and we took the chairs inside."
+2. "The driver ran off with the money." There were two verbs, and English has rolled them into one.
+3. If *isn't it?* came out, you are in good company, and here it is even right. The trouble comes with "You are coming, isn't it?" In a formal letter, leave tags out.
+:::
+
+**For your project:** Do the verb pass. Then share one paragraph on the forum, before and after, as above.
 
 ### Key takeaways
 - Many Nigerian languages and Pidgin show time with particles, not verb endings.
@@ -437,58 +541,60 @@ Write a 150-word account of an event last week, then check every verb: is it in 
 - Form questions by inversion, and match question tags to the verb.
 
 ### Quiz
-? Why do some Nigerian writers write "two book"?
-- English has no plural for "book"
-* Their first language shows plural with a separate word, not an ending
-- It is British spelling
-- "Two" makes the noun uncountable
-> Plural marked by number words can make the "-s" seem unnecessary.
-? Which is correct?
-* one of the best schools
-- one of the best school
-- one of the best schools are
-- ones of the best school
-> "One of the…" takes a plural noun.
-? Which sentence uses articles correctly?
-- He is teacher.
-- The education is important.
-- He is the teacher, and the education is the key.
-* He is a teacher, and education is important.
-> Singular countable nouns need "a"; general abstract nouns take none.
-? Why might a Yoruba or Igbo speaker write "My mother said he will come"?
-- English allows either pronoun
-- It is a respectful form
-* Their first language uses one pronoun for "he" and "she"
-- It is Pidgin
-> One third-person pronoun in the first language can transfer.
-? How should respect for one elder be shown in English?
-- Use "they" for one person
-* Use a title with "he" or "she"
-- Use capital letters
-- Avoid pronouns completely
-> Titles show respect; "they" for one person confuses readers.
-? Which is the formal written form?
-* My brother is a doctor.
-- My brother, he is a doctor.
-- My brother is a doctor, isn't it?
-- Me, my brother is doctor.
-> Remove the repeated pronoun.
-? Which corrects "He said he will come"?
-- He say he will come.
-- He said he is coming yesterday.
-- He did said he would come.
-* He said he would come.
-> Reported speech shifts "will" to "would".
-? Which is a correct question tag?
-- You are coming, isn't it?
-- You are coming, is it?
-* You are coming, aren't you?
-- You are coming, abi it?
-> The tag matches the verb.
+? A Yoruba speaker says "àwọn ọmọ" for "children". Where is the "many"?
+- At the end of the noun
+- In the verb
+- Nowhere
+* In the word before the noun
+> English puts it at the end, and so it is easy to forget.
+? "She is one of the best ___ in Kano."
+* tailors
+- tailor
+- tailor's
+- tailoring
+> "One of the" is always followed by a plural.
+? Which is right, as a general truth?
+- The patience is a virtue.
+* Patience is a virtue.
+- Patience is virtue.
+- The patience is the virtue.
+> Abstract ideas go without "the", and "virtue" here needs "a".
+? "My sister has a beard," says the letter. The writer's brother has the beard. Which language might have helped to cause this?
+- Hausa
+- English
+- French
+* Yoruba
+> Yoruba has one pronoun for both, and the habit spreads. Hausa keeps them apart.
+? "The bishop, they have arrived." How would you write it, with all respect?
+- They have arrived, the bishop.
+* The Bishop has arrived.
+- The bishops have arrived.
+- He have arrived.
+> English shows honour in the title.
+? Which would you put in the minutes?
+- The chairman, he thanked the women.
+- Chairman he thank the women.
+* The chairman thanked the women.
+- The chairman, they thanked the women.
+> One subject, said once.
+? "She said she ___ come on Friday." It is now Saturday, and she did not.
+* would
+- will
+- can
+- is
+> After "said", the tense moves back.
+? "They finished it, ___?"
+- isn't it
+- is it
+* didn't they
+- abi
+> An English tag copies the verb.
 
 # Sentences, style and self-editing | Patterns, style and your checklist.
 ## Sentence patterns and emphasis | 1 Kings 18:21; Matthew 5:37
 Elijah challenged the people: "How long halt ye between two opinions?" (1 Kings 18:21). Jesus taught, "Let your communication be, Yea, yea; Nay, nay" (Matthew 5:37). Hebrew repeats for emphasis, as many Nigerian languages do. English also has ways of adding emphasis, but they differ, and some Nigerian patterns look unusual in formal English writing.
+
+![A table. Tree, high: fiofio. Bird, high: tiantian. Cloth, yellow: rokiroki. Scarlet, red: roro. Glass, bright: maranmaran. The English column says very five times in grey, and the Yoruba words are gold.](/courses/writing-for-speakers-of-nigerian-languages-avoiding-transfer-errors/a-different-very-for-each.svg "Five things that are “very”, as the 1852 book gives them. (In its old spelling, and without tone marks.)")
 
 ### Repetition and reduplication
 Many Nigerian languages and Pidgin repeat words to intensify or distribute meaning: "small small" (little by little, or very small), "quick quick" (very quickly), "one one" (one each), "now now" (immediately). These are vivid in speech and in creative writing. In formal English writing, use an equivalent:
@@ -511,6 +617,25 @@ Some Nigerian usage and Pidgin combine negatives for emphasis: "I no get nothing
 
 ### Sentence length and oral style
 Many Nigerian speakers are skilled oral communicators, and writing sometimes carries oral habits: long sentences joined by "and" and "so", frequent repetition, direct address to the listener, and dramatic pauses shown by "…". In speech, these hold attention. In writing, break long sentences, reduce repetition and use paragraphs and headings to organise.
+
+### "Far more of definiteness": a bishop meets the Yoruba "very"
+In 1852 Owen Vidal, the Bishop of Sierra Leone, wrote an introduction to Crowther's vocabulary. He had compared it with many other languages, and something about this one astonished him. English makes *very* do all the work:
+
+> "We should say, for instance, 'The tree is very high;' 'the bird flies very high;' 'this cloth is very yellow;' 'the scarlet is very red;' 'the glass is very dazzling.'"
+
+A speaker of Yoruba, he says, "would vary his adverb in every example", and would say it "with far more of definiteness and precision". One word goes with a tree that stands on the ground. Another goes with a bird, which does not. They cannot be exchanged.
+
+*Source: O. E. Vidal, introductory remarks to S. Crowther, A Vocabulary of the Yoruba Language (London: Seeleys, 1852), pages 15–17.*
+
+**Think about what he has noticed.**
+
+| People say | The bishop says |
+|---|---|
+| "Our languages are simple, and English is rich" | On this point English is the poor one. It has *very*, and *very* again |
+| "Repeating a word is childish" | *Fiofio*, *rokiroki*: the doubling is exact. It is the right tool, used in the right place |
+| "Forget your language when you write English" | Remember what it has taught you: **that "very" is not good enough** |
+
+**And here is how to use it.** You cannot put *fiofio* into a report. But your ear already knows that a tall tree and a high bird are not high in the same way. So do not write "very high" of either. Write "The tree was higher than the church", and "The bird was a speck". You will be writing good English, *because* you are a speaker of Yoruba, or Igbo, or Tiv, or Efik, and expect a word to fit.
 
 ### Worked example: a report on a community meeting
 **Before:** "The meeting, it started late o. The people, they were complaining small small, and then the chairman he came and he said it is the government that will fix the road, and nobody didn't believe him sha."
@@ -540,7 +665,19 @@ These patterns are natural and expressive in speech and in Nigerian Pidgin. In f
 - Carrying speech particles such as "o", "sha" and "sef" into formal writing.
 
 ### Try it
-Write a lively 100-word account of a market scene as you would tell it to a friend, using Nigerian patterns freely. Then rewrite it in formal English for a newspaper. Note each change.
+**1. Spot it.** Which one belongs in a report, and which in a story? (a) "The water dey come small small." (b) "The water rose slowly."
+
+**2. Fix it.** Say it without *very*: "The road is very bad." "The baby is very small."
+
+**3. Write it.** How does your first language say *very*? Does it use one word, or many?
+
+:::answers Try first, then open the answers
+1. (b) for the report. In a story, put (a) into somebody's mouth, and we shall hear her standing at the door, watching it.
+2. One good answer: "Lorries no longer use the road." "The baby would fit in a shoe-box." Each *very* has turned into something that we can see.
+3. If it uses many, you have been carrying a treasure about, and calling it a mistake.
+:::
+
+**For your project:** Take every *very* out of your formal text. Replace each with a fact, or a better word.
 
 ### Key takeaways
 - Reduplication and topic-first patterns are vivid in speech; use formal equivalents in formal writing.
@@ -573,6 +710,8 @@ These are not wrong, but plainer alternatives are clearer for most readers.
 ### Proverbs and oral wisdom
 Nigerian languages are rich in proverbs, and Nigerian writers from Chinua Achebe onwards have shown how they can enrich English writing. Achebe famously described proverbs as the "palm-oil with which words are eaten." Use proverbs where they illuminate the point, translate them clearly, and avoid stacking several in one paragraph. In academic and technical writing, they are rarely needed.
 
+![A marked letter. Struck: I humbly bring you, from the entire family of, This is to bring to your notice that, humbly, esteemed, kindly, amiable, Thanks for your anticipated cooperation. Gold: warm greetings, Greenfield Grammar School, the students and the scholarship.](/courses/writing-for-speakers-of-nigerian-languages-avoiding-transfer-errors/keep-it-or-trim-it.svg "The school's letter, marked for a reader abroad. Gold: keep it. Struck out: let it go. (Illustrative example.)")
+
 ### Keeping your voice
 Adapting style is not abandoning culture. A Nigerian writer can be warm, respectful and vivid while being clear. The skill is choosing which features to keep for each reader and genre:
 | Keep | Adapt |
@@ -596,7 +735,19 @@ Nigerian formal letters often end with phrases such as "Yours faithfully" with "
 - Using unexplained proverbs in reports or with international readers.
 
 ### Try it
-Find a formal letter or speech written in Nigerian style. Mark the greetings, honorifics, formulaic phrases and proverbs. Rewrite it once for a Nigerian government reader and once for an international reader, keeping courtesy in both.
+**1. Spot it.** Which courtesy would a busy stranger enjoy? (a) "I hope that the snow has been kind to you." (b) "Trusting that this meets you in the pink of health."
+
+**2. Fix it.** Trim it: "I wish to humbly use this medium to appreciate your good self."
+
+**3. Write it.** Which phrase does your office put into every letter? What would happen if you left it out?
+
+:::answers Try first, then open the answers
+1. (a). It is one line, it has been written for one person, and it has weather in it. (b) has been written a great many times.
+2. One good answer: "Thank you." You may add what for. *That* is the part which he will read twice.
+3. Try it in one letter, to somebody friendly. Very little has ever happened.
+:::
+
+**For your project:** Write your international version. Keep one thing that could have come only from you.
 
 ### Key takeaways
 - Nigerian courtesy, honour and proverbs are strengths; adapt them to reader and genre.
@@ -649,6 +800,8 @@ If you teach English, use this course's categories when marking. Instead of only
 ### Celebrating progress
 Keep your old checklists. Looking back after six months at the patterns you have overcome is encouraging, and a reminder that steady effort works.
 
+![Bars of errors in 2,400 words: the 17, in gold; uncountable plurals 6; topic and pronoun 5; discuss about 4; tense shifts 3. Beside the first bar, a short one: after a month, 4.](/courses/writing-for-speakers-of-nigerian-languages-avoiding-transfer-errors/seventeen-to-four.svg "Halima's list. She worked on the longest bar first. (Illustrative example.)")
+
 ### Worked example: a completed checklist
 Halima, a graduate from Kano preparing for a civil service examination, built this checklist from three of her essays. (Illustrative example.)
 
@@ -662,6 +815,36 @@ Halima, a graduate from Kano preparing for a civil service examination, built th
 
 After a month of editing with this list, her count for the first pattern fell to four in a similar sample. The checklist made her improvement visible and kept her editing focused.
 
+### One letter, corrected with a checklist
+Here is part of a letter by a student called Kelechi, whose first language is Igbo. He is asking for work in the holidays. (Illustrative example.)
+
+> **First draft:** "Good day Sir. I am writing to seek for holiday job in your company. I am in SS3 and I finish my exam last week. Last holiday I work with my aunty, he is a tailor, and I learn many thing: to cut, to sew small small, and how you can talk to customer. My aunty she said I am very very hardworking. I can start from next tomorrow. Hoping to hear from you soonest."
+
+| He looked for | He found | Likely source |
+|---|---|---|
+| Verbs in the past | *finish, work, learn* | In Igbo, time is not marked as it is in English |
+| *He* and *she* | "my aunty, **he**" | One pronoun, *ọ* |
+| Plurals after *many* | "many thing" | *Many* has already said it |
+| Articles | "for holiday job", "to customer" | No *a* or *the* before the noun |
+| A noun and then a pronoun | "My aunty she said" | Good, strong speech |
+| Expressions | "seek for", "next tomorrow", "soonest" | Nigerian English |
+
+> **Final copy:** "Dear Mr Eze, I am writing to ask whether you have any work for me during the holidays. I finished my SS3 examinations last week.
+>
+> Last year I worked for my aunt, who is a tailor. I learnt to cut, to sew a straight seam, and to be patient with customers who change their minds. She says that I may give you her number: 0800 000 0000.
+>
+> I could start on Thursday.
+>
+> Yours sincerely, Kelechi Obi"
+
+**The checklist corrected eleven things. Then Kelechi did three that were not on any list:**
+
+1. "Small small" became "a straight seam". He asked himself *how* small.
+2. "Very very hardworking" became a telephone number.
+3. "How you can talk to customer" became "customers who change their minds". That was never a mistake in grammar. It was a boy who had something to say, and had been too worried about his grammar to say it.
+
+**That is what the checklist is for.** It is not there to make you sound as if you came from somewhere else. It clears the path, so that we can see who is coming.
+
 ### Common mistakes
 - Using a general error list instead of your own patterns.
 - Relying only on reading aloud when your ear shares the pattern.
@@ -669,7 +852,19 @@ After a month of editing with this list, her count for the first pattern fell to
 - Treating your first language as an obstacle rather than a gift.
 
 ### Try it
-Build your five-point transfer checklist following Steps 1 to 3. Then edit a new 300-word piece of your writing in five passes, one for each item, and record how many corrections you made in each pass.
+**1. Spot it.** In what order would you do these passes: pronouns, or proverbs?
+
+**2. Fix it.** Make a line for a checklist from this error: "She did not came."
+
+**3. Write it.** Write down one thing that your first language does better than English.
+
+:::answers Try first, then open the answers
+1. Pronouns. It takes two minutes, and it stops people from laughing. The proverbs can wait until everything else is right.
+2. One good answer: "After *did*: the plain verb (*did not come*). Search for: did." It has a pattern, a cure and a word to search for.
+3. Keep it. You may need it when English runs out.
+:::
+
+**For your project:** Finish your checklist of five, and edit both texts in five passes. In your reflection, answer question 3.
 
 ### Remember it
 ![Memory chart in rows and columns: Five places to check. Columns: In many of our languages, In English. Plural, A separate word, An ending: books; He or she, One pronoun, Two: he, she; Time, A small word, A verb change: went; Articles, Often none, a, an, the; Emphasis, Say it twice, very, or a stronger word.](/courses/writing-for-speakers-of-nigerian-languages-avoiding-transfer-errors/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -681,54 +876,54 @@ Build your five-point transfer checklist following Steps 1 to 3. Then edit a new
 - Update the checklist regularly, and value all your languages as gifts.
 
 ### Quiz
-? Which is a formal English equivalent of "small small"?
-- smallly
-* gradually
-- very small small
-- small-small-ly
-> Reduplication becomes a single adverb in formal writing.
-? Which is the formal version of "The money, we have spent it"?
-* We have spent the money.
-- The money, we spent.
-- The money we have spent it.
-- It is the money we spend it.
-> Formal writing puts the subject first without the extra pronoun.
-? Which sentence avoids a double negative?
-- Nobody didn't come.
-- I no get nothing.
-- I don't have nothing.
-* Nobody came.
-> Standard written English uses one negative.
-? What is the best plain alternative to "This is to bring to your notice that"?
-- Please be guided accordingly
-- At this point in time
-* I am writing to inform you that
-- Thanks for your anticipated cooperation
-> It states the purpose directly.
-? How should proverbs be used in formal writing?
-- Never
-* Where they illuminate the point, translated and explained clearly
-- As many as possible
-- Only in the native language without translation
-> Proverbs enrich writing when readers understand them.
-? Why should you not rely only on reading aloud to find transfer errors?
-* Your ear may share the same transfer pattern
-- Reading aloud is slow
-- It is not allowed in exams
-- It only finds spelling errors
-> Check visually and with search tools too.
-? What is the purpose of a personal transfer checklist?
-- To list every rule of English
-- To replace a dictionary
-- To translate texts
-* To check specifically for your own most frequent transfer patterns
-> A focused checklist targets your real problems.
-? How does this course view your first language?
-- As an obstacle to remove
-- As irrelevant to writing
-* As a gift and a bridge, while you learn to avoid transfer errors in English
-- As something to hide
-> All your languages are valuable.
+? "Prices rose small small." Which would you print in a newspaper?
+- Prices rose small small.
+* Prices rose a little each week.
+- Prices rose very very small.
+- Prices were small and rising.
+> Keep the meaning, and change the pattern.
+? "The key, I have lost it." What would you do with it in a report?
+- "The key, it is lost."
+* "I have lost the key."
+- "It is the key that I have lost it."
+- "Key lost."
+> Put the subject first, and do not name the key twice.
+? How many people came? "Nobody didn't come."
+* It is hard to say
+- None
+- All of them
+- One
+> Two negatives leave the reader doing sums.
+? "This is to humbly bring to your esteemed notice that the pump has failed." Where would you begin?
+- At "This is"
+- At "your esteemed notice"
+* At "the pump"
+- With another greeting
+> The news is in the last five words.
+? Which proverb would travel to Norway without a passport?
+- It is the masquerade that knows where the raffia pinches.
+- The agbada of the bridegroom does not ask the price of the day.
+- What the gele hides, the ipele will tell.
+* Ashes fly back in the face of him who throws them.
+> Everybody has seen ashes.
+? You read your page aloud, and it sounds right. Your friend from another state finds six mistakes. Why did you not hear them?
+- You read too softly
+- Your friend is unkind
+- They were not mistakes
+* Your ear has the same habits as your pen
+> Check with your eyes as well, and with a partner.
+? Which line will do most good on a checklist?
+* After "many" and numbers: is there an "s"?
+- Write better English.
+- Avoid mistakes.
+- Remember grammar, and be careful at all times.
+> It tells you where to look.
+? Yoruba, says Bishop Vidal, has a different "very" for a tree and for a bird. What should a Yoruba writer of English learn from this?
+- To avoid Yoruba
+- To write "very" twice
+* To expect exact words
+- To write only about trees
+> The ear for precision is worth carrying over.
 
 @assignment Capstone project: a transfer analysis and edited portfolio
 Show that you understand how your languages affect your English and can correct transfer errors in your writing.
@@ -749,90 +944,90 @@ All work must be your own. Use invented names for private individuals.
 "Error: 'My mother said he will come on Sunday.' Category: pronouns. Likely source: my first language, Yoruba, uses one third-person pronoun for men and women, so I do not always notice the difference between 'he' and 'she'. Correction: 'My mother said she would come on Sunday.' (The tense also shifts in reported speech.) Check: search every 'he' and 'she' in my drafts." (Illustrative example.)
 
 @final
-? What is negative transfer?
-- Learning a language quickly
-* Patterns from one language causing errors in another
-- Forgetting a language
-- Translating poetry
-> Negative transfer is sometimes called interference.
-? Which is best described as accepted Nigerian English?
-* "go-slow" meaning a traffic jam
-- "He have gone."
-- "two book"
-- "Nobody didn't come."
-> It is established Nigerian usage, though international readers may need an alternative.
-? A writer writes "tree" for "three". What is the likely cause?
-- Confusion about plants
-- American spelling
-- A grammar rule about numbers
-* The "th" sound is absent from the writer's first language
-> Sound transfer can affect spelling.
+? Which of these is a negative transfer?
+- knowing how to tell a story
+* "I have three goat"
+- hearing at once when a tone is wrong
+- being able to greet an elder well
+> A habit from one language has caused an error in another.
+? A London editor asks what "go-slow" means. Is it a mistake?
+- Yes
+* No, it is a Nigerian word
+- Yes, but a small one
+- No, for editors should know everything
+> Explain it, and there is no need to apologise.
+? The recipe says, "Tree onions, two peppers." How many onions, and why?
+- One: they grow on a tree
+- None: the plural is missing
+* Three: "th" has become "t"
+- Two: the printer was tired
+> Where the ear hears no difference, the pen may choose wrongly.
 ? Which pair might be confused in spelling because they sound alike in many Nigerian accents?
+* ship and sheep
 - cat and dog
 - table and chair
-* ship and sheep
 - run and walk
 > Many Nigerian languages have fewer vowel distinctions than English.
-? What does "next tomorrow" mean in Nigerian English?
-- Next week
-* The day after tomorrow
-- Tomorrow morning
-- Yesterday
-> International English says "the day after tomorrow".
+? It is Monday. "I will come next tomorrow," writes Ada. When should we put the kettle on?
+- Tuesday
+- Thursday
+* Wednesday
+- Next Monday
+> In Nigerian English it is the day after tomorrow.
 ? In international English, what is your father's brother's son?
-* Your cousin
 - Your brother
 - Your nephew
 - Your uncle
+* Your cousin
 > English kinship terms are narrower than many Nigerian ones.
 ? Which is correct?
 - many student
+* many students
 - many studentses
 - many of student
-* many students
 > Add "-s" to plural countable nouns even after "many".
 ? Which sentence correctly uses an article?
 - She bought new car.
 - She bought the new car yesterday is good.
-* She bought a new car.
 - She bought car new.
+* She bought a new car.
 > Singular countable nouns need an article.
-? Why might a Hausa speaker be less likely than a Yoruba speaker to confuse "he" and "she"?
-- Hausa has no pronouns
-* Hausa distinguishes masculine and feminine pronouns
-- Hausa uses English pronouns
-- Hausa speakers do not write English
-> Transfer depends on the first language's system.
-? What does "they" for one elder reflect?
-* A respectful plural from languages such as Yoruba
-- A plural subject
-- An American usage
-- A printing error
-> In English, use a title with "he" or "she" instead.
-? How does Nigerian Pidgin usually show past or completed time?
-- With "-ed" endings
-- With question tags
-- With capital letters
-* With particles such as "don" or "bin" before the verb
-> Pidgin uses particles, not verb endings.
-? Which is the formal equivalent of "He carry the passengers go to the hospital"?
-- He carried the passengers go to the hospital.
-- He carry passengers to hospital go.
-* He took the passengers to the hospital.
-- He did carried the passengers to the hospital.
-> Serial verbs become a single English verb.
-? Which is a correct question tag?
-- She has finished, isn't it?
-* She has finished, hasn't she?
-- She has finished, abi?
-- She has finished, is it?
-> The tag matches the auxiliary.
-? Which is the best alternative to "Thanks for your anticipated cooperation"?
-* Thank you for your help.
-- Please be guided accordingly.
-- I humbly remain.
-- At this point in time, thanks.
-> It is clear and courteous.
+? A teacher in Kano finds hardly any "he" for "she" in her pupils' essays. What is the reason likely to be?
+- They are cleverer
+- They write shorter essays
+- They never write about women
+* Hausa has two pronouns
+> Hausa, like English, keeps them apart.
+? "Daddy said they are hungry," a child writes. How many people want food?
+* One, most likely
+- Two
+- The whole family
+- Nobody
+> It is the respectful plural, brought over from home.
+? In "I don go market", which word tells us that it is finished?
+- go
+* don
+- market
+- I
+> In Pidgin, a small word before the verb carries the time.
+? "They carry the table come outside." Say it in formal English.
+- They carried come the table outside.
+- They carry the table and come outside.
+* They brought the table outside.
+- The table, they brought it come.
+> Two verbs become one.
+? Which question is formed as English forms it?
+* Where does she live?
+- Where she lives?
+- She lives where, abi?
+- Where she is living?
+> The helping verb comes before the subject.
+? You have a whole term's thanks to give to one teacher. Which would she keep?
+* You taught my son to like fractions. Thank you.
+- We immensely appreciate your indefatigable efforts.
+- Thanks for your anticipated cooperation.
+- Kindly accept our profound and unalloyed gratitude for everything.
+> It could have been written to nobody else.
 
 @reading
 - Ayo Bamgbose, Ayo Banjo and Andrew Thomas (eds), New Englishes: A West African Perspective
@@ -840,3 +1035,4 @@ All work must be your own. Use invented names for private individuals.
 - David Jowitt, Nigerian English
 - Michael Swan and Bernard Smith (eds), Learner English: A Teacher's Guide to Interference and Other Problems
 - Chinua Achebe, Things Fall Apart
+- Samuel Crowther, A Vocabulary of the Yoruba Language, with introductory remarks by O. E. Vidal (1852)

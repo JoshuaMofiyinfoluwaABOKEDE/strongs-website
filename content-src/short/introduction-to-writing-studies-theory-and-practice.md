@@ -1,11 +1,12 @@
 @slug introduction-to-writing-studies-theory-and-practice
+@standard 2
 @title Introduction to Writing Studies: Theory and Practice
 @category foundations
 @level Intermediate
 @effort 3–4 hours a week
 @hours 10–12 hours
 @summary Discover what researchers have learned about how writing works: the history of the field, process and cognitive models, how novices become experts, the logic of error, writing as social action, genre and literacy theory, research methods, and how to turn theory into better writing and teaching.
-@about Most writing courses teach you how to write. Writing studies asks a different question: what is writing, and how do people learn to do it? Over the past century, teachers and researchers have studied writers at work, analysed thousands of texts and observed how writing functions in schools, workplaces, churches and communities. Their findings have changed how writing is taught across the world, including in Nigerian classrooms and universities. This course introduces the main ideas of the field in plain language. You will trace its history from a focus on correct products to a focus on process and social context; study cognitive models of the writing process and the difference between novice and expert writers; learn why errors often have a logic; explore the rhetorical situation, discourse communities, genre and literacy as social practice; and meet the main methods researchers use. Throughout, you will apply each idea to your own writing and, if you teach, to your teaching. The course ends with a short research project on writing in a setting you know.
+@about Most writing courses teach you how to write. Writing studies asks a different question: what is writing, and how do people learn to do it? Over the past century, teachers and researchers have studied writers at work, analysed thousands of texts and observed how writing functions in schools, workplaces, churches and communities. Their findings have changed how writing is taught across the world, including in Nigerian classrooms and universities. This course introduces the main ideas of the field in plain language. You will trace its history from a focus on correct products to a focus on process and social context; study cognitive models of the writing process and the difference between novice and expert writers; learn why errors often have a logic; explore the rhetorical situation, discourse communities, genre and literacy as social practice; and meet the main methods researchers use. Throughout, you will apply each idea to your own writing and, if you teach, to your teaching. The course ends with a short research project on writing in a setting you know. Every lesson has a chart or a marked-up text, and three exercises with answers you open after trying. You will study the oldest famous argument against writing, the story of Theuth and Thamus from Plato, and a finished short research report, explained part by part.
 @audience Writers who want to understand why writing advice works; teachers of English, Use of English and other subjects; postgraduate students in education, English and communication; trainers, editors and ministry leaders who teach others to write.
 @prerequisites None: open to everyone. Builds on: The Writing Process: Plan, Draft, Revise. Leads to: Linguistics for Writers: Syntax, Semantics and Pragmatics. Related: Writing Across Cultures; Reading Critically as a Writer; Giving and Receiving Feedback on Writing.
 @objectives
@@ -52,6 +53,8 @@ In the United States, writing studies developed strongly around university first
 ### "Current-traditional" teaching
 Historians of the field use the label "current-traditional rhetoric" for the approach that dominated much school and college teaching in the early and middle twentieth century. It focused on the finished product, correct grammar, paragraph rules and fixed modes such as narration, description, exposition and argument. Students wrote, teachers corrected, and students received grades. Many readers will recognise this approach from their own schooling. It was not useless, since correctness matters, but researchers found that it told learners little about how to produce good writing in the first place.
 
+![Two bars on two rows. Before: 40 marks on the final copy, 0 comments on a draft. After: 3 comments on a draft, 8 marks on the final copy; errors in the next essay fall from 38 to 21, in gold.](/courses/introduction-to-writing-studies-theory-and-practice/one-essay-marked-twice.svg "Mr Okon's red pen, before and after he changed his mind about marking. (Illustrative figures.)")
+
 ### Why the field matters for writers
 You might ask why a practising writer needs theory. There are three good reasons:
 
@@ -72,7 +75,19 @@ Mr Okon teaches English in a secondary school in Calabar. (Illustrative example.
 - Thinking that writing studies is only for university lecturers
 
 ### Try it
-Write 250–350 words describing how you were taught to write at school. Which features of current-traditional teaching do you recognise? Which, if any, process or social approaches did you experience?
+**1. Spot it.** Which is a question for writing studies? (a) "Is this novel beautiful?" (b) "Why do good pupils write badly in examinations?" (c) "What is the plural of *ox*?"
+
+**2. Fix it.** "In my day we were flogged for bad spelling, and we learnt." What would a researcher ask him?
+
+**3. Write it.** Finish this sentence about your own schooling: "I was taught that good writing is…"
+
+:::answers Try first, then open the answers
+1. (b). It asks what happens to writers, and why. It can be looked into. (a) belongs to criticism, and (c) to the dictionary.
+2. "How many of you were there, and how many learnt? What became of the others?" He remembers himself. It is the ones who left that he does not see.
+3. Many of us would write "…writing with no mistakes in it." That is current-traditional teaching in seven words. Did yours have a reader in it?
+:::
+
+**For your project:** Choose the setting for your study: an office, a class, a church, a market. Write down one thing about its writing that has always puzzled you.
 
 ### Key takeaways
 - Writing studies investigates how writing works and how people learn it.
@@ -122,6 +137,8 @@ There is no single "writing process" here. Each document's situation shapes the 
 ### Line upon line
 "For precept must be upon precept ... line upon line; here a little, and there a little" (Isaiah 28:10). Writing grows in stages, and so does learning to write. Both product and process teachers can agree that skill develops gradually, through practice and response.
 
+![A step graph over sixty minutes with four levels: plan, draft, revise, edit. The textbook line climbs one step at a time. The real line jumps up and down between the four levels nine times.](/courses/introduction-to-writing-studies-theory-and-practice/not-a-straight-road.svg "One hour of a real writer's work. The textbook line is grey. (Illustrative example.)")
+
 ### Combining the approaches in practice
 Many effective teachers now use a **genre-process** combination. Learners first study models of a genre to see what readers expect (from the product tradition), then plan, draft, receive feedback and revise (from the process tradition), and finally reflect on how the situation shaped their choices (from post-process thinking). Each approach corrects the weaknesses of the others. Writers working alone can follow the same cycle: study examples, write in stages, and think about the setting.
 
@@ -132,7 +149,19 @@ Many effective teachers now use a **genre-process** combination. Learners first 
 - Forgetting that context shapes process
 
 ### Try it
-Choose two pieces of writing you produced recently in different settings. Describe the process you followed for each in 150–200 words, and explain how the setting shaped the differences.
+**1. Spot it.** Product, process or post-process? (a) "Copy the model letter, and change the names." (b) "Bring your second draft on Tuesday." (c) "A sermon and a police report cannot be written in the same way."
+
+**2. Fix it.** "All pupils must do Stage 1 on Monday, Stage 2 on Tuesday and Stage 3 on Wednesday." What is right about this, and what is wrong?
+
+**3. Write it.** Draw your own last hour of writing as a line that goes up and down between *plan*, *draft*, *revise* and *edit*.
+
+:::answers Try first, then open the answers
+1. (a) product, (b) process, (c) post-process.
+2. It is right that they have several days and more than one draft. It is wrong that a girl who finds a better idea on Wednesday must not go back to Monday.
+3. Very few people draw a straight line. If yours went back to *plan* in the middle, that was not a failure. It was probably the moment when you began to think.
+:::
+
+**For your project:** Ask one person in your setting, "What did you do first? And then?" Write down the steps in that person's own words.
 
 ### Key takeaways
 - The product approach focuses on finished texts and correctness.
@@ -173,6 +202,8 @@ Chidinma, a first-year student at a federal university, received low marks on he
 ### Senses exercised by use
 Hebrews speaks of those "who by reason of use have their senses exercised to discern both good and evil" (Hebrews 5:14). Threshold concepts are not learned by memorising a list. They are understood through repeated use, as writers apply them to real tasks and see the results. The rest of this course returns to these ideas again and again.
 
+![Four pairs of sentences with a doorway line between. I am a bad writer: this kind of writing is new to me. Follow the rules: what is this form for? I write for the teacher: who will use this? It came out wrong: it is a first draft.](/courses/introduction-to-writing-studies-theory-and-practice/a-door-you-cannot-go-back-through.svg "What people say before a threshold, and after it.")
+
 ### Applying the concepts to a familiar task
 Consider a wedding programme booklet. Through the five concepts, it looks different. It is **social and rhetorical**: written for guests, families and officiating ministers. It uses a **recognisable form**: order of service, hymns, readings, acknowledgements. It **enacts identities**: the families present themselves as honourable, grateful and faithful. Its writers **have more to learn** if they have never produced one before. And it is **cognitive** work: someone must plan, draft and check many details under time pressure. Seeing everyday writing through threshold concepts helps you understand why it is shaped as it is.
 
@@ -183,7 +214,19 @@ Consider a wedding programme booklet. Through the five concepts, it looks differ
 - Ignoring the identity side of writing, especially for learners entering new communities
 
 ### Try it
-Choose one of the five ideas in the table. Write 250–350 words describing a moment in your own experience that illustrates it, and explain how understanding the idea would have helped you then.
+**1. Spot it.** Which idea has this person met? (a) "I am a good preacher and a bad writer of minutes, and that is quite normal." (b) "So *that* is why a receipt has a number on it!"
+
+**2. Fix it.** "I got 48 in my first university essay. I am not a writer." Answer her with one of the five ideas.
+
+**3. Write it.** What did you believe about writing five years ago that you do not believe now?
+
+:::answers Try first, then open the answers
+1. (a) All writers have more to learn. (b) Writing speaks to situations through recognisable forms.
+2. One good answer: "You are learning a new kind of writing. You were good at the last one because you had done it for six years."
+3. If you can hardly remember believing it, that is what *irreversible* means. You have gone through the door.
+:::
+
+**For your project:** Which of the five ideas would help the people in your setting most? Write one sentence that explains it in *their* words.
 
 ### Key takeaways
 - Threshold concepts transform, integrate and are hard to unlearn.
@@ -192,54 +235,54 @@ Choose one of the five ideas in the table. Write 250–350 words describing a mo
 - All writers have more to learn; difficulty in new genres is normal.
 
 ### Quiz
-? What is writing studies mainly concerned with?
-- Only correcting grammar
-* How writing works and how people learn to do it
-- The history of printing
-- Only literary criticism
-> The field investigates writers, texts, contexts and teaching.
-? What did "current-traditional" teaching emphasise?
-* Correct finished products, paragraph rules and fixed modes
-- Peer response and multiple drafts
-- Digital and multimodal writing
-- Literacy as social practice
-> It focused on the product and correctness.
+? Which of these would a writing researcher most like to watch?
+- A printing press that is printing ten thousand copies of a letter
+- A lawyer reading a law
+- An actor learning lines
+* A clerk writing a letter
+> Writing studies asks how writing works, and how people learn it.
+? "Your essay had 31 mistakes. Copy it out again." Which tradition is this?
+- The process movement, since the pupil has to write it twice
+- The New London Group
+- Post-process
+* Current-traditional
+> It looks at the finished product and its errors.
 ? Which researcher studied the composing processes of twelfth graders in 1971?
 - Peter Elbow
+* Janet Emig
 - Carolyn Miller
 - Brian Street
-* Janet Emig
 > Emig's study helped launch the process movement.
-? What does it mean to say writing activities are recursive?
-- They happen in a fixed order
-- Writers repeat the same sentence
-* Writers move back and forth between planning, drafting and revising
-- Only experts revise
-> Writing does not proceed in a straight line.
-? What did "post-process" scholars emphasise?
-- That revision is unnecessary
-* That writing is always situated in social contexts and cannot be reduced to one universal process
-- That process teaching should be abandoned entirely
-- That only products matter
-> Context shapes how each text is written.
-? Which is a characteristic of a threshold concept?
-* It transforms how a learner understands the subject
-- It is easy and obvious
-- It is quickly forgotten
-- It applies to only one task
-> Threshold concepts are transformative and hard to unlearn.
+? While correcting commas, Hauwa has a new idea, and goes back to change her plan. What does this show?
+* That writing is recursive
+- That she did not plan well enough at the beginning of her work
+- That she is a novice
+- That editing comes first
+> Writers move back and forth between the stages.
+? "There is one correct process, and it is the same for a sermon and a tax form." Who would object most?
+- A teacher of handwriting, who has heard it said many times before
+- A printer
+* A post-process scholar
+- Nobody
+> Process depends on the situation.
+? "Once I saw that everyone revises, I could never again think that my first draft was a failure." Which mark of a threshold concept is this?
+- It is easy for a beginner to understand on the first day
+- It applies to one task only
+* It cannot be undone
+- It is soon forgotten
+> Threshold concepts are irreversible and change how we see.
 ? Which idea helps a skilled novelist who struggles to write a grant proposal?
+* All writers have more to learn
 - Writing is only cognitive
 - Good writers write well the first time
 - Genres do not matter
-* All writers have more to learn
 > Each new situation teaches something new.
-? A student writes a laboratory report like a dramatic essay. Which concept would help most?
-- Writing is purely individual
-- Correctness is all that matters
-* Writing speaks to situations through recognisable forms
-- Writers should avoid models
-> Genres respond to the needs of a community.
+? "It was a dark and stormy night when we heated the copper sulphate." What does this student not know yet?
+- How to spell the names of the chemicals that he was using
+* What a lab report is for
+- How to tell a story
+- How to revise
+> A genre answers a need, and here somebody must be able to repeat the work.
 
 # Writing and the mind | Cognitive models, expertise and the logic of error.
 ## Cognitive models of the writing process | Proverbs 16:1; Proverbs 16:9; Psalm 45:1
@@ -284,6 +327,8 @@ Working memory is the limited mental space we use for what we are attending to r
 ### Worked example: a think-aloud in practice
 A tutor in Jos asked a student, Musa, to think aloud while writing a letter requesting a change of course. (Illustrative example.) The recording showed that Musa spent most of his time choosing words and checking spelling. He mentioned the reader, the head of department, only once. The tutor helped him set three reader goals first: show a clear reason, show commitment to studying, and request a meeting. In his next think-aloud, Musa referred to the reader eight times, and the letter was far more persuasive.
 
+![Two bars of thirty remarks. First letter: spelling and words 24, ideas 5, the reader 1. Second letter: spelling and words 9, ideas 13, the reader 8, in gold.](/courses/introduction-to-writing-studies-theory-and-practice/what-musa-was-thinking-about.svg "What Musa said aloud, before and after he set three goals about his reader. (Illustrative figures.)")
+
 ### The pen of a ready writer
 "My heart is inditing a good matter ... my tongue is the pen of a ready writer" (Psalm 45:1). The psalmist describes the movement from heart to tongue to pen. Cognitive models describe the same journey in technical terms. Both remind us that good writing starts with what is prepared within.
 
@@ -294,7 +339,19 @@ A tutor in Jos asked a student, Musa, to think aloud while writing a letter requ
 - Assuming the cognitive model is a fixed recipe rather than a description
 
 ### Try it
-Record yourself thinking aloud for ten minutes while writing a short piece. Listen back and note how often you plan, translate and review, and what goals you mention. Write 200–300 words on what you learned.
+**1. Spot it.** Planning, translating or reviewing? (a) "No, *requested* is better." (b) "I'll tell her about the money last." (c) "'Dear Madam, I am writing to…'"
+
+**2. Fix it.** "I read the first sentence again nineteen times, and then I went to bed." What does the model say went wrong? What would you try?
+
+**3. Write it.** Write down two goals for your next letter. One must be about the *reader*.
+
+:::answers Try first, then open the answers
+1. (a) reviewing, (b) planning, (c) translating. A good writer may do all three within ten seconds.
+2. Reviewing kept interrupting translating. One good answer: cover the first sentence with a piece of paper, and write to the end.
+3. "Tell her about the borehole" is a goal about the topic. "She should put down the letter and pick up the phone" is a goal about the reader. The second will write the first for you.
+:::
+
+**For your project:** Ask somebody in your setting to think aloud while writing for five minutes. (Ask first, and keep it private.) Tally how often the reader is mentioned.
 
 ### Key takeaways
 - Flower and Hayes (1981) modelled writing as goal-directed planning, translating and reviewing, overseen by a monitor.
@@ -351,6 +408,8 @@ Teachers and mentors can encourage knowledge-transforming by:
 ### Strong meat
 "For every one that useth milk is unskilful in the word of righteousness: for he is a babe. But strong meat belongeth to them that are of full age" (Hebrews 5:13–14). Learners need tasks suited to their stage, but they should also be stretched toward maturity. Good teaching moves writers from milk to meat.
 
+![Two rows. Telling: six numbered boxes in the order in which they came, 1 to 6. Transforming: the reader's question stands first, in gold, then box 4, box 2, box 6; the other three boxes are laid aside.](/courses/introduction-to-writing-studies-theory-and-practice/telling-and-transforming.svg "Two writers with the same six facts. One pours them out, and the other asks what they are for. (Illustrative example.)")
+
 ### Deliberate practice
 Research on expertise in many fields, associated with the psychologist K. Anders Ericsson, suggests that skill grows most through **deliberate practice**: focused work on specific weaknesses, with feedback, at the edge of current ability. Simply writing a great deal of the same kind of text is less effective. For writers, deliberate practice might mean rewriting one paragraph several ways to improve its emphasis, studying how an expert opens a report and imitating the moves, or asking a mentor to comment only on transitions for a month. The School of Writing's quizzes, exercises and capstones are designed to support this kind of practice.
 
@@ -361,7 +420,19 @@ Research on expertise in many fields, associated with the psychologist K. Anders
 - Assuming development happens automatically with age
 
 ### Try it
-Take a short piece you wrote as a beginner (or a learner's text, with permission) and a more recent piece of your own. Compare them using the table above, in 250–350 words.
+**1. Spot it.** Telling, or transforming? (a) "I put in everything I knew." (b) "I thought that I was against it, until I began to write."
+
+**2. Fix it.** "Lagos is a city. It has many people. It has traffic. The traffic is bad. There are buses." Give this writer one question that would change the whole paragraph.
+
+**3. Write it.** Choose the one weakness in your writing that you know best. What would you do for ten minutes a day, for a week, about that and nothing else?
+
+:::answers Try first, then open the answers
+1. (a) telling, (b) transforming. When your own mind is changed, something was made on that page.
+2. One good answer: "A man is coming to Lagos for the first time, and he has a meeting at nine. What must he know?" Now half of the facts have work to do, and the others can go home.
+3. "Write more" is not deliberate practice. "Rewrite the last sentence of five old paragraphs" is.
+:::
+
+**For your project:** Look at one text from your setting. Is it telling or transforming? Which does its *reader* need? Be careful: a price list is right to tell.
 
 ### Key takeaways
 - Bereiter and Scardamalia distinguished knowledge-telling from knowledge-transforming.
@@ -403,6 +474,8 @@ A teacher in Owerri analysed 1,200 words by a Senior Secondary 2 student. (Illus
 ### Correcting in a spirit of meekness
 "If a man be overtaken in a fault, ye which are spiritual, restore such an one in the spirit of meekness" (Galatians 6:1). The verse concerns moral faults, but its spirit applies to correcting writing: aim to restore, not to humiliate. A page covered in red ink often discourages learners without teaching them. Focused, respectful correction builds both skill and confidence.
 
+![Four bars. The before general nouns: 11, in gold. Tense shifts: 6. Spelling slips: 4. Apostrophes: 2.](/courses/introduction-to-writing-studies-theory-and-practice/twenty-three-errors-four-lessons.svg "Twenty-three errors in one essay. How many lessons are they? (Illustrative figures.)")
+
 ### Errors as signs of growth
 Some errors appear precisely because a learner is progressing. A learner who starts attempting complex sentences will make new errors in them that did not appear when they wrote only simple sentences. A writer trying academic vocabulary for the first time may misuse some words. Researchers in second language learning call the learner's developing system an **interlanguage**: a real, rule-governed system that moves gradually toward the target. Teachers who understand this will not punish ambition. They will praise the attempt, correct the pattern and encourage the learner to keep stretching.
 
@@ -424,7 +497,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Confusing slips with systematic errors
 
 ### Try it
-Carry out an error analysis on 500–1,000 words of a learner's writing (with permission) or of your own early writing. Classify, count and hypothesise causes for the three most frequent patterns, and propose a response for each.
+**1. Spot it.** What is the likely cause? (a) "He explained me the matter." (b) "Whom shall I say is calling?" (c) "Teh meeting."
+
+**2. Fix it.** A pupil writes *goed*, *eated* and *runned*. What does she know? What does she not know yet?
+
+**3. Write it.** Take a page of your own from long ago. Find an error that you made more than once. What rule were you following?
+
+:::answers Try first, then open the answers
+1. (a) transfer, or a pattern borrowed from *told me*; (b) hypercorrection, from somebody who has been scolded about *whom*; (c) a slip of the fingers.
+2. She knows a great deal: that English marks the past, and how it usually does it. She has only to learn that a few old verbs do not obey. She is far ahead of a child who writes *go* for everything.
+3. There was a rule. There nearly always is. When you can say what it was, you can put a better one in its place.
+:::
+
+**For your project:** Count the kinds of difficulty in your five texts. Do not mark the people. Look only for the largest pile.
 
 ### Key takeaways
 - Errors often follow patterns and have a logic.
@@ -434,54 +519,54 @@ Carry out an error analysis on 500–1,000 words of a learner's writing (with pe
 - Correct to restore, not to humiliate.
 
 ### Quiz
-? What is a think-aloud protocol?
-- A speech given after writing
-* A method in which writers say their thoughts aloud while writing, so researchers can study them
-- A peer review checklist
-- A way of dictating letters
-> Flower and Hayes used think-alouds to study composing.
-? In the Flower and Hayes model, what does the monitor do?
-* Switches between planning, translating and reviewing
-- Checks spelling only
-- Represents the reader
-- Stores long-term knowledge
-> The monitor oversees the writing processes.
-? Why do second-language writers sometimes produce simpler ideas than they can express in their first language?
-- They know less about the topic
-- They do not care about the reader
-- Their teachers forbid complex ideas
-* Language itself uses more working memory
-> Overloaded working memory lowers quality.
-? Which describes knowledge-transforming writing?
-- Writing down ideas in the order they come to mind
-- Listing facts about a topic
-* Working on content and rhetorical problems so that the writer's understanding changes
-- Copying a model text
-> Mature writers shape material for the reader and purpose.
-? Which revision habit is typical of expert writers?
-- Changing only spelling
-* Revising structure and content, not only words
-- Never revising
-- Revising only after publication
-> Experts revise globally.
-? Who wrote *Errors and Expectations* (1977)?
-* Mina Shaughnessy
-- Carolyn Miller
-- Donald Murray
-- Brian Street
-> Shaughnessy showed that errors have a logic.
+? "Now I'll say why we need the money… no, first who we are…" She says this to a recorder while she writes. What is the method called?
+* Think-aloud protocol
+- Dictation, of the kind that is used in many offices
+- Peer review
+- A survey
+> The researcher hears the writer's thoughts as they come.
+? In Flower and Hayes's model, something decides that it is time to stop planning and write. What is it?
+- Long-term memory, where old plans and old letters are kept
+- The reader
+- The dictionary
+* The monitor
+> The monitor switches between the processes.
+? Ibrahim argues brilliantly in Hausa. In English his essay is plain and short. What is the most likely reason?
+* English takes up much of his attention
+- He has no ideas about this subject, or has forgotten them
+- He is lazy in English
+- Hausa is easier
+> Working memory is limited, and language is using it.
+? "By the third draft I no longer agreed with my first." What has this writer been doing?
+- Telling the reader all that she knew about it, in order
+- Proofreading
+* Transforming knowledge
+- Losing her way
+> Her own understanding changed as she wrote.
+? Two writers revise. One changes "big" to "large". The other moves the ending to the beginning. Who works more like an expert?
+- The first, because experts care about each single word
+* The second
+- Both, equally
+- Neither
+> Experts revise structure and content.
+? "Look for the reasons behind the errors." Whose famous book of 1977 taught this?
+- Lloyd Bitzer's, on the situation in which a speaker finds himself
+* Mina Shaughnessy's
+- Peter Elbow's
+- John Swales's
+> Her book is Errors and Expectations.
 ? "Between you and I" is an example of which kind of error?
 - Transfer
 - Performance slip
-- Unfamiliar convention
 * Hypercorrection
+- Unfamiliar convention
 > The writer is trying too hard to sound formal.
-? What should a teacher usually do after an error analysis?
-- Mark every error equally
-- Ignore all errors
-* Teach the most frequent systematic patterns first
-- Give the student a lower grade
-> Focus on frequent, systematic errors.
+? An essay has eleven errors with "the", and two with apostrophes. You have twenty minutes. What do you teach?
+- All thirteen, one after the other, so as to be fair
+- Apostrophes, because they are quick
+- Nothing yet
+* "The"
+> Begin with the largest pattern.
 
 # Writing as social action | Rhetorical situations, discourse communities, genre and literacy.
 ## Rhetorical situations and discourse communities | Acts 2:6; 1 Corinthians 14:10–11; Nehemiah 13:24
@@ -527,6 +612,8 @@ Each text is correct for its community and would be odd in the others.
 ### Understanding each other
 Nehemiah lamented that children "could not speak in the Jews' language, but according to the language of each people" (Nehemiah 13:24). Communities shape language. Paul wrote that if he did not know the meaning of a voice, "I shall be unto him that speaketh a barbarian" (1 Corinthians 14:11). Writers who understand communities can cross between them and help others do the same.
 
+![Three columns. Hospital: pulse 110, fracture, 14.20. Road safety: northbound lane, tyre, recommend. Church: Sister Agnes, pray, thank God. Shared by all, in gold: Tuesday.](/courses/introduction-to-writing-studies-theory-and-practice/the-same-accident-three-ways.svg "One accident, and the words that three communities would write. Only one word is shared by all. (Illustrative example.)")
+
 ### Writing as a newcomer
 When you must write for a community you have not yet joined, three practical steps help:
 
@@ -543,7 +630,19 @@ These steps shorten the time it takes to write like a member, and they show resp
 - Using one community's vocabulary in another without explanation
 
 ### Try it
-Choose a discourse community you belong to. Write 300–400 words describing it using Swales's characteristics, naming at least two of its genres and five items of its specialised vocabulary.
+**1. Spot it.** Exigence, audience or constraint? (a) The bridge has fallen. (b) The commissioner is the cousin of the contractor. (c) The commissioner.
+
+**2. Fix it.** A new church secretary writes in the minutes, "Bro. Paul was very annoying today." What has she not learnt yet?
+
+**3. Write it.** Write down five words from your work that an outsider would not understand. Explain one of them to your grandmother.
+
+:::answers Try first, then open the answers
+1. (a) exigence, (b) a constraint, and a delicate one, (c) the audience, if he can mend it.
+2. She has not learnt that minutes record decisions, and not moods. Nobody has told her, because to the old members it is "obvious". That is exactly the difficulty.
+3. If your grandmother nodded politely, try again. If she asked a question, you have crossed between two communities.
+:::
+
+**For your project:** List the words and forms that belong to your setting. Mark the ones that a newcomer would get wrong in the first week.
 
 ### Key takeaways
 - Bitzer's rhetorical situation includes exigence, audience and constraints.
@@ -594,6 +693,8 @@ Genres are stable enough to be recognised but flexible enough to change. Letters
 ### Decently and in order
 Paul instructed the Corinthian church: "Every one of you hath a psalm, hath a doctrine ... Let all things be done unto edifying" (1 Corinthians 14:26). Christian gatherings have their own genres: songs, teachings, testimonies, prayers. Each serves a purpose. Learning genres is learning to serve communities well.
 
+![A grid. Rows: greeting, event, date and time, what to bring, who to ask, encouragement. Columns: six Sundays. Greeting and encouragement are full; date and time is missing in one; who to ask is missing in five, marked red.](/courses/introduction-to-writing-studies-theory-and-practice/the-moves-of-an-announcement.svg "Six Sunday announcements, move by move. An empty square is a thing that nobody was told. (Illustrative figures.)")
+
 ### Genre sets and systems
 Genres rarely work alone. Charles Bazerman and others have described **genre systems**: sets of genres that work together in a sequence. A job application, for example, involves an advertisement, an application letter, a CV, a reference letter, an interview invitation and an offer letter. Each genre responds to the one before. Understanding the system helps writers see what their text must achieve and what will happen next. When you analyse a genre, ask what comes before it and what follows.
 
@@ -604,7 +705,19 @@ Genres rarely work alone. Charles Bazerman and others have described **genre sys
 - Ignoring the moves that readers expect
 
 ### Try it
-Collect three examples of one genre you use (for example, obituaries, job adverts, wedding invitations or project proposals). Analyse their moves in a table, then write 200–300 words on the social action the genre performs.
+**1. Spot it.** Put these moves of a condolence letter into a likely order: *offer help / name the loss / remember the person / close with hope*.
+
+**2. Fix it.** "Genres are only boxes that kill creativity." Answer him with one example.
+
+**3. Write it.** Choose a small genre: a voicemail, a price tag, a "wet paint" sign. What does it *do*? What would happen without it?
+
+:::answers Try first, then open the answers
+1. Name the loss, remember the person, offer help, close with hope. Try beginning with the offer of help, and you will feel at once that something has been skipped.
+2. One good answer: "Everybody knows how a news report begins. That is why a report that begins with a joke can make a whole country sit up." You cannot surprise a reader who was not expecting anything.
+3. Without a "wet paint" sign, somebody's trousers become the sign. That is social action.
+:::
+
+**For your project:** Make the move table for your five texts. Put a tick or a gap in each square. Your findings will be in the gaps.
 
 ### Key takeaways
 - Carolyn Miller (1984) defined genres as typical responses to recurring situations.
@@ -655,8 +768,34 @@ The map showed that many members were capable readers in church and cooperative 
 3. Remember that access to some literacies brings power and opportunity, which is why teaching them matters.
 4. Design writing for the literacy practices of real readers, such as voice notes, short texts or illustrated leaflets, when appropriate.
 
+![A time line from six in the morning to nine at night with seven points: a voice note to her son; sacks marked with her own signs; debts in a notebook; bus sign; medicine packet, read by her daughter; bank form, in red; psalm by heart.](/courses/introduction-to-writing-studies-theory-and-practice/one-day-of-reading-and-writing.svg "Mama Risi says that she cannot read. Here is her Tuesday. (Illustrative example.)")
+
 ### Understanding what we read
 When Philip asked the Ethiopian official, "Understandest thou what thou readest?", he answered, "How can I, except some man should guide me?" (Acts 8:30–31). Literacy is social. Even a highly educated reader needed a guide for an unfamiliar text. Writers and teachers serve as such guides.
+
+### The oldest argument against writing: Plato
+Have you ever heard somebody say that phones are destroying our memory? The same complaint was once made about *writing*. In Plato's *Phaedrus*, a dialogue of the fourth century before Christ, Socrates tells an old Egyptian tale. A god called Theuth has invented many clever things, and he brings them to the king, whose name is Thamus. Best of all, he says, are letters.
+
+> At the Egyptian city of Naucratis, there was a famous old god, whose name was Theuth; the bird which is called the Ibis is sacred to him, and he was the inventor of many arts, such as arithmetic and calculation and geometry and astronomy and draughts and dice, but his great discovery was the use of letters. Now in those days the god Thamus was the king of the whole country of Egypt; and he dwelt in that great city of Upper Egypt which the Hellenes call Egyptian Thebes, and the god himself is called by them Ammon. To him came Theuth and showed his inventions, desiring that the other Egyptians might be allowed to have the benefit of them; he enumerated them, and Thamus enquired about their several uses, and praised some of them and censured others, as he approved or disapproved of them. It would take a long time to repeat all that Thamus said to Theuth in praise or blame of the various arts. But when they came to letters, This, said Theuth, will make the Egyptians wiser and give them better memories; it is a specific both for the memory and for the wit. Thamus replied: O most ingenious Theuth, the parent or inventor of an art is not always the best judge of the utility or inutility of his own inventions to the users of them. And in this instance, you who are the father of letters, from a paternal love of your own children have been led to attribute to them a quality which they cannot have; for this discovery of yours will create forgetfulness in the learners' souls, because they will not use their memories; they will trust to the external written characters and not remember of themselves. The specific which you have discovered is an aid not to memory, but to reminiscence, and you give your disciples not truth, but only the semblance of truth; they will be hearers of many things and will have learned nothing; they will appear to be omniscient and will generally know nothing; they will be tiresome company, having the show of wisdom without the reality.
+
+*Source: Plato, Phaedrus, translated by Benjamin Jowett (nineteenth century). An ibis is a wading bird. "Use of letters" means writing. We read the tale for its argument. Its gods are the gods of an old story, and Isaiah says of all such gods, "they are all vanity; their works are nothing" (Isaiah 41:29).*
+
+**What the king said, in plain words:**
+
+1. People who write things down will stop using their memories.
+2. They will have reminders of the truth, and not the truth itself.
+3. They will hear much and learn little. They will *seem* to know.
+
+**What a student of writing notices:**
+
+| | |
+|---|---|
+| He saw something true. | A page can be copied by somebody who has not understood it. Any teacher will tell you so. |
+| He missed something. | He speaks of writing as a store. He does not see that it is also a way of *thinking*, or that it lets a woman in Benin today argue with him. |
+| We know his view only because somebody wrote it down. | Plato, who gives us this attack on writing, was one of the greatest writers who ever lived. He must have smiled. |
+| The argument comes back. | It was made against printing, and against calculators. It is being made now against machines that write. Each time, ask the king's own question: will the learner *know*, or only *seem* to know? |
+
+The Bible holds both together. "Write the vision, and make it plain" (Habakkuk 2:2). And also, "these words, which I command thee this day, shall be in thine heart" (Deuteronomy 6:6).
 
 ### Common mistakes
 - Treating literacy as one neutral skill that some have and others lack
@@ -665,7 +804,19 @@ When Philip asked the Ethiopian official, "Understandest thou what thou readest?
 - Designing texts that ignore readers' actual practices
 
 ### Try it
-Map the literacy practices of a community you know (a family, church, workplace or market) in a table like Pastor Emmanuel's. Write 200–300 words on what writers serving that community should consider.
+**1. Spot it.** Which is a literacy *event*, and which is a *practice*? (a) "On Friday Ali filled in a form at the bank." (b) "In our family, the eldest daughter reads the letters aloud."
+
+**2. Fix it.** "The women in that market are illiterate." What would you want to look at before you agreed?
+
+**3. Write it.** Write down everything that you read and wrote before eight o'clock this morning.
+
+:::answers Try first, then open the answers
+1. (a) is an event: it happened once, on Friday. (b) is a practice: it is how things are done.
+2. Their notebooks, their price marks, their phones and their hymn books. They may be reading and writing all day, in ways that nobody asked about.
+3. Most people stop at three, and then remember seven more. If you left out the milk tin and the bus, so do most researchers.
+:::
+
+**For your project:** Map the reading and writing in your setting for one day. Mark in red the one kind that sends people away.
 
 ### Key takeaways
 - Street contrasted autonomous and ideological models of literacy.
@@ -674,54 +825,54 @@ Map the literacy practices of a community you know (a family, church, workplace 
 - Writers and teachers should build on existing literacies and make new conventions explicit.
 
 ### Quiz
-? In Bitzer's account, what is an exigence?
-- The writer's style
-* A need or problem that discourse can help address
-- The length of a text
-- A type of audience
-> Exigence is the need that calls for discourse.
-? Which is a characteristic of a discourse community according to Swales?
-* Members share goals and use particular genres and vocabulary
-- Members all live in the same town
-- Members never disagree
-- Members write only for themselves
-> Shared goals, genres, vocabulary and expertise define it.
-? Why do newcomers to a community often find its writing difficult?
-- They lack intelligence
-- The community's writing is always badly designed
-- They have too much experience
-* They have not yet learned its genres, vocabulary and values
-> Difficulty reflects lack of membership, not ability.
-? What did Carolyn Miller argue in "Genre as Social Action" (1984)?
-- Genres are only literary categories
-- Genres should be abolished
-* Genres are typical responses to recurring situations
-- Genres never change
-> A genre's features make sense through the action it performs.
-? What are the three moves of Swales's CARS model?
-- Introduce, explain, conclude
-* Establish a territory, establish a niche, occupy the niche
-- Claim, reason, evidence
-- Greeting, details, closing
-> CARS describes research article introductions.
-? Which describes the ideological model of literacy?
-* Literacy is a set of social practices shaped by culture and power
-- Literacy is one neutral technical skill
-- Literacy automatically brings the same benefits everywhere
-- Only one kind of literacy counts
-> Street and the New Literacy Studies argued for this model.
-? Which is an example of a literacy event?
-- A conversation with no writing involved
-- Thinking silently about a problem
-- Listening to music
-* Reading a Bible passage aloud in a house fellowship
-> A literacy event involves writing in an interaction.
-? A trader keeps detailed records in her own abbreviations but finds formal letters hard. What does this show?
-- She is not literate
-- Formal letters are not literacy
-* People have different literacies for different settings
-- Records do not count as writing
-> Multiple literacies exist.
+? The village well is dry. A letter is written to the council. What is the exigence?
+- The council, which has the money and the power to act
+- The letter
+* The dry well
+- The village's old quarrel with the council
+> It is the need that writing can help with.
+? Which of these is a discourse community?
+- Everybody who was on the 7.15 bus to Ilorin this morning
+- People born in May
+- Men with beards
+* Midwives in Kwara State
+> They share aims, forms and special words.
+? A brilliant graduate's first police report is a disaster. What is the kindest true explanation?
+- The university did not teach her any English at all
+* It is a new community for her
+- She thinks that she is above it
+- Police reports are badly designed
+> She has yet to learn its forms, words and values.
+? "Why do we have obituaries?" What would Carolyn Miller answer?
+- Because an editor once drew up the rules for writing them
+- Because newspapers need to fill space
+* Because people keep dying, and must be honoured
+- Because they are literature
+> A genre is a typical answer to a need that returns.
+? "Much has been written on rice. Little is known about its price in small markets. This paper studies three." What are these three sentences doing?
+- Telling the reader what the results of the study were
+* Making a space for the study
+- Thanking the farmers
+- Closing the paper
+> They are the territory, the niche and its occupation.
+? "Teach them to read, and they will all become rich, healthy and modern." Which model is speaking?
+- The ideological model, which looks at culture and at power
+- The CARS model
+- No model
+* The autonomous model
+> It treats literacy as one neutral skill with sure effects.
+? Which of these is a literacy event?
+* A driver reading out a waybill
+- Two friends who are talking about football under a tree
+- A silent walk
+- A drum at dawn
+> Writing is part of what is going on.
+? Her account book is full of small drawings, and she has never lost a naira. The bank's form defeats her. What should we say?
+* She has one literacy, and needs another
+- She is illiterate, whatever the drawings may mean to her
+- Drawings are not writing
+- The bank is right
+> Literacies are many, and belong to settings.
 
 # From theory to practice | Researching writing, writing across settings and using theory well.
 ## Researching writing | Proverbs 25:2; Acts 17:11; Ecclesiastes 1:13
@@ -768,6 +919,8 @@ Mrs Folake Adeyemi, a secretary training church administrators in Ibadan, studie
 ### Searching out a matter
 Like the Bereans, who "searched the scriptures daily, whether those things were so" (Acts 17:11), researchers test claims against evidence. Christian writers and teachers can take part in this honest searching, contributing knowledge that helps others write better.
 
+![Three columns under one question, why are decisions missing? Reading the texts: 5 of 6 have none. Interviews: nobody ever showed me. Watching a meeting: decisions were made on the stairs afterwards, in gold.](/courses/introduction-to-writing-studies-theory-and-practice/which-method-sees-what.svg "Three ways of looking at the same minutes book. Each sees something that the others miss. (Illustrative example.)")
+
 ### Reading published research critically
 Whether you conduct research or only read it, ask critical questions:
 
@@ -781,6 +934,32 @@ Whether you conduct research or only read it, ask critical questions:
 
 Many writing studies were carried out in North American or European settings. Before applying their findings in Nigeria, consider how local conditions, languages and institutions might differ.
 
+### A finished short report, part by part
+This is a small study of the kind that you will write for your capstone. (Illustrative example: the clinic, the people and the figures are invented.)
+
+> **Why Do Patients Miss Their Second Visit? A Study of One Appointment Card**
+>
+> **[1]** At a health centre in Lafia, about one patient in three does not come back on the day written on the card. The nurses say that patients are careless. We asked a smaller question: *what do patients read when they look at the card?*
+>
+> **[2]** We looked at 20 used cards, watched the desk for two mornings, and spoke with 12 patients, all of whom agreed. No names were written down. A patient could stop at any time, and one did.
+>
+> **[3]** The card has five moves: the name of the centre, a number, a table, a date and a warning. The date is the fourth of the five. It is written by hand, in figures, as *5/6*. Of the 12 patients, seven read it as the fifth of June, three as the sixth of May, and two said that they would ask a son.
+>
+> **[4]** The nurses knew at once what *5/6* meant. It belongs to the language of their community. The patients are visitors in that community for ten minutes, twice a year. This is not carelessness. It is a card that was written for the people who fill it in, and not for the people who carry it home.
+>
+> **[5]** We suggest one change: write the day and the month in words, at the top, and say them aloud. *Friday 5 June.* It costs nothing.
+>
+> **[6]** Our study is small. It shows what 12 people read, on two mornings, at one desk. It does not prove that the new card will bring them back. The centre has agreed to try it for two months, and to count.
+
+**Why it works:**
+
+1. **[1] turns a large complaint into a small question.** "Why are patients careless?" cannot be studied. "What do they read?" can.
+2. **[2] says exactly what was done, and that people agreed.** Another person could do it again.
+3. **[3] gives what was *found*, and no opinions.** It uses one idea from this course, the *move*, because it is useful. It does not show off five.
+4. **[4] says what it *means*,** and brings in the discourse community. Look how the blame has moved, quite gently, from the patient to the card.
+5. **[5] is something that somebody could do on Monday.**
+6. **[6] is the most honest paragraph.** "It does not prove." A reader who sees this will trust the rest.
+
 ### Common mistakes
 - Asking questions too broad to answer
 - Choosing methods because they are familiar rather than suitable
@@ -788,7 +967,19 @@ Many writing studies were carried out in North American or European settings. Be
 - Reporting only findings that support the hoped-for answer
 
 ### Try it
-Design a small study of writing in a setting you know. Write a one-page plan with a focused question, methods, ethics steps and expected outputs.
+**1. Spot it.** Which method would you choose? (a) "Which words come most often in 3,000 letters to the editor?" (b) "Why does our chairman always rewrite the minutes?" (c) "Do two drafts help more than one?"
+
+**2. Fix it.** "My study proves that Nigerians hate writing. I asked nine classmates."
+
+**3. Write it.** Make this question small enough for two weeks: "How do people write in churches?"
+
+:::answers Try first, then open the answers
+1. (a) corpus analysis, (b) an interview, and a brave one, (c) an experiment.
+2. "Nine students in my class told me that they do not enjoy writing essays." It is a much smaller sentence, and it is true.
+3. One good answer: "What do three Sunday school teachers in our parish write down before they teach, and what do they do with it afterwards?"
+:::
+
+**For your project:** Write your question, your two methods, and the words that you will say when you ask people's permission.
 
 ### Key takeaways
 - Writing research uses text analysis, think-alouds, interviews, surveys, case studies, ethnography, experiments and corpora.
@@ -840,6 +1031,8 @@ Each version uses different genres, modes and language to serve different reader
 ### Every people after their language
 In Esther 8:9, the king's decree was written "unto every province according to the writing thereof, and unto every people after their language". Effective communication has always adapted to readers' languages and forms. Writing across settings and media continues that principle.
 
+![Three bars split into words, picture and voice. Memo: words 95, picture 5. Poster: words 35, picture 65. Voice and video message: words 15, picture 35, voice 50, in gold.](/courses/introduction-to-writing-studies-theory-and-practice/one-message-three-settings.svg "One vaccination campaign, and how much of each setting is words. (Illustrative example.)")
+
 ### Accessibility across media
 Writing for many settings also means writing for readers with different abilities and resources. Readers may have limited data, older phones or visual impairments, or may read mainly in a Nigerian language. Practical steps include: keeping files small, adding text descriptions to important images, using clear contrast and readable fonts, providing key information in text as well as in images or video, and offering translations where the audience needs them. These steps widen the reach of a message and show care for every reader.
 
@@ -850,7 +1043,19 @@ Writing for many settings also means writing for readers with different abilitie
 - Writing digital texts as if they were printed essays
 
 ### Try it
-Choose one message (for example, an event, a policy or a warning). Write a short plan for presenting it in three settings or media, naming the genre, modes and key features of each.
+**1. Spot it.** Writing to learn, or writing in the discipline? (a) "Write for three minutes: what is still not clear about rust?" (b) "Write up the experiment under five headings."
+
+**2. Fix it.** "The information is all in the memo. Let us print the memo and put it on the market wall."
+
+**3. Write it.** Take one sentence that matters. Plan it as a sign, as a voice note and as a paragraph in a letter.
+
+:::answers Try first, then open the answers
+1. (a) is writing to learn. Nobody will mark it, and it may be the best thing that happens in the lesson. (b) is writing in the discipline.
+2. Nobody will stop to read it. One good answer: one picture, one date, and seven words in the language of that market.
+3. The sign lost the reasons. The voice note gained a feeling. The letter could answer a question. Each form lets you do something, and takes something away.
+:::
+
+**For your project:** Take your first recommendation. In which form would it really reach the people in your setting?
 
 ### Key takeaways
 - Writing across the curriculum includes writing to learn and writing in the disciplines.
@@ -897,6 +1102,8 @@ Many writers become teachers, mentors or editors, formally or informally. Writin
 ### Worked example: redesigning a workshop
 Brother Tunde runs an annual writing workshop for youth leaders in his denomination in Port Harcourt. (Illustrative example.) Previously, the workshop consisted of lectures on grammar followed by a writing test. After this course, he redesigned it: participants analysed three real youth newsletters for their moves and audience, drafted an article for their own fellowship, received peer feedback using guided questions, revised, and wrote a short reflection on what they would do differently next time. Participants said the new workshop was more useful, and several newsletters improved in the following months.
 
+![Three bars of learners out of 20 who used what they had learnt in a new task. Learnt rules only: 5. Learnt what each rule is for: 11. Also asked themselves where else they could use it: 16, in gold.](/courses/introduction-to-writing-studies-theory-and-practice/what-helps-learning-travel.svg "The same essay class, and three groups in their first office job. What came with them? (Illustrative figures.)")
+
 ### Thinking critically about theory
 Theories are tools, not Scripture. Each model simplifies reality, and researchers continue to debate and revise them. Use theories where they help you understand and improve writing; set them aside where they do not fit. "Give instruction to a wise man, and he will be yet wiser" (Proverbs 9:9). Wise writers keep learning.
 
@@ -916,7 +1123,19 @@ Over months, these short reflections build a personal store of knowledge about w
 - Applying a model rigidly where it does not fit
 
 ### Try it
-Use the theory-informed checklist to plan your next significant piece of writing. Afterwards, write 200–300 words reflecting on which concepts helped most and why.
+**1. Spot it.** Which will travel? (a) "Never begin a sentence with *because*." (b) "Ask what the reader will do with it." (c) "Write five paragraphs."
+
+**2. Fix it.** A trainer plans two hours on commas for twenty youth leaders, who want to write a newsletter. Give her a better first half-hour.
+
+**3. Write it.** Think of your last piece of writing. Where else could you use the best thing that you did in it?
+
+:::answers Try first, then open the answers
+1. (b). It works for a poem, a receipt and a prayer. (a) is not even true, *because* good writers do it all the time.
+2. One good answer: "Put three real newsletters on the table. Ask: which would you read on a bus? Why?" They will tell her nearly everything that she was going to say. The commas can come later, in their own sentences.
+3. It is this last question that people skip. It takes two minutes. According to the research, it may be worth more than the next lesson.
+:::
+
+**For your project:** Finish your report. Read it to somebody from the setting, before anyone else sees it. Ask, "Is this what it is like?"
 
 ### Remember it
 ![Memory chart in rows and columns: Who said what. Columns: Main idea, Remember. Flower, Hayes, Planning by goals, Think-aloud; Bereiter, Scardamalia, Telling, transforming, Novice, expert; Shaughnessy, Errors have a logic, Patterns; Bitzer, Exigence, audience, limits, Situation; Miller, Genre is action, Recurring need; Street, Literacy is social, Not one skill.](/courses/introduction-to-writing-studies-theory-and-practice/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -930,52 +1149,52 @@ Use the theory-informed checklist to plan your next significant piece of writing
 ### Quiz
 ? Which method involves extended observation of a community's writing practices?
 - Corpus analysis
-* Ethnography
 - Think-aloud protocol
 - Survey
+* Ethnography
 > Ethnography studies practices in context over time.
 ? What is the first step in designing a small study of writing?
-* Ask a focused question
 - Collect as much writing as possible
+* Ask a focused question
 - Write the conclusions
 - Choose a statistical test
 > A focused question guides method and analysis.
 ? Which is an essential research ethics principle?
 - Publishing participants' names without asking
 - Reporting only positive findings
-- Avoiding any record of data
 * Obtaining informed consent
+- Avoiding any record of data
 > Participants must know and agree to what the study involves.
-? What does "writing to learn" mean?
-- Learning the genres of a profession
-- Writing only for examinations
-* Using short, informal writing to help students think and understand content
-- Studying literature
-> Writing to learn deepens understanding.
-? What did the New London Group emphasise?
-- Grammar drills
-* Multiliteracies and multimodal communication
-- The five-paragraph essay
-- Handwriting practice
-> Communication combines written, visual, spatial and other modes.
-? Why do writing skills often fail to transfer between settings?
-* Learners may know rules without the concepts to analyse new situations
-- Skills are lost quickly
-- Each setting uses a different alphabet
-- Teachers forbid transfer
-> Concepts and reflection support transfer.
-? Which principle from writing studies should guide someone teaching a writing workshop?
-- Lecture on grammar and test at the end
-- Mark every error in red
-- Avoid models
-* Give real tasks, make conventions explicit and respond to drafts
-> Research supports real tasks, explicit teaching and response.
-? How should a writer treat theoretical models?
-- As unchangeable rules
-- As irrelevant to practice
-* As useful tools that simplify reality and may need adapting
-- As equal to Scripture
-> Theories are tools, not absolutes.
+? "Close your books. Write for two minutes on why bread rises." No marks are given. What is this?
+- Writing in the discipline of food science, for later use
+* Writing to learn
+- An examination
+- A waste of flour
+> Short, informal writing helps us to think.
+? A flyer uses colour, a photograph, a large date and very few words. Who taught us to study all of it as communication?
+- The current-traditional teachers of the early twentieth century
+- Flower and Hayes
+- Shaughnessy
+* The New London Group
+> They wrote about multiliteracies and modes.
+? He got an A for essays, and his first office memo is four pages long. What did he bring with him?
+- Nothing, because writing skills are lost within a year
+- A different alphabet
+* The rules, but not the reasons for them
+- Too much theory
+> Concepts travel better than rules.
+? Which workshop follows what we know about teaching writing?
+* Real task, model texts, comments on drafts
+- A morning of grammar lectures, and a test after lunch
+- Forty errors marked in red
+- A talk on famous authors
+> Make conventions plain, and answer drafts.
+? "Bitzer's three parts do not quite fit this love poem." What should you do?
+* Use what helps, and leave the rest
+- Change the poem, so that it has an exigence and an audience
+- Never use Bitzer again
+- Say that poems are not writing
+> Models simplify, and are tools.
 
 @assignment Capstone project: a small study of writing in a real setting
 Investigate how writing works in a setting you know, using concepts and methods from the course.
@@ -991,90 +1210,90 @@ Investigate how writing works in a setting you know, using concepts and methods 
 **Model extract (analysis):** "All six sets of minutes followed a four-move structure: attendance, opening prayer, discussion, closing prayer. None contained a separate move for decisions and responsibilities. Interviews suggest why: the secretaries had learned to write minutes by copying their predecessors, whose minutes recorded discussion as a sign of respect for speakers. The genre therefore serves a relational purpose well, but fails its administrative purpose." (Illustrative example.)
 
 @final
-? Which best describes the shift in writing studies from the 1960s onward?
-- From process to product
-* From a focus on correct products to process and then social context
-- From digital writing to handwriting
-- From genre to grammar
-> The field moved toward process and context.
-? What does it mean that writing activities are recursive?
-* Writers move back and forth between planning, drafting and revising
-- Writers repeat the same text
-- Writing always follows five fixed stages
-- Only editing is repeated
-> Composing loops back on itself.
-? According to the threshold concept "all writers have more to learn", difficulty in a new genre shows what?
-- The writer lacks talent
-- The genre is badly designed
-- That the writer should stop writing
-* That each new situation requires new learning
-> Difficulty is normal.
-? In the Flower and Hayes model, which three processes are overseen by the monitor?
-- Reading, writing and publishing
-- Grammar, spelling and punctuation
-* Planning, translating and reviewing
-- Introduction, body and conclusion
-> These are the core writing processes in the model.
-? Which writing is typical of knowledge-telling?
-- An argument shaped to answer a reader's objections
-* A list of facts about a topic in the order they come to mind
-- A report with recommendations
-- A revised essay with a new structure
-> Knowledge-telling retrieves and records what the writer knows.
-? What did Shaughnessy's work show about learners' errors?
-* They often follow patterns with an underlying logic
-- They are random
-- They show laziness
-- They cannot be taught
-> Errors can be studied to understand learners.
-? What is the difference between a systematic error and a performance slip?
-- There is no difference
-- Slips are more serious
-- Systematic errors happen only in speech
-* A systematic error reflects a gap in knowledge; a slip is a lapse the writer could correct
-> Each needs a different response.
-? What is a discourse community?
-- Any group of people in one place
-- An online chat group only
-* A group with shared goals that communicates through particular genres and vocabulary
-- A family
-> Swales's definition stresses shared goals and genres.
-? Which of Bitzer's elements refers to limits and beliefs that shape what can be said?
-- Exigence
-* Constraints
-- Audience
-- Genre
-> Constraints shape possible responses.
-? What does the "establish a niche" move do in a research article introduction?
-* Points out a gap, problem or question in previous work
-- Thanks the funders
-- States the results
-- Lists the references
-> It creates space for the new study.
+? Put these in the order in which writing teachers came to stress them.
+* Product, process, social setting
+- Social setting, process, product, and then handwriting
+- Process, product, social setting
+- They were all stressed at once
+> The field moved from texts to writers, and then to situations.
+? Which line drawing would best show what "recursive" means?
+* A path that keeps turning back
+- A straight arrow, with five boxes standing along the way
+- A staircase
+- A full stop
+> Writers go back to earlier stages again and again.
+? A famous novelist cannot write a funding proposal. What does this tell us?
+- She was never as good a writer as the critics have said
+- Proposals are badly designed
+* Each new form has to be learnt
+- She should give up novels
+> All writers have more to learn.
+? "He knows what he wants to say. Now he is hunting for the words." In Flower and Hayes's terms, what is he doing?
+- Reviewing what he has already written, line by line
+* Translating
+- Planning
+- Monitoring
+> Translating puts ideas into language.
+? "Goats are animals. Goats eat grass. Some goats are brown. My uncle has a goat." What is this?
+- Knowledge-transforming, since the uncle comes in at the end
+- A move analysis
+* Knowledge-telling
+- An argument
+> The facts come in the order in which he thought of them.
+? "These students are careless," says a colleague. What would Shaughnessy ask to see?
+- Their marks in all other subjects since primary school
+- Their parents
+* A hundred of their errors, sorted
+- Nothing
+> Patterns show the reasons behind errors.
+? Bola writes "informations" on every page, and "teh" once. Which needs teaching?
+- "teh", because it is not a word in any language at all
+* "informations"
+- Both, in the same way
+- Neither
+> A repeated error shows a gap, and a slip does not.
+? "BP 140/90, R/O PET, review 2/52." Who can read this?
+- Anybody who has finished secondary school in English
+* Members of one community
+- Nobody
+- Lawyers
+> Shared words and forms mark a discourse community.
+? You must ask the bishop for money, and he has just paid for a new roof. In Bitzer's terms, what is the roof?
+- An exigence, since roofs are always in need of repair
+- The audience
+- A genre
+* A constraint
+> It limits what you can say, and how.
+? "But nobody has yet asked the mothers." In an introduction, what is this sentence doing?
+- Thanking the mothers for the time that they have given
+* Pointing to a gap
+- Giving the results
+- Listing sources
+> It establishes the niche.
 ? Which statement fits Street's ideological model of literacy?
-- Literacy is a neutral skill with the same effects everywhere
+* Literacy practices are shaped by culture, purpose and power
+- Literacy is a neutral skill that has the same good effects wherever it is taught
 - Only literacy in English counts
 - Literacy is learned only at school
-* Literacy practices are shaped by culture, purpose and power
 > The ideological model sees literacy as social practice.
 ? Which method best studies the frequency of phrases across thousands of texts?
 - Think-aloud protocol
 - Interview
-* Corpus analysis
 - Ethnography
+* Corpus analysis
 > Corpora allow computer analysis of large text collections.
-? What helps writing skills transfer to new settings?
-- Memorising rules only
-* Understanding concepts and reflecting on how they apply to new tasks
-- Avoiding new genres
-- Writing only in one subject
-> Concepts and reflection support transfer.
-? Which is a principle for teaching writing supported by writing studies?
-* Make genre conventions explicit and respond to drafts
-- Avoid showing models
-- Respond only to final drafts
-- Correct every error equally
-> Explicit teaching and response to drafts help learners.
+? At the end of each task she writes, "Where else could I use this?" Why is this worth two minutes?
+* It helps learning to travel
+- It fills the page, and teachers like to see a full page
+- It improves spelling
+- It replaces practice
+> Reflection supports transfer.
+? Which teacher is following the research?
+- She hides all models, so that her pupils will not copy them
+- She marks only the final copy
+- She marks each error in red
+* She shows three real letters, and asks what each part does
+> Make the form plain, and answer the draft.
 
 @reading
 - Linda Adler-Kassner and Elizabeth Wardle (eds), Naming What We Know: Threshold Concepts of Writing Studies
@@ -1085,3 +1304,4 @@ Investigate how writing works in a setting you know, using concepts and methods 
 - Shirley Brice Heath, Ways with Words
 - Peter Elbow, Writing Without Teachers
 - Charles Bazerman, A Rhetoric of Literate Action
+- Plato, Phaedrus (translated by Benjamin Jowett)

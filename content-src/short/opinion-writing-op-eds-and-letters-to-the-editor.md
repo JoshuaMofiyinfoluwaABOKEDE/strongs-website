@@ -4,8 +4,9 @@
 @level Intermediate
 @effort 3–4 hours a week
 @hours 15–20 hours
+@standard 2
 @summary Learn to write opinion pieces that editors accept and readers remember: find an argument worth making, tie it to the news, open with force, argue in 600–900 words with evidence and fairness, write sharp letters to the editor, pitch and submit to Nigerian and international outlets, and handle editing, criticism and the ethics of public opinion.
-@about Opinion pages remain one of the most direct ways for citizens, professionals and ministers to influence public debate. A well-placed op-ed can shape how a policy is discussed, bring an overlooked problem into view or give voice to a community that is rarely heard. A short letter to the editor can correct a misleading report or add a perspective the paper missed. Yet most submissions are rejected, usually because they say nothing new, take too long to reach the point, or read like essays or sermons. This course teaches the craft of the opinion page. You will learn what op-eds, editorials, columns and letters are and how they differ; how to find an argument worth making and a news peg to hang it on; how to study an outlet and its readers; how to write strong openings, tight bodies and memorable endings; how to use voice, style and evidence; and how to write and answer letters to the editor. Finally you will learn to pitch and submit, work with editors, respond to criticism and write opinion with courage, accuracy, fairness and Christian integrity.
+@about Opinion pages remain one of the most direct ways for citizens, professionals and ministers to influence public debate. A well-placed op-ed can shape how a policy is discussed, bring an overlooked problem into view or give voice to a community that is rarely heard. A short letter to the editor can correct a misleading report or add a perspective the paper missed. Yet most submissions are rejected, usually because they say nothing new, take too long to reach the point, or read like essays or sermons. This course teaches the craft of the opinion page. You will learn what op-eds, editorials, columns and letters are and how they differ; how to find an argument worth making and a news peg to hang it on; how to study an outlet and its readers; how to write strong openings, tight bodies and memorable endings; how to use voice, style and evidence; and how to write and answer letters to the editor. Finally you will learn to pitch and submit, work with editors, respond to criticism and write opinion with courage, accuracy, fairness and Christian integrity. Every lesson has a chart, plan or marked-up page, and three exercises with answers you open after trying. You will study the whole of Michael Faraday's letter to *The Times* on the filth of the Thames, and take a finished op-ed apart paragraph by paragraph.
 @audience Intermediate writers, professionals who want to contribute to public debate, NGO and advocacy staff, academics, pastors and ministry leaders, students, community leaders, and anyone who wants to publish opinion in newspapers, magazines or online.
 @prerequisites None: open to everyone. Builds on: Argumentative and Position Writing. Leads to: Debate Writing: Cases, Rebuttals and Parliamentary Formats. Related: Persuasive Writing and Rhetoric; Journalism and News Reporting; Evidence: Types, Quality and Use.
 @objectives
@@ -40,6 +41,8 @@ Newspapers and news websites separate **news**, which reports what happened as a
 | Online opinion and blogs | Anyone | Varies | Commentary on websites, newsletters and platforms |
 
 Lengths vary by outlet; always check guidelines.
+
+![Horizontal bars showing common lengths. Letter to the editor: 150 to 300 words. Editorial: 300 to 700 words. Op-ed: 600 to 900 words. A mark on each bar shows where the argument should first appear: the second sentence, the first paragraph, and the third or fourth paragraph.](/courses/opinion-writing-op-eds-and-letters-to-the-editor/how-long-is-each.svg "The shorter the form, the sooner your point must arrive. (Common lengths; always check the outlet's own.)")
 
 ### Where "op-ed" comes from
 The term is usually explained as "opposite the editorial page": the page facing the editorials, where outside writers' views appeared. The New York Times launched its Op-Ed page in 1970, and the format spread widely. Today many people use "op-ed" for any signed opinion article by an outside contributor, in print or online.
@@ -82,7 +85,19 @@ Each is legitimate; each does a different job.
 - Ignoring what editors look for: argument, timeliness, originality, authority.
 
 ### Try it
-Read the opinion pages of two Nigerian newspapers or news websites for a week. Find one example each of an editorial, an op-ed by an outside contributor, a column and a letter. For each, note its length, its main argument in one sentence and what gave the writer authority.
+**1. Spot it.** Label each: news, editorial, op-ed or letter. (a) "The bridge was closed on Monday after a crack was found." (b) "This newspaper believes the bridge should have been closed in January." (c) "I drove a bus over that bridge for nine years. Here is what I felt under my wheels."
+
+**2. Fix it.** "This essay will examine the concept of public toilets, their history, and various perspectives." It is meant for a newspaper. Write one sentence that an editor would read twice.
+
+**3. Write it.** Write one opinion you hold about your street in a single sentence that a sensible neighbour could disagree with.
+
+:::answers Try first, then open the answers
+1. (a) news; (b) editorial, because it speaks for the paper; (c) an op-ed, or a letter if it is short and answers a report. The nine years are the reason to listen.
+2. One good answer: "Our market has 600 traders and one toilet, and the key is with a man who goes home at four." (Illustrative example.) It is a fact, it is a picture, and we already know what the writer wants.
+3. Say it to the neighbour. If the answer is "Of course", you have written a wish and not an opinion. If it is "But who will pay?", you have begun an op-ed.
+:::
+
+**For your project:** Name the issue for your portfolio, and write one line on why you have a right to speak about it.
 
 ### Key takeaways
 - News reports; opinion argues; good outlets label each clearly.
@@ -90,56 +105,6 @@ Read the opinion pages of two Nigerian newspapers or news websites for a week. F
 - "Op-ed" is usually explained as "opposite the editorial page".
 - Editors look for argument, timeliness, originality, authority, readability, accuracy and fit.
 - Op-eds differ from essays and sermons in opening, evidence, audience, length and tone.
-
-### Quiz
-? An editorial is usually written by:
-* The publication's editorial board
-- A reader
-- A regular columnist only
-- An outside expert
-> Editorials state the publication's own view.
-? The term "op-ed" is usually explained as:
-- Opinion and editing
-- Open editorial
-* Opposite the editorial page
-- Operational edition
-> It referred to the page facing the editorials.
-? Which outlet launched its Op-Ed page in 1970?
-- The Guardian (London)
-* The New York Times
-- The Times of India
-- Daily Times of Nigeria
-> The New York Times began its Op-Ed page in 1970.
-? Which of these do opinion editors most look for?
-- Long introductions
-- Many footnotes
-- Exhortation without evidence
-* A clear, timely, original argument
-> Argument and timeliness come first.
-? A letter to the editor is usually:
-- Longer than an op-ed
-- Written by the editorial board
-* Short, often responding to published content
-- A news report
-> Letters are brief reader responses.
-? Many first op-ed submissions fail because they:
-* Read like essays or sermons
-- Are too short
-- Include a clear argument
-- Use plain language
-> The opinion page has its own conventions.
-? In the worked example, what gives the retired headteacher authority?
-- Her title alone
-- Her political party
-- The length of her article
-* Long experience in a school the state plans to close
-> Experience is a source of authority.
-? Ecclesiastes 3:7 is used to suggest that opinion writers should:
-- Always speak
-* Discern when to speak
-- Never speak
-- Write only in silence
-> There is a time to keep silence and a time to speak.
 
 ## Finding something worth saying | Esther 4:14; Proverbs 15:23
 Mordecai told Esther, "Who knoweth whether thou art come to the kingdom for such a time as this?" (Esther 4:14). Esther had something to say, a reason to say it, a moment that demanded it, and a position from which she could be heard. "A man hath joy by the answer of his mouth: and a word spoken in due season, how good is it!" (Proverbs 15:23). This lesson covers the three things every op-ed needs before a word is drafted: an argument, a news peg and a reason why you should be the one to write it.
@@ -206,6 +171,8 @@ If your argument has already appeared in every newspaper this week, find a fresh
 
 She now has a piece editors might want.
 
+![A funnel with four levels, wide at the top and narrow at the bottom. Literacy. Reading in primary school. Reading in the first years, in the language of home. Thirty minutes of reading aloud each morning, in the language pupils speak at home.](/courses/opinion-writing-op-eds-and-letters-to-the-editor/from-topic-to-argument.svg "Each step leaves something out. What is left can be said in one sentence. (Illustrative example.)")
+
 ### Common mistakes
 - Having a topic but no argument.
 - Choosing an argument too broad for the word limit.
@@ -214,7 +181,19 @@ She now has a piece editors might want.
 - Repeating what everyone else is already saying.
 
 ### Try it
-List three issues you care about. For each, write a one-sentence argument, a possible news peg and a sentence on your authority. Choose the strongest combination for the op-ed you will develop in this course.
+**1. Spot it.** Which is an argument, and which is only a topic? (a) "The problem of street hawking." (b) "Schools should serve breakfast before the first lesson, not lunch after the last." (c) "Why we must value our culture."
+
+**2. Fix it.** "The government should do something about noise." Make it narrow enough for 700 words: who, what, where.
+
+**3. Write it.** Choose one thing you know better than most people. Write the argument, the news peg and "why me" in one line each.
+
+:::answers Try first, then open the answers
+1. (b). It says what should happen, and somebody could say no. (a) is a label for a folder. (c) will offend nobody and move nobody.
+2. One good answer: "The local government should move the welding shops on Clinic Road to the empty plots behind the motor park before the new maternity ward opens in June." (Illustrative example.) *Something* has become a road, a plot and a month.
+3. Look at "why me". If you have written "I am a concerned citizen", dig further. What have you seen, done, counted or lost that the reader has not?
+:::
+
+**For your project:** Complete part 1 of your portfolio: argument, peg, authority, outlet, and the strongest objection.
 
 ### Key takeaways
 - An op-ed needs one clear, arguable, narrow argument.
@@ -222,56 +201,6 @@ List three issues you care about. For each, write a one-sentence argument, a pos
 - Authority comes from expertise, experience, research, role or perspective.
 - Originality comes from a new argument, evidence, perspective or solution.
 - Prepare pieces in advance for predictable pegs.
-
-### Quiz
-? "Youth unemployment" is best described as:
-* A topic, not yet an argument
-- A strong argument
-- A news peg
-- An author bio
-> An argument says what should be believed or done.
-? A news peg is:
-- The writer's photograph
-- The headline
-* A link between the argument and something happening now
-- The editor's signature
-> Pegs make pieces timely.
-? Which is a possible news peg?
-- The writer's birthday
-* A bill before the State House of Assembly
-- A random topic
-- A dictionary definition
-> Coming decisions are strong pegs.
-? Authority from lived experience might come from being:
-- A famous celebrity
-- Anyone with an opinion
-- An anonymous writer
-* A trader affected by a market relocation
-> Experience gives standing.
-? Why prepare some op-eds in advance?
-- Editors prefer old pieces
-- It avoids the need for argument
-* Some pegs, like the rainy season, are predictable
-- It removes the need for revision
-> Predictable pegs allow preparation.
-? Mordecai's words to Esther are used to highlight:
-* A message, a moment and a position from which to be heard
-- Silence as the best choice
-- The danger of writing
-- Royal protocol
-> "For such a time as this."
-? A strong argument for 700 words should be:
-- As broad as possible
-- Impossible to disagree with
-- Only a question
-* Narrow enough to be argued well within the limit
-> Scope must fit the length.
-? Originality can come from:
-- Repeating the week's most common argument
-* A neglected perspective or practical solution
-- Copying another writer
-- Avoiding evidence
-> Fresh angles win space.
 
 ## Knowing the outlet and its readers | 1 Corinthians 9:20–22; Acts 17:22–23
 Paul adapted his approach to his hearers: "Unto the Jews I became as a Jew... to them that are without law, as without law" (1 Corinthians 9:20–21). At Athens he began with what the Athenians knew, their altar to an unknown god (Acts 17:23). Opinion writers must do the same. A piece that suits a national business daily may not suit a regional paper, a church magazine or an international website. This lesson teaches you to study outlets and write for their readers.
@@ -300,6 +229,8 @@ Before you write for an outlet, read at least a week or two of its opinion secti
 6. **Guidelines**: does the outlet publish submission guidelines? Many do, on an "Opinion" or "Contact" page.
 
 Follow the guidelines exactly: length, format, how to submit, what to include.
+
+![A chart of seven opinion pieces from one week in an invented state newspaper. Bars show their lengths: 720, 810, 690, 760, 1,150, 740 and 700 words. A line marks 750. The 1,150-word piece is by a former minister. Notes: six of seven begin with something that happened that week; five are about one state; none is about sport.](/courses/opinion-writing-op-eds-and-letters-to-the-editor/a-week-of-one-page.svg "Seven pieces, read in an hour, will tell you what the guidelines do not. (Illustrative example.)")
 
 ### Writing for the readers
 Ask:
@@ -335,7 +266,19 @@ Many outlets have readers who will not share your view. You cannot please everyo
 - Failing to explain names and acronyms for wider readers.
 
 ### Try it
-Choose two outlets for your op-ed: one national or online, one specialist or regional. Study each for a week using the six questions. Write a short note on how your argument and angle should differ for each, and find each outlet's submission guidelines.
+**1. Spot it.** A writer offers "Why our denomination should review its liturgy" to a business daily. Which of these is the real problem? (a) The style. (b) The readers. (c) The length.
+
+**2. Fix it.** Your sentence for a local paper: "As everybody knows, Madam Koi-Koi's corner floods every June." Rewrite it for a national one.
+
+**3. Write it.** Take your own argument. Write its first sentence twice: for a church magazine, and for a state newspaper.
+
+:::answers Try first, then open the answers
+1. (b). The readers of a business daily did not buy it for this. No polishing will help. The same piece might be welcome in a church magazine.
+2. One good answer: "Every June, the main junction in Oke-Ado, a district of 40,000 people, is under water for a week." (Illustrative example.) A local reader needs no map. A national reader needs a place, a size and a time.
+3. Put them side by side. The argument should be the same, and nearly everything else different. If only the word *God* has changed places, you have not yet thought about the reader.
+:::
+
+**For your project:** Read five opinion pieces from your chosen outlet. Write down the average length, and how each one begins.
 
 ### Key takeaways
 - Outlets differ in readers, topics, tone, length and evidence.
@@ -345,54 +288,61 @@ Choose two outlets for your op-ed: one national or online, one specialist or reg
 - Respect exclusivity policies; never place the same piece twice without permission.
 
 ### Quiz
-? Before submitting to an outlet, you should:
-* Read its opinion section and its submission guidelines
-- Send the piece to every outlet at once
-- Ignore its length limits
-- Write without considering readers
-> Study the outlet first.
-? For an international outlet, a Nigerian writer should:
-- Assume readers know all Nigerian acronyms
-- Avoid mentioning Nigeria
-* Explain Nigerian institutions and names briefly
-- Use only local slang
-> Outsiders need context.
-? Many outlets want pieces that are:
-- Already published elsewhere
-* Exclusive to them
-- Longer than their limit
-- Anonymous
-> Check exclusivity policies.
-? Paul's approach in 1 Corinthians 9:20–22 is applied to opinion writing as:
-- Changing the truth to please readers
-- Refusing to write for some outlets
-- Writing the same way for everyone
-* Adapting approach to the readers while keeping the message
-> Adapt approach, not truth.
-? For a business paper, an argument about church study centres might stress:
-- Only Scripture
-- Personal testimony only
-* Partnership opportunities and costs
-- Church doctrine
-> Readers' interests shape the angle.
-? Submitting the same piece to two outlets without checking their policies risks:
-* Breaking exclusivity rules and damaging trust with editors
-- Faster publication with no cost
-- Better editing
-- Higher payment
-> Respect each outlet's policy.
-? Which question helps you understand an outlet's tone?
-- How old is the editor?
-- How many pages does it print?
-- Where is it printed?
-* Is it formal or conversational, serious or witty?
-> Tone varies by outlet.
-? The main argument, when adapted for different outlets, should:
-- Change completely each time
-* Stay the same while the angle and examples change
-- Be hidden
-- Become a news report
-> Angles change; the argument stays.
+? "The state will close 47 rural schools in September, the Commissioner announced on Tuesday." This is:
+- A letter to the editor
+- An editorial
+* News
+- An op-ed
+> It reports what happened and offers no judgement.
+
+? A piece begins "This newspaper believes…" and has no name on it. It is probably:
+- A letter from a reader
+* An editorial
+- An op-ed by an outsider
+- A news report
+> An editorial states the publication's own view.
+
+? Which of these is an argument, and not only a topic?
+- "Food, children and the future of the nation."
+- "Why everyone must take education seriously."
+- "The challenges facing our primary schools today."
+* "Schools should serve breakfast before lessons."
+> It says what should be done, and somebody could disagree.
+
+? A draft on flooding is ready. The rains begin next week. For the editor, the rains are:
+* The news peg
+- The nut graf
+- The counter-argument
+- The author bio
+> A peg ties the argument to something happening now.
+
+? A trader writes about the relocation of her own market. What gives her authority?
+- She writes better English than most traders
+* She has traded there and seen what happens
+- She is angrier about it than anyone else
+- She has read several books about marketing
+> Lived experience is a reason to listen.
+
+? Your sentence says "as everybody knows, the Koi-Koi corner floods". For a national paper you should:
+- Add three more local names, for extra colour
+- Keep it, because readers enjoy a small mystery
+* Say where the place is and how often it floods
+- Remove the example, since it is only local
+> National readers do not share local knowledge.
+
+? You want to offer a piece to two newspapers that both ask for exclusive work. You should:
+* Offer it to one, and wait or withdraw first
+- Send it to both and see which replies sooner
+- Send it to both under two different titles
+- Offer it to one, but tell the other in secret
+> Exclusive means that it is not under consideration elsewhere.
+
+? Which is the best way to learn what an outlet wants?
+- Send a long piece and see how much is cut
+- Ask the editor what she would like to print
+- Copy the style of a famous foreign newspaper
+* Read its opinion page for a week or two
+> Published pieces show length, tone and subject better than any guess.
 
 # Writing the op-ed | Openings, the body, and endings and headlines.
 ## Openings that earn attention | Acts 17:22–23; John 4:7–10
@@ -446,6 +396,8 @@ Journalists use the term **nut graf** (nutshell paragraph) for the paragraph tha
 
 The revision begins with a concrete scene, connects to the news, and states the argument by the fourth sentence.
 
+![Two columns of bars, one bar for each sentence. The draft: four grey sentences of 11, 11, 10 and 24 words, and no gold bar at all. The revision: three sentences of 13, 13 and 7 words, then a gold sentence of 21 words with the argument.](/courses/opinion-writing-op-eds-and-letters-to-the-editor/where-does-the-point-arrive.svg "The gold bar is the sentence that carries the argument. (Illustrative example.)")
+
 ### Common mistakes
 - Starting with generalities or definitions.
 - Delaying the argument for several paragraphs.
@@ -454,7 +406,19 @@ The revision begins with a concrete scene, connects to the news, and states the 
 - Writing an opening that has nothing to do with the argument.
 
 ### Try it
-Write three different openings for your op-ed: one news, one scene, one personal or contrast. Make sure each leads to a nut graf with your argument within the first four paragraphs. Choose the strongest and explain why in two sentences.
+**1. Spot it.** Which opening would you go on reading? What does it do? (a) "Water is life." (b) "The tap in Ward 4 was installed on 3 May. It ran for eleven days." (c) "It is no longer news that Nigeria has many problems."
+
+**2. Fix it.** "Education is the bedrock of any nation. In our local government, the library has been locked since the librarian retired." Begin in the right place.
+
+**3. Write it.** Write the opening of your own op-ed in no more than 60 words. The argument must be in it.
+
+:::answers Try first, then open the answers
+1. (b). Two short facts, and an unanswered question: what happened on the twelfth day? (a) is true, and everyone has read it. (c) promises that nothing in the piece will be new.
+2. One good answer: "The library in our local government has been locked since the librarian retired in March. The books are inside, and the pupils are outside." (Illustrative example.) Cut the first sentence of any draft and look again: the real beginning is often the second.
+3. Count the words before your argument. If there are more than forty, try moving the argument up to the second sentence and see what you lose. It is usually nothing.
+:::
+
+**For your project:** Write three different openings: news, scene and personal statement. Ask someone which one they would click on.
 
 ### Key takeaways
 - Openings must catch attention, connect to the peg and lead quickly to the argument.
@@ -462,56 +426,6 @@ Write three different openings for your op-ed: one news, one scene, one personal
 - Keep anecdotes short, representative, honest and respectful of privacy.
 - The nut graf states what the piece argues and why it matters.
 - Avoid throat-clearing, definitions, grand history and clichés.
-
-### Quiz
-? The opening of an op-ed should lead to the argument usually within:
-* The first two to four paragraphs
-- The last paragraph
-- The author bio
-- The headline only
-> Readers should know your view early.
-? The "nut graf" is:
-- The final paragraph
-- A list of sources
-* The paragraph that tells readers what the piece is about and why it matters
-- A type of headline
-> It puts the argument in a nutshell.
-? "In today's world, education is very important" is an example of:
-- A strong scene opening
-* Throat-clearing
-- A nut graf
-- A news peg
-> It says nothing specific.
-? When using an anecdote about a private child, you should:
-- Use their full name and school
-- Invent details for drama
-- Avoid saying whether it is real
-* Protect their privacy, for example by changing or omitting the name
-> Privacy, especially for children, matters.
-? A hypothetical scenario should be:
-- Presented as real
-- Avoided entirely
-* Clearly signalled as hypothetical
-- Placed in the headline
-> Never present invention as fact.
-? Paul's opening at Athens began with:
-* Something he had seen among his hearers
-- A condemnation
-- A long history
-- A dictionary definition
-> He started where they were.
-? An opening that uses an unverified surprising fact risks:
-- Nothing
-- A longer piece
-- A better headline
-* Sinking the credibility of the whole piece
-> False facts destroy trust.
-? In the worked revision, the argument appears:
-- In the headline only
-* By the fourth sentence
-- In the final paragraph
-- Not at all
-> The revision reaches the point quickly.
 
 ## The body: argument, evidence and the other side | Nehemiah 2:17–20; Proverbs 18:17
 After seeing the broken walls of Jerusalem, Nehemiah gathered the leaders and made his case: the problem ("Ye see the distress that we are in"), the call ("come, and let us build up the wall"), the evidence of favour ("the hand of my God which was good upon me; as also the king's words"), and a firm answer to opponents who mocked (Nehemiah 2:17–20). In a few sentences he gave problem, proposal, support and response to objection. An op-ed body must do the same in a few hundred words. This lesson shows how.
@@ -527,6 +441,8 @@ Many op-eds of 650–850 words follow a pattern like this:
 6. **Ending** (60–100 words): what should happen, and a memorable close.
 
 This is a guide, not a rule. Some strong op-eds use only two reasons; some weave objections throughout.
+
+![A single tall column divided into parts in proportion to their length, for an op-ed of 700 words. Opening and argument: 120. Reason one: 140. Reason two: 140. A development: 110. The other side: 110, in gold. Ending: 80.](/courses/opinion-writing-op-eds-and-letters-to-the-editor/seven-hundred-words.svg "A budget, not a law. Notice how little room there is for background.")
 
 ### One point per paragraph, short paragraphs
 Opinion pages, especially online, favour short paragraphs: often two to four sentences. Each paragraph should make one point. Begin with that point, then support it.
@@ -571,7 +487,19 @@ Op-eds allow a kind of evidence that academic writing often does not: the writer
 - Long transitions that waste words.
 
 ### Try it
-Draft the body of your op-ed (450–600 words) using the structure above: two or three reasons, each in its own short paragraphs with attributed evidence, and one paragraph answering the strongest objection.
+**1. Spot it.** Which is the strongest objection to a plan for weekend clinics? (a) "Some people do not like doctors." (b) "Nurses already work six days, and there is no money for more." (c) "It has never been done."
+
+**2. Fix it.** "Critics say that my plan is too expensive, but critics are always negative." Answer them properly.
+
+**3. Write it.** Write the strongest objection to your own argument in two sentences, so that an opponent would say, "Exactly." Then answer it in three.
+
+:::answers Try first, then open the answers
+1. (b). It is true, it matters, and it could sink the plan. Answering (a) or (c) instead would fool nobody.
+2. One good answer: "Critics say the plan will cost ₦2 million a year. They are right. We already spend ₦1.6 million on repairing what the floods destroy, and that will go on for ever." (Illustrative example.) Grant the fact, then change what it is compared with.
+3. If your answer begins with *but* and grants nothing, look again. Readers trust the writer who can say "They are right about that."
+:::
+
+**For your project:** Write one paragraph for each reason, with the point in the first sentence and one piece of evidence. Then place the objection where it will do most good.
 
 ### Key takeaways
 - A typical op-ed: opening and nut graf, two or three reasons, the other side, ending.
@@ -579,56 +507,6 @@ Draft the body of your op-ed (450–600 words) using the structure above: two or
 - Attribute evidence in the sentence; choose a few strong pieces.
 - Answer the strongest objection fairly and briefly.
 - Use short, clear transitions.
-
-### Quiz
-? Most op-ed paragraphs should:
-* Make one point, often in two to four sentences
-- Make several points at once
-- Be at least 200 words
-- Contain only statistics
-> Short, focused paragraphs suit the page.
-? On opinion pages without footnotes, evidence is usually:
-- Left unsourced
-- Placed in an appendix
-* Attributed in the sentence or linked online
-- Cited in APA style
-> Attribution keeps evidence checkable.
-? Why answer the strongest objection in an op-ed?
-- To fill space
-* It makes the piece more credible to undecided readers
-- Editors require exactly three objections
-- It replaces the argument
-> Fair engagement persuades.
-? Nehemiah 2:17–20 is used as an example of:
-- A long, rambling speech
-- Avoiding opposition
-- A letter to the editor
-* Problem, proposal, support and answer to opponents in a few sentences
-> Nehemiah made a compact case.
-? Which is usually more persuasive in an op-ed?
-- A page of unexplained statistics
-- No evidence at all
-* One well-chosen figure and one vivid example
-- Only quotations from famous people
-> Selected evidence works best.
-? "Supporters argue that small schools are expensive. That is true..." is an example of:
-* Fairly conceding part of an objection
-- A straw man
-- Throat-clearing
-- A news peg
-> Concession builds credibility.
-? Long transitions in a short op-ed:
-- Are essential
-- Improve every paragraph
-- Replace evidence
-* Waste precious words
-> Keep transitions brief.
-? The suggested structure for an op-ed is:
-- A rule that must never change
-* A guide that strong writers adapt
-- Only for academic essays
-- Only for letters
-> Structures guide rather than bind.
 
 ## Endings, headlines and the author bio | Ecclesiastes 7:8; Ecclesiastes 12:13
 "Better is the end of a thing than the beginning thereof" (Ecclesiastes 7:8). The Preacher ended his book with a summary that has lasted for millennia: "Let us hear the conclusion of the whole matter: Fear God, and keep his commandments: for this is the whole duty of man" (Ecclesiastes 12:13). A strong ending is what readers remember and repeat. This lesson covers endings, headlines and the short author bio that appears with every op-ed.
@@ -654,6 +532,8 @@ It should not introduce new arguments, apologise, or trail off into generalities
 (Illustrative example.)
 
 Returning to an opening scene ("bookending") is one of the most effective endings in opinion writing, because it gives the piece a sense of completeness.
+
+![Two boxes, one at the top and one at the bottom, joined by a line on both sides that passes through the words distance, girls, cost, transport plan. Top: At 6 a.m., eleven-year-old Hauwa sets out on the four-kilometre walk to school. Bottom: Hauwa's walk is long enough already.](/courses/opinion-writing-op-eds-and-letters-to-the-editor/the-ends-of-the-rope.svg "The first and last sentences of one op-ed. Hauwa carries the argument from one end to the other. (Illustrative example.)")
 
 ### Endings to avoid
 - "In conclusion, ..." (unnecessary in a short piece).
@@ -706,7 +586,19 @@ The revision restates the argument freshly, names a specific action and a specif
 - Omitting relevant conflicts of interest from the bio.
 
 ### Try it
-Write two endings for your op-ed: one call to action and one that returns to your opening. Choose the better one. Then write three possible headlines and a one-sentence author bio that states your authority and any interest.
+**1. Spot it.** Which headline states an argument that the piece could keep? (a) "Shocking! What They Did to Our Bridge" (b) "The Bridge Question: Matters Arising" (c) "Reopen the Bridge to Bicycles Now"
+
+**2. Fix it.** "In conclusion, let all stakeholders join hands to move our dear state forward." Give the piece an ending. (It argued that the library should have a new librarian.)
+
+**3. Write it.** Write the last two sentences of your op-ed, using something from your opening.
+
+:::answers Try first, then open the answers
+1. (c). It has a verb, a thing and a time, and the piece can deliver it. (a) promises a scandal. (b) could stand above anything.
+2. One good answer: "The advertisement for a librarian would cost the council less than one official lunch. The books have been waiting since March." (Illustrative example.) A named act, a comparison, and the locked door again.
+3. Read the opening and the ending together, without the middle. They should sound like two ends of one rope.
+:::
+
+**For your project:** Write your bio in two sentences. Have you told the reader anything that you might gain from what you propose? If there is something, say it here before somebody else says it there.
 
 ### Key takeaways
 - Endings return to the argument, say what should happen and leave a lasting impression.
@@ -716,54 +608,61 @@ Write two endings for your op-ed: one call to action and one that returns to you
 - Write a one- or two-sentence bio that establishes authority and discloses interests.
 
 ### Quiz
-? An effective op-ed ending should:
-* Return to the argument, say what should happen and leave an impression
-- Introduce a new argument
-- Repeat every point in order
-- Thank all stakeholders
-> Endings consolidate and direct.
-? "Bookending" means:
-- Adding a bibliography
-- Writing two headlines
-* Returning at the end to the opening image or scene
-- Putting the bio at the start
-> It gives a sense of completeness.
-? In many newspapers, op-ed headlines are written by:
-- The author alone
-* Editors, though authors may suggest one
-- Readers
-- Advertisers
-> Editors usually decide headlines.
-? Which is the strongest opinion headline?
-- "Education in Nigeria: Issues and Challenges"
-- "A Critical Look at the Policy"
-- "Thoughts on Schools"
-* "Pause the school merger until children can get to class"
-> Strong headlines state the argument.
-? An author bio should include any:
-- Personal hobbies
-- Full CV
-* Conflict of interest relevant to the piece
-- Unrelated achievements
-> Readers deserve to know interests.
-? "Let us all join hands to move the nation forward" is a weak ending because it is:
-* Vague and names no specific action or actor
-- Too specific
-- Too short
-- Too accurate
-> Endings should be concrete.
-? Clickbait headlines tend to:
-- Build long-term trust
-- Reflect the argument accurately
-- Be required online
-* Attract clicks but lose trust
-> Misleading headlines damage credibility.
-? Ecclesiastes 7:8 is cited because:
-- Endings do not matter
-* The end of a thing can be better than its beginning
-- Beginnings are everything
-- Writers should avoid conclusions
-> Endings deserve care.
+? Which opening is most likely to be read on?
+- "It is no longer news that our country has problems."
+* "The tap was installed on 3 May. It ran for eleven days."
+- "The dictionary defines water as a colourless liquid."
+- "Water, as we all know, is essential to human life."
+> It gives a fact that leaves a question open.
+
+? A draft has three paragraphs of history before its point. The best repair is to:
+- Put the history into bold so that it is noticed
+- Divide the history into five shorter paragraphs
+* Move the argument into the opening paragraphs
+- Add a summary of the history at the very end
+> Readers and editors need the argument early.
+
+? In an op-ed, the "nut graf" is the paragraph that:
+* Says what the piece argues and why it matters
+- Thanks the editor and gives the writer's address
+- Tells a personal story from the writer's childhood
+- Lists the sources so that they can be checked
+> It is the piece in a nutshell.
+
+? You describe a girl called Hauwa who does not exist. What must you do?
+- Nothing, because this is only opinion
+- Make her story as moving as you can
+- Leave out her age, so nobody can check
+* Tell the reader that she is imagined
+> An invented scene must never pass for a real one.
+
+? "Critics say it is too expensive, but critics are always negative." What is wrong with this answer?
+- It should have used the word "however" and not "but"
+* It attacks the critics and ignores the cost
+- It mentions the critics far too early in the piece
+- It is fair to the critics, but it is rather short
+> Grant what is true, then show why the argument still holds.
+
+? How should a figure be supported on most opinion pages?
+- A full bibliography after the author's name
+- A numbered footnote at the bottom of the page
+* "According to the ministry's 2024 report, …"
+- "Research has shown beyond doubt that …"
+> Name the source in the sentence, or link to it.
+
+? Which ending is strongest?
+* "The council has until the 24th to find the key."
+- "I hope that these few points have convinced you."
+- "In conclusion, all hands must be on deck."
+- "There are also several other issues to consider."
+> It names who, when and what, and returns to the opening image.
+
+? Your sister's firm would win the contract that you recommend. In the author bio you should:
+- Say that you write in a personal capacity
+- Mention it only if a reader complains
+- Leave it for the editor to discover
+* Say so plainly
+> A conflict of interest must be disclosed.
 
 # Voice, style and evidence | Voice and persona, style for the opinion page, and accuracy and fairness.
 ## Voice: authority without arrogance | Colossians 4:6; 2 Corinthians 10:1
@@ -783,6 +682,8 @@ Write two endings for your op-ed: one call to action and one that returns to you
 | Personality | Specific details, natural rhythms | Bland committee language |
 
 These qualities balance each other. Confidence without humility becomes arrogance; humility without confidence becomes vagueness.
+
+![Four horizontal scales with a gold mark in the middle of each. Left ends, too weak: it might perhaps be, no feeling at all, never says I, grants everything. Right ends, too strong: anyone with sense, fury, I in every line, grants nothing. In the middle: the plan should be paused, controlled anger, I where it gives authority, grants what is true.](/courses/opinion-writing-op-eds-and-letters-to-the-editor/between-two-ditches.svg "A road with a ditch on each side. Most drafts have one wheel in one of them.")
 
 ### The first person
 Op-eds often use "I", especially when authority comes from experience. Use it to:
@@ -824,7 +725,19 @@ New opinion writers often imitate columnists they admire, and the result can sou
 - Exclamation marks and capital letters to show feeling.
 
 ### Try it
-Read your op-ed draft aloud. Mark sentences that sound hesitant, arrogant, contemptuous or vague. Rewrite each to sound confident, humble, warm and specific. Remove all exclamation marks and see whether the piece loses or gains force.
+**1. Spot it.** Rank these from least to most persuasive for a reader who has not decided. (a) "Only a fool would support this tax." (b) "I may be wrong about the figures, but I have stood in that queue." (c) "It could perhaps be suggested that the tax may have certain drawbacks."
+
+**2. Fix it.** "These heartless officials in their air-conditioned offices have again shown their wickedness." Keep the force and lose the insult.
+
+**3. Write it.** Write two sentences about something that makes you angry. Use no adjectives at all.
+
+:::answers Try first, then open the answers
+1. (c), (a), (b), or (a), (c), (b): people differ about the first two, but (b) should come last. It admits something, and then puts its feet on the ground. (c) is afraid of its own point. (a) has called the undecided reader a fool.
+2. One good answer: "The officials who signed the order work two floors above a tap. The women it affects walk to the stream." (Illustrative example.) Nobody has been called heartless. The reader may think of the word for himself.
+3. Compare them with the version you would have shouted. The verbs and nouns have had to do the work, and they nearly always do it better.
+:::
+
+**For your project:** Underline every adjective of blame in your draft: *shameful*, *wicked*, *useless*, *so-called*. Replace each with a fact, or cut it.
 
 ### Key takeaways
 - Voice is part of the argument: readers judge whether to trust you.
@@ -832,56 +745,6 @@ Read your op-ed draft aloud. Mark sentences that sound hesitant, arrogant, conte
 - Use "I" to establish standing and take responsibility, not to make the piece about you.
 - Criticise policies firmly without contempt for people.
 - Controlled passion, carried by specific facts, persuades more than outrage.
-
-### Quiz
-? On the opinion page, voice matters because readers ask:
-* Whether they can trust the writer as well as whether the argument is true
-- Only whether the facts are true
-- Only about word count
-- Only about the headline
-> Trust is part of persuasion.
-? "It might perhaps be worth considering whether..." shows:
-- Confident voice
-- Contempt for opponents
-* Excessive hedging that hides the position
-- Good humility
-> Hedging can make the view unclear.
-? Confidence without humility tends to become:
-- Clarity
-* Arrogance
-- Warmth
-- Honesty
-> The qualities must balance.
-? Colossians 4:6 asks that speech be:
-- Loud and forceful
-- Silent
-- Only for believers
-* Always with grace, seasoned with salt
-> Grace and salt together.
-? Which is the better way to criticise a ministry's plan?
-- "The so-called experts have shown their contempt for us"
-- "Everyone in the ministry is corrupt"
-* "The planners have good reasons, but they have not shown how children will reach the schools"
-- "This is the worst plan in history"
-> Criticise the plan, not the people.
-? Exclamation marks in an opinion piece usually:
-* Weaken rather than strengthen the argument
-- Add credibility
-- Are required
-- Replace evidence
-> Let facts carry the weight.
-? The first person is best used to:
-- Make the piece about the writer's life
-- Avoid evidence
-- Attack opponents
-* Establish standing and take responsibility for a view
-> "I" should serve the argument.
-? In the worked revision about the borehole, force comes from:
-- Capital letters
-* Specific facts stated calmly
-- Strong insults
-- A long list of adjectives
-> Specifics persuade.
 
 ## Style for the opinion page | Ecclesiastes 12:9–10; Proverbs 10:19
 The Preacher "sought to find out acceptable words: and that which was written was upright, even words of truth" (Ecclesiastes 12:10). "In the multitude of words there wanteth not sin: but he that refraineth his lips is wise" (Proverbs 10:19). The opinion page rewards acceptable words, few words and true words. This lesson covers the style that editors and readers expect: concise, concrete and clear.
@@ -939,11 +802,13 @@ Nigerian expressions and proverbs can add colour and authenticity when they suit
 A good metaphor or comparison can make an argument memorable: "A school a child cannot reach is a locked door." Use figurative language sparingly, make sure it fits, and avoid mixing images. The course Figurative Language and Rhetorical Style covers this in depth.
 
 ### Worked example: tightening a paragraph
-**Draft (78 words):** "It is important to note that at this point in time, there is a large number of young people in our society who are unemployed, and this is due to the fact that the educational system has not been able to equip them with the necessary skills that are required in order to be able to compete effectively in the labour market of today, which has become increasingly competitive." (Illustrative example.)
+**Draft (69 words):** "It is important to note that at this point in time, there is a large number of young people in our society who are unemployed, and this is due to the fact that the educational system has not been able to equip them with the necessary skills that are required in order to be able to compete effectively in the labour market of today, which has become increasingly competitive." (Illustrative example.)
 
-**Revision (31 words):** "Millions of young Nigerians cannot find work. Many left school without the skills employers want. A degree certificate means little if its holder cannot write a clear report or use a spreadsheet." (Illustrative example.)
+**Revision (32 words):** "Millions of young Nigerians cannot find work. Many left school without the skills employers want. A degree certificate means little if its holder cannot write a clear report or use a spreadsheet." (Illustrative example.)
 
 The revision is less than half the length, more concrete and more forceful.
+
+![The wordy draft and the revision drawn as squares, one for each word. The draft has 69 squares, and most of them are grey. The revision has 32 squares, nearly all gold.](/courses/opinion-writing-op-eds-and-letters-to-the-editor/from-seventy-to-thirty-two.svg "Grey squares are words that only introduce, repeat or pad. Gold squares are words that say something. (Illustrative example.)")
 
 ### Rhythm and the ear
 Many readers hear an op-ed in their heads, and some outlets also read pieces aloud on radio or podcasts. Writing for the ear improves writing for the eye. Read every paragraph aloud. Where you stumble, the reader will too. Listen for sentences that run out of breath, for strings of nouns ("the state government education sector funding allocation"), and for repeated words close together. Use patterns of three where they come naturally, and end paragraphs on strong words rather than on qualifications. A sentence that ends "which is very important in some cases" fades; one that ends on a concrete noun or a clear verb lands.
@@ -956,7 +821,19 @@ Many readers hear an op-ed in their heads, and some outlets also read pieces alo
 - Overused or mixed metaphors.
 
 ### Try it
-Take your op-ed draft and cut it by 20% without losing any argument. Replace at least five abstract phrases with concrete details. Remove every cliché you can find. Compare the before and after word counts.
+**1. Spot it.** Which words can go without loss? "It is important to note that at this point in time the clinic is currently closed on Saturdays."
+
+**2. Fix it.** "Infrastructural inadequacies have impacted negatively on agricultural evacuation." A farmer said this to you in one short sentence. What did he say?
+
+**3. Write it.** Cut this paragraph of your own draft by a fifth. Then read both versions aloud.
+
+:::answers Try first, then open the answers
+1. Everything except "The clinic is closed on Saturdays." Eighteen words have become six. *Currently*, *at this point in time* and *is* all say the same thing.
+2. One good answer: "The road is bad, so the tomatoes rot." If you cannot hear a person saying your sentence, a person will not want to read it.
+3. Most writers miss one phrase and nothing else. Put that one back.
+:::
+
+**For your project:** Find your three longest sentences. Break one, cut one, and keep one if it carries its weight.
 
 ### Key takeaways
 - Concision: every word must earn its place; cutting usually improves a draft.
@@ -964,56 +841,6 @@ Take your op-ed draft and cut it by 20% without losing any argument. Replace at 
 - Clarity: active voice, varied sentence length, subject and verb close together.
 - Plain words: avoid officialese, jargon and clichés.
 - Use figurative language sparingly and consistently.
-
-### Quiz
-? "Due to the fact that" is better written as:
-* "Because"
-- "Owing to the reality that"
-- "In view of the foregoing"
-- "Inasmuch as"
-> Concise words save space.
-? Which sentence is more concrete?
-- "Infrastructure deficits impact socio-economic outcomes."
-- "There are many challenges in the sector."
-* "Without a bridge, farmers cannot get their cassava to market in the rains."
-- "Development is hampered by various factors."
-> Concrete details stick.
-? Active voice is shown in:
-- "The market was closed."
-* "The council closed the market."
-- "The market has been closed by someone."
-- "Closure of the market was effected."
-> The actor comes first.
-? Cutting a draft by about 20% usually:
-- Removes the argument
-- Makes it unreadable
-- Breaks the word limit
-* Improves it
-> Most drafts carry excess words.
-? "At the end of the day" and "the masses" are examples of:
-- Strong concrete detail
-- Technical terms
-* Clichés common in public writing
-- Figurative language used well
-> Clichés weaken prose.
-? Proverbs 10:19 is cited to support:
-* Restraint in words
-- Long articles
-- Avoiding all speech
-- Using many qualifiers
-> In the multitude of words there wanteth not sin.
-? Varying sentence length helps because:
-- Editors count sentences
-- All sentences should be the same
-- It hides weak arguments
-* Short sentences give force and longer ones carry argument and rhythm
-> Variety aids readability.
-? Nigerian proverbs in an op-ed should be:
-- Avoided entirely
-* Used where they suit readers, and explained for wider audiences
-- Used in every paragraph
-- Left untranslated for international readers
-> Colour must remain clear.
 
 ## Accuracy, fairness and the law | Exodus 23:1; Proverbs 12:22
 "Thou shalt not raise a false report: put not thine hand with the wicked to be an unrighteous witness" (Exodus 23:1). "Lying lips are abomination to the LORD: but they that deal truly are his delight" (Proverbs 12:22). Opinion is free; facts are not. A writer may argue that a policy is foolish, but may not invent the policy's cost. This lesson covers accuracy, fairness and the legal limits on opinion writing.
@@ -1067,6 +894,8 @@ If you make an error, correct it promptly. Most reputable outlets publish correc
 
 The responsible version raises the same concern, rests on checkable facts, and calls for accountability without making an unproven allegation.
 
+![The responsible paragraph about the Oke-Odo borehole marked with four numbers: 1, a record, the council approved 4.5 million naira; 2, something anyone can see, the borehole is still broken; 3, something absent, no account has been published; 4, a request, publish the accounts.](/courses/opinion-writing-op-eds-and-letters-to-the-editor/what-can-you-stand-behind.svg "The responsible version, marked. Everything in it could be shown to an editor. (Illustrative example.)")
+
 ### Midpoint review: share your work so far
 You are halfway to your final project, "An opinion portfolio ready for submission". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main claim in one sentence, and your strongest section so far (200–400 words). Take out names and private details first.
 
@@ -1086,7 +915,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Refusing to correct errors.
 
 ### Try it
-Go through your op-ed draft line by line. Mark each statement as fact or opinion. For each fact, record the source. For each opinion, check that it is based on stated facts. Rewrite any sentence that states an allegation about a person without proof.
+**1. Spot it.** Fact or opinion? (a) "The contract was not advertised." (b) "The contract should have been advertised." (c) "The chairman gave the contract to his cousin." Which one needs the strongest proof before you print it?
+
+**2. Fix it.** "Everyone knows that the headmaster sells admission letters." You have heard this from four parents. What can you honestly write?
+
+**3. Write it.** Take three facts from your draft. Beside each, write the source, the date of the source, and how a reader could check it.
+
+:::answers Try first, then open the answers
+1. (a) fact; (b) opinion, resting on (a); (c) fact, and a serious accusation against a person who can be identified. (c) needs documents, his reply, and advice from an editor or lawyer. If you cannot prove it, do not print it.
+2. One good answer: "Four parents told me that they were asked for money outside the official fee. I put this to the school on 4 May and have had no reply. The ministry should look into it." (Illustrative example.) What you were told, what you did, what should happen. You have not said that he is guilty, because you do not know. Take advice before publishing even this: repeating an accusation can also be defamation.
+3. A fact without a date is half a fact. "The hospital has two doctors" may have been true in March.
+:::
+
+**For your project:** Make the fact table for part 5 of your portfolio now, while you still remember where everything came from.
 
 ### Key takeaways
 - Opinions are free; facts must be accurate.
@@ -1096,54 +937,61 @@ Go through your op-ed draft line by line. Mark each statement as fact or opinion
 - Correct errors promptly and openly.
 
 ### Quiz
-? "The contract award was unwise" is a statement of:
-* Opinion
-- Fact
-- Law
-- Correction
-> It is a judgement.
-? Before submitting, you should verify:
-- Only the headline
-- Only the author bio
-* Every figure, name, quotation and claim about laws
-- Nothing, since it is opinion
-> Opinion pieces still contain facts.
-? Stating as fact that a named person committed a crime, without proof:
-- Is protected as opinion
-* Carries serious legal and ethical risk
-- Is normal practice
-- Is required in investigative op-eds
-> Allegations need established facts.
-? Disclosing a conflict of interest means:
-- Hiding your connections
-- Refusing to write
-- Attacking opponents' interests
-* Telling readers about connections that could affect your view
-> Readers deserve to know.
-? Exodus 23:1 forbids:
-- Writing opinions
-- Criticising leaders
-* Raising a false report
-- Using statistics
-> False reports are forbidden.
-? If you discover an error after publication, you should:
-* Correct it promptly and openly
-- Ignore it
-- Blame the editor
-- Delete your account
-> Corrections preserve trust.
-? The responsible version in the worked example:
-- Accuses the councillor of theft
-- Avoids the issue
-- Relies on rumour
-* Raises the concern on checkable facts and calls for accountability
-> It rests on facts and asks for answers.
-? Online posts in Nigeria:
-- Carry no legal responsibility
-* Carry legal responsibility, as print does
-- Are always anonymous
-- Cannot be defamatory
-> The law applies online too.
+? Which sentence has confidence without arrogance?
+- "Only a fool would go ahead with a plan like this."
+- "As I have always said, nobody ever listens to me."
+* "The plan should be paused until buses are ready."
+- "It might perhaps be worth pausing at some point."
+> It is direct about the plan and attacks nobody.
+
+? "These heartless officials have shown their wickedness again." The best revision will:
+* Say what the officials did, and to whom
+- Remove the subject and say "wickedness was shown"
+- Put the sentence in capital letters
+- Add stronger adjectives before "officials"
+> A plain fact carries more force than an insult.
+
+? Which phrase can be cut without any loss?
+- "since the drains were blocked"
+* "It is important to note that"
+- "in the first week of June"
+- "by the women of Ward 4"
+> It announces a point and says nothing itself.
+
+? Which is the most concrete?
+- "Infrastructural deficits impact the rural economy."
+- "There are a number of transport-related challenges."
+- "The situation on the ground is far from ideal."
+* "Without a bridge, their cassava rots in June."
+> A reader can see cassava, a river and a month.
+
+? "The contract should have been advertised" is:
+- A statement of fact alone
+- A crime if it is printed
+* An opinion, resting on a fact
+- A news peg for the piece
+> It is a judgement; that the contract was not advertised is the fact.
+
+? "Councillor Bello stole the borehole money. Everyone knows it." You have no documents. What can you responsibly write?
+- "Many people believe that he stole the money."
+* "The council has published no account of the money."
+- "It is my opinion that he stole the money."
+- "I am only saying what others have already said."
+> Report what can be shown; calling an accusation opinion does not make it safe.
+
+? An official's quotation is stronger if you leave out its second half, which changes the meaning. You should:
+- Leave it out, and add three dots
+- Change a word so that both halves agree
+- Leave it out, because space is short
+* Quote enough to keep his meaning
+> Quoting out of context misleads the reader.
+
+? You find an error in your piece after it is published. First, you should:
+* Tell the editor and ask for a correction
+- Wait to see whether any reader notices it
+- Change your own copy and say nothing more
+- Explain on social media why it hardly matters
+> Open correction keeps the trust of editors and readers.
 
 # Letters to the editor | Purpose and form, responding to published content, and community and church voices.
 ## The letter to the editor: purpose and form | Proverbs 25:11; Philippians 4:8
@@ -1178,6 +1026,8 @@ Many outlets will not publish anonymous letters, though some will withhold a nam
 3. **Support** (two to four sentences): evidence, experience or reasoning.
 4. **Close** (one or two sentences): what should happen, or a memorable final line.
 
+![The Ilesa letter set on a sheet with four numbers: 1, reference, your report of 14 June; 2, point, it misses the cause; 3, support, the drains were filled in two years ago; 4, close, otherwise it will pay twice.](/courses/opinion-writing-op-eds-and-letters-to-the-editor/one-letter-four-parts.svg "The published letter, marked. One hundred words or so, one point, one name at the end. (Illustrative example.)")
+
 ### Writing tightly
 With so few words, every sentence must work.
 
@@ -1190,7 +1040,7 @@ With so few words, every sentence must work.
 ### Worked example: a letter
 **Draft (too long and unfocused):** "Dear Sir, I want to commend your newspaper for its excellent reporting over the years. I have been a reader for twenty years. I read with interest your report on the state of our roads. Roads are very important for the economy. Our roads are in a terrible state. Also, our hospitals lack equipment, and schools lack teachers. The government should do something urgently about all these problems. God bless our state." (Illustrative example.)
 
-**Revision (about 110 words):**
+**Revision (about 85 words):**
 "Your report on 'Rains wash away Ilesa road' (14 June) rightly highlights the damage to the Ilesa–Osogbo road. But it misses the cause local residents know well: the drainage channels on both sides were filled in by roadside construction two years ago. Without drains, any new tarring will wash away again in the next rains. Before the state awards a new contract, it should restore the drains and stop building on them. Otherwise, it will pay twice for the same road.
 
 Adebayo Ogunleye, Ilesa" (Illustrative example.)
@@ -1200,6 +1050,39 @@ The revision names the article, makes one point, gives local knowledge as eviden
 ### Letters that get published
 Editors often choose letters that are short, specific and add something. A letter from someone directly affected (a parent at the school in the story, a trader at the market) is valuable because it brings a voice the paper did not include. Letters that make a fresh point, rather than repeating what other letters have already said, stand out. Letters that are courteous are easier to publish than angry ones, which may need heavy editing. If your letter is published, read the edited version carefully. Editors may shorten it; if a change has altered your meaning, contact the editor politely rather than writing a second letter of complaint.
 
+### A whole letter: Faraday and the river
+In July 1855 Michael Faraday, one of the most famous scientists in the world, took a steamboat across London. Two days later his letter was in *The Times*. Here is all of it, from the text later reprinted in his *Life and Letters* (1870). (*Feculence* means filth. A *gully-hole* is the opening of a street drain. We have used the modern spelling of Hungerford.)
+
+> SIR,
+>
+> I traversed this day by steam-boat the space between London and Hungerford Bridges between half-past one and two o'clock; it was low water, and I think the tide must have been near the turn.  The appearance and the smell of the water forced themselves at once on my attention.  The whole of the river was an opaque pale brown fluid.  In order to test the degree of opacity, I tore up some white cards into pieces, moistened them so as to make them sink easily below the surface, and then dropped some of these pieces into the water at every pier the boat came to; before they had sunk an inch below the surface they were indistinguishable, though the sun shone brightly at the time; and when the pieces fell edgeways the lower part was hidden from sight before the upper part was under water.  This happened at St. Paul's Wharf, Blackfriars Bridge, Temple Wharf, Southwark Bridge, and Hungerford; and I have no doubt would have occurred further up and down the river.  Near the bridges the feculence rolled up in clouds so dense that they were visible at the surface, even in water of this kind.
+>
+> The smell was very bad, and common to the whole of the water; it was the same as that which now comes up from the gully-holes in the streets; the whole river was for the time a real sewer.  Having just returned from out of the country air, I was, perhaps, more affected by it than others; but I do not think I could have gone on to Lambeth or Chelsea, and I was glad to enter the streets for an atmosphere which, except near the sink-holes, I found much sweeter than that on the river.
+>
+> I have thought it a duty to record these facts, that they may be brought to the attention of those who exercise power or have responsibility in relation to the condition of our river; there is nothing figurative in the words I have employed, or any approach to exaggeration; they are the simple truth.  If there be sufficient authority to remove a putrescent pond from the neighbourhood of a few simple dwellings, surely the river which flows for so many miles through London ought not to be allowed to become a fermenting sewer.  The condition in which I saw the Thames may perhaps be considered as exceptional, but it ought to be an impossible state, instead of which I fear it is rapidly becoming the general condition.  If we neglect this subject, we cannot expect to do so with impunity; nor ought we to be surprised if, ere  many years are over, a hot season give us sad proof of the folly of our carelessness.
+>
+> I am, Sir,
+>
+> Your obedient servant,
+>
+> M. FARADAY.
+
+![A drawing of the test. A white card sinks edgeways through brown water. The top half is above the surface and white. The lower half, less than an inch under, has disappeared. Beside it the five places where he repeated the test: St Paul's Wharf, Blackfriars Bridge, Temple Wharf, Southwark Bridge and Hungerford.](/courses/opinion-writing-op-eds-and-letters-to-the-editor/faradays-card.svg "He could have written 'the water was very dirty'. He tore up a card instead.")
+
+**How the letter works:**
+
+1. **He was there, today.** "I traversed this day": the peg, the place and the time are in the first line.
+2. **He made a test that any reader can picture.** White card, sunshine, one inch. He was the greatest experimenter of his age, and he used no word that a child would not know, except *feculence*.
+3. **He is fair to the river.** He had just come from the country, he says, and perhaps he noticed the smell more than others would. The admission makes us believe the rest.
+4. **He says what kind of words he is using.** There is "nothing figurative" in them. Then he allows himself one strong phrase, and it lands: "a fermenting sewer".
+5. **He argues from the smaller to the greater.** If the law can remove a stinking pond from beside a few houses, surely it can protect a river that runs through London.
+6. **He writes to those who can act,** "those who exercise power or have responsibility", and insults none of them.
+7. **He warns, and does not threaten.** A hot season may "give us sad proof of the folly of *our* carelessness". He has put himself among the careless.
+
+**What happened next.** Three years later, in the hot summer of 1858, the smell from the river was so bad that Parliament could hardly sit. It was called the Great Stink. That summer Parliament voted the money, and Joseph Bazalgette's great sewers followed. A letter did not build them. But when the time came, nobody could say that they had not been told.
+
+The letter has about 460 words, which is long for a letters page today. Try cutting it to 200. You will find out which sentences you cannot bear to lose, and those are the letter.
+
 ### Common mistakes
 - Exceeding the word limit.
 - Not naming the article being responded to.
@@ -1208,7 +1091,19 @@ Editors often choose letters that are short, specific and add something. A lette
 - Sending the letter weeks after the article appeared.
 
 ### Try it
-Find an article published in the last week on an issue you know about. Write a letter to the editor of no more than 200 words that names the article, makes one clear point, supports it with one strong piece of evidence or experience, and ends crisply.
+**1. Spot it.** Which letter will be printed? (a) 420 words on roads, hospitals and schools. (b) 140 words from a nurse at the clinic in Tuesday's report, making one point. (c) 90 words calling the reporter a liar.
+
+**2. Fix it.** "Dear Sir, I am a regular reader of your esteemed newspaper, which I have enjoyed since my youth. I write concerning a matter." Begin the letter.
+
+**3. Write it.** Find a report published this week. Write a letter of no more than 150 words that adds one thing the report did not know.
+
+:::answers Try first, then open the answers
+1. (b). It is short, it is about something in the paper, and she was there. (a) is three letters. (c) gives the editor work and trouble.
+2. One good answer: "Your report on the Ilesa road (14 June) blames the rain. The rain is not new. The blocked drains are." (Illustrative example.) Paper, date, point: done in twenty words.
+3. Count the points in your letter, not only the words. If there are two, you have the beginning of next week's letter as well.
+:::
+
+**For your project:** Draft the letter for part 3 of your portfolio. Put the title and date of the article in the first sentence.
 
 ### Key takeaways
 - Letters correct, add, agree, disagree and raise local issues; editors and officials read them.
@@ -1216,56 +1111,6 @@ Find an article published in the last week on an issue you know about. Write a l
 - Name the article, make one point, support it, close crisply.
 - Respond quickly, within days.
 - Cut greetings, praise and background.
-
-### Quiz
-? Letters to the editor are typically:
-* Short, often 150–300 words
-- Longer than op-eds
-- Written by editors
-- Always anonymous
-> Brevity is essential.
-? The first sentence of a responding letter should usually:
-- Praise the newspaper
-- Give the writer's life story
-* Name the article being responded to
-- Quote Scripture
-> Reference comes first.
-? A letter should usually make:
-- As many points as possible
-* One main point
-- No point at all
-- Three points minimum
-> One point fits the space.
-? Why is timing important for letters?
-- Editors prefer old letters
-- Letters must be sent on Mondays
-- Timing does not matter
-* Responses are most relevant within days of the article
-> Letters respond to current content.
-? Contact details sent with a letter are usually for:
-- Publication
-- Advertising
-* Verification by the editor
-- Membership
-> Editors verify writers.
-? In the worked revision, the writer's evidence is:
-* Local knowledge of the filled-in drains
-- A national statistic
-- A quotation from the governor
-- A Bible verse
-> Local knowledge adds a missed perspective.
-? Opening a letter with praise of the newspaper:
-- Improves its chances greatly
-- Is required
-- Replaces the reference
-* Wastes scarce words
-> Get to the point at once.
-? Letters pages matter partly because:
-- No one reads them
-* Editors, officials and politicians often read them to gauge opinion
-- They are always on the front page
-- They are paid advertisements
-> Letters show public opinion.
 
 ## Responding to articles and other letters | Proverbs 18:17; Proverbs 15:1
 "He that is first in his own cause seemeth just; but his neighbour cometh and searcheth him" (Proverbs 18:17). "A soft answer turneth away wrath: but grievous words stir up anger" (Proverbs 15:1). The opinion pages are a public conversation. Writers answer one another, sometimes over several days. Responding well, whether to an article, an op-ed, an editorial or another letter, is a skill of its own. This lesson covers how to respond firmly and fairly in public.
@@ -1286,6 +1131,8 @@ Find an article published in the last week on an issue you know about. Write a l
 4. **Bring something new**: evidence, experience or reasoning the original lacked.
 5. **Be courteous.** Readers judge tone. A calm response to a heated article usually wins sympathy.
 6. **Avoid personal attack.** Answer arguments, not character.
+
+![A decision path with four questions. Have I read all of it? If no, read it. Is there an error of fact? If yes, send a short correction with proof. Do I have something new to add? If no, stay silent. Am I still angry? If yes, wait until tomorrow. Otherwise, write the letter.](/courses/opinion-writing-op-eds-and-letters-to-the-editor/should-i-reply.svg "Most letters that writers regret were sent within an hour.")
 
 ### Correcting errors in news reports
 If a news report contains a factual error, especially about you or your organisation:
@@ -1332,7 +1179,19 @@ The letter summarises fairly, concedes the valid point, makes one clear distinct
 - Prolonging exchanges that help no one.
 
 ### Try it
-Find an op-ed or editorial you disagree with. Write a response letter of no more than 220 words that summarises it fairly, concedes any valid point, makes your strongest disagreement and brings something new.
+**1. Spot it.** Which reply answers the argument? The article said that market traders should pay for refuse collection. (a) "The writer has clearly never set foot in a market." (b) "He is right that somebody must pay. But we already pay a sanitation levy of ₦200 a week, and no lorry has come since May." (c) "How dare he!"
+
+**2. Fix it.** Your association is wrongly reported to have received ₦5 million. It received ₦500,000. Write the correction in two sentences.
+
+**3. Write it.** Take an opinion that you disagree with. Summarise it in one sentence that its author would sign.
+
+:::answers Try first, then open the answers
+1. (b). It grants the principle and brings a new fact that changes the question. (a) is about the man. (c) is about the writer.
+2. One good answer: "Your report of 9 May says that our association received ₦5 million from the state. The amount was ₦500,000, as the attached letter shows, and we would be grateful for a correction." (Illustrative example.) Stop there. A correction with an argument attached is harder to print.
+3. If you cannot do it without a sneer creeping in, wait a day. You are not ready to answer yet.
+:::
+
+**For your project:** Before you send your letter, read the original once more. Did it really say what you are answering?
 
 ### Key takeaways
 - Responses may correct facts, disagree, add perspective, agree and develop, or answer criticism.
@@ -1340,56 +1199,6 @@ Find an op-ed or editorial you disagree with. Write a response letter of no more
 - Request corrections of factual errors promptly, politely and with evidence.
 - When criticised, admit what is true, correct what is false and avoid escalation.
 - Sometimes silence is wiser than a reply.
-
-### Quiz
-? Before responding to an article, you should:
-* Read it carefully and completely
-- Read only the headline
-- Ask friends what it said
-- Respond within an hour
-> Respond to what was actually said.
-? A short response letter should usually focus on:
-- Every point in the original
-- The writer's personal life
-* The strongest point of disagreement
-- Unrelated issues
-> Space allows one main point.
-? When a news report contains a factual error about you, you should:
-- Post angry comments online
-* Contact the editor promptly and politely with the correct facts and evidence
-- Ignore it always
-- Write a long article attacking the reporter
-> Calm, documented requests succeed.
-? Proverbs 26:4–5 is used to show that:
-- One should always reply
-- One should never reply
-- Fools cannot be answered
-* Wisdom discerns when to answer and when not to
-> The two verses together call for discernment.
-? In the worked example, the response letter first:
-- Attacks Mr Adeyemi's motives
-- Ignores his argument
-* Summarises his argument fairly and concedes a valid point
-- Quotes a long law
-> Fair summary and concession come first.
-? Long exchanges of letters between two parties:
-* Rarely help either side
-- Usually resolve disputes
-- Are encouraged by editors
-- Are always published
-> One clear response is usually enough.
-? A calm response to a heated article usually:
-- Loses readers
-- Is not published
-- Appears weak
-* Wins readers' sympathy
-> Readers judge tone.
-? "Bring something new" in a response means adding:
-- More insults
-* Evidence, experience or reasoning the original lacked
-- A longer word count
-- The original article's text
-> New substance justifies publication.
 
 ## Community, church and online voices | Jeremiah 29:7; Matthew 5:13–16
 God told the exiles in Babylon to "seek the peace of the city whither I have caused you to be carried away captives, and pray unto the LORD for it: for in the peace thereof shall ye have peace" (Jeremiah 29:7). Jesus called his disciples "the salt of the earth" and "the light of the world" (Matthew 5:13–14). Christians and community members have a stake in public life and a voice to use. Not every opinion piece appears in a national newspaper. This lesson covers opinion writing for local papers, community bulletins, church publications and online platforms.
@@ -1454,6 +1263,8 @@ Adaeze Nnaji, Block C"
 
 Short, local, concrete and actionable.
 
+![The estate bulletin piece marked with four numbers: 1, Three times this month the main gate was unattended after 10 p.m., something seen; 2, the same six people have carried it for a year, something counted; 3, every household should take one night a quarter, something to do; 4, the general meeting on 2 August, a date.](/courses/opinion-writing-op-eds-and-letters-to-the-editor/what-the-estate-can-check.svg "Everything in it could be checked by walking to the gate. (Illustrative example.)")
+
 ### Community radio and spoken opinion
 In many Nigerian communities, radio reaches more people than newspapers, and phone-in programmes and read-out letters give listeners a voice. Opinion written for radio must be even shorter and simpler than print: short sentences, no tables or figures that need to be seen, and repetition of the main point at the end, because listeners cannot reread. If you write in a Nigerian language for local radio, the same principles apply: one clear argument, a local example and a specific request. Check the station's rules on submissions and on political content, especially near elections.
 
@@ -1465,7 +1276,19 @@ In many Nigerian communities, radio reaches more people than newspapers, and pho
 - Assuming online opinion has no consequences.
 
 ### Try it
-Write a short opinion piece (250–400 words) for a local outlet you know: a church bulletin, an association newsletter, a campus paper or a local news site. Make it specific to that community, with a clear argument and a concrete proposal.
+**1. Spot it.** A church bulletin prints: "No true believer can vote for that party." What two things are wrong?
+
+**2. Fix it.** Post: "This government!!! See our road!!! Una do well o." Turn it into a post of two sentences that the works department could act on.
+
+**3. Write it.** Write a sixty-second radio talk (about 140 words) on your issue. Say the main point at the beginning and again at the end.
+
+:::answers Try first, then open the answers
+1. It decides who is a believer by how he votes, which Scripture does not, and it puts the church's name behind a party contest. The bulletin could speak about honesty, justice or the poor and leave the ballot to the reader.
+2. One good answer: "The culvert at Ajoke Junction collapsed on Tuesday, and two motorcycles have fallen into it. @the works department: could you put a barrier there tonight?" (Illustrative example, and the account name is only a placeholder.) A place, a danger, a request that can be done today.
+3. Ask somebody to listen with their eyes shut and tell you the point. Listeners cannot turn back a page. If they remember only the example, put the point nearer to it.
+:::
+
+**For your project:** If you will also publish online, write the one-sentence version of your argument that would survive being shared without the rest.
 
 ### Key takeaways
 - Local outlets offer better chances, direct influence and specific audiences.
@@ -1475,54 +1298,61 @@ Write a short opinion piece (250–400 words) for a local outlet you know: a chu
 - Short posts should state the argument first and stop when it is made.
 
 ### Quiz
-? Jeremiah 29:7 told the exiles to:
-* Seek the peace of the city and pray for it
-- Avoid all public life
-- Return home immediately
-- Write letters to the king
-> Believers have a stake in their community's welfare.
-? An advantage of local outlets is:
-- No need for accurate facts
-- Larger national audiences
-* Less competition and direct influence on local officials
-- Guaranteed payment
-> Local outlets reach local decision-makers.
-? Writing for a church publication calls for:
-- Endorsing political parties
-* Accurate use of Scripture and grace in disagreement
-- Ignoring outsiders who may read it
-- Avoiding all public issues
-> Faithful and gracious writing.
-? A risk of online opinion is that:
-- Editors check every post
-- Posts cannot be shared
-- Readers never respond
-* There is no editor to catch errors
-> Online writers must be their own editors.
-? In short-form posts, the argument should appear:
-- At the end
-- Only in comments
-* In the first line
-- In a link
-> Readers scroll quickly.
-? The estate newsletter piece is effective because it is:
-* Short, local, concrete and actionable
-- Long and general
-- Written anonymously
-- Full of Scripture
-> It suits its readers.
-? Online opinion:
-- Has no consequences
-- Is never read by officials
-- Cannot spread misinformation
-* Leaves a permanent record and carries responsibility
-> Online words last.
-? Matthew 5:13–16 is used to suggest that Christians:
-- Should keep their views private
-* Have a calling to be salt and light in public life
-- Should only write for church audiences
-- Should avoid newspapers
-> Salt and light act in the world.
+? Which letter is an editor most likely to print?
+* 140 words from a nurse at the clinic in the report
+- 90 words that call the reporter a liar
+- 420 words on roads, hospitals and the schools
+- 300 words in praise of the paper's history
+> It is short, relevant, and comes from someone who was there.
+
+? The first sentence of a letter should normally:
+- Give the writer's age and occupation
+- Apologise for taking the editor's time
+* Name the article and date it answers
+- Praise the newspaper's fine reporting
+> The reader must know at once what is being discussed.
+
+? In his letter on the Thames, Faraday dropped pieces of white card into the water. Why was this persuasive?
+- It was the first time that a card had been wet
+* Any reader could picture the test for himself
+- It proved exactly which factories were to blame
+- It used the most expensive equipment of the day
+> A simple test that all can imagine is strong evidence.
+
+? Faraday admitted that he had just come from the country and might notice the smell more. This made him seem:
+- Confused about what he had smelt
+- Weak, and so easier to ignore
+- Unwilling to blame the government
+* Fair, and so easier to believe
+> Admitting a limit builds trust.
+
+? A report says your group received ₦5 million; it received ₦500,000. Your letter should:
+- Demand that the reporter be dismissed at once
+* Correct the figure, with proof, and stop
+- Ignore it, because readers will forget the number
+- Correct it, and then list the paper's other errors
+> A correction is stronger when nothing else is attached.
+
+? Which sentence is a fair summary of a view you oppose?
+- One that shows how foolish the view is
+- One that leaves out the reasons for it
+* One that its author would agree to sign
+- One that quotes only its weakest line
+> Summarise so that the author would say "yes, that is it".
+
+? An article about you is trivial and plainly unfair, and few people have read it. The wisest course is often to:
+- Reply every day until it is withdrawn
+- Publish an article about the writer's family
+- Ask your friends to insult the writer
+* Say nothing
+> A reply can give wider attention to a small matter.
+
+? A church bulletin wants to speak about an election. Which sentence is suitable?
+* "Pray, ask what is just, and vote as you believe."
+- "No true Christian can support that candidate."
+- "Those people have had their turn; now it is ours."
+- "Our members should all vote as the elders do."
+> It speaks to conscience without endorsing a party or a tribe.
 
 # Getting published | Pitching and submitting, working with editors and handling response, and ethics and faith in opinion writing.
 ## Pitching and submitting | Habakkuk 2:2; Proverbs 22:29
@@ -1577,6 +1407,8 @@ A pitch is a short summary (often 100–200 words) of the piece you propose:
 - **Scheduled events**: submit a few days before (budgets, anniversaries, votes).
 - **Evergreen pieces**: can be submitted at any time, but a peg still helps.
 
+![A time line of a week before a budget vote on Thursday 12 June. Thursday 5: draft finished. Friday 6: facts checked, a friend reads it. Monday 9: sent to the first outlet. Wednesday 11: one polite follow-up. Thursday 12: the vote. A shaded part after the vote is marked: too late for this piece.](/courses/opinion-writing-op-eds-and-letters-to-the-editor/when-to-send.svg "The peg has a date. Work backwards from it. (Illustrative example.)")
+
 ### Following up and moving on
 If you hear nothing, follow up once, politely, after the period the outlet states, or after a reasonable time for a timely piece (perhaps two or three days). If there is still no reply, withdraw the piece politely before offering it elsewhere. Rejection is normal; even experienced writers are often rejected. Revise and try another outlet.
 
@@ -1594,7 +1426,19 @@ Writers who publish regularly usually do so because editors come to trust them. 
 - Offering the piece elsewhere without withdrawing it first.
 
 ### Try it
-Find the opinion submission guidelines of one outlet you want to write for. Write a covering email (or pitch, if required) for your op-ed, following those guidelines exactly. Note the follow-up date you will use.
+**1. Spot it.** Which subject line will be opened? (a) "Article" (b) "Op-ed submission (exclusive): Let the library open again" (c) "URGENT!!! PLEASE PUBLISH"
+
+**2. Fix it.** "Kindly find attached my write-up for your perusal and necessary action. Thanks and God bless." Rewrite it in no more than 70 words.
+
+**3. Write it.** Write the covering email for your own piece. Then time a friend reading it. Thirty seconds is the limit.
+
+:::answers Try first, then open the answers
+1. (b). The editor knows what it is, that nobody else has it, and what it argues, before opening it.
+2. One good answer: "Dear Opinion Editor, Below is a 700-word op-ed arguing that the council should reopen the Oke-Ado library, which has been locked since March. The council votes on its budget on 12 June. I was the assistant librarian there for eight years. The piece is offered only to you. Ruth Bassey, 0800 000 0000." (Illustrative example.)
+3. Ask the friend: What does the writer want? Why now? Why her? If one of the three is missing, it will be missing for the editor too.
+:::
+
+**For your project:** Write down the outlet's rules on length, format and exclusivity. Tick each one before you send.
 
 ### Key takeaways
 - Check whether the outlet wants a pitch or a complete piece.
@@ -1602,56 +1446,6 @@ Find the opinion submission guidelines of one outlet you want to write for. Writ
 - Timing matters: submit quickly on breaking news, in advance for scheduled events.
 - Follow up once; withdraw before submitting elsewhere.
 - Understand payment and rights before agreeing.
-
-### Quiz
-? Before submitting, you should check whether the outlet prefers:
-* A pitch or a complete piece
-- Handwritten letters only
-- Anonymous submissions
-- Pieces already published elsewhere
-> Outlets differ.
-? A good covering email should let an editor understand the piece in about:
-- An hour
-- One week
-* Thirty seconds
-- Five minutes of reading attachments
-> Editors are busy.
-? For a breaking news story, you should usually submit:
-- Several weeks later
-* Within a day or two
-- Only after the story is forgotten
-- Before the news happens
-> Timeliness matters.
-? Before offering a piece to a second outlet, you should:
-- Send it to both at once without telling either
-- Publish it on social media first
-- Change the headline only
-* Withdraw it politely from the first if you have not heard back
-> Respect exclusivity.
-? Proverbs 22:29 is used to stress:
-- Luck in publishing
-- Avoiding editors
-* Diligence that brings a writer before decision-makers
-- Writing only for kings
-> Diligence is rewarded.
-? A pitch usually contains:
-* The argument, news peg, key points, authority and proposed length
-- The full article
-- Only the author's bio
-- A list of previous rejections
-> A pitch summarises the proposed piece.
-? Rejection of an op-ed is:
-- Rare and a sign of failure
-- Proof the argument is wrong
-- A legal matter
-* Normal, even for experienced writers
-> Revise and try again.
-? Before agreeing to an outlet's terms, you should:
-- Sign without reading
-* Read the agreement and understand which rights you grant
-- Demand all rights back
-- Refuse all payment
-> Know your rights.
 
 ## Working with editors and handling response | Proverbs 9:8–9; Proverbs 12:1
 "Rebuke a wise man, and he will love thee. Give instruction to a wise man, and he will be yet wiser" (Proverbs 9:8–9). "Whoso loveth instruction loveth knowledge: but he that hateth reproof is brutish" (Proverbs 12:1). Once your piece is accepted, an editor will shape it. Once it is published, readers will respond. Both stages test a writer's character. This lesson covers working with editors and handling public response.
@@ -1692,6 +1486,8 @@ Published opinion attracts responses: letters, comments, social media posts, ema
 | Threats | Keep records; report to the platform and, if serious, to the authorities |
 | Organised attacks (pile-ons) | Do not engage; protect your safety and wellbeing; seek support |
 
+![Eight comments sorted into four groups. Abuse, three: leave them. Praise, two: be thankful, and quiet. Misreading, one: is my sentence unclear? Real points, two, in gold: answer one, and correct the other.](/courses/opinion-writing-op-eds-and-letters-to-the-editor/what-to-do-with-each.svg "Eight comments after publication. Only two of them need you. (Illustrative example.)")
+
 ### Not taking it personally
 Opinion writing invites disagreement. Criticism of your argument is not rejection of you. Many experienced opinion writers set rules for themselves, such as not reading comments for a day after publication, or responding only to substantial points. Bring hard responses to trusted friends, mentors or your pastor rather than carrying them alone.
 
@@ -1720,7 +1516,19 @@ Public opinion writing can bring pressure, especially on controversial subjects.
 - Ignoring real errors pointed out by readers.
 
 ### Try it
-Ask a friend or colleague to edit your op-ed as an opinion editor would, cutting it by 100 words and querying any fact. Respond to their edits in writing, accepting what improves the piece and politely raising any change of meaning. Then write a list of three rules you will follow when your published work draws criticism.
+**1. Spot it.** An editor has changed four things. Which should you question? (a) *utilise* to *use*. (b) The headline. (c) "Some officials" to "officials". (d) A paragraph cut because of space.
+
+**2. Fix it.** "I am shocked at what you have done to my article." The editor has introduced one error of fact. Write to her.
+
+**3. Write it.** Write three rules for yourself for the day your piece is published.
+
+:::answers Try first, then open the answers
+1. (c), without doubt. One word has gone, and you now accuse all of them. (b) only if it says something false. (a) and (d) are her work, and she is probably right.
+2. One good answer: "Thank you, the piece reads better for the cuts. One thing: paragraph three now says that the bridge fell in 2019, and it was 2016. Could that be corrected before it goes out?" (Illustrative example.)
+3. One good set: I will not read comments before tomorrow. I will correct a real error within the hour. I will tell my mother before the neighbours do. Yours will be different. Write them *before* the day.
+:::
+
+**For your project:** Prepare your source file now, so that you could answer any question about a fact within ten minutes.
 
 ### Key takeaways
 - Editors cut, retitle, query and correct; most changes improve the piece.
@@ -1728,56 +1536,6 @@ Ask a friend or colleague to edit your op-ed as an opinion editor would, cutting
 - Handle public response according to its kind: learn from critics, ignore abuse, report threats.
 - Criticism of your argument is not rejection of you; seek support when needed.
 - Learn from each published piece.
-
-### Quiz
-? Who often changes an op-ed's headline?
-* The editor
-- The reader
-- The author only
-- The printer
-> Editors usually decide headlines.
-? When an editor asks for a source, you should:
-- Ignore the request
-- Withdraw the piece
-* Supply it promptly
-- Change the figure without saying
-> Sources support accuracy.
-? If an edit changes your argument's meaning, you should:
-- Accept it silently
-* Explain politely and suggest an alternative
-- Publish elsewhere immediately
-- Insult the editor
-> Protect meaning courteously.
-? Personal abuse in response to your op-ed is usually best:
-- Answered in kind
-- Shared widely
-- Turned into another op-ed
-* Ignored
-> Do not reply in kind.
-? Threats in response to published opinion should be:
-- Ignored entirely
-- Answered with threats
-* Recorded and reported to the platform and, if serious, the authorities
-- Kept secret from everyone
-> Safety matters.
-? Proverbs 9:8–9 teaches that a wise person:
-* Becomes wiser through instruction
-- Hates instruction
-- Never needs editing
-- Avoids rebuke
-> Wise people welcome correction.
-? In the worked example, the writer:
-- Refused all changes
-- Withdrew the piece
-- Ignored the editor
-* Accepted cuts, supplied the source and protected the argument's meaning
-> Cooperative and careful.
-? After a piece is published, a useful question to ask is:
-- How can I avoid all criticism forever?
-* What did readers misunderstand, and was my writing unclear?
-- Who can I blame for the edits?
-- How many likes did it get?
-> Response teaches.
 
 ## Ethics and faith in opinion writing | Micah 6:8; 1 Peter 2:15–17
 "He hath shewed thee, O man, what is good; and what doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?" (Micah 6:8). Peter wrote that "with well doing ye may put to silence the ignorance of foolish men", and told believers to "Honour all men. Love the brotherhood. Fear God. Honour the king" (1 Peter 2:15, 17). Opinion writing is a public act with moral weight. This final lesson draws together the ethics of opinion writing and what it means to write opinion as a Christian.
@@ -1829,6 +1587,48 @@ Before submitting, ask yourself:
 
 The second ending criticises clearly, without ethnic slurs or contempt, gives credit where due, and invites action.
 
+![Two endings side by side on two sheets. The first is marked in red at three places: cares nothing, everyone from his tribe, always. The second is marked at three places: 1, real praise, the new maternity wing; 2, the fault, the southern villages need the same attention; 3, what would mend it, a transport plan.](/courses/opinion-writing-op-eds-and-letters-to-the-editor/same-facts-two-endings.svg "The second ending says more against the plan, and less against the man. (Illustrative example.)")
+
+### A finished op-ed, taken apart
+Here is a complete op-ed of about 450 words, of the kind you will write. (Illustrative example: the people, the town and the figures are invented.)
+
+> **Open the Clinic on Saturdays**
+>
+> *By Blessing Agada*
+>
+> Every Saturday morning, between ten and twenty people sit on the wall outside Ugbokpo Health Centre. The gate is locked. They know that it is locked. They have come in case it is not.
+>
+> The clinic opens from Monday to Friday, eight until four. Those are the hours when a farmer is on the farm, a trader is in the market and a teacher is in class. The council will vote on the health budget on the 24th. It should pay for the clinic to open on Saturdays, from eight until two.
+>
+> I was a nurse there for nine years. On Mondays we saw nearly twice as many patients as on any other day: in my last month I counted 96 on an average Monday, and 51 on an average Thursday. Many had been ill since Friday night. A child with malaria on Friday evening is not the same child on Monday morning.
+>
+> Then there is the cost of waiting. A mother who misses a market day to bring her baby for a vaccination loses what she would have sold. Some mothers told me plainly that they could afford the vaccine, which is free, but not the Tuesday. On Saturday she could come before the market fills.
+>
+> It would not need a new building, or a new drug store, or a new fence. It would need two nurses, a records clerk and the guard who is already there. At the council's own rates, that is ₦312,000 a month.
+>
+> The council's health supervisor has an answer to all this, and it deserves to be heard. The nurses, he says, are already tired. There are eleven of them, and there should be sixteen. If they work on Saturdays, they will leave, and then there will be no clinic on any day.
+>
+> He is right about the nurses. I was one of the tired ones. So the extra day must not be laid on the same backs. Three nurses who retired from the centre still live in the town. I have asked them. All three would work two Saturdays a month, for a fair day's pay. I am one of the three, and I should be paid like the others. The reader should know that.
+>
+> Begin with six months. Count who comes. If the wall is still full on Mondays and the benches are empty on Saturdays, close the gate again, and I will write to this newspaper and say that I was mistaken.
+>
+> But I do not think I shall have to. This Saturday they will be on the wall again by eight o'clock. The council has until the 24th to find the key.
+>
+> *Blessing Agada, a retired nurse, worked at Ugbokpo Health Centre for nine years. She would be paid for some Saturday work under the plan she proposes.*
+
+**How it is built:**
+
+1. **A scene, in four short sentences.** "They have come in case it is not" is the whole problem in one line.
+2. **The argument arrives in the second paragraph, with the peg.** Who (the council), what (Saturdays, eight to two), when (the 24th).
+3. **Her authority is a fact, not a title.** Nine years, and she counted.
+4. **Each reason has one paragraph and one hard thing in it:** 96 and 51; the Tuesday; ₦312,000.
+5. **The other side speaks in its own voice.** The supervisor's case is put so well that for a moment we agree with him. Then she grants it, and changes the plan.
+6. **She declares her interest twice,** in the piece and in the bio. A reader who found out later would never trust her again.
+7. **She says how she could be proved wrong.** Very few op-eds do. It costs nothing, and it is worth a page of statistics.
+8. **The last line goes back to the gate.**
+
+**The sums, checked:** three nurses at two Saturdays each make six turns a month, and two nurses on four Saturdays need eight. So one of the eleven must still help, for two Saturdays a month between them. An editor asked her about this, and she had to add a sentence. Would you have noticed?
+
 ### Common mistakes
 - Confusing courage with recklessness.
 - Identifying the gospel with a party or candidate.
@@ -1837,7 +1637,19 @@ The second ending criticises clearly, without ethnic slurs or contempt, gives cr
 - Writing from bitterness or a wish to settle scores.
 
 ### Try it
-Read your op-ed draft against the five motive questions and the justice–mercy–humility table. Revise any passage that fails. Then write a short paragraph (100–150 words) explaining how your piece serves the common good.
+**1. Spot it.** Which sentence could you say to the person's face, in front of his children? (a) "He has the brain of a goat." (b) "He promised the bridge in 2021 and again in 2023, and there is no bridge." (c) "People from that side are all the same."
+
+**2. Fix it.** "The commissioner has failed again, as we all expected." You know that he opened a good maternity wing last year. Write two sentences that are just *and* true.
+
+**3. Write it.** Answer the five questions about your motives honestly, in writing, about your own piece. Nobody else needs to see them.
+
+:::answers Try first, then open the answers
+1. (b). It is hard, and it is fair, because it is only what happened. (a) dishonours him. (c) dishonours everyone who shares his home.
+2. One good answer: "The maternity wing that he opened last year is a good building. The road that should bring mothers to it has not been started." (Illustrative example.) The praise is not politeness. It makes the criticism precise.
+3. If one of the answers troubles you, change the piece and not the answer.
+:::
+
+**For your project:** Read your whole op-ed as if you were the person it criticises. Mark one sentence that you would change. Then change it.
 
 ### Remember it
 ![Memory chart: An op-ed in 700 words. Hook: a scene or a fact from this week; Point: your argument in one sentence; Reasons: two or three, with evidence; Other side: put fairly, then answered; Remedy: who should do what; Last line: return to the hook.](/courses/opinion-writing-op-eds-and-letters-to-the-editor/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1850,54 +1662,61 @@ Read your op-ed draft against the five motive questions and the justice–mercy�
 - Propose solutions, praise what is good and write to build up.
 
 ### Quiz
-? Micah 6:8 summarises what God requires as:
-* To do justly, love mercy and walk humbly with God
-- To win every argument
-- To avoid public life
-- To write only about faith
-> Justice, mercy and humility.
-? Nathan's words "Thou art the man" are used to illustrate:
-- Recklessness
-- Partisanship
-* Courage to speak truth to power
-- Silence
-> The prophet confronted the king.
-? Christian opinion writers should avoid:
-- Criticising policies
-* Identifying the gospel with a political party
-- Proposing solutions
-- Praising good actions
-> Parties are human; the gospel is not.
-? "Honour all men" (1 Peter 2:17) applied to opinion writing means:
-- Never criticising leaders
-- Praising everyone equally
-- Avoiding controversial topics
-* Criticising conduct strongly while not mocking or insulting persons
-> Honour persons; judge actions.
-? Which of these is a motive question before submitting?
-- Will this make me famous?
-- Will this hurt my opponent most?
-* Would I be willing to say this to the person's face?
-- Is this longer than other pieces?
-> Motives matter.
-? The just and merciful ending in the worked example:
-* Gives credit where due and invites specific action
-- Uses ethnic generalisation
-- Avoids criticism completely
-- Attacks the governor's family
-> Fair, specific and constructive.
-? Being willing to criticise the same failings in leaders you support shows:
-- Disloyalty
-- Partisanship
-- Weakness
-* Honesty and independence
-> Consistency is a mark of integrity.
-? Writing to build up includes:
-- Only exposing problems
-* Proposing solutions and praising what is good
-- Avoiding hope
-- Mocking failure
-> Build up as well as critique.
+? Which subject line helps an editor most?
+* "Op-ed (exclusive): Open the clinic on Saturdays"
+- "Kindly find attached for your necessary action"
+- "My article (final) (new) (2)"
+- "URGENT!!! PLEASE PUBLISH TODAY!!!"
+> It says what it is, that it is exclusive, and what it argues.
+
+? The council votes on Thursday. When should the op-ed reach the editor?
+- On the morning of the vote
+- Whenever it has been polished
+* A few days before the vote
+- On the day after the vote
+> A timely piece must appear while the decision is still open.
+
+? You have heard nothing for four days about a timely piece. What next?
+- A second copy sent under another name
+- A complaint to the newspaper's owner
+- A daily message until the editor answers
+* One polite follow-up, then withdraw it
+> Follow up once, then withdraw before offering it elsewhere.
+
+? An editor changes "some officials" to "officials". You should:
+- Accept it, because editors are always right
+* Point out politely that the meaning has changed
+- Say nothing, and correct it in the comments
+- Withdraw the piece at once and in public
+> Raise concerns when a change alters the meaning.
+
+? An editor has cut one paragraph for space and changed "utilise" to "use". You should:
+- Ask for the paragraph to be restored
+- Explain why "utilise" is better
+* Thank her and accept both
+- Ask to see the head of the paper
+> These are ordinary edits that improve or fit the piece.
+
+? After publication, a reader shows that one of your figures is wrong. You should:
+- Say that the main point still stands
+* Thank him and have it corrected
+- Ask him what he has ever published
+- Delete the comment before others see it
+> Admit a real error openly and quickly.
+
+? Which sentence criticises justly?
+- "He has never cared for anyone but himself."
+- "What can you expect from people of that side?"
+- "He should be ashamed to show his face here."
+* "He promised the bridge twice, and there is no bridge."
+> It states what happened and leaves his heart and his tribe alone.
+
+? Why does the writer of the clinic op-ed say how she could be proved wrong?
+* It shows that she wants the truth, not a victory
+- Editors require it in every opinion piece
+- She does not really believe her own argument
+- It fills the space left by the missing figures
+> Openness to correction builds trust with doubtful readers.
 
 @assignment Capstone project: an opinion portfolio ready for submission
 Show that you can write publishable opinion for real outlets. Choose an issue in your community, state, profession, church or nation on which you have authority to speak, and a real outlet (Nigerian or international) whose readers care about it. Submit everything as one document.
@@ -1918,94 +1737,94 @@ All work must be your own; do not use AI tools to write the op-ed, letter or pit
 
 @final
 ? An op-ed is usually written by:
-* An outside contributor, and signed
-- The editorial board
+- A regular employee of the newspaper, who writes without giving a name
 - The news desk
 - An anonymous reader
+* An outside contributor, and signed
 > Op-eds are signed pieces by outside writers.
 ? A news peg is:
-- The headline
-- The author bio
 * The link between your argument and something happening now
-- The final paragraph
+- The headline
+- The person whom you quote in support of your argument
+- The author bio
 > Pegs make pieces timely.
-? Before submitting to an outlet, you should:
-- Send the piece to every outlet at once
-* Read its opinion pages and submission guidelines
-- Ignore its word limit
-- Write without considering its readers
-> Know the outlet.
+? A state newspaper prints pieces of about 750 words. Yours has 1,300. You should:
+- Send it, and let the editor choose what to cut
+* Cut it to 750 before you send it
+- Explain in the email why every word is necessary
+- Send it in two halves, a week apart from each other
+> Writers who follow the guidelines are easier to publish.
 ? The nut graf of an op-ed:
 - Lists the sources
 - Is the author bio
-- Repeats the headline
 * States what the piece argues and why it matters
+- Gives a full history of the issue from the beginning
 > It is the nutshell paragraph.
 ? "In today's world, education is very important" is an example of:
-- A strong opening
-- A nut graf
 * Throat-clearing
 - A news peg
+- A strong opening
+- A nut graf
 > It delays the point.
 ? Evidence in an op-ed is usually:
-* Attributed in the sentence or linked online
-- Footnoted in academic style
-- Left unsourced
 - Placed only in the bio
+- Left unsourced
+- Left out, since an op-ed gives only the writer's own opinion
+* Attributed in the sentence or linked online
 > Attribution keeps facts checkable.
-? A strong opinion headline:
-- Is vague and general
-- Uses clickbait
-- Is always written by the author
-* States the argument briefly and accurately
-> Headlines should reflect the argument.
+? Which headline can the piece keep?
+- "Bridges: A Critical Look at the Issues"
+* "Reopen the Bridge to Bicycles Now"
+- "You Won't Believe What They Did to Our Bridge"
+- "The Bridge Question: Some Matters Arising"
+> It states an argument briefly and promises nothing false.
 ? An author bio should disclose:
-- The writer's hobbies
+- Nothing
+- Every article that the writer has ever published
 * Relevant authority and any conflict of interest
 - The writer's full CV
-- Nothing
 > Readers deserve to know.
 ? "The contract award was unwise" is a statement of:
-* Opinion
-- Fact
-- Law
 - Correction
+- Fact
+* Opinion
+- Law
 > It is a judgement on facts.
 ? Stating as fact that a named person stole funds, without proof:
-- Is protected because it is opinion
-- Is standard practice
 * Carries serious legal and ethical risk
+- Is standard practice
+- Is safe, provided that the words "in my opinion" are put in front of it
 - Is required for impact
 > Allegations need established facts.
-? A letter to the editor responding to an article should first:
-- Praise the newspaper
-* Name the article being responded to
-- Give the writer's biography
-- List several unrelated points
-> Reference comes first.
+? Which first sentence suits a letter to the editor?
+- "I have been a faithful reader of your paper since my youth."
+* "Your report on the Ilesa road (14 June) blames the rain."
+- "I write with a heavy heart to register my total displeasure."
+- "There are three problems in our state, and I shall take each."
+> It names what it answers and moves straight to the point.
 ? Before offering a piece to a second outlet, you should:
-- Send it to both without telling either
+- Offer it to several others at once, so that no time is lost
 - Change one word and resend
 - Publish it online first
 * Withdraw it from the first if you have not heard back
 > Respect exclusivity.
 ? If an editor's change alters your argument's meaning, you should:
-- Accept it silently
-- Withdraw immediately without discussion
-* Politely explain and suggest alternative wording
+- Publish the original version yourself on the same day, without telling the editor
 - Complain publicly
+- Accept it silently
+* Politely explain and suggest alternative wording
 > Protect meaning courteously.
-? Which response to published opinion is usually best ignored?
-* Personal abuse
-- A correction of a real error
-- Thoughtful disagreement
-- An editor's query
-> Do not reply in kind to abuse.
+? Which of these responses needs an answer?
+- A crowd repeats the same insult
+* A reader shows that your date is wrong
+- A friend says that he enjoyed it
+- A stranger insults your spelling
+> Correct real errors; leave abuse alone.
 ? Micah 6:8 suggests opinion writers should:
-- Win every argument
-- Avoid all controversy
-- Write only for believers
 * Do justly, love mercy and walk humbly
+- Avoid all controversy
+- Win every argument
+- Avoid criticising anyone who is in authority
 > Justice, mercy and humility shape public writing.
 
 @reading

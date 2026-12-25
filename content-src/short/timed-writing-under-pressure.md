@@ -1,11 +1,12 @@
 @slug timed-writing-under-pressure
+@standard 2
 @title Timed Writing Under Pressure
 @category foundations
 @level Intermediate
 @effort 3–4 hours a week
 @hours 14–18 hours
 @summary Write well when the clock is running: read the question exactly, budget your minutes, plan in five minutes, draft paragraphs that earn marks, handle exam essays, workplace deadlines and online tests, stay calm, and use the last minutes to edit for marks.
-@about Much important writing happens against the clock. Students write essays in WASSCE, NECO, university examinations and international tests such as IELTS. Job seekers write timed tests in recruitment exercises and assessment centres. Workers draft a press statement within the hour, minutes before the end of the day, or a report before a meeting starts. In each case the writer who knows a method does better than the writer who simply writes faster. This course teaches that method. You will learn to read a question for its command word, topic and hidden demands; to divide your time before you start; to plan an answer in five minutes; to write openings, body paragraphs and conclusions that carry marks; to adapt to exam essays, workplace tasks and online tests; to manage nerves, fatigue and the moment when time runs out; and to use the final minutes for checks that raise your mark. Each module ends with practice under time limits. The course builds on Exam Writing Skills and prepares you for longer, more demanding essays.
+@about Much important writing happens against the clock. Students write essays in WASSCE, NECO, university examinations and international tests such as IELTS. Job seekers write timed tests in recruitment exercises and assessment centres. Workers draft a press statement within the hour, minutes before the end of the day, or a report before a meeting starts. In each case the writer who knows a method does better than the writer who simply writes faster. This course teaches that method. You will learn to read a question for its command word, topic and hidden demands; to divide your time before you start; to plan an answer in five minutes; to write openings, body paragraphs and conclusions that carry marks; to adapt to exam essays, workplace tasks and online tests; to manage nerves, fatigue and the moment when time runs out; and to use the final minutes for checks that raise your mark. Each module ends with practice under time limits. The course builds on Exam Writing Skills and prepares you for longer, more demanding essays. Every lesson has a chart, a timeline or a marked-up text, and three exercises with answers you open after trying. You will study Francis Bacon's whole essay on speed, "Of Dispatch", and a finished examination speech, shown with its five-minute plan and the corrections made in the last five.
 @audience Secondary school leavers and university students facing written examinations, candidates for IELTS and similar tests, job seekers facing written tests and assessment centres, and workers who write to tight deadlines.
 @prerequisites None: open to everyone. Builds on: Exam Writing Skills: Comprehension, Short Answers and Legible Handwriting. Leads to: The Advanced Essay. Related: Composition for Secondary School Leavers (WAEC, NECO, JAMB); The Writing Process: Plan, Draft, Revise; Writing Habits, Productivity and Beating Writer's Block.
 @objectives
@@ -59,6 +60,8 @@ Many candidates spend their first ten minutes writing and their last ten minutes
 | Runs out of time before the conclusion | Finishes with time to check |
 | Never rereads | Rereads for the errors that cost marks |
 
+![Two bars of 45 minutes. Candidate A: 40 writing, then 5 in red, unfinished. Candidate B: 6 planning, 30 writing, 5 checking, and 4 in hand.](/courses/timed-writing-under-pressure/two-candidates-one-clock.svg "The same question and the same forty-five minutes. Red is the time that Candidate A did not know had gone. (Illustrative example.)")
+
 ### Worked example: two candidates, one question
 The question: "Write an article for your school magazine on the dangers of examination malpractice." (Illustrative example.)
 
@@ -79,7 +82,19 @@ Paul urges believers to be found "redeeming the time" (Ephesians 5:16). Timed wr
 - Treating checking as optional.
 
 ### Try it
-Find one past question for an examination or test you will take, or a workplace task you often face. Write down the setting, the time allowed and the five things a marker is likely to reward. Then write two sentences on what you usually do in the first five minutes of a timed task.
+**1. Spot it.** Which candidate would you rather be, at minute ten? (a) one page written; (b) a plan of six lines, and nothing else.
+
+**2. Fix it.** Name what is missing: a beautiful essay on football, in answer to "Write a letter to your principal about the state of the football field."
+
+**3. Write it.** Write down what you did in the first five minutes of your last test. Which of those minutes would you keep?
+
+:::answers Try first, then open the answers
+1. (b). It does not feel like it. The writer of the page is enjoying himself, and he has another thirty-five minutes in which to discover that he has no ending.
+2. Task fulfilment: it is not a letter, it is not to anybody, and it does not mention the field. The other four things may be excellent, and they have nothing to stand on.
+3. Most people would keep the reading, and nothing else.
+:::
+
+**For your project:** Choose the examination, test or task that your portfolio will prepare you for. Find three past questions, or make three.
 
 ### Key takeaways
 - Timed writing tests good decisions made quickly more than raw speed.
@@ -126,6 +141,8 @@ Some demands are not in the command word. Look for:
 
 A question that asks for "two ways" wants two developed ways, not six listed ones. A question that says "in your community" wants local detail, not a general essay about Nigeria.
 
+![A marked sheet: As the president of your school's Press Club, write a speech to be delivered at the end-of-year assembly on the importance of reading culture among students, suggesting three ways the school can encourage it. Marks 1 speaker, 2 form, 3 audience, 4 first task, 5 second task and the number.](/courses/timed-writing-under-pressure/take-it-to-pieces.svg "One question, and the five things that it is asking for. (Illustrative example.)")
+
 ### Worked example: unpacking a question
 **Question:** "As the president of your school's Press Club, write a speech to be delivered at the end-of-year assembly on the importance of reading culture among students, suggesting three ways the school can encourage it." (Illustrative example.)
 
@@ -154,7 +171,19 @@ When you may choose one of several questions, spend no more than three minutes c
 - Choosing a question for its topic rather than for how well you can answer it.
 
 ### Try it
-Take three past questions. For each, underline the command word, circle the topic and focus, box the limits and form, and list any hidden demands. Then restate each task in one sentence beginning "I am ...". Time yourself: aim for two minutes per question.
+**1. Spot it.** What does the question *not* ask for? "Explain two reasons why young people leave your village."
+
+**2. Fix it.** Write it as one sentence beginning "I am…": "As class captain, write to the parents, persuading them to pay for a new roof."
+
+**3. Write it.** Find a question with an "and" in it. How many tasks are there? Which would you have forgotten?
+
+:::answers Try first, then open the answers
+1. It does not ask what should be done about it, or for a third reason, or for your view of cities. You may have a good answer to all of those. Take it home with you.
+2. One good answer: "I am the class captain, asking parents who have already paid for a great deal to pay for one more thing." Now you can hear the tone that it needs.
+3. The second one. By the time we reach the "and", we have usually begun to write.
+:::
+
+**For your project:** Analyse five past questions, each in two minutes. Finish each with its "I am…" sentence.
 
 ### Key takeaways
 - Most timed-writing disasters come from answering the wrong question.
@@ -186,6 +215,8 @@ When a paper has several questions, divide by marks, not by how you feel:
 5. Write the finishing time for each question at the top of your rough page.
 
 Always check the instructions on the paper itself: some papers recommend a time for each section, and their guidance comes first.
+
+![A timeline with clock times. 10.00 plan; 10.07 introduction; 10.10 body 1; 10.17 body 2; 10.24 body 3; 10.31 conclusion; 10.35 time in hand; 10.40 check; 10.45 stop.](/courses/timed-writing-under-pressure/a-clock-for-every-paragraph.svg "A 45-minute answer that begins at ten o'clock. Write the times down the side of your rough page.")
 
 ### Budgeting by paragraph
 Within an essay, divide the writing time by sections. A 450-word answer in 33 minutes of writing might look like this:
@@ -225,7 +256,19 @@ Her budget: 60 marks in 60 minutes is one minute per mark, less a 5-minute reser
 - Never looking at the clock until the invigilator announces the last five minutes.
 
 ### Try it
-Measure your handwriting speed with the ten-minute test above, and your typing speed if your tests are on screen. Then take a past paper and write a complete time budget: minutes per mark, minutes per question, and finishing times. Keep both figures; you will use them throughout the course.
+**1. Spot it.** A paper has 100 marks and lasts two hours. You are 50 minutes into a question that is worth 25. What has happened?
+
+**2. Fix it.** Make a budget for 60 minutes: question A is worth 10 marks, and question B is worth 30. Keep 8 minutes for checking.
+
+**3. Write it.** Measure your speed: ten minutes, legibly. Then divide. Were you faster or slower than you thought?
+
+:::answers Try first, then open the answers
+1. You have spent 20 minutes that belong to somebody else. At 1.2 minutes for each mark, the question should have had 30. The best thing that you can do for it now is to stop.
+2. One good answer: 52 minutes for 40 marks is 1.3 for each mark. A gets 13, B gets 39, and 8 are left for checking. Write "A ends at 10.13" before you do anything else.
+3. Nearly everybody is slower. It is far better to learn this at your own table.
+:::
+
+**For your project:** Write your timing profile: your two speeds, and a complete budget for one paper.
 
 ### Key takeaways
 - Make a time budget in the first minute.
@@ -235,54 +278,54 @@ Measure your handwriting speed with the ten-minute test above, and your typing s
 - Know your own writing speed and plan around it.
 
 ### Quiz
-? What does timed writing mainly test?
-- How fast you can move your pen
-* Whether you can make good decisions quickly about content, order, length and care
-- How many words you know
-- Whether you can memorise model essays
-> A writer with a method usually beats a faster writer without one.
-? Which item in most marking schemes matters most?
-* Answering the question that was set, in the form asked for
-- Vocabulary range
-- Neat handwriting
-- Length
-> A well-written answer to the wrong question scores little.
-? What are the three parts of every timed question?
-- Title, body and conclusion
-- Topic, examples and opinion
-- Audience, tone and length
-* Command word, topic and focus, and limits and form
-> Underline each part before planning.
-? A question asks you to "explain" why traffic jams happen in your city. What does it demand?
-- A picture of what the traffic looks like
-- Both sides of an argument and a verdict
-* The causes of traffic jams and how they arise
-- A story about one journey
-> Explain asks for reasons; describe asks for what something is like.
-? A question asks for "two ways" the government can help farmers. What is the best response?
-- List as many ways as possible
-* Develop exactly two ways fully
-- Write one way in great depth
-- Discuss whether government should help at all
-> Scope words such as "two" are hidden demands that carry marks.
-? About what share of a 45-minute task should normally go to reading and planning?
-* About 15%, roughly seven minutes
-- None; start writing at once
-- About half the time
-- The last five minutes
-> Planning time makes the writing faster and better organised.
+? Ngozi writes slowly, and finishes. Emeka writes fast, and does not. What had Ngozi done?
+- Used shorter words
+* Decided what to write before she began
+- Chosen a much easier question than Emeka
+- Left out the introduction
+> Timed writing tests decisions more than speed.
+? The question asked for a letter, and Bala wrote a fine story. What will the examiner think?
+* He has not done the task
+- He is a bold writer
+- He deserves full marks for style
+- He has misspelt something
+> Doing the task set, in the form asked for, comes first.
+? "In about 300 words, explain to parents why the school is closing early." Which part is the command word?
+* explain
+- to parents
+- 300 words
+- closing early
+> It tells you what to do with the topic.
+? "Explain why traffic is heavy at Oke-Ado." Which sentence begins to answer?
+- There were cars, buses, handcarts and a very angry goat.
+- I was once late for church because of traffic.
+- Traffic is bad, but it may also have some good sides.
+* Two schools and a market open on to the same narrow road.
+> To explain is to give causes.
+? The question asks for two ways, and you know five. What do you do?
+- List all five
+- Write four, to be safe
+* Develop the best two
+- Put the other three in a footnote
+> It asks for two, fully developed.
+? It is 9.07. The 45-minute question began at 9.00, and Aisha has a plan and no essay. How is she doing?
+- Badly
+- She should ask for more paper
+- She should begin with the conclusion
+* Very well
+> About 15% of the time goes to reading and planning.
 ? A paper gives 150 minutes for 100 marks. How long should a 30-mark question receive, before any reserve?
 - 30 minutes
+* 45 minutes
 - 50 minutes
 - 60 minutes
-* 45 minutes
 > 1.5 minutes per mark × 30 marks = 45 minutes.
-? Why should you measure your own writing speed?
-- Examiners ask for it
-- It replaces planning
-* You cannot set a realistic time budget without knowing it
-- Faster writers always score higher
-> Your speed tells you how long the writing stage will take.
+? "I can write 600 words in half an hour," says Tunde, who has never tried. What does he need?
+- A better pen, and more paper
+- A longer question
+* A clock and ten minutes
+- More confidence
+> Measure your speed before you plan with it.
 
 # Planning fast | The five-minute plan, generating ideas quickly and ready-made structures.
 ## The five-minute plan | Habakkuk 2:2; Proverbs 24:27
@@ -318,6 +361,8 @@ Order is a decision, not an accident. Three common orders work well under time p
 
 When in doubt, put your strongest point first in examinations. If you run short of time, you will lose your weakest point, not your best one.
 
+![A sheet like rough paper with six short lines: friend, Kano; Dad home, 3 yrs; carols, Mum sang; jollof, neighbours; midnight prayer, WHY; ask her. Numbered marks point to the paragraph each became.](/courses/timed-writing-under-pressure/six-lines-on-rough-paper.svg "Ada's plan, and what each line became. (Illustrative example.)")
+
 ### Worked example: a plan in five minutes
 **Question:** "Write a letter to your friend in another state describing how your family celebrated Christmas and explaining why the celebration was special to you." (Illustrative example.)
 
@@ -338,6 +383,35 @@ In computer-based tests, type your plan at the top of the answer box in short li
 ### Preparation before the examination
 "Prepare thy work without, and make it fit for thyself in the field; and afterwards build thine house" (Proverbs 24:27). The best five-minute plans rest on weeks of preparation: topics read about, examples gathered, structures practised. On the day, you are not inventing a method; you are using one.
 
+### Haste and dispatch: an essay by Francis Bacon
+"Dispatch" means getting things done quickly. Bacon was one of the busiest men in England: a lawyer, a judge and, for a time, Lord Chancellor. In 1625 he published this short essay about people who are always in a hurry. It is complete. He is thinking of meetings, but try reading "a timed task" wherever he says "business".
+
+> AFFECTED dispatch is one of the most dangerous things to business that can be. It is like that, which the physicians call predigestion, or hasty digestion; which is sure to fill the body full of crudities, and secret seeds of diseases. Therefore measure not dispatch, by the times of sitting, but by the advancement of the business. And as in races it is not the large stride or high lift that makes the speed; so in business, the keeping close to the matter, and not taking of it too much at once, procureth dispatch. It is the care of some, only to come off speedily for the time; or to contrive some false periods of business, because they may seem men of dispatch. But it is one thing, to abbreviate by contracting, another by cutting off. And business so handled, at several sittings or meetings, goeth commonly backward and forward in an unsteady manner. I knew a wise man that had it for a byword, when he saw men hasten to a conclusion, Stay a little, that we may make an end the sooner.
+>
+> On the other side, true dispatch is a rich thing. For time is the measure of business, as money is of wares; and business is bought at a dear hand, where there is small dispatch. The Spartans and Spaniards have been noted to be of small dispatch; Mi venga la muerte de Spagna; Let my death come from Spain; for then it will be sure to be long in coming.
+>
+> Give good hearing to those, that give the first information in business; and rather direct them in the beginning, than interrupt them in the continuance of their speeches; for he that is put out of his own order, will go forward and backward, and be more tedious, while he waits upon his memory, than he could have been, if he had gone on in his own course. But sometimes it is seen, that the moderator is more troublesome, than the actor.
+>
+> Iterations are commonly loss of time. But there is no such gain of time, as to iterate often the state of the question; for it chaseth away many a frivolous speech, as it is coming forth. Long and curious speeches, are as fit for dispatch, as a robe or mantle, with a long train, is for race. Prefaces and passages, and excusations, and other speeches of reference to the person, are great wastes of time; and though they seem to proceed of modesty, they are bravery. Yet beware of being too material, when there is any impediment or obstruction in men's wills; for pre-occupation of mind ever requireth preface of speech; like a fomentation to make the unguent enter.
+>
+> Above all things, order, and distribution, and singling out of parts, is the life of dispatch; so as the distribution be not too subtle: for he that doth not divide, will never enter well into business; and he that divideth too much, will never come out of it clearly. To choose time, is to save time; and an unseasonable motion, is but beating the air. There be three parts of business; the preparation, the debate or examination, and the perfection. Whereof, if you look for dispatch, let the middle only be the work of many, and the first and last the work of few. The proceeding upon somewhat conceived in writing, doth for the most part facilitate dispatch: for though it should be wholly rejected, yet that negative is more pregnant of direction, than an indefinite; as ashes are more generative than dust.
+
+*Source: Francis Bacon, The Essays or Counsels, Civil and Moral, essay 25, from a public-domain edition. "Affected" means "put on for show". "Crudities" are undigested food. "Iterations" are repetitions. "Curious" means "elaborate". "Bravery" here means "showing off". "Material" means "going straight to the matter".*
+
+| Bacon says | For you, at ten o'clock |
+|---|---|
+| "measure not dispatch, by the times of sitting, but by the advancement of the business" | Do not count pages. Ask how far you have got with the *question* |
+| "it is not the large stride or high lift that makes the speed" | Big words and big handwriting are both slow |
+| "it is one thing, to abbreviate by contracting, another by cutting off" | **The rescue plan.** Shorten every part. Do not leave out the end |
+| "Stay a little, that we may make an end the sooner" | **The five-minute plan,** in eleven words |
+| "to iterate often the state of the question" | Look back at the question after every paragraph |
+| "Long and curious speeches, are as fit for dispatch, as a robe or mantle, with a long train, is for race" | The long introduction has tripped over its own hem |
+| "order, and distribution, and singling out of parts, is the life of dispatch" | Order is not the enemy of speed. It *is* the speed |
+| "the preparation, the debate or examination, and the perfection" | Plan, write, check |
+| "somewhat conceived in writing… though it should be wholly rejected" | Put *something* on paper. A bad plan shows you what a good one would be |
+
+**One thing to argue with.** "He that divideth too much, will never come out of it clearly." How many parts are too many, in forty-five minutes?
+
 ### Common mistakes
 - Skipping the plan because others have started writing.
 - Writing the plan in full sentences, so it takes fifteen minutes.
@@ -346,7 +420,19 @@ In computer-based tests, type your plan at the top of the answer box in short li
 - Forgetting to plan the ending and the format.
 
 ### Try it
-Choose three past questions of different forms: an essay, a letter and a speech or article. Set a timer for five minutes for each and write a plan using the five elements above. Afterwards, check each plan: does it answer every part of the question, and does every paragraph have an example?
+**1. Spot it.** Which of these belongs in a five-minute plan? (a) "Road = 1 hr → fees up"; (b) "In the first place, one must consider the deplorable condition of our roads".
+
+**2. Fix it.** Plan this in six short lines: "Write an article for your school magazine on being the eldest child."
+
+**3. Write it.** Take the plan, and *do not* write the essay. Make another plan for another question. How long did the second one take?
+
+:::answers Try first, then open the answers
+1. (a). You are the only reader. The plan needs to be understood by one person, for forty minutes.
+2. One good answer: "Title: First Up. / Point: you are a small parent before you are a big child. / 1 Woken first. 2 Blamed first. 3 Trusted first. / End: my sister asks me, not Mum." The three points are in an order, and the last is the best.
+3. Usually less. This is the cheapest practice there is: five minutes each, and no marking.
+:::
+
+**For your project:** Make plans for three of your past questions, each in five minutes. Keep the rough paper.
 
 ### Key takeaways
 - A five-minute plan secures the task, the main point, the paragraph points, the evidence and the ending.
@@ -391,6 +477,8 @@ Points without examples make thin paragraphs. Before an examination, build an ex
 
 You will not memorise essays, but you will walk in with material. "I have more understanding than all my teachers: for thy testimonies are my meditation" (Psalm 119:99). Meditation beforehand becomes material on the day.
 
+![A sheet of rough notes on social media and students. Ten ideas, with study groups, past questions, late nights and poor spelling highlighted in gold, and the other six in grey.](/courses/timed-writing-under-pressure/two-minutes-of-anything.svg "The candidate's whole list, just as it came. Gold is what she used. (Illustrative example.)")
+
 ### Worked example: from blank to four points
 **Question:** "Discuss the effects of social media on students' academic performance." (Illustrative example.)
 
@@ -414,7 +502,19 @@ A personal example is often your strongest material, but it must be true if pres
 - Inventing statistics to make points sound strong.
 
 ### Try it
-Build an example bank for three common themes, with two local examples, one national example, one personal experience and one proverb or Scripture each. Then take a past question on one of those themes and do the two-minute list, circling and ordering four points.
+**1. Spot it.** Which prompt would you try? (a) "Describe a bus park." (b) "Discuss the problems of street trading." (c) "Write a report on a fire."
+
+**2. Fix it.** Give two minutes to "the importance of sleep", using *individual, family, community, nation*.
+
+**3. Write it.** Which of the ten common themes do you know least about? What would you read this week?
+
+:::answers Try first, then open the answers
+1. One good answer: (a) the senses; (b) who, and the levels; (c) who, what, when, where, why, how. There are no wrong ones. The aim is to have something to *do*.
+2. One good answer: "me: spelling at 2 a.m. / family: the baby, the generator / community: vigils, loudspeakers / nation: tired drivers." You had nothing to say about sleep two minutes ago.
+3. The one that you would hope not to see. Give it twenty minutes, and it will stop frightening you.
+:::
+
+**For your project:** Build an example bank for three themes. Every example must be true, and you must be able to spell it.
 
 ### Key takeaways
 - Blank minds are cured by systematic prompts and listing before judging.
@@ -425,6 +525,8 @@ Build an example bank for three common themes, with two local examples, one nati
 
 ## Ready-made structures for common tasks | 1 Corinthians 14:40; Proverbs 24:3–4
 "Let all things be done decently and in order" (1 Corinthians 14:40). In timed writing you do not have time to invent a new shape for every answer. Experienced writers carry a small set of structures in their heads and choose the right one in seconds. These structures are not formulas to fill mechanically; they are frames that leave you free to think about content.
+
+![Four rows of boxes. Explain: opening, cause 1, cause 2, cause 3, close. Discuss: opening, two boxes for one side, two for the other, verdict in gold. Argue: position in gold, three reasons, objection, close. Compare: opening, cost, safety, time, each split in two, close.](/courses/timed-writing-under-pressure/four-frames.svg "Four commands, and the shape that each one asks for.")
 
 ### Structures by command word
 | Task | Structure |
@@ -484,7 +586,19 @@ Sometimes a question does not fit any ready-made structure, for example "Write a
 - Changing structure halfway through.
 
 ### Try it
-Make a one-page "structure card" for yourself listing the structures in this lesson. Then take five past questions and, for each, name the structure you would use in under one minute. Check your choices against the command words.
+**1. Spot it.** Choose a frame: (a) "Why do pupils come late?" (b) "Village or city life: which is better for children?" (c) "Should phones be allowed in school? Consider both sides."
+
+**2. Fix it.** What is missing? A speech begins: "Reading is very important. There are three ways to encourage it."
+
+**3. Write it.** Cover the table, and write down the must-have features of a formal letter. Which one did you forget?
+
+:::answers Try first, then open the answers
+1. (a) explain: causes; (b) compare, and then choose; (c) discuss, ending with your verdict. "Consider both sides" has told you the frame, free of charge.
+2. Anybody to listen to it. "The Principal, members of staff, my fellow students" takes six seconds to write.
+3. It is often the heading, or the second address. Write the list on a card, and look at it on the bus.
+:::
+
+**For your project:** Make your structure card. You may not take it into the hall, so learn it.
 
 ### Key takeaways
 - Carry a small set of structures and choose one in seconds.
@@ -494,53 +608,53 @@ Make a one-page "structure card" for yourself listing the structures in this les
 - Structure frees your attention for content.
 
 ### Quiz
-? What should a five-minute plan include?
-- The full introduction written out
-* The task line, the main point, ordered paragraph points with examples, and the ending
-- Only a list of vocabulary to use
-- A rough draft of the whole answer
-> Key words for each element are enough.
-? Why is putting your strongest point first useful in examinations?
-* If time runs short, you lose your weakest point rather than your best
-- Examiners only read the first paragraph
-- It makes the essay longer
-- It avoids the need for a conclusion
-> Order protects your best material.
-? What should you do in the two-minute list?
-- Write only perfect ideas
-- Cross out weak ideas as you go
-- Copy a memorised essay plan
-* Write every idea without judging, then circle the strongest
-> Judging while listing slows the mind down.
-? Which is the best preparation for finding examples on the day?
-- Memorising complete model essays
-- Inventing impressive statistics
-* Building an example bank for common themes beforehand
-- Relying on inspiration
-> Stored examples make developed paragraphs possible.
-? A question says "Write an essay for or against" a view. Which structure fits?
-- Describe
-* Argue: position, reasons with evidence, answer to an objection, conclusion
-- Compare
-- Narrate
-> "For or against" requires taking a side.
-? Which feature is essential to a speech?
-* Address of the audience and closing thanks
-- A recipient's address
-- A subject line
-- A list of recommendations
-> Form features carry marks and take seconds.
-? What should you do after making your plan?
-- Change it if a better idea appears in paragraph three
-- Write a second plan to compare
-- Abandon it if others are writing faster
-* Commit to it and follow it
-> An imperfect plan followed beats a perfect plan never finished.
-? Why should personal examples be true when presented as true?
-- Examiners check them
-- Invented examples are always shorter
-* Presenting invention as fact in a factual piece is dishonest
-- True examples need no explanation
+? Which of these is a five-minute plan?
+- The first paragraph, written out in full
+* A task line, a main point, three points with examples, an ending
+- Fifteen impressive words that you hope to use somewhere
+- "Introduction, body, conclusion"
+> The plan holds the content, in key words.
+? You are writing three reasons, and the clock is running. Which goes first?
+- The weakest
+- The newest
+* The strongest
+- The longest one
+> If time runs out, you will not lose your best.
+? In the two-minute list, "goats" comes into your head. The topic is road safety. What do you do?
+- Refuse it
+- Stop and think why
+- Cross out the line before it
+* Write it down
+> Judge later. (And there may be goats on the road.)
+? Which candidate has prepared examples well?
+- One who knows six complete essays on other subjects by heart
+- One who makes up figures easily
+- One who trusts to luck
+* One who knows three true stories about each theme
+> An example bank gives you material that fits many questions.
+? "Boarding is better than day school. Write for or against." You begin with "There are two sides to this." What have you done?
+* Chosen the wrong frame
+- Shown balance, as asked
+- Won the examiner's sympathy
+- Written a good conclusion
+> "For or against" asks you to take a side.
+? Which line tells the examiner at once that this is a speech?
+* "The Principal, members of staff, my fellow students"
+- "Subject: Reading"
+- "Dear Sir or Madam"
+- "By a Staff Reporter, for the Sunday edition of the newspaper"
+> A speech names the people who are listening.
+? In paragraph 2 you think of a cleverer plan. Twenty minutes are left. What now?
+- Cross out everything and begin again
+- Write both
+* Stay with the plan that you have
+- Stop, and compare the two on paper
+> A finished plan beats a better one that is half done.
+? "Write about a time when you helped somebody." You have never done what you are about to describe. In a factual piece, what is wrong with that?
+- It is too short to be a proper example
+* It is presented as true, and it is not
+- It is always marked wrong
+- It needs a title
 > Honesty applies in examinations too.
 
 # Drafting at speed | Openings, paragraphs that earn marks, and finishing when time is short.
@@ -579,12 +693,14 @@ A proverb or Scripture can open well, but only when the next sentence connects i
 ### Openings for other forms
 Letters, speeches and articles have their own opening conventions. A formal letter's first paragraph states the purpose: "I write to request ..." or "I write to draw your attention to ...". A speech opens with the address ("The Principal, members of staff, my fellow students ...") and then a sentence that wins attention. An article opens with a title and a first line that makes the reader want the second.
 
+![Two blocks of small squares. The slow opening has 83 squares, of which only the 9 near the end are gold. The fast opening has 47 squares, all but the title gold.](/courses/timed-writing-under-pressure/how-long-before-the-point.svg "Two openings, a square for each word. Gold: the words that tell us something about Nigeria's forests. (Illustrative example.)")
+
 ### Worked example: rewriting a slow opening
 **Question:** "Write an article for a national newspaper on the need to protect Nigeria's forests." (Illustrative example.)
 
-**Slow opening (82 words):** "Forests are very important. From time immemorial, forests have been with mankind. A forest is defined as a large area covered chiefly with trees and undergrowth. In Nigeria we have many forests in different states of the federation. In this article I am going to discuss the need to protect Nigeria's forests, which is a very important topic that everybody should be concerned about because if we do not protect our forests there will be many problems in the future for us all."
+**Slow opening (83 words):** "Forests are very important. From time immemorial, forests have been with mankind. A forest is defined as a large area covered chiefly with trees and undergrowth. In Nigeria we have many forests in different states of the federation. In this article I am going to discuss the need to protect Nigeria's forests, which is a very important topic that everybody should be concerned about because if we do not protect our forests there will be many problems in the future for us all."
 
-**Fast opening (48 words):** "Title: Our Forests Are Disappearing, and So Is Our Future. Every year, trees that took decades to grow are cut in a day for timber and farmland. When the forests go, rainfall patterns, wildlife and the livelihoods of forest communities go with them. Nigeria must act now."
+**Fast opening (47 words):** "Title: Our Forests Are Disappearing, and So Is Our Future. Every year, trees that took decades to grow are cut in a day for timber and farmland. When the forests go, rainfall patterns, wildlife and the livelihoods of forest communities go with them. Nigeria must act now."
 
 The second is shorter, clearer and done in two minutes.
 
@@ -599,7 +715,19 @@ The second is shorter, clearer and done in two minutes.
 - Using a proverb that does not connect to the argument.
 
 ### Try it
-Take three past questions. For each, write two openings of different types from the table, in no more than three minutes each. Then choose the stronger opening and explain in one sentence why it is stronger.
+**1. Spot it.** Strike out what is not needed: "In today's modern world of today, one of the issues that people talk about is the issue of noise."
+
+**2. Fix it.** Write a *direct statement* and a *brief scene* to open an essay on noise.
+
+**3. Write it.** Take the opening of your last essay. Cross out sentences from the top until you reach one that you need. How many have gone?
+
+:::answers Try first, then open the answers
+1. "…noise." You have nineteen words, and only the last of them has done any work.
+2. One good answer. Direct: "Nobody in our street has slept through a Friday since the hall was built." Scene: "At two in the morning the bride's uncle takes the microphone. He has a great deal to say." (Illustrative examples.)
+3. For most of us it is one or two. They were not wasted. They were the run before the jump, and nobody needs to measure the run.
+:::
+
+**For your project:** Write two openings for each of three questions, three minutes for each. Mark the better one, and say why.
 
 ### Key takeaways
 - A timed opening should be clear and relevant, not clever.
@@ -647,10 +775,12 @@ Speed tempts writers into habits that cost marks. Watch especially for:
 
 Write in sentences you can control. "Let your speech be alway with grace, seasoned with salt" (Colossians 4:6). Clear, correct sentences are a form of grace to your reader.
 
-### Worked example: from thin to developed
-**Thin paragraph (31 words):** "Another effect of bad roads is accidents. Many people die on our roads every year. The government should repair the roads so that people will not die again."
+![A marked paragraph on bad roads. Mark 1 the point, bold: bad roads also cost lives. Mark 2 explanation: drivers swerve. Mark 3 example in gold: the bend. Mark 4 link: repairing comes first in the budget.](/courses/timed-writing-under-pressure/from-thin-to-thick.svg "What was added to the thin paragraph, with each job marked. (Illustrative example.)")
 
-**Developed paragraph (98 words):** "Bad roads also cost lives. When drivers swerve to avoid potholes, they often move into the path of oncoming vehicles, especially at night when holes cannot be seen. On the road between our town and the state capital, a stretch known locally as 'the bend' has become notorious for crashes after the rainy season. Each accident leaves families without breadwinners and hospitals stretched. Repairing such stretches is therefore not only an economic matter but a matter of life and death, and it should come first in any road budget." (Illustrative example.)
+### Worked example: from thin to developed
+**Thin paragraph (28 words):** "Another effect of bad roads is accidents. Many people die on our roads every year. The government should repair the roads so that people will not die again."
+
+**Developed paragraph (89 words):** "Bad roads also cost lives. When drivers swerve to avoid potholes, they often move into the path of oncoming vehicles, especially at night when holes cannot be seen. On the road between our town and the state capital, a stretch known locally as 'the bend' has become notorious for crashes after the rainy season. Each accident leaves families without breadwinners and hospitals stretched. Repairing such stretches is therefore not only an economic matter but a matter of life and death, and it should come first in any road budget." (Illustrative example.)
 
 The developed version explains how, gives a concrete local example, states consequences and links to the question.
 
@@ -662,7 +792,19 @@ The developed version explains how, gives a concrete local example, states conse
 - Using text-message spellings under pressure.
 
 ### Try it
-Write three body paragraphs for one past question, using the point–explain–example–link pattern, each in no more than seven minutes. Then underline each part of the pattern in a different way. Any paragraph missing a part should be rewritten.
+**1. Spot it.** Development or decoration? (a) "Noise is a menace, a plague and a scourge." (b) "The baby next door now sleeps only in the afternoon."
+
+**2. Fix it.** Thicken this in three sentences: "Late coming is bad for the school."
+
+**3. Write it.** Look at one paragraph of yours. Can you find all four parts? Which one is most often absent?
+
+:::answers Try first, then open the answers
+1. (a) decoration; (b) development. (a) has said "bad" three times. (b) has let us hear the wall shake.
+2. One good answer: "Late coming costs everybody. When six pupils walk in at half past eight, the teacher stops, and thirty-four others stop with her. Ten minutes a day is almost an hour a week, and nobody will teach that hour again." (Illustrative example.)
+3. The link, usually. It is one sentence, and it is the one that tells the examiner that you still know what the question was.
+:::
+
+**For your project:** Write three body paragraphs, seven minutes each. Number the four parts of each one.
 
 ### Key takeaways
 - Body paragraphs earn most of the marks.
@@ -706,6 +848,8 @@ A complete, slightly shorter answer almost always beats a long, unfinished one.
 ### Typed tests and word limits
 On screen, finishing has extra traps. Some tests stop accepting text when time ends, and some count words automatically. Save regularly if the system allows, keep an eye on the timer, and know whether the word limit is a minimum, a maximum or a guide. Writing far below a minimum may cost marks; writing far above a maximum wastes time and may also be penalised.
 
+![Two bars of 40 minutes. The plan: plan 5, opening 3, four paragraphs of 6, conclusion 4, check 4. What happened: 25 minutes used by plan, opening and two paragraphs; then paragraph 3 in 7, conclusion 4, check 4. Paragraph 4 is crossed out.](/courses/timed-writing-under-pressure/fifteen-minutes-left.svg "The plan, and what she did with the last fifteen minutes. (Illustrative example.)")
+
 ### Worked example: a rescue in action
 A university student has 40 minutes for an essay question: "Assess the role of the media in promoting good governance." Her plan has four body paragraphs. After 25 minutes she has written the introduction and two paragraphs. She has 15 minutes left, including 4 for checking. (Illustrative example.)
 
@@ -733,7 +877,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Losing typed work by not knowing how the test system behaves.
 
 ### Try it
-Write a 40-minute essay on a past question, but stop yourself at 25 minutes and apply the rescue plan as if only 15 minutes remained. Then compare the result with your original plan and write two sentences on what you dropped and whether the answer still worked.
+**1. Spot it.** Eight minutes are left, two paragraphs, and no conclusion. Which do you write? (a) both paragraphs; (b) one short paragraph and a conclusion; (c) a better introduction.
+
+**2. Fix it.** Write a two-sentence conclusion for "Should our town have a night market?"
+
+**3. Write it.** Do you know which warning sign is yours? Look at your last three attempts.
+
+:::answers Try first, then open the answers
+1. (b). The answer will be a little thin, and it will be whole. An examiner can see where a thing ends, and he can see where it was cut off.
+2. One good answer: "A night market would cost the town some sleep and some lamps, and would feed the families who have no stall by day. If it closes at eleven, we should open it." It weighs both sides, and it says yes, on a condition.
+3. If it is the paragraph that grows and grows, write its last sentence *first*.
+:::
+
+**For your project:** Do the 25-minute rescue on a real question. Then share your plan and your answer in the forum, as above.
 
 ### Key takeaways
 - Always finish, even with a short conclusion.
@@ -743,54 +899,54 @@ Write a 40-minute essay on a past question, but stop yourself at 25 minutes and 
 - A poor start can still end in a strong answer.
 
 ### Quiz
-? What must a timed opening do?
-- Define every key term
-* Show the topic, show understanding of the question and state the main point
-- Tell a long story
-- Quote a famous person
-> Clear and relevant beats clever.
+? Which opening does its work in one sentence?
+- "Gutters have existed since ancient times."
+- "In this essay, gutters will be discussed under several headings."
+* "Our gutters are full because our bins are far away."
+- "A gutter is a channel."
+> It gives the topic and the point.
 ? Which opening is weakest?
 * "In this essay I am going to write about flooding."
 - "Why do our streets flood every rainy season? Largely because of what we throw away."
 - "After every heavy rain, the gutter outside our compound overflows with nylon bags."
 - "Ibadan's drainage will keep flooding until households stop blocking gutters."
 > Announcing the essay wastes words and shows no thought.
-? What can you do if the opening will not come?
-- Wait until it does
-- Copy the question
-- Skip the introduction entirely
-* Leave space, write the first body paragraph and return
-> The opening is often easier once the argument is moving.
+? Four minutes have gone, and the first line will not come. What would you do?
+- Go on trying
+- Copy the question out
+* Leave a gap, and begin with paragraph 2
+- Write the word "Introduction", and move on
+> The opening is easier when the argument is moving.
 ? What are the four steps of the paragraph pattern taught in this course?
 - Introduction, body, conclusion, signature
 - Topic, adjectives, quotation, proverb
-* Point, explain, example, link
 - Cause, effect, solution, prayer
+* Point, explain, example, link
 > Development earns more marks than decoration.
-? Which revision turns decoration into development?
-- Adding three more adjectives
-* Replacing a string of long words with a concrete consequence
-- Adding a proverb
-- Making the sentence longer
-> Markers reward concrete reasons and details.
-? You have 15 minutes left and two planned paragraphs plus a conclusion still to write. What is the best move?
-* Drop the weaker paragraph, write the other briefly and write the conclusion
-- Write the next paragraph fully and hope
-- Write all remaining points as notes
-- Stop writing and check spelling
-> A complete, shorter answer beats a long, unfinished one.
-? What should a conclusion avoid?
-- Answering the question directly
-- A final thought or recommendation
-- Pulling the main points together
-* A new argument not developed in the body
-> New arguments in the conclusion are left undeveloped.
-? Why should you know how a computer-based test system behaves?
-- So you can write beyond the time limit
-- To avoid planning
-* Some systems stop accepting text at the deadline and count words automatically
-- Typed tests never have word limits
-> Knowing the system prevents lost work and wasted effort.
+? Which sentence would you add to "Malaria is a deadly, dreadful and devastating disease"?
+- "It is also destructive."
+- "As the saying goes, health is wealth, and nobody can deny it."
+- "Everybody knows this."
+* "In June our school lost forty days of teaching to it."
+> It shows a consequence, and does not add adjectives.
+? A quarter of an hour is left, and you had planned two more paragraphs. What do you do?
+- Two paragraphs, and hope
+* One short paragraph, and the conclusion
+- Notes on everything
+- Nothing but spelling
+> Shorten, and finish.
+? In your conclusion a splendid new argument occurs to you. Where does it go?
+- In the last line
+* Nowhere, this time
+- In a new conclusion
+- In the title
+> A conclusion draws together what has been said.
+? The test box counts words and closes at 11.00 exactly. At 10.58 you are in the middle of a sentence. What matters most?
+* Ending the sentence
+- Improving the title
+- Deleting the second paragraph
+- Changing the font
+> Know how the system behaves, and leave it complete.
 
 # Timed writing in different settings | Examination essays, workplace deadlines and online tests.
 ## Examination essays and compositions | 2 Timothy 2:15; Daniel 1:20
@@ -822,6 +978,8 @@ University essay questions test understanding of a course, not general knowledge
 
 Avoid "information dumps": pages of memorised notes with no argument. The question is a test of what you can do with knowledge, not how much you can recall.
 
+![Two pairs of bars. Task 1: at least 150 words, about 20 minutes. Task 2: at least 250 words, about 40 minutes, in gold.](/courses/timed-writing-under-pressure/minutes-follow-marks.svg "IELTS Academic Writing: one hour, and two tasks. (Check the official website for the present rules.)")
+
 ### International English tests
 Tests such as IELTS Academic include timed writing: in IELTS Academic, 60 minutes for two tasks, the first describing visual information in at least 150 words and the second an essay of at least 250 words. Official guidance suggests spending about 20 minutes on the first task and 40 on the second, because the second carries more weight. Use the official test materials for current details and band descriptors. The method of this course applies directly: read the task exactly, plan briefly, write to the structure, check.
 
@@ -848,7 +1006,19 @@ Daniel and his friends were found "ten times better" than others in matters of w
 - Neglecting legibility.
 
 ### Try it
-Find the current syllabus or official guidance for one examination you will take. Write a one-page summary: tasks, time, word counts and marking criteria. Then write a five-minute plan for one past essay question and a full answer in the recommended time.
+**1. Spot it.** "To what extent did the railway make our town?" Which is an answer? (a) "The railway was built long ago." (b) "It made the market, but not the town: the farms were here first."
+
+**2. Fix it.** An examiner writes "information dump" beside your page. What did you do? What will you do next time?
+
+**3. Write it.** Look up the current instructions for your own examination. What did you find that your friends had wrong?
+
+:::answers Try first, then open the answers
+1. (b). It gives an *extent*: this much, and no more. (a) is a true sentence that has wandered in from another essay.
+2. One good answer: "I wrote everything that I had learnt about the topic, in the order in which I had learnt it. Next time I shall write my answer to the question in one line, and use only the facts that hold it up."
+3. It is often the number of questions, or the time. Believe the paper in your hand before anybody on the bus.
+:::
+
+**For your project:** Write your timed essay: the plan, the essay and the corrections. Record when you began and when you stopped.
 
 ### Key takeaways
 - Study the current syllabus and official materials for every examination.
@@ -893,6 +1063,8 @@ Work backwards from the deadline. If a statement must go out at 4 p.m. and needs
 ### Speed through templates and standard text
 Organisations that write under deadline keep templates and approved standard paragraphs: the organisation's description for press statements, a safety message, a standard closing. Build your own: a folder of past documents you wrote well, with sensitive details removed. A template saves minutes; your judgement still decides what to change.
 
+![A timeline from 1.00 to 2.00. Clarify 5, plan 5, draft 15, check 5, approve 10, send 5, and 15 in hand. A gold arrow runs backwards from 2.00.](/courses/timed-writing-under-pressure/backwards-from-two.svg "The hour, planned from its end. (Illustrative example.)")
+
 ### Worked example: a statement in 45 minutes
 An invented church in Enugu hears at 1 p.m. that a road accident on the way to its youth camp has injured three members. Journalists are calling. The communications officer must issue a short statement by 2 p.m., approved by the senior pastor. (Illustrative example.)
 
@@ -913,7 +1085,19 @@ Nehemiah's builders finished the wall in fifty and two days (Nehemiah 6:15) beca
 - Using no templates, so every urgent document starts from nothing.
 
 ### Try it
-Choose a document you might have to write urgently in your work or ministry. Write a deadline workflow for it with a time budget, working backwards from a set deadline. Then draft the document within the time you budgeted and note where the time actually went.
+**1. Spot it.** The notice must be printed by noon, and the printer needs an hour. The chairman must see it, and he is slow. When must you finish?
+
+**2. Fix it.** Which of these facts may go out? (a) "The driver was seen in a bar." (b) "Two people are in hospital." (c) "The police have been told."
+
+**3. Write it.** Which document do you write most often in a hurry? What would a template of it look like?
+
+:::answers Try first, then open the answers
+1. One good answer: by ten. The printer has eleven to twelve, and the chairman has ten to eleven, because you know him. The deadline was never noon.
+2. (b) and (c), if somebody who knows has confirmed them. (a) is a rumour about a man who may be reading your statement tonight with his children.
+3. Perhaps six headings, and a blank beside each. You will still have to think. But you will not have to remember.
+:::
+
+**For your project:** Write your timed workplace document, with its workflow. Work backwards from the deadline.
 
 ### Key takeaways
 - Workplace timed writing adds fact-gathering and approval to the time budget.
@@ -955,6 +1139,8 @@ In-tray exercises test judgement as well as writing. A typical approach:
 
 Many candidates fail by answering the first email beautifully and never reaching the urgent one at the bottom of the pile.
 
+![A chart with two axes: how soon, from left to right; how much it matters, from bottom to top. The safety incident is top right, in gold. Donor report near it; community complaint high and in the middle; purchase and meeting lower; newsletter bottom left.](/courses/timed-writing-under-pressure/what-would-you-open-first.svg "Six items, placed by how soon and how much. (Illustrative example.)")
+
 ### Worked example: an in-tray in 40 minutes
 A candidate for an invented NGO in Jos receives six items: a donor asking for a report due tomorrow, a staff member reporting a safety incident at a field site, a request to approve a small purchase, a newsletter draft to check, a meeting invitation, and a complaint from a community leader. (Illustrative example.)
 
@@ -971,7 +1157,19 @@ Some online tests are taken at home. Using another person, AI tools or prohibite
 - Breaking test rules on outside help or AI tools.
 
 ### Try it
-Create a mini in-tray for yourself with five realistic items from your field, or ask a friend to create one. Give yourself 30 minutes to prioritise and respond. Then review: did you reach the most urgent item first, and did each reply state its action clearly?
+**1. Spot it.** Put these in order: (a) an invitation to a birthday; (b) "The gas in the kitchen smells odd"; (c) a letter from the auditor, who comes tomorrow.
+
+**2. Fix it.** Write the reply to (b) in two sentences.
+
+**3. Write it.** Type for five minutes without looking down. How many words? How many were words?
+
+:::answers Try first, then open the answers
+1. (b), (c), (a). It may have been the birthday that arrived first, with balloons. The tray is not in order. That is the test.
+2. One good answer: "Please turn off the cylinder, open the windows, touch no switches, and take everybody outside. I am calling the supplier now, and will come to you in five minutes." It says what to do, in the order in which to do it.
+3. Your accurate speed is the only one to plan with.
+:::
+
+**For your project:** Make a tray of five items, and answer it in thirty minutes. Add two lines that explain your order.
 
 ### Key takeaways
 - Online and assessment-centre tests include essays, emails, summaries, in-trays and case studies.
@@ -981,54 +1179,54 @@ Create a mini in-tray for yourself with five realistic items from your field, or
 - Keep the test rules on outside help and AI tools exactly.
 
 ### Quiz
-? Where should you find the current format of WASSCE or NECO English papers?
-- From last year's candidates
-* From the current syllabus and the examining body's published materials
-- From social media posts
-- Formats never change, so any old guide will do
-> Formats and mark allocations can change.
-? What is an "information dump" in a university examination?
-* Pages of memorised notes with no argument that answers the question
-- A well-organised answer
-- A short-answer question
-- An appendix
-> The question tests what you can do with knowledge.
-? How should time be divided between the two IELTS Academic writing tasks?
-- Equally, 30 minutes each
-- 40 minutes on Task 1 and 20 on Task 2
-- All 60 minutes on Task 2
-* About 20 minutes on Task 1 and 40 minutes on Task 2
-> Task 2 carries more weight.
-? What does workplace timed writing add to the time budget?
-- Nothing; it is identical to examinations
-- Decorative language
-* Fact-gathering, checking and time for approval
-- A longer introduction
-> Work backwards from the deadline, leaving time for approvers.
-? A statement must be issued at 4 p.m. and needs the director's approval. When should the draft be ready?
-- At 3.59 p.m.
-* Well before, for example by 3.15 p.m., to allow for review
-- At 4 p.m.
-- After it has been sent
-> Approval takes time.
-? Under pressure, what should a press statement include?
-* Only confirmed facts, with care for privacy
-- Every rumour circulating
-- The names of all injured people
-- A long history of the organisation
-> Unconfirmed details can mislead and harm.
-? What is the first step in an in-tray exercise?
-- Answer the first email fully
-- Write a summary of the instructions
-- Reply to the friendliest message
-* Skim every item and note sender, issue and deadline
-> Prioritising requires seeing everything first.
-? What should you do about AI tools in an online test?
-- Use them secretly if they help
-- Assume they are always allowed
-* Follow the test's stated rules exactly
-- Ask a friend to use them for you
-> Honesty applies when nobody is watching.
+? Your cousin sat the paper three years ago and says that there are four questions. What should you do?
+- Believe him, for he was there
+- Ask another cousin
+* Read this year's official guide
+- Prepare for four, and also for five
+> Formats change. Go to the examining body.
+? "Page after page of notes on the 1914 amalgamation. But was it a success?" What is the examiner complaining of?
+* The question was never answered
+- There are too few facts about the year 1914
+- The handwriting is poor
+- The essay is too short
+> Facts without an argument are a dump.
+? In IELTS Academic, the second task carries more weight. What follows?
+- Do it in half the time that you give to the first
+* Give it about twice the time
+- Do only that one
+- Give both the same time
+> About 20 minutes and 40 minutes.
+? You must write a notice about a cancelled flight by three o'clock. What must you allow for, that an examination does not need?
+- A longer introduction, with some history
+* Checking the facts and getting approval
+- Choosing a question
+- Writing by hand
+> At work, somebody will act on what you say.
+? The bishop must read your letter before the post goes at five. He is in a meeting until four. When will you finish?
+- At five
+- At ten minutes to five
+- After he has signed it
+* Before four
+> Work backwards from the deadline.
+? Journalists ask who was driving. You have heard a name, and nobody has confirmed it. What do you say?
+- The name, but softly
+- The name, with "it is said"
+* "We cannot confirm that yet."
+- "No comment, but you may guess."
+> Give confirmed facts, and protect people's privacy.
+? You open the tray, and the first email is easy and friendly. What do you do with it?
+* Look at the others
+- Answer it at once
+- Answer it at length
+- Delete it
+> Skim everything before you answer anything.
+? The test says "No AI tools". You are at home, and nobody can see. What do you do?
+- Use one for the plan only
+- Use one, and change the words
+- Ask a friend to do it
+* Do it yourself
+> Honesty does not depend on being watched.
 
 # Pressure, review and practice | Managing nerves, the final check and building speed over time.
 ## Managing nerves and fatigue | Philippians 4:6–7; Isaiah 26:3
@@ -1071,6 +1269,8 @@ His recovery came not from courage in the moment but from a routine practised in
 ### When anxiety is severe
 Some people experience anxiety that seriously affects sleep, eating or daily life around examinations. If that is your experience, speak to a trusted teacher, pastor, counsellor or doctor. Many examining bodies and institutions also have arrangements for candidates with documented needs. Seeking help is wise, not weak.
 
+![A line that rises for four counts and falls for six, repeated four times. The rises are labelled in, 4 and the falls out, 6.](/courses/timed-writing-under-pressure/in-four-out-six.svg "Breathing, drawn. The way down is longer than the way up, and that is what slows you. Trace it with a finger.")
+
 ### A two-minute reset during the paper
 If panic rises during the examination, use a short reset rather than pushing on blindly:
 
@@ -1089,7 +1289,19 @@ Two minutes spent this way usually save far more time than they cost, because a 
 - Ignoring severe anxiety instead of seeking help.
 
 ### Try it
-Write a one-page "examination-day routine" for yourself: the evening before, the morning, the journey, the first five minutes in the room, and what you will do if your mind goes blank. Practise the in-room part during your next timed practice.
+**1. Spot it.** Kelechi's question did not come up. What did he do first? What would *you* have done?
+
+**2. Fix it.** Write the first five minutes of your examination as a list of five small actions.
+
+**3. Write it.** Practise the reset today, when you do not need it. Why today?
+
+:::answers Try first, then open the answers
+1. He put down his pen. Most of us would have picked it up.
+2. One good answer: "Name and number. / Read all the questions. / Write the finishing times down the side. / Choose. / 'I am…'" By the time you get to the fifth, your hands belong to you again.
+3. Because on the day you will only be able to do what your body already knows. Nobody learns to swim in the river.
+:::
+
+**For your project:** Write your examination-day routine on one page. Pin it by the door, and not in your bag.
 
 ### Key takeaways
 - Preparation is the best cure for examination anxiety.
@@ -1100,6 +1312,8 @@ Write a one-page "examination-day routine" for yourself: the evening before, the
 
 ## The final minutes: editing for marks | 2 Corinthians 13:5; Nehemiah 4:21
 The last five minutes of a timed task can raise a mark more than any other five minutes, yet many candidates spend them writing more or sitting back in relief. "Examine yourselves" (2 Corinthians 13:5). Examining your own answer, quickly and in a set order, catches the errors that cost the most.
+
+![Six bars like steps, longest at the top. Every part answered, 90 seconds, gold; form features 40; opening and close 50; full stops 60; favourite errors 40; unclear words 20.](/courses/timed-writing-under-pressure/where-five-minutes-go.svg "Five minutes, spent from the top. If the bell rings, you have lost only the bottom.")
 
 ### What to check, in order of value
 With only a few minutes, check what matters most first:
@@ -1149,6 +1363,39 @@ Nehemiah's workers laboured "from the rising of the morning till the stars appea
 
 Avoid heavy scribbling, correction fluid where it is not allowed, and arrows across the page. Neat corrections show care; messy ones distract the examiner.
 
+### A finished answer, with its plan and its corrections
+This is the question from Lesson 2: a speech by the president of the Press Club, on reading, with three ways in which the school can encourage it. It was written in 45 minutes. (Illustrative example: the school is invented.)
+
+**The plan (five minutes):** *Speech. Principal, staff, students. / Point: we read all day & nothing stays. / Why: words → everything else. Musa's joke. / 1 fifteen min. after break. 2 box in every class. 3 read TO juniors. / End: bring 1 book back in Jan.*
+
+> **[1]** The Principal, members of staff, my fellow students: good morning.
+>
+> **[2]** On Tuesday I asked thirty people in this hall when they had last finished a book. Four of them could tell me. Musa said, "Does the back of a biscuit packet count?" It does not, Musa. But it shows that we *can* read. We have only stopped going on after the first page.
+>
+> **[3]** Why does it matter? Because every other subject is made of words. The boy who cannot stay with a page of a story cannot stay with a page of physics. When we lose the habit of reading, we do not lose English. We lose everything that is written in it.
+>
+> **[4]** I have three requests, and none of them costs much. First, give us fifteen minutes after the long break, on two days a week, when everybody reads and nobody marks it. That includes the teachers.
+>
+> **[5]** Secondly, put a box of books in each classroom. The library is a good one, but it is locked at the hour when we are free. A box has no lock.
+>
+> **[6]** Thirdly, send us to the juniors. Let each of us in SS2 read aloud to JSS1 once a month. You cannot read a story to somebody else and be bored by it, for she will notice.*
+>
+> **[7]** When we come back in January, let each of us bring one book that we have finished, and leave it in the box. By the end of the first week we shall have six hundred. Thank you for listening.
+>
+> *\* I know this because I have a small sister.*
+
+**The last five minutes:** She found that she had written "Second" and then "Thirdly", and made them match. She added "good morning". She had left out "Thank you for listening". The sentence at the end, with its star, came to her while she was checking. She did not squeeze it in. She put a star, and wrote it below.
+
+| Mark | What earns the marks |
+|---|---|
+| 1 | The **form**: who is being spoken to, in the right order |
+| 2 | **Speech, not essay.** A number, a joke that hurts nobody, and the point |
+| 3 | **Task 1,** in five short sentences. She explains, and does not only praise |
+| 4–6 | **Task 2:** exactly three ways. Each has a reason in it. The strongest is last |
+| 7 | **The ending asks for something small,** with a date. Then the thanks |
+
+**What it does not have.** There are no dictionary definitions, no "I stand before you today", and no quotation about books. She thought of one, and could not remember who had said it. She left it out, and that was right.
+
 ### Common mistakes
 - Using the final minutes to write more instead of checking.
 - Checking randomly instead of in order of value.
@@ -1157,7 +1404,19 @@ Avoid heavy scribbling, correction fluid where it is not allowed, and arrows acr
 - Forgetting administrative details such as candidate number and question numbers.
 
 ### Try it
-Collect three practice answers you have written. Mark every error and sort them into types. List your top five as your personal error list. In your next timed practice, spend the last five minutes checking in the order shown above, finishing with your personal list.
+**1. Spot it.** You have ninety seconds left. Which do you do? (a) improve the title; (b) make sure that you have answered part (ii); (c) copy out the last paragraph neatly.
+
+**2. Fix it.** Correct this neatly, using a line and a caret: "The pupils was late becuase the bus."
+
+**3. Write it.** Go through three old answers with a red pen. Which mistake is your favourite?
+
+:::answers Try first, then open the answers
+1. (b). It is worth more than everything else on the page.
+2. One good answer: a single line through *was*, with *were* above it; a line through *becuase*, with *because* above it; and a caret after *because*, with *of*. Three neat marks. The examiner can read all of it.
+3. If you know its name, you can hunt it. Nobody ever found "mistakes". People find *their* for *there*.
+:::
+
+**For your project:** Spend the last five minutes of your next practice in this order. Write down what you found.
 
 ### Key takeaways
 - The final minutes can raise a mark more than any other minutes.
@@ -1201,6 +1460,8 @@ Adapt the plan to your timetable. Twenty focused minutes a day achieves more tha
 ### Using feedback well
 Feedback only helps if you act on it. After each marked practice, write down one thing to keep and one thing to change in the next attempt. The course Giving and Receiving Feedback on Writing explains how to ask for and use feedback in more depth.
 
+![Two small graphs over four attempts. Marks rise: 58, 63, 66, 70. Minutes used fall: 52, 50, 45, 44, crossing below the 45-minute limit.](/courses/timed-writing-under-pressure/what-the-log-shows.svg "Funmilayo's two weeks. (Illustrative example.)")
+
 ### Worked example: a progress log
 Funmilayo, preparing for a professional examination, keeps this log. (Illustrative example.)
 
@@ -1238,7 +1499,19 @@ Timed practice sometimes shows that the problem is not writing speed but missing
 - Ignoring the record of your own progress.
 
 ### Try it
-Write your own six-week practice plan, adapted to the examination or test you face and your weekly timetable. Start a progress log with the columns shown above, and complete your first drill today.
+**1. Spot it.** Which is the better week? (a) five hours on Sunday; (b) twenty minutes on six days.
+
+**2. Fix it.** Fill in the last two columns: "Essay, 45 minutes, 390 words, 61%. No example in paragraph 3. Good opening."
+
+**3. Write it.** Book your first practice now: which day, what time, which question?
+
+:::answers Try first, then open the answers
+1. (b). It is two hours, against five, and it will do more. You will meet the clock six times.
+2. One good answer: "Keep: opening in three minutes. Change: write the example into the plan." It is not "write better examples". You want something that you can *do* on Thursday.
+3. If it is not in the diary with a time beside it, it is only a hope.
+:::
+
+**For your project:** Write your six-week plan. Put the first three entries in your log, with honest times.
 
 ### Remember it
 ![Memory chart: An hour, well spent. Read the question: 5; Plan: 8; Write: 40; Check: 7.](/courses/timed-writing-under-pressure/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1251,54 +1524,54 @@ Write your own six-week practice plan, adapted to the examination or test you fa
 - Steady daily practice beats last-minute cramming.
 
 ### Quiz
-? Why does preparation reduce examination anxiety?
-- It guarantees questions you like
-* It replaces uncertainty with a familiar routine for the first minutes
-- It removes the need to read questions
-- It makes the paper shorter
-> Familiarity calms.
-? What should you do if your mind goes blank in the examination?
-* Breathe, then start the two-minute list
-- Wait for inspiration
-- Leave the room
-- Copy the question several times
-> Writing anything gets the mind moving again.
-? How should a candidate counter fatigue in a long paper?
-- Write faster at the end
-- Skip checking the last answer
-- Use smaller handwriting to save time
-* Pace effort, take brief resets and check the last answer carefully
-> Tired writers make more slips.
-? What should be checked first in the final minutes?
-- Spelling of long words
-- Handwriting style
-* Whether every part of the question has been answered
-- The beauty of the introduction
-> Missing parts cost the most.
-? What is a personal error list?
-- A list of examiners' names
-* A list of your own most frequent errors, used for targeted checking
-- A list of difficult questions
-- A record of past marks
-> A targeted search is faster than a general reread.
-? How should a missed sentence be added to a handwritten answer?
-* Use an insertion mark and write the sentence clearly at the end with the same mark
-- Squeeze it in tiny writing between lines
-- Use correction fluid over a paragraph
-- Leave it out
-> Corrections should be easy for the marker to follow.
-? Which practice approach works best?
-- Five hours the night before the examination
-- Reading model essays only
-- Writing without time limits until the final week
-* Short daily practice under real conditions, with feedback and a progress log
-> Steady practice builds speed, accuracy and calm.
-? What should you record after each marked practice?
-- Only the mark
-- A list of every word used
-* One thing to keep and one thing to change next time
-- Nothing; just move on
-> Feedback helps only when you act on it.
+? Why did Kelechi's hands stop shaking?
+* He had something familiar to do
+- He found the question that he wanted
+- He decided not to care
+- He was given more time
+> A practised routine steadies you.
+? Your mind is empty. You have the question, a pen and two minutes. What do you do?
+- Wait for a good idea
+- Copy out the question several times
+- Ask to leave the room
+* Breathe, and list anything
+> Any writing at all gets the mind moving.
+? It is the third hour. Your last answer is the one that you care least about. Why should you check it with most care?
+- It carries more marks than the others
+* Tired writers make more slips
+- It is always the longest
+- The examiner reads it first
+> Fatigue causes errors near the end.
+? One minute is left. You could mend a spelling, or answer part (b). Which?
+- The spelling, very neatly
+- Neither
+- Both, by writing faster
+* Part (b), in one sentence
+> A missing part costs the most.
+? "Full stop before "however". The "s" on verbs. "Their" and "there"." What is this?
+- A marking scheme
+- A plan
+* A personal error list
+- A vocabulary list
+> You are hunting for your own mistakes, by name.
+? You have left out a whole sentence, and there is no room. What do you do?
+* Put a star, and write it at the end
+- Write it up the side of the page in small letters
+- Leave it out, and hope
+- Paint out the paragraph
+> A clear mark, twice, tells the reader where it belongs.
+? Whose practice will help him most?
+- Ife's: five hours on the last Sunday
+* Sola's: one question every evening, by the clock, and marked
+- Dapo's: he reads model essays on the bus, and admires them
+- Kunle's: he writes well, and never times it
+> Short, regular, timed, and with feedback.
+? Your essay comes back with 61%. What goes in the log?
+- "61%"
+- The name of the marker
+* One thing to keep and one to change
+- A promise to do much better in future
+> Something that you can do next time.
 
 @assignment Capstone project: a timed writing portfolio
 Show that you can plan, write and check under real time pressure, and that you can improve through practice. Complete the following under timed conditions, recording your start and finish times honestly. Use past questions from an examination you will take, or realistic workplace tasks from your field.
@@ -1315,90 +1588,90 @@ Show that you can plan, write and check under real time pressure, and that you c
 **Model extract (timing profile):** "I write 14 legible words a minute by hand and type 32 words a minute. My recruitment test gives 60 minutes for a 250-word summary (20 marks) and a 400-word essay (40 marks). Allowing five minutes for a final check, I will spend 18 minutes on the summary and 37 on the essay: 6 to plan, 27 to write and 4 to check. At 14 words a minute, 400 words takes about 29 minutes, so I must plan quickly and write simply." (Illustrative example.)
 
 @final
-? What is the commonest disaster in timed writing?
-- Writing too neatly
-* Answering a question that was not asked
-- Using too many examples
-- Finishing early
-> Reading the question exactly prevents it.
-? What does "discuss" usually demand?
-* Consideration of different sides, followed by a view
-- One side only
-- A story in sequence
-- A list of definitions
-> Discuss weighs sides before judging.
+? A candidate reads "corruption" and begins to write everything that he knows about it. The question was about its effect on "road building". What went wrong?
+* He answered a question that nobody had asked
+- He wrote too slowly
+- He did not know enough about corruption
+- He chose the wrong form
+> The eye took the topic word and missed the rest.
+? Which ending suits "Discuss whether schools should start at nine"?
+- "There are many views on this matter."
+* "On balance, yes, if the buses can be changed."
+- "Schools have always started early, and they always will."
+- "Thank you for reading my essay."
+> Having weighed both sides, it reaches a view.
 ? A paper gives 90 minutes for 60 marks. How long should a 20-mark question receive, before any reserve?
+* 30 minutes
 - 20 minutes
 - 40 minutes
 - 45 minutes
-* 30 minutes
 > 1.5 minutes per mark × 20 = 30 minutes.
 ? What should a five-minute plan be written in?
+* Key words and short phrases
 - Full sentences
 - A complete draft
-* Key words and short phrases
 - The final handwriting style
 > Plans must be quick to write and easy to follow.
-? Which order protects your best material if time runs short?
-- Weakest point first
-* Strongest point first
-- Alphabetical order
-- Random order
-> You will lose the last point, not the best one.
-? Which structure fits a question asking you to "compare" two systems?
-* Point-by-point comparison by criteria, then a conclusion on the overall difference
-- Narrative
-- Problem and solution
-- Describe
-> Compare requires similarities and differences.
-? Which form feature is essential in a formal letter?
-- A title in capitals
-- An address of the audience
-- A list of recommendations
-* The writer's address, date, salutation, heading and formal close
-> Form features are easy marks to keep.
-? What is the best first sentence for a timed opening?
-- "Since the creation of the world, man has ..."
-- "In this essay I will write about ..."
-* A clear statement or brief scene that leads straight to the main point
-- A dictionary definition
-> Clear and relevant beats clever.
-? What does a developed paragraph contain?
-- Many long words
-* A point, its explanation, an example and a link to the question
-- Several unrelated points
-- A memorised quotation
-> Development earns marks.
-? You are well behind time. What should you do?
-* Drop the weakest remaining point, shorten paragraphs and always conclude
-- Keep writing at the same pace
-- Abandon the conclusion
-- Rewrite the introduction
-> Complete and shorter beats long and unfinished.
-? In workplace deadline writing, what must be built into the time budget?
-- Time to decorate the language
-- Time to write a long background
-- Nothing extra
-* Time for checking facts and for approval
-> Work backwards from the deadline.
-? In an in-tray exercise, what does the marker mainly test?
-- Handwriting
-- Length of replies
-* Judgement in prioritising, then clear responses
-- Use of formal vocabulary
-> Answer by priority, not by order of appearance.
-? What should you check first in the final five minutes?
-- The spelling of long words
-* That every part of the question has been answered
-- The beauty of your title
-- Your handwriting slant
-> Missing parts cost the most marks.
-? What does a progress log help you do?
-* Track time, length and marks so that you know what to improve next
-- Impress examiners
-- Avoid practising
-- Memorise model essays
-> Recorded progress guides practice.
+? You are ordering points for a story about a flood. Which order will help you most?
+- Strongest first, as in an argument
+- Weakest first
+* The order in which things happened
+- Alphabetical
+> Narratives go by time.
+? "Compare town and village schools." Which plan is best?
+- Everything on the town, and one line on the village
+* Teachers, cost and distance, each for both
+- A story about a village school
+- Why villages need schools
+> Go point by point, and end with the main difference.
+? Which of these has lost easy marks?
+- An article with a title
+- A speech that ends with thanks
+- A report with recommendations
+* A formal letter with no date or heading
+> The form features take seconds to write.
+? Which would you use as a first line for an article on lost languages?
+- "Language is defined as a means of communication."
+- "This article will discuss languages."
+- "Since the creation of the world, there have been languages."
+* "My grandmother has nobody left to joke with."
+> One short scene brings us to the point.
+? "Fees keep children at home. Last term nine left our class. And this is why the levy should be dropped." Which part comes between the first and second sentences in a full paragraph?
+- The link
+* The explanation
+- The title
+- The conclusion
+> Point, explain, example, link.
+? "It is one thing to abbreviate by contracting, another by cutting off." How does Bacon's advice help you when you are late?
+- Leave out the ending
+* Shorten each part, and keep the ending
+- Write smaller
+- Cut the first paragraph, and any other
+> Contract the answer, and do not cut it off.
+? "Draft done: 3.55. Deadline: 4.00. Director: at lunch." What was left out of the plan?
+- Time for drafting
+- A title
+* Time for approval
+- A second draft
+> Build in checking and approval.
+? Two candidates finish the in-tray test. One wrote three long replies, and missed the fire alarm test. The other wrote six short ones. Who did better?
+* The second
+- The first
+- They did equally well
+- It depends on the handwriting
+> It tests judgement first.
+? Five minutes are left. What is your first question to yourself?
+- "Is my title a good one?"
+- "Did I spell necessary correctly?"
+* "Have I answered all of it?"
+- "Is my handwriting sloping?"
+> A missing part costs more than any error.
+? A log says: "Minutes 52, 50, 45. Marks 58, 63, 66." What does it tell her?
+- She is rushing, and will soon make mistakes
+- She should stop practising
+- The questions are getting easier
+* She is faster, and the work is better
+> Time and marks together show what is working.
 
 @reading
 - Stella Cottrell, The Study Skills Handbook
@@ -1407,3 +1680,4 @@ Show that you can plan, write and check under real time pressure, and that you c
 - West African Examinations Council, Chief Examiners' Reports and syllabus for English Language
 - Cambridge University Press and Assessment, official IELTS preparation materials
 - Cal Newport, How to Become a Straight-A Student
+- Francis Bacon, The Essays or Counsels, Civil and Moral (1625)

@@ -1,11 +1,12 @@
 @slug the-writing-process-plan-draft-revise
+@standard 2
 @title The Writing Process: Plan, Draft, Revise
 @category foundations
 @level Foundation
 @effort 2–3 hours a week
 @hours 12–15 hours
 @summary Learn the method professional writers use: analyse the task, generate and organise ideas, write a fast first draft, then revise it into clear, well-structured finished work.
-@about Good writing rarely comes out right the first time. Professional writers, from journalists to novelists to report writers, follow a process: they understand the task, gather ideas, plan, draft quickly, and then revise until the work does its job. This course teaches that process step by step so you can use it for any piece of writing, from a WAEC essay to a work report, a church bulletin article or a book chapter. You will learn to read a brief or question carefully, define your purpose and reader, generate ideas through brainstorming, freewriting, mapping and questioning, and find a clear main point. You will build outlines, plan under time pressure, write first drafts without stalling, and overcome writer's block. Finally, you will learn to revise from the big picture down: re-seeing your draft, testing its structure, adding, cutting and moving material, and using feedback well. Every lesson includes Nigerian examples, worked models, common mistakes and practical exercises.
+@about Good writing rarely comes out right the first time. Professional writers, from journalists to novelists to report writers, follow a process: they understand the task, gather ideas, plan, draft quickly, and then revise until the work does its job. This course teaches that process step by step so you can use it for any piece of writing, from a WAEC essay to a work report, a church bulletin article or a book chapter. You will learn to read a brief or question carefully, define your purpose and reader, generate ideas through brainstorming, freewriting, mapping and questioning, and find a clear main point. You will build outlines, plan under time pressure, write first drafts without stalling, and overcome writer's block. Finally, you will learn to revise from the big picture down: re-seeing your draft, testing its structure, adding, cutting and moving material, and using feedback well. Every lesson includes Nigerian examples, worked models, common mistakes and practical exercises. Every lesson has a chart, a map or a marked-up text, and three exercises with answers you open after trying. You will read what the translators of the King James Bible said about haste and the anvil, and follow one short article from its first notes to its finished page.
 @audience Students, job seekers, workers who write reports and proposals, church and ministry writers, bloggers, aspiring authors and anyone who finds it hard to start, finish or improve a piece of writing.
 @prerequisites None. Introduction to Writing: Becoming a Writer gives a short overview of this process; The Paragraph: Unity, Coherence and Flow is a helpful companion.
 @objectives
@@ -48,6 +49,8 @@ Real writers move back and forth. While drafting, you may discover a better main
 - **It makes large tasks manageable.** "Write a project report" is frightening; "list ten ideas" is not.
 - **It improves quality.** Most of the difference between average and excellent writing is made in revision.
 
+![Three bars divided in proportion. Exam essay, 45 minutes: 8 plan, 30 draft, 7 revise. Client email, 20 minutes: 5, 10, 5. Report, seven days: 2, 2, 3. In each, planning and revising are gold and drafting is blue.](/courses/the-writing-process-plan-draft-revise/where-the-time-goes.svg "Three tasks, each drawn at the same width. Gold is the time before and after the writing.")
+
 ### How much time for each stage?
 A useful rough guide for many tasks is to spend about a quarter of your time understanding and planning, a third drafting, and the rest revising, editing and proofreading.
 
@@ -79,7 +82,19 @@ Chika, a youth secretary in Enugu, must write a 600-word article for the church 
 - Leaving no time for revising and editing.
 
 ### Try it
-Think of the last important piece you wrote. Write a short note (100–150 words) describing which stages you followed, which you skipped, and how much time you spent on each. Then plan a time budget for your next piece.
+**1. Spot it.** Which stage did this writer skip? "I wrote four pages, and then I read the question again."
+
+**2. Fix it.** Mend this timetable: "Report due on Friday. Monday to Thursday: worry. Thursday night: write."
+
+**3. Write it.** Draw a bar for the last thing that you wrote, and divide it. How wide is the part after the first draft?
+
+:::answers Try first, then open the answers
+1. The first. He understood the task last, when it could only make him sad.
+2. One good answer: "Monday: read the brief and gather. Tuesday: outline. Wednesday: draft. Thursday: rest it, revise, and check. Friday: send before noon." There is room in it for something to go wrong, and something will.
+3. For most people it is a thin line. That thin line is the subject of a quarter of this course.
+:::
+
+**For your project:** Choose the real piece that you will take through every stage. Put a date beside each stage.
 
 ### Key takeaways
 - The writing process has seven stages, from understanding the task to publishing.
@@ -126,6 +141,8 @@ Many teachers use **RAFT** to check a task:
 - **F**ormat: what form does the writing take?
 - **T**opic: what exactly is it about?
 
+![A sheet with the question: Discuss the effects of rural-urban migration on farming communities in Nigeria. Mark 1, discuss: what to do. Mark 2, effects of rural-urban migration: what about. Mark 3, on farming communities in Nigeria: how far, and no farther.](/courses/the-writing-process-plan-draft-revise/take-the-question-apart.svg "One question with its three parts marked.")
+
 ### Reading examination and assignment questions
 Examination questions and assignment briefs contain **command words**. Each asks for something different:
 
@@ -163,7 +180,19 @@ With this table done, the writer knows exactly what success looks like.
 - Mixing purposes, such as a report that turns into a complaint.
 
 ### Try it
-Choose a writing task you have now (or a past examination question). Complete a task analysis: role, audience, purpose, form, length, required content, command words and deadline. Then write your purpose as one sentence beginning "This piece will…".
+**1. Spot it.** What is the command word, and what does it want? "Assess the success of the new timetable."
+
+**2. Fix it.** Turn this into a purpose sentence: a secretary must tell parents that the bus will cost more.
+
+**3. Write it.** Do a RAFT check on the last message you sent to a group. Which letter had you not thought about?
+
+:::answers Try first, then open the answers
+1. *Assess*. It wants a judgement, with evidence. A description of the timetable, however beautiful, will not do.
+2. One good answer: "This letter will tell parents what the bus will cost from May, and why, so that they can plan for it." A purpose that ends with what the reader can *do* is nearly a plan already.
+3. It is usually A. We write to a group as if it were one person, and that person were ourselves.
+:::
+
+**For your project:** Complete the task analysis table for your piece. Finish with one sentence: "This piece will…"
 
 ### Key takeaways
 - Know the purpose, audience, form, length and deadline before you write.
@@ -173,6 +202,8 @@ Choose a writing task you have now (or a past examination question). Complete a 
 
 ## Generating ideas | Luke 1:3
 Luke wrote his Gospel "having had perfect understanding of all things from the very first" (Luke 1:3). He gathered before he wrote. Many writers say "I don't know what to write", when the real problem is that they have not yet gathered material. Idea generation is a skill with methods you can learn. This lesson teaches the most useful ones.
+
+![A step graph over eight minutes. The total number of ideas climbs quickly to 9 in three minutes, stays flat for two minutes, then climbs to 17. The three gold points that he used are all after minute five.](/courses/the-writing-process-plan-draft-revise/the-good-ones-come-late.svg "Musa's list, minute by minute. Gold: the ideas that he used in the end. (Illustrative example.)")
 
 ### Brainstorming and listing
 Write the topic at the top of a page and list every idea that comes, without judging. Quantity first, quality later. Aim for at least fifteen items in ten minutes. Then circle the strongest.
@@ -227,7 +258,19 @@ He now has more material than he needs and a personal angle that will make the e
 - Using only one method when another might unlock better ideas.
 
 ### Try it
-Choose a topic you must write about soon. Spend ten minutes brainstorming, ten minutes freewriting and ten minutes on the questioning table. Count your ideas, then circle the five strongest.
+**1. Spot it.** Which question would give you most to write about? (a) "What is a market?" (b) "Why does nobody sell at the new market?" (c) "Is the market big?"
+
+**2. Fix it.** You must write about *rain*, and nothing comes. Ask three of the journalist's questions, and answer them.
+
+**3. Write it.** List for ten minutes by the clock. Draw a line where you wanted to stop. How many of your best ideas are below it?
+
+:::answers Try first, then open the answers
+1. (b). It has a puzzle in it. (a) will give you a dictionary, and (c) will give you a word.
+2. One good answer: "Who hates it? The woman who dries cassava. When does it matter most? The week before harvest. What does it sound like? On zinc, like applause." You have a subject now, and it is not the one that you were dreading.
+3. Often more than half. The first ideas are the ones that everybody has. You must go past them to reach your own.
+:::
+
+**For your project:** Use two methods on your topic, and collect at least fifteen ideas. Circle five.
 
 ### Key takeaways
 - Most "nothing to write" problems are gathering problems.
@@ -235,54 +278,54 @@ Choose a topic you must write about soon. Spend ten minutes brainstorming, ten m
 - Talk, read and observe to find more material.
 - Record sources for every note, and keep all material in one place.
 ### Quiz
-? Which stage comes immediately after generating ideas?
-- Drafting
-* Planning
-- Proofreading
-- Publishing
-> After gathering material, writers choose a main point and organise it.
-? Why does the writing process separate drafting from editing?
-- Because editors are paid separately
-- Because drafts should never be changed
-- Because editing is unimportant
-* Because creating and correcting at the same time causes stalling
-> Creating and judging use different mental gears.
-? What is the best description of how writers move through the stages?
-* Back and forth, returning to earlier stages when needed
-- In any order without purpose
-- Strictly one after another, never going back
-- Backwards, from publishing to planning
-> The process is a cycle; writers revisit stages as they discover problems.
-? In an examination question, what does "evaluate" ask you to do?
-- Describe what something looks like
-- List the main points briefly
-* Judge the value or effectiveness, with evidence
-- Tell a story
-> Evaluate means to make a judgement supported by evidence.
+? You have a list of twenty good ideas. What comes next?
+- Write the first sentence
+* Choose a main point, and an order
+- Look for ten more ideas
+- Correct the spelling in the list
+> After gathering comes planning.
+? "I write one sentence, and then I fix it six times before the next." What should this writer separate?
+* Drafting and editing
+- Planning and research
+- Reading and writing
+- Titles and paragraphs
+> Creating and correcting get in each other's way.
+? Halfway through your draft you find a better main point. What should you do?
+- Ignore it, since the plan is made
+* Go back and change the plan
+- Add it as a last paragraph
+- Begin a different piece
+> The process is a cycle, and going back is part of it.
+? The question says "Evaluate the new bus route." Which answer has done so?
+* It saves an hour, but only for those who can pay, so it is a partial success.
+- It begins at the market and ends at the hospital.
+- It was opened in May by the chairman, with music and speeches.
+- There are nine buses, and they are green.
+> To evaluate is to judge, with evidence.
 ? What does the R in RAFT stand for?
 - Revision
 - Reader
-* Role
 - Research
+* Role
 > RAFT stands for Role, Audience, Format and Topic.
-? A report is for busy donor reviewers outside Nigeria. What follows from this?
-* It should be clear, concise and focused on results
-- It should avoid headings
-- It can be as long as the writer likes
-- It should use local slang to sound authentic
-> Knowing the audience shapes length, clarity and focus.
-? What is freewriting?
-- Writing the final draft quickly
-- Writing only on free paper
-- Copying ideas from a book
-* Writing non-stop for a set time without correcting
-> Freewriting helps writers get past the inner critic and discover ideas.
-? Why should you record the source of every research note?
-- So you can copy them word for word later
-* So you can credit sources and avoid presenting others' words as your own
-- To make the notes longer
-- Because sources are always wrong
-> Recording sources supports honest, accurate writing.
+? Your report will be read by a donor in another country, between two meetings. What will you do?
+- Tell the story in the order in which it happened
+- Use local words, to give flavour
+* Put the results first
+- Leave out the figures, to save time
+> A busy reader wants to know what was achieved.
+? Ada writes for ten minutes. Twice she writes, "I don't know what to say." Is she doing it properly?
+- No, she should stop and think
+- No, she should cross those lines out
+* Yes, this is freewriting
+- Only if she is writing a diary
+> The rule is to keep the pen moving.
+? You have a wonderful sentence in your notes, and no idea who wrote it. What did you forget?
+- To put it in your own words
+- To underline it
+- To write it out twice
+* To record the source
+> Without the source, you cannot credit it, and cannot safely use it.
 
 # Planning and structure | Main points, outlines and planning under pressure.
 ## Finding your main point
@@ -297,6 +340,8 @@ A **main point** is a single sentence that states what the whole piece will show
 | Waste in Onitsha market | A daily collection schedule agreed with traders would reduce flooding in Onitsha market. |
 | The evangelism team | Evangelism grows the evangelist as much as it reaches the lost. |
 | Last month's WASH training | The training reached 240 participants, but follow-up visits are needed to change hygiene habits. |
+
+![Three sheets, one above another. Farming: a topic. Storing grain in Benue: a narrower topic. Small farmers in Benue could earn far more by storing their grain until prices rise: a main point, in gold.](/courses/the-writing-process-plan-draft-revise/from-a-word-to-a-claim.svg "One subject, brought into focus. (Illustrative example.)")
 
 ### From topic to main point
 1. Look over your gathered material.
@@ -340,7 +385,19 @@ Your main point can change. If you discover something better while drafting, cha
 - Changing the main point while drafting but not revising the rest.
 
 ### Try it
-For three topics you might write about, write a main point for each. Put each through the four tests and revise it. Then state the main point of the last article or report you read in one sentence.
+**1. Spot it.** Topic, or main point? (a) "Our choir's uniforms." (b) "Our choir should sing in its own clothes." (c) "The history of our choir."
+
+**2. Fix it.** Give this one something to say: "This article is about our clinic."
+
+**3. Write it.** Say your main point aloud to somebody, and count to five. If he says "Yes?", what is he waiting for?
+
+:::answers Try first, then open the answers
+1. Only (b). It has a verb, and somebody in the choir is already preparing to disagree.
+2. One good answer: "Our clinic is open all night, and hardly anybody knows it." (Illustrative example.) The article has now got a reason to be written, and a very good first line.
+3. He is waiting for the rest of it. You have given him a topic. Say what you *think* about it.
+:::
+
+**For your project:** Write your main point in one sentence, and put it through the four tests. Pin it above your desk.
 
 ### Key takeaways
 - A main point is one sentence stating what the piece will show, argue or explain.
@@ -382,6 +439,8 @@ Most writing needs only a scratch or topic outline. Use a sentence outline when 
 ### Selecting what to leave out
 An outline is as much about **leaving out** as putting in. You will usually gather more material than you can use. Keep what supports your main point and serves your reader; move the rest to a "spare ideas" list for another piece.
 
+![Two bars divided by section. Before: opening 80, background 300, causes 220, solution 100, close 100. After: opening 80, background 100, causes 180, solution 340, close 100. The solution is gold.](/courses/the-writing-process-plan-draft-revise/what-the-numbers-say.svg "An outline of 800 words, before and after somebody looked at the numbers. (Illustrative example.)")
+
 ### Checking proportion
 Give each section space in proportion to its importance. A quick way is to write a rough word count beside each heading. If your 800-word article plans 300 words for background and 100 for the solution, the outline is telling you the balance is wrong before you have wasted time drafting it.
 
@@ -406,7 +465,19 @@ Notice that the outline leaves out recycling companies and school campaigns from
 - Treating the outline as fixed when a better order appears.
 
 ### Try it
-Using the main point you wrote in the last lesson, build a topic outline with an introduction, three to five sections, evidence under each, and a conclusion. Then list two items from your gathered material that you decided to leave out, and why.
+**1. Spot it.** What is missing from this outline? "Main point: we need a second bus. 1. The first bus is full. 2. The first bus is old. 3. Thank you."
+
+**2. Fix it.** Choose a structure: (a) what happened at the election; (b) why the hall should be sold; (c) which of two generators to buy.
+
+**3. Write it.** Look at your fifteen ideas. Choose one that you *love* and that does not belong. Where will you keep it?
+
+:::answers Try first, then open the answers
+1. The second bus. We learn that the first is full and old, and nothing about what another would cost, or who would pay. The outline has shown you this in four lines.
+2. One good answer: (a) time; (b) problem, causes and solution; (c) comparison. The subject often tells you, if you ask it.
+3. In a file called "spare". A writer with a fat spare file is never afraid of an empty page.
+:::
+
+**For your project:** Write your topic outline, with a word count beside each part. Add 50–100 words on what you left out.
 
 ### Key takeaways
 - An outline is a building plan: it decides content and order before drafting.
@@ -428,6 +499,8 @@ Different kinds of writing have different shapes, and some must be planned in mi
 | Speech or short talk | opening → main idea → two or three points with stories → summary → call to action |
 
 These are starting points. Courses later in the School of Writing teach each form in depth.
+
+![Two bars. The upper shows 45 minutes: 7 plan, 33 write, 5 read through. The lower enlarges the seven: read twice 1, jot 2, main point 1, order 2, opening and closing 1.](/courses/the-writing-process-plan-draft-revise/seven-minutes-well-spent.svg "Forty-five minutes, with the first seven under a glass.")
 
 ### Planning in an examination
 In a 45-minute essay, spend about 7–8 minutes planning. It feels like lost time, but planned essays are usually better organised, more relevant and finished on time.
@@ -482,7 +555,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Letting each team member write in a different structure.
 
 ### Try it
-Take a past examination question (or one from your teacher). Set a timer for seven minutes and produce a plan following the five steps. Then write the first two paragraphs in fifteen minutes, keeping your plan in view.
+**1. Spot it.** You have a 45-minute essay. The girl beside you has begun to write already. What do you do?
+
+**2. Fix it.** Make a five-line plan: "Write a letter to your uncle, asking him to pay for a course."
+
+**3. Write it.** Time yourself on a real question. Which of the five steps took longest?
+
+:::answers Try first, then open the answers
+1. You plan. In half an hour she will be crossing out her second page. It is hard to believe this while it is happening, and that is why you must decide it beforehand.
+2. One good answer: "Greet, and ask after his knee. / The course: what, where, eleven weeks. / Why now: the workshop will take me if I have it. / Cost, and the half that I have saved. / Thanks, whatever he decides." The knee comes first. He is an uncle.
+3. If it was choosing the main point, practise that alone, with ten questions and no essays.
+:::
+
+**For your project:** Take a past question, or a task from your work, and plan it in seven minutes. Then share your outline and draft in the forum, as above.
 
 ### Key takeaways
 - Different forms have different shapes; start from a template.
@@ -490,54 +575,54 @@ Take a past examination question (or one from your teacher). Set a timer for sev
 - For long pieces, plan in dated stages and get feedback on the outline.
 - In team writing, agree the outline and assign sections first.
 ### Quiz
-? What is the difference between a topic and a main point?
-- A topic is always longer than a main point
-- A main point is the title of the piece
-- There is no difference
-* A main point says something specific about the topic
-> The main point states what the writer will show or argue about the topic.
-? Which main point passes the "so what?" test?
-- Rain falls in July
-* Lagos's growth is outpacing its drainage
-- Many people live in Nigeria
-- Lagos is a big city
-> It makes a claim that readers care about and that can be supported.
-? What is a "working thesis"?
-- The final sentence of an essay
-- A thesis that can never change
-* A best-guess main point that guides you and may be refined
-- A thesis written by a working person
-> Writers refine the main point as they discover more.
+? Which of these is a main point, and not only a topic?
+- Night classes in our town.
+- The history of night classes.
+- Night classes: who, where and when.
+* Night classes should be free.
+> It says something about the topic.
+? Your main point is "Lagos is a big city." What would a reader say?
+* "So what?"
+- "I disagree."
+- "Prove it."
+- "That is too narrow."
+> It is true, and there is no reason to care.
+? A writer says, "This is my best guess so far." What has she got?
+- A weak argument
+* A working thesis
+- A conclusion
+- A title
+> It guides her until something better turns up.
 ? Which kind of outline is most useful when the logic of an argument is complex?
-* A sentence outline
 - A scratch outline
 - No outline
+* A sentence outline
 - A visual outline only
 > Writing each point as a sentence forces exact thinking.
-? Which overall structure best suits an incident report?
-* Chronological
-- Compare and contrast
-- Question and answer
-- General to specific
-> Incident reports usually follow the order of events.
-? Why is leaving material out an important part of outlining?
-- Because short pieces always score higher
-- Because research is wasted effort
-* Because only material that supports the main point and serves the reader belongs
-- Because readers dislike evidence
-> Selecting keeps the piece focused.
-? About how long should you spend planning a 45-minute examination essay?
-- 1 minute
-* About 7–8 minutes
-- None at all
-- 25 minutes
-> A short plan improves organisation and relevance.
-? In a team-written report, what should happen first?
-- The team proofreads
-- Each person writes their own structure
-- One person writes everything
-* The team agrees the outline and assigns sections
-> An agreed outline keeps the document consistent.
+? You are reporting how a fence fell on a car. Which order would you choose?
+* The order in which it happened
+- The most interesting part first
+- A comparison of fences
+- Questions and answers
+> Incident reports are clearest in time order.
+? You have a splendid fact about goats, and your article is about buses. What do you do?
+- Find a way to mention goats
+- Put it in the title
+* Keep it for another day
+- Put it in brackets
+> An outline decides what to leave out.
+? It is five minutes into a 45-minute essay, and you have written nothing but a plan. How are you doing?
+- Badly, since others have begun
+- Badly, because plans earn no marks
+- It is too late to recover
+* Well
+> Seven or eight minutes of planning is about right.
+? Four people are to write one report by Friday. What should they do on Monday?
+- Each write the whole report
+* Agree on an outline, and who writes what
+- Each begin wherever he likes
+- Wait for the first one to finish
+> A shared outline prevents gaps and repetition.
 
 # Drafting | Getting the first draft down, beating writer's block and drafting with notes.
 ## Writing the first draft
@@ -580,6 +665,8 @@ Some writers find ideas flow more freely with pen and paper; others type faster 
 ### How long should a draft be?
 Drafts often run longer than the final piece, and that is fine; cutting is easier than adding. A useful aim is a draft about 10–20% longer than the word limit, so revision can remove the weakest material. If your draft is much shorter than required, you probably need more material or more development, not padding.
 
+![A graph of words against minutes. The blue line, perfecting as she goes, reaches only 180 words after 120 minutes. The gold line, drafting from an outline, reaches 1,150 words after 75.](/courses/the-writing-process-plan-draft-revise/two-ways-to-spend-two-hours.svg "Aisha's two attempts at the same report. (Illustrative example.)")
+
 ### Worked example: two drafting approaches
 Aisha must write a 1,000-word report on her company's staff training day in Kano. (Illustrative example.)
 
@@ -595,7 +682,19 @@ Aisha must write a 1,000-word report on her company's staff training day in Kano
 - Padding a short draft instead of adding real material.
 
 ### Try it
-Using the outline you built in Module 2, draft the whole piece in one or two sessions. Do not delete anything. Mark every uncertain fact or word with [CHECK] or [WORD?]. Note your start and finish times and your word count.
+**1. Spot it.** Which of these should you do while drafting? (a) check the date of the meeting; (b) write [DATE?]; (c) change the font.
+
+**2. Fix it.** Turn this silence into a draft: "I can't write the part about money because I don't have the figures."
+
+**3. Write it.** Draft for twenty minutes without touching the delete key. What was the worst sentence? What was underneath it?
+
+:::answers Try first, then open the answers
+1. (b). (a) will take you to a folder, and the folder to a photograph, and the photograph to lunch.
+2. One good answer: "The hall cost [CHECK] to repair, which was [more/less?] than we had feared, and the bank…" You can write round a hole. Most of the paragraph was never about the figure.
+3. A bad sentence is very often a good one with its working still showing.
+:::
+
+**For your project:** Draft the whole piece. Leave every [CHECK] where it is. The capstone wants to see them.
 
 ### Key takeaways
 - A first draft's job is to exist, not to be perfect.
@@ -636,6 +735,8 @@ Procrastination often hides fear or confusion. Ask yourself honestly: "Why am I 
 ### Prayer, rest and perspective
 For Christian writers, writing is also part of stewardship: "whatsoever ye do, do it heartily, as to the Lord" (Colossians 3:23). Pray over your work, but do not wait for a feeling of inspiration before beginning. Faithful daily effort, rest and trust are better companions than anxiety.
 
+![A grid of twelve boxes, one for each section of a booklet. Four are gold and ticked. The fifth is marked Monday. The other seven are empty.](/courses/the-writing-process-plan-draft-revise/twelve-small-boxes.svg "Emeka's booklet on his wall, at the end of the first week. (Illustrative example.)")
+
 ### Worked example: a block diagnosed
 Emeka has avoided writing his church anniversary booklet for three weeks. (Illustrative example.)
 
@@ -651,7 +752,19 @@ Emeka has avoided writing his church anniversary booklet for three weeks. (Illus
 - Keeping deadlines secret, with no one to hold you accountable.
 
 ### Try it
-Think of a piece you are avoiding. Write down (a) why you think you are avoiding it, using the table, (b) the matching remedy, and (c) a plan of three short sessions this week, with dates and times. Then do the first session today.
+**1. Spot it.** Name the cause: (a) "I have rewritten the first line nineteen times." (b) "I don't know what the bishop wants." (c) "It is forty pages!"
+
+**2. Fix it.** Give each of them a remedy that could be done before supper.
+
+**3. Write it.** Finish this sentence honestly, about the piece that you are avoiding: "I am afraid that…"
+
+:::answers Try first, then open the answers
+1. (a) perfectionism; (b) an unclear task; (c) overwhelm. They feel exactly alike from inside. That is why people try the wrong cure.
+2. One good answer: (a) write the *second* paragraph; (b) telephone the bishop's office; (c) write a list of the parts, and draft the shortest.
+3. Written down, it is nearly always smaller. "I am afraid that the elders will laugh at page 2" is a sentence that you can do something about.
+:::
+
+**For your project:** Put your next three sessions on the calendar, with a time and a place. Tell one person.
 
 ### Key takeaways
 - Writer's block usually has a specific cause: unclear task, lack of material, no plan, perfectionism, fear, tiredness or overwhelm.
@@ -705,6 +818,8 @@ Lost drafts are a common and painful problem. Protect your work:
 ### A note on AI tools
 AI writing tools can be useful for some tasks, but they can also produce false facts, invented sources and writing that is not truly yours. Many schools, examination bodies and employers have rules about their use. In this course's exercises and assignment, do all the writing yourself. The course Writing Responsibly with AI Tools covers honest and effective use in detail.
 
+![A marked paragraph on mosquito nets. Mark 1, bold, the writer's own point. Mark 2, the source, the World Health Organization's report. Mark 3, gold, the writer's explanation for families here.](/courses/the-writing-process-plan-draft-revise/whose-voice-is-this.svg "One paragraph, and who is speaking in each part. (Illustrative example.)")
+
 ### Worked example: integrating a source
 > **Source dumping:** "Malaria is a disease. The World Health Organization publishes a World Malaria Report each year. Nets are important. Many children get malaria."
 
@@ -720,7 +835,19 @@ The writer's point comes first, the source supports it, and the explanation conn
 - Submitting AI-generated text as your own.
 
 ### Try it
-Choose one paragraph from your draft that uses information from elsewhere (or write one). Rewrite it using the pattern: your point, the credited source, your explanation. Then set up a clearly named file with a version number and back it up.
+**1. Spot it.** Which is source dumping? (a) "Nets help. The report lists countries. Children are many." (b) "Nets help most where the clinic is far, as the report's figures for rural districts suggest."
+
+**2. Fix it.** You read a sentence that you like. How will you put it into your own words without peeping?
+
+**3. Write it.** Look at your drafts folder. Could a stranger tell which file is the latest?
+
+:::answers Try first, then open the answers
+1. (a). Three facts are standing in a queue, and nobody has introduced them.
+2. One good answer: read it twice, shut the book, tell the wall what it said, write down what you told the wall, and then open the book and check. The closed book is the important part.
+3. If there is a file called "final final USE THIS", you have your answer. A date and a version number cost nothing.
+:::
+
+**For your project:** Check every place where your draft uses somebody else's facts or words. Add the credit now, while you know where it came from.
 
 ### Key takeaways
 - Keep your own point and voice in charge; sources support them.
@@ -728,51 +855,51 @@ Choose one paragraph from your draft that uses information from elsewhere (or wr
 - Get permission and protect privacy when using people's words.
 - Name, version and back up your files.
 ### Quiz
-? What is the main job of a first draft?
-- To be perfect
-* To exist and be complete enough to revise
-- To be shorter than the final version
-- To impress the reader immediately
-> A complete rough draft gives you something to revise.
-? While drafting, what should you do when you are unsure of a fact?
-- Guess and never check it
-- Stop and research it fully
-- Delete the sentence
-* Mark it, for example with [CHECK], and keep writing
-> Marking lets you keep momentum and check later.
-? Why do many writers write the introduction last?
-* Because they know what the piece says only after drafting the body
-- Because introductions must be short
-- Because introductions are unimportant
-- Because examiners prefer it
-> It is easier to introduce a piece once you know its content.
+? Your first draft is complete, clumsy and a little too long. What does this mean?
+- You should begin again
+- You planned badly
+- It is ready to send
+* It has done its job
+> A first draft has only to exist.
+? In the middle of a good paragraph you cannot remember a date. What do you do?
+- Look it up at once
+* Write [CHECK], and go on
+- Put in a likely one
+- Leave the paragraph out
+> Mark it, and keep the pen moving.
+? The body of your report is written, and there is no introduction yet. Is something wrong?
+- Yes, it must be written first
+- Yes, the report cannot be revised
+- No, reports do not need one
+* No, it is easier to write now
+> You now know what you are introducing.
 ? A writer says, "It's not good enough, so I keep rewriting the first paragraph." What is the likely cause of the block?
 - Not enough material
 - Tiredness
 * Perfectionism
 - An unclear task
 > Perfectionism stops drafting; the remedy is to lower the bar for the first draft.
-? What is the Pomodoro Technique?
-- A type of brainstorming map
-- A method of outlining
-* Working in timed periods, often 25 minutes, with short breaks
-- A referencing style
-> The time limit makes starting and keeping going easier.
-? Which is the best way to use a source in a paragraph?
-* State your point, give the credited source, then explain how it supports your point
-- Copy the source and change a few words
-- Use the source without credit to sound confident
-- List several quotations one after another
-> Your point and explanation keep the source in its proper place.
-? Which is the safest way to manage drafts?
-- Delete cut material immediately
-- Write over the same file every day
-- Keep only a paper copy
-* Save new versions with clear names and back them up
-> Versioning and backups protect your work.
+? You promise yourself 25 minutes of writing and then five of rest. What are you using?
+* A timer, to make starting easier
+- A way to avoid planning
+- A kind of outline
+- A style of referencing
+> This is the Pomodoro Technique.
+? Which paragraph lets the writer lead?
+- Three quotations, and then a fourth
+* Point, credited source, then what it means here
+- One long quotation, without comment
+- Facts from a book, with no mention of the book
+> The source supports, and the writer explains.
+? On Monday you cut a page. On Thursday you want it back. What should you have done?
+- Left the page in
+- Printed only the final copy
+* Saved Monday's version
+- Used one file for everything
+> Keep versions, and a file of offcuts.
 ? What does this course ask about AI tools in its exercises and assignment?
-- Use them only for the conclusion
 * Do all the writing yourself
+- Use them only for the conclusion
 - Use them to invent sources
 - Use them to write all drafts
 > The course's work must be the learner's own.
@@ -820,12 +947,35 @@ Revision often means removing material you worked hard on. Writers sometimes cal
 - The opening draws the reader in; the ending closes well.
 - Length is within the limit.
 
+![A page of six grey paragraphs with four numbered marks. 1 beside paragraph 2: church history, cut. 2 beside paragraph 4: no example, add one. 3 beside paragraph 5: strongest reason, move to the end. 4 beside paragraph 6: add when and where.](/courses/the-writing-process-plan-draft-revise/four-notes-in-a-margin.svg "Chika's draft, with what she wrote in the margin. Not one note is about grammar. (Illustrative example.)")
+
 ### Worked example: a revision note
 After resting her bulletin article overnight, Chika reads it as a 17-year-old member would. (Illustrative example.)
 
 > **Revision notes:** "Paragraph 2 is about the history of our church, not about evangelism: cut or shorten. Reason 3 (joy) is my strongest: move it to the end. No real example in paragraph 4: add the testimony from the market outreach. Ending only says 'Join us': add when and where we meet."
 
 None of these notes is about grammar. All of them will make the article better, and none could have been found by a spell checker or by rereading line by line.
+
+### The anvil: how the King James Bible was revised
+In 1611 a new English Bible was printed, with a long preface called "The Translators to the Reader". It was probably written by Miles Smith, one of their number. Part of it tells us how they worked. (They did not begin from nothing. Their aim, they said, was not to make a bad translation good, "but to make a good one better".)
+
+> "Neither did we run over the work with that posting haste that the Septuagint did, if that be true which is reported of them, that they finished it in 72 days; neither were we barred or hindered from going over it again, having once done it… None of these things: the work hath not been huddled up in 72 days, but hath cost the workmen, as light as it seemeth, the pains of twice seven times seventy two days and more: matters of such weight and consequence are to be speeded with maturity: for in a business of moment a man feareth not the blame of convenient slackness. Neither did we think much to consult the Translators or Commentators, Chaldee, Hebrew, Syrian, Greek or Latin, no nor the Spanish, French, Italian, or Dutch; neither did we disdain to revise that which we had done, and to bring back to the anvil that which we had hammered: but having and using as great helps as were needful, and fearing no reproach for slowness, nor coveting praise for expedition, we have at the length, through the good hand of the Lord upon us, brought the work to that pass that you see."
+
+*Source: "The Translators to the Reader", preface to the Holy Bible, London, 1611 (in modern spelling, with one passage left out). The Septuagint is the ancient Greek translation of the Old Testament. "Slackness" means "slowness", and "convenient" means "suitable". "Expedition" means "speed".*
+
+| Their words | The stage |
+|---|---|
+| "going over it again, having once done it" | **They allowed for a second time.** Somebody had to plan that |
+| "the pains of twice seven times seventy two days" | Do the sum: 1,008 days, nearly three years, and "more" |
+| "to be speeded with maturity" | **Not slowness, but the right speed.** Weighty matters get more time |
+| "Neither did we think much to consult" | **Gathering and advice.** They were not too proud to look at anybody's version |
+| "neither did we disdain to revise" | *Disdain* is the exact word. It is pride that stops us |
+| "bring back to the anvil that which we had hammered" | **Revision, in one picture** |
+| "fearing no reproach for slowness, nor coveting praise for expedition" | The two voices that hurry us, answered in one line |
+
+**Think about the anvil.** A smith does not bring the iron back because he hates it. He brings it back because it is nearly a hoe. He heats it first, or it will only crack. Resting a draft and reading it as a stranger does the same for you.
+
+**And notice** what he does not say. He does not say that it is perfect. He says that they have "brought the work to that pass that you see". That is what finishing feels like.
 
 ### Common mistakes
 - Treating revision as proofreading.
@@ -834,7 +984,19 @@ None of these notes is about grammar. All of them will make the article better, 
 - Being unwilling to cut material that took effort to write.
 
 ### Try it
-Rest your Module 3 draft for at least one night. Then print it or change its font, read it as your reader, and write at least five revision notes about content and structure only. Do not correct any grammar yet.
+**1. Spot it.** Revising, or editing? (a) moving the story to the front; (b) changing "recieve" to "receive"; (c) asking whether the reader needs section 4.
+
+**2. Fix it.** Write two margin notes on this ending, about what it *does*: "So that is our youth club. We thank everybody. God bless."
+
+**3. Write it.** Find a paragraph in your draft that you are proud of. Would the reader miss it?
+
+:::answers Try first, then open the answers
+1. (a) and (c) are revising; (b) is editing. If you do (b) first, you may be correcting the spelling of a paragraph that is on its way out.
+2. One good answer: "The reader does not know what we want. Ask for something." and "Say when we meet." If your notes were about commas, you were reading with a red pen, and not with somebody's eyes.
+3. "I should miss it" is a different answer. Put it in the spare file, and visit it when you like.
+:::
+
+**For your project:** Rest your draft for a night. Read it as your reader, and write at least five notes with no grammar in them.
 
 ### Key takeaways
 - Revision means re-seeing: rethinking content, structure and focus.
@@ -887,6 +1049,8 @@ Cutting a weak paragraph is usually better than shortening every strong one.
 ### Revising in rounds
 For important work, revise in more than one round, each with a focus: first content and structure, then the reader's experience, then length. Save a new version after each round, so you can compare versions and recover anything you cut by mistake.
 
+![Six numbered rows. 1 main point; 2 cause, few jobs, in gold; 3 cause, skills; 4 my cousin, with a question mark; 5 cause, few jobs again, in gold; 6 the government must act, with a question mark. A line joins 2 and 5: the same thing twice.](/courses/the-writing-process-plan-draft-revise/six-lines-that-tell-the-truth.svg "The article on youth unemployment, reduced to one line for each paragraph. (Illustrative example.)")
+
 ### Worked example: a reverse outline at work
 > **Reverse outline of a 6-paragraph opinion article on youth unemployment:** 1. intro and main point; 2. causes: few jobs; 3. causes: skills gap; 4. story of my cousin's job search; 5. causes: few jobs again (with new figures); 6. "the government must act". (Illustrative example.)
 
@@ -901,7 +1065,19 @@ For important work, revise in more than one round, each with a focus: first cont
 - Forgetting the reader while fixing structure.
 
 ### Try it
-Make a reverse outline of your draft. Identify at least three problems. Apply the ARMS moves to fix them, and record each change (what you added, removed, moved or substituted, and why). Save the result as a new version.
+**1. Spot it.** What does this reverse outline tell you? "1. The well is dry. 2. Who dug it. 3. The well is dry in March too. 4. Please give."
+
+**2. Fix it.** Name the four moves. Which would you use on each paragraph there?
+
+**3. Write it.** Make a reverse outline of a sermon or article that you admire. What do you see that you had not noticed?
+
+:::answers Try first, then open the answers
+1. Paragraphs 1 and 3 are the same, and nobody has told us how much, or what for, or what the money would do.
+2. One good answer: *remove* 3, and put March into 1; *move* 2 to the end, or out; *add* a paragraph on the cost of digging deeper; *substitute* "Please give" with one amount and one name to give it to.
+3. Most often, that it has fewer points than you remembered. It only felt like seven.
+:::
+
+**For your project:** Make the reverse outline of your draft. Record what you added, removed, moved and substituted, and why.
 
 ### Key takeaways
 - A reverse outline shows what each paragraph actually does.
@@ -954,6 +1130,8 @@ Some writers never finish because they keep revising. Stop when the piece meets 
 ### Reflecting after you finish
 After each important piece, take five minutes to note what went well and what you would do differently. Over time these notes become your personal guide to your own writing process.
 
+![A grid. Rows: the opening story, the main point, the activities, the budget. Columns: teacher, parent. Clear cells are blue and confused cells are red. The budget is red for both, and the main point for the parent only.](/courses/the-writing-process-plan-draft-revise/where-both-readers-stopped.svg "Two people read Ifeoma's proposal. Where they agree, believe them. (Illustrative example.)")
+
 ### Worked example: feedback in action
 Ifeoma asks two colleagues to read her proposal for a reading club at a school in Abeokuta. (Illustrative example.)
 
@@ -965,6 +1143,43 @@ Ifeoma asks two colleagues to read her proposal for a reading club at a school i
 
 Both readers were confused by the budget, and one misunderstood the main point. Ifeoma rewrites the opening to state clearly that the club is free and the request is for volunteers, and she moves the budget into a short, clear table. She keeps the opening story that one reader praised.
 
+### One article, from notes to page
+Here is Chika's bulletin article at three of its stages. (Illustrative example: the church and the people are invented.)
+
+**Some of her twelve ideas:** *history of the team 1998 / joy / shy people like me! / Matt 28 / Tolu and the pepper seller / free T-shirts / we need drivers / what if they ask hard questions*
+
+**Her main point:** *Evangelism grows the evangelist as much as it reaches the lost.*
+
+**From her first draft:** "Evangelism is very important. Our evangelism team was founded in 1998 by the then pastor and seven others, and has since gone through many changes. Young people should join it for the following reasons."
+
+**The finished article:**
+
+> **What Happened to Tolu at the Pepper Stall**
+>
+> **[1]** Tolu did not want to go. She is the quietest person in our youth choir, and on her first Saturday with the evangelism team she had made up her mind to carry the tracts and say nothing.
+>
+> **[2]** Then a woman selling pepper asked her a question. "You, the small one. Do you believe it?"
+>
+> **[3]** "I said yes," Tolu told me, "and then I heard myself explaining why. I had been in church for nineteen years, and I had never said it out loud."
+>
+> **[4]** We often think that the team goes out for the sake of the people in the market, and so it does. But something also happens to those who go. You cannot tell somebody else what you believe until you have found out. You cannot pray for a stranger's child by name on Saturday and be quite the same on Sunday.
+>
+> **[5]** "But they will ask me things I cannot answer." They will. They ask our leader, too, and she says, "I don't know. May I find out, and come back?" She has made four friends that way.
+>
+> **[6]** You need not be bold. Tolu is still quiet. She has been every Saturday since March, and she now stops at the pepper stall first.
+>
+> **[7]** We meet at the church gate at nine on Saturdays, and we are home by noon. Come once, and carry the tracts.
+
+| Mark | Which stage gave it to her |
+|---|---|
+| 1–3 | **Revising.** In the first draft Tolu was one line on page 2. *Substitute* a scene for "the following reasons" |
+| 4 | **Planning.** This is her main point, and she has let the story arrive before it |
+| 5 | **Gathering.** "What if they ask hard questions" was the last thing on her list |
+| 6 | **Feedback.** A reader said, "It sounds as if only brave people should come" |
+| 7 | **Revising.** Her note was "Add when and where". The last line sends us back to the first |
+
+**Now ask what has gone.** The year 1998, the T-shirts, the drivers, and the words "very important". They are all in her spare file. The history will make a good article in the team's thirtieth year.
+
 ### Common mistakes
 - Asking only "Is it good?"
 - Arguing with feedback instead of listening.
@@ -972,7 +1187,19 @@ Both readers were confused by the budget, and one misunderstood the main point. 
 - Submitting without rechecking the brief.
 
 ### Try it
-Give your revised draft to one or two readers with the five questions above. Record their answers. Write a short note listing the changes you will make and the suggestions you will not accept, with reasons. Then make the changes.
+**1. Spot it.** Which question would you put to a reader? (a) "Do you like it?" (b) "What do you think I want you to do?" (c) "Is it too long?"
+
+**2. Fix it.** Your two readers disagree. One says, "Cut the story", and the other says, "The story is the best part". What do you do?
+
+**3. Write it.** Compare Chika's first draft with her finished article. Which one change did most?
+
+:::answers Try first, then open the answers
+1. (b). If he answers wrongly, he has told you what to mend, and has not had to hurt your feelings to do it.
+2. One good answer: ask *each* where it slowed them down. Often the story is good, and it is in the wrong place, and both of them are right.
+3. Many would say the opening. But look at [6]. It was added for one kind of reader, the shy one, and she is the person whom the article was written for.
+:::
+
+**For your project:** Put your finished piece in one document with all its scaffolding: analysis, ideas, outline, draft, notes, feedback. Finish with your reflection.
 
 ### Remember it
 ![Memory chart drawn as a circle: The writing process. Understand: the task and the reader; Gather: ideas and facts; Focus: one main point; Outline: the order; Draft: without stopping; Revise: ideas, then words; Publish: check and send.](/courses/the-writing-process-plan-draft-revise/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -983,54 +1210,54 @@ Give your revised draft to one or two readers with the five questions above. Rec
 - Look for patterns in feedback and decide as the writer.
 - Edit, proofread, format and recheck the brief before submitting.
 ### Quiz
-? What is the main difference between revision and editing?
-- They are the same thing
-- Editing comes before revision
-- Revision checks spelling; editing checks content
-* Revision rethinks content and structure; editing corrects sentences and words
-> Revision asks "Does this work?"; editing asks "Is this correct?"
-? Why should you rest a draft before revising it?
-- Because tired writers make more drafts
-* To gain distance and read what you actually wrote
-- Because resting improves spelling
-- Because teachers require it
-> Distance helps you see the draft as a reader would.
-? What is a reverse outline?
-- An outline written backwards
-- An outline of someone else's work
-* A list of what each paragraph of your draft actually does
-- The conclusion of an essay
-> It reveals repetition, gaps and drift in a finished draft.
+? Which of these is a revising question?
+- Is there a comma missing here?
+- Is "accommodate" spelt correctly?
+* Does the reader need this section?
+- Should this be in italics?
+> Revising asks whether the piece works.
+? You read your report an hour after finishing it, and it seems perfect. What should you suspect?
+- It is perfect
+* You are reading what you meant to say
+- You have finished too early in the day
+- It is too short
+> Distance lets you see what is on the page.
+? Your list says: "1 cost, 2 staff, 3 cost, 4 thanks." What kind of list is it?
+* A reverse outline
+- A budget
+- A scratch plan for a new piece
+- An index
+> It shows what each paragraph really does, and that one is repeated.
 ? In ARMS, what does the M stand for?
-* Move
 - Merge
 - Mark
 - Measure
+* Move
 > ARMS stands for Add, Remove, Move and Substitute.
-? Your draft is 300 words over the limit. What should you cut first?
-* The least important whole section or paragraph
-- The introduction
-- All the examples
-- A few words from every sentence
-> Removing a weak section keeps the strong ones intact.
-? Which feedback question is most useful?
-- Is it good?
-- Do you like it?
-* What do you think my main point is?
-- Can you fix the grammar?
-> If the reader's answer differs from your main point, you know what to revise.
-? Two readers are confused by the same section but suggest different fixes. What should you do?
-- Accept the first suggestion only
-* Recognise there is a problem there and decide on the best fix yourself
-- Delete the whole piece
-- Ignore both readers
-> Patterns show where problems are; the writer decides how to fix them.
-? What should you do just before submitting?
-- Remove the conclusion
-- Change the main point
-- Start a new draft
-* Recheck the brief for length, content, deadline and submission method
-> A final check against the brief avoids avoidable rejection.
+? You are 300 words over. Which would you cut?
+* The section that matters least
+- Ten words from every paragraph
+- The conclusion
+- Every example
+> Cut large and weak things first.
+? Which question to a reader will help you most?
+- "Did you enjoy it?"
+- "Is it good?"
+- "You don't mind reading this, do you?"
+* "What do you think I am asking for?"
+> It tests whether the main point has arrived.
+? One reader says that section 3 is too long. The other says that it is too short. What do you know?
+- The first reader is right
+* Something is wrong with section 3
+- Readers are of no use
+- Section 3 is exactly the right length
+> They agree on the place, and not on the cure.
+? The application is written and polished. What is the last thing to look at?
+- The title
+- The first draft
+* The instructions
+- Other people's applications
+> Check length, contents, deadline and how to send it.
 
 @assignment Capstone project: a piece taken through the whole process
 Take one real piece of writing (600–900 words) through every stage of the writing process and show your work. Choose a piece you genuinely need or want to write: an article for a church or school bulletin, a report for work, an opinion piece for a community newsletter, a formal letter with supporting detail, or an essay. Submit everything as one document.
@@ -1051,90 +1278,90 @@ All work must be your own; do not use AI tools to plan, draft, revise or edit an
 **Model extract (revision record):** "Reverse outline showed that paragraphs 3 and 5 both argued that evangelism builds confidence. Removed paragraph 5 and moved its best example (Tolu's first outreach) into paragraph 3. Substituted a general claim in paragraph 4 ('many youths are shy') with a specific scene from the Saturday market outreach. Moved the strongest reason, joy in obedience, to the end. Added the meeting time and place to the conclusion." (Illustrative example.)
 
 @final
-? What is the correct order of the main stages?
-- Draft, plan, understand the task, revise
-* Understand the task, generate ideas, plan, draft, revise
-- Revise, draft, plan, publish
-- Generate ideas, publish, draft, plan
-> The process moves from understanding and gathering to planning, drafting and revising.
-? Why do writers move back and forth between stages?
-- Because examiners require it
-- Because they are disorganised
-- Because the process has no order
-* Because discoveries in later stages can reveal problems in earlier ones
-> The process is a cycle; writers revisit stages when needed.
-? A question says "Compare the two policies." What must you do?
-* Show similarities and differences between them
-- List the policies' names
-- Describe one policy only
-- Tell a story about policies
-> "Compare" asks for similarities and differences.
+? Put these in order: draft, understand, revise, plan.
+- Plan, understand, draft, revise
+* Understand, plan, draft, revise
+- Draft, plan, revise, understand
+- Understand, draft, plan, revise
+> You cannot plan until you know the task.
+? A writer has gone from revising back to gathering. Why might that be sensible?
+- She has forgotten the order
+* Revision has shown her a gap
+- She does not like revising
+- The deadline has moved
+> Later stages often send us back.
+? "Compare the two hostels." Which plan answers the question?
+* Cost, food and safety, each for both
+- Everything about the first hostel
+- The history of hostels
+- Why students need hostels
+> It shows likenesses and differences.
 ? Which is a method of generating ideas?
+* Mapping
 - Formatting
 - Submitting
-* Mapping
 - Proofreading
 > Mapping (clustering) shows ideas and their connections.
-? Which is a strong main point?
-- This essay is about water
-- Water is important for life
-* Fixing the broken borehole would save Ogbere women two hours a day
-- I will write about water in my village
-> It is specific, worth caring about and supportable.
-? What is the main purpose of an outline?
-* To decide content and order before drafting
-- To replace the draft
-- To check spelling
-- To make the piece longer
-> An outline is the writer's building plan.
+? Which would you pin above your desk while drafting?
+- Our clinic.
+- This essay is about nurses.
+* A second nurse would halve the queue.
+- Health is wealth.
+> It is one sentence, and it makes a claim.
+? A friend says, "I never outline. I just write three drafts." What are his first two drafts doing?
+- Nothing at all
+* The work of an outline
+- The work of a dictionary
+- The final check
+> An outline decides content and order more cheaply.
 ? Which overall structure suits a community appeal for a new road?
 - Chronological only
 - Compare and contrast only
 - Question and answer
 * Problem, causes, solution
 > Appeals and proposals often move from problem to solution.
-? What should you do with your inner editor while drafting?
-- Ask it to rewrite the introduction first
-* Switch it off and mark problems to fix later
-- Use it only for the conclusion
-- Let it check every sentence
-> Separating drafting from editing keeps you moving.
-? Which remedy best matches writer's block caused by overwhelm?
-- Removing the deadline
-- Rewriting the first paragraph again
-- Waiting for inspiration
-* Breaking the task into small, scheduled steps
-> Small steps make a large task manageable.
+? While you draft, a voice says, "That is a terrible word." What do you answer?
+- "You are right. I shall stop."
+* "Later."
+- "Then I must start again."
+- "It is perfect."
+> Mark it, and leave the editing for its own time.
+? "It's sixty pages. I can't even look at it." What would help?
+- A new deadline, a month away
+- A better first sentence
+* One page of it, on Monday at six
+- More research
+> Overwhelm shrinks when the task is cut up.
 ? When using a source, what must you always do?
-- Change a few words so it looks original
 * Credit the source
+- Change a few words so it looks original
 - Put it at the end of the piece
 - Use the exact words
 > Every quotation, paraphrase or summary must be credited.
 ? What should come first: revising structure or correcting grammar?
 - Either; it makes no difference
 - Neither; submit the first draft
-* Revising structure
 - Correcting grammar
+* Revising structure
 > There is no point polishing a paragraph you might cut.
-? What does a reverse outline help you find?
-* Repetition, gaps and drift in a draft
-- The best font
-- The word count
-- Spelling errors
-> Listing what each paragraph does reveals structural problems.
-? Which ARMS move describes replacing a general claim with a specific example?
-* Substitute
+? Your reverse outline has one line that you cannot fill in. What does that mean?
+* The paragraph has no clear point
+- The paragraph is too good to sum up
+- You have numbered wrongly
+- It is the conclusion
+> If you cannot say what it does, it may do nothing.
+? "Many traders suffer" becomes "Mama Efe has sold her second freezer." Which ARMS move is this?
 - Add
 - Remove
+* Substitute
 - Move
-> Substitution replaces something weak with something better.
-? What should you do with feedback you disagree with?
-- Ignore it without thought
-- Accept it to avoid offence
-* Consider it seriously, then decide as the writer
-- Argue with the reader
-> The writer makes the final decision after weighing all feedback.
+> A specific case replaces a general claim.
+? A reader wants you to cut your favourite paragraph. You do not agree. What now?
+- Cut it at once, to be polite
+- Explain to her why she is wrong
+- Never ask her again
+* Think about it overnight, and then decide
+> Consider every suggestion, and remain the writer.
 
 @reading
 - Peter Elbow, Writing with Power
@@ -1143,3 +1370,4 @@ All work must be your own; do not use AI tools to plan, draft, revise or edit an
 - Donald M. Murray, The Craft of Revision
 - John R. Trimble, Writing with Style
 - Francesco Cirillo, The Pomodoro Technique
+- The Translators to the Reader, preface to the King James Bible (1611)

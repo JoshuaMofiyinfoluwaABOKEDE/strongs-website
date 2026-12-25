@@ -4,8 +4,9 @@
 @level Intermediate
 @effort 3–4 hours a week
 @hours 14–18 hours
+@standard 2
 @summary Learn the figures of speech that give persuasion its force and memorability: tropes such as metaphor, metonymy, irony and hyperbole, and schemes of repetition, balance and omission such as anaphora, chiasmus and asyndeton, with their use in Scripture, African proverb and modern writing, and the judgement to use them honestly and well.
-@about Classical teachers called the figures of speech the ornaments of style, but they are far more than decoration. A good metaphor can make a hard idea clear in a sentence; a well-placed contrast can make a principle unforgettable; a proverb can settle a dispute that a page of argument could not. This course studies the figures systematically. You will learn the difference between tropes, which change the meaning of words, and schemes, which change their arrangement. You will study figures of comparison (simile, metaphor, analogy, allegory and parable), of substitution (metonymy, synecdoche, personification and apostrophe), of contrast and degree (irony, hyperbole, litotes, euphemism, paradox and oxymoron), and the great schemes of repetition, balance and omission. Throughout, you will see how Scripture uses figures and how to read them rightly, how African proverb and oratory carry figurative wisdom, and how to choose figures with decorum. Finally you will learn to avoid cliché, mixed metaphor and overwriting, and to analyse and revise style deliberately. It continues the study of style begun in Classical Rhetoric: The Five Canons.
+@about Classical teachers called the figures of speech the ornaments of style, but they are far more than decoration. A good metaphor can make a hard idea clear in a sentence; a well-placed contrast can make a principle unforgettable; a proverb can settle a dispute that a page of argument could not. This course studies the figures systematically. You will learn the difference between tropes, which change the meaning of words, and schemes, which change their arrangement. You will study figures of comparison (simile, metaphor, analogy, allegory and parable), of substitution (metonymy, synecdoche, personification and apostrophe), of contrast and degree (irony, hyperbole, litotes, euphemism, paradox and oxymoron), and the great schemes of repetition, balance and omission. Throughout, you will see how Scripture uses figures and how to read them rightly, how African proverb and oratory carry figurative wisdom, and how to choose figures with decorum. Finally you will learn to avoid cliché, mixed metaphor and overwriting, and to analyse and revise style deliberately. It continues the study of style begun in Classical Rhetoric: The Five Canons. Every lesson has a chart, plan or marked-up text, and three exercises with answers you open after trying. You will study the whole of 1 Corinthians 13 for its figures, and take a finished appeal apart line by line before you write your own.
 @audience Intermediate writers, preachers, teachers, students of English and literature, speechwriters, copywriters, poets and anyone who wants their writing to be vivid, memorable and persuasive.
 @prerequisites None: open to everyone. Builds on: Classical Rhetoric: The Five Canons. Leads to: Logic, Reasoning and Fallacies in Argument. Related: Sentence Style: Variety, Rhythm, Emphasis and Elegance; Word Choice: Precision, Concision and Connotation; African and Oral Rhetorical Traditions: Oratory and Proverbs.
 @objectives
@@ -36,6 +37,8 @@ A figure of speech is any use of language that departs from the ordinary, litera
 | Schemes (Greek *schema*, "form") | the arrangement of words: their order, repetition or omission | anaphora, chiasmus, parallelism, asyndeton |
 
 Some teachers add figures of thought, such as the rhetorical question or the concession, which shape the way an idea is presented rather than particular words. This course treats these alongside the tropes and schemes they resemble.
+
+![Two marked-up sentences. Under Trope: Character is built one block at a time, with the word block marked and joined to its usual meaning, cement, and its new meaning, one honest answer. Under Scheme: We need the road for our traders. We need the road for our children, with the repeated opening words marked at the start of each line.](/courses/figurative-language-and-rhetorical-style/two-families.svg "A trope changes what a word means. A scheme changes where the words stand.")
 
 ### How many figures are there?
 Classical and Renaissance handbooks listed hundreds of figures with Greek and Latin names. E. W. Bullinger's *Figures of Speech Used in the Bible* (1898) catalogues over two hundred in Scripture alone. You do not need to memorise them all. This course focuses on about forty of the most useful, chosen because they appear often in Scripture, oratory and modern persuasive writing.
@@ -71,7 +74,19 @@ Some writers fear that learning figures will make their writing showy. The oppos
 - Overusing figures until the writing feels artificial.
 
 ### Try it
-Collect ten figurative expressions you hear or read this week in English, Pidgin or a Nigerian language. For each, write the literal meaning and decide whether it is a trope (meaning changed) or a scheme (arrangement changed).
+**1. Spot it.** Which sentence contains a trope, which a scheme, and which neither? (a) "The committee met on Tuesday." (b) "This road is a wound across the village." (c) "We asked in March. We asked in May. We asked in August."
+
+**2. Fix it.** "Exercise is important because it has many benefits for people of all ages." Give the idea one figure that a market trader would remember.
+
+**3. Write it.** Listen to people for one day. Write down three figures you hear, and say whether each is a trope or a scheme.
+
+:::answers Try first, then open the answers
+1. (b) is a trope: *wound* is turned from its usual meaning. (c) is a scheme: every word keeps its usual meaning, and the force is in the repeated start. (a) has neither, and needs none.
+2. One good answer: "A body that never walks is like a generator that is never started. The day you need it, it will only cough." It uses one picture, taken from something she owns, and then stops.
+3. Test each one with this question: if I changed the *order* of the words, would the effect go? If yes, it is a scheme. If the effect would survive a new order, it is a trope.
+:::
+
+**For your project:** Choose the cause or message for your final piece. Write it in one plain sentence with no figure in it at all. Every figure you add later must serve that sentence.
 
 ### Key takeaways
 - A figure of speech departs from ordinary literal language for a particular effect.
@@ -104,6 +119,8 @@ A comparison only works if readers know the thing compared. Jesus used images fr
 | Urban workers | traffic, deadlines, fuel queues, electricity |
 | Congregations | biblical images, family, journey, light and darkness |
 
+![A table with one message, finish the whole course of medicine, and four audiences. Farmers: weed the whole field. Tailors: do not leave the hem half sewn. Drivers: do not stop the repair at three wheel nuts. Pupils: do not hand in half an exam paper. A last column shows the shared point: the part left undone spoils the rest.](/courses/figurative-language-and-rhetorical-style/one-point-many-images.svg "The message stays the same. Only the picture changes.")
+
 ### Figures and register
 Formal settings call for fewer and more restrained figures; informal and ceremonial settings allow more. Technical, legal and scientific writing generally avoids figures that could cause ambiguity, though even they use some (such as "the body of the report" or "a bottleneck in the supply chain"). Persuasive, ceremonial and devotional writing uses figures more freely.
 
@@ -132,7 +149,19 @@ If you are unsure whether a figure fits, read it to one person from the intended
 - Drawing on images that offend or demean some readers.
 
 ### Try it
-Choose one idea (for example, the value of saving money or the danger of gossip). Write three figures expressing it, each suited to a different audience from the table above. Then explain in one sentence why each fits its audience.
+**1. Spot it.** A nurse is speaking to fishermen in Epe about treating dirty water. Which image will work best, and why? (a) "Unboiled water is like an email with a virus." (b) "You would not go out with a hole in the canoe because it is a small hole." (c) "Water is the champagne of life."
+
+**2. Fix it.** A condolence letter says: "Your father has finally logged out of this world." Rewrite the sentence so that it fits the family's grief.
+
+**3. Write it.** Take one message, "Register before Friday", and write an image for it twice: once for secondary-school pupils, once for yam farmers.
+
+:::answers Try first, then open the answers
+1. (b). Every fisherman has looked at a small hole and known what it means. (a) comes from an office. (c) is grand, and says nothing about germs.
+2. One good answer: "We are sorry to hear that your father has died. He greeted every child on this street by name, and we shall miss his voice." The computer joke has gone, and a true detail does the work. In grief, plain words are usually the kindest.
+3. Pupils: "Friday is the bell. After it, the gate is shut." Farmers: "Register while the ground is still wet." If you could swap the two and nobody would notice, the images are not local enough.
+:::
+
+**For your project:** Write a list of ten things that your audience handles every week. Your best images are probably on that list.
 
 ### Key takeaways
 - Figures need decorum: fitness to subject, audience, occasion, genre and writer.
@@ -164,6 +193,8 @@ Most figures are obvious. Difficult cases need careful attention to context and 
 ### Finding the point of comparison
 A metaphor or simile usually compares things at one or a few points, not all. When Jesus said, "Behold, I come as a thief" (Revelation 16:15), the point is suddenness and unexpectedness, not dishonesty. When God is called a rock (Psalm 18:2), the point is strength and refuge, not hardness or lifelessness. Ask: what is the shared quality the writer intends?
 
+![Two overlapping circles for Behold, I come as a thief. The left circle, a thief, holds: takes what is not his, hides his face, does harm. The right circle, the Lord's coming, holds: justice, glory, every eye shall see him. The shared part holds: no warning is given.](/courses/figurative-language-and-rhetorical-style/the-shared-part.svg "Only the part where the circles meet is carried across.")
+
 ### Parables
 Parables usually teach one main point, sometimes a few. Many details simply make the story realistic. Early interpreters sometimes allegorised every detail of the Good Samaritan, so that the inn became the church and the two pence became the two sacraments. Jesus' own conclusion is simpler: "Go, and do thou likewise" (Luke 10:37). Look for the main point the story makes, often signalled by its ending or by the question that prompted it.
 
@@ -189,7 +220,19 @@ Sound reading: Salt in the ancient world preserved food from decay and gave it f
 - Applying the image's every quality instead of the intended point of comparison.
 
 ### Try it
-Choose three figurative statements from Scripture (for example, Psalm 23:1, John 15:5 and Matthew 7:3–5). For each, identify the figure, the intended point of comparison, and one misreading to avoid. Write about 80 words for each.
+**1. Spot it.** "Behold, I come as a thief" (Revelation 16:15). Which readings are sound? (a) He will come when nobody expects him. (b) He will come to take what is not his. (c) Therefore be awake.
+
+**2. Fix it.** A Bible study leader says: "The Samaritan put him on his own beast. The beast is the choir, because it carries people." Correct the reading kindly in two or three sentences.
+
+**3. Write it.** Take "I am the door" (John 10:9). Draw two columns: *what doors do that is meant here*, and *what doors do that is not meant here*. Put three things in each.
+
+:::answers Try first, then open the answers
+1. (a) and (c). The image is about surprise, and the verse itself goes on to bless "he that watcheth". (b) carries over a quality of thieves that the passage never asks for.
+2. One good answer: "The choir does carry many of us! But Jesus tells us what the story is for: 'Go, and do thou likewise.' So let us ask who is lying on our own road." It is gentle, and it goes back to the text.
+3. Meant: a way in, safety for the sheep, one entrance. Not meant: made of wood, can be locked by a stranger, wears out. The verse's own words, "by me if any man enter in, he shall be saved", tell you which column to trust.
+:::
+
+**For your project:** Choose the passage for your interpretation note. Write down one thing the image does *not* mean.
 
 ### Key takeaways
 - Avoid both excessive literalism and excessive allegorising.
@@ -198,52 +241,52 @@ Choose three figurative statements from Scripture (for example, Psalm 23:1, John
 - Parables usually make one main point; many details simply make the story realistic.
 
 ### Quiz
-? A trope changes:
-- The order of words
-* The meaning of words
-- The spelling of words
-- The length of a sentence
-> Tropes "turn" a word from its usual sense.
-? Which is a scheme rather than a trope?
-- Metaphor
-- Irony
-- Hyperbole
-* Anaphora
-> Schemes change the arrangement of words.
+? "This clinic is a second mother to us." What makes this a trope?
+- The usual order of the words is changed for emphasis
+- The same words come back at the start of each part
+* The word "mother" is turned from its usual meaning
+- The sentence is short, and easy to remember aloud
+> A trope changes the meaning of a word; a scheme changes its arrangement.
+? "They came with buckets. They came with spades. They came with songs." Which statement is right?
+* It is a scheme, because the pattern repeats
+- It is neither, because every word is an ordinary one
+- It is a trope, because buckets stand for hard work
+- It is a trope, because songs cannot be carried
+> Every word keeps its usual sense; the force is in the repeated opening.
 ? E. W. Bullinger's Figures of Speech Used in the Bible:
-* Catalogues over two hundred figures in Scripture
 - Lists only ten figures
+- Offers a list of thirty figures for speakers to memorise
 - Was written in 2010
-- Rejects figurative reading of Scripture
+* Catalogues over two hundred figures in Scripture
 > It is a classic reference work of 1898.
 ? "The Villa has spoken" is an example of:
-- Hyperbole
-- Litotes
-* Metonymy
 - Chiasmus
+* Metonymy
+- Litotes
+- Hyperbole
 > The building stands for the presidency.
-? Which image best suits an audience of farmers?
+? A nurse asks farmers to finish a full course of medicine. Which image suits them best?
+- Leaving a film before it finishes
+* Weeding only half of the farm
 - Closing a software update halfway
-- A missed flight connection
-* Weeding only half the farm
-- A stock market crash
-> Images should come from the audience's daily life.
+- Paying only half of a hotel bill
+> Farmers know from experience what happens to a field that is half weeded.
 ? Proverbs 26:7 and 26:9 warn that a parable in the mouth of fools is:
-* Useless or even harmful
+- Certain to win the argument in the end
 - Always effective
+* Useless or even harmful
 - Best used in court
-- Required at ceremonies
 > Figures need wisdom and decorum.
-? Making every detail of the Good Samaritan stand for a doctrine is an example of:
-- Literalism
-- Sound interpretation
-- Paraphrase
-* Excessive allegorising
-> Parables usually make one main point.
+? A preacher says that the Good Samaritan's two pence are the two sacraments, and the inn is the church. What has gone wrong?
+- He has taken a figure of speech too literally
+- He has ignored the price of a room in those days
+- He has explained the main point of the story too plainly
+* He has allegorised details the story leaves plain
+> The passage gives its own point: "Go, and do thou likewise."
 ? In "Behold, I come as a thief", the point of comparison is:
-- Dishonesty
 * Suddenness and unexpectedness
 - Poverty
+- His willingness to take what belongs to others
 - Violence
 > A comparison holds at the intended points, not all.
 
@@ -280,6 +323,8 @@ A metaphor has two parts, which the critic I. A. Richards named the tenor and th
 
 A strong metaphor has a clear ground. A weak one leaves readers unsure what the shared quality is.
 
+![A diagram of The LORD is my shepherd. On the left bank is the tenor, the LORD. On the right bank is the vehicle, a shepherd. Between them, a bridge made of four planks is the ground: feeds, guides, guards, stays the night.](/courses/figurative-language-and-rhetorical-style/tenor-vehicle-ground.svg "The vehicle carries the meaning across, like a ferry. (I. A. Richards named the first two parts in 1936.)")
+
 ### Extended metaphor
 An extended metaphor develops one image through several sentences or a whole passage. Psalm 23 extends the shepherd image through green pastures, still waters, paths, a rod and staff. John 15 extends the vine image through branches, pruning, fruit and burning. Extended metaphors can organise a whole speech or article, giving it unity and memorability. They work best when the image is rich enough to bear development without straining.
 
@@ -305,7 +350,19 @@ Extended metaphor: "We are a seed in the ground. Seeds do not look busy. For wee
 - Failing to notice the hidden framing that metaphors carry.
 
 ### Try it
-Choose an abstract subject (hope, corruption, education, prayer, leadership). Write one simile and one metaphor for it. Then develop the better one into an extended metaphor of about 100 words. Identify its tenor, vehicle and ground.
+**1. Spot it.** Name the tenor, the vehicle and the ground: "My grandmother was the family's borehole."
+
+**2. Fix it.** "Our cooperative is a tree that sails through every storm on solid foundations." Choose one image and rewrite the sentence.
+
+**3. Write it.** Write a simile about waiting. Turn it into a metaphor. Then extend it for two more sentences, and stop.
+
+:::answers Try first, then open the answers
+1. Tenor: the grandmother. Vehicle: a borehole. Ground: everybody came to her, she supplied something they could not do without, and she did not run dry. If you wrote "deep", that is a fair part of the ground too.
+2. One good answer: "Our cooperative is a tree with deep roots: the wind bends it, and it is still there in the morning." A tree, a ship and a house were in the first version. One picture is enough.
+3. One good answer: "Waiting for the result was like holding a full basin. Waiting is a full basin. You cannot run with it, and you cannot put it down. You walk, and you watch the edge." If a third sentence made you smile when you did not mean to, cut it.
+:::
+
+**For your project:** Write one metaphor for the main idea of your piece. Under it, write the ground in five words. If you cannot, choose another metaphor.
 
 ### Key takeaways
 - A simile compares explicitly with "like" or "as"; a metaphor identifies one thing with another.
@@ -337,6 +394,8 @@ Synecdoche is a special kind of substitution in which a part stands for the whol
 - Whole for part: "Nigeria won the match" (the national team); "the world will hear about this" (many people).
 
 Synecdoche focuses attention on the most significant part. "Many mouths to feed" stresses the need for food more than "many people".
+
+![Two small diagrams. Synecdoche: a circle marked worker with a slice marked hands inside it; the part stands for the whole. Metonymy: two separate boxes side by side, Aso Rock and the President's office, joined by a line; a neighbour stands for the thing.](/courses/figurative-language-and-rhetorical-style/link-or-part.svg "Ask one question: is it a part of the thing, or only a neighbour of it?")
 
 ### Personification
 Personification gives human qualities, actions or feelings to animals, objects or abstractions.
@@ -382,7 +441,19 @@ News reports and political speeches use these figures constantly. "Abuja insists
 - Confusing apostrophe the figure with the punctuation mark.
 
 ### Try it
-Write one example of each figure (metonymy, synecdoche, personification, apostrophe) about your town, school or church. Then write a short paragraph (about 80 words) for a ceremony that uses at least two of them.
+**1. Spot it.** Name the figure in each. (a) "Abuja has not replied." (b) "We need forty pairs of hands." (c) "Hunger knocked before the harvest did." (d) "O Benue, how many boats have you carried?"
+
+**2. Fix it.** "The system lost your file, and the office regrets it." Somebody mislaid a file. Rewrite the sentence so that a person can be asked about it.
+
+**3. Write it.** Write three sentences for the retirement of a school cook. Use one metonymy or synecdoche and one personification. Do not use *like* or *as*.
+
+:::answers Try first, then open the answers
+1. (a) metonymy: a city for the officials in it. (b) synecdoche: a part, the hands, for the whole worker. (c) personification: hunger behaves like a visitor. (d) apostrophe: the speaker turns to address a river.
+2. One good answer: "I misplaced your file on Tuesday. I am sorry. Mrs Ogar in Room 4 is preparing a new one, and it will be ready on Friday." Systems do not lose files. A figure that hides a person should go.
+3. One good answer: "For twenty-two years one kitchen fed this school. The big pot knew her step and began to sing when she came in. Six thousand plates have said thank you; today we say it aloud." Check that nobody would ask, "Who do you mean?"
+:::
+
+**For your project:** Find every place in your draft where an office, a city or a system *does* something. Ask who really did it, and decide whether your reader should be told.
 
 ### Key takeaways
 - Metonymy substitutes an associated term; synecdoche substitutes part for whole or whole for part.
@@ -418,6 +489,8 @@ These figures persuade by:
 - **making truth memorable**: stories are remembered when arguments fade;
 - **carrying meaning across cultures**: stories travel more easily than abstract reasoning.
 
+![A step diagram of Nathan's parable. Step 1, a story about a lamb: David is listening. Step 2, David is angry. Step 3, David gives judgment: the man shall surely die. Step 4, Thou art the man. A line shows David's guard, low during the first three steps and up only at the fourth, too late.](/courses/figurative-language-and-rhetorical-style/nathan-and-david.svg "David judged the case before he knew whose case it was (2 Samuel 12:1–7).")
+
 ### Writing your own parables and analogies
 To write an effective parable or analogy:
 
@@ -439,7 +512,19 @@ A church treasurer in Kaduna wants a committee to see why the church must keep a
 - Using stories that are too long for the occasion.
 
 ### Try it
-Choose a point you want to persuade your church, school or workplace about. Write a parable of 100–150 words drawn from your audience's daily life. Then write a one-sentence analogy making the same point. Decide which would work better and why.
+**1. Spot it.** Is each an analogy, an allegory, a fable or a parable? (a) A tortoise borrows feathers and loses them. (b) A traveller named Hopeful crosses a river called Death. (c) "You service your car before the long journey; service your marriage before the hard years." (d) A widow keeps asking a judge until he acts.
+
+**2. Fix it.** "Running a church is like running a business, so the member who gives most should have most votes." Say where the analogy breaks.
+
+**3. Write it.** Write a parable of no more than 120 words for people who arrive late to every meeting. Do not mention meetings.
+
+:::answers Try first, then open the answers
+1. (a) fable; (b) allegory, because the names tell you what each thing stands for; (c) analogy, because it argues from one case to another; (d) parable (Luke 18:1–8), an everyday scene with one main point.
+2. One good answer: "Both keep accounts, and there the likeness is useful. But a shareholder buys a part of a company, and a giver does not buy a part of a church. The votes were resting on exactly the point where the two are different."
+3. One good answer: "Five women shared one boat to the market. The fifth was always coming. The other four learned to wait, and then they learned to sell yesterday's fish. One morning she arrived at the river and found that they had learned something else." Read it to a friend. If the friend asks "Who are you talking about?", it has worked.
+:::
+
+**For your project:** Decide whether your piece needs a story. If it does, write its one point in a sentence before you write the story.
 
 ### Key takeaways
 - An analogy argues from a familiar case to an unfamiliar one; test it for important differences.
@@ -449,52 +534,52 @@ Choose a point you want to persuade your church, school or workplace about. Writ
 
 ### Quiz
 ? Which is a simile?
+- I am the vine
 * All we like sheep have gone astray
 - The LORD is my shepherd
-- Ye are the light of the world
-- I am the vine
+- The LORD is my shepherd; I shall not want
 > A simile uses "like" or "as".
 ? In I. A. Richards's terms, the vehicle of a metaphor is:
-- The subject being described
-- The shared quality
 * The image used to describe it
 - The reader's response
+- The quality that the two things share
+- The shared quality
 > In "The LORD is my shepherd", the vehicle is the shepherd.
 ? "The leg of a table" is an example of:
-- A living metaphor
-* A dead metaphor
-- Apostrophe
 - Chiasmus
-> We no longer notice the image.
-? "Give us this day our daily bread," where bread stands for all provision, is:
-- Personification
-- Hyperbole
+- A living metaphor
 - Apostrophe
-* Synecdoche (part for whole)
-> A part stands for the whole of what is needed.
-? "O death, where is thy sting?" is an example of:
-- Metonymy
+* A dead metaphor
+> We no longer notice the image.
+? "The kitchen needs six more hands by Friday." Which figure is this, and why?
+- Metonymy: the kitchen is near the dining hall
+- Apostrophe: the speaker addresses the kitchen
+* Synecdoche: hands stand for whole workers
+- Hyperbole: nobody could really need six hands
+> A part, the hand, stands for the whole person.
+? At a graveside, a son says, "Mama, you taught us to pray before we could read." He is using:
+- A euphemism
 * Apostrophe
-- Simile
-- Litotes
-> It addresses an abstraction directly.
-? "Mistakes were made by the system" may misuse personification by:
-- Making the sentence too short
-- Using too many images
-- Addressing the dead
-* Hiding who was responsible
-> Personification can obscure human responsibility.
+- Synecdoche
+- An allegory
+> Apostrophe turns to address someone who is absent or dead.
+? "The office has lost your certificate." What is the honest improvement?
+* Say who mislaid it, and what will be done
+- Give the office feelings as well: "it is sorry"
+- Change "office" to "system", which sounds kinder
+- Add a proverb about how easily paper is lost
+> Metonymy and personification should not hide the person responsible.
 ? Jotham's story of the trees choosing a king (Judges 9) is best classified as a:
+- Simile
+- Allegory like The Pilgrim's Progress
 * Fable
 - Parable of Jesus
-- Allegory like The Pilgrim's Progress
-- Simile
 > Plants speak and act to teach a lesson.
 ? Parables persuade partly by:
+- Showing listeners at once that the story is about them
 - Hiding every meaning in symbols
 - Avoiding everyday life
 * Lowering defences so listeners judge the story before seeing it applies to them
-- Replacing all argument with poetry
 > David condemned the rich man before Nathan applied the story.
 
 # Figures of contrast and degree | Irony; hyperbole, litotes and euphemism; paradox, oxymoron, allusion and wordplay.
@@ -519,6 +604,8 @@ Irony is risky for three reasons.
 1. **It can be missed.** Readers who take ironic statements literally will understand the opposite of what you meant. This risk is greater in writing, where tone of voice is absent, and greater still across cultures and languages.
 2. **It can wound.** Irony aimed at people rather than ideas often feels like mockery.
 3. **It can damage ethos.** Frequent irony can make a writer seem cynical, superior or unkind.
+
+![Three pairs of bars showing how many readers in ten take an ironic sentence literally. Friends who heard you say it: 1. Friends who read it: 3. Strangers who read it: 6. The further the reader is from your voice, the longer the bar.](/courses/figurative-language-and-rhetorical-style/who-hears-the-opposite.svg "A picture of the risk, not a survey. The figures are invented to show the pattern. (Illustrative example.)")
 
 ### Sarcasm
 Sarcasm is a cutting, usually personal form of verbal irony intended to hurt or belittle: "Oh, well done, you've only been late every day this week." It may produce a laugh, but it rarely persuades the person it targets, and it often damages relationships. The STRONGS content standard forbids mockery of any person or group. Christian writers should be very cautious with sarcasm. Elijah's mockery targeted false gods, not vulnerable people; even Paul's irony aimed to correct those he loved ("I write not these things to shame you, but as my beloved sons I warn you", 1 Corinthians 4:14).
@@ -549,7 +636,19 @@ The second uses situational irony and concrete detail to expose the failure with
 - Using sarcasm in pastoral, sensitive or cross-cultural writing.
 
 ### Try it
-Find an example of verbal, situational and dramatic irony in Scripture or a story you know. Then write a short ironic paragraph (60–80 words) criticising a wasteful or foolish practice, aimed at the practice rather than any person. Ask a friend whether the irony is clear.
+**1. Spot it.** Which is safest to print in a newsletter read by five hundred strangers, and why? (a) "What a wonderful job the drainage team has done!" (the street is flooded) (b) "The new drain was finished in May. In June, the street was a river." (c) "Our genius of a chairman strikes again."
+
+**2. Fix it.** "Oh, congratulations on finally replying to my email." You want a colleague to answer sooner. Write what you should send.
+
+**3. Write it.** Write two sentences of situational irony about something that happened to *you*.
+
+:::answers Try first, then open the answers
+1. (b). Two facts stand side by side, and the reader finishes the thought. (a) may be believed. (c) is an attack on a man, and tells us nothing about a drain.
+2. One good answer: "Thank you for this. I could not finish the budget until it came. Could we agree on two days for the next one?" It asks for what you want, and nobody has been made small.
+3. One good answer: "I spent an hour looking for my glasses. I found them when I bent down to pray for patience, and they fell off my head." Irony that lands on the writer rarely hurts anyone.
+:::
+
+**For your project:** If you use irony, underline it. Beside it write what a hurried reader would think if they missed it. If that frightens you, change it.
 
 ### Key takeaways
 - Irony is a gap between what is said and meant, or between what is expected and what happens.
@@ -598,6 +697,8 @@ A euphemism substitutes a gentle or indirect expression for one considered harsh
 ### Kind and deceptive euphemisms
 Some euphemisms are kind: they soften painful realities out of respect, as Scripture speaks of believers who "sleep in Jesus" (1 Thessalonians 4:14). Others are deceptive: they hide wrongdoing or suffering to avoid responsibility, as "collateral damage" hides the deaths of civilians. Christian writers should use gentle language where kindness calls for it, but never use euphemism to obscure truth that readers need, especially about harm, money or responsibility.
 
+![A scale drawn as a horizontal line with the plain fact in the middle: the roof leaks in two rooms. To the right, words larger than the fact: we are swimming in there, a hyperbole. To the left, words smaller than the fact: it is not the driest of buildings, litotes; and there are some moisture opportunities, a euphemism that hides.](/courses/figurative-language-and-rhetorical-style/the-size-of-the-words.svg "The event does not change. Only the words get bigger or smaller.")
+
 ### Worked example: adjusting degree honestly
 A school's annual report in Ilorin describes examination results. (Illustrative example.)
 
@@ -614,7 +715,19 @@ Honest with fitting litotes: "Our WASSCE results were not what we hoped. Sixty-t
 - Using understatement that leaves readers uninformed about something serious.
 
 ### Try it
-Find one example each of hyperbole, litotes and euphemism in a newspaper, advert, sermon or report. For each, decide whether it is honest or misleading in its context, and rewrite any misleading example honestly.
+**1. Spot it.** Which two are honest? (a) "I have been waiting since the Flood." (b) "Our clinic treats every patient within ten minutes." (It is usually forty.) (c) "It was no small thing to rebuild the bridge in a week." (d) "Over 5,000 attended." (There were 700.)
+
+**2. Fix it.** "Due to an unfortunate shortfall in accountability, some resources were not optimally safeguarded." The treasurer took ₦340,000. Write the sentence for the annual meeting. (Illustrative example.)
+
+**3. Write it.** Describe a very hot afternoon in three ways: with hyperbole, with litotes, and with one plain fact.
+
+:::answers Try first, then open the answers
+1. (a) and (c). Nobody will believe that you met Noah, and litotes in (c) makes a true claim modestly. (b) and (d) can be believed, and so they are simply false.
+2. One good answer: "Between March and August, ₦340,000 was taken from the building fund by the treasurer, who has admitted it. ₦120,000 has been repaid. Two people now sign for every withdrawal." The members can act on this. They could do nothing with the first sentence.
+3. One good answer: "The road was melting into the gutter." "It was not a day for a wool jacket." "It was 39 degrees at two o'clock." Notice that the fact is not the weakest of the three.
+:::
+
+**For your project:** Circle every number, and every word such as *all*, *every*, *best* and *thousands* in your draft. Is it true? If it is a figure, will every reader know?
 
 ### Key takeaways
 - Hyperbole exaggerates for effect; it is honest only when readers recognise the exaggeration.
@@ -654,6 +767,8 @@ An allusion is a brief reference to a well-known person, event, text or saying, 
 
 Allusion persuades by drawing on shared knowledge and the emotions attached to it. Its effect depends entirely on the audience recognising the reference. Biblical allusions work powerfully with Christian audiences in Nigeria and beyond; allusions to classical literature may be lost on many readers; allusions to recent events may date quickly. Choose allusions your readers know.
 
+![Three allusions with a row of ten small figures for each. Our Red Sea moment, read in a church: ten of ten understand. The same words on a town notice board: six of ten. A line from a Latin poet on the same notice board: one of ten.](/courses/figurative-language-and-rhetorical-style/who-is-let-in.svg "An allusion is a door. It opens only for those who hold the key. (Illustrative example.)")
+
 ### Wordplay
 Wordplay (paronomasia, or the pun) uses words with similar sounds or multiple meanings to create additional meaning. Scripture contains wordplay that is often clearer in the original languages: Jesus' words to Peter, "thou art Peter, and upon this rock I will build my church" (Matthew 16:18), play on the Greek *Petros* and *petra*. In Amos 8:1–2, a basket of "summer fruit" (Hebrew *qayits*) leads to the announcement of the "end" (*qets*). Nigerian languages, with their tones and proverbs, offer rich possibilities for wordplay that rarely survive translation.
 
@@ -687,7 +802,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Explaining an allusion or paradox so fully that its force is lost.
 
 ### Try it
-Write one paradox, one oxymoron, one biblical allusion and one example of wordplay on a subject from your life or ministry. Then write a short paragraph (about 80 words) using at least two of them for a specific audience.
+**1. Spot it.** Which is a paradox worth keeping, and which only sounds like one? (a) "The slowest pupil taught us the most about speed." (b) "Nothing is everything, and everything is nothing." (c) "He that is greatest among you shall be your servant" (Matthew 23:11).
+
+**2. Fix it.** A notice to all residents says: "Let us not wash our hands like Pilate over the refuse." Some residents will not know the story. Keep the thought and open the door.
+
+**3. Write it.** Write a heading for an article on saving water, using a play on words. Then write a plain heading. Which would you print?
+
+:::answers Try first, then open the answers
+1. (c) says something true about greatness, and the life of Jesus explains it. (a) may be worth keeping if the piece goes on to show how. (b) dissolves when you ask what it means.
+2. One good answer: "Let us not say that the refuse is somebody else's business. We all walk past it." You could keep the allusion for a church bulletin, where nearly every reader knows Matthew 27:24.
+3. One good answer: "Every drop counts, so count every drop" and "How to use half as much water at home". For a notice board, print the second. A reader who wants help should not have to solve a riddle first.
+:::
+
+**For your project:** Choose one paradox or allusion that belongs in your piece. Ask two people from your audience what it means before you keep it.
 
 ### Key takeaways
 - A paradox seems self-contradictory but expresses truth; an oxymoron compresses contradiction into a phrase.
@@ -696,54 +823,54 @@ Write one paradox, one oxymoron, one biblical allusion and one example of wordpl
 - These figures are highly sensitive to audience and occasion.
 
 ### Quiz
-? Haman being hanged on the gallows he built for Mordecai is an example of:
+? A man refuses to pay for a new lock, and the thief who comes takes only the money he had saved. This is:
 - Verbal irony
-- Dramatic irony
+- An anaphora
 * Situational irony
-- Litotes
-> The outcome is the opposite of what was expected.
+- A euphemism
+> The result is the opposite of what he intended.
 ? Why is verbal irony riskier in writing than in speech?
 * Tone of voice is absent, so readers may take it literally
-- Writing is always formal
 - Readers dislike irony
-- Irony is forbidden in writing
+- Written irony must always carry an exclamation mark
+- Writing is always formal
 > Without vocal signals, irony is easily missed.
-? Sarcasm differs from gentle irony mainly because it:
-- Uses longer sentences
-- Appears only in Scripture
-- Is always about places
-* Is cutting and usually personal, intended to hurt
-> Sarcasm aims to belittle a person.
+? Which sentence criticises a failed project without sarcasm?
+- "What else did you expect from people like them?"
+* "The tap was opened by a minister. It has not been opened since."
+- "Only a genius could have built a tap like this."
+- "Well done to our clever councillor, as usual!"
+> It lets two facts stand side by side and attacks no one's character.
 ? "It is easier for a camel to go through the eye of a needle" is:
-- Litotes
-* Hyperbole
-- Euphemism
 - Oxymoron
+- Litotes
+- Euphemism
+* Hyperbole
 > Obvious exaggeration makes the point unforgettable.
 ? Paul's description of Tarsus as "no mean city" is an example of:
-* Litotes
+- Apostrophe
 - Hyperbole
 - Paradox
-- Apostrophe
+* Litotes
 > It affirms by denying the opposite.
-? Which euphemism is deceptive?
-- "Fell asleep" for a believer who has died
-- "Passed on" in a condolence card
-* "Collateral damage" for civilian deaths
-- "Lost a loved one" in a sympathy letter
-> It hides harm and responsibility.
+? Which of these euphemisms hides something readers need to know?
+- "The little room" for the toilet in a story
+- "She is resting" said of a woman asleep
+* "Funds were relocated" for money that was stolen
+- "He passed on" in a letter to a widow
+> A kind euphemism softens grief; a deceptive one hides wrongdoing.
 ? "When I am weak, then am I strong" is a:
-- Simile
+- Metonymy
 * Paradox
 - Euphemism
-- Metonymy
+- Simile
 > It appears contradictory but expresses truth.
-? An allusion persuades only if:
-- It is long and detailed
-- It refers to an obscure text
-- It is explained in a footnote
-* The audience recognises the reference
-> Its force depends on shared knowledge.
+? A town notice says, "This is our Red Sea moment." What is the main risk?
+* Some readers will not know the reference
+- Allusions are only allowed in poetry
+- It is a pun, and puns are disrespectful
+- The Red Sea is too far away from Nigeria
+> An allusion works only for readers who recognise it.
 
 # Schemes | Repetition, balance and order, and omission and addition.
 ## Schemes of repetition | Psalm 136:1–9; Ecclesiastes 3:1–8; Romans 5:3–5
@@ -788,6 +915,8 @@ A refrain repeats a line or phrase at intervals through a longer text, as in Psa
 | Polyptoton | same root, different forms | unity, echo |
 | Refrain | line repeated at intervals | structure, memory |
 
+![Four patterns drawn as rows of bars. Anaphora: three lines, each with a gold bar at the start. Epistrophe: three lines, each with a gold bar at the end. Symploce: gold at both ends. Anadiplosis: the gold bar at the end of one line appears again at the start of the next, stepping downwards.](/courses/figurative-language-and-rhetorical-style/where-the-word-falls.svg "The gold bar is the repeated word. Its place gives the scheme its name.")
+
 ### Worked example: anaphora and climax in an appeal
 From a closing paragraph appealing for a literacy programme in a village in Kogi State. (Illustrative example.)
 
@@ -804,7 +933,19 @@ Repetitive schemes are deeply rooted in Nigerian oral culture. Praise singing, c
 - Forgetting that in writing, two or three repetitions usually suffice.
 
 ### Try it
-Write a short persuasive paragraph (100–120 words) that uses anaphora, epistrophe and anadiplosis at least once each. Mark each scheme and read the paragraph aloud. Remove any repetition that sounds forced.
+**1. Spot it.** Name the scheme. (a) "The road needs us, and the school needs us, and the river needs us." (b) "Trust brings members. Members bring savings. Savings bring loans." (c) "Not one pupil. Not one teacher. Not one parent."
+
+**2. Fix it.** "The project will help the project team to manage the project." This repetition is an accident. Mend it.
+
+**3. Write it.** Write a chain of three steps that ends in your own cause. Make sure each step really does lead to the next.
+
+:::answers Try first, then open the answers
+1. (a) epistrophe: the same words *end* each clause. (b) anadiplosis, rising to a climax: the end of one is the start of the next. (c) anaphora: the same start.
+2. One good answer: "The project will help the team to manage its time." A reader hears repetition as music only when it falls in a strong place, at the start or the end, and when it is clearly meant.
+3. Test every link with "Always? Usually? Sometimes?" One good answer: "A lit street brings evening buyers. Evening buyers keep the stalls open. Open stalls keep the street safe." If a link is only "sometimes", say "can".
+:::
+
+**For your project:** Pick the paragraph where your reader should feel most. Try it once with anaphora and once without. Read both aloud and keep the better one.
 
 ### Key takeaways
 - Anaphora repeats at the beginning; epistrophe at the end; symploce at both.
@@ -841,6 +982,8 @@ Chiasmus arranges ideas in an ABBA pattern, reversing the order in the second ha
 
 Chiasmus is memorable and gives a sense of completeness and reversal. Scholars have found chiastic structures not only in sentences but in whole passages of Scripture, where the central element is often the focus.
 
+![Mark 2:27 set out in two rows. Top row: the sabbath, then man. Bottom row: man, then the sabbath. Lines join the matching words and cross in the middle to form an X.](/courses/figurative-language-and-rhetorical-style/the-crossing.svg "Draw a line between the matching words, and the lines cross. That is why it is named after the Greek letter chi, X.")
+
 ### Hyperbaton
 Hyperbaton departs from normal word order for emphasis: "Silver and gold have I none; but such as I have give I thee" (Acts 3:6). The unusual order puts "silver and gold" first for contrast and emphasis. In modern English, hyperbaton can sound archaic, but used sparingly it can give weight: "Never before has this town seen such a harvest."
 
@@ -860,7 +1003,19 @@ Balanced structures persuade partly because they suggest fairness and completene
 - Using archaic hyperbaton that sounds unnatural to modern readers.
 
 ### Try it
-Write one example each of synonymous, antithetic and synthetic parallelism on a subject of your choice. Then write one chiasmus and one rising tricolon. Choose the strongest and explain in two sentences why it works.
+**1. Spot it.** Which list has broken its balance, and where? (a) "to plan, to plant and to water" (b) "She is patient, careful and a good listener." (c) "We came early, stayed late and left tired."
+
+**2. Fix it.** "People should not exist for rules, because the purpose of rules is actually the benefit of people." Make it a chiasmus.
+
+**3. Write it.** Write an antithesis about two ways of using a phone. Then write one honest sentence that the antithesis leaves out.
+
+:::answers Try first, then open the answers
+1. (b): two adjectives, then a noun. Mend it with "patient, careful and attentive". (a) and (c) keep one shape throughout.
+2. One good answer: "Rules are made for people, not people for rules." If you noticed that it follows Mark 2:27, "The sabbath was made for man, and not man for the sabbath", you heard the pattern.
+3. One good answer: "One hand scrolls; the other hand serves." Left out: many people do both, and some serve by phone. When the second sentence matters more than the first, do not print the first alone.
+:::
+
+**For your project:** Find the one sentence in your piece that you want people to repeat on the way home. Give it balance: parallel, antithesis or chiasmus.
 
 ### Key takeaways
 - Parallelism places similar structures side by side; Hebrew poetry uses synonymous, antithetic and synthetic forms.
@@ -917,11 +1072,45 @@ Polysyndeton (weight and wonder): "In one year God gave us a job, and a home, an
 
 Hypophora (for a talk): "Did we deserve any of it? No. It was grace, from beginning to end."
 
+![Two lines of beats for In one year God gave us a job, a home, a child. Asyndeton: four gold dots close together, marked quick. Polysyndeton: the same four gold dots spread out, with a small open dot marked and before each one, marked slow.](/courses/figurative-language-and-rhetorical-style/the-same-gifts-two-speeds.svg "Read each line aloud and tap the beats. Four gifts, and four quite different walks.")
+
 ### Choosing between the schemes
 The choice between asyndeton and polysyndeton depends on the feeling you want. For urgency, energy and the sense of a quick list, choose asyndeton. For weight, wonder, solemnity or a sense of overwhelming accumulation, choose polysyndeton. Rhetorical questions suit speeches and appeals, where the listener can answer silently, but should be used sparingly in reports and formal letters, where readers want statements. Hypophora works almost everywhere, because it anticipates a reader's question and answers it directly.
 
 ### A note on questions in Nigerian formal writing
 In some formal Nigerian letters, rhetorical questions addressed to a superior can sound disrespectful, as though the writer is challenging the reader. "How can the management expect us to work without tools?" may be heard as an accusation. A statement such as "Without tools, the team cannot complete the work on time" makes the same point courteously.
+### A whole chapter: figures at work together
+You have now met nearly all the figures in this course. Here is a complete chapter that uses more than ten of them in thirteen verses: 1 Corinthians 13, in the King James Version of 1611. Read it aloud once for its meaning. Then read it again with the notes.
+
+> (1) Though I speak with the tongues of men and of angels, and have not charity, I am become as sounding brass, or a tinkling cymbal. (2) And though I have the gift of prophecy, and understand all mysteries, and all knowledge; and though I have all faith, so that I could remove mountains, and have not charity, I am nothing. (3) And though I bestow all my goods to feed the poor, and though I give my body to be burned, and have not charity, it profiteth me nothing. (4) Charity suffereth long, and is kind; charity envieth not; charity vaunteth not itself, is not puffed up,
+>
+> (5) Doth not behave itself unseemly, seeketh not her own, is not easily provoked, thinketh no evil; (6) Rejoiceth not in iniquity, but rejoiceth in the truth; (7) Beareth all things, believeth all things, hopeth all things, endureth all things. (8) Charity never faileth: but whether there be prophecies, they shall fail; whether there be tongues, they shall cease; whether there be knowledge, it shall vanish away.
+>
+> (9) For we know in part, and we prophesy in part. (10) But when that which is perfect is come, then that which is in part shall be done away. (11) When I was a child, I spake as a child, I understood as a child, I thought as a child: but when I became a man, I put away childish things. (12) For now we see through a glass, darkly; but then face to face: now I know in part; but then shall I know even as also I am known.
+>
+> (13) And now abideth faith, hope, charity, these three; but the greatest of these is charity.
+
+| Verses | What Paul does | Figure |
+|---|---|---|
+| 1 | Speech without love is noise: "I am become as sounding brass" | Metaphor and simile together |
+| 1–3 | "Though I… though I… and have not charity" | Anaphora, with a refrain |
+| 2 | "so that I could remove mountains" | Hyperbole |
+| 1–3 | Tongues, then prophecy and knowledge, then all his goods, then his own body | Climax: each gift costs more |
+| 4–7 | Charity *suffers*, *envies not*, *rejoices*, *bears* | Personification |
+| 4–6 | Eight things that charity does not do | Definition by denial |
+| 7 | "Beareth all things, believeth all things, hopeth all things, endureth all things" | Asyndeton, epistrophe and parallelism |
+| 8 | "they shall fail… they shall cease… it shall vanish away" | Parallelism, against "never faileth" |
+| 11 | "as a child… as a child… as a child" | Epistrophe |
+| 12 | "through a glass, darkly; but then face to face" | Metaphor and antithesis |
+| 12 | "then shall I *know* even as also I am *known*" | Polyptoton |
+| 13 | "faith, hope, charity, these three" | Tricolon, then a turn |
+
+**Three things to notice:**
+
+1. **The figures are not evenly spread.** Verses 9 and 10 are almost plain. They let us breathe between the great list and the mirror.
+2. **The richest verse is one of the shortest.** Verse 7 has four verbs and no *and*.
+3. **He ends quietly.** After all that music, the last clause is seven plain words: "but the greatest of these is charity". Everything else in the chapter was carrying us there.
+
 ### Common mistakes
 - Using polysyndeton accidentally, so that writing sounds childish.
 - Using asyndeton in lists where clarity requires "and".
@@ -929,7 +1118,19 @@ In some formal Nigerian letters, rhetorical questions addressed to a superior ca
 - Amplifying until the point is buried in padding.
 
 ### Try it
-Write the same list of four items in a sentence using asyndeton, then polysyndeton. Then write a short paragraph (about 80 words) that uses hypophora to raise and answer an objection to a proposal you support.
+**1. Spot it.** Which version would you use for a thanksgiving, and which for an evacuation notice? (a) "Leave the bags, take the children, go to the school." (b) "And the rain stopped, and the children came home, and the lamp was lit, and we ate."
+
+**2. Fix it.** "Do you think it is right that we have had no water for nine days?" is part of a letter to a senior official. Make the same point courteously, without a question.
+
+**3. Write it.** Write a hypophora of three sentences for a parent who thinks, "My child is too young to help at home."
+
+:::answers Try first, then open the answers
+1. (b) for the thanksgiving: each *and* asks us to stop and wonder. (a) for the evacuation: no *and*, no time.
+2. One good answer: "Our ward has had no water for nine days. We would be grateful for a visit from the engineer this week." The nine days do the accusing.
+3. One good answer: "Is a six-year-old too young to help? She can carry spoons. Let her begin with spoons." The question must be one the parent is truly asking. If nobody is asking it, you are arguing with a shadow.
+:::
+
+**For your project:** Write down the objection your readers are most likely to have. Turn it into a question, and answer it in your piece.
 
 ### Key takeaways
 - Asyndeton omits conjunctions for speed and force; polysyndeton adds them for weight and solemnity.
@@ -938,54 +1139,54 @@ Write the same list of four items in a sentence using asyndeton, then polysyndet
 - Amplification and accumulation add force, but must not become padding.
 
 ### Quiz
-? "Blessed are the poor in spirit… Blessed are they that mourn" is an example of:
-- Epistrophe
-* Anaphora
-- Chiasmus
-- Litotes
-> The same words begin successive clauses.
+? "We asked the council. We asked the ministry. We asked the press." To turn this into epistrophe, the writer should:
+- Add "and" before the second and third sentences
+- Make each sentence longer than the last
+* Put the repeated words at the end of each sentence
+- Turn the three sentences into three questions
+> Epistrophe repeats at the end; anaphora repeats at the start.
 ? "Tribulation worketh patience; And patience, experience; and experience, hope" shows:
-- Epistrophe
 - Asyndeton
+- Polysyndeton, because of the many conjunctions
 - Euphemism
 * Anadiplosis building to climax
 > Each clause begins with the last word of the previous one.
 ? "Judge not, that ye be not judged" repeats a root in different forms. This is:
 * Polyptoton
-- Symploce
 - Hyperbaton
 - Zeugma
+- Symploce
 > Judge, judged and judgment share a root.
-? Proverbs 10:1, "A wise son maketh a glad father: but a foolish son is the heaviness of his mother", is:
-- Synonymous parallelism
-- Synthetic parallelism
-* Antithetic parallelism
-- Hyperbole
-> The second line contrasts with the first.
-? "The sabbath was made for man, and not man for the sabbath" is an example of:
-- Anaphora
-- Tricolon
-* Chiasmus (antimetabole)
-- Litotes
-> The words return in reverse order.
+? Which list keeps its parallelism?
+- "We came for listening, to learn and service."
+* "We came to listen, to learn and to serve."
+- "We came to listen, for learning and serve."
+- "We came to listen, learning and to serve."
+> Each part has the same grammatical shape.
+? "We do not live to eat; we eat to live." What is this?
+- Polysyndeton: more conjunctions than are needed here
+- Hypophora: a question that the speaker then answers
+* Antimetabole: the same words return in reverse order
+- Litotes: a claim made by denying its opposite
+> The words are repeated in reverse order, A B B A.
 ? "Silver and gold have I none" uses unusual word order for emphasis. This is:
-* Hyperbaton
-- Ellipsis
-- Polysyndeton
 - Apostrophe
+* Hyperbaton
+- Polysyndeton
+- Ellipsis
 > Normal order would be "I have no silver and gold".
 ? Polysyndeton, as in Romans 8:38, mainly creates:
-- Speed and urgency
-- Humour and wit
-- Ambiguity
 * Weight, accumulation and solemnity
+- Humour and wit
+- Speed, urgency and the feeling of a long list cut short
+- Ambiguity
 > Each added "nor" gives the item weight.
-? Asking "Shall we continue in sin?" and answering "God forbid" is:
-- Erotesis
-* Hypophora
-- Zeugma
-- Euphemism
-> The writer raises a question and answers it.
+? Which sentence in a letter to a senior official is most courteous?
+- "How can you expect us to work without tools?"
+- "Do you really think that this is acceptable?"
+- "Who will answer for this when the time comes?"
+* "Without tools, the team cannot finish on time."
+> A plain statement makes the point without seeming to challenge the reader.
 
 # Using figures well | African figurative traditions, cliché and overwriting, and analysing style.
 ## Proverbs and African figurative traditions | Proverbs 1:1–6; 1 Kings 4:32
@@ -1004,6 +1205,8 @@ A proverb is a short, traditional saying that expresses a general truth, usually
 | Skill | Apt use shows the speaker's wisdom and command of language |
 
 In many Nigerian communities, knowing when and how to use proverbs marks a mature and respected speaker. Using a proverb carelessly, or using one too weighty for a young speaker's position, can be seen as presumptuous.
+
+![A diagram with a speaker on the left and a quarrelling family on the right. A straight line between them is marked You are being selfish, and it ends at a wall marked offence. A second line goes up to a box marked When two brothers fight, strangers reap, and down to the family, who draw the conclusion themselves.](/courses/figurative-language-and-rhetorical-style/the-long-way-round.svg "The direct road is shorter. The proverb takes the road on which nobody is shamed.")
 
 ### Proverbs in Scripture and African tradition
 The book of Proverbs uses the same tools as African proverbs: concrete images, parallelism and contrast. "As cold waters to a thirsty soul, so is good news from a far country" (Proverbs 25:25). Many Nigerian proverbs share themes with biblical wisdom: the danger of pride, the value of patience, the importance of community, the consequences of folly. Christian writers in Nigeria can draw on both traditions, while taking care that a proverb's message agrees with Scripture.
@@ -1041,7 +1244,19 @@ The proverb names the danger indirectly, without blaming either family, and supp
 - Translating proverbs so literally that the meaning is lost.
 
 ### Try it
-Collect five proverbs from a Nigerian language you know (or from the book of Proverbs). For each, write the literal meaning, the general truth it teaches, and one situation where it could be used persuasively in writing.
+**1. Spot it.** A young treasurer is addressing elders. Which is the wisest use of a proverb? (a) "As our people say, a fool never learns." (b) "I have often heard you say that one hand cannot tie a bundle. I am asking for the other hand." (c) Seven proverbs, one after another.
+
+**2. Fix it.** "As the elders say: he who has ears should hear, so please pay your dues." The proverb does not fit. Say why, and suggest a better kind of saying.
+
+**3. Write it.** Ask an older person for one proverb in your own language. Write it down, translate it word for word, and then write one sentence on when it is *not* to be used.
+
+:::answers Try first, then open the answers
+1. (b). He hands the elders their own words, with honour, and the image makes his request for him. (a) calls somebody a fool. (c) is a display.
+2. That saying is about listening, and dues are about sharing a load. A saying about carrying, building or cooking together would fit. A proverb that is nearly right makes people think about the proverb and not about the dues.
+3. The third answer is the valuable one. Most collections of proverbs leave it out, and it is what the elders know and the books do not.
+:::
+
+**For your project:** Decide whether your piece will carry a proverb. If so, write down whose it is, what language it comes from, and who would normally say it.
 
 ### Key takeaways
 - Proverbs express general truths through images and carry the authority of shared wisdom.
@@ -1070,6 +1285,8 @@ Often the best replacement is a plain, specific statement rather than a new figu
 
 ### Mixed metaphor
 A mixed metaphor combines two or more incompatible images: "We must nip this problem in the bud before it snowballs out of control" (a plant and a snowball). "The government has opened a can of worms that will burn its fingers." Mixed metaphors confuse readers or make them laugh at the wrong moment. Fix them by choosing one image and staying with it, or by stating the point plainly.
+
+![The sentence the ship of our union sails smoothly on the highway of progress to soar like an eagle, marked up with three numbers. Notes: 1, a ship needs water. 2, a highway needs wheels. 3, an eagle needs air. Below, the mended sentence: We will publish the accounts every term.](/courses/figurative-language-and-rhetorical-style/three-pictures-in-one-sentence.svg "One sentence, three pictures. The reader is asked to be in the sea, on the road and in the sky.")
 
 ### Overwriting (purple prose)
 Overwriting piles up adjectives, figures and elevated words until the meaning is buried: "The resplendent, majestic, awe-inspiring edifice stood gloriously, a towering beacon of hope piercing the azure heavens." It usually comes from a desire to impress. Classical teachers called this fault *cacozelia*, misplaced zeal for style. Readers tire quickly and may suspect that fine words hide thin content.
@@ -1107,7 +1324,19 @@ The revision replaces clichés and a mixed metaphor (ship, highway, eagle) with 
 - Extending a metaphor until it becomes comic.
 
 ### Try it
-Find a paragraph from a newspaper, speech, sermon or report that contains clichés or mixed metaphors. Apply the five-question figure audit and rewrite the paragraph. Compare the word counts and the clarity of the two versions.
+**1. Spot it.** Find the images that clash: "The chairman planted the seed of an idea, which has now taken off and is sailing towards completion."
+
+**2. Fix it.** "In this day and age, the importance of handwashing cannot be overemphasised." Write a sentence that a mother would act on.
+
+**3. Write it.** Take the most overwritten sentence you have ever written, from an old essay or post. Cut it to twelve words or fewer.
+
+:::answers Try first, then open the answers
+1. A seed is planted, something takes off, and something else sails: farm, airport and sea. Mend it with one: "The seed the chairman planted is now up to my knee", or with none: "The hall will be finished in March."
+2. One good answer: "Wash your hands with soap before you touch the baby's food." It has a time, a tool and a reason, and there is nothing in it to skip.
+3. If the short sentence still says what you meant, the rest was decoration. If it does not, put back only the words that carry the meaning.
+:::
+
+**For your project:** Run the five-question figure audit on your whole draft. Keep a list of what you cut. You will need it for part 4 of your project.
 
 ### Key takeaways
 - Clichés are worn-out figures; replace them with plain, specific statements or fresh images.
@@ -1147,6 +1376,8 @@ When revising your own writing for style:
 ### Balancing plainness and figure
 The best persuasive writing is mostly plain, with figures placed where they do the most work. A page full of figures exhausts readers; a page with none may be clear but forgettable. As Classical Rhetoric: The Five Canons taught, vary the levels of style and save the richest figures for the climax.
 
+![The finished appeal drawn as twenty-two squares in three rows, one for each sentence. Gold squares for sentences with a figure stand in three groups: at the opening, at the turning point and at the close. The squares between them, with the facts and the request, are plain.](/courses/figurative-language-and-rhetorical-style/where-the-figures-stand.svg "Each square is one sentence of the finished appeal below. Gold sentences carry a figure. (Illustrative example.)")
+
 ### Figures and faithfulness
 For Christian writers, figures serve truth. A figure that distorts, exaggerates beyond recognition, manipulates or mocks has failed, however clever. A figure that helps readers see truth more clearly, feel it more deeply and remember it longer is a gift. Jesus' figures did all three.
 
@@ -1155,6 +1386,40 @@ Text: Psalm 1:1–3 (KJV): "Blessed is the man that walketh not in the counsel o
 
 Analysis: "The psalm opens with a tricolon of parallel clauses ('walketh… standeth… sitteth') that traces a gradual decline from walking with the wicked to settling among them, a warning shaped by the very order of the verbs. The repeated 'nor' (polysyndeton) gives each step weight. The psalm then turns to an extended simile: the righteous person is 'like a tree planted by the rivers of water'. The image of a tree with constant water, seasonal fruit and unwithering leaves would speak powerfully to readers in a dry land. The contrast between the downward steps of the first verse and the rooted stability of the third persuades readers to choose the way of the tree."
 
+### A finished appeal, taken apart
+Here is a complete short piece of the kind you will write. Yours will be about three times as long. (Illustrative example: the people, the place and the figures are invented.)
+
+> **The Lamp in Number Nine**
+>
+> *Read aloud at the end-of-year meeting of the Unity Street residents, Lafia*
+>
+> When the light goes, our street closes its eyes.
+>
+> You know the hour I mean. The generators cough, and then one by one they lose their voices. The children fold their books.
+>
+> But one window stays open. In Number Nine, Mrs Danjuma puts a rechargeable lamp on her dining table, and whoever wants to read may come in. She began with her own two sons. On Tuesday I counted nineteen children round a table made for six.
+>
+> They sit on the freezer. They sit on the stairs. They sit on the floor with their backs to the wall and their books on their knees.
+>
+> Is it a school? No. It is a table and a lamp.
+>
+> The church hall has forty chairs, and it is empty from Monday to Thursday. The vicar will give us the key. Four lamps cost ₦72,000. Two adults are needed each night, from seven until nine. I have a list by the door with sixteen spaces, and Mrs Danjuma's name is already on it.
+>
+> Our mothers say that a lamp loses nothing by lighting another lamp. Tonight there is one lamp on this street. Let us go home with five.
+
+**How it is built:**
+
+1. **It opens with a figure, and a short one.** The street "closes its eyes": personification, nine words.
+2. **The second image agrees with the first.** Generators "cough" and "lose their voices". Everything on the street is alive, and so nothing is mixed.
+3. **Then it counts.** Nineteen children, a table for six. No figure could do better, and so none is used.
+4. **Anaphora, once.** "They sit… they sit… they sit…" The third is the longest, and we see the knees.
+5. **A hypophora answers the doubter.** "Is it a school? No."
+6. **The request is entirely plain.** Chairs, key, price, hours, spaces. This is what people must remember correctly.
+7. **The proverb comes at the end, from "our mothers".** The speaker borrows an authority greater than his own.
+8. **The last line does the sum.** One lamp and four more are five. The figure and the fact have become the same thing.
+
+**What was cut.** The first draft had a third sentence: "The darkness wraps the street in its cruel blanket of ignorance." It failed three of the five audit questions. It was a cliché, it clashed with the closed eyes, and it insulted the neighbours.
+
 ### Common mistakes
 - Listing figures without explaining their effect.
 - Spreading figures evenly instead of placing them at key moments.
@@ -1162,7 +1427,19 @@ Analysis: "The psalm opens with a tricolon of parallel clauses ('walketh… stan
 - Valuing cleverness above truth.
 
 ### Try it
-Choose a persuasive text of 300–500 words (a speech extract, sermon passage, editorial or advert). Write a stylistic analysis of 250–300 words using the six-step method. Then take a persuasive piece of your own and revise it by strengthening the figures at its key moments and cutting decoration elsewhere.
+**1. Spot it.** Which sentence analyses, and which only lists? (a) "Paul uses anaphora, hyperbole and metaphor in 1 Corinthians 13." (b) "By repeating 'and have not charity' after each greater gift, Paul makes the gifts grow while the result stays at nothing."
+
+**2. Fix it.** "The writer uses a metaphor to make it more interesting." Improve this sentence about "Thy word is a lamp unto my feet" (Psalm 119:105).
+
+**3. Write it.** Take one paragraph of your draft. Remove every figure. Now put back only one, in the place where it does the most good.
+
+:::answers Try first, then open the answers
+1. (b) analyses. It names the pattern, quotes it, and says what it does to us. (a) is a shopping list: correct, and of no use.
+2. One good answer: "The psalmist chooses a lamp and not the sun. A lamp held at the feet shows one step at a time, and so the image promises guidance for the next step, not a view of the whole road."
+3. Most writers put it back in the last sentence or the first. Both are strong places. If you put it in the middle, ask what it is holding up there.
+:::
+
+**For your project:** Mark your key moments: opening, claim, turning point and close. Your richest figure should be at one of them, and the plain sentences should be everywhere else.
 
 ### Remember it
 ![Memory chart in rows and columns: Figures you can name on sight. Columns: What it does, Example. Simile, Says 'like', like a tree planted; Metaphor, Says 'is', The LORD is my shepherd; Metonymy, Uses a link, The Villa replied; Synecdoche, Part for whole, all hands on deck; Personification, Makes it human, Hunger knocked; Hyperbole, Exaggerates, waited a century; Litotes, Denies the opposite, no small matter; Anaphora, Repeats the start, We came. We saw.; Antithesis, Sets against, Few words, much work.](/courses/figurative-language-and-rhetorical-style/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1175,52 +1452,52 @@ Choose a persuasive text of 300–500 words (a speech extract, sermon passage, e
 
 ### Quiz
 ? Proverbs persuade partly by:
+- Allowing speakers to shame an opponent by name in public
 * Speaking with the authority of shared community wisdom
 - Avoiding images
-- Naming and shaming opponents directly
 - Using technical vocabulary
 > A proverb appeals to accumulated experience, not just personal opinion.
 ? Why might a young speaker's use of a very weighty proverb be criticised in some Nigerian communities?
-- Proverbs are forbidden in speeches
-- Proverbs are only for written texts
 * It may seem presumptuous for the speaker's age or status
-- Young people cannot understand proverbs
+- Young people are thought unable to understand any proverbs
+- Proverbs are only for written texts
+- Proverbs are forbidden in speeches
 > Decorum of age and status applies to proverbs.
-? Which is a cliché?
-- "Finally"
-* "Leave no stone unturned"
-- "Check every record"
-- "We will publish the accounts every term"
-> It is overused and vague.
-? "We must nip this problem in the bud before it snowballs" is an example of:
-- Chiasmus
-- Litotes
-- Polyptoton
-* A mixed metaphor
-> It combines a plant image with a snowball image.
+? Which sentence has no cliché in it?
+- "At the end of the day, it is about unity."
+- "This is a golden opportunity for all and sundry."
+- "We must leave no stone unturned in this matter."
+* "Check every receipt from January to June."
+> It says exactly what is to be done.
+? "The seed of peace that we planted has now caught fire and is sailing home." The best repair is to:
+- Put "so to speak" after each of the images
+- Add a fourth image so that it seems deliberate
+* Keep one image and drop the other two
+- Move the sentence to the end of the speech
+> A mixed metaphor is mended by staying with one picture, or none.
 ? Classical teachers called misplaced zeal for style:
+- Insinuatio
 - Decorum
 * Cacozelia
-- Insinuatio
 - Gradatio
 > Overwriting comes from a desire to impress.
 ? Which question belongs to the figure audit?
-- Is it long enough?
-- Does it use a Greek term?
-- Does it rhyme?
 * Is its meaning clear at once?
+- Will it show readers how many figures I know?
+- Is it long enough?
+- Does it rhyme?
 > Clarity is one of the five audit questions.
-? A strong stylistic analysis should:
-* Name the figure, quote it, explain its effect and link it to the purpose
-- List as many figures as possible
-- Avoid quoting the text
-- Judge only whether the writer is famous
-> Explanation of effect is essential.
+? Which sentence is a real analysis?
+- "The speech uses anaphora, metaphor and a rhetorical question to good effect."
+* "The third 'we need the road' names the sick, and a road becomes a matter of life."
+- "There are eleven figures in the speech, which is more than most speeches have."
+- "The speaker is well known, and so his style is naturally very powerful."
+> It names the words, and says what they do to the audience.
 ? Where should a writer usually place the richest figures?
-- Evenly in every sentence
+- Evenly in every paragraph, so that no part of it seems plain
 - Only in footnotes
-* At key moments such as the main claim, turning point and close
 - Only in the title
+* At key moments such as the main claim, turning point and close
 > Plain prose around them makes the figures stand out.
 
 @assignment Capstone project: a figured persuasive piece and stylistic analysis
@@ -1244,92 +1521,92 @@ All work must be your own; do not use AI tools to write the pieces. Quote no mor
 @final
 ? A scheme differs from a trope because it changes:
 - The meaning of words
-- The spelling of words
 * The arrangement of words
+- The part of speech of the words
 - The speaker's voice
 > Schemes work on order, repetition and omission.
 ? Which figure states a comparison explicitly with "like" or "as"?
 * Simile
 - Metaphor
-- Metonymy
 - Litotes
+- Metonymy
 > Simile makes the comparison explicit.
 ? In "The LORD is my shepherd", the ground of the metaphor is:
-- The word "LORD"
-- The word "shepherd"
 - The psalm's author
+- The word "LORD"
 * Shared qualities such as care, guidance and protection
+- The word "shepherd", which is the image
 > The ground is what tenor and vehicle share.
 ? "Aso Rock has announced a new policy" uses:
-- Personification only
-* Metonymy
 - Hyperbole
 - Chiasmus
+- Personification only
+* Metonymy
 > A place stands for the institution associated with it.
-? Excessive allegorising of a parable means:
-* Making every detail stand for a hidden meaning
-- Ignoring its main point entirely
-- Reading it literally
-- Explaining its cultural background
-> Parables usually make one main point.
+? "The salt has sodium and chlorine, which are the Father and the Son." This reading of Matthew 5:13 fails because it:
+* Finds meanings that the passage does not invite
+- Takes the word "salt" too literally in the kitchen
+- Uses modern science, which cannot be used in church
+- Forgets that salt was cheap in the ancient world
+> The passage speaks of salt keeping or losing its savour, and that is the point.
 ? Nathan's story of the ewe lamb persuaded David by:
 - Flattering him
-- Quoting the law at length
 * Leading him to judge the story before seeing it applied to him
 - Threatening punishment
+- Reminding him at once of the commandment he had broken
 > Story-based figures lower defences.
 ? Elijah's taunt "peradventure he sleepeth" is an example of:
+- Euphemism
 - Litotes
 * Verbal irony
-- Apostrophe
-- Euphemism
+- Dramatic irony, unseen by the crowd
 > He says what he does not mean to expose the idol's emptiness.
-? Hyperbole becomes dishonest when:
-- It appears in Scripture
-- It is short
-- It is used in a sermon
-* A reasonable reader might take it as literal fact
-> Honest hyperbole is recognised as exaggeration.
+? "Thousands attended our crusade," writes a man who counted two hundred. This is:
+- Litotes, because it affirms by denying
+- Understatement, because more were expected
+- Hyperbole, because the number is not exact
+* A falsehood, because readers may believe it
+> Hyperbole is honest only when every reader will recognise it as exaggeration.
 ? "A living sacrifice" (Romans 12:1) is an example of:
+- Asyndeton
 - Anaphora
 * Oxymoron
-- Asyndeton
 - Synecdoche
 > Two apparently contradictory words are joined.
-? "Charity suffereth long, and is kind; charity envieth not" uses repetition at the beginning of clauses. This is:
-- Epistrophe
-- Zeugma
-- Hyperbaton
-* Anaphora
-> "Charity" begins successive clauses.
+? A speaker wants listeners to feel weight and wonder at a list of answered prayers. She should:
+- Leave out every "and" and speak quickly
+- Turn every item in the list into a pun
+- Give the list to the audience on paper
+* Put "and" before every item in the list
+> Polysyndeton slows the reader and gives each item weight.
 ? Antithetic parallelism places in the second line:
 * A contrast with the first
 - A restatement of the first
 - A development of the first
 - An unrelated idea
 > Proverbs 10:1 is a classic example.
-? "Neither death, nor life, nor angels, nor principalities" is an example of:
-- Asyndeton
-- Ellipsis
-* Polysyndeton
-- Litotes
-> Conjunctions are repeated for weight.
+? Which sentence is litotes?
+- "Kindness opened the door."
+* "That was no small kindness."
+- "That was a mountain of kindness."
+- "That was kind, truly kind."
+> It affirms something large by denying that it is small.
 ? Hypophora is useful in persuasive writing because it:
-- Hides the writer's real position
 - Avoids all questions
 * Raises an objection in the reader's mind and then answers it
+- Allows the writer to leave a hard question unanswered
 - Replaces evidence
 > Paul uses it repeatedly in Romans.
-? "The ship of our union sails on the highway of progress" is faulty because it:
-* Mixes incompatible images
-- Uses too few words
-- Is a litotes
-- Uses hyperbaton
-> A ship does not sail on a highway.
+? You find six figures in the first paragraph of your appeal and none in the last. What should you do?
+* Cut most of the six and save one for the close
+- Remove every figure from the appeal to be safe
+- Leave it, because the first paragraph matters most
+- Add six more to the last paragraph for balance
+> Figures do most work at key moments, and the close is one of them.
 ? For Christian writers, the final test of a figure is whether it:
 - Sounds impressive
+- Shows that the writer has studied the classical handbooks
 - Uses Greek terms
-- Makes the text longer
 * Helps readers see, feel and remember the truth
 > Figures serve truth.
 

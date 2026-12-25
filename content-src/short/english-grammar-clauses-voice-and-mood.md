@@ -1,11 +1,12 @@
 @slug english-grammar-clauses-voice-and-mood
+@standard 2
 @title English Grammar: Clauses, Voice and Mood
 @category foundations
 @level Intermediate
 @effort 3–4 hours a week
 @hours 18–24 hours
 @summary Go beyond the basic sentence: noun, adverbial and participle clauses, well-placed modifiers, the active and passive voice, the imperative and subjunctive moods, and the modal verbs that express certainty, obligation and careful judgement.
-@about Once you can build simple, compound and complex sentences, the next step is control. Why does one report sound confident and another evasive? Why does "If I was you" sound fine in conversation but wrong in a formal letter? Why do some sentences leave readers unsure who did what? The answers lie in clauses, voice and mood. This course teaches the grammar that separates correct writing from skilful writing. You will use noun clauses, adverbial clauses and participle and infinitive clauses to pack meaning into sentences without confusion; place every modifier where it belongs; choose between the active and passive voice for honest, readable reports; use the imperative, the subjunctive and unreal forms such as "I wish" and "it is time"; and handle modal verbs for certainty, obligation, permission and the careful hedging expected in academic and official writing. Every lesson uses examples from Nigerian offices, schools, churches, courts, clinics and newsrooms, with international comparisons, corrections of common errors and practice.
+@about Once you can build simple, compound and complex sentences, the next step is control. Why does one report sound confident and another evasive? Why does "If I was you" sound fine in conversation but wrong in a formal letter? Why do some sentences leave readers unsure who did what? The answers lie in clauses, voice and mood. This course teaches the grammar that separates correct writing from skilful writing. You will use noun clauses, adverbial clauses and participle and infinitive clauses to pack meaning into sentences without confusion; place every modifier where it belongs; choose between the active and passive voice for honest, readable reports; use the imperative, the subjunctive and unreal forms such as "I wish" and "it is time"; and handle modal verbs for certainty, obligation, permission and the careful hedging expected in academic and official writing. Every lesson uses examples from Nigerian offices, schools, churches, courts, clinics and newsrooms, with international comparisons, corrections of common errors and practice. Every lesson has a chart or a marked-up text, and three exercises with answers you open after trying. You will study the Lord's Prayer as a masterpiece of mood, and a finished apology in which every choice of voice is explained.
 @audience Students in higher education, graduates, civil servants, secretaries, editors, journalists, teachers, ministers and writers who already know basic grammar and want precision and control.
 @prerequisites None: open to everyone. Builds on English Grammar: Tense, Agreement and Reference. Recommended next: Advanced English Usage and Style.
 @objectives
@@ -58,6 +59,8 @@ When a question becomes a noun clause inside a sentence, it takes **statement wo
 
 This error is very common in Nigerian speech and in formal letters: "Kindly let me know what is the status of my application." Correct it to "Kindly let me know **what the status of my application is**," or more simply, "Kindly tell me **the status of my application**."
 
+![Two pairs of sentences set in boxes. Where is the bursar becomes tell me where the bursar is: the word is moves to the end. When does the bus leave becomes I asked when the bus leaves: does disappears.](/courses/english-grammar-clauses-voice-and-mood/the-question-turns-round.svg "Inside another sentence, a question stops being a question. Its words go back to their places.")
+
 ### Whether or if?
 Both introduce yes/no noun clauses: "Ask **whether/if** the hall is free." Prefer **whether**:
 - at the start of a sentence: "**Whether** we win is not the point."
@@ -79,7 +82,19 @@ Each noun clause now uses statement order, the doubled subject "it" has gone, an
 - Using "if" where "whether" removes ambiguity.
 
 ### Try it
-Turn these direct questions into noun clauses after "Please tell me": "Where is the registry?" "When did the vigil end?" "Has the pastor arrived?" "How much does the form cost?" Then write five sentences of your own using a noun clause as subject (with "It is ... that"), object, complement, after a preposition and after an adjective.
+**1. Spot it.** Find the noun clause: (a) "What he said surprised us." (b) "I know that you are tired." (c) "The question is whether it is safe."
+
+**2. Fix it.** "Kindly let me know when is the interview and where do I report."
+
+**3. Write it.** Write to an office and ask two things in one polite sentence, without a question mark.
+
+:::answers Try first, then open the answers
+1. (a) *What he said*; (b) *that you are tired*; (c) *whether it is safe*. Put *it* or *something* in each place, and the sentence still stands. That is the test.
+2. "Kindly let me know when the interview **is** and where I **should report**." The request is already a sentence. The questions inside it must behave like statements.
+3. One good answer: "Please tell me when the results will be posted and whether I may collect mine by hand." The question mark has gone because the sentence *tells* them to tell you.
+:::
+
+**For your project:** Collect ten sentences from your own messages that begin "Let me know", "Tell me" or "I asked". They are the start of your error log.
 
 ### Key takeaways
 - A noun clause does the job of a noun: subject, object, complement or object of a preposition.
@@ -111,6 +126,8 @@ Some pairs cause constant confusion.
 - **In case / if:** "Take an umbrella **in case** it rains" (as a precaution). "Take an umbrella **if** it rains" (only when it rains).
 - **While / whereas** for contrast: "Lagos is crowded, **whereas** Jos is calm." "While" works too, but can be read as time, so "whereas" is clearer in formal writing.
 
+![A table. Rain and outreach. Because it rained, we moved indoors: rain was the reason. Although it rained, we stayed outside: rain did not stop us. If it rains, we will move: not yet known. Unless it rains, we will stay out: only rain will move us. In case it rains, we have hired a tent: ready before we know.](/courses/english-grammar-clauses-voice-and-mood/what-each-joining-word-claims.svg "Two facts, five joining words. Each makes a different claim about the world.")
+
 ### Tense in time and condition clauses
 After time and condition conjunctions, English uses the **present** to talk about the future: "**When** the minister **arrives**, we **will** begin," not "When the minister will arrive." "**If** it **rains** tomorrow, the outreach **will** move indoors." This rule was introduced in English Grammar: Tense, Agreement and Reference; here you apply it inside longer sentences.
 
@@ -135,7 +152,19 @@ Put the clause first when it sets the scene or the condition the reader needs be
 - Treating an adverbial clause as a complete sentence: "Because the lights went off." (This is a fragment.)
 
 ### Try it
-Write one sentence for each meaning in the table, using a different conjunction each time, about a real event in your community. Then correct: "Even though he was tired but he preached," "As soon as the result will be out, I will call you," "Since she was sick, so she stayed home," "Unless you don't submit, you will fail."
+**1. Spot it.** Which pair would you keep? (a) "in case it rains / if it rains, take an umbrella": you want him to carry it *now*. (b) "unless / if you register, you can sit the exam."
+
+**2. Fix it.** "Although the road was bad but we came. When the minister will arrive, we will start."
+
+**3. Write it.** Write one true thing about your week. Join a second fact to it three times: with *because*, with *although* and with *when*.
+
+:::answers Try first, then open the answers
+1. (a) *in case*. With *if*, he waits until he is wet. (b) *if*. With *unless*, you have shut out everybody who registered.
+2. "Although the road was bad**,** we came. When the minister **arrives**, we will start." One joining word for each pair. And after *when*, English lets the present do the work of the future.
+3. One of the three is probably false. That is the point: a joining word is a claim, and you must be able to stand behind it.
+:::
+
+**For your project:** Mark every *because* in a page of yours. Do you know that it was the cause, or only that it came first?
 
 ### Key takeaways
 - Adverbial clauses express time, reason, condition, contrast, purpose, result, manner and place.
@@ -185,6 +214,8 @@ The understood subject of a participle or infinitive clause at the start of a se
 
 When the subjects differ, use a full clause instead: "After the accountant had finished the audit, the report was sent to the board." The next module deals with these "dangling" errors in more detail.
 
+![Two sentences. Having finished the audit, the report was written: a red arrow points to the report, marked a report cannot audit. Having finished the audit, the accountant wrote the report: a blue arrow points to the accountant.](/courses/english-grammar-clauses-voice-and-mood/who-is-doing-it.svg "Follow the arrow from the opening words to the next noun. That is the doer, whether you meant it or not.")
+
 ### Infinitive clauses of purpose
 To show purpose, use **to**, **in order to** or **so as to**: "We stayed late **to finish** the minutes." The negative is "**in order not to**" or "**so as not to**": "Speak softly **so as not to** wake the baby." A common error is "for to" or "for" + infinitive: "I came **for to** see you" should be "I came **to** see you."
 
@@ -202,7 +233,19 @@ Five short sentences become one smooth one, and the dangling participle has a pr
 - Stacking several participle phrases until the reader loses track.
 
 ### Try it
-Combine each set into one sentence using a participle or infinitive clause: (1) "She finished her shift. She drove home." (2) "The bridge was built by the colonial government. It is now unsafe." (3) "We want to raise funds. We will hold a bazaar." Then correct: "Being a rainy day, the outreach was postponed" and "To get a good grade, the essay must be revised."
+**1. Spot it.** Who is walking? "Walking home from the vigil, the moon was very bright."
+
+**2. Fix it.** Join into one sentence: "He did not know the way. He asked a trader."
+
+**3. Write it.** Write a sentence that begins with *Having*. Then check who did it.
+
+:::answers Try first, then open the answers
+1. The moon. "Walking home from the vigil, **we saw** a very bright moon."
+2. One good answer: "**Not knowing the way**, he asked a trader." You have lost four words and gained a reason.
+3. The first noun after your comma must be the person who did the first thing. If it is a *report*, a *decision* or a *letter*, begin again.
+:::
+
+**For your project:** Take five short sentences about one event. Join them into two, using at least one *-ing* clause and one *to* clause.
 
 ### Key takeaways
 - Participle and infinitive clauses express time, reason, result and purpose without a full finite verb.
@@ -217,16 +260,16 @@ Combine each set into one sentence using a participle or infinitive clause: (1) 
 - Please tell me where does the registry stay
 - Please tell me where is it the registry
 > Embedded questions use statement word order.
-? In "The problem is that nobody signed the register," what job does the noun clause do?
-- Subject
-- Object of a preposition
-* Complement
-- Adverbial
-> It follows "is" and completes the subject "the problem."
+? "The problem is ___." Which can fill the gap, and still be one sentence?
+- nobody signed the register, we checked
+- although nobody signed the register
+- did nobody sign the register
+* that nobody signed the register
+> A noun clause can stand where a noun would.
 ? Which sentence should use "whether" rather than "if"?
 - If it rains, we will stay indoors
-* We had a long debate about ___ fees should rise
 - Call me if you need help
+* We had a long debate about ___ fees should rise
 - If you see her, greet her
 > After a preposition, only "whether" can introduce the clause.
 ? Which sentence is correct?
@@ -237,26 +280,26 @@ Combine each set into one sentence using a participle or infinitive clause: (1) 
 > Use one linking word for one relationship.
 ? Which sentence is correct?
 - When the minister will arrive, we will begin
-* When the minister arrives, we will begin
 - When the minister will have arrived, we begin
 - When the minister arrive, we will begin
+* When the minister arrives, we will begin
 > After time conjunctions, use the present for future meaning.
 ? "Take an umbrella ___ it rains." Which word shows a precaution?
+* in case
 - if
 - unless
-* in case
 - whereas
 > "In case" means as a precaution against something that may happen.
 ? Which sentence has a correctly attached opening participle?
 - Having finished the audit, the report was written
-- Walking into the hall, the decorations were beautiful
 * Having finished the audit, the accountant wrote the report
+- Walking into the hall, the decorations were beautiful
 - Being a rainy day, the outreach was postponed
 > The accountant is the one who finished the audit.
 ? Which is the correct way to show purpose?
+* I came to see the principal
 - I came for to see the principal
 - I came for seeing the principal
-* I came to see the principal
 - I came for see the principal
 > Purpose is shown with "to," "in order to" or "so as to."
 
@@ -289,6 +332,8 @@ These small words change meaning according to their position. Compare:
 
 In speech we often put "only" before the verb and let tone carry the meaning. In writing, place it directly before the word it limits. The same applies to "almost": "He **almost** failed every course" (he passed them all, narrowly) is not the same as "He failed **almost** every course."
 
+![The sentence The pastor visited the patient on Sunday, with a gold mark for the word only at four places: before the pastor, nobody else came; before visited, he did nothing more; before the patient, he saw no one else; before on Sunday, on no other day.](/courses/english-grammar-clauses-voice-and-mood/four-places-for-only.svg "One word, four places, four different Sundays.")
+
 ### Squinting modifiers
 A **squinting** modifier sits between two words and could describe either.
 
@@ -320,7 +365,19 @@ Two repairs always work: make the doer the subject of the main clause, or turn t
 - Leaving a modifier between two words it could describe.
 
 ### Try it
-Collect five sentences from notices, newspapers or your own writing that contain faulty modifiers. Explain the possible misreading of each and correct it. Then write four sentences placing "only" in four different positions, explaining each meaning.
+**1. Spot it.** What might a reader see by mistake? "We found a lost goat walking to church."
+
+**2. Fix it.** "As a new member, the rules must be read. Students who practise often win prizes."
+
+**3. Write it.** Put *only* into this sentence in two places, and say what each means: "Members may use the hall on Fridays."
+
+:::answers Try first, then open the answers
+1. A goat on its way to church. "**Walking to church**, we found a lost goat."
+2. "As a new member, **you** must read the rules." The second could mean two things: "Students who **often practise** win prizes", or "Students who practise **win prizes often**." You must choose, because the reader cannot.
+3. One good answer: "**Only members** may use the hall on Fridays" shuts out visitors. "Members may use the hall **only on Fridays**" shuts it for the other six days. One small word can empty a hall.
+:::
+
+**For your project:** Find or write three faulty modifiers for your error log. Beside each, say what the reader might picture.
 
 ### Key takeaways
 - Put every modifier as close as possible to the word it describes.
@@ -346,6 +403,8 @@ Subordination places the less important idea in a dependent clause and the main 
 - "**Although everyone found a seat**, the hall was small." (Main point: the hall was small.)
 
 The facts are the same; the emphasis is reversed. Ask yourself: what do I want the reader to remember? Put that in the main clause.
+
+![Two pairs of boxes. In the first, a large gold box says everyone found a seat, and a small pale box behind says although the hall was small. In the second, the large box says the hall was small, and the small box says although everyone found a seat.](/courses/english-grammar-clauses-voice-and-mood/which-fact-stands-in-front.svg "The facts are the same in both. The reader goes home with a different one.")
 
 ### Upside-down subordination
 A common fault is burying the main point in the subordinate clause.
@@ -387,7 +446,19 @@ Break it up: "Members complained about the increased fees and demanded an inquir
 - Stacking several subordinate clauses between the subject and its verb.
 
 ### Try it
-Take five pairs of facts from a recent event (a meeting, a match, a service, a trip). For each pair, write three combined sentences expressing different relationships (time, cause, contrast), and note which main idea each version stresses.
+**1. Spot it.** What is the news here? "The band was playing when the roof caught fire."
+
+**2. Fix it.** "We arrived and it was raining and the gate was shut and we rang the pastor." Give the sentence a front and a back.
+
+**3. Write it.** Write one sentence of praise and one of complaint out of the same two facts: *the food was late*; *the food was good*.
+
+:::answers Try first, then open the answers
+1. The fire. "**While the band was playing**, the roof caught fire." Put the music in the background, where it was.
+2. One good answer: "When we arrived in the rain and found the gate shut, we rang the pastor." One main clause, and it is what you *did*.
+3. "Although the food was late, it was good." "Although the food was good, it was late." You will know which cook to thank.
+:::
+
+**For your project:** Take the paragraph that you are building for the capstone. Underline the main clause in each sentence. Are the underlined words the ones that matter?
 
 ### Key takeaways
 - Coordinate ideas of equal weight; subordinate the less important idea.
@@ -427,6 +498,8 @@ Words such as **however, therefore, moreover, nevertheless, consequently** and *
 
 Choose the repair that shows the right relationship. Subordination is often the most precise.
 
+![A short camp report with four numbered marks: a comma splice after success; a fragment beginning Especially; however joined with no stop; a fragment beginning Which.](/courses/english-grammar-clauses-voice-and-mood/where-one-sentence-ends.svg "Four faults, marked and numbered. Then five ways to mend one.")
+
 ### Finding boundary errors in your own drafts
 - Read your draft aloud, sentence by sentence, from the last sentence to the first. Out of context, fragments stand out.
 - Check every sentence that begins with because, although, which, when, especially, for example or an -ing word: is there an independent clause?
@@ -444,7 +517,19 @@ Choose the repair that shows the right relationship. Subordination is often the 
 - Fixing a comma splice by adding a comma after "and" instead of before it.
 
 ### Try it
-Take 300 words of your own recent writing. Underline every independent clause. Mark any fragments and comma splices you find, then repair each one, using at least three of the five methods.
+**1. Spot it.** Fragment, splice or sound? (a) "Although we prayed." (b) "We prayed; however, it rained." (c) "We prayed, it rained."
+
+**2. Fix it.** Mend this in two ways: "The rain stopped, we went out."
+
+**3. Write it.** Write a fragment on purpose, for a poster. Then write the same thought as a full sentence, for a letter.
+
+:::answers Try first, then open the answers
+1. (a) a fragment: *although* has promised us something more. (b) sound. (c) a splice.
+2. Two good answers: "**When** the rain stopped, we went out." "The rain stopped**, so** we went out." The first gives you a time. The second gives you a reason.
+3. One good answer: "Fresh bread. Every morning." And, in a letter: "We bake fresh bread every morning." The rule is not broken by the poster. It was put down for a moment by somebody who knows where it is.
+:::
+
+**For your project:** Read your error passage from the last sentence back to the first. Add every boundary fault to your log, with its kind.
 
 ### Key takeaways
 - A sentence needs an independent clause with a subject and a finite verb.
@@ -465,28 +550,28 @@ Take 300 words of your own recent writing. Underline every independent clause. M
 - Because you are a board member, you must attend
 - Board members are required to attend
 > "Your attendance" is not a member; the doer is missing.
-? What is a squinting modifier?
-- A modifier at the end of a sentence
-* A modifier placed between two words that it could describe
-- A modifier with no verb
-- A modifier in brackets
-> It "looks both ways," so the reader cannot tell which word it describes.
+? "The officer said on Monday the suspect would be charged." Why is this sentence dangerous?
+- It has no main clause to hold it up
+- "On Monday" has nothing to describe at all
+- It is a comma splice
+* "On Monday" can be read two ways
+> A squinting modifier looks to both sides at once.
 ? Which sentence puts the main point in the main clause, if the news is the discovery?
 - The patient was stable when the doctor discovered the infection
 * While the patient was stable, the doctor discovered an infection
 - The doctor was examining the stable patient
 - The patient, whose infection was discovered, was stable
 > The discovery is the main clause, so it receives the emphasis.
-? Which word makes the strongest claim of cause?
-- When
-- While
-- And
-* Because
-> "Because" asserts that one event caused the other.
+? You know only that fares rose after the price of diesel rose. Which sentence claims more than you know?
+* Fares rose because diesel did.
+- Fares rose after diesel did, in the same month.
+- Diesel rose, and fares rose.
+- When diesel rose, so did fares.
+> "Because" says that one thing caused the other.
 ? Which is a sentence fragment?
 - The vigil ended early because the lights went off
-* Especially the youths from the rural branches
 - The youths volunteered
+* Especially the youths from the rural branches
 - When the lights went off, the vigil ended
 > It has no subject–verb pair.
 ? Which sentence is correctly punctuated?
@@ -497,9 +582,9 @@ Take 300 words of your own recent writing. Underline every independent clause. M
 > "However" joining two clauses needs a semicolon before it.
 ? What is the main problem with "We arrived and we registered and we waited and the programme started late"?
 - It is a fragment
-- It has a dangling modifier
-* It coordinates everything, so nothing stands out
+- It has a dangling modifier that seems to describe the programme
 - It uses the passive voice
+* It coordinates everything, so nothing stands out
 > Overused coordination gives every idea the same weight.
 
 # Voice | The active and passive voice and when to use each.
@@ -534,6 +619,8 @@ The passive is formed with the right form of **be** + the **past participle** of
 
 A frequent error is using the wrong participle: "The letter was **wrote**" should be "was **written**"; "The goods were **teared**" should be "were **torn**." The table of irregular verbs in English Grammar: Parts of Speech and Sentence Structure is your reference.
 
+![A table. The hall, then a gold column: is, is being, was, has been, had been, will be, must be; then painted, in every row.](/courses/english-grammar-clauses-voice-and-mood/be-carries-the-time.svg "The gold word changes with the time. The word after it does not move at all.")
+
 ### Verbs with two objects
 Verbs such as **give, send, offer, award, show** and **tell** can take two objects, so they have two possible passives:
 
@@ -564,7 +651,19 @@ In informal English, "get" can replace "be": "He **got arrested**," "Our car **g
 - Forgetting agreement: "The results was released."
 
 ### Try it
-Write the passive of each sentence in three tenses (past, present perfect, future): "The ministry pays the teachers," "The youths clean the compound," "The examiners mark the scripts." Then correct: "The thief was catched," "The match was happened yesterday," "The road is been repaired," "The prizes was gave to the winners."
+**1. Spot it.** Active or passive? (a) "The bridge collapsed." (b) "The bridge was closed." (c) "The council has closed the bridge."
+
+**2. Fix it.** "The goats was stole last night. The road is been repaired. The match was happened on Friday."
+
+**3. Write it.** Write one sentence about a hall that *is being* cleaned, and one about a hall that *has been* cleaned. Which would you rather walk into?
+
+:::answers Try first, then open the answers
+1. (a) active: nobody is acting on it. (b) passive. (c) active.
+2. "The goats **were stolen** last night. The road is **being** repaired. The match **happened** on Friday." *Being* is still going on; *been* is over. And *happen* has no passive, because nobody can happen a match.
+3. *Being*: the floor is still wet. *Has been*: take your seat. One small word tells your guest whether to wait outside.
+:::
+
+**For your project:** Choose the document that you will rewrite for the voice task. Circle every form of *be* that has a past participle after it. Now you can see your passives.
 
 ### Key takeaways
 - In the active, the subject acts; in the passive, the subject receives the action.
@@ -601,6 +700,8 @@ The passive becomes dishonest when it hides a doer that the reader has a right t
 
 In letters of apology, accountability reports and minutes, name the actor: "**Our office** made an error in processing your application, and we apologise." Taking responsibility is both better writing and better ethics.
 
+![Six passives sorted under two headings. Keep: the church was burgled; Mrs Okoro was elected; the samples were dried. Change: the funds were misapplied; errors were made in your account; it has been decided to end your contract.](/courses/english-grammar-clauses-voice-and-mood/keep-it-or-change-it.svg "Ask one question of every passive: does the reader need to know who?")
+
 ### Voice in Nigerian official writing
 Official letters in Nigeria often use heavy passive formulas: "It is hereby notified for the information of the general public that..." "You are hereby informed that your appointment has been approved." Such formulas are traditional and sometimes required by an organisation's house style, but they can be made clearer without losing formality:
 
@@ -616,6 +717,39 @@ Follow your organisation's required formulas where they exist; elsewhere, prefer
 
 The revision names the actors, accepts responsibility and replaces vague "measures" with a specific action.
 
+### A finished apology: every choice of voice explained
+A clinic gave the wrong date to forty patients. Here is the first letter, and then the letter that was sent. (Illustrative example: the clinic and the people are invented.)
+
+> **First draft.** It is regretted that incorrect dates were given in respect of the eye clinic. The dates were communicated in error. Inconvenience was suffered by some patients. Measures have been put in place, and it is hoped that the situation will not be repeated.
+
+> **Sent.** Dear Mrs Danjuma,
+>
+> Last week we gave you the wrong date for the eye clinic. You came on Tuesday, waited for three hours and were sent home. We are sorry.
+>
+> The mistake was ours. Our records officer copied the dates from last year's list, and I did not check them. I now read every list aloud with her before it leaves the office.
+>
+> The clinic will be held on Tuesday 16 June at nine o'clock. A bus has been hired for the patients who lost a day because of us. It will leave the market gate at eight, and there is no charge.
+>
+> Yours sincerely,
+> Hauwa Bello, Matron
+
+**The passives that went:**
+
+| First draft | What it hid | Sent |
+|---|---|---|
+| "It is regretted" | who is sorry | "We are sorry." |
+| "incorrect dates were given" | who gave them | "we gave you the wrong date" |
+| "Inconvenience was suffered" | what really happened | "You came on Tuesday, waited for three hours" |
+| "Measures have been put in place" | that nobody could name one | "I now read every list aloud with her" |
+
+**The passives that stayed, and why:**
+
+1. **"were sent home."** The sentence is about Mrs Danjuma. The person at the desk was only obeying the list.
+2. **"The clinic will be held."** Everybody knows who holds it. And it is *will be held*, not *will hold*.
+3. **"A bus has been hired."** The patient needs the bus, and not the name of the clerk who rang the driver.
+
+**The question that decided each one:** *Would she want to know who?* Where she would, the matron told her, and began with herself.
+
 ### Common mistakes
 - Using the passive everywhere because it "sounds formal."
 - Hiding responsibility with "mistakes were made" in apologies and reports.
@@ -623,7 +757,19 @@ The revision names the actors, accepts responsibility and replaces vague "measur
 - Switching voice mid-sentence: "We visited the site and the damage was assessed."
 
 ### Try it
-Find a formal letter, circular or report (from school, church, work or the newspaper). Mark every passive verb. For each, decide whether the passive is justified (unknown doer, obvious doer, topic, method, impersonal rule, flow) or evasive. Rewrite the evasive ones in the active.
+**1. Spot it.** Honest or evasive? (a) "Your parcel has been lost." (from the carrier) (b) "Smoking is not permitted." (c) "The sample was heated for ten minutes."
+
+**2. Fix it.** "It is regretted that your letter was not replied to." Write it as somebody who means it.
+
+**3. Write it.** Write one sentence in which the passive is the *better* choice. Say why.
+
+:::answers Try first, then open the answers
+1. (a) is evasive: lost by whom? The other two are honest. Nobody needs the name of whoever painted the sign or lit the burner.
+2. One good answer: "I am sorry that I did not reply to your letter." It has one more *I* than we find comfortable. That is what makes it an apology.
+3. One good answer: "My grandmother was born in 1931." There was, of course, somebody else in the room. But the sentence is about *her*.
+:::
+
+**For your project:** Go through your marked passives. Write K (keep) or C (change) beside each. You will need to explain three of them.
 
 ### Key takeaways
 - Make the active voice your default: it is shorter, clearer and names the doer.
@@ -654,6 +800,8 @@ When the person doing the action is named, the verb patterns differ:
 | get + person + to + verb | persuade | "We **got** the councillor **to visit** the site." |
 
 Note that **make** and **let** take the base verb without "to" in the active, but **make** takes "to" in the passive: "The pupils **were made to rewrite** the essay." **Let** has no passive; use "be allowed to": "The students **were allowed to leave**."
+
+![A table of four patterns. Made the pupils rewrite: force. Let them leave: permission. Had the clerk send it: arrangement. Got the councillor to visit: persuasion, with the word to in gold.](/courses/english-grammar-clauses-voice-and-mood/made-let-got-had.svg "The verb decides whether the next one needs *to*. Only *get* takes it.")
 
 ### Verbs that look passive but are not
 Some verbs describe change without an agent (they are called **ergative** verbs): "The door **opened**," "The price **increased**," "The meeting **ended**," "The shop **closed**." These are active. Do not write "The meeting was ended at four" unless someone deliberately ended it.
@@ -696,7 +844,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - "Expecting" for "expected": "The result is expecting soon."
 
 ### Try it
-Write an invitation to a real or imagined event (120–150 words) that uses "will be held", one have-something-done causative, one "make" pattern and one "let" pattern correctly. Then correct: "The conference held last week," "They made us to wait for hours," "I will barb my hair tomorrow" (when a barber will do it), "The award ceremony is holding at the town hall."
+**1. Spot it.** Who did the work? (a) "I cut my hair." (b) "I had my hair cut."
+
+**2. Fix it.** "The burial will hold on Friday. They made us to wait, and let us to go at six."
+
+**3. Write it.** Write three things that you *have done* for you, by a tailor, a mechanic and a printer.
+
+:::answers Try first, then open the answers
+1. (a) You did, with some courage. (b) The barber did.
+2. "The burial will **be held** on Friday. They made us **wait**, and let us **go** at six." *Make* and *let* take the bare verb. *Hold* needs somebody to hold it.
+3. One good answer: "I have my shirts made in Aba, my car serviced in Nnewi and my programmes printed at the corner shop." In each, the thing comes first, and what was done to it comes last.
+:::
+
+**For your project:** Write the short invitation, and use *will be held*. It is the correction that Nigerian editors make most often, and you may never need it again.
 
 ### Key takeaways
 - Use have/get + object + past participle when someone else does the job.
@@ -705,15 +865,15 @@ Write an invitation to a real or imagined event (120–150 words) that uses "wil
 - Verbs such as open, close, end and increase can be active without an agent.
 
 ### Quiz
-? Which sentence is in the passive voice?
-- The council repaired the road
-- The road needs repair
-* The road was repaired last week
-- The road looks smooth now
-> The subject receives the action, and the verb is "was" plus the past participle.
+? The paragraph is about a road. Which sentence keeps the road in front?
+- The council repaired it last week.
+- Workmen from the council came last week and repaired it.
+* It was repaired last week.
+- We saw the council's workmen.
+> The passive lets the topic stay as the subject.
 ? Which sentence is correct?
-- The hall is been painted
 * The hall is being painted
+- The hall is been painted
 - The hall is being paint
 - The hall been painted
 > The present continuous passive is "is being" plus the past participle.
@@ -725,31 +885,31 @@ Write an invitation to a real or imagined event (120–150 words) that uses "wil
 > "Arrive" takes no object, so nothing can receive its action.
 ? Which is the best reason to use the passive in "The church was burgled last night"?
 - It sounds more formal
-* The doer is unknown
 - It is shorter
+* The doer is unknown
 - It names the doer clearly
 > The burglars are not known, and the church is the topic.
 ? Which sentence is an evasive passive in an apology letter?
-- Our office made an error, and we apologise
-- The error has been corrected by our team today
+- Our office made an error in processing your application, and we apologise for it
 * Mistakes were made in processing your application
+- The error has been corrected by our team today
 - We have refunded your payment
 > It admits a mistake but hides who made it.
 ? Which sentence is correct in formal writing?
 - The meeting will hold on Friday
-- The meeting will holding on Friday
 * The meeting will be held on Friday
+- The meeting will holding on Friday
 - The meeting will be hold on Friday
 > People hold meetings; the meeting itself "is held."
 ? Which sentence uses a causative correctly?
 - The pastor made the ushers to arrive early
-* We had the hall decorated before the wedding
 - The principal let the students to leave
 - I got repaired my car
+* We had the hall decorated before the wedding
 > "Have + object + past participle" shows that someone else did the job.
 ? "The pupils were made ___ the essay." Which form fits?
-- rewrite
 * to rewrite
+- rewrite
 - rewriting
 - rewrote
 > In the passive, "make" is followed by "to."
@@ -784,6 +944,8 @@ A bare imperative to a superior, a client or a stranger can sound rude. English 
 
 Match the level to the relationship and the situation. In Nigerian formal letters, "Kindly" is common and acceptable ("Kindly find attached..."), but do not pile up politeness markers: "Please kindly do the needful" is clumsy. Say exactly what you need: "Please approve my leave from 3 to 7 March."
 
+![Five lines, each longer than the last. Send me the report. Please send me the report. Could you send me the report? I would be grateful if you could send me the report. I should be most grateful if you would kindly send me the report.](/courses/english-grammar-clauses-voice-and-mood/one-request-five-doors.svg "The same request at five levels. The further you stand from the reader, the more words you need.")
+
 ### The interrogative: asking questions
 Questions use **inverted** word order with an auxiliary verb before the subject: "**Has** the bus left?" "Where **did** they go?" There are four main types:
 
@@ -808,7 +970,19 @@ In formal documents such as questionnaires, write questions that are neutral and
 - Writing two questions in one survey item: "Is the hall clean and well lit?"
 
 ### Try it
-Rewrite a notice or set of instructions from your school, church or workplace using direct, polite imperatives. Then write the same request (for example, asking for a reference letter) at three levels of formality: to a friend, to a lecturer and to a government office.
+**1. Spot it.** Which mood? (a) "Boil the water first." (b) "The water has boiled." (c) "Has the water boiled?"
+
+**2. Fix it.** "Members are hereby enjoined to endeavour to be punctual at all times." Put it on a door.
+
+**3. Write it.** Ask for the same small favour from your brother, from your landlord and from a bank.
+
+:::answers Try first, then open the answers
+1. (a) imperative, (b) indicative, (c) interrogative.
+2. One good answer: "Please come on time." Four words, and people can read them as they hurry past.
+3. The three should not sound alike. If your brother got "I should be most grateful", he will ask what has happened. If the bank got "Send me", so may they.
+:::
+
+**For your project:** Turn one long notice into orders that fit on a card. Count the words before and after.
 
 ### Key takeaways
 - Mood shows whether a sentence states, directs, asks or imagines.
@@ -834,6 +1008,8 @@ After verbs, nouns and adjectives of **requiring, recommending, insisting** and 
 Notice: "that he **rest**," not "that he rests"; "that the fee **be** reduced," not "is reduced." The negative is formed with **not** before the base form: "We recommend that the contract **not be** renewed."
 
 British English often uses **should** instead: "The committee recommends that the fee **should be** reduced." Both are correct. American English and formal minutes prefer the bare subjunctive. Choose one and be consistent.
+
+![Two columns. What is: he signs the cheque; the fee is reduced; she rests. What is asked for: that he sign the cheque; that the fee be reduced; that she rest. The verbs are in gold.](/courses/english-grammar-clauses-voice-and-mood/is-or-be.svg "The *-s* falls off because the thing has not happened. It is only wanted.")
 
 ### "Were" for unreal situations
 After **if, as if, as though, even if** and **I wish**, formal English uses **were** for all persons when the situation is imaginary or contrary to fact:
@@ -864,6 +1040,28 @@ This pattern is precise: it records what the body has decided shall happen, not 
 
 > **After:** "The panel recommends that the principal be redeployed and that the bursar refund the money. It is important that every member of staff sign the register. If I were the chairman, I would insist that the school be audited." (Illustrative example.)
 
+### Eight verbs of a prayer: Matthew 6
+Here is a whole prayer that millions say by heart. Say it slowly this time, and listen only to the verbs.
+
+> **9** After this manner therefore pray ye: Our Father which art in heaven, Hallowed be thy name. **10** Thy kingdom come. Thy will be done in earth, as it is in heaven. **11** Give us this day our daily bread. **12** And forgive us our debts, as we forgive our debtors. **13** And lead us not into temptation, but deliver us from evil: For thine is the kingdom, and the power, and the glory, for ever. Amen.
+
+*Source: Matthew 6:9–13, King James Version.*
+
+| Words | Mood | What it does |
+|---|---|---|
+| "which **art** in heaven" | indicative | states what is so |
+| "Hallowed **be** thy name" | subjunctive | asks that something be so |
+| "Thy kingdom **come**" | subjunctive | the same: not *comes* |
+| "Thy will **be** done" | subjunctive | the same again |
+| "**Give** us this day" | imperative | asks directly |
+| "**forgive** us … as we **forgive**" | imperative, then indicative | a request, tied to a fact |
+| "**lead** us not … but **deliver** us" | imperative | two requests in balance |
+| "thine **is** the kingdom" | indicative | comes back to what is so |
+
+**Look at the shape.** It begins with a fact about God, moves through three wishes and four requests, and ends with a fact about God. The moods carry us there and back. If the first wish were *Thy kingdom comes*, it would be a report, and there would be nothing to pray for.
+
+**And look at the imperatives.** We are taught that a bare command is rude to a superior. Here are four of them, spoken to the highest of all. They are not rude, because of the two words that come first: *Our Father*. A child does not say, "I should be most grateful if you would kindly give me bread." The relationship decides how direct a request may be, in prayer and in letters too.
+
 ### Common mistakes
 - Adding -s after "recommend that": "recommends that he resigns" in formal reports.
 - Using "is" or "are" for "be": "propose that the meeting is adjourned."
@@ -871,7 +1069,19 @@ This pattern is precise: it records what the body has decided shall happen, not 
 - Changing fixed expressions: "God blesses you" as a blessing.
 
 ### Try it
-Write five resolutions for a real or imagined meeting (church council, class, union or club) using the mandative subjunctive, including one negative ("not be"). Then write three "If I were..." sentences about changes you would make in your community, each with "would."
+**1. Spot it.** Fact or wish? (a) "The rules require that he *sign*." (b) "We noticed that he *signs*." (c) "God *save* our school."
+
+**2. Fix it.** "The board recommends that the bus is sold and that the driver receives a letter. If I was the driver, I will be glad."
+
+**3. Write it.** Write one resolution for your family, in the grand style: "Resolved, that…"
+
+:::answers Try first, then open the answers
+1. (a) and (c) are wished for or required, so there is no *-s*. (b) is a fact: he does it every time.
+2. "The board recommends that the bus **be** sold and that the driver **receive** a letter. If I **were** the driver, I **would** be glad."
+3. One good answer: "Resolved, that whoever finishes the bread buy the next loaf." *Buy*, and not *buys*. It is law now. (Illustrative example.)
+:::
+
+**For your project:** Write your five resolutions. Read each aloud after the words "It is hereby required that". Any *-s* on the verb will trip your tongue.
 
 ### Key takeaways
 - After recommend, insist, propose, require and "it is essential that," use the base form: "that he rest," "that it be."
@@ -899,6 +1109,8 @@ To show that something is **unreal** (not true, or unlikely), English moves the 
 
 Do not use "will" after wish: not "I wish you will come," but "I **hope** you will come" (a real possibility) or "I **wish** you **would** come" (a request or complaint). Note the difference between **wish** and **hope**: we hope for real possibilities ("I hope she passes"); we wish for unreal ones ("I wish she had passed").
 
+![A staircase of three steps. Real and now: I have a car. One step back, for an unreal now: I wish I had a car. Two steps back, for an unreal past: I wish I had had a car last year.](/courses/english-grammar-clauses-voice-and-mood/one-step-back.svg "To show that a thing is not real, English takes one step back in time.")
+
 ### It's time, would rather and as if
 - **It's (high) time** + past simple: "It's time we **left**." "It's high time the government **fixed** this road." (The action should already be happening.)
 - **Would rather** + past simple, when another person acts: "I'd rather you **didn't** smoke here." When the same person acts, use the base form: "I'd rather **stay** at home."
@@ -924,7 +1136,19 @@ Check each half separately: which time does it refer to, and is it real or unrea
 - Writing "If I would have known" instead of "If I had known."
 
 ### Try it
-Write a short reflection (150–200 words) on a past decision, using at least two past regrets ("I wish I had..."), one present wish, one "it's time," and one mixed conditional. Then correct: "I wish I can speak French," "If only he listened to the doctor last year," "It's high time we start the project," "I'd rather you will come early."
+**1. Spot it.** Did she pass? (a) "I hope she passed." (b) "I wish she had passed." (c) "I wish she would pass."
+
+**2. Fix it.** "I wish I can swim. If only he came yesterday. It's high time we start."
+
+**3. Write it.** Finish these truthfully: "I wish I had…" "I hope I will…" "It's time I…"
+
+:::answers Try first, then open the answers
+1. (a) We do not know. (b) No, she did not. (c) Not yet, and somebody is losing patience.
+2. "I wish I **could** swim. If only he **had come** yesterday. It's high time we **started**." Each one took a step back.
+3. Look at the three verbs. The first is about a past that is shut. The second is about a future that is open. The third is about today, and it is the useful one.
+:::
+
+**For your project:** For your reflection, write one regret and one hope about your own grammar. Make each verb do its proper work.
 
 ### Key takeaways
 - Unreal forms step back in time: past for an unreal present, past perfect for an unreal past.
@@ -935,45 +1159,45 @@ Write a short reflection (150–200 words) on a past decision, using at least tw
 ### Quiz
 ? Which sentence uses the imperative?
 - The clinic opens at eight
-* Switch off the generator before refuelling
 - Has the generator been switched off?
 - If the generator were off, we could refuel
+* Switch off the generator before refuelling
 > The imperative uses the base form of the verb without a subject.
 ? Which tag question is correct in formal written English?
 - You are coming, isn't it?
-* You are coming, aren't you?
 - You are coming, is it?
+* You are coming, aren't you?
 - You are coming, don't you?
 > The tag repeats the sentence's auxiliary and pronoun with opposite polarity.
 ? Which sentence uses the mandative subjunctive correctly?
+* The committee recommends that the fee be reduced
 - The committee recommends that the fee is reduced
 - The committee recommends that the fee reduces
-* The committee recommends that the fee be reduced
 - The committee recommends that the fee will be reduced
 > After "recommend that," formal English uses the base form "be."
 ? Which sentence is correct in a formal essay?
-- If I was the governor, I will fix the roads
 * If I were the governor, I would fix the roads
+- If I was the governor, I will fix the roads
 - If I am the governor, I would fix the roads
 - If I were the governor, I will fix the roads
 > An imaginary situation takes "were" and "would."
 ? Which sentence expresses regret about the past correctly?
 - I wish I studied harder last year
-* I wish I had studied harder last year
 - I wish I would study harder last year
+* I wish I had studied harder last year
 - I wish I have studied harder last year
 > A past regret takes the past perfect after "wish."
 ? Which sentence is correct?
 - I wish you will join us next week
-- I hope you would join us next week
 * I hope you will join us next week
+- I hope you would join us next week
 - I wish you join us next week
 > "Hope" is used for real possibilities, followed by "will."
 ? Which sentence is correct?
 - It's high time we start the project
-* It's high time we started the project
 - It's high time we will start the project
 - It's high time we have started the project
+* It's high time we started the project
 > After "it's time," use the past simple.
 ? Which is a fixed subjunctive expression that should not be changed?
 - God blesses you
@@ -999,6 +1223,8 @@ The core modals are **can, could, may, might, must, shall, should, will, would**
 | Less likely | might / could | "It **might** rain this afternoon." |
 
 Note that the opposite of "must" (logical certainty) is "**can't**," not "mustn't": "He must be at home" → "He **can't** be at home."
+
+![Six bars from long to short. The lights are on: someone is inside, I can see her. Must be inside. Should be inside. May be inside. Might be inside. Can't be inside.](/courses/english-grammar-clauses-voice-and-mood/a-scale-of-sureness.svg "Read it as a ladder. Climb only as high as your evidence.")
 
 ### Certainty about the past
 To speculate about the past, use **modal + have + past participle**:
@@ -1036,7 +1262,19 @@ Never write "will" for something you cannot guarantee, especially in proposals a
 - Adding -s or "to" after modals: "She cans," "You must to go."
 
 ### Try it
-Look at a recent local event (a power cut, a traffic jam, a late delivery). Write six sentences speculating about its causes, using must have, can't have, may have, might have, should have and could have. Then rewrite one paragraph of a report you have written so that each claim matches your evidence.
+**1. Spot it.** How sure is each speaker? (a) "He must have gone." (b) "He may have gone." (c) "He should have gone by now."
+
+**2. Fix it.** "The thief must of climbed the wall. He mustn't be tall; the wall is high."
+
+**3. Write it.** A bag is missing from the vestry. Write two sentences about it: one that you could say to the police, and one that you should keep to yourself.
+
+:::answers Try first, then open the answers
+1. (a) almost certain; (b) not sure at all; (c) he expected it, and now he wonders.
+2. "The thief must **have** climbed the wall. He **can't** be **short**; the wall is high." The opposite of *must be* is *can't be*. And the grammar was not the only thing to look at: the reasoning was upside down too.
+3. One good answer: "The bag was here at six and gone at seven. Somebody may have moved it." That is for the police. "It must have been the new boy" is the one to swallow. *Must have* can ruin a name.
+:::
+
+**For your project:** Find every *must have*, *will* and *definitely* in your report. Write the evidence beside each. If there is none, come down the ladder.
 
 ### Key takeaways
 - Modals show degrees of certainty from "will" to "might."
@@ -1068,6 +1306,8 @@ The difference between **must not** and **don't have to** is crucial: "You **mus
 - **Had better:** a strong warning about the present situation: "You **had better** submit today; the portal closes at midnight." (Not "you better.")
 - **It is advisable to / we recommend that:** formal alternatives.
 
+![A table of five rules at a hall. Must: you have to sign in. Must not: you may not smoke. May: you are free to bring a guest. Need not: you can leave the chairs. Should: we advise you to come early.](/courses/english-grammar-clauses-voice-and-mood/five-doors.svg "Five words and five doors. A reader who mistakes one of them walks into a wall.")
+
 ### Shall in legal and formal documents
 Traditional legal drafting uses **shall** to impose duties: "The Secretary **shall** keep the minutes." Many modern drafting guides now prefer **must** for obligations, because "shall" has been used loosely to mean "will," "may" and "must" in different places. If you draft a constitution or policy:
 
@@ -1090,7 +1330,19 @@ Whatever you choose, use one word for one meaning throughout the document. Legal
 - Using shall, will and must interchangeably in one document.
 
 ### Try it
-Write a one-page set of rules (eight to ten rules) for a real group you belong to, such as a choir, study group, staff room or association. Use must, must not, may, need not and should, each at least once, with exactly the force you intend. Ask a friend to explain each rule back to you; revise any rule they misunderstand.
+**1. Spot it.** "You mustn't pay in cash." "You don't have to pay in cash." The visitor has only cash. In which case may she come in?
+
+**2. Fix it.** "Members should pay by the fifth or they will be removed. Children can not be left alone." Give both rules their proper force.
+
+**3. Write it.** Write one *must*, one *may* and one *need not* for the place where you live.
+
+:::answers Try first, then open the answers
+1. The second. *Mustn't* shuts the door. *Don't have to* leaves it open, and only says that there are other doors.
+2. One good answer: "Members **must** pay by the fifth. Children **must not** be left alone." If there is a penalty behind it, it is not advice, and so *should* is the wrong word.
+3. One good answer: "You must shut the gate. You may use the kitchen. You need not knock." (Illustrative example.) Read them to a child in the house. A child will always find the hole in a rule.
+:::
+
+**For your project:** Write your eight rules. Then ask a friend, "What happens if I break number four?" If the answer surprises you, change the verb.
 
 ### Key takeaways
 - Use must for obligations, must not for prohibitions and may for permissions.
@@ -1130,6 +1382,8 @@ Writers also show stance through evaluative words (**surprisingly, importantly, 
 
 Choose reporting verbs carefully: "claims," "alleges" and "insists" signal doubt; "shows," "demonstrates" and "establishes" signal acceptance. Use "significantly" only for statistical significance in research writing, or readers may misunderstand.
 
+![A short finding with three colours. Attendance fell from 80 to 52: data, stated plainly. The new time may have caused this: interpretation, hedged. Move the class back to six: recommendation, given directly.](/courses/english-grammar-clauses-voice-and-mood/data-reading-advice.svg "Three kinds of sentence, and three kinds of verb.")
+
 ### Balanced stance in different genres
 - **Academic writing:** hedge interpretations; state data plainly. "Attendance rose from 60% to 78%. This **suggests** that the meal programme **may have** contributed."
 - **Professional advice and reports:** be direct about recommendations, hedge predictions. "We recommend option B. It is **likely** to reduce costs, although fuel prices remain uncertain."
@@ -1148,7 +1402,19 @@ Choose reporting verbs carefully: "claims," "alleges" and "insists" signal doubt
 - Generalising from a small or local sample to "all Nigerians" or "everyone."
 
 ### Try it
-Take an argumentative essay, report or proposal you have written. Highlight every claim. Mark each as data, interpretation or recommendation. Add hedges to interpretations that go beyond your evidence, remove empty boosters, and make your recommendations direct. Write a 100-word note explaining three changes.
+**1. Spot it.** Data, interpretation or advice? (a) "Hold the class at six." (b) "Attendance fell by a third." (c) "The heat may have kept people away."
+
+**2. Fix it.** "This clearly proves that the choir's new robes always attract young people." There were eleven more on one Sunday.
+
+**3. Write it.** Write one thing that you are sure of about your church, school or street. Then write what might explain it.
+
+:::answers Try first, then open the answers
+1. (a) advice, (b) data, (c) interpretation. Only (c) needs a hedge.
+2. One good answer: "Eleven more young people came on the first Sunday of the new robes. The robes may have drawn them; so may the end of examinations." Now the choir can be pleased, and nobody has been misled.
+3. The first should have a plain verb: *is*, *has*, *fell*. The second should have *may*, *might* or *perhaps*. If they sound the same, your reader cannot tell what you saw from what you guess.
+:::
+
+**For your project:** In your hedged findings, use three pens: one for data, one for interpretation, one for advice. Look at the verbs in each colour.
 
 ### Remember it
 ![Memory chart in rows and columns: Which modal in a rule?. Columns: Means, Example. must, You have to, must sign; must not, It is forbidden, must not enter; may, You are allowed, may apply; should, It is advised, should arrive early; can, It is possible, can hold 200; need not, You are free not to, need not attend.](/courses/english-grammar-clauses-voice-and-mood/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1162,9 +1428,9 @@ Take an argumentative essay, report or proposal you have written. Highlight ever
 ### Quiz
 ? "The lights are on, so someone ___ be inside." Which modal shows a logical conclusion?
 - might
-* must
 - should
 - could
+* must
 > "Must" expresses a confident logical conclusion.
 ? What is the opposite of "He must be at home" (logical certainty)?
 - He mustn't be at home
@@ -1174,21 +1440,21 @@ Take an argumentative essay, report or proposal you have written. Highlight ever
 > The negative of logical "must" is "can't."
 ? Which sentence is correct?
 - The thieves must of entered through the window
-* The thieves must have entered through the window
 - The thieves must to have entered through the window
+* The thieves must have entered through the window
 - The thieves must had entered through the window
 > Use modal + have + past participle; "must of" is an error.
 ? What does "You don't have to bring a pen" mean?
 - Bringing a pen is forbidden
-* Bringing a pen is optional
 - Bringing a pen is recommended
+* Bringing a pen is optional
 - Bringing a pen is compulsory
 > "Don't have to" removes the obligation without forbidding.
 ? Which modal is best for a compulsory safety rule?
+* must
 - should
 - could
 - might
-* must
 > "Must" states an obligation; "should" only advises.
 ? Which sentence is correct?
 - You better submit today
@@ -1197,9 +1463,9 @@ Take an argumentative essay, report or proposal you have written. Highlight ever
 - You have better submit today
 > "Had better" is followed by the base form.
 ? Which sentence is best hedged for a small study?
+* The findings suggest that revision groups may support revision
 - This study proves that revision groups always work
 - It is obvious that revision groups solve poor performance
-* The findings suggest that revision groups may support revision
 - Revision groups undoubtedly improve every student's results
 > "Suggest" and "may" match a claim to limited evidence.
 ? Which reporting verb suggests the writer doubts the source?
@@ -1229,16 +1495,16 @@ All work must be your own; do not use AI tools to write, correct or rewrite any 
 
 @final
 ? Which sentence uses a noun clause with correct word order?
-* Nobody knows where the receipt is
 - Nobody knows where is the receipt
 - Nobody knows where does the receipt be
+* Nobody knows where the receipt is
 - Nobody knows where the receipt is it
 > Embedded questions use statement order.
 ? Which sentence is correct?
 - Although it rained, but the outreach continued
-* Although it rained, the outreach continued
 - Although it rained, so the outreach continued
 - Although it rained, however the outreach continued
+* Although it rained, the outreach continued
 > One linking word for one relationship.
 ? Which sentence has a dangling modifier?
 - After reading the file, the panel found the decision easy
@@ -1248,9 +1514,9 @@ All work must be your own; do not use AI tools to write, correct or rewrite any 
 > The decision did not read the file.
 ? Which sentence places "only" to mean the pastor visited on no other day?
 - Only the pastor visited the patient on Sunday
+* The pastor visited the patient only on Sunday
 - The pastor only visited the patient on Sunday
 - The pastor visited only the patient on Sunday
-* The pastor visited the patient only on Sunday
 > "Only" before "on Sunday" limits the day.
 ? Which is a comma splice?
 - The rain stopped, so we went out
@@ -1259,27 +1525,27 @@ All work must be your own; do not use AI tools to write, correct or rewrite any 
 - The rain stopped; we went out
 > Two independent clauses are joined by a comma alone.
 ? Which sentence is in the correct passive form?
-* The results will be announced on Friday
 - The results will announced on Friday
 - The results will be announce on Friday
 - The results will been announced on Friday
+* The results will be announced on Friday
 > Future passive: will be + past participle.
 ? Which passive is evasive?
 - The suspect was arrested last night
-* Errors were made in your account, and they have been corrected
-- The samples were dried at 60 °C
+- The samples were dried at 60 °C for two hours before they were weighed
 - Smoking is not permitted in the hall
+* Errors were made in your account, and they have been corrected
 > It hides who made the errors.
 ? Which sentence is correct in formal writing?
 - The wedding will hold in Abuja
-* The wedding will be held in Abuja
 - The wedding will holding in Abuja
+* The wedding will be held in Abuja
 - The wedding will be hold in Abuja
 > Events are held; they do not hold.
 ? Which sentence is correct?
+* The teacher made us rewrite the essay
 - The teacher made us to rewrite the essay
 - The teacher let us to leave early
-* The teacher made us rewrite the essay
 - The teacher made us rewriting the essay
 > In the active, "make" takes the base verb without "to."
 ? Which sentence uses the mandative subjunctive?
@@ -1290,20 +1556,20 @@ All work must be your own; do not use AI tools to write, correct or rewrite any 
 > After "it is essential that," formal English uses the base form.
 ? Which sentence is correct?
 - I wish I went to the meeting yesterday
-- I wish I will go to the meeting tomorrow
 * I wish I had gone to the meeting yesterday
+- I wish I will go to the meeting tomorrow
 - I wish I have gone to the meeting yesterday
 > A past regret takes the past perfect.
 ? Which sentence is correct?
-- It's time we leave
 * It's time we left
+- It's time we leave
 - It's time we will leave
 - It's time we are leaving
 > After "it's time," use the past simple.
 ? Which tag question is correct?
+* She has paid, hasn't she?
 - She has paid, isn't it?
 - She has paid, doesn't she?
-* She has paid, hasn't she?
 - She has paid, has she not it?
 > The tag repeats "has" with "she."
 ? "Phones ___ be used during the examination." Which modal forbids it?
@@ -1313,9 +1579,9 @@ All work must be your own; do not use AI tools to write, correct or rewrite any 
 - might not
 > "Must not" states a prohibition.
 ? Which is the best way to report a finding from a small study?
-- The study proves that the programme always works
-- The study clearly demonstrates success everywhere
 * The results suggest that the programme may improve attendance
+- The study proves that the programme always works
+- The study clearly demonstrates that the programme has been a success everywhere
 - The study shows the programme definitely solves the problem
 > Hedging matches the claim to limited evidence.
 
@@ -1327,3 +1593,4 @@ All work must be your own; do not use AI tools to write, correct or rewrite any 
 - Joseph M. Williams and Joseph Bizup, Style: Lessons in Clarity and Grace
 - Ken Hyland, Hedging in Scientific Research Articles
 - Martin Cutts, Oxford Guide to Plain English
+- The Bible (KJV), Matthew 6:9–13

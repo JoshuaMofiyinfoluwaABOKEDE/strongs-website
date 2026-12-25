@@ -4,8 +4,9 @@
 @level Foundation
 @effort 2–3 hours a week
 @hours 8–11 hours
+@standard 2
 @summary See words and writing through Scripture: a God who speaks and writes, the power and accountability of every word, truth and grace in what we write, and the writer's calling to create, serve and excel for the glory of God.
-@about Every writer works with words, but few stop to ask what words are for. Scripture answers that question from its first page. God created by speaking, revealed Himself in a written Book, and sent His Son as the Word made flesh. Words are therefore not neutral tools. They can give life or wound, build or tear down, tell the truth or deceive, and we will give account for them. This course sets out a Christian understanding of language and writing that will shape everything else you study in the School of Writing. You will look at how God uses words, why writing has such a central place in His purposes, what the Bible teaches about the tongue and the pen, how truth and love belong together, and why creativity, craft and excellence are part of faithful service. The course is not a craft course; it gives you the foundation on which craft rests. It ends with a personal statement of your convictions as a writer, which you can return to throughout your studies.
+@about Every writer works with words, but few stop to ask what words are for. Scripture answers that question from its first page. God created by speaking, revealed Himself in a written Book, and sent His Son as the Word made flesh. Words are therefore not neutral tools. They can give life or wound, build or tear down, tell the truth or deceive, and we will give account for them. This course sets out a Christian understanding of language and writing that will shape everything else you study in the School of Writing. You will look at how God uses words, why writing has such a central place in His purposes, what the Bible teaches about the tongue and the pen, how truth and love belong together, and why creativity, craft and excellence are part of faithful service. The course is not a craft course; it gives you the foundation on which craft rests. It ends with a personal statement of your convictions as a writer, which you can return to throughout your studies. Every lesson has a chart, map or marked-up text, and three exercises with answers you open after trying. You will study the whole of James 3, and take a finished writer's covenant apart promise by promise before you write your own.
 @audience Christian writers, students, ministers, teachers and communicators at any stage, and anyone who wants to understand how the Christian faith shapes the use of words.
 @prerequisites None: open to everyone. Builds on: Introduction to Writing: Becoming a Writer. Leads to: Foundations Capstone: The Complete Writer. Related: Writing Ethics: Truth, Credit and Plagiarism; Christian Writing Foundations; Inclusive and Respectful Language.
 @objectives
@@ -33,6 +34,8 @@ Genesis 1 repeats one pattern: God speaks, and what He says comes to be. The psa
 2. **Words bring order.** In Genesis 1, speech separates light from darkness and names day and night. Good writing also brings order out of confusion.
 3. **Words have effects.** God's word does not return void (Isaiah 55:11). Human words are not creative in the same way, but they still change what people believe, feel and do.
 
+![The six days of Genesis 1 in rows. Day 1, light. Day 2, the firmament. Day 3, dry land, and grass and trees. Day 4, lights in the heaven. Day 5, creatures of the water and the air. Day 6, living creatures of the earth, and man. A mark stands for each time that God speaks and it comes to be: one, one, two, one, one, two.](/courses/a-christian-view-of-words-and-writing/spoken-and-so.svg "Eight commands in six days. Count what followed.")
+
 ### God names, and gives Adam the task of naming
 God names the day, the night, the heaven and the earth. Then He brings the animals to Adam "to see what he would call them" (Genesis 2:19). This is the first human use of language recorded in Scripture, and it is a task given by God. Naming is an act of understanding and responsibility. Adam had to look carefully at each creature and find a fitting word. Every writer who searches for the exact word is doing a small version of Adam's work.
 
@@ -59,7 +62,19 @@ If God's speech is truthful, purposeful and good, our speech should aim at the s
 - Forgetting that careful naming and clear explanation are themselves acts of service
 
 ### Try it
-Read Genesis 1:1 to 2:3 slowly. List every phrase that shows God speaking, naming or blessing. Then write a paragraph of 150–200 words on what this passage teaches you about the purpose of language.
+**1. Spot it.** Read Genesis 1:3–5 slowly. Which three things does God *do with words* in those verses?
+
+**2. Fix it.** "I must fill two pages by Friday," says Mrs Nwosu of her newsletter. Give her a sentence that sees the same two pages as a trust.
+
+**3. Write it.** Do Adam's work. Choose one bird, tool or leaf near you, look at it for two minutes, and find the one word that fits it.
+
+:::answers Try first, then open the answers
+1. He *commands* ("Let there be light"), he *judges* ("God saw the light, that it was good" is his verdict), and he *names* (Day, Night). A writer does small versions of all three: we ask, we weigh and we name.
+2. One good answer: "On these two pages I can help forty families to know what their children did this month." Notice that the work has not become shorter. It has become *for* somebody.
+3. The first word was probably *nice*, *small* or *brown*. The right one usually comes in the second minute, when you have run out of the easy ones.
+:::
+
+**For your project:** Write the passage from this lesson that surprised you most. Say in two sentences why it matters for something you must write this week.
 
 ### Key takeaways
 - Language comes from God, who created by His word.
@@ -89,6 +104,8 @@ These commands show four purposes of writing that still apply: to remember, to w
 ### What writing does that speech cannot
 Spoken words vanish into the air. Written words remain. Writing allows a message to travel across distance, to survive across time, and to be checked and studied. Paul wrote letters to churches he could not visit. Luke wrote so that Theophilus "mightest know the certainty of those things" (Luke 1:4). John wrote "that ye might believe" (John 20:31). Writing serves people we will never meet, including readers not yet born. "Whatsoever things were written aforetime were written for our learning" (Romans 15:4).
 
+![A graph of how long a message lasts. A spoken word reaches the edge of a crowd and is gone. Paul's letter to Rome, written about AD 57, is drawn as a long line that runs through the centuries to the present day.](/courses/a-christian-view-of-words-and-writing/how-far-a-word-goes.svg "A voice reaches a street. A page has reached you.")
+
 ### Scripture as God's written word
 Christians confess that "All scripture is given by inspiration of God" (2 Timothy 3:16). The Bible is unique: no other writing carries its authority. But because God chose human authors, with their own vocabularies, settings and styles, Scripture also dignifies the ordinary work of writing. Moses wrote law and song; David wrote poetry; Luke researched carefully; Paul argued and pleaded. God used real craft.
 
@@ -108,7 +125,19 @@ Because God chose a written Book, Christians are a reading people. The Bereans "
 - Writing carelessly because "it is only a draft" when it may last for years
 
 ### Try it
-Choose one of the passages in the table above. Write 150–250 words explaining what it teaches about the purpose of writing and how that purpose applies to one kind of writing you do now.
+**1. Spot it.** Match each to a purpose of writing: remember, witness, preserve, make plain. (a) A land agreement. (b) The date on which the church was founded. (c) "How to use this fire extinguisher."
+
+**2. Fix it.** "We do not need minutes; we all remember what was agreed." Answer in two sentences.
+
+**3. Write it.** Ask the oldest person you know one question about how something began. Write down the answer, with today's date and the person's name.
+
+:::answers Try first, then open the answers
+1. (a) witness; (b) remember, and preserve; (c) make plain. Many pieces do two at once.
+2. One good answer: "We remember it today. In three years some of us will have moved, and the rest will remember it differently." Tolu's church is the proof.
+3. You have now done what Exodus 17:14 commands. Keep the paper. It is worth more than most of what we write in a year.
+:::
+
+**For your project:** Name one thing in your church, family or school that ought to be in writing and is not. Could you write it?
 
 ### Key takeaways
 - God Himself wrote, and commanded others to write.
@@ -136,6 +165,8 @@ In Christ, the Word came near. He spoke Aramaic to fishermen, told stories about
 | He was "full of grace and truth" (John 1:14) | Hold truth and grace together |
 | He spoke with authority but served humbly | Write with conviction but without arrogance |
 
+![A table of three of the Lord's sayings. To fishermen: I will make you fishers of men. To a woman at a well: living water. To farmers: a sower went forth to sow. Columns: what was in their hands, and what he gave them.](/courses/a-christian-view-of-words-and-writing/starting-where-they-were.svg "He began with what was in their hands.")
+
 ### Worked example: making a doctrine plain
 A youth leader in Abuja must write a one-page handout explaining justification for secondary school students. (Illustrative example.)
 
@@ -155,7 +186,19 @@ Because Christ is the Word, Christian writing at its best points readers to Him 
 - Thinking that grace means softening truth, or that truth means abandoning grace
 
 ### Try it
-Choose a Christian truth you understand well (for example forgiveness, grace or the resurrection). Write it first as a one-sentence definition, then as a 150-word explanation for a twelve-year-old, using one concrete example from Nigerian daily life.
+**1. Spot it.** Which handout has *come near* its readers, fourteen-year-olds in Abuja? (a) "Reconciliation: the restoration of the sinner to communion." (b) "Think of a friend you have not spoken to since the quarrel. Who will go first? God went first."
+
+**2. Fix it.** "Sanctification is the progressive work of grace whereby the believer is conformed to Christ." Bring it near, and lose nothing true.
+
+**3. Write it.** Explain one thing that you believe to a child of ten, in four sentences. Read it to one, if you can.
+
+:::answers Try first, then open the answers
+1. (b). It walks into their world before it speaks. The word *reconciliation* may come next, and by then they will know what it is for.
+2. One good answer: "Day by day, God is making those who trust him more like Jesus. It is slow, like a child learning to walk, and he does not let go." Every illustration limps, this one too. Say so if it matters.
+3. The child's question will show you which word was still standing at a distance.
+:::
+
+**For your project:** Choose one doctrine from your reflection. Write it once as a theologian would, and once for a neighbour.
 
 ### Key takeaways
 - Jesus Christ is the Word: God's fullest communication is a Person.
@@ -165,52 +208,52 @@ Choose a Christian truth you understand well (for example forgiveness, grace or 
 
 ### Quiz
 ? According to Genesis 1, how did God create?
-- By shaping existing matter with His hands only
-* By speaking, so that what He said came to be
-- By delegating creation to angels
 - By writing on tablets of stone
+- By shaping existing matter with His hands only
+- By delegating creation to angels
+* By speaking, so that what He said came to be
 > "And God said, Let there be light: and there was light" (Genesis 1:3).
 ? What does God's bringing the animals to Adam to name show about language?
+- That the animals were able to understand human words
 * That naming is a God-given task requiring careful attention
-- That animals can understand human words
-- That names do not matter
 - That Adam invented language without God
+- That names do not matter
 > Naming is an act of understanding and responsibility given by God.
 ? Which is a reasonable link between language and the image of God?
-- Only Christians can speak meaningfully
-- Animal signals are the same as human writing
-- Language is a later human invention unrelated to God
 * The capacity to reason, relate and communicate reflects our Maker
+- Animal signals are the same as human writing
+- Language is a tool that people invented much later, for the sake of trade
+- Only Christians can speak meaningfully
 > Our capacity for communication is widely seen as part of bearing God's image.
 ? Which passage records God writing with His own finger?
-- Habakkuk 2:2
 - John 20:31
-* Exodus 31:18
 - Romans 15:4
+* Exodus 31:18
+- Habakkuk 2:2
 > The tables of testimony were "written with the finger of God".
 ? According to Habakkuk 2:2, why should the vision be written plainly?
-- So that only scholars can understand it
-* So that the one who reads it may run with it
-- So that it can be kept secret
 - So that it will look impressive
+- So that it can be kept secret
+- So that only those who are learned should be able to understand it
+* So that the one who reads it may run with it
 > Plain writing lets readers act on the message.
 ? What can writing do that speech alone cannot?
-* Travel across distance and survive across time
-- Express emotion
-- Use words
 - Persuade people
+- Show what the speaker is feeling at that moment
+* Travel across distance and survive across time
+- Use words
 > Written words remain and reach readers we will never meet.
 ? What does calling Jesus "the Word" in John 1 teach?
-- That Jesus was only a teacher of language
-- That the Bible and Jesus are the same thing
-- That words are more important than actions
+- That Jesus and the Bible are one and the same thing in every way
 * That God's fullest communication is a Person
+- That Jesus was only a teacher of language
+- That words are more important than actions
 > "The Word was made flesh, and dwelt among us" (John 1:14).
 ? Which lesson for writers follows from the incarnation?
-- Truth should be expressed in the most technical terms possible
-- Writers should keep a distance from their readers
 * Truth should be brought near in forms readers can grasp
 - Grace means softening truth
+- Writers should keep a distance from their readers
+- Truth should be expressed in the most technical terms possible
 > The Word came near; good communication comes near to its readers.
 
 # The tongue and the pen | The power of words, truthfulness, and words that build up.
@@ -230,11 +273,42 @@ Choose a Christian truth you understand well (for example forgiveness, grace or 
 ### The pen is a tongue
 Biblical teaching about speech covers writing because writing is speech in visible form. The psalmist even makes the connection directly: "my tongue is the pen of a ready writer" (Psalm 45:1). In some ways the pen is more powerful than the tongue, because it multiplies. One sentence in a WhatsApp group of 250 people is spoken 250 times. One article shared on Facebook may be read by thousands of people the writer will never meet.
 
+![A tree of forwarding. One message, sent to a group of 250. If ten of them send it on to groups of 100, it has reached 1,250 people by evening. The figures are shown as growing areas.](/courses/a-christian-view-of-words-and-writing/one-sentence-in-a-group.svg "She wrote it once. (Illustrative example.)")
+
 ### Words reveal the heart
 Jesus taught that our words flow from our hearts (Matthew 12:34). That means the first discipline of a Christian writer is not technique but character. Bitterness, pride and envy leak into prose: in sarcasm, in exaggeration, in a slanted choice of facts. Love, humility and honesty also show. If our writing is consistently harsh, the solution is not only better editing but a changed heart.
 
 ### Accountability for every word
 "Every idle word that men shall speak, they shall give account thereof in the day of judgment" (Matthew 12:36). The word translated "idle" suggests words that are careless, useless or empty. This is a searching standard for writers. It does not mean we may never write lightly or with humour. It means we should never write as though our words do not matter.
+
+### A whole chapter: James on the tongue
+The writer is usually taken to be the James who led the church in Jerusalem. He wrote one letter that we have, and the longest passage in Scripture on the use of words is in it. Here is the whole of James 3. Where he says *tongue*, try saying *pen*.
+
+> (1) My brethren, be not many masters, knowing that we shall receive the greater condemnation. (2) For in many things we offend all. If any man offend not in word, the same is a perfect man, and able also to bridle the whole body. (3) Behold, we put bits in the horses’ mouths, that they may obey us; and we turn about their whole body. (4) Behold also the ships, which though they be so great, and are driven of fierce winds, yet are they turned about with a very small helm, whithersoever the governor listeth.
+>
+> (5) Even so the tongue is a little member, and boasteth great things. Behold, how great a matter a little fire kindleth! (6) And the tongue is a fire, a world of iniquity: so is the tongue among our members, that it defileth the whole body, and setteth on fire the course of nature; and it is set on fire of hell. (7) For every kind of beasts, and of birds, and of serpents, and of things in the sea, is tamed, and hath been tamed of mankind: (8) But the tongue can no man tame; it is an unruly evil, full of deadly poison.
+>
+> (9) Therewith bless we God, even the Father; and therewith curse we men, which are made after the similitude of God. (10) Out of the same mouth proceedeth blessing and cursing. My brethren, these things ought not so to be. (11) Doth a fountain send forth at the same place sweet water and bitter? (12) Can the fig tree, my brethren, bear olive berries? either a vine, figs? so can no fountain both yield salt water and fresh.
+>
+> (13) Who is a wise man and endued with knowledge among you? let him shew out of a good conversation his works with meekness of wisdom. (14) But if ye have bitter envying and strife in your hearts, glory not, and lie not against the truth. (15) This wisdom descendeth not from above, but is earthly, sensual, devilish. (16) For where envying and strife is, there is confusion and every evil work.
+>
+> (17) But the wisdom that is from above is first pure, then peaceable, gentle, and easy to be intreated, full of mercy and good fruits, without partiality, and without hypocrisy. (18) And the fruit of righteousness is sown in peace of them that make peace.
+
+**How he teaches it:**
+
+| Verses | What he does | Notice |
+|---|---|---|
+| 1–2 | He begins with himself and other teachers | "*we* shall receive the greater condemnation" |
+| 3–5 | A bit, a helm, a spark | Three small things that govern great ones. Two are useful, and one burns |
+| 6–8 | He says it as strongly as he can | "a fire, a world of iniquity… full of deadly poison" |
+| 9–12 | He catches us in church | The same mouth blesses God and curses a man made in his likeness |
+| 13–18 | He turns from the tongue to the heart | The question was never only about words |
+
+**Three things for a writer:**
+
+1. **The pictures are ordinary.** A horse, a ship, a wood on fire, a spring. He has taught us with things that we have seen.
+2. **He does not say that the tongue can be managed by trying harder.** "But the tongue can no man tame" (verse 8). That is why the chapter goes on to *wisdom from above*.
+3. **Verse 17 is the best editor's checklist ever written:** "first pure, then peaceable, gentle, and easy to be intreated, full of mercy and good fruits, without partiality, and without hypocrisy." Take your last long message and hold it against those eight. Most of us will not get past the third.
 
 ### Worked example: a reply to a public complaint
 A customer posts on Facebook that a bookshop in Ibadan sold her a damaged Bible and was rude when she returned. The shop manager, Mr Femi Ajayi, drafts a reply. (Illustrative example.)
@@ -255,7 +329,19 @@ Many problems are prevented by a simple habit: wait before posting anything writ
 - Polishing technique while ignoring the heart behind the words
 
 ### Try it
-Find a message, post or email you wrote in the past year that you now regret or would write differently. Without sharing it publicly, rewrite it in 100–200 words so that it would pass the test of Matthew 12:36.
+**1. Spot it.** Which of these would you be glad to give account of? (a) "Some people in this choir think they are Pavarotti. No names." (b) "The altos were a joy on Sunday." (c) A forwarded rumour, with "I don't know if this is true, but…"
+
+**2. Fix it.** Someone writes in a group of 200: "This secretary is useless." You are the secretary. The complaint, that the notice came late, is true. Reply.
+
+**3. Write it.** Wait an hour before you answer one message today. Write down what you would have said, and what you did say.
+
+:::answers Try first, then open the answers
+1. (b). In (a), "no names" makes every singer wonder. In (c), the *but* does all the harm, and the first half does not take it back.
+2. One good answer: "The notice did go out late, and I am sorry; some of you lost a day because of it. From this month it will be sent on the first." (Illustrative example.) The insult is left lying where it fell.
+3. If the two are the same, you lost an hour. If they are not, look at what the hour saved.
+:::
+
+**For your project:** Begin your speech audit. Take one week of messages. Mark each one: *life*, *death* or *idle*.
 
 ### Key takeaways
 - Biblical teaching on the tongue applies fully to writing.
@@ -290,6 +376,8 @@ A campus fellowship drafts a report of a week-long outreach. (Illustrative examp
 
 The truthful version is less dramatic but far more useful. Supporters can pray specifically, and leaders can plan follow-up for real people.
 
+![Bars for the campus outreach. Spoke with: 600. Filled in a card: 143. Came to the class: 37. A dashed red outline shows the inflated claim, over 1,000 saved. Beneath: which of these can you pray for by name?](/courses/a-christian-view-of-words-and-writing/six-hundred-to-thirty-seven.svg "The honest report has four numbers. The other had one. (Illustrative example.)")
+
 ### Truth with humility
 Truthfulness also means admitting the limits of what we know. A Christian writer should be quick to say "I may be wrong", "the evidence is unclear" or "Christians disagree on this". Overstating certainty is a form of untruth. On matters Scripture leaves open, we can hold firm convictions while writing respectfully about those who differ.
 
@@ -312,7 +400,19 @@ If you cannot confirm it, do not share it. The course Fact-Checking Your Own Wri
 - Writing with more certainty than the evidence allows
 
 ### Try it
-Take a report, newsletter or announcement you have written or read recently. Mark every claim that is exaggerated, unverified or misleading by selection. Rewrite one paragraph so that every claim is accurate, in 150–250 words.
+**1. Spot it.** Nothing here is a false *statement*. Which one deceives? (a) "Three people gave their testimonies." (b) "Our school had a 100% pass rate" (three candidates sat). (c) "We do not know how many came."
+
+**2. Fix it.** "Hundreds received healing at the crusade!!!" You counted 210 people. Two told you that a pain had gone. Write the report.
+
+**3. Write it.** Take a message that was forwarded to you this week. Put the three questions to it, and write down the answers.
+
+:::answers Try first, then open the answers
+1. (b). It is true, and it was written so that you would believe something false. Give the base: "All three of our candidates passed."
+2. One good answer: "About 210 people came on Friday. Two told us after prayer that a pain had left them, and we gave thanks with them. We have not been able to check this with a doctor." (Illustrative example.) God's work can bear the exact number.
+3. If you cannot find who first said it, you are not the person to say it next.
+:::
+
+**For your project:** Look for the four quiet kinds of untruth in your audit: exaggeration, selection, half-truth, and silence that misleads.
 
 ### Key takeaways
 - Truthfulness is a basic Christian duty for every writer.
@@ -331,6 +431,8 @@ Paul calls believers to speak "the truth in love" (Ephesians 4:15). The two belo
 | Accurate but cruel | Kind but misleading | Accurate and kind |
 | "Your essay is a disaster." | "Your essay is wonderful!" | "Your argument is strong in part two; part one needs clearer evidence." |
 | Wins arguments, loses people | Keeps peace, leaves people stuck | Helps people grow |
+
+![A square divided in four. Across: is it true, no or yes. Up: is it kind, no or yes. Kind but untrue: flattery, she stays where she is. True and kind, in gold: she can grow. Untrue and unkind: slander. True but unkind: she stops listening.](/courses/a-christian-view-of-words-and-writing/both-at-once.svg "Three of the four corners fail the reader.")
 
 ### Seasoned with salt
 "Let your speech be alway with grace, seasoned with salt, that ye may know how ye ought to answer every man" (Colossians 4:6). Salt preserves and gives flavour. Gracious writing is not bland. It can be sharp, witty and direct. But it is never contemptuous, and it is shaped to the person who will read it ("every man"). A reply to a grieving widow and a reply to a critic of the faith will sound different, yet both should carry grace.
@@ -389,7 +491,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Neglecting simple written encouragement
 
 ### Try it
-Write three short messages of 50–100 words each: one thanking someone specifically, one correcting an error graciously, and one encouraging someone who is struggling. Check each against the three questions.
+**1. Spot it.** Truth without love, love without truth, or both? (a) "Lovely sermon!" (You could not follow it.) (b) "Your sermon was a mess." (c) "The story of your father stayed with me. I got lost between the second point and the third."
+
+**2. Fix it.** "Anyone who believes this nonsense about garlic and hypertension is a fool." It is a group for mothers. Correct the claim, and keep the mother.
+
+**3. Write it.** Write a note of thanks, four sentences long, to somebody who does not expect one. Send it.
+
+:::answers Try first, then open the answers
+1. (a) love without truth; (b) truth without love; (c) both. Only (c) will improve next Sunday's sermon.
+2. One good answer: "Thank you for looking for ways to help us. I asked the nurse, and she says that garlic will not replace the tablets, and that stopping them can be dangerous. Please see her before you change anything." (Illustrative example.)
+3. The best sentence is usually the most particular one: "You carried my mother's bag up four floors."
+:::
+
+**For your project:** Choose the harsh or careless piece that you will revise. Underline what is *true* in it. That part must still be there at the end.
 
 ### Key takeaways
 - Christian writing aims to build up the reader.
@@ -399,52 +513,52 @@ Write three short messages of 50–100 words each: one thanking someone specific
 
 ### Quiz
 ? Which verse says that "death and life are in the power of the tongue"?
+- Matthew 12:34
 - James 3:5
 * Proverbs 18:21
-- Matthew 12:34
 - Ephesians 4:29
 > Proverbs 18:21 states the power of words directly.
 ? Why does biblical teaching on the tongue apply to writing?
-* Because writing is speech in visible form, and it multiplies and lasts
-- Because the Bible mentions computers
-- Because written words matter less than spoken ones
 - It does not apply to writing
+* Because writing is speech in visible form, and it multiplies and lasts
+- Because written words are looked at less often than spoken words are heard, and so do less harm
+- Because the Bible mentions computers
 > The pen is a tongue that can reach more people for longer.
 ? According to Matthew 12:34, where do our words come from?
-- From our education
 - From our audience
+- From the education that we have received
 - From our tools
 * From the abundance of the heart
 > Character comes before technique.
-? A ministry report rounds 143 decisions up to "over 1,000". What is wrong?
-- Nothing, since it encourages donors
-- It is too short
-* It is deception, and God's work is not helped by untruth
-- It should have used a table
-> "Will ye ... talk deceitfully for him?" (Job 13:7).
+? "All our candidates passed!" says a school. It had three candidates. What is the honest repair?
+* "All three of our candidates passed."
+- "Nearly all of our candidates passed."
+- "Our candidates passed, praise God!"
+- "Our results were the best in the state."
+> True words can mislead; giving the base lets readers judge.
 ? Which is an example of misleading selection?
 - Rounding 1,004 to about 1,000
-* Reporting only a project's successes and hiding its failures
-- Admitting that the evidence is unclear
+- Saying openly that the evidence on one point is not at all clear
 - Publishing a correction
+* Reporting only a project's successes and hiding its failures
 > Choosing only favourable facts misleads readers.
 ? What should a writer do after discovering an error in a published article?
-* Correct it clearly and note what changed
 - Delete the article quietly
-- Ignore it if few people noticed
+- Say nothing, unless a large number of readers have noticed it
+* Correct it clearly and note what changed
 - Blame the editor
 > Integrity shows in how mistakes are handled.
 ? What does "speaking the truth in love" mean for writing?
-- Choosing either truth or kindness depending on the reader
-- Avoiding correction altogether
-- Being as blunt as possible
 * Being accurate and kind at the same time
+- Choosing either truth or kindness depending on the reader
+- Being as blunt as possible
+- Avoiding correction altogether
 > Truth and love belong together (Ephesians 4:15).
 ? Which reply best follows Proverbs 15:1 in an online disagreement?
-- A clever reply that humiliates the opponent
-- No reply and a public complaint about the person
-* A calm, courteous reply that addresses the point
 - A reply in capital letters for emphasis
+* A calm, courteous reply that addresses the point
+- No reply and a public complaint about the person
+- A clever reply that humiliates the opponent
 > "A soft answer turneth away wrath."
 
 # The writer's calling | Creativity, craft, excellence and serving every reader.
@@ -453,6 +567,8 @@ God is not only a speaker; He is a maker. "And God saw every thing that he had m
 
 ### Bezalel: a craftsman filled with the Spirit
 One of the first people the Bible describes as "filled with the spirit of God" is not a prophet or priest but a craftsman. Bezalel was filled "in wisdom, and in understanding, and in knowledge, and in all manner of workmanship, To devise cunning works" (Exodus 31:3–4). God gave skill for artistic work on the tabernacle. This affirms that craft and creativity can be spiritual service.
+
+![Exodus 31:3 to 5 as marked text with six numbers: wisdom, understanding, knowledge, workmanship, cutting of stones, carving of timber.](/courses/a-christian-view-of-words-and-writing/what-the-spirit-filled-him-for.svg "Look at what follows “filled him with the spirit of God” (Exodus 31:3–5).")
 
 ### Beauty in Scripture
 Much of the Bible is written with great artistry: the poetry of the Psalms and Job, the structured wisdom of Proverbs, the vivid narratives of Genesis and Samuel, the parables of Jesus. The prophets used images, wordplay and drama. God did not reveal Himself in a flat list of propositions alone. He used every resource of language. Writers who care about beauty are following a biblical pattern.
@@ -482,7 +598,19 @@ God not only made the world; He delighted in it. Wisdom in Proverbs 8 rejoices b
 - Imitating secular trends without asking what they communicate
 
 ### Try it
-Read Psalm 19:1–6. List the images the psalmist uses. Then write a paragraph of 150–200 words describing something in your own surroundings (a market, a rainstorm, a harmattan morning) that shows God's handiwork, using at least three precise images.
+**1. Spot it.** A story about fraud. Which version is faithful? (a) The boy buys a car, and the story ends at the party. (b) The boy buys a car, and meets a woman at the bank who is asking where her pension went.
+
+**2. Fix it.** "Christians should write only about Bible characters." Reply with one name from Exodus.
+
+**3. Write it.** Spend ten minutes on one sentence about rain. Write it five ways. Read them all aloud.
+
+:::answers Try first, then open the answers
+1. (b). The temptation is still there: we have seen the car. But the woman is there too. (a) is not wicked because it shows sin. It is false, because it leaves her out.
+2. Bezalel. He was filled with the Spirit of God to work in gold, wood and thread, and some of what he made were almonds and flowers (Exodus 25:33; 31:1–5).
+3. You were not wasting time. The one you like best is probably the simplest, and you could not have written it first.
+:::
+
+**For your project:** Write three sentences on what delights you in words. They belong in your statement of calling.
 
 ### Key takeaways
 - Human creativity reflects God the Maker.
@@ -515,6 +643,8 @@ Stewardship covers more than talent. Writers also steward time ("Redeeming the t
 ### Worked example: a secretary's minutes
 Sister Halima is the new secretary of a district women's fellowship in Kaduna. (Illustrative example.) Her predecessor wrote minutes as long, unordered paragraphs, often weeks late. Halima learns a simple format: date, attendance, decisions, action points with names and deadlines. She sends the minutes within three days. Within six months, the fellowship's meetings run more smoothly, because everyone knows what was decided. Nothing glamorous happened, but a talent was used faithfully.
 
+![Two pages side by side. Before: one block of grey lines, sent after five weeks. After: four labelled parts, present, decided, who does what, by when, sent after three days.](/courses/a-christian-view-of-words-and-writing/before-and-after-halima.svg "Nothing glamorous. Look at what the fellowship got back. (Illustrative example.)")
+
 ### Growing your craft step by step
 Stewardship means planned growth, not vague hopes. A simple annual plan helps.
 
@@ -533,7 +663,19 @@ The School of Writing is arranged so that you can follow such a plan course by c
 - Despising small writing opportunities
 
 ### Try it
-List three writing gifts or opportunities you have now, however small. For each, write one concrete step you will take in the next month to use or develop it more faithfully.
+**1. Spot it.** Excellence or perfectionism? (a) "It is not ready; I have been saying so for two years." (b) "It is as good as I can make it by Friday. Please tell me what is unclear." (c) "I will not show it to anyone until I am sure they will like it."
+
+**2. Fix it.** "I am going to become a better writer this year." Turn this into a plan that somebody could check in March.
+
+**3. Write it.** Take the last thing you wrote for work or church. Make one improvement that only the *reader* will feel.
+
+:::answers Try first, then open the answers
+1. (b) is excellence. (a) and (c) are fear, wearing excellence's coat.
+2. One good answer: "One good book a month. Two hundred words every weekday before seven. A page to Mrs Bello on the last Friday of each month." (Illustrative example.) In March you can count all three.
+3. A heading, a date in bold, a shorter first sentence: it seems a small thing to offer to the Lord. "He that is faithful in that which is least…"
+:::
+
+**For your project:** Write your growth plan in three lines, with a number and a name in it.
 
 ### Key takeaways
 - Writing gifts are talents entrusted by God to be used and grown.
@@ -549,6 +691,8 @@ Jesus calls His disciples "the salt of the earth" and "the light of the world" (
 
 ### Paul at Athens
 In Acts 17, Paul spoke to philosophers who did not know the Scriptures. He started from what they knew: an altar "TO THE UNKNOWN GOD", and lines from their own poets (Acts 17:23, 28). He did not compromise the message; he ended with repentance and the resurrection. But he chose a starting point and a vocabulary his audience could follow. Christian writers addressing general readers can learn from his approach.
+
+![A path with five stages, from their ground to his. 1, their altar, To the unknown God. 2, the God who made the world. 3, their own poets, we are also his offspring. 4, repent. 5, the resurrection. A shaded area marks what they already accepted, covering the first three.](/courses/a-christian-view-of-words-and-writing/the-road-from-the-altar.svg "He began at their altar, and he did not stop there (Acts 17:22–31).")
 
 ### Christian conviction in "secular" writing
 | Kind of writing | How faith shapes it |
@@ -580,6 +724,40 @@ Wisdom is needed to know when explicit Christian content fits. Consider the sett
 
 "To every thing there is a season ... a time to keep silence, and a time to speak" (Ecclesiastes 3:1, 7). The aim is neither to hide faith nor to force it, but to speak in ways that fit the setting and serve the reader.
 
+### A finished covenant, taken apart
+Part 4 of your project is a *writing covenant*. Here is a complete one. (Illustrative example: the writer is invented. She keeps the accounts of a hospital, runs a church WhatsApp group and is writing a story.)
+
+> **What I Promise about Words**
+>
+> 1. I will not write a number that I have not checked, at the hospital or at church. (Proverbs 11:1)
+>
+> 2. I will not send a message in anger until I have slept, or walked to the gate and back twice. (James 1:19)
+>
+> 3. I will not forward anything about a sickness unless a nurse has seen it. (Exodus 23:1)
+>
+> 4. When I am wrong in the group, I will say so in the group, and not in private. (Proverbs 28:13)
+>
+> 5. Once a week I will write to thank somebody, by name, for something I saw. (Ephesians 4:29)
+>
+> 6. The bad man in my story will not be made to look clever unless I also show who paid for it. (Philippians 4:8)
+>
+> 7. I will finish the story, although it will not be as good as the one in my head. (Matthew 25:25)
+>
+> I have asked Sister Rahab to read this list to me every New Year's morning, and to ask me about number two.
+>
+> *Dorcas Yakubu, 1 January*
+
+**Why it is a good one:**
+
+1. **Each promise could be broken, and she would know it.** "I will use my words for God's glory" could never be broken, because nobody could say what it means.
+2. **They are hers.** The hospital, the group and the story are all in it. A teacher would need another list.
+3. **The gate.** She knows that she will not always be able to sleep on it, and so she has found something that she *can* do.
+4. **The references work.** Look up number seven. It is the servant who hid his talent because he was *afraid*. She has understood it.
+5. **Five are "I will not" or "when I am wrong", and two are gifts:** the thank-you, and the finished story. A covenant made only of fences is hard to love.
+6. **Somebody will ask.** The last two lines are worth all the rest.
+
+**One thing to question.** She checks numbers "at the hospital or at church". What about the claims that are not numbers? She thought about it, and she added a line the next year. Yours will not be complete either. Date it.
+
 ### Common mistakes
 - Thinking that only explicitly Christian writing glorifies God
 - Forcing Bible verses into contexts where they confuse readers
@@ -587,7 +765,19 @@ Wisdom is needed to know when explicit Christian content fits. Consider the sett
 - Writing about other faiths unfairly or mockingly
 
 ### Try it
-Choose one kind of writing you do or expect to do in your work or studies. Write 200–300 words on how your Christian convictions should shape it, using the table above as a guide.
+**1. Spot it.** Where does faith show best in each? (a) A tender report for the state. (b) Your own column at Easter. (c) Minutes of a residents' meeting. Choose: *in the honesty of it*, or *in open words*.
+
+**2. Fix it.** "As every right-thinking Christian knows, flooding is caused by blocked drains." It is for a newspaper read by people of all faiths. What would you cut, and why does nothing go missing?
+
+**3. Write it.** Write two sentences on caring for the old that a Muslim neighbour would gladly put her name to. Do not write anything that you do not believe.
+
+:::answers Try first, then open the answers
+1. (a) and (c) in the honesty of it; (b) in open words. In all three it is the same faith.
+2. Cut "As every right-thinking Christian knows". Drains are not a matter of faith, and the phrase shuts out half of the readers who must help to clear them.
+3. One good answer: "She carried you when you could not walk. It is no hardship to walk slowly beside her now."
+:::
+
+**For your project:** List the kinds of writing that you do. Beside each, write the one thing your faith changes in it.
 
 ### Remember it
 ![Memory chart with branches: Why words matter to God. God speaks: He created by His word; He wrote; The Word became flesh; So our words: Will be answered for; Must be true; Should build up; So our craft: Reflects the Maker; Is a trust; Serves everyone.](/courses/a-christian-view-of-words-and-writing/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -600,52 +790,52 @@ Choose one kind of writing you do or expect to do in your work or studies. Write
 
 ### Quiz
 ? Which craftsman does Exodus 31 describe as filled with the spirit of God for skilled work?
-- Moses
-* Bezalel
 - Aaron
+- Aaron, the priest, who served at the altar
+* Bezalel
 - Hiram
 > Exodus 31:3 describes Bezalel filled with the spirit of God for skilled work.
 ? What does the idea of "sub-creation" teach?
+- Only those who write stories and poems can be called creative at all
 * Humans create within God's creation, as small makers under the great Maker
-- Human art is worthless
 - Human art can rival God
-- Only fiction is creative
+- Human art is worthless
 > The idea guards against despising art and against pride.
 ? Under the STRONGS content standard, how may evil be shown in fiction?
-- Never at all
 - As exciting and rewarding
-- Only in non-Christian stories
+- Only in stories that were not written by Christians
+- Never at all
 * Honestly, with its consequences
 > Philippians 4:8 shapes what the reader carries away.
 ? What does the parable of the talents suggest for writers?
-- Gifts are best kept safe and unused
-- Only large gifts matter
 * God expects us to use and grow the gifts He gives
+- Only large gifts matter
 - Talent is the same for everyone
+- Gifts should be kept safe, so that they are not spoiled by use
 > The servant who buried his talent was rebuked.
 ? Which describes perfectionism rather than excellence?
-- Working hard and then releasing the work
-* Never finishing for fear of failure
 - Accepting feedback
 - Growing over time
+- Working hard and then releasing the work
+* Never finishing for fear of failure
 > Perfectionism is fear that stops writers finishing or sharing.
 ? Why does craft matter for Christian writers?
+- It shows other writers that Christians can do as well as they can
 * It is how love for the reader becomes practical
-- It impresses other writers
 - It replaces prayer
 - It guarantees success
 > Poor craft hinders the message.
 ? What did Paul do at Athens that writers can learn from?
-- He avoided mentioning the resurrection
-- He quoted only Scripture his hearers did not know
-- He mocked their idols
 * He started from what his audience knew without compromising the message
+- He avoided mentioning the resurrection
+- He mocked their idols
+- He quoted only passages of Scripture that his hearers had never met before
 > He used their altar and poets, then called for repentance (Acts 17).
 ? Which statement best reflects 1 Corinthians 10:31 for writers?
-- Only sermons glorify God
 - Secular writing should be avoided
+- Only sermons glorify God
 * Ordinary writing done faithfully can glorify God
-- Every piece should quote Scripture
+- Every piece of writing should quote Scripture at least once
 > "Whatsoever ye do, do all to the glory of God."
 
 @assignment Capstone project: my convictions as a writer
@@ -663,89 +853,89 @@ Show that you understand a Christian view of words and can apply it to your own 
 
 @final
 ? What does Genesis 1 show about the origin of language?
-- Language was invented by early humans
+- Language was invented by the earliest human beings
 * Language reflects God, who created by His word
 - Language is unrelated to creation
 - Language began at Babel
 > God spoke, and creation came to be.
-? Which purpose of writing is shown in Exodus 17:14?
-* A memorial in a book
-- Entertainment
-- Persuasion
-- Advertising
-> Writing preserves memory across generations.
+? A member interviews the oldest believers and writes down when the church began. Which purpose of writing is this?
+* To remember
+- To correct
+- To entertain
+- To persuade
+> Exodus 17:14 speaks of writing "for a memorial in a book".
 ? What does Luke 1:4 suggest about his reason for writing?
+- To take the place of all the other accounts that had been written before his own
 - To show his learning
-- To replace other Gospels
-- To entertain Theophilus
 * So that his reader might know the certainty of what he had been taught
+- To entertain Theophilus
 > Writing serves understanding and certainty.
 ? How should Christian writers relate their own writing to Scripture?
+- As something that may be added to Scripture when it is needed
 - As equal in authority
-- As a replacement for Scripture
-* As bearing witness to what God has said, without adding revelation
 - As unrelated to Scripture
+* As bearing witness to what God has said, without adding revelation
 > Hebrews 1:1–2: God has spoken finally in His Son.
-? Which feature of the incarnation offers a model for communication?
-- Distance from the audience
-* Coming near and speaking in forms people could grasp
-- Technical vocabulary
-- Avoiding stories
-> Jesus spoke to people in their world.
+? Which handout has "come near" its fourteen-year-old readers?
+* "Think of a friend you have not spoken to since the quarrel."
+- "Readers should consult a lexicon for the technical vocabulary."
+- "Reconciliation is the restoration of the sinner to communion."
+- "The doctrine is discussed at length in the older theologians."
+> It begins in the reader's own world, as Jesus did.
 ? What does James 3 compare the tongue to?
+- A sword in the hand of a man who has not been trained to use it
 * A small fire that can set a great forest alight
-- A sword and shield
 - A seed and harvest
 - A lamp and oil
 > Small words can do great damage.
 ? Which is the first discipline of a Christian writer, according to Matthew 12:34?
 - Grammar
 - Speed
-- Publicity
+- Learning to write quickly and in public
 * A right heart, since words flow from it
 > Character comes before technique.
-? A fellowship reports "thousands healed" without checking. Which principle does this break?
-- Creativity
-- Excellence
-* Truthfulness in every word
-- Courtesy
-> Unverified claims presented as fact are untruthful.
+? Two people told you that a pain had gone. Which report is truthful?
+- "Healings took place throughout the evening."
+- "Hundreds came, and there were healings."
+* "Two people told us after prayer that a pain had left them."
+- "Many were healed, to the glory of God!"
+> It says what was seen, how many, and who said so.
 ? What are the three questions to ask before publishing?
-- Is it long, is it popular, is it new?
-* Is it true, is it helpful to this reader, is it said with grace?
-- Is it clever, is it fast, is it shareable?
 - Is it formal, is it short, is it signed?
+- Is it clever, will people share it, and has anybody else already said it?
+* Is it true, is it helpful to this reader, is it said with grace?
+- Is it long, is it popular, is it new?
 > They combine truth, edification and grace.
-? What does Colossians 4:6 mean by speech "seasoned with salt"?
-* Gracious speech that is still flavourful and fitted to the hearer
-- Speech that is bland and safe
-- Speech that stings readers
-- Speech that avoids hard truths
-> Grace and salt work together.
+? Which correction in a mothers' group is "seasoned with salt"?
+- "Lovely message! Garlic is a gift from God, and so are tablets."
+* "Thank you for caring. The nurse says garlic cannot replace the tablets."
+- "Only a fool could believe this nonsense about garlic and tablets."
+- "I would rather not say anything, but some of you are wrong again."
+> It is true, it is kind, and it fits the hearers.
 ? Why is Bezalel significant for writers and artists?
-- He wrote books of the Bible
+- He refused to work until he had been given gold
 - He was a prophet
-- He refused to work with his hands
+- He wrote books of the Bible
 * He shows that craft can be Spirit-filled service
 > Exodus 31:3–4.
-? How does excellence differ from perfectionism?
-- Excellence never accepts feedback
-- Perfectionism finishes more work
-* Excellence works diligently and releases the work; perfectionism fears failure
-- They are the same thing
-> Excellence serves the reader; perfectionism protects the writer.
+? "It is not ready; I have been saying so for two years." This is:
+* Perfectionism
+- Excellence
+- Stewardship
+- Humility
+> Fear of failure has stopped the work from being finished.
 ? How can a Christian writer be salt and light in a secular publication?
-- By inserting Bible verses in every paragraph
+- By making sure that there is a verse of the Bible in every single paragraph that he writes
 * Through honesty, clarity, fairness and excellence, with openness about faith at fitting moments
-- By hiding all convictions
 - By criticising other faiths
+- By hiding all convictions
 > Ordinary faithful writing is itself a witness.
-? Which is a respectful way to write for readers of other faiths?
-* Represent their views fairly and avoid mockery while remaining clear about your own convictions
-- Assume they share your beliefs
-- Avoid ever mentioning your faith
-- Describe their beliefs in the worst light
-> "With meekness and fear" (1 Peter 3:15).
+? A Christian doctor writes on caring for old parents in a general newspaper. Which line fits best?
+* "Every older person, however frail, deserves to be treated with honour."
+- "As only Christians truly understand, the old should be honoured."
+- "Readers of other faiths may not agree with what I am about to say."
+- "I shall leave my own convictions out, as they are of no interest."
+> It is her real conviction, in words that every reader can share.
 
 @reading
 - Francis A. Schaeffer, Art and the Bible

@@ -4,8 +4,9 @@
 @level Foundation
 @effort 2–3 hours a week
 @hours 9–12 hours
+@standard 2
 @summary Learn to read the situation before you write: what has called for your words, who will read them and who else might, what exactly you want to achieve, and what culture, timing, medium and constraints allow, so that each piece fits its moment.
-@about Good writing is always good for someone, somewhere, for some reason. A message that delights a youth fellowship may offend a council of elders; a report that satisfies a donor may confuse the community it describes. The difference lies in the rhetorical situation: the circumstances that call for writing and shape what will succeed. This course teaches you to analyse those circumstances before you write. You will study what prompts writing and why timing matters, how your own role and standing affect what you can say, how to analyse primary, secondary and hidden audiences, how to define your purpose precisely, and how genre, medium, culture and constraints such as length, law, hierarchy and deadlines shape every choice. The course ends with a practical situation-analysis worksheet and practice in adapting one message for several situations. It builds directly on Foundations of Rhetoric: Ethos, Pathos, Logos, and prepares you for the persuasive and specialist writing in the rest of the department. Examples come from Nigerian churches, schools, offices, communities and families, with international cases alongside.
+@about Good writing is always good for someone, somewhere, for some reason. A message that delights a youth fellowship may offend a council of elders; a report that satisfies a donor may confuse the community it describes. The difference lies in the rhetorical situation: the circumstances that call for writing and shape what will succeed. This course teaches you to analyse those circumstances before you write. You will study what prompts writing and why timing matters, how your own role and standing affect what you can say, how to analyse primary, secondary and hidden audiences, how to define your purpose precisely, and how genre, medium, culture and constraints such as length, law, hierarchy and deadlines shape every choice. The course ends with a practical situation-analysis worksheet and practice in adapting one message for several situations. It builds directly on Foundations of Rhetoric: Ethos, Pathos, Logos, and prepares you for the persuasive and specialist writing in the rest of the department. Examples come from Nigerian churches, schools, offices, communities and families, with international cases alongside. Every lesson has a chart, map or marked-up text, and three exercises with answers you open after trying. You will study a complete letter from Abraham Lincoln to a general he had misjudged, and see one piece of news written three ways and taken apart.
 @audience New writers, students, church and community leaders, office and NGO staff, and anyone who wants their writing to fit its readers and occasion.
 @prerequisites None: open to everyone. Builds on: Foundations of Rhetoric: Ethos, Pathos, Logos. Leads to: Persuasive Writing and Rhetoric. Related: Tone, Voice, Register and Audience; Introduction to Writing Studies: Theory and Practice; Writing Across Cultures.
 @objectives
@@ -39,6 +40,8 @@ A rhetorical situation is the set of circumstances in which a piece of writing i
 - **the constraints**: everything that limits what can be said or done.
 
 The course Introduction to Writing Studies: Theory and Practice described Lloyd Bitzer's 1968 account of the rhetorical situation. This course turns that idea into a practical method for writers.
+
+![A small text in the centre, Please see me after the meeting, with two situations beside it. From a friend, before lunch: she smiles. From a manager, after a mistake: she does not eat. The words are identical.](/courses/the-rhetorical-situation-audience-purpose-context/around-the-text.svg "The words are in the middle. Everything round them decides what they will mean. (Illustrative example.)")
 
 ### Why the situation matters
 The same words can succeed in one situation and fail in another.
@@ -76,7 +79,19 @@ Before writing anything that matters, ask five short questions: Who is writing, 
 - Forgetting that your writing can shape how others see a situation.
 
 ### Try it
-Think of one piece of news from your workplace, school or church. Write it in three versions, each for a different situation, in no more than 60 words each. Note in one sentence what changed and why.
+**1. Spot it.** "The meeting has been moved to four o'clock." In which situation would this sentence be enough, and in which would it not? (a) A group chat of the five people who will attend. (b) A notice to 300 parents at the gate.
+
+**2. Fix it.** "Please see me after the meeting," writes a manager to a new clerk who has done nothing wrong. Change the sentence so that she can sleep.
+
+**3. Write it.** Take one fact from your week. Write it in one sentence for a friend, and in one sentence for an official.
+
+:::answers Try first, then open the answers
+1. (a). They know which meeting, where, and who is speaking. (b) needs all three, and the old time as well, or half of them will come at two.
+2. One good answer: "Please see me after the meeting. I should like your help with the March figures." Seven more words, and no fear.
+3. Look at what you *left out* for the friend. That is the part of the situation that you share.
+:::
+
+**For your project:** Choose the piece of news, decision or request that you will write for three audiences. Write the bare fact in one line.
 
 ### Key takeaways
 - A rhetorical situation includes writer, audience, purpose, exigence, context, genre and medium, and constraints.
@@ -112,6 +127,8 @@ Kairos is the right time to speak or write. The same proposal can succeed or fai
 | Sending a long report to a pastor on Saturday night | Sending it on Tuesday morning with a short summary |
 | Launching a scholarship appeal after school fees are due | Launching it a month before resumption |
 
+![A bar chart of the spare money of an invented family through the year. Low in January, April and September, when school fees are due; high in the month after harvest, and moderate at the end of the year. An arrow marks the best month for an appeal, and a cross marks September.](/courses/the-rhetorical-situation-audience-purpose-context/when-to-ask-this-family.svg "The same appeal, in twelve different months. (Illustrative example.)")
+
 ### Reading the moment
 To judge timing, ask:
 
@@ -141,7 +158,19 @@ Much of the timing that matters to readers follows predictable calendars: the sc
 - Ignoring a deadline or season that would strengthen the case.
 
 ### Try it
-List three pieces of writing you need to produce in the next month. For each, write the exigence in one sentence and decide the best moment to send it. Give a reason for each timing decision.
+**1. Spot it.** What need calls for each? Is it real? (a) "The tap at Gate 2 is broken; use Gate 1 until Friday." (b) "Forward this to 20 people or something bad will happen." (c) "Registration closes on Tuesday."
+
+**2. Fix it.** You want to ask for a pay rise. The company announced losses this morning. What do you do with the letter you have written?
+
+**3. Write it.** Draw a year as a line. Mark four times when your readers have no money or no attention, and two when they have some of both.
+
+:::answers Try first, then open the answers
+1. (a) and (c) meet a real need. (b) invents one, and uses fear to do it.
+2. Put it in a drawer, and put a date on the drawer. Use the time to collect one more piece of evidence. The letter has not become wrong. The day has.
+3. School fees, harvest, Ramadan, Christmas, the last week before pay day: a calendar like this will help you more than a book of phrases.
+:::
+
+**For your project:** Write one sentence that begins "This must be written now because…" If it is hard to finish, ask whether it must be.
 
 ### Key takeaways
 - Exigence is the need that calls for writing; knowing it keeps writing focused.
@@ -186,6 +215,8 @@ Suitable: a short memo to her line manager: "In reconciling last month's payment
 
 She acknowledges her limited standing, presents evidence, leaves room for information she lacks and respects the hierarchy, while still raising the issue clearly.
 
+![The accounts officer's memo marked with four numbers: 1, how I came to see it, in reconciling last month's payments; 2, evidence, 380,000 naira for twelve licences and three used; 3, room for what I do not know, I may be missing information; 4, an offer, not a judgement, would it be helpful if I prepared a summary.](/courses/the-rhetorical-situation-audience-purpose-context/how-much-to-lean.svg "The less standing you have, the more you lean on evidence. (Illustrative example.)")
+
 ### When your role changes
 People often hold several roles at once: a teacher who is also a church secretary, a nurse who is also a community leader. When you write, make clear which role you are writing in, especially if readers know you in more than one. Use the right letterhead, title and signature. Avoid using the authority of one role to advance the interests of another, such as using an official email account to promote a personal business. Readers who feel roles are being mixed may question your judgement as well as your message.
 ### Common mistakes
@@ -195,7 +226,19 @@ People often hold several roles at once: a teacher who is also a church secretar
 - Speaking for a group without consulting it.
 
 ### Try it
-Choose one issue you care about. Write two short paragraphs about it: one from your role as a private individual, and one from a role you hold or could hold in an organisation. Note the differences in what you can claim and how you say it.
+**1. Spot it.** Who has standing to say this? "These beans will not grow in this soil." (a) A farmer who has planted here for thirty years. (b) A soil scientist with a test result. (c) A visitor who has read about beans.
+
+**2. Fix it.** Minutes, written by the secretary: "The chairman, as usual, spoke for too long." Repair them.
+
+**3. Write it.** Write two sentences on the same problem at work or school, first as yourself and then as secretary of a committee.
+
+:::answers Try first, then open the answers
+1. (a) and (b), for different reasons. (c) may be right, but he must begin with what he read and where, and ask the farmer.
+2. "The chairman reported on the building fund (20 minutes)." If it matters how long he took, the number says it, and nobody's opinion is in the record.
+3. The second should contain nothing that the committee has not agreed. If it does, it belongs in the first.
+:::
+
+**For your project:** Write down your role for each of the three texts. Would you sign them all in the same way?
 
 ### Key takeaways
 - Your role sets readers' expectations about what you will say.
@@ -204,52 +247,52 @@ Choose one issue you care about. Write two short paragraphs about it: one from y
 - When speaking for others, represent them accurately and consult them.
 
 ### Quiz
-? Which is NOT part of the rhetorical situation as described in this course?
-- The audience
-* The writer's handwriting style
-- The exigence
-- The constraints
-> The situation concerns writer, audience, purpose, exigence, context, genre, medium and constraints.
+? "Please see me after the meeting" worries a clerk but not a friend. What has changed?
+- The number of words in the sentence
+- The meaning of the word "after" in English
+* The relationship between writer and reader
+- The purpose of the meeting they attended
+> Readers hear words through the situation in which they receive them.
 ? Why can the same sentence succeed in one situation and fail in another?
-- Grammar rules change between situations
-- Only long sentences are affected by situations
-- Readers never read carefully
 * Readers interpret words through the circumstances in which they receive them
+- Readers never read carefully
+- Grammar rules change between situations
+- Good writing always succeeds, and poor writing always fails, wherever it is read
 > Meaning and effect depend on context.
 ? Richard Vatz argued that writers:
-* Also help create situations by what they call attention to
-- Only respond to situations
 - Should ignore situations
 - Cannot influence readers
+- Can only respond to situations that others have made
+* Also help create situations by what they call attention to
 > Writers shape how others see a situation.
-? Exigence is:
-- The length of a text
-- The reader's education
-* The need or problem that calls for writing
-- The writer's job title
-> It answers "Why is this text needed?"
+? A notice about a broken tap spends six lines on the history of the pump. What has the writer forgotten?
+- The correct name of the pump's maker
+* The need that called for the notice
+- The persona of a water engineer
+- The rules for writing a history
+> The reader needs to know what to do about water today.
 ? Which shows good kairos?
-- Requesting a salary review the week losses are announced
-- Sending a long report on Saturday night
-* Proposing a debate club at the start-of-term planning meeting
+- Requesting a salary review in the week that the losses were announced
 - Launching a fee appeal after fees are due
+* Proposing a debate club at the start-of-term planning meeting
+- Sending a long report on Saturday night
 > The proposal came when decisions about clubs were being made.
 ? When you must write at a difficult moment, you should:
-* Acknowledge the moment respectfully
-- Pretend nothing is happening
-- Delay indefinitely
+- Say nothing about it, in case the readers are upset
 - Write more aggressively
+- Delay indefinitely
+* Acknowledge the moment respectfully
 > Naming the context shows awareness and respect.
-? A secretary adding personal criticism to official minutes is an example of:
-- Good persona
-- Strong kairos
-- Proper standing
-* Writing beyond one's role
-> Official records should carry the agreed record, not personal opinion.
+? A secretary writes in the minutes, "The chairman spoke for too long, as usual." She has:
+* Stepped outside the role in which she writes
+- Chosen the wrong medium for the minutes
+- Misjudged how much the readers know
+- Shown strong standing on the subject
+> Minutes record what was decided and not what the writer thinks.
 ? Persona means:
 - A false identity
 * The side of the writer presented in a text to suit the situation
-- The reader's personality
+- The personality of the reader, as the writer imagines it
 - The writer's legal name
 > A persona is a true self suited to the occasion.
 
@@ -296,6 +339,8 @@ Profile: mostly men and women aged 35–70; many read Yoruba more comfortably th
 
 Decisions from the profile: produce the leaflet in Yoruba and English; use pictures for each step; avoid technical terms; show a farmer's family rather than an official; mention that storage costs little; include the phone number of the local extension officer, whom many farmers know personally.
 
+![Five facts about the cocoa farmers, each joined to a decision in the leaflet. Read Yoruba more easily, joined to both languages. Read aloud by a child, joined to short sentences and pictures. Know pesticides well, joined to no lecture on what they are. Distrust officials, joined to the extension officer's own number. Value their families, joined to a family on the cover.](/courses/the-rhetorical-situation-audience-purpose-context/from-profile-to-page.svg "Every line on the left has changed something on the right. (Illustrative example.)")
+
 ### When you cannot meet your readers
 Sometimes the audience is large or distant: a whole state, an international donor, the readers of a website. You can still learn a great deal. Read the funder's published priorities and past grants. Study the newsletters and reports the organisation already publishes. Look at what similar readers have responded to before. Ask someone who has written successfully to the same audience. Where you know little, write for an intelligent, busy reader who is not a specialist; this is the safest default for most public writing.
 ### Common mistakes
@@ -305,7 +350,19 @@ Sometimes the audience is large or distant: a whole state, an international dono
 - Ignoring how and where the reader will actually read.
 
 ### Try it
-Write a 150-word audience profile for a real piece of writing you need to do, using the five areas in the table. Then list three decisions about content, language or format that follow from the profile.
+**1. Spot it.** Which question will help you most with a leaflet on storing pesticide? (a) "Do farmers like colour?" (b) "Who in the house will read it aloud, and in what language?" (c) "Are farmers intelligent?"
+
+**2. Fix it.** "Young people only read short things with slang in them." Turn this into a question that you could go and ask.
+
+**3. Write it.** Write five facts about a reader you must write to this month. Cross out every one that you only suppose.
+
+:::answers Try first, then open the answers
+1. (b). It will decide the language, the length of the sentences, and whether the picture must do the work. (c) insults them and helps nobody.
+2. One good answer: "What was the last long thing you read to the end, and why?" You will meet some who have just finished a novel.
+3. What is left after the crossing out is your real knowledge. If it is one line, make a telephone call before you write.
+:::
+
+**For your project:** Complete the first audience profile. Beside each statement write *asked*, *seen* or *guessed*.
 
 ### Key takeaways
 - Analyse who readers are, what they know, value and feel, and how they will read.
@@ -322,6 +379,8 @@ When Paul spoke before Agrippa, his primary listener was the king, but Festus in
 | Primary | The reader you write for and who must act | The principal who approves a request |
 | Secondary | Others who will read or be affected | Teachers and parents who hear about the decision |
 | Hidden | Readers you do not expect, now or later | A journalist, a lawyer, a future committee, someone who receives a forwarded message |
+
+![Four rings round a letter to the landlord. Innermost, gold: the landlord, who must act. Next: his wife, his agent, the other tenants. Next: a lawyer, a tribunal. Outermost, dashed: anyone with a telephone, years from now.](/courses/the-rhetorical-situation-audience-purpose-context/how-far-it-travels.svg "You choose only the first ring. (Illustrative example.)")
 
 ### Writing for the primary reader
 The primary reader decides whether your writing succeeds. Shape the purpose, content and request around them. If a letter is meant for a bank manager, it must answer a bank manager's questions, even if others will also read it.
@@ -361,7 +420,19 @@ Some writing is read long after it is written. Minutes, reports, letters of appo
 - Ignoring gatekeepers, so the message never reaches its target.
 
 ### Try it
-Take a message you recently sent at work, school or church. List its primary, secondary and possible hidden audiences. Rewrite one sentence that might cause difficulty if a hidden reader saw it.
+**1. Spot it.** A teacher emails a colleague: "Between us, Musa's father is impossible." Name three hidden readers.
+
+**2. Fix it.** "My landlord is a criminal." Write the sentence that you would be content to hear read out in court.
+
+**3. Write it.** Look at the last important message you sent. List everyone who *could* have read it by now.
+
+:::answers Try first, then open the answers
+1. Musa's father, the principal, a lawyer; perhaps Musa, one day. The two safest words to cut are "between us", because they are never true of anything written.
+2. One good answer: "I reported the leak on 3 and 17 June. It has not been repaired." (Illustrative example.) It is much stronger than the insult, because he cannot deny it.
+3. Most people run out of names before they run out of readers.
+:::
+
+**For your project:** For each of your three texts, write the name of the hidden reader whom you would least like to surprise.
 
 ### Key takeaways
 - Most writing has primary, secondary and hidden audiences.
@@ -412,6 +483,8 @@ Invoked reader: a faithful disciple whose patience matters more than qualificati
 
 Version B addresses the same real audience but invites them into a more meaningful role, and it removes a hidden barrier by saying no teaching qualification is needed.
 
+![The two prison literacy invitations. Version A: please come if you are free; the reader is offered the role of a man with nothing to do. Version B: patient, faithful people who will keep coming; we will train you; he is offered the role of a disciple, and the fear of not being a teacher is taken away.](/courses/the-rhetorical-situation-audience-purpose-context/two-chairs.svg "The same person reads both. He is offered two different chairs. (Illustrative example.)")
+
 ### Midpoint review: share your work so far
 You are halfway to your final project, "A situation analysis and three adapted texts". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main claim in one sentence, and your strongest section so far (200–400 words). Take out names and private details first.
 
@@ -430,7 +503,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Writing to an ideal reader so far from the real one that no one recognises themselves.
 
 ### Try it
-Find a letter or announcement addressed to you. Describe the reader it invokes in two sentences. Then rewrite its opening to invite readers into a different, honest role.
+**1. Spot it.** What kind of reader does each line invent? (a) "As a clever investor, you will not hesitate." (b) "You were here when we laid the first block." (c) "Dear valued customer number 4471".
+
+**2. Fix it.** "Parents who care will attend." What does this say to those who cannot come? Rewrite it.
+
+**3. Write it.** Write one sentence of invitation that offers the reader a role that is true and a little larger than he expected.
+
+:::answers Try first, then open the answers
+1. (a) one who can be flattered; (b) a founder, with a share in the building; (c) a number. Only (b) is likely to be glad to go on reading.
+2. One good answer: "We should like to see every parent, and if you cannot come on Tuesday, tell us when you can." (Illustrative example.) The first version had already judged the night nurse and the lorry driver.
+3. Test it for truth. "You have kept this street's children safe" is large, and for some of your neighbours it is exactly right.
+:::
+
+**For your project:** Underline each word in your drafts that tells readers who they are. Would every one of them say, "Yes, that is me"?
 
 ### Key takeaways
 - The audience addressed is the real readers; the audience invoked is the reader the text imagines.
@@ -440,10 +525,10 @@ Find a letter or announcement addressed to you. Describe the reader it invokes i
 
 ### Quiz
 ? Which question belongs to the "how they will read" area of audience analysis?
-* Will they read on a phone or on paper?
+- How much do they know about the subject?
 - What do they believe about this issue?
 - How old are they?
-- How much do they know about the subject?
+* Will they read on a phone or on paper?
 > Reading conditions affect format and length.
 ? Too much explanation for expert readers tends to:
 - Increase their trust
@@ -452,40 +537,40 @@ Find a letter or announcement addressed to you. Describe the reader it invokes i
 - Help them act faster
 > Experts need the right level of detail.
 ? Audience analysis differs from stereotyping because it:
-- Ignores groups altogether
 * Tests general assumptions against real individuals
-- Assumes all members of a group think alike
+- Is written down, while stereotypes are only spoken
+- Ignores groups altogether
 - Avoids talking to readers
 > Facts about groups are starting points, not conclusions.
 ? A journalist who later reads your forwarded email is part of the:
-- Primary audience
-- Secondary audience
 - Invoked audience
 * Hidden audience
+- Primary audience
+- Secondary audience
 > Hidden readers are those you did not expect.
 ? Which is a good strategy for a mixed audience?
-- Writing only for the most expert reader
 * Putting a short summary first and using headings
 - Using as much jargon as possible
+- Writing for the most expert reader, since the others can ask
 - Leaving out all explanation
 > Summaries and headings help different readers find what they need.
 ? A gatekeeper is someone who:
-- Approves the final decision
 - Writes the reply
-- Designs the letterhead
 * Decides whether the message reaches the primary reader
+- Designs the letterhead
+- Has the authority to approve or refuse the request
 > Secretaries and assistants often filter messages.
 ? According to Ede and Lunsford, the audience invoked is:
-* The reader the text imagines and calls into being
-- The real people who read the text
-- The writer's editor
 - The audience at a speech
+- Everyone who will in fact read the text, now or in the future
+- The writer's editor
+* The reader the text imagines and calls into being
 > Texts invite readers into particular roles.
 ? Invoking readers becomes manipulative when the role offered is:
-- A true description of them
-- A genuine invitation to growth
-* Flattery designed to lower their guard
 - Explained clearly
+- A true description of them
+* Flattery designed to lower their guard
+- An invitation to grow into something that they could become
 > False roles exploit the reader.
 
 # Purpose | Defining purpose, layered purposes, and choosing genre and medium.
@@ -531,6 +616,8 @@ Resulting notice: "From 1 April, antenatal clinic moves from Tuesday to Thursday
 
 Every sentence serves the purpose.
 
+![The Minna antenatal notice marked with numbers. 1, know: moves from Tuesday to Thursday from 1 April. 2, feel: a second midwife, so waiting should be shorter. 3, do: bring your card. 4, do: if you had a Tuesday appointment, come on the Thursday of the same week.](/courses/the-rhetorical-situation-audience-purpose-context/every-line-has-work.svg "Know, feel, do: each sentence of the notice is doing one of them. (Illustrative example.)")
+
 ### Purpose and the reader's purpose
 Readers also have purposes. A parent reading a school notice wants to know what it means for their child; a donor reading a report wants to know whether their gift was well used; an official reading a petition wants to know what decision is being requested and whether it is within their power. Strong writing serves both purposes at once: the writer's aim and the reader's reason for reading. When the two do not meet, readers stop reading. Ask: what will the reader be looking for when they open this, and how quickly can they find it?
 ### Common mistakes
@@ -540,7 +627,19 @@ Readers also have purposes. A parent reading a school notice wants to know what 
 - Burying the most important information late in the text.
 
 ### Try it
-Write specific purpose sentences, using the formula, for three pieces of writing you will produce soon. Then take one draft you have already written and test every paragraph against its purpose sentence. Mark anything that should be cut or moved.
+**1. Spot it.** Which could you check a week later? (a) "To enlighten members about the retreat." (b) "After reading this, members will know the dates and register by 15 March." (c) "To create awareness."
+
+**2. Fix it.** "To tell tenants about the water." Write it with *know*, *feel* and *do*.
+
+**3. Write it.** Take a notice from a wall. Work out what it wants people to know, feel and do. Which of the three is missing?
+
+:::answers Try first, then open the answers
+1. (b). Count the names on the 16th.
+2. One good answer: "After reading this, tenants will know that the water will be off on Thursday from nine until three, feel that it has been planned for them, and fill their buckets on Wednesday night." (Illustrative example.) Now the notice nearly writes itself.
+3. It is usually *do*. Many notices tell us everything and ask for nothing.
+:::
+
+**For your project:** Write the purpose sentence for each of your three texts. If two are the same, you may need only two texts.
 
 ### Key takeaways
 - The classical purposes are to teach, to delight and to move; many texts combine them.
@@ -562,6 +661,8 @@ Most texts have one main purpose and several secondary ones.
 | Minutes of a meeting | Record decisions | Show accountability, remind members of tasks |
 
 Secondary purposes are legitimate, but they must not take over. A thank-you letter that turns into a long new appeal can feel ungrateful; donors sense that the thanks was only a pretext.
+
+![Two thank-you letters as stacked bars. In the first, thanks 20, what the gift did 60, a line on what comes next 10: the thanks carries the appeal. In the second, thanks 10, a new appeal 80: the appeal has climbed on the back of the thanks.](/courses/the-rhetorical-situation-audience-purpose-context/who-is-carrying-whom.svg "Which purpose is carrying the other? (Illustrative example.)")
 
 ### Purposes in tension
 Sometimes purposes pull against each other. A report may need to be honest about failure (to inform) while keeping donors' support (to persuade). A disciplinary letter must be firm (to correct) but should also preserve the relationship (to restore). Recognise the tension and decide which purpose must win where they conflict. In most cases, truth should not be sacrificed to persuasion.
@@ -595,7 +696,19 @@ When a committee writes together, members often bring different purposes: one wa
 - Leaving readers unsure why they are being addressed.
 
 ### Try it
-Take a piece of writing you are planning. List its primary purpose, at least two secondary purposes and any personal purposes you have. Decide which purpose wins if they conflict, and whether any purpose should be stated more openly.
+**1. Spot it.** Which hidden purpose would make a reader feel cheated? (a) A newsletter that also hopes to cheer tired volunteers. (b) A "prayer breakfast" that turns out to be a campaign rally. (c) A report that also shows that the writer is careful.
+
+**2. Fix it.** A thank-you letter has three lines of thanks and three paragraphs asking for more. What do you do with the paragraphs?
+
+**3. Write it.** Write down your *personal* purpose for something you are writing now. (Nobody will see.) Has it got into the text anywhere?
+
+:::answers Try first, then open the answers
+1. (b). Ask: would they still have come if they had known? In (a) and (c) nobody would mind being told.
+2. Keep them, and send them in March. Thanks with a bill attached are not received as thanks. One line about what comes next is enough.
+3. It is no sin to hope to be noticed. Look for the sentence that is there *only* for that, and cut it.
+:::
+
+**For your project:** Write your secondary purposes under the primary one. Say in one word whether each is open or hidden.
 
 ### Key takeaways
 - Most texts have one primary purpose and several secondary ones.
@@ -634,6 +747,8 @@ Medium is the channel through which a text reaches readers: printed paper, email
 ### Choosing a medium
 Ask: How do my readers usually receive important information? Do they need a record? Is the matter urgent? Is it sensitive? Should they be able to respond immediately? Bad news, conflict and sensitive matters often belong in person or by phone first, followed by writing. Formal requests and decisions usually need a written record.
 
+![A graph with two axes: how much it may hurt, upwards, and how long it must be kept, to the right. Placed on it: bus time, low and left, a message. Committee decision, low and right, minutes. A broken arm, high and left, a call. A job lost, high and right, in person and then a letter.](/courses/the-rhetorical-situation-audience-purpose-context/voice-or-paper.svg "The closer to the top, the more it needs a voice. The further to the right, the more it needs a record.")
+
 ### Combining media
 Important messages often use more than one medium: a WhatsApp reminder pointing to a formal letter, a radio announcement backing up posters, a meeting followed by written minutes. Make sure each version is consistent.
 
@@ -658,7 +773,19 @@ The simplest way to choose a medium is often to ask. Many organisations now ask 
 - Sending inconsistent versions of a message through different media.
 
 ### Try it
-For each of the following, choose a genre and a medium and justify the choice in one sentence: (a) telling a colleague her contract will not be renewed; (b) inviting church members to a thanksgiving service; (c) reporting a budget overspend to a board; (d) thanking a guest speaker.
+**1. Spot it.** Match the message to the way: (a) a boy has broken his arm at school; (b) the committee has voted; (c) the bus leaves ten minutes earlier today. Ways: minutes, a telephone call, a WhatsApp message.
+
+**2. Fix it.** A family learns from a group chat that their father's contract will not be renewed. Put the same news into the right order of steps.
+
+**3. Write it.** Ask three people of different ages how they like to receive important news. Write down what they say.
+
+:::answers Try first, then open the answers
+1. (a) a call, at once; (b) minutes; (c) WhatsApp. The more it will hurt, the more there should be a voice in it.
+2. One good answer: someone who knows him tells him in person, privately; a letter follows with the date, the pay and a name to ask; only then are others told, and only what they need.
+3. You will probably be wrong about at least one of them. It is a cheap way of finding out.
+:::
+
+**For your project:** Give the genre and the medium for each of your three texts, and one reason for each.
 
 ### Key takeaways
 - A genre is a recognisable type of text with expected features that readers know how to read.
@@ -668,52 +795,52 @@ For each of the following, choose a genre and a medium and justify the choice in
 
 ### Quiz
 ? Cicero's three purposes of speech, adopted by Augustine, are to:
-- Inform, warn and entertain
 - Argue, defend and accuse
 * Teach, delight and move
+- Inform, warn and entertain
 - Praise, blame and advise
 > Docere, delectare and movere.
-? Which is the most specific purpose statement?
-* After reading this, members will know the retreat details and register by 15 March
-- To inform members about the retreat
-- To talk about the retreat
-- To write a good notice
-> It names the reader and the result.
+? Which purpose could be checked a week later?
+- "To inform the members about the retreat."
+- "To create awareness of the coming retreat."
+- "Members will be enlightened about the retreat."
+* "Members will register by 15 March."
+> It names readers, an action and a date.
 ? The "think, feel, do" approach helps writers to:
-- Make texts longer
-- Avoid stating any action
-- Replace audience analysis
 * Check that the purpose covers understanding, attitude and action
+- Avoid stating any action
+- Do without finding out who the readers are
+- Make texts longer
 > It prevents gaps such as missing calls to action.
 ? A thank-you letter that turns into a long new appeal shows:
 - Good secondary purpose
+- A hidden audience reading over the donor's shoulder
 * A secondary purpose taking over the primary one
-- A strong hidden audience
 - Correct genre
 > Donors sense the thanks was a pretext.
 ? Which hidden purpose is dishonest?
-* A "free seminar" that is really a high-pressure sales event
-- A newsletter that also aims to make volunteers feel valued
 - A report that also hopes to encourage giving
+- A newsletter that also hopes to cheer some very tired volunteers
+* A "free seminar" that is really a high-pressure sales event
 - Minutes that also remind members of tasks
 > Readers would feel deceived if they discovered it.
-? A genre is:
-- The paper a text is printed on
-- The writer's personal style
-* A recognisable type of text with expected features
-- The length of a text
-> Genres develop from recurring situations.
+? A man must be told that his contract will not be renewed. What should come first?
+* A private talk with someone he knows
+- A message to the staff group
+- A notice on the staff board
+- A letter by registered post
+> The more news may hurt, the more it needs a voice before it needs a record.
 ? Which medium is usually best for first delivering sensitive bad news?
-- A group WhatsApp message
-* A face-to-face conversation or phone call
-- A notice board
 - A radio announcement
+- A notice board
+- A message to the whole WhatsApp group, so that all hear it together
+* A face-to-face conversation or phone call
 > Sensitive matters need warmth, privacy and the chance for questions.
 ? When a message is sent through several media, the writer must ensure:
 - Each version contains different facts
-- Only one version has the date
-- The longest version goes out last
 * All versions are consistent
+- The longest version goes out last
+- Only one version has the date
 > Inconsistent versions cause confusion.
 
 # Context and constraints | Culture, constraints, and planning with a situation analysis.
@@ -743,6 +870,8 @@ In many communities, public criticism or exposure causes deep shame and damages 
 ### History and current events
 Readers hear new messages through past experience. A community whose last development levy disappeared will read a new levy announcement with suspicion. A message about a festival may be received differently in a week when the area has suffered violence. Acknowledge relevant history and current events rather than ignoring them.
 
+![A time line of a village's levies. 2016, 500 naira each, no report. 2019, 800 naira each, the treasurer moved away. 2026, a new letter: we ask for 1,000 naira. A bracket shows what the writer thinks he is starting; a longer one shows what the readers remember.](/courses/the-rhetorical-situation-audience-purpose-context/what-they-remember.svg "The writer sees one levy. The readers see the third. (Illustrative example.)")
+
 ### Worked example: a public notice in a mixed community
 A local health committee in Ilorin announces a free medical outreach to be held in a church compound. (Illustrative example.)
 
@@ -759,7 +888,19 @@ The suitable notice makes clear that everyone is welcome, separates medical care
 - Criticising people publicly where private correction would serve better.
 
 ### Try it
-Choose a community you know well (a village, an estate, a church, a workplace). Write a short list of cultural expectations a writer must respect there: titles, languages, faith, privacy and recent history. Then write a 100-word notice for that community that respects them.
+**1. Spot it.** A notice of a free eye clinic in a mixed ward says, "Come and be healed in Jesus' name!" It is to be held in a church hall. Who will stay at home, and why?
+
+**2. Fix it.** "Dear Mr Bello," begins a letter to a traditional ruler. What will he notice before he reads the request?
+
+**3. Write it.** Write down three things that a stranger should know before writing to your community.
+
+:::answers Try first, then open the answers
+1. Many neighbours of other faiths, who will suppose that the treatment comes with a condition. Say plainly that it is for everyone and free. The church can be generous without being mysterious: "held at Christ Victory hall" is honest and enough.
+2. That the writer has not asked how he should be addressed. Learn the correct form from someone in the palace office. It is the first evidence of your care, and it stands above the first line.
+3. One of the three is likely to be about something that happened, not about a custom. "They were promised a road in 2011" may explain more than any proverb.
+:::
+
+**For your project:** Show your draft to someone who belongs to the audience, and ask, "Is there anything here that your mother would not like?"
 
 ### Key takeaways
 - Cultural context includes language, hierarchy, faith, norms, history and current events.
@@ -784,6 +925,8 @@ Choose a community you know well (a village, an estate, a church, a workplace). 
 
 ### Constraints as guidance
 Constraints are not only obstacles. A tight word limit forces you to decide what matters most. A funder's template tells you exactly what readers will look for. A deadline forces decisions. Many writers do their clearest work under firm constraints.
+
+![The same news in four sizes, drawn as boxes. A page: reasons, thanks, history, date, place, time. A notice: reason, date, place, time. An SMS: date, place, time. A shout across the yard: Saturday, ten!](/courses/the-rhetorical-situation-audience-purpose-context/squeezed-to-the-truth.svg "Every time the room gets smaller, something has to go. Watch what stays. (Illustrative example.)")
 
 ### Legal and ethical constraints
 Some constraints protect people. Writers must not defame others (make false statements that damage their reputation), share private information without consent, copy others' work, or breach confidentiality. In Nigeria, the Nigeria Data Protection Act 2023 sets rules for handling personal data, and laws on defamation and copyright apply to written work. Organisations add their own policies. When in doubt about a legal matter, seek advice before publishing. The course Copyright Basics for Every Writer covers copyright in more depth.
@@ -814,7 +957,19 @@ Some constraints are not written anywhere: the chairman who dislikes long letter
 - Treating guidelines as suggestions.
 
 ### Try it
-Choose a real application, form or submission you need to complete. List every constraint you can find: length, format, deadline, required sections, approvals and legal limits. Then decide which constraint will most shape your writing and why.
+**1. Spot it.** Which constraint did this writer miss? "Our 740-word summary was the best they received." (The limit was 500.)
+
+**2. Fix it.** An SMS has room for 160 characters. "We are pleased to inform all our esteemed members that the monthly general meeting of the association will now be holding on Saturday." Make it fit, with the time and the place.
+
+**3. Write it.** Turn the rules for something you must write this month into a checklist of eight lines or fewer.
+
+:::answers Try first, then open the answers
+1. The one that was printed on the form. Nobody read the best summary.
+2. One good answer: "Members: general meeting is now SATURDAY 14 June, 10am, St Mary's hall. Please bring your card." That is under 100 characters, and nothing useful has gone. (Illustrative example.)
+3. Put the approver's name on it, and the number of days she usually takes. That line is the one most often forgotten.
+:::
+
+**For your project:** Write down one unwritten constraint for each audience. How did you find out about it?
 
 ### Key takeaways
 - Constraints include length, time, format, law, institutional rules, relationships, resources and reader limits.
@@ -856,6 +1011,8 @@ Writers often need to communicate the same facts to different readers. The facts
 | Genre and medium | Yes |
 | The request | Yes, according to each reader's role |
 
+![The fee increase for three audiences in a table. The fact, 15 per cent from September, the same three times. First sentence: thanks; the salary review; the costings. Form: letter; meeting, then memo; one page. Request: see the bursar; send parents to the bursar; approve it.](/courses/the-rhetorical-situation-audience-purpose-context/what-may-change.svg "The figures are nailed down. Everything else may move. (Illustrative example.)")
+
 ### Diagnosing failed writing
 The worksheet is also a diagnostic tool. When a piece of writing fails, check each element. Did it go to the wrong audience? Was the purpose unclear? Was the timing poor? Was the medium unsuitable? Most failures can be traced to one or two elements of the situation that were overlooked.
 
@@ -870,6 +1027,69 @@ Each version contains the same facts. Each differs in order, tone, genre, medium
 
 ### Situation analysis for everyday messages
 The full worksheet is for important writing, but a three-question version suits everyday messages: Who will read this? What do I want them to do? Is there anything in this message I would regret if it were forwarded? Asking these before sending a WhatsApp message, an email or a short note prevents most misunderstandings. Over time, the habit of asking them becomes part of how you write, and your messages become clearer, kinder and more effective.
+### A whole letter, and its situation
+In the spring of 1863 General Ulysses S. Grant was trying to take the town of Vicksburg on the Mississippi. President Lincoln watched from Washington, and thought that one of his moves was a mistake. He said nothing at the time. On 4 July the town fell, and Grant had been right. The two men had never met. Nine days later the President sat down and wrote. This is the whole letter. (*The Papers and Writings of Abraham Lincoln*, volume 6, Project Gutenberg.)
+
+> EXECUTIVE MANSION, WASHINGTON, July 13, 1863.
+>
+> MAJOR-GENERAL GRANT:
+>
+> MY DEAR GENERAL:–I do not remember that you and I ever met personally. I write this now as a grateful acknowledgment of the almost inestimable service you have done the Country. I write to say a word further. When you first reached the vicinity of Vicksburg, I thought you should do what you finally did–march the troops across the neck, run the batteries with the transports, and thus go below; and I never had any faith except a general hope that you knew better than I, that the Yazoo Pass expedition and the like could succeed. When you dropped below, and took Port Gibson, Grand Gulf, and vicinity, I thought you should go down the river and join General Banks; and when you turned northward, east of the Big Black, I feared it was a mistake. I now wish to make the personal acknowledgment that you were right and I was wrong.
+>
+> Yours very truly,
+>
+> A. LINCOLN.
+
+Read it with the worksheet:
+
+| Question | Answer |
+|---|---|
+| Exigence | A debt. Something is owed, and only he knows it |
+| Timing | Nine days after the victory: soon enough to be warm, late enough to be sure |
+| Writer | The Commander-in-Chief. Nobody could have required this letter of him |
+| Primary audience | One general, a quiet man, not yet famous |
+| Other audiences | He could have made a public speech of it. He sent it to one person |
+| Purpose | *Know*: I doubted you. *Feel*: trusted. *Do*: nothing at all |
+| Genre | A letter of thanks, with a confession folded inside |
+| Constraint | He must not sound as if he is praising himself for being humble |
+
+**What to notice.** He gives the details of his mistake, move by move. A general "I may not always have agreed with you" would have cost him nothing. And the last sentence has no *but* in it: "I now wish to make the personal acknowledgment that you were right and I was wrong." After that there is only his name.
+
+**Now move the letter.** Suppose that Grant had been wrong, and Lincoln right. Suppose that it had been printed in a newspaper the same morning. Suppose that a junior officer had written it to Lincoln. Not one word would need to change for the letter to become a different thing altogether.
+
+### One fact, three texts, taken apart
+Here is a small piece of the kind of work that you will do in your project. (Illustrative example: the people and the place are invented.)
+
+**The fact.** The library at Holy Cross School, Ugep, will close from 3 to 21 February for repairs to the roof.
+
+> **To parents (a letter, sent home on 20 January)**
+>
+> Dear Parents,
+>
+> The school library will be closed from 3 to 21 February while the roof is mended. You may remember that rain came through it twice last year, and that we lost about sixty books.
+>
+> Pupils in JSS 3 and SS 3, who have examinations this year, may read in the dining hall from two until four every day. A teacher will be with them. The other classes may each borrow two books on 31 January and keep them until the library opens.
+>
+> If your child has a library book at home, please send it back by 30 January, so that it can be packed.
+>
+> Mrs Regina Ofem, Librarian
+
+> **To the SS 3 class (read aloud, and then pinned to the door)**
+>
+> SS 3! No library from 3 to 21 February. Do not panic. You have the dining hall, two until four, every day, with Mr Ettah. Bring your own pen. Bring back your books by 30 January, *all* of them. Yes, Kelvin, that one too.
+
+> **To the builder (a message)**
+>
+> Good morning, Mr Inah. To confirm: library roof, 3 to 21 February. The room will be empty from 6 p.m. on Sunday 2 February. The dining hall next door is in use from 2 to 4 p.m. for examination pupils, so please do the noisy work before two. R. Ofem, 0800 000 0000.
+
+**What stayed, and what moved:**
+
+1. **The dates are the same three times.** She copied them; she did not retype them.
+2. **Parents** need to know that their children will not lose by it, and so the dining hall comes before the request.
+3. **The class** gets six words and "Do not panic". Her persona has changed too, and it is still she. Kelvin knows it.
+4. **The builder** is not told about the sixty books. He is told something that nobody else needs: when to stop hammering.
+5. **The hidden reader.** If the note about Kelvin went to the parents, would it be unkind? She thought about it, and smiled, and left it in. In another school, or with another boy, she would have taken it out.
+
 ### Common mistakes
 - Skipping situation analysis for important writing because it seems slow.
 - Completing the worksheet but not letting it change any decision.
@@ -877,7 +1097,19 @@ The full worksheet is for important writing, but a three-question version suits 
 - Blaming readers when writing fails, without checking the situation.
 
 ### Try it
-Choose a real decision or piece of news in your organisation. Complete the situation analysis worksheet for two different audiences. Then write a short version (100–150 words) for each, keeping the facts identical.
+**1. Spot it.** A notice about a vaccination day failed: nobody came. It was pasted on the clinic door. Which element of the situation was missed first?
+
+**2. Fix it.** "Fees will go up by 15%." Write the first sentence for (a) parents, (b) teachers.
+
+**3. Write it.** Fill in the ten-question worksheet for a message that *failed*, yours or someone else's. Circle the line where it went wrong.
+
+:::answers Try first, then open the answers
+1. The medium, and behind it the audience. The people who most needed it were those who never come to the clinic. A better poster on the same door would have failed again.
+2. One good answer. (a) "Thank you for the trust you have placed in us this year; I am writing about next session's fees." (b) "The salary review that you asked for has been agreed, and this is how it will be paid for." (Illustrative example.) One fact, and two doors into it.
+3. It is usually one line, or two. Writing fails less often because of bad sentences than because a good sentence was in the wrong place.
+:::
+
+**For your project:** Finish the worksheet for your main audience. Beside each answer, write the decision that it has caused.
 
 ### Remember it
 ![Memory chart drawn as a circle: Six things around every text. Writer: who am I to them?; Audience: who will read it?; Purpose: what should change?; Need: why now?; Context: what surrounds it?; Genre: what form do they expect?.](/courses/the-rhetorical-situation-audience-purpose-context/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -890,52 +1122,52 @@ Choose a real decision or piece of news in your organisation. Complete the situa
 
 ### Quiz
 ? Which is part of the cultural context of a text?
-- The writer's word processor
-* Readers' languages, faiths and norms of respect
 - The font size
 - The paper quality
+* Readers' languages, faiths and norms of respect
+- The size of paper on which it is printed
 > Culture shapes how readers receive a text.
 ? Why did Paul's choice of Hebrew in Acts 22:2 help him?
-- It hid his message from Romans
 - It made the speech shorter
+- It showed that he had studied several languages
 - It was required by law
 * It showed respect and won a hearing
 > Language choice signalled closeness and respect.
 ? Which is the best way to handle a public notice in a mixed-faith community?
 * Welcome everyone and keep any service free of religious conditions
-- Make services conditional on conversion
-- Hide the church's involvement
 - Avoid mentioning any partners
+- Hide the church's involvement
+- Say as little as possible about where it is held and who is behind it
 > Respect for all readers is part of fitting the context.
 ? A strict word limit is best seen as:
-- A reason not to apply
-- A suggestion that can be ignored
-* A guide that forces you to decide what matters most
 - A legal constraint
+* A guide that forces you to decide what matters most
+- A suggestion that may be ignored when the content is strong
+- A reason not to apply
 > Constraints guide as well as limit.
 ? Before drafting for an organisation, a writer should find out:
+* Who must approve the text and what has already been said
 - Only the reader's age
 - The writer's own preferences
-* Who must approve the text and what has already been said
-- Nothing; drafting comes first
+- How long the last document of the same kind was, in words
 > Institutional constraints shape what can be published.
 ? Making a false statement that damages someone's reputation is:
-* Defamation
 - Kairos
 - Exigence
+* Defamation
 - A genre convention
 > Defamation is a legal and ethical constraint.
 ? When adapting one message for different readers, which must stay the same?
-- The order of points
-- The tone
+- The order in which the points are made
 - The medium
+- The tone
 * The facts, figures and dates
 > Emphasis may change; facts may not.
 ? The situation analysis worksheet is also useful for:
-- Choosing fonts
+- Translating a piece of writing for readers who speak another language
 * Diagnosing why a piece of writing failed
+- Choosing fonts
 - Counting words
-- Translating texts
 > Failures usually trace to an overlooked element.
 
 @assignment Capstone project: a situation analysis and three adapted texts
@@ -956,89 +1188,89 @@ Do not use AI tools to write the texts or reflection. Do not invent facts about 
 "Exigence: The borehole serving Agbede Street has been broken for three weeks, and residents do not know whether it will be repaired. Timing: Residents are buying water at ₦200 a jerrycan, and anger is rising; a message is needed this week, before Friday's community meeting. Writer: I am the secretary of the residents' association, writing for the executive, so I must give the agreed position, not my own opinion. Primary audience: about 70 households, mostly traders and artisans; many read Yoruba more easily than English; most receive news through the street WhatsApp group or from the town crier…" (Illustrative example.)
 
 @final
-? A rhetorical situation includes all of these EXCEPT:
-* The writer's favourite colour
-- Exigence
-- Audience
-- Constraints
-> The situation includes writer, audience, purpose, exigence, context, genre, medium and constraints.
+? A strong notice about vaccination was pasted on the clinic door, and nobody came. What was missed?
+* Those who most needed it never pass that door
+- The notice should have been a good deal longer
+- The clinic's name was not in capital letters
+- Vaccination is not a subject for a notice
+> The medium did not reach the audience.
 ? Exigence answers the question:
 - How long should it be?
-- What font should be used?
 * Why is this text needed?
 - Who printed it?
+- What font should be used?
 > Exigence is the need that calls for writing.
-? Kairos refers to:
-- The writer's role
-* The opportune moment
-- The genre of a text
-- The hidden audience
-> Kairos concerns timing.
+? You planned to ask for a pay rise today, and this morning the firm announced losses. The wisest course is to:
+- Send it, but without giving any reasons
+- Send it at once, before things get worse
+- Tear it up, since the request was wrong
+* Keep the letter, and choose another day
+> The request may still be right; the moment is not.
 ? Standing is best described as:
 - A writer's height
-- The reader's attitude
-- The genre of a formal letter
+- The kind of text that readers expect from a person of that rank
 * A writer's right, in readers' eyes, to speak on a subject
+- The reader's attitude
 > Expertise, experience, position or stake give standing.
 ? Which area of audience analysis asks "On paper or on a phone?"
-- What they know
+- Which of their values they hold most strongly
 * How they will read
-- What they value
+- What they know
 - Who they are
 > Reading conditions affect format.
 ? A personal assistant who decides whether your email reaches the director is a:
 - Hidden audience
-- Secondary purpose
 - Persona
+- Secondary purpose
 * Gatekeeper
 > Gatekeepers filter access to the primary reader.
 ? Which describes the audience invoked?
 * The reader the text imagines and invites readers to be
-- The real people who will read the text
 - Readers who never receive the text
 - The writer's employer
+- All those who will really open it and read it to the end
 > Ede and Lunsford distinguished audience addressed from audience invoked.
 ? Which is a specific purpose statement?
+- To write a clear and friendly letter to parents about the new school fees
 - To inform parents
-- To talk about fees
 * After reading, parents will know the new fees and contact the bursar about instalments by 30 June
-- To write a letter about the school
+- To talk about fees
 > It names the reader and the intended thinking and action.
 ? A hidden purpose is dishonest when:
-- It is not stated in the first sentence
 - It is secondary to the main purpose
-* Readers would feel deceived if they discovered it
+- It is not announced in the very first sentence of the text
 - It concerns building relationships
+* Readers would feel deceived if they discovered it
 > Concealment that readers would resent is deception.
 ? Which medium is most suitable for a funeral announcement to the wider community?
-* A respectful obituary or funeral notice
 - A party-style flyer
-- An anonymous text message
 - A sales advertisement
+* A respectful obituary or funeral notice
+- A message that gives no name, so that nobody is troubled
 > Genre and medium must suit the occasion.
 ? In many Nigerian settings, omitting a reader's title such as "Chief" or "Dr" can:
-- Show modern professionalism
-- Improve clarity
-- Shorten the letter usefully
 * Cause offence
+- Show modern professionalism
+- Shorten the letter usefully
+- Improve clarity
 > Titles are part of cultural respect.
 ? Which of these is a legal constraint on writing?
-- A preferred font
+- Whether or not the reader is fond of long letters
 * Data protection rules on sharing personal information
+- A preferred font
 - A warm tone
-- A reader's favourite colour
 > Laws on privacy, defamation and copyright constrain writing.
 ? When the same facts are written for three audiences, which normally changes?
-* The order, tone, genre, medium and request
 - The dates
+- The dates and figures that they contain
+* The order, tone, genre, medium and request
 - The figures
-- The facts themselves
 > Emphasis adapts; facts stay fixed.
 ? Most failed writing can be traced to:
-- Poor handwriting
-- Using too many headings
 * One or two overlooked elements of the situation
-- Writing in British English
+- Using too many headings
+- Poor handwriting
+- Not using enough long or impressive words
 > The worksheet helps diagnose failures.
 
 @reading

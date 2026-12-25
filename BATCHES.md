@@ -14,9 +14,9 @@ Rules from the Draft 3 decisions (December 2026):
 
 ## Upgrades to Standard 2 (before Batch 14)
 
-Every writing course is to be upgraded, one course at a time, in this order. Batch 14 waits. See "Standard 2" in CLAUDE.md.
+Every writing course is to be upgraded, one course at a time, in this order. See "Standard 2" in CLAUDE.md.
 
-Rows 1 to 37 and Batch 13 went live on 24 December 2026, before review. Row 38 is next.
+All 103 rows are upgraded. Rows 1 to 37 and Batch 13 went live on 24 December 2026, before review. Rows 38 to 103 went live on 25 December 2026, also before review. Batch 14 is next.
 
 How: read the course; write an upgrade file and run `python3 scripts/upgrade-course.py <slug> <file>`; draw the pictures in `scripts/drawings/<slug>.py`; check quotations with `scripts/quote-check.py` and answer lengths with `scripts/longest.py`; build, check, look at every picture, commit.
 
@@ -61,72 +61,72 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 35 | Debate Writing: Cases, Rebuttals and Parliamentary Formats | debate-writing-cases-rebuttals-and-parliamentary-formats | upgraded, waiting for review |
 | 36 | Digital Rhetoric and Online Persuasion | digital-rhetoric-and-online-persuasion | upgraded, waiting for review |
 | 37 | Evidence: Types, Quality and Use | evidence-types-quality-and-use | upgraded, waiting for review |
-| 38 | Figurative Language and Rhetorical Style | figurative-language-and-rhetorical-style | to do |
-| 39 | Logic, Reasoning and Fallacies in Argument | logic-reasoning-and-fallacies-in-argument | to do |
-| 40 | Opinion Writing: Op-Eds and Letters to the Editor | opinion-writing-op-eds-and-letters-to-the-editor | to do |
-| 41 | Persuasive Speeches | persuasive-speeches | to do |
-| 42 | Petitions, Open Letters and Manifestos | petitions-open-letters-and-manifestos | to do |
-| 43 | Political Rhetoric | political-rhetoric | to do |
-| 44 | Persuasive Writing and Rhetoric | rhetoric-and-persuasive-writing | to do |
-| 45 | Rhetorical Analysis Essays | rhetorical-analysis-essays | to do |
-| 46 | The Rhetorical Situation: Audience, Purpose, Context | the-rhetorical-situation-audience-purpose-context | to do |
-| 47 | Visual Rhetoric | visual-rhetoric | to do |
-| 48 | A Christian View of Words and Writing | a-christian-view-of-words-and-writing | to do |
-| 49 | Advanced English Usage and Style | advanced-english-usage-and-style | to do |
-| 50 | Advanced Punctuation: Colons, Semicolons, Dashes and Brackets | advanced-punctuation-colons-semicolons-dashes-and-brackets | to do |
-| 51 | Analytical Essays: Compare-and-Contrast and Cause-and-Effect | analytical-essays-compare-and-contrast-and-cause-and-effect | to do |
-| 52 | Argumentative and Persuasive Essays | argumentative-and-persuasive-essays | to do |
-| 53 | Building a Writer's Portfolio | building-a-writers-portfolio | to do |
-| 54 | Confusing Words and Common Usage Errors | confusing-words-and-common-usage-errors | to do |
-| 55 | Copyright Basics for Every Writer | copyright-basics-for-every-writer | to do |
-| 56 | Critical Thinking and Clear Reasoning for Writers | critical-thinking-and-clear-reasoning-for-writers | to do |
-| 57 | Digital Tools and Workflows for Writers | digital-tools-and-workflows-for-writers | to do |
-| 58 | English for Multilingual Writers: Essays and Longer Texts | english-for-multilingual-writers-essays-and-longer-texts | to do |
-| 59 | English for Multilingual Writers: Sentences and Paragraphs | english-for-multilingual-writers-sentences-and-paragraphs | to do |
-| 60 | English Grammar: Clauses, Voice and Mood | english-grammar-clauses-voice-and-mood | to do |
-| 61 | English Grammar: Tense, Agreement and Reference | english-grammar-iii-tense-and-time | to do |
-| 62 | Narrative and Descriptive Writing | essay-writing-i-narrative-and-descriptive-essays | to do |
-| 63 | Exam Writing Skills: Comprehension, Short Answers and Legible Handwriting | exam-writing-skills-comprehension-short-answers-and-legible-handwriting | to do |
-| 64 | Expository Writing | expository-writing | to do |
-| 65 | Fact-Checking Your Own Writing | fact-checking-your-own-writing | to do |
-| 66 | Formal and Informal Letters | formal-and-informal-letters | to do |
-| 67 | Formatting Documents in Word and Google Docs | formatting-documents-in-word-and-google-docs | to do |
-| 68 | Foundations Capstone: The Complete Writer | foundations-capstone-the-complete-writer | to do |
-| 69 | Giving and Receiving Feedback on Writing | giving-and-receiving-feedback-on-writing | to do |
-| 70 | Idioms, Phrasal Verbs and Collocations | idioms-phrasal-verbs-and-collocations | to do |
-| 71 | Inclusive and Respectful Language | inclusive-and-respectful-language | to do |
-| 72 | Introduction to Writing: Becoming a Writer | introduction-to-writing-becoming-a-writer | to do |
-| 73 | Introduction to Writing Studies: Theory and Practice | introduction-to-writing-studies-theory-and-practice | to do |
-| 74 | Linguistics for Writers: Syntax, Semantics and Pragmatics | linguistics-for-writers-syntax-semantics-and-pragmatics | to do |
-| 75 | Mechanics and Style Conventions: Numbers, Capitals and Abbreviations | mechanics-and-style-conventions-numbers-capitals-and-abbreviations | to do |
-| 76 | Note-Taking for Writers | note-taking-for-writers | to do |
-| 77 | Openings and Closings | openings-and-closings | to do |
-| 78 | Outlining and Structuring Longer Pieces | outlining-and-structuring-longer-pieces | to do |
-| 79 | Paraphrasing Without Plagiarism | paraphrasing-without-plagiarism | to do |
-| 80 | Plain English and Concise Writing | plain-english-and-clear-writing | to do |
-| 81 | Punctuation for Possession, Quotation and Compound Words | punctuation-for-possession-quotation-and-compound-words | to do |
-| 82 | Punctuation Essentials: Full Stops, Commas and Capitals | punctuation-i-full-stops-commas-and-capitals | to do |
-| 83 | Reading Critically as a Writer | reading-critically-as-a-writer | to do |
-| 84 | Revising for Structure and Argument | revising-for-structure-and-argument | to do |
-| 85 | Self-Editing for Writers | self-editing-for-writers | to do |
-| 86 | Sentence Style: Variety, Rhythm, Emphasis and Elegance | sentence-style-variety-rhythm-emphasis-and-elegance | to do |
-| 87 | Spelling for Writers: Rules, Patterns and Problem Words | spelling-for-writers-rules-patterns-and-problem-words | to do |
-| 88 | Summary and Precis Writing | summary-and-precis-writing | to do |
-| 89 | The Advanced Essay | the-advanced-essay | to do |
-| 90 | The Paragraph: Unity, Coherence and Flow | the-paragraph-unity-coherence-and-flow | to do |
-| 91 | The Writing Process: Plan, Draft, Revise | the-writing-process-plan-draft-revise | to do |
-| 92 | Timed Writing Under Pressure | timed-writing-under-pressure | to do |
-| 93 | Tone, Voice, Register and Audience | tone-voice-register-and-audience | to do |
-| 94 | Vocabulary Building for Writers | vocabulary-building-for-writers | to do |
-| 95 | Word Choice: Precision, Concision and Connotation | word-choice-precision-concision-and-connotation | to do |
-| 96 | World Englishes and International Style Consistency | world-englishes-and-international-style-consistency | to do |
-| 97 | Writing Across Cultures | writing-across-cultures | to do |
-| 98 | Writing Clear Sentences | writing-clear-sentences | to do |
-| 99 | Writing Ethics: Truth, Credit and Plagiarism | writing-ethics-truth-credit-and-plagiarism | to do |
-| 100 | Writing for Speakers of Nigerian Languages: Avoiding Transfer Errors | writing-for-speakers-of-nigerian-languages-avoiding-transfer-errors | to do |
-| 101 | Writing from Sources | writing-from-sources | to do |
-| 102 | Writing Habits, Productivity and Beating Writer's Block | writing-habits-productivity-and-beating-writers-block | to do |
-| 103 | Writing Responsibly with AI Tools | writing-responsibly-with-ai-tools | to do |
+| 38 | Figurative Language and Rhetorical Style | figurative-language-and-rhetorical-style | upgraded, waiting for review |
+| 39 | Logic, Reasoning and Fallacies in Argument | logic-reasoning-and-fallacies-in-argument | upgraded, waiting for review |
+| 40 | Opinion Writing: Op-Eds and Letters to the Editor | opinion-writing-op-eds-and-letters-to-the-editor | upgraded, waiting for review |
+| 41 | Persuasive Speeches | persuasive-speeches | upgraded, waiting for review |
+| 42 | Petitions, Open Letters and Manifestos | petitions-open-letters-and-manifestos | upgraded, waiting for review |
+| 43 | Political Rhetoric | political-rhetoric | upgraded, waiting for review |
+| 44 | Persuasive Writing and Rhetoric | rhetoric-and-persuasive-writing | upgraded, waiting for review |
+| 45 | Rhetorical Analysis Essays | rhetorical-analysis-essays | upgraded, waiting for review |
+| 46 | The Rhetorical Situation: Audience, Purpose, Context | the-rhetorical-situation-audience-purpose-context | upgraded, waiting for review |
+| 47 | Visual Rhetoric | visual-rhetoric | upgraded, waiting for review |
+| 48 | A Christian View of Words and Writing | a-christian-view-of-words-and-writing | upgraded, waiting for review |
+| 49 | Advanced English Usage and Style | advanced-english-usage-and-style | upgraded, waiting for review |
+| 50 | Advanced Punctuation: Colons, Semicolons, Dashes and Brackets | advanced-punctuation-colons-semicolons-dashes-and-brackets | upgraded, waiting for review |
+| 51 | Analytical Essays: Compare-and-Contrast and Cause-and-Effect | analytical-essays-compare-and-contrast-and-cause-and-effect | upgraded, waiting for review |
+| 52 | Argumentative and Persuasive Essays | argumentative-and-persuasive-essays | upgraded, waiting for review |
+| 53 | Building a Writer's Portfolio | building-a-writers-portfolio | upgraded, waiting for review |
+| 54 | Confusing Words and Common Usage Errors | confusing-words-and-common-usage-errors | upgraded, waiting for review |
+| 55 | Copyright Basics for Every Writer | copyright-basics-for-every-writer | upgraded, waiting for review |
+| 56 | Critical Thinking and Clear Reasoning for Writers | critical-thinking-and-clear-reasoning-for-writers | upgraded, waiting for review |
+| 57 | Digital Tools and Workflows for Writers | digital-tools-and-workflows-for-writers | upgraded, waiting for review |
+| 58 | English for Multilingual Writers: Essays and Longer Texts | english-for-multilingual-writers-essays-and-longer-texts | upgraded, waiting for review |
+| 59 | English for Multilingual Writers: Sentences and Paragraphs | english-for-multilingual-writers-sentences-and-paragraphs | upgraded, waiting for review |
+| 60 | English Grammar: Clauses, Voice and Mood | english-grammar-clauses-voice-and-mood | upgraded, waiting for review |
+| 61 | English Grammar: Tense, Agreement and Reference | english-grammar-iii-tense-and-time | upgraded, waiting for review |
+| 62 | Narrative and Descriptive Writing | essay-writing-i-narrative-and-descriptive-essays | upgraded, waiting for review |
+| 63 | Exam Writing Skills: Comprehension, Short Answers and Legible Handwriting | exam-writing-skills-comprehension-short-answers-and-legible-handwriting | upgraded, waiting for review |
+| 64 | Expository Writing | expository-writing | upgraded, waiting for review |
+| 65 | Fact-Checking Your Own Writing | fact-checking-your-own-writing | upgraded, waiting for review |
+| 66 | Formal and Informal Letters | formal-and-informal-letters | upgraded, waiting for review |
+| 67 | Formatting Documents in Word and Google Docs | formatting-documents-in-word-and-google-docs | upgraded, waiting for review |
+| 68 | Foundations Capstone: The Complete Writer | foundations-capstone-the-complete-writer | upgraded, waiting for review |
+| 69 | Giving and Receiving Feedback on Writing | giving-and-receiving-feedback-on-writing | upgraded, waiting for review |
+| 70 | Idioms, Phrasal Verbs and Collocations | idioms-phrasal-verbs-and-collocations | upgraded, waiting for review |
+| 71 | Inclusive and Respectful Language | inclusive-and-respectful-language | upgraded, waiting for review |
+| 72 | Introduction to Writing: Becoming a Writer | introduction-to-writing-becoming-a-writer | upgraded, waiting for review |
+| 73 | Introduction to Writing Studies: Theory and Practice | introduction-to-writing-studies-theory-and-practice | upgraded, waiting for review |
+| 74 | Linguistics for Writers: Syntax, Semantics and Pragmatics | linguistics-for-writers-syntax-semantics-and-pragmatics | upgraded, waiting for review |
+| 75 | Mechanics and Style Conventions: Numbers, Capitals and Abbreviations | mechanics-and-style-conventions-numbers-capitals-and-abbreviations | upgraded, waiting for review |
+| 76 | Note-Taking for Writers | note-taking-for-writers | upgraded, waiting for review |
+| 77 | Openings and Closings | openings-and-closings | upgraded, waiting for review |
+| 78 | Outlining and Structuring Longer Pieces | outlining-and-structuring-longer-pieces | upgraded, waiting for review |
+| 79 | Paraphrasing Without Plagiarism | paraphrasing-without-plagiarism | upgraded, waiting for review |
+| 80 | Plain English and Concise Writing | plain-english-and-clear-writing | upgraded, waiting for review |
+| 81 | Punctuation for Possession, Quotation and Compound Words | punctuation-for-possession-quotation-and-compound-words | upgraded, waiting for review |
+| 82 | Punctuation Essentials: Full Stops, Commas and Capitals | punctuation-i-full-stops-commas-and-capitals | upgraded, waiting for review |
+| 83 | Reading Critically as a Writer | reading-critically-as-a-writer | upgraded, waiting for review |
+| 84 | Revising for Structure and Argument | revising-for-structure-and-argument | upgraded, waiting for review |
+| 85 | Self-Editing for Writers | self-editing-for-writers | upgraded, waiting for review |
+| 86 | Sentence Style: Variety, Rhythm, Emphasis and Elegance | sentence-style-variety-rhythm-emphasis-and-elegance | upgraded, waiting for review |
+| 87 | Spelling for Writers: Rules, Patterns and Problem Words | spelling-for-writers-rules-patterns-and-problem-words | upgraded, waiting for review |
+| 88 | Summary and Precis Writing | summary-and-precis-writing | upgraded, waiting for review |
+| 89 | The Advanced Essay | the-advanced-essay | upgraded, waiting for review |
+| 90 | The Paragraph: Unity, Coherence and Flow | the-paragraph-unity-coherence-and-flow | upgraded, waiting for review |
+| 91 | The Writing Process: Plan, Draft, Revise | the-writing-process-plan-draft-revise | upgraded, waiting for review |
+| 92 | Timed Writing Under Pressure | timed-writing-under-pressure | upgraded, waiting for review |
+| 93 | Tone, Voice, Register and Audience | tone-voice-register-and-audience | upgraded, waiting for review |
+| 94 | Vocabulary Building for Writers | vocabulary-building-for-writers | upgraded, waiting for review |
+| 95 | Word Choice: Precision, Concision and Connotation | word-choice-precision-concision-and-connotation | upgraded, waiting for review |
+| 96 | World Englishes and International Style Consistency | world-englishes-and-international-style-consistency | upgraded, waiting for review |
+| 97 | Writing Across Cultures | writing-across-cultures | upgraded, waiting for review |
+| 98 | Writing Clear Sentences | writing-clear-sentences | upgraded, waiting for review |
+| 99 | Writing Ethics: Truth, Credit and Plagiarism | writing-ethics-truth-credit-and-plagiarism | upgraded, waiting for review |
+| 100 | Writing for Speakers of Nigerian Languages: Avoiding Transfer Errors | writing-for-speakers-of-nigerian-languages-avoiding-transfer-errors | upgraded, waiting for review |
+| 101 | Writing from Sources | writing-from-sources | upgraded, waiting for review |
+| 102 | Writing Habits, Productivity and Beating Writer's Block | writing-habits-productivity-and-beating-writers-block | upgraded, waiting for review |
+| 103 | Writing Responsibly with AI Tools | writing-responsibly-with-ai-tools | upgraded, waiting for review |
 
 # Division 1: Language and Writing Foundations (96 courses)
 

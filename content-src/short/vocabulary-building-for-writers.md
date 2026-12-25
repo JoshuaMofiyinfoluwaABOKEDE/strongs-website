@@ -1,11 +1,12 @@
 @slug vocabulary-building-for-writers
+@standard 2
 @title Vocabulary Building for Writers
 @category foundations
 @level Foundation
 @effort 2–3 hours a week
 @hours 10–12 hours
 @summary Grow a vocabulary you can actually use: learn words from reading and context, unlock meanings through roots and affixes, use dictionaries and thesauruses well, keep a word bank that sticks, and move new words from recognition into confident, natural writing.
-@about Most writers know far more words than they use. They recognise "meticulous", "mitigate" and "compelling" when they read them, yet in their own writing they reach for "careful", "reduce" and "good" every time, or they use a new word wrongly and lose the reader's trust. This course shows you how to grow your vocabulary deliberately and, more importantly, how to make new words usable. You will learn the difference between the words you recognise and the words you command; how to work out meanings from context and from word parts such as roots, prefixes and suffixes; how to read a learner's dictionary entry for meaning, grammar, register and typical partners; how to use a thesaurus without choosing the wrong word; and how to keep a word bank with spaced review so that words stay with you. The final module turns vocabulary into writing: choosing the right register, learning the core words of your field, and using new words naturally rather than to impress. Examples come from Nigerian schools, churches, offices and markets, with short daily exercises.
+@about Most writers know far more words than they use. They recognise "meticulous", "mitigate" and "compelling" when they read them, yet in their own writing they reach for "careful", "reduce" and "good" every time, or they use a new word wrongly and lose the reader's trust. This course shows you how to grow your vocabulary deliberately and, more importantly, how to make new words usable. You will learn the difference between the words you recognise and the words you command; how to work out meanings from context and from word parts such as roots, prefixes and suffixes; how to read a learner's dictionary entry for meaning, grammar, register and typical partners; how to use a thesaurus without choosing the wrong word; and how to keep a word bank with spaced review so that words stay with you. The final module turns vocabulary into writing: choosing the right register, learning the core words of your field, and using new words naturally rather than to impress. Examples come from Nigerian schools, churches, offices and markets, with short daily exercises. Every lesson has a chart, a map or a marked-up text, and three exercises with answers you open after trying. You will hear Samuel Johnson, who wrote a dictionary almost alone, explain why the smallest words gave him the most trouble, and watch a dull report come to life with six words from a word bank.
 @audience Students, job seekers, young professionals, church and organisation workers, aspiring writers and anyone who wants a richer, more precise and more usable English vocabulary for writing.
 @prerequisites None: open to everyone. Builds on: Spelling for Writers: Rules, Patterns and Problem Words. Leads to: Word Choice: Precision, Concision and Connotation.
 @objectives
@@ -25,6 +26,8 @@
 # How vocabulary grows | Recognition and use, learning from context, and word parts.
 ## Why vocabulary matters to a writer | Ecclesiastes 12:10
 "The preacher sought to find out acceptable words" (Ecclesiastes 12:10). A good writer is not someone who knows the longest words. A good writer is someone who can find the right word for this reader, at this moment, and use it correctly. Vocabulary is the stock from which that choice is made. If the stock is small, every sentence sounds the same; if it is large but unsure, the writer makes embarrassing mistakes. This lesson explains what vocabulary really is and sets out a plan for growing it.
+
+![A large pale rectangle labelled words you understand, containing ameliorate, dilapidated, candid, protracted. Inside it a smaller gold rectangle labelled words you use: good, begin, broken. An arrow carries candid across the line into the gold.](/courses/vocabulary-building-for-writers/two-rooms.svg "The words that you know, and the words that come when you call them. This course is about the door between the two.")
 
 ### Two vocabularies: the words you know and the words you use
 Every person has two vocabularies.
@@ -77,7 +80,19 @@ Notice that the revision uses ordinary words, not rare ones. Growth in vocabular
 - Using "very" + a weak adjective where one precise word would do.
 
 ### Try it
-Take a paragraph you wrote recently. Underline every use of "very", "good", "nice", "thing" and "important". For each, write one more precise word or phrase. Then list three words you recognise when reading but never use. Look each one up and write one correct sentence with it.
+**1. Spot it.** Which writer has the better vocabulary? (a) "The edifice was in a state of dilapidation." (b) "The roof had gone, and a goat was living in the vestry."
+
+**2. Fix it.** Do without *very*: "The hall was very full, and it was very hot."
+
+**3. Write it.** Write down three words that you like when other people use them. Why have you never used them yourself?
+
+:::answers Try first, then open the answers
+1. (b). It has not used one unusual word. A good vocabulary shows itself in *roof*, *goat* and *vestry*, and in having them ready.
+2. One good answer: "The hall was packed, and people were fanning themselves with the programme." One better word has replaced the first *very*, and a picture has replaced the second.
+3. Usually you are not sure what goes on each side of them. That is something you can look up tonight.
+:::
+
+**For your project:** Begin your word bank with these three words. The capstone asks for sixty, and this is how it is done: three at a time.
 
 ### Key takeaways
 - You have a recognition vocabulary and a smaller productive vocabulary; writing grows the second.
@@ -113,6 +128,8 @@ Sometimes the clue is in the sentences before or after, or in your general knowl
 ### When context misleads
 Context gives a good guess, not a guarantee. "The manager's speech was **sanguine** about the year ahead, although sales had fallen" might lead you to guess "worried". In fact "sanguine" means hopeful or optimistic; the "although" signals that the manager was optimistic *despite* falling sales. Always confirm words you plan to use yourself. Some words also have several meanings, and the context tells you which one is meant: "The church will **observe** a fast" (keep) versus "The nurse will **observe** the patient" (watch).
 
+![A marked passage about a flood in Lokoja. Displaced, makeshift and sanitation are in gold, numbered 1 to 3. The clues are underlined: now live in, tarpaulin and wood, a serious problem.](/courses/vocabulary-building-for-writers/the-clue-is-next-door.svg "Three unknown words, and the clues beside them. (Illustrative example.)")
+
 ### Worked example
 Passage from a newsletter (Illustrative example): "The flood **displaced** over two hundred families in Lokoja. Many now live in **makeshift** shelters of tarpaulin and wood, and relief workers fear that **sanitation** will soon become a serious problem."
 
@@ -129,7 +146,19 @@ A dictionary confirms all three guesses. The reader now owns three useful words 
 - Assuming a word has only one meaning.
 
 ### Try it
-Read a news article or a chapter of a good book for fifteen minutes. Mark five unfamiliar words but do not stop. Afterwards, for each word, write your guess and the clue that led to it, then check the dictionary. Score yourself: how many guesses were close?
+**1. Spot it.** What does *parched* probably mean? "The goats would not eat the parched grass. It broke in their mouths."
+
+**2. Fix it.** Which clue helped you: a contrast, an example or a result?
+
+**3. Write it.** Read one page of something hard. Put a pencil dot beside each word that you do not know, and do not stop. How many did you need, in the end?
+
+:::answers Try first, then open the answers
+1. Very dry. Grass that breaks has no water in it.
+2. A result. The writer has not told you what the word means. She has told you what happened because of it.
+3. It is generally fewer than half. If a word matters, it will come back, and the second meeting is easier.
+:::
+
+**For your project:** Do the context exercise on your chosen passage: ten words, ten guesses, ten clues, and then the dictionary.
 
 ### Key takeaways
 - Context gives clues through definitions, synonyms, contrasts, examples and causes.
@@ -161,6 +190,8 @@ A **root** carries the core meaning. A **prefix** comes before the root and chan
 | inter-, trans- | between / across | international, transfer |
 | co-, con-, com- | with, together | cooperate, connect, combine |
 | anti-, pro- | against / for, forward | antibiotic, promote |
+
+![A tree. At the foot, port, carry. Six branches: import, carry in; export, carry out; transport, carry across; report, carry back; portable, can be carried; support, carry from below.](/courses/vocabulary-building-for-writers/one-root-many-branches.svg "One small Latin word that meant “carry”, and what has grown from it.")
 
 ### Useful roots
 
@@ -202,7 +233,19 @@ Each guess fits the manual and is confirmed by the dictionary. The worker also n
 - Using a word in the wrong part of speech because its suffix was ignored.
 
 ### Try it
-Choose three roots from the table. For each, find four words containing it in a dictionary and write a short definition of each. Then take this sentence and fix the word forms: "The pastor gave a clarify of the decide, and the members were very appreciate."
+**1. Spot it.** You have never seen the word *interject*. Take it apart, and guess.
+
+**2. Fix it.** Put the right forms in: "The council made a (decide) to (strong) the bridge, and the engineer gave a (clarify)."
+
+**3. Write it.** Choose a root from the table and look for it on one page of a newspaper. How many of its children did you find?
+
+:::answers Try first, then open the answers
+1. *Inter-*, between; *ject*, throw. To throw a word in between other people's words. That is just what it means.
+2. *Decision, strengthen, clarification*. The word parts are doing grammar as well as meaning: *-ion* makes a noun, and *-en* makes a verb.
+3. *Port* and *spect* are nearly always there. You will not be able to stop seeing them now.
+:::
+
+**For your project:** Make the word-family table with your first five words. Leave a gap where a form does not exist. The gaps are worth knowing.
 
 ### Key takeaways
 - Many words are built from a prefix, a root and a suffix.
@@ -211,48 +254,48 @@ Choose three roots from the table. For each, find four words containing it in a 
 - Word parts give clues, not definitions: always confirm.
 
 ### Quiz
-? What is productive (active) vocabulary?
-* The words you can use correctly in your own speaking and writing
-- The words you recognise when reading but never use
-- The longest words in the dictionary
-- The words used only in academic writing
-> Productive vocabulary is the smaller set of words you can actually use.
-? Which of these is part of knowing a word well, beyond its meaning?
-- Knowing how many letters it has
-- Knowing which language it came from only
-- Knowing whether it is long enough to impress
-* Knowing its grammar, usual partners and register
-> Full word knowledge includes grammar, collocation and register.
-? Which revision best improves "The meeting was very very good"?
-- The meeting was extremely very good
-- The meeting was magnificently splendiferous
-* The meeting was productive and well organised
-- The meeting was good good
-> Precise ordinary words beat repeated intensifiers.
+? You understood "candid" when the pastor said it, but you have never written it. Which vocabulary is it in?
+- Productive
+- Technical
+- Formal
+* Recognition
+> You know it when you meet it, and it does not yet come when you call.
+? Musa knows that "commence" means "begin", and he writes to a friend, "Let us commence eating." What does he not yet know about it?
+* Its register
+- Its spelling
+- Its meaning
+- Its part of speech
+> It is a formal word, and he is at a picnic.
+? Which is the best way to improve "The meeting was very very good"?
+- Add a third "very"
+* Say what was good about it
+- Write "The meeting was magnificently splendiferous"
+- Put it in capitals
+> Precision does more than emphasis.
 ? In "Unlike his garrulous brother, Emeka hardly spoke", which clue shows the meaning of "garrulous"?
 - A definition signalled by "that is"
-* A contrast signalled by "unlike"
 - An example signalled by "such as"
 - A cause signalled by "because"
+* A contrast signalled by "unlike"
 > "Unlike" sets garrulous against "hardly spoke", so it means talkative.
-? What should you do after guessing a word's meaning from context?
-- Use the word immediately in a formal letter
-* Test the guess in the sentence and check important words later in a dictionary
-- Assume the guess is always right
-- Ignore the word completely
-> Context gives a good guess, which you confirm before using the word.
-? What does the prefix in "postpone" mean?
-* After
-- Before
-- Against
-- Not
-> Post- means after; to postpone is to put after.
-? Why is "inflammable" a warning about word parts?
-- It is spelt wrongly in most dictionaries
-- It has no root
-- It is an American word only
-* Its "in-" means "into", so it means easily set on fire, not "not flammable"
-> Word parts give clues, not guaranteed definitions.
+? From the sentence, you guess that "sanguine" means "worried". You want to use it in a letter. What first?
+- Use it, and see
+- Ask how it is spelt
+* Look it up
+- Underline it in the letter, to be safe
+> It means "hopeful". Context misleads now and then.
+? A meeting is postponed. What does "post-" tell you?
+- It will be held before
+* It will be held after
+- It will be held by letter
+- It will not be held at all
+> "Post-" means "after".
+? A lorry is marked "inflammable". What should you do?
+* Keep fire away from it
+- Light your lamp, since it cannot burn
+- Look for the spelling mistake
+- Nothing, for it is safe
+> Here "in-" means "into": it bursts into flames easily.
 ? Which sentence uses the correct word form?
 - The letter gave clarify
 - The letter was clarification the matter
@@ -273,6 +316,8 @@ The Bereans "searched the scriptures daily, whether those things were so" (Acts 
 | Collocations dictionary | Which words go together | Oxford Collocations Dictionary |
 
 For most writers, a learner's dictionary is the best daily tool, because it is written to help you *use* words, not just recognise them. Many are free online.
+
+![A dictionary entry with five numbered marks: the word and its sound; verb, intransitive; the meaning; cope with something; an example sentence. The pattern cope with is in gold.](/courses/vocabulary-building-for-writers/read-the-whole-entry.svg "An entry for *cope*, and the five things that it tells you. (Written for this lesson, in the style of a learner's dictionary.)")
 
 ### Reading an entry
 A typical learner's dictionary entry gives:
@@ -297,6 +342,27 @@ A label such as *formal*, *informal*, *slang* or *offensive* tells you where a w
 ### Online dictionaries and phone apps
 Most good learner's dictionaries now have free websites and phone apps, which means a writer in Ibadan, Jos or Port Harcourt can check a word on the bus. Online entries often add audio pronunciation, more example sentences and a list of "words often confused". Two cautions apply. First, a quick web search sometimes shows a definition from an unknown source; prefer a named dictionary publisher. Second, a phone dictionary set to American English will give American spellings and some American meanings, so choose the variety you write in. If the internet is unreliable where you live, a printed learner's dictionary is still worth buying; it never runs out of data.
 
+### The man who wrote the dictionary
+In 1746 a group of London booksellers asked Samuel Johnson to write a dictionary of English. He was thirty-six, and poor. He had six assistants to copy things out for him, and he wrote the definitions himself. It took him about nine years. When it was finished he wrote a long preface, and in it he tells us which words gave him most trouble. You might guess that they were the long ones.
+
+> My labour has likewise been much increased by a class of verbs too frequent in the English language, of which the signification is so loose and general, the use so vague and indeterminate, and the senses detorted so widely from the first idea, that it is hard to trace them through the maze of variation, to catch them on the brink of utter inanity, to circumscribe them by any limitations, or interpret them by any words of distinct and settled meaning; such are bear, break, come, cast, full, get, give, do, put, set, go, run, make, take, turn, throw. If of these the whole power is not accurately delivered, it must be remembered, that while our language is yet living, and variable by the caprice of every one that speaks it, these words are hourly shifting their relations, and can no more be ascertained in a dictionary, than a grove, in the agitation of a storm, can be accurately delineated from its picture in the water.
+
+*Source: Samuel Johnson, Preface to A Dictionary of the English Language (London, 1755). "Signification" means "meaning". "Detorted" means "twisted". "Inanity" here means "emptiness". "Ascertained" means "fixed for certain".*
+
+He had not lost his sense of humour. Under *lexicographer*, which means "a writer of dictionaries", he added: "a harmless drudge". And here is his definition of a very simple thing:
+
+> **Network:** Any thing reticulated or decussated, at equal distances, with interstices between the intersections.
+
+*(Also from the Dictionary of 1755. A net, in other words.)*
+
+**Three things to learn:**
+
+1. **The small words are the hard ones.** Look up *run* or *set* in a good dictionary, and count the meanings. You know most of them already, and you may use only three.
+2. **He explains by a picture.** The words are "hourly shifting", like the reflection of trees in water on a windy day. When he had to be *understood*, he did not write as he had written about the net.
+3. **A definition may be perfectly correct, and no use to anybody.** That is why you look for the *example sentence*. It shows you the word at work.
+
+**And something to question.** He says that a living language cannot be fixed in a dictionary, because everybody who speaks it is changing it. Should a dictionary then tell us what is right, or only what people do?
+
 ### Worked example
 A writer looks up **cope** (Illustrative entry summary): verb [intransitive]; to deal successfully with something difficult; pattern: **cope with** something; example: "She coped well with the pressure of exams."
 
@@ -309,7 +375,19 @@ The writer had been writing "The farmers could not cope up with the losses." The
 - Skipping the example sentences, which show the word at work.
 
 ### Try it
-Look up five words in a learner's dictionary: "advice", "emphasise", "accommodate", "insist" and "evidence". For each, write the part of speech, any grammar label, one typical pattern and your own example sentence.
+**1. Spot it.** A label says **[uncountable]**. Which is wrong? (a) "some equipment"; (b) "three equipments"; (c) "a lot of equipment".
+
+**2. Fix it.** Define *a net* better than Johnson did, in one sentence, for a child of seven.
+
+**3. Write it.** Look up *get* in a learner's dictionary. Find one meaning that you had never noticed yourself using.
+
+:::answers Try first, then open the answers
+1. (b). You may have three *pieces* of equipment. The label takes a second to read, and it would have saved the letter.
+2. One good answer: "A net is a lot of holes, tied together with string." It is not scientific. But the child could now draw one.
+3. There are dozens. "Did you *get* the joke?" "I *got* wet." "*Get* him to sign." Nobody ever taught you these. Reading and listening did.
+:::
+
+**For your project:** Check the grammar label and the pattern of every word in your bank. Correct your own sentences where the pattern was wrong.
 
 ### Key takeaways
 - A learner's dictionary is the writer's best daily vocabulary tool.
@@ -319,6 +397,8 @@ Look up five words in a learner's dictionary: "advice", "emphasise", "accommodat
 
 ## Thesauruses, synonyms and word families | Proverbs 25:11
 "A word fitly spoken is like apples of gold in pictures of silver" (Proverbs 25:11). A thesaurus offers words of related meaning. It can rescue you from repeating a word, but it can also lead you into choosing a word that is almost right and therefore wrong. This lesson shows how to use synonyms safely, and how word families multiply the usefulness of every word you learn.
+
+![A map. Left to right: blame to praise. Bottom to top: informal to formal. Prudent is top right, frugal upper right, thrifty right, mean left, stingy lower left, tight-fisted bottom left. The point in the middle: careful with money.](/courses/vocabulary-building-for-writers/a-map-of-careful-with-money.svg "Six words for one habit. Where you stand decides which one you say.")
 
 ### There are few perfect synonyms
 Words listed together in a thesaurus usually differ in one or more ways.
@@ -376,7 +456,19 @@ Revised, using the word family and checked synonyms: "The programme **worked**. 
 - Changing a key technical term for variety, which confuses the reader. In a contract or a report, "the beneficiary" must stay "the beneficiary".
 
 ### Try it
-Look up "help" in a thesaurus. Choose five candidates ("assist", "support", "aid", "facilitate", "rescue"). Check each in a dictionary and write a sentence in which it is the right word and the others would not fit as well.
+**1. Spot it.** Which would you *like* to be called? *Curious, nosy, inquisitive.*
+
+**2. Fix it.** *Economic* or *economical*? "We need an ___ stove." "The country has ___ problems."
+
+**3. Write it.** Find a word that you have used three times on one page. Should you change it, or leave it?
+
+:::answers Try first, then open the answers
+1. *Curious*, probably. *Inquisitive* is a raised eyebrow, and *nosy* is a shut door. All three people have asked the same question.
+2. *Economical* stove: it does not waste. *Economic* problems: they have to do with the economy. The family has two adjectives, and they are not on speaking terms.
+3. If it is the name of the thing that you are writing about, leave it. If it is *good*, change two of them.
+:::
+
+**For your project:** Finish your table of fifteen families. Write one note on a trap.
 
 ### Key takeaways
 - Synonyms differ in strength, register, connotation, grammar and partners.
@@ -414,6 +506,8 @@ For each word, record more than a definition:
 
 The best format is the one you will actually use every day.
 
+![A graph of how well a word is remembered over a month. Without review, a grey line falls quickly to near nothing. With reviews at days 1, 3, 7, 14 and 30, a gold line jumps up each time, and falls more slowly after each.](/courses/vocabulary-building-for-writers/catch-it-before-it-falls.svg "One word, reviewed five times. (Drawn to show the idea. The figures are not measurements.)")
+
 ### Spaced review
 Memory fades quickly after first learning, but each successful recall makes the memory last longer. So review new words at growing intervals, for example after one day, three days, a week, two weeks and a month. A simple paper version is the **Leitner box**, described by Sebastian Leitner: cards move forward to a less frequently reviewed section each time you recall them correctly and go back to the first section when you forget.
 
@@ -448,7 +542,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Starting enthusiastically and stopping after a week; ten minutes a day beats two hours once a month.
 
 ### Try it
-Start your word bank today with eight words from something you are reading. Fill every field in the table for each. Put review dates in your calendar for one, three and seven days from now.
+**1. Spot it.** Which is a review? (a) reading down the list on the bus; (b) covering the words, and saying them from the meanings.
+
+**2. Fix it.** Make a complete entry for *reluctant*.
+
+**3. Write it.** When, each day, are you waiting for something? For how long?
+
+:::answers Try first, then open the answers
+1. (b). (a) is pleasant, and every word looks familiar, and that is the trouble with it.
+2. One good answer: "**reluctant** (adjective). Not wanting to do something, but perhaps about to. Source: 'a reluctant witness'. Mine: The goat was a reluctant passenger. Family: reluctance, reluctantly. Partner: *reluctant to do*. Neutral." The goat will help you to remember.
+3. That is where the reviews will go. Ten cards take about four minutes, and nobody can find a new ten minutes in his day.
+:::
+
+**For your project:** Bring your bank up to thirty words, with dates. Then share three entries and one paragraph in the forum, as above.
 
 ### Key takeaways
 - Record useful, frequent and precise words, with sentences, partners and register.
@@ -457,58 +563,60 @@ Start your word bank today with eight words from something you are reading. Fill
 - Active recall and use beat passive rereading.
 
 ### Quiz
-? What is the main advantage of a learner's dictionary for writers?
-- It contains only rare words
-- It gives the history of every word in detail
-* It shows how to use words: grammar, examples, patterns and register
-- It replaces the need to read
-> Learner's dictionaries are written to help you use words correctly.
+? You know what "insist" means. Why open a learner's dictionary?
+* To see that we insist on doing something
+- To find a longer word
+- To learn who first used it
+- To check that it is an English word
+> It shows the pattern that goes with the word.
 ? A dictionary labels "advice" as [uncountable]. Which sentence is correct?
 - Let me give you an advice
-* Let me give you some advice
 - Let me give you two advices
 - Let me give you advices
+* Let me give you some advice
 > Uncountable nouns take no "a" and no plural.
 ? Which sentence follows the dictionary pattern for "cope"?
-* The farmers could not cope with the losses
 - The farmers could not cope up with the losses
+* The farmers could not cope with the losses
 - The farmers could not cope the losses
 - The farmers could not cope on the losses
 > The pattern is "cope with" something.
-? Why is "thrifty" not a safe swap for "stingy"?
-- They are spelt the same way
-- Thrifty is a verb
-- Stingy is only used in America
-* They differ in connotation: thrifty praises, stingy criticises
-> Synonyms often carry different feelings.
-? What is the safest way to use a thesaurus?
-- Choose the longest word listed
-- Choose the first word listed
-- Replace every repeated word, including technical terms
-* Use it to find candidates, then check each in a dictionary
-> A thesaurus suggests; a dictionary decides.
+? You wish to praise a widow for managing on little. Which word?
+- stingy
+- tight-fisted
+- mean
+* thrifty
+> Only one of these is a compliment.
+? The thesaurus offers "pompous" for "grand". What do you do next?
+- Use it, for it is on the list
+* Look up "pompous"
+- Use both
+- Choose the one after it
+> It means "full of his own importance".
 ? Which sentence uses the right family member?
+* The government announced a new economic policy
 - The government announced a new economical policy
 - The government announced a new economy policy
-* The government announced a new economic policy
 - The government announced a new economise policy
 > "Economic" relates to the economy; "economical" means not wasteful.
-? Which word-bank entry is most useful?
-- The word alone
-* The word, its meaning in your words, a source sentence, your own sentence, partners and register
-- The word and its spelling in capitals
-- The word and a long dictionary definition copied out
-> Rich entries help you use the word, not just recognise it.
-? What does spaced review mean?
-* Reviewing at growing intervals so each recall strengthens memory
-- Reviewing everything once a year
-- Reviewing with large gaps between letters
-- Rereading a list many times on one day
-> Growing intervals make memory last longer.
+? Which card will still be useful in a year?
+- The word, in capitals and underlined twice
+- The word, and a page copied from the dictionary
+* The word, a sentence of your own, and its partners
+- The word
+> You will want to use it, and not only to recognise it.
+? You learnt a word on Monday, and remembered it on Tuesday. When should you see it next?
+- In an hour
+- Next year
+* In two or three days
+- Every hour until Sunday
+> The gaps grow each time you succeed.
 
 # From knowing words to using them | Register, the vocabulary of your field, and natural use.
 ## Register: formal, neutral and informal words | Colossians 4:6
 "Let your speech be alway with grace, seasoned with salt, that ye may know how ye ought to answer every man" (Colossians 4:6). Knowing how to answer *every* person means choosing words that suit each reader and occasion. This is register. A word can be correct in meaning and still wrong for the setting. This lesson shows you how to sort words by register and how to choose the right level.
+
+![Three shelves of words. Top, formal: obtain, ascertain, defer, solicit. Middle, neutral, in gold: receive, discover, delay, request. Bottom, informal: get, find out, put off, ask for.](/courses/vocabulary-building-for-writers/which-shelf.svg "Three shelves. Most of what you write should come from the middle one.")
 
 ### Three broad levels
 | Informal | Neutral | Formal |
@@ -557,7 +665,19 @@ Revised in a formal but clear register: "Dear Honourable Commissioner, we respec
 - Forgetting that warmth and formality can go together.
 
 ### Try it
-Write the same message three times: inviting people to a community clean-up. First to close friends, second to church members in a bulletin, third to the local government chairman. Underline the words that changed.
+**1. Spot it.** Which word has come to the wrong party? "The deceased was a guy of great integrity."
+
+**2. Fix it.** Move this to the neutral shelf: "We shall endeavour to ascertain the whereabouts of the aforementioned key."
+
+**3. Write it.** Read your last formal letter. Which words did you put on for the occasion?
+
+:::answers Try first, then open the answers
+1. *Guy*. Everything else in the sentence is wearing black.
+2. One good answer: "We will try to find out where the key is." If you want it a little more formal, begin "We are trying…". You do not need any of the long words.
+3. If one of them is a word that you had to look up, take it off again. The reader is going to have to look it up too.
+:::
+
+**For your project:** Decide the register of the piece that you are going to revise. Circle every word that comes from another shelf.
 
 ### Key takeaways
 - Words carry register: informal, neutral or formal.
@@ -567,6 +687,8 @@ Write the same message three times: inviting people to a community clean-up. Fir
 
 ## The vocabulary of your field | 2 Timothy 2:15
 "Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth" (2 Timothy 2:15). Every workman learns the tools of his trade. Every field has its own vocabulary, and writers who work in that field must use it accurately. This lesson shows you how to learn the core words of your field and the general academic and professional words that cross all fields.
+
+![A marked sentence: In our clinic, evidence from two years suggests that early referral of mothers with hypertension is a significant factor. Everyday words are plain, professional words are underlined, technical terms are in gold.](/courses/vocabulary-building-for-writers/three-layers-in-one-sentence.svg "One sentence from a clinic's report, in three layers. (Illustrative example.)")
 
 ### Three layers of vocabulary
 1. **General vocabulary**: everyday words, such as "house", "money", "decide".
@@ -612,7 +734,19 @@ Revised for farmers: "To grow more maize, use both manure and fertiliser. Buy fe
 - Mistaking buzzwords for professional vocabulary.
 
 ### Try it
-Choose your field or one you want to write in. List fifteen technical terms and five general professional words you need. Write a short definition of each in plain English. Then rewrite one technical paragraph for a general reader.
+**1. Spot it.** Technical term, or buzzword? *Quorum. Impactful. Invoice. Synergy. Irrigation.*
+
+**2. Fix it.** Explain *overhead* to a woman who sells soap, in one sentence.
+
+**3. Write it.** Write down five words that people in your work use, and that your mother would not know. Could you explain each one to her?
+
+:::answers Try first, then open the answers
+1. *Quorum*, *invoice* and *irrigation* are the names of things. You could point to one, or count it. Try pointing to an *impactful*.
+2. One good answer: "It is the money that goes out even on a day when you sell nothing: the shop, the light, the girl who helps you." Now she could teach it.
+3. If there is one that you cannot explain, you may have been using it as a hat.
+:::
+
+**For your project:** Mark fifteen entries in your bank as belonging to your field. Write their definitions for a person outside it.
 
 ### Key takeaways
 - Vocabulary has general, academic-professional and technical layers.
@@ -622,6 +756,8 @@ Choose your field or one you want to write in. List fifteen technical terms and 
 
 ## Using new words naturally | Proverbs 15:23
 "A word spoken in due season, how good is it!" (Proverbs 15:23). The final test of vocabulary is whether you use words in due season: correctly, naturally and only when they serve the reader. This lesson shows you how to move words into your active vocabulary without sounding forced.
+
+![Five steps, rising to the right. Recognise: seen in a flood report. Understand: make a bad thing less serious. Copy: to mitigate the effects of flooding. Adapt: trees mitigate the heat in the yard. Use: our report, page 2, in gold.](/courses/vocabulary-building-for-writers/five-steps-with-one-word.svg "One word climbing. (Illustrative example.)")
 
 ### From recognition to use: a five-step ladder
 1. **Recognise** the word when reading.
@@ -664,6 +800,23 @@ A student's practice sentences with new words (Illustrative examples):
 
 The third sentence uses one formal word, "exacerbated", where it adds precision (made something already bad worse), and plain words elsewhere.
 
+### A paragraph, before and after
+Here is a real use of a word bank. The secretary of a market association has to write to the local government about a fire. (Illustrative example: the market and the figures are invented.) These six words were already on her cards: *dilapidated, spread, makeshift, salvage, estimate, mitigate*.
+
+> **Before:** "There was a very big fire at the market on Tuesday night. Many shops were badly affected. The wiring there is very old and bad, and there was no water. The traders lost a lot of things. They are now selling in a bad place. We want the government to do something so that it will not be so bad next time."
+
+> **After:** "**[1]** On Tuesday night a fire began in the dilapidated wiring behind Row C, and by morning it had destroyed forty-one shops. **[2]** It spread quickly, because the nearest tap has been dry since March. **[3]** The traders salvaged what they could carry, which was mostly cloth. We estimate the loss at six million naira. **[4]** Thirty families are now selling from makeshift tables beside the road, with lorries passing at their backs. **[5]** We cannot promise that there will never be another fire. We can mitigate the next one. We ask the council for two things: new wiring in Rows A to F, and a working tap."
+
+| Mark | From her bank | What it replaced |
+|---|---|---|
+| 1 | *dilapidated* | "very old and bad". One word, and it is exact: falling to pieces through neglect |
+| 2 | *spread* | Nothing. The first version never said how the fire had moved |
+| 3 | *salvaged, estimate* | "lost a lot of things". And *estimate* is honest: nobody has counted |
+| 4 | *makeshift* | "a bad place". Now we can see the tables |
+| 5 | *mitigate* | "so that it will not be so bad". It is the only formal word that she needed, and it is in the right place |
+
+**Look at the words that did *not* come from the bank:** *forty-one, Row C, tap, cloth, lorries*. They are the plainest words in English, and they do most of the work. Six good words stand out because there are ninety ordinary ones round them.
+
 ### Common mistakes
 - Packing several new words into one sentence.
 - Using a new word before checking its partners and register.
@@ -671,7 +824,19 @@ The third sentence uses one formal word, "exacerbated", where it adds precision 
 - Stopping daily reading once a course ends.
 
 ### Try it
-Choose five words from your word bank. Climb the five-step ladder with each: find a source sentence, write an adapted one, then use each word in a short paragraph about your community. Ask a friend to underline any word that sounds forced.
+**1. Spot it.** Which word is forced? "The rain had stopped, and the children frolicked, laughed and perambulated home."
+
+**2. Fix it.** Put *reluctant* into a sentence about your own street.
+
+**3. Write it.** Read your revised piece to somebody. Ask them to lift a hand at any word that sounds borrowed. How many hands?
+
+:::answers Try first, then open the answers
+1. *Perambulated*. It means "walked", and it has arrived in a carriage.
+2. One good answer: "Mama Kudi is reluctant to give credit, and she always does." It is on a street, somebody is in it, and the word is doing the work of six others.
+3. One or two is right. If there were none, you may have been too careful, and you might try one more.
+:::
+
+**For your project:** Finish your before-and-after revision, and underline every changed word. In the reflection, explain five of them.
 
 ### Remember it
 ![Memory chart in rows and columns: Small parts, many words. Columns: Means, Opens. bene-, good, benefit, benevolent; mal-, bad, malice, malfunction; -graph-, write, biography, autograph; -dict-, say, predict, contradict; -spect-, look, inspect, spectator; -port-, carry, export, portable; trans-, across, transfer, translate; -logy, study of, biology, theology.](/courses/vocabulary-building-for-writers/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -683,53 +848,53 @@ Choose five words from your word bank. Climb the five-step ladder with each: fin
 - Daily reading, recording and writing keep vocabulary growing.
 
 ### Quiz
-? Which word is the neutral choice in the set get / receive / obtain?
-* receive
-- get
-- obtain
-- grab
-> "Get" is informal, "obtain" formal, "receive" neutral.
-? What does plain English guidance usually recommend?
-- Always use the longest word available
-- Never use any formal word
-- Use Latin words in every letter
-* Use the plain word unless a longer one adds something
-> Plain words are clearer; formal words are used when they add precision or suit the setting.
-? Which sentence mixes registers badly?
-- We are pleased to report that the concert was a great success
-- The concert was amazing!
-* We hereby wish to inform you that the concert was totally awesome
-- The concert went very well
-> "Hereby" is legal formality; "totally awesome" is slang.
-? Which is a technical term in health writing?
+? Which would you write in a church bulletin?
+* We have received forty Bibles.
+- We have got loads of Bibles.
+- We are in receipt of forty volumes of the Holy Writ.
+- We bagged forty Bibles.
+> The neutral word suits a mixed group of readers.
+? "Help" and "facilitate" would both fit. Which would a plain-English writer choose?
+- facilitate, because it is longer
+- Both, joined by "and"
+* help, unless the other adds something
+- Neither
+> Plain words are the default.
+? "We hereby inform you that the concert was awesome." What has gone wrong?
+- The grammar
+* Two registers have collided
+- The spelling
+- The sentence is too short
+> Legal formality has met slang.
+? Which of these would you put in a glossary for new nurses?
+* referral
 - happy
-* antenatal
-- house
+- important
 - quickly
-> "Antenatal" names care during pregnancy.
-? How should you handle a technical term when writing for the general public?
-- Use it without explanation to sound expert
-* Replace it with a plain word or explain it the first time
-- Use it in capital letters
-- Replace it with a buzzword
-> General readers need technical terms explained or replaced.
-? Why should a key term such as "the beneficiary" stay the same in a report?
-* Changing it may make readers think a different person is meant
-- Synonyms are always wrong
-- Dictionaries forbid synonyms
-- Reports must be repetitive
-> Consistency in key terms prevents confusion.
-? Which collocation is correct?
-- make a conclusion
-- do a conclusion
-- take a conclusion
-* reach a conclusion
-> We "reach" or "come to" a conclusion.
+> It has an exact meaning in their work.
+? You are telling mothers about "pre-eclampsia". What must you add?
+- A Latin name
+- Capital letters
+- Nothing, for it sounds serious
+* What it is, in a few plain words
+> Explain a technical word the first time.
+? In a contract you have written "the tenant" eleven times. You are tired of it. What do you do?
+- Try "the lodger", for a change
+* Write it a twelfth time
+- Use "he" for everybody
+- Alternate it with "the occupant"
+> A new name may seem to be a new person.
+? "After an hour the committee ___ a conclusion." Which verb goes with it?
+- made
+- did
+* reached
+- performed
+> These two words are old partners.
 ? Which sentence uses a new word most naturally?
 - The plethora of ubiquitous problems exacerbated our predicament
 - The obstreperous conundrum exacerbated our plethora
-* Frequent power cuts exacerbated the tension in the hostel
 - Exacerbation was ubiquitously plethoric
+* Frequent power cuts exacerbated the tension in the hostel
 > One precise word among plain words reads naturally.
 
 @assignment Capstone project: a vocabulary toolkit and revised piece of writing
@@ -748,29 +913,29 @@ All work must be your own; do not use AI tools to generate the sentences or the 
 **Model word-bank entry:** "**sustainable** (adjective). Meaning: able to continue for a long time without causing damage or running out. Source: 'a sustainable water supply for the community'. My sentence: The cooperative wants a sustainable way to pay for repairs. Family: sustain, sustainability, sustainably. Partners: sustainable development / growth / farming. Register: neutral to formal. Reviews: 3 May, 6 May, 10 May, 24 May." (Illustrative example.)
 
 @final
-? What is the main difference between recognition and productive vocabulary?
-- Recognition words are longer
-- Productive words are only spoken, never written
-* Recognition words are understood; productive words can also be used correctly
-- There is no difference
-> Writers aim to move words from recognition into use.
-? Which is not part of knowing a word fully?
-- Its grammar
-* Knowing how many times it appears in the Bible
-- Its typical partners
-- Its register
-> Full knowledge covers meaning, form, grammar, partners and register.
+? "I know that word, but I'd never use it." What has the speaker described?
+- Her productive vocabulary
+- Her register
+* Her recognition vocabulary
+- Her field
+> She understands more words than she uses.
+? Which question is not worth asking about a new word?
+- What goes after it?
+- Is it formal?
+* How often is it in the Bible?
+- Is it a noun or a verb?
+> The others help you to use it.
 ? In "Perishable goods, such as tomatoes and fresh fish, must be sold quickly", what type of clue explains "perishable"?
-* Example
 - Contrast
+* Example
 - Definition with "that is"
 - Synonym with "in other words"
 > "Such as" introduces examples that show the meaning.
 ? What does the root "spect" mean in "inspect" and "spectator"?
+* Look
 - Carry
 - Write
 - Hear
-* Look
 > Spec/spect means to look.
 ? Which prefix means "before"?
 - post-
@@ -779,9 +944,9 @@ All work must be your own; do not use AI tools to generate the sentences or the 
 * pre-
 > Pre- means before; post- means after.
 ? A dictionary labels "discuss" as [transitive]. Which sentence is correct?
+* We discussed the budget
 - We discussed about the budget
 - We discussed on the budget
-* We discussed the budget
 - We discussed over about the budget
 > A transitive verb takes a direct object with no preposition.
 ? Which sentence follows the pattern for "suggest"?
@@ -790,48 +955,48 @@ All work must be your own; do not use AI tools to generate the sentences or the 
 - I suggest to us leaving early
 - I suggest we to leave early
 > "Suggest" takes a "that" clause or "-ing", not object + "to".
-? Which pair are true synonyms in every context?
-* Few pairs are; most differ in strength, register, connotation or grammar
-- buy and grab
-- thrifty and stingy
-- dislike and loathe
-> Perfect synonyms are rare.
+? "They are in the same list, so they mean the same." What would you tell him?
+- He is right
+- Lists are always wrong
+- He should choose the first
+* They differ in strength, feeling or partners
+> Perfect synonyms are very rare.
 ? Which sentence uses "historic" correctly?
-* It was a historic election that changed the nation
 - The library keeps historic records of every baptism
+* It was a historic election that changed the nation
 - She studies historic linguistics
 - He wore historic clothes to the fancy-dress party
 > "Historic" means important in history; "historical" means connected with the past.
-? Which review method strengthens memory most?
-- Rereading the list once
-- Copying the list in neat handwriting
-- Highlighting words in a book
-* Recalling the word from its meaning and writing a new sentence
-> Active recall and use build lasting memory.
+? Which of these is hard enough to do you good?
+* Seeing the meaning, and finding the word
+- Reading the list again
+- Copying it out neatly
+- Colouring it in
+> Recall is what strengthens memory.
 ? Which register suits a letter to a state commissioner?
 - Slang
 - Text-speak
 * Formal but clear
 - Pompous and ornate
 > Formal settings need respectful, clear language.
-? Which is a buzzword rather than a precise term?
-- quorum
-* leverage synergies
-- antenatal
-- invoice
-> Buzzwords sound impressive but say little.
-? What is the first step on the ladder from recognition to use?
-- Use it in a formal letter
-* Recognise the word when reading
-- Teach it to a class
-- Add it to every sentence
-> The ladder begins with recognition, then understanding, copying, adapting and use.
-? A writer varies "the beneficiary", "the recipient" and "the grantee" in a contract. What is the problem?
-* Readers may think three different parties are meant
-- The words are misspelt
-- Contracts must use slang
-- Variety is always required in contracts
-> Key terms must stay consistent.
+? Which of these could you draw?
+* an invoice
+- a synergy
+- a paradigm shift
+- a holistic solution
+> A real term names something. The rest are buzzwords.
+? You have just met "salvage" in a newspaper. Which step of the ladder are you on?
+- The third
+- The fourth
+- The last
+* The first
+> You have recognised it. There are four steps to climb.
+? Johnson found "set" and "get" harder to define than long words. Why?
+- They are hard to spell
+* They have so many shifting meanings
+- Nobody used them
+- They come from Latin
+> Common words do many jobs.
 
 @reading
 - Norman Lewis, Word Power Made Easy
@@ -839,3 +1004,4 @@ All work must be your own; do not use AI tools to generate the sentences or the 
 - Oxford Collocations Dictionary for Students of English
 - Michael McCarthy and Felicity O'Dell, English Vocabulary in Use (Upper-Intermediate)
 - Sir Ernest Gowers, The Complete Plain Words
+- Samuel Johnson, Preface to A Dictionary of the English Language (1755)

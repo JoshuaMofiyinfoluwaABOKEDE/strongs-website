@@ -1,11 +1,12 @@
 @slug english-grammar-iii-tense-and-time
+@standard 2
 @title English Grammar: Tense, Agreement and Reference
 @category foundations
 @level Foundation
 @effort 2–3 hours a week
 @hours 18–24 hours
 @summary Master how English verbs express time, how subjects, verbs and pronouns agree, and how pronouns point clearly to their nouns: tense and aspect, the future, reported speech, conditionals, agreement and clear reference in real writing.
-@about Tense, agreement and reference errors are some of the most noticeable mistakes in written English: "I have seen him yesterday," "Everyone in the choir know the song," "Mr Bello told Mr Eze that he had been promoted." This course explains how verbs express time, how the parts of a sentence agree, and how pronouns point to the right nouns. You will learn the difference between tense and aspect, and use every major verb form correctly: the present simple and continuous, the past simple and continuous, the present perfect and its contrast with the past simple, the perfect continuous forms, the past perfect, and the main ways of talking about the future. You will apply tense in reported speech, conditional sentences and consistent narratives, reports and minutes. Then you will master subject–verb and pronoun–antecedent agreement, choose relative pronouns correctly, and keep reference clear across a whole text. Each lesson gives simple rules, examples from Nigerian homes, schools, offices and churches, corrections of common errors, practice and key takeaways.
+@about Tense, agreement and reference errors are some of the most noticeable mistakes in written English: "I have seen him yesterday," "Everyone in the choir know the song," "Mr Bello told Mr Eze that he had been promoted." This course explains how verbs express time, how the parts of a sentence agree, and how pronouns point to the right nouns. You will learn the difference between tense and aspect, and use every major verb form correctly: the present simple and continuous, the past simple and continuous, the present perfect and its contrast with the past simple, the perfect continuous forms, the past perfect, and the main ways of talking about the future. You will apply tense in reported speech, conditional sentences and consistent narratives, reports and minutes. Then you will master subject–verb and pronoun–antecedent agreement, choose relative pronouns correctly, and keep reference clear across a whole text. Each lesson gives simple rules, examples from Nigerian homes, schools, offices and churches, corrections of common errors, practice and key takeaways. Every lesson has a chart, a time line or a marked-up text, and three exercises with answers you open after trying. You will study the whole parable of the Good Samaritan as a lesson in keeping tense, and a finished report in which every verb and pronoun is explained.
 @audience Students, graduates, workers, writers, editors, teachers and anyone who wants to use English verb tenses accurately and confidently.
 @prerequisites None: open to everyone. Builds on English Grammar: Parts of Speech and Sentence Structure. Recommended next: English Grammar: Clauses, Voice and Mood.
 @objectives
@@ -68,6 +69,8 @@ Picture a line from past to future with "now" in the middle. For each sentence, 
 
 "I **have lived** in Owerri for five years" is a stretch that began in the past and reaches **now**. "I **lived** in Owerri for five years" is a stretch that is completely in the past, no longer connected to now.
 
+![Two time lines. On the first, a gold band runs from 2021 up to a red line marked now: I have lived in Owerri for five years. On the second, a grey band runs from 2010 to 2015 and stops long before now: I lived in Owerri for five years.](/courses/english-grammar-iii-tense-and-time/two-stretches-of-time.svg "The first touches now. The second is shut.")
+
 ### Why tense matters to the reader
 Tense tells readers not only when something happened but how it relates to other events and to the present. In a report, a wrong tense can suggest that a finished problem is still going on, or that an ongoing project has ended. Choosing the right form is not about rules for their own sake; it is about telling the truth precisely.
 
@@ -89,7 +92,19 @@ Tense tells readers not only when something happened but how it relates to other
 - Translating tense patterns directly from another language.
 
 ### Try it
-Write five sentences about one person you know, using the five forms in the worked example. Then draw a simple timeline for each sentence showing where the action sits and whether it connects to now.
+**1. Spot it.** Does it reach *now*? (a) "He worked in Jos for two years." (b) "He has worked in Jos for two years." (c) "He works in Jos."
+
+**2. Fix it.** The writer still lives in Benin. Mend it: "I lived in Benin since 2019."
+
+**3. Write it.** Write two sentences about one friend: one thing that is finished, and one that still goes on.
+
+:::answers Try first, then open the answers
+1. (b) and (c). In (a) he has packed his bags.
+2. "I **have lived** in Benin since 2019." *Since* builds a road from then to now, and only the perfect can walk the whole of it.
+3. One good answer: "Ibrahim **taught** at our school in 2020. He **teaches** in Minna now." The year shut the first box. Look for the word in each of your sentences that did the same.
+:::
+
+**For your project:** Choose the true story for your narrative. Draw its time line on one sheet: five events, in order, with *now* at the end.
 
 ### Key takeaways
 - Time is real; tense is the verb form; they do not always match.
@@ -131,6 +146,8 @@ After **when, as soon as, before, after, until** and **if** referring to the fut
 - "I will call you **when** I **arrive**." (not "when I will arrive")
 - "**If** it **rains**, the outreach will move indoors." (not "if it will rain")
 
+![Four rows. The pump works: s on the verb. The pumps work: s on the noun. The trader sells: s on the verb. The traders sell: s on the noun. Each s is in gold.](/courses/english-grammar-iii-tense-and-time/one-s-between-them.svg "There is one *-s* to share. If the noun takes it, the verb goes without.")
+
 ### Present simple in formal and official writing
 Policies, constitutions, job descriptions and terms and conditions are written mainly in the present simple because they describe what is generally true or required: "The officer **reports** to the Head of Department." "Members **pay** annual dues of ₦5,000." "The school **does not accept** cash payments." Using the present simple here makes the document sound settled and authoritative. (Illustrative examples.)
 
@@ -149,7 +166,19 @@ When summarising a book, film or Bible passage, writers often use the present si
 - Using the continuous for habits: "I am going to church every Sunday" (when describing a regular habit, write "I go to church every Sunday").
 
 ### Try it
-Write a 150-word description of your weekly routine and the routine of one family member, using at least eight different verbs in the present simple and five frequency words. Then write five sentences using "when," "before," "as soon as," "until" and "if" for future events.
+**1. Spot it.** Find the slip: (a) "She teach in Uyo." (b) "They teaches in Uyo." (c) "Does she teaches in Uyo?"
+
+**2. Fix it.** "When the results will come out, my father say he will call."
+
+**3. Write it.** Write three sentences about somebody who rises before you do. Use *always*, *usually* and *never*.
+
+:::answers Try first, then open the answers
+1. All three. "She **teaches**." "They **teach**." "Does she **teach**?" In the last one, *does* has already taken the *-s*.
+2. "When the results **come** out, my father **says** he will call." After *when*, the present is enough for the future.
+3. Check each verb for its *-s*. Then check the small words: "She **always wakes** first", but "She **is always** first".
+:::
+
+**For your project:** Begin your present-day profile with three sentences in the present simple: what you do every week, whether anybody notices or not.
 
 ### Key takeaways
 - The present simple describes habits, permanent situations, facts, states and timetables.
@@ -194,6 +223,8 @@ Some verbs describe states, not actions, and are normally not used in the contin
 
 So write: "I **know** him" (not "I am knowing him"); "She **has** two cars" (not "She is having two cars"); "This bag **belongs** to me" (not "is belonging"); "I **understand** you" (not "I am understanding you").
 
+![Two columns of the same verbs. State: I think you are right; she has a car; the soup tastes good; he is rude. Action: I am thinking about it; she is having lunch; the cook is tasting the soup; he is being rude.](/courses/english-grammar-iii-tense-and-time/state-or-action.svg "Can you be seen doing it? Then it may take *-ing*.")
+
 ### Verbs with two meanings
 Some verbs are state verbs in one meaning and action verbs in another:
 
@@ -216,7 +247,19 @@ Note that "since 2015" needs the present perfect, which Module 2 explains.
 - Using the present continuous with "since" or "for" to describe a situation that started in the past: "I am living here since 2015."
 
 ### Try it
-Write ten sentences in the present continuous, two for each use in the table. Then write five pairs of sentences using think, have, taste, see and be in both state and action meanings. Finally, correct: "She is owning a shop," "I am seeing what you mean," "He is wanting to go."
+**1. Spot it.** Which may take *-ing*? *know, cook, own, travel, belong, wait*
+
+**2. Fix it.** "I am having two brothers and I am believing that you are knowing one of them."
+
+**3. Write it.** Look out of a window. Write two things that are happening, and one that is simply true.
+
+:::answers Try first, then open the answers
+1. *Cook*, *travel* and *wait*. You could film them. You could film a man for a week and never see him *owning* his farm.
+2. "I **have** two brothers, and I **believe** that you **know** one of them."
+3. One good answer: "A woman is sweeping. Two boys are arguing over a tyre. The road runs to the river." The road does not run and stop. It runs, always.
+:::
+
+**For your project:** Add two sentences to your profile that are true only *this month*. Those are the ones that need *-ing*.
 
 ### Key takeaways
 - The present continuous (am/is/are + -ing) shows actions in progress, temporary situations, changes and arrangements.
@@ -224,53 +267,53 @@ Write ten sentences in the present continuous, two for each use in the table. Th
 - Some verbs (think, have, taste, see, be) change meaning between state and action uses.
 - Do not use the present continuous with "since" or "for" for situations that began in the past.
 ### Quiz
-? Which statement about English tense is accurate?
-- The verb form always matches the real time
-* English marks only present and past on the verb; the future uses helping verbs and other forms
-- English has exactly twelve tenses marked on the verb
-- Aspect and tense mean the same thing
-> "Will write" uses a helping verb; "leaves at 6am tomorrow" uses the present tense for future time.
-? What does the continuous aspect usually suggest?
-- A permanent fact
-- An action completed long ago
-- An imagined situation
-* An action in progress, temporary or unfinished
-> The continuous (be + -ing) presents an action as ongoing.
+? A learner says, "'The bus leaves at six tomorrow' must be wrong, because tomorrow is not the present." What would you say?
+- It is wrong: English needs "will" for every future time
+- It is right only if the bus has already left
+* It is right: a present form can tell the future
+- It is slang
+> English often uses the present form for a timetable.
+? "My cousin is staying with us." What does the verb suggest?
+- She has always lived in our house, since her birth
+- She has already gone home
+- She may never have come
+* She will leave one day
+> The continuous suggests that something is temporary.
 ? Which sentence is correct?
-* She goes to the market every day
 - She go to the market every day
 - She going to the market every day
+* She goes to the market every day
 - She is go to the market every day
 > He, she and it take the -s form in the present simple.
 ? Which sentence uses the present simple correctly in a future time clause?
+* I will call you when I arrive
 - I will call you when I will arrive
 - I will call you when I am arrive
-* I will call you when I arrive
 - I call you when I will arrive
 > After "when" for future time, use the present simple.
 ? Which sentence is correct?
+* I know the answer
 - I am knowing the answer
 - She is having two cars
-* I know the answer
 - This bag is belonging to me
 > "Know," "have" (possess) and "belong" are state verbs.
 ? Which sentence uses "think" as an action verb?
-* I am thinking about your offer
 - I think you are right
-- I think it will rain
+* I am thinking about your offer
+- I think it will rain before the end of the service
 - Do you think so?
 > "Thinking about" means considering, an action in progress.
 ? What is the correct -ing form of "travel" in British spelling?
 - Traveling
+* Travelling
 - Travelling's
 - Travlling
-* Travelling
 > British spelling doubles the final -l.
 ? Which use of the present continuous is correct?
 - We are going to church every Sunday as our habit
-* We are meeting the principal on Friday
 - I am living here since 2015
 - He is understanding the question now
+* We are meeting the principal on Friday
 > The present continuous can express a fixed future arrangement.
 
 # The past | Past simple, past continuous and the present perfect.
@@ -305,6 +348,8 @@ After "did," the main verb must be in the base form. The past is shown once, by 
 - "**Did** he **go**?" (not "Did he went?")
 - "She **didn't know**." (not "didn't knew")
 
+![Three rows. She went: the past is on the verb, in gold. Did she go: the past is on did, in gold, and go is plain. She did not go: the same. Below, struck out in red: Did she went.](/courses/english-grammar-iii-tense-and-time/did-takes-the-past.svg "The past is shown once. When *did* carries it, the verb goes back to its plain form.")
+
 ### Pronouncing and spelling -ed
 The -ed ending has three pronunciations: /t/ after voiceless sounds (walked, washed), /d/ after voiced sounds (prayed, called) and /ɪd/ after t or d (wanted, needed). Some writers who pronounce -ed lightly also forget to write it, especially in "supposed to," "used to," "asked" and "advised." Always check that every regular past verb carries its -ed in writing, even when you would not hear it clearly in speech.
 
@@ -320,7 +365,19 @@ The -ed ending has three pronunciations: /t/ after voiceless sounds (walked, was
 - Confusing "used to do" with "be used to doing."
 
 ### Try it
-Write a 200-word account of a memorable day in the past, using at least twelve verbs in the past simple (at least six irregular) and three time markers. Then write three sentences with "used to," two with "would" for past habits, and two with "be used to + -ing."
+**1. Spot it.** Which carries a finished time? "in 2019", "since 2019", "two days ago", "this week", "when I was a boy"
+
+**2. Fix it.** "Did you saw the nurse? She didn't came yesterday, but she use to come on Mondays."
+
+**3. Write it.** Write four things that you did yesterday, in order. Use four different irregular verbs.
+
+:::answers Try first, then open the answers
+1. *In 2019*, *two days ago* and *when I was a boy*. *Since 2019* and *this week* are still running.
+2. "Did you **see** the nurse? She didn't **come** yesterday, but she **used** to come on Mondays." Nobody hears the *-d* of *used to*. It must be written all the same.
+3. One good answer: "I **rose** at five, **ate** some bread, **caught** the first bus and **slept** through my stop." The order is clear without a single *then*.
+:::
+
+**For your project:** Write the first draft of your narrative in the past simple only: one event to a sentence. The background will come next.
 
 ### Key takeaways
 - The past simple describes completed actions and states at a definite past time.
@@ -351,6 +408,8 @@ The past continuous paints the background. It describes what was in progress at 
 - **While** often introduces the longer, background action (past continuous): "**While** I **was crossing** the road, I saw her."
 
 Both patterns are correct; choose by emphasis.
+
+![A time line. A long pale band is labelled we were praying. A gold dot falls on it, labelled the lights went off. Below, two short lines: when she arrived we ate, two dots one after another; when she arrived we were eating, a dot falling on a band.](/courses/english-grammar-iii-tense-and-time/the-long-and-the-short.svg "One action was already running. The other cut across it.")
 
 ### The past continuous for politeness
 In speech and polite writing, the past continuous can soften a request or enquiry: "I **was wondering** if you could help me with the forms." "We **were hoping** to meet the principal this week." These sentences refer to the present, but the past continuous makes them gentler and less demanding than "I want you to help me." They are useful in emails and letters to people in authority, where a direct demand might sound rude.
@@ -384,7 +443,19 @@ The background actions (standing, approaching) are in the past continuous; the s
 - Mixing "when" and "while" so that the interruption is unclear.
 
 ### Try it
-Write a short scene (150–200 words) describing a busy place at a particular moment (a motor park, a church harvest, a market, a school assembly). Use the past continuous for at least five background actions and the past simple for at least three events that interrupt them.
+**1. Spot it.** What was already going on? (a) "When he came in, we stood up." (b) "When he came in, we were standing up."
+
+**2. Fix it.** "While I crossed the road, a lorry was hitting the wall and everybody was shouting once."
+
+**3. Write it.** Write one long action and one short one that broke into it. Use *when* or *while*.
+
+:::answers Try first, then open the answers
+1. In (a), nothing: he came, and *then* we stood, perhaps out of respect. In (b), we were already on our way up. We may have been leaving.
+2. "While I **was crossing** the road, a lorry **hit** the wall, and everybody **shouted**." One long action, and two short ones.
+3. One good answer: "The deacon was reading the notices when a goat walked in." Turn it round, and it falls flat: "The deacon read the notices when a goat was walking in."
+:::
+
+**For your project:** Go back to your narrative. Add three background actions: what was the sky doing, and the crowd, and you?
 
 ### Key takeaways
 - The past continuous (was/were + -ing) shows actions in progress at a past moment.
@@ -435,6 +506,7 @@ These words often go with the present perfect in British English:
 
 American English often uses the past simple with them ("I just finished"). In Nigerian formal writing, follow British usage.
 
+![A table. Yesterday, last week, in 2019, when I was young: shut, past simple, I saw him. Today, this month, ever, yet, since May: open, present perfect, I have seen him.](/courses/english-grammar-iii-tense-and-time/is-the-time-shut.svg "Look for a word that shuts the door. If you find one, use the past simple.")
 
 ### Present perfect for news
 News reports often open with the present perfect to announce a recent event, then switch to the past simple for details: "The state government **has opened** a new general hospital in Ikot Ekpene. The governor **cut** the tape on Tuesday and **said** the hospital would serve twelve communities." (Illustrative example.)
@@ -450,7 +522,19 @@ News reports often open with the present perfect to announce a recent event, the
 - Using "since" with a length of time: "since three years."
 
 ### Try it
-Write ten sentences about your life using the present perfect (experiences, recent results, unfinished periods, since and for). Then rewrite five of them in the past simple by adding a specific finished time, and explain in one sentence how the meaning changes.
+**1. Spot it.** Open or shut? (a) "yesterday"; (b) "so far"; (c) "last term"; (d) "this term"; (e) "ever".
+
+**2. Fix it.** "I have finished school in 2018. Since then I worked in three shops. Did you ever try our bread?"
+
+**3. Write it.** Tell a piece of news in two sentences: the first with *has* or *have*, the second with a day in it.
+
+:::answers Try first, then open the answers
+1. (a) and (c) are shut. The rest are open. *This term* is open until the last bell.
+2. "I **finished** school in 2018. Since then I **have worked** in three shops. **Have** you ever **tried** our bread?"
+3. One good answer: "The new bridge **has opened**. The chief **cut** the tape on Saturday." This is how newspapers do it: what is new, and then when it happened.
+:::
+
+**For your project:** Write three sentences for your profile that begin "I have". Put no finished time in any of them.
 
 ### Key takeaways
 - The present perfect (have/has + past participle) connects the past to now.
@@ -459,14 +543,14 @@ Write ten sentences about your life using the present perfect (experiences, rece
 - Use since with a point in time and for with a length of time.
 ### Quiz
 ? Which sentence is correct?
-* Did you go to the meeting?
 - Did you went to the meeting?
+* Did you go to the meeting?
 - I didn't saw the message
 - Did she came yesterday?
 > After "did," use the base form.
 ? Which sentence correctly uses "used to"?
 - We use to live in Kano before
-- We are used to live in Kano
+- We are used to live in Kano before we moved to Abuja again
 * We used to live in Kano before we moved to Abuja
 - We used to living in Kano
 > "Used to" + base describes a past situation that is no longer true.
@@ -476,15 +560,15 @@ Write ten sentences about your life using the present perfect (experiences, rece
 - have prayed
 - had pray
 > The past continuous shows the background action that was interrupted.
-? What is the difference between "When she arrived, we ate" and "When she arrived, we were eating"?
-- There is no difference
-- The first is wrong
-- In the second, eating began after she arrived
-* In the first, eating began after she arrived; in the second, it was already in progress
-> The past simple and past continuous give different time relationships.
+? "When she arrived, we ate." When did we start?
+- Before she came
+- Long before she came, and we had finished
+- At a time that the sentence does not show at all
+* After she came
+> "Were eating" would mean that we had already begun.
 ? Which sentence is correct?
-- I have seen him yesterday
 * I saw him yesterday
+- I have seen him yesterday
 - She has travelled last week
 - When have you arrived?
 > A specific finished time requires the past simple.
@@ -495,15 +579,15 @@ Write ten sentences about your life using the present perfect (experiences, rece
 * Have you ever been to Jos?
 > The present perfect is used for life experience up to now.
 ? Which sentence is correct?
-* I have lived here since 2015
 - I am living here since 2015
 - I live here since 2015
+* I have lived here since 2015
 - I have lived here for 2015
 > A situation from a past point until now takes the present perfect with "since."
 ? Which phrase is correct?
+* For three years
 - Since three years
 - For since three years
-* For three years
 - Since for three years
 > Use "for" with a length of time and "since" with a point in time.
 
@@ -549,6 +633,8 @@ In everyday speech, many Nigerians use the present continuous or present simple 
 - "She is teaching in this school for ten years." → "She **has been teaching** in this school for ten years."
 - "We know each other since secondary school." → "We **have known** each other since secondary school."
 
+![Two panels. How long: a gold band from Monday to now, I have been writing all week. How many: three small pages in a row, I have written three chapters.](/courses/english-grammar-iii-tense-and-time/how-long-or-how-many.svg "Ask what the reader wants to know. How long? Or how many?")
+
 ### In letters and applications
 This form is especially useful in formal letters and applications: "I **have been working** as a sales representative for four years." "We **have been experiencing** frequent power cuts since the transformer was damaged." It tells the reader clearly that the situation began in the past and is still true at the time of writing, which is exactly what most complaints, requests and applications need to say.
 
@@ -566,7 +652,19 @@ Note "have submitted … four times" (result, number: simple) and "has been sick
 - Forgetting "been": "I have waiting."
 
 ### Try it
-Write eight sentences about activities in your life that started in the past and continue now, using the present perfect continuous with since, for and how long. Then write four pairs contrasting the simple and continuous forms (result versus activity).
+**1. Spot it.** *How long* or *how many*? (a) "I have been marking since noon." (b) "I have marked forty scripts."
+
+**2. Fix it.** "I am waiting for you since morning, and I am knowing you for ten years."
+
+**3. Write it.** Write a sentence to an office about a problem that began some weeks ago and has not stopped.
+
+:::answers Try first, then open the answers
+1. (a) how long; (b) how many. (a) wants sympathy, and (b) wants a rest.
+2. "I **have been waiting** for you since morning, and I **have known** you for ten years." *Know* is a state, and so it will not take *-ing*, however long it lasts.
+3. One good answer: "Our transformer has been failing every evening since 3 May." It says when it began, that it goes on, and how often. An engineer can act upon that.
+:::
+
+**For your project:** Use *since* and *for* once each in your profile. Check that *since* is followed by a point, and *for* by a length.
 
 ### Key takeaways
 - The present perfect continuous (have/has been + -ing) shows an activity continuing up to now.
@@ -596,6 +694,8 @@ It is like the present perfect continuous moved into the past: an activity conti
 
 - "The roads were flooded because it **had been raining** for three days."
 - "We **had been waiting** for an hour when the bus finally came."
+
+![Two rows. The order in which it happened: 1 the bus left, 2 we arrived. The order in which it is told: we arrived, the bus had left. A line crosses from one to the other, and had is in gold.](/courses/english-grammar-iii-tense-and-time/the-order-told-and-the-order-lived.svg "*Had* lets you tell the second thing first.")
 
 ### When the past perfect is not needed
 If the order of events is already clear (from "before," "after" or the order you tell them), the past simple is often enough:
@@ -628,7 +728,19 @@ The gate closing happened before the arrival (past perfect); the trip and the co
 - Using the past perfect continuous with state verbs: "I had been knowing him."
 
 ### Try it
-Write a 200-word account of a day when something went wrong because of something that had happened earlier (a missed bus, a lost item, a misunderstanding). Use the past perfect at least four times and the past perfect continuous at least twice. Underline each and explain why it was needed.
+**1. Spot it.** Which came first? (a) "When we arrived, the bus left." (b) "When we arrived, the bus had left."
+
+**2. Fix it.** "I had seen her yesterday, and I had greeted her, and she had smiled."
+
+**3. Write it.** Tell a small disaster in two sentences. Begin with the disaster, and then say what had caused it.
+
+:::answers Try first, then open the answers
+1. In (a), we came first, and may have waved. In (b), the bus was gone, and there was nothing to wave at.
+2. "I **saw** her yesterday and **greeted** her, and she **smiled**." Three things in their right order need no *had*. Keep it for stepping *back*.
+3. One good answer: "The cake was salty. My nephew had filled the sugar jar." One *had* is enough to turn the clock back.
+:::
+
+**For your project:** Put one flashback into your narrative. Use *had* for the first verb or two, and then go on in the past simple.
 
 ### Key takeaways
 - The past perfect (had + past participle) shows an action before another past action.
@@ -666,6 +778,8 @@ As you learned with the present simple, after when, if, as soon as, before, afte
 - "**As soon as** the results **are** out, we will inform you."
 - "We will wait **until** everyone **has arrived**." (present perfect for completion)
 
+![Five rows, from loose to fixed. I think I will travel: a thought. I am going to travel: a plan. I am travelling at ten: arranged with someone. The bus leaves at ten: a timetable. I am about to leave: the bag is in my hand.](/courses/english-grammar-iii-tense-and-time/how-fixed-is-it.svg "Five ways to say tomorrow. The verb shows how fixed the plan is.")
+
 ### "If God permits"
 In many Nigerian and Christian contexts, writers add "by God's grace" or "if the Lord wills." James 4:15 teaches this attitude: "If the Lord will, we shall live, and do this, or that." Use such phrases sincerely and naturally; they do not change the grammar of the verb that follows.
 
@@ -692,7 +806,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Using "the meeting will hold" for "the meeting will take place" or "will be held."
 
 ### Try it
-Write a short plan for an upcoming event (a wedding, a crusade, a school trip or a business launch) in about 200 words. Use at least five different future forms from the table, plus two time clauses with when or as soon as. Label each future form.
+**1. Spot it.** Decided now, or before? (a) "I'll carry that for you." (b) "I'm going to carry it for her on Monday."
+
+**2. Fix it.** "The wedding will hold on Saturday. When we will arrive, they will already eat."
+
+**3. Write it.** Write three sentences about next week: one timetable, one arrangement and one hope.
+
+:::answers Try first, then open the answers
+1. (a) was decided as he saw the bag. (b) was promised some days ago.
+2. "The wedding will **be held** on Saturday. When we **arrive**, they will already **have eaten**." By that time the rice will be finished. That is what the future perfect is for.
+3. One good answer: "School opens on Monday. I am meeting the bursar at nine. I hope the fees will wait." Each verb is as sure as the thing itself.
+:::
+
+**For your project:** Write your plan now, with five different futures. Label each one in the margin.
 
 ### Key takeaways
 - English expresses the future with several forms, each with its own meaning.
@@ -702,13 +828,13 @@ Write a short plan for an upcoming event (a wedding, a crusade, a school trip or
 ### Quiz
 ? Which sentence is correct?
 - I am waiting for you since morning
-- I wait for you since morning
 * I have been waiting for you since morning
+- I wait for you since morning
 - I had waiting for you since morning
 > An activity continuing from a past point until now takes the present perfect continuous.
 ? Which sentence focuses on the result rather than the activity?
-* I have written three chapters
 - I have been writing all morning
+* I have written three chapters
 - I have been writing since dawn
 - I was writing yesterday
 > Quantities and completed results take the present perfect simple.
@@ -720,33 +846,33 @@ Write a short plan for an upcoming event (a wedding, a crusade, a school trip or
 > "Know" is a state verb, so use the simple perfect form.
 ? "When we got to the hall, the programme ___ already ___." Which completes the sentence?
 - has … started
-* had … started
 - was … starting
+* had … started
 - have … start
 > The programme started before we arrived, so use the past perfect.
 ? Which sentence uses Standard English for a simple past event?
-* I called you this morning, but you did not answer
-- I had told you yesterday
+- I had told you yesterday, and you had not listened to me
 - I had called you this morning
+* I called you this morning, but you did not answer
 - I had went to the bank yesterday
 > Use the past simple for ordinary past events with no earlier/later relationship.
 ? Which future form best expresses a decision made at the moment of speaking?
+* The phone is ringing. I will answer it
 - I am going to answer the phone (planned last week)
 - I answer the phone tomorrow at 9am
-* The phone is ringing. I will answer it
 - I will have answered the phone
 > "Will" is used for instant decisions.
 ? Which sentence is correct?
 - I will call you when I will arrive
-* I will call you when I arrive
 - I call you when I will arrive
 - I am calling you when I will arrive
+* I will call you when I arrive
 > In future time clauses, use the present simple after "when."
 ? Which sentence uses the future perfect correctly?
+* By December, we will have finished the building
 - By December, we finish the building
 - By December, we will finishing the building
 - By December, we have finished the building
-* By December, we will have finished the building
 > "By" + a future time often calls for "will have" + past participle.
 
 # Tense in real writing | Reported speech, conditionals and consistency.
@@ -795,6 +921,8 @@ You may keep the original tense when:
 - Questions change to statement word order, without a question mark: "Where **do** you **live**?" → She asked me where I **lived**. "**Have** you **paid**?" → He asked if (or whether) I **had paid**.
 - Commands use **told/asked** + object + **to** + base: "Close the door." → He told me **to close** the door. "Don't be late." → She asked us **not to be** late.
 
+![A table. Am becomes was; have finished becomes had finished; will becomes would; can becomes could; tomorrow becomes the next day.](/courses/english-grammar-iii-tense-and-time/one-step-back-in-speech.svg "When *said* is in the past, every verb behind it takes one step back.")
+
 ### Minutes and reports
 Minutes of meetings usually use reported speech in the past: "The Treasurer **reported** that the church **had received** ₦450,000 in donations and **would** present the full accounts at the next meeting." (Illustrative example.) The courses on minutes taking in the School of Writing build on this.
 
@@ -810,7 +938,19 @@ Minutes of meetings usually use reported speech in the past: "The Treasurer **re
 - Forgetting to change time words: "He said he would come tomorrow" (when reporting days later).
 
 ### Try it
-Write down six things people said to you this week (at home, work, church or school) as direct speech. Then rewrite each as reported speech, including at least one question and one command. Finally, write a 120-word paragraph of mock minutes reporting what three people said at a meeting.
+**1. Spot it.** What did she actually say? "She said that she was tired, and that she would call the next day."
+
+**2. Fix it.** "He asked me where do I live and told me don't be late."
+
+**3. Write it.** Write one thing that somebody told you today, first in quotation marks, and then without.
+
+:::answers Try first, then open the answers
+1. "I **am** tired. I **will** call **tomorrow**." You have just walked the staircase the other way.
+2. "He asked me where I **lived**, and told me **not to be** late." A question loses its turned-round order, and an order becomes *to*.
+3. Look at the small words too. *I*, *my*, *here* and *today* nearly always change with the verb.
+:::
+
+**For your project:** Write your mock minutes. Every line begins with a person and a verb of saying. Is every verb after it one step back?
 
 ### Key takeaways
 - Reported speech gives the meaning of what was said, usually with backshifted tenses after a past reporting verb.
@@ -846,6 +986,8 @@ In the second conditional, formal English uses **were** for all persons: "If I *
 ### Conditionals in formal and polite writing
 Conditionals are common in formal writing. In letters, the second conditional softens requests: "I **would be** grateful **if** you **could** consider my application." "**If** it **were** possible to reschedule, we **would** appreciate it." In contracts and rules, the first conditional sets out consequences: "**If** a member **fails** to pay dues for six months, the membership **will lapse**." Very formal writing sometimes drops "if" and inverts the verb: "**Should** you require further information, please contact the office" (= If you should require). "**Had** we **known**, we would have acted" (= If we had known). Use these sparingly in ordinary emails.
 
+![A grid of four boxes. Always true: if you heat ice, it melts. May happen: if it rains, we will move. Not so now: if I had a car, I would drive you. Did not happen: if we had left early, we would have caught the bus. The verb in the if part is in gold.](/courses/english-grammar-iii-tense-and-time/four-ifs.svg "Two questions choose the pattern. Is it real? When?")
+
 ### Mixed conditionals
 Sometimes the time of the condition and the result differ:
 
@@ -869,7 +1011,19 @@ When the if-clause comes first, put a comma after it: "If it rains, we will stay
 - Using the third conditional for events that actually happened.
 
 ### Try it
-Write three sentences for each type of conditional about real situations in your community (traffic, school, church, business). Then write two mixed conditionals and three sentences with unless, provided that and in case.
+**1. Spot it.** Will it happen? (a) "If she comes, I'll tell her." (b) "If she came, I would tell her." (c) "If she had come, I would have told her."
+
+**2. Fix it.** "If I would have known, I would come. If I was you, I will apologise."
+
+**3. Write it.** Finish it twice: "If I had a free year, I would…" "If I had listened to…, I would have…"
+
+:::answers Try first, then open the answers
+1. (a) Perhaps. (b) He does not expect it. (c) No: it is over, and she stayed away. The farther back the verb goes, the smaller the hope.
+2. "If I **had** known, I would **have come**. If I **were** you, I **would** apologise." There is no *would* in the *if* part. It lives next door.
+3. The first is about a dream, and the second about a regret. Look at *had* in each. In the first it means *owned*. In the second it only helps *listened*.
+:::
+
+**For your project:** Write your eight conditionals about one real problem in your town. The same subject, seen eight ways, will teach you more than eight subjects.
 
 ### Key takeaways
 - Zero: present + present; first: present + will; second: past + would; third: past perfect + would have.
@@ -923,6 +1077,25 @@ Consistency also applies to voice. The passive is formed with "be" in the right 
 
 Avoid jumping between active and passive in the same passage without reason.
 
+![A row of dots for the main verbs of the parable: went, fell, stripped, wounded, departed, came, saw, passed by, and so on, all on one line marked past. Two spoken verbs, take care and I will repay, stand above the line in gold.](/courses/english-grammar-iii-tense-and-time/one-thread-of-the-past.svg "Fourteen verbs carry the story, and all are in the past. The speech has a time of its own.")
+
+### A story that never loses its tense: Luke 10
+Jesus told this story to a lawyer who had asked, "And who is my neighbour?" Read the whole of it for the verbs. Put your finger on each one.
+
+> **30** And Jesus answering said, A certain man went down from Jerusalem to Jericho, and fell among thieves, which stripped him of his raiment, and wounded him, and departed, leaving him half dead. **31** And by chance there came down a certain priest that way: and when he saw him, he passed by on the other side. **32** And likewise a Levite, when he was at the place, came and looked on him, and passed by on the other side. **33** But a certain Samaritan, as he journeyed, came where he was: and when he saw him, he had compassion on him, **34** And went to him, and bound up his wounds, pouring in oil and wine, and set him on his own beast, and brought him to an inn, and took care of him. **35** And on the morrow when he departed, he took out two pence, and gave them to the host, and said unto him, Take care of him; and whatsoever thou spendest more, when I come again, I will repay thee.
+
+*Source: Luke 10:30–35, King James Version. "Spendest" is an old form of "spend", and "two pence" stands for two Roman coins, about two days' wages.*
+
+**What to notice:**
+
+1. **The base tense is the past simple, from first to last.** *Went, fell, stripped, wounded, departed, came, saw, passed, looked, had, bound, set, brought, took.* Many of us would slip into "and then he **comes**…" halfway through. The storyteller never does.
+2. **Three men, and one pattern.** *Came … saw … passed by.* The priest and the Levite have the same three verbs. When the Samaritan comes, we get *came*, and *saw*, and we expect the third. Instead: "he **had compassion**". The grammar led us to expect it, and so we feel the turn.
+3. **One verb is continuous.** The men left him "**leaving** him half dead". That is not a new event. It is how the last one ended, and so it is an *-ing* clause and not another past.
+4. **Two verbs stand further back or further on.** "On the morrow **when he departed**": a time clause. And in his speech the tense is free: "whatsoever thou **spendest** more, when I **come** again, I **will repay** thee." Look: *when I come*, and not *when I will come*. The rule you learnt with the present simple was already old in 1611.
+5. **Direct speech keeps its own time.** The story is over. The promise is still open. That is why it is in the future, and why it still moves us.
+
+**Try this:** tell the parable to a child in the present ("A man is walking down the road…"). It works very well, as long as you *stay* there. Either tense will carry you. It is the changing of horses that throws the rider.
+
 ### Checking a draft for tense
 1. Decide the base tense of the piece.
 2. Underline every finite verb.
@@ -944,7 +1117,19 @@ The narrative is now consistently in the past; the recommendation moves to the p
 - Mixing active and passive without reason.
 
 ### Try it
-Choose a piece of your own writing of at least 300 words (a story, report, essay or testimony). Follow the five-step check. List every tense shift you find, mark whether it was justified, and correct the unjustified ones. Then write a 150-word summary of a Bible passage or book in the literary present.
+**1. Spot it.** Is there a reason for the change? (a) "We built the school in 2010, and it still stands." (b) "He opened the door and sees a snake." (c) "She taught me that honesty pays."
+
+**2. Fix it.** "The choir sang, the pastor prays and then everybody went home. The offering is counted on Monday morning by two ushers."
+
+**3. Write it.** Tell what happened at your last meal in four sentences. Then underline the verbs.
+
+:::answers Try first, then open the answers
+1. (a) and (c) have one: the school is still there, and honesty still pays. (b) has none.
+2. "The choir sang, the pastor **prayed**, and then everybody went home." The second sentence may stay: if they do it *every* Monday, the present is right. Ask before you correct.
+3. If all four are in the past, well done. If one of them is not, was it the exciting one? That is where most writers slip.
+:::
+
+**For your project:** Do the five-step check on your narrative. Count your verbs. Write down how many you changed.
 
 ### Key takeaways
 - Choose a base tense that suits the kind of writing, and keep to it.
@@ -953,34 +1138,34 @@ Choose a piece of your own writing of at least 300 words (a story, report, essay
 - Check drafts by underlining every finite verb and testing each shift.
 ### Quiz
 ? How is "I am waiting," reported after "She said…"?
-- She said she is waiting
 * She said she was waiting
+- She said she is waiting
 - She said she had waited
 - She said she waits
 > The present continuous usually backshifts to the past continuous.
 ? How is "I will come tomorrow" usually reported days later?
 - He said he will come tomorrow
+* He said he would come the next day
 - He said he would come tomorrow
 - He said he will come the next day
-* He said he would come the next day
 > "Will" becomes "would," and "tomorrow" becomes "the next day."
 ? Which reported question is correct?
-* She asked where I lived
 - She asked where do I live?
+* She asked where I lived
 - She asked where did I live
 - She asked where I lived?
 > Reported questions use statement order and no question mark.
 ? Which conditional sentence is correct?
 - If it will rain, we will stay indoors
 - If it rained, we will stay indoors
-* If it rains, we will stay indoors
 - If it would rain, we would stay
+* If it rains, we will stay indoors
 > First conditional: present simple in the if-clause, will in the main clause.
 ? Which sentence is correct for formal writing?
 - If I was you, I will apologise
 - If I am you, I would apologise
-* If I were you, I would apologise
 - If I would be you, I would apologise
+* If I were you, I would apologise
 > The second conditional uses "were" for all persons in formal English.
 ? Which sentence is correct?
 * If I had known, I would have come
@@ -991,13 +1176,13 @@ Choose a piece of your own writing of at least 300 words (a story, report, essay
 ? What base tense is usual for an incident report?
 - Present continuous
 - Future perfect
-- Present simple throughout
 * Past simple
+- Present simple throughout
 > Reports of what happened use the past simple.
 ? What is the passive of "They have cleaned the hall"?
 - The hall is cleaned
-* The hall has been cleaned
 - The hall was cleaned
+* The hall has been cleaned
 - The hall had been cleaned
 > In the passive, "has been" keeps the present perfect.
 
@@ -1044,6 +1229,8 @@ In "there" sentences, the verb agrees with the noun that follows.
 
 Avoid the informal "There's two problems" in formal writing.
 
+![Four sentences with the middle words in grey. The list of candidates is on the board. One of the students has been absent. The price of the new books is high. The leader, together with his assistants, is coming. The head noun and the verb are in gold.](/courses/english-grammar-iii-tense-and-time/find-the-head.svg "Shut out everything between the noun and the verb. What is left must agree.")
+
 ### Agreement in questions
 In questions, the subject comes after the helping verb, which makes agreement errors easy to miss. Turn the question into a statement to check it. "Where **is** the keys?" becomes "The keys **is**…", which is clearly wrong; correct it to "Where **are** the keys?" Likewise, "**Has** any of the parents arrived?" is correct in formal writing, because the subject is "any" used in a singular sense; "Have any of the parents arrived?" is also widely accepted.
 
@@ -1059,7 +1246,19 @@ In questions, the subject comes after the helping verb, which makes agreement er
 - Letting "as well as" or "together with" make a singular subject plural.
 
 ### Try it
-Write ten sentences in which a phrase comes between the subject and the verb ("The box of tools…," "The members of the committee…," "One of my friends…"). Make each verb agree with the head of the subject. Then correct: "He don't like rice," "There's many reasons," "My sister, with her two children, are visiting."
+**1. Spot it.** What is the head? (a) "The bag of oranges…" (b) "One of my sisters…" (c) "The keys to the hall…"
+
+**2. Fix it.** "The list of names are ready. He don't know who have paid. There is five chairs."
+
+**3. Write it.** Write one long sentence that starts "The box of…". Put at least six words before the verb.
+
+:::answers Try first, then open the answers
+1. (a) *bag*; (b) *one*; (c) *keys*. So: the bag **is**, one **is**, the keys **are**.
+2. "The list of names **is** ready. He **doesn't** know who **has** paid. There **are** five chairs."
+3. One good answer: "The box of old hymn books from the vestry **is** under the stairs." There were books, and there was a vestry, but only the *box* is under the stairs.
+:::
+
+**For your project:** Copy ten sentences from anything printed. Put a ring round each head and an arrow to its verb. Did you catch the printer out?
 
 ### Key takeaways
 - Singular subjects take singular verbs; plural subjects take plural verbs.
@@ -1102,6 +1301,8 @@ As English Grammar: Parts of Speech and Sentence Structure explained, collective
 - Amounts treated as one sum: "Five thousand naira **is** too much for that bag." "Ten kilometres **is** a long walk."
 - Titles of books and organisations: "*Things Fall Apart* **is** a classic." "The United Nations **has** issued a statement."
 
+![Two panels of dots. A number of members are absent: seven separate dots are gold. The number of members is growing: one figure, 47, stands in a gold box.](/courses/english-grammar-iii-tense-and-time/a-number-the-number.svg "One small word before *number* changes the verb.")
+
 ### "One of those who" and "a number of"
 - "She is one of those students **who work** hard." (The relative clause describes "students," so the verb is plural.) But "She is **the only one** of the students **who works** hard."
 - "**A number of** members **are** absent" (plural: many members). "**The number of** members **is** growing" (singular: the figure).
@@ -1121,7 +1322,19 @@ Pronouns must also agree with the nouns they replace: "The committee has submitt
 - Confusing "a number of" (plural) with "the number of" (singular).
 
 ### Try it
-Write two sentences for each heading in this lesson. Then correct: "The news are not good," "Each of the girls have a phone," "Neither my brothers nor my father know," "The number of accidents have reduced," "Physics are hard."
+**1. Spot it.** *Is* or *are*? (a) "Everybody ___ here." (b) "The police ___ here." (c) "The news ___ good." (d) "A number of goats ___ missing."
+
+**2. Fix it.** "Neither the drivers nor the owner were there. Each of the buses have a number."
+
+**3. Write it.** Write one sentence with *everyone* and one with *both*.
+
+:::answers Try first, then open the answers
+1. (a) is, (b) are, (c) is, (d) are. None of them can be guessed from an *-s*. They have to be met, and remembered.
+2. "Neither the drivers nor the owner **was** there. Each of the buses **has** a number." With *nor*, look at the nearer one. With *each*, look at one bus.
+3. One good answer: "Everyone **was** hungry, and both pots **were** empty." The first word counts a crowd as one. The second counts two as two.
+:::
+
+**For your project:** Begin your error passage. Plant four agreement errors in it that a careful friend might miss.
 
 ### Key takeaways
 - "And" usually makes a plural subject; "each" or "every" makes it singular.
@@ -1170,6 +1383,8 @@ The error is mixing the two: "The board **has** published **their** decision." O
 - Joined by **or** or **nor**, the pronoun agrees with the nearer antecedent: "Neither the teachers nor **the principal** gave **her** consent." If this sounds awkward, put the plural noun last: "Neither the principal nor **the teachers** gave **their** consent."
 - When "each" or "every" comes before the compound, it is singular: "**Every** father and son brought **his** own Bible."
 
+![Four arrows from pronoun to noun. The hospital, its; the tailors, their; we, our: all match, in blue. A student, you: in red, does not match.](/courses/english-grammar-iii-tense-and-time/the-promise-of-a-pronoun.svg "Three things must match: number, person and gender.")
+
 ### Keep person consistent
 Do not switch between "one," "you," "we" and "they" for the same people.
 
@@ -1194,7 +1409,19 @@ The revision makes the first antecedent plural, removes the switch to "you", tre
 - Using "his" alone for mixed groups in formal writing, which can exclude half the readers.
 
 ### Try it
-Correct these sentences, giving two correct versions of the first: "Every pupil should bring their mat," "The church have opened its new hall," "Neither the drivers nor the owner paid their fine," "When one works hard, you get results," "The company announced their profits and it's plans."
+**1. Spot it.** Which pronoun breaks its promise? (a) "The school opened its gates." (b) "When a trader is honest, you prosper." (c) "The boys lost his ball."
+
+**2. Fix it.** "Every member must bring their own plate, and you should wash it."
+
+**3. Write it.** Write a rule for a mixed group without *his*, *her*, *his or her* or *you*.
+
+:::answers Try first, then open the answers
+1. (b): a trader became *you*. (c): several boys became one, unless the ball belonged to another boy, and then we should be told.
+2. One good answer: "All members must bring **their** own plates and wash **them**." Make the noun plural, and the trouble goes.
+3. One good answer: "Members must sign the register before they enter." The plural has done it again.
+:::
+
+**For your project:** Read your minutes for *its* and *their*. Did the committee stay one thing from first line to last?
 
 ### Key takeaways
 - A pronoun must match its antecedent in number, person and gender.
@@ -1205,8 +1432,8 @@ Correct these sentences, giving two correct versions of the first: "Every pupil 
 ### Quiz
 ? Which sentence shows correct subject–verb agreement?
 - The price of the books are high
-- The prices of the book is high
 * The price of the books is high
+- The prices of the book is high
 - The price of the books were high
 > The head of the subject is "price," which is singular.
 ? Which sentence is correct?
@@ -1218,8 +1445,8 @@ Correct these sentences, giving two correct versions of the first: "Every pupil 
 ? "Neither the elders nor the pastor ___ informed." Which verb fits?
 - were
 - are
-- have been
 * was
+- have been
 > With neither/nor, agree with the nearer subject, "the pastor."
 ? Which sentence is correct?
 - Everyone in the choir know the song
@@ -1228,28 +1455,28 @@ Correct these sentences, giving two correct versions of the first: "Every pupil 
 - Everyone in the choir have known the song
 > "Everyone" is singular.
 ? Which sentence is correct?
-* Five thousand naira is too much for that bag
-- The news are encouraging
+- The news are encouraging, and people are glad
 - Mathematics are my best subject
+* Five thousand naira is too much for that bag
 - The police is investigating
 > A sum of money is treated as one amount; "news" and "mathematics" are singular, and "police" is plural.
 ? What is the difference between "a number of" and "the number of"?
 - There is no difference
 - "A number of" takes a singular verb; "the number of" takes a plural verb
-* "A number of" takes a plural verb; "the number of" takes a singular verb
 - Both always take singular verbs
+* "A number of" takes a plural verb; "the number of" takes a singular verb
 > "A number of members are absent"; "the number of members is growing."
 ? Which sentence is best for a formal notice to a mixed group?
+* All applicants must sign their forms
 - Every applicant must sign his form
 - Every applicant must sign your form
-* All applicants must sign their forms
 - Every applicants must sign their form
 > A plural antecedent with "their" is clear, inclusive and correct.
 ? Which sentence keeps pronoun agreement correct?
 - The ministry has extended their deadline
-* The ministry has extended its deadline
 - The ministry have extended its deadline
 - The ministry has extended it's deadline
+* The ministry has extended its deadline
 > An organisation treated as one unit takes "has" and "its"; "it's" means "it is".
 
 # Pronouns and reference | Making every pronoun point clearly to one noun.
@@ -1296,6 +1523,8 @@ Sometimes the noun the pronoun needs is not in the text.
 
 Also avoid possessive nouns as antecedents: "In **Ngozi's** report, **she** argues..." is better as "In **her** report, **Ngozi** argues..."
 
+![A sentence: When the lorry hit the bus, it overturned. From the word it, two red arrows go back, one to the lorry and one to the bus. Below: The bus overturned when the lorry hit it, with one blue arrow from it to the bus.](/courses/english-grammar-iii-tense-and-time/which-one-is-it.svg "A pronoun with two arrows is a road sign that points both ways.")
+
 ### Worked example
 > **Before:** "The pastor met the youth president after the service. He told him that his proposal was too costly. They say the hall rent has doubled. This means the retreat may be moved, which worries the parents."
 
@@ -1310,7 +1539,19 @@ Every pronoun in the "after" version points to one noun, and every vague "this" 
 - Using a pronoun so far from its antecedent that another noun comes in between.
 
 ### Try it
-Find five pronouns in an old letter, report or essay of yours. Draw an arrow from each to its antecedent. Rewrite any pronoun that could point to two nouns, points too far back or points to nothing. Then fix: "When the teacher spoke to the pupil, she cried," "They said on the radio that schools will resume," "The tank leaked into the well, so it must be repaired."
+**1. Spot it.** Who is hungry? "Ngozi told her mother that she was hungry."
+
+**2. Fix it.** "The council closed the road and moved the market. This has caused a lot of anger. They say it will be reviewed."
+
+**3. Write it.** Write a sentence with two men in it and one *he*. Make sure that nobody could mistake him.
+
+:::answers Try first, then open the answers
+1. We cannot say. "Ngozi was hungry, and told her mother so", or "Ngozi told her mother, 'You are hungry.'"
+2. One good answer: "The council closed the road and moved the market. **The move** has caused a lot of anger. **The chairman** says that the **decision** will be reviewed." Three pointing words became three things.
+3. One good answer: "Because he had lost his key, Musa waited for Bala at the gate." Give it to a friend, and ask, "Who lost the key?"
+:::
+
+**For your project:** Take every *this* in your work that stands alone. Give it a noun to hold.
 
 ### Key takeaways
 - Every pronoun should point clearly to one noun, close by.
@@ -1354,6 +1595,8 @@ Compare:
 
 In British English, "which" is sometimes used in defining clauses ("the car which I bought"), but in non-defining clauses always use "which" for things, never "that".
 
+![Two panels. My brother who lives in Kano is a doctor: four figures in a row, one in gold. My brother, who lives in Kano, is a doctor: one figure only, in gold.](/courses/english-grammar-iii-tense-and-time/two-commas-one-brother.svg "Two commas, and you have lost some of your brothers.")
+
 ### Agreement inside relative clauses
 The verb in a relative clause agrees with the pronoun's antecedent.
 
@@ -1379,7 +1622,19 @@ Two patterns are common in Nigerian speech but are not standard in formal writte
 - Using "which" for people: "the doctor which treated me."
 
 ### Try it
-Write five pairs of sentences showing the difference between defining and non-defining clauses. Then correct: "The boy that his father is a pastor sang," "The lady which sells akara is my aunt," "The book that I borrowed it is lost," "To who should I address the letter?"
+**1. Spot it.** *Who* or *whom*? (a) "The woman ___ taught me." (b) "The woman to ___ I wrote." (c) "The man ___ they chose."
+
+**2. Fix it.** "The boy that his shoes are wet is crying. The pastor that I met him yesterday have travelled."
+
+**3. Write it.** How many sisters has she? "Her sister who sings is here." "Her sister, who sings, is here." Now write a pair of your own.
+
+:::answers Try first, then open the answers
+1. (a) who: *she* taught me. (b) whom: I wrote to *her*. (c) whom: they chose *him*. If you would say *him* or *her*, write *whom*.
+2. "The boy **whose** shoes are wet is crying. The pastor **whom I met** yesterday **has** travelled."
+3. In the first, at least two, and this is the one who sings. In the second, only one. A good test for your pair: take out the words between the commas. Do we still know who is meant?
+:::
+
+**For your project:** Add two *who* or *whose* errors to your passage, and both corrections to your log.
 
 ### Key takeaways
 - Use who for people as subjects, whom for people as objects, whose for possession, and which for things.
@@ -1423,6 +1678,8 @@ A text should keep the same grammatical person for the same people from start to
 
 A guidance booklet that begins "Students should register early" and then says "you must pay before Friday" and "we advise them to keep receipts" leaves the reader unsure who is speaking to whom. Choose one person for the reader and keep it.
 
+![A chain of four linked boxes down the page: Mrs Adewale, She, its owner, The businesswoman. Beside them a second chain, in a different colour: a provision shop, the shop, it. A dashed line marks a new paragraph, where the full noun comes back.](/courses/english-grammar-iii-tense-and-time/follow-one-woman.svg "Four names for one woman, and no one is lost.")
+
 ### Consistent names and titles
 Reference includes how you name people. Decide on the first full mention, then keep the short form steady: "Dr Amina Yusuf (first mention) ... Dr Yusuf ... she." Do not switch between "Dr Yusuf", "Amina", "the doctor" and "Mrs Yusuf" without reason. In minutes and official letters, use titles and surnames consistently, as your organisation's style requires.
 
@@ -1431,6 +1688,37 @@ Reference includes how you name people. Decide on the first full mention, then k
 
 > **After:** "The youth fellowship and the women's guild both asked for the hall on Saturday. The fellowship says it booked the hall months ago. The fellowship has two hundred members and the guild eighty. The guild's leader, Mrs Ndukwe, called the double booking unfair. To avoid such clashes, groups should apply early." (Illustrative example.)
 
+### A finished report, verb by verb
+This is a complete short report to a church council. Everything in the course is at work in it. (Illustrative example: the church, the people and the figures are invented.)
+
+> **[1]** The welfare committee **has completed** its survey of widows in the parish. Forty-one women **took part** between 3 and 28 March.
+>
+> **[2]** Most of the women **live** alone. Twenty-six **have been managing** without any regular income since their husbands **died**. When we **visited** Mrs Udo, she **was sharing** one meal a day with two grandchildren, and she **had sold** her sewing machine in January to pay a hospital bill. She told us that she **would start** sewing again if she **had** a machine.
+>
+> **[3]** The number of requests **is rising**. A number of younger widows **have** also **asked** for help with school fees, which the present fund **does not cover**.
+>
+> **[4]** We **recommend** that the council **buy** six sewing machines this quarter. If the council **agrees**, the committee **will report** on the results in September, when the first women **will have finished** their training.
+
+**Why each form was chosen:**
+
+| Words | Form | Reason |
+|---|---|---|
+| "has completed its survey" | present perfect; *its* | fresh news with no date; the committee is one body |
+| "took part between 3 and 28 March" | past simple | the time is shut |
+| "live alone" | present simple | true now, and every day |
+| "have been managing … since … died" | perfect continuous, then past simple | the hardship goes on; the death was one moment |
+| "was sharing … had sold" | past continuous, past perfect | what was going on at the visit, and what had come before it |
+| "would start … if she had" | second conditional, in reported speech | she has no machine: it is not real yet |
+| "The number … is" and "A number … have" | singular, then plural | one figure, and then many women |
+| "that the council buy" | subjunctive | asked for, and not yet done |
+| "If … agrees … will report … will have finished" | present for the condition; two futures | the second will be complete before the first |
+
+**Three things to learn from it:**
+
+1. **It moves through time, and we are never lost.** Past, present and future are all here, on one page. Every change has a reason that you could name.
+2. **Mrs Udo stays Mrs Udo.** She is named once, and then *she* is safe, because no other woman comes between. In paragraph 3, when there are others, the writer says "younger widows".
+3. **The grammar carries the compassion.** "Was sharing one meal a day" and "had sold her sewing machine" hurt more than any adjective. The writer trusted her verbs.
+
 ### Common mistakes
 - Opening a new paragraph with a pronoun.
 - Using "the former" and "the latter" with three or more items.
@@ -1438,7 +1726,19 @@ Reference includes how you name people. Decide on the first full mention, then k
 - Calling the same person by several different names without reason.
 
 ### Try it
-Take a report, essay or set of minutes you have written (at least 300 words). Highlight every reference chain in a different colour. Restart chains with full nouns at paragraph breaks, add summary nouns after bare "this", and make the point of view consistent. Compare the two versions.
+**1. Spot it.** Where should the full name come back? "Mrs Bello opened the meeting. She read the report. [new paragraph] ___ then asked for questions."
+
+**2. Fix it.** "Dr Amina Yusuf spoke first. Amina said the clinic was full. Mrs Yusuf thanked the donors, and the doctor sat down." How many people were on the platform?
+
+**3. Write it.** Write three sentences about one person. Name her in three different ways, and make sure that we could never think that there are two of her.
+
+:::answers Try first, then open the answers
+1. In the gap: "**Mrs Bello** then asked for questions." A new paragraph is a new door, and we should be told who is coming through it.
+2. One, but the reader has counted four. "Dr Amina Yusuf spoke first. **Dr Yusuf** said that the clinic was full. **She** thanked the donors and sat down."
+3. One good answer: "Hajia Rakiya sells cloth in Wuse. She began with six yards. The youngest trader in her line now has three shops." Would a stranger know that the last is Rakiya? *In her line* might mislead him. "**She now** has three shops" is safer.
+:::
+
+**For your project:** Read your whole portfolio aloud, one last time, and put your finger on every verb and every pronoun. Then finish the error log.
 
 ### Remember it
 ![Memory chart in rows and columns: The twelve tense forms: write. Columns: Past, Present, Future. Simple, wrote, write, will write; Continuous, was writing, am writing, will be writing; Perfect, had written, have written, will have written; Perfect continuous, had been writing, have been writing, will have been writing.](/courses/english-grammar-iii-tense-and-time/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1452,20 +1752,20 @@ Take a report, essay or set of minutes you have written (at least 300 words). Hi
 ### Quiz
 ? Which sentence has an ambiguous pronoun?
 - When the bus hit the kerb, the bus overturned
-* Mr Bello told Mr Eze that he had been promoted
 - The nurse said that she would return at noon
+* Mr Bello told Mr Eze that he had been promoted
 - After Ada passed, her mother thanked God
 > "He" could refer to either Mr Bello or Mr Eze.
-? What is the best way to fix a vague "This" at the start of a sentence?
-- Replace it with "It"
-- Delete the sentence
-* Add a summary noun, such as "This decision"
-- Move it to the end of the paragraph
-> A summary noun tells the reader exactly what "this" points to.
+? "The school raised fees and cut staff. This angered parents." What would help the reader most?
+* "This rise angered parents."
+- "It angered parents."
+- "This, as we have seen, angered parents."
+- "Which angered parents."
+> Give "this" a noun, and we know which act is meant.
 ? Which sentence uses "whom" correctly?
 - Whom is coming to the meeting?
 * The officer to whom I spoke was helpful
-- The man whom called you is my uncle
+- The man whom called you yesterday evening is my uncle
 - Whom told you the news?
 > "Whom" is the object of the preposition "to."
 ? Which sentence is correctly punctuated?
@@ -1475,28 +1775,28 @@ Take a report, essay or set of minutes you have written (at least 300 words). Hi
 - My mother who, is a teacher lives in Akure
 > A non-defining clause takes commas on both sides and uses "who", not "that".
 ? Which sentence is correct in formal written English?
+* The trader whose shop burned has reopened
 - The boy that his father is a pastor sang
 - The house that we live in it is old
 - The doctor which treated me was kind
-* The trader whose shop burned has reopened
 > "Whose" shows possession; the other sentences add or misuse pronouns.
 ? "She is one of the volunteers who ___ every Saturday." Which verb fits?
 - serves
 - has served
-* serve
 - is serving
+* serve
 > "Who" refers to "volunteers," which is plural.
-? When should you use "the former" and "the latter"?
-- With any list of items
-* Only when referring to the first and second of two items
-- Only at the start of a paragraph
-- Only in informal writing
-> With three or more items, name the item instead.
+? "We looked at Jos, Kano and Uyo. The latter was cheapest." What is wrong?
+- "The latter" can be used only for people
+* "The latter" needs a list of two
+- "Cheapest" should be "cheaper"
+- Nothing is wrong
+> With three towns, name the town.
 ? Which revision keeps the point of view consistent?
 - Students should register early, and you must pay by Friday
 - Students should register early; we advise them to pay by Friday and you should keep receipts
-* Students should register early, pay by Friday and keep their receipts
 - You should register early, and students must pay by Friday
+* Students should register early, pay by Friday and keep their receipts
 > The revision keeps one grammatical person for the reader throughout.
 
 @assignment Capstone project: a tense-accurate writing portfolio
@@ -1517,12 +1817,12 @@ All work must be your own; do not use AI tools to write or correct any part of i
 **Model extract (mock minutes):** "The Secretary reported that the hall had been booked for the harvest thanksgiving. Mr Bassey asked whether the canopies had been paid for. The Treasurer explained that half the payment had been made and that the balance would be paid by Friday. The Chairman asked all members to submit their pledges before the next meeting." (Illustrative example.)
 
 @final
-? What is the difference between tense and aspect?
-* Tense relates mainly to past or present form; aspect shows whether an action is simple, continuous or perfect
-- They mean the same thing
-- Tense is only about the future; aspect is only about the past
-- Aspect is the spelling of a verb
-> "Was writing" is past tense with continuous aspect.
+? "She writes" and "She is writing" have the same tense. What is different?
+- The person
+* The aspect
+- The time, which has moved to the past
+- The mood, since one is an order
+> One is simple and the other continuous: that is aspect.
 ? Which sentence uses the present simple for a timetable?
 - The flight is departing every week
 - The flight will departing at 7.30am
@@ -1531,81 +1831,81 @@ All work must be your own; do not use AI tools to write or correct any part of i
 > Timetables use the present simple even for future times.
 ? Which sentence is correct?
 - She is owning three shops in Aba
-* She owns three shops in Aba
 - She is having three shops in Aba
 - She has been owning three shops
+* She owns three shops in Aba
 > "Own" is a state verb and is not normally used in the continuous.
 ? Which sentence is correct?
 - Did they arrived on time?
 - They didn't arrived on time
-- They didn't arrive on time yesterday ago
 * Did they arrive on time?
+- They didn't arrive on time yesterday ago
 > After "did," use the base form.
 ? "I ___ the report when the generator went off." Which form fits?
-- typed
 * was typing
+- typed
 - have typed
 - had type
 > The background action interrupted by a shorter one takes the past continuous.
 ? Which sentence is correct?
+* I finished the work last night
 - I have finished the work last night
 - When have you finished the work?
 - I have finish the work last night
-* I finished the work last night
 > A specific finished time requires the past simple.
 ? Which sentence is correct?
-* She has been teaching here since 2016
 - She is teaching here for ten years
 - She teaches here since 2016
 - She had been teaching here since 2016 and still is
+* She has been teaching here since 2016
 > Activity from a past point until now takes the present perfect continuous.
 ? In which sentence is the past perfect necessary?
-- I had seen him yesterday at the market
-- After she had finished, she left
 * When we arrived, the bus had already left
+- I had seen him yesterday at the market, and I had greeted him
+- After she had finished, she left
 - I had called you this morning
 > The bus left before we arrived; without the past perfect, the order would be unclear.
 ? Which future form best expresses a plan made earlier?
+* I am going to apply for the scholarship next month
 - I will apply, I just decided now
 - I apply next month as the timetable says
-* I am going to apply for the scholarship next month
 - I will have applied by now
 > "Going to" expresses an intention or plan already made.
 ? Which sentence correctly uses shall?
-* Shall we begin the meeting?
 - She shall going to school
+* Shall we begin the meeting?
 - I shall to go now
 - They shall went home
 > "Shall" with "we" makes a suggestion and takes the base form.
-? How is "Have you paid?" reported?
-- He asked had I paid?
-- He asked have you paid
-- He asked that I paid
-* He asked whether I had paid
-> Reported yes/no questions use if or whether, statement order and backshift.
+? "Have you paid?" he said. How would the minutes report it?
+- He asked had I paid already?
+- He asked me have you paid the money.
+- He asked that I paid.
+* He asked whether I had paid.
+> Statement order, one step back, and no question mark.
 ? Which sentence is correct?
 - Unless you don't register, you cannot sit the examination
-* Unless you register, you cannot sit the examination
 - Unless you will register, you cannot sit the examination
+* Unless you register, you cannot sit the examination
 - Unless you registered, you cannot sat the examination
 > "Unless" already means "if not."
 ? Which tense usually describes a book's plot in a review or study guide?
-* Present simple
 - Past perfect
+* Present simple
 - Future perfect
 - Past continuous
 > Summaries of books and passages traditionally use the literary present.
 ? Which version keeps tense consistent?
 - The thieves broke in, take the money and escaped
-- The thieves break in, took the money and escape
 * The thieves broke in, took the money and escaped
+- The thieves break in, took the money and escape
 - The thieves broke in, have taken the money and escape
 > A past narrative should stay in the past unless the time changes.
 ? "Neither the elders nor the pastor ___ informed." Which verb fits?
 - were
 - are
-- have been
 * was
+- have been
 > With neither/nor, the verb agrees with the nearer subject, "the pastor."
 
 @reading
@@ -1615,3 +1915,4 @@ All work must be your own; do not use AI tools to write or correct any part of i
 - Geoffrey Leech, Meaning and the English Verb
 - Randolph Quirk and Sidney Greenbaum, A Student's Grammar of the English Language
 - David Crystal, Making Sense of Grammar
+- The Bible (KJV), Luke 10:25–37

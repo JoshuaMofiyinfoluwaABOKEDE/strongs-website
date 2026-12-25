@@ -1,11 +1,12 @@
 @slug tone-voice-register-and-audience
+@standard 2
 @title Tone, Voice, Register and Audience
 @category foundations
 @level Intermediate
 @effort 3–4 hours a week
 @hours 14–18 hours
 @summary Learn to sound right for every reader: tell tone, voice and register apart, analyse an audience before you write, control formality, warmth, confidence and urgency, deliver hard news with grace, build a consistent personal or organisational voice, and move between registers, including Nigerian settings where English, Pidgin and respect forms meet.
-@about Two writers can give the same facts and get opposite results. One letter makes a parent feel respected; another, with the same information, makes the parent angry. One church announcement draws volunteers; another sounds like a scolding. The difference is rarely grammar. It is tone, voice and register, and whether the writer understood the audience. This course teaches you to hear and control those qualities. You will learn what each term means and how they work together, using established ideas such as Halliday's field, tenor and mode and Martin Joos's five styles. You will analyse readers: their knowledge, their relationship to you, their culture and their likely feelings. You will practise adjusting formality, warmth, confidence and urgency; writing apologies, refusals and bad news; and keeping tone steady in emails and chat messages. You will then build a voice of your own and an organisational voice guide, and learn to move between registers without losing yourself. Examples come from Nigerian offices, schools, churches, NGOs and businesses, with international cases alongside.
+@about Two writers can give the same facts and get opposite results. One letter makes a parent feel respected; another, with the same information, makes the parent angry. One church announcement draws volunteers; another sounds like a scolding. The difference is rarely grammar. It is tone, voice and register, and whether the writer understood the audience. This course teaches you to hear and control those qualities. You will learn what each term means and how they work together, using established ideas such as Halliday's field, tenor and mode and Martin Joos's five styles. You will analyse readers: their knowledge, their relationship to you, their culture and their likely feelings. You will practise adjusting formality, warmth, confidence and urgency; writing apologies, refusals and bad news; and keeping tone steady in emails and chat messages. You will then build a voice of your own and an organisational voice guide, and learn to move between registers without losing yourself. Examples come from Nigerian offices, schools, churches, NGOs and businesses, with international cases alongside. Every lesson has a chart, a map or a marked-up text, and three exercises with answers you open after trying. You will read the furious letter that Benjamin Franklin wrote to an old friend in 1775 and never sent, and one piece of bad news written for three readers and explained choice by choice.
 @audience Students, secretaries and administrators, teachers, church and NGO communicators, civil servants, business owners, content writers and anyone whose writing must suit different readers.
 @prerequisites None: open to everyone. Builds on: Plain English and Concise Writing. Leads to: Inclusive and Respectful Language. Related: Formal and Informal Letters; Word Choice: Precision, Concision and Connotation; Brand Storytelling.
 @objectives
@@ -47,6 +48,8 @@ Most tone problems are not deliberate. They arise when a writer:
 ### Written tone has fewer signals
 In conversation, tone travels through voice, face and gesture. A Nigerian aunt can say "You don try" with a smile and mean praise, or with a raised eyebrow and mean the opposite. On paper, the smile and eyebrow are gone. The reader has only your words, punctuation and layout. That is why written messages so often sound colder than the writer intended, and why careful writers check tone on purpose.
 
+![Two sheets. The first, in capitals, says that wards will be sent home on Monday and no excuses will be entertained. The second gives the date, offers the bursar's office and a payment plan, and says we want every child to stay in class, all in gold.](/courses/tone-voice-register-and-audience/same-facts-two-notices.svg "The same rule on two notices. Gold: what only the second one tells a parent. (Illustrative example.)")
+
 ### Worked example: a school notice
 A school bursar writes to parents about unpaid fees. (Illustrative example.)
 
@@ -69,7 +72,19 @@ Before you send any message that matters, read it once as the receiver. Ask thre
 - Assuming the reader will hear the friendly voice you hear in your head.
 
 ### Try it
-Find a message you received recently that annoyed you or pleased you. Write three sentences explaining which words, punctuation or layout created that effect. Then rewrite one sentence so that it would produce the opposite effect.
+**1. Spot it.** Which word does the harm? "You have again forgotten to sign the register."
+
+**2. Fix it.** Keep the fact, and lose the sting: "Why was nobody told that the hall was locked?"
+
+**3. Write it.** Find the last message that made your face hot. Was it the fact, or the way that it was put?
+
+:::answers Try first, then open the answers
+1. *Again*. Without it the sentence is about a register. With it, it is about a person who is always like this.
+2. One good answer: "The hall was locked when we arrived. Next time, could somebody ring me by five?" The first sentence says what happened, and the second says what to do. There is nobody in the dock.
+3. If the fact alone would have made you hot, the writer may have done nothing wrong. It is worth knowing which.
+:::
+
+**For your project:** Choose your organisation and its unwelcome news. Write the bare facts in three lines, with no tone at all.
 
 ### Key takeaways
 - Readers judge the relationship in a message before they judge its facts.
@@ -104,6 +119,8 @@ A simple way to remember the difference:
 
 A writer with a warm, direct voice will write a formal register to a governor and an informal register to a cousin, and the tone of each message will depend on its purpose. The voice stays recognisable inside both registers.
 
+![A grid with three columns: chairman, group chat, volunteer. Register row: formal, informal, neutral. Tone row: respectful, excited, concerned. Voice row in gold runs across all three: practical and kind.](/courses/tone-voice-register-and-audience/what-stays-and-what-changes.svg "Ngozi's three messages. Two rows change with the reader, and one does not. (Illustrative example.)")
+
 ### Worked example: one writer, three messages
 Ngozi, a youth leader with a warm and practical voice, writes three messages in one day. (Illustrative example.)
 1. To the local government chairman (formal register, respectful tone): "We would be grateful for permission to use the town hall on Saturday 8 March for a youth career workshop."
@@ -133,7 +150,19 @@ When a draft feels wrong, use the table to locate the problem. A complaint that 
 - Changing the facts, not just the language, to suit a reader.
 
 ### Try it
-Choose one piece of news, such as a change in meeting time. Write it for three readers: a senior official, your peers in a group chat and a child. Label each version with its field, tenor and mode, and underline the words that show your own voice in all three.
+**1. Spot it.** Voice, tone or register? (a) "It's correct, but it's too chatty for the bishop." (b) "I knew it was from Mama before I saw the name." (c) "She sounded cross."
+
+**2. Fix it.** Write "The bus is late" for a minister of state, and for your brother.
+
+**3. Write it.** Ask somebody to read two of your messages with the names covered. How did they know that both were yours?
+
+:::answers Try first, then open the answers
+1. (a) register; (b) voice; (c) tone. If you name the right one, you will mend the right one.
+2. One good answer: "We regret that the vehicle has been delayed, and expect it by ten o'clock." / "Bus no dey o. Sit down." The fact is the same, and so is the man who is waiting for the bus.
+3. It is generally a small thing: a word that you like, or the way that you end. That is the beginning of a voice.
+:::
+
+**For your project:** Write the first line of your news for three different readers. Label each with its register and its tone.
 
 ### Key takeaways
 - Tone is the attitude of one message; it changes often.
@@ -143,6 +172,8 @@ Choose one piece of news, such as a change in meeting time. Write it for three r
 
 ## Levels of formality | Philemon 1:8–10; Esther 5:1–3
 Paul could have commanded Philemon, yet "for love's sake I rather beseech thee" (Philemon 1:9). He chose a gentler level of address to win a friend rather than force an outcome. Choosing a level of formality is one of the most common tone decisions a writer makes.
+
+![A ladder of five steps. Frozen: Let all persons present draw near. Formal: Members are requested to come forward. Consultative: Could you come to the front, please? Casual: Come up here. Intimate: Psst. The formal and consultative steps are gold.](/courses/tone-voice-register-and-audience/five-clocks.svg "One request, at five levels of formality. The gold part is where most work gets done. (Illustrative example.)")
 
 ### Joos's five styles
 The linguist Martin Joos, in his short book *The Five Clocks* (1961), described five styles of English, from the most fixed to the most intimate. Writers still find his scheme useful.
@@ -192,7 +223,19 @@ The channel also moves the level. The same message to the same person may be sli
 - Switching levels mid-message, starting formally and ending in slang.
 
 ### Try it
-Rewrite this notice at the consultative level: "It has come to the notice of management that staff members have been observed to be in the habit of arriving late. This is to warn that henceforth defaulters will be dealt with accordingly." Keep the firmness but remove the stiffness.
+**1. Spot it.** Name the style: (a) "Those whom God hath joined together…" (b) "Can you spare me ten minutes on Thursday?" (c) "Oya, now."
+
+**2. Fix it.** Bring it down two steps: "It would be appreciated if the premises could be vacated by 1800 hours."
+
+**3. Write it.** Which style do you slip into when you are nervous? Look at your last email to somebody important.
+
+:::answers Try first, then open the answers
+1. (a) frozen; (b) consultative; (c) casual, or intimate if she is already holding your bag.
+2. One good answer: "Please leave the building by six." It has lost seven words and none of its authority.
+3. Most of us go *up*. We put on a borrowed suit, and it is a little long in the arms.
+:::
+
+**For your project:** Decide the level of formality for each of your three versions. Write one sentence of each, and read them aloud.
 
 ### Key takeaways
 - Joos's five styles run from frozen to intimate; most professional writing is formal or consultative.
@@ -201,54 +244,54 @@ Rewrite this notice at the consultative level: "It has come to the notice of man
 - Aim for the clear middle: respectful, direct and easy to answer.
 
 ### Quiz
-? Which term names the attitude a single message shows towards its subject and reader?
-- Voice
-* Tone
-- Register
+? "It isn't what he said. It's how he said it." What is she talking about?
+- His register
+- His grammar
+- His handwriting
+* His tone
+> Tone is the attitude that a message shows.
+? You guess who wrote an unsigned note from its short sentences and its joke about goats. What have you recognised?
+- A tone
+- A register
+* A voice
+- A template
+> Voice is the character that runs through a writer's work.
+? You write one way to your bank and another way to your sister. Which of Halliday's three has changed most?
+- Field
+* Tenor
 - Mode
-> Tone is the attitude of a particular message.
-? Which best describes voice?
-* The recognisable character that runs through a writer's work
-- The level of formality chosen for a letter
-- The channel a message travels through
-- The subject matter of a text
-> Voice is the writer's consistent personality across texts.
-? In Halliday's description of register, what does tenor refer to?
-- The subject and activity
-- The channel of communication
-- The length of the text
-* The people involved and their relationship
-> Tenor concerns the participants and their relationship.
-? Why do written messages often sound colder than intended?
-- Readers dislike writing
-- Written English has fewer words than spoken English
-* Facial expression and voice are missing, so readers rely only on words and layout
-- Printing removes punctuation
-> Without voice and face, readers depend wholly on the text.
-? Which of Joos's styles fits a national pledge or a legal oath?
-- Casual
-* Frozen
+- None of them
+> Tenor is about the people, and what they are to each other.
+? "I was joking!" says the sender. "How was I to know?" says the reader. What had gone missing?
+* The face and the voice
+- The date
+- The subject line
+- A full stop
+> On paper, only words, punctuation and layout remain.
+? "I, Amina, take thee, Yusuf…" Which style is this?
 - Consultative
-- Intimate
-> Frozen style is fixed wording used on ceremonial occasions.
-? Which sentence is in the clear consultative middle?
-* "The meeting has moved to Thursday at 4 p.m."
-- "It is hereby notified that the meeting is rescheduled."
+- Casual
+- Formal
+* Frozen
+> The words are fixed, and nobody changes them on the day.
+? Which would you send to forty busy colleagues?
+- "It is hereby notified for the information of all that the meeting is rescheduled."
 - "Meeting moved o, check am."
-- "Kindly be notified accordingly of the rescheduling."
-> It is clear, polite and neither stiff nor careless.
-? What should never change when you adapt to an audience?
+* "The meeting is now on Thursday at 4 p.m."
+- "Kindly be guided as to the rescheduling."
+> It is the clear consultative middle.
+? You soften your words for a donor, and leave out that half the money was not spent. What have you changed that you should not?
+* The truth
 - The register
 - The tone
-- The level of formality
-* The truth of what you say
-> You may change how you say something, but not what is true.
-? What is the weakness of "Most esteemed Professor, I humbly crave your indulgence…"?
-- It is too casual
-- It uses contractions
-* It confuses flattery with respect and hides the request
-- It is in Pidgin
-> Excessive formality obscures the request and sounds insincere.
+- The length
+> You may change how you say it, and not what is so.
+? "Most esteemed Professor, I humbly crave your gracious indulgence…" What does the professor still not know?
+- That you respect him
+* What you want
+- That you are formal
+- That you write English
+> Flattery has pushed the request out of sight.
 
 # Knowing your audience | Analysing readers before you write.
 ## Who is the reader? | Proverbs 27:23; Acts 17:22–23
@@ -265,6 +308,8 @@ Many weak documents are written to "the reader", an imaginary person who knows e
 5. **What do I want them to do?** Approve, attend, pay, understand, change a habit.
 
 The answers decide your register, tone, length, structure and examples.
+
+![A tree. The report goes to the programme manager, in gold, who must act. From her, lines go to the director, the donor and a village leader, each marked with what they will look for: the cost, the results, our name.](/courses/tone-voice-register-and-audience/who-is-holding-the-page.svg "One report, and the people into whose hands it may come. (Illustrative example.)")
 
 ### Primary and secondary readers
 Most documents have more than one audience. A report to a programme manager may be forwarded to the director and the donor. An email to a parent may be read by both parents and an older child. A church newsletter may reach members, visitors and critics. Identify the primary reader (who must act) and the secondary readers (who may also read), and make sure nothing in the text would embarrass you if any of them saw it.
@@ -300,7 +345,19 @@ Where possible, show the draft to someone like your reader before sending. A col
 - Leaving the desired action unstated.
 
 ### Try it
-Choose a document you must write soon. Answer the five audience questions in a short paragraph each, name the primary and secondary readers, and write the one action you want from the primary reader.
+**1. Spot it.** Which reader is real? (a) "Members of the public"; (b) "Mrs Adamu, who reads on her phone, between two meetings, with her shoes off."
+
+**2. Fix it.** Rewrite for somebody new to the subject: "Q3 uptake was 61% against a target of 75%."
+
+**3. Write it.** Who is the *second* reader of the thing that you wrote last? Is there anything in it that you would rather he did not see?
+
+:::answers Try first, then open the answers
+1. (b). You already know how long your paragraphs should be.
+2. One good answer: "Between July and September we hoped to reach three families in every four. We reached about three in every five." The figures have not been made softer. They have been made into families.
+3. If there is, take it out. Everything is forwarded in the end.
+:::
+
+**For your project:** Write your three reader profiles, using the five questions. Include what each is likely to *feel*.
 
 ### Key takeaways
 - Write to a real, specific reader, not an imaginary one.
@@ -310,6 +367,8 @@ Choose a document you must write soon. Answer the five audience questions in a s
 
 ## Relationship, power and respect | 1 Peter 2:17; Romans 13:7
 "Honour all men. Love the brotherhood. Fear God. Honour the king" (1 Peter 2:17). Scripture asks us to honour everyone, and to give particular honour where it is due. In writing, the relationship between writer and reader, especially differences of age, rank and power, shapes what tone is fitting.
+
+![Three rows with arrows. Up, to the manager: We need N85,000 to replace the printer; may I order it today? Across, to a colleague: Could we use yours until Friday? Down, to the team: Please print next door until Friday; I have asked for a new one.](/courses/tone-voice-register-and-audience/up-across-and-down.svg "One broken printer, seen from three sides. (Illustrative example.)")
 
 ### Writing upwards, across and downwards
 | Direction | Typical readers | Risks | Good practice |
@@ -349,7 +408,19 @@ Sometimes you do not know where you stand with a reader: a new contact, a partne
 - Forgetting how strongly a senior person's words land.
 
 ### Try it
-Write two short messages about the same problem, a broken printer: one to your manager asking for repair funds, and one to your team explaining what to do meanwhile. Check that each is respectful and gives a clear action.
+**1. Spot it.** What is missing? "All teachers must be in school by 7.15 from Monday."
+
+**2. Fix it.** Put the request first: "Good morning, Sir. I hope that you had a pleasant weekend and that the family is well. I know how busy you are, and I am sorry to disturb you. It is about my leave."
+
+**3. Write it.** Read your last message to somebody who works for you. Read it as him.
+
+:::answers Try first, then open the answers
+1. The reason. If the bridge is closed and the buses are coming early, they will be there at seven. If they are not told, they will be there at 7.15, and they will talk about you.
+2. One good answer: "Good morning, Sir. I should like to take leave from 4 to 15 May, if you approve. Mrs Obi will cover my classes. I hope that the family is well." The courtesy is all still there. It is no longer standing in the doorway.
+3. The same words weigh more when they come down the stairs.
+:::
+
+**For your project:** Which of your three readers is above you, and which below? Mark each version for anything timid, and anything bossy.
 
 ### Key takeaways
 - Writing upwards: be respectful by being brief, clear and easy to answer.
@@ -359,6 +430,8 @@ Write two short messages about the same problem, a broken printer: one to your m
 
 ## Culture, emotion and the reader's state | Romans 12:15; Proverbs 25:11, 20
 "Rejoice with them that do rejoice, and weep with them that weep" (Romans 12:15). And, "As he that taketh away a garment in cold weather… so is he that singeth songs to an heavy heart" (Proverbs 25:20). The right tone depends not only on who the reader is, but on what they are feeling when they read.
+
+![A row of five readers with the message Great news, our prices have a new look. Excited: fine. Neutral: puzzled. Sceptical: suspicious. Anxious: alarmed. Grieving: wounded, in red.](/courses/tone-voice-register-and-audience/the-weather-they-are-in.svg "The same cheerful message, delivered at five doors. (Illustrative example.)")
 
 ### Reading the emotional temperature
 Before writing, ask how the reader is likely to feel about this subject right now. A parent whose child failed an examination, a customer whose order is late, a member who was not chosen for a role, a farmer whose crops failed: each reads with emotion. A cheerful template message can wound.
@@ -389,6 +462,34 @@ Christian writers should take special care not to use Scripture to dismiss feeli
 ### Writing when you are the one who is upset
 Sometimes the emotional reader is you. If a message has made you angry, do not reply at once. Draft your reply, save it, and read it again after an hour or the next morning. Ask a calm friend to read it. Remove any sentence written to win rather than to resolve. "Be ye angry, and sin not: let not the sun go down upon your wrath" (Ephesians 4:26). Anger may be justified; a hasty letter rarely is.
 
+Here is how one great writer did it. In July 1775 the American colonies were at war with Britain. Benjamin Franklin was in Philadelphia. His friend William Strahan, a printer in London, had written to him for more than thirty years. Strahan was now a Member of Parliament, and he had voted with the government. Franklin sat down and wrote this. It is the whole letter:
+
+> Philada. July 5. 1775
+>
+> Mr. Strahan,
+>
+> You are a Member of Parliament, and one of that Majority which has doomed my Country to Destruction. You have begun to burn our Towns, and murder our People. Look upon your Hands! They are stained with the Blood of your Relations! You and I were long Friends: You are now my Enemy, and I am, Yours,
+>
+> B Franklin
+
+*Source: Benjamin Franklin to William Strahan, 5 July 1775, Library of Congress; text as in the National Archives (US), Founders Online.*
+
+It is superb. Look at the last line. Letters ended with "I am, Yours," as ours end with "Yours sincerely", and he has turned that small politeness into a blade.
+
+**He did not send it.** It was found among his own papers. Two days later he wrote to Strahan again, and that letter did go. It has been lost, but we have the reply. Strahan is sad, and he argues, and he goes on writing. After the war they were friends again.
+
+| He wrote the first letter | He sent the second |
+|---|---|
+| To say what he felt | To say what he thought |
+| For himself | For the reader |
+| He wrote it in a rage | He wrote it two days later |
+
+**Three things to learn:**
+
+1. **Write the angry one.** It does you good. Do not put the address on it.
+2. **Wait.** Franklin was sixty-nine, and one of the cleverest men alive, and he needed two days.
+3. **Some sentences cannot be taken back.** "You are now my Enemy" is one of them. He wrote it as well as it can be written, and he put it in a drawer.
+
 ### Common mistakes
 - Using a cheerful template for an upsetting situation.
 - Assuming your own culture's courtesies are universal.
@@ -396,7 +497,19 @@ Sometimes the emotional reader is you. If a message has made you angry, do not r
 - Quoting Scripture to close down a reader's feelings.
 
 ### Try it
-Write a short message to a church member who has been in hospital for two weeks and missed a role they had planned for. Aim for a gentle, sincere tone. Then write one sentence explaining how your message would change if they were a stranger rather than a friend.
+**1. Spot it.** Which message would you send to an anxious parent? (a) "There has been a small incident." (b) "Tobi has cut his knee. He is with the nurse, and laughing."
+
+**2. Fix it.** Write Franklin's *second* letter, in two sentences. He is still angry. He wishes to keep his friend.
+
+**3. Write it.** Do you have a drawer? Where do your angry letters wait?
+
+:::answers Try first, then open the answers
+1. (b). (a) is meant kindly, and it will bring her to the school without her shoes. Vagueness is not gentle.
+2. One good answer: "I cannot think well of what your Parliament has done, and I will not pretend to you that I can. But I have not forgotten your table, and I hope that we shall both live to sit at it again." (Illustrative example.) He has not taken back a word about the war.
+3. A draft with no name in the "To" box will do. Write the name last of all.
+:::
+
+**For your project:** Choose the reader who will be most upset by your news. Write the first two sentences to that person.
 
 ### Key takeaways
 - Ask how the reader feels before you choose your tone.
@@ -405,58 +518,60 @@ Write a short message to a church member who has been in hospital for two weeks 
 - Humour and idiom need shared ground; compassion comes before correction.
 
 ### Quiz
-? What is the first step before writing an important document?
-- Choosing a font
-* Picturing a specific, real reader and analysing them
-- Writing the conclusion
-- Counting the words needed
-> Audience analysis comes before drafting.
-? Which question is NOT one of the five audience questions in this module?
-* What is their favourite colour?
-- What do they already know?
-- How do they feel about the subject?
-- What do I want them to do?
-> The five questions cover identity, knowledge, relationship, feeling and action.
-? Who is a secondary reader?
-- The person who must act on the document
-- The writer's editor only
-- Anyone who reads the first line
-* Someone who may also see the document, such as a forwarded recipient
-> Secondary readers may read the document without being its main target.
-? When writing to a senior official, how is respect best shown?
-- By long greetings and many titles
-- By avoiding any request
-* By stating the request early and making it easy to answer
-- By using informal language
-> Saving a senior reader's time is a form of respect.
-? What turns an order into shared purpose when writing to staff?
-- Capital letters
-* A reason for the instruction
-- A threat of sanctions
-- A longer greeting
-> Reasons help readers understand and comply.
-? Which tone best suits an angry customer?
-* Respectful, acknowledging and specific
-- Cheerful and brief
-- Defensive and detailed
-- Sarcastic
-> Acknowledgement and specifics calm angry readers.
-? Why should humour and idiom be used with care?
-- They are always unprofessional
-- They are grammatically incorrect
-- They make documents too short
-* They depend on shared culture and can confuse or hurt readers
-> Humour and idiom need shared ground.
-? What does Proverbs 25:20 warn against?
-- Speaking too slowly
-- Writing in a formal style
-* Singing cheerful songs to a heavy heart
-- Rebuking a scorner
-> Cheerfulness out of season wounds the sorrowful.
+? Before writing to parents, a head teacher pictures Mrs Okoro, who has three children and two jobs. What is she doing?
+* Analysing her reader
+- Wasting time
+- Being unfair to other parents
+- Choosing a style of letter-heading
+> One real reader makes the choices easier.
+? Which question about your reader will help you least?
+- What does she already know?
+* What is her favourite colour?
+- What will she feel?
+- What do I want her to do?
+> The others decide tone, length and detail.
+? You write to your manager, and she sends it on to the auditor. What was the auditor?
+- The primary reader
+* A secondary reader
+- Nobody's reader
+- A rude man
+> Many documents reach more people than they were sent to.
+? A permanent secretary has two minutes for your letter. How do you honour her?
+* Ask in the first line
+- Use her title nine times
+- Praise her work for a paragraph
+- Leave out the request
+> Respect for a busy person is respect for her time.
+? "Please lock the gate at six, because the goats have been in the beans." What makes this order easy to obey?
+- The goats
+- The word "please" alone
+* The reason
+- The hour
+> People follow what they understand.
+? "My order is three weeks late!!!" How should your reply begin?
+- "Good day, and thanks for your patronage!"
+- "Our terms and conditions state clearly that delays may occur."
+- "Calm down."
+* "I am sorry. It should have come on the 3rd."
+> Acknowledge it, and be exact.
+? A joke that delighted Lagos meets silence in Nairobi. Why?
+- People in Nairobi do not care for jokes at all
+- It was badly spelt
+* It needed something that only Lagos knew
+- Jokes are always wrong at work
+> Humour depends on what is shared.
+? A friend has lost his mother. Which first line would you send?
+- "Cheer up! She is in a better place."
+- "All things work together for good, as we are told."
+- "Good morning! How are you today?"
+* "I am so sorry. She always made me eat twice."
+> Do not sing songs to a heavy heart.
 
 # Controlling tone | Warmth, confidence, urgency and hard messages.
 ## The dials of tone: warmth, confidence and urgency | Ruth 2:4; 2 Timothy 4:2
 When Boaz came to his field, he greeted the reapers, "The LORD be with you", and they answered, "The LORD bless thee" (Ruth 2:4). A master's warmth set the tone for the whole field. Paul told Timothy to "reprove, rebuke, exhort with all longsuffering and doctrine" (2 Timothy 4:2): firmness and patience in the same breath. Tone is not one setting but several dials you can turn.
+
+![Four horizontal scales from 1 to 5: formality, warmth, confidence, urgency. Blue points for the first draft: 4, 1, 1, 5. Gold points for the revised version: 3, 4, 4, 3, with arrows from one to the other.](/courses/tone-voice-register-and-audience/four-dials.svg "The church secretary's request for ushers, before and after. (Illustrative example.)")
 
 ### Four dials
 Think of tone as a set of dials, each of which you can turn up or down.
@@ -504,7 +619,19 @@ Before drafting, jot four words beside your reader profile: one for each dial. F
 - Using capital letters and exclamation marks as a substitute for a clear deadline.
 
 ### Try it
-Take one message you sent recently. Rate it from 1 to 5 on each dial: formality, warmth, confidence and urgency. Decide where each dial should have been, and rewrite the message to match.
+**1. Spot it.** Which dial is wrong? "We might possibly be able to perhaps consider opening the clinic on Saturday."
+
+**2. Fix it.** Turn up the warmth, and leave the other three where they are: "Payment has been received."
+
+**3. Write it.** Set the four dials for a letter to a supplier who is late for the third time.
+
+:::answers Try first, then open the answers
+1. Confidence. Four words are hiding behind one another. If you have decided, say so. If you have not, say when you will.
+2. One good answer: "Thank you, Mr Musa. Your payment reached us this morning." It is not longer than it need be. It has got a man in it, and a morning.
+3. One good answer: formality 4, warmth 2, confidence 5, urgency 4. Not warmth 0. You may need him in March.
+:::
+
+**For your project:** Write four numbers beside each of your three versions. Rewrite the one whose numbers surprise you.
 
 ### Key takeaways
 - Tone has several dials: formality, warmth, confidence and urgency.
@@ -523,6 +650,8 @@ Writers regularly have to deliver:
 - **Apologies:** admitting a mistake that harmed the reader.
 
 Each tempts the writer either to blur the message so much that the reader misses it, or to state it so harshly that the reader is wounded.
+
+![Two stacks of five blocks. Reason first: thanks, reason, news in red, what we can offer, goodwill. News first: news in red, reason, what we can offer, goodwill. Under each, when to use it.](/courses/tone-voice-register-and-audience/where-to-put-the-news.svg "Two places for the same bad news. Red is the sentence that hurts. (Illustrative example.)")
 
 ### A pattern for bad news
 Many business-writing textbooks teach a pattern like this for bad news to readers who will be disappointed:
@@ -571,7 +700,19 @@ Softening never means hiding the message. Each softened version above still stat
 - Criticising the person rather than the work.
 
 ### Try it
-Write a short message telling a volunteer that the event they planned has been cancelled because of security concerns. Use the bad-news pattern. Then write a version with the news first, and note which suits this reader better.
+**1. Spot it.** Which is a refusal? (a) "We shall certainly bear your request in mind." (b) "We cannot lend the hall on the 9th, because it is booked."
+
+**2. Fix it.** Mend this apology: "We are sorry if anybody was inconvenienced."
+
+**3. Write it.** Think of a refusal that you have been putting off. Write the one sentence that says *no*.
+
+:::answers Try first, then open the answers
+1. (b). (a) is a man backing out of a room and smiling. She will ring you again on Thursday, and she will be right to.
+2. One good answer: "We are sorry. We printed the wrong date, and forty of you came on the wrong day. We have paid the taxi fares of everybody who told us." *If* has gone, *anybody* has become forty people, and something has been done.
+3. It is generally under ten words. All the rest of the letter exists to make those ten bearable.
+:::
+
+**For your project:** Write the hard-news message in both orders. Choose one, and say why in a sentence.
 
 ### Key takeaways
 - Hard messages need truth and love together.
@@ -581,6 +722,8 @@ Write a short message telling a volunteer that the event they planned has been c
 
 ## Tone in emails, chats and social media | James 1:19; Proverbs 10:19
 "Let every man be swift to hear, slow to speak, slow to wrath" (James 1:19). Digital messages make it easy to be swift to speak. A reply can go to a hundred people in a second, and a screenshot can outlive any apology. Tone in fast channels needs particular care.
+
+![A single message, OK., in the centre. One arrow from the sender: Fine, thank you, I am on the bus. Four arrows to readers: she agrees; she is angry; she has not read it; I have done something wrong.](/courses/tone-voice-register-and-audience/what-ok-can-mean.svg "What the sender meant, and what four readers heard. (Illustrative example.)")
 
 ### Why digital tone misfires
 Short messages lose context. "Ok." can mean agreement, annoyance or haste. "See me." from a manager can cause a night of worry. Typed messages also lack the softening of voice and face, and readers often read them in a hurry, between other tasks. Research on email has long suggested that senders overestimate how clearly their tone comes across; whatever the exact figures, the practical lesson is plain: what feels friendly to you may look curt to the reader.
@@ -638,7 +781,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Using emojis or casual punctuation in serious messages.
 
 ### Try it
-Look at the last ten messages you sent in a work or ministry group. Mark any that could have been misread. Rewrite one so that its tone is unmistakable, and draft three simple rules you would suggest for that group.
+**1. Spot it.** Which would keep you awake? (a) "See me tomorrow." (b) "Can you see me tomorrow about the rota? Nothing's wrong."
+
+**2. Fix it.** Put this right in the group without hurting Tobi: he has posted yesterday's venue.
+
+**3. Write it.** Look at your last ten messages. Which would be read differently by somebody who did not like you?
+
+:::answers Try first, then open the answers
+1. (a). The second costs the sender four seconds, and it saves the reader a night.
+2. One good answer: "Thanks, Tobi! A small change since then: we're at the Community Hall today. 4 p.m." He is thanked, everybody is told, and nobody has been *wrong*.
+3. That is the test for anything public. Your friends will always hear you kindly. Write for the others.
+:::
+
+**For your project:** Write the short, informal version of your news. Then share one version in the forum, as above.
 
 ### Key takeaways
 - Digital messages lose context, so tone misfires easily; check before sending.
@@ -647,54 +802,54 @@ Look at the last ten messages you sent in a work or ministry group. Mark any tha
 - Avoid emojis and casual punctuation in serious, formal or sad messages.
 
 ### Quiz
-? Which four dials of tone does this module describe?
-- Grammar, spelling, punctuation and layout
-* Formality, warmth, confidence and urgency
-- Length, speed, colour and font
-- Voice, mode, field and tenor
-> The module treats tone as four adjustable dials.
-? When is hedging honest?
-* When you are genuinely uncertain about a claim
-- When a decision has been made but you fear the reaction
-- Whenever you write to seniors
-- In every safety warning
-> Hedging should reflect real uncertainty, not hide decisions.
-? What is the best way to show urgency?
-- Write the whole message in capitals
-- Add several exclamation marks
-- Send the message many times
-* State the action, deadline and consequence clearly at the start
-> Clear action and deadline show urgency without panic.
-? In the bad-news pattern, what usually comes just before the news itself?
+? "Warm, sure, formal, and in no hurry." What is this writer describing?
+- The character of the person who will read it
+* Where she has set her dials
+- Her handwriting
+- The weather
+> Formality, warmth, confidence and urgency.
+? "The rains may come late this year." Is "may" a weakness here?
+- Yes, it sounds timid
+- Yes, a writer must be sure
+* No, nobody knows
+- No, because it is polite
+> Hedging is honest when the matter is uncertain.
+? Which subject line would you act on?
+- "URGENT!!! READ THIS NOW!!!"
+- "Important information from the office of the registrar"
+- "Hello"
+* "By 5 p.m. today: confirm your centre"
+> It says what, and by when.
+? You open with thanks, and your next sentence but one is the bad news. What goes between them?
+* The reason
 - A joke
-- A list of the reader's faults
-* A brief, honest reason
-- The closing goodwill
-> The reason prepares the reader for the decision.
+- Another thank you
+- The reader's mistakes
+> A short, honest reason prepares the way.
 ? Which is a real apology?
 - "We regret any inconvenience that may have been caused."
-* "We are sorry your salary was paid late; it was our error, and we have changed the procedure."
 - "Mistakes happen to everyone."
+* "We are sorry your salary was paid late; it was our error, and we have changed the procedure."
 - "Sorry if you were offended."
 > It names the wrong, takes responsibility and says what will change.
-? What makes criticism helpful?
-* It is specific, about the work, and points forward
-- It describes the person's character
-- It is delivered publicly
-- It avoids any mention of the problem
-> Helpful feedback targets the work and gives a way forward.
-? How should a wrong post in a group chat be handled?
-- Shame the person publicly so others learn
-- Ignore it completely
-- Remove the person from the group at once
-* Correct the facts publicly and kindly, and raise anything else privately
-> Correct facts publicly; correct people privately.
-? Why should emojis be avoided in a condolence message?
-- They are banned on all apps
-- They are grammatically wrong
-* They can make a serious message seem light or careless
-- They take too long to type
-> Emojis suit light messages, not grief or discipline.
+? Which comment could you do something about by Friday?
+- "This is careless."
+- "I expected better from somebody of your experience."
+- "Hmm."
+* "Three totals in the table do not add up."
+> It is about the work, and it can be put right.
+? Bose has posted the wrong hall in the group. What is the kindest useful reply?
+- "WRONG. Read before you post."
+* "Thanks, Bose. It's the Community Hall today."
+- Nothing, and hope that people notice
+- A private message only, so that the others go to the wrong hall
+> Put the fact right for all, and shame nobody.
+? "So sorry for your loss 😢🙏🌹" goes to a colleague whom you hardly know. What is the risk?
+* It may seem light
+- It is too formal
+- It is too long for a colleague whom she hardly knows
+- It may not load
+> In a grave message, plain words are safer.
 
 # Finding and keeping a voice | Personal voice, organisational voice and consistency.
 ## Discovering your writing voice | Psalm 45:1; Amos 7:14–15
@@ -722,6 +877,8 @@ Beginning writers often imitate a voice they admire, or a voice they think sound
 ### Voice and register together
 A real voice survives a change of register. A formal report and a personal blog by the same writer will differ in register, but they may share clarity, a fondness for concrete examples, or a habit of ending with a practical step. These are signs of voice.
 
+![Two sheets. The borrowed voice has almost no gold: contemporary epoch, multifarious vicissitudes. His own voice is nearly all gold: exam pressure, money, loneliness, run out halfway through the week.](/courses/tone-voice-register-and-audience/whose-words-are-these.svg "Emeka's two paragraphs. Gold: the words that he has actually said aloud this year. (Illustrative example.)")
+
 ### Worked example: finding a voice
 Emeka, a youth pastor, writes a devotional. (Illustrative example.)
 **Borrowed voice:** "In the contemporary epoch, the youth are confronted with multifarious vicissitudes which necessitate spiritual fortitude."
@@ -742,7 +899,19 @@ Voice shows more strongly in some kinds of writing than others. In a personal es
 - Confusing a strong voice with self-display.
 
 ### Try it
-Write 200 words on a subject you know well, as if explaining it to a friend. Then list five features of your voice that you notice: favourite words, rhythms, images, stance and values. Keep this list; you will use it in the capstone.
+**1. Spot it.** Which writer has herded goats? (a) "Time is a precious commodity." (b) "Time gets out through the one gap you did not mend."
+
+**2. Fix it.** Say this in your own voice: "One must endeavour to be punctual."
+
+**3. Write it.** Write ten things that you know because of the work that you have done. Which of them has ever got into your writing?
+
+:::answers Try first, then open the answers
+1. (b), or he has watched somebody who has. Nobody has ever seen a commodity.
+2. There is no model answer to this one. If yours could have been written by the person sitting next to you, try once more.
+3. Amos had shepherds, baskets of fruit and a plumb line. You have your ten. They are yours, and nobody else can use them as well.
+:::
+
+**For your project:** Write 200 words to a friend about your organisation. List five features of the voice that you hear.
 
 ### Key takeaways
 - Voice is built from repeated choices of words, rhythm, images, stance and values.
@@ -764,6 +933,8 @@ A simple voice guide fits on one or two pages:
 4. **Words we use and avoid:** preferred terms, banned clichés, how to name people and groups.
 5. **Mechanics:** British or American spelling, date and number style, titles, capitalisation of key terms.
 6. **Examples:** a short before-and-after for each channel.
+
+![Three horizontal roads. Cold, warm, gushing. Vague, clear, childish. Timid, confident, boastful. The middle of each is gold and the ends are pale.](/courses/tone-voice-register-and-audience/warm-not-gushing.svg "Each good word has a ditch on both sides. (Illustrative example.)")
 
 ### Voice words with boundaries
 Adjectives alone are vague. "Friendly" can become silly; "professional" can become cold. Pair each word with its limit:
@@ -798,7 +969,19 @@ Large organisations publish style guides that show what good guidance looks like
 - Exaggerating results to sound impressive.
 
 ### Try it
-Draft the "Voice words" and "Words we use and avoid" sections of a voice guide for an organisation you belong to. Give three voice words with limits, and five words or phrases to use or avoid, each with a reason.
+**1. Spot it.** Add the limit: "Friendly, not ___." "Serious, not ___." "Local, not ___."
+
+**2. Fix it.** Rewrite for a school whose voice is *plain, warm, exact*: "Learners are advised to be in possession of adequate writing materials."
+
+**3. Write it.** Read three things that your organisation sent out this month. Did one organisation write them?
+
+:::answers Try first, then open the answers
+1. One good answer: *silly; gloomy; narrow*. The limit is the useful half. Everybody agrees about "friendly" until the first joke in a fees letter.
+2. One good answer: "Please bring two pens, a pencil and an exercise book. If that is difficult this month, tell your class teacher, and we will find you some." It is plain, exact and warm, in that order.
+3. If there seem to have been three, a page of guidance would do more good than a new logo.
+:::
+
+**For your project:** Draft your one-page voice guide. Test it by rewriting one real message.
 
 ### Key takeaways
 - Organisations speak through many writers, so they need a shared voice.
@@ -831,6 +1014,8 @@ After drafting, do a separate pass only for tone and voice:
 ### Shared documents and many writers
 When several people write one document, agree in advance on voice words, person, spelling and terms. Appoint one editor to unify the final text. That editor should rewrite where necessary, not just correct errors, so that the document reads as one.
 
+![A graph with sections 1 to 3 along the bottom and formality from 1 to 5 up the side. The blue line goes 3, 5, 1. The gold line after editing stays close to 3 all the way.](/courses/tone-voice-register-and-audience/three-people-in-one-report.svg "The formality of one report, section by section, before and after an editor. (Illustrative example.)")
+
 ### Worked example: a project report
 A three-person team writes a report on a literacy programme in Oyo State. (Illustrative example.)
 - Section 1 (by Funmi): "We worked with 12 schools and saw reading scores rise in most of them."
@@ -855,7 +1040,19 @@ Editors of books and long reports keep a style sheet: a single page listing the 
 - Treating captions and appendices as exempt from tone.
 
 ### Try it
-Take a document of three or more pages that you or your organisation produced. Read only the first paragraph of each section and the last paragraph. Note any changes of voice or tone, and rewrite one paragraph to match the rest.
+**1. Spot it.** Where does the voice change? "We trained thirty teachers. We visited each of them twice. It is noteworthy that attendance was recorded as satisfactory."
+
+**2. Fix it.** Mend that last sentence.
+
+**3. Write it.** Read only the first and last paragraphs of something long that you have written. Were they written by the same person?
+
+:::answers Try first, then open the answers
+1. At "It is noteworthy". Two people had been *doing* things, and then a committee came in.
+2. One good answer: "All but two of them came every week." It has the same *we* standing behind it, and it has turned "satisfactory" into something that can be counted.
+3. In a last paragraph, listen for a trumpet. Many plain reports end with one.
+:::
+
+**For your project:** Lay your three versions and your voice guide side by side. Do they sound like one organisation?
 
 ### Key takeaways
 - Long documents drift in tone between sections, authors and conclusions.
@@ -864,54 +1061,54 @@ Take a document of three or more pages that you or your organisation produced. R
 - Planned tone shifts are fine; unplanned ones unsettle readers.
 
 ### Quiz
-? Which of these is part of a writing voice?
-- The printer used
-* Repeated choices of vocabulary, rhythm and images
-- The paper size
-- The number of pages
-> Voice comes from consistent choices in words, rhythm, images, stance and values.
-? What is the main danger of imitating another writer for too long?
-* Your writing can sound hollow and borrowed
-- It is illegal
-- It improves your grammar too much
-- Readers will always notice the source
-> Imitation helps learning, but a borrowed voice lacks life.
-? What does Amos's prophecy show about voice?
-- Only trained prophets have voices
-- Voice should be hidden in prophecy
-- Farming images are unsuitable for Scripture
-* God used the images of Amos's own life and work
-> Amos's shepherd and fruit images reflect his own background.
-? Why should voice words in a guide be paired with "not" phrases?
-- To make the guide longer
-- Because adjectives are forbidden
-* To show the limit of each quality, so that it is not overdone
-- To criticise other organisations
-> Boundaries make vague adjectives usable.
-? Which item belongs in an organisational voice guide?
-- Staff salaries
-* Preferred spelling and date style
-- The office address only
-- Board meeting minutes
-> Mechanics such as spelling and dates are part of a voice guide.
-? Where do long documents most often drift in tone?
-* Between sections written by different authors
-- In the table of contents only
-- In page numbers
-- In the font size
-> Different authors bring different voices unless edited.
-? What should one editor do when unifying a shared document?
-- Correct spelling only
-- Add a new section
-- Remove all tables
-* Rewrite where needed so the document reads as one voice
-> Unifying voice may require rewriting, not just proofreading.
-? When is a change of tone in a document acceptable?
-- Never
-- Whenever a new author starts
-* When it is deliberate and signalled, such as moving to an urgent recommendation
-- Only in the appendices
-> Planned, signalled shifts serve the reader.
+? Which of these belongs to a voice?
+- The number of pages, and the width of the margins
+- The colour of the ink
+* A habit of ending on a short sentence
+- The date
+> Small choices, repeated, make a voice.
+? "In the contemporary epoch…" writes a young man who has never said "epoch" aloud. What will a reader hear?
+- A learned man, at ease with his subject
+* A borrowed voice
+- A joke
+- A strong voice
+> Write in words that you would use.
+? A nurse writes about hope, and describes the hour before the night shift ends. What has she learnt from Amos?
+* To use her own life
+- To write about shepherds
+- To avoid description
+- To sound like a prophet
+> Amos wrote with the things that he had handled.
+? "Confident, not boastful." What does the second half do for the writer?
+- Fills the line
+* Shows where to stop
+- Repeats the first half
+- Criticises other people
+> Every good quality can be overdone.
+? Which line belongs in a voice guide?
+- "Staff are paid on the 28th."
+- "The office is on the second floor, beside the stairs."
+* "We write 12 March 2027, and never 12/3/27."
+- "Minutes of the last meeting."
+> Mechanics help many writers to look like one.
+? Page 9 of a report says "we", and page 10 says "the implementing organisation". What probably happened between them?
+* A different author took over
+- A new year began
+- The printer changed
+- Nothing at all
+> Joins between authors are where tone drifts.
+? You are the editor of a report by four people. What do you do about the voice?
+- Correct the spelling, and leave the rest to them
+- Put each author's name beside each page
+- Take out every "we"
+* Rewrite until it sounds like one
+> One editor makes one voice.
+? A calm report ends, "The wall will not last another rainy season. Please act now." Is the change of tone a fault?
+- Yes, reports must be calm
+- Yes, because it is short
+- No, since nobody reads the end
+* No, it is meant
+> A deliberate, signalled change is good writing.
 
 # Moving between registers | Varieties, genres and repairing tone.
 ## English, Pidgin and code-switching | Acts 21:37–40; Acts 22:2
@@ -937,6 +1134,8 @@ When you do use Pidgin or another language in writing, use it well and consisten
 ### Standard English and Nigerian English
 Nigerian English is a recognised variety with its own vocabulary and usage, as the course Nigerian English: Usage, Variation and International Communication explains. Some usages, such as "flash" (to make a missed call) or "go-slow" (traffic jam), are widely understood in Nigeria but not abroad. In writing for Nigerian readers, they may be the clearest choice. For international readers, choose words they will understand, or explain the local term once.
 
+![Three sheets. Formal English to the health office, plain English on a leaflet, Pidgin on the radio. The date, the time and under five are in gold in all three.](/courses/tone-voice-register-and-audience/one-message-three-codes.svg "The same Saturday, in three codes. Look for what stays the same. (Illustrative example.)")
+
 ### Worked example: one message, three codes
 A health worker in Port Harcourt needs to tell mothers about a free vaccination day. (Illustrative example.)
 - **Formal English (letter to the LGA health office):** "The clinic will hold a free immunisation day for children under five on Saturday 21 June, from 9 a.m. to 3 p.m."
@@ -958,7 +1157,19 @@ Nigerian Pidgin has no single official spelling, but careful writers keep their 
 - Mocking accents or language varieties for humour.
 
 ### Try it
-Choose a short announcement relevant to your community. Write it in formal English, plain English and either Pidgin or a Nigerian language you know well. For each, name the reader and channel it would suit, and one setting where it would be wrong.
+**1. Spot it.** Which would you write in Pidgin? (a) a radio jingle about hand-washing; (b) a tenancy agreement; (c) a letter to a church in Leeds.
+
+**2. Fix it.** Explain the local word once, for a reader in Leeds: "We were four hours late because of go-slow."
+
+**3. Write it.** Write one sentence in the language of your home. Read it to somebody who speaks it better than you. What did they change?
+
+:::answers Try first, then open the answers
+1. (a). In (b) a misunderstanding costs money, and in (c) it costs a stamp.
+2. One good answer: "We were four hours late because of a *go-slow*, which is a traffic jam with a sense of humour." You may also write "a traffic jam". It depends on whether the letter has room for a smile.
+3. Whatever it was, thank them. A language is not a decoration. It has its own spelling, and its own pride.
+:::
+
+**For your project:** If your audience uses Pidgin or a Nigerian language, write your informal version in it, with an English gloss, and have it checked.
 
 ### Key takeaways
 - Nigerian writers move among English, Pidgin and Nigerian languages; each is a register choice.
@@ -1011,6 +1222,8 @@ The quickest way to learn the register of an unfamiliar genre is to read good ex
 ### Register in templates
 Many offices rely on templates for letters and notices. Templates save time, but they often carry an old, stiff register: "I am directed to inform you…", "Please be guided accordingly." Review the templates you inherit. Keep the useful structure and update the language so that it suits today's readers.
 
+![Five bars showing words per sentence and formality. The governor's invitation is highest; press release next; the announcement read aloud in the middle; the volunteers' card below; the group caption lowest. A gold line through all five: 9 November, 10 a.m., St Peter's.](/courses/tone-voice-register-and-audience/one-day-five-letters.svg "One harvest thanksgiving, and five pieces of paper. (Illustrative example.)")
+
 ### One event, several registers
 A single church event may need half a dozen texts, each in a different register. (Illustrative example.)
 
@@ -1031,7 +1244,19 @@ Planning these together, with a shared fact sheet of names, dates and spellings,
 - Breaking genre conventions by accident rather than by choice.
 
 ### Try it
-Take one piece of news, such as the opening of a new library at a school, and write it in three genres: a formal letter to the state education board, a news story for a local paper, and a social media post. Note the register choices you made for each.
+**1. Spot it.** Which genre does this sound like, and what was it meant to be? "Wow! Just ONE spot left on the parish council!"
+
+**2. Fix it.** Rewrite for reading aloud: "The meeting, which was formerly scheduled for the 3rd, will, owing to the unavailability of the hall, now take place on the 10th at 5 p.m."
+
+**3. Write it.** Find a template that your office still uses. Which sentence in it has nobody said aloud since 1985?
+
+:::answers Try first, then open the answers
+1. It is an advertisement for shoes. It was meant to be a notice of election, and somebody may now stand for the council in the hope of a discount.
+2. One good answer: "Our meeting has moved. It is now on the 10th. That is Saturday the 10th, at five o'clock." The ear cannot look back, and so the date comes twice.
+3. "Please be guided accordingly" is a strong candidate. Thank it, and let it retire.
+:::
+
+**For your project:** Check each version against its genre. Read the one that will be heard aloud, aloud.
 
 ### Key takeaways
 - Each genre carries expected registers and tones; readers notice mismatches.
@@ -1041,6 +1266,8 @@ Take one piece of news, such as the opening of a new library at a school, and wr
 
 ## Diagnosing and repairing tone | Proverbs 27:17; Galatians 6:1
 "Iron sharpeneth iron; so a man sharpeneth the countenance of his friend" (Proverbs 27:17). Writers improve when others read their work honestly, and when they learn to read their own work as a stranger would. Paul adds the spirit in which correction should come: "restore such an one in the spirit of meekness" (Galatians 6:1).
+
+![A table with three columns: it sounds, because, so. Cold: nobody is in it; put somebody in. Bossy: no reasons; give one. Timid: maybe, perhaps; decide. Gushing: so, very, exclamation marks; one exact thank you. Preachy: advice nobody asked for; stop earlier.](/courses/tone-voice-register-and-audience/from-symptom-to-cure.svg "Find what it sounds like. The cure is beside it.")
 
 ### Symptoms and causes
 Tone problems show up in recognisable symptoms:
@@ -1084,6 +1311,45 @@ Some word processors and online tools offer tone or readability suggestions. The
 ### Keeping a tone file
 When you receive a message whose tone you admire, save a copy in a folder. When a message of yours goes wrong, save that too, with a note on what happened. Over a year, this file becomes a private textbook of what works with your readers.
 
+### One piece of news, three readers
+A school must put up its bus fare. The bare facts are these: *from 12 January; ₦15,000 a term becomes ₦18,000; fuel; payment plan possible; bursar.* (Illustrative example: the school and the people are invented.)
+
+**A. To the chairman of the parents' association (formal letter)**
+
+> Dear Dr Nwosu,
+>
+> **[1]** I am writing to tell you, before we tell anybody else, that the school bus fare must rise in January from ₦15,000 to ₦18,000 a term. **[2]** Fuel has cost us more in each of the last three terms, and we have met the difference from the repairs fund, which is now empty.
+>
+> **[3]** I should value your advice on how the news will be received. May I call on you before Friday?
+>
+> Yours sincerely,
+> Mrs R. Balogun, Principal
+
+**B. To parents (a notice sent home)**
+
+> Dear parents,
+>
+> **[4]** The school bus fare will go up from 12 January, from ₦15,000 to ₦18,000 a term. Fuel costs us more than it did, and we have held the old fare for as long as we could.
+>
+> **[5]** We know that this comes at a hard time of the year. If it means that your child might not be able to ride, please see Mr Etim, the bursar, before 10 January. You can pay in three parts. **[6]** We would rather have your child on the bus than your money on the day.
+
+**C. To the drivers and conductors (the staff group)**
+
+> **[7]** Good evening, all. New bus fare from 12 Jan: ₦18,000 a term. Parents get the letter tomorrow, and some will ask you about it at the gate. **[8]** You don't have to explain it. Just say, "Please see Mr Etim," and smile. Thank you for a term with no late buses. 🙏
+
+| Mark | The choice | Why |
+|---|---|---|
+| 1 | *Before we tell anybody else* | He has influence. She pays him the respect of time, and not of adjectives |
+| 2 | The reason, with a fact that he can check | He will be asked about it |
+| 3 | A request for advice | It is honest: she does want it |
+| 4 | News first | Parents want the figure. If it were in line 5, they would skip to it, and resent the first four lines |
+| 5 | The feeling, and then the way out | *Hard time of the year*. She does not say "any inconvenience" |
+| 6 | The voice of the school, in one sentence | You could put it in the voice guide |
+| 7 | Date and figure in the first line | They are reading it on a phone, in a garage |
+| 8 | The words to say | A driver who has been given a sentence will not have to make one up |
+
+**What is the same in all three?** The date, the figures, and the truth. She has not told Dr Nwosu that parents are pleased, or told the drivers that the fund was "restructured". If the three readers met at the gate, and compared their letters, nobody would be embarrassed.
+
 ### Common mistakes
 - Reviewing tone silently instead of reading aloud.
 - Ignoring others' reactions because "that is not what I meant".
@@ -1091,7 +1357,19 @@ When you receive a message whose tone you admire, save a copy in a folder. When 
 - Removing firmness altogether when fixing harsh tone.
 
 ### Try it
-Find a harsh, timid or pompous message (your own, or one you write deliberately). Diagnose it using the symptoms table, apply the five-step review, and rewrite it. Ask someone to describe the tone of both versions in three words each.
+**1. Spot it.** In letter B, change [6] to "We thank you for your continued understanding." What has been lost?
+
+**2. Fix it.** Diagnose, and cure: "Obviously the forms were supposed to be returned on Friday, as was clearly stated."
+
+**3. Write it.** Ask somebody for three words about the tone of one of your versions. Were they the three that you wanted?
+
+:::answers Try first, then open the answers
+1. The school. The new sentence could come from a bank, a bus company or a ministry, and it thanks people for something that they have not yet done.
+2. Bossy, and hurt as well. *Obviously* and *clearly* both mean "you fool". One good answer: "The forms were due on Friday, and we have nineteen of them. Could we have the rest by Tuesday?"
+3. If they were not, do not argue with him. He has told you what it says.
+:::
+
+**For your project:** Do your tone review: one weak sentence from each first draft, before and after. Finish with your reflection.
 
 ### Remember it
 ![Memory chart: Five levels of formality. Frozen: 'Our Father, which art in heaven'; Formal: 'We regret to inform you'; Consultative: 'Could we meet on Tuesday?'; Casual: 'See you Tuesday'; Intimate: 'Usual place?'.](/courses/tone-voice-register-and-audience/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1103,54 +1381,54 @@ Find a harsh, timid or pompous message (your own, or one you write deliberately)
 - Repair harshness without losing firmness or clarity.
 
 ### Quiz
-? What is code-switching?
-- Changing a password
-* Moving between languages or varieties within a conversation or text
-- Translating a whole book
-- Using only one register
-> Code-switching moves between languages or varieties.
-? Where is Pidgin usually most suitable in writing?
-* A community radio announcement for a broad local audience
-- An academic thesis
-- A loan application
-- A legal contract
-> Pidgin reaches broad local audiences in informal and broadcast channels.
-? How should a local term like "go-slow" be handled for international readers?
-- Leave it unexplained
-- Put it in capitals
-- Translate it into Pidgin
-* Replace it or explain it once
-> International readers may not know local terms.
-? Why did the advert-style funeral announcement fail?
-- It was too short
-- It mentioned the church
-* Its register did not match the dignity the genre expects
-- It gave the date
-> The genre expects a dignified register.
-? What is the best way to serve readers with very different needs in one document?
-- Write only for experts
-* Use layers: a plain summary, then detail and clear headings
-- Write only for newcomers
-- Produce no summary
-> Layered registers let each reader find what they need.
-? Which symptom suggests excessive hedging and apology?
-* Sounding timid
-- Sounding pompous
-- Sounding bureaucratic
-- Sounding preachy
-> Too many hedges and apologies make writing timid.
-? Which phrase is a typical trigger word to check in a tone review?
-- "Thank you"
-- "Dear Mrs Ojo"
-- "By Friday"
-* "Obviously"
-> "Obviously" can imply the reader is slow.
-? How should you give tone feedback to a colleague?
-- Tell them they are rude
-- Rewrite everything without comment
-* Describe the effect of the words and suggest a rewrite
-- Say nothing to avoid offence
-> Feedback on effects, with a suggestion, helps without wounding.
+? "The results are out! Oya, come and see." What has the writer done?
+- Made a mistake
+- Changed the subject
+* Switched codes
+- Used the frozen style
+> She moves between varieties in one message.
+? Which text would you write in Pidgin?
+* A radio jingle on hand-washing
+- A will
+- A thesis
+- A letter to a bank in Geneva
+> It reaches a broad local audience in a language they share.
+? Your report for readers in Oslo mentions a "danfo". What do you do?
+- Leave it, for colour
+* Explain it the first time
+- Write it in capitals
+- Take out the whole paragraph
+> Replace it, or gloss it once.
+? "Don't miss it! Free food!" What was wrong with that, on a funeral announcement?
+- It was not true
+* It did not suit the occasion
+- It was too short to be read by most people
+- It forgot the food
+> Each genre has a register that readers expect.
+? Your plan will be read by parents, builders and the ministry. How can one document serve all three?
+* A plain page first, and details behind
+- A book for each
+- Only what the builders need
+- Nothing that anybody might not understand
+> Layer it.
+? "I'm so sorry to bother you, and it's probably nothing, but might it perhaps be possible…?" How does this sound?
+- Pompous
+- Preachy
+- Cold
+* Timid
+> Too much hedging and apology.
+? Which word would you take out? "Obviously, the form is on the table."
+- form
+- table
+* Obviously
+- the
+> It tells the reader that she should have known.
+? Your colleague's letter is harsh. What do you say to him?
+- "You are a rude man, and everybody in the office knows it."
+- "I have rewritten it, and sent it."
+- "It's fine," although it is not
+* "She may read this line as an accusation."
+> Describe the effect, and offer another way.
 
 @assignment Capstone project: one message, many readers, and a voice guide
 Show that you can analyse readers, control tone and register, and define a voice. Choose a real organisation you know (a school, church, NGO, business or club) and a real piece of news it must communicate, ideally one that is partly unwelcome, such as a fee increase, a cancelled programme or a change of leader.
@@ -1171,96 +1449,96 @@ All work must be your own. Use invented names for individuals in your messages.
 "Dear parents and staff, from next term, the school bus fare will rise from ₦15,000 to ₦18,000 a term. Fuel prices have risen sharply this year, and we have kept the old fare for as long as we could. We know this is a real cost for families. If the increase causes difficulty, please speak with the bursar before 10 January, and we will discuss a payment plan. Thank you for your understanding and support." (Illustrative example.)
 
 @final
-? Which statement best distinguishes tone from voice?
-- Tone is permanent; voice changes every message
-* Tone is the attitude of one message; voice is the writer's recognisable character
-- Tone and voice mean the same thing
-- Voice is only used in speech
-> Tone varies by message; voice is consistent across a writer's work.
-? Halliday's three factors of register are:
-* Field, tenor and mode
-- Grammar, spelling and punctuation
-- Formal, informal and frozen
-- Audience, purpose and length
-> Field, tenor and mode describe the situation that shapes register.
+? On Monday Pastor Ade is stern, and on Friday he is playful, and you always know that it is he. Which has stayed the same?
+- His tone
+- His register
+- His subject
+* His voice
+> Tone changes with the message, and voice hardly at all.
+? "Football; two old friends; WhatsApp." Which three things have been listed, in order?
+- Tone, voice, register
+* Field, tenor, mode
+- Formal, casual, frozen
+- Reader, writer, editor
+> Subject, people and channel.
 ? Which of Joos's styles do most professional documents use?
 - Frozen or intimate
 - Casual or intimate
-- Only frozen
 * Formal or consultative
+- Only frozen
 > Professional writing usually sits in the formal or consultative band.
-? What should you do first when writing to a busy senior official?
-- Write three paragraphs of greetings
-- Avoid stating any request
-* State your request early and clearly
-- Use Pidgin to build closeness
-> Saving the reader's time shows respect.
-? Which reader state calls for a gentle, brief and sincere tone?
-- Excited
-* Grieving
-- Sceptical
-- Expert
-> Grieving readers need gentleness and brevity.
-? Which is an example of honest hedging?
-* "The results suggest, but do not prove, that attendance improved"
-- "It might perhaps be advisable to postpone" when you have already postponed
-- "This programme will certainly end poverty"
-- "Possibly, maybe, we will think"
-> Hedging is honest when the uncertainty is real.
-? In the bad-news pattern, what should the closing do?
-- Repeat the bad news firmly
-- Apologise many times
-- Threaten consequences
-* Offer goodwill without repeating the bad news
-> The close maintains the relationship.
+? Which first line would a director thank you for?
+- "Trusting that this meets you well, Sir, and that your family is in good health."
+- "Compliments of the season."
+- "I have a small matter to raise."
+* "May I have your approval to replace the pump?"
+> It states the request at once.
+? "She buried her son on Saturday." What should your note be?
+- Bright and hopeful
+- Full of advice
+- Businesslike
+* Gentle and brief
+> Grief needs few words, and sincere ones.
+? Which "may" is a way of hiding?
+- "The bridge may flood in August."
+- "The drug may cause sleepiness in some patients."
+* "It may be advisable to postpone," when you already have
+- "She may be on the later bus."
+> If it has been decided, say so.
+? A letter of refusal ends, "Once again, we regret that you were not successful." What is wrong with that?
+* It gives the blow twice
+- It is too friendly for a letter of refusal
+- It is not true
+- It is too vague
+> Close with goodwill, and not with the bad news.
 ? Which apology is strongest?
+* "We are sorry the delivery was late; it was our error, and we have changed our process."
 - "Sorry for any inconvenience."
 - "Mistakes happen."
-* "We are sorry the delivery was late; it was our error, and we have changed our process."
 - "We apologise if anyone felt offended."
 > It names the wrong, accepts responsibility and states the remedy.
-? In a group chat, how should a factual error by a member be handled?
-- Ignore it
-* Correct the fact kindly in the group and discuss anything else privately
-- Rebuke the member publicly
-- Remove the member
-> Correct facts publicly; correct people privately.
-? What should a voice guide pair with each voice word?
-* A "not" phrase that shows its limit
-- A Bible verse
-- A colour
-- A staff member's name
-> Limits make voice words usable.
-? Why do long documents need a separate tone review?
-- Tone never changes
-- Grammar checkers fix tone automatically
-- Only the introduction matters
-* Different sections and authors cause unplanned shifts in voice and tone
-> Drift between sections must be found and unified.
+? Franklin wrote, "You are now my Enemy", and left the letter among his papers. What did he gain?
+- He forgot that he had ever been angry
+- He won the war
+* He could still write a better one
+- His friend agreed with him
+> The angry draft did its work without being sent.
+? Your guide says only, "Be friendly." Why is that not enough?
+- It is too long
+* One writer's friendly is another's silly
+- Friendliness is always unprofessional in a serious organisation
+- Nobody can be friendly in writing
+> Give each voice word its limit.
+? When should you read a long report for nothing but its tone?
+* After the parts are joined
+- Before it is written
+- Never, if the grammar is right
+- Only when somebody complains
+> Shifts between sections show when you read it as a whole.
 ? When is Pidgin a good choice in writing?
 - In a contract
-- In a research report
 * In a radio announcement for a broad local audience who speak it
+- In a research report
 - In a letter to a foreign embassy
 > Pidgin suits broad local audiences in suitable channels.
-? Which sentence best matches the register of a funeral announcement?
-- "Don't miss this AMAZING event!!!"
-* "The family announces with gratitude to God the passing of Deacon Samuel Adebayo."
-- "Free food and music, come one come all!"
-- "Big celebration loading!"
-> Funeral announcements expect a dignified register.
+? Which sentence suits a funeral announcement?
+* "With gratitude to God, the family announces the passing of Deacon Adebayo."
+- "Big celebration loading! Don't be told about it, be there on Friday with your friends!"
+- "Free food and music."
+- "Subject: Adebayo (deceased)."
+> It is dignified, and it may still be thankful.
 ? What is the best first step in reviewing a draft for tone?
-* State its purpose and reader in one sentence
 - Change the font
+* State its purpose and reader in one sentence
 - Add exclamation marks
 - Shorten every sentence
 > Tone can only be judged against purpose and reader.
-? When fixing a harsh complaint letter, what should you keep?
-- The accusations
-- The threats
-- The capital letters
-* The firmness and the facts
-> Remove hostility, but keep firmness, facts and a clear request.
+? You are mending an angry letter about a leaking roof. What must not be lost?
+- The word "obviously"
+- The threat
+* The dates, and the demand
+- The capital letters, which show feeling
+> Keep the facts and the firmness.
 
 @reading
 - M. A. K. Halliday and Ruqaiya Hasan, Language, Context, and Text
@@ -1269,3 +1547,4 @@ All work must be your own. Use invented names for individuals in your messages.
 - Kerry Patterson and others, Crucial Conversations
 - Ann Handley, Everybody Writes
 - Ayo Bamgbose, Ayo Banjo and Andrew Thomas (eds), New Englishes: A West African Perspective
+- Benjamin Franklin to William Strahan, 5 July 1775 (Founders Online, US National Archives)

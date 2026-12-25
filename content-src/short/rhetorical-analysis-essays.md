@@ -4,8 +4,9 @@
 @level Intermediate
 @effort 3–4 hours a week
 @hours 10–12 hours
+@standard 2
 @summary Learn to write essays that explain how a text persuades: read closely, map the rhetorical situation, connect choices to effects and purposes, build a thesis worth proving, quote and comment well, compare texts, work under examination conditions, and revise until the analysis is clear, fair and your own.
-@about A rhetorical analysis essay does not ask whether you agree with a speech, letter or article. It asks how the text works. That small change of question is difficult, and it is one of the most useful habits education can give. This course takes you through the whole process, from first reading to final draft. You will learn how analysis differs from summary and response, how to annotate a text, and how to map its situation. You will learn to move from noticing a choice to explaining its effect on a particular audience. You will build a thesis that makes a claim about method and purpose, organise paragraphs around ideas and not a list of devices, and join quotation to commentary. You will practise on great public texts, including the Gettysburg Address and speeches in Scripture. You will compare two texts, analyse spoken and visual texts, write in timed examinations and revise with a clear checklist. A complete model essay is examined step by step.
+@about A rhetorical analysis essay does not ask whether you agree with a speech, letter or article. It asks how the text works. That small change of question is difficult, and it is one of the most useful habits education can give. This course takes you through the whole process, from first reading to final draft. You will learn how analysis differs from summary and response, how to annotate a text, and how to map its situation. You will learn to move from noticing a choice to explaining its effect on a particular audience. You will build a thesis that makes a claim about method and purpose, organise paragraphs around ideas and not a list of devices, and join quotation to commentary. You will practise on great public texts, including the Gettysburg Address and speeches in Scripture. You will compare two texts, analyse spoken and visual texts, write in timed examinations and revise with a clear checklist. A complete model essay is examined step by step. Every lesson has a chart, map or marked-up text, and three exercises with answers you open after trying. You will study the whole of the Gettysburg Address, follow one word through it, and take a complete analytical essay apart sentence by sentence.
 @audience Intermediate writers, senior secondary and university students, candidates for examinations that include rhetorical analysis, teachers, preachers and speakers, and readers who want to understand how powerful texts are made.
 @prerequisites None: open to everyone. Builds on: Advertising, Propaganda and Media Persuasion: Critical Analysis. Leads to: Political Rhetoric. Related: Foundations of Rhetoric: Ethos, Pathos, Logos; Figurative Language and Rhetorical Style; Analytical Essays: Compare-and-Contrast and Cause-and-Effect.
 @objectives
@@ -35,6 +36,8 @@ Rhetorical analysis asks: **How does this text work on its audience, and why was
 - a **purpose** (what the writer was trying to achieve).
 
 If one of the three is missing, the analysis is incomplete. "Paul quotes a Greek poet" is a choice. "This would surprise and please educated Athenians" is an effect. "It lets him bring them towards the God they do not know without beginning from Scriptures they have never read" is the purpose. Together these make analysis.
+
+![Three linked rings drawn in a row over Paul at Athens. Choice: he quotes a Greek poet. Effect: educated Athenians are surprised, and pleased. Purpose: to bring them towards a God they do not know, without beginning from Scriptures they have not read.](/courses/rhetorical-analysis-essays/three-links.svg "Take out any link, and the chain says nothing.")
 
 ### What it is not
 | Kind of writing | Its question | Example sentence |
@@ -72,7 +75,19 @@ The third version contains the information of the first and the knowledge of the
 - Praising the text in general terms: "very powerful", "flows well".
 
 ### Try it
-Choose a short speech or article. Write one sentence of each kind in the table: summary, response, argument and rhetorical analysis. Then underline the choice, effect and purpose in your fourth sentence. If one is missing, add it.
+**1. Spot it.** Summary, response, argument or analysis? (a) "I was in tears by the end." (b) "She says that the river is dirty." (c) "She names the river before she names the factory, so that we are fond of it by the time we learn who harmed it."
+
+**2. Fix it.** "The poster uses pathos to appeal to emotion." The poster shows one small pair of sandals beside an open well. Turn the sentence into analysis.
+
+**3. Write it.** Take a notice near you. Write one sentence of summary and one of analysis. Mark choice, effect and purpose in the second.
+
+:::answers Try first, then open the answers
+1. (a) response, (b) summary, (c) analysis. Only (c) says *what was done*, *what it does to us* and *why*.
+2. One good answer: "By showing the sandals and not the child, the poster makes us look for their owner, and what we fear is worse than anything it could have drawn." (Illustrative example.) There is no Greek in it.
+3. If you can cross out the effect and the sentence still stands, the effect was too vague. Try again with "so that a mother who reads it…"
+:::
+
+**For your project:** Choose a short, complete text with a real audience. Write one line on what puzzles you in it. If nothing does, choose another.
 
 ### Key takeaways
 - Rhetorical analysis explains how a text works on its audience and why.
@@ -101,6 +116,21 @@ The second reading produces a **says/does outline**, a method taught in many uni
 | 6 | So that government of, by and for the people may not perish | Gives the duty its largest meaning |
 
 Already an essay is visible: the speech keeps *moving the word "dedicate"*, from a nation, to a field, to the listeners themselves.
+
+![The six parts of the Gettysburg Address as a line that moves between three levels: the nation, the field, and the listeners. 1 places us, nation. 2 tests, nation. 3 agrees, field. 4 refuses, field. 5 hands over, listeners. 6 enlarges, nation.](/courses/rhetorical-analysis-essays/what-each-part-does.svg "Read the verbs downwards, and you have the plan of an essay.")
+
+### The whole text
+Here is the whole speech. Read it once without a pencil. (The wording is that carved on the wall of the Lincoln Memorial in Washington, as given by the US National Park Service. Other manuscript copies differ by a word here and there.)
+
+> Four score and seven years ago our fathers brought forth on this continent, a new nation conceived in liberty, and dedicated to the proposition that all men are created equal.
+>
+> Now we are engaged in a great civil war, testing whether that nation or any nation so conceived and so dedicated, can long endure. We are met on a great battlefield of that war. We have come to dedicate a portion of that field as a final resting place for those who here gave their lives, that that nation might live. It is altogether fitting and proper that we should do this.
+>
+> But, in a larger sense, we can not dedicate – we can not consecrate – we can not hallow, this ground. The brave men living and dead who struggled here, have consecrated it far above our poor power to add or detract. The world will little note, nor long remember what we say here but it can never forget what they did here. It is for us the living rather to be dedicated here to the unfinished work which they who fought here have thus far so nobly advanced. It is rather for us to be here dedicated to the great task remaining before us – that from these honored dead we take increased devotion to that cause for which they gave the last full measure of devotion – that we here highly resolve that these dead shall not have died in vain – that this nation under God shall have a new birth of freedom – and that government of the people by the people for the people shall not perish from the earth.
+
+Now follow one word through it:
+
+![The 271 words of the speech drawn as a long strip in rows. The words dedicate, dedicated and dedicate are marked in gold, consecrate and hallow in blue, and here in grey ticks. In the first row dedicated belongs to the nation. In the second row dedicate belongs to the field. In the third it is refused three times over. In the fourth it belongs to us.](/courses/rhetorical-analysis-essays/one-word-through-the-speech.svg "The same word is given to the nation, then to the field, then taken away, then given to us.")
 
 ### What to mark on the third reading
 - **Repetition** of words, sounds or structures.
@@ -142,7 +172,19 @@ Most of the reading we do on a phone trains us to skim. Analysis asks for the op
 - Never asking what has been left out.
 
 ### Try it
-Take a text of 200 to 500 words. Read it three times as described. Produce a says/does outline of four to seven parts, at least twelve margin notes, and a list of the two strongest patterns with three pieces of evidence for each.
+**1. Spot it.** Which margin note will still be useful tomorrow? (a) Yellow all over the paragraph. (b) "Nice!" (c) "Why 'here' again? 3rd time in two lines."
+
+**2. Fix it.** Says/does: "Part 2: He talks about the war." Write what part 2 *does*. (The text is below.)
+
+**3. Write it.** Copy the Gettysburg Address by hand, slowly. Write down one thing that you noticed only because you were copying.
+
+:::answers Try first, then open the answers
+1. (c). It is a question, and it has already begun to count.
+2. One good answer: "Turns the battle into a test of the idea in part 1." *Does* needs a verb of action: tests, turns, grants, refuses, hands over.
+3. Many people notice *here*. He says it eight times in this version, and in such a short speech a small word that comes back so often is never small.
+:::
+
+**For your project:** Make the says/does outline of your own text. Use a different verb for each part.
 
 ### Key takeaways
 - Read for meaning, then for movement, then for choices.
@@ -164,6 +206,8 @@ There is "a time to keep silence, and a time to speak" (Ecclesiastes 3:7). No te
 | **Constraints** | What limited the speaker? | Grief; division; the famous orator Edward Everett had just spoken for two hours |
 
 Some teachers use the memory aid **SOAPS** (speaker, occasion, audience, purpose, subject). Use any list you like, provided that you *use* what you find.
+
+![A bar of the time at Gettysburg on 19 November 1863. A very long bar for Edward Everett, about two hours. A very thin gold mark for Lincoln, about two minutes. Under it: he does not describe the battle; that had been done.](/courses/rhetorical-analysis-essays/before-he-stood-up.svg "What the crowd had already been through explains what he did not say.")
 
 ### Using context in the essay
 Context is not a separate history lesson to be pasted into the first paragraph. It explains choices.
@@ -200,7 +244,19 @@ Many texts face more than one audience at once. A politician speaks to supporter
 - Judging an old text only by present-day customs.
 
 ### Try it
-For your chosen text, fill in the six elements, with a source for each fact. Then write three sentences beginning with "Because…", each using one element to explain one choice in the text.
+**1. Spot it.** Which fact about the writer belongs in an essay on her letter to the council? (a) She was born in Jos. (b) She had written twice before and had no answer. (c) She likes tea.
+
+**2. Fix it.** "Lincoln was the sixteenth president. The battle was in July." Turn one fact into working context.
+
+**3. Write it.** Write the six-element map for a notice or message that you received this week.
+
+:::answers Try first, then open the answers
+1. (b), because it can explain why the letter is so short and so cool. (a) might, if the letter mentions Jos. Use a fact when it opens a choice.
+2. One good answer: "The battle was four months old and the ground was still being filled with graves, which may be why he speaks of the dead as if they were present: 'these honored dead'."
+3. The hardest line is usually *constraints*. What could the writer not say, and to whom?
+:::
+
+**For your project:** Fill in the six elements for your text, with a source beside each. Mark your guesses *inferred*.
 
 ### Key takeaways
 - Discover speaker, occasion, exigence, audience, purpose and constraints.
@@ -210,51 +266,51 @@ For your chosen text, fill in the six elements, with a source for each fact. The
 
 ### Quiz
 ? The central question of rhetorical analysis is:
-- What does this text say?
 - Do I agree with this text?
-- When was this text first printed?
 * How does this text work on its audience, and why?
+- When was this text first written, and who was the first person to print it?
+- What does this text say?
 > It joins choices, effects and purposes.
 ? Which sentence is analysis and not summary?
 - "Paul says that he saw an altar."
+- "Paul was a missionary who visited Athens, where he saw many altars and idols."
 * "By naming an altar his listeners pass daily, Paul shows respect for their city."
-- "Paul was a missionary who visited Athens."
 - "Paul's speech is my favourite."
 > It explains the effect of a choice on an audience.
-? In a says/does outline, which word describes what a part *does*?
-- Liberty
-- Cemetery
+? In a says/does outline, which word describes what a part does?
 * Concedes
 - July
+- Cemetery
+- Liberty
 > Function words name the work a passage performs.
 ? Lincoln names neither army in the Gettysburg Address. An analyst should treat this as:
-* A meaningful silence worth explaining
-- A mistake in the text
 - Proof that he had forgotten
-- Irrelevant because it is not there
+- A mistake in the text
+- A mistake, since a good speech should mention both of the armies
+* A meaningful silence worth explaining
 > What is left out can be as deliberate as what is included.
 ? The best material for an essay's body paragraphs is:
-* Two or three patterns supported by several details
 - Forty unrelated devices
+* Two or three patterns supported by several details
 - One alliteration
-- The writer's date of birth
+- Every device that the writer has noticed, in the order in which it appears
 > Patterns give an essay something to argue.
 ? Which use of context is best?
-- "Many books have been written about Lincoln."
-- "The war had many battles."
 - "Lincoln was born in Kentucky in 1809."
+- "Many excellent books have been written about Lincoln, and most are still in print."
 * "Because another speaker had talked for two hours, Lincoln avoids describing the battle."
+- "The war had many battles."
 > The fact is used to explain a choice.
 ? When facts about an audience cannot be found, a writer should:
-- Invent likely details
-- Say that the audience was everybody
-* Infer carefully from the text and say that it is an inference
 - Leave out audience altogether
+- Say nothing about the audience at all, in case it turns out to be mistaken
+- Invent likely details
+* Infer carefully from the text and say that it is an inference
 > Honest inference uses words such as "suggests".
 ? Why check the version of a famous speech?
-- Only the oldest version may be analysed
 * Misquoted and differing versions are common
 - Speeches are never recorded accurately
+- Only the oldest version of a speech can ever be analysed
 - Examiners forbid old speeches
 > Analysis depends on the exact words.
 
@@ -272,6 +328,8 @@ Take any observation and ask "So what?" until you reach the purpose.
 - *So what?* They are ready for the answer: dedicate *yourselves*.
 
 The first statement is worth one mark. The last is worth an essay.
+
+![A ladder with five rungs. From the bottom: he says we can not three times. So what? The verbs grow holier. So what? The ceremony is beyond them. So what? They are left asking what they can do. So what? They are ready to be told: dedicate yourselves.](/courses/rhetorical-analysis-essays/climb-to-the-purpose.svg "One mark at the bottom. An essay at the top.")
 
 ### Precise effects
 Vague effects weaken analysis more than anything else. The following phrases say almost nothing: "makes it interesting", "grabs the reader's attention", "makes it flow", "emphasises the point", "creates a picture in the mind", "appeals to emotion".
@@ -312,7 +370,19 @@ In Judges 9:7–15 Jotham stands on Mount Gerizim and addresses the men of Shech
 - Ignoring the position of a choice: what comes just before and after it.
 
 ### Try it
-Take three notes from your annotated text. Write each through at least three "So what?" steps. Then apply the substitution test to one of them, writing out the alternative and stating exactly what would be lost.
+**1. Spot it.** Which effect is precise? (a) "This makes it flow." (b) "This emphasises the point." (c) "After four long excuses, the three-word sentence sounds like a door closing."
+
+**2. Fix it.** Climb the ladder: "The notice says 'our clinic', not 'the clinic'." Ask "So what?" three times.
+
+**3. Write it.** Test by substitution. Take one word from your text, put a near neighbour in its place, and write what has been lost.
+
+:::answers Try first, then open the answers
+1. (c). You could tell a friend exactly what to listen for.
+2. One good answer: So what? The reader already owns it. So what? Damaging it, or failing to pay for it, becomes something she does to herself. So what? The writer can ask for money without begging. (Illustrative example.)
+3. If nothing has been lost, the word was not a *choice* worth discussing. That is a useful thing to find out before you write a paragraph on it.
+:::
+
+**For your project:** Take your best observation up the ladder. Stop when "So what?" can only be answered with the purpose of the whole text.
 
 ### Key takeaways
 - Climb from observation to purpose by repeatedly asking "So what?"
@@ -343,6 +413,8 @@ A useful pattern for beginners is: *By [doing these things], [writer] [effect on
 | "By moving the word 'dedicate' from a nation, to a field, to the listeners themselves, Lincoln turns a funeral into a recruitment of the living, and makes grief itself a reason to go on." | Names a strategy, an effect and a purpose; someone could disagree |
 
 The last test is important. If no thoughtful person could question it, it is not yet a thesis.
+
+![Four attempts at a thesis on Philemon as rising steps. 1 summary: Paul asks Philemon to forgive. 2 list: Paul uses ethos, pathos and wordplay. 3 idea: he appeals to love instead of authority. 4 thesis: by mentioning the debts he will not claim, he leaves Philemon free, and makes refusal nearly impossible.](/courses/rhetorical-analysis-essays/four-attempts-at-philemon.svg "Each attempt keeps more of the difficulty in the letter. The last is built from it.")
 
 ### Finding it
 Return to your patterns and ask: What do they have *in common*? If one pattern is birth and death, another is words and deeds, and a third is the changing use of "dedicate", what single idea explains all three? Perhaps that Lincoln presents the nation as something not finished: conceived, tested, waiting for a "new birth". That common idea, sometimes called the **controlling idea**, is the heart of the thesis.
@@ -378,7 +450,19 @@ The fourth takes the difficulty in the notes, that he keeps mentioning what he s
 - Refusing to revise the thesis after drafting.
 
 ### Try it
-Write four versions of a thesis for your chosen text, moving from summary to list to idea to idea-with-tension. Ask a friend, "Could anyone disagree with this?" If the answer is no, write a fifth.
+**1. Spot it.** Which one could a thoughtful person disagree with? (a) "Nathan told David a story." (b) "Nathan uses imagery, contrast and direct speech." (c) "Nathan lets the king pronounce the sentence before he knows whose it is."
+
+**2. Fix it.** "In this essay I will analyse how the head teacher uses techniques in her speech about the fire." (She told what was saved before what was lost.) Write a thesis.
+
+**3. Write it.** Write four versions of a thesis on your own text in ten minutes. Do not stop to improve any of them.
+
+:::answers Try first, then open the answers
+1. (c). It claims a strategy and an effect. (a) is a fact, and (b) is a list that would fit a thousand texts.
+2. One good answer: "By telling the parents first what the fire did not take, she asks for money without ever letting the school look helpless." (Illustrative example.)
+3. The first is probably a summary, and the second a list. If the fourth surprised you, keep it.
+:::
+
+**For your project:** Write three versions for part 3 of your project, and a sentence on why each is better than the last.
 
 ### Key takeaways
 - A thesis names the strategy, its effect and its purpose.
@@ -397,6 +481,8 @@ Which builder, Jesus asked, "sitteth not down first, and counteth the cost" of a
 | **By device** | One paragraph each on ethos, pathos, logos, or on repetition, imagery and so on | Quick practice | Separates things that work together; mechanical |
 
 Prefer the first, or the second if the *order* of the text is part of its power. Avoid the third in finished work. Texts do not persuade in compartments. A single sentence may build trust, stir grief and give a reason, all at once.
+
+![Two plans side by side for the head teacher's speech. By device: ethos, pathos, logos, questions, four separate drawers. By idea: what was saved, the children gave first, the need stated last, with an arrow leading from each to the next.](/courses/rhetorical-analysis-essays/by-device-by-idea.svg "The same observations, sorted twice. (Illustrative example.)")
 
 ### Topic sentences that carry the argument
 The first sentence of each paragraph should make a claim that supports the thesis. Read only your topic sentences, one after another. They should form a short version of the whole essay.
@@ -460,7 +546,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Leaving no room for the conclusion.
 
 ### Try it
-Write a plan for your essay: thesis, three or four topic sentences, and two or three pieces of evidence under each. Read the thesis and topic sentences aloud as a single paragraph. Does the argument move forward? Rearrange until it does.
+**1. Spot it.** Read these topic sentences in order. Do they make an argument? (a) "He uses repetition." (b) "He also uses contrast." (c) "Another technique is pronouns."
+
+**2. Fix it.** Rewrite the three so that they do. (The text is the Gettysburg Address.)
+
+**3. Write it.** Write only the topic sentences of your essay. Read them to someone, and ask, "What is my essay saying?"
+
+:::answers Try first, then open the answers
+1. No. They are three labels, and they could stand in any order. Order that does not matter is a sign that nothing is being argued.
+2. One good answer: "He first makes the nation something unfinished." "Then he takes the ceremony away from the people who came to perform it." "What he gives them in its place is the work itself." The same three techniques are inside.
+3. If your friend says, "It is about techniques", begin again. If she says, "It is about how he makes them feel responsible", go and write.
+:::
+
+**For your project:** Cut one good observation that does not serve your thesis. Put it into a file with today's date.
 
 ### Key takeaways
 - Organise by idea, or by movement when order is part of the persuasion, and avoid a tour of devices.
@@ -470,51 +568,51 @@ Write a plan for your essay: thesis, three or four topic sentences, and two or t
 
 ### Quiz
 ? The "So what?" ladder helps a writer to move from:
-- Purpose back to spelling
 * Noticing a feature to explaining its purpose
-- One text to another
 - Analysis to summary
+- One text to another
+- Describing a feature to counting how often it occurs
 > Each question pushes the observation nearer to significance.
 ? Which effect is stated most precisely?
-- "The question emphasises the point."
-- "The question grabs attention."
-- "The question makes it interesting."
+- "The question emphasises the point, grabs the reader's attention and makes it flow."
 * "The question makes the listener admit something the next sentence will use."
+- "The question makes it interesting."
+- "The question grabs attention."
 > It says what happens to a listener at a particular moment.
 ? In the substitution test, you:
-- Replace the text with a simpler one
-* Imagine a different choice and ask what would be lost
 - Change the audience's language
 - Swap your thesis with a friend's
+* Imagine a different choice and ask what would be lost
+- Replace the whole text with a simpler one for younger readers
 > Comparison shows what the actual choice contributes.
 ? Which is the strongest thesis?
-* "By listing debts he declines to claim, Paul leaves Philemon free yet makes refusal very hard."
-- "Paul uses ethos, pathos and logos."
 - "This essay will analyse Philemon."
+- "Paul uses ethos, pathos, logos, wordplay and repetition to persuade Philemon effectively."
 - "Philemon is a beautiful letter."
+* "By listing debts he declines to claim, Paul leaves Philemon free yet makes refusal very hard."
 > It names a strategy and an effect that could be debated.
 ? A thesis that nobody could disagree with is probably:
-- Ideal for an examination
+- Proof that the writer has done careful research and thought hard
 - Too controversial
+- Ideal for an examination
 * A statement of fact or praise, not an argument
-- Proof of careful research
 > A claim needs to be open to question.
 ? Which topic sentence is led by an idea?
+- "Lincoln uses repetition."
+- "Another device that Lincoln uses is contrast, which is a common technique."
 * "Lincoln first takes the ceremony away from his listeners."
 - "There is also diction."
-- "Lincoln uses repetition."
-- "Another device is contrast."
 > It advances an argument that evidence can support.
 ? Why is a plan of "ethos, then pathos, then logos" often weak?
-- The appeals are no longer accepted
+- The three appeals are no longer accepted by modern teachers
+* The appeals usually work together in the same sentences
 - Only two appeals may be used
 - It makes the essay too short
-* The appeals usually work together in the same sentences
 > Separating them hides how the text really persuades.
 ? A good observation does not support your thesis. You should usually:
+* Leave it out
 - Add it to the conclusion
 - Give it a paragraph of its own
-* Leave it out
 - Put it in the introduction
 > Selection keeps the argument clear.
 
@@ -553,6 +651,8 @@ Each of these leads directly to analysis. Notice that all of them come from the 
 
 It contains date, place, circumstances, length and a puzzle ("something stranger"), and then the thesis. Nothing could be removed without loss.
 
+![The Gettysburg introduction marked with five numbers: 1, when, where and after whom; 2, what the occasion required; 3, the puzzle, something stranger; 4, what he did, in three verbs; 5, the thesis.](/courses/rhetorical-analysis-essays/five-sentences-five-jobs.svg "Five sentences, and nothing in them could be cut.")
+
 ### What the conclusion must do
 Do not simply repeat. A good conclusion answers the last "So what?" Consider one of these:
 
@@ -579,7 +679,19 @@ Many experienced writers draft the body first and the introduction last, when th
 - Adding a sermon or a general moral that the essay has not earned.
 
 ### Try it
-Write three different first sentences for your essay: one from the difficulty, one from an overturned expectation and one from a telling detail. Choose the best and complete the introduction in no more than 130 words. Then draft a conclusion that returns to the same detail.
+**1. Spot it.** Which opening earns a second sentence? (a) "Speeches have been important throughout history." (b) "Everybody had come for a ceremony, and he told them that they could not perform it." (c) "Rhetoric is defined as the art of persuasion."
+
+**2. Fix it.** "In conclusion, I have shown that Lincoln uses many techniques effectively." Write an ending that answers the last "So what?"
+
+**3. Write it.** Write the introduction to your essay *after* the body. Compare it with the one you had planned.
+
+:::answers Try first, then open the answers
+1. (b). It comes from the text and it contains a puzzle. (a) and (c) could stand at the head of ten thousand essays.
+2. One good answer: "He gave the work away, and so nobody since has been able to say that it was finished." There are others: a limit, a result, a return to your first detail.
+3. The later one is usually shorter, and it promises only what you have actually done.
+:::
+
+**For your project:** Cross out the first sentence of your introduction. Does anything need it?
 
 ### Key takeaways
 - An introduction identifies the text, gives needed context, raises a problem and states the thesis.
@@ -625,6 +737,8 @@ Weak commentary translates: "This means that the world will not remember." The r
 
 Examine the paragraph. The first sentence is a claim. Each quotation is short and woven in. The commentary is far longer than the quotations. It considers individual words, their order and their association with the Lord's Prayer. The final sentence prepares for the next paragraph.
 
+![The model paragraph drawn as a strip of its words in order. The claim, quotations and commentary are in three colours. Quotations are short and separated, and commentary fills more than two thirds.](/courses/rhetorical-analysis-essays/how-much-is-quotation.svg "About 145 words of thought, and 32 of Lincoln's.")
+
 ### Paraphrase and structure as evidence
 Not all evidence needs quotation marks. You may point to the length of a sentence, the place of a story, a change of tense, a silence. "Not until the final sentence does he use the word 'people'; he then uses it three times" is precise evidence.
 
@@ -639,7 +753,19 @@ Give the source of the text in the form your teacher or publisher requires: act 
 - Using three quotations that all prove the same small point.
 
 ### Try it
-Write one body paragraph of 180 to 220 words on your chosen text. Then mark it in three colours: claim, evidence and commentary. Count the words in each. If commentary is not at least twice the length of the evidence, develop it by asking the four questions above.
+**1. Spot it.** Which quotation is woven in? (a) Lincoln is modest: "The world will little note." (b) He asks them to finish a work that is already "nobly advanced". (c) "Nobly advanced." This shows that he admires them.
+
+**2. Fix it.** "'We can not hallow this ground.' This means that they cannot make the ground holy." Replace the second sentence with commentary.
+
+**3. Write it.** Write one paragraph with a single quotation of no more than six words, and at least five sentences about it.
+
+:::answers Try first, then open the answers
+1. (b). Read it aloud, and you cannot hear where Lincoln begins.
+2. One good answer: "*Hallow* is a word that his hearers used every day, but only to God: 'Hallowed be thy name.' To say that they cannot do it is not modesty. It is a reminder of whose work it is."
+3. If you ran out after two sentences, the quotation was a crumb. Choose a richer one.
+:::
+
+**For your project:** Underline quotation in one colour and commentary in another. Is there at least twice as much of the second?
 
 ### Key takeaways
 - Move from claim to evidence to commentary to link.
@@ -679,6 +805,8 @@ Rhetorical analysis is mainly explanation, but many assignments ask how *effecti
 
 A speech can be effective and wicked, or noble and unsuccessful. Paul's address at Athens met with mockery, delay and belief all at once: "some mocked: and others said, We will hear thee again" (Acts 17:32), and a few believed. Counting converts would not tell us whether he had chosen his words well.
 
+![A table of three texts against three questions. Paul at Athens: well fitted, yes; succeeded, partly; just, yes. The young men's advice to Rehoboam: well fitted, no; succeeded, no; just, no. A rumour that empties a market: well fitted, yes; succeeded, yes; just, no, in red.](/courses/rhetorical-analysis-essays/three-separate-questions.svg "A text can pass one test and fail another. Do not add up the marks.")
+
 ### Fairness to what you dislike
 When analysing an opponent, use the same verbs that you would use for a friend. If your ally "explains", your opponent should not always "claim". If a text contains something good, say so. If you find yourself enjoying your own cleverness at a writer's expense, cut the sentence.
 
@@ -700,7 +828,19 @@ The second version identifies the audience and its difficulty, quotes, explains,
 - Refusing to criticise a text because it is famous or sacred to you.
 
 ### Try it
-Take one page of your draft. Underline every technical term and ask whether the sentence would be clearer without it. Circle every verb that describes the author and check that it is accurate and fair. Then write a three-sentence evaluation that answers the three questions in the table separately.
+**1. Spot it.** Which verb takes sides? (a) "She argues that the levy is unfair." (b) "She claims that the levy is unfair." (c) "She pretends that the levy is unfair."
+
+**2. Fix it.** "Lincoln utilises an anaphoric structure in order to effectuate an emotive response." Say what he does.
+
+**3. Write it.** Write two sentences on a text that you dislike. Use only verbs that its author would accept.
+
+:::answers Try first, then open the answers
+1. (c) openly, and (b) quietly. If your friends *argue* and your opponents *claim*, a careful reader will notice before you do.
+2. One good answer: "Three times he begins, 'we can not', and each time the thing they cannot do is holier."
+3. If you have found one good thing to say about it, and it is true, the criticism that follows will be believed.
+:::
+
+**For your project:** Answer the three questions about your text separately: was it well fitted, did it succeed, was it just?
 
 ### Key takeaways
 - Use the present tense for the text and the past for history.
@@ -710,46 +850,46 @@ Take one page of your draft. Underline every technical term and ask whether the 
 
 ### Quiz
 ? Which opening sentence is best for an essay on the Gettysburg Address?
-- "Since the beginning of time, people have made speeches."
 - "The dictionary defines a speech as a formal talk."
 - "Abraham Lincoln was born in 1809."
+- "Since the beginning of time, people have made speeches in order to persuade one another."
 * "In a speech at a battlefield, the word 'enemy' does not appear."
 > It comes from the text and raises a question worth answering.
 ? A conclusion should mainly:
-- List the devices again
 * Show the significance or limits of what has been found
-- Introduce a new quotation for analysis
 - Apologise for the essay's shortness
+- List the devices again
+- Introduce a new quotation, so that the reader does not lose interest
 > It answers the final "So what?"
 ? Commentary compared with quotation should usually be:
-* At least twice as long
-- Exactly the same length
-- Unnecessary
 - Half as long
+- Exactly the same length
+* At least twice as long
+- Unnecessary
 > The explanation, not the quotation, is the analysis.
 ? Which sentence weaves in its quotation properly?
-* By saying that the world "will little note" his speech, Lincoln steps aside for the dead.
-- Lincoln is modest. "The world will little note."
-- "The world will little note." This is a quote.
 - Lincoln, "nor long remember", is modest.
+* By saying that the world "will little note" his speech, Lincoln steps aside for the dead.
+- Lincoln is a modest man. "The world will little note, nor long remember what we say here."
+- "The world will little note." This is a quote.
 > The quoted words fit naturally into the sentence.
 ? "This means that the world will not remember" is weak commentary because it:
-- Is too long
+- Uses the present tense where the past was needed
 * Merely translates the quotation
-- Uses the present tense
+- Is too long
 - Disagrees with Lincoln
 > It repeats the meaning without explaining the effect.
 ? What tense normally describes what a text does?
-- Past
-- Future
-- Any, mixed freely
 * Present
+- Past
+- Any, mixed freely
+- Future
 > "Lincoln concedes"; history around the text is in the past.
 ? A speech persuaded thousands to do wrong. A careful analyst would say that it was:
-- Ineffective because it was wrong
+- Ineffective, because a speech that does wrong cannot be called good
+- Impossible to analyse
 - Good because it worked
 * Rhetorically effective but ethically wrong
-- Impossible to analyse
 > Effectiveness and goodness are separate judgements.
 ? Which habit shows fairness towards an opponent's text?
 - Writing "claims" for the opponent and "explains" for the ally
@@ -798,6 +938,8 @@ Give each text a fair share of space and evidence. You need not call them equall
 
 One idea, what words are for, controls the paragraph. Both texts are quoted, the difference is explained, and the result is supported by the narrative.
 
+![A diagram. The people ask: make the yoke lighter. The old men: be a servant unto this people this day; the arrow goes from the king towards the people; result, thy servants for ever. The young men: I will chastise you with scorpions; the arrow only makes the king larger; result, what portion have we in David?](/courses/rhetorical-analysis-essays/two-answers-to-one-crowd.svg "One question from the crowd, two answers, two kingdoms (1 Kings 12).")
+
 ### Common mistakes
 - Comparing texts with nothing important in common.
 - A thesis which says only that there are similarities and differences.
@@ -806,7 +948,19 @@ One idea, what words are for, controls the paragraph. Both texts are quoted, the
 - Listing small differences and missing the large one.
 
 ### Try it
-Find two short texts on the same subject, such as two public statements after one event. Complete the comparison table. Write a comparative thesis that names the most important difference and its cause, and one point-by-point paragraph of about 180 words.
+**1. Spot it.** Which pair is worth comparing? (a) A recipe and a psalm. (b) Two notices about the same missing child, one by the police and one by her mother. (c) Two copies of the same speech.
+
+**2. Fix it.** "Text A and Text B have many similarities and differences." Use the pair in 1(b) to write a real comparative thesis.
+
+**3. Write it.** Write one paragraph on both texts of a pair, with one idea and a quotation from each.
+
+:::answers Try first, then open the answers
+1. (b): one child, one purpose, two very different readers in the writer's mind. In (a) there is nothing in common. In (c) there is nothing different, unless a word has been changed.
+2. One good answer: "Both notices ask us to look at her, but the police describe a girl whom anyone might identify and the mother describes one whom nobody could replace." (Illustrative example.)
+3. Cover the names. If a reader can no longer tell which half belongs to which text, you have written about the topic and not about the texts.
+:::
+
+**For your project:** Find the second text for part 5. It should share the subject, the occasion or the audience with your first.
 
 ### Key takeaways
 - Comparison shows choices by placing alternatives side by side.
@@ -856,6 +1010,8 @@ A transcript is somebody's version. Check it against the recording where you can
 
 The evidence is times, gestures, a change of language and the responses of listeners. The analysis still moves from choice to effect to purpose.
 
+![A time line of the midwife's farewell. From 0.00 to 2.14, eyes on paper, English, thanks in order. At 2.14 she stops, folds the paper, laughter. From 2.18 onwards, no notes, Hausa, names one by one, and each woman answers. The line is flat before 2.14 and full of upward marks for the audience's voices after it.](/courses/rhetorical-analysis-essays/the-folded-paper.svg "The analysis begins at 2.14. (Illustrative example.)")
+
 ### Common mistakes
 - Analysing only the transcript of a speech and ignoring the performance.
 - Describing delivery with adjectives instead of details.
@@ -864,7 +1020,19 @@ The evidence is times, gestures, a change of language and the responses of liste
 - Quoting a translation as though it were the original.
 
 ### Try it
-Watch a speech of three to six minutes twice: once with the sound off, and once listening without looking. Record five details from each. Write a paragraph of about 180 words on one moment in which voice, body and words work together.
+**1. Spot it.** Which is evidence? (a) "His delivery was amazing." (b) "At 3.10 he puts down the microphone and goes on without it." (c) "You had to be there."
+
+**2. Fix it.** "The congregation kept interrupting with shouts of 'Preach it!'" Correct the misreading.
+
+**3. Write it.** Watch two minutes of any speech with the sound off. Write down five things the body says.
+
+:::answers Try first, then open the answers
+1. (b). It has a time, an act, and a choice that can be explained: he wants us to lean in.
+2. One good answer: "The congregation answers him, line by line, and he waits for them." In such a room the reply is part of the sermon. To cut it out is to cut the text in half.
+3. Now turn the sound on. Where the body and the words disagree, you have your paragraph.
+:::
+
+**For your project:** If your text was spoken, find out whether a recording exists. If it does not, say in your essay what you cannot know.
 
 ### Key takeaways
 - Spoken texts include voice, body, setting and audience response.
@@ -888,6 +1056,8 @@ A plan for forty minutes:
 | 35–40 | Check quotations, names, tense and unclear sentences |
 
 Two well-developed paragraphs earn more than five thin ones. Use the information the question provides about date and audience, for it is there to help you. If time runs out, finish the paragraph and add one sentence of conclusion. The course Timed Writing Under Pressure offers more general practice.
+
+![A bar of forty minutes: read, 8; plan, 4; write, 23, in gold; check, 5.](/courses/rhetorical-analysis-essays/forty-minutes.svg "Nearly a third of the time goes before the first sentence.")
 
 ### Revising with six questions
 When you have time, leave the draft for a day. Then ask:
@@ -917,6 +1087,25 @@ Nathan's method might seem like a trap, and in one sense it is. But it differs f
 ### Why it works
 The introduction states the difficulty and a thesis with method and purpose. Paragraphs are organised by idea: how the story is built, what is omitted, where the sentence is placed. Quotations are brief and woven in. Technical terms are almost absent. The conclusion raises an ethical question that grows from the analysis.
 
+### The essay, sentence by sentence
+Go back to the essay on Nathan and David with a pencil. Here is where each part does its work.
+
+| Where | What it does |
+|---|---|
+| Sentence 1 | States the difficulty: he must accuse the one man whom no court can touch |
+| "Direct accusation would have been true and perhaps useless" | Substitution: he imagines the other choice, and shows what it would have cost |
+| Last sentence of paragraph 1 | The thesis: method (a small case), effect (his favourite role) and purpose (the sentence before the name) |
+| "The story is built to be judged" | A topic sentence led by an idea. No device is named |
+| "in bulk… singular and close" | A pattern of details, not one crumb |
+| "By the time the lamb is taken, the listener has lived in that house" | A precise effect, at a precise moment |
+| "What Nathan leaves out" | Evidence from silence |
+| "Placed at the beginning… Placed here" | Substitution again, this time of order |
+| The last paragraph | An objection (is it a trap?), a fair answer, and a new thought |
+
+**Now count.** The quotations come to about fifty words in an essay of about four hundred. The longest is the king's own oath, and it is quoted whole because the essay's whole argument is that *he* said it.
+
+**One weakness.** The essay says that David "is unlikely to have heard them coldly", because he had been a shepherd. That is a good inference, and it is honestly marked with "unlikely". But it gives no verse. A stronger version would point to 1 Samuel 16:11. Even a good essay has a place where a careful reader can still push.
+
 ### Common mistakes
 - Spending twenty minutes reading and leaving no time to plan.
 - Writing everything you know about the author in an examination.
@@ -925,7 +1114,19 @@ The introduction states the difficulty and a thesis with method and purpose. Par
 - Memorising impressive sentences to use on any passage.
 
 ### Try it
-Set a timer for forty minutes and write an analysis of a short passage you have not studied before. The next day, use the six questions to revise it without a time limit. Compare the two versions and write down the one habit you most need to change.
+**1. Spot it.** Forty minutes. Which plan? (a) Write at once, and find the point on the way. (b) Read for eight minutes, plan for four, write for twenty-three, check for five. (c) Read for thirty, to be sure.
+
+**2. Fix it.** Five thin paragraphs, one technique in each. You have ten minutes left. What do you do?
+
+**3. Write it.** Give your draft to a reader with one question: "What do you now see in the text that you did not see before?" Write down the exact answer.
+
+:::answers Try first, then open the answers
+1. (b). Twelve minutes without writing feels long, and it saves more than it costs.
+2. Do not add a sixth. Take the best paragraph and give it three more sentences of "So what?". Two that go deep are worth more than five that do not.
+3. "It is well written" means *nothing*. Ask again. If the reader points to a line in the text and says, "I never noticed that", you have done it.
+:::
+
+**For your project:** Write the revision note while you still remember what you changed and why.
 
 ### Remember it
 ![Memory chart in levels: Climb from 'what' to 'why'. Purpose: what change does the writer want?; Effect: what does it do to these readers?; Choice: what is that technique called?; Observation: what exactly is on the page?.](/courses/rhetorical-analysis-essays/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -938,52 +1139,52 @@ Set a timer for forty minutes and write an analysis of a short passage you have 
 
 ### Quiz
 ? Two texts are worth comparing when they have:
-* Real common ground and an important difference
-- Nothing in common
+- The same author, the same length and the same opinion
 - The same number of words
-- The same author in every case
+- Nothing in common
+* Real common ground and an important difference
 > Shared ground makes the differences meaningful.
 ? Which is a useful comparative thesis?
-- "Text A is good and Text B is bad."
-- "Both texts are speeches."
-- "The texts have similarities and differences."
 * "Both promise order, but one invites the people to build it and the other imposes it."
+- "The two texts have a number of similarities, and they also have some important differences."
+- "Both texts are speeches."
+- "Text A is good and Text B is bad."
 > It states a relationship that can be shown.
 ? A point-by-point plan discusses:
-- Each text in a separate essay
-* One idea in both texts within each paragraph
-- All of one text and then all of the other
 - Only the points on which the texts agree
+* One idea in both texts within each paragraph
+- Each text in a separate essay
+- The whole of one text first, and then the whole of the other
 > Comparison remains active throughout.
 ? Which is the best evidence about delivery?
-- "Her delivery is powerful."
 - "She is a great speaker."
 - "Everybody loved it."
 * "She waits for four seconds after the word 'daughters'."
+- "Her delivery is powerful, confident and very moving throughout the whole speech."
 > It is exact and can be checked against the recording.
 ? In a call-and-response setting, the audience's replies should be treated as:
-- Mistakes in the recording
 - Proof of poor planning
 * Part of the text
 - Interruptions to be ignored
+- Mistakes in the recording
 > Speaker and audience make the speech together.
 ? In a forty-minute analysis, the best use of the body is usually:
-* Two or three well-developed paragraphs
-- A biography of the author
-- Seven short paragraphs, one per device
 - One long summary
+- Seven short paragraphs, one per device
+- A biography of the author
+* Two or three well-developed paragraphs
 > Developed commentary matters more than coverage.
 ? In the model essay on Nathan and David, "Thou art the man" is discussed mainly in terms of its:
 - Spelling
+- Similarity to the other parables that are found in the Old Testament
 * Position after David's own judgement
 - Number of letters
-- Similarity to other parables
 > Its effect depends on where it comes.
 ? Which revision question tests for too much summary?
-- Is every word spelt correctly?
-- Is the title in italics?
 * Is there more retelling than explanation?
 - Did I mention three devices?
+- Is the title in italics?
+- Is every word spelt correctly, and is every comma in place?
 > Analysis should clearly outweigh retelling.
 
 @assignment Capstone project: a complete rhetorical analysis
@@ -1008,86 +1209,86 @@ All work must be your own; do not use AI tools to write or outline any part of i
 ? Every complete analytical point joins:
 - Simile, metaphor and symbol
 - Title, author and date
-* Choice, effect and purpose
 - Summary, praise and advice
+* Choice, effect and purpose
 > Without all three the explanation is unfinished.
 ? "I strongly disagree with this writer's opinion of taxes" belongs to:
-- Rhetorical analysis
-- A says/does outline
 * Argument about the topic
+- A says/does outline
 - Close reading
+- Rhetorical analysis, because it mentions the writer
 > Analysis explains method; it does not debate the subject.
 ? Which margin note is most useful?
-- "Important!!"
+- "Important!!! Remember to use this in the essay!"
 - "Metaphor."
-- "Nice."
 * "Short sentence after four long ones: stops the excuse?"
+- "Nice."
 > It records a choice and a question about its effect.
 ? "Exigence" refers to:
-- The conclusion of an essay
-* The problem that calls a text into being
-- The length of a speech
 - The writer's education
+* The problem that calls a text into being
+- The closing words of a speech, which listeners remember best
+- The length of a speech
 > It is the need to which the text responds.
 ? "Four score and seven years ago" is compared with "Eighty-seven years ago" in order to show:
-- That Lincoln was old
 * What the actual wording adds
+- That Lincoln was old
 - That numbers should be avoided
 - That the speech has errors
 > Substitution reveals the effect of a choice.
 ? A thesis should be revised when:
-* Drafting reveals a better idea
-- Someone could disagree with it
 - It is longer than ten words
 - It contains the author's name
+- Someone could disagree with it
+* Drafting reveals a better idea
 > A first thesis is a hypothesis.
 ? Topic sentences read one after another should:
-* Form a short version of the argument
-- List technical terms
-- Repeat the thesis word for word
 - Tell the author's life story
+* Form a short version of the argument
+- Repeat the words of the thesis, so that it is not forgotten
+- List technical terms
 > They carry the movement of the essay.
 ? Organising by movement is most suitable when:
-- You have not finished reading the text
-- The text is extremely long
+- You would like to save time by not making a plan
 - You want to avoid a thesis
 * The order of the text is part of its persuasive power
+- The text is extremely long
 > The stages themselves are then evidence.
 ? Which quotation practice is best?
 - Changing words silently to fit
+- Placing a long quotation by itself, with a full stop before and after it
 * Quoting a short phrase within your own sentence
-- Placing quotations alone between full stops
 - Quoting a full paragraph and moving on
 > Short, exact, woven quotations keep the analysis in control.
 ? "The author manipulates readers with emotion" should be replaced by:
 * An exact account of which feeling is raised, how, and whether it fits the facts
-- "The author uses pathos"
-- A longer quotation
 - "The author is evil"
+- "The author very cleverly uses pathos in order to appeal to the reader's emotions and feelings"
+- A longer quotation
 > Fair analysis explains before it judges.
 ? Paul's address at Athens met with mockery, delay and belief. This shows that:
-* A mixed result does not by itself prove poor rhetoric
-- Every good speech persuades everyone
-- Effects can never be discussed
 - He should have remained silent
+* A mixed result does not by itself prove poor rhetoric
+- A good speech always persuades everybody who listens to it with care
+- Effects can never be discussed
 > Audience response and rhetorical fitness are separate questions.
 ? When you analyse a speech given in another language, you should:
-- Pretend that it was given in English
-- Avoid quoting anything
 - Translate freely without saying so
+- Translate it silently, so that your readers are not troubled
+- Avoid quoting anything
 * Quote key words in the original with a named translation
 > Readers need to know what has been translated and by whom.
 ? In an examination, the information given above the passage is useful because it:
-- Contains the correct thesis
-- Must be copied into the answer
-- Is always irrelevant
 * Tells you about the situation and audience
+- Is always irrelevant
+- Can be copied out to make the introduction a good deal longer
+- Contains the correct thesis
 > Context helps to explain the writer's choices.
 ? The best question to ask a reader of your draft is:
 - "Is it long enough?"
 - "Do you like it?"
 * "What do you now see in the text that you did not see before?"
-- "Did I use enough terms?"
+- "Did I use enough technical terms to show that I understand the subject?"
 > Analysis succeeds when it helps someone to see.
 
 @reading

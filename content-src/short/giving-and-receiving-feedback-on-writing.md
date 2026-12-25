@@ -1,11 +1,12 @@
 @slug giving-and-receiving-feedback-on-writing
+@standard 2
 @title Giving and Receiving Feedback on Writing
 @category foundations
 @level Intermediate
 @effort 3–4 hours a week
 @hours 10–12 hours
 @summary Learn to give feedback that helps writers improve and to receive feedback without losing heart: read drafts as a reader and a critic, write specific and kind comments, respect relationships and culture, ask for the feedback you need, handle criticism calmly, decide what to change, and run fair critique groups and review processes.
-@about Every good piece of writing has been shaped by other people's responses: a teacher's comments, an editor's questions, a colleague's suggestions, a friend's honest reaction. Yet feedback often fails. Comments are vague ("good work", "rewrite this"), harsh, or focused on commas when the argument is broken. Writers become defensive, ignore useful advice, or obey every comment and lose their own voice. This course teaches both sides of the exchange. You will learn what makes feedback useful; the difference between higher-order and lower-order concerns; how to read a draft first as a reader and then as a critic; how to write comments that are specific, actionable and kind; how to give feedback across age, rank and culture in Nigerian schools, offices and churches; how to ask for the feedback you need; how to hear criticism without defensiveness; how to decide which comments to act on; and how to run critique groups and review processes that help writers grow. Scripture's call to speak the truth in love runs through the whole course.
+@about Every good piece of writing has been shaped by other people's responses: a teacher's comments, an editor's questions, a colleague's suggestions, a friend's honest reaction. Yet feedback often fails. Comments are vague ("good work", "rewrite this"), harsh, or focused on commas when the argument is broken. Writers become defensive, ignore useful advice, or obey every comment and lose their own voice. This course teaches both sides of the exchange. You will learn what makes feedback useful; the difference between higher-order and lower-order concerns; how to read a draft first as a reader and then as a critic; how to write comments that are specific, actionable and kind; how to give feedback across age, rank and culture in Nigerian schools, offices and churches; how to ask for the feedback you need; how to hear criticism without defensiveness; how to decide which comments to act on; and how to run critique groups and review processes that help writers grow. Scripture's call to speak the truth in love runs through the whole course. Every lesson has a chart or a marked-up draft, and three exercises with answers you open after trying. You will study the closing paragraph that William Seward offered to Abraham Lincoln in 1861, and what Lincoln made of it, and a finished set of comments on a one-page appeal.
 @audience Students and peer reviewers, teachers and lecturers, editors and supervisors, members of writing groups, communications and church media teams, and every writer who shares drafts with others.
 @prerequisites None: open to everyone. Builds on: Self-Editing for Writers. Leads to: Editing and Proofreading. Related: Writing Habits, Productivity and Beating Writer's Block; Building a Writer's Portfolio; Inclusive and Respectful Language.
 @objectives
@@ -64,6 +65,8 @@ A student in Owerri writes a 600-word essay arguing that every secondary school 
 
 Response B takes three minutes longer to write. It tells the student what to keep, what to fix first and why.
 
+![A grid. Comments: Weak; Awkward ending; The ending repeats the introduction; The ending repeats the introduction, so I did not know what to do; could it say what schools should do first? Columns: where, why, what next. Ticks: 0, 1, 1 and 3, the last in gold.](/courses/giving-and-receiving-feedback-on-writing/what-a-comment-tells-you.svg "Four comments on one conclusion. How much does each give the writer to work with? (Illustrative example.)")
+
 ### Feedback that names the next step
 Useful feedback does not only describe what is wrong; it points to what the writer should do next. Compare "The middle section is weak" with "The middle section makes three claims without examples; adding one example to each would make the argument convincing." The second comment gives the writer a clear action. When you give feedback, check that each major comment includes a next step. When you receive feedback without one, ask: "What would you suggest I change?"
 
@@ -75,7 +78,19 @@ Useful feedback does not only describe what is wrong; it points to what the writ
 - Thinking feedback is only for weak writers.
 
 ### Try it
-Find a piece of feedback you once received (from a teacher, editor, supervisor or friend). Judge it against the five qualities: specific, explained, actionable, prioritised, kind and honest. Then rewrite one weak comment from it into a useful one.
+**1. Spot it.** Which comment can be used tonight? (a) "Good effort." (b) "Paragraph 4 says again what paragraph 2 said." (c) "Hmm."
+
+**2. Fix it.** "Your middle part is boring." Say it so that it helps.
+
+**3. Write it.** Write one sentence of praise for something you have read this week. It must be so exact that it could not be about anything else.
+
+:::answers Try first, then open the answers
+1. (b). It gives a place and a fact, and the writer can go and look.
+2. One good answer: "I began to skip in paragraph 5, where there are four figures and no person. Could one farmer stand there instead?" It says where, why and what next.
+3. One good answer: "I laughed when the goat followed the bride." Exact praise is a kind of feedback, and it is the kind that we forget to give.
+:::
+
+**For your project:** Find the draft that you will comment on, and ask its writer's permission.
 
 ### Key takeaways
 - Writers cannot fully see their own work; readers help them.
@@ -129,6 +144,8 @@ Bisi, a communications officer, shares two drafts with her manager on the same d
 
 Each response fits its stage.
 
+![Two rows. First draft: large gold boxes for purpose, order and evidence; small empty boxes for commas and spelling. Final draft: the sizes are reversed.](/courses/giving-and-receiving-feedback-on-writing/right-help-at-the-right-time.svg "The same reviewer, on two days. What helps on Monday would hurt on Friday. (Illustrative example.)")
+
 ### Praise as feedback
 Praise is feedback too, and it matters. Specific praise shows writers what to keep and repeat: "Your opening question works because it is the exact question our readers ask." Without it, writers may cut their strongest material while revising.
 
@@ -151,7 +168,19 @@ Asking which situation the writer is in before responding prevents wasted effort
 - Not asking what stage the draft is at.
 
 ### Try it
-Take a draft (yours or a willing friend's). Write two short responses: one of reader response only (what you experienced while reading) and one of expert critique on higher-order concerns. Then list three lower-order issues that should wait until later.
+**1. Spot it.** Higher-order or lower-order? (a) "Who is this for?" (b) "*Seperate*." (c) "The best reason comes last."
+
+**2. Fix it.** A friend shows you her plan, on the back of an envelope. You notice a spelling mistake. What will you say?
+
+**3. Write it.** Name a piece you are working on, and its stage. What do you *not* want to be told yet?
+
+:::answers Try first, then open the answers
+1. (a) and (c) are higher-order. (b) can wait until we know that the sentence is staying.
+2. Nothing about the spelling. "Who will read it? And what will they do afterwards?" The envelope will be thrown away, and the mistake with it.
+3. Tell your reader so. "Please don't look at the commas" saves two people an evening.
+:::
+
+**For your project:** Ask the writer: "What stage is this at, and what would help you most?"
 
 ### Key takeaways
 - Address higher-order concerns (purpose, argument, structure, development) before lower-order ones.
@@ -178,6 +207,8 @@ Kim Scott's book Radical Candor describes a similar idea for managers: caring pe
 
 ### Why harshness harms
 Harsh comments ("This is terrible", "Did you even read the brief?") often make writers defensive. They stop hearing the useful part of the criticism. Some never share their work again. "A soft answer turneth away wrath: but grievous words stir up anger" (Proverbs 15:1). The same truth said gently is more likely to be received.
+
+![A square divided in four. Across: more care. Up: more honesty. Harsh: It is a mess. Flattering: Excellent, send it. Silent: Fine. Truth in love, in gold: The need is clear; the budget leaves out the training.](/courses/giving-and-receiving-feedback-on-writing/honest-and-kind.svg "Four ways to answer a friend's proposal. Only one of them is both. (Illustrative example.)")
 
 ### Humility in the reviewer
 A reviewer's reading is one reading, not the final word. Good reviewers:
@@ -211,7 +242,19 @@ Sometimes you must give feedback to a senior colleague, a pastor or an older rel
 - Avoiding honest feedback to seniors or friends when they have asked for it.
 
 ### Try it
-Recall a time you received feedback that was harsh, one that was flattering, and one that was truthful and loving. Write two or three sentences on how each affected you and your writing. Then write one honest, kind comment on a piece of writing you have recently read.
+**1. Spot it.** Which corner of the square is each in? (a) "Lovely! Don't change a word." (b) "Did you even read the brief?" (c) "I was moved by the first page, and lost on the second."
+
+**2. Fix it.** "You are careless with dates." Speak about the page, and not the person.
+
+**3. Write it.** Think of somebody whose work you find it hard to be honest about. Why?
+
+:::answers Try first, then open the answers
+1. (a) flattering, (b) harsh, (c) truth in love.
+2. "The date in line 3 is not the same as the date on the poster." It is the same information, and nobody has been called anything.
+3. It is usually fear of losing something: a friend, a favour, peace at dinner. "Faithful are the wounds of a friend" (Proverbs 27:6). The donor will not be so gentle.
+:::
+
+**For your project:** Before you write one comment, write down what you like and respect about this writer. Keep it beside you.
 
 ### Key takeaways
 - Feedback should combine honesty with genuine care.
@@ -221,53 +264,53 @@ Recall a time you received feedback that was harsh, one that was flattering, and
 - Speaking the truth in love is both a skill and a matter of character.
 
 ### Quiz
-? Why do writers need feedback from others?
-- Because they are always poor writers
-* Because they read what they meant rather than what is on the page
-- Because editors require it by law
-- Because feedback replaces revision
-> Readers see gaps the writer cannot.
+? You read your own letter five times. Your sister finds a missing word at once. Why?
+* You read what you meant
+- She is a better writer than you are, and always will be
+- You read too slowly
+- She read it aloud
+> We see what we meant to write, and not what is there.
 ? Which comment is most useful?
-* "This sentence has three 'which' clauses; try splitting it in two."
 - "Good."
+* "This sentence has three 'which' clauses; try splitting it in two."
 - "Awkward."
-- "Rewrite."
+- "Rewrite this whole section before Friday, please, and do it properly this time."
 > Useful comments are specific, explained and actionable.
-? What did Nancy Sommers' study of teachers' comments suggest?
-- Teachers' comments were usually too specific
-- Students preferred grades without comments
-- Comments on grammar were always ignored
-* Many comments were vague and did not show students what mattered most
-> Her findings support specific, prioritised comments.
-? Which is a higher-order concern?
-- Spelling of a name
-- Comma placement
-* Whether the argument is clear and supported
-- Citation formatting
-> Higher-order concerns come first.
+? A teacher writes "Vague. Awkward. Tighten." on thirty essays. What would Sommers' study say?
+- It is just what good students need to hear
+- It is too specific to be of use
+* It could be written on any essay
+- It is too kind
+> Comments must belong to this text and show what matters most.
+? A draft has no clear point, two long sentences and a misspelt name. Which do you mention first?
+- The name, because names matter most of all to people
+- The sentences
+- All three, in the order in which they come
+* The missing point
+> Purpose and argument come first.
 ? A writer shares an early outline. What feedback is most useful?
-- Detailed punctuation corrections
+- Detailed corrections of the punctuation in all of the headings
 * Comments on purpose, logic of the plan and missing parts
 - A final grade
 - Formatting advice
 > Match feedback to the stage of the draft.
-? What is reader response?
-* A report of what the reader experienced while reading
-- A grade against professional criteria
-- A correction of grammar
-- A publisher's decision
-> Any reader can give it, and it is often what writers need most.
-? What is the main danger of flattery?
-- It takes too long to write
-- It makes the writer defensive
-- It always contains errors
-* It leaves the writer unprepared for real readers
-> "A flattering mouth worketh ruin" (Proverbs 26:28).
+? "I read this paragraph twice, and then I skipped to the photograph." What kind of feedback is this?
+- Expert critique, of the kind that an editor gives
+- A grade
+- An insult
+* Reader response
+> It reports what happened to one reader.
+? "Perfect! Don't change a thing." The donor rejects it. What did the friend's praise cost?
+- Nothing, since the donor would have rejected it anyway
+- The friendship
+* The chance to mend it in time
+- The donor's respect for the friend
+> Flattery leaves a writer unready for the real reader.
 ? Which comment focuses on the writing rather than the person?
+* "This paragraph needs evidence for its main claim."
 - "You are careless."
 - "You clearly lack intelligence."
-* "This paragraph needs evidence for its main claim."
-- "People from your area always write like this."
+- "People from your part of the country always seem to write in this way."
 > Comment on the text, never the person.
 
 # Giving feedback | Reading a draft, writing useful comments and respecting relationships.
@@ -313,6 +356,8 @@ A deacon in Ibadan is asked to review a two-page appeal letter for a church buil
 
 These notes are ready to become comments.
 
+![A bar of twenty minutes. Six minutes: first read, no pen. Two minutes, in gold: write one sentence, what is it trying to do? Nine minutes: second read, with a pen. Three minutes: choose the three that matter.](/courses/giving-and-receiving-feedback-on-writing/two-reads.svg "Twenty minutes on a one-page letter. The pen stays down for the first six. (Illustrative example.)")
+
 ### Managing your time as a reviewer
 | Length of draft | Reasonable reviewing time |
 | --- | --- |
@@ -330,7 +375,19 @@ If you cannot give the time needed, say so and offer a lighter response ("I can 
 - Agreeing to review and then skimming because of lack of time.
 
 ### Try it
-Ask a friend or colleague for a short draft and the six "before you read" answers. Read it twice using the two-read method. Write your one- or two-sentence summary after the first read and a list of notes after the second, sorted into higher-order and lower-order concerns.
+**1. Spot it.** When should you first pick up the pen? (a) at the first mistake; (b) after the whole piece; (c) never.
+
+**2. Fix it.** Your friend's essay argues for something that you think is wrong. How do you play the *believing game*?
+
+**3. Write it.** Read any short piece, once, without marking it. Now finish this sentence: "I think it is trying to…"
+
+:::answers Try first, then open the answers
+1. (b). If you begin at the first mistake, you will read the rest looking for mistakes, and find them, and miss the piece.
+2. Ask, "If this were true, what would be its best reason?" Help her to find that. You may play the doubting game afterwards, and she will need that too.
+3. If you cannot finish the sentence, that *is* your most important comment.
+:::
+
+**For your project:** Do the two reads. Keep your one sentence from between them. It will become the first line of your end comment.
 
 ### Key takeaways
 - Understand the piece's purpose, reader, stage and the writer's request before responding.
@@ -367,6 +424,8 @@ A good end comment usually contains:
 
 Avoid the habit of hiding criticism between two vague compliments. Writers quickly learn to ignore the praise. Instead, make praise specific and true, and make criticism clear and kind.
 
+![Two small pages. The first is covered with thirty red marks. The second has four numbered gold marks and a short note at the foot.](/courses/giving-and-receiving-feedback-on-writing/ten-comments-not-fifty.svg "One page of the letter, twice. Which would you rather have back? (Illustrative example.)")
+
 ### Language that helps
 | Instead of | Try |
 | --- | --- |
@@ -395,6 +454,39 @@ Continuing the church appeal letter from the previous lesson. (Illustrative exam
 ### Seasoned with grace
 "Let your speech be alway with grace, seasoned with salt" (Colossians 4:6). Grace makes comments kind; salt keeps them honest and useful. Before sending your comments, reread them as if you were the writer. Remove anything sarcastic, anything that comments on the person, and anything you would not say face to face.
 
+### A finished set of comments, on a whole letter
+Here is a short appeal, and then the feedback that it received. (Illustrative example: the church, the people and the figures are invented.)
+
+> Dear members,
+>
+> **[1]** Greetings to you all in Jesus' name. As you are aware, our church was founded in 1974, and since then God has been faithful. Many things have happened in these years, both good and bad.
+>
+> **[2]** Last Sunday, Mama Ladi moved her chair three times during the sermon, to find a place where the rain did not reach her. On the third time she put up her umbrella, and went on listening.
+>
+> **[3]** We therefore need to repair the roof. It is a big project and money is needed. We hope that members will do there best.
+>
+> **[4]** May God bless you as you give. The account number is with the secretary.
+
+**In the margin:**
+
+- **[1]** "I was not sure what the letter was about until paragraph 3. Could Mama Ladi come first?"
+- **[2]** "Please keep every word of this. I can see the umbrella."
+- **[3]** "How much is needed, and by when? If I knew that it was ₦600,000 before the rains, I would know what my part might be."
+- **[4]** "Some of us will read this on the bus. Could the account number stand here, on a line of its own?"
+
+**At the end:**
+
+> "Hosea, thank you for letting me read this. Mama Ladi and her umbrella are the whole appeal: nobody who reads that paragraph will ask whether we need a roof. Two changes would help most. First, begin with her, and let the history go. Secondly, give us the amount, the date and the account number, all together, so that we can act while we still see her. After that, look at *there* in paragraph 3. I would gladly read it again on Thursday. Grace"
+
+**Why it works:**
+
+1. **It found the best thing, and said so exactly.** Without that, Hosea might have cut Mama Ladi, as too small a matter for an official letter.
+2. **It has two priorities, and not nine.** Grace saw other things. She let them wait.
+3. **It speaks as one reader.** "I was not sure." "I would know what my part might be."
+4. **It asks.** Three of the four notes in the margin are questions. The letter is still his.
+5. **The spelling comes last, in seven words.** It is there, for this will be printed. It is not first.
+6. **It names a day.** She will not only judge the letter. She will help it on its way.
+
 ### Common mistakes
 - Writing dozens of margin comments on minor points.
 - Using codes and abbreviations the writer does not understand.
@@ -403,7 +495,19 @@ Continuing the church appeal letter from the previous lesson. (Illustrative exam
 - Ending with criticism and no encouragement or next steps.
 
 ### Try it
-Using your reading notes from the previous lesson's activity, write eight to twelve margin comments and an end comment of 150–250 words. Check each comment against the observe–explain–suggest pattern, and make sure the end comment names no more than three main priorities.
+**1. Spot it.** Which of the three moves is missing? "This paragraph has five names in it. Could you cut some?"
+
+**2. Fix it.** "Confusing!!" Turn it into observe, explain, suggest.
+
+**3. Write it.** Write the end comment that you would most like to receive on your own draft. What does that tell you?
+
+:::answers Try first, then open the answers
+1. The effect: *why* it matters. "…and I lost track of who had the key." Now she knows which names to cut.
+2. One good answer: "*He* comes four times in this paragraph (observe), and I was not sure if it was the pastor or the driver (effect). Could you use their names once each (suggest)?"
+3. It tells you what question to ask your readers. Go and ask it.
+:::
+
+**For your project:** Write eight to twelve notes for the margin, and an end comment with no more than three priorities. Read them as if they were about your own work.
 
 ### Key takeaways
 - Use margin comments for specific passages and an end comment for priorities.
@@ -445,6 +549,8 @@ Writers in Nigeria use Nigerian English alongside British, American and other va
 
 Comment on the second kind in terms of audience, not correctness: "International readers may not know 'flash me'; consider 'give me a missed call'." The courses Nigerian English: Usage, Variation and International Communication and World Englishes and International Style Consistency explore this in depth.
 
+![A table. To a friend: I think the date is wrong, it says 4 June here and 5 June on the poster. To a student: check this date against the poster; what do you notice? To the bishop: my lord, the poster has 5 June; which date should we print?](/courses/giving-and-receiving-feedback-on-writing/the-same-truth-to-three-people.svg "One wrong date, and three people to tell. The fact does not change. The door does. (Illustrative example.)")
+
 ### Feedback in writing versus in person
 | Written feedback | Spoken feedback |
 | --- | --- |
@@ -480,7 +586,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Giving sensitive feedback only in writing, with no conversation.
 
 ### Try it
-Think of a person senior to you whose writing you might be asked to review. Write a short feedback note on an imagined or real draft, using the five steps for giving feedback upwards. Then write a second note for a peer on the same issue, and compare the two.
+**1. Spot it.** Error, or variety? (a) "The people is waiting." (b) "She is on seat." (c) "I will flash you."
+
+**2. Fix it.** Your pastor's sermon outline says that David killed Goliath with a sword. Tell him.
+
+**3. Write it.** Write the same correction to a younger brother and to an aunt.
+
+:::answers Try first, then open the answers
+1. (a) is an error. (b) and (c) are understood by millions of Nigerians, and by almost nobody else. Say so: "Will readers abroad know this?"
+2. One good answer: "Sir, the part about Goliath is wonderful. I looked at 1 Samuel 17, and verse 50 has the sling and verse 51 the sword. Is it the sling that you want us to remember?" He is partly right, as you see. That is why it is wise to ask.
+3. If the two are the same, one of them is wrong for its reader.
+:::
+
+**For your project:** Read your comments again. Would you say them in the same words if the writer were twenty years older than you? Or twenty years younger?
 
 ### Key takeaways
 - Adjust the manner of feedback to the relationship, not the truth of it.
@@ -492,52 +610,52 @@ Think of a person senior to you whose writing you might be asked to review. Writ
 ### Quiz
 ? What should a reviewer find out before reading a draft?
 - The writer's grade in previous work
+- How long the writer has spent on it, and how tired she is feeling
 * The purpose, reader, stage, request, standard and deadline
-- How long the writer spent on it
 - Whether the writer is a friend
 > Understanding comes before response.
-? What is the two-read method?
-* Reading first as a reader without marking, then as a critic with notes
-- Reading twice as a critic
-- Reading the first and last paragraphs only
-- Asking two people to read
-> The first read captures the reader's experience.
+? You pick up a friend's essay and a red pen. What does the two-read method tell you to do?
+* Put down the pen
+- Mark every fault on the way, so as not to forget it
+- Read the last page first
+- Read it aloud to her
+> The first read is for understanding, without marks.
 ? What is the "believing game"?
-- Accepting every claim without question
+* Trying to see what is strong and true in a piece
+- Accepting every claim that the writer makes, without any question at all
 - Believing the writer is always right
 - A method of grading
-* Trying to see what is strong and true in a piece
 > Good reviewers play both the believing and doubting games.
-? Which three moves make a useful comment?
-- Praise, criticise, praise
-- Correct, grade, return
-* Observe, explain the effect, suggest or ask
-- Underline, circle, highlight
-> This pattern gives the writer something to act on.
-? How many main priorities should an end comment usually name?
-- As many as possible
-* One to three, in order of importance
-- Only one, always
-- None; it should only praise
-> Prioritised feedback is easier to act on.
+? "The date is in the last line. Many will miss it." What should be added?
+- You always do this in your letters, and it is a pity.
+* Could it come first?
+- Wrong.
+- Well done.
+> Observe, explain the effect, and then suggest or ask.
+? You have found eleven things to improve in a two-page draft. How many belong in the end comment?
+- All eleven, numbered in the order in which they come
+- None of them
+- Eleven, but in small print
+* The two or three that matter most
+> A few priorities can be acted on.
 ? When should a reviewer indicate errors rather than correct them?
-* When the writer is learning and should find the fix
 - Never
-- When the deadline is tomorrow
+- When the deadline is tomorrow morning and the writer has gone to bed
+* When the writer is learning and should find the fix
 - When the writer asked for proofreading
 > Indicating builds the writer's skill.
-? A junior officer notices a wrong date in a director's letter. What should she do?
-- Stay silent out of respect
-- Announce it at the staff meeting
-- Correct it without telling anyone
-* Point it out courteously and privately
+? The director's letter says "Monday 14 June". The 14th is a Sunday. You are the most junior person there. What do you do?
+- Say nothing, out of respect for his position
+* Tell him quietly, today
+- Mention it at the staff meeting
+- Change it, and say nothing
 > Respect does not mean silence.
-? A writer uses a correct Nigerian English expression that international readers may not understand. How should you comment?
-- Mark it as a grammar error
-- Ignore it in all cases
-* Comment on audience, suggesting an alternative for international readers
-- Tell the writer to avoid Nigerian English entirely
-> Distinguish errors from variety differences.
+? A Nigerian colleague writes "Kindly flash me on arrival" to a partner in Norway. What is the best comment?
+- "This is bad English, and it must never be used again."
+- "Please use British words only, in all your letters."
+- "Fine."
+* "Will she know what *flash* means?"
+> It is a question of audience, and not of correctness.
 
 # Receiving feedback | Asking for it, hearing it and deciding what to change.
 ## Asking for the feedback you need | Matthew 7:7; James 1:5
@@ -573,6 +691,8 @@ A good feedback request includes:
 
 Questions about the reader's experience ("Where were you confused?") are especially valuable because only a reader can answer them.
 
+![Two bars. To What do you think? came 6 useful comments from 10 readers' replies: 1. To Where did you stop? and two more questions, 9 useful replies out of 10, in gold.](/courses/giving-and-receiving-feedback-on-writing/ask-small-get-much.svg "What came back when the question changed. (Illustrative example.)")
+
 ### Timing your request
 Ask early enough for feedback to be used. Feedback on a plan or first draft can change the whole direction; feedback the night before a deadline can only fix small things. Build feedback time into your writing plan, as the course Writing Habits, Productivity and Beating Writer's Block recommends.
 
@@ -598,7 +718,19 @@ The template states the purpose, audience, specific questions, what to ignore an
 - Not thanking readers or offering help in return.
 
 ### Try it
-Choose a current draft. Identify two readers with different strengths. Write a feedback request for each, with purpose, reader, stage, two to four specific questions, what to ignore, and a deadline. Send at least one.
+**1. Spot it.** Which question will tell you something? (a) "Is it good?" (b) "What do you think I am trying to say?" (c) "You liked it, didn't you?"
+
+**2. Fix it.** "Please check my article. Thanks." Your reader is busy and kind. Help her to help you.
+
+**3. Write it.** Write three questions about a draft of your own that only *a reader* can answer.
+
+:::answers Try first, then open the answers
+1. (b). (a) will get you a *yes*, and (c) will get you a faster one.
+2. One good answer: "Could you read this by Thursday, please? It is for parents who left school early. Is there any word that they would not know? And where would they stop? Leave the spelling for now."
+3. "Where were you confused?" "What did you expect next?" "What do you remember now, without looking?" The last is the hardest to hear, and the most useful.
+:::
+
+**For your project:** Send your request to two readers. Give each of them a different question to look after.
 
 ### Key takeaways
 - Specific questions bring specific feedback.
@@ -649,6 +781,8 @@ A supervisor tells Amina that her report's recommendations are vague. (Illustrat
 
 The second response takes no more time and turns criticism into progress.
 
+![A falling line. At once: 9 out of 10, It is unfair. After an hour: 7. After supper: 5, Some of it is fair. Next morning: 2, in gold, She is right about the dates.](/courses/giving-and-receiving-feedback-on-writing/a-day-between.svg "How a hard comment sounded to Amina, hour by hour. (Illustrative example.)")
+
 ### Feedback in public settings
 Sometimes feedback comes in a meeting or class, in front of others. The same routine applies, but keep your response brief: "Thank you; I will look at that." Discuss details privately later if needed. A calm public response protects your dignity far better than an argument.
 
@@ -660,7 +794,19 @@ Sometimes feedback comes in a meeting or class, in front of others. The same rou
 - Rejecting useful content because the tone was poor.
 
 ### Try it
-The next time you receive feedback, use the listening routine and record what you felt, which trigger was involved, what questions you asked and what you learnt. If no feedback is due soon, reflect on a past episode and write how the routine would have changed your response.
+**1. Spot it.** Which trigger? (a) "He has never written anything himself!" (b) "But that is simply not true." (c) "Perhaps I should give up."
+
+**2. Fix it.** "But didn't you *read* paragraph two?" Ask it in another way.
+
+**3. Write it.** Recall one comment that hurt you and later helped you. How long did the second part take?
+
+:::answers Try first, then open the answers
+1. (a) relationship, (b) truth, (c) identity.
+2. "Can you show me where you got lost?" If she *did* read paragraph two, and was still lost, the trouble is in paragraph two.
+3. For many of us it was years. The routine in this lesson does not take the pain away. It only makes the road shorter.
+:::
+
+**For your project:** When your comments come, read them all, say thank you, and shut the book until tomorrow.
 
 ### Key takeaways
 - Feedback stings because of truth, relationship and identity triggers.
@@ -700,6 +846,8 @@ When readers disagree:
 - Try a small test: revise one section both ways and see which works better.
 - Make a decision and move on; you cannot please everyone.
 
+![Two sheets. Seward's paragraph with aliens, fellow-countrymen, too hardly, guardian angel of the nation in red, and enemies, bonds of affection, mystic chords, battle-fields, patriot graves in gold. Lincoln's paragraph with friends, of memory, swell the chorus of the Union, the better angels of our nature in blue.](/courses/giving-and-receiving-feedback-on-writing/from-guardian-angel-to-better-angels.svg "Seward's words, and what Lincoln did with them. Gold: kept. Red: let go. Blue: his own.")
+
 ### From log to revision plan
 1. Address priority-one, higher-order changes first.
 2. Revise in passes: structure, then paragraphs, then sentences, then mechanics.
@@ -715,6 +863,37 @@ Emmanuel receives comments from three readers on his 2,000-word short story for 
 ### When to push back
 If you believe a required change would harm the piece, say so respectfully and give a reason tied to purpose or audience: "I am concerned that removing the story will make the appeal less personal for members. Could we shorten it instead?" Then accept the decision of the person responsible.
 
+### Feedback that made history: Seward and Lincoln, 1861
+In February 1861, Abraham Lincoln was about to become President of a country that was breaking in two. He gave his speech to a few people to read. One of them was William Seward, who had been his rival. Seward thought the ending too hard. It closed with a challenge to the South: peace, or a sword? He said that it needed "some words of affection", and he did not only say so. He offered a paragraph.
+
+> **Seward's suggestion**
+>
+> I close. We are not, we must not be, aliens or enemies, but fellow-countrymen and brethren. Although passion has strained our bonds of affection too hardly, they must not, I am sure they will not, be broken. The mystic chords which, proceeding from so many battle-fields and so many patriot graves, pass through all the hearts and all the hearths in this broad continent of ours, will yet again harmonize in their ancient music when breathed upon by the guardian angel of the nation.
+
+> **What Lincoln said on 4 March 1861**
+>
+> I am loath to close. We are not enemies, but friends. We must not be enemies. Though passion may have strained, it must not break our bonds of affection. The mystic chords of memory, stretching from every battle-field and patriot grave to every living heart and hearthstone all over this broad land, will yet swell the chorus of the Union when again touched, as surely they will be, by the better angels of our nature.
+
+*Source: both texts are in the public domain. Punctuation differs a little from one printing to another.*
+
+**What Lincoln did with the feedback:**
+
+| Seward | Lincoln | What changed |
+|---|---|---|
+| "I close." | "I am loath to close." | Now he does not want to stop talking. The whole feeling is in one word. |
+| "aliens or enemies, but fellow-countrymen and brethren" | "not enemies, but friends" | Five heavy nouns became two plain ones, and then a short sentence by itself. |
+| "The mystic chords which, proceeding from…" | "The mystic chords **of memory**, stretching from…" | We are told what the chords are, and we can see them. |
+| "the guardian angel of the nation" | "the better angels **of our nature**" | The help comes no longer from outside. It is in *you*. |
+
+**What it teaches about feedback:**
+
+1. **He accepted the problem.** The ending *was* too hard. A proud man would have defended it.
+2. **He did not accept the solution as it stood.** He kept its bones, and wrote it again in his own voice.
+3. **Seward gave something that could be used.** He did not write "too harsh" in the margin and go home.
+4. **It came from a rival.** Lincoln did not ask who was speaking. He asked whether it was true.
+
+The war came all the same. Good words do not always win. But few people today remember the ending that Lincoln first wrote, and millions know the better angels.
+
 ### Common mistakes
 - Obeying every comment, so the piece loses direction and voice.
 - Ignoring all comments that are uncomfortable.
@@ -723,7 +902,19 @@ If you believe a required change would harm the piece, say so respectfully and g
 - Never telling readers what you did with their feedback.
 
 ### Try it
-Gather feedback from at least two readers on a draft. Create a feedback log with priorities. Write a revision plan, revise the draft in passes, and write a short note to your readers explaining your main decisions.
+**1. Spot it.** Act on it, or not? (a) Two readers skip the same page. (b) One reader dislikes the name *Ngozi*. (c) The donor's rules say five pages, and you have seven.
+
+**2. Fix it.** One reader says, "Too long." Another says, "I wanted more." What might both of them be telling you?
+
+**3. Write it.** Take one suggestion that you have been given. Write down the *problem* behind it. Then find your own solution.
+
+:::answers Try first, then open the answers
+1. (a) yes; (b) no, unless the name confuses somebody; (c) yes, today.
+2. That the wrong part is long. Cut the history, and give them more of the woman with the umbrella.
+3. This is what Lincoln did. The reader is nearly always right about *where* it hurts. The cure is yours.
+:::
+
+**For your project:** Make your log. Give each comment one of three words: *yes*, *no* or *partly*. Then revise, and thank each reader by name.
 
 ### Key takeaways
 - Gather all feedback in a log before revising.
@@ -734,44 +925,44 @@ Gather feedback from at least two readers on a draft. Create a feedback log with
 
 ### Quiz
 ? What is the best way to ask for feedback?
-- "What do you think?"
 * Give the purpose, reader, stage and two to four specific questions
+- "What do you think?"
 - Send the draft without explanation
-- Ask only for praise
+- Ask only for praise, since you are not yet ready to hear anything else
 > Specific questions bring specific answers.
-? Which question asks about the reader's experience?
-* "Where, if anywhere, did you lose interest?"
-- "Is the grammar correct?"
-- "Should I use Times New Roman?"
-- "Is this good?"
-> Only a reader can report their experience.
+? Which question can only a reader answer?
+- "Is *accommodation* spelt with one *m* or with two?"
+* "Where did you want to stop?"
+- "How many words is it?"
+- "Which font should I use?"
+> The experience of reading belongs to the reader.
 ? When should you ask for feedback?
 - The night before the deadline
-- Only after publication
-- Never on early drafts
+- Only after it has been published, when nothing can be changed
 * Early enough for the feedback to be used
+- Never on early drafts
 > Early feedback can change direction; late feedback fixes small things.
 ? A writer thinks, "Who is she to correct me? She's younger." Which trigger is this?
 - Truth trigger
-- Identity trigger
-* Relationship trigger
+- The identity trigger, since she doubts herself
 - Deadline trigger
+* Relationship trigger
 > Naming the trigger helps you listen to the content.
-? What should you do first when receiving feedback?
-- Explain what you meant
-* Receive all of it in silence, then say thank you
-- Argue with points you disagree with
-- Delete the draft
-> Hear fully before responding.
-? A reader's comment is harsh in tone. What is the wisest response?
-* Look for the useful content behind the tone
-- Reject the whole comment
-- Reply harshly
-- Stop writing
-> You can learn from content without accepting the tone.
+? Your editor begins, "I'm afraid the opening doesn't work." What do you do for the next five minutes?
+* Listen
+- Explain what you were trying to do in the opening
+- Show her the part that does work
+- Close the file
+> Receive it all first, and then say thank you.
+? "This is boring!!" What might be worth keeping in that?
+- Nothing, because a rude reader has no right to be heard
+* He stopped reading somewhere
+- He is a boring person
+- He dislikes you
+> Ask where, and you may find a slow opening.
 ? Two of three readers say the middle of your story drags. What does this suggest?
 - They are biased
-- You should rewrite the whole story
+- You should throw the whole story away and begin a new one
 - You should ignore both
 * The middle almost certainly needs attention
 > Independent agreement points to a real problem.
@@ -779,7 +970,7 @@ Gather feedback from at least two readers on a draft. Create a feedback log with
 - Use it exactly
 - Ignore the problem entirely
 * Solve the problem they identified in your own words
-- Ask another reader to rewrite it
+- Ask another reader to rewrite the whole paragraph for you
 > The problem matters; the reviewer's solution is one option.
 
 # Feedback in groups and organisations | Critique groups, workplace review and public criticism.
@@ -836,6 +1027,8 @@ A campus fellowship in Akure starts a writing group for members who write devoti
 - **Members not reading submissions:** agree that only those who have read may respond.
 - **Sensitive content:** agree beforehand how to handle personal or painful material with care and confidentiality.
 
+![A bar of twenty-five minutes. What stayed with us, 6; the writer's questions, 5, in gold; neutral questions, 6; opinions, if she wants them, 6; thanks, 2, in gold.](/courses/giving-and-receiving-feedback-on-writing/whose-turn-to-speak.svg "Twenty-five minutes on one piece. The writer speaks at the beginning and at the end. (Illustrative example.)")
+
 ### The writer's role during critique
 In many workshops, the writer listens silently while others discuss the piece, and then has a short time to ask questions. This practice, common in creative writing workshops, helps the writer hear how readers experience the text without immediately defending it. Writers should take notes, resist explaining what they meant, and thank the group at the end. Later, alone, the writer decides which comments to act on. Explaining these expectations at the start of each session keeps critique calm and useful.
 
@@ -850,7 +1043,19 @@ Ask each reviewer to offer at least one strength and one suggestion. This keeps 
 - Letting meetings drift into socialising without feedback.
 
 ### Try it
-Draft ground rules and a meeting format for a writing group you could start or join. If possible, run a trial session with two or three people using the four-step response process, and note what worked.
+**1. Spot it.** Neutral, or an opinion in disguise? (a) "Why is the ending so sudden?" (b) "What would you like us to feel at the end?" (c) "Don't you think the uncle is unnecessary?"
+
+**2. Fix it.** One member speaks for ten minutes at every meeting. You are in the chair. What will you say?
+
+**3. Write it.** Write three ground rules for a group that you would *want* to belong to.
+
+:::answers Try first, then open the answers
+1. Only (b) is neutral. The others have already decided, and have put a question mark on it.
+2. One good answer: "Thank you, Dele. I would like to hear from those who have not spoken, and then come back to you." It is firm, and nobody has been put to shame.
+3. If one of them is about time, one about kindness and one about secrecy, you have the three that groups most often break on.
+:::
+
+**For your project:** Try the four steps with two friends and one page. Let the writer keep the clock.
 
 ### Key takeaways
 - Critique groups work best with clear structure and agreed ground rules.
@@ -907,6 +1112,8 @@ An invented NGO in Makurdi often missed donor deadlines because reports passed t
 ### Learning from each cycle
 After a major document is finished, hold a short review: what did reviewers repeatedly correct? Add those points to a house style sheet or checklist, so the next writer avoids them.
 
+![Two rows. Before: six boxes, all marked rewrites everything, 24 days. After: four boxes marked facts, figures, decision, spelling, each two days, 8 days, in gold.](/courses/giving-and-receiving-feedback-on-writing/six-managers-or-four-jobs.svg "The Makurdi report, before and after. In the second, every reader knows what he is looking for. (Illustrative example.)")
+
 ### Reducing review layers
 Some organisations send documents through so many reviewers that writing stalls for weeks. Map your review chain: who must approve, who only needs to be informed, and who reviews which aspect. Combine reviewers where possible, give each a clear focus (facts, policy, tone), and set deadlines for each stage. A shorter, clearer chain produces faster and often better documents, because each reviewer knows exactly what they are responsible for.
 
@@ -918,7 +1125,19 @@ Some organisations send documents through so many reviewers that writing stalls 
 - Volunteers receiving only correction and never appreciation.
 
 ### Try it
-Map how documents are reviewed in your workplace, church or group. Identify one problem, such as unclear roles, delays or conflicting versions. Design an improved workflow with named roles, focus areas and time limits, and write a short proposal to the person responsible.
+**1. Spot it.** Who should do what? (a) the accountant; (b) the director; (c) the proofreader. *Decide. Check the sums. Find the missing full stops.*
+
+**2. Fix it.** "Everybody should have a look at it." What will probably happen?
+
+**3. Write it.** Draw the path that a letter takes in your office or church before it goes out. Where does it sleep?
+
+:::answers Try first, then open the answers
+1. (a) the sums, (b) the decision, (c) the full stops. When the director looks for full stops, nobody is deciding.
+2. Everybody will think that somebody else has. Or everybody *will* look, and there will be six versions on Friday.
+3. Most documents spend a few hours being read, and many days waiting. Shorten the waiting, and nobody has to hurry.
+:::
+
+**For your project:** Write one paragraph to the person responsible. Propose one change to that path, and not five.
 
 ### Key takeaways
 - Organisations need review systems with clear roles and order.
@@ -965,6 +1184,8 @@ A blogger in Benue writes about the benefits of community farming cooperatives. 
 
 The writer acknowledges the valid part, ignores the insult, and turns criticism into a conversation.
 
+![Five comments in boxes. Wrong date: thank, and correct, gold. I disagree about fees: one calm reply, gold. You said parents are lazy: clarify once, gold. You are a fool: no answer. This helped me: thank you.](/courses/giving-and-receiving-feedback-on-writing/answer-or-let-it-go.svg "Five comments under one article, and which got an answer. (Illustrative example.)")
+
 ### Deciding whether to respond
 | Situation | Usual response |
 | --- | --- |
@@ -984,7 +1205,19 @@ Not every comment needs a reply. Responding to every criticism can escalate conf
 - Letting harsh public comments stop you writing altogether.
 
 ### Try it
-Find a public comment or review on a piece of writing (yours or someone else's). Classify it using the table, and draft a suitable response or decide not to respond, with a one-sentence reason. If it contains a valid point, write a correction or clarification.
+**1. Spot it.** Answer, correct or let go? (a) "It was 1987, not 1978." (b) "People from your side never tell the truth." (c) "I read it differently."
+
+**2. Fix it.** "You obviously did not read my article." Your fingers have already typed it. What now?
+
+**3. Write it.** Write a two-sentence answer to the fairest criticism that you have ever had.
+
+:::answers Try first, then open the answers
+1. (a) correct, and thank him; (b) let it go; (c) answer if you like, or be glad that you have been read.
+2. Delete it. If he did not read it, he will not read this either, and everybody else will.
+3. One good answer: "You are right that I left out the cost. I have added it, with thanks to you." It is short, and it will be remembered longer than the mistake.
+:::
+
+**For your project:** Finish the cycle. Send your readers the note that says what you changed, what you kept, and why.
 
 ### Remember it
 ![Memory chart in rows and columns: Useful at every stage. Columns: Comment on, Leave alone. Idea, Purpose, reader, Wording; First draft, Argument, order, Commas; Second draft, Gaps, paragraphs, Typing slips; Late draft, Sentences, tone, New ideas; Final, Errors only, Structure.](/courses/giving-and-receiving-feedback-on-writing/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -999,51 +1232,51 @@ Find a public comment or review on a piece of writing (yours or someone else's).
 ### Quiz
 ? Which is a sound ground rule for a critique group?
 - The writer must defend every choice
-* Comment on the writing, never the writer
 - Only experienced members may respond
+* Comment on the writing, never the writer
 - Share members' work widely to get more feedback
 > Ground rules make groups safe and useful.
-? What is the first step of Liz Lerman's Critical Response Process?
-* Statements of meaning: what was meaningful or striking in the work
-- Opinion time
-- Neutral questions
-- The writer defends the work
-> Opinions come last, and only with permission.
+? In Lerman's process, what does the group say first?
+* What stayed with them
+- What they would change if it were their own work
+- Whether it is good or bad
+- Nothing at all
+> It begins with statements of meaning.
 ? Which is a neutral question?
 - "Why is the ending so weak?"
-- "Don't you think this is too long?"
-- "Why didn't you follow my advice?"
 * "What did you want the reader to feel at the end?"
+- "Don't you think this is too long?"
+- "Why didn't you do what I told you to do about this at our last meeting?"
 > Neutral questions carry no hidden opinion.
 ? What should the writer usually do while the group responds?
 - Argue with each point
-- Leave the room
 * Listen and take notes
+- Leave the room
 - Rewrite the piece immediately
 > Defending blocks listening.
-? What problem does a clear review workflow solve?
-- The need for writers
-* Conflicting comments, last-minute rewriting and missed errors and deadlines
-- The need for proofreading
-- The need for approval
-> Defined roles and order make review efficient.
+? A report goes to six managers, and each rewrites it all. What is missing?
+* A named job for each reader
+- A seventh manager, to choose among the six versions
+- Better computers
+- Longer deadlines
+> A clear workflow says who looks for what.
 ? What should an approver at the final stage usually avoid?
-* Rewriting the style of a document already reviewed for content
 - Making a decision
-- Checking that key facts are right
+- Checking that the most important facts and figures are right
+* Rewriting the style of a document already reviewed for content
 - Reading the document
 > Each reviewer should keep to their role.
-? A critic correctly points out a wrong date in your published article. What should you do?
-- Ignore it
-- Delete the comment
-- Argue that the date doesn't matter
-* Thank them and correct the error openly and promptly
-> Admitting errors builds credibility.
+? "Your article says 1978. The bridge was opened in 1987." He is right, and he is rude. What do you do?
+- Correct it, and say nothing in case he feels proud
+- Delete his comment
+- Explain that anyone can make a mistake
+* Correct it, and thank him
+> A true correction deserves thanks, whatever its manners.
 ? How should a Christian writer respond to unjust, abusive criticism?
 - Return insult for insult
 - Stop writing
+- Publish the critic's name and address, so that others may judge him
 * Avoid retaliation, keep a clear conscience and let continuing work answer
-- Publish the critic's personal details
 > Where there is harassment, keep records and seek help.
 
 @assignment Capstone project: a complete feedback cycle
@@ -1065,83 +1298,83 @@ Show that you can give, request, receive and use feedback skilfully and gracious
 - Length
 * Being specific, explained, actionable, prioritised, kind and honest
 - Using technical terms
-- Covering every error equally
+- Covering every error in the text, however small, with equal care
 > These qualities help writers act.
-? What should be addressed first in most drafts?
-* Higher-order concerns such as purpose, argument and structure
-- Spelling
-- Font and formatting
-- Comma placement
-> Correcting commas in paragraphs that may be cut wastes effort.
-? What is the difference between reader response and expert critique?
-- Reader response is always wrong
-- Expert critique only covers grammar
-- There is no difference
-* Reader response reports the reading experience; expert critique judges against professional standards
-> Both are valuable.
+? The argument is unclear, the font is wrong and there are nine comma errors. What is your first comment?
+- "Please use the font that the department asks for."
+* "What is your main point?"
+- "Nine commas need your attention."
+- "It is all wrong."
+> Higher-order concerns come first.
+? A farmer and an agronomist both read your leaflet on yams. The farmer says, "I would not do step 3. It takes two men." What has she given you?
+- Expert critique, for she grows yams
+- A grade
+- Nothing of use
+* Reader response
+> She tells you what happens when a real reader meets the text.
 ? What does "speaking the truth in love" mean for feedback?
-- Saying only pleasant things
-- Saying hard things harshly
 * Combining honesty with genuine care for the writer
+- Saying only pleasant things
+- Saying hard things harshly, since the truth is meant to hurt
 - Avoiding feedback to friends
 > Ephesians 4:15 calls for both together.
-? What should you do after your first read of a draft?
-- Grade it
-* Write a sentence or two on what it is trying to do and what it most needs
-- Correct every error
-- Return it without comment
-> That summary often becomes the heart of the end comment.
+? You have read the draft once, without a pen. What do you write now?
+- A mark out of ten
+- Every mistake that you can remember, before you forget them
+- Your own version of it
+* What it is trying to do
+> One sentence on its aim and on what it most needs.
 ? Which comment follows the observe–explain–suggest pattern?
 * "This paragraph introduces the policy in its last sentence; readers may miss it. Could it come first?"
 - "Bad paragraph."
-- "Rewrite this in my style."
+- "Please rewrite this in the style that I use, as I showed you all at the last meeting."
 - "Excellent!"
 > It notes, explains the effect and offers a next step.
 ? How should feedback to a senior colleague usually be given?
-- Publicly, to show courage
+* Respectfully, privately, with reference to the request and standard
+- Publicly, to show everybody that you are not afraid of him
 - Not at all
 - Through a third party
-* Respectfully, privately, with reference to the request and standard
 > Respect does not mean silence.
-? What makes a feedback request effective?
-- Asking "Any comments?"
-- Sending it after the deadline
-* Stating purpose, reader, stage and specific questions
-- Asking only friends who praise
+? "Any comments?" brings you "Nice." What should you change?
+- The reader, for somebody who is less polite
+- The draft
+* The question
+- The time of day
 > Specific questions bring specific answers.
-? What is the identity trigger?
-- Disagreeing with the content of feedback
-* Feeling that feedback threatens your sense of who you are
-- Reacting to the person giving feedback
-- Forgetting feedback quickly
-> Naming triggers helps you listen.
-? Readers disagree about your piece. What should guide your decision?
-* The piece's purpose and audience, and any shared problem beneath the comments
-- The loudest reader
-- Your first feeling
-- Doing everything every reader suggests
-> Return to purpose and audience.
+? "One bad review, and I am not a writer any more." Which trigger is this?
+- Truth, because she thinks that the review is wrong
+- Relationship
+- Deadline
+* Identity
+> It shakes her sense of who she is.
+? Ada wants the story longer, and Ben wants it shorter. What do you look at first?
+- Which of them has published more than the other
+- Which is the older friend
+* What the piece is for
+- The average of the two
+> Return to purpose and audience, and look for one shared problem.
 ? Why keep a feedback log?
-- To record who criticised you
+- To keep a record of who criticised you, and on what day
+* To gather comments, see patterns and plan revisions by priority
 - To avoid revising
 - To prove readers wrong
-* To gather comments, see patterns and plan revisions by priority
 > The log turns scattered comments into a plan.
 ? In a critique group, who decides what changes to make?
 - The chair
-- The majority
 * The writer
+- The majority
 - The most experienced member
 > The writer keeps ownership of the work.
 ? In a workplace review process, why name reviewers' roles in advance?
 - To reduce the number of drafts written
-* So that each reviewer focuses on their part and conflicting rewrites are avoided
 - To avoid any approval
-- To make proofreading unnecessary
+* So that each reviewer focuses on their part and conflicting rewrites are avoided
+- To make sure that nobody needs to proofread it at the end
 > Clear roles prevent chaos and delays.
 ? How should a writer respond to a valid public correction?
 * Thank the critic and correct the error openly
-- Delete the comment
+- Delete the comment before too many people have seen it
 - Argue at length
 - Ignore it
 > Open correction builds credibility.
@@ -1153,3 +1386,4 @@ Show that you can give, request, receive and use feedback skilfully and gracious
 - Kim Scott, Radical Candor
 - Nancy Sommers, Responding to Student Writing (article, College Composition and Communication, 1982)
 - Joseph M. Williams and Joseph Bizup, Style: Lessons in Clarity and Grace
+- Abraham Lincoln, First Inaugural Address (1861), with William Seward's suggested ending

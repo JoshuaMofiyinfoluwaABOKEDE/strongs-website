@@ -51,8 +51,8 @@ class D:
         self.title = title
         self.y = 20 + self.text(20, 34, title, 18, 1, NAVY, 360) - 14
 
-    def add(self, s):
-        self.e.append(s)
+    def add(self, *s):
+        self.e.extend(s)
 
     def lines(self, s, size, b, w):
         out, cur = [], ""

@@ -4,8 +4,9 @@
 @level Intermediate
 @effort 3–4 hours a week
 @hours 10–12 hours
+@standard 2
 @summary Learn how images, layout, colour, type, charts and photographs persuade, and how to read and use them with skill and honesty. Analyse visual arguments, brief and judge designs, write captions and alt text that work, present data truthfully, treat the people in pictures with dignity, and write a full visual analysis.
-@about Before anyone reads your first sentence, they have already seen your page. The photograph, the colour, the size of the heading and the shape of the chart have begun to argue. Visual rhetoric is the study of how things seen persuade. This course is for writers, not only designers. It gives you words for what your eye already notices and a method for turning those observations into sound judgement. You will learn how signs carry meaning, how the appeals of ethos, pathos and logos work in pictures, and how composition, colour, type and layout guide attention. You will study photographs, charts, posters, flyers, slides and infographics as arguments that can be honest or misleading. You will write captions, alt text and design briefs, and learn to portray people, especially those in need, with dignity. The course ends with the two documents every visual writer needs: the visual analysis and the design rationale. No drawing skill or special software is required.
+@about Before anyone reads your first sentence, they have already seen your page. The photograph, the colour, the size of the heading and the shape of the chart have begun to argue. Visual rhetoric is the study of how things seen persuade. This course is for writers, not only designers. It gives you words for what your eye already notices and a method for turning those observations into sound judgement. You will learn how signs carry meaning, how the appeals of ethos, pathos and logos work in pictures, and how composition, colour, type and layout guide attention. You will study photographs, charts, posters, flyers, slides and infographics as arguments that can be honest or misleading. You will write captions, alt text and design briefs, and learn to portray people, especially those in need, with dignity. The course ends with the two documents every visual writer needs: the visual analysis and the design rationale. No drawing skill or special software is required. Every lesson has a picture to study and three exercises with answers you open after trying. You will take apart Florence Nightingale's famous diagram, redrawn from her own figures, and see a poster built from its brief to its finished form.
 @audience Intermediate writers, communications and media volunteers in churches and NGOs, teachers, students, bloggers, small-business owners, and anyone who writes for pages, posters, slides or screens.
 @prerequisites None: open to everyone. Builds on: Petitions, Open Letters and Manifestos. Leads to: Digital Rhetoric and Online Persuasion. Related: Foundations of Rhetoric: Ethos, Pathos, Logos; Evidence: Types, Quality and Use.
 @objectives
@@ -61,6 +62,8 @@ A clinic wants mothers to bring babies for their second immunisation. Two poster
 
 Description of B: a baby, a mother, a plaster, five words. Message: the second visit is quick, safe and loving, so come. Method: the smile answers the fear of pain; the plaster shows that the injection is over; the mother's back suggests protection; "shield" explains the purpose. Is it fair? Yes, if immunisation truly protects and serious problems are rare and explained by staff. Poster A contains more information, but B is more likely to bring a tired mother through the door. The best noticeboard would use B to invite and a clear leaflet to inform.
 
+![Two posters side by side. Poster A is filled with grey lines of small type, 180 words, with a crest on top. Poster B has a large plain space with a mother carrying her child, drawn as plain figures, and five words: Second visit. Second shield. Today.](/courses/visual-rhetoric/two-posters-one-wall.svg "Which one would you have read by the time you reached the door? (Illustrative example.)")
+
 ### Common mistakes
 - Thinking that visual rhetoric concerns decoration only.
 - Interpreting an image before describing it.
@@ -69,7 +72,19 @@ Description of B: a baby, a mother, a plaster, five words. Message: the second v
 - Believing that one must be able to draw in order to think visually.
 
 ### Try it
-Photograph or sketch three visuals you pass this week: a signboard, a church banner and a product label. For each, answer the three questions in one or two sentences. Which one asks you for something without ever saying so in words?
+**1. Spot it.** Turn each picture into a sentence. (a) A cigarette with a red line across it. (b) A politician photographed from below, against the sky. (c) An empty plate beside a full one.
+
+**2. Fix it.** "The photograph simply shows the facts." Name four choices that somebody made before you saw it.
+
+**3. Write it.** Find a poster within walking distance. Write what you see (no opinions), and then what it asks of you, in one sentence.
+
+:::answers Try first, then open the answers
+1. (a) "Do not smoke here." You had to know what a red line means. (b) "This man is great." Nobody has said so. (c) "Some have too much while others have nothing." Now that they are sentences, you can ask whether they are true.
+2. One good set: where to stand, when to press the button, what to leave outside, which of forty to use. There are more: the size, the caption, what stands beside it.
+3. Check your first list. If it contains *sad*, *beautiful* or *powerful*, you have moved to the second question too soon.
+:::
+
+**For your project:** Choose the image for your analysis. Look at it for five minutes by the clock before you write one word.
 
 ### Key takeaways
 - Visual rhetoric is persuasion through what is seen, and the study of it.
@@ -90,6 +105,8 @@ The American philosopher Charles Sanders Peirce described three ways a sign may 
 | **Symbol** | Is linked by custom or agreement | A national flag; a red traffic light; written words |
 
 One image may work in all three ways. A photograph of a cracked wall is an icon of the wall, an index of poor building or shifting ground, and in a newspaper it may become a symbol of a failing institution. Ask which of the three is doing the persuasive work. Indexes are especially strong, because they feel like evidence: muddy sandals at a classroom door say more about the road than the word "bad".
+
+![Three small drawings. Icon: a drawing of a tap with a drop. Index: a wet footprint. Symbol: the words water and omi, in two languages.](/courses/visual-rhetoric/three-signs-for-water.svg "Three ways to say “water”: it looks like it, it was made by it, we agreed on it.")
 
 ### Denotation and connotation
 The French critic Roland Barthes distinguished two levels of meaning in images. **Denotation** is what is literally shown: a woman in a white coat with a stethoscope. **Connotation** is what it suggests in a particular culture: a doctor, science, cleanliness, trust. Advertisers buy connotations. An actor in a white coat has not claimed to be a doctor, but the coat has whispered it.
@@ -127,7 +144,19 @@ The reading shows that the banner's strongest choice is probably its viewpoint. 
 - Forgetting that written words are symbols too, and have a visual form.
 
 ### Try it
-Choose the logo, banner or label of any organisation. Write one paragraph of pure denotation, with no opinions. Then list its icons, indexes and symbols. Finally, ask two people of different ages or backgrounds what it suggests to them, and note where they differ.
+**1. Spot it.** Icon, index or symbol? (a) A drawing of a tap on a tap. (b) Smoke over the trees. (c) A green cross on a pharmacy.
+
+**2. Fix it.** A church in a mixed town uses an owl on its study-centre banner, "for wisdom". What would you ask before it is printed?
+
+**3. Write it.** Describe the picture on a banknote as if to someone on the telephone. Then write what each thing suggests.
+
+:::answers Try first, then open the answers
+1. (a) icon; (b) index, because the fire made it; (c) symbol: somebody once decided it, and we all agreed.
+2. "What do you think of when you see this?" Ask three people from different families. If one of them steps back, you have your answer, and it cost nothing. A lamp would do the same work.
+3. Keep the two lists apart. In the first, "a bird with open wings". In the second, "strength, freedom". Most quarrels about pictures come from mixing them.
+:::
+
+**For your project:** List the signs in your image and mark each one Ic, In or S. Which of the three is doing most of the persuading?
 
 ### Key takeaways
 - Icons resemble, indexes point to a cause and symbols depend on agreement.
@@ -175,6 +204,8 @@ A small charity needs reading glasses for elderly villagers. (Illustrative examp
 
 Flyer 1 has strong pathos, but the claim is false, because reading glasses do not prevent blindness. It insults the reader, and nothing shows who is asking. Flyer 2 raises affection instead of guilt, gives a definite cost and result, and shows who stands behind it. It also leaves Mama Ebun her dignity: she is a person with a hymn, a name and a sense of humour. Her permission, of course, must be obtained.
 
+![Bars for ethos, pathos and logos in the two flyers. Flyer 1: ethos nothing, pathos very long and red, logos nothing. Flyer 2: ethos, the optician's name and a registration number; pathos, Mama Ebun and the hymn; logos, 4,000 naira and 186 people; all three of similar length.](/courses/visual-rhetoric/what-is-each-flyer-made-of.svg "The first is all one thing. The second has three legs, and stands. (Illustrative example.)")
+
 ### Common mistakes
 - Trusting a document because it is well designed.
 - Raising strong feeling with a picture that does not belong to the story.
@@ -183,7 +214,19 @@ Flyer 1 has strong pathos, but the claim is false, because reading glasses do no
 - Forgetting ethos altogether: no name, no contact, no source.
 
 ### Try it
-Find one advertisement and one charity or church appeal. Make a three-row table for each: ethos, pathos, logos. In each row write what you see and whether its use is honest. Then suggest one change that would make the weaker piece more truthful and more persuasive.
+**1. Spot it.** Which appeal is missing? (a) A flyer with a weeping child, a bank account, and nothing else. (b) A page of figures on hunger with no person in it. (c) A smart logo and the words "Trust us".
+
+**2. Fix it.** An appeal for a flooded street uses a picture of a worse flood in another country, "because ours did not come out well". What should they do?
+
+**3. Write it.** Write what you would put on a flyer for reading glasses in three lines: one for ethos, one for pathos, one for logos.
+
+:::answers Try first, then open the answers
+1. (a) ethos and logos; (b) pathos; (c) logos, and any reason for the ethos.
+2. Use their own poor picture, or no picture, with the exact depth: "The water reached the third step of number 14." A step that people can go and look at is worth more than a borrowed disaster.
+3. One good answer: "Optician: Mrs E. Bassey, General Hospital." "Mama Ebun would like to read the next hymn." "₦4,000: a test and a pair of glasses." (Illustrative example.)
+:::
+
+**For your project:** Give your image a mark out of five for each appeal. Which one is carrying the others?
 
 ### Key takeaways
 - Visual ethos comes from consistency, care, fitness and real sources, but it can be faked.
@@ -193,52 +236,52 @@ Find one advertisement and one charity or church appeal. Make a three-row table 
 
 ### Quiz
 ? The stones at the Jordan (Joshua 4) are an example of visual rhetoric because they:
-- Were engraved with a long inscription
+- Had been carved with a long inscription so that children could read them
 - Had no purpose beyond marking a camp
-* Were set up to prompt a question and teach a message
 - Were chosen for their market value
+* Were set up to prompt a question and teach a message
 > A visible sign was designed to lead people to a meaning.
 ? What should you do first when analysing an image?
-* Describe what is actually shown
-- Guess the designer's motive
 - Search for a hidden symbol
 - Decide whether you like it
+* Describe what is actually shown
+- Guess what the maker was thinking and feeling at the time
 > Description keeps interpretation honest.
 ? Why can images mislead more easily than sentences?
 - They cannot express emotion
-- Viewers never look at them closely
 * They suggest claims without stating them, so viewers may not question them
+- Viewers seldom look at them for longer than a second or two, and so they miss them
 - They are always edited
 > Unstated claims often pass unexamined.
 ? Muddy sandals at a classroom door, used to show the state of the road, work mainly as:
-- A caption
 * An index
+- A caption
 - A symbol
 - A logo
 > An index points to its cause.
 ? "A woman in a white coat with a stethoscope" describes the image's:
-* Denotation
+- Symbolism
 - Ethos
 - Connotation
-- Symbolism
+* Denotation
 > Denotation is what is literally shown.
 ? Before using a colour or symbol with a mixed audience, a writer should:
-- Avoid all colours
-- Assume its meaning is universal
+- Suppose that its meaning is the same for everyone, everywhere
 - Choose the designer's favourite
 * Ask people from different parts of the audience what it suggests
+- Avoid all colours
 > Symbolic meanings are learned and differ between communities.
 ? Which is the most honest use of visual ethos?
-- Copying a government seal
 * Naming real partners with their permission
 - Showing hired models as staff
-- Listing a partner who has not agreed
+- Listing a partner who has not quite agreed, but surely will
+- Copying a government seal
 > Trust signals must be true.
 ? A photograph of a flood in another country is used to illustrate a local flood. This is mainly an abuse of:
-- Logos, because a chart is missing
 - Layout, because it is too large
-- Type, because it has no heading
 * Pathos, because the feeling is raised by a false scene
+- Type, because it has no heading
+- Logos, because there is no chart to show the depth of water
 > Feeling must rest on the real facts of the case.
 
 # The elements of visual persuasion | Composition and framing, colour and type, and layout.
@@ -247,6 +290,8 @@ God told Abram, "Lift up now thine eyes, and look from the place where thou art"
 
 ### The frame
 Framing is the decision about what goes in and what stays out. A photograph of a crowded front row can make a half-empty hall look full. A picture of one burning tyre can make a peaceful gathering look like a riot. Neither has been altered. When you analyse a picture, ask what might lie just beyond the edge. When you choose one, ask whether someone who was present would say, "Yes, that is how it was."
+
+![A hall seen from the front with forty seats in rows; only the first two rows are filled with dots. A small gold frame round the first two rows is marked: a full house. A large frame round the whole hall is marked: sixteen of forty.](/courses/visual-rhetoric/one-hall-two-frames.svg "Nothing has been altered. Only the rectangle has moved. (Illustrative example.)")
 
 ### Viewpoint and distance
 | Choice | Common effect |
@@ -290,7 +335,19 @@ If the report argues that *important people support us*, A is suitable. If it ar
 - Placing a figure who looks away from the message.
 
 ### Try it
-Take three photographs of the same subject, such as a market stall or a classroom: one from above, one at eye level and one from below. Write one sentence on what each seems to say about the subject. Then crop one of them in a way that would mislead, and explain what truth was lost.
+**1. Spot it.** A report says, "Hundreds came." The photograph shows two full rows from the front. What will a careful reader ask?
+
+**2. Fix it.** All the pictures in a charity's leaflet were taken looking down on people who are sitting on the ground. Give the photographer one instruction.
+
+**3. Write it.** Take three photographs of one object with a phone: from below, level and above. Write one word for each.
+
+:::answers Try first, then open the answers
+1. "What is behind the third row?" The frame has said *full*. Only the edge knows.
+2. "Sit down." When the camera is at the height of their eyes, they become people whom we are meeting.
+3. A water pot from below may look like a monument, and from above like a mouth. If your three words are the same, move the camera further.
+:::
+
+**For your project:** Draw a rectangle for your image. Mark where the eye lands first, second and third.
 
 ### Key takeaways
 - Framing decides what exists for the viewer and what does not.
@@ -321,6 +378,8 @@ Colour must never be the only carrier of meaning. A noticeable minority of peopl
 | Pass and fail in a results table | Green and red cells only | The words "Pass" and "Fail", with colour as support |
 | Text over a photograph | White letters on a busy scene | A plain dark band behind the letters |
 | A flyer to be photocopied | Light yellow heading | Bold black heading with space around it |
+
+![Four sample headings in two columns, on the screen and on a photocopy. Yellow on white: pale on the screen, gone on the copy. Pass and fail in green and red blocks: two greys on the copy. Pass and fail in words: still words. Black on white: unchanged.](/courses/visual-rhetoric/what-the-photocopier-does.svg "The designer saw the left. Most readers will get the right. (Illustrative example.)")
 
 ### What type does
 Typefaces have voices. **Serif** faces, with small strokes at the ends of letters, often suggest books, tradition and authority. **Sans serif** faces, without them, often suggest simplicity and modernity. **Script** faces imitate handwriting and suit invitations in small amounts. **Display** faces are made for a few large words and are tiring in paragraphs.
@@ -353,7 +412,19 @@ Hardly a word of the information has changed. What has changed is whether a gran
 - Using a font that cannot print the names and languages of your readers.
 
 ### Try it
-Take a real notice or flyer and list its colours and typefaces. For each, write what it contributes and whether it fits. Then redesign the piece on paper using no more than two colours and two typefaces. Photocopy it, or view it in black and white on a phone, and check whether the message survives.
+**1. Spot it.** What will go wrong? (a) A yellow heading on a flyer that will be photocopied. (b) Pass in green, fail in red, with no words. (c) A safety notice in wedding script.
+
+**2. Fix it.** "BOIL ALL WATER BEFORE DRINKING UNTIL FURTHER NOTICE PLEASE AS IT IS NOT SAFE." Set it out so that it can be used from across the yard.
+
+**3. Write it.** Look at three shop signs. Write down which one you could read from furthest away, and why.
+
+:::answers Try first, then open the answers
+1. (a) It will vanish. (b) Some readers will not see the difference. (c) The voice and the words will quarrel, and the voice may win.
+2. One good answer. Large: "Boil this water before you drink it." Beneath: "One minute, on a full boil. Until we tell you it is safe." Sentence case, one idea to a line. (Check the time with your health office.)
+3. It is usually the one with the fewest words and the greatest difference between letter and ground. It is seldom the one with the most colours.
+:::
+
+**For your project:** Photocopy your design in black and white. What has disappeared?
 
 ### Key takeaways
 - Colour attracts, groups, carries associations and sets mood, but its meanings vary.
@@ -414,6 +485,8 @@ Give comments about effect, not taste. "My eye goes to the logo before the date"
 
 A person passing on a motorcycle can now take in what, when and where. That was the whole purpose.
 
+![Two flyer layouts drawn as plain blocks. Before: logos in the centre marked 1, title 2, date at top left 3, venue at bottom right 4, free tests in tiny type along the edge 5, joined by a crossing line. After: free tests large at the top 1, day, time and place grouped 2, one line 3, telephone 4, small logos at the foot 5, joined by a straight line down the left edge.](/courses/visual-rhetoric/the-health-day-flyer.svg "The numbers show where the eye goes. On the left it wanders. On the right it walks. (Illustrative example.)")
+
 ### Midpoint review: share your work so far
 You are halfway to your final project, "Read one image, make one image". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your question or thesis in one sentence, and one paragraph of analysis with its evidence. Take out names and private details first.
 
@@ -433,7 +506,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Sending unproofread text to a designer and correcting it afterwards.
 
 ### Try it
-Collect a crowded flyer. Number its elements in the order your eye meets them, then number them in the order they *should* be met. Sketch a new layout using the four principles. Write a design brief of 120 words that would allow someone else to produce it.
+**1. Spot it.** Which principle has been broken? (a) The date is at the top, the time at the foot, and the venue on the back. (b) Nine typefaces. (c) A heading that is one point larger than the text.
+
+**2. Fix it.** A committee says of your flyer, "There is an empty space here. Put something in it." Answer them.
+
+**3. Write it.** Take an old flyer and cut it up with scissors. Lay the pieces out again in groups. Which pieces had been living in the wrong house?
+
+:::answers Try first, then open the answers
+1. (a) proximity; (b) repetition; (c) contrast: if it is to be different, let it be really different.
+2. One good answer: "The space is what makes people see the date. If we fill it, we lose the date. What would you like to take out to make room?"
+3. Most people find that *when*, *where* and *how much* had been separated by a photograph of the chairman.
+:::
+
+**For your project:** Write your reading order, one to five, before you open any program.
 
 ### Key takeaways
 - Contrast, repetition, alignment and proximity give a page visible order.
@@ -443,52 +528,52 @@ Collect a crowded flyer. Number its elements in the order your eye meets them, t
 
 ### Quiz
 ? A photograph of a full front row makes a half-empty hall look crowded. This is an effect of:
+- Colour coding
 - Typeface
 - Repetition
-- Colour coding
 * Framing
 > What is left outside the frame changes what the viewer believes.
 ? Photographing people in need repeatedly from above tends to suggest that they are:
+- Heroic
 * Small or weak
 - Equal to the viewer
-- Heroic
 - Out of focus
 > Viewpoint quietly suggests a relationship of power.
 ? The quickest test of salience described in the lesson is to:
-* Half close your eyes and see what still stands out
-- Count the words on the page
-- Measure the margins
 - Ask who designed it
+- Measure the margins
+* Half close your eyes and see what still stands out
+- Count the words on the page and divide them by the number of pictures
 > Blurring the page reveals what attracts attention first.
 ? Why should red and green never be the only signs of "fail" and "pass"?
-- Green is unlucky everywhere
 * Some people cannot easily tell them apart
-- Colours are unprofessional in reports
+- Green is unlucky everywhere
+- Bright colours look unprofessional in an official report
 - Red ink costs more
 > Words or symbols must support the colour.
 ? A statement such as "blue means trust" should be treated as:
+- A rule that good designers follow in every country in the world
 - A scientific law
 * A loose association that varies with culture and context
 - A rule for every logo
-- True only in newspapers
 > Popular colour meanings are often stated more strongly than evidence allows.
 ? The date, time and venue appear in three corners of a flyer. Which principle has been neglected?
 - Colour
-- Contrast
 * Proximity
+- Contrast
 - Repetition
 > Related information should be placed together.
 ? Which comment is most helpful to a designer?
-- "I will know it when I see it."
+* "My eye goes to the logo before the date."
 - "My cousin prefers purple."
 - "Make it pop."
-* "My eye goes to the logo before the date."
+- "I shall know what I want when I finally see it."
 > It describes an effect that the designer can change.
 ? Placing a product's risks in tiny grey type at the foot of the page suggests that:
+- They are the main message
 - The company is proud of them
 - The reader should begin there
 * They do not matter much
-- They are the main message
 > Size and position make their own argument.
 
 # Visual genres as arguments | Photographs and truth, charts and infographics, and posters, flyers and slides.
@@ -519,6 +604,8 @@ The last is probably the most common in daily life, because it needs no skill. A
 
 The courses Fact-Checking Your Own Writing and Digital Rhetoric and Online Persuasion explain verification in more depth.
 
+![A plain drawing of a flooded street, sent with the words Our town, this morning. Five numbers point to details to check: 1, the shadows are long, morning or evening; 2, the number plate belongs to another country; 3, the shop sign is in another language; 4, the trees are bare; 5, the message has no name of a photographer.](/courses/visual-rhetoric/five-questions-for-a-picture.svg "The picture is genuine. Look at what does not fit. (Illustrative example.)")
+
 ### What editing is acceptable?
 News organisations generally allow small adjustments to brightness, or cropping that does not change the meaning, and forbid adding or removing elements. For reports, testimonies and appeals, follow the same standard. For clearly artistic or illustrative work, more freedom is acceptable, provided nobody could mistake it for a record. Label it: "Illustration", "Posed by a model" or "Image generated by software". A generated picture of a "beneficiary" in a charity report is a false witness, however beautiful it is.
 
@@ -541,7 +628,19 @@ Readers who later learn the truth will trust the second newsletter more than the
 - Presenting generated images as records of real people or events.
 
 ### Try it
-Choose a picture that has been forwarded to you recently. Work through the six checks and write a short note on what you found and what remains uncertain. Then write two captions for it: one that would mislead without containing a false word, and one that is fully honest.
+**1. Spot it.** Which of the five ways of misleading? (a) A real bridge collapse, sent round with the name of your town. (b) Villagers asked to carry buckets that they do not use. (c) The one man who was asleep.
+
+**2. Fix it.** "Our outreach at Idi-Araba." The crowd in the picture had come for something else. Write a caption that tells the truth.
+
+**3. Write it.** Choose a dramatic picture that you were sent this month. Try to find where it first appeared.
+
+:::answers Try first, then open the answers
+1. (a) false context; (b) staging; (c) selection. No picture was altered in any of the three.
+2. One good answer: "The festival crowd at four o'clock. About sixty stayed for our meeting at seven." (Illustrative example.) It gives the reader both numbers, and she will believe the next picture too.
+3. If you could not find it, you have learnt something: you do not know. Do not pass it on.
+:::
+
+**For your project:** Write down who made your image, when, and for whom. Mark what you could not find out.
 
 ### Key takeaways
 - Photographs feel like proof, but human choices shape every one.
@@ -577,6 +676,8 @@ If one sentence says it well ("Attendance doubled, from 40 to 80"), you may not 
 
 Edward Tufte, whose books on data design are widely respected, argues that the size of an effect shown in a graphic should match the size of the effect in the numbers. It is a modern statement of the just balance.
 
+![Three pairs of rice bags drawn as plain squares. The first pair: the second is twice as tall and twice as wide, and covers four times the area, marked wrong. The second pair: one bag beside two bags of the same size, marked right.](/courses/visual-rhetoric/twice-as-much.svg "Which picture shows double? (Illustrative example.)")
+
 ### Titles that say what the chart shows
 A label title names the subject: "Enrolment 2021–2025". A message title states the finding: "Girls' enrolment has overtaken boys' since 2023". Message titles help readers, but they must not claim more than the figures show. "Our programme doubled girls' enrolment" claims a cause, and the chart alone cannot prove it. Always give the source, the date, the units and, for surveys, the number of people asked.
 
@@ -592,6 +693,28 @@ An infographic joins short text, numbers and pictures to explain something quick
 
 The honest version gives better reasons to be encouraged than the dishonest one did.
 
+### A complete work: Nightingale's diagram
+In 1854 Florence Nightingale went to nurse British soldiers in the Crimean War. She came home sure of one thing: most of them had not died of the enemy. In 1858 she had her figures drawn as a new kind of picture, printed it, and sent it to people in power. The original is coloured, and you can find it in many libraries online. Here it is redrawn from her figures.
+
+![Two round diagrams, each with twelve wedges, one for each month. The first runs from April 1854 to March 1855. The wedges for disease grow enormous in January 1855, while those for wounds stay small. The second runs from April 1855 to March 1856, and its wedges shrink almost to nothing by the end.](/courses/visual-rhetoric/nightingales-diagram.svg "Each wedge is a month. Its area shows the death rate: disease in blue, wounds in red. (Redrawn from Nightingale's figures.)")
+
+**Read it with the three questions.**
+
+1. **What do I see?** Two wheels. The first has a great blue wing. The red is a small thing near the middle. The second wheel is much smaller.
+2. **What is it asking me to think?** *They died of dirt. And when the hospitals were cleaned, they stopped dying.* In March 1855 a Sanitary Commission had arrived. It flushed the sewers and mended the air. That is where one wheel ends and the other begins.
+3. **How does it do that, and is it fair?**
+
+| Choice | What it does |
+|---|---|
+| A wheel, and not a table | A minister who would never read 72 numbers could not help seeing the wing |
+| Area, and not height, shows the rate | It is honest: a wedge twice as large in *area* is twice the rate. She had to explain it, because many readers judge by length |
+| The break at March 1855 | The picture is cut exactly where her argument is |
+| Blue against red | In war everyone expects red. The surprise is how little there is |
+
+**The figures behind it.** In the two years there were 14,476 deaths from disease and 1,758 from wounds. In January 1855 alone, 2,761 soldiers died of disease and 83 of wounds.
+
+**A fair question.** Did cleaning the hospitals cause the whole of the fall? The winter had ended too, and food and clothing had improved. The diagram cannot separate them. Nightingale knew other evidence, and she argued it in words. A great picture still needs a good sentence beside it.
+
 ### Common mistakes
 - Letting software choose the axis and never checking it.
 - Decorating charts until the numbers are hard to find.
@@ -600,7 +723,19 @@ The honest version gives better reasons to be encouraged than the dishonest one 
 - Leaving out the source, date or units.
 
 ### Try it
-Find a chart in a newspaper, report or social media post. Check its axis, dates, units, source and title. Write its claim in one sentence, and then write what the data really support. Redraw it by hand if it misleads.
+**1. Spot it.** What is the trick? (a) Bars that begin at 90. (b) "Complaints up 100 per cent!" (c) A bag of rice drawn twice as tall *and* twice as wide to show double.
+
+**2. Fix it.** Title: "Amazing progress!" The figures: 118 pupils last year, 121 this year. Write a title that the figures can carry.
+
+**3. Write it.** Count something every day for a week (visitors, buses, cups of water). Choose the form of chart that fits, and write its title as a sentence.
+
+:::answers Try first, then open the answers
+1. (a) a shortened scale; (b) no base, perhaps from one to two; (c) area: the second bag covers four times the paper.
+2. "Enrolment rose from 118 to 121." If you want to say more, say it underneath, in a sentence that can be questioned.
+3. For seven days, a line or seven bars. If your title is only "Visitors", you have not yet decided what you found.
+:::
+
+**For your project:** Make the honest chart for part 5. Write the source and the date under it before you add any colour.
 
 ### Key takeaways
 - A chart makes a claim, and readers should be able to check it.
@@ -643,6 +778,8 @@ Pictures found through a search engine belong to someone. Use your own photograp
 
 One message, three reading conditions, three designs. The repeated photograph ties the campaign together.
 
+![The blood bank's three designs drawn to scale. The poster: an empty chair and a drip stand in plain line, and the words Someone is waiting for a stranger, Give blood, General Hospital, weekdays 9 to 2. The flyer: the same chair, small, a heading, three short answers and a telephone number. The slide: the number 11, large, and patients waited more than a day for blood last month.](/courses/visual-rhetoric/someone-is-waiting.svg "One message, three distances. (Illustrative example.)")
+
 ### Common mistakes
 - Putting flyer text on a poster.
 - Repeating in words exactly what the picture shows.
@@ -651,7 +788,19 @@ One message, three reading conditions, three designs. The repeated photograph ti
 - Taking images from the internet without permission.
 
 ### Try it
-Take one message from your church, school or business and plan it as a poster, a flyer and a slide. Sketch all three by hand. Tape the poster to a wall and stand five metres away. What can you no longer read? Remove it or enlarge it.
+**1. Spot it.** Poster, flyer or slide? (a) 90 words, a map and a telephone number. (b) The number 11, and nothing else. (c) Six words and an empty chair.
+
+**2. Fix it.** A slide holds the speaker's whole second page, 140 words. What should be on it?
+
+**3. Write it.** Write a poster for a lost child's sandal, in no more than eight words. Do not use the word *lost*.
+
+:::answers Try first, then open the answers
+1. (a) flyer; (b) slide: the speaker will say what the eleven are; (c) poster.
+2. One sentence that makes the point, or a single picture. Ask: what can the wall show that my voice cannot? The rest goes on a handout, or stays in your mouth.
+3. One good answer: "One small foot is waiting. Ask at Gate 2." It has nine words. We went over by one: which would you cut?
+:::
+
+**For your project:** Test your poster at the distance from which it will be read. Walk back until you cannot read it. How far was it?
 
 ### Key takeaways
 - Distance and time decide how much a design can say.
@@ -661,52 +810,52 @@ Take one message from your church, school or business and plan it as a poster, a
 
 ### Quiz
 ? Joseph's coat (Genesis 37) is a warning for visual writers because:
-- The brothers openly stated a lie
-- Jacob refused to look at the evidence
 - The coat was drawn, not real
+- The brothers openly stated a lie
+- Jacob refused to look carefully at the evidence that he was given
 * Genuine objects were arranged to suggest a false conclusion
 > Real evidence in a false setting can deceive.
 ? A genuine photograph is shared with the wrong town and date. This is an example of:
-- Salience
-- Staging
 * False context
-- Alteration
+- Alteration, since the caption has been changed
+- Staging
+- Salience
 > The image is real, but the claim attached to it is not.
 ? Which edit is generally acceptable in a news-style photograph?
-* A small brightness adjustment that does not change the meaning
-- Removing a person who spoils the scene
 - Adding people to fill empty seats
+- Removing one person who was standing in the way and spoiling the scene
+* A small brightness adjustment that does not change the meaning
 - Replacing the background
 > Minor correction is allowed; changing content is not.
 ? A bar chart shows 61 and 64 with an axis starting at 60. The main problem is that:
-- There are too few colours
+- Bars may never be used for scores
 * A small difference looks very large
 - The numbers are too similar to publish
-- Bars may never be used for scores
+- There are too few colours
 > Cutting the axis exaggerates the difference in height.
 ? "Complaints rose by 100 per cent" is incomplete without:
-- A picture of a complainant
-- A three-dimensional effect
 * The actual numbers
 - A brighter colour
+- A picture of a complainant
+- A three-dimensional effect
 > The rise may be from one to two, or from one thousand to two thousand.
 ? Which title claims more than a simple line chart can prove?
-- "Girls' enrolment rose from 200 to 400"
-- "Girls' enrolment has overtaken boys' since 2023"
 - "Girls' enrolment, 2021–2025"
+- "Girls' enrolment has overtaken boys' since 2023"
+- "Girls' enrolment rose from 200 to 400"
 * "Our programme doubled girls' enrolment"
 > The chart shows change, not what caused it.
 ? About how much text can a poster at a motor park usually carry?
+- A full page of small print
 * Five to twenty words
 - No words at all
 - One hundred words
-- A full page of small print
 > Passers-by have only a few seconds.
 ? Why print a telephone number beside a code to scan?
-- Codes are illegal on flyers
-* Some readers have no smartphone or data
 - It fills empty space
 - Printers require it
+* Some readers have no smartphone or data
+- Codes that can be scanned are not allowed on printed flyers
 > An easy response must be open to every intended reader.
 
 # Words, dignity and analysis | Joining words to images, portraying people with dignity, and writing visual analysis.
@@ -756,6 +905,8 @@ Watch also for **contradiction**. A page about hope with a photograph of an empt
 
 The picture did not change. Each caption gave it a different claim, and only one of them can be true of that man on that day. A writer who picks the most useful caption instead of the true one has done what Joseph's brothers did.
 
+![A plain line drawing of a man on a bench outside a shuttered shop, in the centre, with four captions round it: sales have fallen by half; today he is early; one in three lives alone; closed for prayers, Friday, 1 p.m. A note: only one can be true of this man on this day.](/courses/visual-rhetoric/one-bench-four-stories.svg "The bench has not moved. (Illustrative example.)")
+
 ### Common mistakes
 - Captions that merely name what everyone can see.
 - Captions that instruct the reader to feel.
@@ -764,7 +915,19 @@ The picture did not change. Each caption gave it a different claim, and only one
 - Attaching a convenient story to a stranger's face.
 
 ### Try it
-Choose three photographs of your own. For each write a caption that gives who, what, where and when, plus one unseen fact. Then write alt text for each in a single sentence. Read the alt text to someone who cannot see the picture and ask what they imagine.
+**1. Spot it.** A picture of a man asleep on a bench. Which caption *anchors* it, and which leaves you to finish the thought? (a) "Night nurse Bala Yusuf after his fourth shift, 6.10 a.m." (b) "Six patients. One pillow."
+
+**2. Fix it.** Alt text: "Beautiful image of our lovely event!!" The photograph shows eleven women planting cassava behind a school. Write it again.
+
+**3. Write it.** Take one photograph of your own. Write two captions that are both true and point in different directions.
+
+:::answers Try first, then open the answers
+1. (a) anchors: who, where, when. (b) is relay: we have to put the man and the words together ourselves. If there were any danger of thinking him lazy, use (a).
+2. One good answer: "Eleven women plant cassava in rows behind a school block." No "image of", no "beautiful". Someone who cannot see it now knows what you know.
+3. Now ask which of the two you would print, and why. That reason is your purpose.
+:::
+
+**For your project:** Do the three-way test on your design: cover the words, cover the picture, uncover both.
 
 ### Key takeaways
 - Anchorage fixes an image's meaning; relay shares the message between words and image.
@@ -798,6 +961,8 @@ Real consent is informed, free and specific. Explain in the person's own languag
 ### Fair representation
 A single picture may be fair while the whole collection is not. Look over a year of your publications. Who is shown leading, teaching and deciding? Who is always shown receiving? Are women shown only cooking, villagers only poor, one ethnic group only in trouble, disabled people only as patients? Correct the pattern, not by pretending, but by looking again at what is true. There are village women who chair cooperatives. Photograph the meeting.
 
+![Two rows of bars for forty photographs. City staff: shown giving or teaching 17, receiving 1. Villagers: shown giving or teaching 2, receiving 20. After a year of looking again: staff 10 and 4, villagers 14 and 12.](/courses/visual-rhetoric/who-is-holding-the-shovel.svg "A year of one newsletter, counted. No single picture was unfair. (Illustrative example.)")
+
 ### Worked example: re-photographing a story
 **First plan:** an NGO's report on clean water will show a barefoot, dusty child drinking from a muddy pond, with the caption "Will you save her?" (Illustrative example.)
 
@@ -815,7 +980,19 @@ The second story still shows the need. It also shows a mother who acts, a commit
 - Showing one group always as givers and another always as receivers.
 
 ### Try it
-Review ten pictures from one organisation's page or from your own phone. Apply the dignity test to each and note which you would not publish. Then write a consent statement of 60 to 80 words, in plain English, that you could read aloud before taking someone's photograph.
+**1. Spot it.** "They did not object." Is this consent? What would have to be true for it to be consent?
+
+**2. Fix it.** Caption: "A beneficiary." The woman chairs the committee that chose the site of the well. Mend it.
+
+**3. Write it.** Look through a year of pictures from one organisation. Count who is shown giving, teaching or deciding, and who is shown receiving.
+
+:::answers Try first, then open the answers
+1. No. They must have known what it was for and where it would go, and have been able to say no and still receive the help. Silence in a food queue is not a yes.
+2. One good answer: "Talatu Musa, who chairs the water committee, at the pump that the committee chose." (Illustrative example.) If she does not want her name used, say what she does.
+3. The count is more use than an opinion. If one group is always on the same side, ask what your camera has not been pointed at.
+:::
+
+**For your project:** Put your picture through the six questions of the dignity test. Write down the one that made you pause.
 
 ### Key takeaways
 - Every person pictured bears the image of God and must be shown as a person, not only a need.
@@ -842,6 +1019,8 @@ Paul walked through Athens and looked carefully. "As I passed by, and beheld you
 | "The advert is very effective." | "The advert borrows the authority of medicine through its white coat and clean blue space, while its small print admits that nothing has been tested." |
 
 The stronger versions name particular choices, explain how they work and take a position that a reader could question.
+
+![The model paragraph on the blood poster with four numbers: 1, what is there: the bed is empty; 2, what it does: it leaves a space of human size into which the viewer steps; 3, another choice: a dying child might have produced a stronger shock; 4, why it matters: the empty chair casts him as the person who is missing.](/courses/visual-rhetoric/there-does-matters.svg "Three steps in one paragraph. (Illustrative example.)")
 
 ### Structure
 A short analysis of 700 to 1,000 words may be arranged like this:
@@ -877,6 +1056,32 @@ When you produce a visual, a short rationale helps clients, teachers and colleag
 ### Judging by a higher standard
 Paul's list, "whatsoever things are true, whatsoever things are honest, whatsoever things are just… think on these things" (Philippians 4:8), is an excellent final checklist for a visual writer. An image may be effective and fail it. Say so in your analysis, and refuse it in your own work.
 
+### A finished poster, taken apart
+Here is the blood bank's poster as it was printed, and then the rationale that went with it. (Illustrative example.)
+
+![The finished poster. Most of it is empty. Low on the left stands a plain wooden chair, drawn in line, and beside it a drip stand with an empty bag. Large words at the top read: Someone is waiting for a stranger. At the foot, in a navy band: Give blood. General Hospital. Weekdays, 9 to 2.](/courses/visual-rhetoric/the-finished-poster.svg "Fourteen words, one chair, and a good deal of nothing. (Illustrative example.)")
+
+> **Rationale**
+>
+> *Purpose.* To bring new donors to the General Hospital on weekdays between nine and two.
+>
+> *Who, and where.* Drivers and passengers at the motor park, who will see it for about three seconds from five metres away. Most have never given blood.
+>
+> *Message.* You are the person who is missing.
+>
+> *Three choices.* (1) An empty chair and no patient. We did not want to use a sick person's face to frighten people, and the empty place asks more than a face could. (2) *Stranger*, and not *you*. "You" sounded like an accusation when we read it aloud. (3) Black on white, with one dark band. It was tested on the hospital's own copier.
+>
+> *What we rejected.* A red drop of blood. Two of our five testers said that it made them feel ill, and one thought that it advertised a clinic for wounds.
+>
+> *Test.* We put it on a wall and asked nine people what it wanted. Seven said, "Give blood." Two said, "They are looking for somebody." We made the words "Give blood" twice as large, and asked nine others. All nine knew.
+
+**What to notice:**
+
+1. **Each reason has a reader in it.** Nobody says "we liked".
+2. **The rejected idea is there, with the evidence against it.** That is what makes the chosen idea look chosen.
+3. **The test found a fault,** and they printed the fault and the repair.
+4. **Is it fair?** People do wait for blood. The poster frightens nobody, and it does not say that anyone will die. It leaves room to walk past.
+
 ### Common mistakes
 - Writing a tour of the picture from left to right, with no thesis.
 - Listing features without explaining their effect.
@@ -885,7 +1090,19 @@ Paul's list, "whatsoever things are true, whatsoever things are honest, whatsoev
 - Defending your own design by taste instead of purpose.
 
 ### Try it
-Choose one image and write a thesis and a single body paragraph about its most important feature, following the order of the model. Then ask a friend to propose an alternative choice the maker could have used, and add a sentence comparing the two.
+**1. Spot it.** Which sentence belongs in a rationale? (a) "Blue is nice." (b) "Pale colours vanished when we photocopied it, and so the heading is black." (c) "The chairman likes his photograph large."
+
+**2. Fix it.** "The poster uses an image and words to appeal to the audience." Write a thesis about the empty chair.
+
+**3. Write it.** Write one paragraph on a single feature of your image: what is there, what it does, and what another choice would have done.
+
+:::answers Try first, then open the answers
+1. (b). It gives a test and a result. (a) is taste, and (c) is, at best, a constraint.
+2. One good answer: "By leaving the chair empty, the poster gives the passer-by a place to sit, and he feels missed before he has been asked for anything." (Illustrative example.)
+3. The third part is the proof. If you cannot imagine another choice, look again: there is always one.
+:::
+
+**For your project:** Write the rationale last, and put the result of your test in it, even if the test went badly. Especially then.
 
 ### Remember it
 ![Memory chart. The first letters spell a word: Read a picture with FACTS. F Frame: what is in, and what was left out?; A Arrangement: where does the eye go first?; C Colour and type: what mood do they set?; T Text: do the words fix or change the meaning?; S Source: who made it, and why?.](/courses/visual-rhetoric/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -899,13 +1116,13 @@ Choose one image and write a thesis and a single body paragraph about its most i
 ### Quiz
 ? In anchorage, the words beside an image:
 * Fix one meaning among several possible ones
-- Repeat what the image shows
 - Decorate the page
-- Are always longer than the image
+- Repeat exactly what the picture already shows
+- Repeat what the image shows
 > Anchoring words guide the viewer to a particular reading.
 ? Which caption is strongest?
+- "This truly heart-breaking and unforgettable scene is certain to move every reader to tears of joy."
 - "A woman with a machine."
-- "This heart-breaking scene will move you."
 * "Tailor Grace Okon at her new machine in Uyo. She now finishes a uniform in two hours instead of six."
 - "Photo 3."
 > It names the person and place and adds a fact that cannot be seen.
@@ -913,37 +1130,37 @@ Choose one image and write a thesis and a single body paragraph about its most i
 - Repeat the file name
 * State the main finding in a sentence
 - Say only "chart"
-- Describe the colour of every bar
+- Describe the exact colour of every bar, from left to right
 > People who cannot see the chart need its meaning.
 ? When a picture and its headline contradict each other, readers usually:
-- Stop to calculate an average
-- Notice no difference
 - Believe the headline only
+- Add the two messages together and take the average
+- Notice no difference
 * Remember the message of the picture
 > Images tend to overpower conflicting words.
 ? Consent to be photographed is not free if the person:
-- Asks to see the picture
+* Fears losing help by refusing
 - Requests that their name be used
 - Wants the caption read aloud
-* Fears losing help by refusing
+- Asks to see the picture
 > Free consent requires a real possibility of saying no.
 ? How should a survivor of abuse normally be shown in a public appeal?
+- Beside the signboard of her school, so that people will believe it
 - With full name and home town
-* In a way that does not identify them
 - In tears, for greater effect
-- Beside their school signboard
+* In a way that does not identify them
 > Protection from harm comes before effect.
 ? Which is the strongest thesis for a visual analysis?
-* "By showing an empty chair, the poster makes the viewer feel personally absent."
-- "Posters have been used for many years."
-- "The poster uses colour and words."
 - "The poster is very nice."
+* "By showing an empty chair, the poster makes the viewer feel personally absent."
+- "The poster uses colour and words."
+- "Posters have been used for a great many years in order to persuade different kinds of people."
 > It names a choice and explains its effect.
 ? A design rationale should justify choices mainly by:
 - The designer's favourite colours
-- What other organisations did
-* Purpose, audience and testing
 - The cost of the software
+* Purpose, audience and testing
+- What other organisations did
 > Reasons connected to purpose can be discussed and improved.
 
 @assignment Capstone project: read one image, make one image
@@ -966,88 +1183,88 @@ All work must be your own; do not use AI tools to write the analysis, rationale 
 
 @final
 ? Visual rhetoric is best defined as:
-- Decoration added after writing
-- The use of photographs in newspapers
+- The use of photographs in newspapers, books and films
 * Persuasion through what is seen, and the study of it
+- Decoration added after writing
 - The art of drawing beautifully
 > It covers every visible means of persuasion.
 ? An argument whose missing part is supplied by the viewer is called:
-- A caption
-- A serif
-- An index
 * An enthymeme
+- An index
+- A caption, or a line of alt text
+- A serif
 > Visual persuasion often relies on viewers to complete the thought.
 ? A national flag represents a country mainly as:
-* A symbol
-- A denotation
 - An icon
+- A denotation
 - An index
+* A symbol
 > The link depends on agreement, not resemblance or cause.
 ? An actor in a white coat advertises a tonic. The coat works mainly by:
-* Connotation of medical authority
-- Logical proof
+- Logical proof that the tonic has been tested
 - Alignment
+* Connotation of medical authority
 - Anchorage
 > It suggests expertise that has not been claimed or shown.
 ? A photograph taken at eye level usually suggests that the subject is:
+- A victim
 - A danger
 * An equal
-- A victim
 - A statue
 > Eye level places viewer and subject on the same footing.
 ? The most salient element in a design should be:
-- Whichever is brightest by chance
 - The border
 - The designer's name
+- Whatever happens to be the brightest colour on the page
 * The most important part of the message
 > What is seen first should matter most.
 ? Which practice best respects readers of Yoruba, Igbo or Hausa?
-- Leaving out all marks to save time
-- Setting names in capitals
 * Choosing a font that prints their letters and marks correctly
 - Using a script typeface
+- Setting names in capitals
+- Leaving out all the marks, so that the text looks tidier
 > Correct letters are part of accurate, respectful communication.
 ? "Put related items together and unrelated items apart" describes:
-- Connotation
+- Repetition
 * Proximity
 - Contrast
-- Repetition
+- Connotation
 > Grouping shows the reader what belongs together.
 ? Which check is most useful for a dramatic picture of uncertain origin?
 * A reverse image search for earlier uses
-- Asking whether many people have shared it
 - Increasing its brightness
 - Adding a stronger caption
+- Asking whether many people have shared it
 > Earlier uses may reveal the true place and date.
 ? A drawing is doubled in both height and width to show that a value doubled. It misleads because:
 - The colour stays the same
 - Height is always ignored
-- Drawings may not show numbers
+- Drawings are not exact enough to be used to show numbers at all
 * Its area becomes four times as large
 > The eye responds to area, so the change looks too great.
 ? A good slide should mainly:
+- Contain the full text of the talk, in case the speaker forgets it
 * Support the speaker with one clear point
 - Display every available figure
-- Contain the full text of the talk
 - Replace the speaker
 > A slide is a partner to the voice.
 ? Alt text is written chiefly for:
-- The person who took the photograph
-* People who cannot see the image
 - Search engines alone
 - The printer
+* People who cannot see the image
+- The person who took the photograph
 > It gives the image's meaning in words.
 ? A charity's pictures always show villagers receiving and city staff giving. The problem lies in:
-- The size of the photographs
+- The size of the photographs, which are all too small
+- The rule of thirds
 * The pattern of representation
 - The use of captions
-- The rule of thirds
 > Each picture may be fair while the collection teaches a false view.
 ? In a visual analysis, comparing the maker's choice with an alternative helps to:
-- Prove what the maker secretly wanted
 - Avoid writing a thesis
 * Show that the feature was a choice with a particular effect
 - Make the essay longer
+- Prove what the maker of the image was secretly hoping to achieve by it
 > Alternatives make the effect of the actual choice visible.
 
 @reading

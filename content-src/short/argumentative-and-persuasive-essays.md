@@ -4,8 +4,9 @@
 @level Intermediate
 @effort 2–3 hours a week
 @hours 10–12 hours
+@standard 2
 @summary Write essays that take a clear position and defend it well: frame an arguable thesis, build reasons and evidence, answer the other side fairly, avoid fallacies, persuade with integrity and shape the whole into a convincing essay, in examinations, school, church and public life.
-@about Much of life turns on persuasion. A student must argue a position in an examination; a youth leader must persuade the church council to fund a programme; a citizen writes to a newspaper about a failing road; an NGO officer argues for a policy change. In each case the writer must take a position and win the reader's agreement honestly. This course teaches you to write argumentative and persuasive essays that do this well. You will learn the difference between argument, persuasion and quarrel, and how to frame a thesis that can be argued. You will build a case from reasons and evidence, test the reasoning that links them, and answer counterarguments fairly. You will learn to spot and avoid common fallacies, to use appeals to character, reason and emotion in balance, and to persuade without deception. Finally, you will shape complete essays using classical, Rogerian and problem–solution structures, and write well under time pressure. Examples come from Nigerian schools, churches, newspapers, councils and NGOs, alongside international practice.
+@about Much of life turns on persuasion. A student must argue a position in an examination; a youth leader must persuade the church council to fund a programme; a citizen writes to a newspaper about a failing road; an NGO officer argues for a policy change. In each case the writer must take a position and win the reader's agreement honestly. This course teaches you to write argumentative and persuasive essays that do this well. You will learn the difference between argument, persuasion and quarrel, and how to frame a thesis that can be argued. You will build a case from reasons and evidence, test the reasoning that links them, and answer counterarguments fairly. You will learn to spot and avoid common fallacies, to use appeals to character, reason and emotion in balance, and to persuade without deception. Finally, you will shape complete essays using classical, Rogerian and problem–solution structures, and write well under time pressure. Examples come from Nigerian schools, churches, newspapers, councils and NGOs, alongside international practice. Every lesson has a chart or a marked-up text, and three exercises with answers you open after trying. You will study the whole of Francis Bacon's essay "Of Revenge", finding its best reasons and its weakest link, and take a finished argumentative essay apart paragraph by paragraph.
 @audience Secondary school leavers, undergraduates, debaters, church and youth leaders, NGO and public-sector workers, opinion writers and anyone who must take a position in writing and defend it.
 @prerequisites None: open to everyone. Builds on: Expository Writing. Leads to: Analytical Essays: Compare-and-Contrast and Cause-and-Effect. Related: Persuasive Writing and Rhetoric; Revising for Structure and Argument.
 @objectives
@@ -75,6 +76,8 @@ Rewritten as argument:
 
 The rewrite states a position, gives reasons and treats the council as a reader who can be persuaded.
 
+![The angry letter from the lesson, with five numbered phrases: useless, again, wickedness, these people, don't care about anybody. Beneath, what the council reads in each: an insult, a grudge, a charge that cannot be checked, contempt, and an exaggeration.](/courses/argumentative-and-persuasive-essays/five-words-to-lose.svg "Five places where the reader stopped listening. (Illustrative example.)")
+
 ### Common mistakes
 - Treating argument as attack, so that the reader becomes defensive.
 - Choosing a position nobody disputes, leaving nothing to argue.
@@ -82,7 +85,19 @@ The rewrite states a position, gives reasons and treats the council as a reader 
 - Hiding unfavourable evidence instead of answering it.
 
 ### Try it
-Find an angry social media post or letter on a public issue. Identify the position it takes, if any. Rewrite the first paragraph (100–150 words) as argument: a clear position, two reasons and a respectful tone.
+**1. Spot it.** Quarrel or argument? (a) "Only a fool would close the market on Friday." (b) "Closing on Friday would cost the tomato sellers their best day." (c) "You people never listen."
+
+**2. Fix it.** "The caretaker is wicked. He has refused to mend the stairs." Write this as one sentence that the caretaker might act on.
+
+**3. Write it.** Think of the last quarrel you were in. Write one sentence that the *other* person would accept as a fair account of what they thought.
+
+:::answers Try first, then open the answers
+1. Only (b). It gives a reason, and somebody could answer it. (a) and (c) are about the person.
+2. One good answer: "Two tenants have fallen on the third stair this month; could it be mended before the rains?" (Illustrative example.) He may be wicked. He is still the man with the hammer.
+3. If you could not write it, you were in a quarrel. If you could, you were nearly in an argument.
+:::
+
+**For your project:** Name your issue. Write one sentence for each side that its own supporters would sign.
 
 ### Key takeaways
 - Argument offers reasons and evidence to a reader who may reasonably disagree.
@@ -124,6 +139,8 @@ Move from vague to precise:
 
 The last version is a policy claim supported by a value judgement and a factual claim about consequences.
 
+![Four bars, each narrower than the one above. Malpractice is bad. Malpractice harms students. Schools that help candidates cheat harm those candidates most. Parents should refuse special centres for WAEC.](/courses/argumentative-and-persuasive-essays/narrowing-the-thesis.svg "Each line leaves less to defend, and more to say.")
+
 ### Qualifying the thesis
 Strong writers qualify their claims honestly. "All", "always" and "never" are easy to refute; one counterexample destroys them. Qualifiers such as "most", "often", "in many cases" and "in our district" make a claim more defensible without making it weak.
 
@@ -153,7 +170,19 @@ The stronger thesis takes a clear, qualified position and previews the reasons.
 - Writing two theses at once, so the essay pulls in two directions.
 
 ### Try it
-For each topic, write one thesis of fact, one of value and one of policy: (a) public transport in your city, (b) the use of English in church services, (c) school uniforms. Then choose one policy thesis and add three reasons to it.
+**1. Spot it.** Fact, value or policy? (a) "The new timetable is fairer to nursing mothers." (b) "Most absences are on Mondays." (c) "The clinic should open at seven."
+
+**2. Fix it.** "Generators are bad." Sharpen this in three steps, until somebody on your street would disagree with you.
+
+**3. Write it.** Write a thesis with *unless*, *most* or *for a trial period* in it. Is it weaker, or harder to knock down?
+
+:::answers Try first, then open the answers
+1. (a) value, (b) fact, (c) policy. To win (c), you will probably need (b) first.
+2. One good answer: "Generators are noisy." "Generators should be off at night." "On our street, generators should be off from eleven until five, except in a house with a sick person." (Illustrative example.) The exception will win more votes than the rule.
+3. Harder to knock down. A thesis that says *all* needs only one neighbour to defeat it.
+:::
+
+**For your project:** Write your thesis, and beside it write the name of a real person who would disagree. If you cannot think of one, sharpen it.
 
 ### Key takeaways
 - A thesis must be arguable, specific, limited, supportable and clear.
@@ -175,6 +204,8 @@ Before you plan, place your reader on a scale:
 | Hostile | Strongly opposed | Shared values first, modest aims, patience |
 
 Most examination essays should be written for an intelligent, neutral reader. Most real-world persuasion targets the undecided or the sceptical, because the supportive need little persuading and the hostile rarely change in one reading.
+
+![Five bars showing a hundred imagined readers: hostile 15, sceptical 25, undecided 30, leaning towards you 20, already convinced 10. The sceptical, undecided and leaning bars are gold: 75 readers who might move.](/courses/argumentative-and-persuasive-essays/the-readers-who-can-move.svg "A hundred readers on one issue. Whom are you writing to? (Illustrative example.)")
 
 ### Finding common ground
 Every reader shares some values with you. Start there. A parent opposed to phones in school still wants children safe and learning well. A council official who resists spending still wants the ward to be healthy and peaceful. An argument that begins from shared values feels like a conversation rather than an attack. The Rogerian structure in Module 4 builds a whole essay on this principle.
@@ -215,7 +246,19 @@ Pastor Chidi Okeke wanted his church to start a skills-acquisition programme for
 - Letting tone slip into sarcasm or contempt.
 
 ### Try it
-Choose a policy thesis from the previous lesson. Write two opening paragraphs (100–150 words each) for it: one for a supportive reader and one for a sceptical reader. Note what you changed and why.
+**1. Spot it.** Which reader is each sentence for? (a) "Like you, we want the children home before dark." (b) "You know what must be done. Bring two friends on Saturday." (c) "There are three options, and each has a cost."
+
+**2. Fix it.** The question says: "To what extent is the radio still useful in villages?" A candidate writes, "I strongly support the radio." What has she missed?
+
+**3. Write it.** Write your thesis as it would appear to a friend, and then to the person most likely to say no.
+
+:::answers Try first, then open the answers
+1. (a) a sceptic, met on common ground; (b) a supporter; (c) somebody who has not decided.
+2. *To what extent* asks for a measure: wholly, largely, partly, hardly. One good opening: "The radio is still the main source of news where there is no signal, but no longer the only one."
+3. If only the greeting has changed, do it again. The *first reason* ought to change.
+:::
+
+**For your project:** Put your reader on the scale. Write down one thing that you both want.
 
 ### Key takeaways
 - Know where your reader stands before you plan the argument.
@@ -225,52 +268,52 @@ Choose a policy thesis from the previous lesson. Write two opening paragraphs (1
 
 ### Quiz
 ? What distinguishes argument from quarrel?
-- Argument is always written and quarrel is always spoken
 * Argument offers reasons and evidence to a reader who may reasonably disagree
-- Argument never takes a side
+- Argument is always written down and signed, whereas a quarrel is always spoken aloud
 - Quarrel uses evidence and argument does not
+- Argument never takes a side
 > Argument relies on reasons, not volume or insult.
 ? Which statement is arguable?
-- Abuja is the capital of Nigeria
+- Abuja has been the capital of Nigeria since 1991
+- Children should be safe
 - I prefer rice to yam
 * Secondary schools should teach coding from JSS1
-- Children should be safe
 > Informed people could reasonably disagree about it.
 ? "The council should introduce a weekly sanitation day" is a claim of:
 - Fact
-- Value
 * Policy
+- Value
 - Definition
 > It states what should be done.
 ? Why is "Mobile phones have advantages and disadvantages" a weak thesis?
+- It is a claim of policy
 - It is too long
 * It takes no position to defend
-- It uses the word "phones"
-- It is a claim of policy
+- It uses a word that some of the readers may not know
 > A thesis must take a side the essay can support.
 ? Which thesis is best qualified?
-- Social media destroys all young people's minds
 - Social media never helps anyone
-* Heavy, unsupervised social media use can crowd out reading and sleep for many students
 - Social media is the worst invention ever
+- Social media has destroyed the minds of all the young people in this country
+* Heavy, unsupervised social media use can crowd out reading and sleep for many students
 > Qualifiers make the claim defensible without making it weak.
 ? In an examination, "To what extent…" asks you to:
-- Argue only for one side
+* Give a measured judgement of how far something is true
+- Argue for one side only, as strongly as you can
 - Explain without judging
 - Write a story
-* Give a measured judgement of how far something is true
 > The answer may be fully, largely, partly or hardly.
 ? With a sceptical reader, where should you usually begin?
-* With common ground and shared values
-- With your strongest insult of the other side
 - With your call to action
+- With your strongest insult of the other side
+* With common ground and shared values
 - With a list of statistics only
 > Shared values open the reader to hearing your reasons.
 ? Which tone suits a letter to a council official?
 - Sarcastic and sharp
-- Pleading and emotional
-- Casual and humorous
 * Respectful, confident and concise
+- Casual and humorous
+- Pleading, and full of strong feeling
 > Officials respond best to courteous, clear requests.
 
 # Building the case | Reasons and evidence, the logic that links them, and answering the other side.
@@ -307,6 +350,8 @@ A useful check for evidence is STAR:
 3. **Accurate**: is it correct and from a reliable, named source?
 4. **Relevant**: does it actually support this claim, not a related one?
 
+![A field of 240 small circles, one for each pupil. Three are red, all together in the front row: the three prefects who were asked. Beside it, a second field in which twenty-four gold circles are spread evenly.](/courses/argumentative-and-persuasive-essays/who-was-asked.svg "“The pupils want longer lessons.” Look at who was asked. (Illustrative example.)")
+
 ### Presenting evidence
 - Introduce evidence with its source: "According to the school's attendance records…"
 - Explain it: say what it shows and how it supports the reason. Never leave evidence to speak for itself.
@@ -332,7 +377,19 @@ The revision replaces "everybody knows" with specific, first-hand evidence and e
 - Dropping evidence into a paragraph without explaining its relevance.
 
 ### Try it
-Take one policy thesis you wrote earlier. List three reasons. For each reason, list two pieces of evidence you could use, name the kind of evidence and apply the STAR check. Mark any evidence you would still need to find.
+**1. Spot it.** What is wrong with each? (a) "Everyone in the hostel agrees with me." (b) "A footballer says that this is the best bank." (c) "My uncle smoked and lived to be ninety."
+
+**2. Fix it.** "The library should open on Saturday because it would be nice." Give a reason, and say what evidence you would go and look for.
+
+**3. Write it.** Take one reason from your essay. Spend ten minutes looking for evidence *against* it.
+
+:::answers Try first, then open the answers
+1. (a) not accurate, since you have not asked everyone; (b) not relevant, for he knows about football; (c) not typical. In STAR, each fails on a different letter.
+2. One good answer: "Pupils who help at home on weekdays have no other time. I would count how many sign the book on Friday after four, and I would ask twenty of those who never come." (Illustrative example.)
+3. If you found nothing, look harder, or be glad. If you found something, you have just written your counterargument paragraph.
+:::
+
+**For your project:** For each of your three reasons, write two pieces of evidence and where you got them. Mark the weakest with a star.
 
 ### Key takeaways
 - Every argument needs claims, reasons and evidence.
@@ -362,6 +419,8 @@ Every argument rests on assumptions that link the reason to the claim. The philo
 
 If the reader accepts the assumption, the argument works. If not, you must defend it. Many arguments fail because the writer never notices the assumption the reader rejects.
 
+![Three boxes in a row: the evidence, it is the only road to three schools and a health centre; the warrant, on a bridge between, roads that give the only way to schools and clinics come first; and the claim, repair it this year. A reader who does not accept the middle box cannot cross.](/courses/argumentative-and-persuasive-essays/the-bridge.svg "The middle plank is the one that nobody mentions.")
+
 ### The Toulmin model in brief
 Toulmin's model adds three more parts that make an argument realistic:
 
@@ -389,6 +448,41 @@ A student wrote: "Pupils should not wear uniforms because uniforms are expensive
 
 The hidden assumption is that anything expensive should be dropped. A reader could reply that many expensive things, such as textbooks, are still necessary. The student strengthened the argument by defending a better assumption: "Schools should not impose costs that keep poor pupils away, unless the benefit clearly outweighs the cost." Then she argued that uniforms in her school cost more than many families could pay and that their benefits could be gained more cheaply, for example by allowing a simple, cheaper uniform from any tailor. (Illustrative example.)
 
+### A complete argument: Bacon on revenge
+Francis Bacon was Lord Chancellor of England, a judge who had seen a good deal of revenge. This is the whole of his short essay. As you read, put a number beside each *reason* that he gives.
+
+> REVENGE is a kind of wild justice; which the more man's nature runs to, the more ought law to weed it out. For as for the first wrong, it doth but offend the law; but the revenge of that wrong, putteth the law out of office. Certainly, in taking revenge, a man is but even with his enemy; but in passing it over, he is superior; for it is a prince's part to pardon. And Solomon, I am sure, saith, It is the glory of a man, to pass by an offence. That which is past is gone, and irrevocable; and wise men have enough to do, with things present and to come; therefore they do but trifle with themselves, that labor in past matters. There is no man doth a wrong, for the wrong's sake; but thereby to purchase himself profit, or pleasure, or honor, or the like. Therefore why should I be angry with a man, for loving himself better than me? And if any man should do wrong, merely out of ill-nature, why, yet it is but like the thorn or briar, which prick and scratch, because they can do no other. The most tolerable sort of revenge, is for those wrongs which there is no law to remedy; but then let a man take heed, the revenge be such as there is no law to punish; else a man's enemy is still before hand, and it is two for one. Some, when they take revenge, are desirous, the party should know, whence it cometh. This is the more generous. For the delight seemeth to be, not so much in doing the hurt, as in making the party repent. But base and crafty cowards, are like the arrow that flieth in the dark. Cosmus, duke of Florence, had a desperate saying against perfidious or neglecting friends, as if those wrongs were unpardonable; You shall read (saith he) that we are commanded to forgive our enemies; but you never read, that we are commanded to forgive our friends. But yet the spirit of Job was in a better tune: Shall we (saith he) take good at God's hands, and not be content to take evil also? And so of friends in a proportion. This is certain, that a man that studieth revenge, keeps his own wounds green, which otherwise would heal, and do well. Public revenges are for the most part fortunate; as that for the death of Caesar; for the death of Pertinax; for the death of Henry the Third of France; and many more. But in private revenges, it is not so. Nay rather, vindictive persons live the life of witches; who, as they are mischievous, so end they infortunate.
+
+*Source: Francis Bacon, "Of Revenge", from the Essays (1625 version), public domain, in the Project Gutenberg edition, with its spelling and commas. "Doth but offend" means only offends; "in a proportion" means in the same measure; "infortunate" means unfortunately.*
+
+**His argument, laid out:**
+
+| Part | In his words | Comment |
+|---|---|---|
+| **Claim** | "the more man's nature runs to [it], the more ought law to weed it out" | A policy claim. He grants at once that we *want* revenge |
+| **Reason 1** | "the revenge of that wrong, putteth the law out of office" | It harms the law |
+| **Reason 2** | "in taking revenge, a man is but even with his enemy; but in passing it over, he is superior" | It is also *less* than you could have. He appeals to our pride, and turns it round |
+| **Authority** | Solomon: "to pass by an offence" (Proverbs 19:11) | Fitting for readers who shared his Scriptures |
+| **Reason 3** | "That which is past is gone, and irrevocable" | It is a waste of the present |
+| **Concession** | "The most tolerable sort of revenge, is for those wrongs which there is no law to remedy" | He grants the hardest case, and limits it straight away |
+| **Opponent** | Cosmus, duke of Florence, on false friends | The other side in its own best words, and then Job in reply |
+| **Reason 4** | "keeps his own wounds green, which otherwise would heal" | The most famous line. It harms *you* |
+
+**What he does well:**
+
+1. **He defines his subject with a picture that is also an argument.** "A kind of wild justice": you see at once why it attracts us, and why it needs weeding.
+2. **He argues from what his reader cares about.** He does not only say that revenge is wicked. He says that it makes you *equal* with someone whom you despise.
+3. **He keeps the most personal reason until late:** the wound that would have healed.
+
+**Where a careful reader would press him:**
+
+1. "There is no man doth a wrong, for the wrong's sake." Is it true? He gives no evidence, and he half takes it back in the next sentence.
+2. "Public revenges are for the most part fortunate" is a hasty generalisation, for he offers three examples from sixteen centuries. It is also dangerous. A crowd that has read only that sentence might go home and do harm.
+3. The warning at the end compares vindictive people with *witches*. In his time many innocent people were accused of this, and suffered for it. Leave the comparison in 1625. His point stands without it: those who live to hurt come to harm.
+4. **The Christian case is stronger than he makes it.** "Vengeance is mine; I will repay, saith the Lord" (Romans 12:19). We leave it alone not only because it is beneath us, but also because it is not ours.
+
+An essay may be four hundred years old, and admired, and still have a weak paragraph. Say so, with respect, and with the reason.
+
 ### Common mistakes
 - Leaving the key assumption unstated when readers are likely to reject it.
 - Drawing a general conclusion from too few cases.
@@ -396,7 +490,19 @@ The hidden assumption is that anything expensive should be dropped. A reader cou
 - Building a long chain of reasoning where one weak link breaks everything.
 
 ### Try it
-Choose your strongest reason from the previous lesson. Write out its claim, grounds, warrant, backing, qualifier and rebuttal. Then rewrite the paragraph so that the warrant is defended if a sceptical reader might reject it.
+**1. Spot it.** What is the hidden assumption? "She has been here longest, so she should be the chairman."
+
+**2. Fix it.** Defend it, or change it: "This hymn is old, so we should stop singing it."
+
+**3. Write it.** Write a claim and a reason from your essay. Between them, write the sentence that begins "This only follows if…"
+
+:::answers Try first, then open the answers
+1. *Length of service is what makes a good chairman.* Say it aloud, and somebody in the room will want to discuss it.
+2. It assumes that old things have stopped being useful. One good repair: "Few of the children understand its words, so we should teach them the words, or choose another for the children's service." (Illustrative example.) Now the assumption is that singers ought to understand, and most people will grant it.
+3. The sentence that you have just written is where your best opponent will put his finger.
+:::
+
+**For your project:** Write out your three assumptions. Underline the one that your reader is least likely to share, and give it two sentences of its own.
 
 ### Key takeaways
 - Deduction applies principles to cases; induction draws conclusions from cases.
@@ -431,6 +537,8 @@ Choose the strongest objections, not the weakest. Answering a weak objection tha
 | Reframe | The objection rests on a misunderstanding of your claim | "This objection assumes… but the proposal is…" |
 
 Conceding is not losing. A writer who says "My opponents are right that this will cost money" and then shows why it is worth it is more convincing than one who pretends there is no cost.
+
+![A decision chart. Is the objection true? If no, refute it with evidence. If it is about something you did not say, reframe it. If yes, or partly, ask: can the plan be changed to meet it? If yes, concede and adapt. If no, concede and outweigh.](/courses/argumentative-and-persuasive-essays/is-the-objection-true.svg "Ask one question first: is it true?")
 
 ### Where to place counterarguments
 | Placement | Effect |
@@ -472,7 +580,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Raising an objection and never answering it, so the essay ends undecided.
 
 ### Try it
-For your own thesis, list the three strongest objections a thoughtful opponent would raise. Choose one and write a counterargument paragraph of 150–200 words that states it fairly, then refutes, concedes and outweighs, or adapts.
+**1. Spot it.** Refute, concede and outweigh, adapt, or reframe? (a) "Yes, it will cost ₦80,000. The flood cost us ₦600,000." (b) "Nobody is asking you to close; we are asking you to close *at ten*." (c) "You are right about the old people. We shall keep one door open for them."
+
+**2. Fix it.** "Some ignorant people think that the levy is too high." State their view so that they would nod.
+
+**3. Write it.** Write the best objection to your own thesis, in its owner's voice, in three sentences. Make it hurt.
+
+:::answers Try first, then open the answers
+1. (a) concede and outweigh; (b) reframe; (c) adapt. (c) is the one that turns an enemy into a member of the committee.
+2. One good answer: "Some traders point out that ₦200 a week comes to more than ₦10,000 a year, and that they have not been shown what it buys." (Illustrative example.) Now you know what you have to show them.
+3. If it did not hurt, you have chosen the wrong objection. Ask someone who disagrees with you for theirs.
+:::
+
+**For your project:** Write your three objections, and beside each the kind of answer you will give. If all three are "refute", look again.
 
 ### Key takeaways
 - Answering objections builds credibility and persuades sceptical readers.
@@ -484,50 +604,50 @@ For your own thesis, list the three strongest objections a thoughtful opponent w
 ? What are the three basic layers of an argument?
 - Introduction, body and conclusion
 * Claim, reason and evidence
-- Fact, value and policy
 - Ethos, pathos and logos
+- Fact, value and policy
 > A claim is supported by reasons, and reasons by evidence.
-? In the STAR check, what does "Typical" ask?
-- Whether the evidence is typed
-* Whether the evidence represents the situation fairly rather than being an exception
-- Whether the evidence is recent
-- Whether the evidence is from a textbook
-> One unusual case does not represent the whole.
+? Three prefects were asked, and the report says "the pupils want longer lessons". Which STAR test does it fail most clearly?
+- Accurate
+- Relevant
+- Recent
+* Typical
+> Three prefects do not fairly represent 240 pupils.
 ? Which is the weakest evidence for a claim about economics?
 - Official budget records
 - A study by economists
 * A famous musician's opinion on the economy
-- Records of market prices
+- Market price records kept over the last ten years by the traders' association
 > An expert outside their field is not an authority.
 ? What should you never do with evidence?
-- Introduce it with its source
-- Explain how it supports your point
-- Paraphrase it
 * Invent it when you cannot find real evidence
+- Introduce it with its source
+- Explain to the reader exactly how it supports the point that you are making
+- Paraphrase it
 > Invented evidence is dishonest and destroys trust.
 ? "Five of six markets surveyed had no extinguishers, so most markets may lack them" is an example of:
-- Deductive reasoning
-* Inductive reasoning
-- Circular reasoning
 - A straw man
+* Inductive reasoning
+- Deductive reasoning
+- Circular reasoning
 > It moves from specific cases to a probable general conclusion.
-? In the Toulmin model, what is the warrant?
-- The final paragraph
-- The evidence itself
-* The assumption that links the evidence to the claim
-- A legal document
-> The warrant explains why the grounds support the claim.
-? What does "concede and outweigh" mean?
-- Agree completely with the other side
-- Ignore the objection
-* Admit the objection is partly true, then show your benefits are greater
-- Attack the person who raised the objection
-> Honest concession followed by weighing builds credibility.
+? "She has been here longest, so she should be chairman." What is the hidden assumption?
+- Nobody else would like to be chairman
+- The society needs to have a chairman
+* Length of service makes a good chairman
+- She has been a member for many years
+> The reason leads to the claim only if this is granted.
+? "Yes, it will cost ₦80,000. The flood cost us ₦600,000." How has the objection been answered?
+- It is reframed as a misunderstanding
+- It is ignored altogether
+- It is refuted with evidence
+* It is conceded and outweighed
+> The writer grants the cost and shows a larger benefit.
 ? Where should the strongest point usually come?
-- First and only first
-- Hidden in the middle
 * Last, after counterarguments have been answered
 - In a footnote
+- Hidden in the middle
+- First, so that the reader can stop there if she wishes
 > Ending on your strongest point leaves the reader persuaded.
 
 # Reasoning well and honestly | Fallacies, appeals and persuasion with integrity.
@@ -565,6 +685,8 @@ These have a gap in the logic.
 
 (Illustrative examples.) Note that appeals to tradition or popularity are not always wrong; tradition may contain wisdom. They become fallacies when used instead of reasons.
 
+![A line with a red point at each end: ban all phones, and accept failure. Between them are five gold points: keep them at the gate; switched off in bags; allowed after lessons; allowed in one class for research; a trial for one term.](/courses/argumentative-and-persuasive-essays/not-only-two.svg "“Either we ban phones, or we accept failure.” Look between them.")
+
 ### Checking your own draft
 Ask of each paragraph:
 1. Am I attacking an idea or a person?
@@ -591,7 +713,19 @@ Repaired: "Some traders oppose the new levy because they fear it will add to the
 - Assuming that an argument with a fallacy must have a false conclusion; the conclusion may still be true for other reasons.
 
 ### Try it
-Find an opinion article, sermon notes or a social media debate. Identify three fallacies, name each, explain the flaw in one sentence and rewrite one of the passages so that it argues fairly.
+**1. Spot it.** Name it: (a) "Before he became chairman we had light." (b) "If you give them one free Friday, they will never come to school again." (c) "Why ask about the accounts when people are hungry?"
+
+**2. Fix it.** "Either we sack the coach, or we accept relegation." Write three more choices.
+
+**3. Write it.** Find one fallacy in an advertisement or a post. Write a reply to it that does not mention the word *fallacy*.
+
+:::answers Try first, then open the answers
+1. (a) false cause; (b) slippery slope; (c) red herring. Hunger is a real matter, and that is what makes (c) so effective.
+2. One good answer: train twice a week and not once; find out who is injured; ask the coach what he needs. (Illustrative example.) A false dilemma is mended simply by counting.
+3. One good answer: "It may be so. How do we know that it was the cream, and not the change of weather?" (Illustrative example.) A question is lighter to carry than an accusation.
+:::
+
+**For your project:** Hunt through your draft for *either*, *everyone*, *always*, *since* and *they*. A good many fallacies live next door to those five words.
 
 ### Key takeaways
 - Fallacies make weak arguments look strong.
@@ -641,6 +775,8 @@ A reason-only paragraph: "Street lighting reduces crime and accidents. Therefore
 
 A balanced paragraph: "As a member of the Station Road residents' association, I have recorded every incident reported to us this year (character). Station Road is unlit for most of its length, and most of the incidents we recorded happened there after dark (reason, with evidence). Many of the people affected are women returning from the market at night with the day's takings (emotion). Lighting the road would protect them and make the whole area safer for everyone who uses it after dark (reason)." (Illustrative example.)
 
+![The Station Road paragraph with four numbered parts: I have recorded every incident reported to us, character; most of the incidents happened there after dark, reason; women returning from the market with the day's takings, emotion; lighting the road would protect them, reason.](/courses/argumentative-and-persuasive-essays/three-appeals-marked.svg "One paragraph, three kinds of trust. (Illustrative example.)")
+
 ### Character in examinations
 In an examination essay you cannot list your qualifications, and the examiner does not know you. Your character shows only through the page: a clear thesis, accurate general knowledge, a fair account of the other side, a steady tone and careful spelling and punctuation. Candidates who shout in capital letters, exaggerate or insult opponents lose the trust of the examiner, however good their ideas.
 
@@ -651,7 +787,19 @@ In an examination essay you cannot list your qualifications, and the examiner do
 - Forgetting that a reader who distrusts you will not accept even good reasons.
 
 ### Try it
-Take a paragraph from your earlier work that relies only on reason. Rewrite it (150–200 words) to add a brief, honest appeal to character and one concrete human example. Underline each appeal and label it.
+**1. Spot it.** Which appeal is it? (a) "I have taught in this school for nineteen years." (b) "The bus takes forty minutes, and the walk takes two hours." (c) "She does her homework by the light of the filling station."
+
+**2. Fix it.** "Give to this poor, suffering, tearful, abandoned child!" Make the reader care, with one plain fact.
+
+**3. Write it.** Write a paragraph with all three appeals in it. Then take out each in turn. Which loss matters most?
+
+:::answers Try first, then open the answers
+1. (a) character, (b) reason, (c) emotion. Notice that (c) has no emotional words in it.
+2. One good answer: "He is nine, and he has learned to cook for two." (Illustrative example.) Adjectives tell the reader how to feel. The fact lets her do it herself.
+3. Take out the reason, and there is nothing left to agree *with*.
+:::
+
+**For your project:** Mark C, R or E beside each paragraph of your draft. If you have three Es in a row, somebody is being pushed.
 
 ### Key takeaways
 - Persuasion draws on character, reason and emotion.
@@ -684,6 +832,8 @@ The goal is not merely to win, but to help the reader see what is true and good,
 
 The last deserves special care in church settings. Scripture may rightly ground an argument for a Christian audience, but a writer must not use God's name to win a debate on a matter Scripture does not settle.
 
+![A line graph of attendance over twelve months. It begins at 160, falls to 80 in June, and returns to 160 in September, then 155 to December. A shaded band covers only June to September, where it seems to double.](/courses/argumentative-and-persuasive-essays/three-months-of-twelve.svg "“Attendance has doubled!” Doubled since when? (Illustrative example.)")
+
 ### Using Scripture in argument
 For Christian readers, Scripture can be strong backing. Use it faithfully:
 - Quote accurately and in context.
@@ -711,7 +861,19 @@ The revision drops the vague authority, the guilt pressure and the false urgency
 - Hiding costs, risks or evidence that would change the reader's mind.
 
 ### Try it
-Find a persuasive message (an advert, an appeal, a campaign post). List any manipulative techniques it uses. Rewrite it (150–250 words) so that it persuades with integrity: true evidence, proportionate emotion and respect for the reader's choice.
+**1. Spot it.** Fair or unfair? (a) "Applications close on Friday," and they do. (b) "Only three places left!" when there are thirty. (c) "If you loved your mother, you would buy this."
+
+**2. Fix it.** "God has told me that this is the land we must buy." It is a church meeting. How might a humble man say what he means?
+
+**3. Write it.** Take a point in your essay that you are proud of. Write down one true thing about it that you have not told the reader.
+
+:::answers Try first, then open the answers
+1. (a) is fair: a real deadline is information. (b) is a lie. (c) is guilt, sold by the bottle.
+2. One good answer: "I have prayed about this, and I believe it is right. I may be mistaken. Here are my reasons, and I should like to hear yours." (Illustrative example.) Nobody has been forbidden to think.
+3. Now decide whether she has a right to know it. Usually she has.
+:::
+
+**For your project:** Read your draft as your opponent would. Underline any sentence that would make him say, "That is not fair." Mend it before he finds it.
 
 ### Key takeaways
 - Persuasion gives reasons and respects freedom; manipulation distorts and pressures.
@@ -721,52 +883,52 @@ Find a persuasive message (an advert, an appeal, a campaign post). List any mani
 
 ### Quiz
 ? Which is an ad hominem fallacy?
-* "Ignore the treasurer's budget; he never finished university."
-- "The budget leaves out the cost of fuel."
 - "The figures in table 2 do not add up."
+- "The treasurer's budget leaves out the cost of fuel for the generator and the bus."
+* "Ignore the treasurer's budget; he never finished university."
 - "The budget was submitted late."
 > It attacks the person rather than the budget.
 ? "Either we ban phones or we accept failure" is an example of:
-- A straw man
 - Circular reasoning
 * A false dilemma
 - Appeal to tradition
+- A straw man
 > It presents only two options when others exist.
 ? "Since the new pastor came, rainfall has dropped" commits which fallacy?
-- Red herring
-* False cause
-- Hasty generalisation
 - Ad hominem
+- Red herring
+- Hasty generalisation
+* False cause
 > One event following another does not show that it caused it.
 ? Which statement about fallacies is true?
-- An argument with a fallacy always has a false conclusion
-- Appeals to tradition are always fallacies
 * A fallacy makes a weak argument look stronger than it is
+- Appeals to tradition are always fallacies
+- An argument with a fallacy always has a false conclusion
 - Naming the fallacy is enough to refute it
 > The conclusion may be true for other reasons, and tradition can contain wisdom.
-? What is ethos in an essay?
-- The emotional appeal
-* The trust the reader places in the writer's character
-- The logical structure
-- The essay's title
-> Accuracy, fairness and tone build ethos.
+? "I asked the carpenter to show me what he did." What does this sentence build?
+- Fear of what may happen
+- The conclusion of the essay
+- A false dilemma between two things
+* The reader's trust in the writer
+> Showing that you went and looked is ethos.
 ? When is an emotional appeal honest?
-- When it uses the most dramatic case available
-- When it replaces evidence
 * When it is grounded in typical cases and proportionate to the issue
+- When it makes use of the most dramatic and unusual case that is available to the writer
+- When it replaces evidence
 - When it frightens the reader into acting
 > Honest emotion supports reasons rather than replacing them.
 ? "Experts agree that…" with no expert named is an example of:
-- Cherry-picking
+- A counterargument
 * Vague authority
 - False urgency
-- A counterargument
+- Cherry-picking
 > Unnamed authority cannot be checked.
 ? Which use of Scripture in argument is faithful?
-- Attaching a verse without explaining it
-- Claiming God's endorsement for a personal opinion
-* Quoting accurately in context and showing how it applies
+- Saying that God has told you what the committee ought to decide
 - Quoting part of a verse to change its meaning
+* Quoting accurately in context and showing how it applies
+- Attaching a verse without explaining it
 > Faithful use respects context and explains application.
 
 # Writing the essay | Structures, beginnings and endings, revision and timed writing.
@@ -785,6 +947,8 @@ Based on the order taught by classical rhetoricians, this is the most common str
 | Conclusion | Draw the argument together, show its significance, call to action if fitting | 10% |
 
 A common pattern for a five-paragraph examination essay: introduction, two reasons, one paragraph answering the main objection, conclusion. Longer essays add reasons and refutations.
+
+![Two stacked bars, each a thousand words. Classical: introduction 100, background 100, reasons 500, answers 200, conclusion 100. Rogerian: shared problem 150, their view 250, my view 250, what they gain 200, a way forward 150.](/courses/argumentative-and-persuasive-essays/the-shares-of-an-essay.svg "How much room does each part get? Two shapes for a thousand words.")
 
 ### The Rogerian structure
 Named after the psychologist Carl Rogers and developed for writing by Young, Becker and Pike, this structure suits hostile or sceptical readers and divisive issues. It seeks understanding before agreement.
@@ -842,7 +1006,19 @@ Problem–solution outline:
 - Leaving the refutation out entirely.
 
 ### Try it
-Take your thesis and write two outlines for it: one classical and one Rogerian or problem–solution. Note which you would choose for a neutral examiner and which for a sceptical official, and why.
+**1. Spot it.** Which structure? (a) A letter to a chief who has already refused twice. (b) An examination essay on school uniforms. (c) A proposal to stop flooding in the clinic.
+
+**2. Fix it.** An outline runs: introduction, reason, reason, reason, objection. It stops there. What will the reader remember?
+
+**3. Write it.** Write six headings for your essay in the problem–solution order. Then six in the Rogerian order. Which one is easier to imagine reading aloud to your opponent?
+
+:::answers Try first, then open the answers
+1. (a) Rogerian; (b) classical; (c) problem–solution.
+2. The objection. She has answered it, perhaps, but its voice was the last in the room. Put a reason or the conclusion after it.
+3. The Rogerian order is usually harder to write and easier to say to his face. That is what it is for.
+:::
+
+**For your project:** Choose, and write one line to say why. Then write the topic sentence of every paragraph.
 
 ### Key takeaways
 - The classical structure suits most examination and general essays.
@@ -896,6 +1072,8 @@ Strong: "Licensing would keep young riders in honest work, give residents a way 
 
 The strong conclusion restates the thesis, gathers the reasons in a rule of three, shows the stakes and calls for a specific action.
 
+![The strong conclusion from the lesson with four numbered parts: licensing would keep, the thesis in fresh words; honest work, a way to the market and hospital, and safety controls, the reasons in a three; a ban that leaves people stranded is not the only way, the stake; councillors should debate a bye-law at their next session, the action.](/courses/argumentative-and-persuasive-essays/a-strong-ending.svg "Three sentences, and four jobs. (Illustrative example.)")
+
 ### Common mistakes
 - Spending most of the introduction on background before stating a position.
 - Ending with "In conclusion, there are many views" and no judgement.
@@ -903,7 +1081,19 @@ The strong conclusion restates the thesis, gathers the reasons in a rule of thre
 - Introducing a new reason in the final paragraph.
 
 ### Try it
-For your essay, write two different openings from the table and one conclusion using all four parts. Add one rhetorical device to the conclusion and decide whether it strengthens or weakens the ending.
+**1. Spot it.** Which ending would you act on? (a) "Something must be done." (b) "The next meeting is on 4 May at six. Bring the question of the stairs." (c) "Only time will tell."
+
+**2. Fix it.** "Since the dawn of time, man has needed water." Begin the essay about the borehole again, with one person.
+
+**3. Write it.** Write your last sentence. Then write it with eight words fewer.
+
+:::answers Try first, then open the answers
+1. (b). It gives a date, a time and a thing to carry.
+2. One good answer: "At four each morning Hauwa Bala puts a stone in the queue, and goes home to sleep until the pump opens." (Illustrative example.) Time dawns quite early enough.
+3. The shorter is nearly always the better, and the important word has nearly always moved to the end.
+:::
+
+**For your project:** Write three openings for your essay: a case, a shared concern, a plain statement. Read them to someone who disagrees with you, and watch their face.
 
 ### Key takeaways
 - Openings win a hearing; match the opening to the reader and the form.
@@ -947,6 +1137,8 @@ In a timed examination, plan your minutes. For a 45-minute essay, one workable p
 
 (Illustrative example; adjust to your examination's actual time and length.) The five minutes of planning pay for themselves: planned essays are better organised, and the writer does not run out of ideas halfway.
 
+![A bar for forty-five minutes: read and choose, 5; plan, 5; write, 28; check, 7. Under the writing part, a rough division: introduction 4, reasons 14, objection and answer 6, conclusion 4.](/courses/argumentative-and-persuasive-essays/forty-five-minutes.svg "Ten minutes without a sentence, and it is time well spent.")
+
 ### Evidence without sources
 In examinations you cannot look things up. Use:
 - General knowledge you are confident of.
@@ -972,6 +1164,43 @@ With this plan, the writing becomes a matter of expanding each line into a parag
 ### Checking the form's conventions
 Examination arguments often come in a set form, and the form carries marks. An article needs a title and often the writer's name; a speech addresses its audience ("The Principal, teachers and fellow students…") and ends with thanks; a formal letter needs addresses, a date, a salutation and a subscription. Before you finish, spend one minute checking these features. Formal and Informal Letters and Composition for Secondary School Leavers cover them in full.
 
+### A finished essay, taken apart
+Here is a short argumentative essay in the classical shape. It is about a third of the length that your capstone asks for. (Illustrative example: the school, the people and the figures are invented.)
+
+> **Let Primary Six Mend the Chairs**
+>
+> (1) There are thirty-one broken chairs behind the store at Unity Primary School. Most of them need one screw. On the other side of the wall, forty-four children in Primary Six spend Friday afternoon copying notes that they have copied before. The school should give that hour to teaching them to mend what is broken, for one term, as a trial.
+>
+> (2) The first reason is the chairs. In May the carpenter asked ₦2,500 for each. I asked him to show me what he did, and most of the work was done with a screwdriver, some glue and patience. A child of eleven can learn all three.
+>
+> (3) The second reason is the children. Last month I watched a boy who has never once put up his hand in arithmetic measure a chair leg three times, because he could see that it mattered whether he was right. I do not say that he has become a mathematician. I say that he measured it three times.
+>
+> (4) Some parents object that they do not pay fees for their children to become carpenters. They want them to pass the entrance examination in June, and they are right to want it. If this hour came out of English or arithmetic, I should be against it myself. It does not. It replaces copying, on the one afternoon when, as every teacher knows, very little is learned. And no trade is being chosen for anybody. A doctor's chair will also break.
+>
+> (5) Others are afraid of accidents. So am I. That is why the proposal is for screwdrivers and glue, and for no saw; for groups of eleven; and for two adults, one of them Mr Etim, who has offered his Fridays free.
+>
+> (6) At the end of the term we shall be able to count the chairs, and look at the June results, and decide. If I am wrong, we shall have lost twelve hours of copying. If I am right, we shall have thirty-one places to sit, and forty-four children who, when something breaks, will go and look for the screw.
+
+**How it works:**
+
+| Paragraph | Its job | Look at |
+|---|---|---|
+| 1 | A concrete case, and then the thesis | "For one term, as a trial": the qualifier that will win the vote |
+| 2 | First reason, with evidence | He *asked the carpenter to show him*. That is a primary source |
+| 3 | Second reason, with evidence | One boy is not typical, and he knows it: "I do not say… I say that…" |
+| 4 | The strongest objection | Stated fairly; "they are right to want it"; then *reframed* (it replaces copying) and answered |
+| 5 | Second objection | *Concede and adapt*: the plan has been changed to meet the fear |
+| 6 | What is at stake, both ways | He says what will be lost if he is wrong. Few writers dare to |
+
+**Four things to notice:**
+
+1. **The hidden assumption is out in the open.** "If this hour came out of English or arithmetic, I should be against it myself." He shares his opponents' value, and argues only about the facts.
+2. **Every number can be checked:** thirty-one chairs, forty-four children, ₦2,500, twelve hours.
+3. **He gives himself a test that he could fail.** The June results will be looked at. That is ethos, and it costs something.
+4. **The last word is *screw*.** It was in the second sentence too. The essay has mended itself.
+
+**Where would you press him?** "As every teacher knows, very little is learned" on Friday afternoon is an appeal to popularity, and it carries a good deal of the weight. A single look into three classrooms next Friday would have given him evidence. Tell him so. He will probably thank you.
+
 ### Common mistakes
 - Starting to write without a plan in an examination.
 - Revising only for spelling while ignoring weak reasons and missing objections.
@@ -979,7 +1208,19 @@ Examination arguments often come in a set form, and the form carries marks. An a
 - Running out of time before writing the conclusion.
 
 ### Try it
-Set a timer for 45 minutes and write an argumentative essay on one of these: "Should churches charge fees for weddings in their halls?", "Should secondary school students do community service?", "Should local languages be used to teach primary school pupils?" Use the time plan. Then revise it using the seven-step order and note what you changed.
+**1. Spot it.** You have five minutes left, and no conclusion. What do you do first: (a) check the spelling, (b) write two sentences to end it, (c) add another reason?
+
+**2. Fix it.** A candidate writes, "87.3% of Nigerian students prefer this." He is in an examination hall, with no books. What should he write?
+
+**3. Write it.** Take any newspaper headline. Give yourself five minutes to plan: position, three reasons, one objection, last line.
+
+:::answers Try first, then open the answers
+1. (b), and then (a). An essay without an end looks like an argument that was lost.
+2. "Most of the students I know…" It is true, it is modest, and it will earn more marks than a number which the examiner knows he made up.
+3. If you had time for four reasons, drop the weakest. You planned well. Now trust it.
+:::
+
+**For your project:** Give your essay to a reader who disagrees. Ask the four questions in the lesson, and write down the answers without defending yourself.
 
 ### Remember it
 ![Memory chart: One paragraph of argument. Point: what I claim; Reason: why it is so; Evidence: how we know; Link: how that proves the point; Objection: what others would say; Answer: why my point still stands.](/courses/argumentative-and-persuasive-essays/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -992,51 +1233,51 @@ Set a timer for 45 minutes and write an argumentative essay on one of these: "Sh
 
 ### Quiz
 ? Which structure best suits a hostile reader on a divisive issue?
-- Classical
 * Rogerian
+- Classical
 - Chronological
 - Spatial
 > The Rogerian structure builds common ground before arguing.
 ? What does the refutation section of a classical essay do?
+- Gives the reader the history that is needed before the argument begins
 - States the thesis
-- Gives background facts
 * States opposing views fairly and answers them
 - Thanks the reader
 > Refutation deals with objections.
 ? What must a problem–solution essay show about its solution?
-- That it is new
 - That it is cheap
 * That it is workable and its benefits outweigh its costs
-- That nobody could object
+- That nobody could possibly have any objection to it, whatever their point of view
+- That it is new
 > A proposal must be practical as well as desirable.
 ? Which is the weakest conclusion?
-- One that restates the thesis in fresh words
+- One that states the thesis again in fresh words
 - One that shows what is at stake
-* "In conclusion, there are many views on this topic."
 - One that calls for a specific action
+* "In conclusion, there are many views on this topic."
 > It gives no judgement and leaves the argument unfinished.
 ? "Safer roads, healthier pupils, stronger families" uses:
+- A false dilemma
+- A straw man
 * The rule of three
 - A rhetorical question
-- A straw man
-- A false dilemma
 > Three parallel items create rhythm and emphasis.
 ? Why should rhetorical devices be used sparingly in formal essays?
-- They are grammatically wrong
+- They are against the rules of grammar, and an examiner will be obliged to mark each one as an error
+- They make essays too short
 - Examiners do not allow them
 * Too many make the writing sound like a rally rather than reasoning
-- They make essays too short
 > Restraint keeps the focus on reasons.
 ? In a 45-minute examination essay, what is the purpose of the first ten minutes?
-- To write the introduction twice
 * To read the question carefully and plan the thesis, reasons and objection
-- To count the words
 - To memorise quotations
+- To count the words
+- To write a careful introduction, and then to copy it out again neatly
 > Planning produces a better organised essay.
 ? Whom should you ask to read your draft argument?
-- Only friends who agree with you
-- Nobody
+- Two or three friends who already agree with you
 * Someone likely to disagree with you
+- Nobody
 - Only your teacher after marking
 > A critical reader reveals weak reasons and missed objections.
 
@@ -1062,87 +1303,87 @@ All work must be your own; do not use AI tools to write or revise the essay. Mar
 @final
 ? Which is an arguable thesis?
 - Lagos is a large city
-- I enjoy football
+- Every pupil has the right to be safe while he or she is in school
 * Our school should replace compulsory extra lessons with optional, free ones
-- Pupils should be safe at school
+- I enjoy football
 > Informed people could reasonably disagree with it.
 ? Which kind of claim states what should be done?
+- Definition
+* Policy
 - Fact
 - Value
-* Policy
-- Definition
 > Policy claims propose action.
 ? What does the STAR check test?
 - Spelling, tone, accuracy and rhythm
-* Whether evidence is sufficient, typical, accurate and relevant
-- Structure, title, argument and references
 - Style, theme, audience and register
+- Whether the structure, title, argument and references are all in the right order
+* Whether evidence is sufficient, typical, accurate and relevant
 > STAR is a test for the quality of evidence.
-? What is a warrant in the Toulmin model?
-- The writer's qualifications
-* The assumption that links the evidence to the claim
-- A counterargument
-- A quotation from an expert
-> Unstated warrants often decide whether an argument works.
+? "This road is the only way to three schools, so repair it first." Which sentence is the warrant?
+* "Roads that are the only way to schools should come first."
+- "The council has a budget for roads this year."
+- "The road is the only way to three schools."
+- "The road should be repaired first."
+> It is the link between the evidence and the claim.
 ? Which response concedes and outweighs?
-- "The objection is completely false."
-* "It is true that this will cost money, but the savings over five years will be greater."
 - "Those who object are lazy."
+- "The objection is completely false, and those who raise it know very well that it is false."
 - "Nobody really believes that."
+* "It is true that this will cost money, but the savings over five years will be greater."
 > It admits the point, then shows the benefit is greater.
 ? "They want phones in school so pupils can play games all day" is a:
-- Red herring
-- False cause
 * Straw man
+- False cause
 - Rule of three
+- Red herring
 > It distorts the opposing view into a weaker one.
 ? "If we allow one Pidgin service, soon nobody will speak English" is a:
-- Hasty generalisation
-* Slippery slope
 - Ad hominem
+* Slippery slope
 - Valid deduction
+- Hasty generalisation
 > It predicts a chain of events without evidence.
 ? Which builds ethos in an essay?
 - Sarcasm about opponents
-- Frequent careless errors
+- Telling the reader that you have never yet been wrong
 * Accurate facts and fair treatment of the other side
-- Claiming to be always right
+- Frequent careless errors
 > Readers trust accurate, fair writers.
 ? Which is manipulation rather than persuasion?
-- Giving reasons and evidence
 - Stating the other side fairly
+- Giving reasons and evidence
 * Inventing a deadline to pressure readers into acting
-- Using a true, typical human example
+- Using a true example of one person, chosen because it is typical of many
 > False urgency pressures instead of persuading.
 ? Which use of Scripture in an argument is faithful?
-* Quoting in context and showing how it applies
-- Claiming God endorses your personal opinion
 - Attaching verses without explanation
+* Quoting in context and showing how it applies
+- Adding a verse at the end, so that nobody in the meeting will dare to disagree
 - Quoting half a verse to change its meaning
 > Faithful use respects context and explains application.
 ? For a proposal to fix a local problem, which structure fits best?
+- Chronological order
 - Rogerian
-- Chronological
-* Problem–solution
 - Spatial
+* Problem–solution
 > It moves from problem to workable solution and call to action.
 ? What should an argumentative conclusion avoid?
-- Restating the thesis in fresh words
-- Showing what is at stake
-- Calling for a specific action
 * Introducing a new reason
+- Restating the thesis in fresh words
+- Calling for a specific action
+- Showing what is at stake
 > New reasons belong in the body, where they can be supported.
 ? In an examination with no sources, what should you do about evidence?
-- Invent precise statistics
 - Leave out all evidence
+- Invent precise statistics
 * Use honest general knowledge, everyday examples and clearly marked hypothetical cases
-- Quote famous people from memory, guessing their words
+- Quote famous people from memory, and guess the exact words if you have forgotten them
 > Honest examples are acceptable; invented figures are not.
 ? What is the first thing to check when revising an argument?
+- Whether each paragraph is of about the same length
+* Whether the thesis is arguable and the essay defends it
 - Commas
 - Font size
-* Whether the thesis is arguable and the essay defends it
-- The title's length
 > Revision begins with the largest issues.
 
 @reading

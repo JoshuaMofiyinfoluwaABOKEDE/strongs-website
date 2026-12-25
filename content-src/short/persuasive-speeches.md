@@ -4,8 +4,9 @@
 @level Intermediate
 @effort 3–4 hours a week
 @hours 15–20 hours
+@standard 2
 @summary Learn to write and deliver speeches that change minds and move people to act: analyse listeners, build credibility, choose persuasive patterns such as problem–solution and the motivated sequence, use stories, emotion and memorable language with integrity, deliver with conviction, handle questions and hostile audiences, and speak to councils, congregations and donors.
-@about A persuasive speech asks listeners to believe something, change something or do something, and it must succeed in one hearing. Listeners cannot reread, skim back or check a footnote. They judge the speaker as well as the message, and they decide quickly whether to listen. This course teaches the craft of the persuasive speech from first analysis to final applause. You will learn the purposes of persuasive speaking and how to analyse listeners' attitudes, knowledge and values. You will learn how credibility is built before, during and after a speech. You will practise the main persuasive patterns: problem–solution, the motivated sequence, comparative advantages, criteria–satisfaction and refutation. You will learn to use stories, emotional appeals and memorable language without manipulation, and to deliver with voice, pause and presence. You will prepare for questions and hostile audiences, and write advocacy speeches for decision-makers, appeal and fundraising speeches, and calls to action in community and church life. The course complements Speechwriting, which covers occasion speeches and writing for others, and Public Speaking and Preaching.
+@about A persuasive speech asks listeners to believe something, change something or do something, and it must succeed in one hearing. Listeners cannot reread, skim back or check a footnote. They judge the speaker as well as the message, and they decide quickly whether to listen. This course teaches the craft of the persuasive speech from first analysis to final applause. You will learn the purposes of persuasive speaking and how to analyse listeners' attitudes, knowledge and values. You will learn how credibility is built before, during and after a speech. You will practise the main persuasive patterns: problem–solution, the motivated sequence, comparative advantages, criteria–satisfaction and refutation. You will learn to use stories, emotional appeals and memorable language without manipulation, and to deliver with voice, pause and presence. You will prepare for questions and hostile audiences, and write advocacy speeches for decision-makers, appeal and fundraising speeches, and calls to action in community and church life. The course complements Speechwriting, which covers occasion speeches and writing for others, and Public Speaking and Preaching. Every lesson has a chart, plan or marked-up script, and three exercises with answers you open after trying. You will study a complete speech by Sojourner Truth, compare two reports of it, and take a finished five-minute speech apart line by line.
 @audience Intermediate writers and speakers, students, advocates, NGO and community leaders, pastors and ministry leaders, youth leaders, union and association officers, entrepreneurs who pitch, and anyone who must persuade listeners face to face.
 @prerequisites None: open to everyone. Builds on: Debate Writing: Cases, Rebuttals and Parliamentary Formats. Leads to: Petitions, Open Letters and Manifestos. Related: Speechwriting; Public Speaking and Preaching; Persuasive Writing and Rhetoric.
 @objectives
@@ -46,6 +47,8 @@ Persuasive speeches usually aim at one of three outcomes.
 3. **Actuate**: move listeners to a specific action ("Register to donate blood at the clinic on Saturday").
 
 Knowing which you seek shapes everything else. Reinforcing calls for inspiration and renewed reasons; changing calls for careful evidence and answered objections; actuating calls for a clear, easy, specific step.
+
+![Three horizontal scales running from strongly against, through no view, to doing it. Reinforce: a short arrow near the right end, already agree to agree more strongly. Change: a longer arrow from against to open. Actuate: a short arrow from agree to doing it.](/courses/persuasive-speeches/how-far-to-move-them.svg "Three purposes, three distances. Ask for the distance your listeners can travel today.")
 
 ### Questions of fact, value and policy
 Persuasive speeches also address different kinds of questions.
@@ -97,7 +100,19 @@ A single speech rarely changes deeply held views on its own. Persuasion often ha
 - Ending without any request of the listeners.
 
 ### Try it
-Choose three persuasive speeches you might give: one to reinforce, one to change and one to actuate. For each, write the audience, the specific purpose and the central idea in one sentence each.
+**1. Spot it.** Reinforce, change or actuate? (a) "You already visit the prison. Let me tell you what your visits have done." (b) "Bring one torch battery to the hall on Friday." (c) "I used to think that girls should not be prefects. Hear why I stopped."
+
+**2. Fix it.** "I want to talk about hygiene." Write a specific purpose and a central idea for a talk to food sellers.
+
+**3. Write it.** Write the specific purpose of your own speech. Then cross out every word that could be cut without changing what listeners must *do* or *believe*.
+
+:::answers Try first, then open the answers
+1. (a) reinforce, (b) actuate, (c) change. Each one asks for a different speech, even if the subject is the same.
+2. One good answer. Purpose: "To persuade the food sellers at Gate 2 to cover their stalls with netting from Monday." Central idea: "Two hundred naira of netting keeps flies off your food and brings your customers back." (Illustrative example.) *Hygiene* was a subject. This is a request.
+3. If the word *about* is still there, you have a subject. "To persuade my class *to*…" is the shape you want.
+:::
+
+**For your project:** Write both sentences on a card. Keep it in front of you while you draft, and cut whatever does not serve them.
 
 ### Key takeaways
 - A persuasive speech aims to change belief, attitude or action.
@@ -105,56 +120,6 @@ Choose three persuasive speeches you might give: one to reinforce, one to change
 - Persuasive speeches address questions of fact, value and policy.
 - Write the specific purpose and central idea before drafting.
 - Speeches need clear structure, repetition, concrete examples and a clear request.
-
-### Quiz
-? A persuasive speech differs from an informative speech mainly because it:
-* Asks listeners to change belief, attitude or action
-- Contains no facts
-- Is always shorter
-- Avoids other views
-> Persuasion seeks a response.
-? A speech urging students to register for a blood drive next Saturday aims to:
-- Reinforce
-- Change
-* Actuate
-- Inform only
-> It asks for a specific action.
-? "To persuade my audience that honesty in examinations matters more than grades" addresses a question of:
-- Fact
-* Value
-- Policy
-- Definition
-> It judges what matters more.
-? The central idea of a persuasive speech is:
-- The title
-- The list of sources
-- The speaker's introduction
-* The main message in one sentence
-> It states what the speech argues.
-? Why do speeches need more repetition than essays?
-- Speakers forget their lines
-- Judges require it
-* Listeners hear the speech once and cannot reread
-- It fills time
-> Repetition helps listeners remember.
-? Deuteronomy 30:19 shows a speech ending with:
-* A clear choice set before the hearers
-- A summary only
-- A joke
-- A list of statistics
-> "Choose life."
-? A speech that renews commitment to beliefs listeners already hold aims to:
-- Change
-- Actuate
-- Entertain only
-* Reinforce
-> Reinforcement strengthens existing beliefs.
-? Ending a persuasive speech without any request:
-- Is ideal
-* Weakens it, because listeners do not know what to believe or do
-- Is required in church settings
-- Improves credibility
-> Persuasion asks for a response.
 
 ## Analysing the listeners | 1 Corinthians 9:19–22; Proverbs 25:11
 Paul adapted his approach so carefully to his hearers that he could say, "I am made all things to all men, that I might by all means save some" (1 Corinthians 9:22). In the synagogue he reasoned from the Scriptures; at Athens he began with an altar and quoted their poets. A persuasive speaker must know who is listening before deciding what to say. This lesson gives practical tools for analysing an audience.
@@ -180,6 +145,8 @@ Paul adapted his approach so carefully to his hearers that he could say, "I am m
 Social judgement theory, developed by the psychologists Muzafer Sherif, Carolyn Sherif and Carl Hovland, suggests that people judge a message by comparing it with their own position. Each person has a range of views they find acceptable (the latitude of acceptance), a range they find unacceptable (the latitude of rejection), and a range in between about which they are uncommitted. A message that falls far inside the latitude of rejection may be dismissed or may even push people further away.
 
 The practical lesson: **set a realistic goal**. With a strongly opposed audience, aim to move them one step, perhaps from rejection to openness, rather than to full agreement in one speech.
+
+![A bar divided into three zones: they would accept, they have no firm view, they reject. Under it three requests: a trial for three months in the old store, falls in the first zone; a room of their own next year, falls in the middle; full funding tonight, falls in the third, and an arrow shows it bouncing back.](/courses/persuasive-speeches/three-zones.svg "The same request, sent into three different zones. (Illustrative example.)")
 
 ### Adapting to attitude
 | Audience attitude | Strategy |
@@ -219,7 +186,19 @@ Consider whether to speak in English, a Nigerian language or both. In many commu
 - Using examples or language that exclude part of a mixed audience.
 
 ### Try it
-Choose a real audience you might address. Write an audience analysis using the six areas in the first table. Then write a realistic persuasive goal for that audience and three adaptations you will make.
+**1. Spot it.** You want the elders to fund a computer room. They think it is a waste. Which goal is realistic for tonight? (a) Full funding. (b) Permission for a three-month trial in the old store. (c) An apology for their attitude.
+
+**2. Fix it.** "They are old, so they will not understand computers." Replace this guess with three questions that you could ask before the meeting.
+
+**3. Write it.** Fill in the six rows of the table for your own audience. Mark with a star every answer that is only a guess.
+
+:::answers Try first, then open the answers
+1. (b). It is one step from where they stand. (a) falls inside what they already reject, and a loud *no* is hard to take back. (c) would end the evening.
+2. One good set: What did they say when the generator was bought? Which of them has a grandchild at the university? What do they fear will happen to the money? You may find that their objection is the money and not the machines.
+3. If there are more than two stars, telephone someone who will be there. Ten minutes on the phone is worth an hour of polishing.
+:::
+
+**For your project:** Write the goal that you would be glad of, and the goal that you will actually ask for. They need not be the same.
 
 ### Key takeaways
 - Analyse attitude, knowledge, values, demographics, situation and relationship.
@@ -227,56 +206,6 @@ Choose a real audience you might address. Write an audience analysis using the s
 - Social judgement theory suggests setting realistic goals within listeners' range of acceptance.
 - Adapt strategy to favourable, neutral, undecided and opposed audiences.
 - In mixed audiences, target key decision-makers and use examples that cross groups.
-
-### Quiz
-? Social judgement theory was developed by:
-* Muzafer Sherif, Carolyn Sherif and Carl Hovland
-- Aristotle and Cicero
-- Stephen Toulmin
-- Alan Monroe
-> It describes latitudes of acceptance and rejection.
-? A message that falls deep in listeners' latitude of rejection is likely to:
-- Persuade them fully
-- Be remembered fondly
-* Be dismissed or even push them further away
-- Have no effect on anyone
-> Too large a leap can backfire.
-? With a strongly opposed audience, a realistic goal is often to:
-- Achieve full agreement in one speech
-* Move them one step, for example from rejection to openness
-- Avoid speaking
-- Insult their views
-> Modest goals are more achievable.
-? For a favourable audience, a good strategy is to:
-- Spend the whole speech on basic evidence
-- Avoid any request
-- Argue with them
-* Reinforce, inspire and ask for a specific action
-> They need motivation, not conversion.
-? Paul's approach in 1 Corinthians 9:22 is applied to speaking as:
-- Changing the message for every audience
-- Speaking only to believers
-* Adapting approach to the listeners while keeping the message
-- Refusing to adapt
-> All things to all men, to save some.
-? In a mixed audience, you should:
-* Use examples that cross groups and respect everyone present
-- Use jokes about one tribe to warm up another
-- Speak only to the youngest
-- Use as much jargon as possible
-> Respect and shared examples unite listeners.
-? "What happened before you spoke?" is a question about the:
-- Speaker's credentials
-- Demographics
-- Values
-* Situation
-> The situation shapes mood and energy.
-? In the worked example, the realistic goal for the elders is:
-- Immediate full funding
-* A three-month pilot funded from the levy
-- Cancelling the levy
-- Electing a new chairman
-> Modest steps for sceptical listeners.
 
 ## Credibility before, during and after the speech | 1 Samuel 3:19–20; 1 Thessalonians 2:3–10
 As Samuel grew, "the LORD was with him, and did let none of his words fall to the ground. And all Israel from Dan even to Beersheba knew that Samuel was established to be a prophet" (1 Samuel 3:19–20). His words carried weight because of his character and record. Paul reminded the Thessalonians that his exhortation "was not of deceit, nor of uncleanness, nor in guile", and that they had seen "how holily and justly and unblameably we behaved ourselves among you" (1 Thessalonians 2:3, 10). Listeners judge the speaker as well as the speech. This lesson shows how credibility works and how to build it honestly.
@@ -298,6 +227,8 @@ Public speaking textbooks often describe credibility in three stages.
 1. **Initial credibility**: what listeners think of you before you speak, based on your reputation, title, introduction and appearance.
 2. **Derived credibility**: what you gain or lose during the speech, through what you say and how you say it.
 3. **Terminal credibility**: what listeners think of you at the end, which becomes your initial credibility next time.
+
+![A line graph of trust during the young nurse's talk. She starts low, a stranger. It rises at my mother sold provisions near the mosque, rises at eight years a nurse, dips slightly when she says vaccines, and rises highest when she says including the ones I cannot fully answer. A dotted line carries the last level on to her next talk.](/courses/persuasive-speeches/trust-over-one-evening.svg "Where you finish tonight is where you will start next time. (A picture, with no measurements. Illustrative example.)")
 
 ### Building initial credibility
 - **Arrange a good introduction**: if someone introduces you, give them a short, accurate note about why you are qualified to speak on this subject.
@@ -344,7 +275,19 @@ In one minute she shows competence (her work), goodwill (understanding fears), c
 - Neglecting goodwill: appearing not to care about listeners' concerns.
 
 ### Try it
-Choose a speech you might give. Write a short introduction for someone else to read about you (60–80 words), then write your own first minute of the speech, building competence, character and goodwill as in the worked example.
+**1. Spot it.** Which line builds which part of credibility: competence, trustworthiness or goodwill? (a) "I have repaired boreholes for eleven years." (b) "I do not know the exact cost, and I will not guess." (c) "I know that many of you walked here after a long day."
+
+**2. Fix it.** "As an expert with several degrees, I expect you to take my word for it." Say who you are so that traders will want to listen.
+
+**3. Write it.** Write three sentences introducing yourself on your subject. No titles are allowed.
+
+:::answers Try first, then open the answers
+1. (a) competence; (b) trustworthiness; (c) goodwill. A good opening minute has a little of all three.
+2. One good answer: "I sold fish at the back of this market until I was nineteen. Then I trained as an engineer, and I have spent ten years building drains." (Illustrative example.) The degree is in there. So are they.
+3. Read them to a friend and ask: "Would you lend this person money?" If they hesitate, find out which of the three is missing.
+:::
+
+**For your project:** List anything you might gain if your listeners agree. Decide in which sentence you will say so.
 
 ### Key takeaways
 - Credibility (ethos) includes competence, trustworthiness and goodwill.
@@ -354,54 +297,61 @@ Choose a speech you might give. Write a short introduction for someone else to r
 - Credibility is easily lost through errors, exaggeration, insults or hidden interests.
 
 ### Quiz
-? Aristotle's term for the speaker's credibility is:
-* Ethos
-- Pathos
-- Logos
-- Kairos
-> Ethos is persuasion through character.
-? The three dimensions of credibility described by McCroskey and others are:
-- Height, voice and dress
-- Logos, pathos and kairos
-* Competence, trustworthiness and goodwill
-- Speed, volume and pitch
-> These shape whether listeners believe a speaker.
-? Initial credibility is:
-- What listeners think at the end
-* What listeners think before you speak
-- Credibility borrowed from Scripture
-- The same as terminal credibility
-> It comes from reputation and introduction.
-? Admitting "I do not know the exact cost yet" usually:
-- Destroys credibility
-- Is forbidden in persuasive speeches
-- Shows lack of goodwill
-* Builds trustworthiness
-> Honesty about limits builds trust.
-? Hiding a personal interest in the outcome of a speech:
-- Has no effect
-- Improves competence
-* Risks serious loss of credibility if discovered
-- Is expected
-> Hidden interests damage trust.
-? 1 Thessalonians 2:3–10 is used to show that Paul's persuasion rested partly on:
-* His honest conduct among the hearers
-- His wealth
-- His titles
-- Clever tricks
-> His behaviour supported his words.
-? In the worked example, "I understand why" shows mainly:
-- Competence
+? "You already visit the prison. Let me tell you what your visits have done." The purpose is to:
+- Inform only
+- Change
+* Reinforce
+- Actuate
+> The listeners already agree; the speaker is strengthening their commitment.
+
+? Which is a specific purpose, and not only a subject?
+- To talk about hygiene in the market generally
+- To share some thoughts about food and safety
+- Hygiene, flies and the health of our community
+* To persuade Gate 2 food sellers to net their stalls
+> It names who should do what.
+
+? The elders think a computer room is a waste. Which request is most realistic tonight?
+- A vote on every school building
+* A three-month trial in the old store
+- A full computer room, funded at once
+- A public apology for their attitude
+> One step from where they stand is likelier than full agreement.
+
+? What does a message deep in the listeners' "latitude of rejection" often do?
+* It is dismissed, and may push them further away
+- It has no effect of any kind on them
+- It makes them more curious about the speaker
+- It surprises them into agreeing at once
+> Social judgement theory warns against asking for too much too soon.
+
+? "I do not know the exact cost, and I will not guess." This builds:
+- Fear in the audience
 - Initial credibility
-- Borrowed credibility
-* Goodwill
-> It shows care for listeners' fears.
-? Terminal credibility becomes:
-- Irrelevant after the speech
-* Your initial credibility the next time you speak
-- The same as competence
-- A type of visual aid
-> Reputation carries forward.
+- Competence in accounting
+* Trustworthiness
+> Admitting a limit honestly shows character.
+
+? Which opening suits a trained engineer speaking to market traders?
+- "As an expert with three degrees, I shall explain drainage."
+- "I apologise that I am not really used to speaking to people."
+* "I sold fish here until I was nineteen. Now I build drains."
+- "Most of you will not follow this, but I shall do my best."
+> It shows both skill and belonging.
+
+? Credibility at the end of tonight's speech becomes:
+* Your starting credibility next time
+- The property of the organiser
+- Of no further importance
+- Smaller each time you speak
+> Terminal credibility is the next speech's initial credibility.
+
+? Why does a speech need more repetition than an essay?
+- Repetition makes a short speech seem longer
+* Listeners cannot turn back a page
+- Listeners are less intelligent than readers
+- Speakers forget what they have already said
+> A speech is heard once, at the speaker's pace.
 
 # Organising persuasive speeches | Problem–solution, the motivated sequence and comparative advantages, and criteria and refutation.
 ## Problem–solution and problem–cause–solution | Nehemiah 2:17–18; Exodus 18:13–24
@@ -470,6 +420,8 @@ This pattern is useful when popular explanations are wrong. If people believe fl
 ### Balancing the problem and the solution
 Speakers often fall in love with the problem. They have gathered vivid stories and alarming facts, and they spend most of their time on them. But listeners who are convinced the problem is serious and then hear a rushed, vague solution may leave feeling helpless rather than motivated. Plan your time in advance: if your speech is eight minutes, give the problem perhaps three minutes and the solution three or four, with the rest for opening and close. Where your audience already accepts the problem, shorten that section sharply and spend your time on why your solution is the right one. Where listeners doubt the problem exists, you may need more time on it, but still leave enough to make the solution clear and believable.
 
+![Two bars, each divided into eight minutes. The first speaker: opening 1, problem 6, solution half a minute, close half a minute. The second speaker: opening 1, problem 2.5, solution 3.5, close 1.](/courses/persuasive-speeches/eight-minutes-two-ways.svg "The same eight minutes. The second speaker leaves people with something to do. (Illustrative example.)")
+
 ### Common mistakes
 - Spending almost all the speech on the problem and rushing the solution.
 - A vague solution ("Something must be done").
@@ -478,7 +430,19 @@ Speakers often fall in love with the problem. They have gathered vivid stories a
 - No specific call to action.
 
 ### Try it
-Choose a problem in your community, school, church or workplace. Write a problem–cause–solution outline with evidence for each part, one answered objection and a specific call to action.
+**1. Spot it.** The residents say, "It floods because God sends rain." You know that the drains are blocked. Which pattern do you need, and why?
+
+**2. Fix it.** A speaker spends six of eight minutes on the horrors of the flood, and says at the end, "So something must be done." What should she change?
+
+**3. Write it.** Write your problem in one sentence that has a number in it, and your solution in one sentence that has a date in it.
+
+:::answers Try first, then open the answers
+1. Problem–cause–solution. They agree about the problem already. Until the cause changes in their minds from rain to refuse, a drain-clearing day will make no sense to them.
+2. She should cut the horrors to about three minutes and give the solution three or four: what, who, when, how much, and the answer to "We are too busy." Fear without a next step only makes people tired.
+3. One good answer: "Our street has flooded four times since June. On Saturday the 29th, twenty of us could clear all the drains before breakfast." (Illustrative example.)
+:::
+
+**For your project:** Write the times beside each part of your outline. Add them up. Is there more time for the answer than for the trouble?
 
 ### Key takeaways
 - Problem–solution suits policy speeches: show the problem, present the solution, ask for action.
@@ -486,56 +450,6 @@ Choose a problem in your community, school, church or workplace. Write a problem
 - Show the solution is specific, effective, practical and worth its costs.
 - Add a cause section when listeners misunderstand why the problem exists.
 - End with a specific, easy call to action.
-
-### Quiz
-? The problem–solution pattern is most suited to speeches on questions of:
-* Policy
-- Pure definition
-- Personal biography
-- Entertainment
-> It proposes action on a problem.
-? Showing "closeness" of a problem means showing:
-- How far away it is
-- The speaker's address
-* How it affects these listeners and their community
-- The history of the problem
-> Listeners must feel the problem is theirs.
-? Problem–cause–solution adds a cause section when:
-- The problem is unimportant
-* Listeners may misunderstand why the problem exists
-- There is no solution
-- The audience is favourable
-> Causes direct listeners to the right solution.
-? A vague solution such as "Something must be done" fails because it is not:
-- Emotional
-- Short
-- Popular
-* Specific
-> Listeners need to know exactly what is proposed.
-? Nehemiah 2:17–18 is used as an example of:
-- An informative lecture
-- A refutative pattern
-* Problem, solution and support leading to a response
-- A eulogy
-> The people said, "Let us rise up and build."
-? In the worked example, comparing with neighbouring estates helps show:
-* That the cause is blocked drains, not just rain
-- That the rain is heavier elsewhere
-- That the council is responsible
-- That flooding is not serious
-> Comparison identifies the real cause.
-? Spending almost all the speech on the problem tends to:
-- Strengthen the solution
-- Shorten the call to action helpfully
-- Make listeners act immediately
-* Leave the solution rushed and unconvincing
-> Balance problem and solution.
-? A good call to action is:
-- General and inspiring only
-* Specific and easy to take
-- Hidden in the middle
-- Optional
-> "Write your name on the sheet at the door."
 
 ## The motivated sequence and comparative advantages | Acts 2:14–41; Nehemiah 2:1–8
 On the day of Pentecost, Peter gained attention ("Ye men of Judaea... hearken to my words"), showed a need ("Jesus... ye have taken, and by wicked hands have crucified"), presented the answer ("God hath raised up"), and when his hearers were "pricked in their heart" and asked, "What shall we do?", he gave a clear action: "Repent, and be baptized" (Acts 2:14–41). That movement, from attention to action, is the heart of a famous pattern for persuasive speeches. This lesson covers the motivated sequence and the comparative advantages pattern.
@@ -571,6 +485,8 @@ Visualisation should be vivid but honest; do not promise what the solution canno
 4. **Visualisation**: "Picture this hall next term: rows of students, heads bent over their books, a retired teacher answering a question about algebra. Picture the WAEC results next year. Picture parents who know where their children are at night."
 5. **Action**: "Next Sunday we will take a special offering for the lights. Give what you can. And if you can give two hours one evening a month, write your name on the volunteer list today."
 
+![The study centre speech in five rows, each with the listener's question on the left and the speaker's line on the right. Why should I look up? Six students were reading under a petrol station's lights. What is wrong? They have no light at home. What can be done? Open this hall from 6 to 9. What would that be like? Rows of students, heads bent. What do I do? Write your name on the list today.](/courses/persuasive-speeches/five-steps-one-hall.svg "Read down: each step answers the question that the last one raised. (Illustrative example.)")
+
 ### Comparative advantages
 When listeners already agree there is a problem, and perhaps already have a solution, a different pattern may work better. **Comparative advantages** shows that your proposal is better than the alternatives (including the current arrangement).
 
@@ -601,7 +517,19 @@ When listeners already agree there is a problem, and perhaps already have a solu
 - An action step that is vague.
 
 ### Try it
-Write a motivated sequence outline for a speech asking a real group to take a specific action. Include a vivid but honest visualisation step with both positive and negative pictures, and an action step listeners can take that day.
+**1. Spot it.** Name the step. (a) "Picture your daughter reading at this table in June." (b) "Fold the form, and put it in the box by the door." (c) "Sixty pupils share nine textbooks."
+
+**2. Fix it.** Your members already agree that the fellowship needs transport. You have written a full motivated sequence on how sad it is to have no bus. What pattern should you use instead?
+
+**3. Write it.** Write a visualisation of three sentences for your own proposal. Promise nothing that you could not deliver.
+
+:::answers Try first, then open the answers
+1. (a) visualisation, (b) action, (c) need. Attention and satisfaction are missing: what would you put there?
+2. Comparative advantages. They do not need persuading that they need transport. They need to know why hiring is better than buying: cost, repairs, parking, size.
+3. Check every verb. "Your son *will* pass" is a promise that nobody can keep. "Your son will have a light and a table" is one that you can.
+:::
+
+**For your project:** If you use the sequence, write one sentence for each of the five steps before you write anything else. The speech is those five sentences, grown.
 
 ### Key takeaways
 - Monroe's motivated sequence: attention, need, satisfaction, visualisation, action.
@@ -609,56 +537,6 @@ Write a motivated sequence outline for a speech asking a real group to take a sp
 - Comparative advantages shows your proposal is better than alternatives when the problem is agreed.
 - Choose the pattern that fits where listeners stand.
 - End every pattern with a specific action.
-
-### Quiz
-? The motivated sequence was developed by:
-* Alan H. Monroe
-- Stephen Toulmin
-- Carl Rogers
-- Aristotle
-> Monroe developed it in the 1930s.
-? Which step distinguishes the motivated sequence from simple problem–solution?
-- Attention
-- Need
-* Visualisation
-- Satisfaction
-> Listeners picture the results.
-? Peter's Pentecost sermon ends with the action:
-- "Go home and think about it"
-* "Repent, and be baptized"
-- "Read more about it"
-- "Vote for me"
-> A clear, specific action.
-? Comparative advantages is most suitable when listeners:
-- Do not see any problem
-- Are hostile to the speaker
-- Need a definition
-* Agree on the problem but debate solutions
-> It compares options.
-? Visualisation that promises more than the solution can deliver is:
-- The strongest form of persuasion
-- Required by Monroe
-* Dishonest and likely to damage credibility
-- Harmless
-> Keep pictures honest.
-? In the worked example, the attention step uses:
-* A concrete scene of students studying under petrol station lights
-- A statistic
-- A joke
-- A definition
-> A vivid scene gains attention.
-? Negative visualisation describes:
-- The speaker's failures
-- The opponent's character
-- Only past events
-* The consequences if listeners do not act
-> It pictures the cost of inaction.
-? The satisfaction step presents:
-- The problem
-* The solution
-- The speaker's credentials
-- The final applause
-> Satisfaction answers the need.
 
 ## Criteria–satisfaction and refutative patterns | Joshua 24:14–15; Acts 17:22–31
 Joshua did not simply command Israel to serve the LORD. He reminded them of what God had done, set out the standard ("fear the LORD, and serve him in sincerity and in truth"), and invited a choice measured against it (Joshua 24:14–15). At Athens, Paul began from the Athenians' own religious devotion and their poets' sayings, then showed that the "unknown god" they sought was the Creator who now commands all men to repent (Acts 17:22–31). Some audiences must first agree on a standard before they can accept a conclusion; others hold objections that must be cleared away first. This lesson covers two patterns for those situations.
@@ -683,6 +561,8 @@ In this pattern, you first win agreement on the **criteria** (standards) for a g
 3. **Satisfaction**: phones handed in at the gate and returned at closing (protects learning); a phone at the office for emergencies (parents can reach them); clear rules and secure storage (safety).
 4. **Comparison**: a total ban fails the emergency criterion; no rule fails the learning criterion.
 5. **Action**: "Vote today to adopt the policy for one term, and review it at our next meeting."
+
+![A table of three phone plans tested against three criteria: safe, protects learning, reachable in an emergency. A total ban: yes, yes, no. No rule at all: no, no, yes. Hand in at the gate, with an office phone: yes, yes, yes.](/courses/persuasive-speeches/three-tests-three-plans.svg "Agree on the top row first. After that, the table argues for you. (Illustrative example.)")
 
 ### The refutative pattern
 When listeners hold strong objections or misconceptions, they may not hear your case until those objections are answered. The refutative pattern begins with them.
@@ -720,7 +600,19 @@ Research on correcting misinformation suggests that simply repeating a myth can 
 - Spending so long on objections that your own case is lost.
 
 ### Try it
-Choose a proposal that some listeners oppose. Write two outlines: one using criteria–satisfaction (three criteria, each satisfied) and one using the refutative pattern (two objections, each refuted). Decide which suits your audience better and explain why in two sentences.
+**1. Spot it.** Which pattern fits? (a) Parents have heard that the new vaccine is dangerous. (b) Two families cannot agree on a burial ground, but both want it to be near, dry and affordable.
+
+**2. Fix it.** "People say that the borehole water makes you ill. It makes you ill, they say. Is it true that it makes you ill?" How should this be rebuilt?
+
+**3. Write it.** Write three criteria for a decision your group must make. Do not mention any proposal.
+
+:::answers Try first, then open the answers
+1. (a) refutative: a belief is standing in the doorway. (b) criteria–satisfaction: they already share a standard, and only need to look at the land with it.
+2. Fact, myth once, reason, fact. One good answer: "The water was tested in March, and it is safe to drink. Some people were ill in January, and they blamed the borehole; the clinic traced it to one food stall. The water is safe, and the certificate is on the wall." (Illustrative example.)
+3. A good criterion can be accepted by someone who dislikes your plan. "It must be mine" is not one.
+:::
+
+**For your project:** Write the one belief that is most likely to stop your listeners hearing you. Will you meet it at the start or on the way?
 
 ### Key takeaways
 - Criteria–satisfaction wins agreement on standards, then shows the proposal meets them.
@@ -730,54 +622,61 @@ Choose a proposal that some listeners oppose. Write two outlines: one using crit
 - Combine patterns as needed, always ending with a clear call to action.
 
 ### Quiz
-? Criteria–satisfaction begins by:
-* Winning agreement on the standards for a good decision
-- Presenting the solution
-- Attacking objections
-- Telling a joke
-> Standards come first.
-? Why does criteria–satisfaction suit cautious audiences?
-- It hides the proposal entirely
-- It avoids evidence
-* It starts from common ground before any controversial proposal
-- It is shorter
-> Agreement on standards opens minds.
-? The refutative pattern is most useful when:
-- Listeners already agree
-* Strong objections or misconceptions block listening
-- There is no problem
-- The speech is very short
-> Obstacles must be cleared first.
-? When correcting a myth, many communicators recommend:
-- Repeating the myth many times
-- Ignoring the myth
-- Mocking those who believe it
-* Leading with the fact and mentioning the myth once, marked as false
-> Repetition can make myths familiar.
-? Choosing criteria that obviously favour your proposal tends to:
-- Persuade everyone
-- Satisfy all objections
-* Make listeners feel manipulated
-- Improve credibility
-> Fair criteria build trust.
-? Paul at Athens (Acts 17:22–31) began with:
-* The Athenians' own religious devotion and sayings
-- A refutation of their poets
-- A list of criteria
-- A call to action
-> He started from common ground.
-? In the PTA example, a total phone ban fails which criterion?
-- Learning
-- Safety
-- Affordability
-* Parents reaching children in an emergency
-> A ban removes emergency contact.
-? Spending too long on objections risks:
-- A stronger case
-* Losing your own case
-- Better visualisation
-- More applause
-> Balance refutation and construction.
+? Residents blame the floods on rain; the real cause is blocked drains. Which pattern fits?
+- Informative summary
+* Problem–cause–solution
+- Reinforcing pattern
+- Comparative advantages
+> The cause must be corrected before the solution makes sense.
+
+? A speaker gives six of her eight minutes to the horrors of the flood. The likely result is that listeners:
+* Feel helpless, because the answer was rushed
+- Remember every detail of the solution
+- Act at once, because they are frightened
+- Trust her more, because she was thorough
+> Leave enough time to make the solution clear and believable.
+
+? "Picture your daughter reading at this table in June." Which step is this?
+- Attention
+- Need
+* Visualisation
+- Action
+> It helps listeners imagine the result.
+
+? All agree that the fellowship needs transport; they differ on hiring or buying. Use:
+- A fear appeal
+- Problem–cause–solution
+- The refutative pattern
+* Comparative advantages
+> The debate is between solutions, not about the need.
+
+? Which visualisation is honest?
+- "Your son will certainly pass every paper."
+* "Your son will have a light and a table."
+- "Your son will never waste time again."
+- "Your son will be a governor one day."
+> It promises only what the plan can deliver.
+
+? Two families disagree about a burial ground, but both want it near, dry and affordable. Begin with:
+* The three standards they share
+- A warning about what may happen
+- The history of their old quarrel
+- The land that you prefer yourself
+> Criteria–satisfaction starts from agreed standards.
+
+? Which is the best order for correcting a rumour?
+- Fact, and then never mention the rumour
+- Rumour, laughter at it, rumour, silence
+- Rumour, rumour again, fact, rumour
+* Fact, rumour once, why it is false, fact
+> Lead with the fact and end with it.
+
+? Nehemiah 2:17–18 moves from "the distress that we are in" to "let us build up the wall". This is:
+- Advantage, then advantage
+- Myth, then fact
+* Problem, then solution
+- Criteria, then satisfaction
+> He names the problem and then calls for the work.
 
 # Language and appeals for the ear | Stories, emotional appeals with integrity, and memorable language.
 ## Stories that persuade | 2 Samuel 12:1–7; Luke 15:11–32
@@ -834,6 +733,8 @@ That is why I am asking this association tonight to fund solar lighting for our 
 
 The story is short, specific, respectful, linked to the request, and honest about the changed name.
 
+![The health-centre story set as marked text with numbers: 1, a person, a young mother; 2, a situation, at night, in our village; 3, a turning point, no light; 4, a detail, a phone torch held by her sister; 5, an outcome, both survived; 6, the link, that is why I am asking tonight.](/courses/persuasive-speeches/the-story-in-six-parts.svg "The story of the health centre with its six parts marked. (Illustrative example.)")
+
 ### Common mistakes
 - Inventing stories and presenting them as true.
 - Telling long, rambling stories with no clear point.
@@ -842,7 +743,19 @@ The story is short, specific, respectful, linked to the request, and honest abou
 - Letting the story replace evidence entirely.
 
 ### Try it
-Write two stories for a persuasive speech you are preparing: one at the opening (60–120 words) and one in the body showing the solution working or the problem's impact. Make sure each has a person, situation, problem, detail, outcome and link, and note any permission or changes needed.
+**1. Spot it.** Which can be used as it stands? (a) A true story about a member's divorce, with her name. (b) "Imagine a boy called Tunde." (c) A story you made up last night, told as if it happened to your aunt.
+
+**2. Fix it.** "There was this woman who had a lot of problems with light at the clinic and it was very bad." Shape it: person, place, moment, one detail, outcome, link. (Mark it as imagined if you must invent.)
+
+**3. Write it.** Tell your story aloud with a clock. Then tell it again in half the time.
+
+:::answers Try first, then open the answers
+1. (b) only: it says that it is imagined. (a) needs her permission, and perhaps should not be told at all. (c) is a lie, even in a good cause.
+2. One good answer: "Imagine a midwife at two in the morning. She is holding a phone in her teeth, because she needs both hands and the phone is the only light. The baby lives. She told us, 'I do not want to do that again.' Neither do I. That is why I am asking for lamps." (Illustrative example.)
+3. The second telling is nearly always better. What fell out was explanation. What stayed was the phone in her teeth.
+:::
+
+**For your project:** Write the link sentence, the one that joins the story to your request, before you write the story.
 
 ### Key takeaways
 - Stories gain attention, aid memory, invite identification and lower defences.
@@ -850,56 +763,6 @@ Write two stories for a persuasive speech you are preparing: one at the opening 
 - Shape stories around a person, situation, problem, detail, outcome and link.
 - Be honest: label hypotheticals, get permission, protect dignity.
 - Stories show meaning; evidence shows size. Use both.
-
-### Quiz
-? Nathan's story to David (2 Samuel 12) shows that stories can:
-* Lower defences before the point is made
-- Replace all moral judgement
-- Avoid any conclusion
-- Only entertain
-> David condemned the rich man before he saw himself.
-? A hypothetical story in a speech must be:
-- Presented as true
-- Avoided entirely
-* Clearly signalled as hypothetical
-- Longer than a real story
-> Never present invention as fact.
-? Before telling a real person's story, you should:
-- Add dramatic details
-* Get permission or change identifying details and say so
-- Use their full name without asking
-- Make it as shocking as possible
-> Respect and consent matter.
-? Walter Fisher argued that people often judge messages by:
-- Formal syllogisms only
-- The speaker's height
-- The number of statistics
-* Whether they form a coherent and believable story
-> Narrative coherence persuades.
-? Returning to the opening story in the conclusion:
-- Confuses listeners
-- Is forbidden
-* Gives a powerful sense of completion
-- Replaces the call to action
-> Bookending stories works well.
-? A persuasive story should usually be:
-* Short, often 60–150 words, with a clear link to the point
-- Very long and detailed
-- Unrelated to the speech
-- Told only at the end
-> Brevity and relevance matter.
-? Why should a story not replace evidence entirely?
-- Stories are always false
-- Evidence is more emotional
-- Judges forbid stories
-* A story shows meaning; evidence shows how big the problem is
-> Use both together.
-? In the worked example, "Name changed at her family's request" shows:
-- Weak storytelling
-* Honesty and respect for privacy
-- That the story is invented
-- A lack of evidence
-> Transparency builds trust.
 
 ## Emotional appeals with integrity | Jonah 3:4–10; 2 Corinthians 7:8–10
 When Jonah cried, "Yet forty days, and Nineveh shall be overthrown", the people believed God, fasted and turned from evil, and God spared the city (Jonah 3:4–10). Paul's letter made the Corinthians sorry, but he rejoiced "not, that ye were made sorry, but that ye sorrowed to repentance" (2 Corinthians 7:9). Emotion moved people to good ends. Emotion can also be exploited. This lesson teaches how to use emotional appeals (pathos) honestly and effectively in persuasive speeches.
@@ -928,6 +791,8 @@ So when you raise a danger:
 4. **Show that listeners can take it**: cost, time, ease.
 
 "Cholera spreads through dirty water. It can kill within a day. But boiling water or using purification tablets stops it, and tablets cost very little at the health centre." (Illustrative example.)
+
+![A square divided in four. Across: can I do something about it, no or yes. Up: am I in danger, low or high. High danger with no way out: people deny it, or switch off, in red. High danger with a way out: people act, in gold. Low danger with no way out: nothing happens. Low danger with a way out: perhaps later.](/courses/persuasive-speeches/danger-and-a-way-out.svg "Raise the danger only as high as the way out. (After Witte's model. A picture, with no measurements.)")
 
 ### Integrity in emotional appeals
 Emotional appeals are ethical when they are:
@@ -958,7 +823,19 @@ Emotion is most powerful when it arises from concrete, true detail rather than f
 - Using adjectives instead of concrete details to create feeling.
 
 ### Try it
-Identify the main emotion your persuasive speech should engage. Write a 120–180-word passage that engages it through concrete, true details, and check it against the five integrity tests. If it uses concern or fear, make sure it gives a clear, achievable action.
+**1. Spot it.** Which appeal is honest? (a) "Give, or your business will fail this year." (b) "The youngest sits on the floor." (c) "If you truly loved God, you would stand up now."
+
+**2. Fix it.** "Cholera is coming, and it will kill you all!" Mend it by adding what is missing.
+
+**3. Write it.** Describe a sad thing in your community in two sentences, using no word for a feeling: no *sad*, *painful* or *heartbreaking*.
+
+:::answers Try first, then open the answers
+1. (b). It is a fact, and it leaves the feeling to us. (a) is a threat and a false promise turned inside out. (c) turns love of God into a lever.
+2. It needs the truth about the danger, something to do, and the assurance that people can do it. One good answer: "Cholera has reached the next town. Boil your drinking water for one minute, or use the free tablets at the clinic, and your family will be far safer." (Illustrative example; check the advice with a health worker before you give it.)
+3. If a listener might ask, "How do you know?", you have probably used an opinion. A chair that is missing, a shoe that is too big: these need no defence.
+:::
+
+**For your project:** Beside each emotional moment in your speech, write what is *true* in it, and what the listener can *do* with the feeling.
 
 ### Key takeaways
 - Pathos gives reasons their force; speeches need both reason and emotion.
@@ -966,56 +843,6 @@ Identify the main emotion your persuasive speech should engage. Write a 120–18
 - Fear appeals work best with a clear, effective action that listeners can take.
 - Ethical appeals are truthful, proportionate, relevant, respectful and freeing.
 - Create emotion through concrete details, not adjectives.
-
-### Quiz
-? Aristotle's term for appeals to the hearers' emotions is:
-* Pathos
-- Ethos
-- Logos
-- Kairos
-> Pathos is emotional appeal.
-? Research associated with Kim Witte suggests fear appeals work best when listeners:
-- Feel completely powerless
-- Hear no solution
-* Also believe the recommended action works and that they can do it
-- Are shown the most frightening images possible
-> Threat needs efficacy.
-? Which is a manipulative emotional appeal?
-- A true story of a child without textbooks
-* Promising God's blessing in return for giving today
-- Thanking volunteers
-- Showing hope for change
-> False promises exploit listeners.
-? Emotion is usually most powerful when it arises from:
-- Strong adjectives
-- Shouting
-- Repetition of the word "sad"
-* Concrete, true details
-> Specifics move listeners.
-? 2 Corinthians 7:9 shows Paul rejoicing because sorrow led to:
-- Despair
-- Anger
-* Repentance
-- Silence
-> Emotion served a good end.
-? An emotional appeal is "proportionate" when:
-* The emotion fits the size of the issue
-- It is as strong as possible
-- It replaces all evidence
-- It is used at every point
-> Match feeling to facts.
-? In the worked honest appeal, offering "hands on Saturday" shows:
-- Pressure to give
-- A threat
-- An irrelevant detail
-* Respect for those who cannot give money and a free choice
-> It frees listeners to respond as they can.
-? Exploiting grief at a funeral to raise funds is:
-- Effective and acceptable
-* A manipulative misuse of emotion
-- Required in some churches
-- A form of logos
-> Respect the vulnerable.
 
 ## Memorable language for the ear | Ecclesiastes 3:1–8; Matthew 5:3–11
 "To every thing there is a season, and a time to every purpose under the heaven: A time to be born, and a time to die" (Ecclesiastes 3:1–2). "Blessed are the poor in spirit... Blessed are they that mourn... Blessed are the meek" (Matthew 5:3–5). Repetition, rhythm and contrast make these words unforgettable. Listeners remember sound and pattern. A persuasive speech that is heard once must use language that lingers. This lesson covers memorable language for spoken persuasion.
@@ -1071,6 +898,8 @@ In Nigerian settings, proverbs and expressions from local languages can carry gr
 
 The spoken version uses short sentences, concrete images, repetition ("dark"), a triad ("Solar lights. This year. Before another mother..."), and a refrain ("Light the centre").
 
+![Two rows showing sentence length in words. The written version: one bar of 40 words with no place to breathe. The spoken version: eight short bars of 6, 6, 5, 4, 2, 2, 7 and 3 words with gaps between them, and the last one, Light the centre, in gold.](/courses/persuasive-speeches/breaths-in-a-sentence.svg "One long breath, or eight short ones. (Illustrative example.)")
+
 ### Overuse
 Devices lose force when overused. A speech made entirely of triads and rhetorical questions sounds artificial. Use devices at key moments: the opening, transitions, the climax and the conclusion.
 
@@ -1093,7 +922,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Using proverbs or Scripture without understanding or accuracy.
 
 ### Try it
-Take the most important paragraph of your persuasive speech. Rewrite it for the ear: shorter sentences, concrete images, at least one triad, one antithesis and a refrain. Read both versions aloud and note which is easier to follow and remember.
+**1. Spot it.** Read these aloud. Which would you still remember tomorrow, and what makes it stay? (a) "It is imperative that illumination be provided." (b) "Light the clinic." (c) "The clinic should probably have better lighting in it."
+
+**2. Fix it.** "The utilisation of the facility by the youths has witnessed a tremendous increase." Say it so that an old man at the back can repeat it.
+
+**3. Write it.** Write a refrain of two to five words for your speech. Say it aloud ten times. If you are tired of it, change it.
+
+:::answers Try first, then open the answers
+1. (b): three beats, three words, one picture. It is an order that anybody could shout, and a child could chalk on a wall.
+2. One good answer: "Last year, ten young people came. This year, sixty." (Illustrative example.) Two numbers side by side do what *tremendous* was trying to do.
+3. Good refrains often begin with a verb: *open*, *light*, *mend*, *stay*. They say what you want done.
+:::
+
+**For your project:** Mark three places for your refrain: after the problem, after the solution, and at the end. No more.
 
 ### Key takeaways
 - Spoken persuasion must be clear on first hearing, rhythmic, repetitive and concrete.
@@ -1103,54 +944,61 @@ Take the most important paragraph of your persuasive speech. Rewrite it for the 
 - Use devices at key moments, not everywhere.
 
 ### Quiz
-? Anaphora is:
-* Repetition of words at the start of successive clauses
-- Repetition at the end of clauses
-- A contrast of opposites
-- A question for effect
-> "Blessed are... blessed are..."
-? "We do not ask for charity; we ask for a chance" is an example of:
-- Alliteration
-- Epistrophe
+? Which story may be told as it stands?
+* "Imagine a boy called Tunde, who has no lamp."
+- A member's divorce, with her full name included
+- An invented tale told as if it happened to your aunt
+- A true illness, told without asking the family
+> It tells listeners that it is imagined.
+
+? The sentence that joins a story to the request is called the link. Which is a link?
+- "It was two o'clock in the morning, and raining."
+- "Her sister was holding the telephone for her."
+* "That is why I am asking you for lamps tonight."
+- "Mother and baby were both well by daybreak."
+> It turns the story towards what listeners should do.
+
+? Which line moves people most honestly?
+- "Nobody in the whole world has ever suffered as we have."
+* "Six children share a desk; the youngest sits on the floor."
+- "The situation is extremely sad and truly heartbreaking."
+- "If you had any feelings at all, you would be in tears."
+> A concrete true detail does more than adjectives.
+
+? "Cholera has reached the next town!" What must follow?
+- A louder description of the danger
+- A pause so that the fear can grow
+- A list of all who have died of it
+* A clear step that listeners can take
+> Fear helps only when people see an action that works.
+
+? "Give today, or your business will fail." This appeal is:
+- A strong but fair use of fear in a good cause
+- A promise that Scripture makes to all givers
+* A threat that no speaker has the right to make
+- A piece of helpful advice about business risks
+> It pressures people with something untrue.
+
+? Which would work best as a refrain?
+- "The clinic, as I have said, needs to be lit."
+- "Illumination should be provided for the clinic."
+- "Let us consider the lighting question."
+* "Light the clinic."
+> Short, concrete and easy to repeat.
+
+? "The utilisation of the facility has witnessed a tremendous increase." For the ear, say:
+- "Usage of the facility is up tremendously."
+* "Last year ten came. This year, sixty."
+- "The facility has been very well utilised."
+- "There has been increased facility utilisation."
+> Two plain numbers are clear at first hearing.
+
+? "We do not ask for charity; we ask for a chance." Which device is this?
 * Antithesis
-- Refrain
-> It balances opposites.
-? A refrain is:
-- The speaker's title
-* A short line repeated through the speech
-- A long statistic
-- An apology
-> Refrains aid memory.
-? Why are signposts more important in speeches than in essays?
-- Judges count them
-- They make speeches longer
-- They replace evidence
-* Listeners cannot reread and need guidance to follow the structure
-> Spoken structure must be heard.
-? Long strings of numbers in a speech should usually be:
-- Read aloud in full
-- Doubled for effect
-* Rounded and the key figures repeated
-- Placed in the introduction only
-> Listeners cannot absorb many numbers.
-? Ecclesiastes 3:1–8 and Matthew 5:3–11 are cited for their use of:
-* Repetition, rhythm and pattern
-- Statistics
-- Footnotes
-- Long sentences
-> Pattern makes words memorable.
-? Overusing devices tends to make a speech:
-- More persuasive
-- Shorter
-- More accurate
-* Sound artificial
-> Use devices at key moments.
-? Proverbs from Nigerian languages should be used:
-- In every sentence
-* Where they fit, with explanation for mixed audiences and accurate understanding
-- Without understanding their meaning
-- Never
-> Culture enriches when used well.
+- Rhetorical question
+- Epistrophe
+- Signposting
+> Two contrasting ideas are balanced.
 
 # Delivery and interaction | Delivering to persuade, visual support and evidence, and questions and hostile audiences.
 ## Delivering to persuade | Nehemiah 8:4–8; Habakkuk 2:2
@@ -1172,6 +1020,8 @@ For most persuasive speeches, **extemporaneous** delivery works best: prepare th
 - **Pause**: pause before and after important lines. Silence draws attention.
 - **Pitch and emphasis**: vary them; stress the words that matter.
 - **Clarity**: pronounce clearly, especially names and numbers.
+
+![Two lines over the words Mothers give birth in the dark. We can change that. The first line is flat and unbroken. The second rises on birth, falls and slows on dark, breaks for a pause of two beats, and rises firmly on change.](/courses/persuasive-speeches/the-shape-of-a-voice.svg "The same words, spoken flat and then spoken to someone. (A drawing, not a recording.)")
 
 ### Body and eyes
 - **Stand steadily**; avoid swaying or pacing without purpose.
@@ -1217,7 +1067,19 @@ Audiences change speakers' plans. The meeting may run late, the microphone may f
 - Too little practice.
 
 ### Try it
-Prepare cue cards for your persuasive speech: opening and call to action in full, keywords for the rest, with delivery marks. Practise three times, recording the third, and note two things to improve.
+**1. Spot it.** A speaker reads every word of an excellent text without looking up. What will the listeners remember?
+
+**2. Fix it.** Mark this for delivery: "We lost two teachers in one year. We cannot lose a third." Where is the longest silence?
+
+**3. Write it.** Write your whole speech on one card: no sentences, only the words that will bring the sentences back.
+
+:::answers Try first, then open the answers
+1. The top of his head. The words may have been perfect, but nobody was spoken *to*. Better to lose a fine phrase and keep the eyes.
+2. One good answer: "We lost two teachers / in one year. [LOOK UP. COUNT TWO.] We cannot lose / a third." The silence stands between the sentences, because that is where the listeners do the sum.
+3. If you need more than twenty words, you do not know it yet. Practise aloud once more and try again.
+:::
+
+**For your project:** Record yourself on a phone. Listen once for speed, once for *em* and *you know*, and once for whether you would say yes.
 
 ### Key takeaways
 - Extemporaneous delivery from notes usually suits persuasive speeches best.
@@ -1225,56 +1087,6 @@ Prepare cue cards for your persuasive speech: opening and call to action in full
 - Stand steadily, gesture naturally and keep eye contact.
 - Conviction persuades; it must be real.
 - Practise aloud, time yourself and seek feedback.
-
-### Quiz
-? For most persuasive speeches, the best delivery method is usually:
-* Extemporaneous delivery from notes after thorough preparation
-- Reading a manuscript word for word
-- Reciting from memory
-- Impromptu speaking
-> It balances preparation and natural delivery.
-? A pause before an important line:
-- Shows the speaker forgot the words
-- Should always be avoided
-* Draws attention to it
-- Wastes time
-> Silence focuses listeners.
-? Nehemiah 8:8 stresses delivery that is:
-- Fast and loud
-* Distinct, with the sense given so listeners understand
-- Silent
-- Only for priests
-> Clarity serves understanding.
-? Recording yourself while practising helps you:
-- Avoid practice
-- Memorise every word
-- Avoid feedback
-* Notice habits such as fillers and looking down
-> Self-observation improves delivery.
-? Which should usually be written out in full on your notes?
-- Every sentence of the speech
-- Nothing at all
-* The opening, key lines, quotations and the call to action
-- Only the title
-> Critical moments need precise wording.
-? Conviction in delivery shows through:
-* A steady voice, eye contact and willingness to make a clear request
-- Shouting
-- Reading quickly
-- Avoiding the audience's eyes
-> Belief shows in presence.
-? A manuscript delivery is especially useful for:
-- Casual storytelling
-- Every persuasive speech
-- Impromptu situations
-* Formal or legal statements where precise wording matters
-> Precision sometimes requires a full text.
-? Filling every pause with "em" or "you know":
-- Improves fluency
-* Distracts listeners and weakens confidence
-- Is necessary
-- Shows conviction
-> Silence is better than fillers.
 
 ## Visual support and evidence on the platform | Jeremiah 13:1–11; Ezekiel 4:1–3
 God told Jeremiah to buy a linen girdle, hide it by the Euphrates, and later dig it up "marred" and "profitable for nothing", as a picture of Judah's pride (Jeremiah 13:1–11). Ezekiel drew Jerusalem on a tile and laid siege to it as a sign to the house of Israel (Ezekiel 4:1–3). Visual signs made the message unforgettable. Modern speakers use objects, images, charts and slides. Used well, they strengthen persuasion; used badly, they distract. This lesson covers visual support and the presentation of evidence in speeches.
@@ -1323,6 +1135,8 @@ Spoken evidence must be simpler than written evidence.
 - **Use one strong statistic** rather than many.
 - **Repeat the key number**.
 
+![A row of four adult figures. Three are pale and one is gold. Under them, two versions: printed, 24.73 per cent of 1,217 people; spoken, one in four of us.](/courses/persuasive-speeches/one-in-four.svg "Four figures speak faster than 24.73 per cent.")
+
 ### Respecting people in images
 Photographs of people, especially the poor, sick or children, must be used with care:
 
@@ -1348,7 +1162,19 @@ Option B is best: one image for impact, one chart for scale.
 - Using images of people without consent or dignity.
 
 ### Try it
-Decide what one visual (object, image or chart) would most strengthen your persuasive speech, and when in the speech it would appear. Design it on paper or a slide with one message, large labels and a clear source. Write how you will deliver the speech if the equipment fails.
+**1. Spot it.** The hall has no projector and the light may go. Which visual would you still have? (a) A slide with a graph. (b) A cracked roof sheet, held up. (c) A video.
+
+**2. Fix it.** "24.73 per cent of the 1,217 respondents reported intermittent supply." Say it aloud so that it stays in the ear.
+
+**3. Write it.** Choose one object that you could carry in one hand and that would prove your point. Write the sentence you will say when you lift it.
+
+:::answers Try first, then open the answers
+1. (b). It needs no power, it cannot fail to load, and everyone at the back can see the daylight through it.
+2. One good answer: "We asked about twelve hundred people. One in four has no steady light. Look at the person on your left, and the two on your right. One of the four of you." (Illustrative example.) The figure has found somewhere to sit.
+3. Put it down as soon as you have used it. While you are holding it, they are looking at it and not at you.
+:::
+
+**For your project:** Decide on one visual, or none. Write beside it: "If this fails, I will say…"
 
 ### Key takeaways
 - Visuals help when they show, simplify, make memorable or prove.
@@ -1356,56 +1182,6 @@ Decide what one visual (object, image or chart) would most strengthen your persu
 - Use slides sparingly; do not read them aloud.
 - Present spoken evidence simply: rounded numbers, comparisons, brief sources.
 - Use images of people with consent and respect; be ready if equipment fails.
-
-### Quiz
-? Ezekiel's drawing of Jerusalem on a tile (Ezekiel 4) is an example of:
-* A visual sign that made a message memorable
-- A written report
-- A refrain
-- A point of information
-> Visual signs reinforce messages.
-? Slides for a persuasive speech should usually have:
-- Paragraphs of text
-- Every word of the speech
-* One idea, few words and large type
-- Many small images
-> Simplicity aids attention.
-? Reading your slides aloud word for word:
-- Is best practice
-* Wastes the audience's time and weakens your connection
-- Is required in formal settings
-- Improves credibility
-> Speak, do not read.
-? Handouts are usually best given:
-- At the start, so listeners read during the speech
-- Never
-- Only to the chairman
-* At the end, so they do not distract during the speech
-> Timing prevents distraction.
-? Spoken evidence is usually clearer when numbers are:
-- Given to two decimal places
-- Listed in long sequences
-* Rounded and compared to something familiar
-- Left unsourced
-> Listeners need simple figures.
-? Because power and projectors may be unreliable, a speaker should:
-* Be ready to speak without visuals
-- Cancel the speech if slides fail
-- Bring more slides
-- Read from the laptop
-> The speech must stand alone.
-? Images of suffering people should be used:
-- As often as possible for effect
-- Without asking anyone
-- Only in black and white
-* With consent, dignity and care, especially for children
-> Respect the people shown.
-? In the worked example, Option B is best because it:
-- Uses the most images
-* Uses one powerful image for impact and one chart for scale
-- Avoids all visuals
-- Has the longest captions
-> Few, purposeful visuals work best.
 
 ## Questions, objections and hostile audiences | Acts 22:1–22; Colossians 4:6
 When Paul addressed the crowd in Jerusalem, they "gave him audience unto this word" until he mentioned the Gentiles, and then "lifted up their voices, and said, Away with such a fellow from the earth" (Acts 22:22). Persuasive speakers sometimes face listeners who are sceptical, angry or openly hostile, and questions that test every claim. "Let your speech be alway with grace, seasoned with salt, that ye may know how ye ought to answer every man" (Colossians 4:6). This lesson covers preparing for questions and handling hostile audiences.
@@ -1440,6 +1216,8 @@ Some questions are attacks disguised as questions. Respond calmly:
 - **Keep your answer short.** Long defensive answers look weak.
 - **Do not argue repeatedly** with one questioner; offer to continue privately if needed.
 - **Stay courteous**, even if the questioner is not. The rest of the audience is watching.
+
+![The question Why should we trust you with our money drawn as an iceberg-like block across a line. Above the line: anger, the tone of voice. Below, larger: the last committee disappeared with the levy; who will hold the money; who will tell us. Beside each of the lower three, the answer: you are right to be careful; two signatures; accounts on the board each month.](/courses/persuasive-speeches/under-the-question.svg "Answer what is under the line, and most of what is above it will go. (Illustrative example.)")
 
 ### Hostile audiences
 When much of the audience is opposed:
@@ -1479,7 +1257,19 @@ The answer acknowledges the concern, admits past wrong, gives specific safeguard
 - Setting unrealistic goals with hostile audiences.
 
 ### Try it
-List the five hardest questions your persuasive speech could face, including at least one hostile one. Write a short answer (two to four sentences) for each, following the steps above. Practise answering them aloud with a friend playing a sceptical listener.
+**1. Spot it.** "Where will the money come from, or have you not thought of that?" Which reply is best? (a) "I will ignore your tone." (b) "Yes, we have. ₦60,000 from the levy and ₦40,000 from the trust." (c) "That is a very good question. Next."
+
+**2. Fix it.** Someone shouts, "You people always steal!" Reply in two sentences that the *rest of the room* will respect.
+
+**3. Write it.** Write the question that you hope nobody will ask. Answer it in three sentences.
+
+:::answers Try first, then open the answers
+1. (b). It answers the money and lets the sting fall to the ground. (a) is about the speaker's feelings. (c) is an escape, and everyone sees it.
+2. One good answer: "Money has been lost here before, and people are right to be angry. This account needs three signatures, and one of them can be yours." (Illustrative example.)
+3. Look at your first word. If it is *but* or *actually*, you are defending. Begin with what is true in the question.
+:::
+
+**For your project:** Give your speech to one friend whose only task is to ask three hard questions. Write down the one that hurt.
 
 ### Key takeaways
 - Prepare short answers to the hardest questions in advance.
@@ -1489,54 +1279,61 @@ List the five hardest questions your persuasive speech could face, including at 
 - With hostile audiences, set modest goals, begin with common ground and stay respectful.
 
 ### Quiz
-? When preparing for questions, you should:
-* List the hardest questions and write short answers
-- Hope no one asks anything
-- Prepare only easy questions
-- Plan to avoid all questions
-> Preparation builds confidence.
-? If you do not know the answer to a question, you should:
-- Make up a figure
-- Change the subject
-* Say so honestly and promise to follow up, then do it
-- Criticise the questioner
-> Bluffing destroys credibility.
-? Repeating a question in a large room helps because:
-- It wastes time
-* Everyone can hear what is being answered
-- It shows you did not listen
-- It is required by law
-> The whole audience should follow.
-? With a hostile audience, a realistic goal is often:
-- Complete conversion in one speech
-- Ending the meeting quickly
-- Defeating every listener
-* Understanding or a small step
-> Modest goals are achievable.
-? Acts 22:22 shows that:
-- Every speech succeeds
-- Paul avoided hard topics
-* Even faithful speakers may be refused by hostile crowds
-- Crowds are always friendly
-> Persuasion is sometimes refused.
-? Arguing repeatedly with one hostile questioner:
-* Usually looks weak and wastes time; offer to continue privately
-- Wins the audience
-- Is the best response
-- Shows conviction
-> Move on courteously.
-? In the worked example, the speaker answers the hostile question by:
-- Denying any past problem
-- Attacking the questioner
-- Refusing to answer
-* Acknowledging the concern, admitting past wrong and giving specific safeguards
-> Honest, specific answers disarm hostility.
-? If a meeting becomes disorderly, a speaker should:
-- Shout louder than the crowd
-* Pause calmly and look to the chair to restore order
-- Insult the disruptors
-- Continue as if nothing is happening
-> Order is the chair's responsibility.
+? A speaker reads a fine text without once looking up. What is lost most?
+- The accuracy of the quotations
+- The order of the main points
+* The feeling of being spoken to
+- The length of the speech
+> Eye contact makes persuasion personal.
+
+? For most persuasive speeches the best method is to:
+* Prepare fully, then speak from brief notes
+- Wait and see what comes to mind on the day
+- Learn the whole text by heart, word for word
+- Read the whole text aloud, word for word
+> Extemporaneous delivery is prepared and still natural.
+
+? "We lost two teachers in one year. We cannot lose a third." Where is the longest pause?
+- After the word "We"
+- Before the word "year"
+- After the word "cannot"
+* Between the two sentences
+> The silence lets the listeners do the sum.
+
+? The hall may lose power. Which visual is safest?
+- A web page opened on a phone
+* A cracked roof sheet, held up
+- A slide with a coloured graph
+- A short video of the damage
+> It works without electricity.
+
+? "24.73 per cent of 1,217 respondents" is best spoken as:
+* "One in four of us"
+- "Twenty-four point seven three per cent"
+- "About three hundred and one people"
+- "A significant minority"
+> Round the figure and tie it to people in the room.
+
+? "Where will the money come from, or have you not thought of that?" The best reply begins:
+- "That is a very good question indeed. Next?"
+- "Have you got a better idea yourself?"
+* "Sixty thousand from the levy, and forty from the trust."
+- "I shall overlook the tone of that remark."
+> Answer the substance and let the sting fall.
+
+? You do not know the answer to a question. You should:
+- Say that the question is not relevant
+* Say so, and promise to find out by a date
+- Give a likely figure in a confident voice
+- Ask the questioner why he wants to know
+> Honest limits protect credibility.
+
+? "You people always steal!" Which reply will the rest of the room respect?
+- "And your people have never stolen, I suppose?"
+- "I refuse to continue until that man has been removed."
+- "How dare you? I have never stolen anything in my life."
+* "Money was lost before. One of three signatures can be yours."
+> It admits the past and offers a safeguard.
 
 # Persuasive speeches in practice | Advocacy to decision-makers, appeals and calls to action, and the ethics of persuasion.
 ## Advocacy speeches to decision-makers | Esther 7:1–6; Esther 8:3–6
@@ -1578,6 +1375,8 @@ Decision-makers are often busy, pressed by many interests and constrained by bud
 ### Brevity and time limits
 Advocacy speeches are often short: a few minutes at a public hearing or a meeting. Prepare a version for three minutes and one for ten. Lead with the request. Leave a written memorandum with details (see Argumentative and Position Writing).
 
+![A time line of three minutes for the school roof speech. 0:00 thanks and who we are. 0:20 the request, in gold. 0:35 the problem. 1:20 the solution and its cost. 2:10 the council's worry, answered. 2:40 the request again, in gold, as a question.](/courses/persuasive-speeches/three-minutes-at-the-council.svg "The request comes early and comes back. (Illustrative example.)")
+
 ### Tone
 - **Respectful**, even when frustrated.
 - **Firm** about the request.
@@ -1607,7 +1406,19 @@ Advocacy is often more persuasive when several voices speak together: a trader, 
 - No written follow-up.
 
 ### Try it
-Identify a decision-maker who could act on an issue you care about. Write a three-minute advocacy speech (about 400 words) using the structure above, leading with the request. Then write a one-page memorandum to leave behind.
+**1. Spot it.** You have three minutes with the council. Where does the request go? (a) At the end, as a surprise. (b) In the first half-minute, and again at the end. (c) In the written memorandum only.
+
+**2. Fix it.** "We want the government to look into our plight." Turn it into something that a council can vote on.
+
+**3. Write it.** Write your request in one sentence with a verb, an amount or a place, and a date.
+
+:::answers Try first, then open the answers
+1. (b). If the chairman is called away after one minute, he has still heard it.
+2. One good answer: "We ask the council to approve ₦1.8 million in the March budget to repair the roof of Block C." (Illustrative example.) "Look into" can be done with the eyes, and costs nothing.
+3. Ask of your sentence: could someone say *yes* to it tonight? If it would have to be sent to another office, find that office.
+:::
+
+**For your project:** Prepare the three-minute version of your speech as well as the full one. What did you keep? That is your real case.
 
 ### Key takeaways
 - Decision-makers need a clear request, who you represent, evidence, feasibility, benefits and respect.
@@ -1615,56 +1426,6 @@ Identify a decision-maker who could act on an issue you care about. Write a thre
 - Be respectful, firm, non-partisan and constructive.
 - Leave written material and follow up.
 - Make sure the request is within the decision-maker's power.
-
-### Quiz
-? In an advocacy speech, the request should be stated:
-* Early and clearly
-- Only at the very end
-- Never directly
-- After a long history
-> Decision-makers need to know what you want.
-? Esther 7:3–6 is used as an example of:
-- Avoiding a request
-- A hostile speech
-* A courageous, clear and precise request to a decision-maker
-- A fundraising appeal
-> She named her request and the threat.
-? Telling decision-makers "who you represent" helps because:
-- It fills time
-* It shows how many people are affected and why the request matters
-- It replaces evidence
-- It is required by law
-> Representation adds weight.
-? Which tone suits advocacy speeches?
-- Angry and partisan
-- Timid and vague
-- Humorous throughout
-* Respectful, firm, non-partisan and constructive
-> Respect and firmness together.
-? Leaving a written memorandum after the speech:
-- Is unnecessary
-- Replaces the speech
-* Gives decision-makers details to act on and supports follow-up
-- Annoys officials
-> Written material supports advocacy.
-? A request outside the decision-maker's power is:
-* A mistake, because they cannot grant it
-- The strongest request
-- Required for impact
-- Always granted eventually
-> Ask the right body for the right thing.
-? In the worked example, the parents' pledge of labour:
-- Is irrelevant
-- Replaces the request
-- Is a threat
-* Shows partnership and reduces cost
-> Constructive offers help decisions.
-? Why prepare both a three-minute and a ten-minute version?
-- To confuse the audience
-* Time allowed may change at short notice
-- Longer is always better
-- To avoid the request
-> Flexibility matters in hearings and meetings.
 
 ## Appeals, fundraising and calls to action | Exodus 35:20–29; Exodus 36:5–7; 2 Corinthians 9:6–8
 When Moses asked for offerings for the tabernacle, "they came, every one whose heart stirred him up, and every one whom his spirit made willing", until the workmen said, "The people bring much more than enough", and Moses had to tell them to stop (Exodus 35:21; 36:5–7). Paul encouraged the Corinthians to give generously, "Every man according as he purposeth in his heart, so let him give; not grudgingly, or of necessity: for God loveth a cheerful giver" (2 Corinthians 9:7). Appeals for money, time and action are among the most common persuasive speeches in churches, schools and communities. This lesson shows how to make them effective and honest.
@@ -1689,6 +1450,8 @@ Specific asks work better than general ones.
 
 - **General**: "Please give generously to the scholarship fund."
 - **Specific**: "Sixty thousand naira pays one student's fees and books for a term. Our goal is ten students this year. If ten families each sponsor one, or if many give smaller amounts, we will meet it." (Illustrative example.)
+
+![A tall gauge for the scholarship fund. The goal, ten students at 60,000 naira each, is 600,000 naira. Six bands are filled, 360,000 naira. Four bands are empty, each marked one student.](/courses/persuasive-speeches/the-gap-you-can-see.svg "A gap with a number on it can be closed. (Illustrative example.)")
 
 ### Accountability and trust
 In many communities, people have seen money raised and misused. Address this directly:
@@ -1730,7 +1493,19 @@ The finance committee will publish a report at the end of the year, as we did la
 - Forgetting to thank people.
 
 ### Try it
-Write a three- to four-minute appeal (400–550 words) for a real cause in your church, school or community. Include a worthy cause, a specific goal, a credible plan, accountability, several ways to respond, a clear action and gratitude. Check it against the list of pressures to avoid.
+**1. Spot it.** What is wrong with each? (a) "Will all those giving ₦50,000 please stand?" (b) "Whatever you sow today will come back a hundred times by Friday." (c) "Please support us generously."
+
+**2. Fix it.** "We need money for the borehole." Give the appeal a goal, a plan, two ways to help, and a report.
+
+**3. Write it.** Write the thank-you before you write the request. For what, exactly, can you thank these people?
+
+:::answers Try first, then open the answers
+1. (a) shames everyone left sitting. (b) promises what no preacher can promise. (c) asks for nothing in particular, and will receive it.
+2. One good answer: "The borehole will cost ₦2.4 million, and we have ₦1.5 million. We need ₦900,000 by the end of May. You may give at the table, or give two days of digging. The accounts will be on this door on the first Sunday in June." (Illustrative example.)
+3. The best thanks have a name and a result in them: "Because of you, the roof did not leak in June."
+:::
+
+**For your project:** Read your appeal as if you had ₦200 in your pocket. Were you made welcome?
 
 ### Key takeaways
 - Appeals need a worthy cause, specific goal, credible plan, accountability, ways to respond, a clear action and gratitude.
@@ -1738,56 +1513,6 @@ Write a three- to four-minute appeal (400–550 words) for a real cause in your 
 - Address trust directly with accountability and reports on past giving.
 - Calls to action can ask for time, presence and change of behaviour as well as money.
 - Invite freely; never coerce, shame or promise rewards for gifts.
-
-### Quiz
-? Exodus 36:5–7 records that the people:
-* Brought much more than enough, and were told to stop
-- Refused to give
-- Gave only under pressure
-- Gave grudgingly
-> Willing hearts gave generously.
-? Which appeal is more effective?
-- "Please give generously."
-- "Give or face God's judgement."
-* "Sixty thousand naira pays one student's fees for a term; our goal is ten students."
-- "Everyone must give the same amount."
-> Specific asks persuade.
-? Why should an appeal address accountability?
-- It is required by law in every case
-* Many people have seen funds misused and need to trust the plan
-- It makes the speech longer
-- It replaces the goal
-> Trust is essential to giving.
-? 2 Corinthians 9:7 says each should give:
-- Under compulsion
-- Exactly a tenth in all cases
-- Only in secret
-* As he purposeth in his heart, not grudgingly or of necessity
-> Cheerful, willing giving.
-? Promising spiritual or material rewards in exchange for gifts is:
-- Required for success
-- Ethical persuasion
-* A form of manipulation to avoid
-- A form of accountability
-> Invite freely, without false promises.
-? Offering "one afternoon a month to teach" in the worked appeal:
-* Gives a way to respond without money
-- Is irrelevant
-- Replaces the goal
-- Pressures the poor
-> Range of responses widens participation.
-? The widow's two mites (Mark 12:41–44) remind speakers that:
-- Only large gifts matter
-- The poor should give more
-- Appeals should target the poor
-* Jesus honoured the sacrifice, not the size of the gift
-> Avoid pressuring those with little.
-? Thanking givers in an appeal:
-- Is unnecessary
-* Builds goodwill and acknowledges past and present generosity
-- Should be avoided
-- Replaces accountability
-> Gratitude matters.
 
 ## Persuasion, manipulation and the speaker's character | 1 Thessalonians 2:3–6; 2 Corinthians 4:2
 Paul wrote, "For our exhortation was not of deceit, nor of uncleanness, nor in guile... For neither at any time used we flattering words, as ye know, nor a cloke of covetousness" (1 Thessalonians 2:3, 5). He had "renounced the hidden things of dishonesty, not walking in craftiness" (2 Corinthians 4:2). The same skills that move people to good can move them to harm. History is full of speakers who stirred crowds to hatred and violence. This final lesson asks what makes persuasion ethical and what kind of speaker you will be.
@@ -1802,6 +1527,8 @@ Paul wrote, "For our exhortation was not of deceit, nor of uncleanness, nor in g
 | Invites a free decision | Pressures, frightens or tricks |
 
 The line is not always sharp, but these contrasts help you test your own speeches.
+
+![Two sheets. The first draft, marked in red: greedy, from the other side of the state, they want to keep our children poor. The revision, marked with numbers: 1, a fact, forty thousand naira a year; 2, the other side's reason, funds for laboratories; 3, a request, phase it over three years; 4, a peaceful next step, the meeting on Thursday.](/courses/persuasive-speeches/who-is-left-out.svg "The two passages from the student leader's speech, marked. (Illustrative example.)")
 
 ### Demagoguery
 A **demagogue** gains power by appealing to people's fears, prejudices and resentments rather than to reason and truth. Common marks include:
@@ -1851,6 +1578,84 @@ A youth leader drafts a speech to rally students against a proposed fee increase
 
 The revision keeps the passion and the request, but rests on facts, respects the other side, avoids division and offers a constructive path.
 
+### A whole speech: Sojourner Truth, 1851
+Sojourner Truth was born into slavery in New York State, was free by the age of about thirty, and could not read. In May 1851 she stood up at a women's convention in Akron, Ohio, and asked to say "a few words". This is the whole speech as her friend Marius Robinson printed it a few weeks later in the *Anti-Slavery Bugle* of 21 June 1851.
+
+> May I say a few words? I want to say a few words about this matter. I am a woman’s rights. I have as much muscle as any man, and can do as much work as any man. I have plowed and reaped and husked and chopped and mowed, and can any man do more than that? I have heard much about the sexes being equal; I can carry as much as any man, and can eat as much too, if I can get it.
+>
+> I am as strong as any man that is now. As for intellect, all I can say is, if women have a pint and man a quart – why can’t she have her little pint full? You need not be afraid to give us our rights for fear we will take too much, for we cant take more than our pint’ll hold.
+>
+> The poor men seem to be all in confusion, and dont know what to do. Why children, if you have woman’s rights, give it to her and you will feel better. You will have your own rights, and they wont be so much trouble.
+>
+> I cant read, but I can hear. I have heard the bible and have learned that Eve caused man to sin. Well if woman upset the world, do give her a chance to set it right side up again. The Lady has spoken about Jesus, how he never spurned woman from him, and she was right. When Lazarus died, Mary and Martha came to him with faith and love and besought him to raise their brother. And Jesus wept – and Lazarus came forth. And how came Jesus into the world? Through God who created him and woman who bore him. Man, where is your part?
+>
+> But the women are coming up blessed be God and a few of the men are coming up with them. But man is in a tight place, the poor slave is on him, woman is coming on him, and he is surely between a hawk and a buzzard.
+
+**What the speech does:**
+
+| Part | Her words | Its work |
+|---|---|---|
+| Opening | "May I say a few words?" | Courtesy, and she takes the floor |
+| Credibility | "I have plowed and reaped and husked and chopped and mowed" | Her own arms are the evidence |
+| An objection answered | The pint and the quart | She grants it for argument's sake, and it still fails |
+| Goodwill | "The poor men seem to be all in confusion" | She is sorry for her opponents, and the room laughs with her |
+| Scripture | Eve; Mary and Martha; the birth of Christ | Her opponents' own ground |
+| The close | "between a hawk and a buzzard" | A picture that anyone could carry home |
+
+Look again at the pint. Her opponents said that women have smaller minds. She does not stop to fight about it. If a woman's jug is small, she says, that is no reason to leave it half empty. It takes her two sentences.
+
+**A warning about evidence.** You have probably met another version, with the refrain "Ain't I a woman?" It is the famous one. It was published by Frances Gage twelve years later, in 1863, and it puts into her mouth a Southern accent that she did not have: she was from New York, and her first language was Dutch. Robinson's report, printed within weeks by someone who knew her, does not contain the famous line at all.
+
+| | Robinson, 1851 | Gage, 1863 |
+|---|---|---|
+| Written | Within weeks | Twelve years later |
+| "Ain't I a woman?" | Not there | Four times |
+| Her speech | Plain English | A heavy invented accent |
+
+Most historians now trust the earlier one more. So the best-remembered line of a great speech may never have been spoken. Two lessons for a speaker: a refrain is what people will remember, even if somebody else has to add it; and when you quote a speech, find out who wrote it down, and when.
+
+### A finished speech, taken apart
+Here is a complete speech of about four minutes. Yours will be longer. (Illustrative example: the people, the place and the figures are invented. The strokes / mark short pauses.)
+
+> **Two Hours on a Thursday**
+>
+> *Spoken to about sixty members of a town union at their monthly meeting*
+>
+> Good evening. / My name is Peter Achor. Some of you taught me. Mrs Udo, you taught me twice, because I failed the first time.
+>
+> [PAUSE]
+>
+> Last Thursday I went into the old post office. You know it. The roof is good. The door is good. Inside there are eleven chairs, a counter, and a great deal of dust. And I thought: / there is nobody here. And half a mile away, there are forty young people sitting on a wall with nothing to do.
+>
+> I was one of them once. I sat on that wall for two years. / I am an electrician now because Mr Bassey, who is dead, gave me two hours on a Thursday. That was all it was. Two hours on a Thursday.
+>
+> Tonight I am asking this union for the key to the post office. / For one evening a week. For three months.
+>
+> Here is what we would do with it. Every Thursday, from five until seven, one person with a trade would teach it to ten young people. Not a course. Not a certificate. / Two hours. Wiring a plug. Cutting a sleeve. Keeping an account book. Six of us have already said yes, and I have their names here.
+>
+> What would it cost you? The light bill, which I will pay myself for the three months. And a broom.
+>
+> Now, I know what somebody is thinking. / "We gave the hall to the youths in 2019, and they broke the windows." You did, and they did. I was asked about it at my own dinner table. So here is what is different. There will never be more than ten in the room. One of the six will always be there. And the key will not stay with me. It will hang in Mrs Udo's house. / Nobody has ever got anything past Mrs Udo.
+>
+> [PAUSE FOR LAUGHTER, IF IT COMES]
+>
+> Picture it in December. Not a miracle. Just ten chairs out of eleven with somebody in them. / A girl holding a fuse up to the light. Someone saying, "Show me again."
+>
+> If it fails, you will have your key back, and a clean floor.
+>
+> I am not asking for money. I am asking for two hours on a Thursday. / Mr Chairman, may we vote on it tonight?
+
+**How it is built:**
+
+1. **He laughs at himself first.** Goodwill, and proof that he belongs, in two sentences.
+2. **Need, in things you can count:** eleven chairs, forty young people.
+3. **The refrain is planted early,** in a story about a dead man's kindness, and it means more each time it comes back. It comes three times in full, and the title makes four.
+4. **The request is exact and small:** one key, one evening, three months.
+5. **The objection is quoted in the listeners' own words.** He says that they are right. Then he shows three things that are different.
+6. **The picture of December is modest.** "Not a miracle." Because he will not promise too much, we believe the girl with the fuse.
+7. **He says what happens if it fails.** The risk to the listeners is a clean floor.
+8. **The last sentence is a question that has only two answers.**
+
 ### Common mistakes
 - Treating persuasion as only technique, without ethics.
 - Stirring anger against groups rather than addressing issues.
@@ -1859,7 +1664,19 @@ The revision keeps the passion and the request, but rests on facts, respects the
 - Forgetting responsibility for what listeners may do after your speech.
 
 ### Try it
-Take your persuasive speech and test it with the five responsibility questions and the persuasion–manipulation table. Revise any passage that fails. Then write a personal statement (150–200 words) describing the kind of persuasive speaker you intend to be.
+**1. Spot it.** A crowd is angry about a stolen motorcycle. Which speaker is dangerous, and which words show it? (a) "Let us go to the police station together, now, and write a statement." (b) "You know who these people are. You know what they always do. Must I tell you what to do?"
+
+**2. Fix it.** "Those northerners/southerners are taking all our jobs." A man says this before you speak. What will you say?
+
+**3. Write it.** Write the sentence that you would not say even if it were certain to win.
+
+:::answers Try first, then open the answers
+1. (b). He names no fact, points at a whole people, and leaves the deed to the crowd so that he can deny it later. Such speeches have cost lives. (a) gives the anger somewhere just to go.
+2. One good answer: "Jobs are short, and that is hard on every family in this hall. They are short in the next state too. Our quarrel is with the closed factory, not with the man beside us. So let me speak about the factory."
+3. Keep it. On the day when you are losing, you will be glad that you decided beforehand.
+:::
+
+**For your project:** Answer the five questions about responsibility for your own speech, and put the answers in part 5 of your project.
 
 ### Remember it
 ![Memory chart: The motivated sequence. Attention: make them look up; Need: show the problem; Satisfaction: offer the answer; Visualisation: let them see it done; Action: tell them what to do today.](/courses/persuasive-speeches/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1872,54 +1689,61 @@ Take your persuasive speech and test it with the five responsibility questions a
 - Christian speakers persuade with reason, truth, love and freedom, depending on God.
 
 ### Quiz
-? Which is a mark of manipulation rather than persuasion?
-* Hiding the speaker's aims and interests
-- Respecting listeners' freedom
-- Telling the truth
-- Seeking the common good
-> Manipulation conceals and coerces.
-? A demagogue typically:
-- Reasons carefully from evidence
-- Respects opponents
-* Appeals to fears and prejudices and blames groups for problems
-- Invites criticism
-> Demagoguery divides and inflames.
-? 1 Thessalonians 2:3–5 shows Paul refusing:
-- To speak publicly
-* Deceit, guile and flattering words
-- To reason with hearers
-- To ask for any response
-> His persuasion was honest.
-? "Would I be willing for my opponents to hear exactly what I say?" tests:
-- Speed of delivery
-- Volume
-- Visual aids
-* Honesty and fairness
-> Speech should withstand scrutiny.
-? In Nigeria's diverse society, speech that sets groups against one another:
-- Is harmless
-- Is the best way to rally support
-* Carries serious responsibility because it can contribute to violence
-- Is required in campaigns
-> Words have consequences.
-? 1 Corinthians 2:4 reminds Christian speakers that:
-* Their persuasion depends on God, not only human skill
-- Clever words are everything
-- Speaking is unnecessary
-- Technique replaces truth
-> Demonstration of the Spirit and of power.
-? In the worked example, the revision:
-- Removes all emotion
-- Blames another region
-- Abandons the request
-* Keeps passion and the request while resting on facts and avoiding division
-> Ethical persuasion can still be passionate.
-? A speaker's character persuades over time because:
-- Listeners forget past speeches
-* Listeners learn who speaks truth
-- Character is irrelevant to persuasion
-- Titles matter more than conduct
-> Credibility accumulates.
+? In a three-minute speech to a council, the request belongs:
+- Only in the written memorandum
+- In the middle, after the thanks
+- Only at the end, as a surprise
+* Near the start, and again at the end
+> A busy listener may leave early.
+
+? Which request can a council vote on?
+* "Approve ₦1.8 million in March for Block C's roof."
+- "Remember the poor when you plan the budget."
+- "Look into our plight and do the needful."
+- "Show that you care about education at last."
+> It names an amount, a date and a place.
+
+? "Will all those giving ₦50,000 please stand?" What is wrong?
+- It should be asked at the start
+- It gives no reason to stand up
+* It shames those who remain seated
+- It asks for too small an amount
+> Appeals should invite and not humiliate.
+
+? Which appeal is both concrete and accountable?
+- "Others have given a great deal; now it is your turn."
+* "We need ₦900,000 by May; accounts on this door in June."
+- "Give generously, and trust us to spend it very wisely."
+- "Every naira you give will come back a hundred times."
+> It has a goal, a date and a report.
+
+? The famous "Ain't I a woman?" version of Truth's speech was printed twelve years later. A careful speaker should:
+- Use the famous one, because everyone knows it
+* Say which report is quoted, and when it was made
+- Refuse to quote any speech from that century
+- Mix the two versions so that nothing is lost
+> Check who wrote a speech down, and when.
+
+? Truth said that if a woman's mind is a pint, she should still have "her little pint full". What is she doing?
+- Changing the subject to cooking and measuring
+- Repeating a proverb that has nothing to do with it
+- Admitting that women should have fewer rights
+* Granting a point for argument's sake and still winning
+> The conclusion fails even if the premise is allowed.
+
+? "You know who these people are. Must I tell you what to do?" This speaker is:
+* Stirring a crowd against a group
+- Offering a peaceful way forward
+- Using a refrain to help memory
+- Asking a fair question of fact
+> He accuses a whole people and hints at violence.
+
+? Which is the best test of your own speech?
+- Was every one of my listeners already on my side?
+- Did it make the crowd shout louder than before?
+* Would I be content for my opponents to hear it?
+- Did I use at least seven rhetorical devices?
+> Honest persuasion can bear being overheard.
 
 @assignment Capstone project: a persuasive speech, delivered and defended
 Show that you can plan, write, deliver and defend a persuasive speech for a real audience. Choose a real issue and audience in your church, school, workplace, association or community where you want listeners to believe or do something specific. Submit everything as one document, with a recording if possible.
@@ -1943,91 +1767,91 @@ All work must be your own; do not use AI tools to write the speech, answers or r
 ? A persuasive speech that asks listeners to take a specific action aims to:
 * Actuate
 - Reinforce
-- Inform only
 - Entertain
+- Inform only
 > Actuating seeks action.
 ? Social judgement theory suggests that with an opposed audience you should:
-- Demand full agreement immediately
 - Avoid all evidence
-* Set a realistic goal within their range of acceptance
+- Attack their present position directly, so that they are forced to defend it
 - Ignore their position
+* Set a realistic goal within their range of acceptance
 > Large leaps may backfire.
 ? The three dimensions of credibility are:
 - Speed, volume and pitch
 * Competence, trustworthiness and goodwill
-- Introduction, body and conclusion
+- Fame, a fine voice, and a long experience of public platforms
 - Ethos, pathos and kairos
 > These shape whether listeners believe you.
 ? Problem–cause–solution adds a cause section when:
-- The audience is favourable
-- There is no solution
+- Listeners already know the cause and have agreed on the answer
 - The speech is very short
 * Listeners misunderstand why the problem exists
+- There is no solution
 > Causes point to the right solution.
 ? The step that distinguishes Monroe's motivated sequence is:
-- Attention
+- Action
 - Need
 * Visualisation
-- Action
+- Attention, since no other pattern has an opening
 > Listeners picture the results.
 ? Criteria–satisfaction is useful because it:
 * Wins agreement on standards before presenting a controversial proposal
-- Avoids any proposal
-- Begins with objections
+- Lets the speaker leave out any proposal that might be unpopular
 - Requires no evidence
+- Avoids any proposal
 > Common ground on criteria opens minds.
 ? When correcting a myth in a speech, many communicators advise:
-- Repeating the myth many times
+- Repeating the myth several times, so that everyone knows which one is meant
+* Leading with the fact and mentioning the myth once
 - Ignoring it entirely
 - Mocking believers
-* Leading with the fact and mentioning the myth once
 > Repetition can strengthen myths.
 ? A hypothetical story in a persuasive speech must be:
 - Presented as true
-* Clearly signalled as hypothetical
-- Longer than real stories
+- Longer and more detailed than a true one would be
 - Avoided always
+* Clearly signalled as hypothetical
 > Never present invention as fact.
 ? Fear appeals are most effective when listeners also believe:
-* The recommended action works and they can take it
-- They are powerless
+- The danger is described in the most frightening words that can be found
 - No solution exists
-- The danger is exaggerated
+- They are powerless
+* The recommended action works and they can take it
 > Threat needs efficacy.
 ? A refrain in a speech is:
-- A long statistic
-- The speaker's introduction
 * A short line repeated through the speech
+- A long statistic
 - A point of information
+- A question put to the audience at the end of the speech
 > Refrains aid memory.
 ? For most persuasive speeches, the best delivery method is:
 - Reading every word
 * Extemporaneous delivery from notes
-- Reciting from memory
+- Reading a full manuscript, so that no word is ever lost or changed
 - Impromptu speaking
 > Natural yet prepared.
 ? If you do not know the answer to a question, you should:
 - Invent a figure
 - Change the subject
-- Criticise the questioner
 * Say so and follow up
+- Criticise the questioner
 > Honesty protects credibility.
 ? In an advocacy speech to decision-makers, the request should be:
 - Hidden until the end
 - Vague to avoid offence
 * Stated early, clearly and within their power
-- Addressed to someone else
+- Held back until the councillors have asked what it is that you want
 > Decision-makers need a precise request.
 ? An ethical fundraising appeal:
-* Invites freely, with a clear plan and accountability
-- Promises blessings for gifts
-- Shames those who give little
 - Pressures the poor
+* Invites freely, with a clear plan and accountability
+- Reminds listeners what God will do to those who hold back
+- Shames those who give little
 > Invite, do not coerce.
 ? Demagoguery is marked by:
 - Careful reasoning
-- Respect for opponents
 - Openness to criticism
+- Careful evidence, together with an unpopular conclusion
 * Appeals to fear and prejudice and blaming groups
 > It divides and inflames.
 

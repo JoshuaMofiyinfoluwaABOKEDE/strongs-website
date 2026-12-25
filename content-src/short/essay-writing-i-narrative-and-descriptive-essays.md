@@ -1,11 +1,12 @@
 @slug essay-writing-i-narrative-and-descriptive-essays
+@standard 2
 @title Narrative and Descriptive Writing
 @category foundations
 @level Foundation
 @effort 2–3 hours a week
 @hours 12–15 hours
 @summary Learn to write vivid, well-structured narrative and descriptive essays: tell a true or imagined story with shape and meaning, describe people and places so readers can see them, and succeed in examination essays.
-@about Narrative and descriptive essays are often the first essays students write, and they remain among the most common choices in Nigerian examinations. Done well, they show everything a good writer needs: control of structure, vivid and precise language, good paragraphing and correct English. This course teaches you to write both kinds with confidence. You will learn what an essay is, how narrative and descriptive essays differ, and how to read and choose a topic. You will then learn to build a story with characters, setting, conflict and a turning point; to open strongly, control pace, write and punctuate dialogue, and end with meaning. For description, you will learn to observe with all five senses, create a dominant impression, organise details logically and use figurative language without overdoing it. Finally, you will learn examination technique, from planning and timing to checking your work against the marking criteria, with annotated model essays from Nigerian settings throughout.
+@about Narrative and descriptive essays are often the first essays students write, and they remain among the most common choices in Nigerian examinations. Done well, they show everything a good writer needs: control of structure, vivid and precise language, good paragraphing and correct English. This course teaches you to write both kinds with confidence. You will learn what an essay is, how narrative and descriptive essays differ, and how to read and choose a topic. You will then learn to build a story with characters, setting, conflict and a turning point; to open strongly, control pace, write and punctuate dialogue, and end with meaning. For description, you will learn to observe with all five senses, create a dominant impression, organise details logically and use figurative language without overdoing it. Finally, you will learn examination technique, from planning and timing to checking your work against the marking criteria, with annotated model essays from Nigerian settings throughout. Every lesson has a chart, a map or a marked-up text, and three exercises with answers you open after trying. You will study Mungo Park's first sight of the River Niger in 1796, where story and description meet, and a finished descriptive essay explained part by part.
 @audience Secondary school students preparing for WASSCE, NECO and similar examinations; university students and adult learners improving their writing; teachers who want fresh approaches for the classroom; and anyone who wants to tell stories and describe experiences well.
 @prerequisites None: open to everyone. The Paragraph: Unity, Coherence and Flow and The Writing Process: Plan, Draft, Revise are helpful companions. Recommended next: Expository Writing.
 @objectives
@@ -59,6 +60,8 @@ Examiners have traditionally assessed continuous writing in four areas:
 
 Expression usually carries the most weight, so vivid, varied and correct language matters as much as a good story. Every lesson in this course helps with all four areas.
 
+![Two sets of four bars out of ten. First essay: content 6, organisation 6, expression 3, accuracy 7. Second essay: content 7, organisation 6, expression 7, accuracy 7. The bar for expression is gold.](/courses/essay-writing-i-narrative-and-descriptive-essays/where-the-marks-are.svg "The four areas that examiners look at, in two essays by the same student. (Illustrative example.)")
+
 ### Essays beyond the examination hall
 Narrative and descriptive skills are not only for school. Journalists use them in features, pastors in sermon illustrations, NGOs in reports and appeals, businesses in brand stories, and every Christian who shares a testimony uses narrative. A well-told story and a vivid description move readers in a way that bare facts cannot.
 
@@ -79,7 +82,19 @@ The second opening begins inside the story, gives concrete details and makes the
 - Writing so far over the length that the essay loses focus and time runs out.
 
 ### Try it
-Read a short essay, newspaper feature or magazine article. Identify its kind (narrative, descriptive, expository or argumentative), its main subject and the sentences that form its introduction and conclusion. Then write two possible opening sentences for the topic "A day I will never forget".
+**1. Spot it.** Which kind of essay? (a) "How to plant yam." (b) "A night without light." (c) "Fees should be paid monthly." (d) "The day the roof came off."
+
+**2. Fix it.** "A busy market is a market that is very busy. There are many people in a busy market."
+
+**3. Write it.** Write the first sentence of "A day I will never forget". Leave out the words *day*, *never* and *forget*.
+
+:::answers Try first, then open the answers
+1. (a) expository; (b) probably descriptive, though something may happen in the dark; (c) argumentative; (d) narrative.
+2. One good answer: "By seven, there is no ground left to stand on, and the tomato sellers have begun to spread into the road." The first version goes round the title. The second goes to the market.
+3. One good answer: "My uncle's lorry came round the corner with nobody at the wheel." (Illustrative example.) Is there a question in the reader's mind? Then you have begun.
+:::
+
+**For your project:** Choose one topic for your narrative and one for your description. Write each on its own page, and leave the pages open for a day.
 
 ### Key takeaways
 - An essay explores one subject in organised, continuous prose.
@@ -124,6 +139,8 @@ Descriptive essays may be written in the present tense ("The market wakes at daw
 ### Where they overlap
 Good narratives contain description (a vivid setting, a character's appearance), and some descriptions contain a little narrative (a description of a wedding moves through the events of the day). The key is **balance**: in a narrative essay, description serves the story; in a descriptive essay, events serve the picture.
 
+![Two diagrams. On the left, a line with four dots: four years with no water, the crowd, the tap opened, nothing came. On the right, a circle in the middle, the pump, with four notes round it: sight, yellow jerrycans; sound, the squeak; touch, cold handle; people, a crooked line.](/courses/essay-writing-i-narrative-and-descriptive-essays/one-borehole-two-essays.svg "One borehole. The story moves along a line of time. The description walks round it.")
+
 ### Reading the topic carefully
 Examination topics signal which kind they want:
 
@@ -159,7 +176,19 @@ Easy-looking topics often produce dull essays.
 - Listing details in a descriptive essay with no dominant impression.
 
 ### Try it
-For each topic below, decide whether it is narrative, descriptive or mixed, and explain the signal: (1) "My first day in secondary school"; (2) "Describe a wedding ceremony you attended"; (3) "A rainy day in Port Harcourt"; (4) "Write a story that ends with: 'From that day, I never told a lie again.'"
+**1. Spot it.** *What happened?* or *What is it like?* (a) "My grandmother's kitchen." (b) "The day I lost my voice." (c) "Harmattan."
+
+**2. Fix it.** A student was asked to describe a motor park, and wrote: "I went to the park. I met my friend. We boarded a bus. We reached Benin." What went wrong?
+
+**3. Write it.** Take one place that you know. Write one sentence that tells and one that describes.
+
+:::answers Try first, then open the answers
+1. (a) and (c) ask what it is like. (b) asks what happened.
+2. She told a journey. Not one word lets us see, hear or smell the park. She should have stayed there, and let the bus go without her.
+3. One good answer: "The bell rope broke on Easter morning." "The bell rope is worn as smooth as a walking stick where forty years of hands have pulled it." (Illustrative example.) The first has moved on already. The second is still looking.
+:::
+
+**For your project:** Beside each of your two topics, write its question: *What happened?* or *What is it like?* Keep that question in sight while you write.
 
 ### Key takeaways
 - Narrative essays tell what happened; descriptive essays show what something is like.
@@ -213,6 +242,8 @@ Avoid introducing new events or details in the conclusion, and avoid repeating t
 
 The Writing Process: Plan, Draft, Revise teaches planning methods in depth; this template is the essay-specific version.
 
+![A column in proportion: introduction 70, confident start 100, lost 120, the money missing 120, still no way out 80, at the gate 60. Lost and the money missing are gold.](/courses/essay-writing-i-narrative-and-descriptive-essays/where-the-words-go.svg "The plan for the market story, drawn to scale: 550 words. The tallest parts are the trouble and the turn.")
+
 ### Paragraph length and balance
 Give the most space to the most important part. In a narrative, that is usually the build-up and climax; in a description, the most vivid area or aspect. A common weakness is a long introduction and a rushed ending. Planning approximate word counts for each paragraph prevents this.
 
@@ -233,7 +264,19 @@ Give the most space to the most important part. In a narrative, that is usually 
 - Adding new events in the conclusion.
 
 ### Try it
-Choose one narrative and one descriptive topic from the previous lesson. Make a plan for each using the template, with approximate word counts for every paragraph, totalling 450–600 words.
+**1. Spot it.** A story of 500 words has an introduction of 220. What will happen to its ending?
+
+**2. Fix it.** This conclusion opens a new door: "So I got home safely. Meanwhile my brother had fallen into a well." What would you do?
+
+**3. Write it.** Write only the last line of a story about being lost. Then decide what the first line must be.
+
+:::answers Try first, then open the answers
+1. It will be rushed, or it will not be there at all. We shall know what everybody ate for breakfast, and never learn what happened.
+2. Take the brother out, or give him his own story. A conclusion closes. It does not bring news.
+3. One good answer: last line, "I still count the turnings." First line, "I did not count the turnings." (Illustrative example.) To know the end is the quickest way to find the beginning.
+:::
+
+**For your project:** Write a plan for each essay with a word count beside every paragraph. Which paragraph is the largest? Is it the one that matters most?
 
 ### Key takeaways
 - Every essay needs an introduction, a body and a conclusion.
@@ -241,12 +284,12 @@ Choose one narrative and one descriptive topic from the previous lesson. Make a 
 - Conclusions close the essay with an outcome and meaning, or a lasting impression.
 - Plan approximate word counts to keep the essay balanced.
 ### Quiz
-? What does the word "essay" originally mean?
-- A long story
-* An attempt or trial
-- A school examination
-- A letter
-> The word comes from a French word meaning an attempt.
+? "Essay" first meant "an attempt". What does that suggest to a nervous writer?
+- You must be certain before you begin to write
+- You should copy a better writer first
+- You need a very long plan
+* You are allowed to try
+> An essay is a trial at one subject, and not a final word on it.
 ? Which kind of essay aims mainly to tell a story?
 - Argumentative
 - Descriptive
@@ -259,35 +302,35 @@ Choose one narrative and one descriptive topic from the previous lesson. Make a 
 - Title
 - Handwriting
 > Expression covers vocabulary, sentence variety, fluency and tone.
-? What is a dominant impression?
-- The first sentence of a story
-- The title of a descriptive essay
-* The one overall feeling a description creates
-- The longest paragraph in an essay
-> Every detail should contribute to one main feeling.
+? "Lamp, fan, empty chair, whispered prayer." The writer kept these four and cut a cheerful poster. What was she guarding?
+* The dominant impression
+- The number of words that the task allowed
+- The order of time
+- The plot
+> All four make the ward feel lonely, and the poster does not.
 ? The topic says "Write a story that ends with: 'I never told a lie again.'" What must you do?
-- End with any sentence about lying
-- Begin with the given sentence
+- End with any sentence that has something to do with telling lies
 * End with that exact sentence, reached logically
+- Begin with the given sentence
 - Describe a liar
 > Given endings must be used exactly and must follow from the story.
 ? How does a descriptive essay usually move?
+- From one argument to the next, with a reply to each
 * Through space, senses or aspects of the subject
-- From argument to counter-argument
 - From question to answer
 - Through time only
 > Descriptions organise details rather than events.
 ? What should a narrative conclusion include?
 - A list of characters
 - A new event
-- The introduction repeated word for word
 * The outcome and its meaning
+- The introduction repeated word for word
 > The conclusion shows what changed and what was learned.
 ? Which is a common structural weakness?
 - A clear introduction
-* A long introduction and a rushed ending
 - Three to five body paragraphs
-- A plan with word counts
+* A long introduction and a rushed ending
+- A plan that has a word count beside every one of its paragraphs
 > Planning word counts keeps the essay balanced.
 
 # The narrative essay | Story elements, openings and pace, dialogue and endings.
@@ -328,6 +371,8 @@ A useful model of plot, often credited to the German writer Gustav Freytag, has 
 
 In a 500-word essay, the exposition and falling action are short; most words go to the rising action and the climax.
 
+![A graph. The line starts level: at home. It rises a little: he asks for his share. It falls: the far country, the famine, the pigs. At the lowest point, gold: he came to himself. It rises: he goes home. At the top: his father ran.](/courses/essay-writing-i-narrative-and-descriptive-essays/the-line-of-the-story.svg "The plot of Luke 15, drawn as a line. The turn comes where the line is lowest.")
+
 ### Point of view
 - **First person** ("I"): personal, immediate; common for experiences.
 - **Third person** ("she", "he", "they"): more distance; useful for imagined stories about others.
@@ -356,7 +401,19 @@ A narrative essay should leave the reader with something: a lesson learned, a ch
 - A story with no meaning beyond "it happened".
 
 ### Try it
-Plan a narrative essay on "An experience that changed my attitude". Write one line each for: main character and what they want; setting; conflict (outer and inner); the five plot stages; and the meaning.
+**1. Spot it.** What does he want, and what is in the way? "Emeka had told everyone that he could swim. On Saturday, the whole class was going to the river."
+
+**2. Fix it.** "My aunt was a kind woman." Show it.
+
+**3. Write it.** In one line each, write what your main character wants, what stands in the way, and what it costs in the end.
+
+:::answers Try first, then open the answers
+1. He wants to be admired. Two things stand in his way: the river, and his own lie. The second is the real trouble.
+2. One good answer: "My aunt always cooked for one more person than she could count." (Illustrative example.) You will never need the word *kind*.
+3. If the answer to the third question is "nothing", nobody will remember the story. Even a lost hour, or a little pride, is a price.
+:::
+
+**For your project:** Write the five stages of your plot, one line for each. Underline the turning point.
 
 ### Key takeaways
 - A story needs characters, setting, conflict, plot and meaning.
@@ -391,6 +448,8 @@ Writers control pace with two tools:
 
 Use **summary** for less important stretches and **scene** for the most important moments, especially the climax. A story told entirely in summary feels like a report; a story told entirely in scene never reaches its point.
 
+![Two bars one above the other. The upper shows the clock: morning 4 hours, journey 1 hour, the lost bag 2 minutes, going home 1 hour. The lower shows the words: morning 20, journey 40, the lost bag 330 in gold, going home 110.](/courses/essay-writing-i-narrative-and-descriptive-essays/fast-and-slow.svg "One day, 500 words. Four hours take one line. Two minutes take half the page. (Illustrative example.)")
+
 ### Building tension
 - Delay the outcome: let the reader wonder what will happen, but do not stall the story with unrelated detail.
 - Raise the stakes: show what the character could lose.
@@ -403,9 +462,9 @@ Use **summary** for less important stretches and **scene** for the most importan
 - A **flashback** (a scene from earlier) can add depth, but in a short essay use at most one, and mark the change in time clearly.
 
 ### Worked example: tightening an opening
-> **Before:** "On that fateful day, I woke up very early in the morning at about 5:30am. I said my prayers, swept the compound, bathed and dressed up. After eating bread and tea, I left for the motor park, where I boarded a bus going to Ibadan. On the way, something happened that I will never forget." (63 words; the story has not started.)
+> **Before:** "On that fateful day, I woke up very early in the morning at about 5:30am. I said my prayers, swept the compound, bathed and dressed up. After eating bread and tea, I left for the motor park, where I boarded a bus going to Ibadan. On the way, something happened that I will never forget." (55 words; the story has not started.)
 
-> **After:** "The bus to Ibadan had been moving for twenty minutes when the woman beside me grabbed my arm. 'My baby,' she whispered. 'Something is wrong with my baby.'" (29 words; the story has started.) (Illustrative example.)
+> **After:** "The bus to Ibadan had been moving for twenty minutes when the woman beside me grabbed my arm. 'My baby,' she whispered. 'Something is wrong with my baby.'" (28 words; the story has started.) (Illustrative example.)
 
 The routine of the morning can go; if it matters that the narrator left early, one phrase ("I had caught the first bus") is enough.
 
@@ -417,7 +476,19 @@ The routine of the morning can go; if it matters that the narrator left early, o
 - Multiple flashbacks in a short essay.
 
 ### Try it
-Write three different openings (action, dialogue and setting with tension) for the same story. Then write the climax of the story as a full scene of about 150 words, using dialogue and at least two senses.
+**1. Spot it.** Scene or summary? (a) "All that year she saved." (b) "She put the coin on the table and did not take her hand away."
+
+**2. Fix it.** "I woke up at six. I brushed my teeth. I ate yam. I took a bus. Then I saw that my box was open and my certificate was gone." Where does the story begin?
+
+**3. Write it.** Tell the same two minutes twice: once in twelve words, and once in sixty.
+
+:::answers Try first, then open the answers
+1. (a) is summary: a year in five words. (b) is a scene: one second, and we lean forward.
+2. At the open box. One good first sentence: "My box was open, and my certificate was gone." If the bus matters, we can hear about it later.
+3. Which did you enjoy writing? The reader will enjoy the same one. But ask whether this moment deserves sixty words. Only two or three in any story do.
+:::
+
+**For your project:** Mark the most important minute of your story. Write it as a full scene, before you write anything else.
 
 ### Key takeaways
 - Open with action, dialogue, setting, a striking statement or a question.
@@ -442,6 +513,8 @@ In British style, dialogue is usually enclosed in **single quotation marks**. (D
 > 'Almost,' she repeated. 'Then you will not mind showing me.'
 
 (Illustrative example.)
+
+![Dialogue with numbered marks. 'We are late,' she said. 1: the comma is inside the marks. 2: small letter for she. 'Whose fault is that?' he asked. 3: the question mark stays. 4: a new speaker begins a new line.](/courses/essay-writing-i-narrative-and-descriptive-essays/marks-round-speech.svg "Four small marks that examiners look for, and one new line for each speaker.")
 
 ### Using dialogue well
 - **Keep it short.** A few lines at key moments are better than long conversations.
@@ -505,7 +578,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Ending with a dream, a cliché or a long moral lecture.
 
 ### Try it
-Rewrite these "telling" sentences as "showing": (1) "She was happy about the result." (2) "The classroom was untidy." (3) "My father was disappointed." Then write a 100-word dialogue between two characters that reveals a conflict, punctuated correctly, and an ending of two or three sentences that shows the meaning.
+**1. Spot it.** Which is right? (a) 'Sit down', he said. (b) 'Sit down,' he said. (c) 'Sit down.' He said.
+
+**2. Fix it.** "She was very sad about the letter." Show it.
+
+**3. Write it.** Write four lines of speech between two people who both want the last piece of meat. Neither may mention it.
+
+:::answers Try first, then open the answers
+1. (b). The comma goes inside, and *he* keeps a small letter, because the sentence is not over.
+2. One good answer: "She read the letter twice, put it back in its envelope, and then stood holding the envelope as if it were hot." We have been told nothing, and we know.
+3. One good answer: 'You must be tired.' / 'Not at all. You worked harder.' / 'My mother says that late meat is bad for sleep.' / 'Then I shall sleep badly, for your sake.' (Illustrative example.) What people do *not* say is often the best of a conversation.
+:::
+
+**For your project:** Add three or four lines of dialogue to your turning point. Take out every line that tells us what we knew already.
 
 ### Key takeaways
 - New speaker, new paragraph; punctuation inside the quotation marks.
@@ -515,51 +600,51 @@ Rewrite these "telling" sentences as "showing": (1) "She was happy about the res
 ### Quiz
 ? In the parable of the prodigal son, which phrase marks the turning point?
 - "He began to be in want"
+* "When he came to himself"
 - "They began to be merry"
 - "A certain man had two sons"
-* "When he came to himself"
 > Luke 15:17 marks the son's change of heart, the story's climax.
-? What is the purpose of conflict in a narrative?
-- To add more characters
-* To drive the story by creating a problem to be faced
-- To describe the setting
-- To make the essay longer
-> Without conflict, there is only a list of events.
+? "I went to the market. I bought pepper. I came home." What is missing?
+* A problem
+- A date and the name of the market
+- More characters
+- A lesson
+> Without something in the way, there is a list of events and no story.
 ? Which stage of Freytag's model is the moment of greatest tension?
 - Falling action
 - Resolution
-* Climax
 - Exposition
+* Climax
 > The climax is the turning point of the story.
-? Which opening begins closest to the action?
-* The bus had been moving for twenty minutes when the woman grabbed my arm
-- Experience is defined as knowledge gained over time
-- I woke up early and said my prayers
-- An unforgettable experience is an experience one cannot forget
-> It starts at the point where the trouble begins.
-? When should you use a full scene rather than a summary?
-* For the most important moments, especially the climax
-- Only in the introduction
-- Never in a short essay
-- For every minute of the story
-> Scenes slow down key moments; summary moves quickly through less important time.
+? Which first sentence begins closest to the action?
+- I woke up at six and swept the compound as usual.
+- Bridges have always been important to man.
+- This is a story about a bridge.
+* The plank cracked.
+> The trouble has already started.
+? You have 500 words for a day at the river. Which part should be a full scene?
+- The walk to the river, with the names of the streets
+- The breakfast
+* The minute when the boat tipped
+- The drive home afterwards
+> Slow down for the moment that matters most.
 ? Which line of dialogue is correctly punctuated in British style?
 - 'We are late' she said.
 - 'We are late.' She said.
 * 'We are late,' she said.
 - 'We are late', She said.
 > A comma inside the quotation mark and a lower-case tag are correct.
-? Which sentence shows rather than tells?
-- He was angry with me
-* My hands were so damp that the pen slipped twice
-- I was very nervous
-- She was a poor woman
-> Concrete evidence lets the reader conclude the feeling.
+? Which sentence shows, and does not tell?
+* He folded the letter until it would fold no more.
+- He was extremely angry about the letter that had come that morning.
+- The letter annoyed him.
+- He felt a great anger.
+> We see the hands, and we understand the feeling.
 ? Which ending is most effective?
 - And they lived happily ever after
+* A brief image or action that shows how the narrator has changed
 - Then I woke up and it was all a dream
 - The moral of this story is that we must obey, followed by a long paragraph
-* A brief image or action that shows how the narrator has changed
 > Showing the change lets the reader feel the meaning.
 
 # The descriptive essay | Observing with the senses, organising detail and figurative language.
@@ -602,6 +687,8 @@ Before you write, decide the **one overall feeling** you want your description t
 
 A description with no dominant impression reads like a list.
 
+![Two bar charts of notes taken at a bus stop. First visit: sight 9, sound 2, smell 0, touch 0, taste 0. Second visit, with eyes shut for five minutes: sight 9, sound 7, smell 4, touch 5, taste 2.](/courses/essay-writing-i-narrative-and-descriptive-essays/five-senses-one-place.svg "Count the marks in each row. Most of us only look. (Illustrative example.)")
+
 ### Describing people
 When describing a person, go beyond height and complexion. Notice:
 
@@ -626,7 +713,19 @@ Dominant impression: intense, crowded energy, with one still point that makes it
 - Describing people only by height and complexion.
 
 ### Try it
-Spend twenty minutes observing one real place (or remember one in detail). Fill a five-senses table with at least four details per sense. Choose a dominant impression, then circle the eight details that best support it.
+**1. Spot it.** Which sense? (a) "a squeak at every turn"; (b) "smoke that sat in our clothes for days"; (c) "the rail was sticky"; (d) "a green gate".
+
+**2. Fix it.** "The food was very nice and there were many kinds."
+
+**3. Write it.** Shut your eyes for one minute where you are now. Then write down five things, and none of them may be something you saw.
+
+:::answers Try first, then open the answers
+1. (a) sound, (b) smell, (c) touch, (d) sight.
+2. One good answer: "There was yam with palm oil, and a stew so hot that my cousin wept and took more." One true detail does more than three *very*s.
+3. It is surprising how loud a quiet room is. Keep the list. The best one on it is probably the one that you nearly did not write.
+:::
+
+**For your project:** Fill your table of the senses at the real place, if you can go there. Give it twenty minutes, and do not talk to anybody.
 
 ### Key takeaways
 - Description begins with careful observation through all five senses.
@@ -661,6 +760,8 @@ You can give each paragraph a different focus:
 ### Order of importance
 Begin with general features and build to the most striking detail, or begin with the most striking and fill in the rest. Many writers save the most powerful image for the last body paragraph, just before the conclusion.
 
+![A plain sketch map. A road comes from below through marsh to the river bank. Four numbered points: 1 smoke seen from the road; 2 the river, broad and shining; 3 the four towns, two on each bank; 4 the ferry, where he sits and looks at it all.](/courses/essay-writing-i-narrative-and-descriptive-essays/walking-with-park.svg "The order in which Park lets us see the city: from the road, to the river, to the walls, to the boats.")
+
 ### Choosing the right order
 | Subject | Suitable order |
 |---|---|
@@ -669,6 +770,30 @@ Begin with general features and build to the most striking detail, or begin with
 | A person | aspects |
 | An object (a family heirloom, a talking drum) | parts, or general to striking detail |
 | A season or weather (the harmattan, the rainy season) | senses, or time |
+
+### A real description: Mungo Park reaches the Niger, 1796
+In July 1796, a young Scottish doctor came to the River Niger at Segou (he writes "Sego"), in what is now Mali. He had walked and ridden for months, had been robbed and held prisoner, and was ill. Here is the moment of arrival, and then his description of the city.
+
+> As we approached the town I was fortunate enough to overtake the fugitive Kaartans, to whose kindness I had been so much indebted in my journey through Bambarra. They readily agreed to introduce me to the king; and we rode together through some marshy ground, where, as I was anxiously looking around for the river, one of them called out, *Geo affili*! ("See the water!") and, looking forwards, I saw with infinite pleasure the great object of my mission—the long-sought-for majestic Niger, glittering in the morning sun, as broad as the Thames at Westminster, and flowing slowly to *the eastward*. I hastened to the brink, and having drunk of the water, lifted up my fervent thanks in prayer to the Great Ruler of all things for having thus far crowned my endeavours with success.
+
+A little further on, he describes the place:
+
+> They are all surrounded with high mud walls. The houses are built of clay, of a square form with flat roofs—some of them have two storeys, and many of them are whitewashed. Besides these buildings, Moorish mosques are seen in every quarter; and the streets, though narrow, are broad enough for every useful purpose, in a country where wheel carriages are entirely unknown.
+>
+> The view of this extensive city—the numerous canoes upon the river—the crowded population, and the cultivated state of the surrounding country—formed altogether a prospect of civilisation and magnificence which I little expected to find in the bosom of Africa.
+
+*Source: Mungo Park, "Travels in the Interior Districts of Africa" (1799), public domain. "Geo affili" is his spelling of the words that he heard.*
+
+**Narrative, or description? Both, and you can see the join.**
+
+1. **It begins as a story.** *We approached, I was fortunate, they agreed, we rode.* He is moving through time. He wants something, and has wanted it for a very long time.
+2. **Somebody else sees it first.** "See the water!" One short line of speech, in the speaker's own tongue. It is better than any adjective.
+3. **Then the story stops, and he looks.** "Glittering in the morning sun, as broad as the Thames at Westminster, and flowing slowly to the eastward." Three details, and each does a different job: light, size and direction.
+4. **The comparison is chosen for his readers.** They had never seen the Niger. They had all seen the Thames. Compare new things with what *your* reader knows.
+5. **Then the city, in order.** Walls, houses, roofs, mosques, streets: from the outside to the inside.
+6. **He ends with the whole view** and what it did to him.
+
+**Read the last sentence again.** He "little expected" to find such "civilisation and magnificence" here. The city had not hidden itself. The surprise tells us what he and his readers had been taught to expect of Africa, and how wrong it was. A description always shows two things: the place, and the eyes that are looking. When you describe a people who are not your own, ask what *your* surprise is telling the reader.
 
 ### Linking the details
 Use transitions that match your order:
@@ -696,7 +821,19 @@ Avoid jumping randomly from the gate to the altar to the car park and back to th
 - Using transitions that do not match the order.
 
 ### Try it
-Using the details you gathered in the last lesson, choose the best order for your subject and write a plan for a 500-word descriptive essay with an introduction, three or four body paragraphs and a conclusion. Note the transition you will use to begin each body paragraph.
+**1. Spot it.** Which order would you choose? (a) your mother's hands; (b) a wedding; (c) a school compound.
+
+**2. Fix it.** "At the altar there are lilies. The gate is broken. The choir wears blue. The car park is full. The altar cloth is white." Put the visitor on a path.
+
+**3. Write it.** Describe a room in four sentences, as a person would see it who had just opened the door.
+
+:::answers Try first, then open the answers
+1. One good answer: (a) by aspects: how they look, what they do, what they have done; (b) by time; (c) by space, from the gate inwards.
+2. Car park, gate, choir, altar and lilies, altar cloth. We have walked in and looked up. Before, we were being thrown about.
+3. Did you begin with the largest thing, or with the strangest? Either is good. What matters is that the eye should travel, and not jump.
+:::
+
+**For your project:** Draw a small map of the place in your description. Number the points in the order in which you will show them.
 
 ### Key takeaways
 - Organise description by space, time, senses, aspects or importance.
@@ -741,6 +878,8 @@ Strong description depends more on **nouns and verbs** than on adjectives.
 
 Learn verbs of movement (*stroll, stride, shuffle, dash, limp*), sound (*murmur, roar, rustle, clang*) and light (*glint, glow, flicker, blaze*). Use a learner's dictionary to check exact meanings before you use a word from a thesaurus.
 
+![Two short paragraphs about rain. In the first, five gold phrases crowd together: like a wounded lion, as white as snow, a symphony of tears, like diamonds, the angry sky. In the second, only one: like a tired man bowing.](/courses/essay-writing-i-narrative-and-descriptive-essays/five-figures-or-one.svg "Gold marks every figure of speech. In the second, there is one, and we remember it. (Illustrative example.)")
+
 ### Avoiding purple prose
 Purple prose piles up grand adjectives and showy words: "The resplendently magnificent, gloriously effulgent sun rose majestically over the breathtakingly beautiful horizon." It draws attention to the writer instead of the subject. If a sentence makes you sound clever but does not help the reader see, simplify it.
 
@@ -751,6 +890,33 @@ Purple prose piles up grand adjectives and showy words: "The resplendently magni
 
 The revision uses precise verbs (*drumming*, *bent*, *rose*), one onomatopoeic word, and one fresh simile at the end.
 
+### A finished description, part by part
+Here is a whole short essay on "A place that I know well". (Illustrative example: the shop and the people are invented.)
+
+> **[1]** You hear Baba Sule's shop before you see it. Eleven clocks hang on the back wall, and no two of them agree.
+>
+> **[2]** From the street, it is only a blue door between a tailor and a man who sells ropes. Inside, it is just wide enough for a bench and a stool. The bench is covered with green cloth, and the cloth is covered with screws, each kind in its own milk-tin lid. Nothing may be moved. A child who once blew on them to see what would happen is now a married man, and is still reminded of it.
+>
+> **[3]** The air tastes of oil and metal. There is a smell of kerosene, and under it, on most afternoons, the smell of the groundnuts that he keeps in his breast pocket. When a lorry goes by, every glass on the wall shivers, and for a moment the ticking falls into step.
+>
+> **[4]** But it is his hands that people talk about. They are large, cracked, a farmer's hands, and they will take up a wheel no bigger than a grain of rice as if it had asked them to be careful. He does not speak while he works. He breathes through his nose and leans in, and the lamp puts a small gold circle on the watch and nothing else.
+>
+> **[5]** At six he pulls down the shutter. He has never owned a watch himself. "I would only look at it," he says. Behind the blue door, the eleven clocks go on telling eleven different times to the dark.
+
+**How it is built:**
+
+| Part | Order | Sense | What to notice |
+|---|---|---|---|
+| 1 | arrival | sound | It opens with something odd: they do not agree. |
+| 2 | outside to inside | sight | One tiny story (the child) inside a description. |
+| 3 | the air | smell, taste, touch | "Falls into step" is the only figure in the paragraph. |
+| 4 | the man | sight, breath | The most striking detail is kept for the last body paragraph. |
+| 5 | closing | sound again | We are back with the clocks, but now it is dark. |
+
+**The dominant impression** is patience. The word is not in the essay. Look at what was left out: the price of a new strap, the calendar on the wall, the neighbours' quarrel. They were all true. None of them was patient.
+
+**Count the figures of speech.** There are three or four in nearly 270 words. The nouns do the rest: *milk-tin lid, green cloth, ropes, shutter*.
+
 ### Common mistakes
 - Using clichés from memory instead of fresh comparisons.
 - A figure of speech in every sentence.
@@ -758,7 +924,19 @@ The revision uses precise verbs (*drumming*, *bent*, *rose*), one onomatopoeic w
 - Using long, grand words you are unsure of.
 
 ### Try it
-Write fresh similes from your own surroundings to replace these clichés: "as busy as a bee", "as white as snow", "as old as Methuselah", "as cool as cucumber". Then rewrite the "Before" paragraph above on a different subject (the harmattan, a power cut, a market day) using precise verbs and only one figure of speech.
+**1. Spot it.** Simile, metaphor or personification? (a) "The generator coughed and died." (b) "Her voice was a small bell." (c) "as thin as a church candle".
+
+**2. Fix it.** "The magnificently glorious golden sun arose splendidly like a king in his glory." Let us see the sun.
+
+**3. Write it.** Find a comparison for a sound that you hear every day. It must come from your own street.
+
+:::answers Try first, then open the answers
+1. (a) personification, (b) metaphor, (c) simile.
+2. One good answer: "The sun came up behind the water tank, and the zinc roofs began to tick." There is no figure at all, and we are warm already.
+3. One good answer: "The pump sounds like an old man climbing stairs." (Illustrative example.) If a stranger from your street would nod, it is right.
+:::
+
+**For your project:** Count the figures in your description. If there are more than four, keep the best four. Which one hurt to lose? Look at it again: it may have been there for your sake, and not for the reader's.
 
 ### Key takeaways
 - Similes, metaphors, personification and imagery help readers see freshly.
@@ -768,43 +946,43 @@ Write fresh similes from your own surroundings to replace these clichés: "as bu
 ### Quiz
 ? Which sense do beginning writers most often rely on alone?
 - Taste
-* Sight
 - Smell
+* Sight
 - Touch
 > Strong description uses all five senses, not only sight.
-? Which detail is most specific?
-- People sold different things
-- There were many foods
-- The food was very nice
-* Puff-puff in a glass box and pepper soup steaming on a coal stove
-> Specific details are believable and memorable.
+? Which detail could belong to only one kitchen?
+- many pots and pans of different sizes and colours
+- a very nice smell
+* a pot lid mended with a bent nail
+- a lot of food
+> Specific details are believed and remembered.
 ? What should you do with a detail that contradicts your dominant impression?
 * Leave it out, unless it serves a deliberate contrast
 - Repeat it for emphasis
 - Put it in the title
-- Make it the opening sentence
+- Make it the opening sentence, so that the reader is surprised by it at once
 > Every detail should help build the main impression.
 ? Which order best suits a description of a church building?
+* Spatial order
 - Order of importance only
 - Cause and effect
-* Spatial order
 - Problem and solution
 > Spatial order moves through a place in a clear direction.
-? How does a time-ordered description differ from a narrative?
-- It has no paragraphs
-- It has more dialogue
-* No conflict drives the events; each time shows a new face of the subject
-- It is always in the future tense
-> Description uses time as an order, not to build a plot.
+? An essay follows a motor park from dawn to dusk. Nothing goes wrong and nobody changes. What is it?
+- A narrative without an ending
+* A description in order of time
+- An argument about transport
+- An expository essay about buses
+> No conflict drives it: each hour shows another face of the place.
 ? "The old lorry groaned up the hill" is an example of:
-* Personification
 - Onomatopoeia only
 - Simile
 - Hyperbole
+* Personification
 > The lorry is given a human action, groaning.
 ? Which is the freshest comparison?
 - As white as snow
-- As busy as a bee
+- As busy as a bee among the flowers on a spring morning
 - As cool as cucumber
 * As hot as a tin roof at two o'clock
 > It comes from the writer's own world and creates a clear picture.
@@ -832,6 +1010,8 @@ A string of sentences with the same length and pattern reads like a list. Vary:
 ### Tense control
 - Narrative: past tense, with past perfect for earlier events. Do not drift into the present.
 - Description: present or past, chosen at the start and kept.
+
+![Two sets of bars. Before: 5, 3, 4, 4, 5, 4 words, all short and nearly equal. After: 16 words, then 19 words, then a gold bar of 2.](/courses/essay-writing-i-narrative-and-descriptive-essays/the-shape-of-sentences.svg "Each bar is one sentence. The first paragraph marches. The second one breathes.")
 
 ### Vocabulary
 - Use words you know well, precisely. A simple word used correctly is better than an impressive one used wrongly.
@@ -875,7 +1055,19 @@ Changes: specific details replace "nice", tense corrected (*stood* became *rose*
 - Ignoring your own common errors.
 
 ### Try it
-Choose a paragraph from one of your earlier essays. Rewrite it to (1) vary sentence length and openings, (2) correct every tense, (3) replace every vague word, and (4) fix every mechanical error. Write both versions and list your changes.
+**1. Spot it.** Which sentence would you make very short? "The door opened. Nobody had touched it. We had all been singing until that moment. We stopped."
+
+**2. Fix it.** "I enter the hall and saw my name, it was the first on the list. I was so happy that I can not loose hope again."
+
+**3. Write it.** Write three sentences about a storm: one long, one middling, and one of two or three words.
+
+:::answers Try first, then open the answers
+1. It is there already: "We stopped." It works because the one before it is long.
+2. "I **entered** the hall and saw my name. It was the first on the list. I was so happy that I **could** not **lose** hope again." There were four mends: tense, splice, tense, spelling.
+3. Read them aloud. The short one should land like a slammed door. If it lies at the beginning, try it at the end.
+:::
+
+**For your project:** Count the words in each sentence of one paragraph. If the numbers are all alike, join two and cut one in half.
 
 ### Key takeaways
 - Vary sentence length, openings and structure.
@@ -919,6 +1111,8 @@ Read every option and eliminate those you do not fully understand. Choose the on
 ### Staying relevant
 Irrelevance is one of the most costly errors in examination essays. Every paragraph should connect to the topic as set. If the topic asks for "a visit to a hospital", a long account of the bus journey there wanders away from the topic. If the topic gives an ending, keep heading towards it.
 
+![One long bar divided in proportion: choose 3 minutes, plan 7, write 33, check 7. A flag at 26 minutes says you should be in the middle of the body.](/courses/essay-writing-i-narrative-and-descriptive-essays/fifty-minutes.svg "Fifty minutes, drawn to scale. The planning is not lost time.")
+
 ### Checking
 In your final minutes:
 
@@ -950,7 +1144,19 @@ Note: when describing traditional festivals, describe what you observed respectf
 - Leaving no time to check.
 
 ### Try it
-Choose a past examination question for a narrative or descriptive essay. Set a timer for 50 minutes (or the time allowed in your examination) and follow the time plan exactly. Afterwards, count your words and note which stage took longer than planned.
+**1. Spot it.** You have ten minutes left, and two paragraphs to write. Which would you do: write both quickly; join them into one; or stop and check?
+
+**2. Fix it.** The topic is "A visit to a hospital". One paragraph describes the bus. How much of it should stay?
+
+**3. Write it.** Take a topic from this lesson. In seven minutes, by the clock, make a plan.
+
+:::answers Try first, then open the answers
+1. Join them, and keep three minutes to check. An essay with an ending is worth more than one with more middle.
+2. One sentence, if it brings us to the gate. The examiner came to see a hospital.
+3. Did you use all seven minutes? Many people stop at two, and then stand still in the middle of the essay. The other five would have been well spent.
+:::
+
+**For your project:** Write the first full draft of one essay with a clock beside you. Note the time at the end of each paragraph.
 
 ### Key takeaways
 - Practise timed essays before the examination, and know your words per line.
@@ -993,6 +1199,8 @@ When your teacher returns an essay:
 
 Improvement comes from focused practice, not from writing more essays in the same way. Keep your marked essays in one folder, so you can see your progress over a term and notice which weaknesses keep returning.
 
+![A line graph of marks out of 40 for four essays: 22, 25, 29, 32. Under each is the one thing that was mended: a rushed ending, no dominant impression, tense shifts, tired similes.](/courses/essay-writing-i-narrative-and-descriptive-essays/one-weakness-at-a-time.svg "Four essays, one weakness mended at a time. (Illustrative example.)")
+
 ### Self-assessment without a teacher
 If you have no teacher to mark your essays:
 
@@ -1002,7 +1210,7 @@ If you have no teacher to mark your essays:
 - Return to an essay a week later and revise it with fresh eyes.
 
 ### Building on this course
-Narrative and descriptive skills lead naturally to other writing: personal essays, testimonies, short stories, features and memoir. The School of Writing offers courses in each, including Storytelling Techniques, The Personal Essay I and Writing Your Testimony.
+Narrative and descriptive skills lead naturally to other writing: personal essays, testimonies, short stories, features and memoir. The School of Writing offers courses in each, including Storytelling and Testimony Writing, Short Story Writing, and Creative Nonfiction and Memoir.
 
 ### Common mistakes
 - Looking only at the mark, not at the comments.
@@ -1011,7 +1219,19 @@ Narrative and descriptive skills lead naturally to other writing: personal essay
 - Comparing yourself with others instead of with your own last essay.
 
 ### Try it
-Take one essay you have written (or write one now). Assess it using the four-area checklist, giving each area a score out of 10 with a one-sentence reason. Identify your biggest weakness and rewrite the paragraph where it is most visible.
+**1. Spot it.** Which comment helps most? (a) "Good." (b) "Work harder." (c) "Your ending comes in one line. Give it a scene."
+
+**2. Fix it.** You scored yourself content 9, organisation 9, expression 9, accuracy 9. What should you do?
+
+**3. Write it.** Read one of your own paragraphs aloud. Write down the word at which you wanted to hurry.
+
+:::answers Try first, then open the answers
+1. (c). It names the place and the cure. If your teacher writes (a) or (b), go and ask, politely, *where*.
+2. Ask somebody else. Or put the essay away for a week. Nobody can see his own back.
+3. Where you hurried, the reader will have left already. Cut there first.
+:::
+
+**For your project:** Score both essays in the four areas. Choose one weakness in each, and mend only that. Then write your revision note while you remember why.
 
 ### Remember it
 ![Memory chart in rows and columns: Two essays, side by side. Columns: Narrative, Descriptive. Answers, What happened?, What is it like?; Order, Time, Space or senses; Moved by, Conflict, Close looking; Strong in, Verbs, dialogue, Nouns, images; Ends with, A change, An impression.](/courses/essay-writing-i-narrative-and-descriptive-essays/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1025,8 +1245,8 @@ Take one essay you have written (or write one now). Assess it using the four-are
 ? Which change best improves sentence variety?
 - Using only very long sentences
 - Starting every sentence with "I"
-- Making all sentences the same length
 * Mixing sentence lengths and openings
+- Making all sentences the same length
 > Variety in length, opening and structure keeps writing lively.
 ? Which tense should the main story of a narrative essay usually be in?
 - Present continuous
@@ -1034,18 +1254,18 @@ Take one essay you have written (or write one now). Assess it using the four-are
 - A mix of all tenses
 - Future
 > Narratives are normally told in the past tense, with past perfect for earlier events.
-? Where is Nigerian Pidgin acceptable in an examination narrative essay?
-- In the narration throughout
-- In the title
-* In a character's dialogue, where it fits the character
-- Nowhere at all, not even in dialogue
-> Narration stays in Standard English; dialogue may reflect how characters speak.
-? Why should you not memorise whole essays for the examination?
-* Examiners recognise them and they rarely fit the actual topic
-- Memorised essays are always too short
-- They contain too many figures of speech
-- Examiners prefer shorter essays
-> Irrelevant prepared essays lose marks and may be treated as malpractice.
+? A trader in your story says, "Wetin you dey find?" Is this allowed in an examination essay?
+- No, it will always lose all of the marks
+- Yes, and the narrator should write in the same way
+* Yes, if it suits the speaker
+- Only in the title
+> Pidgin may live inside a character's speech.
+? A friend has learnt a whole essay by heart for tomorrow. What would you tell him?
+- It will save him from having to read the question
+- He should learn two more, to be safe
+- He should shorten it
+* It will seldom fit the question
+> Examiners recognise learnt essays, and the topic is rarely the same.
 ? About how long might you spend planning if you have 50 minutes for the essay?
 * About 7 minutes
 - 1 minute
@@ -1054,9 +1274,9 @@ Take one essay you have written (or write one now). Assess it using the four-are
 > A short plan improves relevance and organisation.
 ? How can you estimate your essay's length quickly in the examination hall?
 - Count every word at the end
-- Guess from the number of pages
-* Multiply your known words per line by the number of lines
+- Guess from the number of pages that you have filled so far
 - Ask the invigilator
+* Multiply your known words per line by the number of lines
 > Knowing your average words per line makes estimating quick.
 ? What is the best first step after receiving a marked essay?
 - Throw it away and write a new one
@@ -1065,10 +1285,10 @@ Take one essay you have written (or write one now). Assess it using the four-are
 - Look only at the mark
 > Feedback is useful only if you study it and act on it.
 ? What should you focus on in your next essay after feedback?
+* The one biggest weakness identified
 - Using longer words
 - Fixing every possible weakness at once
 - Writing more words
-* The one biggest weakness identified
 > Focused practice on one weakness leads to steady improvement.
 
 @assignment Capstone project: a narrative essay and a descriptive essay
@@ -1089,16 +1309,16 @@ All work must be your own; do not use AI tools to write, plan or revise any part
 
 @final
 ? What is the main purpose of a narrative essay?
-- To argue a position
 * To tell a story with meaning
+- To argue a position
 - To explain a process
 - To describe a place in detail
 > Narrative essays tell what happened and why it matters.
 ? Which topic signals a descriptive essay?
 - Write a story that ends with a given sentence
+* A busy motor park at dawn
 - An experience that taught me a lesson
 - My first day at secondary school
-* A busy motor park at dawn
 > A scene with no event suggests description.
 ? Which marking area covers vocabulary, sentence variety and tone?
 * Expression
@@ -1106,72 +1326,72 @@ All work must be your own; do not use AI tools to write, plan or revise any part
 - Content
 - Organisation
 > Expression covers how well ideas are expressed.
-? What are the five stages of Freytag's model of plot?
-- Setting, character, dialogue, theme, ending
-- Plan, draft, revise, edit, publish
-* Exposition, rising action, climax, falling action, resolution
-- Introduction, body, conclusion, title, summary
-> Freytag's model describes the shape of a story.
+? "The boat tipped, and for a moment nobody breathed." Where in the plot is this sentence?
+* The climax
+- The exposition, before any trouble has begun
+- The resolution
+- The falling action
+> It is the moment of greatest tension.
 ? Which kind of conflict is a character's struggle with fear?
 - Person against person
 - Person against circumstances
-* Person against themselves
 - No conflict
+* Person against themselves
 > Inner conflicts involve fear, temptation, pride or guilt.
-? Where should a narrative essay usually begin?
-* Close to where the trouble starts
-- With the narrator waking up
-- With a dictionary definition
-- With the title repeated
-> Beginning near the action catches the reader at once.
-? What is the difference between scene and summary?
-- Scene is always dialogue; summary is always description
-- There is no difference
-- Summary is used only in conclusions
-* Scene shows a moment in detail; summary covers time quickly
-> Writers use both to control pace.
+? The story is about a stolen certificate. Where should it begin?
+- At dawn, with the narrator brushing his teeth
+- With a definition of the word "certificate"
+- With the history of the school
+* At the open box
+> Begin where the trouble starts.
+? "For three weeks, we practised every evening." What is this?
+- A scene, because it happened in the evening
+- Dialogue
+* Summary
+- A flashback
+> It covers a lot of time in a few words.
 ? Which is correctly punctuated?
 - 'Come in' she said.
 * 'Come in,' she said.
 - 'Come in', She said.
 - Come in, 'she said.'
 > The comma goes inside the quotation marks, and the tag is lower case.
-? What does "show, don't tell" mean?
-- Write only dialogue
-- Never use any telling sentences
-- Use pictures in the essay
-* Give concrete evidence so the reader can conclude the feeling or quality
-> Showing lets readers experience rather than be told.
+? A teacher writes "show, don't tell" beside "I was nervous". Which change would please her?
+- I was very, very nervous, as you can imagine.
+- I was nervous because of the test.
+* My hands were so damp that the pen slipped.
+- Nervousness filled me.
+> Give the evidence, and let the reader name the feeling.
 ? Which ending should usually be avoided?
-- A final line of dialogue that reveals the meaning
 * "Then I woke up and it was all a dream."
+- A final line of dialogue that reveals the meaning
 - A brief reflection on what was learned
 - An image that shows how the narrator changed
 > A dream ending cancels the whole story.
-? What is the purpose of a dominant impression in description?
-- To make the essay longer
-- To list every detail of a place
-* To give the description one overall feeling that details build
-- To add conflict
-> A dominant impression unifies the details.
+? A description of a clinic has twenty true details and still feels like a list. What does it need?
+- Ten more details, so that nothing is left out
+- A villain
+- A longer title
+* One feeling that the details build
+> A dominant impression decides what stays.
 ? Which order suits a description of a market from dawn to dusk?
-* Time
 - Cause and effect
+* Time
 - Argument and counter-argument
 - Spatial
 > The description follows the subject through the day.
 ? Which is a metaphor?
-* The market is a living river of people
-- As quiet as a classroom
+- As quiet as a classroom when the principal walks in at the door
 - The lorry groaned up the hill
+* The market is a living river of people
 - The rain fell like stones
 > A metaphor says one thing is another.
-? What is purple prose?
-- Writing about royalty
-- Description with no adjectives
-* Over-decorated writing full of grand words and showy adjectives
-- A type of poetry
-> Purple prose draws attention to the writer instead of the subject.
+? "The resplendently effulgent orb ascended majestically." What would you advise?
+- Add another adjective before "orb"
+* Say that the sun rose
+- Look for a longer word than "ascended"
+- Leave it, since examiners like long words
+> Words that show off the writer hide the thing.
 
 @reading
 - Roy Peter Clark, Writing Tools: 55 Essential Strategies for Every Writer
@@ -1180,3 +1400,4 @@ All work must be your own; do not use AI tools to write, plan or revise any part
 - Alice Oshima and Ann Hogue, Writing Academic English
 - Chinua Achebe, Things Fall Apart (a model of narrative and description)
 - Mark Tredinnick, The Little Red Writing Book
+- Mungo Park, Travels in the Interior Districts of Africa (1799)

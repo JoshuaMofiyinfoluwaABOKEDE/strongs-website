@@ -1,11 +1,12 @@
 @slug writing-responsibly-with-ai-tools
+@standard 2
 @title Writing Responsibly with AI Tools
 @category foundations
 @level Intermediate
 @effort 3–4 hours a week
 @hours 14–18 hours
 @summary Learn to use generative AI writing tools honestly, safely and well: understand how they produce text and where they fail, follow the rules of schools, employers and publishers, disclose AI use properly, protect originality and privacy, prompt clearly, verify every fact, guard against bias, and write a personal AI-use policy grounded in truth.
-@about Generative AI tools such as ChatGPT, Claude, Gemini and Microsoft Copilot can now draft emails, summarise reports, suggest outlines and polish sentences in seconds. Many students, journalists, pastors, civil servants and business writers in Nigeria already use them, often without guidance. Used well, these tools can help a writer think, plan and revise. Used carelessly, they produce confident errors, invented references, bland prose, privacy breaches and work that breaks the rules of an examination, employer or publisher. This course treats AI as a tool that serves the writer, never a replacement for the writer's judgement, honesty or voice. You will learn how these tools generate text and why they make mistakes; how to read and follow AI policies; when and how to disclose AI assistance; how to keep your work original and your own; how to write clear prompts and ask for useful feedback; how to verify facts, quotations, citations and Scripture; how to protect confidential and personal data; how to recognise bias and cultural error; and how to apply all this in ministry, professional and client work. The course is tool-neutral, because products change quickly while the principles of truthful, responsible writing do not.
+@about Generative AI tools such as ChatGPT, Claude, Gemini and Microsoft Copilot can now draft emails, summarise reports, suggest outlines and polish sentences in seconds. Many students, journalists, pastors, civil servants and business writers in Nigeria already use them, often without guidance. Used well, these tools can help a writer think, plan and revise. Used carelessly, they produce confident errors, invented references, bland prose, privacy breaches and work that breaks the rules of an examination, employer or publisher. This course treats AI as a tool that serves the writer, never a replacement for the writer's judgement, honesty or voice. You will learn how these tools generate text and why they make mistakes; how to read and follow AI policies; when and how to disclose AI assistance; how to keep your work original and your own; how to write clear prompts and ask for useful feedback; how to verify facts, quotations, citations and Scripture; how to protect confidential and personal data; how to recognise bias and cultural error; and how to apply all this in ministry, professional and client work. The course is tool-neutral, because products change quickly while the principles of truthful, responsible writing do not. Every lesson has a chart, a table or a marked-up text, and three exercises with answers you open after trying. You can do nearly all of them with a pencil, and without an AI tool. You will read Jonathan Swift's joke about a machine that writes books, which is nearly three hundred years old, and follow one short article from the first question to the last check, with its log beside it.
 @audience Students and postgraduate researchers, teachers and lecturers, journalists and content writers, civil servants and NGO staff, pastors and ministry writers, business writers and freelancers, and anyone who uses or is considering AI writing tools.
 @prerequisites None: open to everyone. Builds on: Digital Tools and Workflows for Writers. Leads to: Fact-Checking Your Own Writing. Related: Critical Thinking and Clear Reasoning for Writers; Writing Ethics: Truth, Credit and Plagiarism; Paraphrasing Without Plagiarism.
 @objectives
@@ -25,6 +26,8 @@
 # Understanding AI writing tools | How they work, what they do well and the principles that guide their use.
 ## How generative AI produces text | Proverbs 14:15
 "The simple believeth every word: but the prudent man looketh well to his going" (Proverbs 14:15). The prudent writer understands the tools they use. Generative AI can sound wise, warm and certain, but it does not know things in the way a person does. Understanding how it works is the first defence against believing every word it writes.
+
+![Five bars. Bible 72, eyes 11, mouth 8, umbrella 2, shop 1. A gold bar marks Bible. The model picks what is likely, not what happened.](/courses/writing-responsibly-with-ai-tools/the-next-word.svg "“The pastor opened his…” What comes next? (Illustrative figures.)")
 
 ### What a large language model is
 Most AI writing tools are built on large language models. A large language model is a computer program trained on very large amounts of text, such as books, websites and other documents. During training it learns statistical patterns: which words and phrases tend to follow others in particular contexts. When you type a request (a prompt), the model produces a response by predicting likely text, one small piece at a time, based on those patterns.
@@ -60,6 +63,36 @@ Halima, an invented law student in Sokoto, asked a chat assistant for three Nige
 
 **Lesson:** the tool produced what looked like cases because case citations follow predictable patterns. Halima now uses AI only to help her understand concepts she then checks in textbooks and law reports, and she never cites anything she has not read herself.
 
+### A machine that writes books: Jonathan Swift, 1726
+Gulliver, on his travels, visits an academy full of professors. One of them has filled a great wooden frame with little blocks, joined by wires, and on the blocks he has pasted every word in the language. He explains what it is for:
+
+> Every one knew how laborious the usual method is of attaining to arts and sciences; whereas, by his contrivance, the most ignorant person, at a reasonable charge, and with a little bodily labour, might write books in philosophy, poetry, politics, laws, mathematics, and theology, without the least assistance from genius or study.
+
+Then the handles are turned:
+
+> The pupils, at his command, took each of them hold of an iron handle, whereof there were forty fixed round the edges of the frame; and giving them a sudden turn, the whole disposition of the words was entirely changed. He then commanded six-and-thirty of the lads, to read the several lines softly, as they appeared upon the frame; and where they found three or four words together that might make part of a sentence, they dictated to the four remaining boys, who were scribes.
+
+And how had he prepared it? He told Gulliver
+
+> that he had emptied the whole vocabulary into his frame, and made the strictest computation of the general proportion there is in books between the numbers of particles, nouns, and verbs, and other parts of speech.
+
+*Source: Jonathan Swift, Gulliver's Travels (1726), part 3, chapter 5. Swift was joking. "At a reasonable charge" means "not too expensively".*
+
+**What was he laughing at?**
+
+| His words | What is funny |
+|---|---|
+| "the most ignorant person… might write books in philosophy, poetry, politics, laws, mathematics, and theology" | The list gets longer and longer, and he never asks whether they would be *true* |
+| "at a reasonable charge, and with a little bodily labour" | It sounds like an advertisement |
+| "without the least assistance from genius or study" | The professor thinks that this is the good part |
+| "where they found three or four words together that might make part of a sentence" | It is people who must notice when there is any sense in it |
+
+**Be fair to the modern machine.** It is not a box of blocks. It does not turn up words by chance. It has learnt, from an enormous amount of writing, which words go with which, and it can explain, translate and suggest in a way that would have astonished Swift. It is often useful. But three of his questions are still good ones:
+
+1. **Who is looking for the sense?** In the academy it was thirty-six boys. At your desk it is you.
+2. **Did it come from knowledge, or from counting?** The professor had counted nouns and verbs with great care. He had not found out anything about law.
+3. **What becomes of the "genius or study"?** If you never do either of them, you will have the book, and you will not have learnt what is in it.
+
 ### Common mistakes
 - Treating AI tools as search engines or encyclopaedias.
 - Believing an answer because it sounds confident or detailed.
@@ -68,7 +101,19 @@ Halima, an invented law student in Sokoto, asked a chat assistant for three Nige
 - Forgetting that different tools, and different versions, behave differently.
 
 ### Try it
-Ask any AI chat tool three questions: one about a general topic you know well, one about your own town or local government area, and one asking for two academic references on a subject you study. Check every answer against reliable sources. Record what was correct, what was wrong, and what was invented.
+**1. Spot it.** Which of these is the tool most likely to get wrong? (a) the plural of *child*; (b) the name of the head teacher of your primary school; (c) a rhyme for *day*.
+
+**2. Fix it.** Your friend says, "It must be right. Look how well it is written." Answer him in two sentences.
+
+**3. Write it.** Finish this sentence in the most *likely* way, and then in the *true* way: "On Sunday morning my family…"
+
+:::answers Try first, then open the answers
+1. (b). It has seen thousands of *children*, and very little about your school. It may give you a name all the same, and it will not blush.
+2. One good answer: "It would be just as well written if it were wrong. That is what it is good at."
+3. The likely way is that they went to church. In the true way somebody had probably lost a shoe. Your readers want the shoe.
+:::
+
+**For your project:** Choose the piece that you will write for the capstone. Find out now whether AI is allowed for it. If you do not know, ask.
 
 ### Key takeaways
 - Large language models generate text by predicting likely words from patterns in training data.
@@ -105,6 +150,8 @@ Ask any AI chat tool three questions: one about a general topic you know well, o
 ### The "average voice" problem
 Because AI predicts likely text, its writing often sounds like an average of many writers: smooth, polite and empty. Typical signs include generic openings ("In today's fast-paced world"), repeated patterns of three, vague praise, heavy use of words such as "delve", "tapestry" or "crucial", and conclusions that restate everything. Readers increasingly notice this style and trust it less. Your own observations, examples, opinions and local detail are what make writing worth reading.
 
+![A square divided in four. Across: easy to check, to hard to check. Up: little harm, to great harm. Gold, bottom left: titles, questions to ask, spelling. Red, top right: dosage, a legal point, a report of what a sick man said. Others lie between.](/courses/writing-responsibly-with-ai-tools/harm-and-checking.svg "Eight tasks, on a map with two questions. (The writer's own judgement: draw yours.)")
+
 ### Matching the task to the risk
 Ask two questions before using AI on any task:
 1. **If the output is wrong, how much harm could it do?** A wrong word in a brainstorm does little harm; a wrong dosage in a health leaflet could do great harm.
@@ -136,7 +183,19 @@ If the answers show high risk, no way to check, or a breach of rules, do the tas
 - Letting AI make judgements about people or values.
 
 ### Try it
-List five writing tasks you do regularly. For each, rate the harm if AI output were wrong (low, medium, high) and how easily you could check it (easy, hard). Mark which tasks are suitable for AI help, which need extra checking, and which you will keep entirely human. Explain one decision in two or three sentences.
+**1. Spot it.** Put these on the map: (a) ten titles for a talk; (b) the dose of a medicine for a child; (c) a summary of a report that you have read.
+
+**2. Fix it.** Mend this sentence, which could have come from anywhere: "In today's fast-paced world, education plays a crucial role."
+
+**3. Write it.** Which job would you never give away, even if the machine did it well? Why?
+
+:::answers Try first, then open the answers
+1. (a) little harm, easily checked. (b) Great harm: do not ask it at all, but ask a pharmacist or a doctor. (c) In the middle. You can check it, because you have read the report. If you had *not* read it, it would move.
+2. One good answer: "There are sixty-one children in Primary 4, and nine chairs." (Illustrative example.) Nobody will ask you whether a machine wrote that.
+3. There is no right answer. Some people say letters to their mothers.
+:::
+
+**For your project:** Draw the map for your own capstone task. Put a dot for each thing that you might ask the tool to do.
 
 ### Key takeaways
 - AI can help with brainstorming, outlining, explaining, feedback and language support.
@@ -166,6 +225,8 @@ A student who lets AI write every essay may get a grade but will not learn to th
 ### Honesty with readers
 Readers trust that a named author stands behind a piece, that a testimony is real, that a letter was written by the person who signed it, and that quotations were said by the people named. AI makes it easy to break this trust: fake testimonials, invented quotations, letters in another person's name, or images and voices imitating real people. A Christian writer refuses all of these, whatever the convenience.
 
+![A table with five questions down the side and two columns. The invented widow: a red cross at would I tell the reader, can I verify it, and does it help me grow. The real woman: a gold tick in all five.](/courses/writing-responsibly-with-ai-tools/five-questions-one-letter.svg "Two letters from the same charity meet the five questions. (Illustrative example.)")
+
 ### Worked example: a fundraising letter
 An invented church charity in Kaduna wanted a fundraising letter. A volunteer asked an AI tool to "write a moving story of a widow we helped, with a quotation from her". The tool invented a widow, her story and her words. (Illustrative example.)
 
@@ -189,7 +250,19 @@ If any answer is "no", change how you use the tool, or do not use it.
 - Never building your own skills because AI is always available.
 
 ### Try it
-Write a one-paragraph statement (100–150 words) of your own principles for using AI in writing, using the five principles in this lesson. Then apply the five-question decision test to one real task you are working on and record your answers honestly.
+**1. Spot it.** Who must answer for it? "The leaflet said that the clinic opened at eight. The AI had made it up."
+
+**2. Fix it.** Which of the five questions does this fail? "I asked it to write my condolence letter, and I told her that I had sat up all night over it."
+
+**3. Write it.** Would you be content if your reader could see your screen? Think of the last thing that you wrote.
+
+:::answers Try first, then open the answers
+1. Whoever put it on paper and gave it out. A woman stood at that gate with a baby from eight until ten. She cannot complain to a machine.
+2. The second. He could not tell her how it was made, and in fact he has told her something else.
+3. If you said yes, you have the whole course in your pocket already.
+:::
+
+**For your project:** Write your statement of principles. Put it at the head of your policy.
 
 ### Key takeaways
 - Truthfulness, honesty about authorship, accountability, respect and stewardship guide AI use.
@@ -199,54 +272,54 @@ Write a one-paragraph statement (100–150 words) of your own principles for usi
 - Apply the five-question decision test before using AI.
 
 ### Quiz
-? How does a large language model produce text?
-- By looking up verified facts in a database
-* By predicting likely words based on patterns in its training data
-- By copying one human writer's work
-- By asking experts in real time
-> Language models generate plausible text by prediction, not by checking facts.
-? What is a "hallucinated" citation?
-- A citation in the wrong format
-- A citation to an old book
-- A reference written by hand
-* A reference produced by an AI tool that does not exist
-> AI tools can produce realistic-looking references that are not real.
-? Why might AI tools be weaker on Nigerian information?
-* Training data contains far less text about Nigerian places, laws and customs
-- Nigerian information is secret
-- AI cannot read Nigerian names
-- Nigerian laws are not written in English
-> Uneven training data leads to more errors on less-represented topics.
-? Which task is generally safest to use AI for?
-- Supplying statistics for a report
-- Writing dosage advice for a health leaflet
-* Brainstorming possible discussion questions
-- Producing references for a dissertation
-> Brainstorming is low-harm and easy to check.
-? What are the two questions for matching a task to its risk?
-* How much harm if wrong, and whether you can check it yourself
-- How fast and how cheap
-- How long and how formal
-- Which tool and which device
-> Harm and checkability decide whether AI is suitable.
-? What is the "average voice" problem?
-- AI writes only in American English
-- AI writes too briefly
-* AI text often sounds generic, smooth and empty
-- AI cannot use long words
-> Prediction tends towards typical, predictable phrasing.
+? "The cock crows in the…" The tool writes "morning". How did it know?
+- It has heard a cock
+- It looked it up
+* It is the likeliest word
+- It asked a farmer, or somebody who keeps hens
+> It predicts from patterns.
+? A reference has an author, a title, a year and page numbers. No library has the book. What is it?
+- A rare book
+* An invented reference
+- A misprint
+- A book that is out of print and very difficult to find
+> Tools can make up references that look perfect.
+? Ask about London, and it knows the bus routes. Ask about Lokoja, and it guesses. Why?
+- Lokoja has no buses
+- It dislikes small towns
+- Nothing about Lokoja may be published on the internet
+* It has read far less about Lokoja
+> Training data is uneven.
+? Which would you give to an AI tool without much worry?
+* "Ten titles for my talk on patience"
+- "How much of this may I give a baby?"
+- "Quote three cases on land law"
+- "What did the governor say yesterday, in his own words, about our road?"
+> Titles do little harm, and you can judge them yourself.
+? You cannot check it, and a mistake could hurt somebody. What then?
+- Use a better prompt
+* Do not use AI for it
+- Ask it twice
+- Use it, and add a line at the bottom to say that you are not sure
+> High harm and no check: leave it, or find an expert.
+? "In the ever-evolving tapestry of modern life, community is crucial." What is wrong with it?
+- It is ungrammatical
+- It is too short
+- It uses difficult words that children may not be able to spell
+* It could be about anywhere
+> It is smooth, and there is nothing in it.
 ? Who is accountable for errors in AI-assisted writing that you publish?
 - The company that made the tool
 - Nobody, because a machine wrote it
-- The reader
 * You, the writer
+- The reader
 > Accountability cannot be passed to a tool.
-? A volunteer asks AI to invent a moving testimony for a fundraising letter. What is the responsible response?
-- Use it but change the name
-* Refuse it and use a real story with the person's consent
-- Use it if the story is realistic
-- Use it and add a disclaimer in small print
-> Invented testimonies deceive readers and break trust.
+? "It's a true kind of story," says the volunteer, "even if she isn't a real widow." What do you say?
+* Then we cannot use it
+- Change her name
+- Make her older
+- Print it, and tell anybody who asks that such things do happen
+> Givers believe that she exists.
 
 # Rules, honesty and authorship | Policies, disclosure, originality and plagiarism.
 ## Following the rules of schools, employers and publishers | Romans 13:7; Luke 16:10
@@ -284,6 +357,8 @@ Policies often distinguish between kinds of use. Look for answers to these quest
 - Can confidential or personal information be entered into AI tools?
 - What happens if the rules are broken?
 
+![A table. Tasks down the side: brainstorm topics, check grammar, write paragraphs, say what you used. Sociology: tick, tick, cross, must. History: cross, cross, cross, nothing to say. Gold for allowed, red for not.](/courses/writing-responsibly-with-ai-tools/two-courses-two-rules.svg "Chiamaka's two courses, in the same semester. (Illustrative example.)")
+
 ### Worked example: two lecturers, two rules
 Chiamaka, an invented undergraduate in Nsukka, took two courses in the same semester. Her sociology lecturer allowed AI for brainstorming and grammar checking if students attached a short statement of use. Her history lecturer banned AI tools entirely for the term paper. Chiamaka used AI to brainstorm sociology topics and disclosed it, and wrote the history paper without any AI help. When a classmate was penalised for using AI in history "because sociology allowed it", Chiamaka's careful reading protected her. (Illustrative example.)
 
@@ -301,7 +376,19 @@ When rules allow AI but require disclosure or care, keep a simple record of how 
 - Asking for permission only after submitting the work.
 
 ### Try it
-Find the AI policy (or the closest relevant rules) for one setting where you write: your school, workplace, a client or a publication you hope to write for. Summarise it in 100–150 words, answering the six questions in this lesson. If no policy exists or it is unclear, draft a polite email asking for clarification.
+**1. Spot it.** The rule says, "Students may use AI for language support." May you ask it for an outline?
+
+**2. Fix it.** Write to your lecturer: two sentences, and one question that he can answer with yes or no.
+
+**3. Write it.** Whose rules are you under this month? Make a list. Which of them have you read?
+
+:::answers Try first, then open the answers
+1. It does not say so, and "language support" does not sound like it. Do not guess in your own favour. Ask.
+2. One good answer: "Sir, I am writing the essay on local government. May I use an AI tool to check my grammar, if I say so at the end?" He can answer it between two lectures. Keep the answer.
+3. Most of us have three or four, and have read none.
+:::
+
+**For your project:** Write your rules summary, with its source and the date on which you read it.
 
 ### Key takeaways
 - AI rules differ between institutions, courses, employers, clients and publishers.
@@ -312,6 +399,8 @@ Find the AI policy (or the closest relevant rules) for one setting where you wri
 
 ## Disclosure and attribution | 2 Corinthians 8:21
 "Providing for honest things, not only in the sight of the Lord, but also in the sight of men" (2 Corinthians 8:21). Honesty must be visible. When AI has played a meaningful part in a piece of writing, readers, teachers, editors and clients often have a right to know. Clear disclosure protects them and protects you.
+
+![Five steps going down, from pale to gold. It fixed a spelling: usually not. It explained an idea, and I wrote: often not. It suggested the order: usually yes. It rewrote my page: yes. The rules ask me: always.](/courses/writing-responsibly-with-ai-tools/must-i-say-so.svg "From “no need” to “always”. Look at what changes as you go down. (Follow your own policy where it is stricter.)")
 
 ### When to disclose
 | Situation | Disclose? |
@@ -365,7 +454,19 @@ Keep statements short, specific and true. Never understate how much AI was used.
 - Disclosing use but not checking the output.
 
 ### Try it
-Think of a piece of writing where you used, or might use, AI. Write a disclosure statement of 40–80 words covering the tool, the tasks, what you did with the output and your responsibility. Then decide where it should be placed for that kind of work, and check your required referencing style's guidance on citing AI.
+**1. Spot it.** Which is honest? (a) "Some digital tools were used." (b) "An AI tool suggested three of the six headings. I wrote the rest."
+
+**2. Fix it.** Write the disclosure: a church bulletin; the tool shortened two notices; the secretary checked them.
+
+**3. Write it.** Which would make you feel cheated, as a reader: a poem, a bus timetable, or a letter from your bishop? Why?
+
+:::answers Try first, then open the answers
+1. (b). (a) has been written by somebody who hopes that you will not ask.
+2. One good answer: "Two notices in this issue were shortened with an AI tool and checked by the secretary." It is sixteen words long, and nobody will mind.
+3. Few people mind about the timetable, so long as it is right. We mind when we thought that there was a person there.
+:::
+
+**For your project:** Write your disclosure now, before you begin. Then keep to it.
 
 ### Key takeaways
 - Disclose when rules require it, when AI shaped the final work, or when readers would feel misled.
@@ -399,6 +500,8 @@ Your voice is how your writing sounds: your choice of words, your rhythm, your e
 - Keep your own examples, local details, stories and opinions.
 - Read your final piece aloud: does it sound like you?
 
+![Two sheets. The first has six gold marks: Mama Iyabo, pepper, Bodija market, thirty-one years, tatashe, the lorries. The second has one, Bodija market, and the rest is grey: vibrant heart, dedicated trader, decades, dynamic world.](/courses/writing-responsibly-with-ai-tools/washed-out.svg "Femi's opening, and the “improvement”. Gold: something that you could go and look at.")
+
 ### Worked example: before and after
 Femi, an invented content writer in Ibadan, asked an AI tool to "improve" his opening for a piece on a Bodija market trader. (Illustrative example.)
 
@@ -416,7 +519,19 @@ Femi rejected the change. His original had a name, a number, a place and a speci
 - Accepting "improvements" that remove your voice and detail.
 
 ### Try it
-Take a paragraph you wrote recently. Ask an AI tool to improve it. Compare the two versions line by line and list what the tool added, removed and changed. Decide which changes, if any, truly improve the writing without removing your voice, and produce a final version that remains yours.
+**1. Spot it.** What has been lost? "My uncle laughed till his cap fell off." → "My uncle was a cheerful individual."
+
+**2. Fix it.** A detector says that Ruth's essay is 82% AI. Ruth says that she wrote it. What should her teacher do next?
+
+**3. Write it.** Read your last page aloud. Put a cross beside each sentence that anybody could have written.
+
+:::answers Try first, then open the answers
+1. The cap. With it have gone the noise, the day, and the uncle.
+2. Talk to her. Look at her notes and her drafts, and ask her about the second paragraph. These programs make mistakes, and a number is not a proof.
+3. One or two crosses are all right. If there are ten, put yourself back in.
+:::
+
+**For your project:** Write your first draft yourself. Save it with a date on it before any tool sees it.
 
 ### Key takeaways
 - Submitting AI text as your own without permission and disclosure is usually misconduct.
@@ -426,54 +541,54 @@ Take a paragraph you wrote recently. Ask an AI tool to improve it. Compare the t
 - Draft in your own words and protect your voice.
 
 ### Quiz
-? Your history lecturer bans AI, but your sociology lecturer allows it with disclosure. What should you do?
-- Use AI in both because one allowed it
-- Avoid AI in both to be safe, then complain
-* Follow each lecturer's rule for their own course
-- Use AI in history but not mention it
-> Rules apply course by course; check and follow each one.
-? If an AI policy is unclear, the best step is to:
-* Ask the person responsible in writing before starting, and keep the reply
-- Assume anything is allowed
-- Ask a classmate
-- Wait until the work is marked
-> Written clarification protects you and shows good faith.
-? Which disclosure is best?
-- AI was used.
-* I used ChatGPT (March 2027) to brainstorm topics and suggest grammar corrections; all arguments and research are my own and I checked every change.
-- I may have used some tools.
-- No disclosure is needed for anything.
-> Good disclosures name the tool, tasks, checking and responsibility.
-? Why do many publishers say AI tools cannot be listed as authors?
-- They write too slowly
-- They cannot use referencing styles
-- They are too expensive
-* They cannot take responsibility for the work
-> Authorship carries responsibility that only people can bear.
-? What should you cite for a fact you first saw in AI output?
-- The AI tool
-- Nothing
-- A detector report
-* The original reliable source where you verified the fact
-> AI is not a reliable source; cite where the fact can be checked.
-? What is the problem with using "humaniser" or rewording tools on AI text?
-* They disguise generated or copied text and deceive readers
-- They make text too long
-- They only work on Word files
-- They improve originality
-> Disguising the origin of work is deliberate deception.
-? What is the best protection if your work is wrongly flagged by an AI detector?
-- Running it through another detector
-- Rewriting it with a paraphrasing tool
-* Evidence of your process: notes, outlines, drafts and version history
-- Deleting the file
-> Process evidence shows how your work developed.
-? Which practice best protects your own voice?
-- Asking AI to write the first draft
-* Drafting first yourself and then asking for feedback
-- Accepting all suggested improvements
-- Removing local details to sound more professional
-> Writing first keeps your words, examples and convictions at the centre.
+? Sociology says yes, and history says no. You have used AI in both. How many rules have you broken?
+- None
+* One
+- Two
+- It depends which lecturer finds out, and how he feels about it
+> Each course has its own rule.
+? The rule is not clear, and the essay is due on Friday. What do you do on Monday?
+- Guess
+- Ask a friend in another class
+* Ask, in writing
+- Use it now, and explain later if anybody happens to notice
+> Ask the person who made the rule, and keep the reply.
+? Which of these tells the reader most?
+- "Technology was used."
+* "An AI tool checked my grammar; the ideas are mine."
+- "AI-assisted."
+- "The author would like to thank all those, human and otherwise, who helped."
+> It names the task, and says what was not done.
+? Why will a journal not print an AI tool's name among the authors?
+- It has no surname
+- It works too fast
+- It would want to be paid, and to be consulted about changes
+* It cannot answer for the work
+> An author takes responsibility.
+? The tool tells you when Lokoja became a capital. You check it in a history book. Which do you cite?
+* The history book
+- The tool
+- Both of them, with the tool first
+- Nothing, since you have now checked it and it is right
+> Cite the source that you relied on.
+? "It rewrites AI text so that nobody can tell." What is this product selling?
+- Good style
+- Privacy
+- Lessons in paraphrase, at a very reasonable price
+* A disguise
+> The aim is to deceive.
+? You wrote every word, and the detector says that you did not. What would you like to have?
+* Yesterday's drafts
+- Another detector
+- A louder voice
+- A certificate from a course on the responsible use of AI
+> Notes and drafts show how the work grew.
+? "Mama Iyabo has sold pepper for thirty-one years." The tool offers "a dedicated trader". What do you do?
+- Take the trader
+- Use both
+* Keep Mama Iyabo
+- Ask it for a third version, and choose the longest of them
+> Names, numbers and places are your voice.
 
 # Using AI well in the writing process | Brainstorming, prompting and feedback.
 ## Brainstorming and planning with AI | Proverbs 20:5
@@ -504,6 +619,8 @@ AI can propose structures, but structures must serve your purpose. Ask it for tw
 3. Leaves room for your own evidence and examples.
 4. Does not include points you cannot support with real sources.
 
+![A narrowing flow. Twelve angles, in pale boxes, from the tool. Three that fit. One chosen: loneliness. Then a wide gold band: interviews with real people, and at the bottom, the feature.](/courses/writing-responsibly-with-ai-tools/twelve-angles-one-story.svg "Where Sister Ngozi's story came from. (Illustrative example.)")
+
 ### Worked example: a parish magazine feature
 Sister Ngozi, the invented editor of a Catholic parish magazine in Enugu, needed a feature on caring for elderly parishioners. She asked an AI tool for angles and received twelve. Three were useful: loneliness after children move abroad, practical help with hospital visits, and the gifts older members still bring. She chose loneliness, asked the tool what questions families and elderly people might each have, and used four of them to plan interviews with real parishioners. Every story, quotation and fact in the finished feature came from those interviews and from checked sources. (Illustrative example.)
 
@@ -524,7 +641,19 @@ Save the useful parts of an AI brainstorm in your planning notes, marked clearly
 - Stopping at the AI's ideas instead of adding your own.
 
 ### Try it
-Choose a topic you must write about. Ask an AI tool for ten angles and ten questions a reader might ask. Select two angles and five questions. Then add two angles and three questions of your own that the tool did not suggest. Build an outline using your selection, and mark which parts need real sources.
+**1. Spot it.** Partner, or ghost? (a) "Give me ten questions that a farmer would ask." (b) "Write what a farmer would say."
+
+**2. Fix it.** The tool suggests this for your talk in Owerri: "Compare inflation to a snowball." Mend it.
+
+**3. Write it.** Write three ideas of your own *before* you ask for any. Which list has the best one in it?
+
+:::answers Try first, then open the answers
+1. (a) is a partner. (b) is a ghost, and it has never held a hoe. Go and ask a farmer the ten questions.
+2. One good answer: "It is like filling a basket with a hole in it. You put in the same amount every market day, and every market day you go home with less." Nobody in the hall has ever pushed a snowball.
+3. Yours is usually fewer, odder and better. That is why you should write it first.
+:::
+
+**For your project:** Brainstorm: your ideas first, and then the tool's, in a different colour. Begin your process log.
 
 ### Key takeaways
 - Use AI to widen options and test ideas, not to do your thinking.
@@ -535,6 +664,8 @@ Choose a topic you must write about. Ask an AI tool for ten angles and ten quest
 
 ## Writing clear prompts | Habakkuk 2:2
 "Write the vision, and make it plain upon tables, that he may run that readeth it" (Habakkuk 2:2). A prompt is a small piece of writing, and the plainer it is, the more useful the response. Vague prompts get vague answers. Clear prompts state who the help is for, what is needed and what limits apply.
+
+![A marked text. 1 task: tell me which sentences are hard to follow. 2 context: it is a notice for parents at a primary school in Ilorin. 3 audience: many read on phones, and some do not read English easily. 4 limits, in gold: do not rewrite it. 5 format: a list, one line each.](/courses/writing-responsibly-with-ai-tools/a-prompt-in-five-parts.svg "A prompt that asks for help, and keeps the pen. (Illustrative example.)")
 
 ### Five parts of a useful prompt
 | Part | Question it answers | Example |
@@ -594,7 +725,19 @@ Check your prompt against these five parts before sending it. Missing context is
 - Believing that an instruction to "be accurate" makes output accurate.
 
 ### Try it
-Take a writing task you have this week. Write two prompts: a vague one and one with all five parts (task, context, audience, constraints, format) that asks for help rather than replacement. Try both, compare the responses, and write three sentences on the difference. Save the better prompt in a "prompts that work" note.
+**1. Spot it.** Which part is missing? "Suggest ways to shorten this. Do not rewrite it. Give me a list."
+
+**2. Fix it.** Turn this into a request for help: "Write my speech for the wedding."
+
+**3. Write it.** What must come out before you paste this? "Please improve: *Mrs Grace Eke, 08031234567, owes ₦45,000 since May.*" (An invented person and number.)
+
+:::answers Try first, then open the answers
+1. Who it is for, and what it is. It does not know whether you are writing to a judge or to Primary 3.
+2. One good answer: "I am the bride's uncle. Here are my three stories about her. Which is the most suitable for a hall with children in it, and why? Do not write the speech." It has the stories. It has not got your voice, and you are not asking for one.
+3. Her name, her number and her debt. When you have taken them out there is hardly anything left, and you will find that you did not need to ask.
+:::
+
+**For your project:** Write two prompts with all five parts. Copy them into your log.
 
 ### Key takeaways
 - Useful prompts state the task, context, audience, constraints and format.
@@ -636,6 +779,8 @@ AI tools may also suggest "corrections" that are actually errors, especially wit
 ### Revising yourself
 The safest pattern for learning and for honesty is: **AI comments, you revise.** Rather than accepting a rewritten paragraph, read the comment, understand the problem, and rewrite in your own words. This builds your skill and keeps the work yours. Where your rules allow AI language editing, accept individual corrections one at a time rather than replacing whole passages.
 
+![A table of four comments and what he did. How many people? Added 40. Capacity building is vague: wrote training 40 volunteers. The end repeats the beginning: rewrote it. Add a compelling statistic: refused, in red.](/courses/writing-responsibly-with-ai-tools/comments-in-pen-in-hand.svg "Four comments went in. Aminu decided about each of them. (Illustrative example.)")
+
 ### Worked example: a grant summary
 Aminu, an invented project officer in Bauchi, wrote a 250-word summary for a grant application. He asked an AI tool: "Read this as a funder who reviews 100 applications a week. What is unclear, what is missing, and which sentence is weakest? Do not rewrite." The tool noted that the summary never stated the number of people the project would reach, that "capacity building" was vague, and that the final sentence repeated the first. (Illustrative example.)
 
@@ -663,7 +808,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Replacing human feedback entirely with AI.
 
 ### Try it
-Choose a piece of 300–600 words. Ask an AI tool for criticism using three of the requests in this lesson, telling it not to rewrite. List each point, decide whether you accept or reject it, and explain why in one line. Then revise the piece yourself and compare the two versions.
+**1. Spot it.** Which will get you a real answer? (a) "Is this good?" (b) "Where would a tired reader stop?"
+
+**2. Fix it.** The tool says: "*Colour* is misspelt. Use *color*." What do you say to it?
+
+**3. Write it.** Take one comment that you were given lately, by anybody. Did you do what it said, or did you understand it?
+
+:::answers Try first, then open the answers
+1. (b). To (a) it will nearly always say yes, and call you insightful.
+2. No, and thank you. It is British spelling. A tool can be wrong politely.
+3. If you only did what it said, you will need it again tomorrow.
+:::
+
+**For your project:** Ask for three weaknesses in your draft, and mend them yourself. Then post it in the forum, as above, with your log.
 
 ### Key takeaways
 - Ask specifically for weaknesses, gaps and confusion, not general opinions.
@@ -673,54 +830,54 @@ Choose a piece of 300–600 words. Ask an AI tool for criticism using three of t
 - Seek human feedback on work that matters.
 
 ### Quiz
-? Which request uses AI as a thinking partner rather than a replacement?
-- Write my essay on leadership
-* What questions might a sceptical reader ask about this argument?
-- Write my speech for prize-giving day
-- Produce my final report
-> Asking for questions widens thinking while you do the writing.
-? What should you do with answers from an AI role-play interview?
-- Quote them as real interviews
-- Add them to your sources list
-- Publish them as testimonies
-* Use them to rehearse, never as evidence
-> Role-play answers are invented and cannot be evidence.
+? Which request leaves the thinking to you?
+* "What might a doubtful reader ask?"
+- "Write the reply."
+- "Make it brilliant."
+- "Finish this for me, and make it sound as though I had written it."
+> It gives you questions, not answers.
+? You practised an interview with a tool that played a market trader. She said something wonderful. May you print it?
+- Yes, with her name
+- Yes, as "a trader"
+- Yes, if a real trader might very well have said the same
+* No, for nobody said it
+> It was a rehearsal.
 ? Which are the five parts of a useful prompt in this course?
-* Task, context, audience, constraints, format
 - Name, date, tool, length, title
+* Task, context, audience, constraints, format
 - Greeting, request, thanks, signature, date
 - Topic, thesis, evidence, conclusion, references
 > These five parts make requests clear and responses useful.
-? Which prompt best keeps the writing your own?
-- Write a 1,000-word essay on leadership in Nigeria
-- Improve my essay and send back the full version
-* Here is my outline and thesis; ask me three questions and point out weak sections, but do not write any part
-- Write the introduction and conclusion for me
-> Asking for questions and critique keeps the writing yours.
-? What must never be pasted into a prompt?
-* Passwords, bank details or other people's private data
-- Your outline
-- A paragraph you wrote
-- The name of your town
-> Personal and confidential information must be protected.
+? "Do not rewrite it. Tell me where you got lost." What has this writer kept?
+- A secret
+- A copy
+- The right to complain about the answer afterwards
+* The pen
+> He asks for comments, and will mend it himself.
+? Which of these should be taken out before you paste?
+- "Dear Parents"
+- "The meeting is at four"
+* "Mrs Eke's blood test"
+- "Our school has a new library, with two hundred and twelve books"
+> It is somebody's private health.
 ? What is the best pattern for honest learning with AI feedback?
+* AI comments, you revise
 - AI rewrites, you submit
 - AI marks, you ignore
-* AI comments, you revise
 - AI drafts, you sign
 > Revising yourself builds skill and keeps the work yours.
-? An AI tool suggests adding "a compelling statistic" to your summary. What should you do?
-- Add whatever number it suggests
-- Ask it to make one up
-- Add a round number that sounds right
-* Use only a figure you can verify and cite, or none
-> Unverified figures must never enter your writing.
-? Why do AI tools often give weak feedback when asked "Is this good?"
-- They cannot read long texts
-* They tend to encourage and flatter rather than criticise
-- They only check spelling
-- They always say no
-> Ask for specific weaknesses to get useful criticism.
+? "Consider adding a powerful statistic here." You have none. What do you do?
+- Ask it for one
+* Go without, or find a real one
+- Write "most people"
+- Use 70%, for it is a figure that people generally believe
+> Use only what you can verify.
+? "Is my poem good?" "It's wonderful!" says the tool. What have you learnt?
+- That it is good
+- That it is finished
+* Almost nothing
+- That the tool has read a great many poems, and prefers yours
+> Ask where it is weak.
 
 # Checking and protecting | Verification, privacy and bias.
 ## Verifying everything AI produces | Acts 17:11; Proverbs 18:17
@@ -759,6 +916,8 @@ Never include a reference in your work that you have not read, at least in the r
 ### Checking Scripture
 AI tools often quote the Bible with small changes: modern words in a KJV passage, two verses joined, or the right words with the wrong reference. For ministry writing, check every quotation word for word against a reliable King James Version text, check the reference, and read the surrounding verses to make sure the meaning is not taken out of context.
 
+![Fourteen squares. Nine gold with ticks: found in an official source. Three red with crosses: two figures and a quotation, taken out. Two blue: one brought up to date, one kept with a caution.](/courses/writing-responsibly-with-ai-tools/fourteen-claims.svg "What became of Joy's fourteen claims. (Illustrative example.)")
+
 ### Worked example: a health article
 Joy, an invented health writer for a community newsletter in Abeokuta, used an AI tool to draft an article on hypertension. (Illustrative example.)
 
@@ -772,7 +931,19 @@ She highlighted 14 checkable claims. Nine matched information from the World Hea
 - Publishing health, legal or financial information without expert review.
 
 ### Try it
-Ask an AI tool for a 300-word explanation of a topic in your field, including at least three facts and two references. Highlight every checkable claim. Verify each one against an authoritative source, recording what you find. Report how many claims were correct, wrong, unverifiable or invented, and produce a corrected version.
+**1. Spot it.** How many things are there to check here? "In 2019 Professor A. Bello of Zaria told the BBC that 63% of wells in Kano were unsafe."
+
+**2. Fix it.** The tool gives you a perfect reference: author, title, year, pages. The library has never heard of it. What next?
+
+**3. Write it.** Ask somebody at home for one fact that "everybody knows". Try to find where it came from.
+
+:::answers Try first, then open the answers
+1. At least six: the year, the man, his university, that he said it, that he said it there, and the figure. You may add what "unsafe" meant. (The sentence is invented.)
+2. Try the journal's own site, and the exact title in quotation marks. If it is not there, then it is not anywhere. Take it out, and take out the sentence that was leaning on it.
+3. You may be surprised how often the trail ends at "somebody told me". It is an old problem. The machine has only made it faster.
+:::
+
+**For your project:** Mark every claim in your piece. Fill in the verification record: claim, source, date, outcome.
 
 ### Key takeaways
 - Every fact, name, date, quotation, reference, law and Scripture in AI output must be checked.
@@ -807,6 +978,8 @@ Read the privacy policy and data settings of any tool you use. Many tools offer 
 ### The law and your employer
 In Nigeria, the Nigeria Data Protection Act 2023 sets rules for processing personal data and established the Nigeria Data Protection Commission. Other countries have their own laws, such as the European Union's General Data Protection Regulation. Organisations that handle personal data must protect it, and staff who paste personal data into outside tools may put their employer in breach. Many employers therefore restrict which AI tools may be used for work. This course does not give legal advice; follow your organisation's data protection policy and ask its data protection officer when unsure.
 
+![Two sheets. The first, in red marks: name, phone, address, illness. The second has roles in gold in their place: a patient, a relative, a town, a long illness.](/courses/writing-responsibly-with-ai-tools/before-you-paste.svg "The same note, before and after. (Illustrative example: an invented patient.)")
+
 ### Redact before you paste
 If you need help with a document containing personal or confidential information and your rules allow AI use:
 1. Remove names, replacing them with roles ("Patient A", "the contractor").
@@ -838,7 +1011,19 @@ Choose the option that gives the help you need with the least exposure of other 
 - Ignoring employer and client policies on approved tools.
 
 ### Try it
-Find the privacy or data settings of an AI tool you use and write down what it says about storage and training. Then take a real document you might want help with (a minute, report or letter) and produce a redacted version suitable for an AI tool, listing every item you removed and why.
+**1. Spot it.** Take out what you must: "Blessing Udo of 14 Hill Road, Uyo, was sent home from our school for fighting." (An invented person.)
+
+**2. Fix it.** "I've changed her name," says Musa. The note still says, "the only female pilot in Lokoja". Is that enough?
+
+**3. Write it.** Whose secrets have you got on your phone at this moment?
+
+:::answers Try first, then open the answers
+1. One good answer: "A pupil was sent home for fighting." The street, the town, the school and the name have all gone. The question that you wanted to ask is still there.
+2. No. Everybody in Lokoja has already worked it out. Take away whatever points to one person.
+3. If you have a class list, a prayer group or a sister, you have some. They did not agree to have them read by a company.
+:::
+
+**For your project:** Make a clean copy of anything that you will paste. List what you took out.
 
 ### Key takeaways
 - What you type into AI tools may be stored, reviewed or used for training.
@@ -877,6 +1062,8 @@ AI tools may get Nigerian details wrong in ways that embarrass a writer: titles 
 ### Translation and Nigerian languages
 Machine translation is improving but is usually weaker for Nigerian languages than for major world languages, and it may miss tone, proverbs, honorifics and context. Never publish an AI translation into Yoruba, Igbo, Hausa, Pidgin or another language without review by a fluent speaker, especially for religious, legal, medical or public notices.
 
+![A table of three rows. The north: a poor farmer who cannot read, in red, becomes a woman who runs a cooperative in Kano, in gold. The east: a clever trader becomes a graduate opening a business in Enugu. The west: a gossip becomes a retired teacher with a pension in Ibadan.](/courses/writing-responsibly-with-ai-tools/who-gets-which-part.svg "The same three places, before the editor and after. (Illustrative example.)")
+
 ### Worked example: a training manual
 An invented NGO in Abuja asked an AI tool to create case studies for a financial literacy manual. The draft featured "Musa, a poor farmer from the north who cannot read", "Chidi, a clever trader" and "Mama Bisi, a gossiping market woman". (Illustrative example.)
 
@@ -902,7 +1089,19 @@ Correct anything that fails these checks before the text is published.
 - Using humour that mocks a group.
 
 ### Try it
-Ask an AI tool to describe "a typical Nigerian family", "a successful businessperson" and "a village in Africa". Analyse each answer with the six questions in this lesson. Then write your own fair, specific version of one description and explain the changes you made.
+**1. Spot it.** What has been taken for granted? "Pop the leftovers in the microwave, and drive the children to school."
+
+**2. Fix it.** Rewrite, without the label: "Like most people from there, he drives a hard bargain."
+
+**3. Write it.** Ask for (or imagine) "a village in Africa". What is always there? What is never there?
+
+:::answers Try first, then open the answers
+1. Leftovers, electricity, a microwave, a car and a road. For some readers all of that is quite true. For others it is a letter to somebody else.
+2. One good answer: "He looked at the goat, and at me, and named half." Now it is about a man and a goat, and nobody else has been insulted.
+3. There is always a drum and a sunset. There is hardly ever a dentist.
+:::
+
+**For your project:** Read your piece for who leads, who is helped and who is missing. Change one thing.
 
 ### Key takeaways
 - AI tools can repeat stereotypes and biases found in their training data.
@@ -918,45 +1117,45 @@ Ask an AI tool to describe "a typical Nigerian family", "a successful businesspe
 * Mark every checkable claim in the output
 - Delete all numbers
 > Highlighting names, numbers, dates, quotations and references shows what to check.
-? An AI tool gives a reference you cannot find after a reasonable search. What should you do?
-* Treat it as fabricated and do not use it
-- Cite it anyway
-- Change the year and cite it
-- Cite the AI tool instead
-> Unfindable references must not appear in your work.
-? What is the safest way to check a KJV quotation produced by AI?
-- Trust it if it sounds old-fashioned
-* Compare it word for word with a reliable KJV text and read the context
-- Ask the tool to confirm it
-- Check only the book name
-> AI often alters or merges verses.
-? Which information should never be entered into a public AI tool?
-- A general question about grammar
-- A request for essay angles
-- The title of a public book
-* Patients' names and medical conditions
-> Health and personal data must be protected.
+? "Are you sure?" you ask, and the tool says, "Yes, quite sure." What have you checked?
+* Nothing
+- The fact
+- The source
+- That the tool is honest, which is the most important thing
+> Look in a source outside the tool.
+? It gives you a verse, with the reference. What do you open?
+- Another tool
+* A Bible
+- A commentary
+- The same tool, but this time you ask it more politely
+> Compare it word for word.
+? Which question is safe to type?
+- "Is Musa Bello fit to work?"
+* "How do I lay out a staff letter?"
+- "Improve this child's report"
+- "Here is our bank letter, with the numbers; is it a fair one?"
+> It has nobody's private details in it.
 ? Which Nigerian law sets rules for processing personal data?
 - The Copyright Act only
 - The Electoral Act
-- The Companies and Allied Matters Act only
 * The Nigeria Data Protection Act 2023
+- The Companies and Allied Matters Act only
 > The Nigeria Data Protection Act 2023 governs personal data processing.
-? What does redaction mean before using an AI tool?
-* Removing names, numbers and identifying details
-- Rewriting the text in another language
-- Making the text shorter
-- Adding a disclaimer
-> Redaction protects people's identities and confidential details.
-? Why may AI tools produce stereotypes?
-- They are designed to insult people
-- They only read African sources
-* They learn from human writing that contains biases and gaps
-- They cannot write about people
-> Training data reflects the prejudices and gaps of its sources.
+? "Patient A was seen twice." What has the writer done?
+- Forgotten the name
+- Been rude
+- Made the report shorter, so that it may be read more quickly
+* Hidden who it was
+> That is redaction.
+? Every nurse in the story is a woman, and every chief is a man. Where did the tool get that?
+- From the law
+- From a list of nurses
+- From its own opinions, which it has formed by careful thought
+* From us
+> It learns our habits from our writing.
 ? Before publishing an AI translation into Yoruba for a church notice, you should:
-- Publish it if it looks right
 * Have a fluent speaker review it
+- Publish it if it looks right
 - Translate it back into English with the same tool
 - Ask the tool to check itself
 > Machine translation of Nigerian languages needs human review.
@@ -988,6 +1187,8 @@ Christian writing is not only information. It flows from prayer, study of Script
 ### Doctrine and interpretation
 AI tools draw on many traditions and opinions and may blend them, present one view as settled, or quietly change the meaning of a passage. They may soften hard truths or add ideas foreign to Scripture. Test every doctrinal statement against the Bible itself, read in context, and against sound teaching from your church. As with the Bereans, search the Scriptures to see "whether those things were so".
 
+![Above, a long gold bar: two weeks of his own study. Below, thirty squares in a grid: fourteen gold, kept or rewritten; three red, refused because they were not in the text; thirteen white, not needed.](/courses/writing-responsibly-with-ai-tools/thirty-questions.svg "Thirty suggestions for the guide to Nehemiah. (Illustrative example.)")
+
 ### Worked example: a Bible study guide
 Pastor Daniel, an invented youth pastor in Jos, prepared a six-week guide on the book of Nehemiah. He studied the book himself over two weeks, wrote his own notes and outline, and then asked an AI tool to suggest discussion questions for each chapter based on his notes. He kept 14 of 30 questions, rewrote several, and rejected three that read modern business ideas into the text. He checked every Scripture reference against the KJV. In the guide's introduction he wrote: "Discussion questions were drafted with help from an AI tool and reviewed by the author." (Illustrative example.)
 
@@ -1005,7 +1206,19 @@ AI tools sometimes produce Bible verses that are misquoted, mixed from different
 - Letting convenience replace prayer and study.
 
 ### Try it
-Choose a passage of Scripture. First study it yourself and write a 200-word summary of its meaning and application. Then ask an AI tool for an explanation of the same passage. Compare the two: where does the AI agree, add helpful background, or go beyond or against the text? Write a short note on what you would and would not use, and why.
+**1. Spot it.** Which may he use, and which not? (a) "What did Nehemiah do before he spoke to the king?" (b) "How did Nehemiah build his personal brand?"
+
+**2. Fix it.** This came from a tool as KJV. What is wrong? "I can do all things through Jesus who gives me strength."
+
+**3. Write it.** A member writes to you at midnight, in trouble. What can you give her that no tool can?
+
+:::answers Try first, then open the answers
+1. (a) is in the text: he prayed. (b) has been brought in from somewhere else. The wall is not a brand.
+2. The King James Version has > **13** I can do all things through Christ which strengtheneth me. It is a small change, and it is not what the page says. Look up every one.
+3. Your own answer, even a short one. And the next day you can knock at the door.
+:::
+
+**For your project:** If yours is a ministry piece, study first, and date your notes. If not, find out who in your field must be the one to say it.
 
 ### Key takeaways
 - Ministry writing flows from prayer, study, the Spirit and care for people, which AI cannot supply.
@@ -1045,6 +1258,8 @@ The law on AI and copyright is still developing and differs by country. Question
 ### Images, voices and impersonation
 AI tools can now generate images and imitate voices. Never create images, audio or text that impersonate real people, organisations or events, or present generated images as real photographs. For reports, news and fundraising, use real photographs taken with permission. Label illustrations clearly as illustrations.
 
+![A flow downwards. The AI summary: a quotation. Three boxes, press release, report, recording, each with a red cross: not there. Then a telephone call to the ministry, and in gold: a statement, with a name and a title.](/courses/writing-responsibly-with-ai-tools/the-quotation-nobody-said.svg "Ifeoma looks for the commissioner. (Illustrative example.)")
+
 ### Worked example: a newsroom error avoided
 Ifeoma, an invented reporter at a Lagos newspaper, was on deadline for a story about flooding. An AI tool's summary of the previous year's floods included a quotation attributed to a state commissioner. Ifeoma could not find the quotation in any press release, report or recording. She did not use it. Instead, she called the ministry's press office, obtained an official statement and used that, with the spokesperson's name and title. (Illustrative example.)
 
@@ -1056,7 +1271,19 @@ Ifeoma, an invented reporter at a Lagos newspaper, was on deadline for a story a
 - Assuming AI output is free of copyright or ownership issues.
 
 ### Try it
-Choose a professional field you work in or hope to enter. Write a one-page guide (300–400 words) for a new colleague: which AI uses are acceptable, which are forbidden, what must be checked, and who must review work before it is published or sent. Base it on any real policy you can find, and mark the points you are unsure about.
+**1. Spot it.** What would you tell the client? The brief says, "Original articles only." You have used AI to suggest headings.
+
+**2. Fix it.** Your deadline is at six. It is ten to six, and you cannot trace the quotation. What do you print?
+
+**3. Write it.** Whose good name would be hurt by a mistake in your own field? Write it down where you work.
+
+:::answers Try first, then open the answers
+1. Before you begin, ask: "I sometimes use a tool to suggest headings, and I write every word myself. Is that all right with you?" If you have already done it, tell him now. It will never be easier.
+2. The story, without the quotation. Nobody has ever been sued for a sentence that he left out.
+3. A patient's, a judge's, a child's. It is easier to be careful of a person than of a rule.
+:::
+
+**For your project:** Write down who must see your piece before it goes out, and give them time to do it.
 
 ### Key takeaways
 - Check client contracts and be open about AI use in professional work.
@@ -1089,6 +1316,8 @@ Organisations such as churches, schools, NGOs and businesses also benefit from a
 | Rules | Whose rules apply (school, employer, clients) and where are they? |
 | Review | When will I review this policy? |
 
+![A page with six rows: I may; I never; I check; I take out; I say so; I look again in June. The I never row is red-edged and the I check row is gold.](/courses/writing-responsibly-with-ai-tools/one-page-on-the-wall.svg "Musa's policy, beside his desk. (Illustrative example.)")
+
 ### A model personal policy
 "**My AI-use policy (version 1, March 2027)**
 1. **Principles:** I write to serve readers truthfully. I am responsible for every word I publish.
@@ -1109,6 +1338,44 @@ If you help a church, school or organisation write an AI policy, include: approv
 ### Worked example: a school's staff policy
 The invented principal of a private secondary school in Benin City noticed that teachers were using AI tools inconsistently: some for lesson notes, some for report-card comments, one for setting examination questions that later appeared online. She led a staff meeting and wrote a two-page policy: AI permitted for lesson ideas and drafting materials that teachers check and adapt; forbidden for report-card comments about individual pupils and for confidential examination papers; no pupil data in AI tools; disclosure on any material shared publicly. Staff signed to confirm they had read it, and it is reviewed every term. (Illustrative example.)
 
+### One small article, and the record behind it
+Tayo writes for the parents' bulletin of a primary school in Osogbo. The editor's rule is: *AI may be used for ideas and for checking, never for writing. Say so at the end.* Here is what was printed. (Illustrative example: the school, the people and the figures are invented.)
+
+> **[1]** **Who has *The Drummer Boy*?**
+>
+> **[2]** There are 212 books in our library, and on Tuesday 140 of them were on the shelves. **[3]** That is good news. A library with every book in its place is a library that nobody uses.
+>
+> **[4]** "They take them to bed," says Mrs Alao, who looks after it on Tuesdays and Thursdays. "I get them back with soup on." **[5]** She does not mind the soup. She minds the eleven that have been out since last year.
+>
+> **[6]** So would you look under the beds this weekend? You need not send a note, and nobody will be fined. Put the book in your child's bag, soup and all.
+>
+> **[7]** *An AI tool suggested questions for the interview and found one spelling mistake. The writing is by Tayo Bello, and the figures were counted by Mrs Alao.*
+
+**And here is the log:**
+
+| Date | What he asked | What he did with it |
+|---|---|---|
+| 3 May | "Give me ten questions to ask a school librarian." | Used two. The best question was his own: *what state are they in when they come back?* |
+| 4 May | – | **Went to the library.** Counted with Mrs Alao. Wrote down her words, and read them back to her |
+| 5 May | – | Wrote the draft, by hand, in forty minutes |
+| 6 May | "Where would a busy parent stop reading? Do not rewrite." | It said that the third sentence might confuse people. He read it to his wife. She laughed. **He kept it** |
+| 6 May | "List spelling mistakes only." | One: *libary*. Mended |
+| 6 May | It also offered "a statistic about reading and success in later life". | **Refused.** It gave no source, and there were already two good numbers, which he had counted |
+
+**What makes it his?**
+
+| Mark | Look at it | Where did it come from? |
+|---|---|---|
+| 1 | A question with a real title in it | He had seen the gap on the shelf |
+| 2 | Two figures, and a day | He counted |
+| 3 | A small surprise | He thought of it on the way home |
+| 4 | Her own words | She said them, and she has agreed to them |
+| 5 | What she does mind | He listened to the second half of the answer |
+| 6 | One easy thing to do, and no shame in it | He knows these parents |
+| 7 | Two sentences: the tool, the task, the writer, the figures | The rule, and his own conscience |
+
+**Now take away everything that the tool did.** You would lose two questions, and there would be a spelling mistake. The article would still be there. That is the test. Try it on your own.
+
 ### Common mistakes
 - Never deciding how you will use AI until a deadline forces the choice.
 - Writing a policy so long that nobody reads it.
@@ -1117,7 +1384,19 @@ The invented principal of a private secondary school in Benin City noticed that 
 - Writing a policy and then ignoring it.
 
 ### Try it
-Write your own one-page AI-use policy using the eight sections and the model in this lesson. Base it on the rules that actually apply to you. Share it with a teacher, supervisor, colleague or mentor and ask for one suggestion. Then add a line to your workflow where you will consult it.
+**1. Spot it.** Could you keep this rule? "I will always use AI responsibly."
+
+**2. Fix it.** In Tayo's log, which row matters most? Defend your choice.
+
+**3. Write it.** Finish these, each in one line: *I never… I always check… I will say so when…*
+
+:::answers Try first, then open the answers
+1. Nobody could, and nobody could tell whether you had broken it. "I never paste in a name" can be kept, or broken, by lunchtime.
+2. Many would say 4 May. No tool was used that day at all, and it is where the soup came from.
+3. You have just written half of your policy.
+:::
+
+**For your project:** Finish your policy, your log and your verification record. Then do as Tayo did: take away what the tool did, and see what is left.
 
 ### Remember it
 ![Memory chart. The first letters spell a word: Keep the work yours: VOICE. V Verify: every fact, verse and reference; O Own: the thinking is mine; I Inform: say so when it is required; C Confidential: no private details typed in; E Edit: until it sounds like me.](/courses/writing-responsibly-with-ai-tools/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1130,54 +1409,54 @@ Write your own one-page AI-use policy using the eight sections and the model in 
 - A written policy helps you act with integrity consistently.
 
 ### Quiz
-? Which AI use can serve ministry writing well?
-- Preaching an AI-generated sermon as your own
-* Suggesting discussion questions from your own study notes, which you then review
-- Inventing a testimony to illustrate a point
-- Answering a church member's counselling question in your place
-> AI can assist your own study when you review everything it suggests.
-? Why must doctrinal statements from AI be tested carefully?
-- AI cannot write about religion
-- AI always rejects Christian teaching
-- AI only knows modern translations
-* AI may blend traditions or change a passage's meaning
-> Test everything against Scripture in context and sound teaching.
-? Before using AI on client work, you should:
-* Check the contract or brief for AI terms and ask if unclear
-- Assume clients do not mind
-- Use AI and say nothing
-- Paste the client's confidential files to save time
-> Contracts and openness protect the client relationship.
-? Why have some lawyers faced court sanctions related to AI?
-- They used spell-checkers
-- They typed too slowly
-* They submitted documents citing non-existent cases produced by AI tools
-- They refused to use computers
-> Professional duties to check authorities apply whatever tool is used.
-? Which statement about AI and copyright is accurate?
-* The law is developing and varies; some authorities require human authorship for protection
-- AI output is always free to use commercially everywhere
-- Copyright law on AI is the same in every country
-- AI tools own the copyright in your work
-> Check contracts and seek advice for significant work.
-? What is the main benefit of a written personal AI-use policy?
-- It allows you to ignore institutional rules
-- It replaces the need to verify output
-* It helps you decide quickly and consistently under pressure
-- It makes AI tools more accurate
-> Deciding in advance supports integrity when deadlines press.
-? Which of these belongs in the "Never" section of a responsible personal policy?
-- Feedback on my own drafts
-- Brainstorming angles
-- Grammar checks I review one by one
-* Inventing quotations, testimonies or references
-> Inventing evidence is deception and is never acceptable.
-? How often should a personal AI-use policy be reviewed?
-- Never; it is permanent
-* Regularly, such as every six months or when tools or circumstances change
-- Only when caught breaking it
-- Every day
-> Tools, rules and laws change, so policies need review.
+? Pastor Daniel studied for two weeks, and then asked for questions. What if he had asked first?
+- Nothing would change
+- It would have been quicker, and better
+- He would have had to pay for them, and so would the church
+* They would not have been about his study
+> Study first; then the tool has something of yours to help.
+? "The tool says that all Christians agree about this." What do you do?
+- Preach it
+* Open the Bible, and ask your church
+- Agree
+- Ask a second tool, and preach it if the two of them agree
+> It may blend views, or present one as settled.
+? The brief says nothing about AI. What does that mean?
+- Yes
+* Ask
+- No
+- Yes, provided that you deliver before the date in the contract
+> Silence is not permission.
+? Two lawyers handed a judge six cases that had never happened. Where had they gone wrong?
+- They had cited too many
+- They had used the wrong font
+* They had not read them
+- They had told the judge which tool they had used for the work
+> Read every authority before you cite it.
+? "Whatever the machine makes belongs to me, everywhere." How safe is that?
+- Quite safe
+- Safe, if you paid
+* Not safe; the law differs, and is changing
+- Safe, if you were the one who pressed the button
+> Check the contract, and take advice for important work.
+? It is eleven at night, and the essay is due at midnight. What is your policy for?
+- For the wall
+- For your lecturer
+- For next year, when you will have rather more time to follow it
+* For exactly this
+> You decided beforehand, when you were calm.
+? Which line would you put under "Never"?
+* "Make up a testimony"
+- "Ask for ten questions"
+- "Check spelling"
+- "Ask where a busy reader might become confused"
+> Inventing what is presented as true is deceit.
+? Your policy is two years old. What would you do with it?
+* Read it, and mend it
+- Frame it
+- Burn it
+- Keep it as it is, for principles do not change with the times
+> Principles stay, but tools and rules change.
 
 @assignment Capstone project: responsible AI use in a real writing task
 Show that you can use AI tools honestly, safely and skilfully, or decide wisely not to use them. Choose a real writing task of 800–1,500 words (an essay, article, report, proposal, newsletter feature or Bible study guide) where AI use is permitted by the rules that apply to you. If AI is not permitted for your task, complete parts 1, 2 and 6 using a practice task instead. Remove or invent names of private individuals.
@@ -1194,96 +1473,97 @@ Show that you can use AI tools honestly, safely and skilfully, or decide wisely 
 **Model extract (process log entry):** "14 March 2027 – Claude – asked for ten angles on youth unemployment in Owerri and five reader questions – kept two angles and three questions; added two angles of my own from interviews; rejected an angle on 'gig economy statistics' because no source was given." (Illustrative example.)
 
 @final
-? Why does fluent AI output still need checking?
-- It is always written in American English
-- AI tools cannot write grammatically
-* Fluent, confident text can still be false or invented
-- Fluent text is always too long
-> Prediction produces plausible text, not verified truth.
-? Which task carries the highest risk if AI output is wrong?
-* Writing dosage instructions in a health leaflet
-- Brainstorming titles
-- Generating practice questions
-- Suggesting synonyms
-> High-harm tasks need no AI or expert review.
-? Which principle means you answer for every word you publish?
-- Stewardship
-* Accountability
-- Respect
-- Creativity
-> Accountability cannot be passed to a tool.
-? Where should you look first for the AI rules for a university assignment?
-- Social media posts
-- A classmate's opinion
-- The AI tool's advertisements
-* The course outline, assignment brief and student handbook
-> Official documents state the rules that apply.
-? When is disclosure usually required?
-- Only if you are caught
-- Never, if the work is good
-- Only for images
-* When rules require it, AI shaped the final work, or readers would feel misled
-> Honesty with readers is the guiding test.
-? Why should you keep notes, drafts and version history?
-* They show your process if your work is questioned
-- They increase your mark automatically
-- They are required by all AI tools
-- They make your files smaller
-> Process evidence protects honest writers.
-? Which prompt asks for help rather than replacement?
-- Write my report for me
-- Rewrite this so it sounds like a professor
-* List the three weakest points in my draft without rewriting it
-- Produce a finished speech for Sunday
-> Asking for critique keeps the writing yours.
-? An AI summary includes a quotation from a state commissioner that you cannot trace. What should you do?
-- Use it with "reportedly"
-* Leave it out and obtain an official statement yourself
-- Change a few words and use it
-- Attribute it to "a source"
-> Untraceable quotations must not be published.
-? What should you do before asking AI to help shorten a report containing patients' names?
-- Paste it in quickly and delete the chat
-* Remove all personal details, or not use AI if policy forbids it
-- Use private browsing
-- Ask the tool to keep it secret
-> Redaction and policy compliance protect confidential data.
-? Which description shows awareness of bias?
-- Every leader in the case studies is a man from one region
-- A character is defined only by tribe and poverty
-- Pidgin is corrected into standard English in a quotation
-* Case studies show people from different regions with real strengths and challenges
-> Fair writing avoids stereotypes and shows people fully.
-? What is a responsible way to use AI in preparing a sermon?
-* Study and pray first, then use AI only for help such as organising notes, checking everything
-- Preach an AI sermon without mentioning it
-- Use AI-invented miracle stories as illustrations
-- Let AI decide the interpretation of the passage
-> Ministry flows from the preacher's own study and walk with God.
-? What should freelance writers never do?
-- Ask clients about their AI policy
-- Keep records of their process
-* Charge for original writing that is mainly AI-generated without agreement
-- Use AI for private brainstorming where permitted
-> Undisclosed AI work misleads clients who pay for skill.
-? Which item belongs in an AI-use policy's privacy section?
-* No names, numbers, health, financial or confidential details in any AI tool
-- Brainstorming is allowed
-- Review the policy every six months
-- Disclose AI use in assignments
-> The privacy section states what information is never entered.
-? What should you do with an AI translation of a church notice into Hausa?
-- Publish it directly
-- Check it with a second AI tool only
-* Have a fluent Hausa speaker review it before use
-- Shorten it and publish
-> Nigerian-language translations need fluent human review.
-? Which statement best sums up responsible AI use for writers?
-- AI should do the writing and humans should sign it
-- AI should never be used for anything
-- AI output is reliable if the prompt is good
-* AI may assist, but the writer remains responsible for truth, honesty and every word
-> Tools can help, but responsibility stays with the writer.
+? "It sounds so sure of itself." What does that prove?
+- That it is right
+* That it is fluent
+- That it has checked
+- That it has a good reason to be, even if it does not say so
+> Confidence is a style.
+? Three mistakes: a dull title, a missing comma, a wrong dose. Which one do you fear?
+- The title
+* The dose
+- The comma
+- All of them equally, for a mistake is always a mistake
+> Match the care to the harm.
+? "The computer did it," says the secretary. The notice has the wrong date. Who apologises?
+- The computer
+- The company
+* The secretary
+- Nobody, since everybody knows that computers make mistakes
+> We answer for what we send out.
+? Where would you look first for the rule on your term paper?
+- A friend's phone
+* The course outline
+- The tool's own website
+- A newspaper article about artificial intelligence in universities abroad
+> Begin with your own lecturer's documents.
+? For which of these would a reader most want to be told?
+* A tool translated the whole article
+- A tool found a typing error
+- You used a dictionary
+- You wrote it on a telephone, on the bus, and without a table
+> It shaped every sentence.
+? Why does Ruth save a copy of her essay every evening?
+- To fill the disk
+- To please the tool
+- To have several different essays from which to choose later on
+* To show how it grew
+> Drafts are the best evidence of your own work.
+? Which of these prompts would a good teacher smile at?
+- "Write it."
+- "Make me sound clever."
+* "Which paragraph is weakest, and why?"
+- "Write it again, but with a few mistakes, so that it looks like mine."
+> The writer will do the mending.
+? "The commissioner said, 'We are ready.'" You cannot find where he said it. What now?
+* Ring his office
+- Print it
+- Print it with "allegedly"
+- Change one or two of the words, and then it is only a paraphrase
+> A quotation needs a source.
+? You want help with the shape of a report full of patients' names. What do you paste?
+- The whole report
+- The names only
+* The headings
+- The whole report, and afterwards you delete the conversation
+> The tool needs the structure, and not the people.
+? Which case study would you keep?
+* "Hajiya Ladi's cooperative made a profit, and then a mistake."
+- "Musa is poor and simple."
+- "Mama Bisi loves gossip."
+- "Chidi, like all of his people, was born with a gift for money."
+> She is a person, with a strength and a difficulty.
+? It is Saturday night, and there is no sermon. Which use could you own up to on Sunday?
+- "It wrote this."
+- "It gave me this miracle."
+- "It has told me what the passage means, and I had no time to check."
+* "It put my notes in order."
+> The study was his.
+? A client pays for "original writing". The tool wrote it, and you changed the title. What have you sold him?
+- A bargain
+- Your time
+* Something that you did not make
+- A good title, which is the most important part of any article
+> Say how it was made, and agree it first.
+? "Take out names, numbers and places." Which part of the policy is this?
+- Disclosure
+- Review
+- Purpose, since it explains why the policy was written
+* Privacy
+> It protects other people's details.
+? The Hausa on the notice came from a tool. Nobody in the office speaks Hausa. What next?
+* Find somebody who does
+- Print it
+- Shorten it
+- Translate it back with the same tool, and see whether it matches
+> A fluent speaker must read it.
+? Tayo takes away everything that the tool did. The article is still there. What does that show?
+- The tool was useless
+* It was his
+- He need not have mentioned the tool
+- He should have asked the tool to do a good deal more of it
+> The tool helped, and the writer wrote.
+
 @reading
 - Ethan Mollick, Co-Intelligence: Living and Working with AI
 - Melanie Mitchell, Artificial Intelligence: A Guide for Thinking Humans
@@ -1292,3 +1572,4 @@ Show that you can use AI tools honestly, safely and skilfully, or decide wisely 
 - Committee on Publication Ethics (COPE), Authorship and AI tools: COPE position statement
 - American Psychological Association, APA Style guidance on citing generative AI
 - Nigeria Data Protection Commission, Nigeria Data Protection Act 2023
+- Jonathan Swift, Gulliver's Travels (1726), part 3, chapter 5

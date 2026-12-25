@@ -1,11 +1,12 @@
 @slug openings-and-closings
+@standard 2
 @title Openings and Closings
 @category foundations
 @level Intermediate
 @effort 2–3 hours a week
 @hours 10–12 hours
 @summary Write beginnings that earn attention and set out a clear promise, and endings that complete that promise and stay with the reader, across essays, letters, emails, reports, articles and speeches, with a method for revising the first and last paragraphs together.
-@about Readers decide in the first few lines whether to keep reading, and they carry the last few lines away with them. Between those two moments the body of a piece does its work, but the opening and the closing decide how that work is received. This course teaches you to handle both ends of any piece of writing with skill. You will learn what an opening must do (gain attention, establish trust, orient the reader and make a promise) and the main kinds of opening, from the scene and the question to the plain statement of the problem. You will learn how openings change between an examination essay, a formal letter, an email, a report and a feature article, and which tired openings to cut. You will then study closings: what they must do, the main kinds, how they differ by form, and the endings that weaken good work. The course ends with a method for revising the opening and closing as a matched pair, so that the end answers the beginning. Examples come from Nigerian schools, churches, offices, newsrooms and NGOs, alongside international practice.
+@about Readers decide in the first few lines whether to keep reading, and they carry the last few lines away with them. Between those two moments the body of a piece does its work, but the opening and the closing decide how that work is received. This course teaches you to handle both ends of any piece of writing with skill. You will learn what an opening must do (gain attention, establish trust, orient the reader and make a promise) and the main kinds of opening, from the scene and the question to the plain statement of the problem. You will learn how openings change between an examination essay, a formal letter, an email, a report and a feature article, and which tired openings to cut. You will then study closings: what they must do, the main kinds, how they differ by form, and the endings that weaken good work. The course ends with a method for revising the opening and closing as a matched pair, so that the end answers the beginning. Examples come from Nigerian schools, churches, offices, newsrooms and NGOs, alongside international practice. Every lesson has a chart or a marked-up text, and three exercises with answers you open after trying. You will study the first and last lines of *The Pilgrim's Progress*, and a finished article, explained from its title to its closing word.
 @audience Students, writers, church and organisation workers, secretaries, administrators, bloggers, report writers and anyone whose writing must catch readers at the start and leave them clear and moved at the end.
 @prerequisites None: open to everyone. Builds on: Sentence Style: Variety, Rhythm, Emphasis and Elegance. Leads to: Outlining and Structuring Longer Pieces. Related: The Paragraph: Unity, Coherence and Flow.
 @objectives
@@ -42,6 +43,8 @@ Different forms weight these jobs differently. A feature article leans on attent
 ### The opening as a promise
 Every opening makes a promise, whether you mean it to or not. Begin with a dramatic scene of a flood in Lokoja and the reader expects a piece about the flood. If you then spend six paragraphs on the history of the river authority, you have broken your promise. The promise may be explicit ("This report recommends three changes to the clinic's appointment system") or implicit (a story that raises a question the piece will answer). Either way, the rest of the piece must keep it. That is why the opening and closing must be planned together, which Module 3 teaches.
 
+![Two rows of small squares, one for each word. First letter: 55 pale squares and no gold one. Second letter: the point begins at word 4, in gold.](/courses/openings-and-closings/where-the-letter-comes-to-the-point.svg "Two letters to the council. In which word does each come to the point? (Illustrative example.)")
+
 ### How long is an opening?
 The opening is not a fixed number of words. In a text message it is the first few words; in an email, the first sentence or two; in a 1,000-word essay, the first paragraph; in a 40-page report, the executive summary and introduction; in a book, the first chapter. The principle is the same at every scale: the opening ends when the reader knows what the piece is about and why it matters to them.
 
@@ -63,7 +66,19 @@ The request now comes first, the gratitude remains, and the reader knows exactly
 - Treating "opening" as a single sentence in a long document that needs a full introduction.
 
 ### Try it
-Collect the first paragraph of five pieces you received recently: an email, a letter, a news story, a post and a notice. For each, note which of the four jobs it does and which it misses. Then rewrite the weakest one so that it does all four.
+**1. Spot it.** Which job is missing? "Good morning, sir. I trust that you are well. I am writing to you about a matter which has been on my mind for some time."
+
+**2. Fix it.** "We of the Women's Fellowship wish to seize this golden opportunity to felicitate with you." They want to borrow forty chairs. Begin again.
+
+**3. Write it.** Read the first sentence of the last message that you sent. What did it promise?
+
+:::answers Try first, then open the answers
+1. Nearly all of them. He has been polite, and it is a good thing to be. But we do not know what it is about, why it matters or what he wants.
+2. "May the Women's Fellowship borrow forty chairs on Saturday 9 May? We will bring them back on Sunday, after washing them." The felicitations can follow. They will be warmer when he is not wondering what they will cost.
+3. If you cannot tell, neither could the person who got it.
+:::
+
+**For your project:** Choose your two pieces. Copy out the first paragraph and the last paragraph of each, on one sheet, with nothing between.
 
 ### Key takeaways
 - Readers decide early whether to read on and how much to trust you.
@@ -95,6 +110,8 @@ A good opening question is one the reader genuinely wants answered and that the 
 ### Using facts and quotations honestly
 A striking fact must be accurate, current and sourced; a wrong figure in the first line destroys trust for the whole piece. Never invent a statistic to sound impressive. A quotation must be quoted exactly, attributed correctly and short. Scripture used as an opening must be used in its true sense, not twisted to suit your point. Avoid quotations that every reader has heard a hundred times; they signal that you reached for the nearest thing.
 
+![Three sheets. Question: where did the twenty young people go? Scene: Tunde sat in the back pew. Statement: many young people stop attending. Under each, who will come in by that door.](/courses/openings-and-closings/three-doors-into-one-article.svg "One article, three doors. Each suits another reader. (Illustrative example.)")
+
 ### Scenes and anecdotes
 A scene works when it is specific (a named place, a time, a concrete action) and when it leads directly into your subject. The scene of Mama Ngozi at the market gate works for an article on traders' early hours and transport costs; it would mislead in an article on tax policy unless the link is made quickly. Keep the scene short and move to the point within the first two or three paragraphs. If you use a real person, have their permission; otherwise label the scene as illustrative or composite.
 
@@ -114,7 +131,19 @@ All three work. The question suits readers who know their parish; the scene suit
 - Letting an anecdote run so long that the reader forgets what the piece is about.
 
 ### Try it
-Take one piece you are writing or have written. Draft three openings of different kinds from the table. Read each aloud and ask: which best suits this reader and purpose? Write two sentences explaining your choice.
+**1. Spot it.** Which kind of opening is it? (a) "The road is new. The hospital has no doctor." (b) "Who will teach our children when Mrs Bassey retires?" (c) "The council will close the market on Monday."
+
+**2. Fix it.** "Do you love your children?" It opens an article on school fees. Ask a better question.
+
+**3. Write it.** Write one scene, in two sentences, for something that you must write this month. Put in a place, an hour and one thing that can be touched.
+
+:::answers Try first, then open the answers
+1. (a) contrast, (b) question, (c) direct statement.
+2. One good answer: "What do you do in January, when three children need fees and there is money for two?" Everybody will say *yes* to the first, and turn the page. The second is a question that keeps people awake.
+3. One good answer: "At half past five, Mr Audu unlocks the school gate with a spoon. The key was lost in 2019." (Illustrative example.) You would read on, if only for the spoon.
+:::
+
+**For your project:** Write three openings of different kinds for each of your two pieces. Do not judge them until tomorrow.
 
 ### Key takeaways
 - Openings come in many kinds; choose by purpose and reader, not by fashion.
@@ -145,6 +174,8 @@ Workplace writing has a strong convention: put the main point first. Writers in 
 ### Examination essays
 In WAEC, NECO and university examinations, the examiner wants to see that you have understood the question. Open by answering it or by defining your position in relation to it, then show briefly how you will develop that answer. Avoid long introductions that repeat the question or define every word with a dictionary. An examiner marking quickly rewards the candidate whose first paragraph shows clear understanding. (Composition for Secondary School Leavers covers examination formats in detail.)
 
+![Two emails. The first has the subject Request, and four lines of greeting and history: he does not know yet. The second says it in the subject line, in gold: approval needed by Friday, generator repair quote of 480,000 naira.](/courses/openings-and-closings/when-the-director-knows.svg "Two emails about one generator. When does he know what to do? (Illustrative example.)")
+
 ### News and features
 The news story's first sentence, the lead (also spelled "lede"), carries the main facts so that a reader who stops after it is still informed. This follows the inverted-pyramid structure of news writing. A feature article has more freedom: it may open with a scene or a voice and reach its angle (the "nut graf", the paragraph that says what the story is really about) by the third or fourth paragraph.
 
@@ -173,7 +204,19 @@ The subject line and first sentence now tell the director what is wanted, how mu
 - Opening a speech with five minutes of protocol.
 
 ### Try it
-Take one message (for example, a request to change a meeting date) and write the opening for three forms: an email, a formal letter and a short notice for a church bulletin. Compare how much changes and what stays the same.
+**1. Spot it.** Which form does it belong to? (a) "Three people were rescued on Tuesday when a ferry sank near Baro." (b) "Please approve the leave request below by Thursday." (c) "Your Excellency, fathers of the faith, young people: I have one question for you."
+
+**2. Fix it.** "This essay will discuss the question of whether boarding schools are better. *Boarding* means…" It is a WAEC essay. Mend its first two sentences.
+
+**3. Write it.** Write the first sentence of the same news for a text message and for a formal letter.
+
+:::answers Try first, then open the answers
+1. (a) news, (b) email or memo, (c) a speech.
+2. One good answer: "A boarding school teaches a child to live with strangers, and a day school teaches her to live with her family. I believe that the second is harder, and matters more." The examiner knows what you think, and wishes to see how you will prove it.
+3. What did the letter need that the text did not? Usually a greeting, a name and a reason. The fact itself has not grown.
+:::
+
+**For your project:** Look up your form in the table. Does your chosen opening do what readers of that form expect? If not, is there a good reason?
 
 ### Key takeaways
 - Each form trains readers to expect a particular kind of opening.
@@ -182,54 +225,54 @@ Take one message (for example, a request to change a meeting date) and write the
 - Examination openings answer the question directly.
 
 ### Quiz
-? What are the four jobs of an opening?
-* Gain attention, establish trust, orient the reader and make a promise
-- Greet, apologise, give background and thank the reader
-- Summarise, conclude, recommend and close
-- Quote, define, question and repeat the title
-> These four jobs answer the questions every reader silently asks.
-? Why must the opening and closing be planned together?
-- Because they must contain exactly the same sentences
-- Because examiners only read the first and last paragraphs
-* Because the opening makes a promise that the piece, and especially the ending, must keep
-- Because the closing should introduce a new topic
-> The ending fulfils what the beginning promised.
-? A director must approve a purchase. Which opening suits him best?
-- A scene describing the office on a hot afternoon
-* A direct statement of the request, the amount and the deadline
-- A list of the writer's achievements
-- A question about the importance of electricity
-> Decision-makers need the bottom line first.
-? What makes an opening question effective?
-- It has an obvious answer
-- It is one of several questions in a row
-- It is never answered, to keep suspense
-* It is a question the reader genuinely wants answered and the piece answers it
-> Real questions, answered by the piece, hold readers.
-? What is the danger of opening with an unsourced statistic?
-- Statistics are never allowed in openings
-- Readers do not understand numbers
-- It makes the opening too short
-* If it is wrong or doubtful, readers distrust the whole piece
-> Accuracy in the first line builds or destroys trust.
-? In a news story, what does the lead do?
-- Tells a long story before the facts
-* Gives the most important facts first, so a reader who stops is still informed
-- Gives the writer's opinion
-- Lists all the sources
-> The inverted pyramid puts the main facts at the top.
-? Which is the best opening for a WAEC argumentative essay?
-- A dictionary definition of every word in the question
-- The question copied out in full
-* A direct statement of your position on the question, with a hint of how you will support it
-- A long story about your childhood
-> Examiners reward a clear answer to the question set.
-? How long is the opening of a 40-page report?
-* The executive summary and introduction
-- Always one sentence
-- Exactly 100 words
-- The first page of the appendix
-> The opening grows with the piece; its jobs stay the same.
+? "Please read this: on Friday there will be no water in Bodija from 6 a.m. to noon. Fill your buckets tonight." Which job has been done least?
+- Orienting: we cannot tell which town or which day it is
+- The promise
+- Gaining attention
+* Establishing trust: who says so?
+> We are not told who is speaking.
+? It opened with a flood in Lokoja, and ended with a poem about teachers. What has the reader lost?
+* A promise that was made to him
+- Nothing, provided that the poem was good and the flood was real
+- The title
+- Five minutes only
+> The two ends must be planned together.
+? The director has three minutes and a pen in his hand. Which opening suits him?
+- "It was a hot afternoon, and the fans had stopped once again."
+* "Please approve ₦480,000 for the generator by Friday."
+- "Electricity: what is it?"
+- "I joined this company in 2011."
+> He needs the request, the sum and the date.
+? Which question would make a tired mother read on?
+* "What can you cook in ten minutes with one pot?"
+- "Do you want your dear children to be healthy and happy?"
+- "What is food?"
+- "Have you ever eaten?"
+> It is a real question, and she wants the answer.
+? "Nine out of ten Nigerians…" it begins, and gives no source. You happen to know that it is false. What happens to the rest of the article?
+- You enjoy it more, since you know something that he does not
+- You check his spelling
+* You doubt all of it
+- Nothing
+> A false first line spoils the lines that follow.
+? The bus came, and you read only the first sentence of the news story. What should you know already?
+- The opinion of the reporter about what ought to be done
+- The background, since 1960
+- Nothing yet
+* Who did what, where and when
+> The lead carries the main facts.
+? "Should school uniforms be abolished?" Which first line will please a WAEC examiner?
+- "Uniform is defined by the dictionary as something the same."
+- "This is a very interesting question."
+* "Uniforms should stay, for they hide what our parents earn."
+- "My first uniform was green."
+> It answers the question, and shows the way.
+? A report has 40 pages. A minister reads only its "opening". What has she read?
+- The first sentence, because no opening is ever longer than that
+* The summary and introduction
+- The appendix
+- The cover
+> The longer the piece, the longer the opening.
 
 # Building strong openings | The promise, titles and first lines, and openings to avoid.
 ## Thesis, angle and roadmap | Habakkuk 2:2
@@ -256,6 +299,8 @@ Feature articles and many blog posts have an angle rather than a formal thesis: 
 
 ### The roadmap
 A roadmap tells the reader the order of what follows: "This report first describes the problem, then compares three options, and finally recommends one." Roadmaps help in long reports, theses, proposals and talks, where readers need to know the route. They are usually unnecessary in short essays, emails and articles, where they waste words and sound mechanical ("In this essay I will discuss..."). One sentence is generally enough.
+
+![Four bars, each narrower than the one above. Drug abuse. Drug abuse among students. Drug abuse among Lagos secondary students. The last, in gold: is best fought in the home, not only in school.](/courses/openings-and-closings/from-topic-to-thesis.svg "A topic, made narrower until somebody could disagree with it. (Illustrative example.)")
 
 ### Where the thesis sits in different forms
 | Form | Usual place for the main point |
@@ -284,7 +329,19 @@ The revised version replaces a proverb and a list with context, a clear thesis a
 - Adding a mechanical roadmap to a short piece.
 
 ### Try it
-Write a thesis for an essay or article you need to write. Test it against the four qualities above. Then write a one-sentence roadmap and decide honestly whether the piece is long enough to need it.
+**1. Spot it.** Topic or thesis? (a) "The problem of water in our town." (b) "Our town needs forty taps, and not one more dam." (c) "The importance of prayer."
+
+**2. Fix it.** "This essay will talk about the advantages and disadvantages of phones in class." Take a side, in one sentence.
+
+**3. Write it.** Finish this sentence about something that you care about: "Most people think…, but…"
+
+:::answers Try first, then open the answers
+1. Only (b). Somebody could stand up at a meeting and say, "I don't agree."
+2. One good answer: "Phones should be allowed in class on one condition: that they lie face down until the teacher asks for them."
+3. The *but* is your thesis. The first half tells the reader why it needed saying.
+:::
+
+**For your project:** Write the thesis or the request of each piece in one sentence. Show it to a friend, and nothing else. Ask, "What do you expect to read next?"
 
 ### Key takeaways
 - A thesis states a specific, arguable or informative main point, not a topic.
@@ -321,6 +378,8 @@ The first sentence carries extra weight. It should be clear and, where the form 
 ### Rhythm in the first lines
 Sentence Style taught you that short sentences give emphasis. A short first sentence followed by a longer one that explains it is a reliable rhythm for openings: "The bus did not come. For the third time that week, forty pupils in Ilero walked six kilometres to school before eight o'clock." (Illustrative example.)
 
+![A grid. Titles: Activities of our organisation; You won't believe this boat; A boat for mothers; Six villages, one boat: antenatal care up the Niger. Columns: what, where, true. The first has only true, the second has none, the last has all three, in gold.](/courses/openings-and-closings/what-a-title-gives-away.svg "One article, four titles. What does each one tell you? (Illustrative example.)")
+
 ### Subtitles and headings as openings
 Long pieces have many small openings: each heading and the first sentence under it. A heading such as "Background" tells the reader little; "Why the old schedule failed" tells them what the section will show. The first sentence under a heading should do the same work as the opening of the whole piece, on a small scale: say what the section is about and why it matters. Readers of reports and long articles often skim headings and first sentences only, so these lines must carry the thread of your argument on their own. Outlining and Structuring Longer Pieces develops this further.
 
@@ -340,7 +399,19 @@ The title and first lines now name a place, a people and a change, and the reade
 - Starting with "During the period under review" or similar filler.
 
 ### Try it
-Choose three pieces you have written. Rewrite each title to suit its form, using the table. Then rewrite each first sentence using one of the four patterns above. Check that every new title is fully honest about the content.
+**1. Spot it.** Which title is honest? The article gives five tips for saving water. (a) "The Water Secret THEY Are Hiding"; (b) "Five Ways to Halve Your Water Bill" (the tips save about a tenth); (c) "Five Small Ways to Save Water at Home".
+
+**2. Fix it.** "Report on Activities." Give a better title. The report is about repairing eleven wells in Ukum before the rains.
+
+**3. Write it.** Go to a shelf of books. Which title would you take down first? What did it promise?
+
+:::answers Try first, then open the answers
+1. (c). In (a) nobody is hiding anything, and in (b) the figure is false. A reader who saves a tenth will feel cheated by *halve*, though he should have been pleased.
+2. "Eleven Wells Before the Rain: Repairs in Ukum, March 2027". It has the number, the place and the hurry.
+3. It is very often the one with a thing in it, and not an idea: a boat, a house, a river.
+:::
+
+**For your project:** Write six titles for each piece, quickly. The first three will be ordinary. Keep going.
 
 ### Key takeaways
 - The title is the first opening: subject, form and promise.
@@ -367,6 +438,8 @@ Proverbs and Scripture have a rightful place in Nigerian writing. The test is wh
 
 ### Throat-clearing and the true beginning
 Many drafts begin with a paragraph or two of warming up: background, general reflections, the writer finding their way. The real opening is often the first sentence where something specific happens. A simple test is to cover the first paragraph and read from the second. If nothing is lost, the first paragraph was throat-clearing. Sometimes the real opening is even further in.
+
+![Five boxes in a column. Thanks, 40 words, grey. The bedrock of society, 55 words, grey. Since time immemorial, 60 words, grey. Every SS3 student passed English, 30 words, in gold: it begins here. How they did it, in blue.](/courses/openings-and-closings/four-paragraphs-of-coughing.svg "The principal's speech, paragraph by paragraph. Where does it begin? (Illustrative example.)")
 
 ### Openings that mislead
 Some openings are not merely weak but dishonest: a fake emergency in a fundraising letter, a made-up quotation, a "true story" that never happened, or a scene presented as real when it is a composite. These may win attention for a moment, but they break the trust that the opening exists to build. If a scene is a composite or illustrative, say so. If a quotation cannot be traced to its source, leave it out. Honest openings are not dull openings; a true, specific detail is almost always more powerful than an invented one.
@@ -409,7 +482,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Changing the opening without checking the closing.
 
 ### Try it
-Take a finished piece. Cover the first paragraph and read from the second. Decide whether the first paragraph is needed. Then follow the seven-step method to write a new opening, and list every weak pattern from the table that you removed.
+**1. Spot it.** Which of these could you cut without loss? (a) "Life is a journey." (b) "In this modern world of ours…" (c) "The bus driver was singing."
+
+**2. Fix it.** "Before I begin, permit me to stand on the existing protocol and say a few words by way of introduction to my introduction."
+
+**3. Write it.** Take an old piece. Cover the first paragraph with your hand. Does the second make a better beginning?
+
+:::answers Try first, then open the answers
+1. (a) and (b). We want to know what he was singing.
+2. "Good evening." Sit well back, and enjoy how much they like you.
+3. It does, about half of the time. We walk up and down before the door, because we are afraid to knock. The reader sees only somebody walking up and down.
+:::
+
+**For your project:** Use the seven steps on both openings. Write down what you cut, and how many words it was.
 
 ### Key takeaways
 - Common weak openings include vast generalisations, dictionary definitions, clichés, announcements and apologies.
@@ -418,54 +503,54 @@ Take a finished piece. Cover the first paragraph and read from the second. Decid
 - Every change to the opening calls for a check of the closing.
 
 ### Quiz
-? Which of these is a thesis rather than a topic?
-* Mother-tongue instruction in primary 1 to 3 would raise reading levels in rural schools
-- Education in Nigeria
-- The problems of education
-- This essay is about mother-tongue instruction
-> A thesis takes a position the piece must support.
-? When is a roadmap most useful?
-- In every short email
-- In text messages
-* In long reports, theses, proposals and talks
-- Only in poems
-> Long documents need a route; short pieces rarely do.
-? What is the "nut graf" in a feature article?
-- The final paragraph
-* The paragraph that states what the story is really about, after the opening scene
-- The headline
-- The list of sources
-> It signals the angle after the scene.
-? Which email subject line is strongest?
-- Venue
-- Important!!!
-- Request from the office
-* Please confirm venue for 12 May by Wednesday
-> It names the action, topic and deadline.
+? Which of these could start an argument at dinner?
+- "Education in Nigeria, and some of its many different problems"
+- "Languages"
+- "This essay is about languages."
+* "Children should learn in their mother tongue until they are nine."
+> A thesis takes a position.
+? "First I shall describe the problem, then three options, and then my choice." Where is this sentence most welcome?
+- In an email of forty words, asking for a day's leave
+* In a talk of forty minutes
+- In a text message
+- In a poem
+> A long journey needs a map.
+? After the scene at the market gate comes this: "Mama Ngozi is one of thousands who now pay more to travel than to eat." What is this paragraph doing?
+- Ending the story, before the reader has had time to get tired
+- Naming a source
+* Telling us what the story is about
+- Repeating the scene
+> It is the "nut graf".
+? Forty emails are waiting. Which subject line will be opened, and answered?
+* "Please confirm hall for 12 May by Wednesday"
+- "Important!!! Please read this at once, it is very urgent"
+- "Hello"
+- "Request"
+> It has an action, a topic and a day.
 ? Why do STRONGS writers avoid clickbait titles?
-- They are too short
+- They are too short for readers to understand what is meant by them
 - They always contain numbers
 - They are not allowed in news
 * They promise more than the piece delivers, which misleads readers
 > Titles must be inviting and true.
-? How can you test whether your first paragraph is throat-clearing?
-- Count its commas
-* Cover it and read from the second paragraph; if nothing is lost, it can go
-- Check whether it contains a proverb
-- Read it backwards
-> The true beginning is often further in.
-? When should you write or rewrite your opening?
-- Before any planning
-- Only if the editor asks
-* After the draft, once you know what the piece actually says
-- Never; the first opening is always best
-> The main point is clearest at the end of drafting.
-? Which opening avoids the weaknesses in this module?
-* "This year, for the first time, every SS3 student passed English."
-- "Since the beginning of time, man has sought knowledge."
-- "Webster's dictionary defines education as..."
-- "In today's fast-paced world, education is key."
-> A specific fact leads straight into the subject.
+? You cover your first paragraph, and read from the second. Nobody would miss it. What have you found?
+* Your real beginning
+- A mistake in your plan, so that you must start all over again
+- A spelling error
+- The end
+> The first paragraph was throat-clearing.
+? You have spent two evenings on your first sentence, and have nothing else. What is wrong?
+- You should have spent three, since the first line matters most
+* You do not know yet what you are introducing
+- You need a better pen
+- The subject is too hard
+> Draft first, and then write the opening.
+? Which would make you look up from your phone?
+- "Since time immemorial, science has been of great importance."
+- "Science is the bedrock of any nation."
+* "The new laboratory has no chemicals."
+- "Webster defines a laboratory as…"
+> It is short, exact and a little shocking.
 
 # The work of a closing | What endings must do, closings by form, and revising both ends together.
 ## What a closing must do | 2 Timothy 4:7
@@ -495,6 +580,8 @@ As with openings, forms weight these differently. A memo's closing is mostly "di
 | Final image or voice | ends on a concrete picture or a quoted line | a short, true line from someone in the story |
 | Scripture or reflection | ends on a fitting truth from God's Word | used honestly and in context |
 
+![A graph over ten paragraphs. It is high at the first, 70, falls to 20 in the middle and rises to 85 at the last, in gold.](/courses/openings-and-closings/what-stays.svg "One reader, a day after an article of ten paragraphs. How much of each part could she tell you? (Illustrative figures.)")
+
 ### Synthesis, not repetition
 A closing that simply repeats the introduction word for word ("In conclusion, as stated above...") tells the reader nothing new. Synthesis is different: it shows how the points connect and what they add up to now that the reader has seen the evidence. The opening said what you would show; the closing says what you have shown and why it matters.
 
@@ -514,7 +601,19 @@ The revised closing completes the thesis, gathers the conditions discussed and e
 - Ending on a weak line ("Thank you", "That is all") in written work.
 
 ### Try it
-Take the conclusion of something you wrote. Identify which of the four jobs it does. Then rewrite it twice, using two different kinds of closing from the table, and choose the one that best suits the reader.
+**1. Spot it.** Which job does it do: complete, gather, direct or resonate? (a) "Please send the form by Friday." (b) "So the answer to the question is: only when it rains." (c) "The gate is still there. Nobody has painted it."
+
+**2. Fix it.** "In conclusion, I have discussed the causes, effects and solutions of flooding as stated above." It was about blocked drains. End it better.
+
+**3. Write it.** Write the last line of a letter to somebody who will not see you for five years.
+
+:::answers Try first, then open the answers
+1. (a) direct, (b) complete, (c) resonate.
+2. One good answer: "The rain was not the cause. It only showed us what we had put into the drains." He has added up what the reader has seen, and has not counted it over again.
+3. Did you add a second line after the best one? Most of us do. Look at it again in the morning.
+:::
+
+**For your project:** Write two closings of different kinds for each piece. Read each straight after its opening.
 
 ### Key takeaways
 - A closing completes, gathers, directs and resonates.
@@ -548,6 +647,8 @@ A report's conclusion states what the evidence shows; its recommendations say wh
 ### Examination essays
 Examiners look for a conclusion that answers the question. Draw your points into one clear statement of your answer, and stop. Do not apologise, add new points, or write "That is all" or "Thank you for reading".
 
+![Two sheets. Before, in red: it is hoped that the above will be considered. After: a small table with three rows, each with what, who and when, filled in gold.](/courses/openings-and-closings/who-does-what-by-when.svg "Two endings of one report. In the second, three people know what to do on 1 September. (Illustrative example.)")
+
 ### Speeches and sermons
 Listeners need to know the end is coming ("Let me close with this..."), a short summary they can remember, and a clear charge: what they should believe, feel or do. Spoken closings can use repetition and rhythm more freely than written ones. Sermon conclusions and appeals are treated in the Christian Writing and Speech departments.
 
@@ -570,7 +671,19 @@ The revised closing states the conclusion in one sentence and gives specific, as
 - Adding new points to an examination conclusion.
 
 ### Try it
-Write closings for one message in three forms: a formal letter, an email and a short speech at a meeting. Note how the call to action, the tone and the sign-off change.
+**1. Spot it.** Which ending suits a report? (a) "May God help us." (b) "The matron should open a second desk on Mondays, from 1 September." (c) "Thanks for reading this long report."
+
+**2. Fix it.** A letter begins "Dear Mrs Okafor" and ends "Yours faithfully, remain blessed, thanks in anticipation of your cooperation".
+
+**3. Write it.** Write the last thirty seconds of a talk to a class that is about to leave school. Give them one charge, and not five.
+
+:::answers Try first, then open the answers
+1. (b). Somebody has been named, and there is a day.
+2. "Please let me know by Friday. Yours sincerely, …" You have used her name, so it is *sincerely*. One thank-you is enough.
+3. One good answer: "In ten years you will have forgotten this speech. Try not to forget who carried your box to the gate this morning." (Illustrative example.) They will look round for him.
+:::
+
+**For your project:** Check your workplace piece. Does its last paragraph say what, who and when? Then check the sign-off.
 
 ### Key takeaways
 - Each form has closing conventions readers expect.
@@ -595,6 +708,8 @@ Write closings for one message in three forms: a formal letter, an email and a s
 ### The matched pair
 Opening and closing should answer each other. If the opening asked a question, the closing should answer it. If the opening set a scene, the closing may return to it, changed. If the opening stated a thesis, the closing should show the thesis now supported. Readers feel this match as completeness, even when they cannot say why.
 
+![Two sheets. Opening: Tunde, back pew, empty, in gold. Closing: Tunde, back pew, again, three of his friends, in gold. Between them, a line: what changed?](/courses/openings-and-closings/the-pew-at-both-ends.svg "The first lines and the last lines of one article, side by side. (Illustrative example.)")
+
 ### Endings that overreach in Christian writing
 Christian writers face a particular temptation: to end every piece, whatever its subject, with a sermon or an altar call that the content has not prepared for. An article on drainage in Onitsha market that suddenly ends "And so, dear reader, give your life to Christ today" feels forced, and may make readers less open to the gospel, not more. Where faith is the subject, end on it fully. Where it is not, let your values show in how you write and what you recommend, and if you include a spiritual note, connect it honestly to the content, as the health-checks essay did with "love your neighbour as yourself".
 
@@ -617,6 +732,56 @@ Revised closing: "Tunde came back two years later, because a youth leader kept p
 
 The closing returns to the opening image, now changed, and the change carries the article's message without stating it as a slogan.
 
+### A famous pair: the first and last lines of The Pilgrim's Progress
+John Bunyan was a mender of pots. Much of this book was written while he was in prison for preaching. After the Bible, few English books have been read by so many people. This is how the story begins:
+
+> As I walked through the wilderness of this world, I lighted on a certain place where was a Den, and I laid me down in that place to sleep: and, as I slept, I dreamed a dream. I dreamed, and behold, I saw a man clothed with rags, standing in a certain place, with his face from his own house, a book in his hand, and a great burden upon his back. I looked, and saw him open the book, and read therein; and, as he read, he wept, and trembled; and, not being able longer to contain, he brake out with a lamentable cry, saying, "What shall I do?"
+
+And after a long road, a slough, a giant, a fair and a river, the first part ends like this:
+
+> Then I saw that there was a way to hell, even from the gates of heaven, as well as from the City of Destruction. So I awoke, and behold it was a dream.
+
+*Source: John Bunyan, The Pilgrim's Progress, Part 1 (1678). A "den" is a cave, and it is his word for the prison. "Brake" is the old form of "broke".*
+
+**What the opening does:**
+
+1. **It says where we are, in one sentence.** Somebody is telling us a dream. After this he may have giants, and nobody will complain.
+2. **It shows us a man before it explains him.** *Rags*, a *book*, a *burden upon his back*, his face turned *away* from his own house. There are four things to look at, and each is a question.
+3. **It ends on a cry.** "What shall I do?" The whole book is the answer. That is a promise, in four words.
+
+**What the closing does:**
+
+1. **It returns.** "I dreamed", and "I awoke". The box is shut with the lid that came with it.
+2. **It is not a soft ending.** The hero has gone in at the gate. But the last thing that the dreamer sees is a man who came by another way, without a certificate, and was turned back at the very door. It is a warning, and it is placed where we cannot miss it.
+3. **Then it stops.** "So I awoke, and behold it was a dream." There is no "in conclusion". There are nine short words, and you are left sitting on your bed, wondering which road you are on.
+
+### A finished article, from title to last word
+Here is a whole short piece, to put beside it. (Illustrative example: the town and the people are invented.)
+
+> **[1]** **The Clock That Was Always Ten Minutes Slow**
+>
+> **[2]** For eleven years, the clock on St Peter's in Ikom has been ten minutes slow. Everybody knows. Weddings begin by it. Taxi drivers add ten without thinking.
+>
+> **[3]** In March, the church committee found the money to have it put right. Then something odd happened. Nobody wanted it.
+>
+> **[4]** "My shop opens by that clock," said Mr Ndoma, who sells shoes across the road. "If you mend it, I shall be late for the rest of my life." A teacher was worried about the school bell. An old lady said that she liked to have ten minutes that nobody else had.
+>
+> **[5]** It is easy to laugh, and the committee did. But every town has a clock like this: a form that must be signed in three offices, a gate that is always locked, a meeting that starts at four and means five. We knew once that it was wrong. Then we built our day round it. Now it would hurt to put it right.
+>
+> **[6]** The committee did a wise thing. They did not mend it on a Monday. They announced a date, six weeks away. They rang the bell each evening at the true hour. The school moved its bell first.
+>
+> **[7]** On the first Sunday in May, at seven in the morning, a man climbed up and moved the hand. About forty people had come to watch. When he had finished, there was a short silence, and then they all looked at their watches.
+>
+> **[8]** Mr Ndoma was late on Monday. On Tuesday he was not.
+
+**Why both ends hold:**
+
+1. **[1] The title is a thing, with something wrong with it.** It is also perfectly true.
+2. **[2] The first sentence is a fact, and a small surprise.** In three lines we know the place, the trouble and how people live with it.
+3. **[5] is the "nut graf".** Here we learn that it is not about a clock. The writer waited until we were comfortable, and no longer.
+4. **[8] It returns to one man, changed.** *Late on Monday. On Tuesday he was not.* The lesson is that people can get used to what is right as well. Nobody has said so. You did.
+5. **What was cut:** a last paragraph which began, "This teaches us that change, though difficult…" It was true, and it was a door closed twice.
+
 ### Common mistakes
 - Revising the opening and forgetting the closing.
 - Closing with a larger claim than the evidence supports.
@@ -624,7 +789,19 @@ The closing returns to the opening image, now changed, and the change carries th
 - Using a moral or Scripture that does not grow from the content.
 
 ### Try it
-Take a finished piece. Read only the first and last paragraphs aloud. Use the six-step method to revise them as a matched pair, then underline your new last line and check that nothing weaker follows it.
+**1. Spot it.** Do these two ends belong together? (a) Opening: "Who stole the bell?" Closing: "Bells have been used since ancient times." (b) Opening: "The bridge is 41 steps long." Closing: "She has stopped counting the steps."
+
+**2. Fix it.** An article on repairing generators ends, "And so, dear reader, are *you* ready for the last day?" What would you say to the writer?
+
+**3. Write it.** Read the first and last sentence of your favourite book, one after the other. Do they know each other?
+
+:::answers Try first, then open the answers
+1. (a) No: he asked a question, and then began to give us a lecture on bells. (b) Yes. We do not yet know what has happened in between, but we want to.
+2. One good answer: "I love the question. But nobody had been thinking about it, and he will feel tricked. Mend his generator so well that he asks you why you did not overcharge him." Then you may tell him.
+3. They very often do. Good writers go back to the beginning before they leave the house.
+:::
+
+**For your project:** Put your revised ends side by side on one sheet, as at the beginning. Use the six steps. Then underline your last sentence, and cut whatever follows it.
 
 ### Remember it
 ![Memory chart in pairs: Pairs that work. Columns: If you open with, You can close with. A scene, The scene again, changed; A question, The answer; A problem, The first step; A surprising fact, What it now means; A quotation, Your own words; A claim, What follows from it.](/courses/openings-and-closings/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -636,54 +813,54 @@ Take a finished piece. Read only the first and last paragraphs aloud. Use the si
 - End on your strongest sentence, and cut anything weaker after it.
 
 ### Quiz
-? What are the four jobs of a closing?
-* Complete, gather, direct and resonate
-- Greet, introduce, argue and thank
-- Repeat, apologise, add and fade
-- Define, quote, question and list
-> These jobs finish the work the opening began.
-? What is the difference between synthesis and repetition in a conclusion?
-- There is no difference
-- Repetition is always better
-* Synthesis shows what the points add up to; repetition copies the introduction
-- Synthesis adds a new argument
-> Synthesis gives the reader something the introduction could not.
-? Why should a conclusion not introduce a new argument?
-- New arguments are always wrong
-* The reader has no evidence in the piece to weigh it
-- Examiners do not read conclusions
-- It makes the piece too short
-> New points belong in the body, with support.
+? "Please sign and return the form by Friday." Which job is this closing doing?
+- Resonating, for it leaves an image that will stay with us
+* Directing
+- Gathering
+- Apologising
+> It tells the reader what to do next.
+? Which ending adds something up?
+- "In conclusion, I have discussed the causes, the effects and the cures."
+- "As I said above, drains matter."
+* "The drains were blocked, and so were we."
+- "The end."
+> Synthesis shows what the points amount to.
+? "Finally, and I have not mentioned this before, the chairman is a thief." Why is the editor alarmed?
+- It is a strong ending, and she is jealous of the writer
+- It is too short
+- It uses "finally"
+* Nothing in the piece supports it
+> A new claim at the end cannot be weighed.
 ? A formal letter begins "Dear Sir". Which close is conventional in British practice?
 - Yours sincerely
 - Cheers
-- Remain blessed and favoured
 * Yours faithfully
+- Remain blessed and favoured
 > "Dear Sir/Madam" pairs with "Yours faithfully".
-? Which report closing is strongest?
-- "It is hoped that the above will be considered."
-- "From the foregoing, there are many issues."
-- "Only time will tell."
-* Numbered recommendations, each with an owner and a date
-> Specific, assigned actions direct the reader.
-? What is a "return" or frame closing?
-- An ending that returns to the title page
-* An ending that comes back to the opening scene, image or question
-- An ending that repeats the first sentence exactly
-- An ending that lists references
-> A return makes the piece feel whole.
-? What should you do if a weaker sentence follows your strongest last line?
-- Add two more sentences
-- Move the strongest line to the opening
-* Cut the weaker sentence so the piece ends on the strongest one
-- Leave it; endings do not matter
-> End on your strongest sentence.
-? When revising both ends together, what is the first step?
-* Read only the opening and the closing, one after the other
-- Rewrite the body
-- Count the words in the middle
-- Change the title
-> Reading the two ends alone shows whether they answer each other.
+? Which ending will still be alive in October?
+* "Matron to open a second desk by 1 September"
+- "It is hoped that all the above will be looked into in due course"
+- "Something must be done"
+- "Only time will tell"
+> It names an act, a person and a date.
+? It began with a locked gate, and it ends: "This morning the gate was open. A goat had gone in first." What kind of closing is this?
+- A call to action, addressed to the owners of goats
+* A return
+- A list of sources
+- A synthesis
+> It comes back to the opening, and something has changed.
+? "…and the lamp was still burning. Thus we can see that lamps are useful." What would you do?
+* Stop at "burning"
+- Add one more sentence, to explain what the lamp stands for
+- Move the lamp to the title
+- Change "useful" to "helpful"
+> End on the strongest line.
+? You have twenty minutes to improve a report. What do you read first?
+- The longest paragraph in the middle, with a red pen
+- The page numbers
+- The appendix
+* Its first and last paragraphs together
+> See if the end answers the beginning.
 
 @assignment Capstone project: opening and closing makeover of two pieces
 Show that you can write and revise openings and closings across forms. Submit everything as one document.
@@ -713,89 +890,89 @@ Revised closing: "Please let us know your decision by 20 April, so that we can a
 (Illustrative example.)
 
 @final
-? What is the main purpose of the "promise" in an opening?
-* To tell the reader what they will get if they keep reading
-- To fill the first paragraph
-- To thank the reader
-- To repeat the title
-> The rest of the piece must keep the promise.
-? Which opening best suits a memo asking for approval?
-- A scene describing the office
-- A long history of the department
-* The request, the amount and the deadline in the first sentence
-- A proverb about leadership
-> Workplace readers need the bottom line first.
+? "By the end of this page, you will be able to test your own well water." What has this sentence given you?
+- A summary of all that has been said on the page so far
+- A warning
+* A promise
+- A thesis
+> You know what you will get if you read on.
+? A memo begins, "Leadership, as our elders say, is like a palm tree…" It asks for three new tyres. Where should the tyres be?
+* In the first sentence
+- In the last, so that they will come as a pleasant surprise
+- In a footnote
+- In the proverb
+> Put the request, the sum and the date first.
 ? Which of these is a thesis?
-- Clinics in Nigeria
-* Staggered arrival times would halve waiting at the clinic's Monday sessions
-- Some things about waiting times
-- This essay will talk about clinics
-> It is specific and can be supported or challenged.
-? What is wrong with opening "Since the beginning of time, man has..."?
-- It is too specific
-- It uses the past tense
-- It contains a name
-* It is vast, vague and usually untrue
-> Start with your actual subject.
-? A feature article opens with a scene. What must follow within a few paragraphs?
-- The writer's biography
-- The list of sources
-- The conclusion
-* The angle, often in a "nut graf"
-> The scene must lead to what the story is about.
-? What does a news lead contain?
-- A question for the reader
-* The most important facts in one sentence
-- The least important detail
-- A quotation from a poem
-> The inverted pyramid puts essentials first.
-? Which title is honest and inviting for a list of savings tips?
-- Ten Secrets Banks Don't Want You to Know
-- Shocking Truth About Your Money
-* Ten Practical Ways to Save on Bank Charges
-- You Won't Believe Number Seven
-> Titles must not promise more than the piece delivers.
-? Which closing suits a proposal?
-* A summary of the benefit and a clear request for approval or funding
-- An apology for the length
-- A new argument
-- "Only time will tell"
-> Proposals end by asking clearly.
-? Which closing is a "return"?
-* Ending with the same pew, now full, that the opening showed empty
-- Ending with a list of references
-- Ending with "In conclusion, as earlier stated"
-- Ending with a new statistic
-> The changed image completes the opening.
-? Why should you revise the opening and closing together?
-- Because they must be the same length
-- Because the body never changes
-* So that the ending answers the beginning and the piece feels whole
-- Because examiners read nothing else
-> The two ends form a matched pair.
-? A conclusion claims the plan "will solve all Nigeria's problems". What is the fault?
-- It is too modest
-* An over-large claim that the piece cannot support
-- It repeats the introduction
-- It uses a call to action
-> Claim what you have shown.
+* "Two arrival times would halve Monday's queue."
+- "Queues at clinics in Nigeria today, and what causes them"
+- "Some things about queues"
+- "I shall talk about queues."
+> It makes a claim that needs support.
+? "From the dawn of history, man has loved football." What is wrong with it?
+- It is too exact, and it leaves nothing for the next line
+* It is vast, and it is not true
+- It is about football
+- It is in the past tense
+> Start with your real subject.
+? Four paragraphs into a feature, we are still watching a woman fry fish. What do we need?
+- Another woman, who is frying another kind of fish
+- The writer's own life story
+* To be told why we are watching
+- The end
+> The angle should come soon after the scene.
+? "A bus carrying 30 pupils overturned near Gboko on Monday. No one was badly hurt." What is this?
+- A feature opening, because there is a bus full of children
+* A news lead
+- A thesis
+- A roadmap
+> The main facts come at once.
+? An article lists ten ordinary ways to save on bank charges. Which title keeps its promise?
+- "The Ten Secrets That Your Bank Prays You Will Never Find"
+* "Ten Ways to Pay Less to Your Bank"
+- "Banks EXPOSED"
+- "You Won't Believe Number Seven"
+> It says exactly what is inside.
+? A proposal for a school kitchen is about to end. What must the last paragraph hold?
+* The benefit, and a plain request
+- An apology for its length, and a wish for God's blessing
+- A new idea for a farm
+- A proverb
+> Say what you ask for, and what will come of it.
+? It opened with an empty pew. Which last line is a "return"?
+* "On Sunday the pew was full."
+- "In conclusion, as was earlier stated, churches should do more."
+- "Pews are made of wood."
+- "See the references below."
+> It shows the first picture again, changed.
+? You have a splendid new opening. Why must you now reread the ending?
+- It must have the same number of words as the opening has
+* It may be answering the old one
+- Examiners read nothing else
+- Endings go out of date
+> The two ends must still belong together.
+? "If every home planted one tree, poverty in Africa would end." What should this writer do?
+- Claim more, so that readers will be moved to plant
+- Add "in conclusion"
+- Take out the tree
+* Claim less
+> Claim only what the piece has shown.
 ? What is the usual sign of throat-clearing at the start of a draft?
 - The first paragraph contains a thesis
-- The first paragraph has a question
-- The first paragraph names a place
+- The first paragraph has a question in it, and the second gives the answer
 * The piece loses nothing when the first paragraph is removed
+- The first paragraph names a place
 > The true beginning is often further in.
-? Which email closing is strongest?
-- "Thanks in anticipation, God bless, remain blessed, yours faithfully"
-- "Anyway, that is all for now"
-- "Sorry for the long mail"
-* "Please confirm by Friday whether the hall is available. Kind regards,"
-> A clear next step and one fitting sign-off.
+? Which ending will get you the hall?
+- "Thanks in anticipation, remain blessed, yours faithfully, bye"
+- "That is all for now."
+- "Sorry for the long email."
+* "Please tell me by Friday if we may use the hall."
+> There is one clear request, with a day.
 ? When is a roadmap sentence unnecessary?
-- In a 40-page report
-* In a short email, essay or article where the route is obvious
+- In a 40-page report on water supply, for a busy minister
 - In a thesis
 - In a long talk
+* In a short email, essay or article where the route is obvious
 > Roadmaps serve long documents.
 
 @reading
@@ -804,3 +981,4 @@ Revised closing: "Please let us know your decision by 20 April, so that we can a
 - Barbara Minto, The Pyramid Principle
 - Roy Peter Clark, Writing Tools
 - Gerald Graff and Cathy Birkenstein, They Say / I Say
+- John Bunyan, The Pilgrim's Progress

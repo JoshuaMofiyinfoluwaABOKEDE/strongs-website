@@ -4,8 +4,9 @@
 @level Intermediate
 @effort 3–4 hours a week
 @hours 14–18 hours
+@standard 2
 @summary Think clearly before and while you write: define the real question, ask sharper questions, expose hidden assumptions, separate fact from opinion and inference, reason soundly from evidence, avoid traps of cause, bias and fallacy, define terms, structure and qualify your reasoning, weigh other views fairly and reach sound decisions.
-@about Much unclear writing is really unclear thinking. A report that wanders, an essay that asserts without reasons, a proposal that recommends a solution to the wrong problem, or an article that confuses a coincidence with a cause all begin with thinking that was never examined. This course teaches the habits of critical thinking that every serious writer needs, and shows how they appear on the page. You will learn to clarify the real question before you write; to use questions that sharpen thinking; to find and test assumptions, including your own; to distinguish facts, opinions, inferences and value judgements; to reason from evidence to sound conclusions without overgeneralising; to recognise errors about cause and the common biases of the mind; to spot weak reasoning in your own drafts; to define terms and avoid ambiguity; to structure and signpost reasoning so that readers can follow it; to qualify claims honestly; to consider other perspectives charitably; and to analyse problems and decisions. Throughout, the course treats careful reasoning as part of loving God with all the mind and serving readers with truth. Examples come from Nigerian schools, churches, newsrooms, offices and communities.
+@about Much unclear writing is really unclear thinking. A report that wanders, an essay that asserts without reasons, a proposal that recommends a solution to the wrong problem, or an article that confuses a coincidence with a cause all begin with thinking that was never examined. This course teaches the habits of critical thinking that every serious writer needs, and shows how they appear on the page. You will learn to clarify the real question before you write; to use questions that sharpen thinking; to find and test assumptions, including your own; to distinguish facts, opinions, inferences and value judgements; to reason from evidence to sound conclusions without overgeneralising; to recognise errors about cause and the common biases of the mind; to spot weak reasoning in your own drafts; to define terms and avoid ambiguity; to structure and signpost reasoning so that readers can follow it; to qualify claims honestly; to consider other perspectives charitably; and to analyse problems and decisions. Throughout, the course treats careful reasoning as part of loving God with all the mind and serving readers with truth. Examples come from Nigerian schools, churches, newsrooms, offices and communities. Every lesson has a chart, graph or marked-up text, and three exercises with answers you open after trying. You will study the whole of Benjamin Franklin's letter on how to make a hard decision, and see a finished one-page recommendation explained step by step.
 @audience Students and researchers, report and policy writers, journalists and columnists, teachers, preachers and ministry writers, NGO and business professionals, and anyone who wants their writing to show clear, honest thought.
 @prerequisites None: open to everyone. Builds on: Fact-Checking Your Own Writing. Leads to: Logic, Reasoning and Fallacies in Argument. Related: Reading Critically as a Writer; Evidence: Types, Quality and Use; Building Arguments: Toulmin, Rogerian and Counter-Argument.
 @objectives
@@ -63,6 +64,8 @@ Emeka, an invented programme manager at an NGO in Enugu, was asked by his board 
 
 Before rewriting, he asked the chairman what decision the board faced. The answer was: "Should we extend the project to three more villages next year, and if so, how will we pay for it?" Emeka rewrote the paper around that question: a one-page summary with a recommendation, then evidence on results so far, costs, risks, funding options and a timeline. The history shrank to one paragraph. The board made its decision in one meeting.
 
+![Bars for the two drafts. First draft: history, six pages; the decision, none. Second draft: recommendation, one page; results, one; costs and funding, two; risks and dates, one; history, one paragraph.](/courses/critical-thinking-and-clear-reasoning-for-writers/what-the-board-got.svg "Two papers on one water project, counted in pages. (Illustrative example.)")
+
 ### Thinking and writing together
 Writing is itself a way of thinking. Drafting often reveals that your ideas are less clear than you believed. When a paragraph will not come right, the problem is often not the sentence but the thought behind it. Stop and ask: What exactly am I claiming here? Why do I believe it? What would change my mind?
 
@@ -74,7 +77,19 @@ Writing is itself a way of thinking. Drafting often reveals that your ideas are 
 - Polishing sentences when the underlying thought is unclear.
 
 ### Try it
-Take a writing task you have now, or a past assignment brief. Answer the five questions under "Finding the real question". Then write the task as one precise question of no more than 30 words. Share it with the person who set the task, if possible, and ask whether it captures what they need.
+**1. Spot it.** Which question could somebody answer by Friday? (a) "Is technology good for the church?" (b) "Should we stream the second service, with the two phones we already have?" (c) "Write something on evangelism."
+
+**2. Fix it.** "Write a paper on the canteen." Whom would you ring up, and what would you ask?
+
+**3. Write it.** Take a task that has been given to you this month. Write the question behind it in one sentence with a question mark.
+
+:::answers Try first, then open the answers
+1. (b). It names the thing, the size and the means. (a) could keep a committee happy for ten years.
+2. One good answer: whoever asked for it. "What will you decide when you have read it?" It is the most useful sentence in this course, and it takes one minute.
+3. If your sentence has *and* in it, you may have two questions. Answer the first one first.
+:::
+
+**For your project:** Write your precise question. Show it to someone who will have a vote, and ask whether that is what they are deciding.
 
 ### Key takeaways
 - Critical thinking is careful judgement about ideas, evidence and reasoning.
@@ -124,6 +139,8 @@ Kemi, an invented columnist in Ibadan, drafted: "Young people today do not read.
 
 She revised: "Many teachers I spoke to in Ibadan say pupils read fewer whole books than before, though they read a great deal on their phones. The question is not whether young people read, but what, and how deeply." The new claim was narrower, better supported and more interesting.
 
+![Kemi's claim, Young people today do not read, with four numbered parts: young people, which ones?; today, more or less than when?; do not, how do I know?; read, books, news or messages?](/courses/critical-thinking-and-clear-reasoning-for-writers/five-words-four-questions.svg "Six words, and four places to put a finger.")
+
 ### Common mistakes
 - Asking only questions whose answers you already like.
 - Skipping "How do you know?" for claims you feel strongly about.
@@ -132,7 +149,19 @@ She revised: "Many teachers I spoke to in Ibadan say pupils read fewer whole boo
 - Asking questions but not acting on the answers.
 
 ### Try it
-Take one paragraph from a current draft that makes an important claim. Apply at least one question from each of the six Socratic families and write down your honest answers. Then apply "So what?" and "How do you know?" to every sentence. Revise the paragraph, and compare the two versions.
+**1. Spot it.** Leading or open? (a) "How did you hear about the clinic?" (b) "You were pleased with the nurse, weren't you?" (c) "What happened next?"
+
+**2. Fix it.** "Nobody reads the notices." Put three of Socrates's questions to it.
+
+**3. Write it.** Ask somebody a question today, and then say nothing for five seconds after they stop. Write down what they said next.
+
+:::answers Try first, then open the answers
+1. (a) and (c) are open. (b) has already written the answer, and wants a signature.
+2. One good answer: *Nobody? How do I know? What would I see if I were wrong?* (You might stand by the board for ten minutes.)
+3. It was probably the best part. Silence is a question too.
+:::
+
+**For your project:** Choose the strongest sentence in your view of the problem. Ask *How do you know?* until you reach something that you have seen, or somebody whom you can name.
 
 ### Key takeaways
 - Socratic questions examine meaning, assumptions, evidence, perspectives, implications and the question itself.
@@ -182,6 +211,8 @@ An invented education committee in a Kwara town proposed: "Give every JSS pupil 
 
 An assumption audit found that the proposal assumed: pupils could charge tablets at home (many homes had little power); teachers would integrate tablets into lessons (no training was planned); tablets would not be lost, sold or broken; the textbooks were the main cause of poor results; and results would be measured. The committee revised the proposal: a pilot in two schools with charging stations, teacher training and a clear way of measuring results, before any wider roll-out.
 
+![A long block, tablets will improve results, standing on five supports. Can be charged at home: false. Teachers trained: not planned. Not lost or broken: unknown. Textbooks were the cause: unknown. Results measured: not planned. Two or three legs are drawn in dashed red.](/courses/critical-thinking-and-clear-reasoning-for-writers/what-the-plan-stands-on.svg "“Tablets will raise results.” The plan stands on five legs. (Illustrative example.)")
+
 ### Your own assumptions
 Assumptions shaped by background, culture, denomination, ethnicity, class and experience are especially hard to see. A writer from Lagos may assume city conditions; a writer from one church tradition may assume others use the same terms. Christian humility, which knows that "we know in part" (1 Corinthians 13:9), helps us look for our own blind spots before we judge others'.
 
@@ -196,7 +227,19 @@ Assumptions often hide in the questions writers ask. A survey asking "How much h
 - Spotting others' assumptions but never your own.
 
 ### Try it
-Choose an argument or recommendation you have written or plan to write. List every assumption it depends on, using the five methods in this lesson. For each, decide whether to support, state, qualify or abandon it. Ask one person from a different background to add any assumptions you missed.
+**1. Spot it.** What is taken for granted? "We sent the notice by WhatsApp, so everyone knows."
+
+**2. Fix it.** "Obviously the meeting should be on Saturday." Remove one word, and add one condition.
+
+**3. Write it.** Write six things that must be true for your last plan to work. Put a tick beside those that you have checked.
+
+:::answers Try first, then open the answers
+1. That everyone has a phone, is in the group, had data that day, and reads the group. The word *so* is carrying four passengers.
+2. One good answer: "The meeting should be on Saturday, *if* the traders can leave their stalls." (Illustrative example.) *Obviously* nearly always marks the place where nobody looked.
+3. Most people tick two. The others are not wrong. They are only waiting to surprise you.
+:::
+
+**For your project:** Do your assumption audit. Mark each: supported, stated, qualified, abandoned. At least one should be abandoned. If none is, ask an outsider.
 
 ### Key takeaways
 - An assumption is an unstated belief that reasoning depends on.
@@ -209,49 +252,49 @@ Choose an argument or recommendation you have written or plan to write. List eve
 ? In critical thinking, what does "critical" mean?
 - Negative and fault-finding
 * Showing careful judgement
-- Urgent
 - Academic
+- Urgent
 > Critical thinking means careful examination, not merely criticism.
 ? Which is the most precise version of a vague question about social media?
-- Is social media bad?
 - What is social media?
-- Discuss social media in Nigeria
+- Is social media bad?
+- Is it right that so many young people in Nigeria today are spending their time on social media?
 * How does daily social media use affect the study time of SS2 pupils at our school?
 > A precise question names the group, place and effect.
 ? What should you do first when given a broad writing task?
 * Restate it as one precise question, considering purpose, audience and scope
-- Start writing to see what happens
 - Choose the most interesting angle
+- Write a complete first draft quickly, and see what the question was
 - Find as many sources as possible
 > A precise question shapes everything that follows.
 ? Which Socratic question tests assumptions?
-- Can you give an example?
-- What follows if this is true?
-* What am I taking for granted?
 - Is this the right question?
+- Can you give an example?
+* What am I taking for granted?
+- What follows if this is true?
 > Assumption questions bring hidden beliefs into view.
 ? What does the "So what?" test check?
-* The significance of a point for the reader
-- Spelling
 - Evidence
-- The length of a paragraph
+- Whether the paragraph is of the right length
+- Spelling
+* The significance of a point for the reader
 > Each main point should matter to the reader.
 ? Which interview question is leading?
-- What happened next?
-- How did the project start?
 * Don't you think the council has failed?
+- What happened next?
+- How did the project start, and who was there at the beginning?
 - Can you give an example?
 > It suggests the answer the questioner wants.
 ? Which of these is a hidden assumption in "The new road will help farmers reach Ibadan market faster"?
+- Ibadan is one of the largest cities in Oyo State
 - Roads are made of tar
-- Ibadan is in Oyo State
-- Markets sell food
 * Farmers have transport to use the road
+- Markets sell food
 > The conclusion depends on farmers being able to use the road.
 ? "The problem is that pupils lack discipline." What does this framing risk?
-- Being too short
+- Using far more evidence than the readers will be able to follow at one sitting
 * Assuming the cause, and so the solution, without evidence
-- Using too much evidence
+- Being too short
 - Being too polite
 > Problem framing often hides an assumed cause.
 
@@ -291,6 +334,8 @@ Inferences are where thinking does its main work, and where it most often goes w
 
 **Other explanations:** the meeting time changed; fuel prices rose; several members relocated; the rainy season made roads difficult; another midweek programme began. The fall needs investigating before any conclusion is drawn.
 
+![A line graph of Wednesday attendance over eight months, falling from 60 to 25. Four events are marked with numbers: 1, new pastor arrives in month 2; 2, time moved from six to five in month 3; 3, the rains begin in month 4; 4, fuel price rises in month 5. The steepest fall is after number 2.](/courses/critical-thinking-and-clear-reasoning-for-writers/what-else-happened.svg "Everybody blamed the pastor. Look at what else happened. (Illustrative example.)")
+
 ### Value judgements need reasons too
 Value judgements cannot be proved by data alone, but they are not mere taste. They can be supported by principles, evidence about consequences and comparison with alternatives. "The council should repair the market drains before building a new car park, because flooding damages traders' goods every rainy season and threatens health, while parking problems are mainly inconvenient" gives reasons a reader can weigh. For Christian writers, Scripture provides principles for value judgements; quote it accurately and apply it carefully.
 
@@ -309,7 +354,19 @@ An invented parish report in Benin City read: "The youth programme has failed. Y
 - Writing only facts, with no interpretation readers can use.
 
 ### Try it
-Take 250 words of your own writing or a newspaper editorial. Label each sentence as fact, inference, opinion or value judgement. For each inference, list at least two other possible explanations. Rewrite the passage so that each kind of statement is clearly signalled and each judgement has a reason.
+**1. Spot it.** Label each: (a) "Forty came." (b) "The rain kept people away." (c) "It was a dull talk." (d) "We ought to have cancelled it."
+
+**2. Fix it.** "The caterer is dishonest: the rice ran out." Separate what was seen from what was concluded.
+
+**3. Write it.** Write two sentences about this morning: one that a camera could have recorded, and one that it could not.
+
+:::answers Try first, then open the answers
+1. (a) fact; (b) inference; (c) opinion; (d) value judgement. (b) looks so much like a fact that it often gets into the minutes as one.
+2. "The rice ran out at two, with about thirty people still waiting." That is what was seen. She may have been given the wrong number. Ask her before you write the other word.
+3. The camera sees that he did not greet you. It does not see why.
+:::
+
+**For your project:** Go through your draft with four letters, F, I, O and J. Every I needs a *suggests*, and every J needs a *because*.
 
 ### Key takeaways
 - Facts can be checked; inferences are drawn; opinions are personal views; value judgements say what ought to be.
@@ -347,6 +404,8 @@ A reason can be true but irrelevant, or true and relevant but not sufficient on 
 ### Linked and independent reasons
 Some reasons work only together (linked): "The hall can seat 300, and 450 people registered, so we need another venue." Each reason alone proves nothing. Other reasons each support the claim on their own (independent): "We should move the meeting online because it saves transport costs, allows members abroad to attend, and avoids the venue fee." If one independent reason fails, the others still stand. Knowing which kind you have shows where your reasoning is weakest.
 
+![Two diagrams. Linked: two reasons, the hall seats 300 and 450 have registered, joined together under one claim, we need another hall; remove either and it falls. Independent: three separate reasons, each with its own line to the claim, meet online; remove one and it still stands.](/courses/critical-thinking-and-clear-reasoning-for-writers/chain-or-pillars.svg "Take one reason away. What happens to the claim?")
+
 ### Mapping reasoning
 For important pieces, sketch the structure before writing: the main claim at the top, reasons beneath, and evidence beneath each reason. A simple outline will do:
 
@@ -374,7 +433,19 @@ The revised claim is narrower, better reasoned and more likely to be acted upon.
 - Making a larger claim than the reasons can bear.
 
 ### Try it
-Choose a claim you want to make in a current piece of writing. Map it as in this lesson: claim, at least three reasons, and evidence for each. Test each reason for acceptability, relevance and sufficiency. Mark which reasons are linked and which independent. Then rewrite the claim, narrowing it if necessary, and write the paragraph.
+**1. Spot it.** Which test does each fail: acceptable, relevant or sufficient? (a) "He would be a good treasurer; he is very tall." (b) "Two people complained, so the whole town is angry." (c) "Since nobody under thirty can be trusted…"
+
+**2. Fix it.** "We should change the hymnbook because it is old." Find a reason that would persuade somebody who loves it.
+
+**3. Write it.** Write a claim with three reasons. Knock each one out in turn. Does the claim still stand?
+
+:::answers Try first, then open the answers
+1. (a) relevant; (b) sufficient; (c) acceptable, and it is unfair as well.
+2. One good answer: "…because sixty of our members cannot read the print, and the publisher has no larger edition." (Illustrative example.) The old book has not been insulted.
+3. If it falls when one is removed, your reasons are *linked*, and each must be strong. If it stands, they are *independent*.
+:::
+
+**For your project:** Draw the map of your recommendation: claim, reasons, evidence. Circle any reason with nothing under it.
 
 ### Key takeaways
 - Reasons connect claims to support; signal words make that connection visible.
@@ -425,6 +496,8 @@ An invented business student in Aba surveyed 25 shoppers at one shoe market on a
 
 **Revised:** "Of 25 shoppers surveyed at one Aba shoe market on a single Saturday, 20 said they preferred locally made shoes. Because the sample was small and drawn from a market known for local production, it cannot represent Nigerian shoppers generally, but it suggests strong local loyalty among this market's customers and is worth testing in a larger survey across several cities."
 
+![Four boxes, one inside another. The smallest, in gold: the 25 shoppers asked; you may say 20 of 25. Around it: this market's customers; you may say it suggests. Around that: Aba; worth asking. The largest: Nigeria; you may say nothing yet.](/courses/critical-thinking-and-clear-reasoning-for-writers/how-far-can-it-reach.svg "Twenty-five shoppers were asked. How far may the sentence go? (Illustrative example.)")
+
 ### Common mistakes
 - Treating inductive conclusions as certain.
 - Generalising from small or unrepresentative samples.
@@ -433,7 +506,19 @@ An invented business student in Aba surveyed 25 shoppers at one shoe market on a
 - Writing "studies show" when one small study shows.
 
 ### Try it
-Find a conclusion in your own writing or a news report that generalises from evidence. Identify the sample, its size, how it was chosen and whom it represents. Decide whether the conclusion goes beyond the evidence, and rewrite it using wording from the table that matches the strength of the evidence.
+**1. Spot it.** How far may you go? You asked eighteen women at one bus stop on one Monday. (a) "Women in this state want more buses." (b) "Most of the women whom we asked wanted more buses."
+
+**2. Fix it.** "Our survey proves it: 100% agree!" (Four people answered.) Write it honestly.
+
+**3. Write it.** Find a story that you tell to prove a point. Write down one case that goes the other way.
+
+:::answers Try first, then open the answers
+1. (b). What you may say about the rest of the state is, "It would be worth asking."
+2. "All four of those who answered agreed. We had sent the question to sixty." Now the reader knows the most important thing, which is that fifty-six did not answer.
+3. If you cannot think of one, ask somebody who disagrees with you. She will have it ready.
+:::
+
+**For your project:** For each piece of evidence, write the number, the place and the date beside it. Then choose the word: *some*, *most*, *suggests*, *shows*.
 
 ### Key takeaways
 - Deductive reasoning gives certain conclusions from true premises; inductive reasoning gives probable conclusions.
@@ -443,53 +528,53 @@ Find a conclusion in your own writing or a news report that generalises from evi
 - Weigh conflicting evidence openly and match your wording to the evidence.
 
 ### Quiz
-? "The clinic is overstretched" is best described as:
-- A fact
-- An opinion about taste
+? "Forty came. The rain kept people away." What kind of statement is the second sentence?
 * An inference
-- A definition
-> It is a conclusion drawn from facts such as patient numbers and staffing.
+- A value judgement
+- An opinion
+- A fact
+> It is a conclusion from what was seen; other causes are possible.
 ? Which wording signals an inference?
-* This suggests
-- Records show
-- In my view
+- "Records show that"
 - We should
+* This suggests
+- In my view
 > "This suggests" marks a conclusion drawn from evidence.
 ? Attendance fell after a new pastor arrived. What is the critical response?
-- Conclude members dislike the pastor
-* Consider other explanations before concluding
-- Ignore the fall
 - Blame the members
+- Ignore the fall
+- Conclude that the members do not like him
+* Consider other explanations before concluding
 > Several causes could explain the same facts.
 ? A reason that is true but does not bear on the claim fails which test?
-- Acceptability
 - Sufficiency
-- Clarity
 * Relevance
+- Clarity
+- Acceptability
 > Relevance asks whether the reason bears on the claim.
 ? "The policy works; it helped my cousin." Which test does this fail?
-- Relevance
-- Acceptability
 - Clarity
 * Sufficiency
+- Relevance
+- Acceptability
 > One case is not enough support for a general claim.
 ? What are linked reasons?
-* Reasons that support the claim only when taken together
+- Reasons that each support the claim by themselves, whichever is removed
 - Reasons from the same book
-- Reasons that each support the claim alone
 - Reasons that contradict each other
+* Reasons that support the claim only when taken together
 > Linked reasons depend on each other.
 ? Which reasoning gives conclusions that are probable but not certain?
+* Inductive reasoning
 - Deductive reasoning with true premises
 - Definitions
-* Inductive reasoning
 - Arithmetic
 > Inductive conclusions generalise from observations and remain probable.
 ? A survey of 25 shoppers at one market finds most prefer local shoes. Which conclusion is justified?
 - Nigerians prefer local shoes
-* This suggests strong local loyalty among this market's customers
-- All shoppers in Aba prefer local shoes
 - Imported shoes will soon disappear
+* This suggests strong local loyalty among this market's customers
+- Shoppers in Aba, and probably in the whole of the south-east, prefer locally made shoes to others
 > The conclusion must not go beyond the sample.
 
 # Common reasoning traps | Cause and correlation, mental biases and weak reasoning in drafts.
@@ -510,6 +595,8 @@ Before claiming that A caused B, consider:
 1. **A third factor (confounder):** something else causes both A and B, like wealth in the computers example.
 2. **Reverse cause:** B causes A. Do healthy people exercise more, or does exercise make people healthy? Often both.
 3. **Coincidence:** A and B happened together by chance, especially with small numbers or short periods.
+
+![A chart of twelve months. Bars show rainfall, low until April, high from June to September. A line shows malaria cases, which rise and fall with the rain, a month behind. A dashed line marks June, when the road was opened.](/courses/critical-thinking-and-clear-reasoning-for-writers/the-road-and-the-rain.svg "The road opened in June. So did the sky. (Illustrative example.)")
 
 ### "After this, therefore because of this"
 A common error is assuming that because B followed A, A caused B. Logicians call this *post hoc ergo propter hoc*. "Sales rose after we changed our logo" does not show that the logo caused the rise; perhaps it was the festive season, a competitor's closure or a price change. Timing is one clue to cause, not proof.
@@ -552,7 +639,19 @@ Many causal claims are made without the word "cause". Watch for verbs and phrase
 - Blaming people for misfortunes without evidence of cause.
 
 ### Try it
-Find three causal claims in news reports, sermons, adverts or your own writing. For each, identify the evidence offered and check for confounders, reverse cause, coincidence and timing errors. Rewrite each claim with wording that matches the strength of the evidence.
+**1. Spot it.** "The more fire engines are sent to a fire, the more damage there is." Should we send fewer?
+
+**2. Fix it.** "Since I joined the choir, my business has grown. Join the choir!" Rewrite this as an honest testimony.
+
+**3. Write it.** Think of two things that you have always believed to be cause and effect. How would one of them *do* it?
+
+:::answers Try first, then open the answers
+1. No. Big fires bring both the engines and the damage. The third thing was there first.
+2. One good answer: "I joined the choir in March, and it has been a joy. My business has grown this year as well, and I thank God for both." (Illustrative example.) He has stopped selling.
+3. If you can explain the mechanism, you have a reason to go on believing it. If you cannot, you have a question.
+:::
+
+**For your project:** Mark every *because of*, *led to* and *due to* in your draft. For each, write one other thing that might explain it.
 
 ### Key takeaways
 - Correlation shows things occur together, not that one causes the other.
@@ -595,6 +694,8 @@ The invented building committee of a church in Warri had spent ₦18 million on 
 
 A new member asked: "If we were starting today, with ₦12 million, would we choose to complete this building, or would we do something else?" The question exposed sunk-cost thinking. The committee also realised that no one had raised concerns about the contractor because the project had been the former chairman's vision (halo effect and groupthink). The revised report set out options, including renegotiating with a new contractor and a phased completion, with costs and risks for each.
 
+![Two bars. Eighteen million naira, grey, already spent whatever we decide. Twelve million naira, gold, still ours to choose. Beneath the gold, three uses are listed: finish the building; finish one floor; leave it, and rent.](/courses/critical-thinking-and-clear-reasoning-for-writers/gone-and-to-come.svg "Only one of these bars is a decision. (Illustrative example.)")
+
 ### Common mistakes
 - Believing you are free of bias.
 - Searching only for evidence that supports your view.
@@ -603,7 +704,19 @@ A new member asked: "If we were starting today, with ₦12 million, would we cho
 - Using loaded words for one side and neutral words for the other.
 
 ### Try it
-Choose a position you hold strongly on a matter in your community, church or workplace. Spend 30 minutes looking for the best evidence and arguments against it. List what you found and whether it changes your view. Then check a piece of your writing on a related topic for the biases in the table and for loaded words, and revise one paragraph.
+**1. Spot it.** Name the bias: (a) "We have come too far to stop now." (b) "He sings beautifully; he will manage the money well." (c) "I knew it! I found three articles that say so."
+
+**2. Fix it.** "The operation is dangerous: ten in a hundred do not recover fully." Say the same fact in the other frame. Which should the leaflet use?
+
+**3. Write it.** Write down one thing about which you would hate to be wrong. Spend ten minutes looking for the best case against it.
+
+:::answers Try first, then open the answers
+1. (a) sunk cost; (b) halo effect; (c) confirmation bias.
+2. "Ninety in a hundred recover fully." The leaflet should give *both*: "Of every hundred, ninety recover fully, and ten do not." Then the patient decides, and not the frame.
+3. You have done something that most people never do on purpose. If your view is still standing, it has earned it.
+:::
+
+**For your project:** Ask one member of your group to argue against your recommendation for five minutes. Thank her, and write down her best point.
 
 ### Key takeaways
 - Cognitive biases are predictable errors of judgement that affect everyone.
@@ -651,6 +764,8 @@ An invented columnist in Abuja drafted: "Anyone who supports the new levy clearl
 
 The revised version is calmer, fairer and far more persuasive to undecided readers.
 
+![The columnist's paragraph on the levy with five numbered parts: clearly does not care about the poor, attacks the person; always wastes money, hasty generalisation; next they will tax the air, slippery slope; everyone I know, popularity; and one that is missing, the supporters' reason.](/courses/critical-thinking-and-clear-reasoning-for-writers/five-weak-places.svg "One angry paragraph, and five weak places. (Illustrative example.)")
+
 ### Midpoint review: share your work so far
 You are halfway to your final project, "A reasoned recommendation". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main claim in one sentence, and your strongest section so far (200–400 words). Take out names and private details first.
 
@@ -670,7 +785,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Replacing evidence with labels or ridicule.
 
 ### Try it
-Take a draft of at least 600 words that argues for something. Follow the six-step revision routine. Identify at least three weaknesses from the field guide (or confirm their absence with evidence), and revise each. Ask a friend who disagrees with you to read the revised version and tell you where it still seems unfair.
+**1. Spot it.** Name the weakness: (a) "This book is true, for it says so on the cover." (b) "Why do you always ruin our meetings?" (c) "First they ask for a chair, and next they will want the hall."
+
+**2. Fix it.** "Only lazy people support the new timetable." State your opponents' view, and then answer it.
+
+**3. Write it.** Take the angriest thing that you have written this year. Mark each sentence *reason* or *noise*.
+
+:::answers Try first, then open the answers
+1. (a) circular; (b) loaded question; (c) slippery slope. All three can be said with great confidence.
+2. One good answer: "Supporters say that the later start lets children from the river side arrive on time. That matters. It also means that they walk home in the dark." (Illustrative example.)
+3. There is usually one good reason in it, somewhere in the middle. Keep that, and you have the beginning of a letter that will be answered.
+:::
+
+**For your project:** Read your draft once, only for reasoning. Do not mend a single comma. Write your three weakest places in the margin.
 
 ### Key takeaways
 - It is easier to see weak reasoning in others' writing than in our own.
@@ -681,52 +808,52 @@ Take a draft of at least 600 words that argues for something. Follow the six-ste
 
 ### Quiz
 ? Schools with more computers have better results. What is the most likely confounder?
-- The colour of the computers
+- The number of years since each school was opened
 * The wealth of the schools and their families
-- The number of letters in the school's name
+- The colour of the computers
 - The weather
 > Wealth can produce both more computers and better results.
 ? "Sales rose after we changed our logo, so the logo caused the rise." This is an example of:
-- Reverse cause
 - A controlled trial
-- Base-rate reasoning
+- Reverse cause
 * Assuming that what came first was the cause
+- Reasoning from a base rate, with care
 > Timing alone does not prove cause.
 ? Which wording suits evidence of correlation only?
 * Is associated with
-- Causes
-- Leads to
 - Proves
+- Causes
+- Is the main cause of
 > Correlation supports association, not causation.
 ? What is confirmation bias?
-- Confirming appointments by email
+- Agreeing with the rest of a group so as to avoid any open conflict
 - Trusting the first number we hear
+- Confirming appointments by email
 * Favouring evidence that supports what we already believe
-- Agreeing with a group to avoid conflict
 > It leads writers to collect only supporting sources.
 ? A committee keeps funding a failing project because of money already spent. Which bias is this?
-* Sunk cost
 - Availability
-- Anchoring
 - Framing
+* Sunk cost
+- Anchoring
 > Past investment should not decide future spending.
 ? Which practice helps guard against bias?
 - Reading only sources you agree with
 - Accepting the first estimate
+- Describing the other side in strong words, so that readers know where you stand
 * Deliberately searching for evidence that would show you are wrong
-- Using loaded words for the other side
 > Seeking disconfirming evidence counters confirmation bias.
 ? "Either we close the school or we go bankrupt." Which weakness is this?
-- Red herring
 - Circular reasoning
-- Straw man
 * False dilemma
+- Red herring
+- Straw man
 > It ignores other possible options.
 ? Where is your reasoning often weakest?
-- In the reference list
 * Where your feelings are strongest
-- In the shortest paragraphs
+- In the reference list
 - In the title
+- In the shortest of the paragraphs
 > Strong feeling can hide weak reasons.
 
 # Clear reasoning on the page | Defining terms, structuring reasoning and qualifying claims.
@@ -773,6 +900,8 @@ The evaluator was asked: What does "successful" mean? What does "empowered" mean
 
 **Revised:** "We define success as participants earning income from the skill learned within six months of completing training. Of 120 graduates, 74 (62%) reported such income at the six-month follow-up, against the programme target of 50%. We did not measure wider effects such as confidence or household decision-making, which would need a separate study."
 
+![A grid of 120 small squares, one for each graduate. Seventy-four are gold: earning from the skill within six months. A line after the sixtieth marks the target of 50 per cent. Beneath: we did not measure confidence.](/courses/critical-thinking-and-clear-reasoning-for-writers/what-successful-meant.svg "“Successful” now has a number that anybody can check. (Illustrative example.)")
+
 ### Stipulating a definition
 When a key term has several possible meanings, state the meaning you will use: "In this report, 'youth' means people aged 18 to 35." This is called a **stipulative definition**. It does not claim that other definitions are wrong; it tells readers how to read this text. Once stated, use the term consistently. Stipulative definitions are especially important in reports, proposals and policies, where different readers might otherwise apply different meanings.
 
@@ -784,7 +913,19 @@ When a key term has several possible meanings, state the meaning you will use: "
 - Using definitions that assume your conclusion.
 
 ### Try it
-Choose a piece of your writing that uses at least three important abstract words (such as success, poverty, youth, quality). Write a clear definition of each, stating which kind of definition it is. Check whether the meaning of any of them shifts in the piece. Replace at least five vague words or phrases with precise ones.
+**1. Spot it.** How many meanings? "The committee will discuss the pastor's appointment."
+
+**2. Fix it.** "The training was successful, and many young people were empowered." Ask for three definitions.
+
+**3. Write it.** Choose one large word from your recommendation. Define it so that two people counting separately would get the same number.
+
+:::answers Try first, then open the answers
+1. At least three: that he has been appointed, that he is to appoint somebody, or that he has to see the dentist. Two of these would surprise him.
+2. *Successful* how? *Many* of how many? *Empowered* to do what, and by when?
+3. One good answer: "'Regular' means present at three of the four Sundays in a month, by the register." (Illustrative example.)
+:::
+
+**For your project:** Define your three key terms, near the top of the document. Then search for each one, and make sure that it has not changed its meaning on page three.
 
 ### Key takeaways
 - Many disagreements are really about undefined words.
@@ -798,6 +939,8 @@ Luke set out "to write unto thee in order" (Luke 1:3). God told Habakkuk to "mak
 
 ### Lead with the point
 In most practical writing (reports, memos, proposals, articles), state your main conclusion or recommendation early, then give the reasons and evidence. Readers who know where you are going can judge each step as they read. This is sometimes called "bottom line up front". Narratives, sermons and some essays may build to a conclusion, but even they benefit from telling readers the question at the start.
+
+![Two pages drawn as strips. Before: three strips of background, four of options, and the recommendation at the very bottom. After: the recommendation at the top, then reasons, options compared, risks, and next steps.](/courses/critical-thinking-and-clear-reasoning-for-writers/where-the-point-was.svg "The same memo, before and after. Look for the gold. (Illustrative example.)")
 
 ### Orders that show reasoning
 | Order | When to use it |
@@ -857,7 +1000,19 @@ Each section opened with a point-stating heading. The director approved it the s
 - Conclusions that only repeat the introduction.
 
 ### Try it
-Take a piece of argumentative or practical writing of at least 500 words. Write the main point in one sentence and move it to the beginning. Check each paragraph for one idea. Highlight every logical connective and check that each one accurately shows the relationship. Rewrite the headings so that each states a point.
+**1. Spot it.** Which heading is a point, and not a topic? (a) "Transport"; (b) "The bus costs less than the late fees we collect"; (c) "Other issues".
+
+**2. Fix it.** "The roof leaks. Therefore the pastor is a good man. However, the rain is wet." Which connecting words have earned their place?
+
+**3. Write it.** Take a memo or long message that you have received. Where was the point? How many lines did you read before you found it?
+
+:::answers Try first, then open the answers
+1. (b). A busy reader who saw only the headings would still know what you think.
+2. None. *Therefore* promises that something follows, and *however* promises a turn. Take them out, and see how little was there.
+3. If it was in the last line, it was probably written in the order in which it was *thought*. We must turn it round for the reader.
+:::
+
+**For your project:** Write only the headings of your document, as points. Read them aloud. That is your argument. Is it one?
 
 ### Key takeaways
 - In practical writing, state the main point early, then give reasons and evidence.
@@ -887,6 +1042,8 @@ Take a piece of argumentative or practical writing of at least 500 words. Write 
 | Source | according to the survey, residents report |
 
 Choose the word that matches the evidence. "All" and "never" are rarely true; "most" and "rarely" often are.
+
+![Horizontal ranges on a scale from 0 to 100 per cent. All, 100. Nearly all, 90 to 99. Most, 51 to 89. About half, 45 to 55. Some, 10 to 45. Few, 1 to 10. None, 0.](/courses/critical-thinking-and-clear-reasoning-for-writers/how-much-is-most.svg "A rough guide. If the number matters, give the number.")
 
 ### Saying how sure you are
 For important conclusions, state your confidence and why:
@@ -922,7 +1079,19 @@ An invented project officer in Bauchi drafted: "The borehole project has solved 
 - Being confident about everything or uncertain about everything.
 
 ### Try it
-Take a report, update or article you have written. Underline every claim and give it a confidence level (certain, likely, possible, unknown) based on the evidence. Rewrite overclaimed sentences with accurate qualifiers, and simplify any that are hedged too heavily. Add a short "What we know / What we think / What we do not know" box.
+**1. Spot it.** Overclaimed, underclaimed or right? (a) "This will change Africa for ever." (b) "Twelve of the fifteen now read a page aloud." (c) "It could perhaps be suggested that some may have improved a little."
+
+**2. Fix it.** "The rains have ruined every farm in the area." You have seen nine farms, and six were badly damaged.
+
+**3. Write it.** Write three lines about your work this week: what you know, what you think, what you do not know.
+
+:::answers Try first, then open the answers
+1. (a) over, (c) under, (b) right. Notice that (b) is also the most exciting of the three.
+2. "Of the nine farms that we visited, six were badly damaged. We have not yet reached the villages across the river."
+3. The third line is the one that makes people trust the other two.
+:::
+
+**For your project:** Find your boldest sentence. Beside it write *how sure, out of ten?* Then make the words match the number.
 
 ### Key takeaways
 - Claim neither more nor less than the evidence supports.
@@ -932,53 +1101,53 @@ Take a report, update or article you have written. Underline every claim and giv
 - Present plans and predictions with their assumptions, humbly.
 
 ### Quiz
-? "In this report, 'youth' means people aged 15 to 35." What kind of definition is this?
-- Lexical
-- Persuasive
-* Stipulative
-- By example
-> It states the meaning the writer will use in this piece.
+? "'Regular' means present at three of the four Sundays in a month, by the register." Why is this a good definition?
+* Two people counting would get the same number
+- It avoids having to use any numbers at all
+- It would please everybody in the congregation
+- It is taken word for word from a good dictionary
+> It says how the thing will be measured.
 ? What is equivocation?
-* Letting a key word change meaning within an argument
 - Using too many examples
-- Giving two definitions at the start
+* Letting a key word change meaning within an argument
 - Writing in the passive voice
+- Giving two definitions of the same word at the start
 > Shifting meaning makes invalid reasoning look valid.
 ? Which is the most precise replacement for "many residents complained"?
+- A significant number of the residents objected
 - Lots of people were unhappy
-* About 40 residents signed the petition
-- A significant number objected
 - Residents were upset
+* About 40 residents signed the petition
 > A figure tells readers exactly how many.
 ? Where should the main recommendation usually go in a practical memo?
-- In the last line
 - In an appendix
-- Nowhere; readers should infer it
+- In the last line
 * Near the beginning
+- Nowhere; readers should infer it
 > Leading with the point helps busy readers follow the reasoning.
 ? Which heading states a point rather than a topic?
 - Costs
-- Background
 - Section 3
+- Background to costs and spending
 * Fuel costs have doubled since 2024
 > Point-stating headings show the reasoning at a glance.
 ? What should you check whenever you write "therefore"?
-* That the conclusion really follows from what came before
-- That it is spelt correctly
-- That it begins a paragraph
 - That it is in bold
+- That it begins a paragraph
+* That the conclusion really follows from what came before
+- That it has a comma after it and is spelt correctly
 > Connectives must reflect real logical relationships.
 ? Which sentence is accurately qualified?
-- This programme will end poverty in our state
-- It may possibly perhaps be somewhat likely that attendance rose
 * Attendance rose by about a third, and early signs suggest the new timing is the main reason
+- It may possibly perhaps be somewhat likely that attendance could have risen a little at that time
+- This programme will end poverty in our state
 - The new timing definitely caused the rise
 > It states what is known and how confident the writer is.
 ? Which wording best presents a plan honestly?
 - The clinic will open in May
 * We plan to open the clinic in May, if the building is completed by April
 - The clinic opened in May
-- The clinic may or may not ever open
+- The clinic will open in May, and nothing whatever will be allowed to prevent it
 > Plans should state their conditions and assumptions.
 
 # Thinking fairly and deciding wisely | Other perspectives, problems and decisions, and faith and reason.
@@ -1014,6 +1183,8 @@ An invented community newsletter in Ibadan published an article supporting the r
 
 The editor asked the writer to interview three traders. They explained that the new site had no shade, little foot traffic and higher stall fees, and that many traders were women who needed to stay near their children's schools. The revised article still supported relocation, but stated the traders' concerns accurately, acknowledged that they were legitimate, and argued for shade, reduced fees for the first year and a shuttle from the old site. Several traders wrote to say the article had been fair.
 
+![A table of who and what they see. The council: a clear road. A trader: no shade, and no passers-by before noon. A mother who sells: too far from the children's school. A bus driver: twenty minutes saved. A buyer: one more fare.](/courses/critical-thinking-and-clear-reasoning-for-writers/one-market-five-places.svg "One new site, seen from five places. (Illustrative example.)")
+
 ### Writing the strongest version of the other view
 A practical test of fairness is to write the opposing view so well that someone who holds it would agree with your summary. This is sometimes called "steel-manning", in contrast to "straw-manning". Before answering an objection in an essay or report, write it in two or three sentences, then ask: would a thoughtful person on that side accept this as a fair statement? If not, revise it. Answering the strongest version makes your own argument more credible.
 
@@ -1025,7 +1196,19 @@ A practical test of fairness is to write the opposing view so well that someone 
 - Confusing fairness with having no convictions.
 
 ### Try it
-Choose a debated issue in your community, church or field. Write a 150–200 word summary of the view you disagree with, in terms its supporters would accept. Ask someone who holds that view to read it and tell you whether it is fair. Then list three groups affected by the issue whose perspective you had not considered, and note what each might say.
+**1. Spot it.** Whose voice is missing? "The council, the police and the shop owners agree that the hawkers must go."
+
+**2. Fix it.** "Those traders just hate progress." Write what one of them might say, in her own voice.
+
+**3. Write it.** Take a view that you think is wrong. Write it in three sentences, so well that its owner would thank you.
+
+:::answers Try first, then open the answers
+1. The hawkers'. And perhaps their customers', who buy tomatoes on the way home because the market shuts at six.
+2. One good answer: "I do not mind moving. But nobody passes the new place before noon, and by noon my fish is finished." (Illustrative example.) Now you have something to solve.
+3. Read it to somebody who holds it. If she says, "Yes, but also…", write down what follows the *but*.
+:::
+
+**For your project:** Write your fair summary of the view that you disagree with. Put it in the document *before* your answer to it.
 
 ### Key takeaways
 - The principle of charity interprets others' views in their strongest form.
@@ -1058,6 +1241,8 @@ Ask "Why?" repeatedly to move from symptoms to root causes. This technique, ofte
 
 A solution aimed at the root (a maintenance budget) differs from one aimed at the symptom (punishing late pupils). Real problems often have several causes, so draw a few branches rather than one chain.
 
+![A chain of six boxes going down. Pupils arrive late. Why? They walk a long way. Why? No transport. Why? The bus broke down a year ago. Why? No money for repairs. Why? The budget has no line for maintenance; this last box is gold.](/courses/critical-thinking-and-clear-reasoning-for-writers/down-to-the-root.svg "Five questions, straight down.")
+
 ### Generating and comparing options
 Always consider more than one option, including "do nothing" and "do something smaller first". Then compare options against clear criteria.
 | Criterion | Option A: repair the old bus | Option B: hire a transport service | Option C: start a lesson later for outlying pupils |
@@ -1082,6 +1267,38 @@ The invented youth committee of a church in Osogbo proposed building a youth hal
 
 They defined the problem: young members had no suitable place for weekday meetings, rehearsals and study. Using the five whys, they found that the existing church hall was available but locked on weekdays because no one was responsible for opening it and the generator fuel was not budgeted. They compared four options: build a hall, rent a space, use the church hall with a weekday caretaker and fuel budget, or meet in homes. The recommended option, a caretaker and fuel budget for the existing hall at about ₦1.5 million a year, met the need at a fraction of the cost, with a review after one year.
 
+### A letter on how to decide: Franklin to Priestley
+In 1772 the scientist Joseph Priestley was offered a new post, and could not make up his mind. He wrote to his friend Benjamin Franklin for advice. Franklin's answer, dated 19 September 1772, does not tell him what to do. It tells him *how to think*. Here is the whole letter.
+
+> Dear Sir, In the Affair of so much Importance to you, wherein you ask my Advice, I cannot for want of sufficient Premises, advise you what to determine, but if you please I will tell you how.
+>
+> When these difficult Cases occur, they are difficult chiefly because while we have them under Consideration all the Reasons pro and con are not present to the Mind at the same time; but sometimes one Set present themselves, and at other times another, the first being out of Sight. Hence the various Purposes or Inclinations that alternately prevail, and the Uncertainty that perplexes us.
+>
+> To get over this, my Way is, to divide half a Sheet of Paper by a Line into two Columns, writing over the one Pro, and over the other Con. Then during three or four Days Consideration I put down under the different Heads short Hints of the different Motives that at different Times occur to me for or against the Measure. When I have thus got them all together in one View, I endeavour to estimate their respective Weights; and where I find two, one on each side, that seem equal, I strike them both out: If I find a Reason pro equal to some two Reasons con, I strike out the three. If I judge some two Reasons con equal to some three Reasons pro, I strike out the five; and thus proceeding I find at length where the Ballance lies; and if after a Day or two of farther Consideration nothing new that is of Importance occurs on either side, I come to a Determination accordingly.
+>
+> And tho' the Weight of Reasons cannot be taken with the Precision of Algebraic Quantities, yet when each is thus considered separately and comparatively, and the whole lies before me, I think I can judge better, and am less likely to make a rash Step; and in fact I have found great Advantage from this kind of Equation, in what may be called Moral or Prudential Algebra.
+>
+> Wishing sincerely that you may determine for the best, I am ever, my dear Friend, Yours most affectionately,
+>
+> B FRANKLIN
+
+*Source: Benjamin Franklin to Joseph Priestley, 19 September 1772, Founders Online, US National Archives, public domain. The spelling and capitals are his. "Pro" and "con" are Latin for "for" and "against".*
+
+![A sheet divided by a line into Pro and Con for one man's choice, whether to take a post in another town. Five reasons for and four against, with pairs struck out in red. One reason remains, on the Pro side.](/courses/critical-thinking-and-clear-reasoning-for-writers/a-line-down-the-middle.svg "His method at work on one hard choice. (Illustrative example.)")
+
+**What he teaches:**
+
+1. **He says what he cannot do.** "I cannot for want of sufficient Premises, advise you what to determine." *Premises* are the facts on which reasoning rests. He has not got them, and he says so in the first line. Few advisers do.
+2. **He explains why hard choices are hard.** The reasons do not all come to mind *at the same time*. On Monday we see one set, and on Tuesday another, and so we change our minds without having learned anything.
+3. **The paper holds still what the mind cannot.** "All together in one View." This is what writing is for.
+4. **He waits,** "three or four Days", and then "a Day or two" more. The second wait is to catch the reason that comes late.
+5. **He weighs, and does not count.** Four small reasons may not equal one large one. That is why he strikes out *two against three*.
+6. **He is modest about it.** Reasons "cannot be taken with the Precision of Algebraic Quantities". He only claims to be "less likely to make a rash Step".
+
+**What would you add?** Two things, perhaps. Franklin works alone; Proverbs adds, "in the multitude of counsellors they are established" (Proverbs 15:22). And some things should never be put on the scales. If the *pro* side says "nobody would find out", tear up the sheet. The answer was no before you began.
+
+(Priestley took the post, and stayed for some years. It left him time for his experiments.)
+
 ### Common mistakes
 - Proposing a solution before defining the problem.
 - Treating symptoms instead of causes.
@@ -1090,7 +1307,19 @@ They defined the problem: young members had no suitable place for weekday meetin
 - Recommending without acknowledging costs and risks.
 
 ### Try it
-Choose a real problem in your school, church, workplace or community. Write a problem statement covering what is wrong, who is affected, why it matters and its causes, using the five whys. Generate at least three options, including a small first step. Compare them in a table against at least four criteria, and write a 150-word recommendation.
+**1. Spot it.** Which is a *problem*, and which is a solution in disguise? (a) "We have no projector." (b) "Those at the back cannot see the words."
+
+**2. Fix it.** "Pupils come late, so cane them." Ask *why* three times before you agree to anything.
+
+**3. Write it.** Take a decision that you are facing now. Draw Franklin's line down the middle of a sheet. Leave it for three days.
+
+:::answers Try first, then open the answers
+1. (b) is the problem. It might be solved by a projector, or by larger print, or by moving the chairs.
+2. Because the walk is long; because the bus is off the road; because nobody budgeted for repairs. The cane was aimed at the wrong person.
+3. You will probably add something on the second day that you had forgotten on the first. That is why he waits.
+:::
+
+**For your project:** Put your options in a table, with *do nothing* and *something smaller first* among them. If your favourite wins on every row, you have not been fair to the others.
 
 ### Key takeaways
 - Define the problem, with evidence, before proposing solutions.
@@ -1137,6 +1366,49 @@ An invented devotional writer in Kaduna drafted a reflection claiming that becau
 
 On review, he asked: What does the text actually say? What was its purpose in John's Gospel? Does the passage promise financial returns? He found that John presents the miracle as a sign pointing to Jesus as "the bread of life" (John 6:35). He rewrote the devotional around Christ's sufficiency and compassion, mentioning generosity as one fitting response, without the unsupported promise of fivefold returns.
 
+![A table on John 6:1 to 13. What the text says: he fed about five thousand men with five loaves; twelve baskets were left. What we may infer: he cares about hunger; he is the bread of life, verse 35. What it does not say: that a gift comes back five times over.](/courses/critical-thinking-and-clear-reasoning-for-writers/says-infers-applies.svg "Three columns that ought never to be mixed. (Illustrative example.)")
+
+### A finished recommendation, step by step
+Here is a one-page recommendation. It is about a quarter of the length that your capstone asks for. (Illustrative example: the church, the people and the figures are invented.)
+
+> **To:** the church council · **From:** Tabitha Ene · **Question:** Should we buy a second generator this year, so that services are not interrupted?
+>
+> **Recommendation.** Not yet. For six months, let us have the present generator serviced every month, and let one named person keep the fuel book. This will cost about ₦90,000. Then we shall look at the record, and decide.
+>
+> **What we know.** By "interrupted" I mean that the power was off for more than five minutes during a service. By the ushers' book this happened nine times last year. In five of the nine the tank was empty. In two the filter was blocked. In one the engine itself failed. For one, no reason was written down.
+>
+> **What I think.** Seven of the nine would probably have been prevented by fuel and care. A second generator would run out of fuel as well.
+>
+> **What I do not know.** The engine is eleven years old. The technician says that it "could go on for years, or not". I cannot do better than that.
+
+| | Second generator | Service and fuel book | Do nothing |
+|---|---|---|---|
+| Cost in the first six months | ₦2,400,000 | ₦90,000 | nothing |
+| Interruptions it might have prevented | up to 9, if both were fuelled | probably 7 | none |
+| Main risk | two engines, and nobody in charge | the old engine fails | it goes on as it is |
+
+> **The other view.** Mr Bassey, who has looked after our equipment for twenty years, believes that we should buy now, because prices are rising, and because a failure at a wedding or a funeral cannot be put right afterwards. He may be correct about prices. About funerals he is certainly right, and I therefore ask the council to agree today on whom we would hire from in an emergency.
+>
+> **I assume** that somebody will accept the fuel book. If nobody will, this recommendation falls, and I shall say so.
+>
+> **Review:** first Tuesday in July. If there have been more than two interruptions, I shall recommend the purchase myself.
+
+**Step by step:**
+
+| What she does | Where | The lesson |
+|---|---|---|
+| Turns "the generator problem" into a question that the council can vote on | Top line | The real question |
+| Answers it in two words | "Not yet." | Lead with the point |
+| Defines her term | "more than five minutes during a service" | Definitions |
+| Keeps facts, inference and ignorance in three separate places | *know*, *think*, *do not know* | Fact and inference; uncertainty |
+| Finds the cause beneath the wish | an empty tank, five times out of nine | Five whys |
+| Puts *do nothing* in the table | Third column | Options |
+| Gives her opponent his name, his reason and his due, and *changes the plan* because of him | "I therefore ask the council to agree today…" | Fairness |
+| Says what would sink her | "If nobody will, this recommendation falls" | Assumptions |
+| Says what would change her mind | "more than two interruptions" | Humility |
+
+**A question for her.** Five and two make seven, and she says "probably 7". But would a monthly service have caught both of the blocked filters? She has weighed it, and she has written *probably*. It is a small word, and it is doing honest work.
+
 ### Common mistakes
 - Treating careful thinking as a lack of faith.
 - Treating every opinion as equally certain as core Christian truth.
@@ -1145,7 +1417,19 @@ On review, he asked: What does the text actually say? What was its purpose in Jo
 - Forgetting that our own knowledge is partial.
 
 ### Try it
-Write a short reflection (250–350 words) on one area where your thinking has changed after careful study or honest conversation. Describe what you believed, what evidence or reasoning changed your mind, and what you now hold firmly or tentatively. Then review a piece of ministry or faith writing you have produced, checking it for context, inference and accuracy.
+**1. Spot it.** Which kind of question is each: *hold fast*, or *reason together*? (a) Did Christ rise from the dead? (b) Should the service begin at eight or at nine? (c) Ought we to tell the truth about the accounts?
+
+**2. Fix it.** "The Bible says it, so you may not question my budget." Untangle the two halves.
+
+**3. Write it.** Write three sentences on a passage that you love: what it says; what you infer from it; what you will do.
+
+:::answers Try first, then open the answers
+1. (a) and (c) hold fast. (b) reason together, and somebody should ask the mothers. A good many church quarrels come from putting (b) in the wrong box.
+2. One good answer: "Scripture teaches us to be faithful stewards. How much we should spend on chairs is a matter for our judgement, and I may be mistaken about it." (Illustrative example.)
+3. If the first sentence is the longest, you are reading. If the last one is, you may be preaching before you have read.
+:::
+
+**For your project:** Read your recommendation once more. Mark each claim *sure*, *think* or *hope*. Give thanks for the first, test the second, and say plainly that the third is a hope.
 
 ### Remember it
 ![Memory chart in rows and columns: Four things that look like facts. Columns: Example, Test. Fact, It rained on Monday, Check a record; Inference, So the match was off, What else fits?; Opinion, Rain is pleasant, Whose view?; Judgement, They should have warned us, By what standard?.](/courses/critical-thinking-and-clear-reasoning-for-writers/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1159,52 +1443,52 @@ Write a short reflection (250–350 words) on one area where your thinking has c
 
 ### Quiz
 ? What does the principle of charity ask of writers?
-- To give money to charities
-* To interpret others' views in their strongest and most reasonable form
-- To agree with everyone
+- To give more money to those who hold opposing views than to those who agree
 - To avoid all disagreement
+- To agree with everyone
+* To interpret others' views in their strongest and most reasonable form
 > Charity in reasoning means engaging the best version of a view.
 ? What is a good test of whether you have stated an opposing view fairly?
 - It is short
 - It contains no evidence
-- Your friends agree with it
 * A supporter of that view would accept your summary
+- Everybody who agrees with you says that it is fair
 > Fair summaries are recognisable to those who hold the view.
 ? "The problem is that we have no youth hall." What is wrong with this problem statement?
+- It mentions young people without giving their exact number
 * It frames the problem as the lack of one preferred solution
-- It is too short
-- It mentions young people
 - It uses no numbers
+- It is too short
 > Defining the problem by a solution hides other options.
-? What does the "five whys" technique help you find?
-- Five options
-- Five sources
-* Root causes behind a problem
-- Five readers
-> Asking "Why?" repeatedly moves from symptoms to causes.
+? "Pupils come late." "Why?" "The bus broke down." "Why was it not mended?" What is this conversation looking for?
+* The root cause of the problem
+- Five different options to choose from
+- The cheapest way of punishing them
+- Somebody who can be blamed for it
+> Asking why again and again moves from symptom to root.
 ? When comparing options, you should:
-* Use stated criteria such as cost, time, benefit and risk
-- Compare only the option you prefer
 - Avoid tables
+* Use stated criteria such as cost, time, benefit and risk
+- Compare each of the others with the one that you already prefer
 - Ignore the option of doing less
 > Clear criteria make comparisons fair and transparent.
 ? Which belongs in a strong recommendation?
+* Costs, risks, how success will be measured and when it will be reviewed
 - Only the benefits
 - Vague timing
-* Costs, risks, how success will be measured and when it will be reviewed
-- No mention of alternatives
+- No mention of the alternatives, so that the committee is not confused by them
 > A strong recommendation is honest about costs and risks.
 ? Which intellectual virtue involves admitting what you do not know?
 - Firmness
-- Courage
 - Perseverance
 * Humility
+- Courage
 > Humility recognises the limits of our knowledge.
 ? How should Christian writers hold views on matters such as programme timing or policy choices?
-- With the same certainty as core gospel truths
-* More tentatively, reasoning carefully and remaining open
-- Not at all
+- With exactly the same certainty as the central truths of the gospel, since both matter
 - Only if a leader agrees
+- Not at all
+* More tentatively, reasoning carefully and remaining open
 > Wisdom distinguishes essentials from matters of judgement.
 
 @assignment Capstone project: a reasoned recommendation
@@ -1222,92 +1506,92 @@ Show that you can think critically and present clear reasoning on a real issue. 
 **Model extract (opening):** "Recommendation: The parish should employ a part-time caretaker and budget for generator fuel so that the existing hall can be opened for young members on three weekday evenings, at an estimated cost of ₦1.5 million a year, and review the arrangement after twelve months. This option meets the need identified in our survey of 64 young members at about a twentieth of the cost of building a new hall, which the committee first proposed." (Illustrative example.)
 
 @final
-? What is the first step before writing any substantial piece?
-- Choosing a font
-- Writing the conclusion
-* Restating the task as one precise question
-- Collecting quotations
-> A precise question guides evidence, structure and scope.
+? You are told, "Write a paper on the canteen." What is the best first step?
+- Write the history of the canteen from the start
+* Ask what will be decided when it has been read
+- Choose the title and the length of each section
+- Make a list of everything wrong with the food
+> The answer turns a topic into a precise question.
 ? Which of the following is a value judgement?
-* The government should fund rural clinics before city hospitals
-- The clinic treated 1,240 patients in March
-- This suggests the clinic is overstretched
 - The report has 30 pages
+- This suggests the clinic is overstretched
+- The clinic treated 1,240 patients in March, according to its own records
+* The government should fund rural clinics before city hospitals
 > It states what ought to be done.
 ? Which question tests whether a reason is sufficient?
 - Is it spelt correctly?
+- Is this reason about the same topic as the claim that I am making?
 * Is there enough support, taken together, to justify the claim?
-- Is it about the same topic?
 - Is it true?
 > Sufficiency concerns the amount and strength of support.
 ? Which conclusion goes beyond its evidence?
-- "Some shoppers at this market prefer local shoes"
-- "This suggests local loyalty among these shoppers"
-- "A larger survey is needed"
 * "Nigerians prefer local shoes", from 25 shoppers at one market
+- "A larger survey is needed"
+- "Some shoppers at this market prefer local shoes"
+- "This suggests that there is some local loyalty among the shoppers whom we asked"
 > A small, local sample cannot represent a whole country.
 ? Pupils who attend extra lessons score higher. Which is a possible confounder?
-- The colour of the classroom
 - The date of the examination
-- The name of the school
 * Family support for learning
+- The name of the school
+- The colour of the classroom
 > Families who pay for lessons may also support learning in other ways.
 ? Which bias leads us to judge things as common because examples come easily to mind?
 * Availability
-- Anchoring
 - Sunk cost
-- Halo effect
+- The halo effect
+- Anchoring
 > Vivid, recent examples distort our sense of frequency.
 ? "His proposal is worthless; he isn't even from here." This is:
-- A false dilemma
-- Circular reasoning
-* Attacking the person instead of the proposal
+- Going round in a circle, with no reason
 - A slippery slope
+- A false dilemma
+* Attacking the person instead of the proposal
 > The proposal should be judged on its merits.
 ? "The law says all are equal; people are not equal in strength; so the law is false." What is the flaw?
-- Hasty generalisation
-* Equivocation on the word "equal"
-- Appeal to popularity
 - False dilemma
+- Appeal to popularity
+* Equivocation on the word "equal"
+- Hasty generalisation from too few
 > "Equal" shifts from rights and dignity to ability.
 ? What does "bottom line up front" mean?
 - Put references at the top
 * State the main conclusion or recommendation early
+- Write the conclusion first, and then take out everything else
 - Put the budget first
-- Write the conclusion first and delete the rest
 > Readers who know the point can follow the reasoning.
 ? Which connective introduces a conclusion?
-- Although
-- For example
-- Because
 * Therefore
+- Because
+- For example
+- Although
 > "Therefore" signals that a conclusion follows.
 ? Which statement best handles uncertainty?
-* Here is what we know, what we think, and what we do not yet know
+- We are not able to say anything at all until the whole matter is over
 - We know everything about the outbreak
-- We cannot say anything until it is over
 - Everything is uncertain
+* Here is what we know, what we think, and what we do not yet know
 > Separating known, inferred and unknown helps readers act wisely.
 ? Which practice reflects the principle of charity?
-- Quoting the weakest supporter of a view
-- Assuming bad motives
-* Summarising an opposing view so that its supporters would accept it
+- Quoting the weakest supporter of the view, and then answering him
 - Ignoring opposing views
+* Summarising an opposing view so that its supporters would accept it
+- Assuming bad motives
 > Charity engages others' strongest case.
-? Which option set is most complete for a decision?
-* Several options, including doing nothing and a smaller first step
-- Only the preferred option
-- Two expensive options
-- Options without costs
-> Considering several options, including doing less, improves decisions.
+? A committee's table compares a new hall with a rented hall. What should be added?
+* Doing nothing, and a smaller first step
+- The names of those who prefer each
+- A third hall, larger than both of them
+- The history of the committee
+> Those two options are the ones most often forgotten.
 ? According to the course, how does critical thinking relate to Christian faith?
 - It is opposed to faith
-- It replaces Scripture
+- It is needed only by those who do not believe
 * It is part of loving God with all the mind, practised with humility
-- It is only for unbelievers
+- It replaces Scripture
 > Scripture calls believers to reason carefully and humbly.
 ? Which habit best protects your writing from weak reasoning overall?
-- Writing quickly while inspired
+- Writing the whole of the first draft quickly, while you are inspired by it
 - Avoiding all opinions
 - Using more connectives
 * Reading each draft once only for reasoning, with a set routine

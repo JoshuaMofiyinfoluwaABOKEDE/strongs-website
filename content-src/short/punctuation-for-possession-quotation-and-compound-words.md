@@ -1,11 +1,12 @@
 @slug punctuation-for-possession-quotation-and-compound-words
+@standard 2
 @title Punctuation for Possession, Quotation and Compound Words
 @category foundations
 @level Foundation
 @effort 2–3 hours a week
 @hours 10–12 hours
 @summary Master the apostrophe, quotation marks and the hyphen: possessives and contractions, direct speech and quoted sources, titles, and compound words, with the errors that most often spoil notices, letters and reports.
-@about Three small marks cause a large share of the errors readers notice: the apostrophe, quotation marks and the hyphen. A signboard that reads "Fresh Egg's" or "Ladie's Wear", a newsletter that quotes a speaker with no clear start or end to the quotation, a report that writes "a two day workshop" or "well known author" inconsistently: each looks careless, and some change the meaning. This course teaches these marks thoroughly. You will form possessives of singular and plural nouns, names, organisations and joint owners; use contractions correctly and stop using apostrophes for plurals; punctuate direct speech, quotations from sources, quotations within quotations and the titles of works; and use hyphens in compound modifiers, prefixes, numbers and compound nouns, distinguishing them from dashes. Each lesson uses examples from Nigerian homes, shops, churches, schools and offices, follows British conventions and shows the main American differences, and ends with practice. The final module brings the marks together in dialogue, names and proofreading.
+@about Three small marks cause a large share of the errors readers notice: the apostrophe, quotation marks and the hyphen. A signboard that reads "Fresh Egg's" or "Ladie's Wear", a newsletter that quotes a speaker with no clear start or end to the quotation, a report that writes "a two day workshop" or "well known author" inconsistently: each looks careless, and some change the meaning. This course teaches these marks thoroughly. You will form possessives of singular and plural nouns, names, organisations and joint owners; use contractions correctly and stop using apostrophes for plurals; punctuate direct speech, quotations from sources, quotations within quotations and the titles of works; and use hyphens in compound modifiers, prefixes, numbers and compound nouns, distinguishing them from dashes. Each lesson uses examples from Nigerian homes, shops, churches, schools and offices, follows British conventions and shows the main American differences, and ends with practice. The final module brings the marks together in dialogue, names and proofreading. Every lesson has a chart or a marked-up sentence, and three exercises with answers you open after trying. You will study a quarrel at a tea table from *Alice's Adventures in Wonderland*, in which almost every rule for speech marks is at work, and a finished house-style note with a notice that obeys it.
 @audience Students, job seekers, secretaries, media and publicity teams, church and organisation administrators, small-business owners who write their own signs and adverts, and anyone who wants to punctuate correctly.
 @prerequisites None: open to everyone. Builds on Punctuation Essentials: Full Stops, Commas and Capitals. Recommended next: Advanced Punctuation: Colons, Semicolons, Dashes and Brackets.
 @objectives
@@ -54,6 +55,8 @@ Plurals that do not end in -s follow Rule 1: add **'s**.
 
 So the sign should read "**Ladies'** Wear" (many ladies) or "**Women's** Wear", never "Ladie's Wear" or "Womens Wear".
 
+![Three rows. The owner teacher does not end in s, so the mark and an s are added: teacher's. The owner teachers ends in s, so only the mark is added: teachers'. The owner children does not end in s: children's. The added part is in gold.](/courses/punctuation-for-possession-quotation-and-compound-words/where-the-mark-stands.svg "Write the owner first. Then look at the last letter.")
+
 ### A three-step method
 1. Write the owner, singular or plural, **without** any apostrophe: teacher / teachers / children.
 2. Ask: does it end in -s?
@@ -76,7 +79,19 @@ Corrected: "All **students** must collect their **parents'** consent **forms** f
 - Leaving the apostrophe out altogether: "the principals office."
 
 ### Try it
-Write the singular possessive and plural possessive of: pastor, nurse, family, church, child, man, member, wife. Then correct this signboard: "Mens and Ladie's Fashion – Kid's Wear Available."
+**1. Spot it.** One boy or many? (a) "the boy's hostel"; (b) "the boys' hostel"; (c) "the boys hostel is full of boys".
+
+**2. Fix it.** Mend this signboard: "Mens and Ladie's Fashion – Kid's Wear Available."
+
+**3. Write it.** Write the singular and the plural possessive of *pastor*, *family*, *child* and *wife*. Then put one of the plurals into a sentence that a church might really print.
+
+:::answers Try first, then open the answers
+1. (a) one very fortunate boy; (b) many boys; (c) the writer has not told us, and has left the mark out. The hostel belongs to the boys, so (b) is what was meant.
+2. "**Men's** and **Ladies'** Fashion – **Kids'** Wear Available." The owners are *men*, *ladies* and *kids*. The first has no s at the end, and the others have.
+3. *pastor's, pastors'; family's, families'; child's, children's; wife's, wives'.* Did you write "familys'"? Make the plural first, and only then add the mark. One good sentence: "The pastors' wives will meet at four." (Illustrative example.)
+:::
+
+**For your project:** Begin your collection of ten real signs. Take the photographs today, before you start to doubt your own eyes.
 
 ### Key takeaways
 - Singular owner: add 's (the teacher's car).
@@ -107,6 +122,8 @@ To refer to a whole family, first make the surname plural, then add the apostrop
 
 Never write "the Okafor's house" for the family's house, or "the Okafor's" for the family as a whole.
 
+![Two phrases with brackets under them. Tunde and Kemi's wedding: one long bracket under both names and one mark. Tunde's and Kemi's phones: two short brackets, one under each name, and two marks.](/courses/punctuation-for-possession-quotation-and-compound-words/one-wedding-two-phones.svg "Count the things that are owned. One thing takes one mark.")
+
 ### Joint and separate ownership
 - **Joint** ownership (one thing shared): apostrophe on the last name only. "**Tunde and Kemi's** wedding" (one wedding).
 - **Separate** ownership (each has their own): apostrophe on each name. "**Tunde's and Kemi's** phones" (two phones).
@@ -134,7 +151,19 @@ English can also show possession with "of": "the roof **of the church**" or "the
 - Changing an organisation's official name to "correct" its punctuation.
 
 ### Try it
-Write possessives for: the Ogunleye family's car; one shared business owned by Ngozi and Emeka; separate laptops of Ngozi and Emeka; three months' rent; your father-in-law's farm; Jesus' or Jesus's teaching (choose a style and state it).
+**1. Spot it.** How many shops are there? (a) "Ngozi and Emeka's shop"; (b) "Ngozi's and Emeka's shops".
+
+**2. Fix it.** Mend this: "The Okafor's have sold there house, and two week's rent will be returned."
+
+**3. Write it.** Write a sentence about something that you share with another person, and a sentence about something that each of you has.
+
+:::answers Try first, then open the answers
+1. (a) one shop, with two owners; (b) at least two shops. The marks answer the question before the reader has thought of asking it.
+2. "The **Okafors** have sold **their** house, and two **weeks'** rent will be returned." The family owns nothing in the first phrase, so there is no mark. *There* was a third error, hiding behind the other two.
+3. One good answer: "Bisi and Sade's mother is a nurse." (They are sisters.) "Bisi's and Sade's results came on the same day." If you wrote "my brother and I's room", try "our room". It is what you would say.
+:::
+
+**For your project:** Write down how your organisation will treat names that end in *-s*. That is the first line of your style note.
 
 ### Key takeaways
 - For names ending in -s, choose 's or ' consistently (many British guides prefer 's).
@@ -144,6 +173,8 @@ Write possessives for: the Ogunleye family's car; one shared business owned by N
 
 ## Contractions and apostrophe misuse | Matthew 12:37
 "For by thy words thou shalt be justified, and by thy words thou shalt be condemned" (Matthew 12:37). Sometimes we are judged by much smaller things than words: a single misplaced apostrophe can make a CV or a church banner look careless. The apostrophe's second job is to mark missing letters in **contractions**. Its most common misuse is appearing where it has no job at all. This lesson completes the apostrophe.
+
+![Pairs of words in large type with the lost letters in gold: it is becomes it's; do not becomes don't; they are becomes they're. Beneath, in red, egg's, with the question: what is missing, and who owns it? Nothing, and nobody.](/courses/punctuation-for-possession-quotation-and-compound-words/the-letter-that-fell-out.svg "The mark stands on the grave of the missing letter. If no letter has gone, and nobody owns anything, there is no mark.")
 
 ### Contractions
 A **contraction** joins two words and drops letters; the apostrophe stands where the letters were:
@@ -201,7 +232,19 @@ Corrected: "It's our 10th anniversary! Visit our shop for laptops, phones and ac
 - Apostrophes in verbs: "she get's," "he want's."
 
 ### Try it
-Photograph or copy five signs, flyers or social media posts with apostrophe errors. Correct each and name the rule. Then write ten sentences, two each for its/it's, whose/who's, your/you're, their/they're/there, using each form correctly.
+**1. Spot it.** Which of these need the mark? (a) its raining; (b) the dog hurt its paw; (c) its been a long day; (d) the 1990s; (e) three NGOs.
+
+**2. Fix it.** Mend this flyer: "Your invited! Who's birthday is it? Its our's! Free drink's."
+
+**3. Write it.** Write one true sentence with *whose* and one with *who's*. Read them aloud, with "who is" in place of each.
+
+:::answers Try first, then open the answers
+1. (a) and (c): *it is* raining; *it has* been a long day. In (b) nothing can be put back, because the word already means "belonging to it".
+2. "**You're** invited! **Whose** birthday is it? **It's ours**! Free **drinks**." Five faults in ten words. All five come from one belief: that a mark makes a word look finished.
+3. One good answer: "Whose turn is it to lead?" "Who's bringing the drum?" When you read the first with "who is", it falls apart. That is the whole test.
+:::
+
+**For your project:** Search one long document of your own for "it's". Say "it is" each time. How many were wrong?
 
 ### Key takeaways
 - In contractions, the apostrophe replaces missing letters.
@@ -212,13 +255,13 @@ Photograph or copy five signs, flyers or social media posts with apostrophe erro
 ### Quiz
 ? Which sign is correct?
 - Ladie's Wear
-- Ladies Wear's
+- Ladies Wear's Shop
 * Ladies' Wear
 - Ladys' Wear
 > "Ladies" is a plural ending in -s, so it takes only an apostrophe.
 ? Which phrase is correct?
-- The childrens' church
 * The children's church
+- The childrens' church
 - The childrens church
 - The children church's
 > "Children" does not end in -s, so it takes 's.
@@ -229,35 +272,35 @@ Photograph or copy five signs, flyers or social media posts with apostrophe erro
 - The Okafor house's
 > Make the name plural (Okafors), then add the apostrophe.
 ? Which sentence shows joint ownership of one wedding?
-* Tunde and Kemi's wedding is on Saturday
 - Tunde's and Kemi's wedding is on Saturday
 - Tunde and Kemi wedding's is on Saturday
 - Tundes and Kemis wedding is on Saturday
+* Tunde and Kemi's wedding is on Saturday
 > For one shared thing, only the last name takes the apostrophe.
 ? Which is correct?
 - Two week's notice
-- Two weeks notice'
 * Two weeks' notice
+- Two weeks notice'
 - Two week notice's
 > "Weeks" is plural, so the apostrophe follows the -s.
 ? Which sentence is correct?
 - The church changed it's name
-* The church changed its name
 - The church changed its' name
 - The church changed it is name
+* The church changed its name
 > The possessive pronoun "its" has no apostrophe.
 ? Which is correct?
+* Three NGOs attended
 - Three NGO's attended
 - Three NGOs' attended
-* Three NGOs attended
 - Three N.G.O's attended
 > Plurals of abbreviations take no apostrophe.
-? Which sentence is correct?
-- Who's bag is this?
-* Whose bag is this?
-- Whos bag is this?
-- Who is bag is this?
-> "Whose" is the possessive; "who's" means "who is" or "who has."
+? A flyer reads, "Who's phone needs repair?" What should it say?
+- "Whos phone needs repair?"
+* "Whose phone needs repair?"
+- "Who's phone need's repair?"
+- Nothing needs to change, since the phone belongs to someone
+> "Who's" means "who is"; the owner is "whose".
 
 # Quotation marks | Direct speech, quoted sources and titles.
 ## Direct speech | Exodus 3:14
@@ -265,6 +308,8 @@ Photograph or copy five signs, flyers or social media posts with apostrophe erro
 
 ### Single or double?
 British publishing usually uses **single** quotation marks ('...'), with double marks for a quotation inside a quotation. American publishing, and many Nigerian newspapers, use **double** marks ("...") with single marks inside. Both are correct. Choose one style for a document and keep to it. This course shows both; its own examples use double marks for clarity, as many Nigerian schools teach.
+
+![The sentence "If the rain stops," said the pastor, "we will continue outside." with five numbered marks: opening marks, the comma inside, the comma after pastor, the small w because the sentence goes on, and the full stop inside.](/courses/punctuation-for-possession-quotation-and-compound-words/a-sentence-with-an-interruption.svg "One spoken sentence, cut in two by the speaker's name. (Illustrative example.)")
 
 ### Punctuating speech
 1. Open the quotation marks before the first spoken word and close them after the last.
@@ -307,6 +352,38 @@ Direct quotation is not only for stories. In news reports, it gives the exact wo
 >
 > "Bring him forward," the pastor said. (Illustrative example.)
 
+### A quarrel at the tea table: *Alice* (1865)
+Lewis Carroll taught mathematics and logic at Oxford, and he punctuated speech with great care. In this passage four people are quarrelling, and we always know who is talking.
+
+> "Do you mean that you think you can find out the answer to it?" said the March Hare.
+>
+> "Exactly so," said Alice.
+>
+> "Then you should say what you mean," the March Hare went on.
+>
+> "I do," Alice hastily replied; "at least—at least I mean what I say—that's the same thing, you know."
+>
+> "Not the same thing a bit!" said the Hatter. "You might just as well say that ‘I see what I eat' is the same thing as ‘I eat what I see'!"
+>
+> "You might just as well say," added the March Hare, "that ‘I like what I get' is the same thing as ‘I get what I like'!"
+>
+> "You might just as well say," added the Dormouse, who seemed to be talking in his sleep, "that ‘I breathe when I sleep' is the same thing as ‘I sleep when I breathe'!"
+
+*Source: Lewis Carroll, Alice's Adventures in Wonderland (1865), chapter 7, from a public-domain edition that uses double marks. The first edition used single ones.*
+
+**Six things to find in it:**
+
+| Look for | Where | The rule |
+|---|---|---|
+| The mark that a question brings | "…the answer to it?" said the March Hare | The question mark goes inside, and there is no comma after it |
+| A comma before "said" | "Exactly so," said Alice | The speech would have ended in a full stop, so it takes a comma |
+| A new line for each speaker | seven speeches, seven paragraphs | The change of line *is* the change of voice |
+| An interrupted sentence | "You might just as well say," added the March Hare, "that…" | The second half begins with a small letter |
+| Speech inside speech | 'I like what I get' | Single marks inside double ones |
+| A mark that belongs to the whole | …'I get what I like'! | The exclamation is the Hare's, and not part of the saying, so it stands outside the single mark |
+
+**And one more, for pleasure.** Alice says that meaning what she says is "the same thing" as saying what she means. The Hatter shows that it is not. That is why we have these small marks. Move one of them, and you may be saying what you do not mean.
+
 ### Common mistakes
 - Leaving out the comma between the speech and "he said."
 - Putting the question mark outside the closing quotation mark when the speech itself is a question.
@@ -314,7 +391,19 @@ Direct quotation is not only for stories. In news reports, it gives the exact wo
 - Running several speakers' words together in one paragraph.
 
 ### Try it
-Write a short conversation (12–15 lines) between a market trader and a customer bargaining over a price. Use each pattern in the table at least once and start a new paragraph for each speaker.
+**1. Spot it.** Which is right? (a) "Come in", said the clerk. (b) "Come in," said the clerk. (c) "Come in." said the clerk.
+
+**2. Fix it.** Put in the marks: Is the doctor here asked the boy not yet said the nurse but she will come before noon
+
+**3. Write it.** Write six lines of bargaining over a price. Give nobody's name after the first two lines. Can a friend still tell who is speaking?
+
+:::answers Try first, then open the answers
+1. (b), in both the British and the American styles, because the comma has taken the place of her full stop. In (c), the sentence has been stopped before it was finished.
+2. "Is the doctor here?" asked the boy. (new line) "Not yet," said the nurse, "but she will come before noon." The second *but* has a small letter, because the nurse is still in the middle of her sentence.
+3. If your friend got lost, look at your paragraphs first. In talk between two people, a new line is worth more than ten uses of "he said".
+:::
+
+**For your project:** Draft the dialogue for your capstone. Tick each of the six patterns in the table as you use it.
 
 ### Key takeaways
 - Quotation marks show a speaker's exact words; choose single or double and be consistent.
@@ -332,6 +421,8 @@ Blend short quotations into your own sentences so that the whole reads grammatic
 - According to the principal, the new laboratory will "transform science teaching in the district".
 
 If the quotation is a complete sentence introduced with "said" or a colon, begin it with a capital: The governor declared: "The bridge will be completed by June."
+
+![Two versions of the sentence The report called the road a death trap. In the British version the closing marks come first and then the gold full stop. In the American version the gold full stop comes first. A third line: Did he say no more strikes, with the question mark outside in both.](/courses/punctuation-for-possession-quotation-and-compound-words/whose-full-stop.svg "Nothing changes but the place of one dot.")
 
 ### Full stops and commas: British and American styles
 This is the main difference between the two styles:
@@ -375,7 +466,19 @@ When quoting the Bible, copy the chosen translation exactly, including its capit
 - Mixing British and American placement in one document.
 
 ### Try it
-Choose a short news article. Write a 150-word summary that includes two blended quotations, one quotation introduced with a colon, one omission marked by an ellipsis and one clarification in square brackets. Name the source.
+**1. Spot it.** British or American? (a) The sign said "closed." (b) The sign said "closed".
+
+**2. Fix it.** This quotation has been cut dishonestly. The minister said: "The road will be finished by June if the rains are kind." The paper printed: "The road will be finished by June." What should be done?
+
+**3. Write it.** Copy one sentence from a book beside you, with its marks. Then quote four words of it inside a sentence of your own.
+
+:::answers Try first, then open the answers
+1. (a) American, (b) British. Neither is a mistake. A document that does both has made one.
+2. Put back "if the rains are kind", or show that something has gone: "The road will be finished by June ..." and even that is not honest enough here, because the missing words change the promise. An ellipsis marks a gap. It does not excuse one.
+3. Check three things: the four words are exactly the same; the marks open and close; and your own sentence still reads naturally when it is spoken.
+:::
+
+**For your project:** Write the quoted summary. Use a different colour for every mark that is not yours.
 
 ### Key takeaways
 - Quote exactly and name the source; blend short quotations grammatically.
@@ -385,6 +488,8 @@ Choose a short news article. Write a 150-word summary that includes two blended 
 
 ## Titles, special words and other uses | Habakkuk 2:2
 "Write the vision, and make it plain upon tables, that he may run that readeth it" (Habakkuk 2:2). Making things plain includes showing readers what kind of word they are reading: the title of a book, a song, a newspaper; a word discussed as a word; a foreign expression. Writers use quotation marks or italics for these, following conventions this lesson sets out.
+
+![Three pairs of nested frames. A book in italics, The Story of Our Town, holds a chapter title in quotation marks. A hymnal, Songs of Praise, holds the hymn Amazing Grace. A newspaper, The Morning Post, holds an article title in quotation marks.](/courses/punctuation-for-possession-quotation-and-compound-words/the-whole-and-the-part.svg "Large things lean. Small things inside them wear quotation marks.")
 
 ### Titles of works
 A widely used convention, in both British and American style, is:
@@ -433,7 +538,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Leaving unfamiliar local or foreign words unexplained for outside readers.
 
 ### Try it
-List ten works you know (books, songs, hymns, newspapers, films, articles, sermons). Write each title with the correct convention. Then write a paragraph about a cultural event in your community using two local words with brief explanations.
+**1. Spot it.** Italics, quotation marks, or neither? (a) a novel; (b) a hymn; (c) the Book of Ruth; (d) a newspaper; (e) a sermon title.
+
+**2. Fix it.** Mend this: The choir sang *Abide with Me* from the "Methodist Hymn Book", and the pastor read from "Romans".
+
+**3. Write it.** Write a sentence that contains a word from your own language, with its meaning. Then write the next sentence, using the word again.
+
+:::answers Try first, then open the answers
+1. (a) and (d) italics; (b) and (e) quotation marks; (c) neither. If you are writing by hand, underline (a) and (d).
+2. The choir sang "Abide with Me" from the *Methodist Hymn Book*, and the pastor read from Romans. The hymn is a part, and the book is a whole.
+3. One good answer: "They served *ogiri*, a paste of fermented seeds, on the first night. By the third, the visitors were asking for more ogiri." Lean on it once, to introduce it. After that it is a member of the family.
+:::
+
+**For your project:** Add your rules for titles to the style note. Give one example of each, from your own organisation's papers.
 
 ### Key takeaways
 - Italicise whole works; put parts of works and songs in quotation marks.
@@ -449,21 +566,21 @@ List ten works you know (books, songs, hymns, newspapers, films, articles, sermo
 - The nurse said "Take one tablet twice a day".,
 > A comma separates the reporting clause, and the speech begins with a capital.
 ? Which sentence is correct?
-- "Have you eaten"? the nurse asked.
 * "Have you eaten?" the nurse asked.
+- "Have you eaten"? the nurse asked.
 - "Have you eaten," the nurse asked?
 - "Have you eaten?", the nurse asked.
 > The question mark belongs to the speech, so it goes inside.
 ? Which sentence correctly punctuates an interrupted quotation?
 - "If the rain stops," said the pastor, "We will continue outside."
-* "If the rain stops," said the pastor, "we will continue outside."
 - "If the rain stops" said the pastor "we will continue outside."
 - "If the rain stops," said the pastor. "we will continue outside."
+* "If the rain stops," said the pastor, "we will continue outside."
 > The second part continues the same sentence, so it starts in lower case.
 ? Which sentence is indirect speech, correctly punctuated?
 - The nurse said that "I should rest."
-* The nurse said that I should rest.
 - The nurse said, that I should rest.
+* The nurse said that I should rest.
 - The nurse said "that I should rest."
 > Indirect speech takes no quotation marks.
 ? What should you use to show that words have been left out of a quotation?
@@ -474,26 +591,28 @@ List ten works you know (books, songs, hymns, newspapers, films, articles, sermo
 > Three dots mark an omission.
 ? Which sentence correctly shows a quotation within a quotation (double style)?
 - The witness said, "I heard him shout "Get out!" before the crash."
-* The witness said, "I heard him shout 'Get out!' before the crash."
 - The witness said, 'I heard him shout 'Get out!' before the crash.'
 - The witness said, I heard him shout "Get out!" before the crash.
+* The witness said, "I heard him shout 'Get out!' before the crash."
 > Inside double marks, use single marks.
 ? Which title should normally be in quotation marks rather than italics?
 - A novel
-- A newspaper
 * A hymn
+- A newspaper
 - A film
 > Songs and hymns are short works or parts of collections.
 ? How should "the Bible" be written in running text?
-- In italics
-- In quotation marks
 * In plain type, with a capital B
+- In italics, as the title of a complete book
+- In quotation marks
 - In bold
 > The Bible and its books take neither italics nor quotation marks.
 
 # Hyphens and compound words | Joining words that work as one.
 ## Compound modifiers | Ecclesiastes 4:12
 "A threefold cord is not quickly broken" (Ecclesiastes 4:12). Some words work together so closely that they act as a single unit. The **hyphen** (-) ties them together. Its most important job is in **compound modifiers**: two or more words that together describe a noun. Without the hyphen, readers may misread the meaning. Compare "a man eating fish" (a man who is eating fish) and "a man-eating fish" (a fish that eats men).
+
+![Two phrases with brackets. A man-eating fish: the bracket joins man and eating, and the fish is dangerous. A man eating fish: the bracket joins eating and fish, and he is at lunch. Below, the pair a two-day workshop and the workshop lasts two days.](/courses/punctuation-for-possession-quotation-and-compound-words/which-words-hold-hands.svg "One small line decides who is eating whom.")
 
 ### Before the noun: hyphenate
 When two or more words act together as one adjective **before** a noun, join them with hyphens:
@@ -541,7 +660,19 @@ Measurements, amounts and periods before a noun are a frequent source of errors 
 - Hyphenating ages inconsistently: "a ten year-old girl."
 
 ### Try it
-Write ten compound modifiers you might use at work, church or school (for example, a part-time job, a two-week course). Use each before a noun and then, where possible, after the noun in a second sentence.
+**1. Spot it.** Which of these is the more alarming? (a) "a small business owner"; (b) "a small-business owner". What does each one say?
+
+**2. Fix it.** Mend this: "The newly-built, three storeys block has a 24 hours security service."
+
+**3. Write it.** Describe your street in three phrases, each with a hyphen. Then turn each round, so that the hyphen goes.
+
+:::answers Try first, then open the answers
+1. (a) could be a short person who owns a business. (b) can only be the owner of a small business. The hyphen is a kindness to her.
+2. "The **newly built**, **three-storey** block has a **24-hour** security service." The *-ly* word needs no hyphen, and the unit goes into the singular when it stands before the noun.
+3. One good answer: "a two-lane road" becomes "the road has two lanes". When the words come after the noun, each stands on its own feet.
+:::
+
+**For your project:** Look through your notice or programme for numbers that stand before a noun. They hide more missing hyphens than anything else.
 
 ### Key takeaways
 - Hyphenate compound modifiers before a noun: a two-day workshop.
@@ -551,6 +682,8 @@ Write ten compound modifiers you might use at work, church or school (for exampl
 
 ## Prefixes, numbers and compound nouns | Proverbs 22:28
 "Remove not the ancient landmark, which thy fathers have set" (Proverbs 22:28). Some spellings are settled landmarks: "cooperate" or "co-operate", "email" or "e-mail", "today" (no longer "to-day"). Compound words change over time, often moving from two words to a hyphenated form to one word. This lesson covers hyphens with prefixes, numbers and compound nouns, and how to decide when dictionaries disagree.
+
+![A table of three pairs. The coach will re-sign: he stays. The coach will resign: he goes. Re-cover the chair: new cloth. Recover the chair: get it back from the thief. Re-form the choir: gather it again. Reform the choir: change its ways.](/courses/punctuation-for-possession-quotation-and-compound-words/sign-or-resign.svg "The hyphen is worth a career. (Illustrative example.)")
 
 ### Prefixes
 Most prefixes join directly to the word: **re**write, **pre**school, **non**violent, **sub**committee, **co**worker. Use a hyphen:
@@ -604,7 +737,19 @@ Notice "re-sign" (sign again), which is the opposite of "resign".
 - Changing compound spellings within one document.
 
 ### Try it
-Write sentences using each pair correctly: resign/re-sign, recover/re-cover, reform/re-form. Then write the noun forms of five phrasal verbs (for example, check in, drop out, take off) in sentences of your own, checking each in a dictionary.
+**1. Spot it.** Has he gone, or has he stayed? (a) "The captain re-signed on Friday." (b) "The captain resigned on Friday."
+
+**2. Fix it.** Mend this: "The exchairman and thirty two passer-bys helped to set-up the tents."
+
+**3. Write it.** Look up *headteacher*, *passer-by* and *on-site* in your dictionary. Write down what it gives, and today's date.
+
+:::answers Try first, then open the answers
+1. (a) He signed again, and stays. (b) He has gone. A newspaper that drops the hyphen will be answering the telephone all day.
+2. "The **ex-chairman** and **thirty-two passers-by** helped to **set up** the tents." It is the *passers* who are many. *Set up* is doing the work of a verb here, so it stays open.
+3. If two dictionaries disagree, neither is wrong. Choose one, write its name in your style note, and let it settle all such quarrels.
+:::
+
+**For your project:** Choose eight compounds that your organisation uses often. Decide on each, and enter it in the note.
 
 ### Key takeaways
 - Most prefixes join directly; hyphenate before capitals and numbers, with ex-, self- and all-, and to avoid confusion.
@@ -614,6 +759,8 @@ Write sentences using each pair correctly: resign/re-sign, recover/re-cover, ref
 
 ## Proofreading for apostrophes, quotation marks and hyphens | Nehemiah 4:6
 "So built we the wall... for the people had a mind to work" (Nehemiah 4:6). Nehemiah's builders worked section by section until the wall stood complete. Proofreading works the same way: one kind of mark at a time, through the whole document. This final lesson brings the course together in a practical routine you can use on notices, CVs, reports, programmes and social media posts.
+
+![A list of seven corrections sorted into three rows. Apostrophes: Children's, James's, Adeyemi, Refreshments. Quotation marks: double marks throughout, and capitals in titles. Hyphens: newly renovated. Bars show 4, 2 and 1.](/courses/punctuation-for-possession-quotation-and-compound-words/three-passes.svg "The church programme from this lesson, with what each pass brought up.")
 
 ### One mark at a time
 Do not try to catch every error in one reading. Make three quick passes:
@@ -650,6 +797,45 @@ Corrected (double-quotation style; *-s'* for classical names only):
 
 > "Children's Thanksgiving Service – Sunday 7 July. Ministering: Pastor James's choir and the Adeyemi family. Theme: "Let the Little Children Come". Special number: "Jesus Loves Me" by the children's choir. Refreshments will be served after the service in the newly renovated hall."
 
+### A finished style note, and a notice that obeys it
+Here is a complete style note for a small organisation, and one notice written by it. (Illustrative example: the school is invented.)
+
+> **Unity Model School: our marks**
+>
+> **[1]** *Dictionary:* Oxford Advanced Learner's. If in doubt, look it up, and do not ask the loudest person in the room.
+>
+> **[2]** *Speech and quotations:* double marks, with single marks inside. Full stops go outside, unless they belong to the words quoted.
+>
+> **[3]** *Names ending in -s:* add 's (Mr James's class). Exceptions: Jesus', Moses'.
+>
+> **[4]** *Parents:* "a parent's letter" is from one, and "the parents' meeting" is for all.
+>
+> **[5]** *Hyphens:* two-day trip, ten-year-old, after-school club, ex-pupil. None after *-ly*: newly painted.
+>
+> **[6]** *One word:* classroom, headteacher, email, website, timetable. *Two words:* exam hall, car park.
+>
+> **[7]** *Titles:* books in italics, and hymns and poems in quotation marks.
+
+> **Parents' meeting: Friday 9 October, 4pm, exam hall**
+>
+> Dear parents,
+>
+> We will discuss the **three-day** trip to Badagry for our **ten-year-olds**. Mr **James's** class will sing "Amazing Grace", and each child will take home a copy of *The Pilgrim's Progress*. If you cannot come, please send a note with your **child's** name on it.
+>
+> Mrs Ruth Eze, **Headteacher**
+
+**Why it works:**
+
+| Mark | What was decided | What it saves |
+|---|---|---|
+| 1 | One dictionary, by name | An argument every week |
+| 2 | One style, with the difficult case included | Notices that look as if two schools had written them |
+| 3–4 | The two apostrophes that a school needs most | The most public mistakes |
+| 5–6 | Real words from real notices, and not a grammar lesson | The secretary can find hers in five seconds |
+| 7 | One line | It is enough |
+
+It fits on one side of a sheet of paper, and it hangs beside the printer. That is where the mistakes were being made.
+
 ### Common mistakes
 - Proofreading everything at once and missing small marks.
 - Trusting spell-checkers to catch apostrophe errors.
@@ -657,7 +843,19 @@ Corrected (double-quotation style; *-s'* for classical names only):
 - Changing style halfway through a document.
 
 ### Try it
-Take a real document you have recently written or received (a programme, notice, CV or post). Make the three passes described in this lesson, list every correction you make, and start your personal error list.
+**1. Spot it.** Which pass would catch each of these? (a) "a five star hotel"; (b) "the pastors car", when there is one pastor; (c) "'He came," she said.
+
+**2. Fix it.** You have ten minutes before a banner goes to the printer. It has eleven words on it. What will you do with the ten minutes?
+
+**3. Write it.** Write the three mistakes that you make most often with these marks. Put the list where you will see it.
+
+:::answers Try first, then open the answers
+1. (a) hyphens; (b) apostrophes: "the pastor's car"; (c) quotation marks: it opens with one kind and closes with another.
+2. One good answer: read it aloud, one word at a time, backwards; check every name with its owner; ask one other person to read it cold. Eleven words, three metres wide, will be on that wall for years.
+3. If you cannot think of three, look at the last piece that a teacher or an editor corrected. We each make the same few mistakes all our lives, until we write them down.
+:::
+
+**For your project:** Finish the style note. Then check every other part of your submission against it.
 
 ### Remember it
 ![Memory chart in rows and columns: Where does the apostrophe go?. Columns: Rule, Example. One owner, 's, the girl's book; Many, ends in s, s', the girls' books; Many, no s, 's, the children's books; Owned together, On the last, Ada and Obi's shop; Owned apart, On each, Ada's and Obi's shops; Letters missing, In the gap, don't, it's; Plain plural, None, two CDs, the 1990s.](/courses/punctuation-for-possession-quotation-and-compound-words/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -670,16 +868,16 @@ Take a real document you have recently written or received (a programme, notice,
 
 ### Quiz
 ? Which phrase is correctly hyphenated?
-- a two day workshop
 * a two-day workshop
+- a two day workshop
 - a two-day-workshop
 - a two days workshop
 > A compound modifier before a noun is hyphenated.
 ? Which sentence is correct?
 - The author is well-known in Ibadan
-* The author is well known in Ibadan
 - The author is well, known in Ibadan
 - The author is wellknown in Ibadan
+* The author is well known in Ibadan
 > After the noun, "well known" usually takes no hyphen.
 ? Which phrase is correct?
 - a highly-respected teacher
@@ -688,29 +886,29 @@ Take a real document you have recently written or received (a programme, notice,
 - a high-ly respected teacher
 > An -ly adverb is not hyphenated to the next word.
 ? Which sentence uses "re-sign" correctly?
-* The players will re-sign their contracts for another season
 - The manager decided to re-sign from his post
 - He will re-sign because he is unhappy
-- She re-signed in protest last week
+* The players will re-sign their contracts for another season
+- She re-signed in protest last week and has not been seen here since
 > "Re-sign" means to sign again; "resign" means to leave a post.
 ? How should 25 be written in words?
 - twenty five
-* twenty-five
 - twentyfive
 - twenty – five
+* twenty-five
 > Compound numbers from twenty-one to ninety-nine are hyphenated.
 ? Which sentence is correct?
 - Please follow-up the visitors
-- The follow up is on Friday
 * The follow-up is on Friday
+- The follow up is on Friday
 - Please followup the visitors
 > The noun is hyphenated; the verb "follow up" is open.
-? What is the best way to proofread for these marks?
-- Read the whole document once quickly
-* Make separate passes for apostrophes, quotation marks and hyphens
-- Rely on the spell-checker
-- Ask the printer to correct errors
-> One mark at a time catches more errors.
+? A programme goes to the printer tonight. How should you check these three marks?
+* One mark at a time
+- All at once, quickly
+- By trusting the spell-checker, since it knows the rules
+- By asking the printer to look
+> Separate passes catch what a single reading misses.
 ? Which is correct?
 - my mother-in-laws' visit
 - my mothers-in-law's visit (for one mother-in-law)
@@ -744,21 +942,21 @@ All work must be your own; do not use AI tools to find or correct the errors.
 
 @final
 ? Which sign is correct?
+* Fresh Eggs
 - Fresh Egg's
 - Fresh Eggs'
-* Fresh Eggs
 - Fresh Egg's'
 > A plain plural takes no apostrophe.
 ? Which phrase is correct?
-- The womens' wing
 * The women's wing
+- The womens' wing
 - The womens wing
 - The woman's wing (for the whole group)
 > "Women" does not end in -s, so it takes 's.
 ? Which shows separate ownership of two phones?
 - Tunde and Kemi's phones
-* Tunde's and Kemi's phones
 - Tunde and Kemis phones
+* Tunde's and Kemi's phones
 - Tundes' and Kemis' phones
 > Each owner takes an apostrophe when items are separate.
 ? Which sentence is correct?
@@ -768,8 +966,8 @@ All work must be your own; do not use AI tools to find or correct the errors.
 - The company announced it results
 > The possessive pronoun "its" has no apostrophe.
 ? Which is correct in modern style?
-- in the 1990's
 * in the 1990s
+- in the 1990's
 - in the 1990s'
 - in the 19'90s
 > Plurals of decades take no apostrophe.
@@ -779,41 +977,41 @@ All work must be your own; do not use AI tools to find or correct the errors.
 - "We are late" said Ada. "the service has started."
 - "We are late," said Ada "the service has started".
 > The speech is two sentences, so a full stop follows "Ada" and the second begins with a capital.
-? In British (logical) style, where does the full stop go in this sentence: The report called the road "a death trap"
-- Inside the closing mark, always
-* Outside the closing mark, because it belongs to the whole sentence
+? In British style, where does the full stop go? The report called the road "a death trap"
+- Before the closing mark, as in every other case
+* After the closing mark
 - Before the opening mark
-- Nowhere
-> British style places the full stop by logic.
-? What do square brackets in a quotation show?
-- Words left out
-* Words added by the writer for clarity
-- The writer's emphasis
-- A spelling error in the original
-> Brackets mark words that are not in the original.
+- Nowhere, since the marks end the sentence
+> It belongs to the whole sentence, not to the words quoted.
+? A quotation reads, "He [the contractor] promised to return." Who wrote "the contractor"?
+- The person who first said it
+- The contractor
+* The person quoting
+- Nobody, since brackets show that words were left out
+> Square brackets add something for clarity.
 ? Which is correct for a novel's title in print?
 - "Things Fall Apart"
-* *Things Fall Apart* (in italics)
 - THINGS FALL APART in quotation marks
 - 'Things Fall Apart' in bold
+* *Things Fall Apart* (in italics)
 > Whole works such as novels are italicised.
 ? Which phrase is correct?
 - a ten year-old girl
 - a ten-year old girl
-* a ten-year-old girl
 - a ten year old-girl
+* a ten-year-old girl
 > All three words form the compound modifier.
 ? Which sentence is correct?
-- The girl is ten-years-old
 * The girl is ten years old
+- The girl is ten-years-old
 - The girl is ten-year-old
 - The girl is ten year old
 > After the noun, the phrase takes no hyphens.
 ? Which word should be hyphenated?
 - rewrite
 - preschool
+- subcommittees
 * anti-Nigerian
-- subcommittee
 > A prefix before a capital letter takes a hyphen.
 ? Which pair shows the phrasal verb and noun correctly?
 - Please log-in / Your log in details
@@ -834,3 +1032,4 @@ All work must be your own; do not use AI tools to find or correct the errors.
 - R. L. Trask, The Penguin Guide to Punctuation
 - Michael Swan, Practical English Usage
 - Oxford Advanced Learner's Dictionary (print or online)
+- Lewis Carroll, Alice's Adventures in Wonderland (1865)

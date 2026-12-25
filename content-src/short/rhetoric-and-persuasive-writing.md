@@ -4,8 +4,9 @@
 @level Intermediate
 @effort 3 hours a week
 @hours 10–12 hours
+@standard 2
 @summary Write to change what people believe and do: diagnose what stands between your reader and action, choose a persuasive strategy such as the motivated sequence or problem–solution, win over reluctant readers, frame and phrase your case with honest force, and write appeals, letters, position statements and campaigns that move people.
-@about Knowing the three appeals is the beginning of persuasion, not the end. Real persuasive writing means taking a particular reader from where they are to where you want them to be: from unaware to concerned, from doubtful to convinced, from agreeing to acting. This course turns rhetorical principles into a working method. You will learn to diagnose the barriers that stop readers from moving, choose a strategy that fits, and handle readers who resist. You will study framing, emphasis and persuasive sentence patterns, and learn to make a case concrete with stories, examples, testimony and honest numbers. Finally you will apply everything to the persuasive forms people write most: appeal and request letters, short position statements, and campaigns for churches, NGOs, schools and community groups. Throughout, the course holds to one rule from the STRONGS content standard: persuasion must serve truth. Examples come from Nigerian cities, villages, churches, markets and offices, with international cases alongside.
+@about Knowing the three appeals is the beginning of persuasion, not the end. Real persuasive writing means taking a particular reader from where they are to where you want them to be: from unaware to concerned, from doubtful to convinced, from agreeing to acting. This course turns rhetorical principles into a working method. You will learn to diagnose the barriers that stop readers from moving, choose a strategy that fits, and handle readers who resist. You will study framing, emphasis and persuasive sentence patterns, and learn to make a case concrete with stories, examples, testimony and honest numbers. Finally you will apply everything to the persuasive forms people write most: appeal and request letters, short position statements, and campaigns for churches, NGOs, schools and community groups. Throughout, the course holds to one rule from the STRONGS content standard: persuasion must serve truth. Examples come from Nigerian cities, villages, churches, markets and offices, with international cases alongside. Every lesson has a chart, table or marked-up text, and three exercises with answers you open after trying. You will study the whole of Judah's plea for his brother, and take a finished appeal letter apart line by line.
 @audience Writers who have learned the basics of rhetoric and now need to persuade in practice: church, ministry and NGO workers, student leaders, community organisers, communications officers, small-business owners, advocates and public-spirited citizens.
 @prerequisites None: open to everyone. Builds on: The Rhetorical Situation: Audience, Purpose, Context; Foundations of Rhetoric: Ethos, Pathos, Logos. Leads to: Classical Rhetoric: The Five Canons. Related: Argumentative and Persuasive Essays; Fundamentals of Copywriting; Opinion Writing: Op-Eds and Letters to the Editor.
 @objectives
@@ -50,6 +51,8 @@ It helps to picture readers on a line.
 
 Each position needs different writing. The unaware need information and attention. The indifferent need reasons to care. The opposed need common ground and careful reasoning. The undecided need evidence that tips the balance. Those who agree but do nothing need a clear, easy, timely next step. Those already acting need encouragement and thanks so they continue.
 
+![A line with six stations: unaware, indifferent, opposed, undecided, agrees but idle, acting. The mothers in the estate stand at the fifth. A gold arrow moves them one station, to acting. Under each station is what the reader there needs.](/courses/rhetoric-and-persuasive-writing/six-stations.svg "Find the station where your reader is standing. Aim for the next one, not the last. (Illustrative example.)")
+
 ### Realistic goals
 One letter seldom moves a reader from opposed to acting. Wise persuaders set a realistic goal for each piece. A first letter to a hostile local government official may aim only to secure a meeting. A first article on a neglected issue may aim only to make readers aware. Small, real movements add up.
 
@@ -72,7 +75,19 @@ The leaflet therefore leads with the practical facts: "Free. Saturday 14 and Sun
 - Treating all readers as if they stood at the same point.
 
 ### Try it
-Choose an issue you care about. For each of the six positions on the line, write one sentence describing a real person at that position and one sentence describing what they would need from your writing.
+**1. Spot it.** Belief, attitude or action? What does each writer still need to change? (a) "I know the well is dirty. Everyone drinks from it." (b) "I hate that dirty well. One day somebody should do something." (c) "What is wrong with the well?"
+
+**2. Fix it.** Goal: "To raise awareness about reading." Rewrite it as one change in one kind of reader.
+
+**3. Write it.** Put yourself on the six-point line for three things: exercise, saving money, and visiting a sick neighbour. What would move you one step on each?
+
+:::answers Try first, then open the answers
+1. (a) believes, but does not care yet: attitude. (b) cares, but does nothing: action. (c) does not know: belief. One leaflet cannot be right for all three.
+2. One good answer: "To move fathers who already agree that reading matters to read aloud for ten minutes on Sunday evening." *Awareness* cannot be seen. A father with a book on Sunday can.
+3. Notice that you probably did not need more *facts* about any of them. Remember that when you write to others.
+:::
+
+**For your project:** Mark your main reader on the line, and write one sentence of evidence. "I think so" is not evidence; "I asked four of them" is.
 
 ### Key takeaways
 - Persuasion can change beliefs, attitudes or actions; action usually depends on the first two.
@@ -93,6 +108,8 @@ When God called Moses, Moses raised one objection after another: who am I, what 
 | Trust | "I don't trust you." | Ethos: track record, transparency, accountability |
 
 Many persuasive pieces fail because they address the wrong barrier. A health worker may explain the dangers of open defecation in great detail (knowledge) when villagers already know them; their real barrier is that they cannot afford a latrine (ability). A church may give financial reports (trust) when members' real barrier is that they do not know the project exists (knowledge).
+
+![A table for the tailoring course. The barriers found: siblings to look after, no proof of income, families who are suspicious. The first flyer's answer to each: nothing, nothing, nothing; it said empower yourself. The second flyer: home by one o'clock and a crèche; last year's 24 graduates now sew for customers; parents welcome on the first Monday.](/courses/rhetoric-and-persuasive-writing/the-wrong-key.svg "The first flyer answered a barrier that was not there. (Illustrative example.)")
 
 ### Hidden barriers
 Readers often give one reason for not acting while the real reason lies elsewhere. A young man who says he cannot attend a skills programme "because of time" may actually fear looking foolish among more educated participants. A trader who says she does not need a bank account may distrust banks after losing money in a failed one. Good diagnosis listens beyond the first answer.
@@ -126,7 +143,19 @@ Revised flyer: "Six weeks, 9am to 1pm only, so you are home by afternoon. A free
 - Ending with a vague call such as "get involved".
 
 ### Try it
-Think of something you want a group of people to do that most have not done. List the five barriers and write one sentence for each describing how it might apply. Circle the barrier you think is strongest. Then write one sentence of persuasive writing that addresses it directly.
+**1. Spot it.** Name the barrier. (a) "I would come, but who will watch the shop?" (b) "They said that last year too." (c) "Nobody told us there was a meeting."
+
+**2. Fix it.** A clinic prints a second, louder poster on the dangers of malaria. The villagers know the dangers; the nets cost ₦4,000. What should the poster have said?
+
+**3. Write it.** Ask someone why he does not do a thing that he agrees with. Then ask, "What would make it easier?" Compare the two answers.
+
+:::answers Try first, then open the answers
+1. (a) ability; (b) trust; (c) knowledge. Shouting louder would mend only the last.
+2. One good answer: "Nets: ₦4,000, or ₦500 a week for eight weeks. Ask Nurse Halima on market day." (Illustrative example.) The barrier was the price, and so the poster talks about the price.
+3. The first question asks him to defend himself. The second invites him to help you. The second answer is usually the true barrier.
+:::
+
+**For your project:** Rank the five barriers for your readers. Spend most of your words on the first.
 
 ### Key takeaways
 - Readers fail to act because of barriers of knowledge, belief, value, ability or trust.
@@ -150,6 +179,8 @@ Researchers have studied the patterns that make people more likely to say yes. R
 | Liking | Being genuinely warm and respectful | Flattery and false friendship to sell |
 
 The pattern is not the problem. Deception and exploitation are.
+
+![A table of four patterns with an honest and a dishonest use. Social proof: over 200 have registered, true; thousands, when it was twelve. Scarcity: the hall holds 150; only five left, when there are a hundred. Authority: a doctor on medicine; an actor in a white coat. Reciprocity: a report of what your gift did; a free gift, sent to make you feel you owe.](/courses/rhetoric-and-persuasive-writing/the-same-lever.svg "The lever is the same. Only the truth of what hangs on it is different. (Illustrative example.)")
 
 ### Hard cases
 Intermediate writers meet situations where the line is less obvious.
@@ -181,7 +212,19 @@ Extra care is needed when readers are poor, sick, grieving, young, newly convert
 - Refusing to discuss a manipulative request instead of offering a better alternative.
 
 ### Try it
-Find an advert or appeal that uses one of Cialdini's patterns. Decide whether it uses the pattern honestly or dishonestly, and explain why in three sentences. If it is dishonest, rewrite the key sentence honestly.
+**1. Spot it.** Honest or not? (a) "Forty have registered." (There are forty.) (b) "Last chance!" (It will be offered again in May.) (c) "Dr Abu, who treats eyes, says this is safe for eyes."
+
+**2. Fix it.** "Sow ₦10,000 tonight, and your rent will be paid by Friday." It is addressed to people out of work. Say what is wrong in one sentence, and write an honest appeal.
+
+**3. Write it.** Write the sentence that you would use if your boss asked you to turn 12 people into "thousands".
+
+:::answers Try first, then open the answers
+1. (a) and (c) are honest: true numbers, and a doctor in his own field. (b) is a false deadline.
+2. It sells a promise that God has not made to people who cannot afford to lose the money. One good answer: "We are collecting for the food store, which fed 60 families last month. If you have something to give, thank you. If you need something from it, come on Tuesday." (Illustrative example.)
+3. One good answer: "If one person asks for the list, we lose everybody. May I say 'twelve couples, and here is what ten of them told us'? I think people will believe it more."
+:::
+
+**For your project:** Read your draft as its most suspicious reader. Underline what she would underline.
 
 ### Key takeaways
 - Influence patterns such as social proof, scarcity and authority describe real human tendencies.
@@ -191,52 +234,52 @@ Find an advert or appeal that uses one of Cialdini's patterns. Decide whether it
 
 ### Quiz
 ? Which is an example of persuasion aimed at action rather than belief?
-- Showing that counterfeit drugs are common
-* Asking readers to buy medicine only from registered pharmacies
 - Helping readers care about family health
 - Explaining how malaria spreads
+- Showing readers that counterfeit medicines are very common in open markets
+* Asking readers to buy medicine only from registered pharmacies
 > Action is what the reader does.
-? A reader who agrees with you but has not acted mainly needs:
-- More historical background
-- A detailed refutation of opponents
-- Stronger emotional pressure
-* A clear, easy, timely next step
-> Agreement must be turned into an easy action.
-? Daniel's request in Daniel 1:12 shows the value of:
-* Proposing a modest, testable step
-- Demanding complete change at once
-- Avoiding any request at all
-- Threatening the official
-> A small trial lowered the official's risk.
+? "I agree with you. I just have not got round to it." What does this reader need?
+- A longer history of the whole question
+- A strong warning about people like him
+* An easy next step, with a date
+- More evidence that the problem is real
+> He is convinced already; make acting easy and timely.
+? You want a hostile official to change a policy. Which first goal is wisest?
+* To be given a half-hour meeting
+- To make him admit that he was wrong
+- To have the policy withdrawn at once
+- To make him angry enough to answer
+> One letter seldom moves a reader from opposed to acting.
 ? When villagers know the dangers of open defecation but cannot afford a latrine, the main barrier is:
-- Knowledge
-- Belief
-* Ability
 - Trust
+* Ability
+- Belief
+- Knowledge
 > They know and care, but cannot act.
 ? Which is the best call to action?
-- Get involved today!
 - Support the cause
 * Reply YES to this message and we will add you to the Saturday team
 - Do your part
+- Get involved today and make a real difference in your community!
 > It names a small, specific, easy step.
 ? How are hidden barriers best found?
-* By listening to real members of the audience
 - By assuming readers are lazy
+- By reading what experts have written about people in general
 - By repeating the message louder
-- By copying another organisation's flyer
+* By listening to real members of the audience
 > Readers' first reasons often hide their real ones.
 ? Which use of scarcity is honest?
-- "Only 5 places left!" when many remain
-- "Offer ends in 10 minutes" on a permanent offer
-- "Last chance ever" on a regular event
 * "The hall holds 150, so please register early."
-> It states a true limit.
+- "Last chance ever!" when it returns in May
+- "Hurry!" with no reason given for hurrying
+- "Only five places left!" when a hundred are free
+> The limit is real, and the reader is told what it is.
 ? Selective emphasis becomes dishonest when:
-- The writer chooses which strength to stress
+- The writer decides to begin with the point that is strongest
+- The piece is shorter than the full report
 * The omitted fact would change the reader's decision
 - The writer uses a vivid example
-- The piece is shorter than the full report
 > Omitting decisive facts deceives the reader.
 
 # Persuasive strategies | The motivated sequence, problem–solution–benefit, and persuading the reluctant.
@@ -284,6 +327,8 @@ Visualisation: By the next rainy season, taxis can run again, traders can reach 
 
 Action: Please give through the association's account (details below) by 30 September. Every contributor's name and amount will be listed in our December report."
 
+![The Ekiti road letter in five rows, with the reader's thought beside each: a pregnant woman was carried for forty minutes on a motorcycle, what happened?; the road has not been graded since 2015, that is bad; a grader for two weeks, 9.5 million naira, three signatories, that might work; taxis by next rains, I can see it; give by 30 September, I will.](/courses/rhetoric-and-persuasive-writing/the-readers-half.svg "A letter is half of a conversation. Here is the other half. (Illustrative example.)")
+
 ### Common mistakes
 - Skipping the need step and jumping to the solution.
 - Showing a need that does not touch the reader.
@@ -291,7 +336,19 @@ Action: Please give through the association's account (details below) by 30 Sept
 - Ending with a vague action or none at all.
 
 ### Try it
-Plan a 300-word appeal for a real project, using the five steps. Write one or two sentences for each step. Then check: is the need shown with evidence? Is the solution practical? Is the action specific?
+**1. Spot it.** Put these in order and name each step. (a) "Text YES to 0800 by Friday." (b) "By June, no child will learn under that tree." (c) "Rain stopped the lesson eleven times last term." (d) "₦600,000 buys a roof." (e) "Come and stand under our classroom. It has leaves."
+
+**2. Fix it.** A letter goes: attention, need, action. What will the reader ask?
+
+**3. Write it.** Write a five-sentence message on your own cause, with one sentence for each step.
+
+:::answers Try first, then open the answers
+1. (e) attention, (c) need, (d) satisfaction, (b) visualisation, (a) action.
+2. "How? How much? Will it work?" The satisfaction step is missing, and so the request arrives before the reasons.
+3. Cover the first sentence. Does the second still make sense? If it does not, the attention-getter is about something else.
+:::
+
+**For your project:** Label each paragraph of your draft appeal with the number of its step. Is one number missing, or used twice?
 
 ### Key takeaways
 - The motivated sequence moves readers through attention, need, satisfaction, visualisation and action.
@@ -323,6 +380,8 @@ Many decision-makers default to doing nothing, because doing nothing seems to co
 
 (Illustrative example.)
 
+![A line graph of money spent on the roof over two years. Repair now: rises at once to 1.8 million naira and stays level. Wait: stays at nothing for a year, then climbs past the first line and reaches about 4.5 million at two years.](/courses/rhetoric-and-persuasive-writing/mend-it-or-wait.svg "Waiting looks free, for a while. (Illustrative example.)")
+
 ### Answering "Why this solution?"
 Readers may accept the problem but prefer a different solution. Strengthen your case by comparing two or three options briefly and showing why yours is best on the criteria the reader cares about: cost, speed, reliability, fairness, sustainability. Admit where another option has advantages. This shows you have thought carefully and builds trust.
 
@@ -343,7 +402,19 @@ Decision-makers have often seen good proposals fail in practice, so they look cl
 - Leaving out cost, timing or responsibility, so the plan seems unrealistic.
 
 ### Try it
-Identify a problem in your workplace, church or community. Write a 250-word problem–solution–benefit proposal with all six parts, including a short table comparing your solution with doing nothing.
+**1. Spot it.** Does the solution fit the cause? (a) Pupils fail because teachers are absent; buy computers. (b) The borehole breaks because nobody is paid to grease it; pay somebody. (c) Few vote because the notice came late; print larger notices.
+
+**2. Fix it.** "We propose a new hall. It will be very good for everybody." Add a cause, a cost and one benefit that this reader cares about. (The reader is the treasurer.)
+
+**3. Write it.** Write the cost of doing nothing for two years about your own problem, in naira or in days.
+
+:::answers Try first, then open the answers
+1. (b) only. In (a) the computers will stand in empty classrooms. In (c) the letters will be large, and still late.
+2. One good answer: "We hire a hall eleven times a year at ₦80,000. A hall of our own would cost ₦5.3 million, which is six years of hiring. After that, the ₦880,000 a year stays in your account." (Illustrative example.) Six years at ₦880,000 is ₦5.28 million: let her check it.
+3. If the answer is truly "nothing", say so to yourself before you say anything to them.
+:::
+
+**For your project:** Draw a line from each part of your solution to the cause it removes. Cut any part that has no line.
 
 ### Key takeaways
 - Problem–solution–benefit answers the reader's questions about need, plan, cost and gain.
@@ -375,6 +446,8 @@ A reluctant reader may refuse a large request but accept a small one. Ask for a 
 ### Order for a hostile reader
 For strongly opposed readers, a useful order is: common ground, fair statement of their view, concessions, your evidence and reasoning, a modest request. The course Building Arguments: Toulmin, Rogerian and Counter-Argument develops a full form of this approach, called Rogerian argument after the psychologist Carl Rogers.
 
+![The landlords' letter in five steps along a rising line that shows the reader's willingness. 1 common ground: the hall must stay in good condition. 2 concession: we remember the damage. 3 reassurance: no amplifiers, two volunteers. 4 more reassurance: a deposit of 50,000 naira. 5 the request, in gold: one month's trial. A second, broken line shows what happens when the request is made first: willingness falls.](/courses/rhetoric-and-persuasive-writing/when-to-ask.svg "The request waits until the reader has been met. (Illustrative example.)")
+
 ### Worked example: a letter to a suspicious landlord association
 A youth group in Onitsha wants to run free evening classes in a community hall controlled by a landlords' association that fears noise and damage. (Illustrative example.)
 
@@ -398,7 +471,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Asking a hostile reader for everything at once.
 
 ### Try it
-Write to someone who disagrees with you about a practical matter (a church schedule, a school rule, a family decision). In about 250 words, use at least three of the five strategies. Label each strategy in the margin.
+**1. Spot it.** Name the strategy. (a) "You are right that we were late last year." (b) "We both want the gate to be safe at night." (c) "You may hear that it takes all day. It takes nine minutes." (d) "Let us try it for one week."
+
+**2. Fix it.** "You old people always block progress." Open the same letter so that they will read the second sentence.
+
+**3. Write it.** Write a fair one-sentence summary of the view of someone who will refuse you. Begin: "They are afraid that…"
+
+:::answers Try first, then open the answers
+1. (a) concession, (b) common ground, (c) inoculation, (d) small step.
+2. One good answer: "You kept this hall standing for thirty years, and we have only ever known it standing." (Illustrative example.) It is true, it is about them, and it is where agreement really begins.
+3. If your sentence begins "They are afraid of losing power", try again. Most refusals protect something good: money, quiet, a promise, a child.
+:::
+
+**For your project:** Which of the five strategies does your reader need first? Which one do you most dislike using? They may be the same.
 
 ### Key takeaways
 - Reluctant readers defend their views when attacked; respect opens the door.
@@ -408,52 +493,52 @@ Write to someone who disagrees with you about a practical matter (a church sched
 
 ### Quiz
 ? The correct order of Monroe's motivated sequence is:
+- Visualisation, need, attention, satisfaction, action
+- Attention, satisfaction, need, action, visualisation
 * Attention, need, satisfaction, visualisation, action
 - Need, attention, action, satisfaction, visualisation
-- Attention, satisfaction, need, action, visualisation
-- Visualisation, need, attention, satisfaction, action
 > The sequence moves from interest through need and solution to action.
 ? Which step helps readers picture the result of acting or not acting?
+- Satisfaction
+* Visualisation
 - Attention
 - Need
-* Visualisation
-- Satisfaction
 > Visualisation shows the future with or without action.
 ? The motivated sequence is least suited to:
-- A fundraising letter
-* A neutral report comparing three options for a committee
 - A campaign speech
-- An appeal to act before a deadline
+- A fundraising letter
+- A letter asking members to give before the end of March
+* A neutral report comparing three options for a committee
 > Balanced comparison calls for a report structure.
 ? Why should a proposal spend time on causes?
-- Causes make the proposal longer
+* Solutions persuade when they clearly address the cause
+- It shows the reader how much research has been done
 - Readers prefer history to plans
 - It avoids mentioning costs
-* Solutions persuade when they clearly address the cause
 > A solution that misses the cause will not convince.
-? Showing that waiting will cost ₦4–5 million in damage illustrates:
-- Inoculation
-* The cost of inaction
-- Reframing
-- Concession
-> Doing nothing is rarely free.
+? "Mend the roof now for ₦1.8m, or the ceiling and wiring later for ₦4–5m." This shows:
+* The cost of doing nothing
+- An appeal to the reader's pride
+- A false choice of two evils
+- A weak form of the objection
+> Waiting looks free but has a price.
 ? Benefits persuade best when they are stated:
+- In the order in which the writer happened to think of them
+* In terms that matter to the reader
 - In the writer's own terms
 - As vaguely as possible
-- Only at the end of the piece
-* In terms that matter to the reader
 > Readers respond to gains they care about.
 ? Admitting "You are right that the last project was poorly managed" is an example of:
-* Concession
 - Reframing
 - Inoculation
+* Concession
 - Visualisation
 > Concession admits true points on the other side.
 ? Inoculation in persuasion means:
-- Avoiding any mention of opposing arguments
 - Using medical vocabulary
-* Presenting a weak form of an objection and showing how to answer it
 - Repeating your claim many times
+- Repeating your main point until nobody remembers the objection
+* Presenting a weak form of an objection and showing how to answer it
 > Readers who have seen an objection answered resist it later.
 
 # Persuasive language | Framing and word choice, persuasive sentence patterns, and making the case concrete.
@@ -501,6 +586,8 @@ Frame 3 (gain and identity): "For ₦25,000 per family, spread over three terms,
 
 All three are true. Frame 3 combines a manageable cost with a picture of the children's future. A wise letter might combine Frames 2 and 3 and state the cost plainly.
 
+![One central fact, a laboratory at 25,000 naira a family, with three frames leading from it. Cost: you are required to pay; the parent hears a bill. Loss: our students must travel to another school for practicals; the parent hears a danger. Gain: our children will have their own laboratory; the parent hears a future.](/courses/rhetoric-and-persuasive-writing/one-laboratory-three-frames.svg "The laboratory costs the same in all three. (Illustrative example.)")
+
 ### Framing across cultures and languages
 Frames do not always translate. A word that sounds respectful in English may carry a different weight when the reader thinks in Yoruba, Hausa, Igbo or Pidgin. "Old people" may sound blunt where "our elders" or "our fathers and mothers" would honour the same group. Describing a community as "rural" may seem neutral to an official and dismissive to the people who live there. When writing for readers from another background, ask a member of that community how your key labels will sound. When translating persuasive material, translate the frame, not only the words, and test the result with real readers before printing.
 ### Common mistakes
@@ -510,7 +597,19 @@ Frames do not always translate. A word that sounds respectful in English may car
 - Choosing labels that demean the people involved.
 
 ### Try it
-Take a policy or plan you support. Describe it in three sentences using a gain frame, then in three using a loss frame. Then write a version that a person who disagrees with you would accept as fair. Compare the three.
+**1. Spot it.** Same fact, different frame. What does each make you feel or do? (a) "Nine out of ten patients recovered." (b) "One patient in ten did not recover."
+
+**2. Fix it.** "Parents who fail to pay will be sanctioned." Reframe it truthfully for parents who are willing but late.
+
+**3. Write it.** Find five names that people give to one group near you (for example, those who sell on the roadside). What does each name ask you to do about them?
+
+:::answers Try first, then open the answers
+1. (a) reassures; (b) warns. Both are true. If you know that readers will be frightened by one or careless because of the other, the honest thing is often to give them both.
+2. One good answer: "Fees are due on Friday. If that is difficult this month, please see the bursar by Thursday, and we will agree a plan." (Illustrative example.) The deadline has not moved. The reader has become someone who intends to pay.
+3. *Hawkers*, *traders*, *encroachers*, *our women*, *small businesses*: one of them will be moved, one taxed, one helped. The name often decides before the meeting begins.
+:::
+
+**For your project:** Underline every label in your draft that names a group of people. Would they use that word for themselves?
 
 ### Key takeaways
 - Every description frames; the question is whether the frame is fair.
@@ -556,6 +655,8 @@ After: "Every week, a baby is born in our clinic by the light of a torch. The cl
 
 The revision uses a concrete opening, a group of three needs, contrast ("not a hospital… a generator"), end emphasis and a closing image that echoes the opening.
 
+![The revised clinic paragraph with five numbers: 1, a concrete opening, by the light of a torch; 2, three needs, no generator, no drugs, two nurses; 3, contrast, not a hospital; 4, a group of three, a generator, a drug fund and a third nurse; 5, the echo at the end, born in the light.](/courses/rhetoric-and-persuasive-writing/torch-to-light.svg "The new version ends where it began, but in the light. (Illustrative example.)")
+
 ### Persuasive sentence patterns at a glance
 | Pattern | Example | Use it for |
 |---|---|---|
@@ -575,7 +676,19 @@ The surest test of a persuasive sentence is to read it aloud. Sentences that run
 - Making every sentence dramatic, so that none stands out.
 
 ### Try it
-Take a persuasive paragraph you have written. Revise it using at least four of the techniques in this lesson. Read both versions aloud and note which sentences now carry the most force.
+**1. Spot it.** Which sentence ends on the strongest word? (a) "We will lose the clinic, unless something is done." (b) "Unless something is done, we will lose the clinic." (c) "There is a possibility of the clinic being lost, to some extent."
+
+**2. Fix it.** "We are asking for help for the farmers, who have been affected, and it would be appreciated." Rewrite it as a contrast.
+
+**3. Write it.** Write three long sentences about your cause, and then one of six words or fewer.
+
+:::answers Try first, then open the answers
+1. (b). The last word is the thing that will be lost. (a) ends on a verb that nobody will remember, and (c) lies down before it gets there.
+2. One good answer: "The farmers are not asking for food. They are asking for a road to take their food to you." (Illustrative example.)
+3. Read the four aloud. The short one should be the hardest fact, not the loudest feeling.
+:::
+
+**For your project:** Find the most important sentence in your letter. Move its most important word to the end.
 
 ### Key takeaways
 - Put the most important idea at the end of the sentence and the paragraph.
@@ -608,6 +721,8 @@ Numbers give scale and precision, but large numbers can feel abstract. Make them
 
 Never invent or inflate figures. If you do not know a figure, say so or use a range you can defend.
 
+![The figure 1.2 million naira shown three ways. As one large bar. As 364 small squares, one for each family. As one square, enlarged: 3,300 naira for each family.](/courses/rhetoric-and-persuasive-writing/a-number-you-can-hold.svg "The sum is the same. Only the last one can be picked up. (Illustrative example.)")
+
 ### Demonstration and visible proof
 Sometimes the most persuasive thing is to let readers see for themselves: an invitation to visit a project, before-and-after photographs, an open account, a sample product. Jesus answered John's disciples by pointing to what they could see and hear (Luke 7:22). Offering readers a way to check your claims is itself persuasive.
 
@@ -631,7 +746,19 @@ Concreteness tempts writers to embellish: to round 38% up to "nearly half", to m
 - Telling real people's stories without consent.
 
 ### Try it
-Choose a claim you want readers to accept. Support it with one example, one short story (about 60 words), one testimony (real or clearly marked illustrative) and one number made meaningful by one of the techniques in the table.
+**1. Spot it.** Which would a doubtful reader believe first? (a) "Our farmers earn much more now." (b) "Last year, members who waited three months to sell earned about 30% more a bag; the sales book is open on market day."
+
+**2. Fix it.** "₦4.8 million is needed." There are 160 families. Make the number human.
+
+**3. Write it.** Write one true example of your cause in three sentences: a person, a day, a thing that you could have photographed.
+
+:::answers Try first, then open the answers
+1. (b). It has a figure, a reason for the figure, and a way to check it. That last part does more than the 30%.
+2. "₦30,000 for each family: ₦2,500 a month until next December." 4,800,000 ÷ 160 = 30,000, and 30,000 ÷ 12 = 2,500. Always do the sum twice; one wrong naught will cost you every other figure.
+3. If the person could be recognised, ask leave before you print it. If you invented any part, say so.
+:::
+
+**For your project:** Beside each claim in your letter write S (story), N (number), T (testimony) or V (they can see it). Have you used only one letter?
 
 ### Key takeaways
 - Concrete examples, stories, testimony and numbers turn abstract claims into believable ones.
@@ -641,52 +768,52 @@ Choose a claim you want readers to accept. Support it with one example, one shor
 
 ### Quiz
 ? A frame in persuasive writing is:
-- A border around a printed page
-- A logical fallacy
 * The angle from which a situation is presented
 - A list of sources
+- The first sentence of a letter, which introduces the subject
+- A logical fallacy
 > Framing selects and emphasises some aspects of a situation.
 ? Research by Tversky and Kahneman suggests that people are often moved more strongly by:
-* Avoiding a loss than securing an equal gain
-- Gains than by equal losses
-- Long sentences than short ones
 - Statistics than by stories
+- Gains than by equal losses
+- The hope of a large gain than the fear of a small loss
+* Avoiding a loss than securing an equal gain
 > Losses tend to weigh more heavily than equal gains.
-? Which shows an unfair frame?
-- Describing a levy accurately as a contribution
-- Using a gain frame for a new programme
-- Calling displaced families "families rebuilding their lives"
-* Calling qualified opponents "so-called experts"
-> Loaded labels pre-judge the issue.
-? Where does English usually place emphasis in a sentence?
-- At the beginning
-* At the end
-- In the middle
-- In the longest word
-> The final position carries the most weight.
+? "The so-called experts at the ministry have spoken again." What is unfair here?
+- "Again" shows that the writer has a good memory
+* "So-called" judges them before any reason is given
+- "Spoken" is too weak a verb for a public matter
+- "Ministry" should always have a capital letter
+> A loaded label pre-judges the issue.
+? Which sentence puts the emphasis in the best place?
+- "The clinic, unless we act, we will lose."
+- "Unless we act, lose the clinic we will."
+* "Unless we act, we will lose the clinic."
+- "We will lose the clinic, unless we act."
+> English gives most weight to the end of a sentence.
 ? "We do not ask for charity; we ask for a fair price" uses:
 * Contrast
-- A rhetorical question
 - A loss frame
+- A rhetorical question
 - Testimony
 > Opposites side by side sharpen the point.
 ? A rhetorical question is most likely to fail when:
-- The answer is obvious
-- It follows a vivid example
-* Readers might answer it differently from the writer
 - It appears near the end
+* Readers might answer it differently from the writer
+- It comes at the beginning of a paragraph and is rather short
+- The answer is obvious
 > Readers may supply an answer that undermines the case.
 ? Which makes a large number more meaningful?
-- Adding more decimal places
-* Breaking it down, such as "₦3,300 for each family"
+- Writing it out in words, such as "one million, two hundred thousand"
 - Leaving out the source
 - Using it without context
+* Breaking it down, such as "₦3,300 for each family"
 > A breakdown helps readers grasp scale.
 ? Inviting readers to visit a project or inspect accounts is an example of:
-- Inoculation
+- Loss framing, since a visitor may lose his way
 - Concession
-- A loss frame
 * Demonstration and visible proof
+- Inoculation
 > Letting readers check claims is persuasive in itself.
 
 # Persuasive forms | Letters and appeals, position statements, and campaigns.
@@ -710,6 +837,8 @@ Paul's letter to Philemon is one of the finest persuasive letters ever written. 
 5. **The specific request**: amount, decision or action, and deadline.
 6. **Close**: appreciation, contact details, and a final line of fitting feeling.
 
+![The letter to Mrs Okafor as a page with six marked parts in proportion: 1, who we are; 2, the situation, 120 applied for 50 places; 3, the proposal and the request in gold, ten laptops, 3.6 million naira; 4, what the company receives; 5, accounts attached; 6, may I call next week.](/courses/rhetoric-and-persuasive-writing/the-laptop-letter.svg "Six parts, and the request stands in the middle where it can be found. (Illustrative example.)")
+
 ### The specific ask
 The commonest weakness in appeal letters is a vague request. "Any support will be appreciated" gives the reader nothing to decide. Name an amount or a range ("₦20,000, ₦50,000 or ₦100,000"), explain what each amount achieves, and say how to give. For decisions, name exactly what you are asking the reader to approve, sign or attend.
 
@@ -732,6 +861,30 @@ The first two sentences decide whether a busy reader keeps going. Avoid openings
 - "I am writing to request a meeting about the drainage channel on Ojo Road, which flooded twelve shops on 4 July."
 
 Each tells the reader who is writing, why, and what is being asked, before they decide whether to read further.
+### A whole appeal: Judah speaks for his brother
+Joseph, the ruler of Egypt, has found his silver cup in Benjamin's sack, where he himself had it put. Benjamin is to stay in Egypt as a slave, and the other brothers may go home. They do not know that the ruler is the brother whom they sold into slavery more than twenty years before. It was Judah who had proposed the sale (Genesis 37:26–27). Now Judah steps forward. This is his whole speech, Genesis 44:18–34, in the King James Version.
+
+> (18) Then Judah came near unto him, and said, Oh my lord, let thy servant, I pray thee, speak a word in my lord’s ears, and let not thine anger burn against thy servant: for thou art even as Pharaoh. (19) My lord asked his servants, saying, Have ye a father, or a brother? (20) And we said unto my lord, We have a father, an old man, and a child of his old age, a little one; and his brother is dead, and he alone is left of his mother, and his father loveth him. (21) And thou saidst unto thy servants, Bring him down unto me, that I may set mine eyes upon him.
+>
+> (22) And we said unto my lord, The lad cannot leave his father: for if he should leave his father, his father would die. (23) And thou saidst unto thy servants, Except your youngest brother come down with you, ye shall see my face no more. (24) And it came to pass when we came up unto thy servant my father, we told him the words of my lord. (25) And our father said, Go again, and buy us a little food.
+>
+> (26) And we said, We cannot go down: if our youngest brother be with us, then will we go down: for we may not see the man’s face, except our youngest brother be with us. (27) And thy servant my father said unto us, Ye know that my wife bare me two sons: (28) And the one went out from me, and I said, Surely he is torn in pieces; and I saw him not since: (29) And if ye take this also from me, and mischief befall him, ye shall bring down my gray hairs with sorrow to the grave.
+>
+> (30) Now therefore when I come to thy servant my father, and the lad be not with us; seeing that his life is bound up in the lad’s life; (31) It shall come to pass, when he seeth that the lad is not with us, that he will die: and thy servants shall bring down the gray hairs of thy servant our father with sorrow to the grave. (32) For thy servant became surety for the lad unto my father, saying, If I bring him not unto thee, then I shall bear the blame to my father for ever. (33) Now therefore, I pray thee, let thy servant abide instead of the lad a bondman to my lord; and let the lad go up with his brethren.
+>
+> (34) For how shall I go up to my father, and the lad be not with me? lest peradventure I see the evil that shall come on my father.
+
+**How he persuades:**
+
+1. **He asks for a hearing, and names the difference in rank.** "Let not thine anger burn against thy servant: for thou art even as Pharaoh."
+2. **He tells the story and does not argue.** Most of the speech is what was said, by whom, in order. He repeats the ruler's own words back to him: "*thou saidst* unto thy servants, Bring him down unto me".
+3. **He says nothing about the cup.** He does not claim that Benjamin is innocent. He has no proof, and to say so would be to call the ruler unjust. Look for what a wise writer leaves out.
+4. **One person fills the speech: the father.** Count the word. He is "an old man", and "his life is bound up in the lad's life". There is no adjective of misery anywhere. There is only what will happen when the old man looks along the road.
+5. **He has something at stake.** "Thy servant became surety for the lad."
+6. **The request comes last, in one sentence, and he pays for it himself:** "let thy servant abide instead of the lad a bondman to my lord".
+
+**Did it work?** "Then Joseph could not refrain himself" (Genesis 45:1). But notice what moved him. Judah's words were well chosen. His change was greater. The man who once sold a brother is offering himself in place of one. A technique can be learnt in an evening. That took twenty years, and Joseph could hear the difference.
+
 ### Common mistakes
 - Making the request vague or hiding it at the end of a long letter.
 - Writing the same letter to a ministry official and a close supporter.
@@ -739,7 +892,19 @@ Each tells the reader who is writing, why, and what is being asked, before they 
 - Failing to thank and report after receiving support.
 
 ### Try it
-Write a request letter of 500–700 words to a real or realistic reader, asking for a specific gift, approval or partnership. Use the six-part structure and include a precise request with an amount or decision and a deadline.
+**1. Spot it.** Which request can the reader answer today? (a) "Any support will be appreciated." (b) "Would you give ₦20,000, one student's books, by 30 June?" (c) "We trust in your usual cooperation."
+
+**2. Fix it.** "I write to humbly bring to your kind notice the matter of drainage." Say who you are and what you want, in one sentence.
+
+**3. Write it.** Write the thank-you letter that you will send if your reader says *yes*. Then look at your request again.
+
+:::answers Try first, then open the answers
+1. (b). She can say yes, no, or "half". The other two leave her with nothing to decide, and so she will not decide.
+2. One good answer: "I sell shoes at 14 Ojo Road, and I am asking you to look at the drain that flooded twelve of our shops on 4 July." (Illustrative example.)
+3. Most writers find that they do not know what they would be thanking her *for*. That is the hole in the request.
+:::
+
+**For your project:** Write your request in its own paragraph, in one sentence, with an amount or an action and a date.
 
 ### Key takeaways
 - Persuasive letters include appeals, requests, recommendations, partnership invitations and complaints.
@@ -785,6 +950,8 @@ A local government in Ogun State proposes moving the weekly market day to Sunday
 
 The statement names the position, acknowledges the council's aim, gives reasons, offers an alternative and requests consultation, all in under 120 words. (A real statement would give the source of the "about a third" estimate.)
 
+![The market-day statement marked with six numbers: 1, position, respectfully opposes; 2, their aim, easing Saturday traffic; 3, reason, a third of the traders are Christians; 4, another way, Friday afternoon; 5, request, consult the traders; 6, an open door, we would welcome a meeting.](/courses/rhetoric-and-persuasive-writing/six-parts-in-a-hundred-words.svg "Six jobs, in fewer than 120 words. (Illustrative example.)")
+
 ### Responding to the strongest objection
 A position statement that ignores the main objection looks either uninformed or evasive. Choose the objection your opponents would make first, state it in a sentence they would accept, and answer it briefly. The answer may show that the objection rests on a mistaken fact, that your position already allows for it, or that its cost is smaller than the cost of the alternative. In the market-day example, the obvious objection is that Saturday traffic is a real problem; the statement answers it by proposing Friday afternoon instead. Handling the objection in two or three sentences usually strengthens a short piece more than adding a further reason would.
 ### Common mistakes
@@ -794,7 +961,19 @@ A position statement that ignores the main objection looks either uninformed or 
 - Publishing an organisation's position before it has been agreed.
 
 ### Try it
-Choose an issue facing your school, church, community or profession. Write a position statement of 350–500 words using the six-part structure. Then reduce it to a 150-word letter to the editor and a 60-word social-media post.
+**1. Spot it.** Where should the position stand? A statement begins with 90 words on the history of the market. What will the reader do?
+
+**2. Fix it.** "While we appreciate all sides, this is a complex issue on which there are many views." It is your association's statement on the new levy. (You oppose it.) Write the first two sentences.
+
+**3. Write it.** State your position in 25 words or fewer. Then state the strongest objection in a sentence that its owner would accept.
+
+:::answers Try first, then open the answers
+1. Stop. In a short piece the position belongs in the first two sentences. History may come afterwards, if there is room and need.
+2. One good answer: "The Row 5 Traders' Association opposes the evening levy. It takes ₦200 from a woman who has sold ₦900." (Illustrative example.)
+3. Read the two together. If the second makes you uncomfortable, it is probably the right one to answer.
+:::
+
+**For your project:** Ask the group in whose name you write to approve the *final* text. Keep the message in which they did.
 
 ### Key takeaways
 - Position statements set out a stance, its reasons and a request, calmly and clearly.
@@ -845,8 +1024,49 @@ A church health committee in Ilorin plans a four-week campaign for free hyperten
 - Channels and timeline: Week 1 pulpit announcement and flyers; Week 2 WhatsApp broadcast and a short testimony from a member (with consent) whose hypertension was caught early; Week 3 posters at the market and the mosque, with the imam's agreement; Week 4 reminders the day before each Saturday.
 - Measurement: numbers screened, numbers referred, and a question at registration: "How did you hear about this?"
 
+![A calendar chart for the Ilorin campaign. Across the top, know your numbers, free checks, runs through all four weeks. Pulpit and flyers in week 1, WhatsApp and a testimony in week 2, posters at the market and the mosque in week 3, reminders in week 4 and before each Saturday.](/courses/rhetoric-and-persuasive-writing/four-weeks-one-message.svg "Four weeks, five channels, and one sentence that never changes. (Illustrative example.)")
+
 ### Coordinating a campaign team
 Campaigns are usually written by several people: a coordinator, a designer, someone who posts on social media, leaders who make announcements. Without coordination, messages drift. Give every member a one-page brief with the goal, the core message, the key facts (dates, venues, contacts) and words to avoid. Agree who approves each piece before it is released. Keep one master document with the correct details, so that a wrong date on one flyer does not spread to every channel.
+### A finished appeal, taken apart
+Here is a complete appeal letter of about 380 words. Yours may be a little longer. (Illustrative example: the people, the place and the figures are invented.)
+
+**The diagnosis.** The readers are former pupils of a village school who now live in cities. They *know* the school and they *care* about it. Six telephone calls showed two barriers. Trust: "We gave in 2018, and we never heard what happened." Ability: "They always ask for millions."
+
+> Dear Old Pupils of Agbada Community School,
+>
+> You will remember the well behind Block A. You will remember it because you were sent to it.
+>
+> It is still there, and so is the rope. Every morning, between half past seven and a quarter past eight, the junior girls draw forty buckets for the school. Assembly is at a quarter to eight. I have been headteacher for three years, and I have never yet seen the whole of JSS 1 at assembly.
+>
+> Before I ask you for anything, I owe you an answer. In 2018 you gave ₦410,000 for desks. Nobody wrote to tell you what became of it. I have found the receipts. Sixty desks were bought, and fifty-two are in use this morning. A photograph is enclosed. You should have had it eight years ago, and I am sorry.
+>
+> We should now like to put a hand pump on the well. The pump, the fitting and a concrete cover will cost ₦384,000. Two hundred and forty of you are on this list. If everyone gave, it would be ₦1,600 each. Not everyone can, and so I ask you to choose: ₦1,600 is your own share; ₦5,000 is yours and that of two friends; ₦16,000 is a whole row of desks' worth of girls at assembly.
+>
+> Mr Ekene Obi, whom many of you know, will hold the account with two others. If we fall short, we shall lay the cover first, because of the little ones, and tell you what is left to do. If we go past the sum, the rest will buy a spare handle.
+>
+> Please send your gift by 31 March, so that the work can be done in the holidays. In the first week of May I shall write to you again, with a photograph, whether the news is good or not.
+>
+> I hope that it will be a photograph of assembly.
+>
+> Yours sincerely,
+>
+> Mrs Philomena Ude\
+> Headteacher
+
+**How it is built:**
+
+1. **"You will remember."** Common ground in five short words, and a smile: *you were sent to it.*
+2. **The need is a timetable.** Buckets until 8.15, assembly at 7.45. Nobody has to be told that it is unfair.
+3. **The real barrier comes before the request.** She answers 2018 with receipts, an honest count (fifty-two of sixty) and an apology.
+4. **The number is broken down.** ₦384,000 ÷ 240 = ₦1,600. That is the answer to "They always ask for millions".
+5. **Three amounts, and leave not to give.** "Not everyone can."
+6. **She says what will happen if there is too little,** and if there is too much.
+7. **A promise that she can keep:** a letter in May, *whether the news is good or not.*
+8. **The last line is the visualisation.** She does not describe it. We see it anyway.
+
+**Two repairs.** An early draft said, "The girls are suffering terribly." She cut it, because the timetable already said so. And a friend asked what "a whole row of desks' worth of girls" means. Ten shares of ₦1,600 make ₦16,000. Would you have written "ten shares"? So would we, on reflection. Clear is better than clever, even in a good letter.
+
 ### Common mistakes
 - Running several messages with no single core message.
 - Sending one announcement and expecting a full response.
@@ -854,7 +1074,19 @@ Campaigns are usually written by several people: a coordinator, a designer, some
 - Promising more than the event can deliver.
 
 ### Try it
-Plan a four-week campaign for a real event or cause. Write the goal, the core message, three supporting messages, and one piece for each of three channels (a 60-second announcement, a flyer text and a WhatsApp message). Add a measurement plan.
+**1. Spot it.** Which core message could a child carry home? (a) "Enhancing cardiovascular wellness through community engagement." (b) "Know your numbers. Free checks, Saturday." (c) "Blood pressure: matters arising."
+
+**2. Fix it.** "Come to the crusade and receive your miracle car!" Write an invitation that is warm, urgent and true.
+
+**3. Write it.** Write your core message in ten words or fewer. Then write it for a poster, for a WhatsApp group and for an announcement in church.
+
+:::answers Try first, then open the answers
+1. (b). Six words, a reason and an action. Say it once to a child, and ask her tomorrow.
+2. One good answer: "Friday, 6 p.m., at the primary school field. We will sing, pray, and hear the gospel read plainly. Bring the neighbour you have been meaning to invite. There is room, and it is free." (Illustrative example.)
+3. Lay the three side by side. Does each carry the same day, the same place and the same request? That is where campaigns go wrong first.
+:::
+
+**For your project:** Write your one-page brief, with "words to avoid" at the bottom. Give it to one other person and see what they write from it.
 
 ### Remember it
 ![Memory chart in rows and columns: Why readers do not act. Columns: They say, You give. Knowledge, 'I did not know', Clear facts; Belief, 'I doubt it', Proof; Value, 'It does not matter', A reason to care; Ability, 'I cannot', An easy first step; Trust, 'Why you?', Honesty, record; Time, 'Not now', A true deadline.](/courses/rhetoric-and-persuasive-writing/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -867,52 +1099,52 @@ Plan a four-week campaign for a real event or cause. Write the goal, the core me
 
 ### Quiz
 ? The commonest weakness in appeal letters is:
+- A warm closing
+- A clear deadline
 - Too much evidence
 * A vague request
-- A clear deadline
-- A warm closing
 > Readers need a specific ask to decide.
 ? Which request is most specific?
-- "Any support will be appreciated."
+- "We trust that you will treat this as urgent and do the needful as usual."
 - "Please help us if you can."
-- "We trust you will do the needful."
 * "Could you give ₦20,000, ₦50,000 or ₦100,000 by 30 June?"
+- "Any support will be appreciated."
 > It names amounts and a deadline.
 ? What is the best preparation for a future appeal?
 * A report showing what earlier gifts achieved
-- A longer letter next time
-- A stronger emotional opening
+- A more moving opening than the one used in the last appeal
 - A shorter deadline
+- A longer letter next time
 > Results prove that support is well used.
-? In a position statement, the position itself should appear:
-- Only in the conclusion
-- Hidden among the reasons
-* Early and plainly
-- In a footnote
-> Readers need to know the stance at once.
+? A statement on the new levy opens with 90 words on the market's history. The best change is to:
+- Divide the history into two short paragraphs
+* Put the position in the first two sentences
+- Add dates, so that the history is more exact
+- Move the history into bold at the top
+> In a short piece the reader needs the position at once.
 ? A letter to the editor usually makes:
 - Every possible point at length
-- No reference to recent articles
-* One point, quickly, linked to a recent article
 - A full report with appendices
+- Three or four points, so that the editor can choose
+* One point, quickly, linked to a recent article
 > Letters to the editor are short and focused.
 ? Before publishing an organisation's position, the writer should:
 * Check it is the agreed view and get proper approval
-- Add personal opinions to strengthen it
 - Publish quickly to beat opponents
 - Remove all reasons to keep it short
+- Add a few of his own opinions, so that it sounds more human
 > Unapproved statements damage the organisation's ethos.
 ? A campaign's core message should be:
 - Different in every channel
-- As long and detailed as possible
 - Used only in the first week
 * Short, clear, memorable and repeated across every piece
+- Different on every flyer, so that nobody grows tired of it
 > Consistency across touches builds recognition and action.
 ? Which is honest in a crusade invitation?
 - Promising that everyone who attends will be healed
 * Stating who, what, when, where and why, with a clear reason to come
+- Telling people about miracles that will certainly happen if they come
 - Inventing testimonies from past crusades
-- Threatening that those who stay away will be judged
 > Honest invitations can still be warm and compelling.
 
 @assignment Capstone project: a persuasive portfolio for one cause
@@ -934,89 +1166,89 @@ All work must be your own; do not use AI tools to write the pieces. Do not inven
 "The barrier is not willingness. In our survey of 30 parents, 27 said they wanted their children in the after-school reading programme; 19 said they could not collect them at 5pm. That is why we are asking the board for one thing only: permission to move the programme to 2.30pm, straight after lessons, using the same classroom. It costs nothing, and it would let us double the class by the start of the second term." (Illustrative example.)
 
 @final
-? A reader who has never thought about an issue mainly needs:
-* Information and attention
-- A detailed rebuttal of opponents
-- A final reminder
-- Thanks for continuing to act
-> Unaware readers must first notice and understand the issue.
-? When a reader does not trust the organisation making a request, the barrier is:
-- Knowledge
-- Ability
-* Trust
-- Value
-> Track record, transparency and accountability address it.
+? "What is wrong with the well?" asks a villager. For him the leaflet must first:
+- Answer the objections of the engineers
+- Thank him for all that he has already done
+* Tell him, clearly, what is in the water
+- Ask him to give money for a new pump
+> An unaware reader needs information and a reason to look.
+? "They said that last year too," says a member. What should your letter do first?
+- Explain again why the project is important
+- Make the form shorter and easier to fill in
+- Offer him a discount if he gives today
+* Show what was done with last year's money
+> The barrier is trust, and trust needs a record.
 ? Which is an honest use of social proof?
-- Inventing testimonials
-* "Over 200 parents have registered so far," when it is true
-- Rounding 12 participants up to "thousands"
 - Quoting unnamed "experts"
+* "Over 200 parents have registered so far," when it is true
+- Inventing testimonials
+- "Everybody who is anybody will be there," when you have not asked
 > True numbers of real participants are honest social proof.
 ? In the motivated sequence, the solution is presented in the:
-- Attention step
+* Satisfaction step
 - Need step
 - Action step
-* Satisfaction step
+- Visualisation step, when the reader sees the future
 > Satisfaction shows how the proposal meets the need.
 ? A proposal for a new library when results are poor because teachers are absent fails mainly because:
+- The board has already spent its money on something else
 - Libraries are expensive
-* The solution does not address the cause
-- Readers dislike libraries
 - It uses a loss frame
+* The solution does not address the cause
 > Solutions persuade when they target the cause.
 ? Which strategy presents a weak form of an objection and answers it in advance?
-- Concession
-- Reframing
 - Visualisation
+- Reframing
 * Inoculation
+- Concession
 > Inoculation helps readers resist the objection later.
 ? Abigail's approach to David in 1 Samuel 25 began with:
-* Respect, responsibility and a gift before reasoning
-- Logical argument about the law
-- Threats of punishment
 - Silence
+* Respect, responsibility and a gift before reasoning
+- Showing David that the law was on her husband's side
+- Threats of punishment
 > She built goodwill before making her case.
 ? Reframing is honest when it:
-- Changes the facts to suit the reader
-- Hides the decisive fact
 * Presents the same truth through a lens the reader values
+- Changes one or two of the facts so that they suit the reader better
 - Uses loaded labels
+- Hides the decisive fact
 > Reframing changes the angle, not the facts.
 ? "If members give generously, the project will be finished by December" puts emphasis on:
+- The members, and how generous each of them has been
+* The project's completion by December
 - Members
 - Giving
-* The project's completion by December
-- Generosity
 > The end of the sentence carries the emphasis.
 ? Which makes a figure most meaningful to readers?
-* Breaking it down, comparing it and naming the source
-- Giving it to two decimal places
 - Repeating it three times
+- Giving it exactly, to two decimal places, every time it is used
 - Placing it in brackets
+* Breaking it down, comparing it and naming the source
 > Breakdowns, comparisons and sources give numbers meaning.
 ? A strong request letter to an authority should be:
-- Long, emotional and informal
-- Vague to avoid offence
+- Long enough to show how strongly the writer feels about it
 - Signed anonymously
 * Respectful, concise, evidenced and clear in its request
+- Vague to avoid offence
 > Authorities respond to courtesy, evidence and clarity.
 ? A campaign plans several touches across channels because:
-- Readers like long campaigns
 * People seldom act on the first message
-- One channel is always enough
 - Repetition replaces evidence
+- Readers like long campaigns
+- Some channels cost nothing, and so they ought to be used
 > Repeated, consistent messages move people to act.
 ? Which goal is best for a campaign?
-* 400 adults screened for blood pressure on two Saturdays in March
-- Raise awareness generally
-- Do something about health
 - Make people care more
+- Raise awareness of good health among as many people as possible in the area
+- Do something about health
+* 400 adults screened for blood pressure on two Saturdays in March
 > A good goal is specific and measurable.
 ? When asked by a leader to exaggerate figures, the best first response is to:
-- Exaggerate as asked
-- Resign immediately
 * Show the risk and offer an honest, persuasive alternative
-- Publish the true figures without telling the leader
+- Publish the true figures at once, before anyone else can publish false ones
+- Resign immediately
+- Exaggerate as asked
 > Most leaders prefer an honest piece that works.
 
 @reading

@@ -1,11 +1,12 @@
 @slug formal-and-informal-letters
+@standard 2
 @title Formal and Informal Letters
 @category foundations
 @level Foundation
 @effort 2–3 hours a week
 @hours 9–11 hours
 @summary Write letters that do their work: choose the right kind of letter and register, lay it out correctly, and write clear, courteous letters of request, application, complaint and response, warm personal letters, letters for life's occasions and semi-formal letters to elders, and adapt letter skills to email.
-@about Letters remain one of the most useful forms of writing. A well-written letter can win a job interview, resolve a complaint, secure a donation, comfort a grieving family, restore a friendship or bring a community's need before a government office. Nigerian institutions, churches, schools and businesses still rely on letters for official communication, and examinations test them every year. This course teaches you to write letters of every common kind. You will learn the three main kinds of letter (formal, informal and semi-formal), the parts of a letter and the main layouts, and how to control tone and courtesy. You will write formal letters of request, application and complaint, letters responding to complaints, and letters to officials, editors and organisations. You will write personal letters to family and friends, letters of thanks, congratulation, condolence and apology, and respectful semi-formal letters to elders, pastors and teachers. Finally, you will adapt letter skills to email, revise letters for clarity and handle sensitive letters with care. Examples come from Nigerian homes, schools, churches, offices and communities.
+@about Letters remain one of the most useful forms of writing. A well-written letter can win a job interview, resolve a complaint, secure a donation, comfort a grieving family, restore a friendship or bring a community's need before a government office. Nigerian institutions, churches, schools and businesses still rely on letters for official communication, and examinations test them every year. This course teaches you to write letters of every common kind. You will learn the three main kinds of letter (formal, informal and semi-formal), the parts of a letter and the main layouts, and how to control tone and courtesy. You will write formal letters of request, application and complaint, letters responding to complaints, and letters to officials, editors and organisations. You will write personal letters to family and friends, letters of thanks, congratulation, condolence and apology, and respectful semi-formal letters to elders, pastors and teachers. Finally, you will adapt letter skills to email, revise letters for clarity and handle sensitive letters with care. Examples come from Nigerian homes, schools, churches, offices and communities. Every lesson has a chart or a letter marked up part by part, and three exercises with answers you open after trying. You will study Abraham Lincoln's whole letter of 1862 to a grieving girl, and a finished letter of application, laid out in full and explained.
 @audience Students, school leavers, job seekers, church and organisation secretaries, small business owners, parents, community leaders and anyone who writes letters or emails for personal or official purposes.
 @prerequisites None: open to everyone. Builds on: Composition for Secondary School Leavers (WAEC, NECO, JAMB). Leads to: Summary and Precis Writing. Related: Openings and Closings; Opinion Writing: Op-Eds and Letters to the Editor.
 @objectives
@@ -62,6 +63,8 @@ Tolu, a student in Ilorin, wants to attend a two-week computer training camp dur
 
 Each letter has a different reader, purpose and register, though the subject is the same.
 
+![A line with the writer at the left and four readers at growing distances: a sister, a friend's father, a principal, a bank. Under each, how it begins and ends: Dear Sade, Love; Dear Mr Ojo, Yours sincerely; Dear Sir, Yours faithfully.](/courses/formal-and-informal-letters/how-far-away-is-the-reader.svg "The farther away the reader stands, the more of the form you need.")
+
 ### Letters in Nigerian life today
 In many Nigerian settings, letters still carry formal weight that a phone call does not. A school admission may require a parent's letter of consent; a church transfer, a letter from the former pastor; a land matter, letters between families and the palace; a job, an offer letter and an acceptance. Because these letters may be filed and referred to for years, they must be accurate, dated and signed. Learning to write them well is part of taking your place in community and working life.
 
@@ -72,7 +75,19 @@ In many Nigerian settings, letters still carry formal weight that a phone call d
 - Assuming letters are out of date and not worth learning.
 
 ### Try it
-List five letters you or people around you might need to write in the next year. For each, name the reader, the purpose and the kind of letter. Explain one choice in two or three sentences.
+**1. Spot it.** Formal, semi-formal or informal? (a) to the bank; (b) to your aunt in London; (c) to the pastor who baptised you.
+
+**2. Fix it.** A boy wrote to the Commissioner: "Hi sir, hope you're good?" Write his first line for him.
+
+**3. Write it.** Write one sentence of news twice: once for a friend, and once for a former teacher.
+
+:::answers Try first, then open the answers
+1. (a) formal, (b) informal, (c) semi-formal. If you are not sure, choose the more formal. It is easier to step closer later than to step back.
+2. One good answer: "Dear Sir, I am a pupil of Government College, and I am writing to ask that our library be reopened." The Commissioner knows at once who he is and what he wants.
+3. One good answer: "Guess what, I got in!" "I am glad to tell you, ma, that I have been admitted to read Nursing." The news is the same. Only the distance has changed.
+:::
+
+**For your project:** Choose your six situations. For each, write down the reader and how far away the reader stands.
 
 ### Key takeaways
 - Letters remain important for official, personal and examination purposes.
@@ -122,6 +137,8 @@ No recipient's address and no subject line.
 ### Letterheads and references
 Organisations often print a letterhead with their name, logo, address and contact details. On letterhead, the writer's address is not repeated. Official letters may carry a reference number ("Our ref: STR/ADM/12/27") and, in replies, "Your ref:". Copy references exactly when replying.
 
+![A letter drawn as a page with nine numbered parts at the left margin: 1 writer's address, 2 date, 3 recipient's address, 4 salutation, 5 subject, 6 body, 7 close, 8 signature, 9 name and position.](/courses/formal-and-informal-letters/the-parts-of-a-letter.svg "A whole letter on one page. Learn the order from top to bottom. (Illustrative example.)")
+
 ### Worked example: a formal letter layout (blocked style)
 A blocked formal letter from a church secretary might look like this. (Illustrative example.)
 
@@ -136,7 +153,19 @@ The body then follows in blocked paragraphs, and the letter ends "Yours faithful
 - Pairing "Dear Sir" with "Yours sincerely", against the convention being followed.
 
 ### Try it
-Write the full layout (everything except the body) of two letters: (a) a formal letter in blocked style from you to the admissions officer of a polytechnic; (b) an informal letter in indented style to a friend. Check every part against the tables above.
+**1. Spot it.** Match them: "Dear Sir," "Dear Mrs Okoro," with "Yours sincerely," "Yours faithfully,".
+
+**2. Fix it.** What is wrong? "Mr Tunde Alao, 14 Market Road, Offa. 3/4/27. Dear Sir Bello, … Yours Sincerely Tunde".
+
+**3. Write it.** Write the top half of a letter to your local government, down to the subject line.
+
+:::answers Try first, then open the answers
+1. *Dear Sir* goes with *Yours faithfully*. *Dear Mrs Okoro* goes with *Yours sincerely*. A trick for remembering: two *S*s, *Sir* and *sincerely*, never sit together.
+2. Four things: the name should not stand above the address; the date can be read as April or March; *Sir Bello* would be a knight, so write "Dear Mr Bello"; and *sincerely* takes a small letter and a comma.
+3. Hold it at arm's length. You should be able to see the parts without reading a word.
+:::
+
+**For your project:** Lay out your formal letter with everything except the body. Check it against the picture, number by number.
 
 ### Key takeaways
 - Formal letters have eight main parts, from the writer's address to the name.
@@ -185,6 +214,8 @@ Informal does not mean careless. Warmth comes from:
 
 Keep it correct: spelling and grammar still matter, and text-message abbreviations ("u", "2moro") look careless in a letter.
 
+![Two columns. The angry letter: insults 3, threats 2, facts 1. The firm letter: insults 0, threats 0, facts 6: amount, date, account, branch, reference, deadline.](/courses/formal-and-informal-letters/the-same-complaint-twice.svg "What each letter gives the bank to work with. (Illustrative example.)")
+
 ### Worked example: from aggressive to firm and courteous
 Original: "I am totally disgusted by your bank's useless service. You people have refused to reverse my money for three weeks. If I don't get it by tomorrow I will report you everywhere." (Illustrative example.)
 
@@ -199,7 +230,19 @@ The revision is firmer in substance because it gives facts, references and a dea
 - Using slang or text abbreviations in letters.
 
 ### Try it
-Find or write an angry or overly humble letter (100–150 words). Rewrite it in a firm, courteous tone with facts, a clear request and a polite close. Then write two sentences explaining the changes.
+**1. Spot it.** Which is firm, and which is only loud? (a) "You people are useless." (b) "Please reply by 12 May." (c) "I will show you who I am!"
+
+**2. Fix it.** "I humbly crave your indulgence to kindly permit me to respectfully beg for one day off." Stand up straight.
+
+**3. Write it.** Write one sentence that says *no* to a friend, and does not lose the friend.
+
+:::answers Try first, then open the answers
+1. Only (b) is firm. It gives a date, and a date is hard to argue with. The other two tell us only about the writer.
+2. One good answer: "Please may I have Friday 12 June off? My sister is getting married." It is short, polite and easy to say yes to. Four words of begging had hidden the reason.
+3. One good answer: "I can't lend it this month, but I can come on Saturday and help you to mend yours." (Illustrative example.) Say the *no* plainly. Then open another door, if there is one.
+:::
+
+**For your project:** Read your formal letter aloud, as if the reader were sitting opposite. Where would you not dare to say it to his face? Change that line.
 
 ### Key takeaways
 - Tone shapes how readers respond, often before they weigh content.
@@ -210,49 +253,49 @@ Find or write an angry or overly humble letter (100–150 words). Rewrite it in 
 ### Quiz
 ? Which letter is semi-formal?
 - A letter to a bank manager you have never met
+- A letter to your best friend about a party that you both went to
 * A letter to your former teacher asking for advice
-- A letter to your best friend about a party
 - A letter to the editor of a national newspaper
 > Respectful letters to people you know are semi-formal.
-? What decides the register of a letter?
+? You are writing to your uncle, who is also the bank manager, about a loan from the bank. What decides how formal it is?
+- The fact that he used to carry you on his back
 - The length of the letter
-- The colour of the paper
-* The reader, the purpose and the relationship
-- The writer's handwriting
-> Register follows reader and relationship.
-? In British convention, "Dear Sir" pairs with:
-* Yours faithfully
-- Yours sincerely
-- Your friend
-- Love
-> Unnamed salutations pair with "Yours faithfully".
-? Where does the writer's name go in a formal letter?
-- Above the writer's address
-- Beside the date
-* Below the signature at the end
-- In the subject line
-> The address goes at the top; the name goes at the end.
-? Why write the date as "14 March 2027" rather than "3/4/27"?
-- It is shorter
-* Numeric dates can be read differently by different readers
-- Months must always be in capitals
-- Numbers are not allowed in letters
-> Writing the month in words avoids confusion.
-? What does an informal letter usually omit?
-- The date
-- The salutation
-* The recipient's address and subject line
-- The writer's address
-> Informal letters carry only the writer's address and date.
+* The purpose, which is the bank's business
+- The paper
+> Reader, purpose and relationship decide, and here the purpose is official.
+? "Dear Sir," … Which close fits?
+- Yours sincerely, and then your full name
+* Yours faithfully,
+- Love,
+- Yours, dear Sir,
+> No name at the top goes with "faithfully".
+? A formal letter begins: "Mr T. Alao, 14 Market Road, Offa." What is wrong?
+* The name is at the top
+- The street should come after the name of the town
+- The number should be in words
+- Nothing at all
+> The writer's name goes at the end, under the signature.
+? You write "3/4/27". Your reader is in New York. When will she expect you?
+- On 3 April, since the day always comes first
+- On 27 April
+- She will not
+* On 4 March
+> Write the month as a word.
+? Which of these would look odd in a letter to your sister?
+- The date, written out in full at the top
+* A subject line in capitals
+- "Dear Sade,"
+- Your address
+> Informal letters have no subject line and no recipient's address.
 ? Which is the most courteous firm request?
 - If you do not reply I will take serious action
 - I humbly beg you to kindly consider replying if possible
-* I would be grateful for a response within two weeks
 - Reply now
+* I would be grateful for a response within two weeks
 > It is firm about the deadline and polite in tone.
 ? Which is the best replacement for "Please find attached herewith"?
-- Kindly see the attachment herewith attached
 * I attach
+- Kindly see the attachment herewith attached
 - Attached herewith please find
 - Find attached the attachment
 > Plain English is clearer and still polite.
@@ -298,6 +341,8 @@ Read the advertisement carefully and list its requirements. Then show, point by 
 
 (Illustrative example.) Use the strongest evidence in your letter.
 
+![A table. The advert asked for: OND; spreadsheets; communication. Letter A: I am hardworking, I need this job, I am the best: no match. Letter B: OND, Offa, 2025; kept stock on spreadsheets for a year; taught 30 adults: all matched, in gold.](/courses/formal-and-informal-letters/the-adverts-three-questions.svg "Three things were asked. The first letter answered none of them, and the second answered all three. (Illustrative example.)")
+
 ### Language that helps
 - Confident, not boastful: "I have managed…", "I organised…", rather than "I am the best candidate you will ever find."
 - Specific, not vague: "I trained 30 adults" rather than "I have taught many people."
@@ -306,6 +351,49 @@ Read the advertisement carefully and list its requirements. Then show, point by 
 ### Cover letters with CVs
 When you send a CV by email or through an online portal, the application letter often becomes a shorter cover letter or covering email. The principles stay the same: name the role, give your two or three strongest qualifications with evidence, show you understand the organisation, and invite the next step. Keep it to three or four short paragraphs, and adapt it for every application rather than sending the same text to everyone.
 
+### A finished letter of application, part by part
+(Illustrative example: the writer, the school and the addresses are invented.)
+
+> 14 Oke-Agbe Street,
+> Akure,
+> Ondo State.
+>
+> 9 June 2027
+>
+> The Principal,
+> Hill View Secondary School,
+> Akure.
+>
+> Dear Sir,
+>
+> **APPLICATION FOR THE POST OF LIBRARY ASSISTANT**
+>
+> **[1]** I wish to apply for the post of Library Assistant, which was advertised on your notice board on 2 June.
+>
+> **[2]** You ask for somebody who can keep records and who enjoys working with young people. For two years I have looked after the library of St Peter's Church, which has about 700 books. When I began, nobody knew who had borrowed what. I made a card for every book and a page for every reader, and in the first year we found 61 books that had been given up as lost.
+>
+> **[3]** On Saturday mornings I also read with a group of twelve children. Four of them could not read when we started. Three of those now can.
+>
+> **[4]** I have five credits in the WASSCE, including English and Mathematics. I enclose copies of my certificates, and the name of my pastor, who has agreed to write about my work.
+>
+> **[5]** I could start at once, and I would be glad to come for an interview on any day except Saturday. Thank you for considering my application.
+>
+> Yours faithfully,
+>
+> *Kemi Adeleke*
+>
+> Kemi Adeleke (Miss)
+
+**What each part does:**
+
+1. **It says what she wants**, in the first sentence, and where she saw it.
+2. **It answers the advertisement.** "You ask for…" She has read it. Then one real story, with a number at each end: *nobody knew*; *61 books*.
+3. **It is honest.** "Three of those now can." She does not say all four. We believe her about the 61.
+4. **The facts are together, and short.** The certificates come after the evidence, because everybody who applies will have certificates.
+5. **It makes the next step easy.** She even explains, without saying so, why Saturday is not free. We know already: the children.
+
+**What is not there:** *I am hardworking. I am honest. I need this job.* The reader has been allowed to find out the first two alone.
+
 ### Common mistakes
 - Hiding the request in the third paragraph.
 - Writing a general application that could go to any employer.
@@ -313,7 +401,19 @@ When you send a CV by email or through an online portal, the application letter 
 - Forgetting to mention enclosures or how to contact you.
 
 ### Try it
-Find a real advertisement for a job, scholarship or training programme. List its requirements and your evidence in a table. Then write a one-page application letter (250–350 words) that addresses the main requirements.
+**1. Spot it.** Which sentence gives evidence? (a) "I am a team player." (b) "I kept the accounts of a cooperative of forty members for three years." (c) "I am passionate about accounts."
+
+**2. Fix it.** This request comes in the fourth paragraph: "…and so we would like to use your hall." Where should it be?
+
+**3. Write it.** Find one line in a real advertisement. Answer it with something you have done.
+
+:::answers Try first, then open the answers
+1. (b). The other two could be written by anyone, and they are, every day.
+2. In the first sentence. The busy reader decides there whether to read the rest kindly.
+3. If you could not think of anything, look outside your jobs: a choir, a farm, a younger brother's homework. Work is work, even if nobody paid you.
+:::
+
+**For your project:** Make the table of requirements and evidence for your own letter. Then write the body from the table, and not from your feelings.
 
 ### Key takeaways
 - State the request in the first paragraph.
@@ -345,6 +445,8 @@ Food worth about ₦25,000 has spoiled, and my family has been without a working
 
 As the refrigerator is still under its one-year warranty, I request a replacement within ten working days. I enclose a copy of the receipt and the technician's report." (Illustrative example.)
 
+![A time line. 10 February bought, receipt 00782; 25 February stopped cooling; 2 March technician came; 10 March letter sent; 24 March, in gold, the date by which a replacement is asked for.](/courses/formal-and-informal-letters/a-complaint-in-five-steps.svg "The refrigerator letter, as a line of dates. A reader can check every one. (Illustrative example.)")
+
 ### Replying to a complaint
 When you receive a complaint for your church, school, business or office:
 1. **Thank** the writer for raising the matter.
@@ -372,7 +474,19 @@ If a reasonable deadline passes with no reply, write a short follow-up letter th
 - Promising action in a reply without a date or responsible person.
 
 ### Try it
-Write a complaint letter (250–300 words) about a real or realistic problem with a product, service or public facility. Then imagine you are the person receiving it and write a reply (180–250 words).
+**1. Spot it.** What is missing? "Your bus was late and I am very angry. Do something."
+
+**2. Fix it.** "It is not our fault. You should have read the notice." Turn this reply into one that keeps a customer.
+
+**3. Write it.** Write the facts of a small complaint as a line of three dates.
+
+:::answers Try first, then open the answers
+1. Nearly everything: which bus, which day, how late, what it cost her, and what *something* is. The reader may be sorry, and still have nothing to do.
+2. One good answer: "I am sorry that you waited for nothing. The change was on a notice at the gate, but we should also have told you by phone. We will do that from now on." It explains. It does not hide behind the notice.
+3. If you do not have the dates, that is the first lesson. Write them down on the day, while they are fresh.
+:::
+
+**For your project:** Write your complaint, and then leave it until tomorrow. Write the reply in another colour, as somebody else.
 
 ### Key takeaways
 - Gather facts, decide the remedy and find the right recipient before complaining.
@@ -406,6 +520,8 @@ When writing on behalf of a group (a residents' association, a church, a club):
 - Have the letter signed by the officers authorised to sign, usually the chairman and secretary.
 - Keep a copy and note the date it was delivered.
 
+![A path from the student Bisi, to the Form Master, to the Principal, with the words through the Form Master on the envelope. A second path goes from the residents' association, signed by chairman and secretary, to the Chairman of the local government; a copy marked received, with a date, comes back.](/courses/formal-and-informal-letters/through-the-proper-channel.svg "The road that Bisi's letter takes. Each desk adds a line, or a stamp. (Illustrative example.)")
+
 ### Letters to the editor
 A letter to the editor is a short, public letter on an issue of general interest. Keep it brief (often 150–300 words), make one main point, support it with a fact or example, and propose something constructive. Newspapers edit and shorten letters, so put the key point first. Opinion Writing: Op-Eds and Letters to the Editor covers this form in depth.
 
@@ -437,7 +553,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Long, angry letters to editors that bury the main point.
 
 ### Try it
-Write a letter (250–350 words) to a real public office about a real community need, addressed correctly, from yourself or a group, with a clear request and a constructive offer. If appropriate, ask a teacher or community leader to read it before you send it.
+**1. Spot it.** Who should sign for a residents' association of 300 homes? (a) whoever wrote it; (b) the chairman and the secretary; (c) all 300.
+
+**2. Fix it.** "Everything in this ward is bad: roads, light, water, noise and thieves." The council has one engineer. Help her.
+
+**3. Write it.** Write the first sentence of a letter to a council about one thing on your street.
+
+:::answers Try first, then open the answers
+1. (b). A list of 300 names may go behind it, if you want to show how many people care.
+2. One good answer: "We ask the council to repair one culvert, on Akinbiyi Street, before the rains." When that is done, write again.
+3. Has it got a place, a thing, and a time? Those three turn a grumble into a job.
+:::
+
+**For your project:** Find out the correct title and address of your official. Ring the office and ask, if you must. It is the first thing that will be read.
 
 ### Key takeaways
 - Use correct titles and forms of address, checked locally.
@@ -447,50 +575,50 @@ Write a letter (250–350 words) to a real public office about a real community 
 
 ### Quiz
 ? Where should a request letter state the request?
-* In the first paragraph
 - In the final paragraph only
 - After three paragraphs of background
 - In a postscript
+* In the first paragraph
 > Readers should learn the request immediately.
-? What makes an application letter strong?
-- Repeating the whole CV
-- Begging for sympathy
-* Matching specific evidence of your skills to the role's requirements
-- Using as many long words as possible
-> Specific evidence shows you fit the role.
+? The post asks for "experience with children". Which line answers it?
+- I love all children, and I always have, since I was one.
+- I am a patient person.
+- Children love me.
+* I have taught twelve children to read since 2025.
+> It gives evidence that can be checked.
 ? Which sentence is best in an application letter?
 - I am the best candidate you will ever find
-- I am in serious need of this job, please help me
 * I trained 30 adults in basic computer skills at our church
-- I have done many things in my life
+- I am in serious need of this job, please help me
+- I have done many different things in my life, and all of them with success
 > It is specific and confident without boasting.
-? What should you do before writing a complaint?
-- Write immediately while angry
-* Gather facts, decide the remedy and find the right recipient
-- Post it on social media first
-- Copy every government office
-> Facts and a clear remedy make complaints effective.
+? You are furious with the bank at ten in the morning. What should you do at five past ten?
+* Find the receipt and the date
+- Write the letter while the feeling is still fresh
+- Tell everyone online
+- Write to the President
+> Gather facts before you write.
 ? What is the first step in replying to a complaint?
-- Defend your organisation
-- Blame the customer
+- Defend your organisation, so that nobody can say that it was wrong
 * Thank the writer for raising the matter
+- Blame the customer
 - Ignore the parts you disagree with
 > Thanks open the way to resolution.
-? What does writing "through" a form teacher mean?
-- The form teacher writes the letter
-* The letter passes to the principal via the form teacher, following the required channel
-- The letter is copied to all teachers
-- The letter is sent by email
-> Many institutions require letters to pass through line officers.
+? "To: The Principal. Through: The Form Master." Who should receive the paper from your hand?
+* The Form Master
+- The Principal, since it is addressed to her
+- Both of them, at the same time
+- The gateman
+> "Through" means that it passes that desk first.
 ? Who should sign a letter from a residents' association?
-- Any member
+- Any member who has the time to go and deliver it that week
 - Someone from outside the association
 * The officers authorised to sign, usually the chairman and secretary
 - No one
 > Authorised signatures give a group letter authority.
 ? What is the main feature of a good letter to the editor?
 - It is very long
-- It covers many topics
+- It covers as many topics as it can, since space is hard to get
 * It is short, makes one main point and is constructive
 - It is addressed to the president
 > Editors publish brief, focused letters.
@@ -525,6 +653,8 @@ Specific: "Aunty Bisi danced so much at the wedding that she lost her headtie, a
 
 Specific details let the reader share the moment.
 
+![Two bars of words. First letter: 27 words of greetings before any news. Second letter: 8 words of greeting, then the news, in gold.](/courses/formal-and-informal-letters/where-the-news-begins.svg "Count the words before the first news. (Illustrative example.)")
+
 ### Advice in a personal letter
 Examination questions often ask you to write to a younger relative or friend giving advice. Give advice warmly, with reasons and examples, not as a list of commands:
 "When I started SS1, I also found chemistry hard. What helped me most was going over each lesson the same evening, even for twenty minutes, and asking Mr Eze after class whenever I was lost. Try it for a month and tell me how it goes." (Illustrative example.)
@@ -544,7 +674,19 @@ Personal letters can encourage, guide and strengthen faith, as the letters of th
 - Careless spelling and text-message abbreviations.
 
 ### Try it
-Write a personal letter (300–400 words) to a friend or relative who lives far away, sharing three pieces of news with specific details, responding to something in their life and closing warmly.
+**1. Spot it.** Which detail will be remembered? (a) "The food was lovely." (b) "Uncle Dele fell asleep in the soup." (c) "Many people came."
+
+**2. Fix it.** "I hope you are fine. I am fine. School is fine. Mummy is fine." Say *one* thing.
+
+**3. Write it.** Write three questions to a friend that can*not* be answered with *fine*.
+
+:::answers Try first, then open the answers
+1. (b), for ever.
+2. One good answer: "Mummy has started to learn to drive, and the whole street stays indoors on Saturdays." (Illustrative example.) She is, as you see, fine.
+3. One good answer: "What do you eat on Sundays there? Who makes you laugh? What do you miss that you did not expect to miss?" Letters are kept for the answers to questions like these.
+:::
+
+**For your project:** Before you write your personal letter, make a list of five small things that you have seen this month. Put in three of them.
 
 ### Key takeaways
 - Personal letters sound like you, share specific news and show interest in the reader.
@@ -582,6 +724,43 @@ Avoid clichés that may hurt ("It is well" spoken too quickly, "Everything happe
 
 Example: "I was deeply saddened to hear of the passing of your father, Deacon Okafor. I will always remember how he stood at the church door every Sunday, greeting each child by name. Our family is praying for you and your mother. I will come by on Saturday to help with anything you need for the service." (Illustrative example.)
 
+![Bars of words for each part of the letter: he has heard, and he is sorry, 33; sorrow comes to all, 33; it will not always hurt like this, 60, in gold; I know what I say, 22; what the memory will become, 33; her mother, 9.](/courses/formal-and-informal-letters/lincolns-letter-measured.svg "The letter to Fanny, measured in words. He spends most of them on her, and hardly any on praise.")
+
+### A whole letter of condolence: Lincoln to Fanny McCullough, 1862
+William McCullough, an old friend of Abraham Lincoln, was killed in battle in December 1862. His daughter Fanny shut herself in her room and would neither eat nor sleep. Friends told the President. In the middle of a terrible war, he sat down and wrote to her.
+
+> DEAR FANNY:—It is with deep regret that I learn of the death of your kind and brave father, and especially that it is affecting your young heart beyond what is common in such cases. In this sad world of ours sorrow comes to all, and to the young it comes with bittered agony because it takes them unawares.
+>
+> The older have learned ever to expect it. I am anxious to afford some alleviation of your present distress, perfect relief is not possible, except with time. You cannot now realize that you will ever feel better. Is not this so? And yet it is a mistake. You are sure to be happy again. To know this, which is certainly true, will make you some less miserable now. I have had experience enough to know what I say, and you need only to believe it to feel better at once. The memory of your dear father, instead of an agony, will yet be a sad, sweet feeling in your heart, of a purer and holier sort than you have known before.
+>
+> Please present my kind regards to your afflicted mother.
+>
+> Your sincere friend,
+>
+> A. LINCOLN.
+
+*Source: Abraham Lincoln, letter of 23 December 1862, public domain.*
+
+**Lay it beside the pattern:**
+
+| Step | Lincoln |
+|---|---|
+| Acknowledge the loss | "the death of your kind and brave father" |
+| Sympathise | "sorrow comes to all, and to the young it comes with bittered agony" |
+| Remember the person | two adjectives only, *kind* and *brave* |
+| Comfort | "You are sure to be happy again." |
+| Close with care | a greeting for her mother |
+
+**What makes it great:**
+
+1. **He does not tell her to stop.** "Perfect relief is not possible, except with time." It is a relief to be told so.
+2. **He says the thing that she cannot believe, and he knows that she cannot.** "You cannot now realize that you will ever feel better. Is not this so? And yet it is a mistake." He takes her side first.
+3. **He has a right to say it.** "I have had experience enough to know what I say." Lincoln had lost his mother at nine years old. Earlier in that same year he had buried a son. He does not tell her these things. He only opens the door a little.
+4. **He does not say "I know exactly how you feel."** He says that he knows how it will *change*.
+5. **It is short.** You can read it with wet eyes.
+
+He was the busiest man in his country. The letter must have taken him a quarter of an hour. She is said to have kept it all her life.
+
 ### Letters of apology
 A real apology:
 1. Names the wrong clearly, without excuses.
@@ -604,7 +783,19 @@ Many occasion letters are now cards, short notes or messages. Brevity is fine, b
 - Apologies with excuses or "if" conditions.
 
 ### Try it
-Write four short letters (100–150 words each): a thank-you, a congratulation, a condolence and an apology, each to a real or realistic person. Check each against its pattern.
+**1. Spot it.** Which would you leave out of a letter to a widow? (a) "He taught my son to swim." (b) "At least he is not suffering." (c) "I shall come on Tuesday with food."
+
+**2. Fix it.** "I'm sorry if you felt that I was late." Apologise.
+
+**3. Write it.** Write two sentences to somebody who has lost someone. Use the name of the person who died.
+
+:::answers Try first, then open the answers
+1. (b). It may be true, but it asks her to be glad. (a) gives her something of his that she did not have, and (c) will feed her.
+2. One good answer: "I am sorry that I was late. You waited in the rain, and I should have rung." There is no *if*. There is no *felt*.
+3. Many people are afraid to use the name. The family is usually longing to hear it.
+:::
+
+**For your project:** Write your two occasion letters by hand, if you can. Then think about whether one of them should really be sent.
 
 ### Key takeaways
 - Thank-you letters are prompt, specific and sincere.
@@ -649,6 +840,8 @@ Example: "I am applying for a scholarship to study nursing at the University of 
 Sponsors and mentors appreciate updates. Report honestly, including difficulties, and say thank you:
 "I am glad to report that I finished my first year with a CGPA of 3.8. Statistics was difficult in the first semester, but extra tutorials helped. Thank you again for paying my fees; I am determined to make your investment count." (Illustrative example.)
 
+![The reference request marked up with five numbers: who is writing; what for; why me; by when; what must I do. Each number stands on a phrase of the letter.](/courses/formal-and-informal-letters/what-an-elder-needs.svg "Mr Akin opened this letter at night, after work. Five questions, and he had an answer to each. (Illustrative example.)")
+
 ### Invitations to elders
 When inviting an elder to a wedding, a dedication or a launch, give the event, date, time and venue clearly, explain briefly why their presence matters to you, and say whether they are being asked to perform a role (such as chairing, praying or speaking). Send the letter early, usually several weeks ahead, and follow up with a courteous call or visit, as custom in your community may expect.
 
@@ -659,7 +852,19 @@ When inviting an elder to a wedding, a dedication or a launch, give the event, d
 - Asking for help at the last minute, without the information the elder needs.
 
 ### Try it
-Write a semi-formal letter (250–350 words) to an elder you know, either asking for a reference or reporting your progress and thanking them. Use a respectful salutation, a clear purpose and a warm close.
+**1. Spot it.** How many *sirs* does this need? "Good day sir, I hope you are well sir, I am writing sir to ask sir if you could help me sir."
+
+**2. Fix it.** "I need a reference tomorrow, sir. You know me." Try again, two weeks earlier.
+
+**3. Write it.** Write the news of one failure to somebody who believed in you.
+
+:::answers Try first, then open the answers
+1. One, at the beginning. Five of them sound like a boy being chased.
+2. One good answer: "Would you be willing to write a short reference for me, sir? It is for the state scholarship, and it is due on 15 June. I attach the form and a list of what I have done since 2024." You have given him two weeks, a form and his memory back.
+3. One good answer: "I did not pass Chemistry, sir. I had left the last two topics too late. I sit it again in November, and I have already begun." He will respect it more than silence. He has probably failed something too.
+:::
+
+**For your project:** Before you send your semi-formal letter, ask: "Can he say yes to this without asking me one question?"
 
 ### Key takeaways
 - Semi-formal letters honour elders while keeping warmth.
@@ -668,34 +873,34 @@ Write a semi-formal letter (250–350 words) to an elder you know, either asking
 - When asking for help, give the purpose, deadline and information needed.
 
 ### Quiz
-? What is the main fault of the opening "How are you? How is your mum? How is your dad? How is school?"
-- It is too short
-* It is long and repetitive, delaying the real news
-- It is too formal
-- It uses the wrong salutation
-> One or two sentences of greeting are enough.
+? A letter begins with nine questions about everybody's health. What is the fault?
+- It shows too little interest in the family
+- It is too formal for a friend
+* The news has to wait
+- It should have ten
+> One warm line is enough, and then begin.
 ? Which detail makes a personal letter vivid?
-- The wedding was very nice
+- The wedding was very nice indeed, and we all had a wonderful time
 - Everybody enjoyed the wedding
-* Aunty Bisi danced until she lost her headtie
 - The wedding happened last week
+* Aunty Bisi danced until she lost her headtie
 > Specific details let the reader share the moment.
-? What makes a thank-you letter effective?
-- Length
-* Promptness, specific thanks and sincerity
-- Formal vocabulary
-- Many exclamation marks
-> Specific, timely thanks show genuine gratitude.
-? Which should be avoided in a condolence letter?
-- Naming the person who died
-- Sharing a specific memory
-- Offering practical help
-* Speculating about the cause of death
-> Speculation can hurt the bereaved.
+? "Thank you for the gift." How could this be made better?
+* Say what it was, and how it helped
+- Add four exclamation marks and a drawing of a heart
+- Use longer words
+- Send it a year later
+> Prompt, specific and sincere: those are the three marks of thanks.
+? Which line should not be sent to a grieving friend?
+- "I remember how he laughed at his own jokes, even in church."
+* "I know exactly how you feel."
+- "I will bring food on Tuesday."
+- "I am so sorry."
+> We do not know, and it takes her sorrow away from her.
 ? Which is a real apology?
-- I'm sorry if you were offended
-- I'm sorry, but you started it
 * I am sorry for what I said; it was unkind and untrue
+- I'm sorry if you were offended
+- I'm sorry, but you must admit that it was you who started it
 - Let's just forget it
 > A real apology names the wrong without excuses.
 ? Who would usually receive a semi-formal letter?
@@ -704,17 +909,17 @@ Write a semi-formal letter (250–350 words) to an elder you know, either asking
 - A company's customer service department
 - Your best friend
 > Respected people you know receive semi-formal letters.
-? How should "sir" or "ma" be used in a semi-formal letter?
-- In every sentence
-- Never
-* Once or twice, as a mark of respect
-- Only in the subscription
-> Sparing use shows respect without awkwardness.
+? "I hope, sir, that you, sir, are well, sir." What would you tell the writer?
+- Add "ma", in case his wife should read the letter too
+- Use "my lord"
+* Once is enough
+- Take them all out, always
+> Once or twice shows respect, and more sounds nervous.
 ? What should a request to an elder for a reference include?
 - Only the word "please"
-* The purpose, the deadline and the information they need
-- A long account of your family history
+- A long account of your family's history and its many troubles
 - A demand for an immediate reply
+* The purpose, the deadline and the information they need
 > Make it easy for the elder to help.
 
 # Letters in practice | From letter to email, revising for clarity, and sensitive letters.
@@ -743,6 +948,8 @@ The subject line decides whether and when an email is read. Make it specific:
 - Use a short list for several questions or items.
 - Keep to one main subject per email.
 - Make any action and deadline clear.
+
+![A phone screen with four emails in a list. Hello; URGENT!!!; (no subject); and, in gold, Request to use the school field, 17 May. Beside each, whether she opened it: tomorrow, no, no, now.](/courses/formal-and-informal-letters/the-first-two-lines.svg "What a principal sees on her phone before she opens anything. (Illustrative example.)")
 
 ### Attachments
 - Mention every attachment in the body: "I attach my CV and two certificates."
@@ -783,7 +990,19 @@ Secretary, Youth Fellowship, Christ Church, Ilesa
 - Writing emails in anger and sending them at once.
 
 ### Try it
-Take one formal letter you wrote earlier in this course and rewrite it as an email: a specific subject line, the request first, short paragraphs, a suitable close and a full signature block.
+**1. Spot it.** Which subject line would you open first, if you were the registrar? (a) "Please help"; (b) "Transcript request: Bola Adewale, Economics 2026"; (c) "Hello sir".
+
+**2. Fix it.** An email begins, "I hope this email finds you well in good health and sound mind. My name is…" The request is in line nine. What will you do?
+
+**3. Write it.** Write a WhatsApp message to a school you have never contacted. Send it in one piece.
+
+:::answers Try first, then open the answers
+1. (b). She can find it again next week, too.
+2. Put the request in line one. Keep one short greeting, if you like. The reader's good health does not depend on it.
+3. One good answer: "Good morning. My name is Grace Udo, and my son is in JSS2. Please could you tell me when the mid-term break begins? Thank you." It greets, it says who, it asks one thing, and it is done.
+:::
+
+**For your project:** Turn your formal letter into an email. Take out the addresses, move the request up, and then count how many words you saved.
 
 ### Key takeaways
 - Emails keep the principles of letters but change the layout.
@@ -830,11 +1049,13 @@ If the answers are unclear or the feeling is negative, revise.
 For important letters, such as applications, complaints to authorities and letters on behalf of groups, ask someone you trust to read the letter before you send it. They will notice unclear points, missing information and tone problems that you cannot see.
 
 ### Worked example: a revision
-Original: "I wish to most humbly and respectfully write to you in connection with the above captioned subject matter. Kindly be informed that I am a student of your noble institution and in view of the fact that I have not been able to obtain my transcript at this point in time, I am writing this letter to request for your assistance." (Illustrative example; 60 words.)
+Original: "I wish to most humbly and respectfully write to you in connection with the above captioned subject matter. Kindly be informed that I am a student of your noble institution and in view of the fact that I have not been able to obtain my transcript at this point in time, I am writing this letter to request for your assistance." (Illustrative example; 61 words.)
 
-Revised: "I am a final-year graduate of the Department of Economics (matriculation number ECO/19/0452), and I write to request a copy of my transcript, which I need for a postgraduate application due on 30 June." (Illustrative example; 37 words.)
+Revised: "I am a graduate of the Department of Economics (matriculation number ECO/19/0452), and I write to request a copy of my transcript, which I need for a postgraduate application due on 30 June." (Illustrative example; 33 words.)
 
 The revision removes padding, adds the facts the office needs and gives a deadline.
+
+![Two marked texts. In the first, 61 words, only three are gold: obtain my transcript. In the second, 33 words, most of the gold is here: the department, the number, the transcript and the date.](/courses/formal-and-informal-letters/padding-and-facts.svg "The transcript letter, before and after. The gold words are the ones that the office can use. (Illustrative example.)")
 
 ### Proofreading names and numbers
 In letters, a single wrong digit can send money to the wrong account or a parcel to the wrong street, and a misspelt name can offend. In your final check, read every name, date, amount, account number and reference aloud, slowly, against the original source.
@@ -846,7 +1067,19 @@ In letters, a single wrong digit can send money to the wrong account or a parcel
 - Never reading the letter from the recipient's point of view.
 
 ### Try it
-Take a letter you wrote earlier in this course or a real letter you have received. Revise it with the checklist, cutting at least 20% of the words while adding any missing facts. Record the word count before and after.
+**1. Spot it.** How many words can go? "I am writing this letter to inform you that the meeting will hold on the month of May at this point in time."
+
+**2. Fix it.** "We regret to inform you that in view of the fact that funds are not available, we are unable to be in a position to assist."
+
+**3. Write it.** Read the last letter or long message that you received, as if you were a tired clerk. Underline what you could *use*.
+
+:::answers Try first, then open the answers
+1. One good answer: "The meeting will be held in May." Seven words for twenty-three. And did you mend *will hold*?
+2. "We are sorry that we cannot help, because we have no funds this year." It is shorter, and it is kinder too. Padding feels cold.
+3. In most letters it is about a third. Aim for two thirds in yours.
+:::
+
+**For your project:** Revise one letter from your portfolio. Write down the number of words before and after, and one fact that you *added*.
 
 ### Key takeaways
 - Check purpose, reader, facts, request, order, words, format and correctness.
@@ -873,6 +1106,8 @@ A useful pattern for refusals and bad news:
 5. **Courteous close**.
 
 Do not hide the decision so deeply that the reader is unsure what was decided.
+
+![Five stacked bars: thank you; the reason; the decision, in gold; another way; goodwill. Beside each a few words from the choir's letter.](/courses/formal-and-informal-letters/five-steps-of-a-no.svg "The refusal letter from this lesson. The *no* stands in the middle, where nobody can miss it. (Illustrative example.)")
 
 ### Letters of correction
 When a letter must correct or warn someone:
@@ -909,7 +1144,19 @@ A resignation letter should be short and gracious: state that you are resigning,
 - Copying private information to people who do not need it.
 
 ### Try it
-Write two short sensitive letters (150–200 words each): (a) a letter refusing a request kindly, using the five-step pattern; (b) a resignation letter from a voluntary role. Then list three steps you would take to keep a confidential letter private.
+**1. Spot it.** Was he accepted? "We received many strong applications, and we wish you every success in your future plans."
+
+**2. Fix it.** "I am leaving because nobody here respects me, and the food is bad." He needs a reference from them next year. Write his letter.
+
+**3. Write it.** Say *no* in writing to an invitation that you would have liked to accept.
+
+:::answers Try first, then open the answers
+1. No, but he has had to guess. "We are not able to offer you a place this year." It hurts for a moment. Doubt hurts for a week.
+2. One good answer: "I wish to resign from my post as from 30 June. I am grateful for what I have learnt here, and I will gladly help to train whoever follows me." The rest he may tell to a friend, or say to the manager's face.
+3. Check that there is one sentence with a clear *cannot* in it. If you had to look for it, so will they.
+:::
+
+**For your project:** Read your whole portfolio as six different readers. Then write the revision note.
 
 ### Remember it
 ![Memory chart in rows and columns: Three kinds of letter. Columns: Formal, Semi-formal, Informal. To, A post or office, An elder you know, A friend; Addresses, Two, One, One; Greeting, Dear Sir or Madam,, Dear Mr Bello,, Dear Tola,; Tone, Exact, Warm, respectful, As you speak; Close, Yours faithfully,, Yours sincerely,, Yours, or Love,; Name, Full, signed, Full or first, First.](/courses/formal-and-informal-letters/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -923,52 +1170,52 @@ Write two short sensitive letters (150–200 words each): (a) a letter refusing 
 ### Quiz
 ? What is the most important element added when a letter becomes an email?
 - The recipient's address
-- The writer's address
 * A specific subject line
+- The writer's address
 - The handwritten signature
 > The subject line decides whether and when the email is read.
 ? Which is the best email subject line?
-- Hello
+- Hello sir, please open this mail, it is important and urgent!!!
 - Urgent!!!
-* Request for transcript: Bola Adewale, BSc Economics, 2026
 - Request
+* Request for transcript: Bola Adewale, BSc Economics, 2026
 > It tells the reader exactly what the email is about.
-? Why should you mention attachments in the body of an email?
-- It makes the email longer
-* So the reader knows what to expect and can check that everything arrived
-- Because files cannot be opened otherwise
-- To avoid writing a subject line
-> Mentioning attachments prevents confusion.
+? Your email says, "I attach my CV and two certificates." The reader sees one file. What happens?
+- Nothing, since he cannot know that anything is missing
+- He will reject you
+* He can tell you at once
+- The email comes back
+> Naming the attachments lets him check.
 ? Which is the concise form of "in view of the fact that"?
 * Because
 - In regard to the fact that
 - Due to the fact of
 - Considering the fact of the matter that
 > One word does the same work.
-? What does "reading as the recipient" help you check?
+? You read your own letter as the headmistress would, and think, "But what does he want?" What have you found?
+- The paper is of the wrong kind
+- The letter is much too short to be polite
 - Your handwriting
-- The postage cost
-* Whether the purpose, needed information and tone are clear
-- The number of paragraphs
-> It shows how the letter will be received.
-? In a refusal letter, what should the decision be?
-- Hidden so the reader is not upset
-* Stated clearly, after a brief reason
-- Left out entirely
-- Placed in a postscript
-> Readers need to know what was decided.
+* The request is not clear
+> Purpose, information and tone show up when you change chairs.
+? "We wish you well in whatever you do." The applicant writes back to ask when he starts. Whose fault is it?
+* The writer's: the "no" was hidden
+- The applicant's: he should have read between the lines
+- The post office's
+- Nobody's
+> The decision must be stated clearly.
 ? What should a resignation letter avoid?
-- The effective date
+- The date on which you will leave, with the notice that you owe
 - Thanks for the opportunity
-- An offer to help with handover
 * Airing grievances against the employer
+- An offer to help with handover
 > Raise grievances separately, through proper channels.
-? How can you prove an important hand-delivered letter was received?
-- By remembering the date
-* By asking for a stamp or signature with the date on your copy
-- By sending it twice
-- By posting about it online
-> An acknowledgement on your copy is evidence of delivery.
+? You take a letter to the council by hand. In June they say that it never came. What would have saved you?
+- A photograph of yourself at the gate of the building
+* A stamp and date on your copy
+- A longer letter
+- A second visit
+> Ask for an acknowledgement when you deliver it.
 
 @assignment Capstone project: a letter portfolio for real life
 Show that you can write letters of every main kind, for real readers and purposes. Choose real or realistic situations from your own life, school, church, workplace or community. Submit everything as one document.
@@ -994,8 +1241,8 @@ I enclose my CV and copies of my certificates, and I would welcome the opportuni
 
 @final
 ? Which kind of letter suits a request to a bank manager you have never met?
-* Formal
 - Informal
+* Formal
 - Semi-formal
 - Personal
 > Letters to strangers in official roles are formal.
@@ -1007,66 +1254,66 @@ I enclose my CV and copies of my certificates, and I would welcome the opportuni
 > Named salutations pair with "Yours sincerely".
 ? In a blocked layout, where do all lines begin?
 - At the centre of the page
-- At the right margin
 * At the left margin
+- At the right margin
 - Wherever the writer chooses
 > Fully blocked letters align everything to the left.
 ? Which phrase is plain and courteous?
 - With reference to the above captioned subject matter
-- I wish to humbly and most respectfully write
 * I am writing to ask about the fees
+- I wish to humbly and most respectfully write
 - The above refers
 > Plain English states the purpose directly.
-? What should a complaint letter include?
-- Threats and strong language
-* Facts, effects, a clear remedy and a reasonable deadline
-- Only the writer's feelings
-- A list of every past problem
-> Facts and a clear remedy lead to resolution.
+? "Your shop is terrible. I will never come back." What can the owner do with this letter?
+- Send a refund at once, since the customer is always right
+- Repair the item
+- Call the police
+* Very little: it has no facts and no request
+> Facts, effects, remedy and a date: none of them is here.
 ? What should a reply to a complaint do?
-- Defend the organisation at all costs
 * Thank, acknowledge, explain briefly, commit to action and close courteously
+- Defend the organisation at all costs, and admit nothing in writing
 - Blame the customer
 - Ignore the complaint's fair points
 > Calm, responsible replies build trust.
-? What is the first rule of a good personal letter?
-- Use formal vocabulary
-* Sound like yourself and share specific news the reader cares about
-- Fill the first page with greetings
-- Avoid any questions
-> Warmth and specific detail make personal letters work.
+? Which line would your friend abroad read twice?
+* Our cat has moved in with the neighbours, and will not discuss it.
+- I trust that this letter meets you in good health, as it leaves me.
+- Everything here is fine.
+- Greetings to all.
+> Specific news in your own voice.
 ? Which belongs in a condolence letter?
-- "Everything happens for a reason"
-- "I know exactly how you feel"
-* A specific memory of the person who died
-- Speculation about the cause of death
-> Specific, sincere memories comfort the bereaved.
+- Everything happens for a reason, as you will see one day.
+- What did the doctors say it was?
+* He mended my first bicycle.
+- You must be strong.
+> A specific memory is a gift.
 ? Which is a real apology?
-* I am sorry I missed your recital; I had promised to come, and I know you were looking out for me
 - I'm sorry if you felt upset
-- Sorry, but I was very busy
+- Sorry, but I was very busy that day, as I am sure you will understand
 - Let's not talk about it
+* I am sorry I missed your recital; I had promised to come, and I know you were looking out for me
 > It names the wrong and its effect without excuses.
-? How should you ask an elder for a reference?
-- At the last minute, with no details
-* Respectfully, with the purpose, deadline and information needed
-- By demanding it as a right
-- Through a friend without contacting the elder
-> Make it easy for the elder to help.
+? "Sir, I need a reference by tomorrow." What is the kindest change?
+* Ask two weeks earlier
+- Add "please", and three more "sirs" to be on the safe side
+- Ask his wife instead
+- Write it yourself and sign his name
+> Give the purpose, the deadline and time.
 ? What should an email's first two sentences contain?
+* The main point or request
 - A long greeting
 - An apology for writing
-* The main point or request
 - A list of attachments only
 > Readers on screens need the point first.
 ? How should bad news be delivered in a letter?
-- Hidden so the reader does not notice
-* With a courteous buffer, a brief reason, a clear decision and, where possible, an alternative
+- Hidden so well among the thanks that the reader does not notice it until later
 - In capital letters
 - Without any explanation
+* With a courteous buffer, a brief reason, a clear decision and, where possible, an alternative
 > Clear but kind delivery respects the reader.
 ? Which practice protects a confidential letter?
-- Copying it to everyone in the office
+- Copying it to everybody in the office, so that nobody feels left out
 - Forwarding it without permission
 * Addressing it to the specific person and marking it confidential
 - Posting it on a notice board
@@ -1078,3 +1325,4 @@ I enclose my CV and copies of my certificates, and I would welcome the opportuni
 - Joseph M. Williams and Joseph Bizup, Style: Lessons in Clarity and Grace
 - Lynne Truss, Eats, Shoots and Leaves
 - Plain English Campaign, How to Write Letters in Plain English
+- Abraham Lincoln, letter to Fanny McCullough (23 December 1862)

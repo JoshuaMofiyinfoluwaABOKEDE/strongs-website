@@ -1,11 +1,12 @@
 @slug exam-writing-skills-comprehension-short-answers-and-legible-handwriting
+@standard 2
 @title Exam Writing Skills: Comprehension, Short Answers and Legible Handwriting
 @category foundations
 @level Foundation
 @effort 2–3 hours a week
 @hours 12–15 hours
 @summary Write better in examinations: read instructions and command words correctly, plan your time, revise with past questions, answer comprehension questions of every kind, write precise short and structured answers, handle exam summaries, and present answers in clear, legible handwriting that examiners can read and reward.
-@about Many candidates know more than their scripts show. They misread the question, run out of time, write long answers that miss the point, copy whole sentences from a comprehension passage, or hand in pages the examiner can hardly read. This course teaches the practical writing skills that turn knowledge into marks in written examinations, from school tests and the BECE, WASSCE and NECO to university examinations and professional papers. You will learn to read instructions and command words; plan time and choose questions; revise in ways that build writing; read comprehension passages strategically; answer literal, inferential, vocabulary, figure-of-speech and grammar questions; write precise short answers and well-organised structured answers in any subject; approach summary questions under exam conditions; and improve the legibility, speed and presentation of your handwriting. Throughout, the course insists on honest preparation: exam malpractice is never an option for a Christian student. Examples are drawn from Nigerian classrooms and examinations, but no past question is reproduced; always check the current syllabus and instructions of your own examination.
+@about Many candidates know more than their scripts show. They misread the question, run out of time, write long answers that miss the point, copy whole sentences from a comprehension passage, or hand in pages the examiner can hardly read. This course teaches the practical writing skills that turn knowledge into marks in written examinations, from school tests and the BECE, WASSCE and NECO to university examinations and professional papers. You will learn to read instructions and command words; plan time and choose questions; revise in ways that build writing; read comprehension passages strategically; answer literal, inferential, vocabulary, figure-of-speech and grammar questions; write precise short answers and well-organised structured answers in any subject; approach summary questions under exam conditions; and improve the legibility, speed and presentation of your handwriting. Throughout, the course insists on honest preparation: exam malpractice is never an option for a Christian student. Examples are drawn from Nigerian classrooms and examinations, but no past question is reproduced; always check the current syllabus and instructions of your own examination. Every lesson has a chart, a time plan or a marked script, and three exercises with answers you open after trying. You will sit a complete comprehension on Benjamin Franklin's story of the whistle, and then compare your answers with a full set of marked ones.
 @audience Secondary school pupils preparing for BECE, WASSCE, NECO and similar examinations, university and polytechnic students, adults taking professional or qualifying examinations, and teachers and parents who support them.
 @prerequisites None: open to everyone. Builds on: Summary and Precis Writing. Leads to: Timed Writing Under Pressure. Related: Reading Critically as a Writer; Formal and Informal Letters; Critical Thinking and Clear Reasoning for Writers.
 @objectives
@@ -56,11 +57,15 @@ Command words tell you what kind of answer is wanted. Different subjects use the
 
 "Describe" and "explain" are often confused. Describing a market tells what it looks like; explaining why it is busy on Saturdays gives reasons.
 
+Learn these by heart. A candidate who *describes* when the question says *explain* may write well, and still lose most of the marks.
+
 ### Underline the key words
 For every question, underline or circle:
 1. The command word.
 2. The topic.
 3. Any limits: number of points ("Give **three** reasons"), time or place ("in **Nigeria** since **1999**"), or format ("in **not more than 50 words**").
+
+![An examination question marked up. Explain is in red: the command. Two causes is highlighted: the limit. Of flooding is in blue: the topic. In towns since 2010 is highlighted: the second limit. Numbered notes stand below.](/courses/exam-writing-skills-comprehension-short-answers-and-legible-handwriting/the-words-that-decide.svg "Read the red words first, then the blue, and only then the rest. (Illustrative example.)")
 
 ### Worked example: one topic, two questions
 An invented Economics paper asked two questions about the same topic. (Illustrative example.)
@@ -73,19 +78,6 @@ An invented Economics paper asked two questions about the same topic. (Illustrat
 
 A candidate who wrote only "medium of exchange" for Question B, or a long explanation of four functions for Question A, would lose marks and time.
 
-### Common command words and what they require
-| Command word | What it requires |
-| --- | --- |
-| State / List | Brief points, no explanation |
-| Define | The precise meaning of a term |
-| Describe | Features or events, in order, without explaining why |
-| Explain | Reasons or causes: why or how |
-| Compare | Similarities and differences |
-| Discuss | Several sides, with a conclusion |
-| Evaluate / Assess | Strengths and weaknesses, then a judgement |
-
-Learn these by heart. A candidate who "describes" when the question says "explain" may write well and still lose most of the marks.
-
 ### Common mistakes
 - Starting to write before reading the rubric.
 - Answering the topic but ignoring the command word.
@@ -94,7 +86,19 @@ Learn these by heart. A candidate who "describes" when the question says "explai
 - Writing explanations for "state" questions.
 
 ### Try it
-Find a past question paper for an examination you will take. Read the rubric and write down, in your own words, how many questions you must answer, which are compulsory and how marks are allocated. Then take five questions and underline the command word, topic and limits in each. For each question, write one sentence saying exactly what a full answer must contain.
+**1. Spot it.** What is the command word, and what is the limit? "Outline three duties of a local government chairman."
+
+**2. Fix it.** The question said, "State two uses of salt" (2 marks). A pupil wrote a page on where salt is mined. What should he have written?
+
+**3. Write it.** Write three questions on one topic you know well: one with *state*, one with *explain* and one with *evaluate*.
+
+:::answers Try first, then open the answers
+1. *Outline*, and *three*. She must give the main points briefly, and stop at three.
+2. Eleven words would have done: "1. It gives food flavour. 2. It helps to preserve meat." His page may have been excellent. It answered a different paper.
+3. Look at how much longer the third answer would have to be. The topic has not changed. One word has.
+:::
+
+**For your project:** Choose ten past questions and mark each one like the picture: command, topic, limits.
 
 ### Key takeaways
 - Read the rubric twice before you write.
@@ -137,6 +141,8 @@ Tobi, an invented SS3 pupil in Ibadan, spent 70 minutes on the first essay quest
 
 In her next mock examination she wrote a time plan, stopped her first answer at its planned time with a brief conclusion, and finished all three questions. Her score rose sharply, not because she knew more, but because she gave every question a fair share of time.
 
+![Two divided bars. First paper: question 1 took 70 minutes, questions 2 and 3 only 15 each. Next paper: question 1 took 40, question 2 took 30, question 3 took 30. The marks were 40, 30 and 30.](/courses/exam-writing-skills-comprehension-short-answers-and-legible-handwriting/where-tobis-time-went.svg "A hundred minutes, three questions. The gold bar ate the other two. (Illustrative example.)")
+
 ### Rough work and planning space
 Use rough work pages (where allowed) to jot quick plans before longer answers. A two-minute plan for a 20-minute answer saves time and produces better structure. Cross through rough work neatly before submitting if the instructions say so.
 
@@ -151,7 +157,19 @@ Your time budget only works if it has been practised. In the weeks before the ex
 - Not wearing or checking a watch.
 
 ### Try it
-Take a past paper for an examination you will sit. Work out minutes per mark and write a complete time plan. Then sit the paper under timed conditions, following your plan. Afterwards, note where you were early or late and adjust the plan for next time.
+**1. Spot it.** A paper has 60 marks and lasts 75 minutes. You keep 15 minutes for reading and checking. How long for a 20-mark question?
+
+**2. Fix it.** "I will spend as long as I need on each question." Mend this plan.
+
+**3. Write it.** Write the time plan for your next paper: three lines, with the clock times.
+
+:::answers Try first, then open the answers
+1. Twenty minutes. Sixty minutes for sixty marks is one minute a mark. It is not always so neat, but it is always that quick to work out.
+2. One good answer: "I will stop each answer at its time, leave six lines, and come back if I can." The first five marks of a new question are nearly always easier to win than the last two of an old one.
+3. Did you write clock times ("9.10 to 9.40"), and not only minutes? In the hall you will look at a clock.
+:::
+
+**For your project:** Make the full time plan for one real paper. Work out the minutes for each mark, and keep ten for the end.
 
 ### Key takeaways
 - Budget time in proportion to marks, keeping time for reading and checking.
@@ -190,6 +208,8 @@ Ask a teacher, tutor or strong classmate to mark practice answers and tell you:
 ### Honesty: no exam malpractice
 Exam malpractice includes copying from others, bringing in notes or phones, buying "expo" (leaked questions or answers), impersonation, paying officials, and collusion. It is wrong, it can lead to cancelled results, bans and prosecution, and it robs candidates of real learning. "A false balance is abomination to the LORD: but a just weight is his delight" (Proverbs 11:1). Be faithful, as Daniel was. If someone offers "expo", refuse, and report it to a trusted teacher or official.
 
+![Two bars for eight hours of revision. First pupil: 7 and a half hours reading notes, half an hour writing. Second pupil: 2 hours reading, 4 hours writing timed answers in gold, 2 hours checking them.](/courses/exam-writing-skills-comprehension-short-answers-and-legible-handwriting/reading-or-writing.svg "Two weeks, the same number of hours. Only one of these pupils has practised what the examination will ask. (Illustrative example.)")
+
 ### Managing nerves
 Anxiety is normal before examinations. Prepare well, sleep properly the night before, eat, arrive early with the right materials, and pray. "Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God" (Philippians 4:6). In the hall, if your mind goes blank, breathe slowly, read the question again, and start with any point you know.
 
@@ -204,7 +224,19 @@ Chinedu, an invented SS3 pupil in Enugu, used to read his notes for hours and st
 - Being drawn into exam malpractice.
 
 ### Try it
-Make a two-week revision plan for one subject that includes writing at least four timed answers to past questions. Ask a teacher or classmate to mark two of them using the four feedback questions. If your examination body publishes examiners' reports, read one and list three common mistakes you will avoid.
+**1. Spot it.** Which of these is writing practice? (a) reading notes aloud; (b) a timed answer to a past question; (c) underlining a textbook; (d) writing down all you know, with the book shut.
+
+**2. Fix it.** "I have learnt fifteen past answers by heart, so I am ready." What will go wrong?
+
+**3. Write it.** A friend shows you a phone and says, "It's tomorrow's paper. Everybody has seen it." Write what you will say.
+
+:::answers Try first, then open the answers
+1. (b) and (d). The others may help you to know. They will not teach your hand to say it.
+2. The question will be *nearly* the same. He will write the answer that he learnt, and not the one that was asked.
+3. One good answer: "No, thank you. I would rather fail as myself." (Illustrative example.) Then tell a teacher whom you trust. You need not make a speech. You need only not take the phone.
+:::
+
+**For your project:** Put four timed answers into your next two weeks, on four real dates.
 
 ### Key takeaways
 - Revise by writing, not only by reading.
@@ -221,16 +253,16 @@ Make a two-week revision plan for one subject that includes writing at least fou
 - Count the pages
 > The rubric tells you how many questions to answer and how.
 ? Which command word asks for reasons why or how something happens?
-- State
+* Explain
+- State, with no reason given
 - List
 - Name
-* Explain
 > "Explain" requires reasons, not just points.
 ? A question says "State four functions of money" for 4 marks. What is the best answer?
-* Four brief, accurate points
 - A long essay on money
 - Two well-explained functions
 - One function explained in detail
+* Four brief, accurate points
 > "State" asks for brief points matching the number required.
 ? In a 2-hour, 100-mark paper with 10 minutes reserved, about how long should a 20-mark question take?
 - 10 minutes
@@ -239,26 +271,26 @@ Make a two-week revision plan for one subject that includes writing at least fou
 - 60 minutes
 > 110 minutes ÷ 100 marks is about 1.1 minutes per mark.
 ? What should you do when your planned time for a question runs out?
+- Keep going until the answer is as perfect as you can make it
 * Move on, returning later if time allows
-- Keep going until it is perfect
 - Start the question again
 - Leave the hall
 > Giving each question its share of time protects your total.
-? Why should past questions not be memorised as fixed answers?
-- They are always repeated exactly
-- Examiners never use past questions
-* Questions are rarely repeated word for word, and memorised answers often miss the question asked
-- Memorising is illegal
-> Use past questions to learn tasks, not to memorise answers.
-? What are WAEC's Chief Examiners' Reports useful for?
-- Finding leaked questions
-- Choosing a school
-- Registering for examinations
-* Learning common mistakes candidates make
-> They describe strengths and weaknesses in candidates' answers.
+? A candidate learnt "Causes of the civil war" by heart. The paper asks for its *effects*. What is the danger?
+- He will finish too early and leave the hall
+- He will be accused of having seen the paper
+* He will write the causes
+- There is none, since the topic is the same
+> Learnt answers fit the question that was learnt, and not the one set.
+? You want to know why other candidates lost marks last year. Where should you look?
+- In the answer booklet of a friend who passed well
+- On a website that sells answers
+- In the timetable
+* In the Chief Examiners' report
+> Such reports describe common strengths and weaknesses.
 ? Someone offers you "expo" before an examination. What should you do?
-- Buy it but not use it
 * Refuse it and report it to a trusted teacher or official
+- Buy it, but only to see whether it is real, and not use it
 - Share it with friends
 - Use it only for one question
 > Exam malpractice is dishonest and can lead to serious penalties.
@@ -305,6 +337,8 @@ Read this invented passage. (Illustrative example.)
 
 **Clues:** "with dread", "Yet the same residents…", "until each household…".
 
+![Part of the flooding passage with six numbered marks: with dread, feeling; blocks the water's path, cause; a brown river, figure of speech; Yet, the turn to the writer's real view; a little, faint praise; until, the condition.](/courses/exam-writing-skills-comprehension-short-answers-and-legible-handwriting/the-passage-marked-up.svg "The Agbado Street passage as a good candidate leaves it: few marks, and each one has a job. (Illustrative example.)")
+
 ### Dealing with difficult passages
 Some passages are hard: old-fashioned language, technical topics, long sentences. Do not panic. Focus on understanding enough to answer the questions. Break long sentences into parts. Use context to guess unfamiliar words. Answer the questions you can first, then return.
 
@@ -316,7 +350,19 @@ Some passages are hard: old-fashioned language, technical topics, long sentences
 - Spending too long on one hard question.
 
 ### Try it
-Choose a passage of about 400 words from a newspaper editorial or a comprehension past paper. Skim it, read the questions (or write five of your own), then read carefully and mark the passage. Write the main idea of each paragraph in five to eight words in the margin, and state the writer's purpose and attitude with two clues for each.
+**1. Spot it.** Where does this writer's real opinion begin? "The new road is wide, and it was finished on time. Yet no one asked the farmers whose land lies under it."
+
+**2. Fix it.** A pupil read the passage four times and had eleven minutes left for eight questions. What order would have served him better?
+
+**3. Write it.** Take one paragraph from a newspaper. Write its main idea in six words.
+
+:::answers Try first, then open the answers
+1. At *Yet*. The praise before it is fair, and it is also a way of clearing the throat.
+2. Skim once, read the questions, then read slowly with the questions in mind. That is two readings and not four, and the second one has a purpose.
+3. If you needed fifteen words, you have probably put an example in. Take it out, and count again.
+:::
+
+**For your project:** Mark up one passage with no more than six marks. For each, write one word in the margin to say why it is there.
 
 ### Key takeaways
 - Skim the passage, read the questions, then read carefully with purpose.
@@ -359,6 +405,8 @@ Inferential questions need reasoning from evidence in the passage:
 
 Avoid wild guesses unsupported by the passage.
 
+![Three rows. Literal: the answer lies on the line, one step. Inferential: two clues joined, two steps. Evaluative: the clues, and then your own judgement, three steps.](/courses/exam-writing-skills-comprehension-short-answers-and-legible-handwriting/stated-or-suggested.svg "How far must you walk from the words on the page?")
+
 ### Full sentences or short answers?
 Follow the instruction. If none is given, a short but complete answer is usually safest: clear enough to stand alone. For example, to "Who organised the sanitation exercise?", the answer "The council" is clear. For "Why…?" questions, a full sentence with "because" is often clearer.
 
@@ -380,7 +428,19 @@ Follow the instruction. If none is given, a short but complete answer is usually
 - Writing very long answers to 1-mark questions.
 
 ### Try it
-Using the passage from your previous Try it, or a past comprehension paper, write answers to at least eight questions: some literal, some inferential, one evaluative. Answer all in your own words. Then compare your answers with the passage: underline any phrase of four or more words you copied, and rewrite it.
+**1. Spot it.** Literal, inferential or evaluative? (a) "What time did the rain begin?" (b) "How do we know that Mrs Eze was worried?" (c) "Was the council right?"
+
+**2. Fix it.** Passage: "She looked at the clock, then at the gate, then at the clock again." Question: "How did she feel?" A pupil wrote: "She looked at the clock." Mend it.
+
+**3. Write it.** Write one question of each kind on something you read this week. Then answer the second.
+
+:::answers Try first, then open the answers
+1. (a) literal, (b) inferential, (c) evaluative.
+2. "She was anxious, because she kept looking from the clock to the gate, as if someone was late." First the feeling, and then the evidence. He had given only the evidence.
+3. Does your answer to the second have a *because* in it? It should. An inference without its clue is only a guess.
+:::
+
+**For your project:** Answer your eight questions. Then draw a line under any four words in a row that came from the passage. Change them.
 
 ### Key takeaways
 - Literal questions ask what the passage says; inferential ones ask what it suggests; evaluative ones ask for your judgement.
@@ -401,6 +461,8 @@ To answer:
 4. Test it by reading the sentence with your word in place. It must fit grammatically and keep the meaning.
 
 **Example:** In "residents watch the gutters with **dread**", a good replacement is "fear". "Fearful" would not fit, because the sentence needs a noun.
+
+![The phrase watch the gutters with, then a gap, with four words tried in it. Fear fits, in gold. Fearful, afraid and frighten are struck out, with the reasons: adjective, adjective, verb.](/courses/exam-writing-skills-comprehension-short-answers-and-legible-handwriting/does-it-fit-the-gap.svg "Try the word in the gap. The sentence itself will tell you.")
 
 ### Figures of speech
 Questions may ask you to identify a figure of speech and explain its meaning or effect.
@@ -448,6 +510,58 @@ Then reply to two classmates with these three questions:
 
 Be kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.
 
+### A complete comprehension: "The Whistle"
+This is a real passage, and it is not an easy one. It was written in 1779 by Benjamin Franklin, in a letter to a friend. Give yourself twenty-five minutes. Skim, read the questions, read again, and write your answers before you go on.
+
+> When I was a child of seven year old, my friends, on a holiday, filled my pocket with coppers. I went directly to a shop where they sold toys for children; and being charmed with the sound of a *whistle*, that I met by the way in the hands of another boy, I voluntarily offered and gave all my money for one. I then came home, and went whistling all over the house, much pleased with my *whistle*, but disturbing all the family. My brothers, and sisters, and cousins, understanding the bargain I had made, told me I had given four times as much for it as it was worth; put me in mind what good things I might have bought with the rest of the money; and laughed at me so much for my folly, that I cried with vexation; and the reflection gave me more chagrin than the *whistle* gave me pleasure.
+>
+> This, however, was afterwards of use to me, the impression continuing on my mind; so that often, when I was tempted to buy some unnecessary thing, I said to myself, *Don't give too much for the whistle*; and I saved my money.
+>
+> As I grew up, came into the world, and observed the actions of men, I thought I met with many, very many, who *gave too much for the whistle*.
+>
+> When I saw one too ambitious of court favor, sacrificing his time in attendance on levees, his repose, his liberty, his virtue, and perhaps his friends, to attain it, I have said to myself, *This man gives too much for his whistle*.
+>
+> When I saw another fond of popularity, constantly employing himself in political bustles, neglecting his own affairs, and ruining them by neglect, *He pays, indeed*, said I, *too much for his whistle*.
+>
+> If I knew a miser who gave up every kind of comfortable living, all the pleasure of doing good to others, all the esteem of his fellow citizens, and the joys of benevolent friendship, for the sake of accumulating wealth, *Poor man*, said I, *you pay too much for your whistle*.
+
+*Source: Benjamin Franklin, letter of 10 November 1779, public domain (extract). A "levee" was a morning reception held by a king or a great man; "chagrin" is vexation or annoyance.*
+
+**The questions (20 marks):**
+
+1. How did the boy come to own the whistle? (2)
+2. Why did he stop enjoying it? (2)
+3. How was the experience "of use" to him later? (2)
+4. In your own words, what does the ambitious man pay for his whistle? Give two things. (2)
+5. What does "the whistle" stand for in the rest of the passage? (3)
+6. What is the writer's attitude to the miser? Support your answer. (3)
+7. Find a word that can replace each of these in the passage: (a) *folly*; (b) *esteem*. (2)
+8. "political bustles": what does the word *bustles* suggest about the man's activity? (2)
+9. "when I was tempted to buy some unnecessary thing": give the grammatical name and function of this expression. (2)
+
+### A finished set of answers, and why they earn the marks
+
+| No. | Answer | Why it works |
+|---|---|---|
+| 1 | He heard another boy blowing one, liked the sound, and gave him all his money for it. | Two facts, in his own words |
+| 2 | His family told him that he had paid four times its value, and he was ashamed. | The reason, and the feeling |
+| 3 | It taught him not to waste money. When he wanted something that he did not need, he remembered the whistle. | A result, and how it worked |
+| 4 | His peace of mind, and perhaps his friends. | Two were asked for, and two are given |
+| 5 | Anything that people want too much and pay for with something more valuable, such as popularity or riches. | It goes beyond the toy, and gives an example |
+| 6 | He pities him. He calls him "Poor man", and lists the good things that the miser has given up. | The attitude, and *two* pieces of evidence |
+| 7 | (a) foolishness; (b) respect | Both are nouns, and one word each |
+| 8 | That he is always busy, but gets little of value done. | It explains the *suggestion*, and not only the meaning |
+| 9 | Adverbial clause of time; it modifies the verb "said". | Full name, and exact function |
+
+**Where candidates lose marks on this passage:**
+
+- **Question 1.** "He went to a shop where they sold toys." The passage says so, but he bought the whistle *from a boy on the way*. The shop is there to catch those who read only the first line.
+- **Question 4.** "His repose, his liberty, his virtue." That is lifted, and there are three.
+- **Question 5.** "The whistle is a toy." It was, in paragraph one. The question said *in the rest of the passage*.
+- **Question 7.** "foolish" for *folly*. An adjective cannot stand where a noun stood.
+
+Now mark your own answers out of 20. Be as strict as a stranger.
+
 ### Common mistakes
 - Choosing a synonym of the wrong part of speech or form.
 - Giving several alternatives instead of one answer.
@@ -456,7 +570,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Giving vague grammatical names.
 
 ### Try it
-From a passage of your choice, select six words and find a replacement for each that fits the sentence. Find two figures of speech, name them and explain their effect. Then choose three phrases or clauses and give the grammatical name and function of each. Check your grammar answers with a teacher or grammar textbook.
+**1. Spot it.** Which fits? "The crowd listened in ___." (a) silent; (b) silence; (c) silently.
+
+**2. Fix it.** "'The rain attacked the roofs' is a simile, because it compares the rain to a soldier." Correct this answer.
+
+**3. Write it.** Write one sentence with a figure of speech about your school or your street. Then explain its effect, as if for two marks.
+
+:::answers Try first, then open the answers
+1. (b). After *in* we need a noun. The meaning of all three is the same. The place in the sentence is not.
+2. "It is **personification**, because the rain is given a human action." There is no *like* or *as*. A soldier may well be in our minds, but he is not on the page.
+3. One good answer: "The bell cleared its throat before it rang." "This is personification. It makes the old bell seem like a tired speaker, and it is gently funny." (Illustrative example.) The first sentence names it. The second says what it *does*.
+:::
+
+**For your project:** Look at the questions you got wrong on "The Whistle". Was it the reading, the words or the grammar? Practise that one first.
 
 ### Key takeaways
 - Vocabulary replacements must fit the context, part of speech and form.
@@ -473,17 +599,17 @@ From a passage of your choice, select six words and find a replacement for each 
 - Read only the questions and guess
 > Reading the questions early lets you read the passage with purpose.
 ? Where is the writer's real view often found?
-* After contrast words such as "however", "but" or "yet"
 - In the title only
 - In the first word
-- In the longest sentence
+* After contrast words such as "however", "but" or "yet"
+- In the longest sentence, wherever that sentence happens to stand
 > Contrast words often introduce the writer's own position.
-? What is "lifting"?
-- Answering in your own words
-* Copying whole sentences or long phrases from the passage
-- Skipping a question
-- Underlining key words
-> Lifting is often penalised because it does not show understanding.
+? Passage: "The residents watch the gutters with dread." Which answer has been lifted?
+* They watch the gutters with dread.
+- They are afraid whenever it begins to rain hard.
+- Heavy rain frightens the people of the street.
+- They fear the floods.
+> It copies the words of the passage.
 ? "Give two reasons" requires:
 - One detailed reason
 - Three reasons to be safe
@@ -497,22 +623,22 @@ From a passage of your choice, select six words and find a replacement for each 
 * Inferential
 > Inferential answers are worked out from clues.
 ? In "residents watch the gutters with dread", which replacement fits?
-* fear
 - fearful
+* fear
 - afraid
 - frighten
 > The sentence needs a noun, so "fear" fits.
 ? "The street becomes a brown river" is an example of:
+* Metaphor
 - Simile
 - Hyperbole
-* Metaphor
 - Euphemism
 > It states that one thing is another, without "like" or "as".
 ? What is the grammatical name of "who complain loudest about flooding" in "the same residents who complain loudest about flooding"?
 - Adverbial phrase
 * Adjectival (relative) clause
 - Noun clause
-- Main clause
+- Main clause, because it has both a subject and a finite verb
 > It qualifies the noun "residents".
 
 # Short answers, structured answers and summaries | Precision in every subject.
@@ -566,6 +692,8 @@ An invented Biology test asked: (Illustrative example.)
 **Q3:** "Define osmosis." (2 marks)
 **Better:** "Osmosis is the movement of water molecules from a region of higher water concentration to a region of lower water concentration through a partially permeable membrane."
 
+![Two answers to State two functions of the skin, two marks. The first runs to five lines and earns one tick near its end. The second has two short numbered lines and a tick beside each.](/courses/exam-writing-skills-comprehension-short-answers-and-legible-handwriting/one-mark-one-point.svg "The tick is for the point, and not for the sentence. (Illustrative example.)")
+
 ### Showing working in calculations
 In Mathematics, the sciences, Economics and Accounting, short answers often involve calculation. Show each step clearly: the formula, the figures substituted, the working and the final answer with its unit, underlined. Many marking schemes give method marks for correct working even when the final answer is wrong, so a bare answer risks losing marks that working would have earned. Write neatly enough that each line can be followed.
 
@@ -583,7 +711,19 @@ Short answers earn more marks when they use the correct technical terms of the s
 - Wrong or missing question numbers.
 
 ### Try it
-Take ten short-answer questions from a past paper in one subject. Answer each in the length suited to its marks, using numbered points where appropriate and correct technical terms. Then ask a teacher or use the textbook to check each point. Rewrite any definition that is incomplete.
+**1. Spot it.** How many points would you give for each? (a) "Name the capital of Kwara State." (1) (b) "State three uses of water." (3) (c) "Explain one cause of erosion." (2)
+
+**2. Fix it.** "Evaporation is when water dries." Make it a definition.
+
+**3. Write it.** Choose a term from your own subject. Define it in one sentence: what kind of thing is it, and what makes it different?
+
+:::answers Try first, then open the answers
+1. (a) one; (b) three; (c) one, with a reason. In (c) the second mark is for the *because*.
+2. "Evaporation is the **process** by which a liquid changes into a vapour at its surface." *Is when* is nearly always the start of a weak definition. Say what kind of *thing* it is.
+3. Check it with your textbook. If your wording is different and every part is there, you have understood it. If a part is missing, add that part to your revision card.
+:::
+
+**For your project:** Answer your five short questions. Put a tick beside each separate point. Do the ticks match the marks?
 
 ### Key takeaways
 - Examiners reward specific, relevant points, not length.
@@ -612,6 +752,8 @@ A reliable pattern for body paragraphs is Point, Explain, Example (sometimes ext
 | Example | Gives evidence or illustration | "In Nigeria, the National Assembly makes laws for the federation, and State Houses of Assembly make laws for their states." |
 
 Repeat for each point. Start each with a clear signpost: "First", "Second", "Another function is…".
+
+![The improved answer about migration with bands down its side: definition, 1; first cause: point 1, explain 2, example 1; second cause: point 1, explain 2, example 2. Total 10.](/courses/exam-writing-skills-comprehension-short-answers-and-legible-handwriting/a-ten-mark-answer.svg "The migration answer from this lesson, with the marks where an examiner would put them. (Illustrative example.)")
 
 ### Using diagrams
 In subjects such as Biology, Geography, Physics, Agricultural Science and Technical Drawing, diagrams can earn marks.
@@ -647,7 +789,19 @@ In Literature and Christian Religious Studies, support points with close referen
 - Missing conclusions in "discuss" and "evaluate" questions.
 
 ### Try it
-Choose a 10- or 15-mark structured question from a past paper in any subject. Write a short plan listing your points. Then write the answer using Point, Explain, Example for each paragraph, with a brief introduction and, if needed, a conclusion. Compare it with your textbook or a marking scheme and note any point you missed.
+**1. Spot it.** Point, explanation or example? (a) "Villages offer few jobs outside farming." (b) "In Benue, many young men leave after the yam harvest." (c) "First, people move to find work."
+
+**2. Fix it.** "Education is important. It is very important. It helps people in many ways." Give this paragraph something for the examiner to tick.
+
+**3. Write it.** Write one paragraph on "Explain one benefit of reading". Label its three parts.
+
+:::answers Try first, then open the answers
+1. (a) explanation, (b) example, (c) point.
+2. One good answer: "Education raises a family's income. A person who can read and count can do skilled work, which is better paid. A trained nurse, for example, earns more than an unskilled ward cleaner." One point, one reason, one example. The first version had said the same thing three times.
+3. Cover the example. Does the paragraph still make sense? Cover the explanation. Now something is missing. That is the part which candidates leave out most often.
+:::
+
+**For your project:** Write your structured answer. Then draw the bands down its side, and give yourself marks.
 
 ### Key takeaways
 - Use a short introduction, one paragraph per point and a conclusion where judgement is needed.
@@ -706,6 +860,8 @@ Each sentence holds one point, in the candidate's own words, with no examples or
 ### Timing
 Allocate time by marks like any other question. Spend the first part of your time finding and checking points, not writing. A summary that finds all the right points briefly will earn more than a long, polished summary that misses some. If you finish early, use the remaining minutes to compare your points with the passage once more, checking that none has been left out and that no sentence carries two.
 
+![A passage on why young people read less, with four points in gold numbered 1 to 4, and the examples and asides in grey.](/courses/exam-writing-skills-comprehension-short-answers-and-legible-handwriting/from-passage-to-points.svg "What to take from the passage, and what to leave behind. (Illustrative example.)")
+
 ### Counting words quickly
 Many summary questions set a word limit. Counting every word wastes time. Instead, count the words in three of your lines, find the average per line, and multiply by the number of lines. Practise this method with past questions so that you know roughly how many lines your handwriting needs for 50, 80 or 100 words. Stay within the limit; examiners may stop reading or deduct marks when an answer goes far over.
 
@@ -717,7 +873,19 @@ Many summary questions set a word limit. Counting every word wastes time. Instea
 - Copying long phrases from the passage.
 
 ### Try it
-Take a summary question from a past paper, or create one for a 400-word passage. Set a timer for the time your examination allows. Follow the five-step method and write your answer. Afterwards, check: Did you find every relevant point? Does each sentence hold one point? Did you lift any phrase of more than four words?
+**1. Spot it.** Point or example? (a) "Books are dear." (b) "A novel costs ₦5,000 in our town." (c) "Few schools have a library."
+
+**2. Fix it.** "Books cost too much, and many schools have no library, for example ours, which was turned into a store." The instruction was *one sentence for each point*.
+
+**3. Write it.** Summarise yesterday in three sentences, one for each thing that mattered. No examples.
+
+:::answers Try first, then open the answers
+1. (a) and (c) are points. (b) is what proves (a), and it must stay behind.
+2. "Books cost too much. Many schools have no library." Two points, two sentences. The store may be the saddest part of it, but nobody asked.
+3. Was it hard to leave out the best story? It always is. That is the skill.
+:::
+
+**For your project:** Do your timed summary. Mark the points in the passage *before* you write a word of the answer.
 
 ### Key takeaways
 - Read the instruction for what, how many and in what form.
@@ -728,47 +896,47 @@ Take a summary question from a past paper, or create one for a 400-word passage.
 
 ### Quiz
 ? A question worth 1 mark asks you to name an organ. What is the best answer?
-- A paragraph describing the organ
 * The name of the organ
+- A paragraph describing the organ
 - Two possible organs
 - A diagram only
 > A 1-mark naming question needs only the correct name.
-? Which definition of inflation is best?
-- Inflation is when things are costly
-- Inflation is bad for the economy
-- Inflation is when money is printed
-* Inflation is a persistent rise in the general level of prices of goods and services over a period
-> A good definition gives the category and distinguishing features accurately.
-? Why should each short-answer point have its own sentence or numbered line?
-* The examiner can see and credit each point clearly
-- It uses more paper
-- It looks longer
-- It is required by law
-> Combined points may be missed by the examiner.
-? What does "Point, Explain, Example" help you build?
-- A title
-- A diagram
-* Clear body paragraphs in structured answers
-- A reference list
-> Each paragraph states, explains and illustrates one point.
+? Which of these is a definition, and not a complaint?
+- Inflation is when things in the market are too costly for people to buy.
+- Inflation is bad for traders.
+- Inflation is caused by greed.
+* Inflation is a persistent rise in the general level of prices.
+> It says what kind of thing it is and what marks it out.
+? A pupil put four correct points into one long sentence, and got two marks. Why?
+* Two of them were hard to see
+- Examiners stop after the tenth word
+- Long sentences are forbidden in short answers
+- He should have written six
+> One point to a line lets the examiner tick each one.
+? "First, the legislature makes laws." What should come next?
+- A second function, so that no time is lost
+* How it does so
+- The conclusion
+- The date
+> Point, then explain, then example.
 ? How should labels on an exam diagram usually be drawn?
-* With straight ruled lines and neat labels outside the drawing
-- In ink with curved arrows
+- In ink, with curved arrows that cross the drawing where they must
 - Inside the drawing in small writing
 - Without any lines
+* With straight ruled lines and neat labels outside the drawing
 > Clear labels help examiners award marks.
-? What do "discuss" and "evaluate" answers need that "state" answers do not?
-- Diagrams
-- Definitions only
-* Balanced points and a reasoned judgement
-- More examples of the same point
-> These command words require weighing and concluding.
-? A summary instruction asks for "the problems faced by farmers". What should you include?
-- Every point in the passage
-- The writer's biography
-- Examples of each problem
-* Only the problems faced by farmers
-> Summarise only the information requested.
+? "Evaluate the work of the council." Which last sentence fits?
+- The council was created by law in 1976 and has twelve members.
+- In conclusion, this is the end of my answer.
+* On balance, it has done more good than harm.
+- There are many councils.
+> "Evaluate" asks for a judgement.
+? "Summarise the problems faced by farmers." Which should you leave out?
+- They cannot find buyers at harvest.
+- The road to the market floods.
+* They won a state prize last year.
+- Seed has become too dear.
+> A prize is not a problem.
 ? Which summary sentence correctly follows "one sentence for each point"?
 - Books cost too much and schools lack libraries.
 * Books cost too much for many families.
@@ -803,6 +971,8 @@ Numbers deserve the same care: distinguish 1 and 7, 4 and 9, 5 and 6, and 0 and 
 ### Print or joined?
 Both printed and joined (cursive) handwriting can be legible. Joined writing is often faster once learnt; print can be clearer for some writers. What matters is that every letter is readable. Many people write a mixture, joining some letters and not others. If your joined writing becomes unreadable at speed, use more printed letters.
 
+![The words Good harvest written on ruled lines, twice. In the upper, letters of uneven height and slant run together and climb off the line. In the lower, they are even, spaced and on the line. Four numbered notes: shape, size, space, slope.](/courses/exam-writing-skills-comprehension-short-answers-and-legible-handwriting/four-features-of-a-line.svg "One line, four things to look at. The upper line has four faults.")
+
 ### Tools and grip
 - Use a pen that flows smoothly without smudging; bring spares to the examination.
 - Use a relaxed grip: many teachers recommend a tripod grip, holding the pen between thumb and index finger, resting on the middle finger. Gripping too tightly causes fatigue and shaky letters.
@@ -824,7 +994,19 @@ Amaka practised for 10 minutes a day for four weeks: writing the round letter fa
 - Gripping the pen too tightly.
 
 ### Try it
-Copy a 100-word paragraph in your normal handwriting. Ask someone to read it aloud and mark every word they hesitate over. Check your writing against the four features and the letter families, and identify your three biggest problems. Practise them for 10 minutes a day for two weeks, then copy the same paragraph again and compare.
+**1. Spot it.** Which two letters or figures might be confused? (a) an open *a*; (b) a *7* with no bar; (c) an *n* with a flat top; (d) a *4* closed at the top.
+
+**2. Fix it.** "hewentto themarket". What is the one thing that would help most?
+
+**3. Write it.** Write "a quick brown goat jumped over nine lazy dogs" at your normal speed. Which letter would a stranger misread first?
+
+:::answers Try first, then open the answers
+1. (a) *u*, or *o* if it closes badly; (b) *1*; (c) *u*; (d) *9*. An examiner who has to guess may guess wrong.
+2. Space. Leave the width of a small *o* between words. Of all the changes you can make to your hand, this is the quickest.
+3. Practise that one letter for five minutes tonight, and only that one. In a week, choose the next.
+:::
+
+**For your project:** Make your "before" sample today, and date it. You cannot make it later.
 
 ### Key takeaways
 - Examiners can only credit what they can read.
@@ -866,6 +1048,8 @@ Your writing hand needs training like any muscle.
 | Tiredness | Sleep well before the examination; eat a proper meal; drink water if allowed |
 | Pressing too hard | A smooth pen and light pressure reduce effort |
 
+![A graph over six weeks. Bars show minutes of writing without a break: 105, 120, 135, 150, 165, 180. A line above shows words a minute, rising slowly from 17 to 21.](/courses/exam-writing-skills-comprehension-short-answers-and-legible-handwriting/ibrahims-saturdays.svg "Six Saturdays. The time rises by fifteen minutes a week, and the line of legible words does not fall. (Illustrative example.)")
+
 ### Keeping quality to the end
 Handwriting often deteriorates in the final questions just when time is shortest. Plan your time so that you are not forced into a frantic final rush. If you notice your writing becoming hard to read, slow down slightly: a slower readable answer earns more than a fast unreadable one.
 
@@ -885,7 +1069,19 @@ Small practical choices affect speed and comfort. Use a pen that writes smoothly
 - Using text-message spellings in examination answers.
 
 ### Try it
-Measure your handwriting speed: copy any passage for three minutes and calculate words per minute. Ask someone to check legibility. Then plan two weeks of practice that includes daily handwritten work and at least two full-length timed papers. Measure your speed and legibility again at the end and record the change.
+**1. Spot it.** You copied 57 words in three minutes. What is your speed? How long would 400 words take?
+
+**2. Fix it.** "I'll rest my hand completely for the last two weeks before the examination." What would you say?
+
+**3. Write it.** Write by hand for ten minutes without a stop. In which minute did your hand begin to complain?
+
+:::answers Try first, then open the answers
+1. Nineteen words a minute. Four hundred would take about 21 minutes of *copying*. Composing is slower, so allow more.
+2. Rest it the night before, and not for a fortnight. A runner does not lie in bed for two weeks before a race.
+3. Next time, stretch your fingers one minute before that. A small rest taken early is worth a long one taken late.
+:::
+
+**For your project:** Fix the day of your weekly long paper. Write the six lengths on the calendar now.
 
 ### Key takeaways
 - Aim for the fastest speed that remains easily readable.
@@ -929,6 +1125,8 @@ Keep the last five to ten minutes of each paper for checking. In order:
 ### Spelling and key terms
 Misspelt technical terms can cost marks in some subjects, and spelling and punctuation matter greatly in English papers. During the check, look especially at key terms and names you used often. If you are unsure of a spelling, choose a simpler word you can spell correctly, when that keeps the meaning.
 
+![Bars of marks saved: finding the missing part 3(b), 4 marks, in gold; one wrong key word put right, 1; a number made readable, 1; a question number corrected, 2. Total 8 marks in 8 minutes.](/courses/exam-writing-skills-comprehension-short-answers-and-legible-handwriting/the-last-eight-minutes.svg "Grace's last eight minutes. A forgotten part, 3(b), was worth four marks. (Illustrative example.)")
+
 ### After the examination
 Resist the urge to compare every answer with friends straight away; it often increases anxiety without changing anything. Rest, eat and prepare for the next paper. When results and feedback come, study them to improve. Whatever the outcome, remember that your worth does not rest on a grade, and that faithful effort is pleasing to God.
 
@@ -943,7 +1141,19 @@ Grace, an invented candidate in a Lagos secondary school, kept eight minutes at 
 - Using all the time for writing and none for checking.
 
 ### Try it
-Take a practice answer script you have written under timed conditions. Check it using the seven-step final check and list every problem you find. Practise neat corrections: rewrite one page using single-line corrections and an asterisk for an added point. Then, in your next timed practice, reserve ten minutes for checking and note what you catch.
+**1. Spot it.** Which correction is best? (a) heavy black scribble; (b) one neat line, and the right word above; (c) the wrong word in brackets.
+
+**2. Fix it.** You have three minutes left. You can improve one sentence of question 1, or see whether every part of every question has been answered. Which?
+
+**3. Write it.** Write the final check as a list of five words that you can carry in your head.
+
+:::answers Try first, then open the answers
+1. (b). With (a), the examiner wonders what is under there. With (c), she may think that you meant both.
+2. The second. A better sentence may earn one mark. A forgotten part is worth all of its marks.
+3. One good answer: "Number, parts, limits, slips, name." (Illustrative example.) Say it on the way to the hall. Nobody can take that in for you, and nobody can stop you from bringing it.
+:::
+
+**For your project:** Check your whole portfolio with your five words. Then make your "after" sample, and lay it beside the "before".
 
 ### Remember it
 ![Memory chart in rows and columns: What command words want. Columns: Do this, Not this. State, Give the fact, Explain it; Describe, Say what it is like, Say why; Explain, Say how or why, Only list; Compare, Likeness, difference, Two separate notes; Discuss, Both sides, a view, One side; Summarise, Main points only, Examples; Justify, Give reasons, Repeat the answer.](/courses/exam-writing-skills-comprehension-short-answers-and-legible-handwriting/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -956,53 +1166,53 @@ Take a practice answer script you have written under timed conditions. Check it 
 - After the examination, rest, learn from feedback and keep perspective.
 
 ### Quiz
-? Why does legible handwriting matter in examinations?
-- It is graded as a separate subject
-- Neat scripts always score full marks
-* Examiners can only credit what they can read
-- It makes answers longer
-> Unreadable words cannot earn marks.
-? Which is a common legibility problem with round letters?
-* Leaving the tops of a, d, g, o and q open, so they look like other letters
-- Making them too round
-- Writing them on the line
-- Making them small
-> Closed tops keep round letters distinct.
+? An examiner cannot tell whether a figure is 1 or 7. What will usually happen?
+- She will telephone the school and ask the candidate
+- She will choose the right one
+- The whole script will be cancelled
+* It cannot be credited
+> Only what can be read can be marked.
+? "The cat sat" looks like "The cut sut". Which letter needs work?
+* a, closed at the top
+- t, crossed much lower down on its stem
+- c, made larger
+- h
+> An open "a" is easily read as "u".
 ? How much space should usually be left between words?
-- None
-* About the width of a small "o"
+- None, so that the line looks neat and full from end to end
 - A full line
+* About the width of a small "o"
 - Two centimetres
 > Consistent word spacing makes writing easy to read.
 ? Which tip helps left-handed writers?
-- Gripping the pen very tightly
+- Gripping the pen very tightly and close to the point
+* Tilting the paper clockwise and using quick-drying ink
 - Holding the pen at its very tip
 - Writing only in pencil
-* Tilting the paper clockwise and using quick-drying ink
 > These habits improve visibility and reduce smudging.
 ? What is the best way to build writing stamina before a long examination?
-- Typing all notes on a phone
+- Typing all of your notes on a phone, so that your hand stays fresh
+* Practising full-length handwritten papers, increasing time gradually
 - Writing only on the day of the examination
 - Avoiding writing to rest the hand
-* Practising full-length handwritten papers, increasing time gradually
 > The hand needs training like any muscle.
 ? If your handwriting becomes unreadable near the end of a paper, you should:
-* Slow down slightly so it stays readable
 - Write even faster
-- Switch to text-message spellings
+- Switch to text-message spellings, which are quicker
+* Slow down slightly so it stays readable
 - Stop writing
 > A slower readable answer earns more than a fast unreadable one.
 ? How should you correct a single wrong word?
-- Scribble over it heavily
-- Leave it and hope the examiner understands
 * Draw a single neat line through it and write the correct word nearby
+- Scribble over it heavily, so that nobody can see what was there
+- Leave it and hope the examiner understands
 - Tear out the page
 > Neat single-line corrections keep the script clear.
 ? How long should you keep at the end of a paper for checking?
 - None
-* About five to ten minutes
 - One minute
 - Half the paper's time
+* About five to ten minutes
 > A short, ordered check catches missed parts and slips.
 
 @assignment Capstone project: an exam-ready writing portfolio
@@ -1021,99 +1231,101 @@ Show that you can apply exam writing skills under realistic conditions. Use past
 **Model extract (time plan):** "English Language Paper 2: 3 hours (180 minutes). Reserve 10 minutes for reading and 10 for checking, leaving 160 minutes. Essay section: about 70 minutes, including a 7-minute plan. Comprehension: about 45 minutes. Summary: about 45 minutes. Check the time at each change and move on when the time is up." (Illustrative example; check the timing and sections of your own paper.)
 
 @final
-? What does the rubric of an examination paper tell you?
-- The answers to the questions
-* How many questions to answer, which are compulsory, the time and the marks
-- The examiner's name
-- The pass mark
-> The rubric sets the rules for the whole paper.
-? "Describe" and "explain" differ because:
-- They mean exactly the same thing
-- "Explain" requires a diagram
-- "Describe" needs no detail
-* "Describe" asks what something is like; "explain" asks why or how
-> Explanations give reasons; descriptions give details.
+? You open the paper and begin to write at once. Which mistake are you most likely to make?
+- Writing too neatly for the time that you have been given
+- Finishing at the right time
+* Answering the wrong number of questions
+- Using the wrong ink
+> The rubric says how many, which ones and how long.
+? "Explain why the market is busy on Saturdays." Which answer explains?
+* Farmers are free and bring in their crops.
+- It is full of people, noise, colour, handcarts and baskets of pepper.
+- It is a very busy market indeed.
+- Saturday is a day of the week.
+> "Explain" wants the reason.
 ? How should exam time be divided among questions?
+- Equally, whatever number of marks the paper gives to each
 * In proportion to the marks, with time kept for reading and checking
-- Equally, regardless of marks
 - Most time on the first question
 - Most time on the favourite question
 > Time should follow marks.
 ? Which revision method best prepares you for written examinations?
 - Reading notes only
-- Memorising past answers word for word
-* Writing timed answers to past questions and getting feedback
+- Memorising past answers word for word, until you can write them in your sleep
 - Revising only the night before
+* Writing timed answers to past questions and getting feedback
 > Examinations test writing, so practise writing.
 ? What should you read before reading a comprehension passage carefully?
-* The questions
 - The examiner's report
+* The questions
 - The next section of the paper
 - Your notes
 > Reading the questions first lets you read with purpose.
 ? An evaluative comprehension question asks for:
 - A word copied from the passage
-- The meaning of a word
 * Your judgement, supported by the passage
-- The grammatical name of a phrase
+- The meaning of a word
+- The grammatical name and function of a phrase in the passage
 > Evaluative questions ask what you think, with reasons.
-? What is wrong with answering "fearful" to replace the noun "dread" in a sentence?
-- It is spelt wrongly
-- It means the opposite
-- It is too long
-* It is the wrong part of speech
-> A replacement must fit the sentence grammatically.
+? "The people watched with dread." A pupil replaces "dread" with "fearful". What is wrong?
+- The word is spelt wrongly in British English
+- The meaning is quite the opposite
+- Nothing
+* We need a noun there
+> "With fear" fits; "with fearful" does not.
 ? Which figure of speech uses "like" or "as"?
-- Metaphor
 * Simile
+- Metaphor
 - Personification
 - Hyperbole
 > Similes compare using "like" or "as".
 ? For a 1-mark short-answer question, you should usually write:
+* One precise point
 - A full paragraph
 - Three points to be safe
-* One precise point
 - An introduction and conclusion
 > Length should match the marks.
 ? What earns method marks in many calculation questions?
-* Clearly shown working
 - A large final answer
+* Clearly shown working
 - Writing the question again
 - Using a different colour pen
 > Working shows the method even if the final answer is wrong.
 ? In a "discuss" question, what should the conclusion do?
-- Repeat the question
 * Give a reasoned judgement that answers the question
-- Introduce new points
+- Repeat the question
+- Introduce two or three new points that you had no room for in the body
 - Apologise for missing points
 > "Discuss" requires weighing and concluding.
-? When a summary instruction says "one sentence for each point", you should:
-- Combine related points with "and"
-- Write a paragraph
-- Include examples in each sentence
-* Write exactly one point in each sentence
-> Each sentence must carry exactly one point.
+? "One sentence for each point." Which answer obeys?
+- Books are dear, and libraries are few and badly kept.
+- Books are dear: a novel costs ₦5,000 in our town.
+* Books are dear. Libraries are few.
+- The writer gives many reasons.
+> One point, one sentence, and no example.
 ? Which habit improves handwriting legibility most directly?
 - Writing larger capitals everywhere
-- Pressing harder with the pen
+- Pressing harder with the pen, so that the letters come out darker
 - Writing faster
 * Forming each letter clearly, with steady size and spacing
 > Clear letters, size and spacing make writing readable.
 ? What should you never do in an examination?
-* Cross out an answer without a better one to replace it
 - Cross out a wrong word neatly
 - Keep time for checking
+* Cross out an answer without a better one to replace it
 - Number answers clearly
 > A crossed-out answer is usually not marked.
 ? Which statement about exam malpractice is true?
-- It is acceptable if everyone does it
+- It is acceptable if everybody else in the hall is doing it too
 - It is safe if you are careful
 * It is dishonest and can lead to cancelled results and other penalties
 - It helps you learn faster
 > Honest preparation is the only right way.
+
 @reading
 - West African Examinations Council (WAEC), WASSCE syllabuses and Chief Examiners' Reports
 - National Examinations Council (NECO), examination syllabuses
 - Stella Cottrell, The Exam Skills Handbook
 - Stella Cottrell, The Study Skills Handbook
 - Adam Robinson, What Smart Students Know
+- Benjamin Franklin, "The Whistle" (1779)

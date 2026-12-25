@@ -4,8 +4,9 @@
 @level Foundation
 @effort 2–3 hours a week
 @hours 10–12 hours
+@standard 2
 @summary Stop mixing up words that sound or look alike: master the homophones, near-misses, one-word-or-two pairs, meaning pairs, pronoun traps and verb forms that cause the commonest usage errors, plus the confusables of church, business, health and law, and build habits that keep them out of your work.
-@about Spell-checkers cannot save you from "their" for "there", "principle" for "principal", "Cavalry" for "Calvary" or "could of" for "could have", because each wrong word is a real word. These errors are among the most common in written English, in Nigeria and everywhere else, and readers notice them at once. This course gathers the confusable words and usage errors that matter most and teaches them in groups, with the reason behind each choice and a memory aid you can keep. You will work through sound-alike words, look-alike near-misses and pairs that may be one word or two; words confused by meaning, such as fewer and less, bring and take, lie and lay; pronoun traps such as "between you and I" and misused "myself"; and verb forms that are often written wrongly. A full lesson covers the confusables of church, business, health and legal writing, where one wrong letter can change a meaning. The course ends with a personal confusables list and a proofreading routine. Examples come from Nigerian notices, letters, reports, bulletins and adverts.
+@about Spell-checkers cannot save you from "their" for "there", "principle" for "principal", "Cavalry" for "Calvary" or "could of" for "could have", because each wrong word is a real word. These errors are among the most common in written English, in Nigeria and everywhere else, and readers notice them at once. This course gathers the confusable words and usage errors that matter most and teaches them in groups, with the reason behind each choice and a memory aid you can keep. You will work through sound-alike words, look-alike near-misses and pairs that may be one word or two; words confused by meaning, such as fewer and less, bring and take, lie and lay; pronoun traps such as "between you and I" and misused "myself"; and verb forms that are often written wrongly. A full lesson covers the confusables of church, business, health and legal writing, where one wrong letter can change a meaning. The course ends with a personal confusables list and a proofreading routine. Examples come from Nigerian notices, letters, reports, bulletins and adverts. Every lesson has a chart or a marked-up notice, and three exercises with answers you open after trying. You will study Mrs Malaprop's whole speech on education from Sheridan's play *The Rivals*, the most famous muddle of words in English, and clean a complete church notice line by line.
 @audience Students, secretaries, administrators, church and organisation workers, teachers, small-business owners, job seekers and anyone who wants their writing free of the usage errors that undermine credibility.
 @prerequisites None: open to everyone. Builds on: Spelling for Writers: Rules, Patterns and Problem Words. Leads to: Nigerian English: Usage, Variation and International Communication.
 @objectives
@@ -70,6 +71,8 @@ A school notice (Illustrative example): "Parents who's children are in JSS1 shou
 
 Corrected: "Parents **whose** children are in JSS1 should note that **they're** (or "the children are") going on the excursion on Friday. **It's** compulsory to bring **your** own lunch, and the **principal** has asked that we buy **stationery** before **then**." Seven homophone errors in two sentences, and a spell-checker would flag none of them.
 
+![The school notice from the lesson with seven numbered errors: who's, there, Its, you're, principle, stationary, than. Beneath, the right words: whose, they're, It's, your, principal, stationery, then.](/courses/confusing-words-and-common-usage-errors/seven-the-checker-passed.svg "A spell-checker reads this notice and finds nothing wrong. (Illustrative example.)")
+
 ### Common mistakes
 - Adding an apostrophe to possessive pronouns: "it's colour", "you're house".
 - "Then" in comparisons: "better then before".
@@ -77,7 +80,19 @@ Corrected: "Parents **whose** children are in JSS1 should note that **they're** 
 - Trusting the spell-checker to catch homophones.
 
 ### Try it
-Write one sentence for each row of the first table using every word in the row correctly, as in the examples. Then look at the last three messages you sent and check every "its", "your", "there" and "then".
+**1. Spot it.** Find three: "Your invited to there wedding. Please where white."
+
+**2. Fix it.** "The hole council was allowed to here the reading allowed."
+
+**3. Write it.** Write one sentence with *their*, *there* and *they're* in it. Then read it to somebody, and ask how many different words they heard.
+
+:::answers Try first, then open the answers
+1. *You're*, *their*, *wear*. All three wrong words are good English words, and so the machine is satisfied.
+2. "The **whole** council was allowed to **hear** the reading **aloud**." The first *allowed* was right. Did you change it?
+3. They heard one word, three times. That is the whole difficulty: the ear cannot help you here. Only the eye can.
+:::
+
+**For your project:** Choose your source document today. Read it once, and mark only homophones. Do not mend them yet.
 
 ### Key takeaways
 - Homophones sound alike but differ in meaning; spell-checkers usually miss them.
@@ -116,11 +131,41 @@ In American English, "practice" and "license" are used for both noun and verb. T
 | breath / breathe | noun; verb | Breath**e** with an **e** is what you do. |
 | emigrate / immigrate | leave a country; enter a country | **E**migrate = **e**xit. |
 
+![Six pairs of words set in letter boxes, one above the other, with the letters that differ in gold: Calvary and cavalry; accept and except; lose and loose; later and latter; advice and advise; precede and proceed.](/courses/confusing-words-and-common-usage-errors/where-they-part.svg "Look for the gold letters. They are all that keeps the meanings apart.")
+
 ### Calvary and cavalry
 One look-alike deserves its own heading in a Christian course. **Calvary** is the place where Jesus was crucified (Luke 23:33). **Cavalry** means soldiers on horseback. Swapping the l and the v turns the cross into an army. Church banners, programmes and song sheets carry this error surprisingly often. Memory aid: **Cal**vary, like the **cal**l of the cross; **cav**alry, like **cav**orting horses.
 
 ### Prophecy and prophesy
 **Prophecy** (with c, rhymes with "see") is the noun: a message from God. **Prophesy** (with s, rhymes with "sigh") is the verb: to deliver such a message. "Despise not prophesyings" (1 Thessalonians 5:20) uses the verb form. Write "the **prophecy** was fulfilled" but "she will **prophesy**".
+
+### A whole speech of near-misses: Mrs Malaprop
+In 1775 Richard Brinsley Sheridan put a character on the stage who loved long words, and never quite had the right one. Her name comes from the French *mal à propos*, "out of place", and she has given English a word: a **malapropism** is a wrong word that sounds like the right one. Here is the whole of her speech on how to educate a girl. Read it aloud, with great dignity.
+
+> **MRS MALAPROP.** Observe me, Sir Anthony. I would by no means wish a daughter of mine to be a progeny of learning; I don't think so much learning becomes a young woman; for instance, I would never let her meddle with Greek, or Hebrew, or algebra, or simony, or fluxions, or paradoxes, or such inflammatory branches of learning—neither would it be necessary for her to handle any of your mathematical, astronomical, diabolical instruments.—But, Sir Anthony, I would send her, at nine years old, to a boarding-school, in order to learn a little ingenuity and artifice. Then, sir, she should have a supercilious knowledge in accounts;—and as she grew up, I would have her instructed in geometry, that she might know something of the contagious countries;—but above all, Sir Anthony, she should be mistress of orthodoxy, that she might not mis-spell, and mis-pronounce words so shamefully as girls usually do; and likewise that she might reprehend the true meaning of what she is saying. This, Sir Anthony, is what I would have a woman know;—and I don't think there is a superstitious article in it.
+
+*Source: Richard Brinsley Sheridan, "The Rivals" (1775), Act 1, public domain. "Fluxions" is an old name for the calculus; "simony" is the crime of buying and selling posts in the church.*
+
+**What did she mean?** Cover the right-hand column first.
+
+| She said | It means | She probably wanted |
+|---|---|---|
+| a **progeny** of learning | children, offspring | a **prodigy**: a wonder |
+| **ingenuity** | cleverness at making things | **ingenuousness**: innocence |
+| a **supercilious** knowledge | looking down on others | a **superficial** knowledge: slight |
+| **geometry** | the study of shapes | **geography** |
+| the **contagious** countries | catching, like a disease | the **contiguous** countries: next to one another |
+| mistress of **orthodoxy** | right belief | **orthography**: right spelling |
+| **reprehend** the true meaning | to scold | **comprehend**: understand |
+| a **superstitious** article | fearing omens and charms | a **superfluous** article: not needed |
+
+**Three things to learn from her:**
+
+1. **Every wrong word begins or ends like the right one.** *Super-*, *geo-*, *ortho-*, *cont-*. We store words by their sound, and we take the wrong one from the right shelf.
+2. **She is most wrong where she is most grand.** Not one of the short words is out of place. When you reach for a long word that you have only *heard*, stop, and look it up.
+3. **She does not know.** The joke is that she wants girls to be taught not to "mis-pronounce words so shamefully". All of us have a word like this. A kind friend will tell us in private.
+
+**Sheridan is laughing at the speaker, and not at women.** Her opinion, that "so much learning" does not become a young woman, is as muddled as her vocabulary, and the play knows it. It was the lack of schooling that she praises which left her with half a dictionary.
 
 ### Worked example
 A church bulletin (Illustrative example): "We excepted twenty new members this month. The elders will advice them on choir practise, which proceeds the Sunday service. Brother Kola, formally our treasurer, has emigrated to Canada. Join us for the Good Friday walk to Cavalry Hill."
@@ -134,7 +179,19 @@ Corrected: "We **accepted** twenty new members this month. The elders will **adv
 - "Cavalry" for "Calvary"; "prophesy" for "prophecy".
 
 ### Try it
-Choose eight pairs from this lesson. For each, write one sentence using both words correctly, about your church, school, work or community. Underline each word and add your own memory aid if the one given does not help you.
+**1. Spot it.** Noun or verb? (a) advice; (b) devise; (c) practise; (d) prophecy; (e) breathe.
+
+**2. Fix it.** "I except your apology, and I hope that you will never loose your temper formally again."
+
+**3. Write it.** Take one pair that you confuse. Invent your own hook for it: a silly one is easier to remember than a sensible one.
+
+:::answers Try first, then open the answers
+1. (a) noun, (b) verb, (c) verb, (d) noun, (e) verb. With *advice* and *advise* you can hear the difference, and the same letters will then help you with *practice* and *practise*.
+2. "I **accept** your apology, and I hope that you will never **lose** your temper again." *Formally* and *formerly* are both wrong here. The best mend is to cut the word.
+3. One good answer: "The *desert* has one *s*, because there is only sand." (Illustrative example.) If it made you smile, you will have it for life.
+:::
+
+**For your project:** Go through your document again for near-misses. Say the word aloud, slowly, *as it is written*.
 
 ### Key takeaways
 - Near-misses differ by a letter or syllable and are easily missed in proofreading.
@@ -160,6 +217,8 @@ Choose eight pairs from this lesson. For each, write one sentence using both wor
 | **onto** (movement on to a surface) | **on to** (onward to) | He climbed **onto** the stage; we moved **on to** the next item. |
 
 A test for many of these: if you can put a word between the two parts ("every single day", "may well be"), write two words.
+
+![Three rows of fourteen squares, each square a day. Every day: all fourteen are gold. Sometime: one is gold, with a question mark. Some time: five in a row are gold.](/courses/confusing-words-and-common-usage-errors/sometime-and-some-time.svg "The gap between the words is part of the meaning.")
 
 ### Words that are always one word
 - **cannot** (in British and American English "can not" is rare and used only for special emphasis or structures such as "you can not only... but also").
@@ -198,7 +257,19 @@ Corrected: "Hi everyone, the camp **may be** postponed. **Every day** we wait co
 - "Setup" or "login" as verbs.
 
 ### Try it
-Write two sentences for each of these pairs, one with each form: maybe / may be, everyday / every day, already / all ready, altogether / all together, anyone / any one. Then search a document you have written for "alot", "everyday", "maybe" and "setup" and check each one.
+**1. Spot it.** One word or two? (a) "It costs a lot / alot." (b) "She sings everyday / every day." (c) "We can not / cannot come."
+
+**2. Fix it.** "The choir is already to sing, but some time last week the drummer lost his way. He maybe late."
+
+**3. Write it.** Write two sentences, one with *altogether* and one with *all together*. Put your hand over the word, and see whether a friend can say which you need.
+
+:::answers Try first, then open the answers
+1. (a) *a lot*; (b) *every day*: you could say "every single day"; (c) *cannot*.
+2. "The choir is **all ready** to sing, but **sometime** last week the drummer lost his way. He **may be** late."
+3. One good answer: "That is **altogether** too much rice" (completely). "We cooked it **all together**, in one pot" (in one group).
+:::
+
+**For your project:** Search your document for *every*, *any*, *some*, *all* and *may*. Look at the word after each.
 
 ### Key takeaways
 - Some expressions have one-word and two-word forms with different meanings.
@@ -208,51 +279,51 @@ Write two sentences for each of these pairs, one with each form: maybe / may be,
 
 ### Quiz
 ? Which sentence is correct?
+- It's clear that the church has outgrown it's hall
 * It's clear that the church has outgrown its hall
 - Its clear that the church has outgrown it's hall
-- It's clear that the church has outgrown it's hall
 - Its clear that the church has outgrown its hall
 > "It's" means "it is"; possessive "its" has no apostrophe.
-? Which word means the head of a school?
-- principle
-- principel
-- principality
-* principal
-> The principal is your pal; a principle is a rule.
+? A notice says, "See the principle after assembly." What should be changed?
+- See, to Sea
+- assembly, to assemble
+* principle, to principal
+- after, to afterwards
+> The head is the principal; a principle is a rule.
 ? Which sentence is correct?
-- Please buy envelopes from the stationary shop
-- Please buy envelopes from the stationarey shop
 * Please buy envelopes from the stationery shop
 - Please buy envelopes from the stationairy shop
+- Please buy envelopes from the stationary shop
+- Please buy envelopes from the stationarey shop
 > Stationery (with e for envelopes) means writing materials.
 ? Which sentence is correct in British English?
 - I advice you to join choir practise
-* I advise you to join choir practice
-- I advise you to join choir practise
 - I advice you to join choir practice
+- I advise you to join choir practise
+* I advise you to join choir practice
 > "Advise" is the verb; "practice" is the noun.
 ? Which spelling names the place of the crucifixion?
-- Cavalry
-* Calvary
 - Calvery
-- Cavalary
+- Cavalry, as in "the hill of Cavalry"
+* Calvary
+- Cavalry
 > Calvary is the hill; cavalry are soldiers on horseback.
 ? Which sentence is correct?
-* The meeting that precedes the service starts at 8 a.m.
-- The meeting that proceeds the service starts at 8 a.m.
 - The meeting that preceeds the service starts at 8 a.m.
 - The meeting that proceedes the service starts at 8 a.m.
+- The meeting that proceeds the service starts at 8 a.m.
+* The meeting that precedes the service starts at 8 a.m.
 > "Precede" means come before.
 ? Which sentence is correct?
-- The road maybe flooded, so may be we should leave early
 - The road maybe flooded, so maybe we should leave early
-- The road may be flooded, so may be we should leave early
 * The road may be flooded, so maybe we should leave early
+- The road maybe flooded, so may be we should leave early
+- The road maybe flooded, so may be we should all leave early
 > "May be" is a verb; "maybe" means perhaps.
 ? Which is always written as two words?
-- cannot
-- nevertheless
 * a lot
+- nevertheless
+- cannot
 - myself
 > "Alot" is never correct.
 
@@ -291,6 +362,8 @@ These pairs are confused because one is intransitive (no object) and one is tran
 
 The trap: the past tense of **lie** is **lay**. "Yesterday I **lay** down to rest" is correct; "yesterday I laid down" is not, unless you put something down. (Lie meaning "tell an untruth" is regular: lied, lied.)
 
+![A table of the two verbs. To rest: today I lie; yesterday I lay; I have lain. To put something down: today I lay it; yesterday I laid it; I have laid it. The word lay is in gold in both rows.](/courses/confusing-words-and-common-usage-errors/lay-is-in-both.svg "The trouble is one small word that belongs to two families.")
+
 ### Beside and besides; farther and further
 - **beside** = next to: "Sit **beside** me." **besides** = in addition to, apart from: "**Besides** the choir, three soloists sang."
 - **farther** = greater physical distance (mainly British careful use): "Ibadan is **farther** from Lagos than Abeokuta is." **further** = more, additional, and also distance: "**further** information", "we will discuss this **further**". In British English "further" is common for distance too.
@@ -307,7 +380,19 @@ Corrected: "**Fewer** volunteers came than last year, and a large **number** of 
 - "Beside" meaning "in addition to".
 
 ### Try it
-Write one sentence for each pair: fewer/less, number/amount, between/among, bring/take, rob/steal, lie/lay, rise/raise, beside/besides. Then change each to the past tense and check the verb forms.
+**1. Spot it.** Which is right? (a) "less sugar"; (b) "less cups"; (c) "less than ten miles"; (d) "a large amount of traders".
+
+**2. Fix it.** "The patient laid down after he had lain his Bible on the table."
+
+**3. Write it.** Stand by the door of a room. Say one sentence with *bring* and one with *take*. Which way did you point?
+
+:::answers Try first, then open the answers
+1. (a) and (c). You can count cups and traders: *fewer cups*, *a large number of traders*. Ten miles is one distance.
+2. "The patient **lay** down after he had **laid** his Bible on the table." He lay; he laid *something*. Ask, "Laid what?"
+3. *Bring* points to where you are, or where the listener will be. *Take* points away.
+:::
+
+**For your project:** Mark every *less*, *amount*, *lay* and *bring* in your document. Test each with one question.
 
 ### Key takeaways
 - Fewer and number for countables; less and amount for uncountables.
@@ -336,6 +421,8 @@ Revelation warns against adding to or taking away from the words of the prophecy
 | nauseous | causing nausea (traditional); feeling sick (now common) | | "Nauseated" or "felt sick" avoids dispute |
 | hopefully | in a hopeful manner | it is hoped that | Widely accepted now; avoid in very formal writing if your readers object |
 
+![Three squares of a hundred small squares each. Traditional: ten are red, one in ten. Today: about sixty are red, a large part. Not this: all hundred are red; say destroyed.](/courses/confusing-words-and-common-usage-errors/one-in-ten.svg "The first is what “decimate” once meant. The last is what it does not mean.")
+
 ### Irregardless, could care less and other non-standard forms
 - **irregardless**: use **regardless** (or "irrespective").
 - **could care less**: the logical form is **couldn't care less** (British and international).
@@ -361,7 +448,19 @@ Corrected: "Our **distinctive** programme has **spread rapidly** across the stat
 - "Irregardless"; "the reason is because".
 
 ### Try it
-Find five uses of "literally", "unique", "alternate", "refute" or "decimate" in news articles or social media posts. Decide whether each is used in its traditional or looser sense, and rewrite any looser use for a formal report.
+**1. Spot it.** Which is safe in a formal report? (a) "a nearly unique manuscript"; (b) "the flood literally carried off the bridge"; (c) "the infamous evangelist, beloved by all".
+
+**2. Fix it.** "He refuted the charge, but gave no evidence. The enormity of the choir amazed us."
+
+**3. Write it.** Find *literally* in something you have read or heard this week. Was it literal?
+
+:::answers Try first, then open the answers
+1. (b), if it did. In (a), a thing is unique or it is not: "a very rare manuscript". In (c) you have just insulted him.
+2. "He **denied** the charge, but gave no evidence. The **size** of the choir amazed us." To *refute* is to prove false.
+3. If it was not, take it out. The sentence is nearly always stronger.
+:::
+
+**For your project:** Underline every word in your document that is meant to *impress*. Look up two of them.
 
 ### Key takeaways
 - Use "literally" only for actual facts.
@@ -383,6 +482,8 @@ Use **I** as a subject (doing the action) and **me** as an object (receiving the
 | for my wife and **me** | for my wife and I | "for" takes: me |
 
 The removal test works for he/him, she/her, we/us and they/them too: "The prize went to **them** and **us**", "**She** and **he** sang."
+
+![Three sentences, each with the other person struck through in red. The pastor thanked Ada and me. Ada and I led the meeting. Please send it to Mr Okoro or me.](/courses/confusing-words-and-common-usage-errors/take-the-others-away.svg "Strike out the other person. Your ear will do the rest.")
 
 ### Myself and other -self pronouns
 Reflexive pronouns (myself, yourself, himself, ourselves, themselves) have two correct uses:
@@ -432,7 +533,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - "Each of them are".
 
 ### Try it
-Write five sentences that pair your name with another person's in different positions (subject, object, after "between", after "for", after "to"). Apply the removal test to each. Then search a letter or email you have sent for "myself" and check every use.
+**1. Spot it.** Take away the other person. Which are right? (a) "She invited Ngozi and I." (b) "He and I will go." (c) "It was for Dan and she."
+
+**2. Fix it.** "Myself and my husband wish to thank all whom came. Any gift may be given to my sister or myself."
+
+**3. Write it.** Write a line of thanks that ends with *me*. Say it until it no longer sounds rude.
+
+:::answers Try first, then open the answers
+1. Only (b). *She invited I*; *it was for she*: your ear knows, as soon as the other person has left the room.
+2. "My husband and **I** wish to thank all **who** came. Any gift may be given to my sister or **me**."
+3. One good answer: "The welcome meant a great deal to my children and me." There is nothing rude about *me*. It has been standing at the end of good sentences for a thousand years.
+:::
+
+**For your project:** Search for *myself* and *I* in your document. Take away the other person each time.
 
 ### Key takeaways
 - Use I as a subject and me as an object; test by removing the other person.
@@ -442,52 +555,52 @@ Write five sentences that pair your name with another person's in different posi
 
 ### Quiz
 ? Which sentence is correct?
+- Less volunteers came this year, so we used less water
+* Fewer volunteers came this year, so we used less water
 - Less volunteers came this year, so we used fewer water
 - Fewer volunteers came this year, so we used fewer water
-* Fewer volunteers came this year, so we used less water
-- Less volunteers came this year, so we used less water
 > Fewer for countables, less for uncountables.
 ? Which sentence is correct?
-- Thieves robbed the generator from the church
 * Thieves stole the generator from the church
+- Thieves robbed the generator from the church
 - Thieves stole the church of the generator
 - Thieves robbed off the generator
 > You steal things; you rob people and places.
 ? Which sentence is correct?
-* Yesterday the patient lay on the bed for an hour
-- Yesterday the patient laid on the bed for an hour
-- Yesterday the patient lied on the bed for an hour
 - Yesterday the patient layed on the bed for an hour
+- Yesterday the patient lied on the bed for an hour
+- Yesterday the patient laid on the bed for an hour
+* Yesterday the patient lay on the bed for an hour
 > The past tense of "lie" (rest) is "lay".
 ? Which sentence is correct?
 - Beside the choir, three soloists sang in addition
 - Besides of the choir, three soloists sang
-- Beside of the choir, three soloists sang
 * Besides the choir, three soloists sang
+- Beside of the choir, three soloists sang
 > "Besides" means in addition to.
 ? Which use of "literally" is correct in formal writing?
-- I was literally dying of hunger before lunch
-- The pastor literally exploded with joy
 - The crowd literally went through the roof
+- The pastor literally exploded with joy
+- I was literally dying of hunger by the time that lunch was served
 * The flood literally swept the bridge away (it did)
 > Use "literally" only for actual facts.
 ? Which phrase is standard?
-- irregardless of the challenges
-- irregardlessly of the challenges
 * regardless of the challenges
+- irregardless of the challenges
 - unregardless of the challenges
+- irregardlessly of the challenges
 > "Irregardless" is non-standard.
 ? Which sentence is correct?
-- The pastor thanked Ada and I
-* The pastor thanked Ada and me
 - The pastor thanked Ada and myself
 - The pastor thanked I and Ada
+* The pastor thanked Ada and me
+- The pastor thanked Ada and I
 > Remove "Ada and": "thanked me".
 ? Which sentence is correct?
-* Please send your forms to the treasurer or me
 - Please send your forms to the treasurer or myself
-- Please send your forms to the treasurer or I
+* Please send your forms to the treasurer or me
 - Please send your forms to myself or the treasurer
+- Please send your forms to the treasurer or I
 > "Myself" is not a polite substitute for "me".
 
 # Verb forms, specialist confusables and lasting habits | Getting verbs right, field-specific traps and a proofreading routine.
@@ -503,6 +616,8 @@ In speech, "could have", "should have", "would have", "might have" and "must hav
 | You should of told me. | You **should have** told me. |
 | They must of left. | They **must have** left. |
 
+![A table with three columns. What the ear hears: could of, use to, suppose to, past, lead. What the hand must write: could have, used to, supposed to, passed, led. And an example of each.](/courses/confusing-words-and-common-usage-errors/what-the-ear-writes.svg "The ear is a good musician and a bad secretary.")
+
 ### Used to and supposed to
 The final d is hard to hear, so it is often dropped in writing.
 - "We **used to** meet on Fridays" (not "use to"). In questions and negatives: "Did you **use to** meet?" "We didn't **use to**."
@@ -515,7 +630,7 @@ The final d is hard to hear, so it is often dropped in writing.
 
 ### Born and borne
 - **born**: brought into life. "She was **born** in Kaduna."
-- **borne**: carried, endured, or produced. "The costs will be **borne** by the church." "Christ hath **borne** our griefs" (Isaiah 53:4).
+- **borne**: carried, endured, or produced. "The costs will be **borne** by the church." "Surely he hath **borne** our griefs" (Isaiah 53:4).
 
 ### Proved and proven; dived, spoke, and other forms
 - **proved** is the usual past participle in British English ("has **proved** useful"); **proven** is common as an adjective ("a **proven** method") and in American English.
@@ -537,7 +652,19 @@ Corrected: "The AGM was **supposed** to start at 10, and we **could have** finis
 - "Born" for "borne"; "seeked", "has went", "had came".
 
 ### Try it
-Write ten sentences about events in your organisation last year, using: could have, used to, supposed to, passed, past, led, borne, sought, had come, has gone. Read them aloud, then check that the written form matches the standard form, not the sound.
+**1. Spot it.** Find the slip that you cannot hear: (a) "We should of rung." (b) "She lead them home." (c) "They use to sing."
+
+**2. Fix it.** "He had went before we came, and he has never spoke of it since."
+
+**3. Write it.** Write three things that you *used to* do, and one that you are now *used to* doing.
+
+:::answers Try first, then open the answers
+1. *should have*; *led*; *used to*. In each case the hand has written down what the ear heard.
+2. "He **had gone** before we came, and he **has** never **spoken** of it since."
+3. One good answer: "I used to walk to school. I am used to walking." In the second it is *walking*, and nothing has stopped.
+:::
+
+**For your project:** Go through the verbs in your document, one by one. After every *has*, *have* and *had*, ask: is this the right form to follow it?
 
 ### Key takeaways
 - Write "could have", never "could of".
@@ -609,6 +736,8 @@ A programme for a church thanksgiving (Illustrative example): "Special prayers a
 
 Corrected: "Special prayers at the **altar** for all **personnel** of the clinic. **Complimentary** refreshments will be served. The Revd will **prophesy**, and a lawyer from the church **council** will speak on how bye-laws **affect** members. Patients should not miss a **dose**." (Here "council" is right because the lawyer belongs to a governing body; "counsel" would be right if the lawyer were described as "counsel to the church".)
 
+![The thanksgiving programme from the lesson with seven numbered errors: alter, personal, Complementary, prophecy, counsel, doze; and one that was right, affect. Beneath, the right words and the field that each belongs to.](/courses/confusing-words-and-common-usage-errors/seven-in-one-programme.svg "Four fields on one sheet of paper. (Illustrative example.)")
+
 ### Common mistakes
 - Christian words misspelt in programmes and banners: alter, Cavalry, prophecy (as a verb).
 - "Complementary" for free items; "insure" for "ensure".
@@ -616,7 +745,19 @@ Corrected: "Special prayers at the **altar** for all **personnel** of the clinic
 - "Counsel" for a governing body; "statue" for "statute".
 
 ### Try it
-Choose the field you write in most. List fifteen confusables from that field (using this lesson and your own experience). For each, write a correct sentence and a memory aid. Ask a colleague to check your list.
+**1. Spot it.** Which would do the most harm, and to whom? (a) "Take one doze at night." (b) "The angle Gabriel". (c) "The lawyer is not eligible" (his writing is hard to read).
+
+**2. Fix it.** "Complimentary medicine is available. The church council gave good council to the councillor."
+
+**3. Write it.** Ask someone in another line of work for the two words that people most often confuse there. Add them to your guide.
+
+:::answers Try first, then open the answers
+1. (a), to a patient. (b) will make the children laugh. (c) says that the lawyer may not be chosen, when you meant *illegible*. It could end in an argument, or in court.
+2. "**Complementary** medicine is available", unless it is free. "The church council gave good **counsel** to the councillor." The *council* and the *councillor* were right.
+3. You will hear a good story with it. Nobody forgets the day of the wrong word.
+:::
+
+**For your project:** Begin your one-page guide: ten pairs from your own field, each in a sentence that somebody there would really write.
 
 ### Key takeaways
 - Every field has confusables; learn those in your own field first.
@@ -663,6 +804,51 @@ Confusables are easier to beat as a team. A church media unit, a school office o
 ### Worked example
 Before printing two hundred copies of a crusade flyer, a media volunteer (Illustrative example) runs the routine. Reading aloud, she notices "come and here the word". Searching for her watch words, she finds "its" used for "it's" twice. Checking names, she finds "Cavalry" in the title of a drama. A second reader spots "Revelations 3:20". Five errors are corrected before printing; two hundred flyers are saved.
 
+![Bars for each step of the routine. Spell-checker: 0. Reading aloud slowly: 1, here for hear. Searching for watch words: 2, its for it's, twice. Checking names: 1, Cavalry. A second reader: 1, Revelations. Total five.](/courses/confusing-words-and-common-usage-errors/which-step-caught-it.svg "Five errors on a flyer. Which step caught each? (Illustrative example.)")
+
+### A finished clinic: one notice, start to finish
+Here is a whole notice, as it was handed in. (Illustrative example: the church and the people are invented.) There are twelve errors. A spell-checker finds none of them. Try it with a pencil before you read on.
+
+> **NOTICES FOR SUNDAY**
+>
+> Thank you to everyone who came to the thanksgiving, and to Mrs Ekpo, who's cakes were enjoyed by all. Myself and the treasurer have counted the offering, which was larger then last year's.
+>
+> The roof, which was suppose to be finished by June, maybe delayed, because somebody has robbed two bundles of zinc. If anyone saw anything, please speak to the principle elder in confidence.
+>
+> Choir practise is now on Thursday. Less chairs will be needed. Reading: Revelations 3:20. Stationary for the children's class may be left at the alter.
+
+**The error table:**
+
+| # | Written | Right | Kind | How to see it |
+|---|---|---|---|---|
+| 1 | who's cakes | **whose** | homophone | "who is cakes"? |
+| 2 | Myself and the treasurer | **The treasurer and I** | pronoun | take the treasurer away |
+| 3 | larger then | **than** | homophone | a comparison |
+| 4 | suppose to | **supposed to** | verb form | the *d* that we do not hear |
+| 5 | maybe delayed | **may be** | one word or two | "may *well* be delayed" |
+| 6 | robbed two bundles | **stolen** | meaning pair | you rob a *person*, or a church |
+| 7 | the principle elder | **principal** | homophone | he is your *pal* |
+| 8 | Choir practise | **practice** | near-miss | a thing: *c* for the noun |
+| 9 | Less chairs | **Fewer** | meaning pair | you can count them |
+| 10 | Revelations | **Revelation** | field: Scripture | there was one, given to John |
+| 11 | Stationary | **Stationery** | homophone | *e* for envelopes |
+| 12 | at the alter | **altar** | homophone, field | *alter* means change |
+
+**The clean copy:**
+
+> Thank you to everyone who came to the thanksgiving, and to Mrs Ekpo, whose cakes were enjoyed by all. The treasurer and I have counted the offering, which was larger than last year's.
+>
+> The roof, which was supposed to be finished by June, may be delayed, because somebody has stolen two bundles of zinc. If anyone saw anything, please speak to the principal elder in confidence.
+>
+> Choir practice is now on Thursday. Fewer chairs will be needed. Reading: Revelation 3:20. Stationery for the children's class may be left at the altar.
+
+**What this editor also did:**
+
+1. **She left the right ones alone.** *Everyone*, *anyone* and *may be left* were all correct. A nervous corrector often breaks a good word while mending a bad one.
+2. **She sorted the errors by kind.** Five of the twelve are homophones. That tells the writer what to put at the top of his list.
+3. **She changed nothing else.** The notice is a little plain. That is his voice, and he had asked for a clinic, not for a new face.
+4. **She sent it back with one line:** "Lovely news about the cakes. Twelve small things, and they are all ones that the computer cannot see." (Illustrative example.) He will send her the next one too.
+
 ### Common mistakes
 - Proofreading immediately after writing, when the mind sees what it expects.
 - Reading silently and quickly.
@@ -670,7 +856,19 @@ Before printing two hundred copies of a crusade flyer, a media volunteer (Illust
 - Never recording errors, so they return.
 
 ### Try it
-Build your personal confusables list of ten to fifteen watch words from your own writing. Then take one important document you are about to send and apply the full six-step routine. Record how many errors you found and at which step.
+**1. Spot it.** Three hundred programmes are to be printed tonight. Which check would you *not* leave out: (a) the spell-checker, (b) a second reader, (c) changing the font?
+
+**2. Fix it.** Your list has sixty pairs in it, and you have never once looked at it. What would you do?
+
+**3. Write it.** Read one page of your own writing backwards, a sentence at a time, from the end. What did you find?
+
+:::answers Try first, then open the answers
+1. (b). The spell-checker is quick, and you may as well run it. But it will pass *Cavalry*, and Sister Ruth will not.
+2. Cut it to the ten that you really get wrong. A list is a tool, and not a monument.
+3. Many people find a mistake in the last paragraph. It is the one that we always read when we are tired.
+:::
+
+**For your project:** Run the whole routine on your document. Write down which step caught each error. That is your best page of evidence.
 
 ### Remember it
 ![Memory chart in pairs: Hooks for confusing words. Columns: The pair, The hook. affect, effect, A for action, E for end result; stationary, stationery, e for envelope; principal, principle, The principal is your pal; practice, practise, c for the noun, s for the verb; advice, advise, You hear 'ice' in the noun; complement, compliment, e completes; i like it; less, fewer, Fewer if you can count them; its, it's, it's = it is; lose, loose, Lose has lost an o.](/courses/confusing-words-and-common-usage-errors/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -683,53 +881,53 @@ Build your personal confusables list of ten to fifteen watch words from your own
 
 ### Quiz
 ? Which sentence is correct?
+- We could of finished early, if the chairman had been on time
+- We could have finish early
 * We could have finished early
 - We could of finished early
-- We could off finished early
-- We could have finish early
 > "Could've" sounds like "could of", but the words are "could have".
 ? Which sentence is correct?
-- We use to meet on Fridays
+* We used to meet on Fridays
+- We use to meet on Fridays, and in the evenings
 - We used to met on Fridays
 - We use to met on Fridays
-* We used to meet on Fridays
 > Keep the d in "used to" in statements.
 ? Which sentence is correct?
-- Pastor Femi lead the prayer yesterday
-- Pastor Femi leaded the prayer yesterday
-* Pastor Femi led the prayer yesterday
 - Pastor Femi lad the prayer yesterday
+* Pastor Femi led the prayer yesterday
+- Pastor Femi lead the prayer yesterday, and he will lead it again
+- Pastor Femi lead the prayer yesterday
 > "Led" is the past tense of "lead".
 ? Which sentence is correct?
 - The cost will be born by the church
-* The cost will be borne by the church
-- The cost will be bourn by the church
 - The cost will be birthed by the church
+- The cost will be bourn by the church
+* The cost will be borne by the church
 > "Borne" means carried or paid.
 ? Which word describes free refreshments?
-- complementary
 * complimentary
-- compliment
+- complementary
 - complement
+- compliment
 > Complimentary means free of charge.
 ? Which sentence about medicine is correct?
-* Take one dose every eight hours
-- Take one doze every eight hours
 - Take one does every eight hours
+- Take one doze every eight hours
 - Take one dozes every eight hours
+* Take one dose every eight hours
 > A dose is a measured amount of medicine.
-? What is a "watch word" in this course?
-- A password for your computer
-- A word you must never use
-- A word from the Bible
-* A confusable you personally get wrong more than once
-> Your watch words are your own repeated errors.
-? Why can spell-checkers not be trusted for confusables?
-- They only work in American English
-- They delete homophones automatically
-* They check that a word exists, not that it is the right word
-- They are always wrong
-> "There" and "their" are both real words.
+? You have written "loose" for "lose" in three letters this month. What does this course tell you to do?
+- Stop using both of the words altogether
+- Write both, and let the reader choose
+* Put the pair on your list of watch words
+- Turn off the spell-checker on your phone
+> A watch word is one that you yourself get wrong more than once.
+? A spell-checker passes "Walk to Cavalry Hill". Why?
+- The sentence is too short to check
+* "Cavalry" is a real word
+- It does not check place names
+- It has been set to American English
+> It asks whether a word exists, not whether it is the right one.
 
 @assignment Capstone project: a confusables clinic for a real document and a field guide
 Show that you can find, correct and prevent confusable-word and usage errors in real writing. Submit everything as one document.
@@ -764,80 +962,80 @@ All work must be your own; do not use AI tools to find or correct the errors.
 > "You're" means "you are"; "your" means belonging to you.
 ? Which sentence is correct?
 - Who's bag is this, and whose coming with us?
-* Whose bag is this, and who's coming with us?
-- Whose bag is this, and whose coming with us?
 - Who's bag is this, and who's coming with us?
+- Whose bag is this, and whose coming with us?
+* Whose bag is this, and who's coming with us?
 > "Whose" shows possession; "who's" means "who is".
 ? Which sentence is correct?
-* This year's harvest was better than last year's
-- This year's harvest was better then last year's
-- This years harvest was better then last years
 - This year's harvest was more better than last year's
+* This year's harvest was better than last year's
+- This years harvest was better then last years
+- This year's harvest was better then last year's
 > "Than" is used in comparisons.
 ? Which word means "not moving"?
-- stationery
+* stationary
 - stationairy
 - stationed
-* stationary
+- stationery
 > Stationary has a for standing still.
 ? Which sentence is correct?
-- Don't loose your receipt
 - Don't lost your receipt
+- Don't loose your receipt
 - Don't looze your receipt
 * Don't lose your receipt
 > "Lose" means fail to keep; "loose" means not tight.
 ? Which sentence is correct?
-- Brother Kola, formally our treasurer, now lives in Abuja
 - Brother Kola, formaly our treasurer, now lives in Abuja
 * Brother Kola, formerly our treasurer, now lives in Abuja
+- Brother Kola, formally our treasurer, now lives in Abuja
 - Brother Kola, formerlly our treasurer, now lives in Abuja
 > "Formerly" means previously.
 ? Which sentence is correct?
-- We pray everyday
 * We pray every day
 - We pray every-day
+- We pray everyday
 - We pray evry day
 > "Every day" (two words) means each day.
 ? Which sentence is correct?
-* A large number of students attended
-- A large amount of students attended
 - A large amount of student attended
+- A large amount of students attended
+* A large number of students attended
 - A large numbers of students attended
 > "Number" is used with countable nouns.
 ? Which sentence is correct?
-* Lay the mat on the floor, then lie down
 - Lie the mat on the floor, then lay down
-- Lay the mat on the floor, then lay down
 - Lie the mat on the floor, then lie down
+- Lay the mat on the floor, then lay down
+* Lay the mat on the floor, then lie down
 > "Lay" takes an object; "lie" does not.
 ? Which phrase is standard in formal writing?
-- a very unique style
-- a most unique style
 - a more unique style
 * a distinctive style
+- a very unique style
+- a most unique style
 > "Unique" has no degrees.
 ? Which sentence is correct?
-- Between you and I, the report is late
-- Between you and myself, the report is late
 * Between you and me, the report is late
+- Between you and myself, the report is late
+- Between you and I, the report is late
 - Between I and you, the report is late
 > "Between" is a preposition, so it takes "me".
 ? Which sentence is correct?
+- To whomever should we send the letter to?
 - To who should we send the letter?
 * To whom should we send the letter?
-- To whomever should we send the letter to?
 - Who to should we send the letter?
 > Use "whom" after a preposition in formal writing.
 ? Which sentence is correct?
-- In the passed week, the bill past its second reading
 * In the past week, the bill passed its second reading
+- In the passed week, the bill past its second reading
 - In the past week, the bill past its second reading
 - In the passed week, the bill passed its second reading
 > "Past" refers to time gone; "passed" is the past tense of "pass".
 ? Which sentence about a meeting is correct?
-* The meeting could not start because there was no quorum
 - The meeting could not start because there was no forum
 - The meeting could not start because there was no quarum
+* The meeting could not start because there was no quorum
 - The meeting could not start because there was no qourum
 > A quorum is the minimum number needed for a valid meeting.
 

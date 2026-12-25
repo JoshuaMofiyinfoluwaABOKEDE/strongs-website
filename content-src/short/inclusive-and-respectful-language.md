@@ -1,11 +1,12 @@
 @slug inclusive-and-respectful-language
+@standard 2
 @title Inclusive and Respectful Language
 @category foundations
 @level Intermediate
 @effort 3–4 hours a week
 @hours 10–12 hours
 @summary Write about people with accuracy and dignity: learn the principles of respectful language, describe ethnic groups, faiths, men and women, people with disabilities, older people and the poor without stereotype or contempt, keep honesty above euphemism, make documents accessible, and review your own writing with care.
-@about Words about people shape how readers see them. A news report that calls a community "primitive", a church notice that speaks of "the handicapped", a school letter that assumes every parent is a father, a fundraising appeal that shows children only as helpless: each tells readers something untrue or unkind about real people, often without the writer meaning it. This course teaches you to write about people as Scripture sees them, made in the image of God and worthy of honour. You will learn principles that guide respectful language, such as accuracy, relevance, people-first description and letting people name themselves. You will apply them to ethnicity and region, faith, men and women, disability, health, age and class, with particular attention to Nigerian settings where many peoples, languages and faiths live side by side. You will also learn where respectful language ends and empty euphemism begins, how to make documents accessible to readers with different needs, and how to review your writing and respond well when someone says it has hurt them.
+@about Words about people shape how readers see them. A news report that calls a community "primitive", a church notice that speaks of "the handicapped", a school letter that assumes every parent is a father, a fundraising appeal that shows children only as helpless: each tells readers something untrue or unkind about real people, often without the writer meaning it. This course teaches you to write about people as Scripture sees them, made in the image of God and worthy of honour. You will learn principles that guide respectful language, such as accuracy, relevance, people-first description and letting people name themselves. You will apply them to ethnicity and region, faith, men and women, disability, health, age and class, with particular attention to Nigerian settings where many peoples, languages and faiths live side by side. You will also learn where respectful language ends and empty euphemism begins, how to make documents accessible to readers with different needs, and how to review your writing and respond well when someone says it has hurt them. Every lesson has a chart or a marked-up text, and three exercises with answers you open after trying. You will study James's story of the two visitors, and a finished newsletter report explained line by line.
 @audience Journalists, teachers, church and NGO communicators, civil servants, HR and administrative staff, fundraisers, content writers, students and anyone who writes about people.
 @prerequisites None: open to everyone. Builds on: Tone, Voice, Register and Audience. Leads to: Writing Ethics: Truth, Credit and Plagiarism. Related: Word Choice: Precision, Concision and Connotation; Journalism and News Reporting.
 @objectives
@@ -44,6 +45,8 @@ Some people fear that respectful language means hiding facts or avoiding hard tr
 
 The revision gives the facts more precisely (number, cause, place, educational gap), describes the school's action, and honours the children rather than pitying or insulting them.
 
+![Two sheets. Before, in red: poor children, mostly illiterate, backward villages, civilise them. After, in gold: 23 children, displaced by violence, missed two or more years, energy and courage.](/courses/inclusive-and-respectful-language/two-ways-to-introduce-a-child.svg "The same children, in two newsletters. Which version could you read aloud with their mothers in the room? (Illustrative example.)")
+
 ### Small words, large effects
 Some of the most harmful words are small and habitual: "those people", "these ones", "such people". They create distance, placing the writer and reader on one side and the people described on the other. Compare "those people in the camp" with "families in the camp". The second invites readers to see neighbours; the first invites them to see strangers. Watch for distancing words in your own drafts, especially when writing about people in difficulty.
 
@@ -57,7 +60,19 @@ Respectful language is not only for reports and journalism. It matters in sermon
 - Assuming respectful language means avoiding hard facts.
 
 ### Try it
-Find a news report, newsletter or social media post about a group of people. Underline every word used to describe them. For each, ask: is it accurate? Is it relevant? Would they accept it? Rewrite two sentences that fail the test.
+**1. Spot it.** Which would you be glad to hear about yourself? (a) "one of those people from the camp"; (b) "Amina, who came to us in May"; (c) "an unfortunate case".
+
+**2. Fix it.** "These ones do not value education." Write what somebody may really have seen.
+
+**3. Write it.** Think of a word that was once used about you, and that you have not forgotten. What did it leave out?
+
+:::answers Try first, then open the answers
+1. (b). It has a name and a fact in it. The other two could be about anybody, and so they are about nobody.
+2. One good answer: "Eleven of the forty children were absent on market days." Now we can ask why, and perhaps move a lesson.
+3. Whatever it left out is what you should look for when you write about others.
+:::
+
+**For your project:** Collect three texts from the organisation that you will review. Read them as if you were the person described.
 
 ### Key takeaways
 - Every person bears God's image and deserves honour in how we describe them.
@@ -98,6 +113,8 @@ A stereotype treats all members of a group as having the same traits. "Igbo peop
 
 The revision removes requirements about age, sex, origin and marital status that are irrelevant to the job, and replaces them with real requirements. Such restrictions in adverts are not only unkind; in many countries they are unlawful, and they shut out good candidates.
 
+![A table. The detail: he is seventy-four. Story one, a trader was robbed on Tuesday: leave it out. Story two, he passed his first school examination: keep it, in gold. Story three, he wrote to the council about the drains: leave it out.](/courses/inclusive-and-respectful-language/does-it-belong-in-the-story.svg "One detail, three stories. It belongs in only one of them. (Illustrative example.)")
+
 ### Applying the principles together
 The five principles work best together. Relevance decides whether to mention a feature at all; accuracy and specificity decide how to describe it; people-first and self-naming decide which words to use; and the stereotype check catches generalisations that slip in. Run through them in that order when revising a sensitive passage.
 
@@ -108,7 +125,19 @@ The five principles work best together. Relevance decides whether to mention a f
 - Repeating "positive" stereotypes as if they were compliments.
 
 ### Try it
-Write three short news items (60–80 words each) about an event in your town, each involving a person whose ethnicity, faith or disability is not relevant. Then write one item in which one of these features is relevant, and explain why.
+**1. Spot it.** Relevant, or not? (a) "A Tiv man won the chess prize." (b) "A deaf teacher has asked for sign language at the clinic." (c) "The woman driver hit a gate."
+
+**2. Fix it.** "Like all Ijebu people, she is careful with money." Say it fairly.
+
+**3. Write it.** Write one sentence about a neighbour, without any group that he or she belongs to.
+
+:::answers Try first, then open the answers
+1. Only (b). She is asking *because* she is deaf, and she knows what she is asking for. The gate would have been hit in the same way by a man.
+2. "She writes down every naira that she spends." If it is praise, let *her* have it, and not the whole of Ijebu.
+3. Was it harder than you expected? It usually makes us look at what the person *does*. That is where the good sentences are.
+:::
+
+**For your project:** In your three texts, underline every mention of tribe, faith, age, sex or illness. Write *needed* or *not needed* beside each.
 
 ### Key takeaways
 - Mention a personal feature only when it is relevant.
@@ -149,6 +178,8 @@ People sometimes disagree about which words are respectful. Some regard new term
 
 The revision states what happened clearly and fairly, without insult or speculation about motives, and tells readers what will change. It is both more honest and more respectful of the members who gave the money.
 
+![Three columns. Harsh: thief, cripple, the poor. Clear and respectful, in gold: spent ₦850,000 without approval; uses a wheelchair; cannot pay the fees. Foggy: irregularities; differently abled; the less privileged.](/courses/inclusive-and-respectful-language/from-soft-to-clear.svg "Between the harsh word and the foggy word there is a clear one.")
+
 ### Plain words in hard situations
 Some of the hardest writing involves death, crime, failure and illness. In each, ask what the reader needs to know and what would help them. A police report needs "killed", not "lost his life". A pastoral letter to a widow may say "went to be with the Lord". A news report on a factory closure needs "300 workers lost their jobs", not "the company rationalised its workforce". The right word depends on purpose and reader, but it must never leave readers believing something untrue.
 
@@ -159,7 +190,19 @@ Some of the hardest writing involves death, crime, failure and illness. In each,
 - Mocking people who prefer different terms.
 
 ### Try it
-List five euphemisms used in your workplace, church or community (for example, "relieved of his duties", "less privileged", "passed on"). For each, decide whether it is kind, misleading or vague, and write a respectful, precise alternative where needed.
+**1. Spot it.** Kind, or misleading? (a) "Your father has gone to his rest," to his daughter. (b) "The bridge experienced a failure," in a report on eleven deaths. (c) "We are restructuring," to forty people who have lost their jobs.
+
+**2. Fix it.** "The patient has some challenges with her sugar." For the nurse who takes over tonight.
+
+**3. Write it.** Write down one soft phrase that your own office or church is fond of. What is it hiding, and from whom?
+
+:::answers Try first, then open the answers
+1. (a) is kind. She knows what has happened. (b) and (c) hide a thing that the reader has a right to be told.
+2. "She has diabetes. Her last reading was at 6 p.m., and it is on the chart." The nurse cannot treat a challenge.
+3. Sometimes it is hiding nothing, and is only a habit. Then it will not be missed.
+:::
+
+**For your project:** Find one foggy phrase in your three texts. Write down the question that a reader would want to ask about it. Can you answer it?
 
 ### Key takeaways
 - Respectful language must never hide the truth.
@@ -168,51 +211,51 @@ List five euphemisms used in your workplace, church or community (for example, "
 - When people disagree about terms, listen, choose accurate accepted words and stay courteous.
 
 ### Quiz
-? According to this module, what is the deepest reason for respectful language?
-- To avoid lawsuits
-* Every person bears the image of God
-- To follow fashionable trends
-- To make writing longer
-> Genesis 1:27 grounds human dignity in God's image.
-? What is a simple test for describing people?
-* Write as if the people described will read it
-- Count the adjectives
-- Use only formal words
-- Avoid all names
-> Assuming the subject is present prevents careless insult.
-? When should a person's ethnicity be mentioned in a news report?
-- Always, for completeness
-- Never, under any circumstances
-- Only in the headline
-* Only when it is relevant to the story
-> Relevance decides whether a personal feature belongs in the text.
+? A rich donor and a night guard both appear in your report. Why do they deserve the same care?
+- The guard may complain to a lawyer if he is left out
+* Both bear God's image
+- The donor may be reading
+- It is the fashion now
+> Honour rests on whose image we bear, and not on rank.
+? You have written about "the deaf boy we helped". What is the quickest test of your sentence?
+- Count the adjectives, and take out half of them
+- Ask if it is grammatical
+* Read it as his mother
+- Read it backwards
+> Write as though the people described will read it.
+? "An Itsekiri man slipped on a wet floor at the bank." What should go?
+- "slipped", since it may make the bank look careless
+- "wet"
+- "at the bank"
+* "Itsekiri"
+> His people had nothing to do with the floor.
 ? Which phrase puts the person first?
 - epileptic
 - the epileptic woman case
-* a woman with epilepsy
 - epilepsy patient type
+* a woman with epilepsy
 > People-first language treats the person as primary.
-? Why are "positive" stereotypes still a problem?
-- They are always false
-* They reduce individuals to a group label and can excuse unfair treatment
-- They are too long
-- They are only used in fiction
-> Any stereotype replaces the individual with a type.
-? Which is a misleading euphemism?
-* "financial irregularities" when the facts show theft
-- "a man who is blind"
-- "passed on" in a condolence letter
-- "disabled people"
-> Euphemism misleads when it hides clear wrongdoing.
-? What is "respectful precision"?
-- Polite words regardless of accuracy
-- Avoiding all description
-- Using only medical terms
-* The most accurate word that also honours the person
-> Respect and accuracy work together.
+? "Yoruba people are so respectful! We should hire one." What is wrong with this compliment?
+* It judges one person by a group
+- It is too short to be a real compliment to anybody
+- It is not grammatical
+- Nothing
+> A kind stereotype is still a stereotype, and it shuts others out.
+? Which of these hides something from the reader?
+* "Financial irregularities were noted"
+- "Mr Ojo, who is blind, leads the Tuesday prayers"
+- "Our dear father has passed on"
+- "Disabled people may use the side door"
+> If money was taken, readers need to be told.
+? A boy cannot walk. Which is precise and respectful?
+- "He is physically challenged, but special in his own way."
+* "He uses a wheelchair."
+- "He is a cripple."
+- "He has issues."
+> It gives the fact, and it honours the boy.
 ? How should a writer respond when people disagree about terms?
 - Mock those who prefer other terms
-- Refuse to describe anyone
+- Refuse to describe any person or group at all in future
 * Listen, choose accurate and widely accepted terms, and stay courteous
 - Always use the newest term
 > Courtesy and accuracy guide choices when people disagree.
@@ -245,6 +288,8 @@ Regional jokes and stereotypes are part of everyday conversation in many countri
 
 The revision states what is known, gives its sources, avoids blaming whole peoples, and does not claim facts the writer cannot confirm.
 
+![The sentence Fulani herdsmen attacked Tiv farmers again, as they always do, with four marks: who says so; no arrests yet; again, since when; always, a whole people. Below, the fair version in gold.](/courses/inclusive-and-respectful-language/one-headline-taken-apart.svg "What the first headline claims, and what the reporter really knew. (Illustrative example.)")
+
 ### Writing for national unity
 Writers can help a diverse nation by telling stories that cross ethnic lines: neighbours of different peoples helping each other in a crisis, inter-ethnic friendships in schools and churches, shared projects in markets and towns. This is not propaganda; such stories are true and common, but they are told less often than stories of conflict. A balanced writer reports conflict honestly and also notices peace.
 
@@ -255,7 +300,19 @@ Writers can help a diverse nation by telling stories that cross ethnic lines: ne
 - Repeating regional jokes in public or professional writing.
 
 ### Try it
-Find two news headlines about conflict or crime in Nigeria that mention an ethnic group. For each, decide whether the ethnicity is relevant, and rewrite the headline in a way that is accurate and fair.
+**1. Spot it.** Which word is the unfair one? "The Igbo trader cheated his customers, as usual."
+
+**2. Fix it.** "Northerners reject new policy." The reporter spoke to six men at a bus stop in Kaduna.
+
+**3. Write it.** Write two sentences about peace between two groups in your own area. Make them as exact as a crime report.
+
+:::answers Try first, then open the answers
+1. There are two. *Igbo* tells us nothing about the cheating, and *as usual* turns one man into millions.
+2. "Six men at a Kaduna bus stop said that they did not want the new policy." It is a much smaller story. It is the true size.
+3. One good answer: "Every January, the two villages clear the stream together. Last year they shared one pot of rice." (Illustrative example.) Peace needs dates and pots too, or nobody believes in it.
+:::
+
+**For your project:** Look for a group name in your texts that is doing the work of a fact. Put the fact there instead.
 
 ### Key takeaways
 - Nigeria's peoples are many and varied; name the specific group when you know it.
@@ -298,6 +355,8 @@ The revision drops military and contemptuous language, honours the villagers' we
 ### Writing for mixed audiences
 Many Nigerian documents reach readers of several faiths: school letters, workplace notices, community announcements. In such writing, avoid assuming that every reader shares your faith. A school letter might wish families "a peaceful Christmas and a joyful New Year" in December and "Eid Mubarak" at the end of Ramadan. A community notice can invite "all residents" rather than "all brethren". This is courtesy, not compromise.
 
+![A square with two arrows: more courteous going right, and more plain about belief going up. Firm and rude; firm and courteous, in gold; vague and courteous; silent and rude.](/courses/inclusive-and-respectful-language/conviction-and-courtesy.svg "You may be firm and courteous. The two are not on the same line, and one need not go down when the other goes up. (Illustrative example.)")
+
 ### Terms to prefer
 | Avoid | Prefer | Why |
 | --- | --- | --- |
@@ -316,7 +375,19 @@ Precision of this kind is not compromise. A Christian writer can state convictio
 - Using violent or contemptuous language in outreach reports.
 
 ### Try it
-Write a 150-word explanation of a major festival of another faith (for example, Eid al-Fitr) for a Christian youth magazine. Make it accurate, respectful and clear. Then write two sentences explaining, with conviction and courtesy, how Christians understand the meaning of Christ's death and resurrection.
+**1. Spot it.** Which could a Muslim neighbour read without being insulted? (a) "We believe that Jesus is the only way to God, and we would love to tell you why." (b) "Those deceived people next door."
+
+**2. Fix it.** "We invaded the village for Christ." Write it as a guest would.
+
+**3. Write it.** Explain one thing that Christians do on Sunday, for somebody who has never been inside a church.
+
+:::answers Try first, then open the answers
+1. (a). It hides nothing. He may not agree, but he has been spoken to as a neighbour.
+2. "Mr Danladi invited us, and we stayed for three days." You cannot invade a place where you have been given supper.
+3. Did you find that you had to drop some words? *Fellowship*, *offering* and *altar call* are as strange to him as his words are to you. Do the same for him that you would like him to do for you.
+:::
+
+**For your project:** Is there a sentence about another faith, or another church, in your texts? Ask: would they say, "Yes, that is what we believe"?
 
 ### Key takeaways
 - Use the names and descriptions that followers of a faith would recognise.
@@ -357,6 +428,8 @@ Christians hold a range of convictions about the roles of men and women in the h
 **Before:** "Every staff member must inform his HOD before travelling. Female staff should dress decently. The chairman of the welfare committee will handle complaints; ladies may approach his wife."
 **After:** "All staff must inform their head of department before travelling. All staff should dress in line with the dress code in section 4. The chair of the welfare committee handles complaints; staff may also speak to any committee member." (Illustrative example.)
 
+![Two groups of six boxes. Men: manager, pastor, engineer, doctor, farmer, driver. Women: nurse, cook, secretary, cook, mother, cleaner. Below: what readers learn without being taught.](/courses/inclusive-and-respectful-language/who-is-doing-what.svg "Twelve people in one set of teaching examples, and the work they were given. (Illustrative figures.)")
+
 ### Names and forms of address
 Address women and men in parallel ways. If a document lists "Dr Bello and Mrs Ada", it gives the man a professional title and surname but the woman a marital title and first name. Write "Dr Bello and Dr Ada Nwosu", or "Mr Bello and Mrs Nwosu". Use "Ms" where a woman's marital status is unknown or irrelevant and she has not stated a preference.
 
@@ -378,7 +451,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Assuming every household has a father as head in letters and forms.
 
 ### Try it
-Choose a policy, handbook page or set of instructions from your workplace, school or church. Rewrite it so that it clearly includes men and women, without changing its meaning or rules. Note each change and the reason.
+**1. Spot it.** Which pair is fair? (a) "Dr Bello and Funmi"; (b) "Dr Bello and Dr Adeyemi"; (c) "Mr Bello and the lady accountant".
+
+**2. Fix it.** "Each driver must bring his licence, and may bring his wife to the dinner."
+
+**3. Write it.** Look at the last three examples that you gave to a class or a meeting. Who was the boss in each?
+
+:::answers Try first, then open the answers
+1. (b). In (a), he has a title and she has a first name. In (c), he has a name and she has a job.
+2. "Drivers must bring their licences, and may each bring a guest to the dinner." Now the woman who drives the school bus is invited too.
+3. Nobody is accusing you. We copy the examples that we were given. But the girl in the second row is counting.
+:::
+
+**For your project:** Count the men and women in your three texts. Beside each, write whether they speak, act or are only mentioned.
 
 ### Key takeaways
 - Use plural forms, "they" or rewording instead of the generic "he" in your own prose; quote Scripture as written.
@@ -387,54 +472,54 @@ Choose a policy, handbook page or set of instructions from your workplace, schoo
 - Show men and women fairly in examples, whatever your convictions about roles.
 
 ### Quiz
-? In formal and international writing, which term is usually safer than "tribe"?
-- clan
-* ethnic group, or the group's own name
-- native race
-- regional type
-> "Ethnic group" or the people's own name avoids colonial overtones.
-? When should a suspect's ethnicity be mentioned in a crime report?
-* Only when relevant and confirmed, for example to identify a suspect police are seeking
+? You are writing for readers in Geneva about the Nupe. What will you call them?
+- the Nupe tribesmen, since that is the word used at home
+- natives of Niger State
+- Northerners
+* the Nupe people
+> Use the group's own name, or "ethnic group".
+? Police are looking for a man seen near a robbery. When may his ethnic group be printed?
+- Whenever a witness has mentioned it to the reporter
 - Always
-- Only if it is a minority group
-- Only in the headline
-> Unnecessary ethnic labels in crime reporting blame whole peoples.
-? Which description is accurate and fair?
-- "Muslim terrorists attacked the village."
-- "Northern terrorists attacked the village."
-- "Religious people attacked the village."
-* "Boko Haram insurgents attacked the village."
-> Name the group responsible, not a whole faith or region.
-? What does respectful writing about other faiths require?
-- Pretending all beliefs are the same
-- Avoiding any mention of other faiths
-* Accuracy and courtesy, even while stating your own convictions
-- Quoting only critics of other faiths
-> Conviction and courtesy can go together.
+* If it helps to find him
+- If it is a small group
+> It must be relevant and confirmed.
+? Which sentence is fair to several million peaceful people?
+- "Muslim terrorists attacked the village at dawn on Friday."
+- "Northerners attacked the village."
+- "Religious people attacked it."
+* "Boko Haram fighters attacked the village."
+> It names the group that did it, and nobody else.
+? "We honour our neighbours' devotion to prayer, and we long for them to know Jesus." What does this manage to do?
+- It pretends that there is no difference between the faiths
+* It is firm, and courteous
+- It mocks them politely
+- It avoids the subject
+> Conviction and courtesy can stand in one sentence.
 ? Which phrase is the best replacement for "manpower"?
-- menfolk
 * workforce
+- menfolk
 - mankind
 - male power
 > "Workforce" includes everyone.
-? How should a KJV verse that uses "man" generically be quoted?
-* Quote it accurately as written
-- Change it to "person"
-- Remove it
-- Paraphrase it with "they"
-> Scripture is quoted as written; your own prose can be inclusive.
-? Which salutation suits a school letter to all families?
+? You quote "Man shall not live by bread alone", and a reader asks you to change "Man". What do you do?
+- Write "People", because it means the same and is kinder
+- Leave the verse out
+* Quote it as it stands
+- Quote only "by bread alone"
+> Quote Scripture exactly, and choose your own words in your own prose.
+? Forty of the four hundred pupils live with a grandmother. How should the school's letter begin?
+* Dear Parent or Guardian
+- Dear Mr and Mrs, followed by the surname of the child
 - Dear Sir
 - Dear Father
-- Dear Mr and Mrs
-* Dear Parent or Guardian
-> It includes every household.
-? Why avoid "lady doctor"?
-- It is too long
-- Doctors dislike titles
-* It suggests a woman doctor is an exception
-- It is spelt wrongly
-> Unnecessary marking implies the role normally belongs to men.
+> Choose a greeting that leaves no family out.
+? "The lady engineer inspected the bridge." What does "lady" tell the reader?
+- That the bridge was inspected with more than usual care
+* That she is an exception
+- That she is polite
+- That she is married
+> Leave it out, unless her sex matters to the story.
 
 # Disability, health, age and circumstance | Describing people with dignity.
 ## Writing about disability | Luke 14:13–14; 2 Samuel 9:1–13
@@ -468,6 +553,8 @@ Both are used respectfully. The best guide is the preference of the person or co
 ### Avoid pity and heroism
 Two common faults are the pity story and the "inspiration" story. The first presents disabled people as helpless objects of charity. The second praises them as heroes simply for ordinary activities, such as going to school or getting married. Both treat disability as the most important thing about the person. Write about disabled people as you would anyone else: their work, opinions, achievements and needs, mentioning disability where it is relevant.
 
+![Two drawings of an entrance. On the left, three steps up to a door, marked in red. On the right, a long gentle ramp to the same door, in gold. The chair has not changed.](/courses/inclusive-and-respectful-language/what-is-in-the-way.svg "The same woman, and the same chair. Where is the difficulty?")
+
 ### Disability and faith
 Christian writers sometimes describe disability only as something to be healed, or link it to sin or lack of faith. Scripture shows that God heals, and also that disability is not necessarily a punishment: of the man born blind, Jesus said, "Neither hath this man sinned, nor his parents" (John 9:3). Write about disabled believers as full members of the church, with gifts to give as well as needs to meet. Never suggest that a disabled person's faith is weak because they have not been healed.
 
@@ -484,7 +571,19 @@ The revision names people and their purposes, respects the association's role, u
 - Linking disability with sin or weak faith.
 
 ### Try it
-Find an article, sermon note or report that mentions disability. Rewrite one paragraph using respectful, accurate language, and add a sentence that shows the disabled person's own view or action.
+**1. Spot it.** Which sentence sees the person? (a) "Wheelchair-bound Musa bravely attends church." (b) "Musa, who runs the sound desk, uses a wheelchair."
+
+**2. Fix it.** "The deaf and dumb woman could not take part in the meeting."
+
+**3. Write it.** Your church has three steps at the door. Write one sentence to the building committee.
+
+:::answers Try first, then open the answers
+1. (b). He has work to do there, and somebody would miss him. *Bravely attends* makes him brave for sitting down.
+2. "There was no sign-language interpreter, and so Mrs Eze could not follow the meeting." The fact is the same. Now we know what to do about it.
+3. One good answer: "Four members cannot enter by the front door; a ramp would let them." It asks for no pity, and it is hard to refuse.
+:::
+
+**For your project:** Find a sentence in your texts about somebody who "cannot" do a thing. Ask if it is the person who should change, or the door.
 
 ### Key takeaways
 - Disabled people are part of every audience; write for and about them with dignity.
@@ -530,6 +629,8 @@ The revision, written with permission, replaces stigmatising words, honours both
 ### Writing about epidemics and outbreaks
 During outbreaks such as cholera, Lassa fever or COVID-19, careless writing can spread fear and blame. Name diseases by their medical names, not by places or peoples ("the Lagos disease", "the foreigners' sickness"). Report confirmed facts from health authorities, explain what readers can do to protect themselves, and avoid sensational headlines. Accurate, calm writing during an outbreak can save lives.
 
+![A ladder of permission. The person himself: may tell. His wife: asks him. His pastor: asks him. The newsletter: asks him, and shows him the words. Beneath: prayer request is not permission.](/courses/inclusive-and-respectful-language/whose-news-is-it.svg "Four people who may tell the news of an illness. Only the first may do it without asking. (Illustrative example.)")
+
 ### Asking permission to share health stories
 Testimonies of healing and recovery are precious in Christian communities, but they involve private medical facts. Before sharing a member's health story in a sermon, newsletter or social media post, ask the person directly, show them the wording, and let them decide which details to include. Some people are glad to tell their story; others are not ready. Their consent honours them and protects the trust that makes a church a safe place to be ill.
 
@@ -540,7 +641,19 @@ Testimonies of healing and recovery are precious in Christian communities, but t
 - Repeating unverified health claims as fact.
 
 ### Try it
-Write a 150-word notice for a church or school bulletin encouraging people with mental health struggles to seek help. Use respectful, accurate language and avoid both stigma and false promises.
+**1. Spot it.** Which may be printed? (a) "Please pray for Bro. Sunday, who has HIV." (b) "Please pray for a family in our church who have had hard news." (c) "Mrs Audu asks us to say that her operation went well, and thanks you."
+
+**2. Fix it.** "He went mad last year, but he is normal now."
+
+**3. Write it.** Write the message that you would send to a friend, to ask if you may share the story of her recovery.
+
+:::answers Try first, then open the answers
+1. (b) and (c). In (a), a prayer has become an announcement. God knows his name.
+2. "He was seriously ill last year. He had treatment, and he is well again and back at work." And only if he has said yes.
+3. One good answer: "May I tell the women's group how you have been helped? Here is what I would say. Change anything you like, or say no, and I will not ask again." The last seven words are the kindest.
+:::
+
+**For your project:** Mark every health detail in your texts. Who gave permission for it? If nobody knows, it is a finding for your audit.
 
 ### Key takeaways
 - Describe people as having conditions, not as their conditions.
@@ -582,6 +695,8 @@ The revision gives a cause, a named person (with permission), a specific need, a
 ### Titles and terms for workers
 Where workers have recognised titles, use them: "the head cleaner, Mrs Ola", "our security officer, Mr Danjuma", "the farm manager". In meeting minutes and reports, list contributors by role and name, not only by rank. When thanking people, thank the cleaner and the cook as specifically as the guest speaker. Readers notice who is named and who is invisible.
 
+![A plan of a meeting room with one door. A dotted path leads one visitor to a good seat at the front: Sit thou here in a good place. Another path leads the other to the floor: Stand thou there, or sit here under my footstool.](/courses/inclusive-and-respectful-language/where-will-he-sit.svg "James's two visitors. Two men come in at one door, and are given different words.")
+
 ### Terms for social position
 | Avoid | Prefer |
 | --- | --- |
@@ -594,6 +709,22 @@ Where workers have recognised titles, use them: "the head cleaner, Mrs Ola", "ou
 
 These terms describe a situation rather than define a person by it. They also remind readers that poverty, illiteracy and street life are circumstances people can leave.
 
+### A story of two visitors: James 2
+James does not begin with a rule. He begins with a door, and two men coming in.
+
+> **1** My brethren, have not the faith of our Lord Jesus Christ, the Lord of glory, with respect of persons. **2** For if there come unto your assembly a man with a gold ring, in goodly apparel, and there come in also a poor man in vile raiment; **3** And ye have respect to him that weareth the gay clothing, and say unto him, Sit thou here in a good place; and say to the poor, Stand thou there, or sit here under my footstool: **4** Are ye not then partial in yourselves, and are become judges of evil thoughts? **5** Hearken, my beloved brethren, Hath not God chosen the poor of this world rich in faith, and heirs of the kingdom which he hath promised to them that love him? **6** But ye have despised the poor. Do not rich men oppress you, and draw you before the judgment seats? **7** Do not they blaspheme that worthy name by the which ye are called? **8** If ye fulfil the royal law according to the scripture, Thou shalt love thy neighbour as thyself, ye do well: **9** But if ye have respect to persons, ye commit sin, and are convinced of the law as transgressors.
+
+*Source: James 2:1–9, King James Version. "Goodly apparel" is fine clothing, "vile raiment" is shabby clothing, and to "have respect to persons" is to favour people for their rank.*
+
+**What a writer can learn from him:**
+
+1. **Listen to the two sentences of the usher.** "Sit thou here **in a good place**." "Stand thou **there**, or sit here **under my footstool**." Nobody has been insulted. No bad word has been used. Yet everyone in the room now knows what each man is worth. Respect is not only a list of words to avoid.
+2. **James describes the clothes, and not the men.** "A man with a gold ring." "A poor man in vile raiment." They are both, first of all, *a man*. It is the usher who looks at the ring.
+3. **He lets us catch ourselves.** He says "**if** there come unto your assembly". It is only a story. By verse 4 it is a question, and by verse 6 it is a charge: "But ye have despised the poor."
+4. **He turns the picture round.** The poor man is not an object of pity. He is "rich in faith", and an heir of a kingdom. The usher put an heir under a footstool.
+
+Now look at an ordinary programme sheet. *"Chief Dr Engr. Balogun (Donor), his amiable wife, and some villagers."* There is the ring, and there is the footstool. (Illustrative example.)
+
 ### Common mistakes
 - Turning poor people into a faceless category.
 - Using scornful words for jobs, backgrounds or rural life.
@@ -601,7 +732,19 @@ These terms describe a situation rather than define a person by it. They also re
 - Sharing children's stories and images without permission.
 
 ### Try it
-Rewrite a fundraising appeal or charity report so that it treats the people in it as named, capable individuals in difficult circumstances, not as objects of pity. Keep the appeal clear and urgent.
+**1. Spot it.** Which list gives everyone a good place? (a) "Present: the Chairman, two directors, and others." (b) "Present: Mrs Bako (chair), Mr Ojo (driver), Miss Udo (cook)."
+
+**2. Fix it.** "We distributed food to the wretched masses."
+
+**3. Write it.** Whose name do you not know, though you see that person every week? Find it out, and use it in a sentence.
+
+:::answers Try first, then open the answers
+1. (b). *And others* is a footstool.
+2. One good answer: "On Saturday, 140 families collected rice and beans, and eleven of them stayed behind to help us sweep the hall." (Illustrative example.) The people who receive are doing something too.
+3. Whatever you wrote, you have already done the exercise.
+:::
+
+**For your project:** In one of your texts, find who is named and who is "others". Write the list again.
 
 ### Key takeaways
 - Describe poverty as a circumstance, with specific facts, not a permanent identity.
@@ -612,52 +755,52 @@ Rewrite a fundraising appeal or charity report so that it treats the people in i
 ### Quiz
 ? Which is a respectful replacement for "wheelchair-bound"?
 - confined to a wheelchair
-* uses a wheelchair
 - wheelchair victim
 - immobile person
+* uses a wheelchair
 > A wheelchair gives mobility; "uses" describes it accurately.
-? What is the best way to choose between person-first and identity-first language?
-* Follow the preference of the person or community, with person-first as a common default
-- Always use identity-first
-- Always use person-first
-- Avoid mentioning disability at all
-> Preference of the people described is the best guide.
-? What is wrong with the "inspiration" story about disability?
-- It is too short
-- It uses medical terms
-- It avoids names
-* It praises people merely for ordinary activities, making disability the main point
-> Treating ordinary life as heroic still centres the disability.
+? Mr Ojo says, "I am a blind man, and I don't mind the word." How do you describe him?
+- As a person living with a visual impairment, to be safe
+- As "visually challenged"
+- Not at all
+* As blind
+> Follow the choice of the person.
+? "Inspiring! Disabled woman goes to market." What is the fault here?
+- It does not say which market it was, or on which day
+- It is too medical
+* It praises her for ordinary life
+- It is sad
+> It makes the disability the whole story.
 ? Which phrase is preferred when writing about suicide?
 - committed suicide
-- successful suicide
 * died by suicide
+- successful suicide
 - suicide victim
 > "Committed" echoes the language of crime.
-? Why should diagnosis names not be used as casual insults?
-- They are too technical
-* They make real conditions seem trivial or shameful
-- They are always misspelled
-- They are only for doctors
-> Casual use adds to stigma.
-? Which description of poverty is most respectful?
-* families who cannot afford three meals a day
-- the less privileged masses
-- wretched villagers
-- beggars and illiterates
-> Specific facts describe a circumstance without labelling people.
-? How should children's stories be used in public writing?
-- Freely, with full names
-- Only if the story is sad
-- Never under any circumstances
-* With permission from parents or guardians, protecting privacy
-> Children's privacy and dignity must be protected.
-? What does James 2 condemn?
-- Writing about poverty
-- Helping the poor
-* Favouritism based on wealth
+? "That timetable is schizophrenic." Who may be hurt by this?
+- Nobody at all, since a timetable cannot be ill
+- The printer
+* People who have the illness
+- The headmaster
+> A real illness becomes a joke or an insult.
+? Which phrase would you accept about your own family in a bad year?
+* "They cannot pay the fees this term."
+- "They are among the less privileged members of society."
+- "They are wretched."
+- "They are beggars."
+> It names a circumstance, and not a kind of person.
+? You have a lovely photograph of a child at your outreach. What do you need before you print it?
+- A sad caption, so that readers will be moved to give
+* Her parent's permission
+- Her full name and village
+- A better camera
+> Protect the child, and ask the people responsible for her.
+? An usher takes the governor to the front, and leaves the cleaner standing. What would James call it?
+* Respect of persons
+- Good manners, such as every guest has a right to expect
+- A small mistake
 - Honouring elders
-> James condemns partiality toward the rich.
+> James 2 condemns favour shown for wealth and rank.
 
 # Respectful language in practice | Stories, accessibility and review.
 ## Images, stories and representation | Proverbs 22:1; Philippians 4:8
@@ -696,8 +839,34 @@ The revision names the place, shows a shared activity rather than a hand-out, av
 ### Consent in practice
 A simple consent process need not be complicated. Explain in plain words, in the person's own language where possible, what you want to use (photo, quotation, story), where it will appear (website, newsletter, social media, printed report) and for how long. Record their agreement, in writing if possible. For children, obtain the parent's or guardian's permission and, where the child is old enough, ask the child too. Keep the record with the image or story, so that anyone using it later knows the terms.
 
+![Two sheets. Before: We gave, we rescued, we trained; she wept. The team has three verbs and she has one. After: She asked, she borrowed, she repaid, she trains two girls; we lent. She has four verbs, in gold, and the team one.](/courses/inclusive-and-respectful-language/who-has-the-verbs.svg "Two tellings of one story. Look only at who does things. (Illustrative example.)")
+
 ### Stories from the field
 Outreach teams often send back stories quickly by phone. Train them to record names, permission and context at the time, not afterwards. A story without these details should not be published until they are confirmed.
+
+### A finished report, line by line
+Here is a short piece for a church newsletter. (Illustrative example: the church, the people and the figures are invented.)
+
+> **[1]** **Mrs Okon's Third Machine**
+>
+> **[2]** When Glory Okon came to the church office last March, she did not ask for food. She asked for a loan. She had two sewing machines, she said, and work for three.
+>
+> **[3]** Mrs Okon, who is forty-one, has made school uniforms in Eket for sixteen years. After her husband died, she kept the shop open with one hand and brought up four children with the other. "Don't write that I suffered," she told us. "Write that I finished on time."
+>
+> **[4]** The welfare committee lent her ₦120,000, without interest. She repaid it in nine months. The third machine now belongs to Blessing and Imaobong, who are learning the trade from her on Saturday mornings.
+>
+> **[5]** There are seven other traders waiting for a loan like hers, and the fund has enough for two. If you would like to help, Mr Etim has the forms at the back of the church. Mrs Okon will be standing beside him. She says that she will answer questions about sewing, and about interest.
+>
+> *Mrs Okon read this report, and changed two words in it, before it was printed.*
+
+**Why it works:**
+
+1. **The heading gives her a thing that she owns.** An earlier version was called "Widow Rescued from Poverty".
+2. **She acts first.** *Came, asked, had, said.* The church does not appear until she has told it what she needs.
+3. **The hard fact is there, and it is not the headline.** We learn that she is a widow in half a sentence, because it helps us to see what she carried. Then she corrects us herself, and we let her.
+4. **The church has one verb.** It *lent*. She *repaid*. Two more people come in, with names, and they are learning.
+5. **The need is stated plainly.** Seven are waiting, and there is enough for two. Respect did not make the appeal weaker. Nobody has to cry before you can give.
+6. **The last line is the test of the whole.** She saw it. Which two words did she change? The writer had put "poor widow" in paragraph 3.
 
 ### Common mistakes
 - Showing people only at their most vulnerable.
@@ -706,7 +875,19 @@ Outreach teams often send back stories quickly by phone. Train them to record na
 - Filling teaching examples with only one kind of person.
 
 ### Try it
-Review three images or stories from a ministry, charity or school website or social media page. For each, note who is shown, how and whether consent is mentioned. Rewrite one caption or short story to give the people in it more dignity and agency.
+**1. Spot it.** Which caption gives her the verb? (a) "Our team feeding a hungry woman." (b) "Hauwa Sani serves lunch to our team after the morning's planting."
+
+**2. Fix it.** "Orphans smile as they receive gifts from our generous pastor."
+
+**3. Write it.** Write two sentences about somebody whom you have helped. In the first, let that person act.
+
+:::answers Try first, then open the answers
+1. (b). Who was helping whom? In real life it is often both.
+2. "Children at the home in Uyo opened the parcels, and at once began to swap them." (Illustrative example, with the home's permission.) Children do more interesting things than smile.
+3. If it felt strange, look at the verbs in your old version. How many of them were yours?
+:::
+
+**For your project:** Take the story that you will rewrite for your capstone. Count the verbs that belong to the people in it, before and after.
 
 ### Key takeaways
 - Every image and story chooses who appears and how; choose with dignity.
@@ -754,6 +935,8 @@ Many word processors can show readability statistics, such as average sentence l
 ### Accessible language for local readers
 In many Nigerian communities, the most accessible version of an important message is not in English at all. For health notices, public information and invitations aimed at whole communities, consider translations into the main local languages, reviewed by fluent speakers, alongside the English version. Pictures and simple symbols help readers with limited literacy. Audio versions, such as announcements on community radio or recorded messages shared in group chats, reach people who cannot read print easily.
 
+![Two small posters. Before: pale letters on a photograph, times shown in red only, click here. Four readers: low vision, no; screen reader, no; old phone, no; second language, partly. After: dark text on white, a heading, the date in words. All four, yes.](/courses/inclusive-and-respectful-language/the-same-notice-seen-four-ways.svg "One notice, and what reached four readers. (Illustrative example.)")
+
 ### Accessibility at a glance
 | Reader need | Practical step |
 | --- | --- |
@@ -773,7 +956,19 @@ One document rarely needs every step, but checking the table before publishing c
 - Relying on colour alone to show meaning.
 
 ### Try it
-Take one page of your organisation's website, a PDF or a printed flyer. Check it against the six digital basics (or the print guidance). List three barriers and fix them.
+**1. Spot it.** Which link would help somebody who hears the page read aloud? (a) "Click here"; (b) "More"; (c) "Read the January timetable".
+
+**2. Fix it.** "Dates in green are open, and dates in red are full."
+
+**3. Write it.** Read one of your notices on somebody's old phone, out in the sun. What disappeared first?
+
+:::answers Try first, then open the answers
+1. (c). A screen reader can read out a list of links alone. Imagine hearing "click here, click here, click here".
+2. "4 March: open. 11 March: full." You may keep the colours too. They are now a help, and not the only key.
+3. It is usually the pale grey text, and then the small print. Often that is where you put the phone number.
+:::
+
+**For your project:** Test one of your texts on two people: one who finds reading hard, and one with a small screen. Write down where each stopped.
 
 ### Key takeaways
 - Accessible writing removes barriers for many kinds of readers.
@@ -818,6 +1013,8 @@ The correction states what was wrong, gives an accurate account and apologises p
 ### Correcting published work
 When you correct something already published, make the correction visible. On a website, add a short note at the end: "This article was updated on 12 May to correct a description." In print, publish a correction in the next issue. Silent corrections can look like attempts to hide mistakes, and they leave readers who saw the original uncertain about what is true.
 
+![The newspaper's correction as a marked text: what we said; what was wrong; what is true, the traders helped him; what we have changed, and sorry. Each is numbered.](/courses/inclusive-and-respectful-language/a-good-correction.svg "A correction has four parts. The fourth is the one that readers remember. (Illustrative example.)")
+
 ### Learning from patterns
 Keep a record of complaints and corrections. If the same kind of problem recurs, such as unnecessary ethnic labels or careless disability terms, add a line to your organisation's guide and discuss it with writers. Repeated corrections show where training is needed.
 
@@ -828,7 +1025,19 @@ Keep a record of complaints and corrections. If the same kind of problem recurs,
 - Agreeing to every demand without weighing whether it is accurate and fair.
 
 ### Try it
-Write a 600-word article or report about a group of people, or choose one you have written before. Apply the eight-point review. Then imagine a reader from that group objects to one phrase; write a respectful reply, either correcting the phrase or explaining your reasons.
+**1. Spot it.** Which reply will help? (a) "We are sorry if anybody was offended." (b) "You are right. The word was wrong, and we have changed it." (c) "People are too sensitive nowadays."
+
+**2. Fix it.** "It has come to our notice that certain persons were not happy with the caption."
+
+**3. Write it.** Somebody says that a word of yours was hurtful, and you honestly think that it was fair. Write two sentences to him.
+
+:::answers Try first, then open the answers
+1. (b). *If anybody was offended* moves the fault from the word to the reader.
+2. "On Sunday we printed a photograph of the Bassey children without asking their mother. We have taken it down, and we have told her that we are sorry." Say what you did, and to whom.
+3. One good answer: "Thank you for telling me. I used *blind* because Mr Ojo uses it of himself, but I ought to have said so, and I am glad you asked." You can keep the word, and still give something.
+:::
+
+**For your project:** Finish your guide. Show it to one person from a group that it describes, and thank that person by name if he or she agrees.
 
 ### Remember it
 ![Memory chart. The first letters spell a word: Write about people with HONOUR. H Human first: a person, then a condition; O Own words: how do they describe themselves?; N Need: is this detail relevant?; O Openness: no euphemism that hides the truth; U Uniqueness: no 'they are all like that'; R Read by them: would I say it to their face?.](/courses/inclusive-and-respectful-language/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -840,47 +1049,47 @@ Write a 600-word article or report about a group of people, or choose one you ha
 - Keep and update a respectful-language guide for your organisation.
 
 ### Quiz
-? What did critics mean by "poverty porn"?
-- Any photograph of poor people
-* Images that exploit suffering to shock or provoke pity, stripping dignity
-- Stories about rich people
-- Reports with statistics
-> The term criticises exploitative images of suffering.
+? A poster shows a crying, half-dressed child, alone, with no name. What is this sometimes called?
+* Poverty porn
+- Agency, because the child is at the centre of the poster
+- Accessibility
+- A testimony
+> It uses suffering to shock, and takes away dignity.
 ? Which story shows agency?
-* "With a ₦50,000 loan, Mrs Okon expanded her shop and trains two apprentices."
-- "Mrs Okon was rescued from poverty by our generosity."
+- "Mrs Okon was rescued from a life of poverty by the generosity of our members and friends."
 - "Poor Mrs Okon had nothing until we came."
 - "We saved Mrs Okon."
+* "With a ₦50,000 loan, Mrs Okon expanded her shop and trains two apprentices."
 > Agency shows people acting and choosing.
-? What should alt text for a meaningful image contain?
-- The file name
-- The word "image"
-- The photographer's name only
-* A short description of what the image shows and why it matters
-> Alt text conveys the image's meaning to screen reader users.
-? Which link text is most accessible?
-- Click here
-- Here
-* Download the 2027 programme (PDF)
-- Link
-> Descriptive links tell readers where they lead.
-? Why should colour not be used alone to show meaning?
-- Colour printing is expensive
-* Some readers cannot distinguish colours
-- Colours are unprofessional
-- Screen readers dislike colour
-> Add words or symbols so meaning does not depend on colour.
-? What is a sensitivity reader's role?
-* To point out wording that may be inaccurate or hurtful, so the writer can decide
-- To censor the writer
-- To rewrite the whole text
-- To approve publication legally
-> They help writers see blind spots.
+? The picture shows a youth team planting trees. Which alt text helps a blind reader?
+* "Six young people plant trees by a school"
+- "IMG_2047, taken by our photographer, Mr Danjuma"
+- "Image"
+- "Nice photo"
+> Say what it shows, and why it matters.
+? A screen reader reads the links aloud, one after another. Which is useful?
+- "Click here for more information about it"
+- "Here"
+- "Link"
+* "Download the 2027 programme"
+> The words should say where the link goes.
+? "Sessions in red are full." Who will miss this?
+- A reader who has arrived too late to find any seat
+- A reader of large print
+* A colour-blind reader
+- Nobody
+> Add a word or a sign to the colour.
+? A friend from Benue reads your story about Benue before it is printed. What is she there to do?
+- Forbid you to print what she does not like
+* Point out what may hurt or mislead
+- Rewrite it
+- Sign it for the lawyers
+> You still decide, but you decide with open eyes.
 ? What should be the first response to a complaint about hurtful wording?
 - Reply immediately to defend yourself
+* Listen and read the message fully
 - Delete the complaint
 - Remove the whole article
-* Listen and read the message fully
 > Listening comes before responding.
 ? If you consider a complaint and still believe your wording was fair, what should you do?
 - Ignore the complaint
@@ -907,89 +1116,89 @@ Use invented names for private individuals, and do not reproduce anyone's privat
 "Disability. Use 'disabled people' or 'people with disabilities'; ask individuals what they prefer. Write 'uses a wheelchair', not 'wheelchair-bound'; 'has', not 'suffers from'. Use 'Deaf' or 'deaf', never 'deaf and dumb'. Show disabled members as contributors: ushers, choir members, teachers. Example: 'Mr Ojo, who is blind, leads our Tuesday prayer meeting.'" (Illustrative example.)
 
 @final
-? Why does respectful language matter, according to this course?
-- It is fashionable
-* People bear God's image and deserve accurate, honouring description
-- It avoids all disagreement
+? "Why all this fuss about words?" asks a deacon. What is this course's first answer?
+- Newspapers abroad have started to complain about us
 - It makes writing longer
-> Human dignity and accuracy are the foundations.
+- It is the law everywhere
+* People bear God's image
+> Accurate and honouring words are owed to those whom God has made.
 ? Which principle asks whether a personal feature matters to the point?
 * Relevance
 - Self-naming
 - Accessibility
 - Agency
 > Relevance decides whether to mention a feature at all.
-? What is the main danger of euphemism?
-- It is always rude
+? "The patient was not responding to treatment, and a negative outcome occurred." Why should this worry us?
+- It is rude to the doctors and nurses who treated him
 - It is too direct
-- It uses Latin
-* It can hide responsibility, wrongdoing or facts readers need
-> Respect must not become a way to hide the truth.
+- It is in Latin
+* It hides a death
+> A euphemism can hide what readers need to know.
 ? Which is the best rewrite of "Fulani herdsmen attacked as they always do"?
-- "Northerners attacked again."
+- "Northerners attacked two villages again last night, as people had expected them to."
 - "Herders attacked, as expected."
-* "Armed men attacked two villages, according to the chairman; police have made no arrests."
 - "The usual attackers struck."
+* "Armed men attacked two villages, according to the chairman; police have made no arrests."
 > State confirmed facts and sources without blaming a people.
 ? How can Christian writers write about other faiths?
-- Mock them to show conviction
 * State convictions honestly while describing other faiths accurately and courteously
-- Pretend all faiths are the same
+- Mock them to show conviction
+- Pretend that all faiths are really the same, so that nobody can be offended by it
 - Avoid mentioning faith
 > Conviction and courtesy belong together.
 ? Which sentence includes everyone without changing Scripture?
-* Writing "Students must submit their projects" in your own prose
-- Quoting a KJV verse with "man" changed to "person"
+- Quoting a KJV verse, but with the word "man" changed to "person"
 - Writing "Each student must submit his project"
+* Writing "Students must submit their projects" in your own prose
 - Removing the verse
 > Use inclusive wording in your own prose; quote Scripture as written.
-? Which form field suits all families?
-- Father's name
+? Which line on a form can every family fill in?
+* Parent's or guardian's name
+- Father's name, or the reason why there is none
 - Husband's name
-- Head of house (male)
-* Parent or guardian's name
-> It includes every kind of household.
-? Which phrase is respectful?
-- deaf and dumb
-- suffering from polio
-* a woman who has epilepsy
-- the handicapped
-> It puts the person first and avoids pity.
+- Head of the house (male)
+> Forms should not suppose one kind of household.
+? Which phrase leaves room for the rest of her life?
+- "a victim who has been suffering from epilepsy for years"
+- "an epileptic"
+* "a teacher who has epilepsy"
+- "an epilepsy case"
+> The person comes first, and is more than the condition.
 ? Which is the best description of a person in a mental health crisis?
-- He went mad
 * He experienced a serious mental health crisis and received treatment
+- He went completely mad last year, and was taken away to a hospital
 - She is a lunatic
 - He is a mental case
 > Accurate, non-stigmatising language encourages help-seeking.
-? Which description of poverty respects people?
-* families who lost their harvest to floods
-- the wretched masses
-- the downtrodden poor
-- beggars
-> Specific circumstances describe without labelling.
+? Which phrase tells a donor what has happened?
+- "the wretched and downtrodden masses of our dear nation"
+* "families whose harvest was lost in the flood"
+- "the poor"
+- "beggars"
+> Name the circumstance, and be exact.
 ? What makes a fundraising story dignified?
-- Showing people at their most distressed
+- Showing people at the moment of their greatest distress, with no names
+* Showing people as named, capable actors, with consent
 - Hiding the need entirely
 - Using no names or facts
-* Showing people as named, capable actors, with consent
 > Dignity, agency and consent make stories respectful.
 ? Which practice improves digital accessibility?
-- Using bold text instead of headings
+- Using bold text in place of headings, and red for anything important
 - "Click here" links
 * Real headings, alt text and descriptive links
 - Showing phone numbers only in images
 > Screen readers depend on these features.
-? When someone says your writing hurt them, what should you do first?
-- Defend yourself at once
-* Listen fully before responding
+? "That word hurt my son," writes a mother. You meant no harm. What is the first thing to do?
+- Explain to her at once that you did not mean it
+* Listen
 - Delete the article
-- Ignore it
-> Listening first leads to a wise response.
+- Wait until she is calmer
+> Hear it all before you answer.
 ? What belongs in an organisation's respectful-language guide?
-* Preferred terms for groups the organisation writes about, with examples
 - Staff salaries
+* Preferred terms for groups the organisation writes about, with examples
 - A list of insults
-- Only legal disclaimers
+- Only the legal disclaimers that a lawyer has asked you to print
 > A practical guide records preferred terms and examples.
 
 @reading
@@ -999,3 +1208,4 @@ Use invented names for private individuals, and do not reproduce anyone's privat
 - Associated Press, The Associated Press Stylebook
 - Web Content Accessibility Guidelines (WCAG), World Wide Web Consortium (online)
 - John Stott, Issues Facing Christians Today
+- The Bible (KJV), James 2:1–9
