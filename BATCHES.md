@@ -113,7 +113,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 87 | Spelling for Writers: Rules, Patterns and Problem Words | spelling-for-writers-rules-patterns-and-problem-words | upgraded, waiting for review |
 | 88 | Summary and Precis Writing | summary-and-precis-writing | upgraded, waiting for review |
 | 89 | The Advanced Essay | the-advanced-essay | upgraded, waiting for review |
-| 90 | The Paragraph: Unity, Coherence and Flow | the-paragraph-unity-coherence-and-flow | to do |
+| 90 | The Paragraph: Unity, Coherence and Flow | the-paragraph-unity-coherence-and-flow | upgraded, waiting for review |
 | 91 | The Writing Process: Plan, Draft, Revise | the-writing-process-plan-draft-revise | to do |
 | 92 | Timed Writing Under Pressure | timed-writing-under-pressure | to do |
 | 93 | Tone, Voice, Register and Audience | tone-voice-register-and-audience | to do |

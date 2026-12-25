@@ -1,11 +1,12 @@
 @slug the-paragraph-unity-coherence-and-flow
+@standard 2
 @title The Paragraph: Unity, Coherence and Flow
 @category foundations
 @level Foundation
 @effort 2–3 hours a week
 @hours 12–15 hours
 @summary Learn to build strong paragraphs: clear topic sentences, solid support, one main idea, logical order, smooth transitions and natural flow, in stories, explanations, arguments, reports and essays.
-@about Sentences carry ideas; paragraphs organise them. A well-built paragraph takes one main idea, states it clearly, supports it with evidence and examples, and leads the reader smoothly to the next. A poorly built one wanders, repeats itself and leaves the reader lost. This course teaches you to write paragraphs that work. You will learn what a paragraph is for and how long it should be in print, on screen and in academic writing; how to write topic sentences with a clear controlling idea; how to develop support with examples, facts, reasons and stories; and how to keep every sentence on the point. You will then learn coherence: arranging ideas in logical order, using transitions without overusing them, and linking sentences through reference, repetition and the known-to-new principle. Finally, you will write narrative, descriptive, expository and persuasive paragraphs, and introductions, body paragraphs and conclusions for longer pieces. Every lesson includes Nigerian examples, before-and-after rewrites, common mistakes, an exercise and key takeaways.
+@about Sentences carry ideas; paragraphs organise them. A well-built paragraph takes one main idea, states it clearly, supports it with evidence and examples, and leads the reader smoothly to the next. A poorly built one wanders, repeats itself and leaves the reader lost. This course teaches you to write paragraphs that work. You will learn what a paragraph is for and how long it should be in print, on screen and in academic writing; how to write topic sentences with a clear controlling idea; how to develop support with examples, facts, reasons and stories; and how to keep every sentence on the point. You will then learn coherence: arranging ideas in logical order, using transitions without overusing them, and linking sentences through reference, repetition and the known-to-new principle. Finally, you will write narrative, descriptive, expository and persuasive paragraphs, and introductions, body paragraphs and conclusions for longer pieces. Every lesson includes Nigerian examples, before-and-after rewrites, common mistakes, an exercise and key takeaways. Every lesson has a chart, a map or a marked-up paragraph, and three exercises with answers you open after trying. You will study a famous paragraph by Olaudah Equiano, written in 1789 and still a model of order, and a finished article with every paragraph's job named.
 @audience Secondary and university students, job seekers, workers who write reports and emails, church and ministry writers, bloggers and anyone who wants their writing to be organised and easy to follow.
 @prerequisites None. English Grammar: Parts of Speech and Sentence Structure and Punctuation Essentials are helpful companions.
 @objectives
@@ -65,6 +66,8 @@ Use one layout consistently. Do not both indent and leave a blank line in the sa
 ### Paragraphs and the reader's attention
 Readers often decide whether to read a paragraph from its first line, and in emails and reports many read only that line. That is why the next lesson's skill, writing a clear topic sentence, matters so much: a good first sentence lets a busy reader understand your whole message by skimming, and invites them to read more.
 
+![Two drawings of a page. On the left a single grey block of nine lines. On the right three shorter blocks with white space between them, labelled where and when, what we did, what comes next.](/courses/the-paragraph-unity-coherence-and-flow/one-block-or-three.svg "The same words, before and after somebody pressed Enter twice. (Illustrative example.)")
+
 ### Worked example: from wall to paragraphs
 > **Before (one block):** "Our community health outreach took place in Igbo-Ora last Saturday. We arrived at 8am and set up three tents. The nurses checked blood pressure and blood sugar for over 200 people. Many were found to have high blood pressure and had never been tested before. The pharmacists gave free medicines and advice. We also held a talk on clean water. Next year we plan to add eye tests. We need more volunteers, especially doctors."
 
@@ -84,7 +87,19 @@ The three paragraphs follow three ideas: the setting, what we did, and what come
 - Mixing indented and block layouts in the same document.
 
 ### Try it
-Take a long message, letter or essay you wrote as a single block (or write a 200-word block about a recent event). Divide it into paragraphs, one idea each. Write a one-line label for each paragraph's idea in the margin.
+**1. Spot it.** Where would you break this? "The choir sang at seven. Everybody was tired but happy. The generator had failed at six. We must buy a new one before Easter."
+
+**2. Fix it.** Give each half of your answer a label of three words or fewer.
+
+**3. Write it.** Find the longest paragraph in your last message to a group. How many ideas are in it?
+
+:::answers Try first, then open the answers
+1. One good answer: before "The generator". The first two sentences are about the singing, and the last two are about a machine. The seven and the six are out of order in time, and that is a sign that the subject has changed.
+2. One good answer: "The evening" and "The generator". If you cannot find a label, the paragraph does not yet know what it is about.
+3. If there are three, you wrote three paragraphs and forgot to tell anybody.
+:::
+
+**For your project:** Choose the subject of your capstone. List the paragraphs that it may need, with a label for each.
 
 ### Key takeaways
 - A paragraph develops one main idea.
@@ -108,6 +123,8 @@ A good topic sentence has two parts:
 | "Small businesses in Aba depend heavily on reliable electricity." | small businesses in Aba | depend on electricity |
 
 The controlling idea limits the paragraph. "Okada riders" alone could lead anywhere; "face serious dangers" tells you exactly what the paragraph will prove.
+
+![A scale with three bars. Education is important: very wide, needs a shelf of books. Our school's new library has improved reading habits: middle size in gold, needs six sentences. Our school has 34 classrooms: a thin sliver, needs nothing more.](/courses/the-paragraph-unity-coherence-and-flow/too-wide-too-narrow.svg "Which of these would you like to hold a paragraph? The middle one has room to move, and a wall on each side.")
 
 ### Not too broad, not too narrow
 - **Too broad:** "Education is important." (A whole book could not cover it.)
@@ -149,7 +166,19 @@ Turn your topic sentence into a question and see whether the rest of the paragra
 - Announcing what the paragraph will do instead of stating the point.
 
 ### Try it
-Choose three subjects you know well (your town, your work, your church, a hobby). For each, write one topic sentence that is too broad, one that is too narrow and one that is just right. Underline the topic and circle the controlling idea in each good one.
+**1. Spot it.** Too broad, too narrow, or just right? (a) "Farming is hard." (b) "The clinic opens at eight." (c) "Our clinic is losing its nurses to the city."
+
+**2. Fix it.** Mend this one: "In this paragraph I will discuss the new bridge."
+
+**3. Write it.** Take one paragraph that you have written. Turn its first sentence into a question. Do the other sentences answer it?
+
+:::answers Try first, then open the answers
+1. (a) too broad; (b) too narrow; (c) just right. After (c) we want to know how many, and why.
+2. One good answer: "The new bridge has cut the journey to market by an hour and closed three ferries." Now it has a topic, and something to say about it that is not simple.
+3. If they answer a *different* question, keep the sentences, and write a new first sentence for them. It is often the first sentence that is in the wrong place.
+:::
+
+**For your project:** Write a topic sentence for every paragraph on your list. Underline the controlling idea in each one.
 
 ### Key takeaways
 - A topic sentence states the paragraph's main idea: a topic plus a controlling idea.
@@ -195,6 +224,8 @@ Variations include PEE, PEEL, TEEL (Topic, Evidence, Explanation, Link) and PEEC
 ### Explanation: the forgotten step
 Many writers give evidence and move on, assuming the reader sees the connection. Explain it. After an example, add a sentence that says why it matters: "This shows that…," "As a result…," "In other words…"
 
+![A paragraph on Bible study with four numbered marks. 1 the point; 2 the evidence, three members then eighteen; 3 the explanation, they lost the fear of questions; 4 the link to prayer.](/courses/the-paragraph-unity-coherence-and-flow/peel-on-the-page.svg "One paragraph, with its four jobs marked. (Illustrative example.)")
+
 ### Worked example: a PEEL paragraph
 > "**(P)** Regular Bible study has made our youth fellowship more confident in sharing their faith. **(E)** Before we began weekly study in January, only three members took part in outreach; by June, eighteen were attending every outreach. **(E)** As they learned to explain passages such as John 3 and Romans 10 in their own words, they lost the fear of being asked questions they could not answer. **(L)** This growing confidence also changed how the fellowship approached prayer, as the next section shows." (Illustrative example.)
 
@@ -205,7 +236,19 @@ Many writers give evidence and move on, assuming the reader sees the connection.
 - Inventing figures or quotations; use only real, checkable information and credit it.
 
 ### Try it
-Choose one of your "just right" topic sentences from the previous lesson. Write a PEEL paragraph of 120–180 words for it, labelling each part. Then write a second version using two different kinds of support from the table.
+**1. Spot it.** Which part of PEEL is missing? "Our market is losing customers. In March the car park held ninety cars; in June it held forty. The next problem is the road."
+
+**2. Fix it.** Write the missing sentence.
+
+**3. Write it.** Replace this with something that a reader could *see*: "The road is in a very bad condition."
+
+:::answers Try first, then open the answers
+1. The second E, the explanation. We are given two numbers, and left to guess what they have to do with it.
+2. One good answer: "Those who come by car buy in bulk, so fifty empty spaces are worth more than fifty missing shoppers." The figure has now become a reason.
+3. One good answer: "At the second bend, drivers stop, and the passengers get down and walk." It never says *bad*. (Illustrative example.)
+:::
+
+**For your project:** Draft your first body paragraph as a PEEL paragraph. Write the four letters in the margin.
 
 ### Key takeaways
 - Support a topic sentence with explanation, examples, facts, reasons, stories, expert views or comparisons.
@@ -214,53 +257,53 @@ Choose one of your "just right" topic sentences from the previous lesson. Write 
 - Always explain how your evidence supports the point (PEEL).
 ### Quiz
 ? What does a paragraph develop?
-- Several unrelated ideas
 * One main idea
+- Several unrelated ideas
 - Only facts and figures
 - A single sentence
 > Each paragraph focuses on one main idea.
-? Which setting usually needs the shortest paragraphs?
-- University essays
-- Academic journal articles
-- Books of history
-* Phone messages and websites
-> Screens and narrow columns make long paragraphs look heavy.
-? What are the two parts of a good topic sentence?
-* A topic and a controlling idea
-- A subject and an object
-- An introduction and a conclusion
-- A question and an answer
-> The controlling idea says what the paragraph will say about the topic.
-? Which topic sentence is "just right"?
+? You are writing to a church group on their phones. How long should your paragraphs be?
+- Up to 250 words
+* Two or three sentences
+- One paragraph, however long the message is
+- As long as they would be in an essay
+> Small screens suit short paragraphs.
+? "Our night market keeps the town poor in sleep and rich in everything else." What is the controlling idea?
+- Our night market
+* It costs sleep and brings wealth
+- The town
+- Everything else
+> It is what is being said about the topic.
+? Which sentence would you give a whole paragraph to?
 - Education is important
 - Our school has 34 classrooms
-* Our school's new library has improved students' reading habits
-- This paragraph is about our school
-> It is specific but still needs explanation and support.
-? Where should the topic sentence usually go in a report or essay?
-- In the middle
-- It should never be written
-* At the start of the paragraph
-- In a footnote
-> Readers of practical and academic writing should know the point immediately.
-? What does the second E in PEEL stand for?
-* Explanation
-- Example
-- Evidence
-- Ending
-> PEEL: Point, Evidence, Explanation, Link.
-? Which supporting sentence is the most specific?
-- Many people suffer because of the bad road
-- Things are hard for people in the area
-- A lot of problems have come from the road
-* Traders from Ugep now pay double the fare to reach Calabar
-> Specific places, actions and results make support convincing.
-? Why should you explain evidence rather than just give it?
-- To make the paragraph longer
-* So that the reader sees how it supports your point
-- Because evidence is always wrong
-- Because readers dislike evidence
-> Unexplained evidence leaves the reader to guess the connection.
+- This paragraph is about our school and its history
+* Our new library has changed how pupils read
+> It is specific, and it needs explaining.
+? A busy manager reads only the first line of each paragraph in your report. Where will you put your points?
+* In those first lines
+- In the middle, where they are safe
+- At the end, as a surprise
+- In a separate letter
+> In practical writing the topic sentence comes first.
+? "Point. Evidence. Link." What has the writer forgotten to do?
+- Quote
+- Repeat
+* Explain
+- Apologise
+> Evidence needs a sentence to say what it shows.
+? Which sentence would convince a stranger that the road is bad?
+- Many people are suffering because of the road.
+- The road is in an extremely bad condition.
+- Something must be done about the road very soon.
+* Drivers now charge double to reach Calabar.
+> It gives a specific result that can be checked.
+? "Sales fell by a third. The next topic is staff." What does the reader still want to know?
+- The name of the next topic
+- How to spell "third"
+* What the fall means
+- Nothing more
+> Evidence without explanation is left hanging.
 
 # Unity | Keeping to one idea, closing well and breaking paragraphs.
 ## Keeping to one idea | Matthew 6:22
@@ -295,6 +338,8 @@ Mark each sentence with a tick (supports), a cross (does not belong) or an arrow
 ### Unity is not sameness
 A unified paragraph is not one that repeats the same sentence in different words. "Prayer is important. Prayer matters greatly. We must value prayer." is unified in topic but empty in content. Unity means every sentence works for the same idea, each adding something new: a reason, an example, a consequence, a qualification. Think of a team: everyone plays for the same side, but each player has a different position.
 
+![Seven numbered lines. Three are marked with a tick as pulling with the topic: builds vocabulary, stories every day, David and Goliath. One is struck out: Goliath's height. Two go to a paragraph on libraries, and one to a paragraph on family.](/courses/the-paragraph-unity-coherence-and-flow/which-sentences-pull.svg "Seven sentences, one rope. Which are pulling with the first? (Illustrative example.)")
+
 ### Worked example: restoring unity
 Applying the test to the paragraph above:
 
@@ -317,7 +362,19 @@ Applying the test to the paragraph above:
 - Keeping a topic sentence that no longer fits what the paragraph actually says.
 
 ### Try it
-Find a paragraph of at least six sentences from your own writing (or the "without unity" example above). Apply the unity test to every sentence. Rewrite the paragraph with only supporting sentences, and draft a separate paragraph for any sentences you moved.
+**1. Spot it.** Which sentence must go? "Our borehole has changed the morning. Girls who used to walk to the stream now reach school by eight. The stream is called Omi-Adio. Their mothers open their stalls an hour earlier."
+
+**2. Fix it.** The sentence is true, and you love it. Where else could it live?
+
+**3. Write it.** Is this unity? "Honesty is vital. It is very important to be honest. We must all be honest."
+
+:::answers Try first, then open the answers
+1. The name of the stream. It is true, and it does no work: the paragraph is about *the morning*, and not about the stream.
+2. One good answer: in a paragraph about life before the borehole, where the stream is the subject. You are not throwing it away. You are giving it a home.
+3. It has one idea, and says it three times. Everybody is on the same side, and nobody is playing.
+:::
+
+**For your project:** Do the unity test on two of your paragraphs, with ticks, crosses and arrows.
 
 ### Key takeaways
 - Unity means every sentence supports the paragraph's main idea.
@@ -346,6 +403,8 @@ No. Short paragraphs in emails, news reports and websites often end with their l
 - **Announcements:** "That is all I have to say about this point."
 - **Over-strong claims:** "This proves beyond all doubt that…" when your evidence was a single example.
 
+![Three pairs of blocks with a gap between. In the first, the gold is at the end of the upper block: but the money was not enough. In the second, it is at the start of the lower block: because the money was not enough. In the third, one word, books, is gold in both.](/courses/the-paragraph-unity-coherence-and-flow/three-kinds-of-bridge.svg "Three ways to cross the same gap. One is enough. (Illustrative examples.)")
+
 ### Linking between paragraphs
 Good writing carries the reader from one paragraph to the next. Three common methods:
 
@@ -369,7 +428,19 @@ Using all three at once is unnecessary; one bridge is usually enough.
 - Overloading every paragraph ending with "In conclusion" or "To sum up."
 
 ### Try it
-Write two connected paragraphs (each 100–150 words) on a subject of your choice. End the first with a concluding sentence and begin the second with a topic sentence that looks back to the first. Underline the bridge. Then rewrite the ending of the first paragraph three ways: summing up, significance and link forward.
+**1. Spot it.** Which is the best last sentence for a paragraph on the success of a night school? (a) "That is all about the night school." (b) "Forty people who signed with a thumb in January now sign their names." (c) "The roads are also bad."
+
+**2. Fix it.** Build a bridge between these: "…The tailors now have light until ten." / "The noise is keeping the neighbours awake."
+
+**3. Write it.** Cut the last sentence from one of your paragraphs. Did anything fall down?
+
+:::answers Try first, then open the answers
+1. (b). It gathers the whole paragraph into a picture. (a) is a man looking for his hat, and (c) has started another argument at the door.
+2. One good answer: "**That light has a price.** The generators that feed it are keeping the neighbours awake." *That light* looks back, and *price* looks forward.
+3. If nothing fell, leave it out. Many paragraphs have already ended one sentence before their writers noticed.
+:::
+
+**For your project:** Write the first and last sentence of each of your paragraphs on one page, in order. Underline every bridge.
 
 ### Key takeaways
 - A concluding sentence sums up, states significance or consequence, or links forward.
@@ -379,6 +450,8 @@ Write two connected paragraphs (each 100–150 words) on a subject of your choic
 
 ## Paragraph length and breaks
 Knowing **where** to start a new paragraph is as important as knowing how to write one. Good paragraph breaks guide the reader through your thinking; poor ones hide it. This lesson gives practical rules for when to break, how to handle very long and very short paragraphs, and how the medium affects your choices.
+
+![A page with six short blocks. Beside each gap a label in the margin: new time, new place, new speaker, new speaker, a turn.](/courses/the-paragraph-unity-coherence-and-flow/where-the-breaks-come.svg "One page of a story, and the reason for every break. (Illustrative example.)")
 
 ### When to start a new paragraph
 Start a new paragraph when you move to:
@@ -457,7 +530,22 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Forcing list-like items into a paragraph, or turning connected reasoning into a list.
 
 ### Try it
-Find a long article or report (at least 500 words). Mark every paragraph break and write beside each the reason for it (new idea, time, place, speaker, stage, contrast, emphasis). Then take a piece of your own writing and adjust its paragraph breaks using these reasons.
+**1. Spot it.** Give the reason for each break: (a) "Two years later, …" (b) "'I never signed it,' said the clerk." (c) "However, the river had other plans."
+
+**2. Fix it.** Set this out properly: "Is the bus full? asked Ngozi. Not yet, said the driver. Then I'll wait, she said."
+
+**3. Write it.** Find a paragraph of one sentence in a newspaper. Why was it left alone?
+
+:::answers Try first, then open the answers
+1. (a) time; (b) speaker; (c) a turn. If you cannot name a reason, you may only have needed a rest.
+2. "Is the bus full?" asked Ngozi.\
+"Not yet," said the driver.\
+"Then I'll wait," she said.\
+Three breaks and six quotation marks, and nobody can lose the thread.
+3. In a newspaper, probably because the columns are narrow. In an essay, one sentence alone is a raised voice. Use it once, and mean it.
+:::
+
+**For your project:** Mark every break in your draft with its reason: idea, time, place, speaker, stage, turn. Then share it on the forum, as above.
 
 ### Key takeaways
 - Start a new paragraph for a new idea, time, place, speaker, stage, contrast or emphasis.
@@ -465,58 +553,60 @@ Find a long article or report (at least 500 words). Mark every paragraph break a
 - Use one-sentence paragraphs sparingly, for emphasis.
 - Use lists for parallel items and paragraphs for connected reasoning.
 ### Quiz
-? What does unity in a paragraph mean?
-* Every sentence supports the paragraph's main idea
-- Every sentence is the same length
-- The paragraph has exactly five sentences
-- The paragraph repeats the topic sentence often
-> Unity means a single focus, with each sentence supporting it.
-? In the reading-aloud example, why does "Goliath was about six cubits and a span tall" break unity?
-- It is not true
-- It is too short
-* It is a detail that does not support the point about vocabulary
+? A paragraph on the new clinic has one sentence about the doctor's car. What does it lack?
+* Unity
+- Length
+- A quotation
+- A title
+> Every sentence should serve the main idea.
+? A paragraph on how stories build vocabulary tells us that Goliath was about six cubits tall. What is wrong?
+- It is false
+- It is taken from the Bible
 - It contains a number
-> True and interesting details still break unity if they do not support the point.
-? What should you do with a sentence that belongs to a different point?
-- Delete the whole paragraph
-* Move it to the paragraph where it belongs
-- Leave it in place
-- Turn it into the topic sentence
-> Sentences that support another idea should move to that idea's paragraph.
+* It has nothing to do with vocabulary
+> True is not the same as relevant.
+? You find a good sentence in the wrong paragraph. What do you do?
+- Leave it, because it is good
+- Delete the paragraph
+* Move it
+- Put it in brackets
+> Give it a home where it does some work.
 ? Which concluding sentence introduces a new topic and should be avoided?
 - In short, the library has turned reluctant readers into regular borrowers
 - As a result, reading results have improved
-- Yet the library still faces one serious problem: funding
 * And of course there is also the problem of security in the area
+- Yet the library still faces one serious problem: funding
 > A concluding sentence should not open a new subject.
-? What is a key-word bridge?
-- A word that joins two sentences
-* Repeating a key word or idea from one paragraph at the start of the next
-- A heading between paragraphs
-- A footnote explaining a word
-> Repeating a key idea links paragraphs smoothly.
+? "…The pupils loved their new desks. / These desks, however, were made of green wood." What joins the two paragraphs?
+* A repeated key word
+- A heading
+- A summary of the first paragraph
+- A question
+> "Desks" is the bridge.
 ? When should you start a new paragraph in dialogue?
 - After every three sentences
+* Each time the speaker changes
 - Only at the end of the story
 - Never; dialogue stays in one paragraph
-* Each time the speaker changes
 > A new speaker gets a new paragraph.
-? When is a one-sentence paragraph most effective?
-* Occasionally, for emphasis after longer paragraphs
-- In every paragraph of a formal report
-- Never
-- Only in poems
-> Used rarely, a single sentence stands out.
-? When is a list better than a paragraph?
-- When ideas need explaining and connecting
-- When you are telling a story
-* When you have several parallel items such as steps or requirements
-- Never in professional writing
-> Lists suit parallel items; paragraphs suit connected reasoning.
+? After three long paragraphs comes this one: "Nobody came." What is it doing?
+- Breaking a rule
+* Giving emphasis
+- Beginning a list
+- Hiding a mistake
+> A single short sentence stands out, if it is used rarely.
+? You must tell volunteers about five things to bring. What would serve them best?
+- A long paragraph
+- A story
+- Five separate messages
+* A list
+> Parallel items are easiest to use as a list.
 
 # Coherence | Logical order, transitions and links between sentences.
 ## Logical order | Mark 4:28; Luke 1:3
 "For the earth bringeth forth fruit of herself; first the blade, then the ear, after that the full corn in the ear" (Mark 4:28). Jesus described growth in its natural order, and the picture is clear because the order is right. Luke wrote his Gospel "in order" (Luke 1:3) so that his reader could be certain of what he had learned. **Coherence** begins with order: arranging the sentences of a paragraph so that each follows naturally from the one before.
+
+![Four strips of four boxes each. Time: dawn, noon, four o'clock, dusk. Space: gate, yams, peppers, mosque. Importance: smell, noise, theft, fire. Problem and solution: blocked drains, floods, a daily cart, a dry floor.](/courses/the-paragraph-unity-coherence-and-flow/four-ways-to-walk-through.svg "One market and four paragraphs. The order depends on what you want us to see. (Illustrative example.)")
 
 ### Common patterns of order
 | Order | Use it for | Signal words |
@@ -562,7 +652,19 @@ When comparing two things, use the **block** method (everything about the first,
 - Jumping around in a description so the reader cannot picture the scene.
 
 ### Try it
-Write three short paragraphs (80–120 words each) on topics from your own life: one in chronological order (a day or event), one in spatial order (a room, market, church or compound), and one in order of importance (reasons for a decision). Underline the signal words in each.
+**1. Spot it.** Which order fits? (a) how to change a tyre; (b) why the council should act; (c) what my grandmother's room looks like.
+
+**2. Fix it.** Put these in order, and name the order: "At the far end is the pulpit. The door is low, and one must bend. Beyond the door, benches stand in two rows."
+
+**3. Write it.** Take one of your paragraphs, and write its sentences in reverse. If it still makes sense, what does that tell you?
+
+:::answers Try first, then open the answers
+1. (a) time; (b) importance, or problem and solution; (c) space. A tyre changed in order of importance will come off on the hill.
+2. Door, benches, pulpit. It is spatial: we walk in with you. In the muddled version we began at the pulpit, and then had to go back and bend.
+3. It tells you that there was no order in it. You had a list, or a heap.
+:::
+
+**For your project:** Write beside each of your paragraphs the name of its order. The capstone asks for at least two different ones.
 
 ### Key takeaways
 - Coherence begins with a logical order.
@@ -594,6 +696,8 @@ Transitions carry meaning. Choosing the wrong one confuses the reader.
 - "She studied hard. **Moreover**, she failed." (Moreover adds a similar point; you need **Yet** or **Nevertheless**.)
 
 Before using a transition, ask what the real relationship between the two sentences is: addition, contrast, cause, example, time?
+
+![Two sheets. In the first, on unemployed youths, every sentence opens with a gold transition: furthermore, moreover, more so, in conclusion, therefore. In the second only even though is gold.](/courses/the-paragraph-unity-coherence-and-flow/nine-signposts-or-one.svg "Two versions of one paragraph. Gold: the signposts. (Illustrative example.)")
 
 ### Do not overuse transitions
 A paragraph in which every sentence begins with "Moreover," "Furthermore," "Additionally" or "However" sounds like a machine. Often the order of ideas already shows the relationship, and no transition is needed.
@@ -631,7 +735,19 @@ The rewrite uses fewer transitions but clearer relationships: "even though" (con
 - Ending every paragraph with "In conclusion."
 
 ### Try it
-Write a paragraph of six to eight sentences arguing for an improvement in your school, workplace or community. Use exactly three transitions, each from a different function in the table. Then rewrite a paragraph from an old essay, removing at least half of its transitions without losing clarity.
+**1. Spot it.** Which word is wrong? "The roof was new. *Therefore*, it leaked."
+
+**2. Fix it.** Choose the exact one: "She had no training. ___ she repaired the pump in an hour." (moreover / yet / for example)
+
+**3. Write it.** Strike out every *moreover*, *furthermore* and *additionally* in one page of yours. Read it aloud. How many do you want back?
+
+:::answers Try first, then open the answers
+1. *Therefore*. A new roof is not a reason for leaking. You want *Yet*, or perhaps a different builder.
+2. *Yet*. It tells us to be surprised. *Moreover* would tell us that repairing pumps is one more thing that untrained people do.
+3. Most writers want one in five. The others were holding the hands of sentences that could already walk.
+:::
+
+**For your project:** Circle the transitions in your draft. Keep only those that tell the reader something he could not have guessed.
 
 ### Key takeaways
 - Transitions show how ideas relate: addition, example, contrast, comparison, cause, time, emphasis, concession, clarification and conclusion.
@@ -656,6 +772,8 @@ Repeating a key word holds a paragraph together and keeps the reader on track: "
 ### Synonyms and related words
 Varying words can also link sentences, as long as the reader recognises them as the same thing: "the **borehole** … the **water point** … the **pump**." Be careful in technical, legal and academic writing, where a change of word may suggest a change of meaning. If "the contractor" becomes "the builder" and then "the company," a reader may wonder whether these are three different parties.
 
+![Four numbered bars, stepping to the right. Church to literacy class; the class to adult learners; these learners to market women; for them to independence. Gold marks the new end of each, and the same idea in blue begins the next.](/courses/the-paragraph-unity-coherence-and-flow/the-chain.svg "Each sentence takes hold of the end of the last one. (Illustrative example.)")
+
 ### The known-to-new principle
 Readers follow most easily when each sentence begins with information they already have (**known**) and ends with information that is **new**. The new information in one sentence then becomes the known starting point of the next.
 
@@ -673,6 +791,32 @@ Coherence also requires a consistent point of view. Do not switch without reason
 - Inconsistent: "When **you** join the choir, **one** must attend rehearsals. **We** were told to arrive by 5pm."
 - Consistent: "When **you** join the choir, **you** must attend rehearsals and arrive by 5pm."
 
+### A chain from 1789: Equiano on the dance
+Olaudah Equiano was taken from his home as a child and enslaved. He bought his freedom, and in 1789 published the story of his life, which was read all over Britain and helped the cause of abolition. In the first chapter he describes the country he had lost, which he calls Essaka, in Benin. Here is one paragraph, whole but for a footnote mark.
+
+> We are almost a nation of dancers, musicians, and poets. Thus every great event, such as a triumphant return from battle, or other cause of public rejoicing is celebrated in public dances, which are accompanied with songs and music suited to the occasion. The assembly is separated into four divisions, which dance either apart or in succession, and each with a character peculiar to itself. The first division contains the married men, who in their dances frequently exhibit feats of arms, and the representation of a battle. To these succeed the married women, who dance in the second division. The young men occupy the third; and the maidens the fourth. Each represents some interesting scene of real life, such as a great achievement, domestic employment, a pathetic story, or some rural sport; and as the subject is generally founded on some recent event, it is therefore ever new. This gives our dances a spirit and variety which I have scarcely seen elsewhere. We have many musical instruments, particularly drums of different kinds, a piece of music which resembles a guitar, and another much like a stickado. These last are chiefly used by betrothed virgins, who play on them on all grand festivals.
+
+*Source: Olaudah Equiano, The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African (London, 1789), chapter 1. "Pathetic" means "moving". A "stickado" is a kind of xylophone.*
+
+| Sentence begins… | What it does |
+|---|---|
+| "We are almost a nation of dancers, musicians, and poets" | **The topic sentence.** *Almost* is honest. The three nouns will all be dealt with |
+| "Thus every great event…" | General to specific: *when* they dance |
+| "The assembly is separated into four divisions" | Promises four. We begin to count |
+| "The first division… To these succeed… The young men occupy the third; and the maidens the fourth" | **Keeps the promise,** in order. "To these" takes hold of the men before it brings in the women |
+| "Each represents some interesting scene" | *Each* gathers all four into one word |
+| "This gives our dances a spirit and variety" | *This* looks back, and the sentence tells us why it matters |
+| "We have many musical instruments" | The second noun, *musicians*, arrives |
+| "These last are chiefly used by betrothed virgins" | *These last* fastens on to the end of the sentence before |
+
+**Three things to learn:**
+
+1. **He numbers, and then he counts.** "Four divisions" is a promise, and a reader enjoys seeing it kept.
+2. **Look at how his sentences begin:** *Thus, To these, Each, This, These last*. There is no *moreover*. The joints are made of the matter itself.
+3. **The order is chosen.** The men come first with a battle, and we finish with girls playing at a festival. He wants his British reader to end the paragraph among people whom he would like to know.
+
+**And something to question.** *Poets* are in the first sentence. Did they ever arrive? There are "songs", and a "pathetic story". Is that enough to keep the promise?
+
 ### Worked example
 > **Before:** "The state government built a new road to the village. It has reduced travel time. The farmers can now take their produce to Makurdi more easily. Transport fares have fallen. This has increased the income of those who grow yams. The yam sellers in town are also happy. It was opened in March."
 
@@ -685,7 +829,19 @@ Coherence also requires a consistent point of view. Do not switch without reason
 - Shifting between "I," "we," "you" and "one," or between tenses.
 
 ### Try it
-Take a paragraph of at least eight sentences from your own writing. Circle every pronoun and draw an arrow to the word it refers to; fix any unclear references. Then rearrange at least three sentences so they follow the known-to-new principle.
+**1. Spot it.** What does "this" point to? "The council closed the gate and raised the levy. This annoyed the traders."
+
+**2. Fix it.** Make a chain: "The school bought a mill. Flour is sold on Fridays by the parents. New desks were paid for by the sales."
+
+**3. Write it.** Underline the first five words of every sentence in one of your paragraphs. Can you see where each one came from?
+
+:::answers Try first, then open the answers
+1. We cannot tell: it may be the gate, the levy, or both. "This rise" or "These changes" would settle it. One noun, and no quarrel.
+2. One good answer: "The school bought a mill. **The mill** makes flour, which parents sell on Fridays. **Those sales** have paid for new desks." (Illustrative example.) Now each sentence begins where we were standing.
+3. If every sentence begins with something nobody has heard of, the reader has been jumping, and not walking.
+:::
+
+**For your project:** Rewrite one body paragraph as a chain. Mark the end of each sentence, and the beginning of the next.
 
 ### Key takeaways
 - Pronouns and "this + noun" phrases link sentences, if their reference is clear.
@@ -694,47 +850,47 @@ Take a paragraph of at least eight sentences from your own writing. Circle every
 - Keep a consistent point of view and tense within a paragraph.
 ### Quiz
 ? Which order best suits an incident report?
+* Chronological
 - Spatial
 - Specific to general
-* Chronological
 - Comparison and contrast
 > Reports of what happened follow the order of events.
 ? Which order best suits a description of a market's layout?
-* Spatial
 - Order of importance
 - Cause and effect
+* Spatial
 - Problem and solution
 > Spatial order moves through a place in one direction.
 ? In a report for busy decision-makers, where should the most important point usually go?
+* First
 - In the middle
 - Last, after all the minor points
 - In a footnote
-* First
 > Busy readers need the key point immediately.
-? Which transition correctly shows contrast in "She studied hard. ___, she failed"?
+? "She studied hard. ___, she failed." Which word fits?
 - Moreover
-* Nevertheless
 - Therefore
+* Yet
 - Similarly
-> "Nevertheless" signals an unexpected contrast.
-? What is the Standard English meaning of "more so"?
-* To a greater degree
-- Moreover
-- In addition
-- In conclusion
-> "More so" compares degree; use "moreover" or "also" for adding.
-? Which phrase makes a reference clearest?
-- This angered the traders
-- It angered the traders
-* This decision angered the traders
-- They angered the traders
-> "This + noun" shows exactly what is being referred to.
-? What is the known-to-new principle?
-- Always start a paragraph with a statistic
-* Begin each sentence with information the reader already has and end with new information
-- Never repeat a word
-- Put new information first in every sentence
-> Linking known to new creates smooth flow.
+> The second fact goes against what we expected.
+? "The hall was hot. More so, the fan was broken." What should the writer have written?
+- Most so
+- However
+- For example
+* Also
+> In Standard English "more so" means "to a greater degree".
+? "They cut the grant and closed the office. This upset the staff." How would you make it clearer?
+- Write "It"
+* Write "This closure"
+- Write "That"
+- Begin with "Moreover"
+> "This" and a noun shows which one is meant.
+? "We planted cassava. The cassava fed the goats. The goats paid the fees." Why is this so easy to follow?
+- Each sentence has a different subject from the last
+* Each sentence begins where the last one ended
+- It has no adjectives in it
+- It repeats itself
+> It goes from known to new.
 ? Which sentence keeps a consistent point of view?
 - When you join the choir, one must attend rehearsals
 - When one joins the choir, you must attend rehearsals
@@ -745,6 +901,8 @@ Take a paragraph of at least eight sentences from your own writing. Circle every
 # Flow and paragraphs at work | Kinds of paragraphs, introductions, conclusions and revision.
 ## Flow: rhythm, emphasis and readability
 A paragraph can be unified and coherent yet still feel flat or heavy. **Flow** is the quality that makes a paragraph pleasant and easy to read: sentences of varied length, a natural rhythm, emphasis in the right places and words that do not trip the reader. This lesson brings together techniques from the grammar and punctuation courses and applies them at the level of the paragraph.
+
+![Two sets of bars showing words in each sentence. The borehole paragraph before: six short bars nearly the same. The cooperative paragraph: 24, 9, 5 and 12 words, with the shortest in gold.](/courses/the-paragraph-unity-coherence-and-flow/the-shape-of-the-sound.svg "The grinding machine, sentence by sentence. Read it aloud, and tap the table at each bar. (Illustrative example.)")
 
 ### Vary sentence length
 A paragraph of sentences all the same length becomes monotonous. Mix them:
@@ -798,7 +956,19 @@ Flow is not decoration. A paragraph that reads smoothly feels confident and trus
 - Never reading work aloud before submitting it.
 
 ### Try it
-Take a paragraph you wrote earlier in this course. Revise it for flow: vary at least two sentence lengths, change two openings, move the key idea of at least one sentence to the end and cut every clutter phrase. Read both versions aloud and note the difference.
+**1. Spot it.** Which ends better? (a) "The village has water now, which is good." (b) "After ten years, the village has water."
+
+**2. Fix it.** Cut the clutter: "Due to the fact that it was raining at that point in time, each and every pupil went home."
+
+**3. Write it.** Read a paragraph of yours aloud, to a wall. Mark the place where you stumbled.
+
+:::answers Try first, then open the answers
+1. (b). It ends on the word that they waited ten years for. (a) ends with a small pat on the head.
+2. One good answer: "Because it was raining, every pupil went home." Eight words, from nineteen. Nobody will ask for the eleven back.
+3. The stumble is nearly always a fault in the sentence, and not in your reading. Mend it there.
+:::
+
+**For your project:** Revise one paragraph for flow. Count the words in each sentence, before and after.
 
 ### Key takeaways
 - Flow comes from varied sentence length and openings, emphasis at the end and clean wording.
@@ -840,6 +1010,8 @@ Features: clear claim, reasons, evidence, a fair answer to an objection, call to
 ### Mixing kinds
 Real writing often mixes kinds. A report may open with a narrative paragraph (what happened), continue with expository paragraphs (analysis) and end with a persuasive paragraph (recommendations).
 
+![A table of four rows: narrative, what happened; descriptive, what it is like; expository, how it works; persuasive, what should be done. Each has an opening line about the market.](/courses/the-paragraph-unity-coherence-and-flow/one-fire-four-paragraphs.svg "One market, and four things that a paragraph could do with it. (Illustrative example.)")
+
 ### Worked example: one topic, four paragraphs
 Topic: the local market.
 
@@ -855,7 +1027,19 @@ Topic: the local market.
 - Making factual claims in persuasive writing that you cannot support.
 
 ### Try it
-Choose one topic you know well (a place, an event, an organisation or a problem). Write four paragraphs about it, one of each kind, each 100–150 words. Label each paragraph and list its features.
+**1. Spot it.** Which kind is each? (a) "Stalls are let by the year, and the fee is paid in January." (b) "By the time the bucket reached him, the roof had gone." (c) "The council must clear the drains before June."
+
+**2. Fix it.** Turn (a) into the opening of a descriptive paragraph.
+
+**3. Write it.** Which kind do you write most easily? Which have you not written since you left school?
+
+:::answers Try first, then open the answers
+1. (a) expository; (b) narrative; (c) persuasive. The verbs tell you: *are let*, *had gone*, *must*.
+2. One good answer: "The oldest stalls lean on one another like tired aunts, and the paint on their numbers was last wet when the naira was strong." (Illustrative example.) It has forgotten about the fee, and it has begun to look.
+3. The one that you avoid will do most for the ones that you like. Writers of reports who can describe a room are never out of work.
+:::
+
+**For your project:** Write your four paragraphs, one of each kind. Label them.
 
 ### Key takeaways
 - Narrative paragraphs tell what happened, in time order.
@@ -914,6 +1098,33 @@ Revise from the largest level to the smallest:
 3. **Check each paragraph** with the checklist above.
 4. **Then** check sentences, grammar and punctuation, using the earlier Foundations courses.
 
+![Two columns of four blocks. On the left the weak openings, which do not follow from one another. On the right the revised openings, joined by arrows: the problem grows, one cause, help so far, the way forward.](/courses/the-paragraph-unity-coherence-and-flow/read-only-the-first-lines.svg "An essay with everything taken away except its first sentences. (Illustrative example.)")
+
+### A finished piece, paragraph by paragraph
+Here is a short feature for a district newsletter. (Illustrative example: the village and its people are invented.)
+
+> **The Bus That Waits**
+>
+> **[1]** At ten minutes to six each morning, a yellow bus stops beside the old cocoa store at Odo-Ere and switches off its engine. The driver, Mr Bamidele, does not sound his horn. He folds his newspaper, and he waits. In a country of buses that leave before you have sat down, this one has become a small wonder.
+>
+> **[2]** It began with a sum. Two years ago the nearest secondary school, eleven kilometres away, had thirty-one pupils from Odo-Ere on its register, and on most mornings fewer than twenty in its classrooms. The rest had missed the only bus. It left at six, or at twenty to six, or when it was full, and a girl who had first to fetch water could never be sure which.
+>
+> **[3]** That uncertainty was the real enemy, and the village set out to buy it off. Forty families agreed to pay the driver a fixed sum each week, whether the seats were full or not. In return he promised one thing only: that he would not move before six o'clock. The money costs each family about as much as a loaf of bread. The promise costs him ten minutes' sleep.
+>
+> **[4]** Not everybody was pleased. Some traders, who use the same bus, complained that they were paying for other people's children to be late. It was a fair point, and the drivers' union took it up. Now a second bus leaves at half past five, for anybody in a hurry. It is usually half empty.
+>
+> **[5]** Last month the school counted again. Twenty-nine of the thirty-one were in their seats by the first bell. Nobody at Odo-Ere has built anything, or been given anything, or cut a ribbon. They have only bought ten minutes, and handed them to their daughters.
+
+| Mark | Kind and job | How it joins the one before |
+|---|---|---|
+| 1 | Descriptive opening. It ends on *a small wonder* | It is the door |
+| 2 | Narrative and explanation: the problem | "**It** began": the wonder is the *it* |
+| 3 | Expository: how it works. Topic sentence first | "**That uncertainty**" picks up "could never be sure" |
+| 4 | The objection, fairly put | "**Not everybody**": a turn, with no *However* |
+| 5 | The result, and the meaning | "**counted again**" goes back to the sum in 2; *ten minutes* goes back to 1 and 3 |
+
+**Now do the first-sentence test on it.** *A bus stops and waits. It began with a sum. Uncertainty was the enemy. Not everybody was pleased. The school counted again.* The whole story is there, in five lines.
+
 ### Worked example: the first-sentence test
 A student's essay on youth unemployment had these paragraph openings:
 
@@ -938,7 +1149,19 @@ Now the openings alone tell the argument. (Illustrative example.)
 - Revising commas before checking whether the paragraphs are in the right order.
 
 ### Try it
-Take a multi-paragraph piece you have written (at least four paragraphs). Do the first-sentence test and rewrite any weak openings. Then revise the introduction and conclusion using this lesson, and apply the checklist to one body paragraph.
+**1. Spot it.** Read these four openings. Which paragraph is in the wrong place? "The well is dry. / So we should dig deeper. / It dried because the new estate draws from the same rock. / The council can pay from the levy."
+
+**2. Fix it.** Mend this ending: "In conclusion, I have written about our well, and I am not an expert. Thank you."
+
+**3. Write it.** Do the first-sentence test on your piece. Give the list to a friend, and ask what the piece is about.
+
+:::answers Try first, then open the answers
+1. The third. The cause should come before the cure: dry, why, dig deeper, who pays.
+2. One good answer: "The estate has taps because our well is empty. The least that it can do is help us to dig." (Illustrative example.) The last sentence is the one that the reader takes home.
+3. If your friend can tell you, the structure is sound, and you may start on the commas. If he cannot, leave the commas alone.
+:::
+
+**For your project:** Finish your piece. Run the paragraph checklist on it, and write your revision record while you can still remember what you changed.
 
 ### Remember it
 ![Memory chart. The first letters spell a word: Build a paragraph with PEEL. P Point: one idea, stated early; E Evidence: a fact, example or reason; E Explain: how it supports the point; L Link: lead to what comes next.](/courses/the-paragraph-unity-coherence-and-flow/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -949,23 +1172,23 @@ Take a multi-paragraph piece you have written (at least four paragraphs). Do the
 - A conclusion restates the point freshly, draws threads together and ends with significance.
 - Revise from the largest level (structure) to the smallest (sentences), using the paragraph checklist.
 ### Quiz
-? Which technique creates emphasis through rhythm?
-- Making every sentence the same length
-* Placing a short sentence after longer ones
-- Starting every sentence with "The"
-- Adding "very" to every adjective
-> A short sentence after longer ones stands out.
+? "They had waited, and written, and marched, and prayed for eleven years. Then it rained." Why does the second sentence strike us?
+* It is short, after a long one
+- It is about the weather
+- It begins with "Then"
+- It has no comma in it
+> A short sentence after a longer one draws attention.
 ? Which is the strongest version?
 - Hope is what the new clinic has given the village
 - What the new clinic has given the village is hope, in a way
-- It is hope that has been given to the village by the new clinic
 * The new clinic has given the village hope
+- It is hope that has been given to the village by the new clinic
 > The key word "hope" is placed at the emphatic end.
 ? What is the plain form of "due to the fact that"?
-* Because
 - In spite of
 - Although
 - Unless
+* Because
 > Cutting clutter improves flow.
 ? Which kind of paragraph explains or informs?
 - Narrative
@@ -973,30 +1196,30 @@ Take a multi-paragraph piece you have written (at least four paragraphs). Do the
 * Expository
 - Persuasive
 > Expository paragraphs explain with clear points and support.
-? What feature belongs especially to a persuasive paragraph?
-- Spatial order
-- Sensory details only
-* A claim supported by reasons, with an answer to an objection
-- A list of adjectives
-> Persuasion argues a position and answers opposing views fairly.
-? Which is a weak way to open an essay?
+? "Some say that we cannot afford a counsellor. We already pay for not having one." Which kind of paragraph are you reading?
+- Descriptive
+- Narrative
+- Expository
+* Persuasive
+> It states an objection, and answers it.
+? Which opening would you cross out?
+- "Hauwa walks four kilometres before breakfast."
 * "Since the beginning of time, people have needed water."
-- A short, relevant story
-- A clear statement of the problem
-- A specific question the essay will answer
-> Empty generalisations do not engage readers.
+- "Our village has one tap and nine hundred people."
+- "Why does the tap at Oke-Odo run only at night?"
+> It is true of everything, and it tells us nothing.
 ? What should a conclusion avoid?
 - Restating the main point in fresh words
+* Introducing a new argument
 - Ending with significance
 - Drawing the threads together
-* Introducing a new argument
 > New arguments belong in the body, not the conclusion.
-? What is the first-sentence test?
-- Checking that the first sentence has no errors
-* Reading the first sentence of every paragraph in order to see whether they tell the whole argument
-- Counting the words in the first sentence
-- Making every first sentence a question
-> Strong paragraph openings should outline the argument on their own.
+? You read only the first sentence of each paragraph in your draft, and they tell the whole story. What does this show?
+* The structure is sound
+- The draft is too long
+- The other sentences can be cut
+- The grammar is correct
+> It is a quick test of the order of ideas.
 
 @assignment Capstone project: a well-built multi-paragraph piece
 Write and revise a complete short piece that shows full control of the paragraph. Submit everything as one document.
@@ -1015,90 +1238,90 @@ All work must be your own; do not use AI tools to write, rewrite or annotate any
 **Model extract (body paragraph):** "Weekly savings meetings also built trust among the women. At first, several members hid part of their earnings, afraid that others would gossip about their income. After six months of open counting every Friday, those fears faded: members began to share business advice, cover each other's stalls during illness and even lend to one another without interest. This trust, more than the money itself, kept the cooperative together during the difficult months that followed." (Illustrative example.)
 
 @final
-? What is a paragraph?
-* A group of sentences developing one main idea
-- Any five sentences
-- A single long sentence
-- A heading followed by a list
-> A paragraph is a unit of thought focused on one main idea.
+? A page has eight sentences and one idea. How many paragraphs is it likely to need?
+- Two
+- Four
+* One
+- Eight
+> One main idea, one paragraph.
 ? Which layout should a document use?
+* One layout, indented or block, used consistently
 - Both indentation and blank lines everywhere
 - Indentation in some paragraphs and blank lines in others
-* One layout, indented or block, used consistently
 - No paragraph breaks at all
 > Consistency in layout looks professional.
-? In "Okada riders face serious dangers on Nigerian roads," what is the controlling idea?
-- Okada riders
-* Face serious dangers
-- Nigerian roads
-- On
-> The controlling idea states what the paragraph will show about the topic.
-? Which is the best topic sentence for a paragraph in a report?
-- I will now talk about water
-- Water
-- Water is a liquid
-* Lack of clean water costs village women hours every day
-> It states a specific topic with a controlling idea that can be supported.
+? "Small shops in Aba close early for want of light." Which words are the controlling idea?
+* close early for want of light
+- Small shops
+- Small shops in Aba
+- in Aba
+> It says something about the topic.
+? Which is the best first sentence for a paragraph in a report?
+- I will now talk about water.
+- Water.
+- Water is a liquid that everybody needs in order to live.
+* Lack of water costs the women two hours a day.
+> It makes a point that can be supported.
 ? In the PEEL model, what does the L stand for?
 - List
-* Link
 - Length
 - Logic
+* Link
 > The link connects the paragraph back to the argument or forward to the next point.
-? What should you do with a true but irrelevant sentence in a paragraph?
-- Keep it, because it is true
-- Make it the topic sentence
-- Put it in bold
-* Cut it or move it to a paragraph where it belongs
-> Unity requires every sentence to support the main idea.
-? Which is the best way to end a body paragraph in an essay?
-* A sentence that sums up its significance or links to the next point
-- "That is all I have to say about this point."
-- "And there is also the problem of security."
-- A word-for-word copy of the topic sentence
-> Concluding sentences should close or link, not repeat or introduce new topics.
-? When should a new paragraph begin?
-- After exactly five sentences
-- Whenever you want to rest
-* At a new idea, time, place, speaker or stage
-- Only when the page is full
-> Paragraph breaks follow changes in the content.
+? A sentence in your paragraph is true, interesting and beside the point. What is it doing there?
+- Adding support
+* Breaking the unity
+- Making a link
+- Varying the rhythm
+> Cut it, or move it.
+? Which is the best end for a paragraph about a new footbridge?
+- That is all I have to say about the bridge.
+* Children who once stayed at home when it rained now walk to school dry.
+- There is also the problem of security.
+- The footbridge is new, and it is a bridge for people on foot.
+> It shows why the point matters.
+? "…and so to bed. / In Kano the next morning, …" Why is there a break?
+* The time and the place have changed
+- Five sentences had gone by
+- The writer needed a rest
+- A speaker has begun to talk
+> A new time or place calls for a new paragraph.
 ? Which order suits a paragraph describing a church building?
 - Order of importance
-- Cause and effect
 * Spatial
+- Cause and effect
 - Problem and solution
 > Spatial order moves through a place in a clear direction.
 ? Which transition shows cause and effect?
-* As a result
 - Similarly
+* As a result
 - For instance
 - In contrast
 > "As a result" signals a consequence.
-? Which is the clearest way to refer back to an earlier decision?
+? The chairman moved the meeting, cut the budget and went home. Which phrase refers clearly to one of these?
 - This
 - It
-- That one
-* This decision
-> "This + noun" removes doubt about the reference.
-? What does the known-to-new principle help create?
-- Longer sentences
-* Smooth flow between sentences
-- More transitions
-- More technical vocabulary
-> Each sentence picks up from the last, so the reader follows easily.
+- All that
+* This cut
+> A noun after "this" settles the matter.
+? A paragraph is accurate and unified, but it jerks. What would you look at first?
+* How each sentence begins
+- How many facts it has
+- Whether it has a title
+- The size of the type
+> Begin with the known, and end with the new.
 ? Which kind of paragraph would best describe the sights and smells of a market day?
-* Descriptive
 - Expository
 - Persuasive
+* Descriptive
 - A one-sentence paragraph
 > Descriptive paragraphs appeal to the senses.
-? When revising a long piece, what should you check first?
-- Commas and full stops
-- Spelling of difficult words
-* The overall structure, using the first sentence of every paragraph
-- Font size
-> Revise from structure down to sentences and punctuation.
+? You have an hour to revise a long report. What do you read first?
+- Every comma on page 1
+- The spelling of the names
+* The first sentence of every paragraph
+- The longest paragraph, for grammar
+> Begin with the structure, and go down to the details.
 
 @reading
 - William Zinsser, On Writing Well
@@ -1107,3 +1330,4 @@ All work must be your own; do not use AI tools to write, rewrite or annotate any
 - John Langan, College Writing Skills
 - Alice Oshima and Ann Hogue, Writing Academic English
 - Ann Handley, Everybody Writes
+- Olaudah Equiano, The Interesting Narrative of the Life of Olaudah Equiano (1789)
