@@ -119,7 +119,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 93 | Tone, Voice, Register and Audience | tone-voice-register-and-audience | upgraded, waiting for review |
 | 94 | Vocabulary Building for Writers | vocabulary-building-for-writers | upgraded, waiting for review |
 | 95 | Word Choice: Precision, Concision and Connotation | word-choice-precision-concision-and-connotation | upgraded, waiting for review |
-| 96 | World Englishes and International Style Consistency | world-englishes-and-international-style-consistency | to do |
+| 96 | World Englishes and International Style Consistency | world-englishes-and-international-style-consistency | upgraded, waiting for review |
 | 97 | Writing Across Cultures | writing-across-cultures | to do |
 | 98 | Writing Clear Sentences | writing-clear-sentences | to do |
 | 99 | Writing Ethics: Truth, Credit and Plagiarism | writing-ethics-truth-credit-and-plagiarism | to do |

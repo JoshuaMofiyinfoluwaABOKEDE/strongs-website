@@ -76,7 +76,7 @@ end(d, key(d, y + 14, (GOLD, "plan and check"), (MIST, "opening"), (STEEL, "para
 
 d = D("minutes-follow-marks", "The minutes follow the marks"); y = d.y + 8
 for h, w, m, c in (("Task 1: describe a chart", 150, 20, STEEL), ("Task 2: write an essay", 250, 40, GOLD)):
-    d.text(20, y + 4, h, 15, 1, NAVY); d.add(R(20, y + 14, w, 24, MIST, 0, NAVY, 1.1), R(20, y + 42, m * 6.25, 24, c, 0, NAVY, 1.1)); d.text(28 + w, y + 32, f"{w} words or more", 13 if w > 200 else 14, 0, INK, 180); d.text(28 + m * 6.25, y + 60, f"{m} minutes", 14, 1, NAVY, 110); y += 100
+    d.text(20, y + 4, h, 15, 1, NAVY); d.add(R(20, y + 14, w, 24, MIST, 0, NAVY, 1.1), R(20, y + 42, m * 6.25, 24, c, 0, NAVY, 1.1)); d.text(28 + w, y + 32, f"{w}+ words", 14, 0, INK, 180); d.text(28 + m * 6.25, y + 60, f"{m} minutes", 14, 1, NAVY, 110); y += 100
 end(d, y - 2, "Task 1 is first on the paper, and it is the smaller. Many candidates give it half an hour because it is first.")
 
 d = D("backwards-from-two", "Begin at two o\u2019clock"); y = d.y + 10; y0 = y

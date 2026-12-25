@@ -1,11 +1,12 @@
 @slug world-englishes-and-international-style-consistency
+@standard 2
 @title World Englishes and International Style Consistency
 @category foundations
 @level Intermediate
 @effort 2–3 hours a week
 @hours 12 hours
 @summary Write confidently for readers anywhere: understand how English varies across the world, handle the real differences in vocabulary, grammar, punctuation, dates and numbers, choose a variety and a style guide, keep a document consistent, and write clearly for international readers without losing your own voice.
-@about English is now used by far more people as a second or additional language than as a first language, and it has grown into many respected varieties: British, American, Australian, Indian, South African, Ghanaian, Nigerian and more. A Nigerian writer may draft a proposal for a British donor in the morning, an email to an American partner at noon and a church newsletter for Ibadan in the evening. This course equips you for that work. You will learn how scholars describe world Englishes and why no variety is "broken English"; the real differences between major varieties in vocabulary, grammar, punctuation, dates, numbers and letter conventions; how to choose a variety and a style guide and keep a document and a team consistent; and how to write for international readers who may read through translation tools, without stripping your writing of its Nigerian identity. Every lesson gives practical comparisons, checklists and before-and-after examples drawn from Nigerian organisations working with partners abroad.
+@about English is now used by far more people as a second or additional language than as a first language, and it has grown into many respected varieties: British, American, Australian, Indian, South African, Ghanaian, Nigerian and more. A Nigerian writer may draft a proposal for a British donor in the morning, an email to an American partner at noon and a church newsletter for Ibadan in the evening. This course equips you for that work. You will learn how scholars describe world Englishes and why no variety is "broken English"; the real differences between major varieties in vocabulary, grammar, punctuation, dates, numbers and letter conventions; how to choose a variety and a style guide and keep a document and a team consistent; and how to write for international readers who may read through translation tools, without stripping your writing of its Nigerian identity. Every lesson gives practical comparisons, checklists and before-and-after examples drawn from Nigerian organisations working with partners abroad. Every lesson has a chart, a map or a marked-up text, and three exercises with answers you open after trying. You will read the page from 1789 in which Noah Webster proposed to give America a spelling of its own, see which of his ideas the world accepted, and follow one short article from its village edition to its international one.
 @audience Writers who write for readers in more than one country or variety of English: NGO and church staff, students applying abroad, researchers, business and communications professionals, editors, translators and Nigerian writers publishing for international audiences.
 @prerequisites None: open to everyone. Builds on: Nigerian English: Usage, Variation and International Communication. Leads to: Writing Clear Sentences.
 @objectives
@@ -28,6 +29,8 @@
 
 ### English as a global language
 English spread through British colonisation, then through American influence in trade, science, technology and entertainment. Today it is an official or widely used language in dozens of countries and the most common shared language in international business, research, aviation and the internet. Most of its users learned it as a second or additional language. That means the "typical" reader of English writing is not necessarily British or American.
+
+![Three circles, one inside another. Inner: United Kingdom, United States, Australia. Outer, in gold: Nigeria, Ghana, India, Kenya, Singapore. Expanding: China, Brazil, Japan, Germany.](/courses/world-englishes-and-international-style-consistency/three-circles.svg "Kachru's circles, with a reader standing in each. Most of the people who use English today did not learn it first.")
 
 ### Kachru's three circles
 The linguist Braj Kachru described English worldwide as three circles:
@@ -66,7 +69,19 @@ A Lagos-based NGO (Illustrative example) writes to three partners in one week: a
 - Forgetting that many readers use English as an additional language.
 
 ### Try it
-List the readers you wrote to in the last month (individuals, organisations, audiences). For each, note their country, whether English is likely their first language, and which variety they probably expect. What, if anything, should you change in how you write to each?
+**1. Spot it.** A woman in Accra writes to a man in Berlin, in English. Whose English should she use?
+
+**2. Fix it.** Who is the "typical" reader of something that you put on the internet? Describe him, or her, in one sentence.
+
+**3. Write it.** Make a list of the people who read your last ten messages. How many learnt English as their first language?
+
+:::answers Try first, then open the answers
+1. Whichever they both understand. It need not be London's, or New York's. If he understands her on the first reading, it was the right one.
+2. One good answer: "She is a nurse in Manila, reading on her phone, and English is her third language." If you had imagined somebody in an armchair in London, you were writing for a small part of the room.
+3. For most of us it is none, or one. We go on worrying about what that one will think.
+:::
+
+**For your project:** Choose your document, and name one international reader for it. Write down her country, her first language, and what she needs from you.
 
 ### Key takeaways
 - English is a global language with many respected varieties.
@@ -79,6 +94,8 @@ List the readers you wrote to in the last month (individuals, organisations, aud
 
 ### How much do varieties differ in writing?
 Less than many people think. Formal written English is remarkably similar across the world; a well-edited report from Abuja, London, Delhi and Sydney can be read by all. The differences are real but limited: a few hundred spellings, some vocabulary, a handful of grammatical preferences, and conventions such as dates and punctuation with quotations. Learning them is a manageable task.
+
+![Two sheets with the same sentence. British: organised, programme, at the weekend, travelled, favourite. American: organized, program, on the weekend, traveled, favorite, all in gold.](/courses/world-englishes-and-international-style-consistency/one-story-two-suits.svg "The scholarship essay in two varieties. Gold: everything that changed. (Illustrative example.)")
 
 ### British and American: the two reference standards
 Most publishers, organisations and style guides follow either British or American conventions, so these two serve as reference points.
@@ -106,6 +123,32 @@ In Nigeria, schools, the civil service and most publishers follow British conven
 ### Varieties are systems, not lists of errors
 Each variety is consistent within itself. "Color" is not a misspelling in Chicago, and "colour" is not old-fashioned in Lagos. Problems arise only when a writer **mixes** varieties within one document, or uses one where readers expect another.
 
+### "Our honor requires us": Noah Webster in 1789
+Why do Americans write *plow* and *center*? One reason is a young schoolmaster called Noah Webster. The United States were thirteen years old when he published this, and he wanted them to be independent in spelling as well as in government. Here is part of what he proposed:
+
+> 2. A substitution of a character that has a certain definite sound, for one that is more vague and indeterminate. Thus by putting *ee* instead of *ea* or *ie*, the words *mean*, *near*, *speak*, *grieve*, *zeal*, would become *meen*, *neer*, *speek*, *greev*, *zeel*. This alteration could not occasion a moment's trouble; at the same time it would prevent a doubt respecting the pronunciation; whereas the *ea* and *ie* having different sounds, may give a learner much difficulty. Thus *greef* should be substituted for *grief*; *kee* for *key*; *beleev* for *believe*; *laf* for *laugh*; *dawter* for *daughter*; *plow* for *plough*; *tuf* for *tough*; *proov* for *prove*; *blud* for *blood*; and *draft* for *draught*. In this manner *ch* in Greek derivatives, should be changed into *k*; for the English *ch* has a soft sound, as in *cherish*; but *k* always a hard sound. Therefore *character*, *chorus*, *cholic*, *architecture*, should be written *karacter*, *korus*, *kolic*, *arkitecture*; and were they thus written, no person could mistake their true pronunciation.
+
+He gave four advantages: it would be easier to learn, people would speak more alike, books would be shorter, and, the "capital" one, "it would make a difference between the English orthography and the American".
+
+*Source: Noah Webster, "An Essay on the Necessity, Advantages, and Practicability of Reforming the Mode of Spelling", printed with his Dissertations on the English Language (Boston, 1789). "Orthography" means "spelling".*
+
+**What became of his words?**
+
+| He wanted | Today |
+|---|---|
+| *plow, draft* | **Accepted in America.** Britain still writes *plough*, and uses both *draft* and *draught* |
+| *greef, beleev, laf, tuf, blud* | **Accepted nowhere.** People laughed, and went on writing *grief* |
+| *karacter, arkitecture* | Nowhere |
+| *center, color, honor, traveled* | Not in this passage. He put these into his later books and his dictionary of 1828, and they stayed |
+
+**Three things to learn:**
+
+1. **A standard is an agreement.** Webster's reasons for *tuf* are as good as his reasons for *plow*. One was agreed to, and the other was not. There is nothing more to it.
+2. **Neither is a mistake.** *Color* is not lazy, and *colour* is not grand. They belong to two agreements.
+3. **He mixed them himself.** Look at his own page: he writes *trouble* and *character* in the old way while he argues against it. Every writer needs somebody to check for consistency.
+
+**And something to question.** He thought that a nation needs its own spelling in order to respect itself. Is he right? What would it cost Nigeria, or save it?
+
 ### Worked example
 A scholarship essay (Illustrative example) for a university in the United States begins: "I organised a programme for 200 youths at the weekend, and travelled to three villages to learn about their favourite crops."
 
@@ -118,7 +161,19 @@ For an American reader: "I **organized** a **program** for 200 young people **on
 - Overestimating the differences and freezing; formal written English is largely shared.
 
 ### Try it
-Take a paragraph of 150 words you have written and convert it fully into the other major variety (British to American, or the reverse). List every change you made under spelling, vocabulary, grammar and punctuation.
+**1. Spot it.** British, American, or a mixture? "The color of the programme was gray."
+
+**2. Fix it.** Turn it into American English: "We queued for petrol at the weekend, and travelled home on Monday."
+
+**3. Write it.** What is your phone's language set to? Has it been changing your spelling without asking?
+
+:::answers Try first, then open the answers
+1. A mixture. *Color* and *gray* are American, and *programme* is British. No single word is wrong. They do not live in the same house.
+2. One good answer: "We stood in line for gas on the weekend, and traveled home on Monday." Two spellings would not have been enough: half of the changes were in the words.
+3. Many phones arrive speaking American. It is a small thing to change, and it explains a great deal.
+:::
+
+**For your project:** Decide on the variety for your international edition. Write down who that decision is *for*.
 
 ### Key takeaways
 - Written varieties differ less than people think, but the differences are noticeable.
@@ -131,6 +186,8 @@ Take a paragraph of 150 words you have written and convert it fully into the oth
 
 ### Is there one "correct" English?
 In speech, no single variety is the correct one. In writing, each community and institution has a **standard**: the form expected in education, government, publishing and formal communication. Standards are agreements, not natural laws; they differ between countries and change over time. Learning the standard your readers expect is a professional skill, not a surrender of identity.
+
+![A tree of questions. Do educated people there use it regularly? No: it is an error, correct it. Yes: will this reader understand it? Yes: it is a feature, leave it. No: it is a mismatch, gloss it or change it.](/courses/world-englishes-and-international-style-consistency/feature-error-or-mismatch.svg "Three questions, and three different kinds of help.")
 
 ### Errors and features
 It helps to distinguish:
@@ -154,6 +211,8 @@ Address these, and most variety differences become minor.
 ### Avoiding linguistic snobbery
 Writers sometimes mock other varieties: Americans for "color", Nigerians for "next tomorrow", Indians for "prepone". Mockery has no place in Christian writing (Ephesians 4:29) and is usually ignorant: many such forms are logical and long-established. Editors and teachers can correct mismatches for a given audience without ridiculing the writer or the variety.
 
+Webster has a warning for the rest of us, too. When people laugh at how others speak, he says, "a habit of laughing at the singularities of strangers is followed by disrespect". It is not a small thing.
+
 ### Voice and identity
 Writing for international readers does not require erasing your identity. Nigerian names, places, foods, proverbs and perspectives enrich international writing when they are explained where necessary. Module 4 of this course shows how to keep a Nigerian voice while writing for the world.
 
@@ -175,7 +234,19 @@ An editor's comment on a Nigerian author's manuscript for a London publisher (Il
 - Erasing Nigerian identity when explanation would serve better.
 
 ### Try it
-Collect five expressions from Nigerian English (or another variety you know well). Classify each as a feature, an error or a possible mismatch for an international reader. For each mismatch, write a version for international readers and explain when the original would be better.
+**1. Spot it.** Feature, error or mismatch? (a) "could of", in an essay; (b) "go-slow", in a Lagos newspaper; (c) "go-slow", in a letter to Oslo.
+
+**2. Fix it.** An editor has written "Wrong!" beside *next tomorrow*. Write a better comment.
+
+**3. Write it.** Which word of yours do people elsewhere laugh at? What does it say that theirs does not?
+
+:::answers Try first, then open the answers
+1. (a) error; (b) feature; (c) mismatch. It is the same word in (b) and (c). Only the reader has moved.
+2. One good answer: "Clear to readers here. For London, perhaps 'the day after tomorrow'? Keep it when Musa is speaking." It tells the writer what to do, and it does not tell him that he is a fool.
+3. *Next tomorrow* is two words, and *the day after tomorrow* is four. You might point that out, kindly.
+:::
+
+**For your project:** Go through your document and put F, E or M beside every doubtful word. Do not change anything yet.
 
 ### Key takeaways
 - Standards are agreements that differ between communities; learn the one your readers expect.
@@ -184,54 +255,54 @@ Collect five expressions from Nigerian English (or another variety you know well
 - Respect every variety, and keep your own voice where it serves the reader.
 
 ### Quiz
-? In Kachru's model, which circle includes Nigeria?
-* The outer circle
-- The inner circle
-- The expanding circle
-- The central circle
-> Nigeria uses English as an official second language.
-? What is the main aim of English used as a lingua franca?
-- Sounding exactly British
-- Sounding exactly American
-- Using as many idioms as possible
-* Being understood by readers from different language backgrounds
-> Clarity and adaptability matter most.
-? Which spelling set is American?
-- colour, centre, travelled
-- colour, center, travelled
-* color, center, traveled
-- color, centre, traveled
-> American English uses -or, -er and a single l.
-? How does Oxford spelling differ from most other British spelling?
-- It uses American spelling throughout
-* It uses -ize endings such as "organize" while keeping "colour"
-- It uses -our and -ise only
-- It drops all silent letters
-> Oxford spelling keeps British forms but prefers -ize.
-? Which conventions do most Nigerian schools and publishers follow in formal writing?
-- Mainly American
-* Mainly British
-- Mainly Australian
-- None
-> Nigeria largely follows British conventions in formal writing.
-? What is a "mismatch" in this course?
-* A correct feature of one variety used where readers expect another
-- An individual spelling slip
-- A rude remark about another variety
-- A grammatical error in every variety
-> Mismatches are about readers' expectations, not errors.
-? Which is the greatest threat to intelligibility for an international reader?
-- British or American spelling
-- Using full stops after Mr
-- Writing "organise" instead of "organize"
-* Unexplained local words, idioms and ambiguous dates
-> Spelling differences rarely block understanding.
-? How should an editor respond to "next tomorrow" in narration for UK readers?
-- Mock the author's English
-- Say it is a spelling mistake
-* Explain it is Nigerian English and suggest "the day after tomorrow" in narration
-- Remove every Nigerian expression from the book
-> Correct mismatches respectfully and keep authentic dialogue.
+? Kachru drew three circles. In which would you find a secondary-school class in Kano?
+- The inner
+- The expanding
+- None of them
+* The outer
+> English has an official role in Nigeria, beside other languages.
+? A Ghanaian and a Brazilian are emailing in English. What are they after?
+* Being understood
+- Sounding British
+- Sounding American
+- Impressing each other
+> This is English as a lingua franca.
+? "The center has a new color printer." Where was this sentence probably written?
+* The United States
+- Nigeria
+- The United Kingdom
+- India
+> Both spellings are American.
+? "The programme will organize colour printing." Is this a mistake?
+- Yes, because British writers never use "z"
+* No, it may be Oxford spelling
+- Yes, it should be "program"
+- No, since spelling does not matter
+> Oxford keeps "colour", and uses "-ize".
+? You are writing to the Ministry of Education in Abuja. Which conventions will you follow?
+- American
+- Australian
+- Whichever the computer likes
+* British
+> It is the usual standard in Nigerian formal writing.
+? "Flash me when you arrive," you write to a professor in Leeds. What kind of problem is this?
+- An error
+- A misspelling
+* A mismatch
+- A sin
+> It is good Nigerian English, in the wrong letter box.
+? Which would trouble a reader in Brazil most?
+- "The colour is grey."
+- "The center is closed."
+* "Shine your eyes at the motor park."
+- "We travelled by lorry on 5 June 2026."
+> An unexplained idiom is worse than any spelling.
+? In narration for London readers you find "next tomorrow". What do you write in the margin?
+- Wrong!
+* Clear here. For London, "the day after tomorrow"?
+- Is this English?
+- Remove everything that sounds Nigerian from this chapter.
+> Explain, offer something, and respect the variety.
 
 # Differences in detail | Vocabulary, grammar, punctuation and conventions.
 ## Vocabulary across varieties | Proverbs 1:5
@@ -250,6 +321,8 @@ Collect five expressions from Nigerian English (or another variety you know well
 | first floor (one above ground) | second floor | first floor (British system) |
 | term (school) | semester (often), term | term, semester |
 | CV | résumé (for most jobs), CV (academic) | CV |
+
+![A meeting table in the middle with the words Let us table it. An arrow to the left, London: put it on the table, discuss it now. An arrow to the right, New York: put it aside, discuss it later.](/courses/world-englishes-and-international-style-consistency/table-the-motion.svg "The chairman says, “Let us table this.” Two members do opposite things.")
 
 ### False friends between varieties
 Some words exist in both varieties but mean different things. These cause the most misunderstanding.
@@ -291,7 +364,19 @@ Revised: "We will **present** the proposal for the new hostel **for discussion**
 - Changing vocabulary inconsistently within one document.
 
 ### Try it
-Choose a document you wrote for Nigerian readers. Underline every word that an American, British or other international reader might not understand or might misread. Decide for each: keep, explain or replace.
+**1. Spot it.** Where will the American be waiting? "Meet me on the first floor."
+
+**2. Fix it.** Make this safe for everybody: "The pants are 20 dollars."
+
+**3. Write it.** Which Nigerian word would you be sorry to lose from a letter abroad? How would you explain it in six words?
+
+:::answers Try first, then open the answers
+1. At the front door. You are upstairs, and you are both on time.
+2. One good answer: "The trousers are US$20." *Pants* in London is what you wear beneath them.
+3. One good answer: "*mama put*: a roadside kitchen, run by Mama." Seven, but nobody will mind.
+:::
+
+**For your project:** Mark every local word and false friend in your document. Beside each, write *keep*, *explain* or *change*.
 
 ### Key takeaways
 - Vocabulary differs visibly between varieties, but most differences are easy to manage.
@@ -331,6 +416,8 @@ British English uses the present perfect for recent events with present relevanc
 ### Nigerian usage in grammar
 Some grammatical patterns common in Nigerian English, such as "the meeting will **hold**" (for "will be held" or "will take place") or uncountable nouns used as countable ("furnitures", "informations"), are covered in *Nigerian English: Usage, Variation and International Communication*. In international and formal writing, use the standard forms: "The meeting **will be held**"; "**furniture**", "**information**".
 
+![A table with three columns: British, shared by both, American. At the weekend; on Saturday; on the weekend. Monday to Friday; from Monday to Friday; Monday through Friday. The team are; the players are; the team is. Learnt; we know now; learned. The middle column is gold.](/courses/world-englishes-and-international-style-consistency/the-shared-road.svg "When you do not know who is coming, take the road in the middle.")
+
 ### Choosing and keeping consistent
 Grammar differences rarely cause misunderstanding, but mixing them makes writing look uneven. Choose the variety your readers expect and keep its forms throughout. When in doubt, choose forms shared by both ("the meeting **will take place** **from** Monday **to** Friday").
 
@@ -346,7 +433,19 @@ Revised in consistent British English: "The staff **have got** used to the new s
 - Ignoring that "Monday through Friday" may be unfamiliar outside America.
 
 ### Try it
-Write a 120-word paragraph about your team's plans using a collective noun, the present perfect with "just" or "yet", a preposition with "weekend", and a date range. Write it once in British and once in American English.
+**1. Spot it.** Which is consistent? (a) "The committee has made their choice." (b) "The committee have made their choice." (c) "The committee has made its choice."
+
+**2. Fix it.** Write it so that nobody could tell where you are from: "The staff have got used to it at weekends."
+
+**3. Write it.** Find a collective noun in your document. Does it stay the same size all the way through?
+
+:::answers Try first, then open the answers
+1. (b) and (c). In (a) the committee is one person at the beginning, and several by the end.
+2. One good answer: "The workers are used to it on Saturdays now." We have walked round every place where the two standards part.
+3. *Team*, *staff*, *choir* and *government* are the ones to look for. They like to change halfway down the page.
+:::
+
+**For your project:** Correct the grammar mismatches for your chosen variety. Enter each in the change log.
 
 ### Key takeaways
 - British English allows singular or plural verbs with collective nouns; keep pronouns consistent.
@@ -369,6 +468,8 @@ Many British publishers and Nigerian newspapers use double quotes; follow your h
 - **Mr, Mrs, Dr, St** without a full stop is common in British style; **Mr., Mrs., Dr.** in American style.
 - **The serial (Oxford) comma**, before "and" in a list of three or more ("tea, coffee, and juice"), is standard in American style; British style often omits it except to prevent ambiguity. Either is acceptable if consistent.
 - **e.g., i.e.** are often written without full stops in British style (eg, ie) and with them in American style; many writers prefer "for example" and "that is" for clarity.
+
+![A line for the year 2026 from January to December with two marks. 05/06/2026: read in New York as May 6, and in Lagos and London as 5 June. The gap between them is marked: thirty days.](/courses/world-englishes-and-international-style-consistency/a-month-apart.svg "One date, written in figures, and read in two countries.")
 
 ### Dates
 All-number dates are dangerous internationally: 05/06/2026 is 5 June in Nigeria and Britain but May 6 in the United States.
@@ -422,7 +523,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Mixing quotation-mark and comma styles in one document.
 
 ### Try it
-Find an invitation, notice or financial note you have written. Rewrite it for readers in three countries: make every date, time, number and currency unambiguous, and choose one consistent punctuation style.
+**1. Spot it.** When is the deadline? "All forms by 03/04/2027."
+
+**2. Fix it.** Make this safe for Lagos, London and New York: "Call at 4, on 10/11. Bring 500 dollars."
+
+**3. Write it.** Search one of your documents for "/". What did you find?
+
+:::answers Try first, then open the answers
+1. On 3 April, or on March 4. Somebody is going to be a month late, and will have the letter to prove that he was not.
+2. One good answer: "Call at 16:00 West Africa Time on 10 November 2027. The fee is US$500." The time of the call in the other two cities should be added on the day, because their clocks change.
+3. If it was a date, write out the month. It will take you four seconds.
+:::
+
+**For your project:** Make every date, time, sum and measurement in your document unmistakable. Then share your draft on the forum, as above.
 
 ### Key takeaways
 - Choose one quotation-mark style and one approach to abbreviations and the serial comma.
@@ -431,35 +544,35 @@ Find an invitation, notice or financial note you have written. Rewrite it for re
 - Know the main letter conventions of your reader's variety.
 
 ### Quiz
-? In British usage, what does "table a motion" mean?
-- Postpone it indefinitely
-- Reject it
-* Put it forward for discussion
-- Write it on a table
-> In American usage it means the opposite: postpone.
-? What does "first floor" mean in British and Nigerian usage?
-- Ground level
-* One floor above ground level
-- The basement
-- The top floor
-> In American usage, the first floor is ground level.
-? How should "okada" be handled in a report for international readers?
-* Explain it, for example "okada (motorcycle taxi)", or use an equivalent
-- Use it without explanation
-- Spell it in capitals
-- Replace it with "car"
-> Local words need explanation for international readers.
-? Which is the clearest way to write a currency for international readers?
-- 5,000 dollars
-- 5,000
-- $5k
-* US$5,000 or USD 5,000
-> "Dollars" alone could be US, Canadian or Australian.
+? A British chairman says, "I should like to table the report." What does he want to do?
+- Talk about it next year
+* Talk about it now
+- Throw it away
+- Put it into columns
+> In America it would mean the opposite.
+? In a hotel in Abuja your room is on the first floor. Do you climb?
+- No, it is level with the street
+- Yes, two flights
+* Yes, one flight
+- It is under the ground
+> British and Nigerian floors are counted from above the ground.
+? Your report for Toronto says that the nurse "came by okada". What do you add?
+- Nothing
+- An exclamation mark
+- Capital letters
+* "(a motorcycle taxi)"
+> Gloss it the first time.
+? "Send 5,000 dollars." What will the bank in Lagos ask?
+- "Why so little?"
+- "In words?"
+- "By when, exactly, and in which envelope?"
+* "Whose dollars?"
+> Write US$, or name the country.
 ? Which sentence is consistent formal British English?
+* The committee has made its decision
 - The committee has made their decision
 - The committee have made its decision
 - The committee has gotten their decision
-* The committee has made its decision
 > Keep verb and pronoun consistent.
 ? Which phrase is British usage?
 - on the weekend
@@ -467,22 +580,24 @@ Find an invitation, notice or financial note you have written. Rewrite it for re
 * at the weekend
 - has gotten worse
 > British "at the weekend"; American "on the weekend".
-? Why is 05/06/2026 risky in an international document?
-- It is too long
-* It means 5 June in Britain and Nigeria but May 6 in the United States
-- Dates must always be in Roman numerals
-- It is the ISO format
-> Write the month as a word for mixed readers.
-? Which closing is usual in a formal British letter to a named reader?
-* Yours sincerely
-- Yours faithfully
-- Sincerely yours truly
-- Cheers
-> "Yours sincerely" for named readers; "Yours faithfully" for "Dear Sir or Madam".
+? The invitation says 05/06/2026. Mr Hall of Boston comes on May 6. Whose fault is it?
+- Mr Hall's
+* The writer's
+- The calendar's
+- Boston's
+> Write the month as a word.
+? "Dear Mrs Okafor, … Yours ___." Which word, in a British letter?
+* sincerely
+- faithfully
+- anticipating
+- cheerfully
+> You have used her name.
 
 # Choosing and keeping a style | Style guides, style sheets and editing for consistency.
 ## Choosing a variety and a style guide | 1 Corinthians 14:40
 "Let all things be done decently and in order" (1 Corinthians 14:40). Order in writing begins with a decision: which variety and which style rules will this document follow? Without that decision, a document drifts between colour and color, 5 June and June 5, Dr and Dr. This lesson shows how to decide.
+
+![Four steps downwards. 1 The publisher, funder or journal, in gold. 2 Your own organisation. 3 Your main readers. 4 You: choose, and keep to it.](/courses/world-englishes-and-international-style-consistency/who-has-the-last-word.svg "Ask in this order, and stop as soon as somebody answers.")
 
 ### Who decides?
 In order of authority:
@@ -533,7 +648,19 @@ A Nigerian Christian charity (Illustrative example) writes reports for a UK fund
 - Changing style between sections written by different people.
 
 ### Try it
-For three documents you will write in the next month, decide which variety and style guide each should follow and why. Check your word processor's language setting and change it if necessary.
+**1. Spot it.** A British journal, an American co-author, and you in Jos. Which spelling?
+
+**2. Fix it.** The funder's guide says "one to nine in words". You prefer figures. What do you write?
+
+**3. Write it.** Find the name of the style guide that somebody you write for uses. How long did it take?
+
+:::answers Try first, then open the answers
+1. The journal's. It is the only one of the three that is going to print it.
+2. "Seven villages." You may prefer what you like, in your diary.
+3. It is usually on a page called *Guidelines for authors*, and hardly anybody has read it. You will be the one who has.
+:::
+
+**For your project:** Name the style guide for your edition, or say that there is none and what you have chosen. Set the language of the file.
 
 ### Key takeaways
 - Follow the publisher's or funder's rules first, then house style, then readers' variety.
@@ -581,6 +708,8 @@ Readers may not notice one inconsistency, but several make a document look carel
 ### Consistency in names and translations
 Names cause many inconsistencies in team documents. A town may be spelt "Osogbo" or "Oshogbo"; a person may appear as "Mrs Adeyemi", "Mrs Adeyemi-Cole" and "Grace" in one report. Record the agreed form of every place, person and organisation in the style sheet. Do the same for translated terms: if a Yoruba or Hausa programme name is translated into English once, use the same translation every time, and give the original name at first mention if readers may meet it elsewhere.
 
+![A marked text. 1 Organisation and organization, spelling. 2 clients and recipients, term. 3 follow up, hyphen. 4 Five hundred and twenty, number. 5 03/04/25, date.](/courses/world-englishes-and-international-style-consistency/five-decisions-in-one-pass.svg "Three volunteers and two sentences. The numbers show what the style sheet settled. (Illustrative example.)")
+
 ### Worked example
 Extract from a report written by three volunteers (Illustrative example): "The Organisation reached 1,200 beneficiaries in 2025. Our organization's clients received follow up visits... Five hundred and twenty recipients attended the Follow-up Clinic on 03/04/25."
 
@@ -593,7 +722,19 @@ With the team's style sheet applied: "The **organisation** reached **1,200 benef
 - Leaving consistency to chance instead of assigning a final editor.
 
 ### Try it
-Draft a one-page style sheet for your church, school, organisation or business, covering at least the ten areas in the table. Share it with one colleague and ask what is missing.
+**1. Spot it.** How many inconsistencies? "The Clinic opened in May. Dr. Bello said the clinic saw 40 patients, and Dr Bello's team saw thirty."
+
+**2. Fix it.** Write the line of a style sheet that would have prevented each.
+
+**3. Write it.** What does your organisation call the people it serves? Ask three colleagues. How many answers?
+
+:::answers Try first, then open the answers
+1. Three: *Clinic/clinic*, *Dr./Dr*, and *40/thirty*. There is nothing wrong with any of them alone.
+2. One good answer: "the clinic: lower case. / Dr, without a full stop. / Figures from 10 upwards." Three lines, and no arguments until Christmas.
+3. If there are three answers, that will be the first line of the sheet.
+:::
+
+**For your project:** Write your style sheet, on one page. Then check your own edition against it.
 
 ### Key takeaways
 - A short style sheet records a team's decisions on spelling, names, capitals, numbers, dates and terms.
@@ -634,6 +775,8 @@ When a document must be converted (for example, from British to American English
 ### Keeping a consistency checklist
 After a few documents, you will notice that the same inconsistencies return: perhaps "judgement" and "judgment", or "e-mail" and "email". Add them to a short personal or team checklist and search for each one in every new document. Over time, the checklist becomes your most efficient editing tool, because it targets the errors you actually make rather than every possible error.
 
+![Horizontal bars. or/our spellings 31, in gold; ise/ize 22; two names for one thing 14; full stop after Dr 9; dates with a slash 3; table meaning discuss 1, in red.](/courses/world-englishes-and-international-style-consistency/what-the-search-found.svg "What an editor found in twenty pages, search by search. (Illustrative example.)")
+
 ### Worked example
 An editor converts a 20-page British proposal for an American foundation (Illustrative example). Searching for "our" finds "colour", "behaviour", "favourite" and "labour" (but not "your" or "four", which she skips). Searching for "ise" finds "organise", "prioritise" and "realise". Searching for "/" finds three numeric dates, which she writes in full. Searching for "table" finds "we will table the budget", which she changes to "we will present the budget for discussion". The converted proposal is consistent, and no names were accidentally changed.
 
@@ -644,7 +787,19 @@ An editor converts a 20-page British proposal for an American foundation (Illust
 - Trusting automated checkers completely.
 
 ### Try it
-Take a document of at least five pages (yours or your organisation's). With a style sheet beside you, carry out the eight-step consistency pass. Keep a tally of the inconsistencies you find at each step.
+**1. Spot it.** Why is "Replace all: *our* to *or*" a bad idea?
+
+**2. Fix it.** Which search would find dates written in figures?
+
+**3. Write it.** Which mistake of consistency do *you* make every time? Put it at the top of your list.
+
+:::answers Try first, then open the answers
+1. "Your four hours" would become "yor for hors". It would do that on every page in under a second, and the computer would tell you that it had been a success.
+2. "/". It will find *and/or* as well, and you may like to mend that too.
+3. For many Nigerian writers it is *program* and *programme*. The spell-checker accepts both, and so you will have to be the one who does not.
+:::
+
+**For your project:** Do the eight-step pass on your edition, and keep the tally. It goes into the change log.
 
 ### Key takeaways
 - Edit for consistency in a separate pass, with the style sheet beside you.
@@ -653,54 +808,54 @@ Take a document of at least five pages (yours or your organisation's). With a st
 - Converting between varieties covers spelling, vocabulary, dates, punctuation and letter conventions.
 
 ### Quiz
-? If a funder provides its own style guide, what should you do?
-* Follow the funder's style guide
-- Follow your own preference
-- Use American style always
-- Mix British and American styles
-> Publisher, funder or journal rules come first.
-? Which style guide is widely used in American journalism?
+? The journal wants "traveled". You were taught "travelled". What do you write?
+- travelled
+- Either, as you feel
+- "travel(l)ed"
+* traveled
+> The publisher's rules come first.
+? You are sending a news release to an American paper. Which guide would you look for?
+* The AP Stylebook
 - New Hart's Rules
-- The Guardian and Observer Style Guide
-- The Bible Society Style Guide
-* The Associated Press (AP) Stylebook
-> AP is the standard for much American news writing.
-? Why should you check your word processor's language setting?
-- So that the document prints faster
-- So that the font changes automatically
-* So that the spell-checker flags spellings from the wrong variety
-- So that headings are numbered
-> Files often arrive set to American English by default.
-? What is a style sheet?
-- A printed copy of the whole document
-* A short record of a team's decisions on spelling, names, numbers, terms and conventions
-- A list of the team's phone numbers
-- A design for the cover
-> It keeps everyone consistent.
-? Why is using "beneficiaries", "clients" and "recipients" for the same people a problem?
-- The words are misspelt
-* Readers may think they are different groups
-- Readers prefer long words
-- Style guides ban all three words
-> Key terms must stay consistent.
-? When should you check consistency?
-* In a separate pass near the end, with the style sheet beside you
-- Only while drafting the first sentence
-- Never; readers do not notice
-- Only in the title
-> A dedicated pass finds variants ordinary reading misses.
-? What is the danger of "Replace all"?
-- It is too slow
-- It only works in American English
-- It deletes the document
-* It can change words you did not intend, such as names or parts of other words
-> Replace one by one or check each change.
-? When converting a document to American English, what besides spelling must change?
-- Only the font
-- Only the page numbers
-* Vocabulary, false friends, dates, punctuation and letter conventions
-- Nothing else
-> Conversion covers more than spelling.
+- The Economist Style Guide
+- A Bible concordance
+> It is the usual one in American journalism.
+? Your spell-checker is underlining "colour" in red. What has probably happened?
+- You have spelt it wrongly
+- The file is damaged
+- The word is out of date
+* It is set to American English
+> Check the language setting first.
+? "Dr, no full stop. Figures from 10. The learners, not the students." What are you reading?
+- A shopping list
+- A poem
+* A style sheet
+- An index
+> It records small decisions, once.
+? Page 2 has 40 beneficiaries, and page 5 has 40 clients. What may the funder ask?
+- "How is that spelt?"
+- "Why so many pages?"
+* "Is that 40 people, or 80?"
+- "Which of them are women?"
+> Changing the term suggests a different group.
+? When is the best time to look for "organise" and "organize" on the same page?
+- While you think of the first sentence
+* At the end, on a pass of its own
+- Never
+- When a reader complains
+> Consistency needs a separate reading.
+? You replace every "-or" with "-our" in one click. Which man will be surprised?
+- Mr Bello
+* Pastor Taylor
+- Dr Musa
+- Mr Eze
+> He has become "Pastour Taylour".
+? You have changed all the spellings for America. What might still give you away?
+* "We shall table it on 04/05."
+- "The color is gray."
+- "We traveled by truck."
+- "Sincerely, Ada Obi"
+> Dates and false friends must be converted as well.
 
 # Writing for international readers | Clarity across cultures and a Nigerian voice for the world.
 ## Clear English for global readers | 1 Corinthians 14:9
@@ -715,6 +870,8 @@ Take a document of at least five pages (yours or your organisation's). With a st
 6. **Define abbreviations**: "National Youth Service Corps (NYSC)".
 7. **Avoid cultural references** that need local knowledge: sports metaphors, television shows, local jokes.
 8. **Unambiguous dates, times, numbers and currencies** (Module 2).
+
+![A table with three columns: he wrote, she looked it up, he meant. Hit the road; strike the street; set out. Chop something; cut a thing; eat. Shine your eyes; polish them; be alert. Holler; not in the book; telephone us.](/courses/world-englishes-and-international-style-consistency/what-the-machine-heard.svg "What he wrote, and what a reader with a dictionary might understand. (Illustrative example.)")
 
 ### Writing for translation tools
 Many readers paste text into machine translation. Translation is more accurate when:
@@ -748,7 +905,19 @@ Revised for global readers: "When you arrive, please eat before travelling to th
 - Undefined abbreviations.
 
 ### Try it
-Take a set of instructions or a briefing you have written for local readers. Rewrite it for international readers using the eight principles. Then paste both versions into a translation tool (into a language you know) and compare the results.
+**1. Spot it.** Which will survive translation? (a) "Let's touch base." (b) "Please ring me on Monday."
+
+**2. Fix it.** Rewrite for somebody whose English is new: "We're snowed under, so bear with us."
+
+**3. Write it.** Put a paragraph of yours through a translation tool, and back again. What had happened to it?
+
+:::answers Try first, then open the answers
+1. (b). (a) comes from a game that most of the world does not play.
+2. One good answer: "We have a lot of work this week. We will answer you by Friday." The second sentence was not there before, and it is the one that she needed.
+3. Whatever came back strangely was strange in the first place. The machine is a very honest reader.
+:::
+
+**For your project:** Take the idioms out of your edition. Shorten every sentence of more than twenty-five words.
 
 ### Key takeaways
 - Global English uses short sentences, common words and one meaning per term.
@@ -764,6 +933,8 @@ Nigerian formal writing often uses titles and stacked honorifics: "Chief (Dr) Mr
 - Keep the main title the person uses ("Dr", "Professor", "Chief").
 - Explain unfamiliar titles where it helps ("Alhaji Musa Bello, a title used by Muslim men who have made the pilgrimage to Mecca").
 - In international correspondence, professional titles such as "Engr." and "Barr." are unfamiliar; consider "Mr Ade Okoro, an engineer" or follow the person's own preference.
+
+![Four rows, each with two boxes. Grace, Adeyemi in gold, Nigeria. Wang in gold, Wei, China. Tanaka in gold, Hiroshi, Japan. Horváth in gold, Anna, Hungary.](/courses/world-englishes-and-international-style-consistency/which-is-the-family-name.svg "Four names as their owners would write them at home. Gold: the family name.")
 
 ### Naming systems differ
 - In Nigeria, the UK and the US, the family name usually comes last: "Grace **Adeyemi**".
@@ -796,7 +967,19 @@ Revised: "Dear Programme Coordinator, we warmly invite **Dr Folake Adams** (Chie
 - Misspelling or removing accents from names.
 
 ### Try it
-List ten people you correspond with or might write to internationally. For each, find out how they write their own name and title (from their signature, website or profile), and write the correct salutation for a formal email.
+**1. Spot it.** How would you begin a letter to the third person in the picture?
+
+**2. Fix it.** Introduce *Engr. Chief (Dr) Tunde Cole* to a reader in Canada, in one sentence.
+
+**3. Write it.** How do you sign your own emails? Would a stranger know what to call you?
+
+:::answers Try first, then open the answers
+1. "Dear Dr Tanaka", if he is a doctor, and "Dear Mr Tanaka" if you know that he is not. "Dear Hiroshi" is for when he has said so. (Some people turn their names round for foreign readers. Look at how he signs.)
+2. One good answer: "Dr Tunde Cole is an engineer, and holds a chieftaincy title in his home town of Ilesa." (Illustrative example.) Every honour is there, and she can understand all of them.
+3. If not, a line will do it: "Please call me Folake."
+:::
+
+**For your project:** Check every name and title in your edition against something that its owner has written.
 
 ### Key takeaways
 - Keep a person's main title and explain unfamiliar Nigerian titles for international readers.
@@ -814,6 +997,8 @@ Ask of each Nigerian word, phrase or reference:
 3. **Would an international equivalent lose something important?**
 
 If the answer to 1 and 3 is yes, keep it and help the reader. If no, use the international equivalent.
+
+![Three sheets. Beside it: amala, a soft dough made from yam flour. Around it: she poured the palm wine into calabash cups, and the elders drank slowly. In brackets: NYSC, a year of national service for graduates.](/courses/world-englishes-and-international-style-consistency/three-ways-to-hold-the-door.svg "Three ways to bring a word across the border. Gold: the word. Underlined: the help. (Illustrative examples.)")
 
 ### Glossing: helping the reader
 | Method | Example | Best for |
@@ -844,6 +1029,36 @@ After: "In Ilora, when Mama Tolu's roof blew off in the April storms, no one cal
 
 The "after" version is concrete, honest and Nigerian, and it explains just enough for a reader anywhere. (Check any word you gloss from a Nigerian language with a fluent speaker: meanings vary by region.)
 
+### Two editions of one story
+Here is a short item from a district newsletter, and the same item for a partner's magazine in Canada. (Illustrative example: the people and the figures are invented.)
+
+**The home edition**
+
+> Our corpers have done it again! On 07/02, Corper Bisi and co. fixed the borehole behind the primary school, after we have been managing for 3 months. She said she learnt it from her uncle at Aba. The Baale gave them one big ram. Total spent was 85k. May God reward them. Next one is the clinic toilet, and we will table it at the next meeting.
+
+**The international edition**
+
+> **The Engineer Who Was Sent to Teach English**
+>
+> **[1]** When Bisi Alabi arrived in Oke-Agbe, she had been posted there to teach English. She is a *corper*: like every young graduate in Nigeria, she must give a year of national service, and most serve far from home.
+>
+> **[2]** The village borehole had been broken for three months. Women were walking forty minutes to the stream. **[3]** On 7 February 2027, Bisi and three other corpers took the pump apart on the school's front step. "My uncle repairs these in Aba," she said. "I used to hold the torch."
+>
+> **[4]** By evening there was water. The repair had cost ₦85,000, which was then about US$60. **[5]** The Baale, the head of the village, came in person to thank them, and he brought a ram.
+>
+> **[6]** Bisi has now asked to be shown the clinic's toilet. The village council will discuss it on 6 March.
+
+| Mark | Change | Type |
+|---|---|---|
+| 1 | *Corper* is kept, and explained in the same breath | Gloss |
+| 2 | "we have been managing" becomes what it was like | Clarity. Readers abroad cannot see *managing* |
+| 3 | 07/02 becomes 7 February 2027. "Bisi and co." becomes a number | Date, and precision |
+| 4 | "85k" becomes ₦85,000, with dollars, and *then* | Currency (an illustrative rate) |
+| 5 | *Baale*, with five words of help. **The ram is not explained** | Gloss. Everybody understands a present |
+| 6 | "table it" becomes "discuss it", with a date | False friend |
+
+**What has she kept?** The uncle, the torch, the ram, and *corper* itself. She took out what a stranger could not see through, and left what a stranger would come to see. And notice that "May God reward them" is gone. She was sorry about that. The magazine was for a general reader, and she let the Baale say thank you instead.
+
 ### Common mistakes
 - Removing every Nigerian word and reference.
 - Leaving local words unexplained for international readers.
@@ -851,7 +1066,19 @@ The "after" version is concrete, honest and Nigerian, and it explains just enoug
 - Exaggerating or hiding realities to suit foreign expectations.
 
 ### Try it
-Write a 300-word piece for international readers about a custom, place or event in your community. Keep at least three Nigerian words or references, gloss each in a different way (apposition, context, parentheses), and ask a reader from outside Nigeria whether everything was clear.
+**1. Spot it.** Which word in the international edition has been explained *without* an explanation?
+
+**2. Fix it.** Write one sentence for a reader in Canada with *okada* in it, so that she cannot miss the meaning.
+
+**3. Write it.** Read your edition to somebody who has never been to your town. What did they ask?
+
+:::answers Try first, then open the answers
+1. The ram. He "came in person to thank them, and he brought" it. The sentence has told us what a ram is for.
+2. One good answer: "She climbed on to the back of an okada, put her arms round the driver, and shut her eyes." No brackets were needed.
+3. That question belongs in the text. If they asked, "What happened next?", you have finished.
+:::
+
+**For your project:** Finish the edition, the change log and the style sheet. In the reflection, name one thing that you refused to change.
 
 ### Remember it
 ![Memory chart in rows and columns: Two standards compared. Columns: British, American. -our, -or, colour, color; -re, -er, centre, center; -ise, -ize, organise (or -ize), organize; Double l, travelled, traveled; Date, 3 May 2027, May 3, 2027; Quotation, single is common, double; Mobile, mobile phone, cell phone.](/courses/world-englishes-and-international-style-consistency/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -863,54 +1090,54 @@ Write a 300-word piece for international readers about a custom, place or event 
 - Write your perspective honestly and specifically, avoiding stereotypes in both directions.
 
 ### Quiz
-? Which instruction is clearest for global readers?
-- Chop something before you hit the road
-- Make sure you've grabbed some grub before setting off
-* Please eat before travelling; the journey may take three hours
-- Fuel your tank before the go-slow
-> Common words without idioms travel best.
-? What helps machine translation produce accurate results?
-- Long sentences with many clauses
-* Complete sentences, clear pronouns and no idioms
-- Puns and wordplay
-- Slang and abbreviations
-> Clear, literal English translates most accurately.
+? Which would you say to a visitor whose English is new?
+- "Grab some grub before you hit the road."
+- "Chop something first o."
+* "Please eat before you travel."
+- "It would be as well to partake of some sustenance prior to departure."
+> Short, plain and complete.
+? "He told him that he had passed." A translation tool gets this wrong. Why?
+* It cannot tell who "he" is
+- The sentence is too long
+- It is in the past
+- Machines dislike good news
+> Make pronouns point clearly.
 ? What is ASD-STE100 Simplified Technical English?
-* A controlled language that limits vocabulary and sentence length for clear technical instructions
 - A spelling reform for British English
+* A controlled language that limits vocabulary and sentence length for clear technical instructions
 - A Nigerian examination syllabus
 - An American style guide for news
 > It was developed for aircraft maintenance documentation.
-? How should you address a formal email to a reader whose sex you do not know?
+? You are writing to Kim Lee, whom you have never met. How do you begin?
+* "Dear Kim Lee"
 - "Dear Sir"
-- "Dear Madam"
+- "Dear Mr Kim"
 - "Hello dear"
-* Use their full name or role, for example "Dear Kim Lee" or "Dear Programme Officer"
-> Avoid defaulting to "Dear Sir".
+> The full name cannot be wrong.
 ? In the name "Wang Wei" from China, which is usually the family name?
 - Wei
 - Both
 - Neither
 * Wang
 > In Chinese names the family name usually comes first.
-? What is the best way to treat "Engr." and "Barr." for international readers?
-- Use them without explanation
-- Replace them with "Sir"
-* Follow the person's preference, or explain the profession in words
-- Add more titles
-> These Nigerian professional titles are unfamiliar abroad.
-? What is a gloss?
-- A shiny finish on a book cover
-* A brief explanation that helps readers understand an unfamiliar word
-- A translation of the whole document
-- A spelling mistake
-> Glosses help readers without removing the word.
-? Where is Nigerian Pidgin most appropriate in writing for international readers?
-* In dialogue in fiction or drama, where context makes meaning clear
-- In a formal grant proposal
-- In legal contracts
-- In the headings of an annual report
-> Keep narration and formal writing in standard English.
+? "Engr. Musa will speak." What would help a reader in Denmark?
+- "Engr. (Chief) Musa will speak."
+- "ENGR. MUSA will speak."
+* "Mr Musa, an engineer, will speak."
+- "Musa will speak."
+> Put the profession into words.
+? "She tied her gele, the tall head-wrap that she keeps for weddings." What has the writer done?
+- Made an error
+- Translated the sentence
+- Used a false friend
+* Glossed a word
+> The help is beside the word.
+? In which of these would Pidgin be at home?
+- A tender for a road
+* A market woman's words, in a short story
+- A will
+- The chapter headings of an annual report to a foundation in Geneva
+> In dialogue, the scene helps us to understand.
 
 @assignment Capstone project: an international edition and a style kit
 Show that you can adapt a document for international readers and keep it consistent. Submit everything as one document.
@@ -937,54 +1164,54 @@ All work must be your own; do not use AI tools to adapt the document or write th
 (Illustrative example.)
 
 @final
-? Why is it misleading to call Nigerian English "broken English"?
-* It is a recognised variety with regular features used by educated writers
-- Because it is identical to British English
-- Because it has no differences from American English
-- Because only spoken English varies
-> Varieties are systems, not collections of errors.
-? Which statement about varieties in formal writing is true?
-- Formal written English differs completely from country to country
-- Only American English is used in formal writing
-- Varieties differ only in pronunciation
-* Formal written English is largely shared, with a limited set of differences
-> The differences are real but manageable.
+? "It's just broken English." What does this speaker not know?
+- It is the same as London's
+- It cannot be written
+- It is used only at home
+* It has regular rules of its own
+> A variety is a system, and not a list of mistakes.
+? A report edited in Delhi is read in Sydney. How much will need explaining?
+- Every page
+* Very little
+- All the grammar
+- Nothing at all, ever
+> Formal written English is mostly shared.
 ? Which is a feature, not an error, in Nigerian English?
+* "go-slow" for a traffic jam
 - "could of" for "could have"
 - "their" for "there"
-* "go-slow" for a traffic jam
 - "alot" for "a lot"
 > Features are regular and shared; errors are slips.
-? Which word is a false friend between British and American English?
-- house
-* table (a motion)
-- water
-- church
-> It means opposite things in the two varieties.
-? What is the safest way to state money for an international reader?
-- 1.5 million
-* ₦1.5 million (about US$1,000 at the rate on a stated date)
-- 1.5m dollars
-- One and a half million naira or so
-> Name the currency and give a dated conversion.
+? "Moved, that the report be tabled." The meeting is in both Lagos and Chicago. What do you do with "tabled"?
+- Put it in bold
+* Take it out
+- Leave it, for it is correct
+- Spell it "tabeled"
+> It means opposite things to the two halves of the meeting.
+? Which would you want on an invoice to a friend abroad?
+- 1.5m
+- One and a half million or thereabouts
+- 1.500.000
+* ₦1,500,000 (about US$1,000 on 1 March 2026)
+> Give the currency, a conversion and its date.
 ? Which sentence is consistent American English?
-* The team is meeting on the weekend to finish the program
 - The team are meeting at the weekend to finish the programme
 - The team is meeting at the weekend to finish the program
+* The team is meeting on the weekend to finish the program
 - The team are meeting on the weekend to finish the programme
 > American English uses singular "is", "on the weekend" and "program".
 ? Which date format is ISO 8601?
+* 2026-06-05
 - 5 June 2026
 - June 5, 2026
 - 05/06/26
-* 2026-06-05
 > ISO format is year-month-day.
-? Which should usually come first when choosing a style for a document?
-- Your personal preference
-- The style of the last document you read
-* The rules of the publisher, funder or journal
-- Whatever the spell-checker suggests
-> External requirements come first.
+? Three people want three styles for one article. Whose wins?
+- The oldest writer's
+* The magazine's
+- The fastest typist's
+- Nobody's, so mix them
+> The publisher decides.
 ? What should a team do before a large writing project?
 - Let each writer choose their own style
 - Write first and decide later
@@ -993,34 +1220,34 @@ All work must be your own; do not use AI tools to adapt the document or write th
 > A style sheet keeps everyone consistent.
 ? Which search would best find all-number dates in a document?
 - Searching for "the"
-* Searching for "/"
 - Searching for "and"
+* Searching for "/"
 - Searching for capital letters
 > All-number dates usually contain slashes.
-? Which is a principle of global English?
-* Use one term for one meaning throughout
-- Vary key terms for elegance
-- Use as many idioms as possible
-- Use long noun strings
-> Consistent terms prevent confusion and translate well.
-? How should a time be written for an online meeting with partners in Lagos and New York?
-- As "4pm" only
-- As "afternoon"
-- As "by 4"
-* With the time zone and each participant's local time
-> Time zones prevent missed meetings.
-? Which salutation suits an unknown international reader?
-- Dear Sir
-- Hello dear
-- Dear Sir/Ma
-* Dear Programme Officer
-> Address the role or use "Dear Sir or Madam".
-? How should a Nigerian writer treat local words for international readers?
-- Remove every local word
-- Leave every local word unexplained
-* Keep those that carry meaning and gloss them helpfully
-- Explain the same word every time it appears
-> Keep identity, help the reader, avoid over-explaining.
+? "The meeting", "the session" and "the gathering" are the same Tuesday. What will a reader in Tokyo think?
+* That there are three of them
+- That you write well
+- That it is a festival
+- That Tuesday is a busy day
+> One word for one thing.
+? Your call is at four. Your partner is in New York. What have you not said?
+* Whose four
+- That it is a call
+- Your name
+- Why
+> Give the time zone, and her time as well.
+? You are writing to a foundation, and have no name. How do you begin?
+- "Dear Sir"
+* "Dear Programme Officer"
+- "Hello dear"
+- "Your Excellency, the Chairman, and all protocols observed"
+> The role is polite, and it assumes nothing.
+? "Baale" and "ram" are both in your story for Canada. Which needs help?
+- "ram"
+- Both, at length
+- Neither
+* "Baale"
+> Gloss what a stranger could not know.
 
 @reading
 - David Crystal, English as a Global Language
@@ -1029,3 +1256,4 @@ All work must be your own; do not use AI tools to adapt the document or write th
 - R. M. Ritter (ed.), New Hart's Rules
 - The Chicago Manual of Style
 - Chinua Achebe, Things Fall Apart
+- Noah Webster, Dissertations on the English Language (1789)
