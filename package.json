@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "node scripts/short-checksums.mjs && next build",
     "start": "next start"
   },
   "dependencies": {
@@ -28,6 +28,7 @@
     "@types/node": "^26.6.6",
     "@types/pg": "^8.23.1",
     "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
     "bible-passage-reference-parser": "^4.0.0",
     "postcss": "^8.5.32",
     "tailwindcss": "^4.3.5",

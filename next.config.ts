@@ -11,7 +11,9 @@ const nextConfig: NextConfig = {
   },
   serverExternalPackages: ["pg", "unpdf"],
   // Assignment uploads (up to 4 MB) go through a Server Action. Vercel's request limit is 4.5 MB.
-  experimental: { serverActions: { bodySizeLimit: "4.4mb" } },
+  // Pages already opened are kept for half a minute, so going back or switching tabs does not load them again.
+  // Saving anything (a lesson, a quiz, a post) clears them at once.
+  experimental: { serverActions: { bodySizeLimit: "4.4mb" }, staleTimes: { dynamic: 30 } },
   outputFileTracingIncludes: {
     "/certificates/[code]/pdf": ["./src/assets/certificate/**"],
   },

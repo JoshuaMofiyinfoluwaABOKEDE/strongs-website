@@ -23,7 +23,7 @@ export function CourseNav({ slug, outline, progress }: { slug: string; outline: 
               <ul className="flex flex-col gap-0.5 pt-1.5">
                 {m.lessons.map((l) => (
                   <li key={l.id}>
-                    <Link href={lessonHref(slug, l.id)} className="flex gap-2.5 rounded-lg px-2 py-1.5 text-sm text-ink no-underline hover:bg-mist hover:text-navy">
+                    <Link prefetch={false} href={lessonHref(slug, l.id)} className="flex gap-2.5 rounded-lg px-2 py-1.5 text-sm text-ink no-underline hover:bg-mist hover:text-navy">
                       {mark(progress.doneLessons.has(l.id), progress.submissions.get(l.id)?.status === "pending")}
                       <span className="flex-1">{l.title}{l.kind === "assignment" && <span className="text-muted"> · assignment</span>}</span>
                     </Link>
@@ -31,7 +31,7 @@ export function CourseNav({ slug, outline, progress }: { slug: string; outline: 
                 ))}
                 {m.assessments.map((a) => (
                   <li key={`a${a.id}`}>
-                    <Link href={assessmentHref(slug, a.id)} className="flex gap-2.5 rounded-lg px-2 py-1.5 text-sm text-ink no-underline hover:bg-mist hover:text-navy">
+                    <Link prefetch={false} href={assessmentHref(slug, a.id)} className="flex gap-2.5 rounded-lg px-2 py-1.5 text-sm text-ink no-underline hover:bg-mist hover:text-navy">
                       {mark(!!progress.best.get(a.id)?.passed)}
                       <span className="flex-1">{a.title}<span className="text-muted"> · quiz</span></span>
                     </Link>
@@ -47,7 +47,7 @@ export function CourseNav({ slug, outline, progress }: { slug: string; outline: 
             <ul className="flex flex-col gap-0.5 pt-1.5">
               {outline.finals.map((a) => (
                 <li key={a.id}>
-                  <Link href={assessmentHref(slug, a.id)} className="flex gap-2.5 rounded-lg px-2 py-1.5 text-sm text-ink no-underline hover:bg-mist hover:text-navy">
+                  <Link prefetch={false} href={assessmentHref(slug, a.id)} className="flex gap-2.5 rounded-lg px-2 py-1.5 text-sm text-ink no-underline hover:bg-mist hover:text-navy">
                     {mark(!!progress.best.get(a.id)?.passed)}
                     <span className="flex-1">{a.title}</span>
                   </Link>

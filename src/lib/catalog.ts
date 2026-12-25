@@ -23,8 +23,6 @@ export type CatalogItem = {
   code: string | null;
   featured: boolean;
   open: boolean;
-  /** Lower-case text the search box matches against. */
-  search: string;
 };
 
 export const THEOLOGY_PROGRAM = "School of Theology";
@@ -42,8 +40,7 @@ export async function getSubjects(): Promise<Category[]> {
 }
 
 export async function getCatalogItems(): Promise<CatalogItem[]> {
-  const [general, subjects] = await Promise.all([getCatalogue(), getSubjects()]);
-  const subjectName = (id: string) => subjects.find((s) => s.id === id)?.name ?? id;
+  const general = await getCatalogue();
   const items: CatalogItem[] = general.map((c) => ({
     slug: c.slug,
     href: `/courses/${c.slug}/`,
@@ -57,7 +54,6 @@ export async function getCatalogItems(): Promise<CatalogItem[]> {
     code: null,
     featured: !!c.featured,
     open: c.enrolmentOpen && c.lessonCount > 0,
-    search: "",
   }));
   for (const c of allTheologyCourses()) {
     items.push({
@@ -73,9 +69,7 @@ export async function getCatalogItems(): Promise<CatalogItem[]> {
       code: theologyCode(c.slug),
       featured: featuredTheology.has(c.slug),
       open: true,
-      search: "",
-    });
+      });
   }
-  for (const i of items) i.search = [i.title, i.summary, subjectName(i.subject), i.program ?? "", i.code ?? "", i.level].join(" ").toLowerCase();
   return items;
 }

@@ -6,14 +6,14 @@ import { notFound } from "next/navigation";
 import { theologyOrder, theologyRules, theologyTracks, theologySubject } from "@/content/theology/catalog";
 import { Ref } from "@/components/theology/Ref";
 import { TheologyCard } from "@/components/theology/TheologyCard";
-import { hasDatabase, one } from "@/lib/db";
+import { CourseStatusProvider, TheologyAction } from "@/components/CourseStatus";
+import { hasDatabase } from "@/lib/db";
 import { allTheologyCourses, getTheologyCourse } from "@/lib/theology/content";
 import { audienceFor, courseHours, lessonCount } from "@/lib/theology/meta";
-import { courseRow } from "@/lib/theology/progress";
-import { getUser } from "@/lib/session";
-import { enrolTheology } from "@/app/theology/actions";
 
-export const dynamic = "force-dynamic";
+// Ready-made pages, the same for everyone; the button finds out for itself whether the visitor is enrolled.
+export const dynamicParams = false;
+export const generateStaticParams = () => allTheologyCourses().map((c) => ({ slug: c.slug }));
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
@@ -30,22 +30,10 @@ export default async function TheologyCoursePage({ params }: { params: Promise<{
   const track = theologyTracks.find((t) => t.id === theologyOrder[n - 1]?.track);
   const subject = theologySubject(slug);
   const subjectName = courseCategories.find((x) => x.id === subject)?.name ?? "Theology";
-  const user = hasDatabase ? await getUser() : null;
-  const row = hasDatabase ? await courseRow(slug) : null;
-  const enrolled = user && row ? !!(await one(`SELECT 1 FROM lms_enrolment WHERE user_id=$1 AND course_id=$2`, [user.id, row.id])) : false;
   const related = allTheologyCourses().filter((x) => x.slug !== slug && theologyOrder.find((o) => o.slug === x.slug)?.track === track?.id).slice(0, 3);
   const w = theologyRules.weights;
 
-  const enrolButton = enrolled ? (
-    <Link href={`/theology/${slug}/`} className="btn btn-gold">Go to course</Link>
-  ) : user ? (
-    <form action={enrolTheology}>
-      <input type="hidden" name="slug" value={slug} />
-      <button type="submit" className="btn btn-gold cursor-pointer border-0 font-[inherit]">Enrol now, free</button>
-    </form>
-  ) : hasDatabase ? (
-    <Link href={`/sign-up/?next=${encodeURIComponent(`/courses/theology/${slug}/`)}`} className="btn btn-gold">Enrol now, free</Link>
-  ) : null;
+  const enrolButton = hasDatabase ? <TheologyAction slug={slug} /> : null;
 
   const details: [string, string][] = [
     ["Length", `${c.modules.length} weeks`],
@@ -71,6 +59,7 @@ export default async function TheologyCoursePage({ params }: { params: Promise<{
   ];
 
   return (
+    <CourseStatusProvider slug={slug}>
     <div className="edx">
       {/* Hero */}
       <section aria-labelledby="c-title" className="bg-navy text-white">
@@ -226,5 +215,6 @@ export default async function TheologyCoursePage({ params }: { params: Promise<{
         </section>
       )}
     </div>
+    </CourseStatusProvider>
   );
 }

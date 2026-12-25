@@ -21,9 +21,9 @@ export function Header() {
   const pathname = usePathname() ?? "/";
 
   return (
-    <header className="sticky top-0 z-30 border-b border-line bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/90">
+    <header className="sticky top-0 z-30 border-b border-line bg-white">
       <div className="mx-auto flex h-[72px] w-full max-w-[84rem] items-center gap-4 px-[clamp(1rem,4vw,3rem)] xl:gap-5 xl:px-8">
-        <Link href="/" aria-label="STRONGS home" className="flex min-w-0 shrink items-center gap-2.5 no-underline sm:gap-3">
+        <Link href="/" prefetch={false} aria-label="STRONGS home" className="flex min-w-0 shrink items-center gap-2.5 no-underline sm:gap-3">
           <img src="/images/strongs-logo.webp" alt="" width={44} height={44} className="h-10 w-10 flex-none rounded-full sm:h-11 sm:w-11" />
           <span className="flex min-w-0 flex-col justify-center">
             <span className="font-display text-[1.0625rem] font-extrabold leading-none tracking-[0.16em] text-navy sm:text-lg">STRONGS</span>

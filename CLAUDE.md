@@ -11,6 +11,13 @@ Refer to Joshua Mofiyinfoluwa ABOKEDE as "General Coordinator", never "founder".
 - To deploy when the user asks: merge `next-release` into `main`, push, then check the live pages.
 - Finish every course or change with a commit, so nothing is lost if a session ends early.
 
+## Keeping the site fast
+
+- The course pages under `/courses/` are ready-made (static) and the same for everyone. Never read cookies, the session or `searchParams` in them, and never add `force-dynamic`. Anything about one learner goes through `src/components/CourseStatus.tsx`.
+- `npm run build` rewrites `src/content/short/checksums.ts`, which tells the server whether the database is up to date. Never import `@/content/short` at the top of a file: it is 12 MB.
+- After a deployment that changes courses, open `/api/course-status/` once: it copies the new content in and refreshes the course pages.
+- `getOutline` leaves lesson texts empty; use `getLessonBody` for one lesson.
+
 ## Writing batches (the School of Writing)
 
 Courses are written in batches listed in `BATCHES.md`. When the user says "Write batch N":

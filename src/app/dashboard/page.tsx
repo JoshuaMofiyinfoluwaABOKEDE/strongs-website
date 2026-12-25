@@ -16,8 +16,10 @@ const date = (d: string) => new Date(d).toLocaleDateString("en-GB", { day: "nume
 export default async function Dashboard() {
   if (!hasDatabase) return <NotConnected />;
   const user = await requireUser("/dashboard/");
-  const me = await one<{ name: string; email: string; createdAt: string }>(`SELECT name, email, "createdAt" FROM "user" WHERE id = $1`, [user.id]);
-  const mine = await getMyCourses(user.id);
+  const [me, mine] = await Promise.all([
+    one<{ name: string; email: string; createdAt: string }>(`SELECT name, email, "createdAt" FROM "user" WHERE id = $1`, [user.id]),
+    getMyCourses(user.id),
+  ]);
   const th = await theologySummary(user.id, mine.filter((c) => c.school === "theology"), getTheologyCourse);
   const pct = (c: (typeof mine)[number]) => th.get(c.course_id)?.percentDone ?? percent(c.complete, c.total);
   const href = (c: (typeof mine)[number]) => (c.school === "theology" ? `/theology/${c.slug}/` : `/learn/${c.slug}/`);

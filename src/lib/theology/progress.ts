@@ -123,12 +123,12 @@ export async function settleCourse(userId: string, c: TheologyCourse, row: Cours
 /** Progress for the My learning page: percent of steps done, for several theology courses at once. */
 export async function theologySummary(userId: string, list: { course_id: number; slug: string }[], load: (slug: string) => TheologyCourse | null) {
   const out = new Map<number, { percentDone: number; total: number; complete: boolean; passed: boolean }>();
-  for (const e of list) {
+  await Promise.all(list.map(async (e) => {
     const c = load(e.slug);
-    if (!c) continue;
+    if (!c) return;
     const g = await gradebook(userId, c, { id: e.course_id, slug: e.slug, title: c.title });
     out.set(e.course_id, { percentDone: g.percentDone, total: g.total, complete: g.complete, passed: g.passed });
-  }
+  }));
   return out;
 }
 

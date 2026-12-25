@@ -38,26 +38,19 @@ async function lessonContext(lessonId: number) {
 export async function completeLesson(form: FormData) {
   const lessonId = int(form, "lessonId");
   const { user, course_id, slug, kind } = await lessonContext(lessonId);
-  {
-    const o = await getOutline(slug);
-    const p = o ? await getProgress(user.id, o) : null;
-    const idx = o ? sequence(o).findIndex((i) => i.type === "lesson" && i.lesson.id === lessonId) : -1;
-    if (o && p && blockedBy(o, p, idx)) redirect(lessonHref(slug, lessonId));
-  }
-  if (kind === "reading") {
-    await q(`INSERT INTO lms_lesson_progress (user_id, lesson_id) VALUES ($1, $2) ON CONFLICT DO NOTHING`, [user.id, lessonId]);
-  }
-  await q(`UPDATE lms_enrolment SET last_active_at = now() WHERE user_id = $1 AND course_id = $2`, [user.id, course_id]);
-  await checkCompletion(user.id, course_id);
-  revalidatePath(`/learn/${slug}/`, "layout");
-  revalidatePath("/dashboard/");
-  await goNext(user.id, slug);
-}
-
-async function goNext(userId: string, slug: string) {
   const o = await getOutline(slug);
   if (!o) redirect("/dashboard/");
-  const p = await getProgress(userId, o);
+  const before = await getProgress(user.id, o);
+  const idx = sequence(o).findIndex((i) => i.type === "lesson" && i.lesson.id === lessonId);
+  if (blockedBy(o, before, idx)) redirect(lessonHref(slug, lessonId));
+  await Promise.all([
+    kind === "reading" ? q(`INSERT INTO lms_lesson_progress (user_id, lesson_id) VALUES ($1, $2) ON CONFLICT DO NOTHING`, [user.id, lessonId]) : null,
+    q(`UPDATE lms_enrolment SET last_active_at = now() WHERE user_id = $1 AND course_id = $2`, [user.id, course_id]),
+  ]);
+  const p = await getProgress(user.id, o);
+  await checkCompletion(user.id, course_id, { o, p });
+  revalidatePath(`/learn/${slug}/`, "layout");
+  revalidatePath("/dashboard/");
   const n = nextStep(o, p);
   if (!n) redirect(`/learn/${slug}/?done=1`);
   redirect(n.type === "lesson" ? lessonHref(slug, n.lesson.id) : assessmentHref(slug, n.assessment.id));

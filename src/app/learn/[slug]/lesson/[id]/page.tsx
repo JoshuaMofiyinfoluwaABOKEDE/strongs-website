@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { after } from "next/server";
+import { SubmitButton } from "@/components/SubmitButton";
 import { loadLearner } from "@/lib/learner";
-import { assessmentHref, blockedBy, lessonHref, sequence, touchLesson } from "@/lib/lms";
+import { assessmentHref, blockedBy, getLessonBody, lessonHref, sequence, touchLesson } from "@/lib/lms";
 import { renderMarkdown } from "@/lib/markdown";
 import { completeLesson, submitAssignment } from "@/app/learn/actions";
 
@@ -47,7 +49,9 @@ export default async function LessonPage({
   }
   const mod = outline.modules.find((m) => m.id === lesson.module_id)!;
   const moduleNo = outline.modules.indexOf(mod) + 1;
-  await touchLesson(user.id, outline.course.id, lesson.id);
+  // Remembering the place can wait until the learner has the page.
+  after(() => touchLesson(user.id, outline.course.id, lesson.id));
+  const body = await getLessonBody(lesson.id);
 
   const prev = items[idx - 1];
   const next = items[idx + 1];
@@ -81,7 +85,7 @@ export default async function LessonPage({
           <p><a href={lesson.video_url} target="_blank" rel="noopener">Watch the video for this lesson</a></p>
         ))}
 
-      {lesson.body && <div className="lesson-text max-w-3xl" dangerouslySetInnerHTML={{ __html: renderMarkdown(lesson.body) }} />}
+      {body && <div className="lesson-text max-w-3xl" dangerouslySetInnerHTML={{ __html: renderMarkdown(body) }} />}
 
       {lesson.resources.length > 0 && (
         <div className="flex flex-col gap-2 rounded-2xl bg-mist p-5">
@@ -114,20 +118,20 @@ export default async function LessonPage({
                 <input name="link" type="url" defaultValue={sub?.link ?? ""} placeholder="https://" className="field" />
                 <span className="text-xs font-normal text-muted">For a document, recording or video kept online (Google Drive, YouTube and so on).</span>
               </label>
-              <button type="submit" className="btn btn-navy cursor-pointer self-start border-0 font-[inherit]">{sub ? "Send again" : "Send for review"}</button>
+              <SubmitButton className="btn btn-navy cursor-pointer self-start border-0 font-[inherit]">{sub ? "Send again" : "Send for review"}</SubmitButton>
             </form>
           )}
         </section>
       ) : (
         <form action={completeLesson} className="flex flex-wrap items-center gap-4 rounded-2xl bg-mist p-5">
           <input type="hidden" name="lessonId" value={lesson.id} />
-          <button type="submit" className="btn btn-navy cursor-pointer border-0 font-[inherit]">{done ? "Next" : "Mark as complete and continue"} →</button>
+          <SubmitButton className="btn btn-navy cursor-pointer border-0 font-[inherit]">{done ? "Next" : "Mark as complete and continue"} →</SubmitButton>
           <span className="text-sm text-muted">{done ? "You have completed this lesson." : "Your progress is saved as you go."}</span>
         </form>
       )}
 
       <nav aria-label="Lesson navigation" className="flex flex-wrap justify-between gap-4 border-t border-line pt-5 text-sm">
-        {prev ? <Link href={href(prev)}>← {title(prev)}</Link> : <span />}
+        {prev ? <Link href={href(prev)} prefetch={false}>← {title(prev)}</Link> : <span />}
         {next ? <Link href={href(next)} className="text-right">{title(next)} →</Link> : <Link href={`/learn/${slug}/`}>Course overview →</Link>}
       </nav>
     </article>
