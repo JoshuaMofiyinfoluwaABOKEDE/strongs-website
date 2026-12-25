@@ -14,12 +14,14 @@ export default async function ProfilePage({ searchParams }: { searchParams: Prom
   if (!hasDatabase) return <NotConnected />;
   const { saved, error } = await searchParams;
   const user = await requireUser("/profile/");
-  const me = await one<{ name: string; email: string }>(`SELECT name, email FROM "user" WHERE id = $1`, [user.id]);
-  const p = await one<{ location: string; languages: string; about: string; phone: string; share_phone: boolean }>(
+  const [me, p, certs] = await Promise.all([
+    one<{ name: string; email: string }>(`SELECT name, email FROM "user" WHERE id = $1`, [user.id]),
+    one<{ location: string; languages: string; about: string; phone: string; share_phone: boolean }>(
     `SELECT location, languages, about, phone, share_phone FROM lms_profile WHERE user_id = $1`,
     [user.id],
-  );
-  const certs = await one<{ n: number }>(`SELECT count(*)::int AS n FROM lms_certificate WHERE user_id = $1`, [user.id]).catch(() => null);
+    ),
+    one<{ n: number }>(`SELECT count(*)::int AS n FROM lms_certificate WHERE user_id = $1`, [user.id]).catch(() => null),
+  ]);
 
   return (
     <div className="edx bg-mist">

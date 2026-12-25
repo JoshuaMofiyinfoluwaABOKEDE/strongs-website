@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { NavGuard } from "@/components/NavGuard";
+import { NavProgress } from "@/components/NavProgress";
 import { Footer } from "@/components/Footer";
 import { LearnTabs } from "@/components/LearnTabs";
 import { CarouselScript } from "@/components/CarouselScript";
@@ -32,6 +33,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           Skip to content
         </a>
         <NavGuard />
+        <NavProgress />
         <Header />
         <main id="main">{children}</main>
         <Footer />

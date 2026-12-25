@@ -19,6 +19,7 @@ export function pool(): Pool {
     globalForPool.strongsPool = new Pool({
       connectionString,
       max: 5,
+      keepAlive: true,
       ssl: local ? undefined : { rejectUnauthorized: false },
     });
   }

@@ -1,30 +1,69 @@
 import "server-only";
-import { getMigrations } from "better-auth/db/migration";
 import { authOptions } from "@/lib/auth";
 import { hasDatabase, pool, q } from "@/lib/db";
 import { migrations } from "@/lib/schema";
 import { courseCategories, courses } from "@/content/courses";
 import { theologyOrder, theologySubject } from "@/content/theology/catalog";
 import { theologyCourses } from "@/content/theology/courses";
-import { shortCourses } from "@/content/short";
+import { shortChecksums } from "@/content/short/checksums";
 import type { ShortCourse, ShortQuestion } from "@/content/short/types";
 import { createHash } from "node:crypto";
 
-const globalForSetup = globalThis as unknown as { strongsReady?: Promise<void> };
+const globalForSetup = globalThis as unknown as { strongsReady?: Promise<void>; strongsSynced?: boolean };
+
+/** True while `next build` is making the public pages: the database is then only read, never changed. */
+export const building = process.env.NEXT_PHASE === "phase-production-build";
 
 /**
  * Makes sure the database has every table and the starting catalogue.
- * Runs once per server instance; afterwards it costs nothing.
+ * Runs once per server instance; afterwards it costs nothing. When everything is already
+ * up to date (almost always) it is a single small query, and no course file is loaded.
  */
 export function ensureReady(): Promise<void> {
   if (!hasDatabase) return Promise.reject(new Error("The courses database is not connected yet."));
+  if (building) return Promise.resolve();
   if (!globalForSetup.strongsReady) {
-    globalForSetup.strongsReady = setup().then(syncTheology).then(syncSubjects).then(syncShortCourses).catch((e) => {
+    globalForSetup.strongsReady = prepare().catch((e) => {
       globalForSetup.strongsReady = undefined;
       throw e;
     });
   }
   return globalForSetup.strongsReady;
+}
+
+async function prepare() {
+  if (await upToDate()) return;
+  await setup();
+  await syncTheology();
+  await syncSubjects();
+  await syncShortCourses();
+  globalForSetup.strongsSynced = true;
+}
+
+/** True once after this server instance has copied new course content into the database. */
+export function takeSynced(): boolean {
+  const synced = !!globalForSetup.strongsSynced;
+  globalForSetup.strongsSynced = false;
+  return synced;
+}
+
+const skipped = () => new Set((process.env.SHORT_COURSES_SKIP ?? "").split(",").filter(Boolean));
+
+async function upToDate(): Promise<boolean> {
+  try {
+    const rows = await q<{ key: string; value: string }>(`SELECT key, value FROM lms_meta UNION ALL SELECT 'migration:' || id, '' FROM lms_migration`);
+    const seen = new Map(rows.map((r) => [r.key, r.value]));
+    const skip = skipped();
+    return (
+      seen.has(`migration:${Math.max(...migrations.map((m) => m.id))}`) &&
+      seen.get("theology") === theologyRows().checksum &&
+      seen.get("subjects") === subjectsChecksum() &&
+      Object.entries(shortChecksums).every(([slug, sum]) => skip.has(slug) || seen.get(`short:${slug}`) === sum)
+    );
+  } catch (e) {
+    if ((e as { code?: string }).code === "42P01") return false; // a new database: no tables yet
+    throw e;
+  }
 }
 
 async function setup() {
@@ -39,6 +78,7 @@ async function setup() {
     // Only one server instance sets up at a time.
     await client.query(`SELECT pg_advisory_lock(424242)`);
 
+    const { getMigrations } = await import("better-auth/db/migration");
     const { runMigrations } = await getMigrations(authOptions as Parameters<typeof getMigrations>[0]);
     await runMigrations();
 
@@ -93,8 +133,7 @@ async function seedCatalogue(client: import("pg").PoolClient) {
  * My learning and certificates work as for every other course. Course content itself is
  * read from the files. Runs only when the files have changed since the last sync.
  */
-async function syncTheology() {
-  await q(`CREATE TABLE IF NOT EXISTS lms_meta (key TEXT PRIMARY KEY, value TEXT NOT NULL)`);
+function theologyRows() {
   const files = theologyOrder.map((o) => theologyCourses.find((c) => c.slug === o.slug)).filter((c) => !!c);
   const rows = files.map((c, i) => ({
     slug: c.slug,
@@ -108,7 +147,12 @@ async function syncTheology() {
     position: 1000 + i,
     subject: theologySubject(c.slug),
   }));
-  const checksum = createHash("sha1").update(JSON.stringify(rows)).digest("hex");
+  return { rows, checksum: createHash("sha1").update(JSON.stringify(rows)).digest("hex") };
+}
+
+async function syncTheology() {
+  await q(`CREATE TABLE IF NOT EXISTS lms_meta (key TEXT PRIMARY KEY, value TEXT NOT NULL)`);
+  const { rows, checksum } = theologyRows();
   const seen = (await q<{ value: string }>(`SELECT value FROM lms_meta WHERE key = 'theology'`))[0]?.value;
   if (seen === checksum) return;
   const client = await pool().connect();
@@ -151,8 +195,10 @@ async function syncTheology() {
  * (for example the writing sub-subjects), and gives "Writing" its new name unless an admin
  * has already renamed it. Subjects an admin has edited are otherwise left alone.
  */
+const subjectsChecksum = () => createHash("sha1").update(JSON.stringify(courseCategories)).digest("hex");
+
 async function syncSubjects() {
-  const checksum = createHash("sha1").update(JSON.stringify(courseCategories)).digest("hex");
+  const checksum = subjectsChecksum();
   const seen = (await q<{ value: string }>(`SELECT value FROM lms_meta WHERE key = 'subjects'`))[0]?.value;
   if (seen === checksum) return;
   for (const [i, c] of courseCategories.entries()) {
@@ -197,10 +243,11 @@ const minutesFor = (body: string) => Math.max(8, Math.round(body.split(/\s+/).le
  * changes later, its lessons and questions are updated in place (learner progress is kept).
  */
 async function syncShortCourses() {
-  if (!shortCourses.length) return;
+  // Loaded only when something has changed: the course files are large.
+  const { shortCourses } = await import("@/content/short");
   const seen = new Map((await q<{ key: string; value: string }>(`SELECT key, value FROM lms_meta WHERE key LIKE 'short:%'`)).map((r) => [r.key.slice(6), r.value]));
   // Local tests build one course by hand in the admin area, so they can ask for it to be left alone.
-  const skip = new Set((process.env.SHORT_COURSES_SKIP ?? "").split(",").filter(Boolean));
+  const skip = skipped();
   for (const [i, c] of shortCourses.entries()) {
     if (skip.has(c.slug)) continue;
     const checksum = createHash("sha1").update(SHORT_SYNC_VERSION + JSON.stringify(c)).digest("hex");
@@ -208,7 +255,14 @@ async function syncShortCourses() {
     const client = await pool().connect();
     try {
       await client.query("BEGIN");
-      await syncOne(client, c, i, seen.has(c.slug));
+      // Two server instances may start together: the second waits, then finds the course already done.
+      await client.query(`SELECT pg_advisory_xact_lock(424243)`);
+      const now = (await client.query<{ value: string }>(`SELECT value FROM lms_meta WHERE key = $1`, [`short:${c.slug}`])).rows[0]?.value;
+      if (now === checksum) {
+        await client.query("COMMIT");
+        continue;
+      }
+      await syncOne(client, c, i, now !== undefined);
       await client.query(`INSERT INTO lms_meta (key, value) VALUES ($1, $2) ON CONFLICT (key) DO UPDATE SET value = EXCLUDED.value`, [`short:${c.slug}`, checksum]);
       await client.query("COMMIT");
     } catch (e) {

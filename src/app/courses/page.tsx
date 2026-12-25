@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Form from "next/form";
 import Link from "next/link";
 import { courseFacts } from "@/content/courses";
 import { getCatalogItems, getSubjects, THEOLOGY_PROGRAM } from "@/lib/catalog";
@@ -12,8 +13,11 @@ export const metadata: Metadata = {
   description: `Courses from STRONGS in the Bible, theology, Christian living, church history, evangelism, ministry, writing, music, media, health and life skills. Free to join, self-paced, with certificates.`,
 };
 
-// Course details are managed in the admin area; refresh the catalogue at most every few minutes.
-export const dynamic = "force-dynamic";
+// Ready-made page: refreshed at most every ten minutes, and at once after an edit in the admin area.
+export const revalidate = 600;
+
+/** Cards in each subject's row; the rest are one tap away in the list view. */
+const ROW = 8;
 
 export default async function CoursesPage() {
   const [items, subjects] = await Promise.all([getCatalogItems(), getSubjects()]);
@@ -30,12 +34,12 @@ export default async function CoursesPage() {
             <h1 id="co-title" className="text-[clamp(1.68rem,4.144vw,3.33rem)] font-black leading-[1.04] tracking-[-0.015em]">
               Free learning for <span className="text-gold">spiritual intellectuals</span>
             </h1>
-            <form action="/courses/search/" role="search" className="flex max-w-xl items-center gap-2 rounded-full bg-white p-1.5 pl-5 text-ink shadow-lg">
+            <Form action="/courses/search/" prefetch={false} role="search" className="flex max-w-xl items-center gap-2 rounded-full bg-white p-1.5 pl-5 text-ink shadow-lg">
               <label htmlFor="course-q" className="sr-only">Search courses</label>
               <span className="text-muted"><Search size={20} /></span>
               <input id="course-q" name="q" type="search" placeholder="What do you want to learn?" className="min-w-0 flex-1 bg-transparent py-2 text-[0.9375rem] outline-none placeholder:text-muted" />
               <button type="submit" className="btn btn-gold min-h-10 px-5 text-sm">Search</button>
-            </form>
+            </Form>
           </div>
           <ul className="grid grid-cols-2 gap-2.5 sm:gap-4">
             {[
@@ -54,7 +58,7 @@ export default async function CoursesPage() {
         </div>
       </section>
 
-      <nav aria-label="Subjects" className="sticky top-[73px] z-20 border-b border-line bg-white/95 backdrop-blur">
+      <nav aria-label="Subjects" className="sticky top-[73px] z-20 border-b border-line bg-white">
         <div className="container-site flex gap-2 overflow-x-auto py-2.5 sm:py-3">
           {shown.map((c) => (
             <a key={c.id} href={`#${c.id}`} className="whitespace-nowrap rounded-full border border-steel px-3.5 py-1.5 text-[0.8125rem] font-medium text-ink no-underline hover:border-royal hover:text-royal sm:px-4 sm:text-sm">
@@ -69,7 +73,7 @@ export default async function CoursesPage() {
         <div className="container-site flex flex-col gap-4 pt-[clamp(2rem,6vw,4rem)] sm:gap-6">
           <Row id="feat-title" title="Popular courses" blurb="Good places to start." href="/courses/search/" count={items.length} />
           <Carousel label="Popular courses">
-            {featured.map((c) => <li key={c.slug} className="w-[15rem] sm:w-[17rem]"><CourseCard course={c} /></li>)}
+            {featured.map((c) => <li key={c.slug} className="w-[15rem] sm:w-[17rem]"><CourseCard course={c} preload /></li>)}
           </Carousel>
         </div>
       </section>
@@ -97,8 +101,16 @@ export default async function CoursesPage() {
           <section key={cat.id} id={cat.id} aria-labelledby={`${cat.id}-t`} className={`scroll-mt-32 ${i % 2 ? "bg-mist" : "bg-white"}`}>
             <div className="container-site flex flex-col gap-4 py-[clamp(2rem,5vw,3.5rem)] sm:gap-5">
               <Row id={`${cat.id}-t`} title={cat.name} blurb={cat.blurb} href={`/courses/search/?subject=${cat.id}`} count={list.length} />
-              <Carousel label={`${cat.name} courses`}>
-                {list.map((c) => <li key={c.slug} className="w-[15rem] sm:w-[17rem]"><CourseCard course={c} /></li>)}
+              <Carousel label={`${cat.name} courses`} total={list.length}>
+                {list.slice(0, ROW).map((c) => <li key={c.slug} className="w-[15rem] sm:w-[17rem]"><CourseCard course={c} /></li>)}
+                {list.length > ROW && (
+                  <li className="w-[11rem]">
+                    <Link data-see-more href={`/courses/search/?subject=${cat.id}`} prefetch={false} className="flex h-full min-h-40 flex-col items-center justify-center gap-1 rounded-2xl border border-line bg-white p-4 text-center font-semibold no-underline hover:border-royal">
+                      <span className="text-2xl font-extrabold text-navy">+{list.length - ROW}</span>
+                      <span className="text-sm">See all {list.length} →</span>
+                    </Link>
+                  </li>
+                )}
               </Carousel>
             </div>
           </section>
@@ -149,7 +161,7 @@ function Row({ id, title, blurb, href, count }: { id: string; title: string; blu
         <h2 id={id} className="text-[clamp(1.125rem,2.132vw,1.64rem)] font-bold leading-tight text-navy">{title}</h2>
         <p className="text-[0.9375rem] text-muted sm:text-base">{blurb}</p>
       </div>
-      <Link href={href} className="flex-none whitespace-nowrap text-sm font-semibold">View all {count} →</Link>
+      <Link href={href} prefetch={false} className="flex-none whitespace-nowrap text-sm font-semibold">View all {count} →</Link>
     </div>
   );
 }

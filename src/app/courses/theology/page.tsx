@@ -10,8 +10,6 @@ export const metadata: Metadata = {
   description: "STRONGS School of Theology: self-paced theology courses in plain English, with weekly quizzes, a test, assignments, a final exam and a certificate.",
 };
 
-export const dynamic = "force-dynamic";
-
 export default function TheologySchool() {
   const tracks = tracksWithCourses();
   const count = allTheologyCourses().length;
@@ -47,7 +45,7 @@ export default function TheologySchool() {
         </div>
       </section>
 
-      <nav aria-label="Tracks" className="sticky top-[73px] z-20 border-b border-line bg-white/95 backdrop-blur">
+      <nav aria-label="Tracks" className="sticky top-[73px] z-20 border-b border-line bg-white">
         <div className="container-site flex gap-2 overflow-x-auto py-2.5 sm:py-3">
           {tracks.map((t) => (
             <a key={t.id} href={`#${t.id}`} className="whitespace-nowrap rounded-full border border-steel px-4 py-1.5 text-[0.8125rem] font-medium text-ink no-underline sm:text-sm hover:border-royal hover:text-royal">{t.name}</a>

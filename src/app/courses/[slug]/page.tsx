@@ -7,22 +7,19 @@ import { CourseCard, CourseCover } from "@/components/CourseCard";
 import { Carousel } from "@/components/Carousel";
 import { SectionHeading } from "@/components/ui";
 import { Book, Calendar, Chat, Clock, Monitor, People, Signal } from "@/components/icons";
-import { hasDatabase } from "@/lib/db";
-import { getCatalogue, getCategories, getOutline, getProgress, type CatalogueCourse, type Outline, type Progress } from "@/lib/lms";
-import { getUser } from "@/lib/session";
-import { enrol } from "@/app/learn/actions";
+import { getCatalogue, getCategories, getCourse, getOutline, type CatalogueCourse, type Outline } from "@/lib/lms";
+import { CourseAction, CourseStatusProvider, Tick } from "@/components/CourseStatus";
 
-export const dynamic = "force-dynamic";
+// Ready-made pages, the same for everyone: refreshed at most every ten minutes, and at once after an edit in the
+// admin area. What belongs to one learner (progress, ticks, the enrol button) is filled in by CourseStatus.
+export const revalidate = 600;
 
-async function load(slug: string) {
-  const catalogue = await getCatalogue();
-  const c = catalogue.find((x) => x.slug === slug);
-  return { c, catalogue };
+export async function generateStaticParams() {
+  return (await getCatalogue()).map((c) => ({ slug: c.slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
-  const { slug } = await params;
-  const { c } = await load(slug);
+  const c = await getCourse((await params).slug);
   return c ? { title: `${c.title} · Course`, description: c.summary } : {};
 }
 
@@ -30,14 +27,10 @@ const hours = (m: number) => (m >= 60 ? `${Math.round((m / 60) * 10) / 10} hours
 
 export default async function CoursePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const { c, catalogue } = await load(slug);
+  const c = await getCourse(slug);
   if (!c) notFound();
-
-  const categories = await getCategories();
+  const [catalogue, categories, outline] = await Promise.all([getCatalogue(), getCategories(), getOutline(slug)]);
   const categoryName = (id: string) => categories.find((x) => x.id === id)?.name ?? staticCategoryName(id as never);
-  const outline = hasDatabase ? await getOutline(slug) : null;
-  const user = hasDatabase ? await getUser() : null;
-  const progress = user && outline ? await getProgress(user.id, outline) : null;
 
   const related = catalogue.filter((x) => x.category === c.category && x.slug !== c.slug);
   const others = catalogue.filter((x) => x.category !== c.category && x.featured);
@@ -54,18 +47,28 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
   ];
 
   return (
-    <>
+    <CourseStatusProvider slug={c.slug}>
       <section aria-labelledby="c-title" className="bg-navy text-white">
         <div className="container-site grid items-center gap-10 py-[clamp(2.5rem,5vw,4.5rem)] lg:grid-cols-[1.4fr_1fr]">
           <div className="flex flex-col gap-5">
             <nav aria-label="Breadcrumb" className="text-sm text-pale">
               <Link href="/courses/" className="text-pale hover:text-white">Courses</Link>
               <span aria-hidden="true"> › </span>
-              <Link href={`/courses/search/?subject=${c.category}`} className="text-pale hover:text-white">{categoryName(c.category)}</Link>
+              <Link href={`/courses/search/?subject=${c.category}`} prefetch={false} className="text-pale hover:text-white">{categoryName(c.category)}</Link>
             </nav>
             <h1 id="c-title" className="text-[clamp(1.848rem,3.404vw,2.664rem)] font-bold leading-[1.08] tracking-[-0.02em]">{c.title}</h1>
             <p className="lead max-w-2xl text-pale">{c.summary}</p>
-            <CallToAction c={c} outline={outline} progress={progress} signedIn={!!user} isAdmin={user?.role === "admin"} whatsapp={whatsapp} />
+            <CourseAction
+              slug={c.slug}
+              open={c.enrolmentOpen}
+              ready={!!outline}
+              closed={
+                <div className="flex flex-col gap-3">
+                  <a href={whatsapp} target="_blank" rel="noopener" className="btn btn-gold self-start">Register your interest</a>
+                  <p className="text-sm text-pale">The lessons for this course are being prepared. Register your interest and we will tell you when it opens.</p>
+                </div>
+              }
+            />
           </div>
           <CourseCover category={c.category} big className="hidden h-72 rounded-3xl lg:block" />
         </div>
@@ -112,7 +115,7 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
               </div>
             )}
 
-            <Syllabus c={c} outline={outline} progress={progress} />
+            <Syllabus c={c} outline={outline} />
           </div>
 
           <aside className="flex flex-col gap-5 lg:sticky lg:top-28" aria-label="Course details">
@@ -151,65 +154,11 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
           </div>
         </section>
       )}
-    </>
+    </CourseStatusProvider>
   );
 }
 
-function CallToAction({
-  c,
-  outline,
-  progress,
-  signedIn,
-  isAdmin,
-  whatsapp,
-}: {
-  c: CatalogueCourse;
-  outline: Outline | null;
-  progress: Progress | null;
-  signedIn: boolean;
-  isAdmin: boolean;
-  whatsapp: string;
-}) {
-  if (progress?.enrolled) {
-    return (
-      <div className="flex flex-col gap-3">
-        <div className="flex max-w-md items-center gap-3">
-          <div className="h-2.5 flex-1 overflow-hidden rounded-full bg-navy-2"><div className="h-full rounded-full bg-gold" style={{ width: `${progress.percent}%` }} /></div>
-          <span className="text-sm font-semibold text-gold">{progress.percent}% complete</span>
-        </div>
-        <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
-          <Link href={`/learn/${c.slug}/`} className="btn btn-gold">{progress.finished ? "Review the course" : progress.complete ? "Continue learning" : "Start learning"}</Link>
-          <Link href={`/forum/${c.slug}/`} className="text-sm font-semibold text-gold no-underline">Course forum →</Link>
-        </div>
-      </div>
-    );
-  }
-  if (outline && (c.enrolmentOpen || isAdmin)) {
-    return (
-      <div className="flex flex-col gap-3">
-        {signedIn ? (
-          <form action={enrol}>
-            <input type="hidden" name="slug" value={c.slug} />
-            <button type="submit" className="btn btn-gold cursor-pointer border-0 font-[inherit]">Enrol free and start</button>
-          </form>
-        ) : (
-          <Link href={`/sign-up/?next=${encodeURIComponent(`/courses/${c.slug}/`)}`} className="btn btn-gold self-start">Enrol free</Link>
-        )}
-        <p className="text-sm text-pale">
-          {isAdmin && !c.enrolmentOpen ? "Admin preview: this course is not open to learners yet." : "Self-paced and online. Start today and study at your own pace."}
-        </p>
-      </div>
-    );
-  }
-  return (
-    <div className="flex flex-col gap-3">
-      <a href={whatsapp} target="_blank" rel="noopener" className="btn btn-gold self-start">Register your interest</a>
-      <p className="text-sm text-pale">The lessons for this course are being prepared. Register your interest and we will tell you when it opens.</p>
-    </div>
-  );
-}
-
-function Syllabus({ c, outline, progress }: { c: CatalogueCourse; outline: Outline | null; progress: Progress | null }) {
+function Syllabus({ c, outline }: { c: CatalogueCourse; outline: Outline | null }) {
   if (!outline) {
     return (
       <div className="flex flex-col gap-4">
@@ -250,14 +199,14 @@ function Syllabus({ c, outline, progress }: { c: CatalogueCourse; outline: Outli
                   <ul className="flex flex-col gap-2">
                     {m.lessons.map((l) => (
                       <li key={l.id} className="flex items-baseline gap-3 text-[0.9375rem]">
-                        <span className={`text-sm ${progress?.doneLessons.has(l.id) ? "text-royal" : "text-steel"}`} aria-hidden="true">{progress?.doneLessons.has(l.id) ? "✓" : "○"}</span>
+                        <Tick lesson={l.id} />
                         <span className="flex-1 text-ink">{l.title}</span>
                         <span className="text-xs font-semibold uppercase tracking-wide text-muted">{l.kind === "assignment" ? "Assignment" : `${l.minutes} min`}</span>
                       </li>
                     ))}
                     {m.assessments.map((a) => (
                       <li key={`a${a.id}`} className="flex items-baseline gap-3 text-[0.9375rem]">
-                        <span className={`text-sm ${progress?.best.get(a.id)?.passed ? "text-royal" : "text-steel"}`} aria-hidden="true">{progress?.best.get(a.id)?.passed ? "✓" : "○"}</span>
+                        <Tick quiz={a.id} />
                         <span className="flex-1 text-ink">{a.title}</span>
                         <span className="text-xs font-semibold uppercase tracking-wide text-muted">Quiz</span>
                       </li>

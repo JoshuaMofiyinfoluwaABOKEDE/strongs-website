@@ -17,26 +17,35 @@ export type BrowserItem = {
   program: string | null;
   code: string | null;
   open: boolean;
-  search: string;
 };
 type Subject = { id: string; name: string };
 export type Filters = { q: string; subjects: string[]; levels: string[]; programs: string[]; openOnly: boolean; sort: string; view: "grid" | "list" };
 
+/** Cards shown at first, and added by "Show more", so a phone never has to draw them all at once. */
+const PAGE = 24;
 const STRONGS_SHORT = "Short courses";
 
 /** The edX-style course list: search, filters down the side (a panel on phones), grid or list results. */
 export function CatalogBrowser({ items, subjects, initial }: { items: BrowserItem[]; subjects: Subject[]; initial: Filters }) {
   const [f, setF] = useState<Filters>(initial);
   const [panel, setPanel] = useState(false);
+  const [limit, setLimit] = useState(PAGE);
+  useEffect(() => setLimit(PAGE), [f]);
   const levels = useMemo(() => [...new Set(items.map((i) => i.level))], [items]);
   const programs = useMemo(() => [...new Set(items.map((i) => i.program ?? STRONGS_SHORT))], [items]);
   const subjectName = (id: string) => subjects.find((s) => s.id === id)?.name ?? id;
+
+  // Lower-case text the search box matches against.
+  const text = useMemo(() => {
+    const names = new Map(subjects.map((s) => [s.id, s.name]));
+    return new Map(items.map((i) => [i.href, [i.title, i.summary, names.get(i.subject) ?? i.subject, i.program ?? "", i.code ?? "", i.level].join(" ").toLowerCase()]));
+  }, [items, subjects]);
 
   const results = useMemo(() => {
     const words = f.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
     const list = items.filter(
       (i) =>
-        words.every((w) => i.search.includes(w)) &&
+        words.every((w) => text.get(i.href)!.includes(w)) &&
         (!f.subjects.length || f.subjects.includes(i.subject)) &&
         (!f.levels.length || f.levels.includes(i.level)) &&
         (!f.programs.length || f.programs.includes(i.program ?? STRONGS_SHORT)) &&
@@ -46,7 +55,7 @@ export function CatalogBrowser({ items, subjects, initial }: { items: BrowserIte
     else if (f.sort === "short") list.sort((a, b) => a.weeks - b.weeks);
     else list.sort((a, b) => Number(b.open) - Number(a.open));
     return list;
-  }, [items, f]);
+  }, [items, text, f]);
 
   // Keep the address in step, so a filtered list can be bookmarked or shared.
   useEffect(() => {
@@ -65,6 +74,7 @@ export function CatalogBrowser({ items, subjects, initial }: { items: BrowserIte
   const toggle = (key: "subjects" | "levels" | "programs", v: string) =>
     setF((x) => ({ ...x, [key]: x[key].includes(v) ? x[key].filter((y) => y !== v) : [...x[key], v] }));
   const count = (pred: (i: BrowserItem) => boolean) => items.filter(pred).length;
+  const shown = results.slice(0, limit);
   const active = [...f.subjects.map((s) => ["subjects", s, subjectName(s)] as const), ...f.levels.map((s) => ["levels", s, s] as const), ...f.programs.map((s) => ["programs", s, s] as const)];
   const clear = () => setF((x) => ({ ...x, q: "", subjects: [], levels: [], programs: [], openOnly: false }));
 
@@ -140,9 +150,9 @@ export function CatalogBrowser({ items, subjects, initial }: { items: BrowserIte
             </div>
           ) : f.view === "list" ? (
             <ul className="flex flex-col divide-y divide-line rounded-2xl border border-line bg-white">
-              {results.map((c) => (
+              {shown.map((c) => (
                 <li key={c.slug}>
-                  <Link href={c.href} className="flex flex-col gap-1 p-4 text-ink no-underline hover:bg-mist sm:p-5">
+                  <Link href={c.href} prefetch={false} className="flex flex-col gap-1 p-4 text-ink no-underline hover:bg-mist sm:p-5">
                     <span className="flex flex-wrap items-center gap-x-2 text-xs font-semibold uppercase tracking-[0.1em] text-royal">{c.code && <span>{c.code}</span>}<span>{subjectName(c.subject)}</span>{c.program && <span className="text-muted">· {c.program}</span>}</span>
                     <span className="text-base font-bold text-navy sm:text-lg">{c.title}</span>
                     <span className="line-clamp-2 text-sm text-muted">{c.summary}</span>
@@ -153,8 +163,11 @@ export function CatalogBrowser({ items, subjects, initial }: { items: BrowserIte
             </ul>
           ) : (
             <ul className="grid gap-3 sm:grid-cols-2 sm:gap-4 xl:grid-cols-3">
-              {results.map((c) => <li key={c.slug}><CourseCard course={c} /></li>)}
+              {shown.map((c) => <li key={c.slug}><CourseCard course={c} /></li>)}
             </ul>
+          )}
+          {results.length > limit && (
+            <button type="button" onClick={() => setLimit((n) => n + PAGE)} className="btn btn-line cursor-pointer self-center">Show more ({results.length - limit} left)</button>
           )}
         </div>
       </div>

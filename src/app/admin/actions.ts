@@ -31,9 +31,9 @@ const slugify = (s: string) =>
     .replace(/^-+|-+$/g, "")
     .slice(0, 80);
 
-function refreshPublic(slug?: string) {
-  revalidatePath("/courses/");
-  if (slug) revalidatePath(`/courses/${slug}/`);
+/** The public course pages are kept ready-made; an edit here makes every one of them afresh at the next visit. */
+function refreshPublic(_slug?: string) {
+  revalidatePath("/courses", "layout");
 }
 
 /* ───────────── first administrator ───────────── */

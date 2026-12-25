@@ -8,7 +8,7 @@
 @import "@fontsource/poppins/400-italic.css";
 @import "@fontsource/poppins/500-italic.css";
 @import "@fontsource-variable/inter/opsz.css";
-@import "@fontsource-variable/inter/opsz-italic.css";
+@import "@fontsource-variable/inter/wght-italic.css";
 @import "@fontsource/fraunces/600-italic.css";
 
 /*
@@ -540,3 +540,25 @@
   .hero-say { animation: none; }
   .hero-say:first-child { opacity: 1; }
 }
+
+/* The line that crosses the top of the screen while the next page is on its way. */
+.nav-progress {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 60;
+  height: 3px;
+  background: var(--color-gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  opacity: 0;
+  pointer-events: none;
+}
+.nav-progress[data-on] {
+  opacity: 1;
+  animation: nav-progress 8s cubic-bezier(0.05, 0.8, 0.2, 1) forwards;
+}
+@keyframes nav-progress { from { transform: scaleX(0.08); } to { transform: scaleX(0.95); } }
+@media (prefers-reduced-motion: reduce) {
+  .nav-progress[data-on] { animation: none; transform: none; }
+}
+.course-cover { background-image: url("/images/cover-lines.svg"), linear-gradient(to bottom right, var(--tw-gradient-stops)); background-size: cover; background-position: center; }

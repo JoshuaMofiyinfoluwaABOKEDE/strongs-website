@@ -1,7 +1,8 @@
 import "server-only";
 import { randomBytes } from "node:crypto";
+import { cache } from "react";
 import { hasDatabase, one, q } from "@/lib/db";
-import { ensureReady } from "@/lib/setup";
+import { building, ensureReady } from "@/lib/setup";
 import { courseCategories, courses as staticCourses, type Course as StaticCourse, type CourseCategory } from "@/content/courses";
 
 /* ───────────────────────── Types ───────────────────────── */
@@ -93,24 +94,56 @@ function fromStatic(c: StaticCourse): CatalogueCourse {
   return { ...c, objectives: [], enrolmentOpen: false, lessonCount: 0, minutes: 0 };
 }
 
-export async function getCategories(): Promise<Category[]> {
-  if (!hasDatabase) return courseCategories;
-  await ensureReady();
-  return q<Category>(`SELECT id, name, blurb FROM lms_category ORDER BY position, name`);
+/** While the site is being built against a brand-new, empty database, use the built-in list. */
+async function orBuiltIn<T>(read: () => Promise<T>, builtIn: () => T): Promise<T> {
+  try {
+    await ensureReady();
+    return await read();
+  } catch (e) {
+    if (building && (e as { code?: string }).code === "42P01") return builtIn();
+    throw e;
+  }
 }
 
-export async function getCatalogue(): Promise<CatalogueCourse[]> {
+export const getCategories = cache(async function getCategories(): Promise<Category[]> {
+  if (!hasDatabase) return courseCategories;
+  return orBuiltIn(() => q<Category>(`SELECT id, name, blurb FROM lms_category ORDER BY position, name`), () => courseCategories);
+});
+
+/** Every listed course with what a card or the course list needs. The long texts are left out: see getCourse. */
+export const getCatalogue = cache(async function getCatalogue(): Promise<CatalogueCourse[]> {
   if (!hasDatabase) return staticCourses.map(fromStatic);
-  await ensureReady();
-  const rows = await q<CourseRow & { lesson_count: number; minutes: number; modules: { title: string; text: string }[] | null }>(
-    `SELECT c.*,
-       (SELECT count(*)::int FROM lms_lesson l JOIN lms_module m ON m.id = l.module_id WHERE m.course_id = c.id AND l.published) AS lesson_count,
-       (SELECT coalesce(sum(l.minutes),0)::int FROM lms_lesson l JOIN lms_module m ON m.id = l.module_id WHERE m.course_id = c.id AND l.published) AS minutes,
-       (SELECT json_agg(json_build_object('title', m.title, 'text', m.summary) ORDER BY m.position, m.id) FROM lms_module m WHERE m.course_id = c.id) AS modules
-     FROM lms_course c WHERE c.listed ORDER BY c.position, c.title`,
+  return orBuiltIn(
+    async () =>
+      (
+        await q<CourseRow & { lesson_count: number }>(
+          `SELECT c.id, c.slug, c.title, c.category_id, c.level, c.weeks, c.effort, c.format, c.summary, c.featured, c.enrolment_open,
+             '' AS about, '' AS audience, '' AS prerequisites, coalesce(n.n, 0) AS lesson_count
+           FROM lms_course c
+           LEFT JOIN (SELECT m.course_id, count(*)::int AS n FROM lms_lesson l JOIN lms_module m ON m.id = l.module_id WHERE l.published GROUP BY m.course_id) n ON n.course_id = c.id
+           WHERE c.listed ORDER BY c.position, c.title`,
+        )
+      ).map(toCatalogue),
+    () => staticCourses.map(fromStatic),
   );
-  return rows.map(toCatalogue);
-}
+});
+
+/** One listed course with all its details, for its own page. */
+export const getCourse = cache(async function getCourse(slug: string): Promise<CatalogueCourse | null> {
+  const builtIn = () => staticCourses.filter((c) => c.slug === slug).map(fromStatic)[0] ?? null;
+  if (!hasDatabase) return builtIn();
+  return orBuiltIn(async () => {
+    const r = await one<CourseRow & { lesson_count: number; minutes: number; modules: { title: string; text: string }[] | null }>(
+      `SELECT c.*,
+         (SELECT count(*)::int FROM lms_lesson l JOIN lms_module m ON m.id = l.module_id WHERE m.course_id = c.id AND l.published) AS lesson_count,
+         (SELECT coalesce(sum(l.minutes),0)::int FROM lms_lesson l JOIN lms_module m ON m.id = l.module_id WHERE m.course_id = c.id AND l.published) AS minutes,
+         (SELECT json_agg(json_build_object('title', m.title, 'text', m.summary) ORDER BY m.position, m.id) FROM lms_module m WHERE m.course_id = c.id) AS modules
+       FROM lms_course c WHERE c.listed AND c.slug = $1`,
+      [slug],
+    );
+    return r ? toCatalogue(r) : null;
+  }, builtIn);
+});
 
 function toCatalogue(r: CourseRow & { lesson_count?: number; minutes?: number; modules?: { title: string; text: string }[] | null }): CatalogueCourse {
   return {
@@ -144,24 +177,27 @@ export type Outline = {
   finals: AssessmentRow[];
 };
 
-/** A course with its modules, lessons and assessments. `all` includes unpublished items (admin). */
+/**
+ * A course with its modules, lessons and assessments, read in one trip to the database.
+ * Lesson texts are left empty (they are long): a lesson page reads its own with getLessonBody.
+ * `all` includes unpublished items (admin).
+ */
 export async function getOutline(slugOrId: string | number, all = false): Promise<Outline | null> {
   if (!hasDatabase) return null;
-  await ensureReady();
-  const course = await one<CourseRow>(
-    typeof slugOrId === "number" ? `SELECT * FROM lms_course WHERE id = $1` : `SELECT * FROM lms_course WHERE slug = $1`,
+  const pub = all ? "" : "AND x.published";
+  const read = () => one<{ course: CourseRow; mods: ModuleRow[]; lessons: LessonRow[]; assessments: AssessmentRow[] }>(
+    `SELECT row_to_json(c) AS course,
+       (SELECT coalesce(json_agg(x ORDER BY x.position, x.id), '[]') FROM lms_module x WHERE x.course_id = c.id) AS mods,
+       (SELECT coalesce(json_agg(json_build_object('id', x.id, 'module_id', x.module_id, 'position', x.position, 'kind', x.kind, 'title', x.title, 'body', '',
+           'scripture', x.scripture, 'video_url', x.video_url, 'resources', x.resources, 'minutes', x.minutes, 'published', x.published) ORDER BY x.position, x.id), '[]')
+          FROM lms_lesson x JOIN lms_module m ON m.id = x.module_id WHERE m.course_id = c.id ${pub}) AS lessons,
+       (SELECT coalesce(json_agg(x ORDER BY x.position, x.id), '[]') FROM lms_assessment x WHERE x.course_id = c.id ${pub}) AS assessments
+     FROM lms_course c WHERE c.${typeof slugOrId === "number" ? "id" : "slug"} = $1`,
     [slugOrId],
   );
-  if (!course) return null;
-  const mods = await q<ModuleRow>(`SELECT * FROM lms_module WHERE course_id = $1 ORDER BY position, id`, [course.id]);
-  const lessons = await q<LessonRow>(
-    `SELECT l.* FROM lms_lesson l JOIN lms_module m ON m.id = l.module_id WHERE m.course_id = $1 ${all ? "" : "AND l.published"} ORDER BY l.position, l.id`,
-    [course.id],
-  );
-  const assessments = await q<AssessmentRow>(
-    `SELECT * FROM lms_assessment WHERE course_id = $1 ${all ? "" : "AND published"} ORDER BY position, id`,
-    [course.id],
-  );
+  const row = await orBuiltIn(read, () => null);
+  if (!row) return null;
+  const { course, mods, lessons, assessments } = row;
   return {
     course,
     modules: mods.map((m) => ({
@@ -171,6 +207,10 @@ export async function getOutline(slugOrId: string | number, all = false): Promis
     })),
     finals: assessments.filter((a) => a.module_id === null),
   };
+}
+
+export async function getLessonBody(lessonId: number): Promise<string> {
+  return (await one<{ body: string }>(`SELECT body FROM lms_lesson WHERE id = $1`, [lessonId]))?.body ?? "";
 }
 
 /** Lessons and assessments in the order a learner meets them. */
@@ -199,28 +239,26 @@ export type Progress = {
 };
 
 export async function getProgress(userId: string, o: Outline): Promise<Progress> {
-  const enrolment = await one<{ enrolled_at: string; last_lesson_id: number | null; completed_at: string | null }>(
-    `SELECT enrolled_at, last_lesson_id, completed_at FROM lms_enrolment WHERE user_id = $1 AND course_id = $2`,
-    [userId, o.course.id],
-  );
   const lessonIds = o.modules.flatMap((m) => m.lessons.map((l) => l.id));
   const assessIds = [...o.modules.flatMap((m) => m.assessments.map((a) => a.id)), ...o.finals.map((a) => a.id)];
-  const done = lessonIds.length
-    ? await q<{ lesson_id: number }>(`SELECT lesson_id FROM lms_lesson_progress WHERE user_id = $1 AND lesson_id = ANY($2)`, [userId, lessonIds])
-    : [];
-  const subs = lessonIds.length
-    ? await q<{ lesson_id: number; status: "pending" | "approved" | "revise"; feedback: string; text: string; link: string; submitted_at: string }>(
-        `SELECT lesson_id, status, feedback, text, link, submitted_at FROM lms_submission WHERE user_id = $1 AND lesson_id = ANY($2)`,
-        [userId, lessonIds],
-      )
-    : [];
-  const attempts = assessIds.length
-    ? await q<{ assessment_id: number; score: number; passed: boolean }>(
-        `SELECT assessment_id, max(score)::int AS score, bool_or(passed) AS passed FROM lms_attempt WHERE user_id = $1 AND assessment_id = ANY($2) GROUP BY assessment_id`,
-        [userId, assessIds],
-      )
-    : [];
-  const doneLessons = new Set(done.map((d) => d.lesson_id));
+  type Sub = { lesson_id: number; status: "pending" | "approved" | "revise"; feedback: string; text: string; link: string; submitted_at: string };
+  // One trip to the database instead of four.
+  const { enrolment, done, subs, attempts } = (await one<{
+    enrolment: Progress["enrolment"];
+    done: number[];
+    subs: Sub[];
+    attempts: { assessment_id: number; score: number; passed: boolean }[];
+  }>(
+    `SELECT
+       (SELECT json_build_object('enrolled_at', enrolled_at, 'last_lesson_id', last_lesson_id, 'completed_at', completed_at) FROM lms_enrolment WHERE user_id = $1 AND course_id = $2) AS enrolment,
+       (SELECT coalesce(json_agg(lesson_id), '[]') FROM lms_lesson_progress WHERE user_id = $1 AND lesson_id = ANY($3::int[])) AS done,
+       (SELECT coalesce(json_agg(json_build_object('lesson_id', lesson_id, 'status', status, 'feedback', feedback, 'text', text, 'link', link, 'submitted_at', submitted_at)), '[]')
+          FROM lms_submission WHERE user_id = $1 AND lesson_id = ANY($3::int[])) AS subs,
+       (SELECT coalesce(json_agg(t), '[]') FROM (SELECT assessment_id, max(score)::int AS score, bool_or(passed) AS passed FROM lms_attempt
+          WHERE user_id = $1 AND assessment_id = ANY($4::int[]) GROUP BY assessment_id) t) AS attempts`,
+    [userId, o.course.id, lessonIds, assessIds],
+  ))!;
+  const doneLessons = new Set(done);
   const best = new Map(attempts.map((a) => [a.assessment_id, { score: a.score, passed: a.passed }]));
   const total = lessonIds.length + assessIds.length;
   const complete = lessonIds.filter((id) => doneLessons.has(id)).length + assessIds.filter((id) => best.get(id)?.passed).length;
@@ -259,10 +297,10 @@ export const assessmentHref = (slug: string, id: number) => `/learn/${slug}/asse
  * published assessment and had every assignment approved. If so, marks the course
  * complete and issues the certificate (once).
  */
-export async function checkCompletion(userId: string, courseId: number): Promise<string | null> {
-  const o = await getOutline(courseId);
+export async function checkCompletion(userId: string, courseId: number, known?: { o: Outline; p: Progress }): Promise<string | null> {
+  const o = known?.o ?? (await getOutline(courseId));
   if (!o) return null;
-  const p = await getProgress(userId, o);
+  const p = known?.p ?? (await getProgress(userId, o));
   if (!p.enrolled || !p.finished) return null;
   await q(`UPDATE lms_enrolment SET completed_at = coalesce(completed_at, now()) WHERE user_id = $1 AND course_id = $2`, [userId, courseId]);
   const existing = await one<{ code: string }>(`SELECT code FROM lms_certificate WHERE user_id = $1 AND course_id = $2`, [userId, courseId]);

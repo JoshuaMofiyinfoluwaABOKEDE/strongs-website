@@ -13,3 +13,4 @@ const lines = [
 ];
 writeFileSync(`${dir}/index.ts`, lines.join("\n"));
 console.log(`Indexed ${files.length} short course files.`);
+await import("./short-checksums.mjs");
