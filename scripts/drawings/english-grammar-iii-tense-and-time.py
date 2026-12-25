@@ -71,7 +71,7 @@ for i, (s, n) in enumerate((("I think I will travel.", "a thought"), ("I am goin
 end(d, y + 10, "James would add, \u201cIf the Lord will\u201d, to every row.")
 
 d = D("one-step-back-in-speech", "One step back"); y = d.y + 4
-end(d, table(d, y, ("She said it", "We report it"), (("\u201cI {b:am} tired.\u201d", "She said she {h:was} tired."), ("\u201cWe {b:have finished.}\u201d", "She said they {h:had finished.}"), ("\u201cI {b:will} call.\u201d", "She said she {h:would} call."), ("\u201cI {b:can} help {b:tomorrow.}\u201d", "She said she {h:could} help {h:the next day.}"), ("\u201c{b:Where do} you live?\u201d", "She asked where I {h:lived.}")), (20, 186), 15), "If it is still true, it may stay: She said that the earth goes round the sun.")
+end(d, table(d, y, ("She said it", "We report it"), (("\u201cI {b:am} tired.\u201d", "She said she {h:was} tired."), ("\u201cWe {b:have finished.}\u201d", "She said they {h:had finished.}"), ("\u201cI {b:will} call.\u201d", "She said she {h:would} call."), ("\u201cI {b:can} help {b:tomorrow.}\u201d", "She said she {h:could} help {h:the next day.}"), ("{b:\u201cWhere do} you live?\u201d", "She asked where I {h:lived.}")), (20, 186), 15), "If it is still true, it may stay: She said that the earth goes round the sun.")
 
 d = D("four-ifs", "Four kinds of \u201cif\u201d"); y = d.y + 4
 for h, s, m in (("Always true", "If you {h:heat} ice, it melts.", 100), ("It may happen", "If it {h:rains,} we will move.", 50), ("It is not so now", "If I {h:had} a car, I would drive you.", 5), ("It did not happen", "If we {h:had left} early, we would have caught the bus.", 0)):
@@ -114,7 +114,7 @@ y += 112; a = bx(20, y, "The bus", STEEL); d.text(a + 8, y + 21, "overturned whe
 end(d, y + 90, "Two arrows: write it again. One arrow: the reader can go on.")
 
 d = D("two-commas-one-brother", "Two commas, one brother"); y = d.y + 6
-for t, n in (("My brother who lives in Kano is a doctor.", 4), ("My brother{r:,} who lives in Kano{r:,} is a doctor.", 1)):
+for t, n in (("My brother who lives in Kano is a doctor.", 4), ("My {b:brother,} who lives in {b:Kano,} is a doctor.", 1)):
     y = mark(d, y + 10, t, 20, 360, 16) + 60
     for i in range(n): person(d, 50 + i * 56, y + 12, GOLD if i == (2 if n > 1 else 0) else DEEP, 1.05)
     d.text(260 if n > 1 else 100, y - 18, "which one? The one in Kano." if n > 1 else "I have only one. By the way, he lives in Kano.", 14, 0, INK, 120 if n > 1 else 270); y += 40

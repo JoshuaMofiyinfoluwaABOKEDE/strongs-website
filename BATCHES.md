@@ -96,7 +96,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 70 | Idioms, Phrasal Verbs and Collocations | idioms-phrasal-verbs-and-collocations | upgraded, waiting for review |
 | 71 | Inclusive and Respectful Language | inclusive-and-respectful-language | upgraded, waiting for review |
 | 72 | Introduction to Writing: Becoming a Writer | introduction-to-writing-becoming-a-writer | upgraded, waiting for review |
-| 73 | Introduction to Writing Studies: Theory and Practice | introduction-to-writing-studies-theory-and-practice | to do |
+| 73 | Introduction to Writing Studies: Theory and Practice | introduction-to-writing-studies-theory-and-practice | upgraded, waiting for review |
 | 74 | Linguistics for Writers: Syntax, Semantics and Pragmatics | linguistics-for-writers-syntax-semantics-and-pragmatics | to do |
 | 75 | Mechanics and Style Conventions: Numbers, Capitals and Abbreviations | mechanics-and-style-conventions-numbers-capitals-and-abbreviations | to do |
 | 76 | Note-Taking for Writers | note-taking-for-writers | to do |
