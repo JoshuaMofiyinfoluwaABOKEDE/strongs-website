@@ -1,11 +1,12 @@
 @slug linguistics-for-writers-syntax-semantics-and-pragmatics
+@standard 2
 @title Linguistics for Writers: Syntax, Semantics and Pragmatics
 @category foundations
 @level Advanced
 @effort 4–5 hours a week
 @hours 18–22 hours
 @summary Use the science of language to write and edit with precision: how words are built, how sentences are structured, how information is ordered, how meaning works and fails, how context creates meaning beyond words, and how texts hold together, with practical applications on every page.
-@about Linguistics is the scientific study of language. Writers do not need to become linguists, but a working knowledge of linguistics transforms how they understand and control their own sentences. Instead of relying on vague instincts ("this sentence feels wrong"), you will be able to say exactly what is happening and why: a constituent is misplaced, new information has been put in the wrong position, a word has an unwanted connotation, a sentence carries a presupposition the reader rejects, or an indirect request is too indirect for its reader. This course introduces the core areas most useful to writers. You will study morphology and word formation, syntax and information structure, semantics and figurative meaning, pragmatics including implicature, speech acts and politeness, and discourse including cohesion and register. Examples come from Nigerian and international English, from Scripture and from everyday writing. Each lesson ends with a practical application to writing and editing. The course assumes a good command of English grammar and builds on earlier courses in grammar, style and writing studies.
+@about Linguistics is the scientific study of language. Writers do not need to become linguists, but a working knowledge of linguistics transforms how they understand and control their own sentences. Instead of relying on vague instincts ("this sentence feels wrong"), you will be able to say exactly what is happening and why: a constituent is misplaced, new information has been put in the wrong position, a word has an unwanted connotation, a sentence carries a presupposition the reader rejects, or an indirect request is too indirect for its reader. This course introduces the core areas most useful to writers. You will study morphology and word formation, syntax and information structure, semantics and figurative meaning, pragmatics including implicature, speech acts and politeness, and discourse including cohesion and register. Examples come from Nigerian and international English, from Scripture and from everyday writing. Each lesson ends with a practical application to writing and editing. The course assumes a good command of English grammar and builds on earlier courses in grammar, style and writing studies. Every lesson has a chart or a marked-up text, and three exercises with answers you open after trying. You will study Abraham's bargaining for a field in Genesis 23, where hardly anything means just what it says, and a finished edit of one letter, explained at every level of language.
 @audience Advanced writers, editors, teachers of English and literature, postgraduate students in language-related fields, translators, and communication professionals who want a precise understanding of how language works.
 @prerequisites None: open to everyone. Builds on: Introduction to Writing Studies: Theory and Practice; English Grammar: Clauses, Voice and Mood. Leads to: Foundations of Rhetoric: Ethos, Pathos, Logos. Related: Advanced English Usage and Style; Sentence Style: Variety, Rhythm, Emphasis and Elegance; Writing Across Cultures.
 @objectives
@@ -49,6 +50,8 @@ Writers need both. Descriptive knowledge explains what readers will actually und
 
 This course concentrates on morphology, syntax, semantics, pragmatics and discourse, because these most directly affect written texts.
 
+![The notice Visitors must report here is written at the top. Below are five levels with a question each. Morphology: visit plus or plus s. Syntax: who must report? Semantics: must, not may. Pragmatics: where is here? Discourse: is there another notice beside it?](/courses/linguistics-for-writers-syntax-semantics-and-pragmatics/one-notice-five-questions.svg "One small notice, and the question that each level of linguistics would ask about it. (Illustrative example.)")
+
 ### Linguistic knowledge and intuition
 Every fluent speaker has a large unconscious knowledge of their language. You know, without being taught, that "the old big house" sounds odd and "the big old house" sounds right. Linguistics makes such knowledge explicit. For writers, explicit knowledge helps in three situations: when intuition fails (for example, in complex sentences), when writing in a second language, and when explaining edits to others.
 
@@ -77,7 +80,19 @@ Writers meet linguistic questions most often in five situations: when a sentence
 - Using technical terms to impress rather than to explain
 
 ### Try it
-Find three sentences in published writing that feel awkward or unclear. For each, write two or three sentences identifying the level of the problem (syntax, semantics, pragmatics or discourse) and propose a revision.
+**1. Spot it.** Which level? (a) "Is it *unpolite* or *impolite*?" (b) "She only said 'Fine', but I think that she is angry." (c) "Who is *holding the baby* in this sentence: the nurse or the thief?"
+
+**2. Fix it.** "People who say *on seat* do not know English." Answer as a linguist, and then as an editor of an international report.
+
+**3. Write it.** Write down one sentence that you *know* is wrong, though you cannot say why. Keep it. You will be able to say why before the end of this course.
+
+:::answers Try first, then open the answers
+1. (a) morphology, (b) pragmatics, (c) syntax.
+2. Linguist: "Millions of educated Nigerians say it, and understand each other perfectly." Editor: "Our readers in Geneva will think of a chair. Let us write *in the office*." Both are right, because they are answering different questions.
+3. If you want one, try this: *a red big car*. Every child of six knows that it should be *a big red car*, and very few grown-ups can explain it.
+:::
+
+**For your project:** Choose the text that you will analyse. Read it once, and put a pencil mark wherever you stumble. Do not ask why yet.
 
 ### Key takeaways
 - Linguistics is the descriptive, scientific study of language.
@@ -143,6 +158,8 @@ Writers often meet words whose acceptability is uncertain: "irregardless", "conv
 ### Every word of God is pure
 "Every word of God is pure" (Proverbs 30:5). God's words are exact. Writers seeking exactness benefit from knowing how words are built and what each part contributes.
 
+![A stair of four steps. Nation, noun. Nation plus al, adjective. National plus ise, verb. Nationalise plus ation, noun. Below, the verb step in gold: the one with somebody doing something.](/courses/linguistics-for-writers-syntax-semantics-and-pragmatics/a-word-taken-apart.svg "One word, built up piece by piece. Each step changes what the word can do.")
+
 ### Productive and unproductive affixes
 Some affixes are **productive**: speakers use them freely to make new words. "-ise", "-er", "un-", "re-" and "-ness" are highly productive, which is why words like "WhatsApper" or "re-upload" appear easily. Others are no longer productive: "-th" in "warmth" and "growth" is rarely used to create new words today. Knowing which affixes are productive helps writers judge whether a new formation will sound natural ("a re-think") or strange ("coolth"). In formal writing, prefer established words where they exist.
 
@@ -153,7 +170,19 @@ Some affixes are **productive**: speakers use them freely to make new words. "-i
 - Rejecting all new words, or accepting every one without judgement
 
 ### Try it
-Take a paragraph of 150–250 words from a report or policy document. Underline every derived noun ending in "-tion", "-ment", "-ance" or "-ity". Rewrite the paragraph, turning at least half of them back into verbs, and compare the two versions.
+**1. Spot it.** How many morphemes? (a) *books*; (b) *unhappily*; (c) *yam*; (d) *replayed*.
+
+**2. Fix it.** "The commencement of the distribution of the food was subject to the arrival of the chairman."
+
+**3. Write it.** Make a new word for something in your house that has no name. Which process did you use?
+
+:::answers Try first, then open the answers
+1. (a) two: book + s. (b) three: un + happy + ly. (c) one. (d) three: re + play + ed.
+2. "We could not give out the food until the chairman came." *Commencement*, *distribution* and *arrival* have become *give out* and *came*, and we can see hungry people waiting.
+3. One good answer: *chargerless*, for the state of every home at nine in the evening. It is derivation: *charger* + *-less*. Your reader understood it at once. That is what *productive* means.
+:::
+
+**For your project:** Count the words in your text that end in *-tion*, *-ment*, *-ance* and *-ity*. Which of them has a verb asleep inside?
 
 ### Key takeaways
 - Morphemes are the smallest units of meaning; they may be free or bound.
@@ -211,6 +240,8 @@ Knowing the category (transitive verbs) helps the student correct a whole set of
 ### Giving the sense
 In Nehemiah 8:8, the Levites read "distinctly, and gave the sense". Precise grammatical knowledge helps writers give the sense of what they mean, especially in difficult sentences.
 
+![Two stairs of bars. Certainty, from low to high: might, may, should, will, must. Obligation, from low to high: may, could, should, will, must. Must, in gold, stands at the top of both.](/courses/linguistics-for-writers-syntax-semantics-and-pragmatics/how-sure-are-you.svg "Six modals on two scales. The same small words tell us how certain a thing is, and how strongly we are obliged.")
+
 ### Word classes and style
 Word-class choices shape style. Prose heavy in nouns and adjectives tends to feel static and formal; prose rich in verbs tends to feel active and clear. Compare "The provision of assistance to the displaced was the responsibility of the agency" with "The agency helped the displaced". Many style guides advise writers to prefer strong verbs to noun-heavy constructions, and the analysis above explains why.
 
@@ -221,7 +252,19 @@ Word-class choices shape style. Prose heavy in nouns and adjectives tends to fee
 - Adding prepositions after transitive verbs
 
 ### Try it
-Take 200 words of your own writing. Label the class of every word (noun, verb, adjective, adverb, determiner, pronoun, preposition, conjunction, auxiliary, modal). Note any word you found hard to classify and explain your decision.
+**1. Spot it.** What class is *round*? (a) "a round table"; (b) "They came round the corner"; (c) "We round the figures to the nearest naira."
+
+**2. Fix it.** "Applicants should submit two photographs." Half of the applicants send none. Is it their fault?
+
+**3. Write it.** Write one sentence about next year with *will*, and the same with *may*. Which would you sign?
+
+:::answers Try first, then open the answers
+1. (a) adjective, (b) preposition, (c) verb. The word has not changed. Its work has.
+2. It is the modal's fault. *Should* sounds like advice. Write *must*, and say what will happen: "Forms without photographs will be returned."
+3. If your hand stopped over the first one, you have felt what a modal does.
+:::
+
+**For your project:** Circle every modal in your text. For each, ask: does the writer mean *certain*, *likely*, *allowed* or *ordered*?
 
 ### Key takeaways
 - Word classes are best identified by form and function, not meaning alone.
@@ -230,54 +273,54 @@ Take 200 words of your own writing. Label the class of every word (noun, verb, a
 - Many words belong to several classes, which can create ambiguity.
 
 ### Quiz
-? What is the main difference between descriptive and prescriptive approaches?
-- Descriptive approaches are only for speech
-* Descriptive approaches record how language is used; prescriptive approaches state how it should be used in certain settings
-- Prescriptive approaches are always wrong
-- They are the same
-> Writers need both kinds of knowledge.
+? "In Lagos, people say *next tomorrow*." "In your thesis, write *the day after tomorrow*." Which speaker is being descriptive?
+- The second, because she tells us which one is correct
+* The first
+- Both
+- Neither
+> To describe is to say what people do, and to prescribe is to say what they should do.
 ? Which level of analysis studies meaning in context?
-* Pragmatics
 - Morphology
 - Syntax
+* Pragmatics
 - Phonology
 > Pragmatics studies what readers infer from context.
-? How many morphemes are in "unhelpful"?
-- One
+? Take "unhelpful" apart. How many pieces have a meaning or a job of their own?
+- One, since it is a single word and stands alone
 - Two
-- Four
 * Three
-> un + help + ful.
-? Which is an example of derivation?
-- walk to walked
-- child to children
-* nation to national
-- book to books
-> Derivation creates new words, often changing class.
+- Nine
+> They are un-, help and -ful.
+? "Teach" becomes "teacher". What has happened?
+- The word has been inflected, as "walk" is in "walked"
+- It has been clipped
+- It has been borrowed
+* A new word has been derived
+> Derivation makes new words, often of another class.
 ? "Nollywood" is formed by which process?
 - Clipping
 * Blending
 - Conversion
 - Acronym
 > It blends "Nigeria" and "Hollywood".
-? Why is "dissatisfied" spelled with two s's?
-* It combines the prefix "dis-" with "satisfied"
-- It is borrowed from French
-- It is an exception with no reason
-- It is a plural
-> Morphology explains the spelling.
+? A pupil writes "disatisfied". What would help her most?
+- Writing the word out correctly fifty times after school
+- A French dictionary
+- Leaving the word out
+* dis- + satisfied
+> The parts show why there are two s's.
 ? Which is a closed-class word?
+* the
 - table
 - quickly
 - beautiful
-* the
 > Determiners are a closed class.
-? What is wrong with "We discussed about the plan" in standard written English?
-- "Discussed" is misspelled
-- "Plan" should be plural
-* "Discuss" is transitive and takes a direct object without "about"
-- Nothing is wrong
-> Write "We discussed the plan."
+? "We discussed about it." Why does an editor take out one word?
+* "Discuss" takes its object directly
+- "About" is always wrong at the end of a sentence like this one
+- It is too short
+- It should be "for"
+> It is a transitive verb.
 
 # Syntax | Constituents, clause patterns and information structure.
 ## Constituents and phrase structure | 1 Corinthians 12:12; Ephesians 2:21; Proverbs 24:3
@@ -333,6 +376,8 @@ Is "in the meeting" part of "the flooding of roads" (roads in the meeting?) or o
 
 (Illustrative example.) Knowing that an introductory participle phrase attaches to the subject of the main clause allows the writer to fix all similar sentences.
 
+![The sentence The council discussed the flooding of roads in the meeting, shown twice as nested boxes. First, in the meeting is inside the box with roads, in red. Second, in the meeting stands in its own box beside discussed, in gold.](/courses/linguistics-for-writers-syntax-semantics-and-pragmatics/where-does-it-attach.svg "One sentence, two structures. The brackets decide where the roads are flooding.")
+
 ### Heavy constituents
 Long constituents are harder to process when they come early, especially in subject position. "The decision of the committee set up last year by the board to investigate the complaints of parents about the school fees was announced" makes the reader hold a 22-word subject before reaching the verb. Moving material or splitting the sentence helps: "The board set up a committee last year to investigate parents' complaints about school fees. The committee has now announced its decision." The next lessons build on this idea.
 
@@ -346,7 +391,19 @@ Long constituents are harder to process when they come early, especially in subj
 - Putting very long constituents before the main verb
 
 ### Try it
-Bracket the constituents of five sentences from your own writing. Then find two sentences with misplaced or dangling modifiers (in your work or elsewhere) and revise them, explaining the problem in terms of constituents.
+**1. Spot it.** Is it a constituent? In "The tailor behind the mosque mended my coat": (a) *The tailor behind the mosque*; (b) *the mosque mended*; (c) *mended my coat*.
+
+**2. Fix it.** "Driving to Enugu, the goats blocked the road."
+
+**3. Write it.** Write a sentence with a *with* phrase that could belong to two different things. Now move it, so that it can belong to only one.
+
+:::answers Try first, then open the answers
+1. (a) yes: replace it with *He*. (b) no: nothing can stand for it. (c) yes: *He did so*.
+2. "**As we drove** to Enugu, some goats blocked the road." In the first sentence, the goats had a licence.
+3. One good answer: "I saw the man with the telescope." It becomes "Through the telescope, I saw the man", or "I saw the man who had a telescope".
+:::
+
+**For your project:** Bracket the longest sentence in your text. How many words come before the verb?
 
 ### Key takeaways
 - Sentences are built from constituents that function as units.
@@ -402,11 +459,13 @@ Clause patterns help diagnose several common faults:
 ### Worked example: untangling a long sentence
 **Before:** "The project which the youth fellowship started last year and which was supported by several members who contributed money and time and which aimed to renovate the library has now been completed."
 
-**Diagnosis:** The main clause is SV ("The project ... has been completed"), but three relative clauses are stacked inside the subject, delaying the verb by 33 words.
+**Diagnosis:** The main clause is SV ("The project ... has been completed"), but three relative clauses are stacked inside the subject, delaying the verb by 27 words.
 
 **After:** "Last year the youth fellowship started a project to renovate the library. Several members contributed money and time. The project has now been completed."
 
 (Illustrative example.) Knowing the clause structure shows where to cut.
+
+![Seven rows of coloured blocks: SV, the rain fell; SVO, she planted maize; SVC, it was poor; SVA, we met in Jos; SVOO, he gave me rice; SVOC, they made her chair; SVOA, put it on the shelf.](/courses/linguistics-for-writers-syntax-semantics-and-pragmatics/seven-patterns-one-line-each.svg "The seven patterns, drawn as blocks. Every long sentence that you will ever write has one of these inside it.")
 
 ### Variety with control
 Knowing the patterns also helps writers vary sentences deliberately: a short SV sentence after several long ones creates emphasis ("Then the money ran out."); an SVOC pattern compresses judgement ("The committee found the report incomplete."). Sentence Style: Variety, Rhythm, Emphasis and Elegance explores these effects; here the aim is analytic control.
@@ -421,7 +480,19 @@ The pattern a verb takes is part of its meaning. "Give" normally takes two objec
 - Using "the reason is because"
 
 ### Try it
-Identify the clause pattern of ten sentences in a text you admire. Then take one of your own long, tangled sentences, analyse its clauses, and rewrite it as two or three clear sentences.
+**1. Spot it.** Name the pattern. (a) "The baby slept." (b) "They named her Ngozi." (c) "Uncle sent us mangoes."
+
+**2. Fix it.** "He explained me the form, and I put on the table."
+
+**3. Write it.** Write five sentences about this morning. Label the pattern of each. Are they all the same?
+
+:::answers Try first, then open the answers
+1. (a) SV, (b) SVOC (*her* is *Ngozi*), (c) SVOO (*us* are not *mangoes*).
+2. "He explained the form **to me**, and I put **it** on the table." *Explain* takes no second object, and *put* wants both a thing and a place.
+3. Most of us write SVO, SVO, SVO. Put one SV between them: "Nobody came." You will hear the difference.
+:::
+
+**For your project:** Find the main clause of each long sentence in your text, and write down its pattern. If you cannot find it, neither can the reader.
 
 ### Key takeaways
 - Clause elements are subject, verb, object, complement and adverbial.
@@ -474,6 +545,8 @@ The passive voice, often criticised, is valuable when it keeps given information
 
 (Illustrative example.) Each sentence now begins with given or connecting information and ends with the new point.
 
+![Four sentences with the last words in gold. Musa found the money under the altar. The money was found under the altar by Musa. Under the altar, Musa found the money. It was Musa who found the money under the altar.](/courses/linguistics-for-writers-syntax-semantics-and-pragmatics/the-end-of-the-sentence.svg "One fact in four orders. What stands last is what we go away with. (Illustrative example.)")
+
 ### Last word, strongest word
 Hebrews 1:1–2 builds from "God, who at sundry times and in divers manners spake in time past unto the fathers by the prophets" to "Hath in these last days spoken unto us by his Son". The climax comes at the end. Writers who understand end-focus can give their most important words the strongest position.
 
@@ -484,7 +557,19 @@ Hebrews 1:1–2 builds from "God, who at sundry times and in divers manners spak
 - Avoiding the passive even when it improves information flow
 
 ### Try it
-Take a paragraph of 150–250 words of your own writing. Underline the theme of each sentence and check whether given information comes before new. Revise the paragraph using at least two of the tools in the table.
+**1. Spot it.** Which sentence should come after "We dug a well last year"? (a) "Four hundred people now drink from it." (b) "It now gives water to four hundred people."
+
+**2. Fix it.** "A thief was caught by the choir on Sunday night during the rehearsal, I think at about eight." The news is the thief and the choir. Move them.
+
+**3. Write it.** Take the last sentence of something you wrote this week. What is its last word? Does it deserve that place?
+
+:::answers Try first, then open the answers
+1. (b). *It* points back to the well, and the new thing comes last. (a) is not wrong, but we must wait until its last word to learn how it is joined on.
+2. One good answer: "At about eight on Sunday night, during the rehearsal, a thief was caught by the choir." You have kept the best for the end.
+3. The most common last words are *etc.*, *accordingly* and *as well*. They are standing in the best seat in the house, and doing nothing.
+:::
+
+**For your project:** Underline the last three words of each sentence in one paragraph of your text. Read only those, in order. Is it the story you wanted to tell?
 
 ### Key takeaways
 - Readers expect given information first and new information last.
@@ -493,52 +578,52 @@ Take a paragraph of 150–250 words of your own writing. Underline the theme of 
 - Passives, clefts, extraposition and fronting help writers control information order.
 
 ### Quiz
-? What is a constituent?
-- Any single letter in a word
-* A word or group of words that functions as a unit in a larger structure
-- A sentence with two clauses
-- A paragraph
-> Constituents are the building blocks of sentences.
+? In "The woman with the blue umbrella laughed", which words stand together as one unit?
+- umbrella laughed, since they are side by side in the line
+- with the blue
+* The woman with the blue umbrella
+- woman with
+> You can put "She" in their place.
 ? Which test replaces a group of words with a pronoun to check whether it is a constituent?
-* Substitution
 - Coordination
 - Question
 - Movement
+* Substitution
 > If "He" can replace it, it is likely a noun phrase constituent.
-? What is wrong with "Having reviewed the applications, the shortlist was published"?
-- It is a fragment
+? "Climbing the ladder, the bucket fell on him." What is the fault?
+* The bucket seems to be climbing
+- There ought to be a full stop after the word "ladder"
 - It has no verb
-- It is too short
-* The introductory phrase dangles because the shortlist did not review anything
-> The participle phrase must match the subject of the main clause.
-? "The congregation found the sermon helpful" follows which pattern?
-- SVO
-- SVC
-* SVOC
-- SVA
-> "Helpful" is an object complement.
-? What is a comma splice?
-- A subordinate clause standing alone
-* Two main clauses joined only by a comma
-- A sentence without a subject
-- A list separated by commas
-> Use a full stop, semicolon or conjunction.
-? Why is subordination often better than repeated "and"?
-* It signals the relationship between ideas more precisely
-- It makes sentences shorter
-- It removes all commas
-- It avoids verbs
-> "Because", "although" and "if" show how ideas relate.
-? According to the given–new principle, where should new information usually go?
-- At the start of the sentence
-- In brackets
-- In a separate paragraph
-* Towards the end of the sentence
-> Readers connect given information before taking in the new.
+- "Fell" should be "fallen"
+> The opening phrase attaches to the subject of the main clause.
+? Which has the same pattern as "They painted the gate green"?
+- They painted the gate on Saturday morning.
+* The news made us happy.
+- The gate was green.
+- They sent us paint.
+> Both are SVOC: "us" are "happy".
+? Which is a comma splice?
+* The light went, we lit a candle.
+- When the light went, we lit a candle and carried on.
+- The light went.
+- The light went, so we lit a candle.
+> A comma alone cannot join two main clauses.
+? "It rained and we played" becomes "Although it rained, we played." What have we gained?
+- A shorter sentence, with fewer words for the reader to read
+- A new fact
+* The link between the two ideas
+- A comma
+> A subordinator names the relationship.
+? "Last year we planted a mango tree." Which sentence follows most easily?
+- Forty mangoes were given to us this week by that same tree.
+- Mangoes are good.
+- Forty is many.
+* It gave us forty mangoes this week.
+> Begin with what is known, and end with what is new.
 ? Which construction highlights the element "a library" by placing it at the end?
 - "A library is what the school needs."
-- "The school needs it, a library."
 * "What the school needs is a library."
+- "The school needs it, a library."
 - "Needs a library, the school."
 > A wh-cleft puts the focus at the end.
 
@@ -573,6 +658,8 @@ Writers who treat gradable antonyms as complementary create false dilemmas: "If 
 ### True synonyms are rare
 Few words are perfect synonyms. "Begin" and "commence" share meaning but differ in register; "big" and "large" share meaning but not all collocations ("a big mistake", but rarely "a large mistake"). Writers should choose synonyms with care, especially when varying words for style. In technical, legal and academic writing, changing words can suggest a change of meaning that you did not intend.
 
+![Above, a scale from poor to rich with many people in the middle, in gold. Below, two boxes that touch: passed, failed, with no space between them.](/courses/linguistics-for-writers-syntax-semantics-and-pragmatics/not-rich-is-not-poor.svg "Two kinds of opposite. On one there is a middle, and on the other there is not.")
+
 ### Hyponymy and the level of generality
 Hyponymy helps writers choose the right level of generality.
 
@@ -602,7 +689,19 @@ Word meanings change. "Prevent" in the King James Bible (Psalm 119:147, "I preve
 - Leaving polysemous words in contexts where they could be misread
 
 ### Try it
-Choose a key term in your field (for example, "evangelism", "poverty", "development" or "quality"). Write 200–300 words mapping its synonyms, antonyms, hyponyms and hypernyms, and noting differences in connotation.
+**1. Spot it.** What is the relation? (a) *goat / animal*; (b) *lend / borrow*; (c) *wheel / bicycle*; (d) *buy / purchase*.
+
+**2. Fix it.** "Our church is not large; it is small." Is the second half needed? Is it true?
+
+**3. Write it.** Choose a word from your work that has two meanings. Write a sentence in which a stranger would take the wrong one.
+
+:::answers Try first, then open the answers
+1. (a) hyponymy, (b) relational antonyms, (c) part and whole, (d) near-synonyms (with different clothes on).
+2. It is not proved by the first half. A church of two hundred is neither. Say the number.
+3. One good answer: "The minister will see the organ on Friday." In church it has pipes, and in a hospital it does not. Two words more would have saved him.
+:::
+
+**For your project:** Choose the three most important words in your text. For each, write one near-synonym, and say why the writer could not have used it.
 
 ### Key takeaways
 - Denotation is core meaning; connotation is association.
@@ -658,6 +757,8 @@ Ambiguity means two or more distinct meanings; **vagueness** means unclear bound
 ### Hearing both sides
 "He that is first in his own cause seemeth just; but his neighbour cometh and searcheth him" (Proverbs 18:17). Careful readers search out what sentences assume. Careful writers check their own presuppositions before publishing.
 
+![Three questions above a waterline with their hidden claims below it. When did you stop taking money? Below: you took money. Why is the new teacher so proud? Below: he is proud. Who told you our secret? Below: there is a secret, and somebody told.](/courses/linguistics-for-writers-syntax-semantics-and-pragmatics/what-the-question-hides.svg "You can answer the question. But what have you agreed to, before you open your mouth?")
+
 ### Ambiguity in headlines and notices
 Headlines and short notices are especially prone to ambiguity, because they omit small words that would show structure. "Church Supports Widows Fund Drive" could mean the church supports a fund drive for widows, or that widows are funding a drive. Before publishing any short text, read it once with the aim of misunderstanding it. If a second reading is possible, add words or restructure. A colleague who has not seen the text before is the best tester, because the writer already knows what was meant.
 
@@ -668,7 +769,19 @@ Headlines and short notices are especially prone to ambiguity, because they omit
 - Leaving pronoun reference unclear when two possible antecedents are present
 
 ### Try it
-Find a news report, advertisement or political statement. Identify three presuppositions and one possible ambiguity. Then write 200–300 words explaining how each affects the reader and how a more careful writer might phrase them.
+**1. Spot it.** What does it presuppose? (a) "Has Bola stopped lying?" (b) "The new clinic is better than the old one." (c) "Everybody regrets that the school was closed."
+
+**2. Fix it.** "All the buses did not come." There were six, and two came.
+
+**3. Write it.** Read tomorrow's first headline. Try as hard as you can to misunderstand it.
+
+:::answers Try first, then open the answers
+1. (a) Bola used to lie. (b) There was an old one. (c) The school *was* closed. *Regret* carries its fact with it: nobody can regret a thing that has not happened.
+2. "Four of the six buses did not come." Or, "Not all the buses came." Now nobody is left standing in the rain, thinking that there were none.
+3. If you managed it, so will one reader in fifty. On a notice for a thousand people, that is twenty telephone calls.
+:::
+
+**For your project:** List every claim in your text that is *assumed* and not stated. Could the writer prove each one?
 
 ### Key takeaways
 - Entailment: if A is true, B must be true.
@@ -716,6 +829,8 @@ Both are metaphorical. The first may alarm parents and suggest the internet is o
 ### Parables and teaching
 "All these things spake Jesus unto the multitude in parables" (Matthew 13:34). Figurative language is not opposed to truth; it can open truth to the imagination. The writer's task is to choose figures that illuminate, not mislead.
 
+![Two window frames. In the war frame: enemy, front line, attack, defeat; outside it: patience, laughter. In the garden frame: soil, water, season, patience; outside it: danger, hurry.](/courses/linguistics-for-writers-syntax-semantics-and-pragmatics/what-a-frame-leaves-out.svg "The same children, seen through two frames. Each shows something, and each cuts something off. (Illustrative example.)")
+
 ### Mixed and dead metaphors
 A **mixed metaphor** combines images that clash: "We must grasp the nettle and nip this problem in the bud before it snowballs." Each image may be fine alone, but together they confuse. A **dead metaphor** is one so familiar that its image is no longer noticed, such as "the leg of a table". Dead metaphors are harmless, but reviving them carelessly can produce unintended comedy. When you use a metaphor, picture it, and keep to one image at a time.
 
@@ -737,7 +852,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Pressing biblical metaphors beyond their intended points
 
 ### Try it
-Analyse a speech, sermon or opinion piece for its main conceptual metaphors and frames. In 250–350 words, describe them, explain how they shape the reader's thinking, and rewrite one passage with a different frame.
+**1. Spot it.** Which conceptual metaphor? (a) "Her idea was half-baked." (b) "Prices are climbing." (c) "He is a pillar of the church."
+
+**2. Fix it.** "The budget is sick, and unless we plug the leak it will never leave the runway."
+
+**3. Write it.** Finish this in two ways: "A sermon is…" Then ask what each way would make the preacher *do*.
+
+:::answers Try first, then open the answers
+1. (a) ideas are food; (b) more is up; (c) the church is a building.
+2. A patient, a boat and an aeroplane. "We are spending more than we receive. If we do not stop, the fund will be empty by June." The plain words are the most frightening.
+3. "A sermon is a meal": he will ask if they are hungry, and stop when they are full. "A sermon is a race": he will try to finish.
+:::
+
+**For your project:** Find the main metaphor in your text, even a quiet one. (*Growth*, *target* and *burden* are all metaphors.) What does it make hard to see?
 
 ### Key takeaways
 - Lakoff and Johnson argued that conceptual metaphors structure everyday thought and language.
@@ -748,40 +875,40 @@ Analyse a speech, sermon or opinion piece for its main conceptual metaphors and 
 ### Quiz
 ? "Stingy" and "thrifty" share which kind of meaning?
 - Connotation
-* Denotation
 - Presupposition
+* Denotation
 - Metonymy
 > They share core meaning but differ in association.
 ? "Yam" is a hyponym of which word?
-* Tuber
 - Egusi
+* Tuber
 - Farm
 - Market
 > A hyponym is a kind of its hypernym.
 ? Which pair are gradable antonyms?
 - alive / dead
 - buy / sell
-- pass / fail
 * rich / poor
+- pass / fail
 > There is middle ground between rich and poor.
-? "The chairman has stopped misusing funds" presupposes what?
-- The chairman never misused funds
-- The chairman is honest
-* The chairman misused funds before
-- The funds are safe
-> Presuppositions survive even if the sentence is negated.
-? What is ambiguous about "All the members did not attend"?
-- The spelling
-* Its scope: it can mean no member attended or not every member attended
-- The tense
-- The word "members"
-> Write "Not all the members attended" for the second meaning.
-? How does vagueness differ from ambiguity?
-* Vagueness means unclear boundaries; ambiguity means two or more distinct meanings
-- They are identical
-- Ambiguity is always intentional
-- Vagueness only affects pronouns
-> Each needs a different kind of revision.
+? "Have you stopped beating your donkey?" Why can a kind man not answer yes or no?
+- He may not remember exactly when it was that he stopped
+* Both answers admit that he beat it
+- The donkey may be dead
+- It is not a real question
+> The question presupposes that he used to.
+? "All the guests have not eaten." The cook runs to the kitchen, and the host sits down. Why?
+* It can mean "none", or "not every one"
+- The host is not hungry, and he does not care about his guests
+- The tense is wrong
+- "Guests" is vague
+> The scope of "all … not" is ambiguous.
+? "Many people came." "I saw her duck." Which is ambiguous, and which is vague?
+* The second, and the first
+- The first, and the second, because "many" has several meanings
+- Both are ambiguous
+- Both are vague
+> "Duck" has two meanings, and "many" has no clear edge.
 ? Which expression reflects the conceptual metaphor ARGUMENT IS WAR?
 - "I see what you mean."
 - "We have come a long way."
@@ -791,8 +918,8 @@ Analyse a speech, sermon or opinion piece for its main conceptual metaphors and 
 ? "Aso Rock issued a statement" is an example of what?
 - Hyponymy
 - Antonymy
-* Metonymy
 - Entailment
+* Metonymy
 > The place stands for the presidency.
 
 # Pragmatics | Implicature, speech acts, politeness and deixis.
@@ -830,6 +957,8 @@ A manager in Kaduna replies to a staff member's detailed proposal: "Noted." (Ill
 ### Answering a fool
 Proverbs 26:4–5 gives two apparently contradictory instructions: "Answer not a fool according to his folly ... Answer a fool according to his folly." The meaning depends on context, purpose and the reader's situation. Pragmatics reminds us that meaning always lives in context.
 
+![Two columns joined by arrows. It's getting late: please go home. Some of the rice was cooked: some was not. Noted: I am not interested. Your handwriting is neat: I have nothing else to praise. They have no wine: please do something.](/courses/linguistics-for-writers-syntax-semantics-and-pragmatics/said-and-understood.svg "Five things that people said, and what was understood. Not one of the second column was written down. (Illustrative example.)")
+
 ### Relevance and inference
 Later scholars, notably Dan Sperber and Deirdre Wilson in *Relevance: Communication and Cognition* (1986), developed Grice's ideas into relevance theory, which argues that readers look for the interpretation that gives the most useful meaning for the least effort. For writers, the practical lesson is simple: make the intended meaning the easiest one to reach. If readers must work hard to find your point, they may stop at a different, easier interpretation.
 
@@ -840,7 +969,19 @@ Later scholars, notably Dan Sperber and Deirdre Wilson in *Relevance: Communicat
 - Implying falsehoods while claiming not to have stated them
 
 ### Try it
-Collect five short messages (emails, texts or notices) you have received or sent. For each, identify any implicature, which maxim it relates to, and whether it was intended. Rewrite two of them to communicate more clearly.
+**1. Spot it.** What is implied? (a) "Is the food good here?" "The chairs are very comfortable." (b) "I have read some of your poems."
+
+**2. Fix it.** A shop writes, "None of our customers has complained this month." It opened yesterday. Which maxim has it kept, and which has it broken?
+
+**3. Write it.** Write a sentence that says one thing, and lets a friend understand another. Would a stranger understand it?
+
+:::answers Try first, then open the answers
+1. (a) Bring sandwiches. (b) Not all of them, and perhaps I stopped.
+2. It has kept quality, for every word is true. It has broken quantity, because it has left out the one fact that matters. It deceives us with the truth, and that is still deceiving.
+3. The more you share with a reader, the less you need to say. With strangers, say it.
+:::
+
+**For your project:** What does your text *not* say that a reader will notice? Write two of these silences down.
 
 ### Key takeaways
 - Grice's cooperative principle assumes contributions suit the purpose of communication.
@@ -883,8 +1024,35 @@ A project proposal to a funder states: "We hope to try to reach about 500 househ
 ### Binding and loosing
 Jesus said to Peter, "whatsoever thou shalt bind on earth shall be bound in heaven" (Matthew 16:19). Whatever interpretation one takes of this passage, it shows the biblical understanding that words can bind. Christian writers should take seriously the commitments their words make: "he shall not break his word" (Numbers 30:2).
 
+![A scale of five boxes. Close the door. Please close the door. Could you close the door? It is a little cold in here. Were you born in a tent? Beside them, a bar for how likely it is that the door will be closed by a stranger: 20, 20, 19, 9, 3 of 20.](/courses/linguistics-for-writers-syntax-semantics-and-pragmatics/the-same-order-in-five-dresses.svg "One request, from the plainest to the most hidden. (Illustrative example.)")
+
 ### Felicity conditions
 Austin described **felicity conditions**: the conditions that must hold for a speech act to succeed. A promise requires that the writer intends to do the act and is able to do it; an apology requires that the writer regrets something they are responsible for; an appointment requires authority. When these conditions are missing, the act misfires or is insincere. An apology such as "We are sorry if anyone was offended" fails because it does not acknowledge responsibility for any act. A sincere apology names what was done: "We are sorry that our announcement gave the wrong date."
+
+### Hardly a word means what it says: Abraham buys a field
+Sarah has died, and Abraham has no land of his own in which to bury her. The people of the place are the children of Heth, and the field that he wants belongs to a man called Ephron. They all meet at the gate of the city. Everyone is very polite.
+
+> **7** And Abraham stood up, and bowed himself to the people of the land, even to the children of Heth. **8** And he communed with them, saying, If it be your mind that I should bury my dead out of my sight; hear me, and intreat for me to Ephron the son of Zohar, **9** That he may give me the cave of Machpelah, which he hath, which is in the end of his field; for as much money as it is worth he shall give it me for a possession of a buryingplace amongst you. **10** And Ephron dwelt among the children of Heth: and Ephron the Hittite answered Abraham in the audience of the children of Heth, even of all that went in at the gate of his city, saying, **11** Nay, my lord, hear me: the field give I thee, and the cave that is therein, I give it thee; in the presence of the sons of my people give I it thee: bury thy dead. **12** And Abraham bowed down himself before the people of the land. **13** And he spake unto Ephron in the audience of the people of the land, saying, But if thou wilt give it, I pray thee, hear me: I will give thee money for the field; take it of me, and I will bury my dead there. **14** And Ephron answered Abraham, saying unto him, **15** My lord, hearken unto me: the land is worth four hundred shekels of silver; what is that betwixt me and thee? bury therefore thy dead. **16** And Abraham hearkened unto Ephron; and Abraham weighed to Ephron the silver, which he had named in the audience of the sons of Heth, four hundred shekels of silver, current money with the merchant.
+
+*Source: Genesis 23:7–16, King James Version. A "sepulchre" is a tomb. "In the audience of" means "in the hearing of", and "current money with the merchant" is good silver, of the weight that merchants would accept.*
+
+**What is said, and what is done:**
+
+| Verse | The words | The act |
+|---|---|---|
+| 8–9 | "**intreat for me** to Ephron" | He does not ask Ephron directly. He asks the others to ask him, and Ephron is sitting there. (Politeness: off record.) |
+| 9 | "for **as much money as it is worth**" | A commissive. He has promised to pay before anybody has named a price. |
+| 11 | "Nay, my lord, hear me: **the field give I thee**" | It has the form of a gift. Is it one? He says *give* three times, before witnesses. |
+| 13 | "I will give thee money for the field; **take it of me**" | Abraham treats the gift as the beginning of a sale. He understands the custom. |
+| 15 | "the land is worth **four hundred shekels of silver; what is that betwixt me and thee?**" | A price, dressed as a thing of no importance. By its form it is a question. By its force it is a bill. |
+| 16 | "And Abraham **hearkened** unto Ephron; and Abraham **weighed**… the silver" | He makes no answer in words. He has heard the number, and he pays it. |
+
+**What a writer learns:**
+
+1. **Form and force can be miles apart.** There is a gift that is not a gift, and a question that is a price. Nobody at the gate was confused, because they all knew the custom.
+2. **Politeness protects both faces.** Ephron never *asked* for money. Abraham never *begged* for land. Each went home with his honour.
+3. **Take away the shared custom, and it becomes a trap.** If a stranger had answered, "Thank you, how kind", there would have been a very long silence.
+4. **At the end, the words become exact.** Read on in verses 17 and 18: the field, the cave, and all the trees in the field are named, "made sure" before witnesses. When it must bind, put it plainly.
 
 ### Common mistakes
 - Making vague commitments that cannot be checked
@@ -893,7 +1061,19 @@ Austin described **felicity conditions**: the conditions that must hold for a sp
 - Confusing what a text says with what it does
 
 ### Try it
-Analyse a formal letter, policy or proposal. Label each sentence as assertive, directive, commissive, expressive or declaration. Rewrite any unclear directive or commissive so that its act is unmistakable.
+**1. Spot it.** Which kind of act? (a) "I now declare this library open." (b) "We are so sorry about your father." (c) "Bring your own plate." (d) "I'll be there at six."
+
+**2. Fix it.** "It would be a blessing if the hall were swept some time." It has not been swept for three weeks.
+
+**3. Write it.** Write an apology that works. Name what was done, who did it, and what will change.
+
+:::answers Try first, then open the answers
+1. (a) declaration, (b) expressive, (c) directive, (d) commissive.
+2. "Brother Femi, please sweep the hall every Saturday before noon." He may well be pleased. Nobody had told him that it was he.
+3. One good answer: "I gave you the wrong date, and you travelled for nothing. I am sorry. I have paid for your ticket, and from now on Ruth will check every date with me." (Illustrative example.) Notice that there is no *if* in it.
+:::
+
+**For your project:** Label the acts in your text. Is there a directive disguised as a hope, or a promise that is not quite one?
 
 ### Key takeaways
 - Austin and Searle showed that words perform actions.
@@ -938,6 +1118,8 @@ Brown and Levinson's model has been criticised for being based mainly on Western
 
 Written texts are read at other times and places, so deixis can mislead. A notice saying "The office will be closed tomorrow" is useless if the reader does not know when it was posted. Write "The office will be closed on Tuesday 14 March."
 
+![A line of days from Monday to Thursday. The notice says closed tomorrow. It was written on Monday. The Monday reader stays away on Tuesday, which is right, in gold. The Tuesday, Wednesday and Thursday readers stay away on Wednesday, Thursday and Friday, in red.](/courses/linguistics-for-writers-syntax-semantics-and-pragmatics/whose-tomorrow.svg "One notice on a gate, and four people who read it on four days. (Illustrative example.)")
+
 ### Inclusive and exclusive "we"
 "We" can include the reader ("We all want our children to succeed") or exclude them ("We will process your application"). Mixing the two confuses readers and can sound manipulative: "We must all make sacrifices" from a leader who will not sacrifice anything. Choose deliberately and be consistent.
 
@@ -958,7 +1140,19 @@ John wrote, "Having many things to write unto you, I would not write with paper 
 - Mixing inclusive and exclusive "we"
 
 ### Try it
-Rewrite a request of your own three times using bald on record, positive politeness and negative politeness strategies. Then check a notice or circular for deictic words and replace any that depend on unstated context.
+**1. Spot it.** Which face is touched? (a) "Your report has some gaps." (b) "Can you work on Saturday?" (c) "Nobody told me that you were coming."
+
+**2. Fix it.** "We must all tighten our belts," writes the director, from the new car. Mend the pronoun.
+
+**3. Write it.** Read the last notice that you wrote as if you had found it on the road in ten years' time. Which words have died?
+
+:::answers Try first, then open the answers
+1. (a) positive face, (b) negative face, (c) positive face, and it is worse than it looks.
+2. "I am asking staff to spend 10 per cent less this quarter, and I have cut my own travel by half." *We* was hiding two different groups of people.
+3. *Tomorrow*, *here*, *the new secretary* and *the usual place* are generally the first to go.
+:::
+
+**For your project:** Underline every *we*, *here*, *now* and *this* in your text. Replace those that would puzzle a reader next year.
 
 ### Key takeaways
 - Brown and Levinson distinguished positive and negative face and described politeness strategies.
@@ -968,53 +1162,53 @@ Rewrite a request of your own three times using bald on record, positive politen
 
 ### Quiz
 ? Which of Grice's maxims requires writers to say only what they have evidence for?
-- Quantity
 * Quality
+- Quantity
 - Relation
 - Manner
 > Quality concerns truthfulness and evidence.
-? A reference letter praises only an applicant's neat handwriting. What do readers infer?
-* That the referee has little positive to say about competence
-- That handwriting is the most important skill
-- That the applicant is excellent
-- Nothing at all
-> Breaking the maxim of quantity creates an implicature.
-? What does "Some of the funds were used properly" usually imply?
-- All funds were used properly
-- No funds were used
-- The funds were stolen
-* Not all the funds were used properly
-> This is a scalar implicature.
-? Which is an illocutionary act?
-- The movement of the pen
-- The reader's anger
-* Making a promise by writing "I will pay by Friday"
-- The number of words used
-> The illocution is the act performed in saying something.
-? "I hereby resign from my position as treasurer with effect from 30 June" is which kind of speech act?
-- Expressive
-* Declaration
-- Assertive
-- Directive
-> It changes reality when properly issued.
+? "How is the new cook?" "He is always on time." What have you learnt?
+- He is an excellent cook, and punctual besides that
+- He has a watch
+* Eat before you go
+- Nothing
+> Too little information makes the reader infer the rest.
+? "Some of the witnesses told the truth." What will most readers understand?
+- All of them did, for the writer would have told us if not
+- None did
+* Others did not
+- There was one
+> "Some" suggests "not all".
+? "I'll pay on Friday," she writes. Which is the illocutionary act?
+- Moving a pen across the paper, or a thumb over a phone
+* Promising
+- The relief that he feels
+- The four words
+> It is what is done in saying it.
+? "I hereby appoint Mrs Yusuf as treasurer." What is true the moment this is properly signed?
+- She has been asked if she would like to become the treasurer
+* She is treasurer
+- The writer hopes that she will be
+- Nothing has changed
+> A declaration makes itself true.
 ? Which politeness strategy minimises imposition and respects the reader's autonomy?
 * Negative politeness
 - Bald on record
 - Positive politeness
 - No politeness
 > "I wonder if you might ..." respects negative face.
-? Why is "The office will be closed tomorrow" problematic in a written notice?
-- It is impolite
-- It uses the passive voice
-- It is too long
-* "Tomorrow" depends on when the notice is read
-> Time deixis needs a specific date in writing.
-? What problem arises from mixing inclusive and exclusive "we"?
-- Spelling errors
-- The text becomes too short
-* Readers are unsure whether they are included, and the text may sound manipulative
-- It breaks a grammar rule
-> Use "we" consistently.
+? On the gate: "Back in ten minutes." You have waited for twenty. Which word deceived you?
+- "Ten", because it should have been written in figures, as 10
+- "Back"
+- "Minutes"
+* None: it had no starting time
+> Deixis needs a fixed point, such as a date or an hour.
+? "We all want good schools. We have decided to raise the fees." What changed between the two sentences?
+- The tense, from the present to the past, without any warning
+- The subject of the letter
+- Nothing
+* Who "we" is
+> The first "we" includes the reader, and the second does not.
 
 # Discourse and application | Cohesion, coherence, register and linguistics in editing.
 ## Cohesion and coherence | Ecclesiastes 4:12; Colossians 2:19; Luke 1:3
@@ -1058,6 +1252,8 @@ Each sentence links to the one before, yet there is no coherent purpose. Coheren
 ### Order and understanding
 Luke wrote "in order" so that Theophilus might "know the certainty" of what he had been taught (Luke 1:3–4). Cohesion and coherence are how written order becomes understanding.
 
+![Two columns of four boxes. Before: cassava, prices, farmers, government, with no lines between. After: the same, joined by lines marked its price, one reason, in response, in gold.](/courses/linguistics-for-writers-syntax-semantics-and-pragmatics/threads-through-a-paragraph.svg "The cassava paragraph, before and after. Count the threads between the sentences. (Illustrative example.)")
+
 ### Given–new and cohesion together
 Cohesion works closely with information structure. When a sentence begins with a reference to something in the previous sentence (given information), it creates both a cohesive tie and a smooth flow. Writers can check a paragraph by underlining the first few words of each sentence: if they connect to what has gone before, the paragraph usually feels cohesive. If several sentences begin with completely new information, readers may feel lost. Revising those openings, often by moving a phrase or using a pronoun that points back, usually restores the flow without changing the content.
 
@@ -1068,7 +1264,19 @@ Cohesion works closely with information structure. When a sentence begins with a
 - Assuming cohesive ties guarantee coherence
 
 ### Try it
-Choose a paragraph of 150–250 words from your own writing. Mark every cohesive tie by type and draw its lexical chains. Revise the paragraph to fix at least two cohesion problems.
+**1. Spot it.** What kind of tie? (a) "I lost my pen, and found *it* in the soup." (b) "Do you want the red cup or the blue *one*?" (c) "She can sing, but he can't."
+
+**2. Fix it.** "The bus was late. The driver was tired. The road was bad. We arrived." Tie these together, so that we know why.
+
+**3. Write it.** Take a paragraph from any newspaper. Join its related words with a pencil. How many separate threads do you have?
+
+:::answers Try first, then open the answers
+1. (a) reference, (b) substitution, (c) ellipsis (*can't sing*).
+2. One good answer: "Because the road was bad, the bus was late, and by the time we arrived the driver was so tired that he slept on the wheel." There is one sentence, and three reasons.
+3. Good paragraphs often have two or three strong ones. If you found nine, the paragraph is about nine things.
+:::
+
+**For your project:** Draw the threads through one paragraph of your text. Where does the pencil stop?
 
 ### Key takeaways
 - Cohesion is the explicit linking of sentences; coherence is the reader's sense of the whole.
@@ -1123,6 +1331,8 @@ A lightning strike damages a church roof in Ondo State. (Illustrative example.)
 ### All things to all men
 Paul adapted his speech to different hearers (1 Corinthians 9:22). Register analysis gives writers a precise tool for this adaptation: identifying exactly which features to adjust for each field, tenor and mode.
 
+![Three rows with three dials each, shown as sliders. Field from everyday to technical; tenor from close to distant; mode from like speech to like writing. Insurance claim: all far right. Church announcement: middle. WhatsApp message: all far left.](/courses/linguistics-for-writers-syntax-semantics-and-pragmatics/three-dials.svg "The lightning strike, in three texts. The same three dials, turned to different places. (Illustrative example.)")
+
 ### Register shift within a text
 Some texts deliberately shift register. A sermon may move from exposition (more formal, field-specific) to application (warmer, more personal) to appeal (direct and urgent). A report may include a formal analysis followed by a plainer executive summary. Such shifts work when they follow the purpose of each section and are signalled clearly. Unplanned shifts, such as a sudden informal joke in a legal notice, jar the reader.
 
@@ -1133,7 +1343,19 @@ Some texts deliberately shift register. A sermon may move from exposition (more 
 - Writing formal documents in a speech-like mode
 
 ### Try it
-Choose a recent event in your community. Write three short texts of 80–150 words about it for three different combinations of field, tenor and mode. Then write a paragraph analysing the language differences.
+**1. Spot it.** Field, tenor or mode? (a) "Too many medical words for parents." (b) "You can't call the Emir *dear*." (c) "It reads like a telephone call."
+
+**2. Fix it.** "Yo Prof, u around 2moro? need 2 talk abt my grade." Which dials are wrong? Set them right.
+
+**3. Write it.** Tell somebody that it is going to rain, as a farmer, as a pilot and as a poet.
+
+:::answers Try first, then open the answers
+1. (a) field, (b) tenor, (c) mode.
+2. Tenor and mode. "Good afternoon, Professor. May I see you tomorrow about my grade? I am free after two. Thank you. Kunle Ade, 200 level." The field was right all the time.
+3. What did you change besides the words? The pilot gave a height and an hour. The poet did not need either.
+:::
+
+**For your project:** Set the three dials for your text. Then find one sentence where a dial has slipped.
 
 ### Key takeaways
 - Register is analysed through field, tenor and mode.
@@ -1153,6 +1375,8 @@ Choose a recent event in your community. Write three short texts of 80–150 wor
 | Semantics | Are there unsupported universal claims, hidden presuppositions or ambiguities? |
 | Pragmatics | What does the text imply? Are speech acts clear? Is politeness suited to the relationship? Is deixis anchored? |
 | Discourse | Are cohesive ties clear? Is the text coherent? Does the register fit field, tenor and mode? |
+
+![A tower of five levels with the number of changes at each. Discourse 2; pragmatics 4, in gold; semantics 2; syntax 3; words 2.](/courses/linguistics-for-writers-syntax-semantics-and-pragmatics/five-levels-one-letter.svg "Where the thirteen changes in one short letter were made. (Illustrative example.)")
 
 ### Explaining edits
 Editors are more persuasive when they explain changes. Compare:
@@ -1182,6 +1406,39 @@ An editor reviews a 2,000-word NGO report for an international donor and writes 
 ### Iron sharpening iron
 "Iron sharpeneth iron; so a man sharpeneth the countenance of his friend" (Proverbs 27:17). Linguistics gives writers and editors a shared language for sharpening each other's work: precise, respectful and grounded in how language actually works.
 
+### A finished edit, at every level
+Here is a real kind of letter, and the kind of report that a trained editor sends back. (Illustrative example: the school and the people are invented.)
+
+> **The draft**
+>
+> Dear Parents,
+>
+> **[1]** Following the continued misuse of phones by some parents' children, the implementation of a policy which was discussed by the board and which will affect all pupils who come to school with phones will commence. **[2]** All phones are not allowed in class. **[3]** We hope that parents can try to cooperate. **[4]** Having signed the form, your child should return it here tomorrow.
+
+> **The edited letter**
+>
+> Dear Parent or Guardian,
+>
+> **[1]** From Monday 4 May, pupils may bring phones to school, but must hand them in at the office before the first lesson. They will get them back at two o'clock.
+>
+> **[2]** We made this rule because teachers reported that phones were interrupting lessons nearly every day.
+>
+> **[3]** Please sign the form below, and send it to the school office by Thursday 30 April. If your child needs a phone for a medical reason, please tell us on the form.
+>
+> Thank you for helping us.
+
+**The editor's report:**
+
+1. **Words.** I have changed *implementation* and *commence* back into something that people do. The rule was there in the draft, but nobody was keeping it.
+2. **Syntax.** Sentence 1 had 21 words between its subject, *implementation*, and its verb, *will commence*. In sentence 4, *Having signed the form* attached itself to *your child*. It is the parent who signs.
+3. **Semantics.** "All phones are not allowed" can mean *no phones*, or *not every phone*. A lawyer's son will find the second meaning on the first morning. Also, "the continued misuse" presupposes misuse, and "some parents' children" makes every parent wonder which. I have stated what teachers saw.
+4. **Pragmatics.** "We hope that parents can try to cooperate" is a directive that is afraid of its own voice. *Please sign* is just as polite, and it can be obeyed. *Tomorrow* and *here* needed a date and a place.
+5. **Discourse.** The draft gave the reason, then half of the rule, then a hope. The new letter goes: what, why, what to do. That is the order in which parents ask.
+
+> "I have kept your decision exactly as it was. I have only tried to make it hard to misunderstand."
+
+**Why this report works:** every change has a reason that the writer can use again next time. There is no "awkward" in it, and no "wrong". And its last two sentences protect his face.
+
 ### Common mistakes
 - Editing by instinct without being able to explain changes
 - Using technical terms to intimidate rather than explain
@@ -1189,7 +1446,19 @@ An editor reviews a 2,000-word NGO report for an international donor and writes 
 - Relying on opinion when corpus evidence is available
 
 ### Try it
-Edit a text of 800–1,200 words written by someone else (with permission) or a published text. Write a numbered editing report of 300–500 words explaining your main changes using at least four concepts from this course.
+**1. Spot it.** Which level is it? (a) "Which *he* is this?" (b) "*Everyone* is not true: the table shows two who did not." (c) "It sounds like an order, and she is his mother-in-law."
+
+**2. Fix it.** "Awkward. Rewrite." It was written beside: "The boy hit the man with the stick." Send a better note.
+
+**3. Write it.** Take your sentence from Lesson 1, the one that you knew was wrong. Can you say why now?
+
+:::answers Try first, then open the answers
+1. (a) discourse (reference), (b) semantics, (c) pragmatics.
+2. One good answer: "I can read this in two ways. Did the boy use a stick, or was the man carrying one? Moving *with the stick* would settle it." You have named the fault, and she can mend it.
+3. *A red big car*: English puts size before colour. It is a rule of syntax that nobody taught you, and you have never broken it. There are thousands more. That is the wonder of it.
+:::
+
+**For your project:** Write your report to the author. Number the changes, give one reason for each, and finish with a sentence that protects his or her face.
 
 ### Remember it
 ![Memory chart in levels: Levels of language. Discourse: do the sentences hold together?; Pragmatics: what is meant here?; Semantics: what does it mean?; Syntax: how are the words joined?; Morphology: how is the word built?.](/courses/linguistics-for-writers-syntax-semantics-and-pragmatics/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1203,52 +1472,52 @@ Edit a text of 800–1,200 words written by someone else (with permission) or a 
 ### Quiz
 ? Which cohesive tie uses words such as "however" and "therefore"?
 - Reference
-* Conjunction
 - Ellipsis
+* Conjunction
 - Substitution
 > Conjunctions signal logical relationships.
-? What is the difference between cohesion and coherence?
-* Cohesion is the explicit linking of sentences; coherence is the reader's sense that the whole makes sense
-- They mean the same thing
-- Coherence concerns spelling
-- Cohesion concerns only paragraphs
-> A text can be cohesive without being coherent.
-? Using "the programme", "the project" and "the scheme" for the same activity weakens which kind of cohesion?
-- Ellipsis
-- Substitution
-- Conjunction
-* Lexical cohesion
-> Repeat the key term to keep the lexical chain clear.
+? "I like rice. Rice grows in water. Water is wet." It is all tied together. What is missing?
+- Cohesion, for there are no links at all between the sentences
+- Grammar
+* Coherence
+- Lexical chains
+> There are links, but no purpose.
+? Page one says "the clinic", page two "the centre", and page three "the facility". What may the reader think?
+* That there are three buildings
+- That the writer has a rich vocabulary, and is worth reading
+- That the clinic is large
+- Nothing
+> Changing the key term weakens lexical cohesion.
 ? In Halliday's framework, which register variable concerns relationships between participants?
 - Field
-- Mode
 * Tenor
+- Mode
 - Theme
 > Tenor shapes formality and politeness.
-? A WhatsApp-style message is sent as a formal job application. Which register problem is this?
-- Field only
-* A mismatch of mode and tenor
-- A cohesion problem only
-- An entailment problem
-> The channel and relationship call for a different register.
-? Which feature is typical of more written-like mode?
-* Higher lexical density with ideas packed into noun phrases
-- Clauses chained with "and"
-- Repetition and dependence on shared context
-- Frequent use of "now" and "here"
-> Written language tends to be denser.
-? What is a corpus?
-- A grammar rule book
-- A type of dictionary for children
-- A style guide
-* A large, searchable collection of texts used as evidence of usage
-> Corpora show how words are actually used.
-? How should an editor treat a Nigerian English feature in a text for an international journal?
-- Always leave it unchanged
-- Treat it as a serious error
-* Consider the readers and change it if it may be unfamiliar, while recognising it as a variety feature
-- Remove the writer's name
-> Distinguish errors, variety features and house style.
+? "Hi! Saw ur ad. I'm perfect 4 it. Call me!" The facts may be true. What is wrong?
+- Only the field, since she does not say what work she does
+- Cohesion
+- Entailment
+* Tenor and mode
+> It is too close, and too much like speech, for an application.
+? Which comes from the more written end of the scale?
+- "So they came late, and we waited and waited, and then we began."
+- "Oh, look at that!"
+- "You know what I mean?"
+* "The late arrival of supplies delayed the work."
+> Ideas are packed into noun phrases.
+? You wish to know if educated writers say "congratulate for". What could show you?
+* A search in a corpus
+- A good memory of the way in which you were taught at school
+- A thesaurus
+- A rhyming dictionary
+> A corpus is evidence, and not opinion.
+? An author writes "The guests were given souvenirs and small chops." The journal is read in Oslo. What will a good editor do?
+- Leave it, because Norwegians can easily look it up for themselves
+* Explain or change it, without calling it an error
+- Mark it as bad English
+- Send the article back
+> It is a feature of the variety, and the readers do not know it.
 
 @assignment Capstone project: a linguistic analysis and editing report
 Show that you can use linguistic analysis to understand, diagnose and improve real writing.
@@ -1264,95 +1533,95 @@ Show that you can use linguistic analysis to understand, diagnose and improve re
 **Model extract (analysis):** "In paragraph 4, the sentence 'It would be appreciated if consideration could be given to an extension' is an indirect directive using negative politeness and two passives. For a donor relationship, some politeness is appropriate, but the request is so indirect that its illocutionary force may be missed. The revision 'We request a six-month extension, for the reasons set out below' keeps a courteous tenor while making the speech act explicit." (Illustrative example.)
 
 @final
-? What is the main difference between descriptive and prescriptive approaches to language?
-- Descriptive approaches only study writing
-* Descriptive approaches record actual usage; prescriptive approaches set standards for particular settings
-- Prescriptive approaches are always correct
-- There is no difference
-> Writers need both.
+? "Never end a sentence with a preposition." "Good writers have done so for centuries." Which is prescriptive?
+* The first
+- The second, because it tells us that good writers do it
+- Both
+- Neither
+> It says what should be done.
 ? Which process turns "nation" into "national"?
-* Derivation
 - Inflection
 - Clipping
+* Derivation
 - Blending
 > Derivation creates a new word, here changing the class.
 ? Which is the best revision of "The utilisation of the facility by the community is dependent upon the provision of security"?
 - "The facility's utilisation depends on provision of security."
 - "Security provision is dependent upon utilisation."
-- "Utilisation is security-dependent."
 * "The community will use the facility only if it is secure."
+- "Utilisation is security-dependent."
 > Turning nominalisations back into verbs improves clarity.
-? Which test checks whether a group of words is a constituent by asking a question it answers?
-- Substitution
-- Coordination
-* Question test
-- Morphology
-> "Who preached?" "The new pastor of our church."
+? "Where did she hide it?" "Under the old grinding stone." What does this short answer prove?
+- That the stone is old, and that something is hidden under it
+* That those words form a unit
+- That she hid it well
+- That the sentence is passive
+> A constituent can answer a question.
 ? "The church gave the widow a bag of rice" follows which clause pattern?
-- SVO
 * SVOO
+- SVO
 - SVC
 - SVOC
 > Indirect object "the widow", direct object "a bag of rice".
 ? Which principle places the most important new information at the end of a sentence?
-* End-focus
 - End-weight
 - Theme
+* End-focus
 - Deixis
 > End-focus gives the key point the strongest position.
-? Which pair shows hyponymy?
-- "Hot" and "cold"
-- "Buy" and "sell"
-- "Begin" and "start"
-* "Danfo" and "vehicle"
-> A danfo is a kind of vehicle.
-? "When did the treasurer return the money?" presupposes what?
-- The treasurer never took money
-- The money was lost
-* The treasurer returned the money
-- The question is rhetorical
-> Questions carry presuppositions.
+? In which pair is the first a kind of the second?
+- "teacher" and "student", who are always found together
+- "hot" and "cold"
+* "trumpet" and "instrument"
+- "buy" and "purchase"
+> That is hyponymy.
+? "Why did you leave the gate open?" The gate was never open. What should a careful person answer?
+- "Because I was in a hurry, and my hands were full of yams."
+- "Yes."
+- "I don't know why."
+* "It was not open."
+> Challenge the presupposition before the question.
 ? Which sentence clearly means that some members were absent?
 - "All the members did not attend."
 * "Not all the members attended."
 - "All the members attended not."
 - "The members did not all not attend."
 > Avoid scope ambiguity.
-? According to Lakoff and Johnson, what are conceptual metaphors?
-* Ways of understanding one domain in terms of another that structure everyday thought
-- Decorative figures used only in poetry
-- Errors in literal language
-- Types of rhyme
-> "Argument is war" shapes how we talk about debate.
+? "I've invested two years in this." "Don't waste my morning." What way of thinking is under both?
+- Life is a journey, with a beginning, a middle and an end
+- Ideas are food
+- Argument is war
+* Time is money
+> We often understand time as if it were money.
 ? A manager replies "Noted" to a detailed proposal. Which maxim does this appear to break, creating an implicature?
 - Quality
+* Quantity
 - Relation
 - Manner
-* Quantity
 > Too little information suggests disinterest.
 ? "We hope to try to reach about 500 households if conditions permit" is weak as which kind of speech act?
 - Expressive
 - Declaration
-* Commissive
 - Assertive
+* Commissive
 > It fails to commit clearly to future action.
-? What is negative face in Brown and Levinson's theory?
-- The wish to be disliked
-* The wish to be free from imposition
-- Facial expressions in photographs
-- Public criticism
-> Requests and orders threaten negative face.
-? Why should written notices avoid words like "tomorrow" without a date?
-* Their meaning depends on when the text is read
-- They are informal
-- They are grammatically incorrect
-- They are offensive
-> Time deixis must be anchored in writing.
+? "Sorry to trouble you, I know you're busy, but could you possibly look at this?" What is the writer protecting?
+* The reader's wish to be left free
+- The reader's wish to be told that she is good at her work
+- Her own spelling
+- The truth
+> That is negative face.
+? You find a paper in a drawer: "The key is here until tomorrow." Why is it of no use?
+* "Here" and "tomorrow" have lost their places
+- It is not polite, since it does not say "please" or "thank you"
+- It is too long
+- It is passive
+> Deictic words depend on the time and place of writing.
 ? In Halliday's framework, which variable concerns the subject matter and activity?
 - Tenor
+* Field
 - Mode
 - Rheme
-* Field
 > Field shapes vocabulary and technical terms.
 
 @reading
@@ -1364,3 +1633,4 @@ Show that you can use linguistic analysis to understand, diagnose and improve re
 - Penelope Brown and Stephen C. Levinson, Politeness: Some Universals in Language Usage
 - M. A. K. Halliday and Ruqaiya Hasan, Cohesion in English
 - Steven Pinker, The Sense of Style
+- The Bible (KJV), Genesis 23
