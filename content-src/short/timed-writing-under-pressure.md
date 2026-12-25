@@ -403,7 +403,7 @@ In computer-based tests, type your plan at the top of the answer box in short li
 | "measure not dispatch, by the times of sitting, but by the advancement of the business" | Do not count pages. Ask how far you have got with the *question* |
 | "it is not the large stride or high lift that makes the speed" | Big words and big handwriting are both slow |
 | "it is one thing, to abbreviate by contracting, another by cutting off" | **The rescue plan.** Shorten every part. Do not leave out the end |
-| "Stay a little, that we may make an end the sooner" | **The five-minute plan,** in ten words |
+| "Stay a little, that we may make an end the sooner" | **The five-minute plan,** in eleven words |
 | "to iterate often the state of the question" | Look back at the question after every paragraph |
 | "Long and curious speeches, are as fit for dispatch, as a robe or mantle, with a long train, is for race" | The long introduction has tripped over its own hem |
 | "order, and distribution, and singling out of parts, is the life of dispatch" | Order is not the enemy of speed. It *is* the speed |
@@ -722,7 +722,7 @@ The second is shorter, clearer and done in two minutes.
 **3. Write it.** Take the opening of your last essay. Cross out sentences from the top until you reach one that you need. How many have gone?
 
 :::answers Try first, then open the answers
-1. "…noise." You have twenty words, and only the last of them has done any work.
+1. "…noise." You have nineteen words, and only the last of them has done any work.
 2. One good answer. Direct: "Nobody in our street has slept through a Friday since the hall was built." Scene: "At two in the morning the bride's uncle takes the microphone. He has a great deal to say." (Illustrative examples.)
 3. For most of us it is one or two. They were not wasted. They were the run before the jump, and nobody needs to measure the run.
 :::

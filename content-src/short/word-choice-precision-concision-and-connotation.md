@@ -1,11 +1,12 @@
 @slug word-choice-precision-concision-and-connotation
+@standard 2
 @title Word Choice: Precision, Concision and Connotation
 @category foundations
 @level Intermediate
 @effort 2–3 hours a week
 @hours 12 hours
 @summary Choose every word on purpose: find the exact word, prefer the concrete to the vague, use strong verbs and modifiers that earn their place, cut redundant and empty words, and control the feelings words carry so that your writing is precise, lean and honest.
-@about Two writers can know the same words and still write very differently. One reaches for the first word that comes; the other asks whether it is the exact word, whether it is needed, and what it will make the reader feel. This course trains that second habit. It works at the level of the single word and phrase. You will learn to separate a word's dictionary meaning from its associations; to climb down the ladder of abstraction from vague labels to concrete, specific words; to remove ambiguity; to replace weak verb-and-noun phrases with strong verbs; to judge adjectives, adverbs, intensifiers and hedges; to cut redundancy and empty phrases without cutting warmth; and to recognise loaded language, euphemism, jargon and cliché. Throughout, the course treats word choice as a matter of honesty as well as style, because the words we choose can reveal the truth or hide it. Examples come from Nigerian reports, sermons, adverts, news stories, letters and social media, with before-and-after rewrites in every lesson.
+@about Two writers can know the same words and still write very differently. One reaches for the first word that comes; the other asks whether it is the exact word, whether it is needed, and what it will make the reader feel. This course trains that second habit. It works at the level of the single word and phrase. You will learn to separate a word's dictionary meaning from its associations; to climb down the ladder of abstraction from vague labels to concrete, specific words; to remove ambiguity; to replace weak verb-and-noun phrases with strong verbs; to judge adjectives, adverbs, intensifiers and hedges; to cut redundancy and empty phrases without cutting warmth; and to recognise loaded language, euphemism, jargon and cliché. Throughout, the course treats word choice as a matter of honesty as well as style, because the words we choose can reveal the truth or hide it. Examples come from Nigerian reports, sermons, adverts, news stories, letters and social media, with before-and-after rewrites in every lesson. Every lesson has a chart, a map or a marked-up text, and three exercises with answers you open after trying. You will sit in Mr Gradgrind's schoolroom, in Dickens's Hard Times, where a girl who has lived with horses all her life is told that she cannot define one, and watch a tribute to a caretaker being rewritten word by word.
 @audience Writers who already write correct English and want it to be sharper: students, teachers, administrators, communications officers, church media teams, journalists, copywriters and anyone who revises their own work.
 @prerequisites None: open to everyone. Builds on: Vocabulary Building for Writers. Leads to: Idioms, Phrasal Verbs and Collocations. Related: Plain English and Concise Writing.
 @objectives
@@ -25,6 +26,8 @@
 # Precision: the exact word | Accuracy, concrete detail and clear meaning.
 ## The exact word | Matthew 5:37
 "Let your communication be, Yea, yea; Nay, nay" (Matthew 5:37). Jesus asked for plain, exact speech: say what you mean and mean what you say. Precision in writing begins in the same place. A nearly right word makes the reader do extra work, and sometimes it makes the reader believe something you did not intend. This lesson shows how to test a word for exactness.
+
+![A speaker and a listener, drawn as plain figures. From the speaker an arrow goes out: he implies. Into the listener an arrow comes in: she infers. Between them the words: It is getting late.](/courses/word-choice-precision-concision-and-connotation/who-implies-who-infers.svg "One hint, and two verbs.")
 
 ### Near misses
 Many errors are not spelling or grammar mistakes; they are near misses, words close to the right meaning but not on it.
@@ -71,7 +74,19 @@ Revised: "During the two-day outreach in Iwo, volunteers tested 180 people for m
 - Confusing precision with long or technical words.
 
 ### Try it
-Find a paragraph from a report, a news story or your own writing. Circle every vague quantity and every word you are not completely sure of. Replace each vague quantity with a number, date or honest estimate, and check each uncertain word in a dictionary.
+**1. Spot it.** Which happened? "The chief *denied* the report." "The chief *refuted* the report."
+
+**2. Fix it.** Make this exact: "A number of people came quite recently, and some of them stayed for a while."
+
+**3. Write it.** Look for one word in your last piece that you were not quite sure of. Look it up now. Were you right?
+
+:::answers Try first, then open the answers
+1. If he *denied* it, he said that it was untrue. If he *refuted* it, he proved it. A reporter who mixes them up has given the chief a victory, or taken one away.
+2. One good answer: "Nineteen people came on Friday, and six of them stayed for supper." (Illustrative example.) If you do not know the numbers, ask somebody who washed the plates.
+3. If you were right, you are sure of it now. If you were wrong, nobody else need ever know.
+:::
+
+**For your project:** Choose the piece that you will revise. Circle every vague quantity in it, and every word that you are not sure of.
 
 ### Key takeaways
 - Near misses mislead readers; check any word you are unsure of.
@@ -86,6 +101,8 @@ Find a paragraph from a report, a news story or your own writing. Circle every v
 **Abstract** words name ideas and qualities: "development", "welfare", "improvement", "challenge", "faith". **Concrete** words name things the senses can grasp: "borehole", "school fees", "a cracked classroom wall", "a widow selling pepper at Bodija market".
 
 Abstract words summarise; concrete words prove and illustrate. Good writing uses both: an abstract claim followed by concrete evidence.
+
+![A ladder with five rungs. From the top: wealth, farm assets, livestock, goats, Mama Bisi's three brown goats tied behind her shop, in gold. An arrow down is marked show, and an arrow up, explain.](/courses/word-choice-precision-concision-and-connotation/down-the-ladder.svg "From wealth to three goats. Readers live at the bottom.")
 
 ### The ladder of abstraction
 The linguist S. I. Hayakawa, in *Language in Thought and Action*, described language as a ladder running from the most abstract at the top to the most concrete at the bottom. For example:
@@ -118,6 +135,41 @@ After: "When ₦40 million meant for a rural road disappears, farmers in that ar
 | Advert | a specific benefit the buyer can picture |
 | Instructions | exact objects, quantities and steps |
 
+### Bitzer's horse
+In 1854 Charles Dickens published a novel, *Hard Times*, about a town in which only facts are allowed. In the second chapter Mr Gradgrind is visiting his school. He turns to a new girl, Sissy Jupe. Her father works with horses in a circus, and she has grown up among them.
+
+> "Give me your definition of a horse."
+>
+> (Sissy Jupe thrown into the greatest alarm by this demand.)
+>
+> "Girl number twenty unable to define a horse!" said Mr. Gradgrind, for the general behoof of all the little pitchers. "Girl number twenty possessed of no facts, in reference to one of the commonest of animals! Some boy's definition of a horse. Bitzer, yours."
+
+*(Dickens describes the two children, sitting in the same ray of sunlight.)*
+
+> "Bitzer," said Thomas Gradgrind. "Your definition of a horse."
+>
+> "Quadruped. Graminivorous. Forty teeth, namely twenty-four grinders, four eye-teeth, and twelve incisive. Sheds coat in the spring; in marshy countries, sheds hoofs, too. Hoofs hard, but requiring to be shod with iron. Age known by marks in mouth." Thus (and much more) Bitzer.
+>
+> "Now girl number twenty," said Mr. Gradgrind. "You know what a horse is."
+
+*Source: Charles Dickens, Hard Times (1854), book 1, chapter 2. "Graminivorous" means "eating grass". "Behoof" means "benefit". "Little pitchers" are children: he is waiting to fill them up.*
+
+**Every word that Bitzer says is exact.** Is he precise? Ask what the words are *for*.
+
+| If you wanted to… | You would need |
+|---|---|
+| tell a horse from a dog, in a list | *Quadruped*, but it will not help you: a dog is one too |
+| buy one | "Age known by marks in mouth." This is really useful |
+| tell somebody who has never seen one | Something that Sissy knows, and Bitzer does not |
+
+**Three things to learn:**
+
+1. **Exact is not the same as clear.** "Twenty-four grinders" is a perfect number, and nobody has seen a horse.
+2. **Precision is aimed at a reader.** A vet, a buyer and a child need three different sets of exact words.
+3. **Look at how Dickens writes.** He never tells us that the lesson is foolish. He gives us "girl number twenty", twice more, and leaves us to feel it.
+
+**Now it is your turn.** Sissy never answered. What do you think she might have said?
+
 ### Worked example
 A fundraising letter (Illustrative example): "Your support will bring transformation and empowerment to vulnerable members of our community."
 
@@ -130,7 +182,19 @@ Revised: "₦25,000 will pay one term's school fees for a child in Makoko whose 
 - Making up specific details in non-fiction; concrete facts must be true.
 
 ### Try it
-Take three abstract words from your field (for example, "welfare", "outreach", "quality"). For each, build a five-step ladder down to a very specific example. Then write one paragraph that uses the abstract word once and the concrete example to prove it.
+**1. Spot it.** Which is lowest on the ladder? *Transport. A bus. The 5.40 to Ore, with the broken window.*
+
+**2. Fix it.** Bring this down two rungs: "Our members were provided with nutritional support."
+
+**3. Write it.** Answer for Sissy: define a horse, in two sentences, for somebody who has never seen one. (Or a goat, if you know goats better.)
+
+:::answers Try first, then open the answers
+1. The 5.40 to Ore. You could miss it.
+2. One good answer: "We gave each of our sixty members a bag of beans." (Illustrative example.) It is shorter, and the sixty members would recognise it.
+3. One good answer: "It is as tall as a man, and it can kill you by accident. If you breathe into its nose, it will remember you." There is nothing about teeth in it, and she has been closer to one than Bitzer ever was.
+:::
+
+**For your project:** Take three abstract words from your piece down the ladder. Keep the abstract word only if the concrete one is standing beside it.
 
 ### Key takeaways
 - Abstract words summarise; concrete words show and prove.
@@ -140,6 +204,8 @@ Take three abstract words from your field (for example, "welfare", "outreach", "
 
 ## Ambiguity and vague words | 1 Corinthians 14:9
 "Except ye utter by the tongue words easy to be understood, how shall it be known what is spoken?" (1 Corinthians 14:9). A sentence that can be read two ways will be read the wrong way by somebody. Ambiguity causes missed meetings, wrong payments, quarrels and even lawsuits. This lesson shows the common sources of ambiguity at the word level and how to remove them.
+
+![Two rows of a calendar for April, Sunday to Saturday. Today, the 10th, is outlined in red. The 14th and the 21st are both gold, each with a question mark.](/courses/word-choice-precision-concision-and-connotation/which-sunday.svg "It is Wednesday the 10th. Which day is “next Sunday”? Ask three friends. (Illustrative example.)")
 
 ### Words with more than one meaning
 Many common words have several senses. Context usually decides, but not always.
@@ -189,7 +255,19 @@ Revised: "All workers should arrive by 7:30 a.m. on Saturday 20 April for the Wo
 - Vague standards ("adequate", "reasonable") in instructions and agreements.
 
 ### Try it
-Collect three notices, emails or messages from your church, school or workplace. Underline every word or phrase that could be read two ways, every relative date and every vague pronoun. Rewrite each one so that a stranger could follow it without asking a question.
+**1. Spot it.** How many meanings? "Visiting relatives can be tiring."
+
+**2. Fix it.** Remove the fog: "The secretary told the treasurer that she had made a mistake."
+
+**3. Write it.** Search your last three messages for *soon, next, it* and *this*. Which of them could have gone wrong?
+
+:::answers Try first, then open the answers
+1. Two. The relatives may be visiting you, or you them. Either way, say who has the suitcase.
+2. One good answer: "The secretary said to the treasurer, 'I have made a mistake.'" Or "You have…". They lead to very different afternoons.
+3. *Next* is the most dangerous word on the list, and a date costs nothing.
+:::
+
+**For your project:** Read your piece as a stranger. Mark everything that could be read in two ways, and close one of the doors.
 
 ### Key takeaways
 - Words with several senses, vague pronouns and relative dates cause most ambiguity.
@@ -198,54 +276,54 @@ Collect three notices, emails or messages from your church, school or workplace.
 - Define vague standards in instructions, contracts and policies.
 
 ### Quiz
-? Which sentence uses the exact word?
-* The rise in fees will affect many families
-- The rise in fees will effect many families
-- The rise in fees will infer many families
-- The rise in fees will enforce many families
-> "Affect" is the verb meaning to influence.
-? In "The pastor implied that we should pray", who does the implying?
-- The listeners
-- Nobody; "implied" means "inferred"
-- The reader of the bulletin
-* The speaker, the pastor
-> Speakers imply; listeners infer.
-? Which is the most precise sentence?
-- Many people attended the crusade recently
-- A huge crowd attended the crusade soon
-* About 450 people attended the crusade on 12 May
-- Lots of people were impacted by the crusade
-> Numbers and dates replace vague words.
-? What does the ladder of abstraction describe?
-- A list of words in alphabetical order
-* A range of words from the most abstract to the most concrete
-- The steps in printing a book
-- A ranking of words by length
-> Hayakawa's ladder runs from abstract to concrete.
-? Which word is the most concrete?
-- development
-* borehole
-- welfare
-- empowerment
-> A borehole is something you can see and touch.
-? What is the best way to use an abstract word such as "accountability"?
-* Follow it with a concrete example or figure
-- Repeat it three times for emphasis
-- Avoid it in every kind of writing
-- Replace it with "things"
-> Abstract words need concrete support.
-? Why is "The meeting is next Sunday" risky in a written notice?
-- "Sunday" must always be abbreviated
-- Meetings cannot hold on Sundays
-- The sentence has a spelling error
-* Readers may disagree about which Sunday is meant
-> Relative dates are ambiguous; give the date.
-? Which revision removes the ambiguity in "Pastor Ade told Brother Musa that he would lead the service"?
-- Pastor Ade told Brother Musa that he would lead the service soon.
-- Pastor Ade told Brother Musa that he would lead the service, he said.
-* Pastor Ade told Brother Musa, "You will lead the service."
-- He told him that he would lead it.
-> Direct speech makes clear who will lead.
+? "The new rule will ___ every trader in the market."
+- effect
+* affect
+- infer
+- enforce
+> "Affect" is the verb meaning "have an influence on".
+? "Is that the time?" says your host, and looks at the door. What is he doing?
+* Implying
+- Inferring
+- Refuting
+- Enforcing
+> The speaker implies, and you infer.
+? Which sentence could a stranger check?
+* Forty-one people came on 12 May.
+- A great many people came.
+- There was a truly wonderful turnout from all parts of the town.
+- Attendance was very encouraging.
+> It has a number and a date.
+? "Transport; vehicles; buses; the 5.40 to Ore." What is happening as we read along?
+- The words get longer
+- The words get more abstract
+- The words get older
+* The words get more specific
+> We are coming down the ladder.
+? Bitzer's facts about the horse are all correct. What do they fail to do?
+- Get the teeth right
+- Use real words
+* Let us see one
+- Answer the teacher
+> Exact words must still be aimed at a reader.
+? "We believe in accountability." What should come next?
+- The same again, louder
+- Another abstract word
+- A quotation about it
+* An example of it
+> Never leave an abstract word alone.
+? On Wednesday you read, "The wedding is next Saturday." What will you do?
+- Go on both Saturdays
+* Ask for the date
+- Go this Saturday
+- Assume that it means the one after
+> "Next" is read in two ways.
+? "Ada told Bose that her bag was open." Whose bag was it?
+- Ada's
+- Bose's
+* We cannot tell
+- Somebody else's
+> A pronoun must point to one person only.
 
 # Strong verbs and careful modifiers | Verbs that work, modifiers that earn their place, and honest certainty.
 ## Strong verbs | James 1:22
@@ -265,6 +343,8 @@ Some verbs, such as "make", "give", "have", "take", "do" and "carry out", are us
 | provide assistance to | help, assist |
 
 The noun forms ("decision", "investigation") are called **nominalisations**. They are not wrong, and sometimes they are the right choice, but too many make writing slow and abstract. The course *Plain English and Concise Writing* treats them at sentence level; here, focus on noticing the action and giving it a verb.
+
+![A table: explained, he gave a reason; said, nothing more; admitted, it was his fault; claimed, I do not believe him; insisted, somebody had contradicted him.](/courses/word-choice-precision-concision-and-connotation/what-the-verb-says-about-him.svg "One fact, and five verbs. The accounts are late in all of them.")
 
 ### Verbs that carry precise meaning
 Many general verbs have more specific alternatives.
@@ -306,7 +386,19 @@ Revised with strong verbs: "Management **reviewed** the feeding programme. The r
 - Choosing dramatic verbs that exaggerate the facts.
 
 ### Try it
-Find ten sentences in a report or set of minutes. Underline every weak verb plus noun ("make a decision", "carry out an assessment") and every "there is / there are". Rewrite each sentence with one strong verb and a clear doer. Count the words saved.
+**1. Spot it.** Wake the verb: "The board held a discussion about the closure of the clinic."
+
+**2. Fix it.** Give the walk a verb: (a) a tired farmer; (b) a soldier on parade; (c) a man with a stone in his shoe.
+
+**3. Write it.** Count *is, was, there was* on one page of yours. Mend three of them.
+
+:::answers Try first, then open the answers
+1. "The board discussed closing the clinic." Two nouns have got up and gone to work.
+2. One good answer: *trudged, marched, limped*. Nobody needed an adverb. "Walked tiredly" is a man holding up a sign.
+3. Do not mend them all. *Is* is a good, honest word. It is only when it is hiding a better one that it has to move.
+:::
+
+**For your project:** Rewrite every "carry out", "make a" and "there was" in your piece. Enter the changes in your log.
 
 ### Key takeaways
 - Turn hidden actions (nominalisations) back into verbs.
@@ -348,6 +440,8 @@ In stories and reports of speech, adverbs attached to "said" often explain what 
 ### Modifiers in formal and technical writing
 In reports, specifications and contracts, the right modifiers are measurable: "a **20-litre** container", "a **three-year** contract", "**unpaid** invoices", "**overdue** by 30 days". Vague modifiers such as "good quality", "suitable", "modern" and "durable" invite disputes. A tender that asks for "durable plastic chairs" may receive anything; one that asks for "plastic chairs rated for 120 kg, with a one-year guarantee" will receive what it needs. When a modifier matters to a decision or a payment, make it measurable.
 
+![A marked advertisement for bread. Very, extremely, super amazing, totally, truly and the best bread you will ever eat are struck out in red. Below, the new version: baked before dawn, Surulere, soft and warm, in gold.](/courses/word-choice-precision-concision-and-connotation/what-the-baker-can-prove.svg "The baker's sentence. Red: words that every other baker also uses. (Illustrative example.)")
+
 ### Worked example
 A product description by a Lagos bakery (Illustrative example): "Our very delicious, extremely soft, super amazing and totally fresh bread is truly the best bread you will ever eat."
 
@@ -360,7 +454,19 @@ Revised: "Baked before dawn each morning in Surulere, our bread reaches your tab
 - Telling the reader what to feel instead of showing the facts.
 
 ### Try it
-Highlight every adjective and adverb in a page of your writing. Apply the three tests to each. Delete or replace at least half. Read both versions aloud and note which sounds stronger and more believable.
+**1. Spot it.** Which adjective is doing some work? "A *beautiful*, *amazing*, *two-storey* house."
+
+**2. Fix it.** Show it, and do not say it: "Sister Ngozi is a very kind person."
+
+**3. Write it.** Take one paragraph. Cut every adjective. Put back only the ones that you miss. How many?
+
+:::answers Try first, then open the answers
+1. *Two-storey*. The others tell us how somebody felt about the house. This one tells us that there will be stairs.
+2. One good answer: "When the new teacher's baby was ill, Sister Ngozi was found asleep in the corridor of the hospital, with a flask of tea." Nobody has said *kind*, and nobody needs to.
+3. Two or three. The nouns had been waiting for some room.
+:::
+
+**For your project:** Put every modifier in your piece through the three tests. Record ten that you cut.
 
 ### Key takeaways
 - Choose a strong noun or verb before reaching for a modifier.
@@ -387,6 +493,8 @@ Do not simply swap "very important" for "crucial" everywhere; ask whether the th
 
 ### Hedges
 Hedges show limits of knowledge: "may", "might", "could", "appears", "suggests", "probably", "likely", "in most cases", "about". In academic, scientific, legal and news writing, hedges are essential for honesty. "The data **suggest** that the new syllabus improved results" is more accurate than "The data **prove**..." when other factors were not controlled.
+
+![Four rows with bars growing longer. My cough got better: a fact, about me. Some people find that it helps: they say so. It may help: a careful study is needed. It cures: red, proof is needed, and there is none here.](/courses/word-choice-precision-concision-and-connotation/how-loud-is-the-claim.svg "One leaf, one cough, and four claims. (Illustrative example.)")
 
 ### Calibrating certainty
 Match your words to your evidence. One way to think of it is as a scale.
@@ -434,7 +542,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Using absolutes ("always", "never", "everyone") that are not literally true.
 
 ### Try it
-Take an opinion piece or a report you wrote. Mark every intensifier, hedge and absolute word. For each, ask: Does my evidence support exactly this level of certainty? Rewrite at least ten words or phrases so that the confidence matches the evidence.
+**1. Spot it.** Which is honest? (a) "Everybody loves the new timetable." (b) "Of the thirty parents we asked, twenty-two prefer it."
+
+**2. Fix it.** Take out the extra hedges: "It would seem that there might possibly be some sort of leak."
+
+**3. Write it.** Find an *always* or a *never* of yours. Can you think of one exception?
+
+:::answers Try first, then open the answers
+1. (b). If (a) were true, he would not have needed to say it so loudly.
+2. One good answer: "There seems to be a leak." You are allowed one. If your foot is wet, you do not need even that.
+3. If you can, so will your reader, and she will stop listening to you while she enjoys it.
+:::
+
+**For your project:** Check every claim in your piece against its evidence. Turn it up, or turn it down. Then share your revision so far on the forum, as above.
 
 ### Key takeaways
 - Replace "very" + weak word with one exact word, and only claim importance where it is real.
@@ -443,54 +563,54 @@ Take an opinion piece or a report you wrote. Mark every intensifier, hedge and a
 - Use absolutes only when they are literally true.
 
 ### Quiz
-? Which is the strongest rewrite of "The committee made a decision to carry out an investigation"?
-- The committee made the decision of investigating
-- A decision was made for an investigation to be carried out
-* The committee decided to investigate
-- There was a decision by the committee about investigating
-> Turning nominalisations back into verbs makes the sentence direct.
-? Why might "The treasurer admitted that the accounts were late" be unfair if the delay was not his fault?
-- "Admitted" is a spelling error
-* "Admitted" implies a fault that "explained" does not
-- "Admitted" is too informal
-- "Admitted" means "entered a hospital"
-> Verbs carry meanings beyond "said"; choose the accurate one.
+? "There was an agreement by the elders to sell the land." Who did what?
+- The land agreed
+* The elders agreed to sell the land
+- Nobody did anything
+- The agreement sold the elders
+> Give the action a verb, and the verb a doer.
+? The treasurer was ill, and the accounts were late. You report that he "admitted" it. What have you done to him?
+- Praised him
+* Suggested that it was his fault
+- Said that he was ill
+- Been neutral
+> "Admitted" carries blame, and "explained" does not.
 ? Which rewrite removes a weak "There were" opening?
-* The traders complained about the new levy
 - There were complaints from the traders about the new levy
 - There existed complaints about the new levy from traders
+* The traders complained about the new levy
 - Complaints there were from the traders about the levy
 > A doer and a strong verb replace "there were".
-? What is wrong with "Mistakes were made" in an official apology from the finance office?
-- It uses the wrong tense
-- It is too long
-- It names too many people
-* It hides who made the mistakes
-> The passive can avoid responsibility.
-? Which phrase contains a redundant modifier?
-- two-bedroom flat
-- red car
-- early morning service
-* completely finished
-> "Finished" already means complete.
-? Which reference-letter sentence is most convincing?
-- Mr Bello is an excellent, hardworking and dedicated teacher
-- Mr Bello is a truly amazing and wonderful teacher
-* In five years Mr Bello has never missed a lesson, and his pass rate has risen from 48% to 81%
-- Mr Bello is very, very good
-> Facts persuade more than judgement adjectives.
-? Which sentence is best calibrated to limited evidence?
-- The survey proves beyond doubt that the timetable caused perfect attendance
-* The survey suggests that the new timetable improved attendance
-- It could perhaps possibly be that attendance may have somewhat improved
-- Attendance improved because of the timetable, everyone knows
-> One honest hedge matches limited evidence.
-? When is "never" appropriate?
-* When it is literally true or states a strict rule
-- Whenever you want to sound confident
-- In every sentence of a persuasive essay
-- When describing the habits of a whole group of people
-> Absolutes are easily disproved unless literally true.
+? "Mistakes were made," says the finance office. What do we still not know?
+- Whether there were any
+- How to spell "mistakes"
+- What a finance office is
+* Who made them
+> The passive has hidden the doer.
+? "It was a totally unanimous vote." Which word can go?
+- unanimous
+- vote
+* totally
+- was
+> A vote is unanimous, or it is not.
+? Which line in a reference would get Mr Bello the job?
+- He is excellent.
+- He is a very hardworking and dedicated teacher of the highest calibre.
+- I like him.
+* He has not missed a lesson in five years.
+> A fact lets the reader reach "excellent" alone.
+? Six of ten mothers said that the new hours suited them. What may you write?
+* Most of the mothers we asked liked the new hours.
+- Mothers love the new hours.
+- The new hours have been proved to be a complete success with families.
+- It is possible that some mothers may perhaps like them.
+> It says how many, and who was asked.
+? Where does "never" belong?
+* "Never leave the pump running."
+- "Young people never read."
+- "Our team never makes mistakes."
+- "Politicians never tell the truth."
+> It is a rule. The others can be broken by one example.
 
 # Concision: every word working | Redundancy, empty phrases and cutting with care.
 ## Redundancy | Ecclesiastes 5:2
@@ -538,12 +658,14 @@ Words such as "in colour", "in size", "in shape", "in nature" and "period of tim
 Legal and formal writing often uses pairs such as "null and void", "each and every", "full and complete" and "aid and abet". Some have legal history and are kept in contracts on a lawyer's advice; in ordinary writing, choose one word. "We are grateful and thankful" → "We are grateful."
 
 ### When repetition is deliberate
-Not all repetition is redundancy. Repetition for emphasis or rhythm is a rhetorical tool: "Verily, verily, I say unto you" (John 3:3). The test is purpose: deliberate repetition adds force; accidental redundancy only adds words.
+Not all repetition is redundancy. Repetition for emphasis or rhythm is a rhetorical tool: "Verily, verily, I say unto you" (John 5:24). The test is purpose: deliberate repetition adds force; accidental redundancy only adds words.
+
+![A marked notice. Each and, is hereby reminded to, back, which are, in colour, at this point in time, back and future are struck out in red.](/courses/word-choice-precision-concision-and-connotation/cut-by-half.svg "The notice about the green forms. The words struck out were saying what another word had said. (Illustrative example.)")
 
 ### Worked example
 A meeting notice (Illustrative example): "Each and every member is hereby reminded to return back the forms, which are green in colour, at this point in time. Please revert back if you have any future plans to travel."
 
-Revised: "Every member should return the green forms now. Please let us know if you plan to travel." Thirty-six words have become seventeen, and nothing is lost.
+Revised: "Every member should return the green forms now. Please let us know if you plan to travel." Thirty-three words have become seventeen, and nothing is lost.
 
 ### Common mistakes
 - Adding "back", "again" or "together" to verbs that already contain the idea.
@@ -552,7 +674,19 @@ Revised: "Every member should return the green forms now. Please let us know if 
 - Mistaking deliberate repetition for redundancy, or redundancy for emphasis.
 
 ### Try it
-Search a page of your writing for the redundant phrases in the tables. Then read the page slowly and look for any word whose meaning is already contained in a neighbouring word. Cut them and count the words saved.
+**1. Spot it.** What is redundant? "The two twins returned back at 6 a.m. in the morning."
+
+**2. Fix it.** Cut it: "My own personal opinion is that we should join together in unity."
+
+**3. Write it.** Which redundant phrase do *you* say? Ask somebody at home. They will know.
+
+:::answers Try first, then open the answers
+1. *Two, back,* and *in the morning* (or *a.m.*). Six words will do the work of eleven.
+2. One good answer: "I think that we should unite." Twelve words have become six, and there is a man left in it.
+3. There is no shame in it. In speech we need the time to think. On paper, the reader has to wait while we do.
+:::
+
+**For your project:** Hunt for redundancy in your piece. Enter at least five in the log.
 
 ### Key takeaways
 - Redundancy says the same thing twice; cut the extra word.
@@ -608,8 +742,10 @@ Words such as "thing", "area", "aspect", "factor", "situation", "case", "nature"
 
 For sentence-level methods such as cutting nominalisations and restructuring long sentences, see *Plain English and Concise Writing*.
 
+![Two blocks of squares. The first letter has 49, only eight of them gold. The revision has 20, more than half of them gold.](/courses/word-choice-precision-concision-and-connotation/every-word-a-square.svg "The letter from the NGO, a square for each word. Gold: words that tell the reader something. (Illustrative example.)")
+
 ### Worked example
-A letter from an NGO (Illustrative example): "We would like to take this opportunity to inform you that due to the fact that the funding situation is basically uncertain at the present time, it is necessary that we postpone the training workshop that was scheduled for the purpose of building capacity in the area of record-keeping." (52 words)
+A letter from an NGO (Illustrative example): "We would like to take this opportunity to inform you that due to the fact that the funding situation is basically uncertain at the present time, it is necessary that we postpone the training workshop that was scheduled for the purpose of building capacity in the area of record-keeping." (49 words)
 
 Revised: "Because our funding is uncertain, we must postpone the record-keeping workshop. We will send a new date by 30 May." (20 words)
 
@@ -622,7 +758,19 @@ The revision adds a useful fact (when the new date will come) and still says eve
 - Cutting so hard that the necessary facts disappear.
 
 ### Try it
-Take an email or letter of at least 200 words that you have written. Apply the four-step method. Aim to cut 20% without losing any fact. Then add one useful fact that was missing.
+**1. Spot it.** Where does this sentence begin? "I would just like to say that, basically, as we all know, the gate is broken."
+
+**2. Fix it.** Make each of these one word: *in the event that; prior to; at the present moment; has the ability to*.
+
+**3. Write it.** Write a message of forty words. Now write it in twenty. What did you lose?
+
+:::answers Try first, then open the answers
+1. At *the gate*. The twelve words before it are a man clearing his throat.
+2. *If; before; now; can.* Four small words have replaced fourteen, and nobody will write to ask where they went.
+3. Generally nothing, or a greeting. If it was the greeting, put it back.
+:::
+
+**For your project:** Take 15% out of your piece. Count before, and count after.
 
 ### Key takeaways
 - Replace wordy phrases with their short forms by default.
@@ -640,6 +788,8 @@ Before cutting, ask what each word does. Keep words that:
 - **link ideas**: "however", "therefore", "for example" guide the reader;
 - **give necessary context**: a date, a place, a reason;
 - **carry rhythm or emphasis** in speeches, sermons and stories.
+
+![A curve like a hill. At 4 words, Send the report, he feels ordered about. At 14 words, gold, at the top, he feels respected. At 60 words he feels tired, and he has forgotten what was asked.](/courses/word-choice-precision-concision-and-connotation/too-short-too-long.svg "Words in the message, and how the elder felt when he had read it. (Drawn to show the idea. Not a measurement.)")
 
 ### Concision and culture
 In many Nigerian settings, letters and messages begin with greetings and courtesies that some international style guides would call wordy. "Good morning sir. I trust you and your family are well" is natural and respectful in a letter to an elder or a senior colleague. Keep such courtesies where they are expected, but keep them short, and do not let them bury the request. One courteous sentence, then the point.
@@ -680,7 +830,19 @@ The revision is longer, but every word works: greeting, request, date, time, pur
 - Letting long courtesies bury the request.
 
 ### Try it
-Write a request to a senior person (a pastor, principal or manager) three ways: too curt, overloaded and balanced. Ask someone from your community which they would prefer to receive, and why.
+**1. Spot it.** Which words would you *not* cut? "Good morning, Mama. I hope your knee is better. Please could you send Tunde's form today?"
+
+**2. Fix it.** Warm this up with five words: "Rehearsal moved. Friday, 6 p.m."
+
+**3. Write it.** What does your family say at the beginning of a letter? What would be lost without it?
+
+:::answers Try first, then open the answers
+1. *I hope your knee is better*. It is not information, and she will remember it after she has forgotten the form.
+2. One good answer: "Rehearsal has moved to Friday, 6 p.m. Sorry for the short notice." The *sorry* has done it.
+3. A guide from another country may call it padding. You know who is going to read it. The guide does not.
+:::
+
+**For your project:** Read your shortened piece as the person who will receive it. Put back one thing.
 
 ### Key takeaways
 - Concision means every word works, not that every message is short.
@@ -689,54 +851,54 @@ Write a request to a senior person (a pastor, principal or manager) three ways: 
 - Over-cutting is as harmful as padding.
 
 ### Quiz
-? Which phrase is redundant?
-* return back
-- return
-- go back
-- reply
-> "Return" already means go back.
+? "Please ___ the form by Friday."
+- return back
+* return
+- revert back
+- return it back to
+> "Return" already means "send back".
 ? What is the standard international form of "We shall discuss about the budget"?
 - We shall discuss on the budget
+* We shall discuss the budget
 - We shall discuss about on the budget
 - We shall discussing the budget
-* We shall discuss the budget
 > "Discuss" takes a direct object without "about".
 ? Which revision removes a redundant category word?
 - The uniform is blue in colour
 - The uniform is coloured blue in colour
-* The uniform is blue
 - The uniform is of a blue colour nature
+* The uniform is blue
 > "Blue" is already a colour.
-? When is repetition not redundancy?
-- When the writer is in a hurry
-* When it is deliberate, for emphasis or rhythm
-- When the words are long
-- Never; all repetition is redundancy
-> Purposeful repetition is a rhetorical tool.
+? "Verily, verily, I say unto you." Is the second "verily" redundant?
+- Yes, and it should be cut
+- Yes, because it is an old word
+- No, since nobody would notice
+* No, it is there for weight
+> Repetition with a purpose adds force.
 ? What is the concise form of "due to the fact that"?
 - due to
-* because
 - owing to the fact of
+* because
 - for the reason being that
 > "Because" does the same work in one word.
-? What should you usually do with "It is important to note that the deadline is Friday"?
-* Begin with the point: "The deadline is Friday"
-- Add "very" before "important"
-- Move it to the end of the letter
-- Repeat it twice
-> Throat-clearing openings delay the point.
-? Which words should usually be kept when cutting a letter to an elder?
-- Every filler word
-- "Basically" and "actually"
-- Three paragraphs of courtesies
-* A brief greeting and "please" and "thank you"
-> Courtesy words do real work in such letters.
-? What is wrong with "Meeting moved. Venue changed. Bring docs."?
-- It is too long
-- It uses too many courtesies
-* It has been cut so far that necessary facts are missing
-- It contains redundant categories
-> Over-cutting removes the facts readers need.
+? "It should be mentioned that the bridge is closed." Where should this begin?
+* At "the bridge"
+- At "mentioned"
+- Where it does
+- With "Please note that"
+> Take out the throat-clearing.
+? You are cutting a letter to your grandfather's oldest friend. What stays?
+- "Basically"
+- "It is necessary to state that"
+* The greeting, and "please"
+- Everything, out of respect
+> Courtesy does real work.
+? "Venue changed. Bring docs." What will happen next?
+* Everybody will ring you up
+- Everybody will come
+- Nobody will be confused
+- The venue will change
+> It has been cut until the facts fell out.
 
 # Connotation and honesty | Associations, loaded language, euphemism, jargon and cliché.
 ## Denotation and connotation | Proverbs 18:21
@@ -773,6 +935,8 @@ Connotations change with setting. "Aggressive" is negative for a person's manner
 ### Connotation in names and labels for groups
 The words we use for groups of people carry strong connotations, and they can wound. Labels such as "the less privileged", "the handicapped" or tribal nicknames reduce people to one feature or carry contempt. Prefer descriptions that put people first and are accurate: "families on low incomes", "people with disabilities", or the group's own preferred name. The course *Inclusive and Respectful Language* develops this further. The test is simple: would the people described accept these words if they read them?
 
+![Three sheets. Red words: mob, disgruntled, stormed, demanding. No coloured words: a group of traders went to ask. Gold words: marched peacefully, appeal.](/courses/word-choice-precision-concision-and-connotation/one-crowd-three-reporters.svg "Three sentences about the same morning. Colour the words that take a side. (Illustrative example.)")
+
 ### Worked example
 Two reports of the same event (Illustrative examples):
 - "A **mob** of **disgruntled** traders **stormed** the council office, **demanding** a reversal of the levy."
@@ -788,7 +952,19 @@ The first suggests disorder and threat; the second is neutral; the third suggest
 - Using connotation to slant a description beyond what the facts support.
 
 ### Try it
-Choose a person or event you know well. Write a description of three sentences using positive connotations, then one with negative connotations, then one that is strictly neutral. Mark the words that changed. Which version would you use in minutes, in a reference and in a story?
+**1. Spot it.** Neutral, warm or cold? *Childish, childlike, young.*
+
+**2. Fix it.** Report this without taking a side: "The so-called committee rammed through its pet scheme."
+
+**3. Write it.** Describe your own street in two sentences that would make a stranger want to live there. Then in two that would send him away. Did you tell a lie in either?
+
+:::answers Try first, then open the answers
+1. *Childish*, cold; *childlike*, warm; *young*, neutral. Two letters have turned a complaint into a blessing.
+2. One good answer: "The committee approved the plan by seven votes to four." The four are in it. A reader may now decide for himself whether there was any ramming.
+3. Probably not. That is what is so serious about it. You can mislead people without one false word.
+:::
+
+**For your project:** Do the connotation exercise: one event, three ways. Say which you would put in the minutes.
 
 ### Key takeaways
 - Denotation is the literal meaning; connotation is the feeling and judgement a word carries.
@@ -808,6 +984,8 @@ Signs of loaded language:
 - Words that assume the conclusion ("the so-called experts", "the infamous policy").
 
 In opinion writing, strong words are allowed if they are fair and backed by evidence. In news, minutes and reports, they are not.
+
+![A square divided in four. Across: spares feelings, or not. Down: tells the fact, or hides it. She has passed on: kind and clear, gold. Your contract will not be renewed: plain and clear. Negative growth and collateral damage: hides it, red. We may be exploring your future: seems kind, and hides it, red.](/courses/word-choice-precision-concision-and-connotation/kind-or-hiding.svg "Two questions to ask about a soft word.")
 
 ### Euphemism
 A **euphemism** replaces a harsh or embarrassing word with a gentler one.
@@ -844,7 +1022,19 @@ Revised, honest and measured: "An audit found that ₦2.3 million was missing fr
 - Using harsh plain words where a kind, accurate euphemism serves a grieving reader better.
 
 ### Try it
-Collect five examples of loaded language or euphemism from news, adverts, official statements or social media. For each, write a neutral version and decide whether the original was fair, kind or deceptive. Explain your judgement in one sentence each.
+**1. Spot it.** Kind, or hiding? (a) "Papa went home at dawn, with all of us round him." (b) "There was an irregularity in the offering."
+
+**2. Fix it.** Tell the truth, gently, in one sentence: the school trip is cancelled because the money was spent on something else.
+
+**3. Write it.** Find a soft word in this week's news. What is it standing in front of?
+
+:::answers Try first, then open the answers
+1. (a) is kind. Everybody knows what happened, and how. (b) is hiding, and by Sunday the whole church will have imagined something worse than the truth.
+2. One good answer: "We are sorry: the trip is cancelled, because we used the bus money to mend the roof, and we should have asked you first." It hurts once.
+3. Ask it: *who did what to whom?* If the word cannot answer, it was put there on purpose, or by somebody who was frightened.
+:::
+
+**For your project:** Look for one place in your piece where you were not quite brave enough. Write the plain word.
 
 ### Key takeaways
 - Loaded words push readers to a judgement; keep them out of neutral writing.
@@ -883,12 +1073,38 @@ Fresh language does not mean strange or decorative language. It usually comes fr
 3. **Plain statement**, which often feels fresher than a worn image.
 4. **A new comparison** drawn from your own world, when a comparison helps: "The office printer works like a tired generator: loud, slow and likely to stop."
 
+![Two sheets. The first tribute is all grey: pillar of the community, timber and calibre, extra mile. The second is mostly gold: repaired every broken chair in St Peter's hall, there before the fire service, carrying out her stock.](/courses/word-choice-precision-concision-and-connotation/who-could-this-be-about.svg "Grey: words that would fit anybody's father. Gold: words that would fit only this one. (Illustrative example.)")
+
 ### Worked example
 A birthday tribute (Illustrative example): "Last but not least, our dear father is a pillar of the community, a man of timber and calibre who always goes the extra mile. At the end of the day, words cannot express how much he means to us."
 
 Revised: "Our father has repaired every broken chair in St Peter's church hall at least once, without being asked and without charging a kobo. When our neighbour's shop burned down, he was there before the fire service, carrying out her stock. We love him for the quiet way he keeps showing up."
 
 The revision replaces six clichés with three true details. The reader now knows the man.
+
+### A finished revision, with its log
+Here is a tribute read at the retirement of a school caretaker. (Illustrative example: the school and the people are invented.)
+
+**First version (102 words).** "It is with great pleasure and a deep sense of joy that we gather here today to celebrate the retirement of our very own Mr Danladi, a man who needs no introduction. For the past thirty years of dedicated service, he has worked tirelessly and selflessly to ensure that the school was always clean and secure at all times. He is a humble, hardworking, honest and dependable person, who always went the extra mile for each and every one of us. Words cannot express our gratitude and appreciation. We wish him a happy retirement and all the best in his future endeavours."
+
+**The revision:**
+
+> **[1]** Mr Danladi has opened the gate of this school about six thousand times. **[2]** He opens it at ten to six, because in 1994 a girl called Grace was dropped there early, in the rain, and he has not forgotten.
+>
+> **[3]** He knows which window sticks, and which boy is not eating. He has never once told a teacher that a classroom was left dirty. He has swept it, and left the broom standing by the door. **[4]** We have all understood the broom.
+>
+> **[5]** He retires on Friday. The new man has been told about the windows. **[6]** We are not sure how to tell him about the boy.
+
+| Mark | Was | Is | Type of change |
+|---|---|---|---|
+| 1 | "thirty years of dedicated service" | about six thousand times | Precision. And *about*, because nobody counted |
+| 2 | "went the extra mile for each and every one of us" | Grace, in the rain | Cliché and redundancy, replaced by a fact |
+| 3 | "humble, hardworking, honest" | He has swept it, and left the broom | Judgement adjectives, shown and not told |
+| 4 | — | We have all understood the broom | A new image, from his own cupboard |
+| 5 | "a happy retirement" | He retires on Friday | A plain verb |
+| 6 | "Words cannot express" | We are not sure how to tell him | The same feeling, and now it means something |
+
+**What it costs.** To write the first version you need five minutes. To write the second, you must ask people. The girl in the rain came from the bursar, and the broom from a teacher who had been ashamed of it for years. That is where fresh language comes from. You do not think of it. You go and get it.
 
 ### Common mistakes
 - Reaching for stock phrases in tributes, speeches and openings.
@@ -897,7 +1113,19 @@ The revision replaces six clichés with three true details. The reader now knows
 - Inventing details in tributes or reports to sound fresh; details must be true.
 
 ### Try it
-Read a tribute, a speech or a proposal (your own or a published one). Underline every cliché and buzzword. Replace at least five with specific, true details or plain statements. Read both versions to someone and ask which made the subject clearer.
+**1. Spot it.** Which phrase has died? "The *lion's share* of the *beans* went to the *youngest*."
+
+**2. Fix it.** Replace the cliché with something seen: "He was a tower of strength in our time of need."
+
+**3. Write it.** Read aloud the last tribute that you heard, or wrote. Change the name to somebody else's. Is it still true?
+
+:::answers Try first, then open the answers
+1. *Lion's share*. Nobody saw a lion. *Most* will do.
+2. One good answer: "For nine days he came at six, lit our stove, and went to work." You could not draw the tower. You could draw the stove.
+3. If it is, the person was not in it.
+:::
+
+**For your project:** Finish your revision and its log of thirty entries. In your reflection, name the three habits that you will keep.
 
 ### Remember it
 ![Memory chart in rows and columns: Same fact, different feeling. Columns: Warm, Neutral, Cold. Careful with money, thrifty, economical, mean; Sure of himself, confident, certain, arrogant; Thin, slender, thin, scrawny; Firm, determined, firm, stubborn; Curious, interested, curious, nosy; Young, youthful, young, childish.](/courses/word-choice-precision-concision-and-connotation/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -909,54 +1137,54 @@ Read a tribute, a speech or a proposal (your own or a published one). Underline 
 - Fresh language comes from close looking, specific detail and plain statement.
 
 ### Quiz
-? What is connotation?
-- The dictionary definition of a word
-- The spelling of a word in British English
-* The feelings and judgements a word carries beyond its literal meaning
-- The history of a word's origin
-> Connotation is the associations a word carries.
+? "Slender" and "skinny" describe the same girl. What is the difference?
+* How the speaker feels
+- Her weight
+- The spelling
+- How old she is
+> That is connotation.
 ? Which word has a negative connotation?
 - thrifty
-* stingy
 - prudent
 - careful
+* stingy
 > All describe care with money; "stingy" criticises.
-? Which word choice suits official minutes?
-* A group of traders went to the council office to ask for the levy to be reversed
-- A mob of disgruntled traders stormed the council office
-- Heroic market women bravely marched to fight the wicked levy
-- Troublemakers invaded the council office
-> Records need neutral words.
+? You are taking the minutes. Which will you write?
+- The brave women of our market spoke up for justice.
+* The traders asked the council to reverse the levy.
+- An angry mob besieged the council.
+- The usual troublemakers complained again.
+> Minutes take nobody's side.
 ? Which euphemism is usually appropriate?
+* "Passed on" in a condolence message
 - "Negative growth" in an annual report
 - "Collateral damage" for civilian deaths
 - "Misappropriation" when money was stolen
-* "Passed on" in a condolence message
 > Kind euphemisms in grief protect feelings without hiding facts.
-? What did William Lutz mean by doublespeak?
-- Speaking two languages in one sentence
-- Repeating words for emphasis in sermons
-- Using two synonyms for variety
-* Language designed to mislead while appearing to communicate
-> Doublespeak hides facts behind pleasant or vague terms.
+? A company calls its sackings "a journey of rightsizing". What would William Lutz have called that?
+- A proverb
+* Doublespeak
+- Courtesy
+- Precision
+> It seems to tell us something, and hides it.
 ? Which sentence is kind in tone and clear in content?
 - Your services are no longer required, effective immediately, end of story
 - Your position has been subjected to a rightsizing realignment
-* We are sorry to tell you that your contract will not be renewed
 - We are exploring alternative pathways for your future journey
+* We are sorry to tell you that your contract will not be renewed
 > Kindness belongs in tone, not in hiding the fact.
-? Which is the best replacement for "a prayer warrior" in a tribute?
-- She was a mighty prayer warrior of note
-* She never missed the 6 a.m. Tuesday prayer meeting, even in the rains
-- She was a woman of timber and calibre in prayer
-- At the end of the day, she prayed
-> A specific, true detail honours a person more than a cliché.
-? What should you do with "We will leverage stakeholder synergies"?
-* Write what you will actually do and with whom
-- Add more buzzwords for effect
-- Put it in bold
-- Replace "leverage" with "utilise"
-> Buzzwords should be replaced by concrete meaning.
+? Which line could be about only one woman?
+- She was a woman of virtue.
+- She was a mother to all, and a pillar of the community in every way.
+* She lent me her shoes for my interview, and walked home in mine.
+- She will be greatly missed.
+> A true detail shows the person.
+? "We leverage synergies." What would you ask the writer?
+- "Can you use a longer word?"
+- "Is it in bold?"
+* "What do you do on Mondays?"
+- "How do you spell it?"
+> The answer to that is what he should have written.
 
 @assignment Capstone project: a word-choice revision portfolio
 Show that you can revise real writing for precision, concision and honest connotation. Submit everything as one document.
@@ -983,48 +1211,48 @@ All work must be your own; do not use AI tools to revise the piece or write the 
 (Illustrative example.)
 
 @final
-? Which sentence uses "infer" correctly?
-* From his silence, we inferred that he disagreed
-- He inferred to us that he disagreed
-- The letter inferred that fees would rise
-- She inferred the room quietly
-> Listeners and readers infer; speakers and writers imply.
-? Which is the most precise revision of "Prices have risen greatly recently"?
-- Prices have gone up a lot lately
-- Prices have hugely skyrocketed recently
-- Prices have been impacted in recent times
-* Between January and March, a bag of rice rose from ₦60,000 to ₦78,000 (illustrative figures)
-> Numbers and dates make the claim precise.
-? According to the ladder of abstraction, which is the most specific?
-- livestock
-- farm assets
-* Mama Bisi's three brown goats
-- wealth
-> The lowest rung is the most concrete and specific.
-? Which word is ambiguous in "Payment is due biweekly"?
-- payment
-* biweekly
-- is
-- due
-> "Biweekly" can mean twice a week or every two weeks.
-? What is a nominalisation?
-- A noun turned into a name
-* An action turned into a noun, such as "decision" from "decide"
-- A word borrowed from another language
-- A redundant pair of words
-> Nominalisations often hide strong verbs.
+? She said nothing, and looked at her shoes. "From this I ___ that she had lost the key."
+- implied
+* inferred
+- effected
+- insisted
+> The one who works it out infers.
+? "Prices have gone up a lot lately." What does the reader need?
+* Which price, from what, to what, and when
+- A stronger word than "a lot"
+- An exclamation mark
+- The word "skyrocketed"
+> Put facts where the vague words were.
+? A fund-raising letter says "empowerment". What would move the reader more?
+- "Transformation"
+- "Holistic empowerment for all members of the community"
+- The word in capitals
+* A child, a fee and a term
+> Come down the ladder.
+? "The board will sanction the plan." Why might the staff be worried?
+- It is in the future
+* It could mean "punish"
+- The board is large
+- The plan is not named
+> "Sanction" has two opposite meanings.
+? "Decide" has gone to sleep inside which word?
+- December
+- decent
+- deciduous
+* decision
+> A nominalisation is a verb turned into a noun.
 ? Which is a stronger choice than "walked slowly and heavily"?
-* trudged
 - walked very slowly
+* trudged
 - walked in a slow and heavy manner
 - went
 > A precise verb replaces a weak verb and modifiers.
-? Which modifier passes the information test?
-- lovely
-- amazing
-- truly
-* two-bedroom
-> It adds a fact the reader needs.
+? You are buying a water tank. Which word in the advertisement will you check?
+- superb
+- quality
+* 500-litre
+- reliable
+> It can be measured.
 ? Which sentence best matches certainty to evidence from one small survey?
 - The survey proves that all parents love the new timetable
 - Every parent in Nigeria prefers the new timetable
@@ -1032,41 +1260,41 @@ All work must be your own; do not use AI tools to revise the piece or write the 
 - It could perhaps possibly be that some parents may to an extent prefer it
 > One honest hedge suits limited evidence.
 ? Which phrase is redundant?
+* PIN number
 - PIN
 - password
-* PIN number
 - account number
 > The N in PIN already stands for "number".
-? What is the concise form of "in the event that"?
-- when it happens that
-* if
-- in case of the event
-- supposing the event that
-> "If" does the same work.
-? Which word in a letter to an elder is usually worth keeping?
-* please
+? "In the event that it rains, we shall be inside." Mend the beginning.
+- In the event of it raining
+- Should there be an event of rain
+* If it rains
+- When and if it rains
+> Four words have done the work of one.
+? Which of these would you leave in a letter to an elder?
 - basically
+* please
 - actually
 - needless to say
-> Courtesy words do real work.
+> Courtesy is not clutter.
 ? Which word has a positive connotation?
+* resolute
 - stubborn
 - pig-headed
 - obstinate
-* resolute
 > All describe determination; "resolute" praises it.
-? Which is an example of deceptive euphemism?
-- Saying "passed on" in a condolence card
-- Using "restroom" on a sign
-- Saying "went to be with the Lord" in a church notice
-* Calling stolen funds "a negative variance" in a financial report
-> Euphemism becomes deceptive when it hides facts readers need.
-? Which revision best replaces the cliché "at the end of the day"?
-- When all is said and done
-- At the close of the day's business
-* Cut it or use "finally" if a signal is needed
-- In the final analysis of the day
-> Replace a cliché with plain words or nothing.
+? Which soft word is hiding something?
+- "she went to be with the Lord"
+- "the ladies' room"
+- "he has gone to his rest"
+* "a negative variance in the building fund"
+> Somebody has the money, and the words do not want to say so.
+? "At the end of the day, we need a new roof." What would you do with the first six words?
+* Cut them
+- Move them to the end
+- Write "when all is said and done"
+- Put them in quotation marks
+> The sentence begins at "we".
 
 @reading
 - William Strunk Jr and E. B. White, The Elements of Style
@@ -1075,3 +1303,4 @@ All work must be your own; do not use AI tools to revise the piece or write the 
 - Joseph M. Williams, Style: Lessons in Clarity and Grace
 - Steven Pinker, The Sense of Style
 - William Zinsser, On Writing Well
+- Charles Dickens, Hard Times (1854)

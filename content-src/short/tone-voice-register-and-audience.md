@@ -231,7 +231,7 @@ The channel also moves the level. The same message to the same person may be sli
 
 :::answers Try first, then open the answers
 1. (a) frozen; (b) consultative; (c) casual, or intimate if she is already holding your bag.
-2. One good answer: "Please leave the building by six." It has lost nine words and none of its authority.
+2. One good answer: "Please leave the building by six." It has lost seven words and none of its authority.
 3. Most of us go *up*. We put on a borrowed suit, and it is a little long in the arms.
 :::
 
