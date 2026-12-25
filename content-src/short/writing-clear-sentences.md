@@ -1,11 +1,12 @@
 @slug writing-clear-sentences
+@standard 2
 @title Writing Clear Sentences
 @category foundations
 @level Foundation
 @effort 2–3 hours a week
 @hours 10–12 hours
 @summary Write sentences readers understand the first time: one main idea each, a clear subject and a strong verb near the start, sensible length, complete sentence boundaries, modifiers and pronouns in the right place, parallel lists and positive, direct statements, with a step-by-step method for revising any sentence.
-@about The sentence is the basic unit of meaning in writing. When sentences are clear, readers move through a letter, report or story without effort; when they are not, readers stop, reread, guess and sometimes misunderstand. Most unclear sentences fail for a small number of reasons: they try to say too much, they hide the main action, they run on without proper boundaries, they place words where they point to the wrong thing, or they bury a simple statement under negatives. This course teaches you to recognise and fix each of these problems. You will learn to give each sentence one main idea; to put a clear subject and a strong verb near the start; to manage sentence length; to mark sentence boundaries correctly; to place modifiers and pronouns so that they point where you intend; to build parallel lists; and to state things positively and directly. The final lesson gives you a step-by-step method for revising any sentence. Every lesson uses short, practical examples from Nigerian schools, churches, offices, markets and newsrooms.
+@about The sentence is the basic unit of meaning in writing. When sentences are clear, readers move through a letter, report or story without effort; when they are not, readers stop, reread, guess and sometimes misunderstand. Most unclear sentences fail for a small number of reasons: they try to say too much, they hide the main action, they run on without proper boundaries, they place words where they point to the wrong thing, or they bury a simple statement under negatives. This course teaches you to recognise and fix each of these problems. You will learn to give each sentence one main idea; to put a clear subject and a strong verb near the start; to manage sentence length; to mark sentence boundaries correctly; to place modifiers and pronouns so that they point where you intend; to build parallel lists; and to state things positively and directly. The final lesson gives you a step-by-step method for revising any sentence. Every lesson uses short, practical examples from Nigerian schools, churches, offices, markets and newsrooms. Every lesson has a chart, a map or a marked-up text, and three exercises with answers you open after trying. You will study the story of Naaman, who was angry because an instruction was too plain, and a tangled circular made clear, sentence by sentence.
 @audience Students, secretaries, administrators, church and organisation workers, young professionals, job seekers and anyone who wants their everyday and professional writing to be understood the first time.
 @prerequisites None: open to everyone. Builds on: English Grammar: Parts of Speech and Sentence Structure. Leads to: Sentence Style: Variety, Rhythm, Emphasis and Elegance.
 @objectives
@@ -28,6 +29,8 @@
 
 ### What "one main idea" means
 A sentence may contain several pieces of information, but they should serve one main point. "The choir will rehearse on Friday at 5 p.m. in the church hall" contains a time, a day and a place, but one main idea: when and where the choir rehearses. Problems begin when a sentence also tries to explain why the time changed, who complained, and what members should bring.
+
+![On the left, one long block with five ideas packed into it. Arrows lead to the right: three separate blocks in gold and blue, the meeting moves, why, bring your dues. Two small grey blocks fall away: held on 12 March, attended by most.](/courses/writing-clear-sentences/five-ideas-one-rope.svg "One sentence from a notice, and what it was carrying. (Illustrative example.)")
 
 ### The overloaded sentence
 Here is a typical overloaded sentence from a meeting notice (Illustrative example):
@@ -66,7 +69,19 @@ Revised: "Education helps Nigerians find work and helps the country develop. Yet
 - Keeping unimportant details that crowd the main idea.
 
 ### Try it
-Find the longest sentence in a document you wrote recently. List every idea in it. Decide which ideas matter, then rewrite it as two to four sentences, each with one main idea, in order of importance.
+**1. Spot it.** How many ideas? "The bus, which is new and was given to us by the Rotary Club in May, leaves at six and you should bring water."
+
+**2. Fix it.** Give the important ones a sentence each.
+
+**3. Write it.** Find your longest sentence of this week. What is it *mainly* about? Is that at the front?
+
+:::answers Try first, then open the answers
+1. Five: it is new; who gave it; when; the time that it leaves; bring water. The reader who is standing in the road needs two of them.
+2. One good answer: "The bus leaves at six. Please bring water." The Rotary Club should have a sentence of its own, in another letter, and it should say thank you.
+3. If you cannot say what it is about, no reader can. Begin again from the answer that you have just tried to give.
+:::
+
+**For your project:** Choose your document. Number its sentences, and mark every one that is carrying more than one main idea.
 
 ### Key takeaways
 - Give each sentence one main idea; supporting details serve that idea.
@@ -84,6 +99,8 @@ The writing teacher Joseph M. Williams, in *Style: Lessons in Clarity and Grace*
 - Clear: "The board approved the budget."
 
 In the first sentence, the actor (the board) is hidden in a phrase and the action (approve) is hidden in a noun (approval). In the second, the actor is the subject and the action is the verb.
+
+![Two rows of squares. In the first, the subject, committee, is gold, then 23 pale squares, then the verb in blue. In the second the subject and the verb stand side by side.](/courses/writing-clear-sentences/waiting-for-the-verb.svg "How long must you hold the committee in your head? A square for each word.")
 
 ### Keep subject and verb close
 When many words come between the subject and the verb, the reader must hold the subject in mind while waiting.
@@ -111,6 +128,31 @@ In the **active voice**, the subject does the action: "The usher **closed** the 
 ### Finding the actor
 If you are not sure who the actor is, ask "Who did this?" or "Who must do this?" In "Mistakes were made in the accounts", the answer might be "the bursar" or "the auditors". Naming the actor often makes the sentence clearer and more honest: "The bursar made mistakes in the accounts."
 
+### Who does what: the plain instruction that made a man angry
+Naaman was the captain of the Syrian army, and he had leprosy. He had come a long way to be healed by the prophet Elisha, with horses, chariots, silver and gold.
+
+> **9** So Naaman came with his horses and with his chariot, and stood at the door of the house of Elisha. **10** And Elisha sent a messenger unto him, saying, Go and wash in Jordan seven times, and thy flesh shall come again to thee, and thou shalt be clean. **11** But Naaman was wroth, and went away, and said, Behold, I thought, He will surely come out to me, and stand, and call on the name of the LORD his God, and strike his hand over the place, and recover the leper. **12** Are not Abana and Pharpar, rivers of Damascus, better than all the waters of Israel? may I not wash in them, and be clean? So he turned and went away in a rage. **13** And his servants came near, and spake unto him, and said, My father, if the prophet had bid thee do some great thing, wouldest thou not have done it? how much rather then, when he saith to thee, Wash, and be clean? **14** Then went he down, and dipped himself seven times in Jordan, according to the saying of the man of God: and his flesh came again like unto the flesh of a little child, and he was clean.
+
+*(2 Kings 5:9–14, KJV.)*
+
+Look at verse 10. It is one of the clearest instructions ever written:
+
+| Words | What they tell him |
+|---|---|
+| "Go and wash" | **Two verbs.** He knows what to do |
+| "in Jordan" | Where |
+| "seven times" | How often. Not "several", and not "regularly" |
+| "and thy flesh shall come again to thee" | What will happen |
+| "and thou shalt be clean" | Why he should do it |
+
+**Three things to learn:**
+
+1. **He was angry because it was plain.** "Behold, I thought, He will surely come out to me, and stand…" He had expected something grand. Many of us write grand sentences for readers like Naaman, and leave the sick man still waiting on the doorstep.
+2. **His servants made it plainer still.** "Wash, and be clean." Four words. They did not add a reason, a threat or an adjective.
+3. **Look at verse 14.** *Went, dipped.* The instruction and the obedience have the same shape. He was told *wash seven times*, and he "dipped himself seven times". When an instruction is clear, you can see at once whether it has been carried out.
+
+**Now try it.** What would a committee have written? Perhaps: "It is advised that consideration be given to immersion on a repeated basis in an appropriate river."
+
 ### Worked example
 A health notice (Illustrative example): "Notification is hereby given that the commencement of the distribution of mosquito nets to households will be effected by the primary health care department at the community centre on Saturday."
 
@@ -123,7 +165,19 @@ Revised: "The primary health care department will give out mosquito nets to hous
 - Using the passive voice when the actor matters.
 
 ### Try it
-Take five sentences from an official letter, notice or report. For each, ask: Who is doing what? Rewrite the sentence so that the actor is the subject and the action is the verb, with subject and verb close together near the start.
+**1. Spot it.** Who is doing what? "The *approval* of the plan by the elders led to the *commencement* of the work."
+
+**2. Fix it.** Shorten the wait: "The nurse who came to us last June from the hospital at Ore after the old one retired is leaving."
+
+**3. Write it.** Turn the committee's sentence about the river back into words that Naaman could obey.
+
+:::answers Try first, then open the answers
+1. The elders approved the plan, and the work began. There were two people's worth of verbs asleep in there.
+2. One good answer: "The nurse is leaving. She came to us last June, from the hospital at Ore." We hear the news first, and then we have time for Ore.
+3. "Go and wash in Jordan seven times." You cannot improve it. You can only stop yourself from spoiling it.
+:::
+
+**For your project:** Go through your document and ask *who does what?* of every sentence. Fill in the first ten rows of your diagnosis table.
 
 ### Key takeaways
 - Make the actor the subject and the action the verb.
@@ -165,12 +219,14 @@ A page of five-word sentences reads like a child's reader and loses the connecti
 | Children and new readers | short sentences, simple structures |
 | International readers | short to medium sentences; avoid long chains of clauses |
 
+![Bars showing words per sentence. Before, one bar of 57 words, in red. After, four bars of 6, 8, 13 and 15 words, in gold. A dashed line stands at 30.](/courses/writing-clear-sentences/one-breath-or-four.svg "The school report, with each sentence drawn as long as it is. (Illustrative example.)")
+
 ### Worked example
-A paragraph from a school report (Illustrative example), one sentence of 61 words:
+A paragraph from a school report (Illustrative example), one sentence of 57 words:
 
 "The school has been facing a number of problems in the area of staffing because some teachers have left for other schools that pay more and the remaining teachers are overloaded with periods which affects the quality of teaching and as a result the performance of students in external examinations has declined over the last two years."
 
-Revised (four sentences, average 13 words): "The school is short of teachers. Several have left for schools that pay more. The remaining teachers now carry too many periods, and teaching quality has suffered. As a result, students' results in external examinations have fallen over the last two years."
+Revised (four sentences, none longer than 15 words): "The school is short of teachers. Several have left for schools that pay more. The remaining teachers now carry too many periods, and teaching quality has suffered. As a result, students' results in external examinations have fallen over the last two years."
 
 ### Common mistakes
 - Letting sentences run to 40 words or more without noticing.
@@ -179,7 +235,19 @@ Revised (four sentences, average 13 words): "The school is short of teachers. Se
 - Ignoring the needs of particular readers.
 
 ### Try it
-Choose a page of your own writing. Count the words in ten sentences and work out the average. Split every sentence over 30 words, then join two or three very short sentences that belong together. Read the page aloud before and after.
+**1. Spot it.** Where would you split this? "The well was dug in 1998 and it served the village until last year when it dried up because the new estate had begun to draw from the same rock."
+
+**2. Fix it.** This has been overdone. Mend it: "The well dried up. It was last year. The estate drew water. It was the same rock."
+
+**3. Write it.** Count the words in ten of your sentences. What is the average? Which one frightened you?
+
+:::answers Try first, then open the answers
+1. One good place is after "until last year". The first half is a history, and the second is an explanation.
+2. One good answer: "The well dried up last year, because the new estate draws from the same rock." It is fifteen words, and nobody has been left behind.
+3. It is not the average that loses readers. It is the one of fifty-three.
+:::
+
+**For your project:** Work out your *before* statistics: the average length, and how many are over 30 words.
 
 ### Key takeaways
 - Aim for an average of about 15–20 words, with variety.
@@ -188,52 +256,52 @@ Choose a page of your own writing. Count the words in ten sentences and work out
 - Avoid choppy strings of very short sentences; match length to your readers.
 
 ### Quiz
-? What is the first habit of clear sentence writing in this course?
-* Giving each sentence one main idea
-- Using as many long words as possible
-- Starting every sentence with "There is"
-- Writing every sentence in the passive voice
-> Each sentence should be mainly about one thing.
-? Which sentence puts the main news in the main clause?
-- Although the clinic will close on Friday, it is because the nurses are attending training
-- Because the nurses are attending training is why the clinic will close on Friday
-- The nurses attending training, the clinic closing on Friday
-* The clinic will close on Friday because the nurses are attending training
-> The main news should be in the main clause.
+? "The clinic, which was painted in May by volunteers from Ore, is closed on Friday, and bring your card on Monday." How many main ideas should this sentence have had?
+- Two
+* One
+- Three
+- As many as it likes
+> Give each idea its own sentence.
+? Which puts the news where it belongs?
+- Because of goats, which get in, is why the gate is locked.
+- Goats get in, the gate being locked at ten.
+- Although the gate will be locked at ten, it is because of goats.
+* The gate will be locked at ten, because goats get in.
+> The main clause carries the main point.
 ? What should you do first when splitting an overloaded sentence?
 - Delete the whole sentence
 - Add more commas
 * List the ideas it contains and decide which matter
 - Make it into a question
 > Listing ideas shows how to split and order them.
-? Which sentence makes the actor the subject and the action the verb?
-- There was a decision by the board for the approval of the budget
-* The board approved the budget
-- Approval of the budget was given
-- The approval of the budget by the board occurred
-> The board (actor) approved (action).
-? What problem does this sentence have: "The committee, which was set up last year after complaints from traders about the drains, has submitted its report"?
-- It has no verb
-* Too many words separate the subject from its verb
-- It is a question
-- It uses the wrong tense
-> Keep subject and verb close together.
-? When is the passive voice a sensible choice?
-* When the actor is unknown or unimportant
-- Whenever you want to sound formal
-- In every sentence of a notice
-- When you want to hide who made a mistake
-> "The church was built in 1952" needs no actor.
-? What average sentence length do many plain-language guides suggest?
-- About 50 to 60 words
-- About 3 to 5 words
-- There should be no full stops
-* About 15 to 20 words
-> An average of 15–20 words suits most readers.
+? In which sentence do we see somebody do something?
+* The women dug the well.
+- There was a digging of the well.
+- The well underwent excavation by a number of the women of the village.
+- Digging occurred.
+> The actor is the subject, and the action is the verb.
+? "The driver, who had come from Kano that morning without any breakfast, sneezed." What must the reader do in the middle?
+- Look up a word
+- Guess the tense
+* Hold "the driver" and wait
+- Start another sentence
+> The verb is a long way from its subject.
+? "The bell was stolen in the night." Why is the passive a good choice here?
+- It sounds more official
+- The bell is important
+- It is shorter
+* We do not know who did it
+> Nobody can be named.
+? Your sentences average 34 words. The notice is for a bus park. What would you aim at?
+* About 15
+- About 34
+- About 3
+- About 50
+> The public reads standing up.
 ? What is the risk of writing only very short sentences?
 - The writing becomes too long
-- Readers cannot find the verbs
 * The writing becomes choppy and loses the connections between ideas
+- Readers cannot find the verbs
 - It breaks a grammar rule
 > Aim for a mixture of lengths.
 
@@ -274,6 +342,8 @@ A **comma splice** joins two complete sentences with only a comma. It is one of 
 
 Words such as "however", "therefore" and "moreover" do not join sentences on their own. "The fees have increased, however the school has added a library" is still a comma splice. Write: "The fees have increased; however, the school has added a library." Or: "The fees have increased. However, the school has added a library."
 
+![Five rows, each with two blocks, it rained, and the match went on. Between them: a full stop; a semicolon; a comma and but; although at the front. In the fifth row there is only a comma, in red.](/courses/writing-clear-sentences/four-ways-to-join.svg "Two sentences, and five ways to put them side by side. Only the last is wrong.")
+
 ### Four ways to join or separate two sentences
 | Method | Example |
 |---|---|
@@ -294,7 +364,19 @@ Corrected: "Thank you for your letter. We received it on Monday. The documents a
 - Treating a "because" clause as a complete sentence.
 
 ### Try it
-Look through your last five emails or messages. Find every sentence that ends a letter with "Hoping..." or "Looking forward...", every "however" in the middle of a sentence, and every pair of sentences joined only by a comma. Correct each one using one of the four methods.
+**1. Spot it.** Sentence, or fragment? (a) "When the lights came back." (b) "Sit down." (c) "The driver, tired and hungry and a long way from home."
+
+**2. Fix it.** Mend it in two ways: "The road is flooded, use the bridge."
+
+**3. Write it.** Look at the last line of your last three emails. Were they sentences?
+
+:::answers Try first, then open the answers
+1. Only (b). It has two words, and it is complete. (a) and (c) are still waiting for something to happen.
+2. One good answer: "The road is flooded. Use the bridge." Or: "The road is flooded, so use the bridge." The first is a sign, and the second is a friend.
+3. "Hoping to hear from you" is a wave of the hand. "I hope to hear from you" is a sentence. In a formal letter, send the sentence.
+:::
+
+**For your project:** Mark every fragment, run-on and splice in your document. Mend each one, using at least three of the four ways.
 
 ### Key takeaways
 - A complete sentence has a subject, a finite verb and a complete thought.
@@ -304,6 +386,8 @@ Look through your last five emails or messages. Find every sentence that ends a 
 
 ## Putting modifiers in the right place | Proverbs 25:11
 "A word fitly spoken is like apples of gold in pictures of silver" (Proverbs 25:11). A fitly placed word sits in the right setting. Modifiers (words and phrases that describe or limit other words) must sit next to what they describe. When they are in the wrong place, sentences say something absurd or ambiguous.
+
+![Two lines of blocks. We sold the goat, to the trader, with a long beard: an arrow from the beard to the trader. We sold the goat, with a long beard, to the trader: an arrow from the beard to the goat.](/courses/writing-clear-sentences/whose-beard.svg "A phrase fastens itself to the nearest noun. Move it, and the beard moves.")
 
 ### Misplaced modifiers
 A **misplaced modifier** is next to the wrong word.
@@ -358,7 +442,19 @@ Revised: "When we arrived, the programme had already started. The youth leader r
 - Leaving a modifier between two words it could describe.
 
 ### Try it
-Write five sentences that begin with an "-ing" phrase, about things you did this week. Check that the subject after the comma is the person who did the action. Then write four sentences using "only" in different positions, and explain the difference in meaning.
+**1. Spot it.** What does it say, exactly? "Lost: a small dog by an old lady with one ear."
+
+**2. Fix it.** Mend it: "Running for the bus, my hat blew off."
+
+**3. Write it.** Put *only* in three different places in "I told my sister about the money." What does each of them mean?
+
+:::answers Try first, then open the answers
+1. That the lady has one ear, and may have done the losing on purpose. "Lost by an old lady: a small dog with one ear."
+2. One good answer: "As I ran for the bus, my hat blew off." The hat was not in a hurry.
+3. "*Only I* told my sister" (nobody else did). "I told *only my sister*" (I told nobody else). "I told my sister *only about the money*" (and not about the car). The word is very small, and it has started quarrels.
+:::
+
+**For your project:** Read your document with a stranger's eyes. Find one sentence that says something funny.
 
 ### Key takeaways
 - Put modifiers next to the words they describe.
@@ -368,6 +464,8 @@ Write five sentences that begin with an "-ing" phrase, about things you did this
 
 ## Pronouns and agreement for clarity | Matthew 5:37
 "Let your communication be, Yea, yea; Nay, nay" (Matthew 5:37). Clear communication leaves no doubt about who or what is meant. Pronouns (he, she, it, they, this, which) save repetition, but only when the reader knows exactly what they refer to. And verbs must agree with their subjects, or the reader loses track of who is doing what.
+
+![Two boxes at the top, Mrs Eze and Mrs Bello. Below, the words she told her about the contract. From she, two dashed red arrows go up, one to each box, each with a question mark. Beneath, in gold: Mrs Eze told Mrs Bello about the contract.](/courses/writing-clear-sentences/which-she.svg "Four words with nobody certain behind them.")
 
 ### Unclear pronoun reference
 A pronoun must point clearly to one noun (its **antecedent**).
@@ -433,7 +531,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Switching between "you", "one" and "they", or between tenses.
 
 ### Try it
-Take a paragraph from a report or letter. Circle every pronoun and draw an arrow to the noun it refers to. If any arrow could point to two nouns, rewrite. Then underline every subject and verb and check that they agree.
+**1. Spot it.** *Is* or *are*? "The box of old certificates ___ under the stairs."
+
+**2. Fix it.** What does *this* mean? "The hall leaks and the caretaker has resigned. This must be dealt with at once."
+
+**3. Write it.** Find a *they* in something of yours. Who are they? How far back did you have to look?
+
+:::answers Try first, then open the answers
+1. *Is*. It is the box that is under the stairs. The certificates are only visiting.
+2. We cannot tell whether to send for a roofer or an advertisement. One good answer: "Both must be dealt with at once: the roof first."
+3. If you had to go up more than two sentences, so will your reader. Say the name again. Nobody minds.
+:::
+
+**For your project:** Draw the arrows in your document. Then share one paragraph on the forum, before and after, as above.
 
 ### Key takeaways
 - Every pronoun must point clearly to one noun.
@@ -442,54 +552,54 @@ Take a paragraph from a report or letter. Circle every pronoun and draw an arrow
 - Keep person and tense consistent.
 
 ### Quiz
-? Which is a fragment?
-- The bus broke down.
-- We arrived late because the bus broke down.
-* Because the bus broke down.
-- The bus broke down, so we arrived late.
-> A "because" clause cannot stand alone.
-? Which sentence contains a comma splice?
-- The meeting has been postponed. Members will be informed
-* The meeting has been postponed, members will be informed
-- The meeting has been postponed, and members will be informed
-- The meeting has been postponed; members will be informed
-> Two sentences joined only by a comma form a splice.
-? Which is the correct way to use "however" between two sentences?
-* The fees have increased; however, the school has added a library
-- The fees have increased, however the school has added a library
-- The fees have increased however the school has added a library
-- The fees have increased, however, the school has added a library
-> "However" needs a semicolon or full stop before it.
-? What is wrong with "Walking to the market, the rain began to fall"?
-- It has no verb
-- It is a comma splice
-- "Market" should have a capital letter
-* It is a dangling modifier: the rain was not walking
-> The phrase must describe the subject after the comma.
-? Which sentence means most members were lost?
-- We almost lost all our members
-- Almost we lost all our members
-- We lost all our almost members
-* We lost almost all our members
-> "Almost" limits "all".
-? What is the best fix for "Attendance has fallen. This is worrying"?
-- Attendance has fallen. It this is worrying
-- Attendance has fallen, this is worrying
-* Attendance has fallen. This decline is worrying
-- Attendance has fallen. Which is worrying
-> Add a noun after a lone "this".
-? Which sentence is correct?
-- The list of names are on the board
-* The list of names is on the board
-- The list of names were on the board
-- The lists of names is on the board
-> The subject is "list", which is singular.
-? Which sentence is correct?
-* One of the members was absent
-- One of the members were absent
-- One of the members are absent
-- One of the member were absent
-> The subject is "one".
+? Which of these is still waiting for something?
+- Stop.
+- The rain stopped.
+* When the rain stopped.
+- It stopped, and we went home.
+> A dependent clause cannot stand alone.
+? Which is a comma splice?
+- The hall is full. Come tomorrow.
+- The hall is full, so come tomorrow.
+- The hall is full; come tomorrow.
+* The hall is full, come tomorrow.
+> A comma alone cannot join two sentences.
+? "The fees are up ___ the bus is free." Which would you put in the gap?
+* ; however,
+- , however
+- however
+- , however,
+> A semicolon, or a full stop, must do the joining.
+? "Having barked all night, I sold the dog." Who had been barking?
+- The dog, according to this
+* I had, according to this
+- Nobody
+- The buyer
+> The opening phrase describes the subject after the comma.
+? "I almost paid the whole bill." How much did I pay?
+- Most of it
+- All of it
+- Half
+* Perhaps nothing
+> I came near to paying. "I paid almost the whole bill" means most of it.
+? "The pump is broken and the store is empty. This is serious." What would help?
+- A comma after "This"
+* A noun after "This"
+- Taking out "serious"
+- An exclamation mark
+> "This shortage", or "Both problems".
+? "The basket of eggs ___ on the step."
+* is
+- are
+- were
+- have been
+> The basket is the subject.
+? "Each of the drivers ___ a key."
+- have
+- are having
+* has
+- having
+> "Each" is one at a time.
 
 # Building and revising clear sentences | Parallel structure, positive statements and a revision method.
 ## Parallel structure | Galatians 5:22-23
@@ -541,6 +651,8 @@ Headings in a report or programme should be parallel too. A set such as "Introdu
 ### Repeating small words for clarity
 In long parallel lists, repeating a small word such as "to", "that" or "by" can make the structure clearer: "We want **to** train teachers, **to** equip classrooms and **to** support parents." "The committee agreed **that** fees would stay the same, **that** the bus would be repaired and **that** a new bursar would be appointed." Without the repeated "that", the reader may lose track of where each item begins.
 
+![A peg labelled Volunteers should be. Three plugs: honest, blue, fits; punctual, blue, fits; have a sense of humour, red, does not fit. Below, the third replaced in gold: good-humoured.](/courses/writing-clear-sentences/the-item-that-does-not-fit.svg "Read the lead-in with each item. One of them will not go on. (Illustrative example.)")
+
 ### Checking parallelism quickly
 To check a list, read the lead-in words with each item separately: "Volunteers should be... honest", "...be punctual", "...be have a sense of humour". The item that sounds wrong is the one that breaks the pattern.
 
@@ -556,7 +668,19 @@ Revised: "The ideal candidate will **have** a degree, **have** experience in acc
 - Comparing unlike things.
 
 ### Try it
-Find a list in a notice, job advert or report. Rewrite it so that every item has the same grammatical form. Then write three sentences using "both... and", "either... or" and "not only... but also" correctly.
+**1. Spot it.** Which item breaks the row? "She likes reading, to cook and long walks."
+
+**2. Fix it.** Balance it: "He is not only a farmer, but also he teaches."
+
+**3. Write it.** Look at the last list that you wrote. Read the lead-in with each item. Which one limped?
+
+:::answers Try first, then open the answers
+1. All three, in fact. It has an *-ing*, a *to* and a noun. "She likes reading, cooking and walking" goes down the stairs on its feet.
+2. One good answer: "He not only farms but also teaches." There are two verbs, one for each hand.
+3. It is usually the last. We were tired, and we wanted to go home.
+:::
+
+**For your project:** Make every list and pair in your document parallel. Add them to the table.
 
 ### Key takeaways
 - Put similar ideas in similar grammatical forms.
@@ -575,6 +699,8 @@ Find a list in a notice, job advert or report. Rewrite it so that every item has
 - Positive: "The office opens at 9 a.m."
 
 Negatives are necessary for warnings and prohibitions ("Do not drink this water"), but in most sentences a positive form is clearer.
+
+![An arrow that turns back three times: considered; no, not considered; unless, considered again if; not late. Below, one straight gold arrow: we consider applications that arrive on time.](/courses/writing-clear-sentences/counting-the-turns.svg "“No application will be considered unless it is not late.” Each negative turns the reader round.")
 
 ### Avoid double negatives
 Two negatives in one statement force readers to calculate.
@@ -621,7 +747,19 @@ Revised: "Please sign out whenever you leave the hostel. Switch off your lights 
 - Passive instructions that do not say who must act.
 
 ### Try it
-Find five instructions or rules in your workplace, school or church (notices, forms, emails). Rewrite each as a positive, direct instruction that names who must do what, and keep it courteous.
+**1. Spot it.** May I cook at nine o'clock? "No resident is allowed to cook unless it is not after 10 p.m."
+
+**2. Fix it.** Say it straight: "It is not impossible that we shall be unable to attend."
+
+**3. Write it.** Count the *nots* on a notice near your door. Which of them could say what to *do*?
+
+:::answers Try first, then open the answers
+1. Yes. It took you some time, and you were hungry.
+2. "We may not be able to come." One *not* is quite enough, and this one is telling the truth.
+3. "Do not leave the gate open" could be "Shut the gate". It is shorter, and even the goat would understand it.
+:::
+
+**For your project:** Turn every instruction in your document into *who, do what, by when*. Keep "please".
 
 ### Key takeaways
 - Prefer positive statements; keep negatives for warnings and prohibitions.
@@ -634,6 +772,8 @@ Find five instructions or rules in your workplace, school or church (notices, fo
 
 ### Draft first, revise later
 Do not try to write perfect sentences while drafting; you will lose your ideas. Write freely first. Then revise, ideally after a break. The course *The Writing Process: Plan, Draft, Revise* explains this rhythm.
+
+![Two rows of upright bars against a dashed line at 30 words. Before: 45, 44, 38. After: 10, 18, 15, 8, 9, 2, 8.](/courses/writing-clear-sentences/from-hills-to-steps.svg "The circular below: words in each sentence, before and after. (Illustrative example.)")
 
 ### The clear-sentence checklist
 Ask these questions of each important sentence.
@@ -669,7 +809,7 @@ When you revise for a colleague, keep their meaning and voice. Suggest changes r
 ### Worked example
 One sentence from a circular, revised step by step (Illustrative example):
 
-Original (52 words): "It has been observed with concern by the management that there is a lack of compliance by some staff members, which has resulted in delays, with regard to the submission of the monthly reports that are required to be submitted not later than the fifth day of every month to the admin office."
+Original (53 words): "It has been observed with concern by the management that there is a lack of compliance by some staff members, which has resulted in delays, with regard to the submission of the monthly reports that are required to be submitted not later than the fifth day of every month to the admin office."
 
 1. One idea? Mostly: reports are late. Keep the deadline as the key fact.
 2. Actor and action: management has noticed; staff must submit.
@@ -677,7 +817,35 @@ Original (52 words): "It has been observed with concern by the management that t
 4. Length: split.
 9. Positive and direct: say what to do.
 
-Revised (28 words in two sentences): "Some staff members have submitted their monthly reports late, which has caused delays. Please submit your report to the admin office by the fifth of each month."
+Revised (27 words in two sentences): "Some staff members have submitted their monthly reports late, which has caused delays. Please submit your report to the admin office by the fifth of each month."
+
+### A finished makeover
+This is a circular that was sent round a housing estate, and the same circular after the nine questions. (Illustrative example: the estate and its people are invented.)
+
+> **[1]** It has come to the notice of the committee that there has been a failure on the part of a number of residents, notwithstanding earlier reminders, to ensure the proper closure of the estate gate after usage, which has led to the ingress of goats. **[2]** Having eaten the flowers and part of a mattress, the committee is of the view that this is not something which can continue to be left unaddressed, and it is therefore not going to be possible for the gate to remain unmanned at night. **[3]** Residents are hereby informed that arrangements in respect of a night watchman are in the process of being finalised, the cost will be shared, and hoping that everybody will cooperate, failing which sanctions may not be ruled out.
+
+Now the revision:
+
+> Please shut the estate gate every time you use it.
+>
+> Goats have been coming in, and last week they ate Mrs Bassey's flowers and part of a mattress.
+>
+> From 1 June, Mr Sule will watch the gate from 9 p.m. to 6 a.m. This will cost each house ₦2,000 a month. Please pay the treasurer, Mr Obi, by the fifth.
+>
+> Thank you. We should all like to keep our mattresses.
+
+| Mark | What was wrong | Question | What was done |
+|---|---|---|---|
+| 1 | Forty-odd words, and the actors are hidden: "a failure on the part of… to ensure the proper closure" | 1, 2, 4 | *Please shut the gate.* It is now the first thing that they read |
+| 2 | **The committee has eaten a mattress** | 6 | *They ate*. The goats have taken the blame |
+| 2 | "not something which can continue to be left unaddressed" | 9 | Cut |
+| 3 | Three sentences with commas between them, and a fragment | 5 | Three full stops |
+| 3 | "arrangements… are in the process of being finalised" | 2, 9 | Mr Sule, 1 June, nine to six |
+| 3 | "sanctions may not be ruled out" | 9 | Cut. It was not true, and everybody knew it |
+
+**What the reader test found.** A neighbour was given both, and was asked what she had to do. After the first she said, "Is it about goats?" After the second she got up and went to look for two thousand naira.
+
+**And one thing was added.** The old version did not say how much, or to whom. It had been so busy being a circular that it had forgotten. When a sentence is clear, you can see what is missing from it.
 
 ### Common mistakes
 - Trying to perfect sentences while drafting.
@@ -686,7 +854,19 @@ Revised (28 words in two sentences): "Some staff members have submitted their mo
 - Spending equal time on every sentence instead of the important ones.
 
 ### Try it
-Take a one-page document you have written (a letter, report, notice or essay). Apply the nine-question checklist to every sentence over 20 words and to every instruction. Read the revised version aloud, then ask someone to tell you what it says.
+**1. Spot it.** Which of the nine questions catches this? "Whistling loudly, the train left without the guard."
+
+**2. Fix it.** Put it right.
+
+**3. Write it.** Read your revised document aloud, standing up. Where did you breathe in the wrong place?
+
+:::answers Try first, then open the answers
+1. Number 6. As it stands the train was whistling. That may even be true, and it would be worth finding out.
+2. One good answer: "The train left without the guard, who was whistling loudly." Or "The train whistled loudly, and left without the guard." You must know what happened before you can write it clearly.
+3. Those are the places. Nothing else that you can do in five minutes will help as much.
+:::
+
+**For your project:** Work out your *after* statistics, do the reader test, and write your reflection.
 
 ### Remember it
 ![Memory chart in pairs: Six repairs. Columns: Trouble, Repair. Two ideas in one, Make two sentences; No clear doer, Put the person first; Action hidden in a noun, Use the verb; Over 25 words, Cut, or split; 'It' could be two things, Name it; A list of mixed forms, Match the forms.](/courses/writing-clear-sentences/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -698,54 +878,54 @@ Take a one-page document you have written (a letter, report, notice or essay). A
 - Focus revision on key sentences: openings, endings, instructions and long sentences.
 
 ### Quiz
-? Which list is parallel?
-* writing letters, taking minutes and preparing reports
-- writing letters, how to take minutes and report preparation
-- to write letters, taking minutes and reports
-- letters writing, take minutes and preparing of reports
-> All three items are "-ing" phrases.
-? Which sentence is correctly balanced?
-- She is not only a teacher but also sings in the choir
-- She not only is a teacher but also singing
-- Not only she teaches but also the choir sings
-* She not only teaches but also sings in the choir
-> The words after each part of the pair match.
+? Which row marches in step?
+- sweeping, to wash and polish
+- sweep, washing and a polish
+- to sweep, washing, then polish
+* sweep, wash and polish
+> All three have the same form.
+? "Bring either your card or ___."
+* your receipt
+- to bring your receipt
+- you can bring your receipt
+- bringing your receipt
+> What follows "or" must match what follows "either".
 ? Which comparison is parallel?
 - The rainfall in Enugu is higher than Kano
-- Enugu's rainfall is higher than Kano city
 * The rainfall in Enugu is higher than that of Kano
+- Enugu's rainfall is higher than Kano city
 - The rainfall in Enugu is more higher than Kano
 > Compare rainfall with rainfall.
-? Which is the clearest version of "It is not uncommon for members to arrive late"?
-- It is not common for members not to arrive late
-* Members often arrive late
-- Members do not uncommonly arrive late
-- It is uncommon for members not to arrive late
-> Replace the double negative with a positive.
-? Which instruction is most direct?
-- It is expected that all members will ensure that their dues are paid
-* Please pay your dues by 30 June
-- Dues are expected to be paid by members at some point
-- It would be advisable for dues to be considered for payment
-> It says who must do what, and by when.
-? What is the single most useful revision habit named in this course?
-* Reading aloud
-- Using a bigger font
-- Adding more adjectives
-- Writing longer sentences
-> The ear catches problems the eye misses.
-? Which sentences deserve the most revision attention?
-- Only the title
-- Only sentences with names in them
-- Every sentence exactly equally
-* Openings, endings, instructions, deadlines and very long sentences
-> Focus where clarity matters most.
-? When should you try to perfect your sentences?
-- While writing the first draft
-- Never; first drafts are final
-* During revision, after drafting freely
-- Only after the document has been sent
-> Draft first, revise later.
+? "It is not unlikely that he will fail to come." Will he come?
+- Certainly
+- Probably
+- It does not say anything about it
+* Probably not
+> Undo the negatives one by one, and then rewrite.
+? You want the forms by Friday, from the class teachers. What do you write?
+- The forms are expected by Friday.
+- It would be appreciated if forms could in due course be submitted.
+* Class teachers: please give me the forms by Friday.
+- Forms!
+> Who, what, to whom and by when.
+? You read your notice aloud, and run out of breath in line 2. What has your body told you?
+* The sentence is too long
+- You need to see a doctor
+- The type is too small
+- The notice is finished
+> Your ear finds what your eye forgives.
+? You have ten minutes and four pages. Which sentences first?
+- The ones with names in them
+- Every sentence, in order
+* The instructions and the deadline
+- The ones that you like best
+> Begin where a mistake would cost most.
+? "I spent an hour on my first sentence," says Bayo, "and I have only written one." What would you tell him?
+- Spend another hour
+* Draft now, and mend later
+- Begin with the second hour
+- Make it longer
+> Clear sentences are made in revision.
 
 @assignment Capstone project: a clear-sentence makeover of a real document
 Show that you can diagnose and fix unclear sentences in real writing. Submit everything as one document.
@@ -772,87 +952,87 @@ All work must be your own; do not use AI tools to revise the document.
 (Illustrative example.)
 
 @final
-? What should a clear sentence usually carry?
-- Every idea in the paragraph
-- At least three ideas
-* One main idea
-- No ideas, only facts
-> Supporting details serve one main idea.
-? Which revision of "There was a decision by the council for the closure of the market" is clearest?
-- A decision for closure was made by the council
-* The council decided to close the market
-- The closure of the market was decided upon
-- It was decided that closure would be effected
-> Actor as subject, action as verb.
-? Why is a long introduction before the subject a problem?
-* It delays the reader from finding out who is doing what
-- It is always a grammar error
-- It makes the sentence a question
-- It removes the verb
-> Reach the subject quickly.
+? Elisha's messenger said, "Go and wash in Jordan seven times." What makes this clear?
+* It says what, where and how often
+- It is in the Bible
+- It has a difficult word in it
+- It was said by a messenger
+> A good instruction leaves nothing to guess.
+? "There was an agreement among the traders for the closure of their stalls." Say it in six words.
+- An agreement for closure was made.
+* The traders agreed to close early.
+- Closure was agreed among all traders.
+- There was agreed a closing down.
+> The people come first, and then the verb. (Say "early" only if it is true.)
+? "In view of the fact that, following a number of incidents of a similar nature, …" What does the reader still not know?
+- That there were incidents
+- That they were similar
+- That there was a reason
+* Who is going to do what
+> The subject has not arrived.
 ? What is a sensible response to a 55-word sentence?
 - Add more commas
 - Leave it, because long sentences sound formal
-- Make it bold
 * Split it at new ideas and cut wordy phrases
+- Make it bold
 > Sentences over 30 words need checking.
-? Which is a run-on sentence?
-- The service ended late, so we missed the bus
-- Because the service ended late, we missed the bus
-- The service ended late. We missed the bus
-* The service ended late we missed the bus
-> Two sentences are joined with no punctuation.
-? How should a formal letter end instead of "Hoping to hear from you"?
-- Hoping to hear from you soon sir
-- Hope hearing from you
-* I hope to hear from you
-- To hear from you hoping
-> "Hoping to hear from you" is a fragment.
-? Which sentence has a misplaced modifier?
-- We sold the goat with a long beard to the trader
-* We sold the goat to the trader with a long beard
-- We sold the bearded goat to the trader
-- We sold the goat to the trader, who had a long beard
-> The phrase could describe the trader rather than the goat.
-? Which sentence correctly uses an introductory "-ing" phrase?
-* Walking to the market, we were caught in the rain
-- Walking to the market, the rain began to fall
-- Walking to the market, it rained
-- Walking to the market, the umbrella was opened
-> The subject after the comma is the one walking.
+? "He knocked nobody came." What is this?
+- A fragment
+- A comma splice
+- A question
+* A run-on
+> Two sentences have been run together.
+? Which is a sentence, fit to end a formal letter?
+- Looking forward to your reply.
+* I look forward to your reply.
+- Hoping for your kind and favourable reply.
+- Your reply awaited.
+> It has a subject and a verb.
+? "For sale: a table for a lady with thick legs." What is out of place?
+- "for sale"
+* "with thick legs"
+- "for a lady"
+- "a table"
+> It should stand beside the table.
+? "Opening the cupboard, ___." Which ending is safe?
+- the letters fell out
+- there were the letters
+* I found the letters
+- it was full of letters
+> I was the one who opened it.
 ? Which sentence is correct?
 * Each of the boys has a uniform
 - Each of the boys have a uniform
 - Each of the boy have a uniform
 - Each of the boys having a uniform
 > "Each" is singular.
-? What is the problem in "When Mrs Eze met Mrs Bello, she told her the news"?
-- There is no verb
-- It is a comma splice
-- "Met" should be "meeted"
-* The pronouns could refer to either woman
-> Each pronoun must point clearly to one noun.
+? "Ada told Bisi that she had won." How would you make sure?
+- "Ada told Bisi that she had won it."
+- "Ada told her that she had won."
+- "Ada told Bisi, she had won."
+* "Ada said to Bisi, 'You have won!'"
+> Name the winner, or let us hear the words.
 ? Which bullet list is parallel?
+* Register new members. Collect dues. Plan the anniversary.
 - Registration of new members. We will collect dues. To plan the anniversary.
 - Registering members. Dues collection. We plan the anniversary.
-* Register new members. Collect dues. Plan the anniversary.
 - New members registration. Collect dues. Planning of anniversary.
 > Each bullet starts with a verb.
-? Which statement is positive and direct?
-- The office will not be open until 9 a.m.
-* The office opens at 9 a.m.
-- The office is not closed after 9 a.m.
-- The office is not unopened from 9 a.m.
-> Say what is, not what is not.
-? What should you do after revising an important document?
-- Send it at once without reading
-* Read it aloud and ask a real reader to say what it means
-- Add more long words
-- Change the font only
-> Reading aloud and testing with a reader catch remaining problems.
+? Which would you paint on the gate?
+* Shut the gate
+- Do not fail to shut the gate
+- The gate should not be left unshut
+- It is requested that the gate not be open
+> It is positive and direct.
+? Your neighbour reads your notice and says, "So it's on Friday?" It is on Thursday. What do you do?
+- Correct your neighbour
+- Read it to her again, more slowly
+* Mend the notice
+- Nothing, for she read it badly
+> The reader has found the fault for you.
 ? Which question is not part of the clear-sentence checklist?
-* Does the sentence contain at least one rare word?
 - Does it have one main idea?
+* Does the sentence contain at least one rare word?
 - Do modifiers sit next to what they describe?
 - Is it positive and direct?
 > Rare words do not make a sentence clear.
@@ -863,3 +1043,4 @@ All work must be your own; do not use AI tools to revise the document.
 - Martin Cutts, Oxford Guide to Plain English
 - Michael Swan, Practical English Usage
 - Lynne Truss, Eats, Shoots and Leaves
+- The Holy Bible (KJV), 2 Kings 5:1–14
