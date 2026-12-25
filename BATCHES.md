@@ -111,7 +111,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 85 | Self-Editing for Writers | self-editing-for-writers | upgraded, waiting for review |
 | 86 | Sentence Style: Variety, Rhythm, Emphasis and Elegance | sentence-style-variety-rhythm-emphasis-and-elegance | upgraded, waiting for review |
 | 87 | Spelling for Writers: Rules, Patterns and Problem Words | spelling-for-writers-rules-patterns-and-problem-words | upgraded, waiting for review |
-| 88 | Summary and Precis Writing | summary-and-precis-writing | to do |
+| 88 | Summary and Precis Writing | summary-and-precis-writing | upgraded, waiting for review |
 | 89 | The Advanced Essay | the-advanced-essay | to do |
 | 90 | The Paragraph: Unity, Coherence and Flow | the-paragraph-unity-coherence-and-flow | to do |
 | 91 | The Writing Process: Plan, Draft, Revise | the-writing-process-plan-draft-revise | to do |

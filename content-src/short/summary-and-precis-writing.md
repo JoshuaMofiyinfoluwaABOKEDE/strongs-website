@@ -1,11 +1,12 @@
 @slug summary-and-precis-writing
+@standard 2
 @title Summary and Precis Writing
 @category foundations
 @level Foundation
 @effort 2–3 hours a week
 @hours 14–18 hours
 @summary Read a text for its main ideas and restate them briefly, fairly and in your own words: write summaries of articles, reports, sermons and meetings, write a formal precis to a set length, and answer examination summary questions with confidence.
-@about Summarising is one of the most useful skills a writer can have. Students summarise passages in examinations, secretaries summarise meetings, managers summarise reports for busy directors, pastors and Bible study leaders summarise long passages, and every researcher summarises what others have written. A good summary saves the reader's time and proves that the writer has understood. A poor one leaves out what matters, keeps what does not, copies the original or quietly changes its meaning. This course teaches summary as a careful, step-by-step craft. You will learn to read for the main idea, separate main points from examples and detail, list and order points, and write them in clear sentences of your own. You will learn the formal precis, with its set length, title, reported speech and strict neutrality. Finally, you will apply summary to examinations, meetings, sermons, reports and long documents, and check every summary for accuracy and fairness. Examples come from Nigerian schools, churches, offices, newspapers and communities.
+@about Summarising is one of the most useful skills a writer can have. Students summarise passages in examinations, secretaries summarise meetings, managers summarise reports for busy directors, pastors and Bible study leaders summarise long passages, and every researcher summarises what others have written. A good summary saves the reader's time and proves that the writer has understood. A poor one leaves out what matters, keeps what does not, copies the original or quietly changes its meaning. This course teaches summary as a careful, step-by-step craft. You will learn to read for the main idea, separate main points from examples and detail, list and order points, and write them in clear sentences of your own. You will learn the formal precis, with its set length, title, reported speech and strict neutrality. Finally, you will apply summary to examinations, meetings, sermons, reports and long documents, and check every summary for accuracy and fairness. Examples come from Nigerian schools, churches, offices, newspapers and communities. Every lesson has a chart or a marked-up passage, and three exercises with answers you open after trying. You will study a whole paragraph of Adam Smith on the making of pins, and see it reduced to a finished precis of one-third its length, with every decision explained.
 @audience Secondary school students and school leavers, undergraduates, secretaries and clerks, church and organisation workers, civil servants, journalists, Bible study leaders and anyone who must reduce long texts to their essentials.
 @prerequisites None: open to everyone. Builds on: Formal and Informal Letters. Leads to: Paraphrasing Without Plagiarism. Related: Exam Writing Skills: Comprehension, Short Answers and Legible Handwriting; Plain English and Concise Writing.
 @objectives
@@ -60,10 +61,12 @@ This course teaches the general summary and the precis in depth, and shows how t
 ### Summary is a test of understanding
 You cannot summarise what you have not understood. That is why teachers and examiners use summary questions: a good summary is proof of careful reading. The same is true at work. A secretary who can summarise a heated meeting in five clear sentences has shown that she followed it, and a junior officer who can summarise a policy accurately is trusted with more.
 
-### Worked example: a short passage summarised
-Original (96 words): "Many farmers in our area have complained that the price of fertiliser has doubled in two years. Some can no longer afford it at all. Others buy smaller quantities and apply less than their crops need, which reduces their harvest. A few have turned to animal manure, which is cheaper but harder to transport and slower to act. The cooperative society believes that buying fertiliser in bulk for all its members could bring the price down, and it has asked every member to state, before the end of the month, how many bags they need." (Illustrative example.)
+![Two blocks of squares. The original has 95; the summary has 33, in gold, about a third. Beneath, the four marks of a summary: shorter, main ideas, own words, faithful.](/courses/summary-and-precis-writing/the-whole-and-the-third.svg "The fertiliser passage and its summary. Each square is a word. (Illustrative example.)")
 
-Summary (34 words): "Because fertiliser prices have doubled, local farmers are using less of it or turning to manure, and their harvests are suffering. The cooperative plans a bulk purchase and wants members' orders by month-end."
+### Worked example: a short passage summarised
+Original (95 words): "Many farmers in our area have complained that the price of fertiliser has doubled in two years. Some can no longer afford it at all. Others buy smaller quantities and apply less than their crops need, which reduces their harvest. A few have turned to animal manure, which is cheaper but harder to transport and slower to act. The cooperative society believes that buying fertiliser in bulk for all its members could bring the price down, and it has asked every member to state, before the end of the month, how many bags they need." (Illustrative example.)
+
+Summary (33 words): "Because fertiliser prices have doubled, local farmers are using less of it or turning to manure, and their harvests are suffering. The cooperative plans a bulk purchase and wants members' orders by month-end."
 
 The summary keeps the problem, its effects and the proposed solution with its deadline. It drops the detail about manure being harder to transport.
 
@@ -74,7 +77,19 @@ The summary keeps the problem, its effects and the proposed solution with its de
 - Confusing a synopsis of a story with a summary of an argument.
 
 ### Try it
-Choose a short newspaper article or church announcement of 150–250 words. Write a summary of no more than one-third of its length. Then check it against the four marks: shorter, main ideas, own words, faithful.
+**1. Spot it.** Which is a summary of a talk on malaria? (a) "It was a very useful talk." (b) "The speaker showed how standing water breeds mosquitoes, and asked each street to clear its drains." (c) "He began by greeting the chief."
+
+**2. Fix it.** Mend this summary: "I think that the writer is quite right to say that fees are too high." The writer had said: "Fees have doubled in three years, and one child in five has left."
+
+**3. Write it.** Tell a friend the news in three sentences, and then in one. What went first?
+
+:::answers Try first, then open the answers
+1. (b). (a) is an opinion, and (c) is a detail. Somebody who had missed the talk could *do* something after hearing (b).
+2. One good answer: "The writer says that fees have doubled in three years, and that a fifth of the children have left." Your opinion has gone, and the facts have come back.
+3. Usually the first things to go are the times, the greetings and the "you know". You have been making summaries all your life. This course only asks you to do it on purpose.
+:::
+
+**For your project:** Choose your four texts. For each, name the reader who needs it shorter, and say why.
 
 ### Key takeaways
 - A summary is shorter, keeps the main ideas, uses your own words and stays faithful.
@@ -124,6 +139,8 @@ A student reads a 300-word article on youth unemployment in Nigerian cities. On 
 
 That final sentence will guide her whole summary.
 
+![Five strips, each a text from beginning to end. News report: gold at the very start. Editorial: gold near the start, and again at the end. Circular: gold at the start. Story: a pale gold band near the end. Sermon: gold in the title and at the end.](/courses/summary-and-precis-writing/where-to-look-first.svg "Where the main idea usually sits. Gold marks the place.")
+
 ### Main ideas in different kinds of text
 | Kind of text | Where the main idea usually sits | What to look for |
 |---|---|---|
@@ -142,7 +159,19 @@ Knowing the kind of text tells you where to look first. A news report gives its 
 - Ignoring the conclusion, where many writers restate their main idea.
 
 ### Try it
-Take a sermon outline, editorial or textbook section of 300–500 words. Read it twice. Write its topic in a phrase, its main idea in one sentence and its purpose in a few words. Then write a two-to-four-word label beside each paragraph.
+**1. Spot it.** Topic or main idea? (a) "Rain and the new road"; (b) "The new road floods because it has no gutters"; (c) "Road-building today".
+
+**2. Fix it.** State the main idea, which is never stated: "The library opens at ten. School closes at two. The library closes at half past one."
+
+**3. Write it.** Read one page of any book. Shut it, and write its main idea in a sentence. Did you need to look back?
+
+:::answers Try first, then open the answers
+1. Only (b) is an idea. You can agree with it, or argue with it. Nobody can argue with "rain and the new road".
+2. One good answer: the library is never open when the pupils are free to use it. The writer has laid three facts side by side, and has trusted you to add them up.
+3. If you had to look back, that is no disgrace. It is what the second reading is for. A summary that begins before the second reading usually has to begin again.
+:::
+
+**For your project:** Annotate your passage. Write the main idea at the top, and a label of two to four words beside each paragraph.
 
 ### Key takeaways
 - Read the whole text before you begin, then read it again slowly.
@@ -182,6 +211,8 @@ Keep anything that the original reader must know or do:
 ### The test of removal
 For each sentence, ask: "If I removed this, would the reader of my summary misunderstand the writer or miss something they need?" If the answer is no, leave it out. If yes, keep its substance, though not necessarily its words.
 
+![The paragraph with the parts to drop struck out in red: When a mother in Enugu reads a story to her four-year-old every night; the rhetorical question at the end. The parts to keep are in gold: hears new words and learns how sentences work; learn to sit still and listen; builds a bond.](/courses/summary-and-precis-writing/what-stays-in-the-sieve.svg "The paragraph on reading aloud, after the sieve. (Illustrative example.)")
+
 ### Worked example: sorting a paragraph
 Original paragraph:
 "Reading aloud to young children has many benefits. When a mother in Enugu reads a story to her four-year-old every night, the child hears new words and learns how sentences work. Children who are read to also learn to sit still and listen, a skill that serves them well in the classroom. Most importantly, shared reading builds a bond between parent and child. Is there any better gift a parent can give?" (Illustrative example.)
@@ -212,7 +243,19 @@ When you meet these, ask what point the detail supports, and make sure that poin
 - Keeping statistics that were only evidence for a point already stated.
 
 ### Try it
-Take a paragraph of 120–180 words from a textbook or report. Make a table like the one above, sorting every sentence into main point or support. Then write the paragraph's substance in one sentence of no more than 30 words.
+**1. Spot it.** What would you leave out? "Boil the water for one minute. My grandmother always used a black pot. Do not give it to a child under six months without asking a nurse."
+
+**2. Fix it.** This summary has dropped something dangerous: "Staff may take the car home." The original: "Staff who are on call may take the car home, with the manager's written permission." Mend it.
+
+**3. Write it.** Take one paragraph from a newspaper. Cross out everything that begins with "for example" or tells a story. Does the point still stand?
+
+:::answers Try first, then open the answers
+1. The grandmother's pot. We are sorry to lose it, but it is a picture and not an instruction. The last sentence is short and dull, and it is the one that must not go.
+2. One good answer: "Staff on call may take the car home if the manager agrees in writing." The two conditions took eight words. Without them, you will find the car in another state.
+3. If the point has fallen over, the example was carrying it. Write the point in your own words, and then let the example go.
+:::
+
+**For your project:** Sort one paragraph of your passage in a table: main point, or support?
 
 ### Key takeaways
 - Separate main points from supporting material before you write.
@@ -223,52 +266,52 @@ Take a paragraph of 120–180 words from a textbook or report. Make a table like
 ### Quiz
 ? Which of these is one of the four marks of a good summary?
 - It includes the summariser's opinion of the text
-* It stays faithful to the writer's meaning
 - It quotes the best sentences in full
-- It is at least half the length of the original
+- It is at least half the length of the original, so that nothing at all is lost
+* It stays faithful to the writer's meaning
 > A summary must not change or add to the writer's meaning.
 ? Which form summarises the plot of a story or film?
 - An abstract
-- A precis
 * A synopsis
+- A precis
 - An executive summary
 > A synopsis summarises plot; the other forms summarise arguments or reports.
-? What is the best first step before summarising a text?
-- Underline the first sentence of every paragraph
-* Read the whole text once to see what it is about and where it goes
-- Count the words in the original
-- Write the title of your summary
-> Reading the whole text first shows which points matter.
-? Which of these is a main idea rather than a topic?
-- Youth unemployment
-- Graduate jobs in Lagos
-* Graduate unemployment is rising because training does not match available jobs
-- The labour market
-> A main idea is a full statement about the topic.
-? A paragraph lists the effects of a broken borehole but never states its point. What should you do?
-- Leave the paragraph out of the summary
-- Copy the most vivid sentence
-- Assume the first sentence is the point
-* Infer the main idea from what the details have in common
-> Unstated main ideas are found by asking what the details share.
+? You are handed a four-page circular and asked for a summary by noon. What do you do first?
+- Underline the first line of each paragraph
+* Read it right through
+- Count the words
+- Begin writing, since time is short
+> You need to see where it goes before you choose.
+? Which of these is a main idea?
+- Rain and maize
+- The weather in our district this year
+* Late rains have ruined the maize
+- Maize: a study
+> It is a full statement about the topic.
+? "The bus is full by six. The next is at nine. Lessons begin at eight." What is the unstated point?
+* Many pupils will be late
+- Buses are useful
+- Lessons should begin at nine
+- Six is too early to be up
+> Ask what the details have in common.
 ? Which item would you normally leave out of a summary?
 - The writer's conclusion
-* A rhetorical question
 - A deadline readers must meet
 - An essential qualification
+* A rhetorical question
 > Rhetorical questions decorate points; they rarely carry new content.
 ? Why can dropping a qualification such as "only permanent staff" be a serious error?
+* It can change the meaning of the original
 - It makes the summary too short
 - Examiners always look for qualifications
-* It can change the meaning of the original
 - Qualifications are the main idea of every text
 > Leaving out a limit can turn a narrow statement into a broad one.
-? What is the "test of removal"?
-- Removing every sentence that contains a number
-* Asking whether removing a sentence would mislead the reader or leave out something they need
-- Removing the first and last paragraphs
-- Cutting the summary until it fits the word limit
-> If removing it changes the reader's understanding, keep its substance.
+? You remove a sentence, and the reader would now come on the wrong day. What should you do?
+- Leave it out, to save words
+- Put it in a footnote
+* Put its substance back
+- Replace it with an example
+> The test of removal: would the reader be misled?
 
 # Writing the summary | Listing points, restating them in your own words, and connecting them.
 ## Selecting and listing the points | Habakkuk 2:2; Proverbs 24:3–4
@@ -282,6 +325,8 @@ Writers who go straight from reading to writing often:
 - Lose track of the word limit.
 
 A point list prevents all four. It is the bridge between understanding the text and writing about it.
+
+![Four bars, each shorter: 19 first notes; 14 after five repeats were merged; 9 after five examples were cut; 8 after one detail was joined to its main point, in gold.](/courses/summary-and-precis-writing/from-nineteen-to-eight.svg "What became of the first notes on the ministry's circular. (Illustrative example.)")
 
 ### How to make a point list
 1. Go through your marked text paragraph by paragraph.
@@ -328,7 +373,19 @@ Before you write, read your list aloud. Does it make sense to someone who has no
 - Listing the same point twice because the writer said it twice.
 
 ### Try it
-Take an article or report of 400–600 words. Make a numbered point list in your own words, then merge, cut and check it against the main idea. Aim for five to eight points.
+**1. Spot it.** Which two are the same point? (a) "Fees went up." (b) "Parents were told late." (c) "It now costs more to attend."
+
+**2. Fix it.** Merge these into one note: "Rain came in. The register was ruined. The roof has a hole over the office."
+
+**3. Write it.** Make a point list for something that you heard today and did not write down. How many points can you still find?
+
+:::answers Try first, then open the answers
+1. (a) and (c). They wear different clothes. If both go into your summary, the reader will look for two increases.
+2. One good answer: "Hole in the office roof: rain ruined the register." Cause, and then result, in nine words.
+3. Many people find two or three. That is why we write lists. It is also why the *writer* of a circular should have had only two or three points.
+:::
+
+**For your project:** Make your point list, look away as you write each note, and stop at eight.
 
 ### Key takeaways
 - Always list the points before you write the summary.
@@ -364,10 +421,12 @@ Not every word must change. Keep:
 
 The aim is your own sentences, not a thesaurus exercise. Swapping every word for a synonym while keeping the writer's sentence pattern produces awkward writing and is still too close to the original.
 
-### Worked example: from note to sentence
-Original sentence: "It has become increasingly apparent to the management of the hospital that the number of patients who fail to keep their scheduled appointments has been steadily rising over the past several months, leading to considerable waste of the doctors' valuable time." (40 words; illustrative example.)
+![Three rows of squares: the original, 41 words; the copying version, 23 words, every one of them gold; the version in the writer's own words, 10 words, with four in gold.](/courses/summary-and-precis-writing/the-same-news-in-ten-words.svg "One sentence about the hospital, three times. Gold squares are words lifted straight from the original. (Illustrative example.)")
 
-Weak (copying): "It has become apparent that the number of patients who fail to keep appointments has been rising, leading to waste of doctors' time." (24 words)
+### Worked example: from note to sentence
+Original sentence: "It has become increasingly apparent to the management of the hospital that the number of patients who fail to keep their scheduled appointments has been steadily rising over the past several months, leading to considerable waste of the doctors' valuable time." (41 words; illustrative example.)
+
+Weak (copying): "It has become apparent that the number of patients who fail to keep appointments has been rising, leading to waste of doctors' time." (23 words)
 
 Better (own words): "More and more patients are missing appointments, wasting doctors' time." (10 words)
 
@@ -380,7 +439,7 @@ Rewording must not shift meaning. Watch for:
 - **Time**: "plans to" is not "has done".
 
 ### A second worked example
-Original: "The committee is of the opinion that, in view of the considerable increase in the cost of diesel, it would not be advisable for the school to continue running the generator throughout the whole of the school day, and that it should instead be used only during practical lessons in the laboratories and the computer room." (58 words; illustrative example.)
+Original: "The committee is of the opinion that, in view of the considerable increase in the cost of diesel, it would not be advisable for the school to continue running the generator throughout the whole of the school day, and that it should instead be used only during practical lessons in the laboratories and the computer room." (56 words; illustrative example.)
 
 Note: diesel costs up, so generator only for lab and computer lessons.
 
@@ -395,7 +454,19 @@ Notice what changed: "is of the opinion that… it would not be advisable" becam
 - Changing technical terms that should have been kept.
 
 ### Try it
-Take five sentences of 25–40 words each from a report or textbook. Reword each in no more than half the words, using the techniques in the table. Then check each for any change in strength, agent or time.
+**1. Spot it.** Which rewording has changed the meaning? The original: "Some of the wells may need to be closed." (a) "A few wells might have to shut." (b) "The wells will be closed." (c) "It may be necessary to close certain wells."
+
+**2. Fix it.** Say this in ten words or fewer: "Owing to the fact that the bridge has been washed away by the flood, vehicles are at the present time unable to reach the hospital."
+
+**3. Write it.** Take one long sentence from a letter that you have received. Look away. Write it for your grandmother.
+
+:::answers Try first, then open the answers
+1. (b) has changed *some* into all, and *may* into *will*. Two small words, and a panic in the village.
+2. One good answer: "The flood took the bridge, so vehicles cannot reach the hospital." That is eleven. Without "so", and with a full stop, it is ten. Counting is part of the art.
+3. If she would understand it, it is in your own words. If she would say "What does he mean?", you have copied without noticing.
+:::
+
+**For your project:** Turn your list into sentences. Underline every run of three words that the original also has.
 
 ### Key takeaways
 - Write summaries in your own words, keeping technical terms, names and figures.
@@ -416,6 +487,8 @@ A precis, by contrast, normally keeps the original's order (Module 3).
 
 ### Opening with the main idea
 A general summary usually opens with a sentence that states the main idea, often naming the source: "In his article on road safety, the writer argues that…" This tells the reader at once what the whole is about. The points then follow, and a summary of a persuasive text may close with the writer's conclusion or recommendation.
+
+![Three pairs of blocks: Prices rose and Farmers used manure. Joined by so: one caused the other. Joined by and: both are true. Joined by but: the second is a surprise.](/courses/summary-and-precis-writing/three-little-joins.svg "The same two facts, joined in three ways. Which one did the writer say? (Illustrative example.)")
 
 ### Connecting words
 Linking words show how points relate. Choose them carefully, because they carry the logic:
@@ -471,7 +544,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Forgetting to tell the reader what the source is and what it is mainly about.
 
 ### Try it
-Turn the point list you made in "Selecting and listing the points" into a connected summary paragraph. Open with the source and main idea, use at least three different linking words correctly and combine at least two pairs of points.
+**1. Spot it.** The original says: "The road was mended in May. Trade improved in June." Which summary is faithful? (a) "Because the road was mended, trade improved." (b) "The road was mended in May, and trade improved the next month."
+
+**2. Fix it.** Join these, and show the logic: "The pump is broken. The part is in Lagos. The road is flooded."
+
+**3. Write it.** Look at the *so*, *because* and *therefore* in your last summary. Did the writer say each of them, or did you?
+
+:::answers Try first, then open the answers
+1. (b). (a) may well be true, but it is your idea. If the writer had believed it, he would have said so.
+2. One good answer: "The pump cannot be mended yet, because the part is in Lagos and the road is flooded." Three facts are now one difficulty.
+3. If you added one, take it out, or go back and find the place that proves it. A *so* is a very small word with which to put something into another person's mouth.
+:::
+
+**For your project:** Write the connected summary. Read it to somebody who has not seen the original, and count their questions.
 
 ### Key takeaways
 - Usually follow the original's order; reorder only for a clear reason.
@@ -480,46 +565,46 @@ Turn the point list you made in "Selecting and listing the points" into a connec
 - Combine two or three related points per sentence to save words.
 
 ### Quiz
-? Why should you make a point list before writing a summary?
-- Examiners require it to be submitted
-* It helps you avoid missing, repeating or copying points
-- It makes the summary longer
-- It lets you skip the second reading
-> The list is the bridge between understanding and writing.
-? What is the best way to write notes for a point list?
-- Copy the key phrase from each sentence
-- Write every sentence of the original in shorter form
-* Look at the sentence, look away and write its meaning in your own words
-- Use a thesaurus for every important word
-> Writing without looking protects against copying and tests understanding.
-? Which words may you keep unchanged in a summary?
-- Every adjective the writer used
-* Technical terms, names, figures and dates
-- The writer's opening sentence
-- Long phrases that sound impressive
-> Terms and facts without plain substitutes may stay.
-? "Some patients may benefit" is reworded as "Patients will benefit". What has gone wrong?
-- The sentence is too long
-- A technical term has been changed
-* The strength of the claim has been changed
-- Nothing; it is a good summary
-> "Some" and "may" have become an absolute claim.
+? A student goes straight from reading to writing, and makes the same point twice. What would have prevented it?
+* A numbered list of points
+- A better pen
+- A longer word limit
+- A thesaurus
+> On a list, two notes that say one thing stand side by side.
+? Which habit will keep the writer's sentences out of your notes?
+- Copy only the short ones
+- Change every third word
+* Look away before you write
+- Write in capital letters
+> If you cannot write it without looking, read it again.
+? Which of these may stay exactly as they are?
+- "at this point in time", "due to the fact that"
+- "the scourge of our generation"
+- "a veritable mountain of complaints"
+* "malaria", "12 March", "Kano"
+> Terms, dates and names have no plain substitute.
+? "Some schools may close" has become "Schools will close". What has happened?
+* It now claims far more
+- It has become clearer
+- It has only been shortened
+- It has changed its order
+> *Some* and *may* were the truth of it.
 ? Which is the best rewording of "rice, beans, garri, yam and maize"?
 - grains and other things
-* staple foods
 - rice and others
 - many different foods such as rice
+* staple foods
 > Generalising a list into one accurate term saves words.
 ? What should a general summary usually open with?
 - The first example in the original
-- The summariser's opinion
 * The source and its main idea
+- The summariser's opinion
 - A quotation from the conclusion
 > Opening with the main idea tells the reader what the whole is about.
 ? The original says only "Prices rose, and many farmers now use manure." Which summary is faithful?
 - Because prices rose, farmers were forced to use manure
-* Prices have risen, and many farmers now use manure
 - Farmers prefer manure to fertiliser
+* Prices have risen, and many farmers now use manure
 - Manure has caused prices to rise
 > The original states two facts and claims no cause.
 ? About how many points can one summary sentence usually carry while staying readable?
@@ -562,6 +647,8 @@ Different teachers and examining bodies apply these conventions slightly differe
 ### Why one-third?
 One-third is a convention, not a law. It is short enough to force selection and long enough to keep the main argument with its proportions. If a task asks for 100 words from a 450-word passage, aim for 95–105 words, not 60, and not 130.
 
+![Two stacked bars drawn to scale. Speech, 240 words: past floods 48, costs 48, council plan 60, residents' duties 84. Precis, 80 words: 16, 16, 20 and 28.](/courses/summary-and-precis-writing/a-small-copy-in-proportion.svg "The chairman's speech and its precis. The parts have shrunk, but all by the same amount. (Illustrative example.)")
+
 ### Worked example: precis conventions in action
 Original (about 240 words): a speech by a town council chairman urging residents to keep drains clear before the rainy season, explaining past flooding, the costs to traders, the council's clearing plan and residents' duties. (Illustrative example.)
 
@@ -581,6 +668,23 @@ A precis title states the main idea in a few words. It should be:
 
 Write a provisional title after your second reading and revise it after drafting, since drafting often shows you the main idea more clearly. Titles are not usually counted in the word count, but follow the instructions you are given.
 
+### A whole passage: Adam Smith and the pin
+Here is one of the most famous paragraphs in the study of economics. Adam Smith wanted to show what happens when a job is divided among several people, and he chose a very small thing. Read it twice before you go on.
+
+> To take an example, therefore, from a very trifling manufacture, but one in which the division of labour has been very often taken notice of, the trade of a pin-maker: a workman not educated to this business (which the division of labour has rendered a distinct trade), nor acquainted with the use of the machinery employed in it (to the invention of which the same division of labour has probably given occasion), could scarce, perhaps, with his utmost industry, make one pin in a day, and certainly could not make twenty. But in the way in which this business is now carried on, not only the whole work is a peculiar trade, but it is divided into a number of branches, of which the greater part are likewise peculiar trades. One man draws out the wire; another straights it; a third cuts it; a fourth points it; a fifth grinds it at the top for receiving the head; to make the head requires two or three distinct operations; to put it on is a peculiar business; to whiten the pins is another; it is even a trade by itself to put them into the paper; and the important business of making a pin is, in this manner, divided into about eighteen distinct operations, which, in some manufactories, are all performed by distinct hands, though in others the same man will sometimes perform two or three of them. I have seen a small manufactory of this kind, where ten men only were employed, and where some of them consequently performed two or three distinct operations. But though they were very poor, and therefore but indifferently accommodated with the necessary machinery, they could, when they exerted themselves, make among them about twelve pounds of pins in a day. There are in a pound upwards of four thousand pins of a middling size. Those ten persons, therefore, could make among them upwards of forty-eight thousand pins in a day. Each person, therefore, making a tenth part of forty-eight thousand pins, might be considered as making four thousand eight hundred pins in a day. But if they had all wrought separately and independently, and without any of them having been educated to this peculiar business, they certainly could not each of them have made twenty, perhaps not one pin in a day; that is, certainly, not the two hundred and fortieth, perhaps not the four thousand eight hundredth, part of what they are at present capable of performing, in consequence of a proper division and combination of their different operations.
+
+*Source: Adam Smith, An Inquiry into the Nature and Causes of the Wealth of Nations (1776), Book I, chapter 1. Public domain.*
+
+**Read it as a precis writer:**
+
+1. **What is the main idea?** It is not "how pins are made". It is that ten people who divide the work can make vastly more than ten people who do not.
+2. **What is the passage made of?** One worker alone; the eighteen steps; ten men together; the comparison. There are four parts, in that order.
+3. **Which numbers matter?** There are at least eight in it. Only three carry the argument: *ten* people, *forty-eight thousand* pins, and *perhaps not twenty* for one person alone.
+4. **What is a list?** "One man draws out the wire; another straights it; a third cuts it; a fourth points it…" It is delightful, and it is one point: *about eighteen steps*.
+5. **What is a qualification?** "Scarce, perhaps"; "upwards of"; "poor… and indifferently accommodated". The last one matters. Even ten *poorly equipped* men could do it.
+
+In the next lesson you will see it become a precis of one-third the length. Before you turn the page, list your own points.
+
 ### Common mistakes
 - Ignoring the set length and writing far less or far more.
 - Writing in bullet points.
@@ -589,7 +693,19 @@ Write a provisional title after your second reading and revise it after drafting
 - Forgetting the title or word count when they are required.
 
 ### Try it
-Find a speech, editorial or sermon transcript of 300–450 words. Without writing the precis yet, list: its title (your own), its main points in order, which point has most emphasis, and the target length (one-third of the word count).
+**1. Spot it.** Which of these belongs in a precis? (a) "In my opinion he is right." (b) A title. (c) Bullet points. (d) The number of words at the end.
+
+**2. Fix it.** Which title is best for Smith's paragraph? (a) "Pins"; (b) "How Dividing the Work Multiplies It"; (c) "A Wonderful Example of Clear Thinking".
+
+**3. Write it.** Take a speech or an editorial. Measure how many lines it gives to each of its parts. Which part did the writer care for most?
+
+:::answers Try first, then open the answers
+1. (b) and (d). (a) is comment, and (c) breaks the rule of continuous prose.
+2. (b). (a) is the topic, and (c) is praise. A good title is the main idea with its coat off.
+3. A precis must keep those shares. If the writer gave half of the speech to an appeal, and you give it one line, you have written about a different speech.
+:::
+
+**For your project:** Prepare your precis: title, points in order, the point that carries the most weight, and the target length.
 
 ### Key takeaways
 - A precis is a formal summary to a set length, in continuous prose, without comment.
@@ -631,21 +747,42 @@ If your draft is well under the limit, you have probably:
 
 Add substance, not padding.
 
+![Bars for three drafts against a dashed line at 90 words: first draft 118; second draft, after the wordy phrases went, 99; final, after two sentences were joined, 91, in gold.](/courses/summary-and-precis-writing/down-to-the-line.svg "Three drafts of one precis, and the line that it had to reach. (Illustrative example.)")
+
 ### Worked example: adjusting a draft
 Target: 90 words. First draft: 118 words.
 
-Draft sentence: "It is important to note that the chairman pointed out that in the year before last, the floods in the market area caused traders to lose goods worth a great deal of money." (34 words)
+Draft sentence: "It is important to note that the chairman pointed out that in the year before last, the floods in the market area caused traders to lose goods worth a great deal of money." (33 words)
 
 Revised: "The chairman recalled that floods two years ago cost market traders heavily." (12 words)
 
 Two more revisions like this brought the draft to 91 words. The writer then checked that no point was lost. (Illustrative example.)
 
 ### A short precis in full
-Original (about 150 words): "Every year, many young people leave our villages for the cities in search of work. Some succeed, but many find only insecure jobs, crowded housing and loneliness. Meanwhile, the farms they leave behind are worked by ageing parents who cannot keep up, and food production falls. Yet farming need not be a life of poverty. With improved seed, simple irrigation and access to markets through mobile phones, a young farmer can earn as much as many city workers, while living among family. Our local government has started a scheme offering land, training and small loans to young people who choose to farm. Only twelve applied last year. If more young people knew what modern farming could offer, and if their parents encouraged rather than discouraged them, the scheme could transform our villages within a decade." (Illustrative example.)
+Original (about 135 words): "Every year, many young people leave our villages for the cities in search of work. Some succeed, but many find only insecure jobs, crowded housing and loneliness. Meanwhile, the farms they leave behind are worked by ageing parents who cannot keep up, and food production falls. Yet farming need not be a life of poverty. With improved seed, simple irrigation and access to markets through mobile phones, a young farmer can earn as much as many city workers, while living among family. Our local government has started a scheme offering land, training and small loans to young people who choose to farm. Only twelve applied last year. If more young people knew what modern farming could offer, and if their parents encouraged rather than discouraged them, the scheme could transform our villages within a decade." (Illustrative example.)
 
 Precis (about 50 words): "Young People and Modern Farming
 
-Many young villagers who move to cities find hardship, while ageing parents struggle on the farms and food production falls. Modern methods could make farming pay as well as city work. A local government scheme offers land, training and loans, but few apply; greater awareness and parental support could transform the villages. (54 words)"
+Many young villagers who move to cities find hardship, while ageing parents struggle on the farms and food production falls. Modern methods could make farming pay as well as city work. A local government scheme offers land, training and loans, but few apply; greater awareness and parental support could transform the villages. (52 words)"
+
+### The finished precis, decision by decision
+The passage from Adam Smith has 426 words. One-third is about 142. Here is the finished precis:
+
+> **How Dividing the Work Multiplies It**
+>
+> **[1]** Smith illustrates the effect of dividing labour from the making of pins, a small trade in which that effect has often been noticed. **[2]** An untrained worker, using none of the special machinery, could hardly make one pin a day, and certainly not twenty. **[3]** In practice, however, the work is split into about eighteen operations, many of them trades in themselves, which in some workshops are all done by different people. **[4]** Smith had seen a small workshop where only ten men, some doing two or three of these tasks, made over forty-eight thousand pins a day, although they were poor and badly equipped. **[5]** Each could therefore be said to make nearly five thousand a day. **[6]** Working separately and untrained, they could not have made twenty each, and perhaps not one: only a tiny fraction of what the proper division and combination of their tasks allowed. (144 words)
+
+| Mark | What was decided | Why |
+|---|---|---|
+| Title | the main idea, not the topic | "Pins" would have misled |
+| 1 | One line to say what the example is *for* | Smith's own opening does the same |
+| 2 | "Hardly one… certainly not twenty" both kept | They are the first half of the comparison, and it returns at the end |
+| 3 | Eight named jobs became "about eighteen operations" | A list is one point. "About" was kept. |
+| 4 | "Poor and badly equipped" kept; "twelve pounds" and "four thousand in a pound" dropped | The first strengthens the claim. The others are only the working of the sum. |
+| 5 | 4,800 became "nearly five thousand" | Rounded honestly, and in half the space |
+| 6 | "The two hundred and fortieth, perhaps not the four thousand eight hundredth, part" became "a tiny fraction" | Nobody would carry those figures away. The *size* of the difference is the point. |
+
+**What is not there:** "This is a brilliant example." "Today, factories…" Both may be true. Neither is Smith.
 
 ### Common mistakes
 - Drafting while looking at the original, and so copying its sentences.
@@ -654,7 +791,19 @@ Many young villagers who move to cities find hardship, while ageing parents stru
 - Padding a short draft with comment or filler.
 
 ### Try it
-Write a full precis of the passage you prepared in the previous lesson, following all ten steps. Record your word count after the first draft and after adjustment. Note in two or three sentences what you cut and why.
+**1. Spot it.** Your draft is 20 words over. Which goes first? (a) the writer's conclusion; (b) "It is interesting to note that"; (c) the second of two examples; (d) the word "some".
+
+**2. Fix it.** Count the words in the finished precis, by the exam method: five lines, an average, and the number of lines. How close did you come?
+
+**3. Write it.** Write your own precis of Smith in 60 words. What did you have to give up?
+
+:::answers Try first, then open the answers
+1. (b), and then (c). Never (d): it is one word long, and the truth depends on it.
+2. Within five is good. In the examination, count the final copy exactly. It takes one minute.
+3. Most people give up the workshop's poverty, or the eighteen steps. If you gave up the *comparison*, there is nothing left, and you will have to begin again.
+:::
+
+**For your project:** Take your precis through the ten steps. Keep the first draft and the last, with both word counts.
 
 ### Key takeaways
 - Follow the ten steps: read, read again, count, title, list, weigh, draft, count, adjust, finalise.
@@ -664,6 +813,8 @@ Write a full precis of the passage you prepared in the previous lesson, followin
 
 ## Reported speech, tone and neutrality | Proverbs 25:11; Deuteronomy 25:15
 "Thou shalt have a perfect and just weight" (Deuteronomy 25:15). The summariser holds the writer's ideas in trust and must weigh them justly, giving neither more nor less than the writer gave. Many texts for precis are speeches and addresses. Reporting them correctly, in the right tone and without bias, is a skill of its own.
+
+![Two lines aligned. Spoken: We will finish this hall tomorrow. Reported: The builder said that they would finish that hall the next day. The pairs we, they; will, would; this, that; tomorrow, the next day are joined by lines.](/courses/summary-and-precis-writing/what-moves-back-a-step.svg "One sentence, spoken and then reported. Gold marks what has to move.")
 
 ### Turning direct speech into reported speech
 | Direct speech | Reported speech |
@@ -720,7 +871,19 @@ Whatever you choose, the reader must never be unsure whether a statement belongs
 - Showing approval or disapproval through selection or adjectives.
 
 ### Try it
-Find a short speech or address of 200–300 words, for example a school prize-giving speech or a church announcement read aloud. Write a precis of one-third the length in reported speech. Underline every reporting verb and check that each is justified by the original.
+**1. Spot it.** Report it: "I have lost my key," said Ruth.
+
+**2. Fix it.** Which verb is fair? The minister said, "We did not reach every village." The minister *admitted / stated / confessed* that some villages had not been reached.
+
+**3. Write it.** Listen to one minute of the radio news. Write what one person said, in reported speech. Which words did you have to move?
+
+:::answers Try first, then open the answers
+1. Ruth said that she had lost her key. *I* becomes *she*, *my* becomes *her*, and *have* becomes *had*.
+2. *Stated* is the safest. *Admitted* is possible if he had been asked about a failure. *Confessed* belongs to courts and churches.
+3. If you wrote "He said that we will…", listen again. Whose *we* was it? Yours, or his?
+:::
+
+**For your project:** Go through your precis and underline each reporting verb. Beside each one, write the words in the original that earn it.
 
 ### Key takeaways
 - Convert direct speech to reported speech: pronouns, tenses, and time and place words change.
@@ -731,52 +894,52 @@ Find a short speech or address of 200–300 words, for example a school prize-gi
 ### Quiz
 ? What length is a precis usually expected to be when no length is given?
 - One-tenth of the original
-* About one-third of the original
 - Half of the original
 - The same length, in simpler words
+* About one-third of the original
 > One-third is the usual convention.
-? Which is a convention of the precis?
-- Bullet points for each main idea
-- A closing paragraph of personal comment
-* Keeping the original's order and emphasis
-- Writing in the first person
-> A precis follows the original's order and proportions.
+? Which sentence breaks the rules of a precis?
+* "Sadly, he did not mention the cost."
+- "He urged them to act at once."
+- "He explained that the cost had doubled."
+- "The council, he said, would pay."
+> "Sadly" is the summariser's own feeling.
 ? A task asks for 100 words. Which draft length is best?
 - 62 words
 * 98 words
 - 130 words
 - 150 words
 > Stay within a few words of the set length.
-? Your draft is too long. What should you cut first?
-- The main idea
-- The most important point
-* Wordy phrases, repetition and remaining examples
-- The title
-> Trim wording before removing substance.
-? How is "I will not tolerate lateness," the principal said, best reported?
-- The principal said I will not tolerate lateness
-* The principal said that she would not tolerate lateness
-- The principal says that I would not tolerate lateness
-- The principal said that you will not tolerate lateness
-> Pronouns and tense shift in reported speech.
-? Why might "the minister claimed" be a poor choice?
-- It is too long
-* It suggests doubt that the original may not support
-- It is grammatically wrong
-- Precis writers must never name the speaker
-> "Claimed" carries an implied judgement.
+? Your precis is 15 words too long. Which can go?
+- "except on Sundays"
+* "It should be noted that"
+- "about" in "about forty"
+- the last of the four main points
+> Wordy openings carry nothing.
+? "We shall not close the school," said the bishop. Report it.
+- The bishop said that we shall not close the school.
+- The bishop said, that the school will not be closed by us.
+* The bishop said that they would not close the school.
+- The bishop says they do not close the school.
+> *We* becomes *they*, and *shall* becomes *would*.
+? "The nurse claimed that the drugs had run out." What does "claimed" suggest?
+- That she was angry
+- That she was quite right
+* That she may not be believed
+- That she had written it down
+> A reporting verb can carry a doubt that was not in the original.
 ? Which sentence contains hidden comment?
-- The speaker said the clinic had vaccinated two thousand children
 * The speaker made a brilliant appeal for more nurses
+- The speaker said the clinic had vaccinated two thousand children
 - The speaker asked for more nurses
 - The speaker noted that targets had not all been met
 > "Brilliant" is the summariser's evaluation.
-? How should you count words in an examination without a computer?
-- Guess from the number of paragraphs
-- Count only the long words
-* Average the words in a few lines and multiply by the number of lines, then count your final precis exactly
-- Count the letters and divide by five
-> Estimate the original by lines, but count your precis word by word.
+? Your page has 22 lines, and five of them hold 50 words. About how many words have you written?
+- 110
+- 1,100
+- 272
+* 220
+> Ten to a line, times 22.
 
 # Summary in examinations and in life | Exam summaries, meetings and sermons, and long documents.
 ## Summary questions in examinations | Daniel 1:17, 20; 2 Timothy 2:15
@@ -789,6 +952,8 @@ Secondary school English examinations in Nigeria, including WAEC and NECO papers
 - "In one sentence, state the writer's main point."
 
 These questions ask for a selection of points, not a summary of the whole passage. Check the current syllabus and recent past papers for the exact format and marking, as details change over time.
+
+![A passage about the town's market with three gold phrases: a new supermarket on the highway, the road to the market has become too bad, the levies have been raised twice. The history, the effects and the remedy are left in grey.](/courses/summary-and-precis-writing/only-what-was-asked.svg "The question asks for the reasons for the market's decline. Only the gold answers it. (Illustrative example.)")
 
 ### Read the question before the passage
 The question tells you which points to look for. If it asks for "the problems" the writer mentions, the solutions are irrelevant, however well written. Underline the key words of the question ("reasons", "effects", "advantages", "three sentences") and read the passage with them in mind.
@@ -841,7 +1006,19 @@ Correct neatly. A sentence crossed through with a clear replacement is better th
 - Copying sentences from the passage.
 
 ### Try it
-Use a past-paper summary question, or ask your teacher for one. Answer it following this lesson: underline the question's key words, list the points, and write one complete sentence per point in your own words. Then compare with the official or teacher's answer.
+**1. Spot it.** The question: "In two sentences, one for each, state the *effects* of the strike." Which points are wanted? (a) Pay was late. (b) Patients went home. (c) Leaders met the governor. (d) Operations were cancelled.
+
+**2. Fix it.** Mend this answer: "bad road and also the levies which were too high and the supermarket."
+
+**3. Write it.** Write an exam question about a page of this course. Then answer it by the rules.
+
+:::answers Try first, then open the answers
+1. (b) and (d). (a) is a cause, and (c) is a response. They are true, they are in the passage, and they would earn nothing.
+2. Three sentences: "The road to the market has become impassable." "Traders are discouraged by high levies." "Customers now prefer the new supermarket." One point each, and a verb in each.
+3. If your answer used the page's own sentences, the examiner would call it lifting. Try once more, with the page shut.
+:::
+
+**For your project:** Do the examination-style question against the clock. Mark it with the six checks before anybody else does.
 
 ### Key takeaways
 - Read the question first; it tells you which points to find.
@@ -858,6 +1035,8 @@ Speech repeats, wanders, interrupts itself and leaves points half-finished. You 
 - Listen for signposts: "my first point", "in conclusion", "what we have agreed is".
 - Separate what was decided from what was discussed.
 - Write the summary soon, while memory is fresh.
+
+![A stacked bar of sixty minutes: prayer and greetings 6, discussion 40, stories 7, decisions 4 in gold, who will do what 3 in gold.](/courses/summary-and-precis-writing/sixty-minutes-five-lines.svg "An hour of talk, by the minute. The summary needs hardly anything but the gold. (Illustrative example.)")
 
 ### Summarising a meeting
 A meeting summary (as opposed to full minutes) usually records:
@@ -901,7 +1080,19 @@ A fair record lowers tension later. An unfair one can reopen the quarrel.
 - Writing the summary days later, from fading memory.
 
 ### Try it
-Attend or watch a meeting, lecture or sermon of 30–60 minutes. Take notes. Within 24 hours, write a summary of 120–200 words, using the meeting or sermon structure in this lesson as appropriate.
+**1. Spot it.** Which belong in a meeting summary? (a) "Mr Bala was very annoyed." (b) "The outreach will be on 22 March." (c) "Ada will hire the bus by the 10th." (d) "We spent some time on the matter of cups."
+
+**2. Fix it.** Make this fair: "After a lot of noise from the usual people, the sensible members got their way about the fees."
+
+**3. Write it.** Write the last sermon or talk that you heard in one sentence. Then ask somebody who was there to do the same. Compare.
+
+:::answers Try first, then open the answers
+1. (b) and (c). (a) may start a new quarrel. (d) records only that time has passed.
+2. One good answer: "Four members opposed the new fee because of its cost; the meeting approved it by 11 votes to 4." Both sides can sign that.
+3. If the two sentences differ, one of you has written the topic, or your favourite story. Which of you had the *point*?
+:::
+
+**For your project:** Write your meeting or sermon summary within a day. Put the decision, or the main point, in the first two lines.
 
 ### Key takeaways
 - Spoken material needs notes, attention to signposts and prompt writing.
@@ -942,6 +1133,8 @@ Before you share any summary, check:
 ### Summaries by software and AI tools
 Many programs now produce automatic summaries. They can be a starting point, but they can omit key qualifications, invent details or misstate figures. If you use one where it is permitted, check its output against the original line by line, and never submit it as your own work where the task requires your own writing. Writing Responsibly with AI Tools treats this in depth.
 
+![The original finding with four phrases highlighted: in the three schools studied, somewhat, the difference was small, other factors may explain it. Below, the misleading summary: The reading club raises English scores, in red.](/courses/summary-and-precis-writing/four-words-that-fell-off.svg "What the misleading summary dropped on its way to the notice board. (Illustrative example.)")
+
 ### Worked example: a misleading summary corrected
 Original finding: "In the three schools studied, pupils who attended the after-school reading club scored somewhat higher in English, though the difference was small and other factors may explain it." (Illustrative example.)
 
@@ -967,7 +1160,19 @@ Each summary must still be faithful: emphasis can change, but facts and conclusi
 - Giving one side of a balanced document.
 
 ### Try it
-Take a report, policy or long article of at least 2,000 words. Write a one-sentence summary of each section, then an executive summary of 150–250 words. Check it against the fairness table and correct anything that fails.
+**1. Spot it.** Which check has failed? (a) 3,200 became 32,000. (b) The writer gave three reasons for and three against, and you gave the three for. (c) "Sadly, the plan was approved."
+
+**2. Fix it.** Make an honest headline of eight words or fewer: "In one ward, patients who were given tea were slightly calmer, though they were also younger."
+
+**3. Write it.** Take a summary that you have written on this course. Go through the fairness table with a red pen. What did you find?
+
+:::answers Try first, then open the answers
+1. (a) figures; (b) balance; (c) neutrality. The third took only one word.
+2. One good answer: "Tea may calm some patients, says small study." The words *may*, *some* and *small* are three of the eight, and they are the honest ones.
+3. If you found nothing, ask somebody who disagrees with the original writer to look. He will find what you were glad to leave out.
+:::
+
+**For your project:** Do the fairness check on one of your summaries. Write down what you corrected, and what would have happened if you had not.
 
 ### Remember it
 ![Memory chart: A summary in seven moves. Question: what am I asked to find?; Read: the whole passage, twice; List: the points, briefly; Cut: examples, repeats, quotations; Write: in your own words; Count: words or sentences; Compare: is anything lost or added?.](/courses/summary-and-precis-writing/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -980,34 +1185,34 @@ Take a report, policy or long article of at least 2,000 words. Write a one-sente
 
 ### Quiz
 ? What should you read first in an examination summary task?
-- The passage, twice
 * The question
+- The passage, twice
 - The last paragraph of the passage
 - The title of the passage
 > The question tells you which points to look for.
-? A question says "In three sentences, one for each". What must each sentence contain?
-- Two related points
-- An example from the passage
-* One complete point in your own words
-- A quotation from the passage
-> One sentence, one point, complete and in your own words.
-? What is "lifting" in summary writing?
-- Raising the tone of the passage
-* Copying whole sentences or long stretches from the passage
-- Moving points into a better order
-- Adding a title
-> Lifting means copying rather than restating.
-? What should a meeting summary always include?
-- Every opinion expressed
-- The exact words of each speaker
-* Decisions and action points with names and deadlines
-- The summariser's view of the discussion
-> Decisions and actions are what readers need.
+? "In two sentences, one for each…" You have written one long sentence with both points. What will the examiner say?
+* Follow the instruction
+- Well done, for you have saved space
+- It should have been three
+- The points are in the wrong order
+> One sentence for each point, exactly as asked.
+? A candidate copies two whole lines of the passage, correctly, as her answer. What is this called?
+- Precis
+* Lifting
+- Paraphrase
+- Selection
+> The point must be in her own words.
+? The secretary was ill, and nobody knows what was agreed. What would the summary have told them?
+- Who spoke longest
+- How everybody felt
+* Decisions, names and dates
+- The words of the closing hymn
+> A meeting summary records what was decided, and who will act.
 ? Which element belongs in a sermon summary?
-* The main point in one sentence
 - Every illustration the preacher used
 - The summariser's criticism of the delivery
 - The names of all who attended
+* The main point in one sentence
 > A sermon summary records the text, main point, divisions and application.
 ? When should an executive summary be written?
 - Before the research begins
@@ -1015,18 +1220,18 @@ Take a report, policy or long article of at least 2,000 words. Write a one-sente
 * After the document is complete
 - Only if the director asks for it
 > It summarises findings that must already be settled.
-? A study found a small difference that "other factors may explain". Which summary is fair?
-- The study proves the club works
-* Club pupils scored slightly higher, though other causes were not ruled out
-- The club has no effect
-- The study was a failure
-> A fair summary keeps the size of the finding and its caution.
-? How should you treat a summary produced by an AI tool?
-- Submit it if it reads well
-- Assume it is accurate because software made it
-* Check it line by line against the original before relying on it
-- Use it only for very short texts
-> Automatic summaries can omit qualifications or invent details.
+? Six patients of eight felt better. The study says, "Numbers were too small to be sure." Which is fair?
+- The treatment works in most cases
+- The treatment failed
+- Seventy-five per cent of all patients will improve
+* Six of eight improved, but the study was small
+> The limit is part of the finding.
+? A program gives you a neat summary of a forty-page policy. Before you send it to the board, what must you do?
+- Read it aloud
+* Check each line against the policy
+- Make it shorter still
+- Add your name to it
+> It may drop a condition, or invent a figure.
 
 @assignment Capstone project: a summary and precis portfolio
 Show that you can summarise accurately and fairly in several forms, for real readers. Choose texts from your own school, church, workplace or community, or texts your tutor provides. Submit the originals (or links to them) with your work, as one document.
@@ -1047,93 +1252,93 @@ All work must be your own; do not use AI tools to write the summaries. Use inven
 
 "Clearing Drains before the Rains
 
-The chairman reminded residents that blocked drains had caused the market floods two years earlier, costing traders heavily and closing the market for a week. He explained that the council would clear the main channels before May, but warned that this would fail unless every household kept its own gutter clear. He therefore urged residents to stop dumping refuse in drains, to join the monthly sanitation exercise and to report blockages to their ward office at once. (79 words)" (Illustrative example.)
+The chairman reminded residents that blocked drains had caused the market floods two years earlier, costing traders heavily and closing the market for a week. He explained that the council would clear the main channels before May, but warned that this would fail unless every household kept its own gutter clear. He therefore urged residents to stop dumping refuse in drains, to join the monthly sanitation exercise and to report blockages to their ward office at once. (77 words)" (Illustrative example.)
 
 @final
-? Which of these best describes a summary?
-- Any short piece of writing about a text
-* A shorter, faithful restatement of a text's main ideas in the summariser's own words
-- A copy of the most important sentences in a text
-- A personal response to a text
-> A summary is shorter, faithful and in your own words.
+? Which is a summary of an article?
+- Its three best sentences, copied out
+* Its main ideas, shorter, in your words
+- What you thought of it
+- Its first paragraph and its last
+> Shorter, main ideas, own words, faithful.
 ? Which form appears at the start of a research article and states its purpose, method and findings?
 - A synopsis
 - A precis
-- A sermon outline
 * An abstract
+- A sermon outline
 > Abstracts summarise research articles.
-? A paragraph's main idea is never stated. How do you find it?
-* Ask what all the details have in common
-- Take the first sentence
-- Take the longest sentence
-- Leave the paragraph out
-> Unstated main ideas are inferred from the details.
-? Which is normally left out of a summary?
-- The main idea
-- A recommendation
-* An anecdote used as illustration
-- A deadline readers must meet
-> Illustrative stories are supporting material.
-? What is the safest way to avoid copying when making notes?
-- Use a thesaurus for every word
-* Look away from the sentence before writing its meaning
-- Write the notes in capital letters
-- Copy only half of each sentence
-> Writing from understanding, not from the page, prevents copying.
-? "The scheme may reduce costs for some families." Which summary keeps the meaning?
-- The scheme will reduce costs for families
-- The scheme reduces costs for most families
-* The scheme could lower costs for some families
-- The scheme has failed to reduce costs
-> The original's caution and scope must be kept.
-? Which linking word wrongly adds a cause to two separate facts?
-* "Therefore", when the original only listed the facts
-- "Also", when the original listed two facts
-- "In addition", when the original listed two facts
-- "And", when the original listed two facts
-> "Therefore" claims a cause the original did not state.
-? In a precis, what is true of the order of points?
-- They are rearranged by importance
-* They normally follow the original's order
-- They are put in alphabetical order
-- The conclusion always comes first
-> A precis keeps the original's order.
+? No sentence in a paragraph gives its point. What will show it to you?
+- The longest sentence
+* What all the details share
+- The first sentence
+- The heading of the next section
+> Infer it from what they have in common.
+? Which would you leave out?
+- That the offer ends on Friday
+* How the speaker's uncle once missed a train
+- That members must bring a card
+- That the fee is now ₦2,000
+> An anecdote illustrates a point, and is not the point.
+? You want to be sure that a note is in your own words. What helps most?
+- Using longer words
+- Writing half of each sentence
+* Not looking at the page as you write it
+- Changing the names
+> Understanding, and not copying, must supply the words.
+? "The clinic may open on some Saturdays." Which keeps the meaning?
+* It might open on certain Saturdays
+- It will open on Saturdays
+- It opens on most Saturdays
+- It has begun to open on Saturdays
+> *May* and *some* are both alive.
+? The original says, "The choir left. The church grew." Your summary says, "The church grew because the choir left." What is wrong?
+- You have used too many words
+- You have changed the order
+- You have left out the choir
+* You have added a cause
+> The writer only put the facts side by side.
+? In your precis, you have moved the speaker's last point to the front because you liked it. What should you do?
+* Put it back
+- Leave it, as it is the best point
+- Say in a note that you have moved it
+- Move the others too
+> A precis keeps the original order.
 ? A precis task asks for 120 words. Which ending is correct?
 - "I hope this precis is useful."
 - "This was an excellent speech."
-* "(118 words)"
 - "Thank you for reading."
+* "(118 words)"
 > A precis ends with its word count, not comment.
-? Which reported sentence correctly renders "We will finish the hall tomorrow," the builder said?
-- The builder said we will finish the hall tomorrow
-* The builder said that they would finish the hall the next day
-- The builder said that we would finish the hall tomorrow
-- The builder says they finish the hall tomorrow
-> Pronoun, tense and time word all shift.
-? An examination question asks for "the effects" of a problem. What should you do with the causes the passage mentions?
-- Include them first
-- Combine them with the effects
-* Leave them out, because the question did not ask for them
-- Mention them in the last sentence
-> Answer only what the question asks.
-? What must a meeting summary sent to an absent director put first?
-- The list of those who apologised for absence
-* The decisions and requests the director must know or act on
-- The opening prayer
-- The summariser's opinion of the meeting
-> Put what the reader must know or do first.
+? "I shall return tomorrow," said the inspector. Which is right?
+- He said that I would return tomorrow.
+* He said that he would return the next day.
+- He said I shall return tomorrow.
+- He says that he returned the day after that.
+> Pronoun, tense and time all move.
+? The question asks for the *causes* of a fire. The passage has a fine paragraph on the rescue. What do you do with it?
+- Put it in your last sentence
+- Use it as an example
+* Nothing
+- Begin with it, to interest the examiner
+> Only what was asked for earns marks.
+? A director missed the meeting. What should your summary begin with?
+* What she has to decide
+- Who sent apologies
+- How long it lasted
+- Your view of how it went
+> Put first what the reader must know or do.
 ? Which check asks whether major points get more space than minor ones?
-- Completeness
 * Proportion
+- Completeness
 - Neutrality
 - Figures
 > Proportion keeps the original's emphasis.
-? Why is "the pastor admitted" risky in a summary?
-- It is too formal
-- Reported speech never uses "admitted"
-* It implies a confession the original may not support
-- It is longer than "said"
-> Loaded verbs add judgement.
+? The pastor said, "Our attendance fell in August." You write that he *admitted* it. What is the risk?
+- It is too short
+- It is not a verb of speech
+- It puts him in the past tense
+* It sounds like a fault
+> Nothing in his words was a confession.
 
 @reading
 - Martin Cutts, Oxford Guide to Plain English
@@ -1142,3 +1347,4 @@ The chairman reminded residents that blocked drains had caused the market floods
 - Stella Cottrell, The Study Skills Handbook
 - Gerald Graff and Cathy Birkenstein, They Say / I Say
 - William Zinsser, On Writing Well
+- Adam Smith, An Inquiry into the Nature and Causes of the Wealth of Nations (1776)
