@@ -1007,25 +1007,25 @@ In the early 1480s a man of about thirty wanted a post with Ludovico Sforza, the
 
 > Most illustrious Lord, Having now sufficiently considered the specimens of all those who proclaim themselves skilled contrivers of instruments of war, and that the invention and operation of the said instruments are nothing different to those in common use: I shall endeavour, without prejudice to any one else, to explain myself to your Excellency showing your Lordship my secrets, and then offering them to your best pleasure and approbation to work with effect at opportune moments as well as all those things which, in part, shall be briefly noted below.
 >
-> 1) I have a sort of extremely light and strong bridges, adapted to be most easily carried, and with them you may pursue, and at any time flee from the enemy; and others, secure and indestructible by fire and battle, easy and convenient to lift and place. Also methods of burning and destroying those of the enemy.
+> **1.** I have a sort of extremely light and strong bridges, adapted to be most easily carried, and with them you may pursue, and at any time flee from the enemy; and others, secure and indestructible by fire and battle, easy and convenient to lift and place. Also methods of burning and destroying those of the enemy.
 >
-> 2) I know how, when a place is besieged, to take the water out of the trenches, and make endless variety of bridges, and covered ways and ladders, and other machines pertaining to such expeditions.
+> **2.** I know how, when a place is besieged, to take the water out of the trenches, and make endless variety of bridges, and covered ways and ladders, and other machines pertaining to such expeditions.
 >
-> 3) Item. If, by reason of the height of the banks, or the strength of the place and its position, it is impossible, when besieging a place, to avail oneself of the plan of bombardment, I have methods for destroying every rock or other fortress, even if it were founded on a rock, &c.
+> **3.** Item. If, by reason of the height of the banks, or the strength of the place and its position, it is impossible, when besieging a place, to avail oneself of the plan of bombardment, I have methods for destroying every rock or other fortress, even if it were founded on a rock, &c.
 >
-> 4) Again I have kinds of mortars; most convenient and easy to carry; and with these can fling small stones almost resembling a storm; and with the smoke of these causing great terror to the enemy, to his great detriment and confusion.
+> **4.** Again I have kinds of mortars; most convenient and easy to carry; and with these can fling small stones almost resembling a storm; and with the smoke of these causing great terror to the enemy, to his great detriment and confusion.
 >
-> 9) And when the fight should be at sea I have kinds of many machines most efficient for offence and defence; and vessels which will resist the attack of the largest guns and powder and fumes.
+> **9.** And when the fight should be at sea I have kinds of many machines most efficient for offence and defence; and vessels which will resist the attack of the largest guns and powder and fumes.
 >
-> 5) Item. I have means by secret and tortuous mines and ways, made without noise to reach a designated [spot], even if it were needed to pass under a trench or a river.
+> **5.** Item. I have means by secret and tortuous mines and ways, made without noise to reach a designated [spot], even if it were needed to pass under a trench or a river.
 >
-> 6) Item. I will make covered chariots, safe and unattackable which, entering among the enemy with their artillery, there is no body of men so great but they would break them. And behind these, infantry could follow quite unhurt and without any hindrance.
+> **6.** Item. I will make covered chariots, safe and unattackable which, entering among the enemy with their artillery, there is no body of men so great but they would break them. And behind these, infantry could follow quite unhurt and without any hindrance.
 >
-> 7) Item. In case of need I will make big guns, mortars and light ordnance of fine and useful forms, out of the common type.
+> **7.** Item. In case of need I will make big guns, mortars and light ordnance of fine and useful forms, out of the common type.
 >
-> 8) Where the operation of bombardment should fail, I would contrive catapults, mangonels, *trabocchi* and other machines of marvellous efficacy and not in common use. And in short, according to the variety of cases, I can contrive various and endless means of offence and defence.
+> **8.** Where the operation of bombardment should fail, I would contrive catapults, mangonels, *trabocchi* and other machines of marvellous efficacy and not in common use. And in short, according to the variety of cases, I can contrive various and endless means of offence and defence.
 >
-> 10) In time of peace I believe I can give perfect satisfaction and to the equal of any other in architecture and the composition of buildings public and private; and in guiding water from one place to another.
+> **10.** In time of peace I believe I can give perfect satisfaction and to the equal of any other in architecture and the composition of buildings public and private; and in guiding water from one place to another.
 >
 > Item: I can carry out sculpture in marble, bronze or clay, and also in painting whatever may be done, and as well as any other, be he whom he may.
 >

@@ -1380,13 +1380,13 @@ Here is a one-page recommendation. It is about a quarter of the length that your
 > **What I think.** Seven of the nine would probably have been prevented by fuel and care. A second generator would run out of fuel as well.
 >
 > **What I do not know.** The engine is eleven years old. The technician says that it "could go on for years, or not". I cannot do better than that.
->
-> | | Second generator | Service and fuel book | Do nothing |\
-> |---|---|---|---|\
-> | Cost in the first six months | ₦2,400,000 | ₦90,000 | nothing |\
-> | Interruptions it might have prevented | up to 9, if both were fuelled | probably 7 | none |\
-> | Main risk | two engines, and nobody in charge | the old engine fails | it goes on as it is |
->
+
+| | Second generator | Service and fuel book | Do nothing |
+|---|---|---|---|
+| Cost in the first six months | ₦2,400,000 | ₦90,000 | nothing |
+| Interruptions it might have prevented | up to 9, if both were fuelled | probably 7 | none |
+| Main risk | two engines, and nobody in charge | the old engine fails | it goes on as it is |
+
 > **The other view.** Mr Bassey, who has looked after our equipment for twenty years, believes that we should buy now, because prices are rising, and because a failure at a wedding or a funeral cannot be put right afterwards. He may be correct about prices. About funerals he is certainly right, and I therefore ask the council to agree today on whom we would hire from in an emergency.
 >
 > **I assume** that somebody will accept the fuel book. If nobody will, this recommendation falls, and I shall say so.

@@ -16,7 +16,7 @@ Rules from the Draft 3 decisions (December 2026):
 
 Every writing course is to be upgraded, one course at a time, in this order. Batch 14 waits. See "Standard 2" in CLAUDE.md.
 
-Rows 1 to 37 and Batch 13 went live on 24 December 2026, before review. Row 38 is next.
+Rows 1 to 37 and Batch 13 went live on 24 December 2026, before review. Rows 38 to 57 were upgraded on 24–25 December 2026 and are on the preview branch, not yet live. Row 58 is next.
 
 How: read the course; write an upgrade file and run `python3 scripts/upgrade-course.py <slug> <file>`; draw the pictures in `scripts/drawings/<slug>.py`; check quotations with `scripts/quote-check.py` and answer lengths with `scripts/longest.py`; build, check, look at every picture, commit.
 
