@@ -74,7 +74,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 48 | A Christian View of Words and Writing | a-christian-view-of-words-and-writing | upgraded, waiting for review |
 | 49 | Advanced English Usage and Style | advanced-english-usage-and-style | upgraded, waiting for review |
 | 50 | Advanced Punctuation: Colons, Semicolons, Dashes and Brackets | advanced-punctuation-colons-semicolons-dashes-and-brackets | upgraded, waiting for review |
-| 51 | Analytical Essays: Compare-and-Contrast and Cause-and-Effect | analytical-essays-compare-and-contrast-and-cause-and-effect | to do |
+| 51 | Analytical Essays: Compare-and-Contrast and Cause-and-Effect | analytical-essays-compare-and-contrast-and-cause-and-effect | upgraded, waiting for review |
 | 52 | Argumentative and Persuasive Essays | argumentative-and-persuasive-essays | to do |
 | 53 | Building a Writer's Portfolio | building-a-writers-portfolio | to do |
 | 54 | Confusing Words and Common Usage Errors | confusing-words-and-common-usage-errors | to do |
