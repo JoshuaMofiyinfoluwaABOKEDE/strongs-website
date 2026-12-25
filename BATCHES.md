@@ -70,7 +70,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 44 | Persuasive Writing and Rhetoric | rhetoric-and-persuasive-writing | upgraded, waiting for review |
 | 45 | Rhetorical Analysis Essays | rhetorical-analysis-essays | upgraded, waiting for review |
 | 46 | The Rhetorical Situation: Audience, Purpose, Context | the-rhetorical-situation-audience-purpose-context | upgraded, waiting for review |
-| 47 | Visual Rhetoric | visual-rhetoric | to do |
+| 47 | Visual Rhetoric | visual-rhetoric | upgraded, waiting for review |
 | 48 | A Christian View of Words and Writing | a-christian-view-of-words-and-writing | to do |
 | 49 | Advanced English Usage and Style | advanced-english-usage-and-style | to do |
 | 50 | Advanced Punctuation: Colons, Semicolons, Dashes and Brackets | advanced-punctuation-colons-semicolons-dashes-and-brackets | to do |
