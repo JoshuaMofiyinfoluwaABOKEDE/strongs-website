@@ -4,8 +4,9 @@
 @level Advanced
 @effort 4–5 hours a week
 @hours 18–24 hours
+@standard 2
 @summary A strictly non-partisan study of how political language works: power and legitimacy, framing and metaphor, slogans and euphemism, campaign and national speeches, crisis and apology, debates and evasion, populism and demagoguery, promises and numbers, and the use of Scripture in politics. Learn to analyse any speaker by the same standard and to publish your analysis fairly and safely.
-@about Politics is carried on largely in words. Laws are argued into being, leaders are chosen after months of talk, and wars and settlements alike begin with sentences. This advanced course studies those sentences without taking sides. It does not tell you whom to support. It teaches you to examine speakers you admire and speakers you distrust with the same questions and the same courtesy. You will learn the kinds of political speech, how leaders claim authority, and how analysts guard against their own bias. You will study framing, metaphor, slogans, euphemism, pronouns and deliberate vagueness. You will examine manifestos and stump speeches, inaugurals and national broadcasts, apologies, debates and interviews. You will learn to recognise demagoguery, to test promises and figures, and to think biblically about religious language in public life. Finally, you will carry out a small study of your own and write a non-partisan analysis that readers of different persuasions could respect. Examples are drawn from Scripture, history and invented cases, not from current party contests.
+@about Politics is carried on largely in words. Laws are argued into being, leaders are chosen after months of talk, and wars and settlements alike begin with sentences. This advanced course studies those sentences without taking sides. It does not tell you whom to support. It teaches you to examine speakers you admire and speakers you distrust with the same questions and the same courtesy. You will learn the kinds of political speech, how leaders claim authority, and how analysts guard against their own bias. You will study framing, metaphor, slogans, euphemism, pronouns and deliberate vagueness. You will examine manifestos and stump speeches, inaugurals and national broadcasts, apologies, debates and interviews. You will learn to recognise demagoguery, to test promises and figures, and to think biblically about religious language in public life. Finally, you will carry out a small study of your own and write a non-partisan analysis that readers of different persuasions could respect. Examples are drawn from Scripture, history and invented cases, not from current party contests. Every lesson has a chart, table or marked-up text, and three exercises with answers you open after trying. You will study the whole of Abraham Lincoln's second inaugural address, and take a finished analysis of two rival speeches apart line by line.
 @audience Advanced writers, students of politics, law, history, journalism and communication, teachers, clergy, civil society workers, debaters, speechwriters, and citizens who want to listen to political speech with understanding and fairness.
 @prerequisites None: open to everyone. Builds on: Rhetorical Analysis Essays. Leads to: Civic Rhetoric and Community Advocacy. Related: Advertising, Propaganda and Media Persuasion: Critical Analysis; Logic, Reasoning and Fallacies in Argument; Debate Writing: Cases, Rebuttals and Parliamentary Formats.
 @objectives
@@ -37,6 +38,8 @@ Aristotle divided public speaking into three kinds, and the division is still re
 | **Epideictic** | Present | What do we honour or blame? | Inaugural, independence day, funeral, victory speech |
 
 Real speeches mix them. A campaign speech may accuse (forensic), praise the nation (epideictic) and propose a plan (deliberative) within ten minutes. An analyst who notices the *moment of change* from one to another often finds the heart of the speech. If a speaker is asked a deliberative question, "How will you pay for this?", and gives an epideictic answer, "This is a great people!", something has been avoided.
+
+![A time line with now in the middle. An arrow pointing left, to the past, marked forensic: what was done? A mark at the centre, marked epideictic: what do we honour? An arrow pointing right, to the future, marked deliberative: what shall we do?](/courses/political-rhetoric/three-kinds-of-time.svg "Ask which way the speaker is looking. (After Aristotle.)")
 
 ### What political speech does
 Beyond persuading, political speech performs several other kinds of work.
@@ -72,7 +75,19 @@ The example teaches an early lesson. True and well-made speech may fail when it 
 - Confusing analysis of political language with support for a party.
 
 ### Try it
-Choose a historical political speech of about 500 to 1,000 words. Mark each paragraph D, F or E (deliberative, forensic, epideictic). Where does it change? Write a paragraph on what the change allows the speaker to do or avoid.
+**1. Spot it.** Deliberative, forensic or epideictic? (a) "Where did the ₦12 million go?" (b) "Today we remember those who built this road by hand." (c) "Let us spend it on the clinic, and not on the gate."
+
+**2. Fix it.** Asked, "Who will pay for the clinic?", a councillor replies, "This is a people of great courage." Name the change of kind, and write the follow-up question.
+
+**3. Write it.** Listen to five minutes of any public speech, from any side or any century. Write down each moment at which the kind changes.
+
+:::answers Try first, then open the answers
+1. (a) forensic: the past. (b) epideictic: honour. (c) deliberative: what to do next. The question about time, past, present or future, usually settles it.
+2. From deliberative to epideictic. One good follow-up: "They are. Which line of the budget will the money come from?" Agree with the praise, and put the question back exactly where it was.
+3. Changes are often marked by a pause, a "but", or the word "today". Ask of each: what was the question just before?
+:::
+
+**For your project:** Choose the texts you may study. For now, prefer speakers who are no longer in any contest.
 
 ### Key takeaways
 - Political rhetoric uses language to decide power, action and identity.
@@ -100,6 +115,8 @@ This is the most useful tool in the course. Whenever you write a judgement, ask:
 - If my side is angry, is it "righteous indignation"? If the other is angry, is it "hatred"?
 
 Try exchanging the names in your paragraph. If it now sounds unfair, it was unfair before.
+
+![Two sheets. In the first, Candidate A, in his usual theatrical manner, wept, hoping to win sympathy, while B movingly recalled her beginnings; the judging words are in red. In the second, both used family history; his leads to a proposal on traders' loans, hers to no policy.](/courses/political-rhetoric/change-the-names.svg "Exchange the names. If it stings, it was unfair before. (Illustrative example.)")
 
 ### Know your own position
 Before beginning, write a private note: Whom do I support? Which speakers irritate me? What has happened to my family or community that shapes my hearing? You need not publish all of this, but you must know it. Where a connection is relevant, for example if you have worked for a candidate, tell the reader. "The heart is deceitful above all things" (Jeremiah 17:9), and it is especially skilful in election season.
@@ -139,7 +156,19 @@ The revision contains a difference that is truly in the texts, namely that one s
 - Mixing description and evaluation so that readers cannot separate them.
 
 ### Try it
-Find a newspaper comment on any political speech. Mark each phrase as description, interpretation or evaluation. Apply the symmetry test to the evaluations. Rewrite one paragraph so that supporters of both sides could accept the description.
+**1. Spot it.** Description, interpretation or evaluation? (a) "He says 'our children' eleven times." (b) "The phrase makes the budget sound like a parent's duty." (c) "The speech is moving, and it hides the cost."
+
+**2. Fix it.** "As usual, Mr K dodged the question, while Mrs L wisely declined to comment." Both said, "I shall answer that next week." Rewrite the sentence.
+
+**3. Write it.** Write the private note about your own position: whom you support, who irritates you, and why. Do not show it to anyone.
+
+:::answers Try first, then open the answers
+1. (a), (b), (c), in that order. A reader who rejects your (c) may still trust your (a).
+2. One good answer: "Both said that they would answer next week." *Dodged* and *wisely declined* were the same event, seen through two pairs of spectacles.
+3. Look at "why". If it is something that happened to your family, it is a good reason to feel as you do, and a good reason to let someone else check your draft.
+:::
+
+**For your project:** Write the rule by which you will choose your texts. Could a person from the other side have written the same rule?
 
 ### Key takeaways
 - Non-partisan analysis uses one standard, open method and careful evidence for all.
@@ -187,6 +216,8 @@ Place speaks. A speech in a barracks, a cathedral, a mosque, a flooded street or
 
 The analysis attends to place, order, omission and audience. It shows how a complaint with some truth in it, that justice was slow, may be used for another purpose.
 
+![Five rows. 1 The place: he stood beside the way of the gate. 2 A question: Of what city art thou? 3 A verdict with no hearing: thy matters are good and right, marked in red. 4 A lack: there is no man deputed of the king to hear thee. 5 A wish: Oh that I were made judge.](/courses/political-rhetoric/five-moves-at-the-gate.svg "Five steps, and no plan in any of them (2 Samuel 15:1–6).")
+
 ### Common mistakes
 - Assuming that the crowd in the picture is the only audience.
 - Treating charisma as proof of goodness, or of wickedness.
@@ -195,7 +226,19 @@ The analysis attends to place, order, omission and audience. It shows how a comp
 - Forgetting that a complaint may be true even when the speaker's purpose is doubtful.
 
 ### Try it
-Choose a historical speech with a photograph or film of its setting. Identify the main source of legitimacy the speaker claims, three audiences and one sentence meant for each, and two symbols in the setting. Write 200 words explaining how they work together.
+**1. Spot it.** Which source of legitimacy? (a) "By the powers vested in me by the constitution…" (b) "My grandfather sat on this stool, and his grandfather before him." (c) "When everyone else ran, I stayed."
+
+**2. Fix it.** "The markets can be certain that we shall honour our obligations." A crowd of farmers hears this and is bored. Is it a bad sentence?
+
+**3. Write it.** Take one sentence from a public speech. Rewrite it for a different one of its audiences.
+
+:::answers Try first, then open the answers
+1. (a) legal–rational; (b) traditional; (c) charismatic. Note when a speaker moves from one to another. It often shows which one is wearing thin.
+2. Not necessarily. It was never meant for the farmers. Ask of any puzzling sentence: which of the listeners was this for?
+3. The two versions will probably differ more in *what they promise* than in style. That is worth noticing in others too.
+:::
+
+**For your project:** Make a list of every audience for one of your texts, including those who were not in the room.
 
 ### Key takeaways
 - Leaders claim authority from tradition, personal qualities or law, often in combination.
@@ -205,52 +248,52 @@ Choose a historical speech with a photograph or film of its setting. Identify th
 
 ### Quiz
 ? A leader asked how a plan will be funded replies by praising the nation's greatness. He has moved from a deliberative question to:
-- A statistical answer
 - A legal answer
 * An epideictic answer
+- A statistical answer
 - A forensic answer
 > Praise belongs to epideictic speech and leaves the policy question open.
 ? Samuel's warning in 1 Samuel 8 failed to persuade chiefly because it:
 * Answered a different question from the one the people were asking
 - Made no prediction
-- Contained no repetition
+- Went on far too long for people who were in a hurry to choose
 - Was too short
 > He spoke of cost, while they were thinking of protection and national pride.
 ? The symmetry test asks whether:
-* You would write the same judgement about the other side
-- Every speech contains equal praise and blame
-- The two sides are equally truthful
 - Both speakers used the same number of words
+- Both sides have been given exactly the same number of lines
+- The two sides are equally truthful
+* You would write the same judgement about the other side
 > It exposes loaded wording and unequal standards.
 ? Reporting two errors for each speaker, when one made four and the other one, is:
-- The symmetry test
 - Good fairness
 - Transparency
 * False balance
+- The symmetry test
 > Equal checking may lead to unequal findings.
 ? "She uses 'our children' eleven times in nine minutes" is:
-- Interpretation
-* Description
 - Evaluation
+- Interpretation
 - Prediction
+* Description
 > It is a checkable observation.
 ? "The powers vested in me by the constitution" appeals chiefly to:
-- Traditional authority
-- Religious authority
-- Charismatic authority
 * Legal–rational authority
+- Religious authority
+- Traditional authority, handed down by the ancestors
+- Charismatic authority
 > Weber's third type rests on rules and office.
 ? Burke's idea of identification means that people are often persuaded by speakers who:
+- Speak for a long time
 - Criticise the audience
 * Seem to share their ways and values
 - Prove their identity with documents
-- Speak for a long time
 > Shared speech, conduct and values create persuasion.
 ? Which rule for choosing texts best protects an analyst from bias?
-- "The worst passages I can find"
 - "Whatever is being shared today"
 * "The first campaign speech of each candidate"
-- "Speeches by the side I know best"
+- "The speeches that best show the weaknesses of each candidate"
+- "The worst passages I can find"
 > A rule fixed in advance prevents convenient selection.
 
 # The language of politics | Framing and metaphor, slogans and euphemism, and pronouns, vagueness and coded speech.
@@ -267,6 +310,8 @@ A **frame** selects what matters in a situation and so suggests the problem, the
 | Migration | A flood to be stopped | Families seeking safety | Labour that the economy needs |
 
 Each may contain truth. A fair analyst sets the frames side by side, asks what evidence supports each, and shows what each leaves in shadow.
+
+![The same pavement in three frames. Disorder: we see smoke and refuse; the remedy is to clear it. Livelihoods: we see women awake since four; the remedy is to protect them. Small businesses: we see forty shops without papers; the remedy is to register them.](/courses/political-rhetoric/one-pavement-three-frames.svg "The pavement has not changed. The frame has chosen what we shall do about it. (Illustrative example.)")
 
 ### Metaphors we govern by
 George Lakoff and Mark Johnson argued in *Metaphors We Live By* (1980) that metaphor is not mere ornament. It structures thought. Political language is full of metaphors so familiar that we no longer see them.
@@ -309,7 +354,19 @@ Set beside Pharaoh's speech, the contrast is complete. Both say "let us". One fr
 - Forgetting to ask which facts support the frame.
 
 ### Try it
-Take a political speech from history. Find every metaphor, group them by source, and identify the dominant one. Rewrite one paragraph using a different metaphor for the same matter. What policy now seems natural?
+**1. Spot it.** What action does each metaphor make natural? (a) "Unemployment is a time bomb." (b) "Unemployment is a locked gate." (c) "Unemployment is a drought."
+
+**2. Fix it.** "We are not chasing the traders away!" says a mayor. What picture has he just painted? Give him a better sentence.
+
+**3. Write it.** Take *traffic* in your town. Frame it in one sentence as a problem of drivers, of roads, and of where people have to live.
+
+:::answers Try first, then open the answers
+1. (a) hurry, and fear of the unemployed; (b) find who has the key; (c) dig, share, and wait for rain that is nobody's fault. The word has half decided the policy.
+2. He has painted a chase. One good answer: "By Friday every trader will have a numbered place in the new row." (Illustrative example.) The frame has changed from running to arriving.
+3. Each sentence is probably true. Now ask who would like you to use each one.
+:::
+
+**For your project:** List every metaphor in one of your texts, including the tired ones. Which family of images is largest?
 
 ### Key takeaways
 - Frames define problems and so suggest remedies.
@@ -356,6 +413,8 @@ The opposite, **dysphemism**, makes a thing sound worse than it is. "Regime", "h
 ### The missing actor
 Watch for grammar that removes people from actions: "Mistakes were made." "Shots were fired." "The funds could not be accounted for." By whom? The passive voice is often innocent, since a speaker may not yet know who acted. But a pattern of missing actors, always in the same direction, is evidence.
 
+![The waterfront statement in a table. Official: has concluded a decongestion exercise. Plain: officials demolished homes. Ask: how many? Official: affected persons were sensitised. Plain: residents were told. Ask: when, and in what language? Official: minimal disruptions were recorded. Plain: the authority says that few problems occurred. Ask: do the residents agree?](/courses/political-rhetoric/where-did-the-people-go.svg "Every statement on the left lost its people on the way. (Illustrative example.)")
+
 ### Worked example: translating a statement
 **Official text:** "Following a stakeholder engagement, the authority has concluded a decongestion exercise along the waterfront corridor. Affected persons were sensitised. Minimal disruptions were recorded." (Illustrative example.)
 
@@ -373,7 +432,19 @@ Such translation is not hostile. If the plain version shows a policy to have bee
 - Accusing a speaker of concealment when facts are truly not yet known.
 
 ### Try it
-Find an official statement from any government, company or church. Underline abstract nouns and passive verbs without actors. Translate it into plain sentences, with questions where information is missing. Then choose one honoured word in it and trace what it is used to justify.
+**1. Spot it.** Who is missing from each sentence? (a) "Mistakes were made." (b) "The funds could not be accounted for." (c) "It was raining."
+
+**2. Fix it.** "Owing to staff rationalisation, some personnel have been released into the labour market." Write what happened, with a question where you do not know.
+
+**3. Write it.** Take the word *development*. Write three quite different things that have been done in its name in places you know.
+
+:::answers Try first, then open the answers
+1. (a) whoever made them; (b) whoever kept the funds. In (c) nobody is missing: rain has no author. Do not accuse every passive.
+2. One good answer: "The ministry has dismissed some of its workers. How many? What will they be paid?" (Illustrative example.) The question marks are honest: you have not invented a number.
+3. If a road, a demolition and a school are all on your list, you have found an ideograph. The word is being carried by the thing done, and not the other way round.
+:::
+
+**For your project:** Translate the most official paragraph in your texts into plain words. What had to become a question?
 
 ### Key takeaways
 - Slogans use brevity, threes and contrast; ask whether they stand for a policy or replace one.
@@ -436,6 +507,8 @@ Even then, write, "The phrase has been widely understood as…", and record the 
 
 "In about fifty words the listener has been offered two places to stand. He may belong to 'my people', who know better, or to 'those who do not love this state'. No room is left for a citizen who loves the state *and* wishes to see the accounts. The most important word in the extract is one that never appears: the name of the person or office responsible for the empty treasury, which would allow the charge to be examined."
 
+![The fifty-word extract with its pronouns marked in five groups. I: met trouble, paid, built. They: ate everything, with nobody named. We: must make sacrifices. Those who: do not love this state. You, my people: know better.](/courses/political-rhetoric/who-gets-what.svg "Follow the pronouns, and you will find the credit, the cost and the blame. (Illustrative example.)")
+
 ### Common mistakes
 - Treating every "we" as inclusive.
 - Condemning all vagueness, including honest uncertainty.
@@ -444,7 +517,19 @@ Even then, write, "The phrase has been widely understood as…", and record the 
 - Allowing "certain people" to pass without asking who.
 
 ### Try it
-Choose a political text of about 400 words. Make a pronoun table like the one above. Then list its vague expressions and write beside each the question that would make it definite. Finish with one sentence on the citizen for whom the text leaves no room, if there is one.
+**1. Spot it.** What does each *we* contain? (a) "We must all tighten our belts." (b) "We have built this hospital." (c) "We thank God for the rain."
+
+**2. Fix it.** "Certain elements are working to sabotage our progress." What two questions would you ask the speaker?
+
+**3. Write it.** Write a promise that sounds good and could never be shown to be false. Then repair it.
+
+:::answers Try first, then open the answers
+1. (a) everyone, though perhaps not every belt. (b) the government, although the taxpayers might ask to be let in. (c) everyone, and honestly so.
+2. "Who are they?" and "What have they done?" If there is no answer, nothing has been said, but several innocent people may already feel that they are being looked at. Remember Esther 3:8.
+3. One good answer: "We are working towards better water for our people." Repaired: "The borehole at Aba Road will run by 30 June. If it does not, ask me here on 1 July." (Illustrative example.)
+:::
+
+**For your project:** Track the pronouns through one page of your text. Where does *I* become *we*?
 
 ### Key takeaways
 - Pronouns distribute credit, blame, sacrifice and belonging.
@@ -454,52 +539,52 @@ Choose a political text of about 400 words. Make a pronoun table like the one ab
 
 ### Quiz
 ? In Exodus 1:9–10 Pharaoh frames Israel mainly as:
-- An honoured guest
 - A legal problem
-* A security threat
 - A source of skilled labour
+- An honoured guest
+* A security threat
 > The imagined future war makes cruelty look like prudence.
 ? If corruption is described as a cancer, the remedy that seems most natural is:
-- Patient training
-- A longer journey
-* Cutting something out
 - A family meeting
+* Cutting something out
+- A longer journey
+- Long and patient training in better habits of work
 > Metaphors make certain actions feel obvious.
 ? Why may denying a frame strengthen it?
 * The denial repeats the frame's own words
+- Audiences usually prefer to hear something new
 - Denials are always false
 - Frames cannot be discussed
-- Audiences dislike short answers
 > Repetition keeps the picture in people's minds.
 ? McGee's "ideographs" are words that:
-- Are written as pictures
-* Are highly honoured and can justify action without being defined
+- Were once common but have since been banned from political speech
 - Belong only to one party
-- Have been banned from politics
+* Are highly honoured and can justify action without being defined
+- Are written as pictures
 > Liberty, security and development are typical.
 ? Which question best exposes a euphemism such as "relocation"?
-* Whose homes were demolished, and where did they go?
-- Is the word in the dictionary?
-- How long is the document?
+- Is the word "relocation" spelt and used correctly in the sentence?
 - Who wrote the statement?
+* Whose homes were demolished, and where did they go?
+- How long is the document?
 > A plain question restores the hidden people and facts.
 ? "I built the roads… we must all make sacrifices." The change of pronoun:
-- Gives credit to the people
-- Is only a matter of grammar
-- Shows modesty
 * Keeps credit personal and shares the cost
+- Shows that the speaker is not sure of his grammar
+- Gives credit to the people
+- Shows modesty
 > Pronouns distribute praise and burden.
 ? The best test of strategic vagueness is to ask:
+- Did people clap?
+- Would most people be pleased to hear this statement?
 - Is the sentence long?
 * What would show this statement to be false?
-- Did people clap?
-- Is the speaker popular?
 > A claim that nothing could disprove says nothing definite.
 ? Before claiming that a phrase is coded, an analyst needs:
 - A strong personal feeling
-- One listener's suspicion
-- Proof that the speaker belongs to a rival party
 * Several kinds of evidence, and the speaker's own explanation
+- One listener's suspicion
+- Proof that the speaker belongs to a party which has used it in the past
 > Unsupported accusations of hidden meaning are unjust.
 
 # The major genres | Campaign speech, speeches to the nation, and debates, interviews and parliament.
@@ -521,6 +606,8 @@ A **stump speech** is the standard speech that a candidate repeats, with local c
 7. **Call:** register, vote, bring a neighbour.
 
 To analyse one, compare several performances. What remains fixed is the strategy, and what changes shows how each audience is understood. If a promise appears in one region and vanishes in another, you have a finding.
+
+![A table of seven parts of one candidate's speech in three invented towns. Greeting: changes in every town. Story of himself: the same three times. Diagnosis: the same. Contrast: the same. The university promise: in Town A only, in gold. Vision: the same. Call to vote: the same.](/courses/political-rhetoric/what-stays-what-moves.svg "The fixed parts show the strategy. The others show what he thinks of each town. (Illustrative example.)")
 
 ### Three basic appeals to time
 Campaigns tend to choose between a story of **continuity** ("stay the course; look what has been built"), a story of **change** ("it is time; things cannot go on like this") and a story of **restoration** ("we were once great and can be again"). Those in office generally prefer the first and challengers the second. Restoration may be used by either. Ask of restoration: which year is being remembered, and for whom was it good?
@@ -553,7 +640,19 @@ The case is ancient, and belongs to no modern party. Its three moves can be foun
 - Forgetting that voters may have good reasons for caring about identity as well as policy.
 
 ### Try it
-Using a published collection or archive, find two versions of one historical candidate's speech, or two speeches given in different places in the same campaign. Mark what stays and what changes. Write 250 words on what the changes show about each audience.
+**1. Spot it.** Fair contrast or unfair attack? (a) "My opponent voted against the water bill on 6 June; I voted for it." (b) "Look at the kind of family he comes from." (c) "She said she would close the school." (She had said, "I would close the school only if it were unsafe.")
+
+**2. Fix it.** A candidate promises a university in Town A and does not mention it in Town B, twenty miles away. Is that a lie? What have you found?
+
+**3. Write it.** Write a three-sentence contrast between two invented candidates that both would accept as accurate.
+
+:::answers Try first, then open the answers
+1. (a) fair: dated, and it can be checked. (b) unfair: his family is not standing for office. (c) unfair: the half that was cut changes the meaning.
+2. It is not a lie, but it is a finding. Report it plainly: "The promise appears in the speech at A and not in the speech at B on the following day." Then ask his office why.
+3. If either would object, look at your verbs. *Admitted*, *claimed* and *insisted* all take sides.
+:::
+
+**For your project:** Compare two versions of one speech, or one speech and one manifesto. Make a list of what stays and what moves.
 
 ### Key takeaways
 - Campaign rhetoric must make a candidate known, trusted, distinct and safe.
@@ -596,6 +695,8 @@ When accused, leaders have a limited range of answers. William Benoit's theory o
 
 Remember that public apology may have legal consequences, and that a careful statement is not always a cold one.
 
+![A staircase of five steps from the bottom: it did not happen; it was an accident; it was not so bad; it has been mended; I was wrong and I am sorry. The two ferry statements are placed on it: statement 1 on the second step, statement 2 on the top one.](/courses/political-rhetoric/the-steps-of-sorry.svg "Most public statements stop on the first or second step. (After Benoit.)")
+
 ### Worked example: comparing two responses
 **Situation:** a public ferry sinks, and it is learned that inspections had been missed. (Illustrative example.)
 
@@ -605,6 +706,36 @@ Remember that public apology may have legal consequences, and that a careful sta
 
 "The first uses *evasion* ('act of God'), distance ('incident', 'those affected') and warning ('not to politicise'). The second gives a number, uses the active voice for failure ('We failed them'), reports corrective action already taken, and sets a date. Its last sentence allows the question which the first tries to forbid. One might still ask whether the minister knew of the missed inspections before the accident. Good apology does not end inquiry. It makes it possible."
 
+### A whole speech: Lincoln's second inaugural, 1865
+On 4 March 1865 Abraham Lincoln began a second term as President of the United States. A civil war over slavery had lasted four years and killed more than six hundred thousand people. His side was about to win. The crowd in Washington expected a speech of triumph. Here is every word of what they heard. (Text from the Avalon Project, Yale Law School.)
+
+> Fellow-Countrymen:
+>
+> At this second appearing to take the oath of the Presidential office there is less occasion for an extended address than there was at the first. Then a statement somewhat in detail of a course to be pursued seemed fitting and proper. Now, at the expiration of four years, during which public declarations have been constantly called forth on every point and phase of the great contest which still absorbs the attention and engrosses the energies of the nation, little that is new could be presented. The progress of our arms, upon which all else chiefly depends, is as well known to the public as to myself, and it is, I trust, reasonably satisfactory and encouraging to all. With high hope for the future, no prediction in regard to it is ventured.
+>
+> On the occasion corresponding to this four years ago all thoughts were anxiously directed to an impending civil war. All dreaded it, all sought to avert it. While the inaugural address was being delivered from this place, devoted altogether to saving the Union without war, insurgent agents were in the city seeking to destroy it without war–seeking to dissolve the Union and divide effects by negotiation. Both parties deprecated war, but one of them would make war rather than let the nation survive, and the other would accept war rather than let it perish, and the war came.
+>
+> One-eighth of the whole population were colored slaves, not distributed generally over the Union, but localized in the southern part of it. These slaves constituted a peculiar and powerful interest. All knew that this interest was somehow the cause of the war. To strengthen, perpetuate, and extend this interest was the object for which the insurgents would rend the Union even by war, while the Government claimed no right to do more than to restrict the territorial enlargement of it. Neither party expected for the war the magnitude or the duration which it has already attained. Neither anticipated that the cause of the conflict might cease with or even before the conflict itself should cease. Each looked for an easier triumph, and a result less fundamental and astounding. Both read the same Bible and pray to the same God, and each invokes His aid against the other. It may seem strange that any men should dare to ask a just God's assistance in wringing their bread from the sweat of other men's faces, but let us judge not, that we be not judged. The prayers of both could not be answered. That of neither has been answered fully. The Almighty has His own purposes. "Woe unto the world because of offenses; for it must needs be that offenses come, but woe to that man by whom the offense cometh." If we shall suppose that American slavery is one of those offenses which, in the providence of God, must needs come, but which, having continued through His appointed time, He now wills to remove, and that He gives to both North and South this terrible war as the woe due to those by whom the offense came, shall we discern therein any departure from those divine attributes which the believers in a living God always ascribe to Him? Fondly do we hope, fervently do we pray, that this mighty scourge of war may speedily pass away. Yet, if God wills that it continue until all the wealth piled by the bondsman's two hundred and fifty years of unrequited toil shall be sunk, and until every drop of blood drawn with the lash shall be paid by another drawn with the sword, as was said three thousand years ago, so still it must be said "the judgments of the Lord are true and righteous altogether."
+>
+> With malice toward none, with charity for all, with firmness in the right as God gives us to see the right, let us strive on to finish the work we are in, to bind up the nation's wounds, to care for him who shall have borne the battle and for his widow and his orphan, to do all which may achieve and cherish a just and lasting peace among ourselves and with all nations.
+
+Forty-one days later he was shot.
+
+**Read it with the tools of this course:**
+
+| Tool | What you find |
+|---|---|
+| Kind | He begins by refusing the usual speech: there is "less occasion for an extended address". Then he looks back (forensic), judges (epideictic), and in the last paragraph looks forward (deliberative) |
+| Pronouns | *I* almost disappears after the first paragraph. *Both*, *each* and *all* take over |
+| Missing actor | "…and the war came." Four words, which many printings make a sentence by themselves, and nobody brings it. A defender might say that he is sharing the blame. A critic might say that he is blurring it. Both can point to the text |
+| Scripture | "Let us judge not, that we be not judged", and Psalm 19:9. He does not claim that God is on his side. He says that God "has His own purposes" |
+| Symmetry | "Both read the same Bible and pray to the same God, and each invokes His aid against the other" |
+| Frame | The war is not a victory to be celebrated. It is a debt to be paid, for "two hundred and fifty years of unrequited toil" |
+
+**The turn.** Look at the third paragraph. He has every reason to accuse the South. He says that it seems strange for men to ask God's help "in wringing their bread from the sweat of other men's faces". That is an accusation. Then, in the same breath, he stops himself: "but let us judge not". He has said it, and he has refused to stand on it.
+
+**A fair criticism.** Some readers feel that he is too gentle with a great wrong. Others feel that the talk of blood paid for with blood is terrible, and not gentle at all. You need not decide. Your work is to show which words lead each reader where they go.
+
 ### Common mistakes
 - Judging an inaugural for its lack of policy detail, which the genre rarely supplies.
 - Accepting regret as though it were responsibility.
@@ -613,7 +744,19 @@ Remember that public apology may have legal consequences, and that a careful sta
 - Allowing your view of a leader's whole career to decide your analysis of one speech.
 
 ### Try it
-Choose one historical inaugural or national broadcast and one public apology from any country or period. Test the first against the features in this lesson and the second against the image-repair table. Write 300 words on where each follows and where it breaks the expected pattern.
+**1. Spot it.** Apology, or something that looks like one? (a) "I am sorry if anyone felt hurt." (b) "I approved the boat without reading the report. I was wrong." (c) "Mistakes happen in every family."
+
+**2. Fix it.** After a market fire, a leader says, "We know those who did this, and they will pay." The cause is not yet known. Write what should be said in the first hour, in four sentences.
+
+**3. Write it.** Read Lincoln's address below. Write down every sentence in which he blames only one side.
+
+:::answers Try first, then open the answers
+1. (b). It names the act, and the person who did it is *I*. (a) puts the fault in the listener's feelings. (c) sends it home to somebody else's family.
+2. One good answer: "Eleven stalls have burned, and two people are in hospital. We do not yet know how it began. Please keep Station Road clear for the fire service. I will speak again at six." (Illustrative example.) Known, not known, what to do, when.
+3. You will find very little, and it is worth looking twice. "One of them would make war rather than let the nation survive, and the other would accept war rather than let it perish." That is his sharpest, and it is only half a sentence.
+:::
+
+**For your project:** If one of your texts is an apology or a crisis speech, test it against the list in this lesson. Which step is missing?
 
 ### Key takeaways
 - Recurring situations produce genres with recognisable tasks.
@@ -673,6 +816,8 @@ Parliaments have their own rules: members speak through the presiding officer, u
 
 "The first response is a non-reply: it praises the question and the governor. The second is a non-reply which attacks predecessors, although it contains a claim (no records) that could be checked. The third is a full reply, and a useful one. The interviewer obtained it by making the question *smaller*. It is worth noticing that the true answer was not disgraceful. Forty-one schools and a court date is a reasonable account, and the first two responses made it look like a confession."
 
+![Three questions drawn as bars that become shorter. How many toilets have been built? Answer: education is the bedrock; a non-reply. How many toilets? Answer: there were no records; a non-reply with a claim to check. Is it more than fifty? Answer, in gold: forty-one schools, and the rest wait for a court on the ninth; a reply.](/courses/political-rhetoric/the-smaller-question.svg "The answers came nearer as the questions grew smaller. (Illustrative example.)")
+
 ### Midpoint review: share your work so far
 You are halfway to your final project, "A non-partisan study of political speech". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your question or thesis in one sentence, and one paragraph of analysis with its evidence. Take out names and private details first.
 
@@ -692,7 +837,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Declaring winners without stated criteria.
 
 ### Try it
-Choose a recorded political interview, preferably an older one. Transcribe about five minutes. Classify each answer as reply, partial reply or non-reply, and name the method of each non-reply. Then assess the fairness of the questions by the same standard. Present the results in a table with a 200-word commentary.
+**1. Spot it.** Reply, partial reply or non-reply? "Will you raise the levy?" (a) "Not before June." (b) "I grew up in this market." (c) "Yes, by ₦50."
+
+**2. Fix it.** "When did you stop neglecting the hospital?" You are the official. The hospital has in fact improved. Answer without stepping into the trap.
+
+**3. Write it.** Take a vague question that you would like to ask an official. Make it smaller, twice.
+
+:::answers Try first, then open the answers
+1. (a) partial; (b) non-reply; (c) reply. In (b) he may be telling the truth. He is simply telling it somewhere else.
+2. One good answer: "Your question says that we neglected it. The number of beds has gone from twenty to forty-five since 2022. What we have not mended is the laboratory." (Illustrative example.) Name the assumption, give a fact, and offer the real weakness yourself.
+3. One good answer: "What about schools?" becomes "How many toilets were built last year?" becomes "Is it more than fifty?" Smaller questions have fewer hiding places.
+:::
+
+**For your project:** Classify every answer in one short interview. Write the reason beside each decision, so that somebody could disagree with you.
 
 ### Key takeaways
 - In dialogue, look at who controls topics, time and assumptions.
@@ -702,52 +859,52 @@ Choose a recorded political interview, preferably an older one. Transcribe about
 
 ### Quiz
 ? Comparing several versions of a candidate's stump speech helps to show:
-- Which version is grammatically best
 - That repetition is dishonest
 - How long the campaign lasted
+- Which version has the best grammar, and which one drew the longest applause
 * What is fixed strategy and what is adapted to each audience
 > The constant and the changing parts reveal different things.
 ? "We were once great and can be again" is a story of:
-* Restoration
-- Continuity
+- Continuity, or staying the course
 - Denial
+* Restoration
 - Procedure
 > It looks back to a remembered past, which should itself be examined.
 ? Which is a fair contrast with an opponent?
 * A dated, checkable comparison of voting records
-- A quotation with its context removed
-- A remark about the opponent's tribe
+- A well-known rumour about his family, told politely
 - A rumour about the opponent's family
+- A remark about the opponent's tribe
 > Voters may properly compare records and policies.
 ? Inaugural speeches usually contain:
 - An apology
 * Shared values and principles more than policy detail
 - A full budget
-- Attacks on the defeated candidate
+- Detailed policy, with a date and cost for every promise
 > The genre aims to unite after a contest.
 ? "I regret that some people were offended" is weak because it:
-- Is too short
+- Accepts far more responsibility than the speaker really had for it
 * Admits no wrong and moves attention to those who were hurt
 - Uses the first person
-- Accepts too much responsibility
+- Is too short
 > Responsibility for the act is missing.
 ? In a crisis, which statement is most dangerous?
-- One that promises an update at six
-- One that admits uncertainty
 * One that blames a whole community before the facts are known
+- One that admits uncertainty
 - One that names the victims' needs
+- One that admits how little is known so far, and promises more news at six
 > It may turn grief into revenge.
 ? "I cannot answer while the case is in court; I will do so after the ninth" is best described as:
 - A lie
 - A full reply
-- An attack on the questioner
 * An open refusal with a reason
+- A clever attack on the person who asked the question
 > It is honest about what is withheld and why.
 ? The best basis for analysing a debate is:
-- The most-shared clip
-- The reactions of one party's supporters
-* The full recording, studied by topic with stated criteria
 - The first five minutes
+- The replies of the one whom most viewers thought had won it
+- The most-shared clip
+* The full recording, studied by topic with stated criteria
 > Clips and reactions are selected for a purpose.
 
 # Testing political speech | Demagoguery and polarisation, promises and numbers, and faith in political language.
@@ -780,6 +937,8 @@ No single mark is conclusive. Several together, over time, form a pattern. Apply
 ### How it is answered
 The town clerk of Ephesus offers a model (Acts 19:35–41). He *acknowledges* what the crowd holds dear. He *corrects a fact*: these men are neither robbers of temples nor blasphemers. He *points to procedure*: "the law is open, and there are deputies". He *names a risk*: they may be called to account for the uproar. And he sends them home. He does not insult them. Demagoguery is starved by patient, specific, lawful speech, repeated by many people, more than by louder demagoguery from the other side.
 
+![A bar two hours long marked Great is Diana of the Ephesians. Below it the town clerk's five moves: he honours what they love; he corrects a fact, these are not robbers of temples; he points to the courts, the law is open; he names a risk, we are in danger to be called in question; he sends them home.](/courses/political-rhetoric/two-hours-and-five-sentences.svg "A shout lasted two hours. Five quiet moves ended it (Acts 19:34–41).")
+
 ### Polarisation and the analyst
 Research in several countries suggests that people often overestimate how extreme their opponents are. An analyst can reduce this by reporting the *ordinary* members of each side as well as the loud ones, by describing disagreements exactly, and by refusing the easy joke. "Blessed are the peacemakers" (Matthew 5:9) is a promise that can be claimed by people with notebooks.
 
@@ -802,7 +961,19 @@ The last two sentences matter. The analyst has taken the grievance seriously, wh
 - Answering contempt with contempt.
 
 ### Try it
-Take one speech by a historical figure whom you admire and one by a figure you dislike. Apply the seven marks to both, giving evidence for each. Report your results honestly. Then write a town clerk's reply of 120 to 150 words to one demagogic passage.
+**1. Spot it.** Which speech could be answered with a fact? (a) "The market site floods; here is the estimate." (b) "Tonight we shall know the true children of this town." (c) "Nobody who loves his mother could vote against this."
+
+**2. Fix it.** "They have always hated us." Behind the sentence there is a real grievance: six applications for a transformer have been refused since 2021. Write the argument that should have been made.
+
+**3. Write it.** Describe, in three sentences, an honest and intelligent person who disagrees with you about politics.
+
+:::answers Try first, then open the answers
+1. (a) only. (b) and (c) can be met only by proving who you are, and that is what they are for.
+2. One good answer: "We have applied for a transformer six times since 2021. Six times we were refused, and no reason was given. We ask for the reasons in writing." (Illustrative example.) The anger is still in it, and now somebody has to reply.
+3. If you could not finish, it is not a failure of writing. It may be a good week to go and drink something with such a person.
+:::
+
+**For your project:** Apply the seven marks to your own side first. Write down what you find.
 
 ### Key takeaways
 - Use populism, demagoguery and polarisation as careful descriptions, not insults.
@@ -862,6 +1033,8 @@ A promise tracker can serve the public well if its method is open. Record the ex
 
 The arithmetic is 250 ÷ 120 = 2.08, and 2.08 ÷ 1.80 = 1.16. Show your calculation, so that others can check it.
 
+![Three bars for the health budget. Three years ago: 120 million naira. This year, on paper: 250 million. This year, in the prices of three years ago: about 139 million. A fourth note: last year only 61 per cent was released.](/courses/political-rhetoric/the-shrinking-double.svg "More than doubled on paper. A sixth more in the shop. (Illustrative example.)")
+
 ### Common mistakes
 - Fact-checking opinions and predictions.
 - Using "lie" for every error.
@@ -870,7 +1043,19 @@ The arithmetic is 250 ÷ 120 = 2.08, and 2.08 ÷ 1.80 = 1.16. Show your calculat
 - Leaving out the speaker's response, or your own method.
 
 ### Try it
-Choose a claim of achievement made by a government or organisation at least two years ago. Follow the eight steps as far as your sources allow. Write a finding of 150 to 200 words with a rating and your calculation. State what you were unable to verify.
+**1. Spot it.** Which can be checked today? (a) "We built forty-one schools." (b) "We will build forty-one schools." (c) "Ours is the finest school programme in history."
+
+**2. Fix it.** "Largest education budget ever!" Last year ₦100 million; this year ₦110 million; prices have risen by 30 per cent. Write the finding in two sentences.
+
+**3. Write it.** Take a claim you *like*, made by someone you support. Put it through the first three steps.
+
+:::answers Try first, then open the answers
+1. (a): go and count. (b) can be checked later, though you can already say whether it is clear. (c) is praise.
+2. One good answer: "The figure is the largest ever, as claimed. Because prices rose by 30 per cent, it will buy about 15 per cent less than last year's." The sum: 1.10 ÷ 1.30 = 0.85. (Illustrative example.)
+3. Most people feel a small reluctance at step 3. That feeling is what the eight steps are for.
+:::
+
+**For your project:** Choose the claim for part 4 of your project. Write to the speaker's office, or to the archive, this week. Replies take time.
 
 ### Key takeaways
 - Classify a claim before checking it.
@@ -892,6 +1077,8 @@ The devil set Jesus on a pinnacle of the temple and quoted a psalm (Matthew 4:6)
 | **Curse** | "Whoever opposes this is fighting God" | Is dissent being called sin? |
 
 The first three may be honourable. The last two should trouble anyone who fears God. A candidate who says that God has chosen him has placed himself beyond examination, and Scripture commands examination: "try the spirits whether they are of God" (1 John 4:1).
+
+![Six uses of religious language ranged on a scale from open to closed. Open: witness, moral argument, shared ceremony. Towards closed: identity signal. Closed, in red: divine endorsement and curse.](/courses/political-rhetoric/can-anyone-answer.svg "The question for each: could a citizen still disagree? (Illustrative example.)")
 
 ### Texts often pulled from context
 - **Romans 13:1–7** teaches respect for governing authority as God's servant for good. It has been used to silence every criticism of rulers. It must be read beside Peter's words, "We ought to obey God rather than men" (Acts 5:29), beside Nathan before David and John the Baptist before Herod, and beside the same chapter's account of what authority is *for*.
@@ -928,7 +1115,19 @@ Acts 12:21–23 contains a sobering miniature. Herod, in royal apparel, made a s
 - Forgetting fellow citizens of other faiths.
 
 ### Try it
-Find a historical political speech that quotes Scripture. Apply the six questions. Write 250 words that would be fair to the speaker, faithful to the passage and understandable to a reader of another faith.
+**1. Spot it.** Witness, moral argument, identity signal or divine endorsement? (a) "God has shown me that I shall win." (b) "Vote for your sister in the faith." (c) "I pray for this city every morning." (d) "Because each prisoner bears God's image, the cells must be fit to live in."
+
+**2. Fix it.** "Touch not mine anointed! So do not ask about the accounts." Reply in three sentences, with respect and with the context.
+
+**3. Write it.** Write one sentence of moral argument from your faith that a neighbour of another faith could agree with.
+
+:::answers Try first, then open the answers
+1. (a) endorsement; (b) identity signal; (c) witness; (d) moral argument. Notice that only (d) gives you something to discuss.
+2. One good answer: "In Psalm 105 those words protect Abraham's family as they wandered among strangers. They are not about accounts. Paul himself took care over money, so 'that no man should blame us' (2 Corinthians 8:20)."
+3. One good answer: "A labourer should be paid before the sun goes down." (It is in Deuteronomy 24:15, and nobody of any faith would call it foolish.)
+:::
+
+**For your project:** If a text of Scripture appears in your material, read the whole chapter before you write a word about it.
 
 ### Key takeaways
 - Religious language in politics may be witness, argument, ceremony, signal, claimed endorsement or curse.
@@ -939,51 +1138,51 @@ Find a historical political speech that quotes Scripture. Apply the six question
 ### Quiz
 ? According to the lesson, the central mark of demagoguery is that it:
 * Turns policy questions into tests of loyalty
-- Criticises the government
-- Uses emotion
 - Attracts large crowds
+- Is delivered with more passion than the subject needs
+- Uses emotion
 > It replaces "What should we do?" with "Whose side are you on?"
 ? A useful question about any populist appeal is:
-- Does the crowd clap?
-* Can this speaker describe an honest opponent?
-- Is the speaker wealthy?
+- Has this speaker ever been wealthy, or lived in a large house?
 - Is the policy popular?
+* Can this speaker describe an honest opponent?
+- Does the crowd clap?
 > If nobody can disagree in good faith, "the people" has become a closed circle.
 ? The town clerk in Acts 19 calmed the crowd by:
-* Acknowledging, correcting a fact and pointing to lawful procedure
-- Shouting louder than Demetrius
 - Insulting their goddess
+* Acknowledging, correcting a fact and pointing to lawful procedure
 - Promising them money
+- Shouting louder than Demetrius until everybody was tired
 > He combined respect with facts and law.
 ? "They will ruin the economy" should be classified as:
 - A checkable statistic
 - A statement of record
-* A prediction
 - A definition
+* A prediction
 > It cannot yet be proved true or false.
 ? A budget rises from ₦120m to ₦250m while prices rise by 80 per cent. In real terms it has:
-- Not changed at all
-- More than doubled
 * Increased by about 16 per cent
+- More than doubled
 - Fallen by half
+- More than doubled, just as the figures on paper show
 > 2.08 divided by 1.80 is about 1.16.
 ? When should an analyst use the word "lie"?
-- Whenever a claim is false
+- Whenever a figure turns out to be wrong by more than a little
 * Only when there is evidence that the speaker knew the claim was false
+- Whenever a claim is false
 - Whenever an opponent speaks
-- Whenever a figure is out of date
 > A lie requires knowledge, which is hard to prove.
 ? Money "allocated" to a project should not be reported as:
+- A budget figure
 - A planned amount
 - Something to be checked
-- A budget figure
 * Work completed
 > Allocation, spending and completion are different stages.
 ? "God has already chosen me" is troubling in a campaign mainly because it:
-- Is too short to analyse
-- Is used only by one party
 - Mentions God in public
+- Shows a lack of modesty that most voters would find unattractive
 * Tries to place the candidate beyond examination
+- Is too short to analyse
 > Scripture commands testing, and no claim of endorsement cancels it.
 
 # Writing non-partisan analysis | Methods for a small study, writing the analysis, and publishing with responsibility.
@@ -1013,6 +1212,8 @@ A coding sheet needs definitions: "*Group blamed*: a named or described set of p
 
 You may combine them: code ten speeches in order to find a pattern, then read two closely in order to explain it.
 
+![A graph with number of texts across and time spent on each text upwards. Close reading: one to three texts, very long on each. Coding: ten texts, a little on each. A dotted path shows a combined study: code ten, then read two closely.](/courses/political-rhetoric/wide-or-deep.svg "One study can go wide, or deep, or first one and then the other.")
+
 ### Using software and counts
 Simple tools can count words and show each occurrence in its sentence, known as a **concordance**. Counting may surprise you, by showing that a leader famous for "peace" hardly uses the word. But a count is not a meaning. "Security" may occur forty times in a speech on social security. Always return to the sentences. In STRONGS courses the analysis and writing must be your own, and not produced by AI tools.
 
@@ -1039,7 +1240,19 @@ A reader can see what was done, repeat it and disagree with it. This is what mak
 - Hiding limits, or your own connections.
 
 ### Try it
-Write a one-page design for a small study, using the headings of the example. Exchange it with someone whose politics differ from yours. Ask them to find one place where the design would favour a particular result, and change it.
+**1. Spot it.** Which question could be answered fairly in ten pages? (a) "Why do politicians lie?" (b) "How do four independence broadcasts describe a citizen's duty?" (c) "Is my party better?"
+
+**2. Fix it.** "I counted the word *peace* forty times, so he is a man of peace." What is missing?
+
+**3. Write it.** Write one definition for a coding sheet (for example, *blame*). Give it to a friend with ten sentences. How often did you agree?
+
+:::answers Try first, then open the answers
+1. (b). Four texts, one feature, and a finding that you do not know beforehand.
+2. The sentences. "There will be no peace for our enemies" is one of the forty. Count, then go back and read.
+3. If you agreed on fewer than eight of the ten, neither of you is careless. The definition is. Mend it and try again.
+:::
+
+**For your project:** Complete part 1 of your project on one page. Include the line that begins "My position:".
 
 ### Key takeaways
 - Ask a narrow, answerable and even-handed question.
@@ -1061,6 +1274,8 @@ Write a one-page design for a small study, using the headings of the example. Ex
 | Conclusion | What we learn about political language | 150 |
 
 Academic readers expect a method section. For a newspaper or blog, shorten it to two sentences and link to the full version. Never remove it entirely.
+
+![A bar of 1,300 words divided in proportion. Opening 150, method and position 120, description 250, analysis 500 in gold, counter-evidence and limits 130, conclusion 150.](/courses/political-rhetoric/thirteen-hundred-words.svg "How much room each part deserves. The method is short, and it is never left out.")
 
 ### The thesis
 A non-partisan thesis makes a claim about *language*, not about who deserves to rule.
@@ -1104,7 +1319,19 @@ Notice the balanced *structure* without forced equality, the attention to gramma
 - Hiding evidence that does not fit.
 
 ### Try it
-Write 300 to 400 words of analysis comparing two texts from different sides of a question. Include the strongest version of each and one finding that surprised you. Give it to two readers with different views. Ask each to guess whom you support. If they can guess, find out from which words.
+**1. Spot it.** Which thesis is about language, and not about who should rule? (a) "Both call poverty an emergency, but one speaks of a debt and the other of a chance." (b) "A cares about the poor, and B does not."
+
+**2. Fix it.** "Surprisingly, he admitted that the so-called reform had failed." Take out every judgement.
+
+**3. Write it.** State an argument that you reject, so well that its owner would thank you.
+
+:::answers Try first, then open the answers
+1. (a). It is of use to supporters of both. (b) may even be true, but no speech can prove it.
+2. "He said that the reform had failed." *Surprisingly* was about you, *admitted* was about guilt, and *so-called* was about the reform.
+3. Read it to such a person. "Yes, that is what I mean" is the only mark that counts here.
+:::
+
+**For your project:** Write your analysis with the evidence file open. Every sentence about a text should have a line in that file.
 
 ### Key takeaways
 - Make a claim about language and its consequences, not about who deserves power.
@@ -1123,6 +1350,8 @@ Even a blessing spoken "with a loud voice, rising early in the morning" may be c
 5. **Safety:** could this put you, a source or a community in danger?
 6. **Timing:** will it help people to judge, or inflame them? Some countries limit campaign broadcasts immediately before voting.
 7. **Purpose:** am I serving readers, or settling a score?
+
+![A path that passes seven numbered gates: accuracy, fairness, reply, law, safety, timing, purpose. Each has its question beside it: checked against the full text? read by the other side? were they asked? could it break a law? could it harm anyone? will it help people to judge? am I settling a score?](/courses/political-rhetoric/seven-gates.svg "Seven gates. A piece that is stopped at any one of them goes home for the night.")
 
 ### Different places, different duties
 | Setting | Particular care |
@@ -1154,6 +1383,43 @@ At the end of a published analysis: (Illustrative example.)
 
 It takes one paragraph, and answers nearly every honest suspicion before it is raised.
 
+### A finished analysis, taken apart
+Here are two complete short speeches and a complete short analysis. Yours will be about three times as long. (Illustrative example: the people, the town and both speeches are invented.)
+
+**The texts.** Mrs Ebiere Dokubo and Mr Yusuf Garba are standing for chair of the Creek Road Traders' Association. Each was given one minute at the same meeting.
+
+> **Mrs Dokubo:** "We have paid ₦300 a week for four years. I have added it up. I asked to see the book, and I was told that the book is at home. Whose home? If you choose me, the book will be on that table every Friday from two until four. That is my whole campaign. I have no song."
+
+> **Mr Garba:** "My people! When the fire came in 2022, who slept here for nine nights? You know who slept here. We carried water together. We are not book-keepers, we are a family. In a family you do not ask your father for a receipt. Let us remain a family. Vote for the one who stayed."
+
+And the analysis:
+
+> **A Book and a Bucket: Two One-Minute Speeches on Trust**
+>
+> Mrs Dokubo and Mr Garba spoke for a minute each at the Creek Road meeting on 4 May. I chose the speeches because both were given on the same evening, under the same rule, and I worked from a recording. I buy vegetables from both speakers. A trader who supports neither has read this.
+>
+> Both speeches answer one question: whom can you trust with your money? They answer it from different directions.
+>
+> Mrs Dokubo looks forward. Her promise has a place, a day and an hour, so that anyone could see it kept or broken. Her authority is that of rules: a weekly payment, a book, a table. She also accuses. "The book is at home" is a fact, if it was said; "Whose home?" is a question which suggests an answer that she does not give. She offers no evidence that money is missing, and does not say that any is.
+>
+> Mr Garba looks back. His evidence is nine nights, and nobody at the meeting disputed them. His authority is personal: he *stayed*. The metaphor of the family then does two kinds of work. It honours what the traders did for each other in the fire. It also makes a request for accounts sound like an insult to a father. He does not say whether the book will be shown.
+>
+> I had expected to write that one speech was warm and the other cold. The recording does not support this. The longest applause was for Mrs Dokubo's last line, "I have no song", and it was mostly laughter.
+>
+> Two one-minute speeches cannot show who would be the better chair. They do show two ideas of trust. In one, you trust a person because you can check. In the other, you do not check because you trust. A trader might reasonably want both, and could ask each speaker for the half that was left out: of Mrs Dokubo, "Where were you in the fire?", and of Mr Garba, "Where is the book?"
+
+**How it is built:**
+
+1. **The method takes four short sentences,** and one of them is a confession about vegetables.
+2. **One question holds both speeches,** and neither speaker chose it.
+3. **Praise and criticism are found in both,** and the amounts are not forced to be equal. They come from the texts.
+4. **"If it was said."** She reports only what she knows.
+5. **The metaphor is given its due first,** and tested afterwards.
+6. **She prints the finding that spoiled her plan.**
+7. **She does not say how to vote.** She gives the reader two better questions.
+
+**Try the symmetry test on it.** Exchange the names in paragraphs three and four. Does any verb now sound unfair?
+
 ### Common mistakes
 - Publishing in the heat of an event, without checking.
 - Treating complaints from both sides as proof of fairness.
@@ -1162,7 +1428,19 @@ It takes one paragraph, and answers nearly every honest suspicion before it is r
 - Noticing only what is bad in public speech.
 
 ### Try it
-Write a publication note for your own analysis, covering selection, checking, translation, readers, responses, disclosure and corrections. Then write a paragraph of 100 to 150 words in honest praise of one act of good political speech, by a figure whose politics you do not share.
+**1. Spot it.** A friend offers you a thirty-second clip that would ruin a politician you dislike. What must you do before you use it?
+
+**2. Fix it.** "Some have complained, but the truth hurts." A reader has shown that you misquoted a figure. Write the correction.
+
+**3. Write it.** Write your own publication note in no more than 120 words.
+
+:::answers Try first, then open the answers
+1. Find the full recording, hear what came before and after, check the date, and ask his office. Then ask yourself whether you would do as much for a clip of someone you like. You must.
+2. One good answer: "Correction, 9 June: an earlier version gave the figure as 41 per cent. It is 14 per cent. The third paragraph has been changed. Thank you to the reader who wrote." (Illustrative example.)
+3. Check that it says how the texts were chosen, who read the draft, and what connects you with the speakers. Nobody will complain that you said too much.
+:::
+
+**For your project:** Before you hand in your work, pray by name for each person you have analysed. Then read the draft once more.
 
 ### Remember it
 ![Memory chart. The first letters spell a word: Read any speech with FRAME. F Frame: what is the problem said to be?; R Record: which claims can be checked?; A Audience: who is 'we', and who is left out?; M Mood: what are we meant to feel?; E Effect: what does it ask us to accept or do?.](/courses/political-rhetoric/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1176,51 +1454,51 @@ Write a publication note for your own analysis, covering selection, checking, tr
 ### Quiz
 ? Which research question is most even-handed?
 - "Why is Candidate X such a liar?"
-- "Why is our party right about jobs?"
 * "How did the main candidates explain unemployment in their first speeches?"
-- "How bad was the opposition's speech?"
+- "Why did the opposition explain unemployment so badly in its speeches?"
+- "Why is our party right about jobs?"
 > It is narrow, answerable and applies the same standard to all.
 ? In a coding study, asking a second person to code a sample helps to test:
-- Whether the speaker was sincere
-- Whether the speech was popular
 * Whether the definitions are clear and applied consistently
-- Whether the texts are long enough
+- Whether the texts are long enough to be worth the trouble of coding them
+- Whether the speech was popular
+- Whether the speaker was sincere
 > Frequent disagreement shows that definitions need improvement.
 ? The chief danger of relying on word counts is that:
 - Numbers are always wrong
-* Frequency is mistaken for meaning
 - Speeches contain too few words
+* Frequency is mistaken for meaning
 - Counting is not allowed in research
 > The sentences must still be read.
 ? A non-partisan thesis makes a claim about:
-- Who deserves to win
 - Which party is more moral
-- The writer's own loyalties
+- Who deserves to win
+- Which of the speakers the reader should support
 * Language and its consequences
 > It helps every reader, whatever their choice.
 ? "Steelmanning" means:
-- Attacking a weak version of it
 * Stating an opponent's argument in its strongest form
+- Attacking a weak version of it
 - Refusing to criticise anyone
-- Defending your own side at all costs
+- Answering an argument so firmly that nobody will repeat it
 > It is fair, and it makes later criticism more credible.
 ? You find evidence against your expected conclusion. You should:
-* Report it and adjust the conclusion
 - Leave it out to keep the essay clear
-- Place it in a footnote without comment
 - Change the question to hide it
+* Report it and adjust the conclusion
+- Place it in a footnote without comment
 > Counter-evidence is part of an honest study.
 ? Both parties complain about your article. This shows that:
 - The article is certainly fair
-- The article is certainly unfair
-- You should delete it
 * Nothing is yet proved; examine the content of the complaints
+- You should delete it
+- The article must be fair, because both of them dislike it equally
 > Criticism from both sides is not a test of truth.
 ? A pastor analysing political speech for a congregation should especially remember that:
-* Members may vote differently and trust him as a shepherd
-- The pulpit is the best place to campaign
-- Christians must all support one party
 - Politics may never be mentioned
+- Christians must all support one party
+- Members look to him to tell them which party a Christian should support
+* Members may vote differently and trust him as a shepherd
 > A position of spiritual trust must not be used for party ends.
 
 @assignment Capstone project: a non-partisan study of political speech
@@ -1243,88 +1521,88 @@ All work must be your own; do not use AI tools to design, code or write any part
 
 @final
 ? A budget speech that proposes future spending is mainly:
-- Epideictic
-- Ceremonial only
-* Deliberative
 - Forensic
+- Epideictic
+* Deliberative
+- Ceremonial only
 > Deliberative speech concerns what should be done.
 ? Which statement best describes non-partisan analysis?
-- False claims are not mentioned
-- Every speaker receives equal praise
-* The same questions and standards are applied to every speaker
+- Every speaker is given the same amount of praise and the same amount of blame
 - The analyst has no opinions
+- False claims are not mentioned
+* The same questions and standards are applied to every speaker
 > Fairness lies in method, not in equal results.
 ? Absalom's method at the gate is best summarised as:
+- Setting out a careful legal reform to people who had no interest in the law
 * Winning trust by identifying with each complaint while offering no real plan
-- Appealing to written law
-- Presenting a detailed legal reform
 - Publicly announcing a rebellion
+- Appealing to written law
 > He told each man that he was right and wished aloud to be judge.
 ? The metaphor of the nation as a family may hide the fact that:
 * Citizens are adults with rights who choose their leaders
-- Leaders have duties
-- Families share meals
+- Families, like nations, sometimes quarrel about money
 - Loyalty is valuable
+- Leaders have duties
 > A parent is not elected or dismissed.
 ? "Shots were fired" is worth examining because it:
-- Uses two past forms
 - Is always false
-- Is too emotional
+- Does not say how many shots there were
 * Leaves out who fired
+- Is too emotional
 > The missing actor may be unknown, or may be hidden.
 ? Haman's phrase "a certain people" (Esther 3:8) shows the danger of:
-- Naming too many witnesses
 * Unnamed groups in accusations
-- Long speeches
 - Written laws
+- Long speeches
+- Speaking to a king without an appointment
 > Vagueness allowed the king to agree without knowing whom he condemned.
 ? What do lists of three and contrasts commonly do in live political speeches?
 - Prove that a policy works
-- Replace the need for a speaker
-- Prevent misunderstanding
 * Signal to the audience when to applaud
+- Prevent misunderstanding
+- Show that the speech was written by somebody else
 > Atkinson's studies of recordings point to these devices.
 ? In Benoit's terms, "It has been repaired, and new inspections begin on Monday" is:
-- Denial
-* Corrective action
 - Evading responsibility
+- Denial
 - Reducing offensiveness
+* Corrective action
 > It reports repair and prevention.
 ? An interviewer asks, "When did you stop wasting public money?" The analyst should notice that:
-- The question is neutral
-- Any answer would be evasive
 - The speaker must be guilty
+- The official is certain to give an evasive answer
 * The question contains an unproved assumption
+- The question is neutral
 > Questions deserve scrutiny as well as answers.
 ? Someone calls every popular policy "populist". The better practice is to:
-* Reserve the term for politics framed as pure people against corrupt elite
-- Use it only for left-wing leaders
-- Use it only for right-wing leaders
 - Treat it as praise
+* Reserve the term for politics framed as pure people against corrupt elite
+- Use it only of leaders whose policies you have studied in detail
+- Use it only for left-wing leaders
 > Defined terms are fairer and more useful.
 ? Which claim can be checked now?
 - "We will build a hundred schools."
 - "Ours is the finest school programme ever."
-* "We built forty-one schools."
 - "They would close every school."
+* "We built forty-one schools."
 > It is a statement about the past that can be counted.
 ? "Touch not mine anointed" is misused when it is made to mean that:
-- God protected the patriarchs
 * Leaders may not be asked to account for their actions
+- God watched over the patriarchs as they wandered among the nations
 - Leaders should be prayed for
 - Violence is wrong
 > In its context it refers to God's care for the patriarchs.
 ? A sound publication note should include:
 - Advice on how to vote
-- A list of the writer's enemies
-- Only the writer's name
 * How texts were chosen and checked, and any relevant connections
+- Only the writer's name
+- A list of the parties and candidates that the writer has voted for in the past
 > Openness about method allows readers to judge the work.
 ? The best reason for a Christian to pray for the leaders he analyses is that prayer:
-- Guarantees that they will agree with him
-- Replaces the need for evidence
 * Obeys Scripture and guards the analyst's own fairness and love
 - Shows which party God supports
+- Makes it certain that they will in the end agree with what he has written
+- Replaces the need for evidence
 > It serves the leaders and restrains contempt in the writer.
 
 @reading

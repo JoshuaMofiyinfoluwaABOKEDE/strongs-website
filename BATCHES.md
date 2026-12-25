@@ -66,7 +66,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 40 | Opinion Writing: Op-Eds and Letters to the Editor | opinion-writing-op-eds-and-letters-to-the-editor | upgraded, waiting for review |
 | 41 | Persuasive Speeches | persuasive-speeches | upgraded, waiting for review |
 | 42 | Petitions, Open Letters and Manifestos | petitions-open-letters-and-manifestos | upgraded, waiting for review |
-| 43 | Political Rhetoric | political-rhetoric | to do |
+| 43 | Political Rhetoric | political-rhetoric | upgraded, waiting for review |
 | 44 | Persuasive Writing and Rhetoric | rhetoric-and-persuasive-writing | to do |
 | 45 | Rhetorical Analysis Essays | rhetorical-analysis-essays | to do |
 | 46 | The Rhetorical Situation: Audience, Purpose, Context | the-rhetorical-situation-audience-purpose-context | to do |
