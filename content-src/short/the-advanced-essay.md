@@ -1,11 +1,12 @@
 @slug the-advanced-essay
+@standard 2
 @title The Advanced Essay
 @category foundations
 @level Advanced
 @effort 3–4 hours a week
 @hours 16–20 hours
 @summary Write essays of real intellectual depth: pose genuine questions, build complex theses, enter scholarly and public conversations, synthesise many sources with integrity, handle complication and counter-evidence, and write long essays with authority, style and a conclusion that opens the subject out.
-@about Most essay instruction stops at the five-paragraph form: a thesis, three points and a conclusion. That form is a useful scaffold, but university lecturers, editors, examiners at higher levels and serious readers expect much more. They expect an essay to ask a real question, to take a position that is neither obvious nor simplistic, to engage what others have said, to deal honestly with evidence that complicates the argument, and to move the reader to a richer understanding than they began with. This course teaches the advanced essay. You will study the essay as a form of thought, learn to find a motivating question and build a complex thesis, and learn to enter a conversation of sources, synthesise them and use them with integrity. You will develop arguments that handle complication and nuance, structure long essays by their intellectual movement, and adapt to critical, reflective, policy and theological essays. Finally, you will refine your voice, style and conclusions and prepare work for submission or publication. Examples range across Nigerian and African scholarship, public life and church, alongside international writing.
+@about Most essay instruction stops at the five-paragraph form: a thesis, three points and a conclusion. That form is a useful scaffold, but university lecturers, editors, examiners at higher levels and serious readers expect much more. They expect an essay to ask a real question, to take a position that is neither obvious nor simplistic, to engage what others have said, to deal honestly with evidence that complicates the argument, and to move the reader to a richer understanding than they began with. This course teaches the advanced essay. You will study the essay as a form of thought, learn to find a motivating question and build a complex thesis, and learn to enter a conversation of sources, synthesise them and use them with integrity. You will develop arguments that handle complication and nuance, structure long essays by their intellectual movement, and adapt to critical, reflective, policy and theological essays. Finally, you will refine your voice, style and conclusions and prepare work for submission or publication. Examples range across Nigerian and African scholarship, public life and church, alongside international writing. Every lesson has a chart, a map or a marked-up text, and three exercises with answers you open after trying. You will study the whole of Francis Bacon's essay "Of Adversity", which turns on itself three times in a single paragraph, and a finished modern essay with every move named.
 @audience Undergraduates, postgraduate students, lecturers, essayists, columnists, policy writers, theologians, ministers who write, and experienced writers who want to move beyond formula to essays of depth.
 @prerequisites None: open to everyone. Builds on: Revising for Structure and Argument; Analytical Essays: Compare-and-Contrast and Cause-and-Effect. Leads to: Writing from Sources. Related: Argumentative and Persuasive Essays; Outlining and Structuring Longer Pieces.
 @objectives
@@ -28,6 +29,8 @@
 
 ### Where the essay comes from
 The word "essay" comes from the French *essai*, meaning a trial or attempt. Michel de Montaigne used it in the sixteenth century for his short prose pieces exploring questions of life, custom and character. Francis Bacon soon followed in English with briefer, more aphoristic essays. From the beginning, then, the essay has been an attempt: a writer testing an idea rather than reciting a settled answer. Academic essays are more formal than Montaigne's, but they keep this spirit of inquiry.
+
+![Two drawings. On the left, five equal boxes in a row, numbered 1 to 5, standing separately. On the right, five steps of a staircase, each resting on the one below, the last in gold: question, first answer, trouble, better answer, what follows.](/courses/the-advanced-essay/boxes-or-a-staircase.svg "Take out the middle box, and nothing falls. Take out the middle step, and nobody can reach the top.")
 
 ### The five-paragraph essay and its limits
 The five-paragraph essay (introduction, three body paragraphs, conclusion) is taught across the world because it is simple, teachable and quick to mark. It trains learners to state a thesis and support it. Its limits appear at higher levels:
@@ -73,7 +76,19 @@ The essay is not only a European form. African writers have used it to think in 
 - Mistaking complexity of language for complexity of thought.
 
 ### Try it
-Take an essay you wrote using a formula. Write a paragraph (150–200 words) identifying which of the seven marks it lacks. Then rewrite its introduction (150–250 words) so that it poses a real question and states a thesis with a tension in it.
+**1. Spot it.** Which introduction promises an essay that will *move*? (a) "Markets are important for three reasons." (b) "The market has never been fuller, and the traders have never been poorer."
+
+**2. Fix it.** Give this formula sentence a tension: "Mobile phones have advantages and disadvantages."
+
+**3. Write it.** Take the last essay that you wrote. Could you exchange its second and third paragraphs without anybody noticing?
+
+:::answers Try first, then open the answers
+1. (b). It puts side by side two facts that ought not to be true together. The reader wants to know how they can be. (a) wants only to be ticked.
+2. One good answer: "The phone that lets a trader in Aba sell to Kano also lets Kano see how little she is asking." (Illustrative example.) The advantage and the disadvantage are now the *same thing*, and that is worth an essay.
+3. If you could, you had a list. A list can be excellent. It is not yet an argument.
+:::
+
+**For your project:** Write your question on a card. Beneath it, write why it troubles *you*.
 
 ### Key takeaways
 - The essay began as an attempt: a mind testing an idea.
@@ -86,6 +101,8 @@ Take an essay you wrote using a formula. Write a paragraph (150–200 words) ide
 
 ### Motive
 The writing teacher Gordon Harvey, in his account of the elements of the academic essay, uses the term motive for the reason an essay needs to be written: the problem, puzzle or gap that makes the thesis worth arguing. Without motive, a reader asks, "Why are you telling me this?" With motive, the reader sees at once why the question matters.
+
+![A graph over ten years. A blue line for enrolment climbs steadily from 40 to 85. A gold line for pupils who can read a short passage stays nearly level, from 38 to 43. The widening gap between them is labelled: here is your essay.](/courses/the-advanced-essay/two-lines-that-should-not-part.svg "A puzzle, drawn. If more children are in school, why do so few more of them read? (Invented figures.)")
 
 ### Sources of motive
 | Source | What it looks like | Example opening move |
@@ -136,7 +153,19 @@ Mr Kunle Adebayo, a postgraduate student in Ile-Ife, was assigned an essay on "t
 - Choosing a question too large for the essay or the sources available.
 
 ### Try it
-For a subject in your field, list three possible sources of motive from the table. Turn each into a question. Choose the best, check it is the right size, and write an introduction (200–250 words) with context, motive and a provisional thesis.
+**1. Spot it.** Which has a motive? (a) "This essay is about hymns." (b) "The hymns that the young people call dull are the ones they sing at every funeral." (c) "Hymns have a long history."
+
+**2. Fix it.** Too big, too small, or about right? (a) "What is justice?" (b) "When was the clinic built?" (c) "Why do patients pass one clinic to reach another?"
+
+**3. Write it.** Write down two things that you know about your subject and that do not fit together. Put *yet* between them.
+
+:::answers Try first, then open the answers
+1. (b). There is an *although* inside it. Somebody is wrong about something, and we should like to know who.
+2. (a) too big; (b) too small; (c) about right. It can be asked in an afternoon, and it could not be answered in one.
+3. If you cannot find two, you do not yet know enough about the subject to write on it, or you have stopped being surprised. Go and talk to somebody who works there.
+:::
+
+**For your project:** Write your question and motive in 150 words. The word *but*, *yet* or *although* should be somewhere in the middle.
 
 ### Key takeaways
 - Motive is the reason the essay needs to be written.
@@ -160,6 +189,8 @@ For a subject in your field, list three possible sources of motive from the tabl
 
 ### Complexity is not confusion
 A complex thesis must still be clear. It may contain a tension, but it must take a position. "There are many sides to this issue" is not complex; it is evasive. Test your thesis by asking: "What exactly would someone who disagreed with me say?" If you cannot answer, your thesis is not yet a claim.
+
+![Three sheets, one below another. Crusades work. Crusades work, at first contact. Crusades work at first contact, when they open a longer discipleship and are not left to stand alone. The additions are in gold.](/courses/the-advanced-essay/one-thesis-three-times.svg "The thesis on crusades, in three stages. Gold is what each stage has added. (Illustrative example.)")
 
 ### The evolving thesis
 In a long essay, the thesis may develop. The introduction states a working claim; the body complicates it; the conclusion arrives at a refined version. Many writing teachers describe this as a thesis that is enriched by the essay rather than merely repeated at the end. The development must be planned, not accidental: the reader should feel the argument growing, not changing its mind at random.
@@ -188,7 +219,19 @@ Miss Ngozi Eze, writing for a Christian ethics seminar in Lagos, began with: "Ch
 - Allowing the thesis to change accidentally rather than develop deliberately.
 
 ### Try it
-Take a simple thesis from your own field. Rewrite it three times: once with "although", once as a "how" or "why" claim, and once pointing to significance. Define the key term in your best version in two or three sentences.
+**1. Spot it.** Complex, or only cautious? (a) "There are many sides to the question of fees." (b) "Fees keep the school open and keep the poorest out, so the real question is who should pay for whom."
+
+**2. Fix it.** Rewrite with *although*: "Night markets are good for the town."
+
+**3. Write it.** Write what somebody who disagreed with your thesis would say. If nobody could, write a new thesis.
+
+:::answers Try first, then open the answers
+1. Only (b). (a) could be printed at the top of any essay on earth. It is a way of standing outside the door.
+2. One good answer: "Although the night market brings noise and theft to Station Road, it feeds two hundred families for whom there is no day market, and the town should mend its lights and not its by-laws." The concession is real, and so is the position.
+3. The better you can put the other side, the more your own is worth. This is the quickest test of a thesis that anybody has yet found.
+:::
+
+**For your project:** Write your thesis three times, as it may stand at the beginning, in the middle and at the end. You will be wrong about the third. Write it all the same.
 
 ### Key takeaways
 - Complex theses acknowledge a counterweight, explain how or why, and point to significance.
@@ -197,54 +240,54 @@ Take a simple thesis from your own field. Rewrite it three times: once with "alt
 - Define key terms and hold them steady; let the thesis shape the essay's journey.
 
 ### Quiz
-? What did Montaigne's word *essai* originally mean?
-- A long report
-* A trial or attempt
-- A sermon
-- A legal judgement
-> The essay began as a writer testing an idea.
-? What is the main limit of the five-paragraph essay at advanced level?
-- It is too short to read
-* It encourages lists of equal points rather than an argument that develops
-- It cannot contain a thesis
-- It forbids evidence
-> Advanced essays need ideas that build on each other.
-? What is "motive" in an essay?
-- The writer's personal reason for wanting a good grade
-* The problem, puzzle or gap that makes the thesis worth arguing
-- The essay's title
-- The final paragraph
-> Motive tells readers why the essay needs to exist.
-? Which is a motivating puzzle?
-- Lagos is a large city
-* Enrolment has risen sharply, yet literacy scores have not
-- Schools have teachers
-- Education is important
-> Two facts that do not seem to fit invite explanation.
-? Which question is the right size for an essay?
-- What is the meaning of African history?
-- In what year was the first Nigerian university founded?
-* How did the first Nigerian university shape the training of the early professional class?
-- What is education?
-> It is neither impossibly large nor a simple fact.
-? Which is a complex thesis?
-- Social media is bad
-- There are many sides to social media
-* Social media has shortened attention to long texts yet created new reading communities, which schools can use
-- This essay is about social media
-> It holds a tension, takes a position and points to significance.
-? What does an evolving thesis do?
-- Changes its mind at random
-* Develops deliberately from a working claim to a refined conclusion
-- Repeats the same words in every paragraph
-- Avoids taking a position
-> The reader should feel the argument growing by design.
-? Why must key terms be defined and held steady?
-- To make the essay longer
-- Because examiners require glossaries
-* Because shifting meanings undermine the argument
-- Because definitions replace evidence
-> An argument built on a shifting term proves nothing.
+? Montaigne called his pieces "essais". What does the word suggest about them?
+- They were finished truths
+- They were letters
+- They were lessons for schools
+* They were attempts
+> An "essai" is a trial.
+? An essay gives three reasons in three equal paragraphs, and any of them could come first. What does it lack?
+- A thesis of any kind
+* An argument that develops
+- Enough paragraphs to be called an essay
+- A title
+> The formula encourages lists.
+? A reader puts down your essay and says, "Why are you telling me this?" What is missing?
+* Motive
+- Length
+- Footnotes
+- A stronger vocabulary
+> Motive is the reason why the essay needed to be written.
+? Which pair of facts would make a good opening puzzle?
+- The road is better, and more people come
+- The road is long, and it is made of tar
+- The road is better, and it cost a great deal
+* The road is better, and fewer people come
+> Two facts that ought not to go together.
+? Which question could you answer in 3,000 words?
+* Why did the choir split in 1994?
+- What is music?
+- In what year did the choir split?
+- What has music meant to the people of Africa?
+> Neither too big to answer nor too small to need an essay.
+? Which thesis is complex, and not only cautious?
+- The ban had good and bad effects.
+* The ban cleared the road and emptied the shops, so its cost fell on those who had asked for it.
+- It is difficult to say whether the ban was good.
+- The ban was bad.
+> It holds a tension, and it still takes a position.
+? On page 1 the thesis is "Crusades work." On page 9 it is "Crusades work when they begin a longer discipleship." What has the writer done?
+- Contradicted herself
+- Forgotten her plan
+* Let the thesis grow
+- Repeated herself
+> The body has complicated the claim, and refined it.
+? On page 2 "success" means money. On page 7 it means happiness. What will happen to the argument?
+- It will become richer
+- It will be easier to follow
+* It will come apart
+- Nothing, since both are kinds of success
+> A key term must hold one meaning throughout.
 
 # Thinking with sources | Entering the conversation, synthesis and integrity.
 ## Entering the conversation | Proverbs 27:17; Acts 15:6–7
@@ -276,6 +319,8 @@ Before responding, summarise the source so that its author would recognise their
 4. Use accurate reporting verbs: "argues", "observes", "contends", "concludes", "acknowledges".
 
 Avoid the "closest cliché" problem: summarising a source as what you expected it to say rather than what it actually says. Re-read before summarising.
+
+![A horizontal line from too few jobs to too few skills, with two groups of sources marked near the ends. A gold point stands above the line, not on it: count the work that they have made for themselves.](/courses/the-advanced-essay/where-she-stands.svg "The debate on youth unemployment, drawn as a map. The student did not choose a place on the line. (Illustrative example.)")
 
 ### Mapping the conversation
 Before drafting, map the conversation on your question:
@@ -309,7 +354,19 @@ She summarised two positions fairly and then added a third angle.
 - Relying on encyclopaedias and websites instead of primary and scholarly sources.
 
 ### Try it
-Find two sources that address your essay question. Summarise each in 60–80 words so its author would recognise it. Then write a response paragraph (150–200 words) that agrees with a difference, disagrees with reasons, or does both.
+**1. Spot it.** Which summary would its author accept? The author wrote: "Uniforms cost poor families more than fees do." (a) "She is against uniforms." (b) "She argues that uniforms are the heavier expense for poor families."
+
+**2. Fix it.** Respond to her in one sentence that agrees, *with a difference*.
+
+**3. Write it.** Draw the line for your own question. Who stands at each end? Is there anywhere to stand that is not on it?
+
+:::answers Try first, then open the answers
+1. (b). In (a) you have guessed the next thing that she would say, and you may be wrong. She may want them to be free.
+2. One good answer: "She is right about the cost, and the point goes further: a uniform must be bought again each time the child grows." You have accepted her point, and carried it on.
+3. If you are at one end, you may still write a good essay. If you have found a place off the line, you have probably found your essay.
+:::
+
+**For your project:** Make your conversation map with at least five sources. Mark your own place last.
 
 ### Key takeaways
 - Advanced essays join a conversation already under way.
@@ -328,6 +385,8 @@ Find two sources that address your essay question. Summarise each in 60–80 wor
 | Synthesis | "Three patterns emerge across the studies… The disagreement turns on…" | Best: organised by ideas, with the writer's analysis leading |
 
 The key change is that synthesis paragraphs are organised by ideas, not by sources.
+
+![A grid. Columns: Okon, Adamu, Eze. Rows: more rain; blocked drains; building on wetland. Filled cells show who says what. A gold arrow runs across the bottom row to the writer's note: rain sets it off, building decides how bad it is.](/courses/the-advanced-essay/read-across-not-down.svg "The same three sources on flooding. Down the page you get three book reports. Across it, you get an idea. (Illustrative example, with invented sources.)")
 
 ### The synthesis matrix
 A synthesis matrix helps you see patterns across sources.
@@ -374,7 +433,19 @@ Synthesis: "Explanations of the city's flooding fall into two groups: those that
 - Letting quotations crowd out your own analysis.
 
 ### Try it
-Build a synthesis matrix for three or four sources on your question, with at least three rows. Then write one synthesis paragraph (200–250 words) that begins with an idea, draws on at least three sources and ends with your analysis.
+**1. Spot it.** Which topic sentence begins a synthesis? (a) "Okon (2019) studied drains." (b) "The three studies agree on the damage and disagree on the culprit." (c) "There are three studies."
+
+**2. Fix it.** Join these: "Ade says that girls leave school because of fees. Bisi says that they leave because of the distance."
+
+**3. Write it.** Look at one page of your draft. How many sentences begin with somebody's surname?
+
+:::answers Try first, then open the answers
+1. (b). It is about the *relation* between them, and it makes us want to know what comes next.
+2. One good answer: "Fees and distance are usually treated as rival explanations, but for a girl who must pay a fare each day they are the same thing." (Illustrative example.) Ade and Bisi would follow in brackets, each with a year.
+3. If there are more than three, the sources are driving. Take back the first and the last sentence of the paragraph.
+:::
+
+**For your project:** Fill in your matrix. Write the last column, "My analysis", in full sentences: it is the first draft of your essay.
 
 ### Key takeaways
 - Synthesis organises paragraphs by ideas, not by sources.
@@ -425,6 +496,8 @@ Integrity goes beyond citation:
 ### Scripture as a source
 In theological and Christian writing, cite Scripture by book, chapter and verse, and name the translation where it matters. Quote enough of the context to represent the passage fairly, and distinguish the text from your interpretation of it. Commentators are secondary sources and should be cited like any other.
 
+![Three sheets. The original on private universities; the close paraphrase, with most phrases in gold; the acceptable paraphrase, with only private and higher education in gold.](/courses/the-advanced-essay/too-close-for-comfort.svg "Gold marks what still belongs to the source: its words, and its order. (Illustrative example, with an invented source.)")
+
 ### Worked example: a paraphrase repaired
 Original (from an invented source): "The rapid expansion of private universities has widened access to higher education but has raised persistent questions about the adequacy of staffing and facilities." (Illustrative example.)
 
@@ -450,7 +523,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Quoting out of context or overstating a source's certainty.
 
 ### Try it
-Take a paragraph from a scholarly source in your field. Write a quotation (under 15 words), a paraphrase and a one-sentence summary, each correctly cited in the style your institution uses. Ask a colleague to check that the paraphrase is truly your own wording.
+**1. Spot it.** Honest, or not? (a) You cite a book that you know only from another writer's footnote. (b) You write "cited in Bello, 2020". (c) You leave three dots where the author had written "in rare cases".
+
+**2. Fix it.** A source says, "The method may help some learners." Your draft says, "Research proves that the method works." Mend it.
+
+**3. Write it.** Choose one quotation in your draft. Find it in the source again, and read the page *before* it. Does it still mean what you said?
+
+:::answers Try first, then open the answers
+1. (b) is honest: it tells us how you came by it. (a) claims a journey that you did not make. (c) hides the only words that mattered.
+2. One good answer: "One study suggests that the method may help some learners (Author, year)." You have four small words to look after: *one, suggests, may, some*.
+3. Surprisingly often, the page before says "It is sometimes argued that…", and the author goes on to disagree.
+:::
+
+**For your project:** Check three quotations and three paraphrases against their sources today, and not on the last night.
 
 ### Key takeaways
 - Quote when wording matters; paraphrase and summarise in your own words; cite all three.
@@ -459,54 +544,54 @@ Take a paragraph from a scholarly source in your field. Write a quotation (under
 - Represent sources accurately, in context and at their true strength.
 
 ### Quiz
-? What is the basic move taught in *They Say / I Say*?
-- Quote as many sources as possible
-* Summarise what others say, then state your response
-- Avoid mentioning other writers
-- Agree with every source
-> Academic writing responds to an existing conversation.
-? What makes a summary fair?
-- It includes your opinion throughout
-* Its author would recognise it as their view
-- It is longer than the original
-- It quotes every sentence
-> Summarise accurately before you respond.
-? How are synthesis paragraphs organised?
-- One source per paragraph
-- Alphabetically by author
-* By ideas, with several sources supporting each
-- By date of publication only
-> Synthesis puts sources in conversation around an idea.
-? What does a synthesis matrix help you see?
-- The length of each source
-* Consensus, debate and gaps across sources
-- The correct citation style
-- Which sources are easiest to read
-> Reading across rows reveals patterns.
-? Which is plagiarism even when a citation is given?
-- A short quotation in quotation marks
-- A paraphrase in your own words and structure
-* Copying a sentence word for word without quotation marks
-- Common knowledge without citation
-> Exact words need quotation marks as well as citation.
-? What is wrong with "too-close" paraphrase?
-* It keeps the original's structure and much of its wording
-- It is too short
-- It uses a citation
-- It changes the meaning completely
-> A true paraphrase is a full rewrite.
-? Turning a source's "may" into "proves" is a failure of:
-- Citation style
-- Synonym choice
-* Accurate representation of the source
-- Paragraph structure
-> Report a source's claim at its true strength.
-? Where should your own voice appear in a synthesis paragraph?
-- Nowhere; sources should speak alone
-* At the start and end, with sources supporting the middle
-- Only in footnotes
-- Only in the conclusion of the essay
-> Your analysis should lead and close each paragraph.
+? Which sentence makes the "They say / I say" move?
+- The drains were blocked in May, and also in June and July.
+* Many blame the rain, but the drains were blocked in May.
+- Many people have written about rain and about drains.
+- I say that the drains were blocked.
+> It gives a view held by others, and then responds.
+? How can you test your summary of a scholar with whom you disagree?
+* Would she say, "Yes, that is my view"?
+- Is it shorter than your reply?
+- Does it show where she went wrong?
+- Does it quote her at least twice?
+> A fair summary is one that its author would recognise.
+? Which is the best first sentence for a paragraph of synthesis?
+* Researchers agree on the cost and differ on the cure.
+- Okon wrote a book on cost in 2019.
+- There are several books.
+- According to Okon, the cost is high, and according to Bello, it is higher.
+> It begins with an idea, and not with a source.
+? In your matrix, one whole row is empty. What may you have found?
+- A mistake in the matrix
+- Proof that the question is silly
+* A gap that your essay could fill
+- A row that should be deleted at once
+> Where no source speaks, there may be room for you.
+? A student copies a sentence exactly, leaves out the quotation marks and gives the author's name. Is that enough?
+- Yes, because the author is named
+* No, for it hides whose words they are
+- Yes, if the sentence is a short one
+- Only in the social sciences
+> Copied words need quotation marks as well as credit.
+? "The swift rise of private colleges has increased access." The source: "The rapid expansion of private universities has widened access." What is wrong?
+- It has changed the meaning
+- It is too long
+* The sentence is still the source's
+- It should not mention colleges
+> Same skeleton, new skin.
+? The study says "may reduce". Your essay says "reduces". Whom have you misrepresented?
+- Nobody, since it is a small change
+- Only yourself
+- The people who were studied
+* The author of the study
+> Report the strength of a claim exactly.
+? A paragraph of yours begins with Ade, goes on to Bala and ends with Chidi. What should you do?
+- Add a fourth writer
+- Put them in alphabetical order
+- Move all the names into footnotes
+* Write a first and a last sentence of your own
+> Your voice should lead, and the sources support it.
 
 # Developing complex arguments | Complication, intellectual movement and kinds of advanced essay.
 ## Complication and counter-evidence | Job 13:15; Proverbs 18:13
@@ -547,6 +632,8 @@ Phrases such as "This pattern is complicated by…", "A closer look at… sugges
 ### Nuance without paralysis
 Nuance means recognising degrees, conditions and exceptions. Paralysis means qualifying so much that no claim survives. Keep the core claim strong while being precise about where and when it holds. A useful discipline: after each complicating paragraph, restate your claim in one sentence. If you cannot, the essay has lost its way.
 
+![A graph over ten years. A blue line for united congregations climbs and then falls sharply after year six, when they split. A gold line for homes with family prayer climbs and stays high. The caption: the first line spoils the old thesis; the second makes a better one.](/courses/the-advanced-essay/the-fact-that-would-not-fit.svg "What the student found in the records of the revival. (Invented figures.)")
+
 ### Worked example: a complication that improves the thesis
 A seminary student in Ogbomoso argued that a well-known revival in a West African town produced lasting moral change. (Illustrative example.) Records showed that church membership rose sharply, but within ten years several of the new congregations had split. Rather than ignore this, she wrote: "The splits complicate any simple account of lasting change. Yet the town's records also show that the habits the revival encouraged, such as family prayer, Bible reading and the repayment of debts, persisted among members of the divided congregations. The revival's lasting effect seems to have been on personal and family life more than on church structures, which suggests that revival renews people faster than it reforms institutions." (Illustrative example.)
 
@@ -558,6 +645,36 @@ Complication need not wait until the end. In many advanced essays it appears whe
 ### Counter-evidence you cannot answer
 Sometimes you meet evidence you cannot explain. Say so. "The records from the northern districts do not fit this pattern, and the available sources do not explain why" is honest and useful; it may suggest a question for further research. Concealing such evidence is a far greater fault than admitting it.
 
+### A whole essay in one paragraph: Bacon, "Of Adversity"
+Bacon called his essays "dispersed meditations". This one appeared in 1625, near the end of his life, when he had himself fallen from high office in disgrace. It is complete.
+
+> IT WAS an high speech of Seneca (after the manner of the Stoics), that the good things, which belong to prosperity, are to be wished; but the good things, that belong to adversity, are to be admired. Bona rerum secundarum optabilia; adversarum mirabilia. Certainly if miracles be the command over nature, they appear most in adversity. It is yet a higher speech of his, than the other (much too high for a heathen), It is true greatness, to have in one the frailty of a man, and the security of a God. Vere magnum habere fragilitatem hominis, securitatem Dei. This would have done better in poesy, where transcendences are more allowed. And the poets indeed have been busy with it; for it is in effect the thing, which figured in that strange fiction of the ancient poets, which seemeth not to be without mystery; nay, and to have some approach to the state of a Christian; that Hercules, when he went to unbind Prometheus (by whom human nature is represented), sailed the length of the great ocean, in an earthen pot or pitcher; lively describing Christian resolution, that saileth in the frail bark of the flesh, through the waves of the world. But to speak in a mean. The virtue of prosperity, is temperance; the virtue of adversity, is fortitude; which in morals is the more heroical virtue. Prosperity is the blessing of the Old Testament; adversity is the blessing of the New; which carrieth the greater benediction, and the clearer revelation of God's favor. Yet even in the Old Testament, if you listen to David's harp, you shall hear as many hearse-like airs as carols; and the pencil of the Holy Ghost hath labored more in describing the afflictions of Job, than the felicities of Solomon. Prosperity is not without many fears and distastes; and adversity is not without comforts and hopes. We see in needle-works and embroideries, it is more pleasing to have a lively work, upon a sad and solemn ground, than to have a dark and melancholy work, upon a lightsome ground: judge therefore of the pleasure of the heart, by the pleasure of the eye. Certainly virtue is like precious odors, most fragrant when they are incensed, or crushed: for prosperity doth best discover vice, but adversity doth best discover virtue.
+
+*Source: Francis Bacon, The Essays or Counsels, Civil and Moral, essay 5, from a public-domain edition with American spelling. The Latin repeats the two sayings of Seneca. "Discover" means "reveal". "Incensed" means "burnt".*
+
+**Watch it move:**
+
+| Words | The move |
+|---|---|
+| "It was an high speech of Seneca" | **Enters a conversation.** He begins with somebody else's thought |
+| "It is yet a higher speech… (much too high for a heathen)" | **Takes a second, and questions it.** |
+| "This would have done better in poesy" | **Complicates.** Fine words may be too fine for the truth |
+| "Hercules… sailed… in an earthen pot" | **Tests it on a story,** and finds more in the story than the teller knew |
+| "But to speak in a mean" | **Comes down to earth.** ("In a mean": moderately.) Now for his own view |
+| "The virtue of prosperity, is temperance; the virtue of adversity, is fortitude" | **The thesis,** in balance |
+| "Yet even in the Old Testament…" | **A counter-example,** which turns out to support him |
+| "Prosperity is not without many fears… and adversity is not without comforts" | **A concession on both sides** |
+| "We see in needle-works and embroideries" | **Evidence from the hand:** a bright pattern on a dark cloth |
+| "for prosperity doth best discover vice, but adversity doth best discover virtue" | **The refined thesis.** It is not what he said in the middle |
+
+**Three things to learn:**
+
+1. **"Yet", "But", "Yet even", "not without".** Each small word is a hinge, and the essay turns on it. Take them out, and you have a heap of fine sayings.
+2. **The thesis has grown.** In the middle, adversity *has* a greater virtue. By the end it *shows* us which virtue was real. That is a different claim, and a better one.
+3. **He never mentions himself.** His first readers knew what had happened to him. He let them think of it.
+
+**And something to question.** Is it true? Plenty of people have been broken by adversity, and not perfumed by it. Bacon does not meet that objection. What would *you* put after "Certainly virtue is like precious odors"?
+
 ### Common mistakes
 - Ignoring counter-evidence and hoping the reader will not know it.
 - Mentioning complications only in a token final paragraph.
@@ -565,7 +682,19 @@ Sometimes you meet evidence you cannot explain. Say so. "The records from the no
 - Treating every exception as fatal rather than instructive.
 
 ### Try it
-Identify the strongest complication to your current thesis. Write a complicating paragraph (200–250 words) using the four-step pattern. Then restate your thesis in one sentence as it stands after the complication.
+**1. Spot it.** Refine, explain, reinterpret or concede? Your thesis says that boarding schools raise results. One famous boarding school has the worst results in the state. You discover that it lost its science teachers last year.
+
+**2. Fix it.** Do it, in two sentences.
+
+**3. Write it.** Write down the one fact that you hope your examiner does not know.
+
+:::answers Try first, then open the answers
+1. Explain the exception. The case differs for a reason, and the reason tells you something: it was never the beds that did the work.
+2. One good answer: "The obvious exception, a boarding school with the lowest results in the state, had lost all of its science teachers the year before. It suggests that boarding helps by keeping pupils near good teachers, and does nothing by itself." The claim is smaller now, and far harder to knock down.
+3. Put it on page 4, and deal with it. An examiner who finds it for himself will wonder what else you have left out.
+:::
+
+**For your project:** Write your complicating paragraph. End with the thesis as it now stands, in one sentence.
 
 ### Key takeaways
 - Complications strengthen advanced essays when handled honestly.
@@ -613,6 +742,8 @@ A good test: could the sections be shuffled without loss? If yes, the essay accu
 ### Proportion
 Give space according to importance. The section where your main claim is built and tested should usually be the longest; background and the conversation summary should be brief enough not to delay the argument. A 3,000-word essay that spends 1,200 words on background has its proportions wrong.
 
+![Nine horizontal bars: motive 300, define 250, conversation 400, analyse the elders 500, analyse the posts 500, build the claim 400, complicate 350, refine 250, conclude 250. The build, complicate and refine bars are gold.](/courses/the-advanced-essay/nine-moves-in-proportion.svg "The essay on proverbs, drawn to scale: 3,200 words. Gold is where the thinking happens. (Illustrative example.)")
+
 ### Worked example: a plan by moves
 Essay question: "How has the function of Yoruba proverbs shifted as they move into public speeches and social media?" (Illustrative example.)
 
@@ -636,7 +767,19 @@ Many long academic essays use headings, especially in the social sciences, educa
 - No complication or refinement, so the essay ends where it began.
 
 ### Try it
-Write a plan by moves for your essay, naming each move and giving a word budget. Then test it: could any two sections be swapped without loss? Revise the plan until each section depends on the one before.
+**1. Spot it.** Which transition shows a move? (a) "Another factor is diesel." (b) "But if the price of diesel had been the cause, the farms with solar pumps would have done better, and they did not." (c) "Moving on, let us look at diesel."
+
+**2. Fix it.** An essay of 2,000 words spends 900 on background. What would you do, and in what order?
+
+**3. Write it.** Write the job of each section of your essay as a verb: *asks, defines, tests, doubts, refines*. Have you used the same verb three times?
+
+:::answers Try first, then open the answers
+1. (b). It says *why* we are leaving. The other two only say that we are.
+2. One good answer: ask which three facts the reader cannot do without, keep those, cut the rest to 250 words, and give the 650 to the section where the claim is tested.
+3. *Describes, describes, describes* is the commonest pattern in a first draft. Somewhere in the middle there should be a *doubts*.
+:::
+
+**For your project:** Write your plan by moves with a word budget. Try to exchange two sections. If you can, they are not yet joined.
 
 ### Key takeaways
 - Think of structure as moves, not containers.
@@ -646,6 +789,8 @@ Write a plan by moves for your essay, naming each move and giving a word budget.
 
 ## Kinds of advanced essay | 1 Corinthians 9:22; Ecclesiastes 3:7
 "I am made all things to all men, that I might by all means save some" (1 Corinthians 9:22). Paul adapted his approach to each audience without changing his message. Advanced writers adapt the essay to its discipline and purpose while keeping the core principles of question, thesis, evidence and development.
+
+![A grid. Rows: close reading of a text; the writer's own experience; figures and cases; Scripture and its interpreters. Columns: critical, reflective, policy, theological. Each column has one gold cell and one or two pale ones.](/courses/the-advanced-essay/one-subject-four-tables.svg "What each kind of essay brings to the table. Gold marks its chief evidence.")
 
 ### Four common kinds
 | Kind | Main evidence | Typical motive | Distinctive conventions |
@@ -693,7 +838,19 @@ University examinations often ask for advanced essays under time pressure. The p
 - Proof-texting in a theological essay: quoting verses out of context.
 
 ### Try it
-Choose a subject you care about and write a one-paragraph plan (100–150 words) for each of the four kinds of essay on it: motive, thesis, main evidence and one distinctive convention. Decide which suits your current purpose best.
+**1. Spot it.** Which kind is each? (a) "Should the diocese print tracts or pay for radio time?" (b) "Why does the narrator never name her father?" (c) "What I learnt from losing my voice."
+
+**2. Fix it.** Take the subject of *water*. Write a question for a theological essay, and one for a policy essay.
+
+**3. Write it.** Which kind have you never tried? What would it let you say about your subject that the others would not?
+
+:::answers Try first, then open the answers
+1. (a) policy; (b) critical; (c) reflective. You could tell from the evidence that each would need: costs, a text, a life.
+2. One good answer: "What does it mean that so many meetings in Genesis happen at a well?" and "Who should own the borehole after the donor has gone home?" It is the same water.
+3. Many careful writers avoid the reflective essay, because there is nowhere in it to hide. That is a reason to try it once.
+:::
+
+**For your project:** Decide which kind yours is. Find one good published example of that kind, and make a "does" outline of it.
 
 ### Key takeaways
 - Advanced essays share core principles but adapt to discipline and purpose.
@@ -702,54 +859,54 @@ Choose a subject you care about and write a one-paragraph plan (100–150 words)
 - Respect privacy in reflective writing and context in theological writing.
 
 ### Quiz
-? Why does honest handling of counter-evidence strengthen an essay?
-- It makes the essay longer
-* It shows command of the subject and often produces a more precise thesis
-- It replaces the need for evidence
-- It allows the writer to avoid a position
-> Complications, well handled, deepen the argument.
-? Which is a way of handling complication?
-- Leaving it out
-- Mentioning it only in a footnote
-* Refining the thesis so that the complication fits
-- Attacking the source that raised it
-> Refinement makes the claim more accurate.
-? What is the difference between nuance and paralysis?
-- Nuance avoids claims; paralysis makes them
-* Nuance specifies conditions while keeping the claim clear; paralysis qualifies until nothing is claimed
-- They are the same thing
-- Paralysis is a kind of evidence
-> Keep the core claim strong while being precise.
-? What is a sign that an essay accumulates rather than develops?
-* Its sections could be shuffled without loss
-- It has a conclusion
-- It uses transitions
-- It contains complication
-> Developing essays depend on earlier sections.
-? Which transition best shows a logical move?
-- Another point is the matter of records
-- Next, records
-* If price alone cannot explain the decline, we must look at how the records were kept
-- Also, records were important
-> It states why the next section follows.
-? Which section should usually be longest in an advanced essay?
-- Background
-- The introduction
-* The section where the main claim is built and tested
-- The list of references
-> Space should follow importance.
+? You find a village that does not fit your theory. What is the wisest thing to do?
+* Put it in, and think about it
+- Leave it out
+- Mention it in the last footnote
+- Choose another village
+> Facing it often gives you a better thesis.
+? "My claim holds for the south, but not for the riverine towns." What has the writer done?
+- Given up her thesis
+- Attacked her evidence
+* Refined her thesis
+- Changed the subject
+> The claim is now narrower and stronger.
+? "It may perhaps in some sense be possible that this could matter." What is this?
+- Nuance
+* Paralysis
+- Motive
+- Synthesis
+> It qualifies until nothing is being claimed.
+? You print your essay and drop it, and the sections are mixed. You cannot tell what order they were in. What does this mean?
+- The headings were too small
+- The essay was well balanced
+- The essay was too short
+* The argument was not moving
+> In an essay that develops, each section needs the one before.
+? Which sentence takes us from one step of an argument to the next?
+- Next, the road.
+- There is also the matter of the road.
+- The road is important too, and will now be discussed in detail.
+* If fees were not the reason, we must ask about the road.
+> It says why we must go there.
+? A 3,000-word essay has 1,300 words of background. Where should most of those words go?
+* To testing the main claim
+- To a longer introduction
+- To the list of references
+- To a second conclusion
+> Give the space to the place where the argument is built.
 ? In a critical essay on a novel, what should the writer avoid?
 - Analysing selected moments
-- Using the present tense for events in the text
 * Retelling the plot at length
+- Using the present tense for events in the text
 - Making the interpretive stakes clear
 > Assume the reader knows the work.
-? What is proof-texting in a theological essay?
-- Citing a commentary
-* Quoting verses out of context to support a claim
-- Defining key terms
-- Representing other traditions fairly
-> Faithful exegesis reads passages in context.
+? An essay on wealth quotes "the love of money", and stops before "is the root of all evil". What is the fault?
+- Quoting too much
+- Using an old translation
+* Quoting out of context
+- Mixing two kinds of essay
+> A verse must be allowed to say what it says.
 
 # Voice, style and completion | Authority, advanced style, conclusions and preparing for submission.
 ## Authority and stance | Matthew 7:28–29; 2 Corinthians 4:13
@@ -761,6 +918,8 @@ Stance is the writer's position towards the subject, the sources and the reader.
 - How sources are introduced and evaluated.
 - Whether the writer appears as "I", "we" or not at all.
 - How the reader is addressed or assumed.
+
+![A horizontal scale from open question to settled. Marked along it: may, suggests, indicates, shows, demonstrates, proves. Proves is at the very end, in red, with the words: hardly ever.](/courses/the-advanced-essay/how-sure-are-you.svg "Six verbs, on a scale. Move along it only as far as your evidence will carry you.")
 
 ### Confidence and caution
 Advanced writers calibrate certainty claim by claim.
@@ -810,7 +969,19 @@ Keep your stance consistent across the essay. A writer who is cautious in the in
 - Deferring to sources without evaluating them, or dismissing them without reasons.
 
 ### Try it
-Take two paragraphs of your essay. Mark every claim as strong, moderate or tentative, and check that the wording matches the evidence. Revise three sentences to improve calibration, and one sentence that evaluates a source with respectful specificity.
+**1. Spot it.** Match the verb to the evidence: (a) one interview; (b) three studies that agree; (c) a guess. *Shows / might / suggests*.
+
+**2. Fix it.** Give this sentence a backbone: "I feel that maybe the policy was perhaps not altogether a success."
+
+**3. Write it.** Find the boldest sentence in your essay. Read what stands beneath it. Is it enough?
+
+:::answers Try first, then open the answers
+1. (a) suggests; (b) shows; (c) might. When the verb and the evidence agree, nobody notices either. When they do not, an examiner notices at once.
+2. One good answer: "The policy missed two of its three targets." You were not modest before. You were vague, and a number is the best cure.
+3. If it is not enough, you may lower the sentence, or raise the evidence. Do not lower your voice and hope.
+:::
+
+**For your project:** Mark every claim on two pages S, M or T (strong, moderate, tentative). Change the verbs that do not match.
 
 ### Key takeaways
 - Authority comes from knowledge and calibrated claims, not loudness.
@@ -820,6 +991,8 @@ Take two paragraphs of your essay. Mark every claim as strong, moderate or tenta
 
 ## Style at the advanced level | Proverbs 15:23; Colossians 4:6
 "A man hath joy by the answer of his mouth: and a word spoken in due season, how good is it!" (Proverbs 15:23). At the advanced level, style is not decoration; it is the precision and grace that let complex thought reach the reader. A difficult idea deserves the clearest possible sentence.
+
+![Two sheets. The inflated sentence with implementation, reorganisation, assessment, improvement and satisfaction in gold. The clear sentence, with department and students in bold as the doers and none asleep.](/courses/the-advanced-essay/who-is-doing-anything-here.svg "Gold marks a noun with a verb asleep inside it. (Illustrative example.)")
 
 ### Clarity before elegance
 Advanced essays tempt writers towards inflated style: long abstract nouns, stacked phrases, borrowed jargon. Joseph Williams's work on style shows that readers understand sentences most easily when the main characters are subjects and the main actions are verbs. Compare:
@@ -868,7 +1041,19 @@ Advanced essays may be written in British, American, Nigerian or another standar
 - Mixed or decorative metaphors.
 
 ### Try it
-Choose the densest paragraph in your essay. Revise it so that characters are subjects and actions are verbs, jargon is replaced or defined, and the paragraph ends with a sentence stating its contribution. Compare word counts before and after.
+**1. Spot it.** Which nouns were once verbs? "The *failure* of the *committee* led to the *resignation* of the *chairman*."
+
+**2. Fix it.** Wake them up: "There was a discussion about the possibility of an extension of the deadline."
+
+**3. Write it.** Take the grandest sentence in your essay, and explain it to somebody who sells tomatoes. Write down what you said.
+
+:::answers Try first, then open the answers
+1. *Failure* (fail) and *resignation* (resign). "The committee failed, and the chairman resigned." Two people have done two things.
+2. One good answer: "They discussed whether to extend the deadline." The writer of the first version was not in the room, or did not want to say who was.
+3. In most cases, what you said was better than what you had written. In a few, you will find that you did not know what you meant, and that is worth knowing before Friday.
+:::
+
+**For your project:** Do the style revision on your densest paragraph. Record the number of words before and after.
 
 ### Key takeaways
 - Clarity comes before elegance; complex ideas need clear sentences.
@@ -916,11 +1101,44 @@ Their answers show whether the essay's main claim, evidence and movement are cle
 ### Responsible use of tools
 Spelling and grammar checkers can catch errors, but they also suggest changes that are wrong for your meaning or your variety of English; judge each suggestion. Follow your institution's rules on AI tools exactly. Where AI writing is not permitted, the essay must be your own thinking and wording.
 
+![Two stacked bars against a line at 3,000 words. Before, 3,280: introduction 300, background 1,000, argument 1,630, conclusion 350, with 40 of it a new statistic in red. After, 2,960: introduction 300, background 560, argument 1,790, conclusion 310.](/courses/the-advanced-essay/the-last-check.svg "Mrs Ogunleye's essay before and after its last evening. (Illustrative example.)")
+
 ### Worked example: a final check
 Mrs Bisola Ogunleye, submitting a 3,000-word essay for a master's module in Lagos, found on her final check that her conclusion introduced a new statistic, that two in-text citations had no matching reference, and that she was 280 words over the limit. (Illustrative example.) She moved the statistic into the body where it could be discussed, added the missing references, and cut a long background section to two paragraphs. The essay became shorter, tighter and fully compliant.
 
 ### Abstracts and summaries
 Some advanced essays, especially for journals and postgraduate work, require an abstract: a short summary of 150–250 words placed before the essay. A good abstract states the question, the approach, the main argument and the significance, in that order, without citations or new claims. Write it last, when you know what the essay actually argues, and check that it matches the conclusion.
+
+### A finished essay, move by move
+Here is a short advanced essay, complete. It is reflective and practical at once. (Illustrative example: the clinic, the people and the figures are invented.)
+
+> **What the Queue Knew**
+>
+> **[1]** Last year our clinic at Oke-Agbo bought a machine that gives out numbered tickets. Before it came, the average wait was three hours. Now it is fifty minutes. By any measure that I can think of, the ticket has been a success. Yet the matron tells me that complaints have doubled.
+>
+> **[2]** The easy answer is that people are never content. **[3]** A better one, which the matron herself prefers, is that they now have something to complain *against*. A number makes a promise. When 47 is called before 46, somebody has been wronged, and can prove it. In the old crowd there was no such thing as a wrong order, because there was no order at all.
+>
+> **[4]** I believed this for a month. Then I sat in the waiting room for three mornings, and I noticed what had gone. In the old days one had to ask, on arriving, "Who is last?" The answer was never only a name. It was a name, and a daughter's fever, and the price of drugs at Sabo, and had you heard that the doctor was away on Thursday? The queue was slow, unfair and exhausting. It was also the only place in Oke-Agbo where a young mother could learn, from eleven strangers, that a rash like that was nothing to fear.
+>
+> **[5]** I do not want the three hours back. Nobody who has held a sick child through them would. **[6]** But I think that the complaints are only partly about the order of the numbers. When I asked eleven patients what was worse than before, four spoke of being called out of turn. Seven said, in one way or another, that nobody had told them anything.
+>
+> **[7]** So the ticket did not simply make a bad thing better. It took apart two things that we had never noticed were joined: the waiting, and the talk. It mended the first, and threw the second away with it.
+>
+> **[8]** This could be put right cheaply. A nurse with a chair and a kettle, for one hour, would do it. **[9]** But I doubt that it will be, because nothing in our accounts shows that anything was lost. The ticket machine counts the minutes that it has saved. It has no way to count what the queue knew.
+
+| Mark | The move | Look at |
+|---|---|---|
+| 1 | Motive | Two facts that should not both be true, and *Yet* |
+| 2 | The common view, dismissed in one sentence | It is quick, and it is fair to say it is common |
+| 3 | Another person's better answer, given at full strength | He makes the matron's case well enough to convince us |
+| 4 | Complication, from close observation | "Then I sat." The evidence is a list of overheard things |
+| 5 | Concession | He will not be mistaken for somebody who loves the past |
+| 6 | Evidence, counted, with its small size on view | *Four* and *seven* of *eleven*. "Partly" |
+| 7 | The refined thesis | It could not have been written at the beginning |
+| 8 | A practical proposal, in two sentences | The essay is not a report |
+| 9 | Opening outward | From one clinic to everything that we count, and do not count |
+
+**Now look for what is missing.** He has one clinic, three mornings and eleven patients, and he says so. A policy essay would need far more. An essay needs only to make us look at the next queue, and wonder.
 
 ### Common mistakes
 - Ending with a summary that repeats every paragraph.
@@ -929,7 +1147,19 @@ Some advanced essays, especially for journals and postgraduate work, require an 
 - Proofreading on screen immediately after writing.
 
 ### Try it
-Write two alternative conclusions for your essay (200–250 words each): one that opens outward to a further question, and one that returns to the opening with a difference. Then run the seven-step preparation checklist and record what you found.
+**1. Spot it.** In "What the Queue Knew", which sentence is the thesis? Why is it not in the first paragraph?
+
+**2. Fix it.** Mend this ending: "In conclusion, this essay has only scratched the surface of a very big topic."
+
+**3. Write it.** Write the last sentence of your own essay, now, before you have finished it. Keep it, and see whether you still believe it at the end.
+
+:::answers Try first, then open the answers
+1. "It took apart two things that we had never noticed were joined." If it had come first, we should have had to take his word for it. Coming seventh, it feels as if we had found it ourselves.
+2. One good answer: "If a ticket machine can take away something that nobody had thought to count, what else have we improved in the same way?" An apology closes the door. A question that the essay has *earned* leaves it open.
+3. If you no longer believe it, be glad. That is what the word *essai* means.
+:::
+
+**For your project:** Run the preparation checklist on your essay. Then ask your reader the three questions, and put the answers in your dossier.
 
 ### Remember it
 ![Memory chart in rows and columns: From school essay to advanced essay. Columns: School, Advanced. Begins with, A topic, A real question; Thesis, A side, A side, with its limits; Sources, One by one, In conversation; Objections, One paragraph, They shape the thesis; Structure, Containers, Moves; Ending, A summary, What it changes.](/courses/the-advanced-essay/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -941,53 +1171,53 @@ Write two alternative conclusions for your essay (200–250 words each): one tha
 - Respect word limits and institutional rules on tools.
 
 ### Quiz
-? What is stance in an essay?
-- The essay's word count
-* The writer's position towards the subject, sources and reader
-- The citation style
-- The title page
-> Stance shows in certainty, evaluation and voice.
+? Two writers use the same facts. One sounds sure and fair, and the other sounds angry. What differs?
+- Their evidence
+* Their stance
+- Their citation style
+- Their word limits
+> Stance is the writer's position towards subject, sources and reader.
 ? Which wording suits a reasonable inference not fully proved?
+* Suggests
 - Proves
 - Clearly demonstrates
-* Suggests
 - Is certainly true
 > Moderate claims need moderate signals.
-? Which source evaluation is most authoritative?
-- "Professor X is a great scholar, so this must be true."
-- "Professor X is wrong."
-* "Professor X's account explains the urban rise well but may underestimate rural participation."
-- "I feel Professor X might be right."
-> Specific, respectful evaluation shows command.
-? According to Joseph Williams's principles, sentences are clearest when:
-- They use many abstract nouns
-* The main characters are subjects and the main actions are verbs
-- The verb comes at the very end
-- They are as long as possible
-> Characters as subjects and actions as verbs aid understanding.
-? When should a technical term be used?
-- Whenever it sounds impressive
-* When it adds precision, defined at first use if needed
-- Never in advanced essays
-- Only in the conclusion
-> Technical terms serve precision, not display.
-? What should an advanced conclusion do?
-- Repeat every paragraph's main point
-- Introduce a new statistic
-* Restate the refined thesis, show significance and open outward
-- Apologise for the essay's limits
-> It completes the essay's journey and points beyond it.
-? If an essay is over the word limit, what should usually be cut first?
-- The main argument
-* Background and repetition
+? Which comment on a scholar carries most authority?
+* Her account fits the towns, but she visited no villages.
+- She is famous, so we must accept it.
+- She is quite wrong, as anybody can see.
+- I personally did not enjoy her book.
+> It is respectful, exact and can be checked.
+? Which sentence has people in it, doing things?
+- The closure of the school resulted in the establishment of another.
+- There was a closure, followed by an opening.
+* When the bishop closed the school, the parents opened another.
+- The school's closure was a matter of regret for all concerned.
+> Characters as subjects, and actions as verbs.
+? You are about to write "hermeneutical". When should you?
+- When the essay seems too simple
+- Whenever the reader is a professor
+* When no plainer word will do
+- Never, in any essay
+> Technical terms are for precision, and are defined at first use.
+? What should the last paragraph of an advanced essay leave us with?
+- A list of the paragraphs
+* A larger question, or a clearer sight of the first
+- A new figure that there was no room for
+- An apology for its faults
+> It completes the journey, and opens outward.
+? You are 400 words over the limit at midnight. What goes first?
+- The objection on page 6
 - The thesis
-- All quotations
-> Protect the argument; trim what delays it.
+- Every second adjective
+* The history on page 2
+> Cut background before argument.
 ? What is the best way to proofread?
 - On screen immediately after writing
-* On paper or aloud, after a break
 - By spell-checker alone
 - By reading only the introduction
+* On paper or aloud, after a break
 > Distance and a different format reveal errors.
 
 @assignment Capstone project: an advanced essay with conversation map and revision dossier
@@ -1009,96 +1239,96 @@ All work must be your own; do not use AI tools to write or revise the essay. Do 
 "The evidence of decoration is strong, but it is not the whole story. In several online threads, a proverb quoted in a politician's speech became the occasion for long exchanges in which users debated its proper meaning, cited elders they had heard use it, and corrected one another's interpretations. In these threads the proverb does what it did in the council: it calls for judgement. Online, then, proverbs are not only ornaments; some become prompts for a new, dispersed form of interpretation, in which authority belongs to whoever can convince the thread." (Illustrative example.)
 
 @final
-? What distinguishes an advanced essay from a formulaic one?
-- Its length alone
-- Its use of difficult words
-* A real question, a complex thesis, engagement with sources and a developing argument
-- Exactly five paragraphs
-> Depth of thought, not length or vocabulary, marks the advanced essay.
-? Kenneth Burke compared intellectual life to:
-- A race
-* A conversation in a parlour already under way
-- A building site
-- A courtroom verdict
-> Writers join discussions that began before them.
-? Which introduction pattern establishes motive?
-- Context only
-- Thesis only
-* Context, then a problem or puzzle, then the thesis
-- A dictionary definition, then a list
-> Motive shows why the thesis is needed.
-? Which is the strongest essay question?
-- What is religion?
-- When was the first church built in Lagos?
-* Why do some fast-growing churches struggle to keep members after their first year?
-- Churches in Nigeria
-> It is a real, researchable puzzle of the right size.
-? What makes a thesis complex rather than merely hedged?
-* It holds a tension while still taking a clear position
-- It says there are many sides
-- It avoids any claim
-- It lists three points
-> Complexity must still claim something.
-? Which paragraph is organised as synthesis?
-- "Smith says… Bello says… Okafor says…"
-* "Three patterns emerge across the studies…, and their disagreement turns on…"
-- "This essay will now discuss sources."
-- "Source 1 is a book; Source 2 is an article."
-> Synthesis organises sources around ideas.
+? Which of these is a mark of an advanced essay?
+* It finds trouble for its own thesis, and faces it
+- It has more than ten pages
+- It uses at least forty sources
+- It never says "I"
+> Complication, honestly met, makes the argument deeper.
+? Burke's parlour is already full of talk when you arrive. What does he suggest that you do first?
+* Listen
+- Speak loudly
+- Leave
+- Change the subject
+> Catch the drift, and then put in your oar.
+? "The library is full every day. Yet no book has been borrowed since June." What does "Yet" do?
+- It ends the introduction
+- It shows that the writer is unsure
+* It gives the essay a reason to exist
+- It joins two facts that agree
+> The hinge turns background into motive.
+? Which question would you choose for an essay?
+* Why do our best teachers leave after two years?
+- What is teaching?
+- How many teachers have left?
+- Teachers in our school
+> It is a real "why", of the right size.
+? "There are many views on tithing." Why is this not a thesis?
+- It is too short
+- It is about religion
+- It has no figures in it
+* Nobody could disagree with it
+> It takes no position.
+? Which opening shows synthesis?
+- Ojo looked at fees in 2018.
+* The studies agree that fees matter; they part over why.
+- Fees were studied by Ojo, and then by Eze, and then by Ali.
+- Many studies have been done.
+> It is arranged by ideas.
 ? Which is plagiarism?
+* Using another writer's argument without credit
 - Quoting under 15 words in quotation marks with citation
 - Paraphrasing fully in your own words with citation
-* Using another writer's argument without credit
 - Citing common knowledge loosely
 > Uncredited ideas are plagiarism, not only copied words.
-? What should a writer do with strong counter-evidence?
-- Hide it
-* Use it to refine, explain, reinterpret or concede
-- Attack its author
-- Mention it in the title only
-> Handled honestly, it deepens the argument.
-? What does "structure as moves" mean?
-- Using exactly five sections
-* Planning sections by what each does in the argument
-- Moving paragraphs at random
-- Writing the conclusion first
-> Moves show whether the essay develops.
+? Your strongest opponent has one fact that you cannot explain. What do you write?
+- Nothing at all
+- "This is of no importance."
+* "I cannot explain this."
+- "My opponent has misread it," without a reason
+> To concede an open question is honest and useful.
+? A plan reads: "asks; defines; tests; doubts; refines". What is it a plan of?
+- Containers
+- Sources
+- Paragraph lengths
+* Moves
+> Each word is a job that a section does.
 ? Which kind of essay draws mainly on close reading of texts?
 - Policy essay
 * Critical essay
 - Reflective essay
 - Technical report
 > Critical essays interpret texts.
-? In a theological essay, faithful use of Scripture requires:
-- Quoting verses without context
-- Claiming all traditions agree
-* Reading passages in context and distinguishing text from application
-- Avoiding Scripture entirely
-> Exegesis respects context and separates text from interpretation.
-? Calibrating certainty means:
-- Using "clearly" in every sentence
-- Hedging every claim equally
-* Matching the strength of each claim to its evidence
-- Avoiding claims
-> Honest calibration builds trust.
+? You quote one verse in a theological essay. What do you owe the reader?
+- At least three more verses
+* Its setting, and what is your own reading
+- The view of your own church only
+- Nothing, for Scripture explains itself
+> Read in context, and keep text and application apart.
+? Six people out of nine said yes. Which verb fits? "This ___ that many would welcome it."
+- proves
+- guarantees
+* suggests
+- demonstrates beyond doubt
+> Match the verb to the evidence.
 ? Which sentence is clearest?
 - The implementation of the reorganisation resulted in an improvement in satisfaction
 * When the department reorganised assessment, students became more satisfied
-- There was an improvement in satisfaction due to reorganisation implementation
+- There was an improvement in satisfaction due to the implementation of reorganisation
 - Satisfaction improvement was the result of the implementation
 > Characters as subjects and actions as verbs aid clarity.
-? Which is a weak conclusion for an advanced essay?
-- One that opens outward to a further question
-- One that returns to the opening with a difference
-* One that introduces new evidence and then apologises for the essay's limits
-- One that states the refined thesis and its significance
-> New evidence and apologies weaken the ending.
-? What should you do with a grammar checker's suggestions?
-- Accept them all
-- Ignore them all
-* Judge each one against your meaning and variety of English
-- Use them instead of proofreading
-> Tools help, but the writer must judge.
+? Which ending is weakest?
+- An answer to the question on page 1, now seen differently
+- A question that the essay has made us able to ask
+* "Much more could be said, but there is no space here."
+- The thesis, in the form that it has finally reached
+> An apology closes the essay without completing it.
+? The checker wants you to change "The committee were divided". You are writing British English. What do you do?
+- Accept it, to be safe
+- Rewrite the whole paragraph
+- Turn the checker off for ever
+* Decide for yourself
+> Judge each suggestion against your meaning and your variety.
 
 @reading
 - Gerald Graff and Cathy Birkenstein, They Say / I Say
@@ -1107,3 +1337,4 @@ All work must be your own; do not use AI tools to write or revise the essay. Do 
 - Michel de Montaigne, Essays
 - Steven Pinker, The Sense of Style
 - Kenneth Burke, The Philosophy of Literary Form
+- Francis Bacon, The Essays or Counsels, Civil and Moral (1625)
