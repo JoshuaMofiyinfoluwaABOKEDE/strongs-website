@@ -1,11 +1,12 @@
 @slug writing-ethics-truth-credit-and-plagiarism
+@standard 2
 @title Writing Ethics: Truth, Credit and Plagiarism
 @category foundations
 @level Foundation
 @effort 2–3 hours a week
 @hours 8–10 hours
 @summary Write with integrity: tell the truth without fabrication or misleading selection, treat the people you write about fairly, give credit where it is due, recognise and avoid every form of plagiarism, use ghostwriting, collaboration and AI tools honestly, disclose interests and paid content, and make sound decisions when ethics are unclear.
-@about Readers trust writers. They trust that facts are real, that quotations were spoken, that the author wrote what carries their name, and that a recommendation is not secretly paid for. When that trust is broken, the damage reaches beyond one essay or article: students are expelled, journalists lose their jobs, ministers lose their congregations' confidence, and readers grow cynical about all writing. This course lays the ethical foundations for every kind of writer. You will learn what truthfulness requires, including avoiding fabrication, exaggeration and misleading omission; how to treat the people you write about fairly, with accurate quotation, privacy and consent; what plagiarism is in all its forms, from copying to patchwriting, recycling and contract cheating; when and how to give credit in academic, professional and ministry writing; how to handle ghostwriting, collaboration and AI tools honestly; how to disclose conflicts of interest and sponsored content; and how to reason through hard cases and correct mistakes. The course rests on Scripture's call to truth, justice and love of neighbour.
+@about Readers trust writers. They trust that facts are real, that quotations were spoken, that the author wrote what carries their name, and that a recommendation is not secretly paid for. When that trust is broken, the damage reaches beyond one essay or article: students are expelled, journalists lose their jobs, ministers lose their congregations' confidence, and readers grow cynical about all writing. This course lays the ethical foundations for every kind of writer. You will learn what truthfulness requires, including avoiding fabrication, exaggeration and misleading omission; how to treat the people you write about fairly, with accurate quotation, privacy and consent; what plagiarism is in all its forms, from copying to patchwriting, recycling and contract cheating; when and how to give credit in academic, professional and ministry writing; how to handle ghostwriting, collaboration and AI tools honestly; how to disclose conflicts of interest and sponsored content; and how to reason through hard cases and correct mistakes. The course rests on Scripture's call to truth, justice and love of neighbour. Every lesson has a chart, a map or a marked-up text, and three exercises with answers you open after trying. You will read Mark Twain's letter to Helen Keller, in which he says that nearly everything is plagiarism, and decide whether he is right, and then follow an honest audit of a fund-raising letter, line by line.
 @audience Students at every level, teachers and lecturers, journalists and content writers, ministers and church writers, professionals who write reports and proposals, and anyone who wants to write with integrity.
 @prerequisites None: open to everyone. Builds on: Introduction to Writing: Becoming a Writer. Leads to: Copyright Basics for Every Writer. Related: Paraphrasing Without Plagiarism; Writing from Sources; Fact-Checking Your Own Writing; Writing Responsibly with AI Tools.
 @objectives
@@ -54,6 +55,8 @@ Some unethical writing is also illegal: defamation, copyright infringement, frau
 ### Small compromises
 Most ethical failures in writing start small: rounding a number upward, borrowing a paragraph "just this once", inventing a quotation that sounds like what someone would say. Each seems harmless. Together they build a habit. "He that is faithful in that which is least is faithful also in much" (Luke 16:10).
 
+![Two pairs of bars. People who came: 180 counted in gold, over 300 reported in red. Decisions: 12 counted in gold, dozens reported in red. Below, an arrow to next year: the council asks, and how many was it really?](/courses/writing-ethics-truth-credit-and-plagiarism/what-the-round-number-cost.svg "What the youth leader counted, and what he wrote. (Illustrative example.)")
+
 ### Worked example: a small compromise
 An invented youth leader in Jos writes a report for his church on an evangelistic outreach. About 180 people attended, and 12 made decisions for Christ. Wanting to encourage the church, he writes "over 300 attended, and dozens gave their lives to Christ." A deacon who counted the chairs knows the truth. The next year, when the leader requests funds, the church council doubts his figures. (Illustrative example.)
 
@@ -81,7 +84,19 @@ These five questions take a minute to ask. They catch most ethical problems befo
 - Believing that ethics matters only in academic writing.
 
 ### Try it
-Think of one piece of writing you have produced in the past year. Check it against the three promises: truth, credit and good faith. Write two or three sentences on any point where you kept them well, and any point where you could have done better.
+**1. Spot it.** Which promise has been broken? (a) A review by the author's sister, who does not say so. (b) "Hundreds came." (Ninety did.) (c) A poem from a website, with your name under it.
+
+**2. Fix it.** Make this honest, and keep the joy: "Thousands were healed at our amazing crusade!" (Forty-one people gave their names to the counsellors, and said that they were better.)
+
+**3. Write it.** Look at the last number that you published. Who counted?
+
+:::answers Try first, then open the answers
+1. (a) good faith; (b) truth; (c) credit. In all three, the reader has been told something false without a single misspelling.
+2. One good answer: "Forty-one people told our counsellors that they were better. We are visiting each of them this month." It is smaller, and we should like to know more.
+3. If nobody counted, write "about", and say who guessed. There is no shame in a guess that admits what it is.
+:::
+
+**For your project:** Choose the text that you will audit. Read it once with a pencil, and put a T, C or G wherever truth, credit or good faith might be in question.
 
 ### Key takeaways
 - Writing rests on trust; ethics protects that trust.
@@ -119,6 +134,8 @@ Honest writers match their certainty to their evidence:
 
 Overstating certainty misleads; understating it can also mislead, by making strong evidence look weak.
 
+![Two pairs of bars on the same scale. Oke-Iya: 2 then 4, almost invisible. Oke-Oba: 2,000 then 4,000, very tall. Under both: cases double.](/courses/writing-ethics-truth-credit-and-plagiarism/doubled-from-what.svg "Two towns, one headline: “Cases double”. (Illustrative figures.)")
+
 ### Numbers and context
 Numbers seem precise, but they can mislead without context. "Cases doubled" sounds alarming; from 2 to 4 is less alarming than from 2,000 to 4,000. "Our pass rate is 95%" means little if only the strongest students were allowed to sit the examination. Give the base, the period and the source. The course Fact-Checking Your Own Writing teaches how to check numbers in detail.
 
@@ -148,7 +165,19 @@ When writing testimonies or ministry stories, report what the person actually sa
 - Believing a good cause justifies an untrue story.
 
 ### Try it
-Find an advertisement, brochure, report or social media post that you suspect is misleading. Identify which form of untruth it uses, using the table above. Rewrite it honestly, keeping it as persuasive as the truth allows.
+**1. Spot it.** True, and misleading. How? "Nobody has ever complained about our water." (Nobody has been given an address to complain to.)
+
+**2. Fix it.** Add what is missing: "Our pass rate has risen by 50%."
+
+**3. Write it.** Find a figure in a newspaper today. What would you need to know before you repeated it?
+
+:::answers Try first, then open the answers
+1. By omission. Every word is true. It lets us think that people were asked.
+2. One good answer: "Three of our nine candidates passed this year, and two of eight the year before." Now it is a small school with a hard year behind it, and we can wish it well.
+3. Out of how many, since when, and who says so. Three questions, and most figures fall at the second.
+:::
+
+**For your project:** Check every number and every quotation in your text. Write beside each where it came from.
 
 ### Key takeaways
 - Truthfulness includes avoiding fabrication, falsification, exaggeration, misleading selection, misleading omission and false impressions.
@@ -170,6 +199,8 @@ Find an advertisement, brochure, report or social media post that you suspect is
 | Correct grammar only lightly and only where your publication's policy allows | Avoids mocking or misrepresenting speakers |
 
 Never invent a quotation, even one that "sounds like" what the person would say.
+
+![A sheet with the pastor's whole sentence in grey: some people say money is the root of all evil, but the Bible actually says the love of money is the root of all evil. A red frame round only the words money is the root of all evil.](/courses/writing-ethics-truth-credit-and-plagiarism/the-window-and-the-sentence.svg "What the pastor said, and the part that was printed. (Illustrative example.)")
 
 ### Context and fairness
 A pastor says in a sermon, "Some people say money is the root of all evil, but the Bible actually says the love of money is the root of all evil." A writer who quotes only "money is the root of all evil" and attributes it to the pastor reverses his point. Fair quotation preserves the speaker's meaning.
@@ -211,7 +242,19 @@ When you write something critical about a named person or organisation, fairness
 - Misrepresenting opponents' views.
 
 ### Try it
-Find a published testimony, case study or news story about a private individual. List what consent and privacy questions the writer would have needed to ask. Then write a consent request for a story you might tell in your own work or ministry.
+**1. Spot it.** Is it fair? He said, "I would resign, if I had done such a thing." The headline is: "I WOULD RESIGN", SAYS CHAIRMAN.
+
+**2. Fix it.** Write the consent question for a photograph of a child at your clinic. To whom will you put it?
+
+**3. Write it.** Has anybody ever quoted *you* wrongly? What did it feel like?
+
+:::answers Try first, then open the answers
+1. No. Four words of his own have been used to say what he did not say. Quoting exactly is only half of quoting fairly.
+2. To the parent or guardian, before you raise the camera. One good answer: "May we use this picture of Tolu in our report to donors? You may say no, and it will make no difference to her treatment." The last part matters most.
+3. Remember it the next time that you shorten somebody.
+:::
+
+**For your project:** Mark every person in your text. Beside each write *asked*, *not asked* or *public*. Then draft your consent request.
 
 ### Key takeaways
 - Writers hold power over how real people are seen; the golden rule tests fairness.
@@ -221,54 +264,54 @@ Find a published testimony, case study or news story about a private individual.
 - Represent opponents fairly.
 
 ### Quiz
-? Which three promises does every writer implicitly make?
-- Speed, length and style
-* Truth, credit and good faith
-- Grammar, spelling and punctuation
-- Originality, popularity and profit
-> These promises underpin readers' trust.
-? Which statement about ethics and law is correct?
-* Much unethical writing breaks no law, so integrity asks more than legality
-- Anything legal is ethical
-- Ethics only applies to illegal writing
-- Law and ethics are identical
-> A writer asks, "Is this true, fair and honest?"
-? A report says "over 300 attended" when about 180 did. What is this?
-- Hedging
-- Misleading omission
-- Fair rounding
-* Exaggeration
-> Overstating size misleads readers.
-? When is an invented example honest?
-- Never
-- When it supports a good cause
-* When it is clearly labelled as invented or hypothetical
-- When it sounds realistic
-> Presenting invention as fact is fabrication.
-? Which wording fits limited, early evidence?
-- "Research consistently shows ..."
-* "Early findings indicate ..."
-- "It is a proven fact that ..."
-- "Everyone knows ..."
-> Match certainty to evidence.
-? Why can "cases doubled" mislead?
-* Without the base number, readers cannot judge the size of the change
-- Doubling is never important
-- It uses too many words
-- Numbers are always unreliable
-> Give the base, period and source.
-? How should omitted words in a quotation be marked?
-- They should not be marked
-- With bold type
-- With a footnote only
-* With an ellipsis (...)
-> Readers should see what you changed.
-? Before using a beneficiary's story and photograph in a donor report, what should an NGO do?
-- Use it freely, since the NGO helped them
-- Change the name and use it without asking
-* Ask for informed consent, explain where it will appear, and offer anonymity
-- Ask only the donor's permission
-> Consent and dignity matter.
+? "Every word was true, but he never told us that he owned the shop." Which promise did he break?
+- Truth
+- Credit
+* Good faith
+- None of them
+> Readers assume that no interest is being hidden from them.
+? "Our lawyer says that we can print it." What else would a writer of integrity ask?
+- "Is it long enough?"
+- "Will the lawyer put that in writing for us?"
+- "Will it sell?"
+* "Is it fair?"
+> The law is the floor, and not the ceiling.
+? Sixty came. The bulletin says "nearly a hundred". What has happened to the forty?
+- They were rounded
+- They came late
+* They were made up
+- They were children
+> It is exaggeration, however kindly meant.
+? "Imagine a farmer called Musa, who has two fields." Is Musa a lie?
+- Yes, since there is no such man
+- Yes, unless he has a surname
+- Only if he has three fields
+* No, we have been told to imagine him
+> An invented example is honest when it says that it is one.
+? You have watched eleven pupils for two weeks. Which may you write?
+* In our small group, reading seemed to improve.
+- Research shows that reading improves.
+- It has been proved that this method works for every child in Nigeria.
+- Everybody knows that it works.
+> Match the claim to the evidence.
+? "Accidents at our gate have fallen by half!" There were two, and now there is one. What should the notice say?
+* Two last year, and one this year
+- A fall of 50%
+- A dramatic improvement in safety at the gate
+- Nothing at all
+> Give the numbers, and let the reader judge.
+? "The bridge … is safe," the paper quotes. The engineer had said, "The bridge, except in the rains, is safe." Has the writer marked his cut?
+- Yes, so it is quite honest
+* Yes, and he has still deceived us
+- No, there is no mark
+- It does not matter
+> An ellipsis does not excuse a changed meaning.
+? A mother has agreed to have her story in the bulletin. May you put it on Facebook?
+- Yes, she has agreed
+* Not until you ask her again
+- Yes, if you change the photograph
+- Only on a Sunday
+> Consent is for the place that she was told about.
 
 # Credit and plagiarism | What plagiarism is, giving credit and the consequences.
 ## What plagiarism is | Exodus 20:15; Jeremiah 23:30
@@ -304,6 +347,8 @@ Many students believe that changing a few words makes text their own. It does no
 ### Sermons and ministry writing
 Preachers rightly draw on commentaries, other preachers and Christian writers. The ethical line is honesty: a minister who preaches another's sermon nearly word for word, or publishes another's devotional, as if it were original, deceives listeners. Simple acknowledgements ("As one commentator puts it ..." or "I am indebted to Pastor X for this outline") keep faith with both the source and the congregation.
 
+![Three sheets: the source; version A, almost entirely gold, with main, sickness, ways of preventing in white; version B, white except malaria, children, Africa, and ending with a credit.](/courses/writing-ethics-truth-credit-and-plagiarism/whose-words-are-left.svg "Gold marks words that came straight from the booklet. (Illustrative example.)")
+
 ### Worked example: identifying plagiarism
 **Source (from an invented health booklet):** "Malaria remains one of the leading causes of illness among children under five in many parts of Africa, and sleeping under insecticide-treated nets is among the most effective ways to prevent it." (Illustrative example.)
 
@@ -321,7 +366,19 @@ Preachers rightly draw on commentaries, other preachers and Christian writers. T
 - Treating sermon or devotional borrowing as different from plagiarism.
 
 ### Try it
-Take a short paragraph from a book or article. Write three versions: one that would be patchwriting, one that is a proper paraphrase with credit, and one that is a direct quotation with credit. Label each and explain in one sentence why the first is unacceptable.
+**1. Spot it.** Name it: (a) handing in last year's essay again; (b) a friend writes your conclusion; (c) copying the footnote from somebody else's book, without opening the source.
+
+**2. Fix it.** A preacher has used another man's outline, and added his own stories. What should he say, and when?
+
+**3. Write it.** Take a paragraph from something that you wrote with a source open beside you. Highlight what belongs to the source. How gold is it?
+
+:::answers Try first, then open the answers
+1. (a) self-plagiarism, if the rules require new work; (b) collusion; (c) source plagiarism. In each of them, somebody has been allowed to believe something.
+2. One good answer, at the beginning: "The three points this morning are Pastor Danjuma's, and I am grateful to him. The stories are mine." It takes six seconds, and nobody has ever left a church because of it.
+3. The cure is always the same: shut the book.
+:::
+
+**For your project:** Write your credit passage: one quotation, one paraphrase, one figure. Say which setting it is for.
 
 ### Key takeaways
 - Plagiarism presents another's words, ideas or work as your own.
@@ -370,6 +427,8 @@ They also help readers judge the source's authority.
 ### Acknowledging help
 Writers often receive help from editors, supervisors, research assistants and readers. In books, theses and reports, an acknowledgements section thanks them. In collaborative work, state each person's contribution where the setting requires it. Honest acknowledgement is not weakness; it reflects how good work is actually made.
 
+![A central block, our paragraph, with four lines to it. Lewis Smedes, a book: name him. Bible commentators: say so. A member of the church: with her permission. The writer: the joining up.](/courses/writing-ethics-truth-credit-and-plagiarism/four-people-in-one-paragraph.svg "One paragraph on forgiveness, and the people who are standing in it. (Illustrative example.)")
+
 ### Worked example: credit in a church article
 An invented church magazine article on forgiveness draws on a Christian book, a Bible commentary and a story told by a church member. (Illustrative example.)
 
@@ -382,6 +441,29 @@ The second version honours the author, shows where the word study comes from and
 ### Crediting images, data and ideas
 Credit is not only for quotations. Credit photographers and illustrators ("Photo: Amina Bello"), sources of data ("Source: National Bureau of Statistics"), and the origin of distinctive ideas or frameworks ("This approach adapts a model developed by ..."). If you adapted someone's table, chart or diagram, say so. When unsure whether credit is needed, give it; over-crediting rarely harms, while missing credit can damage trust.
 
+### "All ideas are second-hand": Mark Twain to Helen Keller
+When Helen Keller was eleven, blind and deaf, and just learning to write, she sent a story called "The Frost King" as a birthday present to a friend. It was printed, and it was much admired. Then somebody noticed that it was very like a story published years before by Margaret Canby. It had once been read to her, by touch, and she had no memory of it. She was questioned by a committee about it, and she never forgot the shame. Eleven years later she told the story in her autobiography. Mark Twain read it, and wrote to her on St Patrick's Day, 1903. Here is one paragraph:
+
+> Oh, dear me, how unspeakably funny and owlishly idiotic and grotesque was that "plagiarism" farce! As if there was much of anything in any human utterance, oral or written, except plagiarism! The kernel, the soul—let us go further and say the substance, the bulk, the actual and valuable material of all human utterances—is plagiarism. For substantially all ideas are second-hand, consciously and unconsciously drawn from a million outside sources, and daily used by the garnerer with a pride and satisfaction born of the superstition that he originated them; whereas there is not a rag of originality about them anywhere except the little discoloration they get from his mental and moral calibre and his temperament, and which is revealed in characteristics of phrasing. When a great orator makes a great speech you are listening to ten centuries and ten thousand men—but we call it his speech, and really some exceedingly small portion of it is his. But not enough to signify. It is merely a Waterloo. It is Wellington's battle, in some degree, and we call it his; but there are others that contributed. It takes a thousand men to invent a telegraph, or a steam engine, or a phonograph, or a photograph, or a telephone or any other important thing—and the last man gets the credit and we forget the others. He added his little mite—that is all he did. These object lessons should teach us that ninety-nine parts of all things that proceed from the intellect are plagiarisms, pure and simple; and the lesson ought to make us modest. But nothing can do that.
+
+*Source: Mark Twain's Letters, edited by Albert Bigelow Paine (1917). "Calibre" here means "quality of mind". A "mite" is a very small coin.*
+
+He goes on to tell her that he himself had once printed a dedication as his own, and found out later that it was from Oliver Wendell Holmes. He told Holmes, who said that he had probably taken it from somebody else.
+
+| Where he is right | Where you may stop him |
+|---|---|
+| Nobody begins from nothing. "Ten centuries and ten thousand men" are in every speech | That is a reason to *thank* them, and not a reason to be silent |
+| A child of eleven who does not know that she is remembering is not a thief | A student with the book open on the table does know |
+| The last man "gets the credit and we forget the others" | Exactly. And so we should name the ones we know about |
+
+**Three things to learn:**
+
+1. **Meaning to matters, and it is not everything.** She meant no harm. The other writer's words were still hers, and Keller said so.
+2. **"The lesson ought to make us modest."** That is the best reason for giving credit that anybody has found. It is not a fine that we pay. It is good manners among people who have all been borrowing.
+3. **He was being kind.** He exaggerates, because a friend had been hurt. We may enjoy his paragraph, and still put in our footnotes.
+
+**Now decide.** He says that "ninety-nine parts" of everything are plagiarism. What word would you use for the ninety-nine?
+
 ### Common mistakes
 - Citing quotations but not paraphrased ideas.
 - Assuming everything online is common knowledge.
@@ -390,7 +472,19 @@ Credit is not only for quotations. Credit photographers and illustrators ("Photo
 - Failing to acknowledge significant help from others.
 
 ### Try it
-Choose a recent piece of your own writing. Mark every place where you used someone else's words, ideas, data or images. Check whether each is credited appropriately for the setting, and add any missing credit.
+**1. Spot it.** Does it need a credit? (a) "Lagos is a large city." (b) "Lagos grew by a third in ten years." (c) your aunt's way of explaining forgiveness.
+
+**2. Fix it.** Give credit in one spoken sentence, for a youth talk: the idea came from a podcast.
+
+**3. Write it.** Who taught you the thing that you explain best? Have you ever said so?
+
+:::answers Try first, then open the answers
+1. (a) no; (b) yes, since somebody measured it; (c) there is no rule, and she would be delighted.
+2. One good answer: "I heard a teacher called Ruth Bala say this last week, and I haven't stopped thinking about it." It makes them listen harder.
+3. "My father used to say…" is a citation. It may be the oldest kind.
+:::
+
+**For your project:** Add every missing credit to your text. If you cannot find where something came from, take it out.
 
 ### Key takeaways
 - Give credit for others' words, ideas, data, images, structures and significant help.
@@ -444,6 +538,8 @@ Understanding causes helps prevention:
 
 The course Note-Taking for Writers develops note habits that prevent accidental plagiarism.
 
+![A forked path. Left: take last year's essay, a night's sleep, a similarity report at 81 per cent, a letter from the faculty in red. Right: an email to the lecturer, two days more, his own essay at 58 per cent, sleep, in gold.](/courses/writing-ethics-truth-credit-and-plagiarism/two-roads-from-midnight.svg "Twelve hours, one essay, and a fork. (Illustrative example.)")
+
 ### Worked example: a student under pressure
 Chidi, a 300-level student, has an essay due in twelve hours and has not started. A classmate offers last year's essay on the same topic. He refuses, emails his lecturer to explain that he is behind and asks whether a short extension is possible, and works through the night from his own notes. The lecturer grants two days. His essay is not his best, but it is his own, and his integrity is intact. (Illustrative example.)
 
@@ -472,7 +568,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Hiding a discovered error instead of addressing it.
 
 ### Try it
-Read your institution's or employer's policy on plagiarism or academic integrity (or a sample policy if you have none). Summarise its definition and consequences in 100–150 words. Then list three prevention habits you will adopt.
+**1. Spot it.** Which habit would have saved her? "I pasted it into my notes in May, and in July I thought that I had written it."
+
+**2. Fix it.** Write Chidi's email to his lecturer, in three sentences.
+
+**3. Write it.** A similarity report on your essay says 22%. What will you do before you panic?
+
+:::answers Try first, then open the answers
+1. Quotation marks, in May. Two marks and a page number, while the book was still in her hand.
+2. One good answer: "I have not started the essay that is due tomorrow. That is my own fault, and I can hand in something poor in the morning or something better on Thursday. May I have until Thursday?" Most lecturers have never had such an honest email.
+3. Read it. If the 22% is quotations with their sources, all is well. If it is four sentences in your second paragraph, you know what to do, and there is still time to do it.
+:::
+
+**For your project:** Read the plagiarism rules that apply to you. Then share your honest revision on the forum, as above.
 
 ### Key takeaways
 - Plagiarism has serious consequences in every setting.
@@ -482,58 +590,60 @@ Read your institution's or employer's policy on plagiarism or academic integrity
 - When you discover plagiarism in your work, act honestly and promptly.
 
 ### Quiz
-? What is plagiarism?
-- Using any source in your writing
-* Presenting someone else's words, ideas or work as your own
-- Quoting with quotation marks and citation
-- Writing about the same topic as another writer
-> It is theft from the author and deception of the reader.
-? A student copies a paragraph, changes a few words and gives no citation. What is this?
-* Patchwriting, a form of plagiarism
-- Proper paraphrase
-- Common knowledge
-- Self-plagiarism
-> Changing a few words does not make text your own.
-? A writer paraphrases a source fully in their own words but gives no citation. Is this plagiarism?
-- No, because the words are different
-- Only if the source is a book
-- Only in academic writing
-* Yes, because the ideas are still the source's and must be credited
-> Ideas need credit as well as words.
-? What is contract cheating?
-- Copying a contract template
-- Signing a publishing contract
-* Submitting work written by someone else as your own where that is forbidden
-- Quoting a lawyer
-> Paying or asking others to write prohibited work is dishonest.
-? How should a preacher use another preacher's outline?
-- Present it as original
-* Acknowledge the source in a simple spoken credit
-- Change the title and use it
-- Avoid using any sources
-> Acknowledgement keeps faith with source and listeners.
-? Which statement is common knowledge for a general Nigerian audience?
-* Abuja is the capital of Nigeria
-- A specific new figure from a recent survey
-- A professor's original argument
-- A statistic from a recent report
-> Widely known, easily found facts usually need no citation.
-? What should a careful reader understand about similarity scores?
-- A high score always proves plagiarism
-- A low score always proves originality
-- They replace all other checks
-* Scores need judgement: they may include cited quotations and may miss paraphrased plagiarism
-> Software helps, but judgement is still needed.
-? Which habit best prevents accidental plagiarism from notes?
-- Copying long passages into notes without marks
-- Avoiding notes altogether
-* Taking notes in your own words, marking quotations and recording sources
-- Writing directly from the source on screen
-> Clear notes prevent confusion later.
+? Which of these is plagiarism?
+* A friend's idea, given as your own
+- A quotation, with its author
+- Writing about the same subject as a friend
+- A paraphrase, with a credit
+> It may be words, ideas or work.
+? "I changed every fourth word," says Bayo. "So it's mine." What has he made?
+- A paraphrase
+* A patchwork
+- A summary
+- A new text
+> The skeleton is still the author's.
+? Funmi has read a chapter, shut the book, and explained it beautifully in her own words. What does she still owe?
+- Nothing
+- Quotation marks
+* The author's name
+- An apology
+> The words are hers, and the ideas are not.
+? "I only paid him to write it. I read it before I handed it in." What is this called?
+- Editing
+- Collaboration
+* Contract cheating
+- Research
+> The work was to show the student's own ability.
+? A listener says, "That was the best outline you have ever made, Pastor." It was not his. What now?
+- "Thank you."
+- "God gave it to me."
+- "I have many more like it at home."
+* "It is Pastor Danjuma's, in fact."
+> A short, honest answer keeps faith with everybody.
+? Which of these could you write without a source, for readers in Nigeria?
+- One family in six in Lokoja has a boat
+- Lokoja's markets have declined since 1990
+- The people of Lokoja are the friendliest in the country
+* The Niger meets the Benue at Lokoja
+> Everybody can check it in a hundred places.
+? Two reports: one says 3%, and one says 30%. Which essay is honest?
+* You must read them to know
+- The first
+- The second
+- Neither
+> Software counts matching words, and does not judge.
+? Which note will not betray you in three months?
+- …a river of grass
+* "…a river of grass" (Bala, p. 41)
+- a river of grass!! use this
+- grass, see book
+> It has quotation marks, a name and a page.
 
 # Ethical decisions in practice | Ghostwriting, collaboration and AI; interests and disclosure; reasoning through hard cases.
 ## Ghostwriting, collaboration and AI tools | Proverbs 20:23; 2 Corinthians 8:21
 "Providing for honest things, not only in the sight of the Lord, but also in the sight of men" (2 Corinthians 8:21). Much legitimate writing involves help: speechwriters draft for leaders, editors reshape books, teams write reports, and AI tools suggest wording. The ethical question is not whether help was used but whether its use is honest in that setting, given what readers and institutions expect.
+
+![A table with five rows and a mark for each. A chairman's speech, written by an aide: yes. A memoir, with thanks to the writer: yes. A sermon, bought and preached as one's own: no. A student's project: no. An entry for a prize: no.](/courses/writing-ethics-truth-credit-and-plagiarism/who-may-hold-the-pen.svg "The same help, in five places. Ask what the reader has been led to believe.")
 
 ### Ghostwriting
 Ghostwriting is writing that appears under another person's name. It is widely accepted in some settings and forbidden in others:
@@ -586,7 +696,19 @@ Ada, a freelance writer in Abuja, receives three requests in a week. (Illustrati
 - Ignoring the rules of the setting on outside help and AI use.
 
 ### Try it
-List three kinds of help you have received or given in writing (editing, co-writing, speechwriting, AI tools, tutoring). For each, decide whether it was honest in its setting, using the question: "Would the reader or institution accept this if they knew?"
+**1. Spot it.** Honest, or not? (a) Your sister corrects the spelling in your application. (b) Your sister writes your application.
+
+**2. Fix it.** An editor has improved a prize entry so much that it might now win. What should she say to the writer?
+
+**3. Write it.** If an AI tool helped with something that you wrote this month, who knows?
+
+:::answers Try first, then open the answers
+1. (a) is what sisters are for. (b) The panel is about to give a job to the wrong member of the family.
+2. One good answer: "I have gone too far. Here is your own version, with six questions in the margin. Answer them yourself, and send that." It is also the better way to learn.
+3. If the honest answer is "nobody", ask whether anybody would have wanted to know. Then tell them.
+:::
+
+**For your project:** List all the help that you have had with your capstone. Write one line of thanks, or of disclosure.
 
 ### Key takeaways
 - The ethical question is whether help is honest in its setting.
@@ -639,6 +761,8 @@ Journalists, reviewers and report writers may be offered transport money, meals,
 
 The disclosed review is more trustworthy, and more useful, because it is honest about both interest and weaknesses.
 
+![Two tall pages with a dashed line a third of the way down. In the first the disclosure, in gold, is at the very bottom, below the line. In the second it is at the top.](/courses/writing-ethics-truth-credit-and-plagiarism/where-did-she-stop.svg "One review, posted twice. The line shows where most people stop reading. (Illustrative example.)")
+
 ### Where to put a disclosure
 A disclosure helps only if readers see it before they are influenced. Place it at the start of a review or post, beside the link it concerns, or in the first lines of an article, not hidden at the bottom of a long page. Use plain words that ordinary readers understand.
 
@@ -660,7 +784,19 @@ Place the disclosure where readers will see it before they form an opinion, usua
 - Reviewing friends' or employers' work without disclosure.
 
 ### Try it
-List any interests you have that could affect your writing: employers, organisations you belong to, friends, investments, sponsors. For one piece you might write, decide whether to avoid, disclose or manage the conflict, and draft a one- or two-sentence disclosure statement.
+**1. Spot it.** Who needs to disclose? (a) A pastor recommends a school. His wife owns it. (b) A teacher recommends a dictionary that she bought.
+
+**2. Fix it.** Write the disclosure for (a), in words that he would not mind saying aloud.
+
+**3. Write it.** Look at the last three things that you recommended online. Had you been given anything?
+
+:::answers Try first, then open the answers
+1. (a). He may be quite right about the school. We cannot weigh his word until we know what is in the other pan.
+2. One good answer: "I should tell you that my wife runs it, so visit two others before you decide." He will probably get more pupils.
+3. A free lunch counts. You need not refuse the lunch. You need only mention it.
+:::
+
+**For your project:** Write your disclosure statement. Put it where it will be read before the opinion.
 
 ### Key takeaways
 - Conflicts of interest are common; hiding them is the ethical failure.
@@ -704,6 +840,8 @@ Prompt correction usually preserves trust better than any attempt at concealment
 ### Building a personal code
 Writers benefit from stating their own standards in advance, when they are calm, rather than deciding under pressure. A personal code might include commitments such as: "I will not invent facts or quotations"; "I will credit every source I use"; "I will seek consent before telling a private person's story"; "I will disclose payments and gifts"; "I will correct my errors openly."
 
+![A grid. Rows: print it as it is; leave the employer out; ask the employer first; wait a year. Columns: true, fair, kind. Leaving the employer out has three gold ticks. The first row has a red cross under fair.](/courses/writing-ethics-truth-credit-and-plagiarism/four-choices-three-questions.svg "Fatima's four choices, and the questions that she put to each of them. (Illustrative example.)")
+
 ### Worked example: working through a dilemma
 Fatima, a church magazine editor in Kaduna, receives a powerful testimony from a member about overcoming addiction. It names the member's former employer, who dismissed him. (Illustrative example.)
 
@@ -716,6 +854,36 @@ Fatima, a church magazine editor in Kaduna, receives a powerful testimony from a
 7. **Counsel:** she consults the senior pastor.
 8. **Decision:** publish the testimony, focusing on God's work in the member's life, without naming the employer or describing the dismissal in detail.
 
+### A finished audit
+This is a fund-raising letter, and what an honest colleague wrote in its margin. (Illustrative example: the school, the people and the figures are invented.)
+
+> Dear Friend,
+>
+> **[1]** Little Blessing has not eaten for three days. **[2]** She is one of thousands of children at our school who go hungry. **[3]** Studies prove that a hungry child cannot learn. **[4]** "This school saved my life," she told us. **[5]** For only ₦500 you can feed her for a month! **[6]** Our food programme has been praised by the United Nations.
+
+| Mark | What the colleague found | Which promise |
+|---|---|---|
+| 1 | There are three girls called Blessing. None of them has gone three days without food. The writer had "put them together" | **Truth.** Fabrication |
+| 2 | The school has 212 pupils. A teacher asked, and 38 had come without breakfast | **Truth.** Exaggeration |
+| 3 | Which studies? Nobody knew | **Credit,** and truth |
+| 4 | She said, "I like the beans" | **Truth.** An invented quotation, from a child |
+| 5 | ₦500 buys two breakfasts | **Truth.** Whoever gives will find out |
+| 6 | A visitor from a UN office wrote "Thank you for a good lunch" in the visitors' book | **Good faith.** A false impression |
+
+**The letter that went out:**
+
+> Dear Friend,
+>
+> Last Monday our cook asked every class who had come to school without breakfast. Thirty-eight hands went up, out of 212.
+>
+> We have begun to give those children a plate of beans at ten o'clock. It costs ₦250 a plate. We can pay for it until the end of March.
+>
+> ₦5,000 gives one child breakfast for a month of school days. We cannot promise you that it will change her life. Her teacher says that she no longer falls asleep in arithmetic.
+>
+> We asked the children what we should tell you. One of them said, "I like the beans." Her mother says that we may print it, and she would rather that we did not print her name.
+
+**What honesty has done for it.** The hands are better than the thousands: we can see them. The sum is right (twenty school days, at ₦250), and so a reader can trust the rest. And "I like the beans" could not have been made up by anybody.
+
 ### Common mistakes
 - Deciding hard cases quickly, under pressure, without thought.
 - Considering only rules and not the people affected.
@@ -724,7 +892,19 @@ Fatima, a church magazine editor in Kaduna, receives a powerful testimony from a
 - Having no personal standards until a crisis arrives.
 
 ### Try it
-Choose an ethical dilemma you have faced or might face in writing. Work through the eight steps of the framework in writing (300–400 words). Then draft a personal code of writing ethics of five to eight commitments.
+**1. Spot it.** Which of the three tests would have stopped "Little Blessing" soonest?
+
+**2. Fix it.** You find that last month's newsletter had a false figure in it. Write the correction, in two sentences.
+
+**3. Write it.** Write the first line of your own code. Begin it with "I will not", or with "I will always".
+
+:::answers Try first, then open the answers
+1. The golden rule, perhaps: would you like a stranger to say that *your* daughter was starving? But the publicity test is quicker. Imagine the donor at the school gate, asking to meet her.
+2. One good answer: "Last month we wrote that 400 people came to the clinic. The number was 140, and we are sorry." No reasons are given, for they would have been about us.
+3. Write the one that you would find it hardest to keep. The others will look after themselves.
+:::
+
+**For your project:** Finish the audit, the revision, your dilemma and your code. Read the code once more tomorrow, before you sign it.
 
 ### Remember it
 ![Memory chart. The first letters spell a word: Four questions before publishing: TRUE. T True: can I show that it is so?; R Respectful: is it fair to those named?; U Unborrowed: have I credited others?; E Exposed: have I declared any interest?.](/courses/writing-ethics-truth-credit-and-plagiarism/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -737,54 +917,54 @@ Choose an ethical dilemma you have faced or might face in writing. Work through 
 - Acknowledge, correct, apologise and learn when mistakes happen, and set personal standards in advance.
 
 ### Quiz
-? Which use of a ghostwriter is usually acceptable?
-- Writing a student's final-year project
-* Drafting a speech that a company chairman approves and delivers
-- Writing an entry for an individual writing competition
-- Writing an examination essay
-> Audiences understand that leaders have speechwriters.
-? What must a writer do when using AI tools?
-* Follow the setting's rules, disclose where expected, check everything and take responsibility
-- Use them however they like
-- Avoid checking, since AI is accurate
-- Hide all AI use
-> AI tools can produce false facts and invented references.
-? Which question helps decide whether help is too much?
-- Did it save time?
-- Did the helper charge a fee?
-- Is the helper a professional?
-* Would the reader or institution accept this level of help if they knew?
-> Honesty depends on the setting's expectations.
-? What is a conflict of interest?
-- Disagreement between two writers
-- A legal dispute
-* A personal interest that could influence, or appear to influence, what you write
-- A difference in writing style
-> Hiding it is the ethical failure.
-? A blogger receives a free product to review. What should they do?
-- Hide the gift
-* Disclose the gift and give an honest view, including weaknesses
-- Write only praise
-- Refuse to review any products ever
-> Disclosure lets readers weigh the review.
-? Which practice is dishonest?
-* Writing reviews while posing as customers
-- Using real testimonials with permission
-- Labelling sponsored posts
-- Publishing balanced reviews
-> Fake reviews deceive buyers.
-? What is the publicity test?
-- Whether the piece will become popular
-- Whether a newspaper would publish it
-- Whether it has enough readers
-* Whether you would be comfortable if readers knew exactly how it was written
-> Hidden methods are often dishonest ones.
-? What should a writer do after discovering an ethical mistake in published work?
-- Conceal it
-- Blame the editor
-* Acknowledge, correct, apologise where harm was done, and learn
-- Delete the whole publication silently
-> Prompt correction preserves trust.
+? Which of these would you agree to write for money?
+- A student's thesis
+* A chairman's speech
+- A prize poem, for the poet
+- A customer's review of a hotel in which you have never stayed
+> Everybody expects a chairman to have help.
+? An AI tool gives you a perfect quotation from Achebe, with a page number. What do you do?
+* Look for it in the book
+- Use it, for there is a page number
+- Leave out the page number
+- Use it, and thank the tool
+> Such tools can invent quotations, and references too.
+? Your tutor has rewritten your last three pages. Which question should you ask yourself?
+- "Are they good?"
+* "Would my examiner mind?"
+- "Did I pay her?"
+- "Will she do the first three as well?"
+> If the reader would mind, it is too much help.
+? The best cook in town is to judge the cookery prize. Her son has entered. What does she have?
+- A good palate
+- A fair chance
+- Nothing to declare, if she is honest
+* A conflict of interest
+> It is the position that is the problem, and not her character.
+? A shoe company sends you a pair, and asks what you think. They pinch. What do you write?
+* They were free, and they pinch
+- They are wonderful
+- They were free, and they are certainly the best I have ever worn
+- Nothing at all, to be kind
+> Disclose the gift, and then be useful.
+? "Five stars! Changed my life! Ada, Lagos." Ada works for the company. What is this?
+- A testimonial
+- A joke
+* A deception
+- Good marketing
+> She is posing as a customer.
+? You are about to publish. "Would I mind if they knew exactly how I made this?" Which test is that?
+- The golden rule test
+- The trust test
+- The similarity test
+* The publicity test
+> It imagines everything in the open.
+? A name in your article was wrong, and the man has written to you. Which reply is best?
+- "It was the printer."
+- "Most people would not have noticed."
+* "You are right. I am sorry, and it will be corrected on Friday."
+- "We regret any inconvenience that may have been caused to some readers."
+> Admit it, mend it, and apologise.
 
 @assignment Capstone project: an ethics audit and personal code
 Show that you can recognise and resolve ethical problems in real writing and commit to honest practice.
@@ -801,90 +981,90 @@ Show that you can recognise and resolve ethical problems in real writing and com
 **Model extract (ethics audit):** "Paragraph 2 claims the clinic 'has treated over 10,000 patients'. The clinic's records show 6,400 patient visits, many by the same patients, so the claim is both exaggerated and misleading. Revision: 'The clinic recorded 6,400 patient visits in 2026.' Paragraph 4 quotes the matron as saying 'We never turn anyone away', but the recording shows she said 'We try never to turn anyone away'. Revision: restore her exact words." (Illustrative example.)
 
 @final
-? Why does ethics matter in writing?
-- It makes writing longer
-* Writing depends on readers' trust, which ethics protects
-- It is required only by law
-- It matters only in examinations
-> Readers rely on truth, credit and good faith.
-? Which is fabrication?
-* Reporting a survey that was never conducted
-- Rounding 1,004 to "about 1,000"
-- Quoting a source accurately
-- Labelling an invented example
-> Fabrication invents facts presented as real.
-? A school brochure reports only its best results and hides poor ones. What is this?
-- Hedging
+? Why did the council doubt his figures the next year?
+- The figures were too low
+- They disliked him
+* He had stretched them once
+- He had forgotten the date
+> Trust is lost in small pieces.
+? "In a survey of our readers…" There was no survey. What has the writer done?
+* Fabricated
+- Exaggerated
+- Paraphrased
+- Rounded up
+> She has invented evidence.
+? The brochure shows the one pupil who went to Oxford. Two hundred others are not mentioned. What is wrong?
+- Oxford is far away
+* We are shown only what helps
+- The pupil is not named
+- It is not true
+> It is misleading selection.
+? You remember what the chief meant, and not his words. How will you write it?
+* Without quotation marks
+- With them, for it is close enough
+- With them, and a small apology
+- As if you had said it yourself
+> Paraphrase, or go and ask him.
+? Whose permission do you need for the picture of a nine-year-old?
+- The photographer's only
+- Her friends'
+* Her parent's
+- The donor's
+> And ask her as well, if she is old enough to mind.
+? "Bed nets remain one of the best ways of preventing it." The booklet: "Nets are among the most effective ways to prevent it." No credit is given. What do we call this?
 - Common knowledge
-- Paraphrase
-* Misleading selection
-> Choosing only supportive facts misleads.
-? How should a writer handle a quotation they cannot remember exactly?
-- Invent close wording
-- Put the best guess in quotation marks
-* Paraphrase without quotation marks, or check the exact words
-- Attribute it to someone else
-> Quotation marks promise exact words.
-? Which is required before publishing a church member's testimony with their name and photograph?
-- The pastor's permission only
-* The member's informed consent
-- Nothing, since testimonies glorify God
-- A lawyer's approval
-> Consent respects the person.
-? Which is patchwriting?
-* Source text with a few words changed and no citation
-- A proper paraphrase with citation
-- A direct quotation with citation
-- A summary in your own words with credit
-> Changing a few words does not make text yours.
-? What is self-plagiarism?
-- Quoting yourself with credit
-- Writing about yourself
-- Writing in the first person
-* Reusing your earlier work as new without permission or disclosure where rules require it
-> Recycling can breach rules and mislead readers.
-? When is a fact common knowledge?
-- When it appears online
-- When the writer believes it
-* When it is widely known and easily found in many general sources for that audience
-- Never; everything must be cited
-> When unsure, cite.
-? Which is the best way to credit a source in a sermon?
-- No credit is needed in sermons
-* A spoken acknowledgement such as "As one commentator puts it ..."
-- A full reference list read aloud
-- Changing the source's words
-> The form changes; the principle remains.
-? What is the main reason to avoid plagiarism?
-* It is dishonest, and the writer does not grow
-- Detection software
-- It takes longer than writing
-- Teachers dislike it
-> Integrity matters even when unobserved.
-? When is ghostwriting dishonest?
+- A fair summary
+- Quotation
+* Patchwriting
+> The words have been changed a little, and the sentence has not.
+? You hand in for Mr Bello the essay that you wrote last year for Mrs Eze. When is this wrong?
 - Always
-- Never
-- When the ghostwriter is paid
-* When work must show the named person's own ability, such as student assignments
-> Honesty depends on the setting.
+- Never, for you wrote it
+- When it had a poor mark
+* When he expects new work
+> It depends on what he has been led to believe.
+? Every doctor knows it. Your readers are farmers. Do you give a source?
+- No, it is common knowledge
+* Yes, it is new to them
+- No, farmers do not read footnotes
+- Only if a doctor asks
+> Common knowledge depends on the reader.
+? Which could a preacher say without stopping the sermon?
+- "Crowther, 1852, page 14, paragraph 3, footnote b…"
+- "Somebody or other has said…"
+- "As I have always said…"
+* "As Bishop Crowther once wrote…"
+> A name in passing is enough.
+? "But I would never have been caught." What has he missed?
+- The software is very good
+* He has learnt nothing, and he knows it
+- His friends might tell
+- The fine is large
+> Not being caught does not make it his work.
+? Mark Twain says that all ideas are second-hand. What does he think that this ought to make us?
+- Silent
+- Rich
+* Modest
+- Afraid
+> He adds that nothing can do that.
 ? What should accompany a paid or sponsored post?
+* A clear label such as "Sponsored" or "Paid partnership"
 - Nothing
 - A larger headline
-* A clear label such as "Sponsored" or "Paid partnership"
 - A request for donations
 > Readers should be able to tell advertising from opinion.
-? Which test asks whether you would accept the action if you were the person written about?
+? You are writing about a quarrel between two neighbours. You read it as if you were the first, and then as the second. Which test is this?
+* The golden rule
 - The publicity test
-* The golden rule test
+- The spelling test
 - The trust test
-- The similarity test
-> "Do ye even so to them" (Matthew 7:12).
-? Why write a personal code of ethics in advance?
-* To set standards calmly rather than deciding under pressure
-- To impress employers
-- To replace institutional rules
-- Because it is legally required
-> Prepared standards guide hard moments.
+> Would I accept it, if it were about me?
+? When is the best time to write "I will not accept money for a good review"?
+- When the envelope arrives
+* Before anybody offers
+- After the first review
+- When you need the money
+> A code is made while you are calm.
 
 @reading
 - Rebecca Moore Howard, Standing in the Shadow of Giants: Plagiarists, Authors, Collaborators
@@ -893,3 +1073,4 @@ Show that you can recognise and resolve ethical problems in real writing and com
 - Nigerian Press Organisation, Code of Ethics for Nigerian Journalists
 - Lewis B. Smedes, Forgive and Forget
 - Wayne C. Booth, Gregory G. Colomb and Joseph M. Williams, The Craft of Research
+- Mark Twain's Letters, edited by Albert Bigelow Paine (1917)

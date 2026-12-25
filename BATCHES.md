@@ -122,7 +122,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 96 | World Englishes and International Style Consistency | world-englishes-and-international-style-consistency | upgraded, waiting for review |
 | 97 | Writing Across Cultures | writing-across-cultures | upgraded, waiting for review |
 | 98 | Writing Clear Sentences | writing-clear-sentences | upgraded, waiting for review |
-| 99 | Writing Ethics: Truth, Credit and Plagiarism | writing-ethics-truth-credit-and-plagiarism | to do |
+| 99 | Writing Ethics: Truth, Credit and Plagiarism | writing-ethics-truth-credit-and-plagiarism | upgraded, waiting for review |
 | 100 | Writing for Speakers of Nigerian Languages: Avoiding Transfer Errors | writing-for-speakers-of-nigerian-languages-avoiding-transfer-errors | to do |
 | 101 | Writing from Sources | writing-from-sources | to do |
 | 102 | Writing Habits, Productivity and Beating Writer's Block | writing-habits-productivity-and-beating-writers-block | to do |
