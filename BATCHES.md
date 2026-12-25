@@ -62,7 +62,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 36 | Digital Rhetoric and Online Persuasion | digital-rhetoric-and-online-persuasion | upgraded, waiting for review |
 | 37 | Evidence: Types, Quality and Use | evidence-types-quality-and-use | upgraded, waiting for review |
 | 38 | Figurative Language and Rhetorical Style | figurative-language-and-rhetorical-style | upgraded, waiting for review |
-| 39 | Logic, Reasoning and Fallacies in Argument | logic-reasoning-and-fallacies-in-argument | to do |
+| 39 | Logic, Reasoning and Fallacies in Argument | logic-reasoning-and-fallacies-in-argument | upgraded, waiting for review |
 | 40 | Opinion Writing: Op-Eds and Letters to the Editor | opinion-writing-op-eds-and-letters-to-the-editor | to do |
 | 41 | Persuasive Speeches | persuasive-speeches | to do |
 | 42 | Petitions, Open Letters and Manifestos | petitions-open-letters-and-manifestos | to do |

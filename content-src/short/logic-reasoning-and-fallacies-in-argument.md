@@ -4,8 +4,9 @@
 @level Intermediate
 @effort 3–4 hours a week
 @hours 14–18 hours
+@standard 2
 @summary Learn the logic every persuasive writer needs: how to set out an argument in standard form, test it for validity and soundness, use categorical and conditional reasoning, judge generalisations, analogies, causal claims and explanations, and recognise and answer more than thirty common fallacies fairly, in your own writing and in others'.
-@about Rhetoric moves people; logic tests whether they should be moved. A writer who persuades with faulty reasoning may win a moment but lose the reader's trust, and a reader who cannot spot faulty reasoning is easily misled. This course gives you the working logic that writers, debaters, advocates, preachers and students need. You will learn to identify premises and conclusions, put arguments into standard form and uncover hidden premises. You will study deductive reasoning through categorical syllogisms and conditional arguments, and inductive reasoning through generalisation, analogy, causal reasoning and inference to the best explanation. You will then learn the major fallacies of relevance, presumption and ambiguity, including the misuse of statistics. Finally you will apply everything: evaluating arguments step by step, answering fallacies charitably in writing, and seeing how Scripture itself reasons. The course goes further than Critical Thinking and Clear Reasoning for Writers, which introduced reasoning habits; here the focus is the structure of arguments and the precise naming and answering of errors.
+@about Rhetoric moves people; logic tests whether they should be moved. A writer who persuades with faulty reasoning may win a moment but lose the reader's trust, and a reader who cannot spot faulty reasoning is easily misled. This course gives you the working logic that writers, debaters, advocates, preachers and students need. You will learn to identify premises and conclusions, put arguments into standard form and uncover hidden premises. You will study deductive reasoning through categorical syllogisms and conditional arguments, and inductive reasoning through generalisation, analogy, causal reasoning and inference to the best explanation. You will then learn the major fallacies of relevance, presumption and ambiguity, including the misuse of statistics. Finally you will apply everything: evaluating arguments step by step, answering fallacies charitably in writing, and seeing how Scripture itself reasons. The course goes further than Critical Thinking and Clear Reasoning for Writers, which introduced reasoning habits; here the focus is the structure of arguments and the precise naming and answering of errors. Every lesson has a chart, diagram or marked-up text, and three exercises with answers you open after trying. You will study a complete argument that Abraham Lincoln wrote for himself about slavery, and take a finished argument apart premise by premise before you build your own.
 @audience Intermediate writers, students of law, theology, philosophy and the social sciences, debaters, journalists, preachers, advocates, policy and NGO staff, and anyone who wants to reason and argue rigorously.
 @prerequisites None: open to everyone. Builds on: Figurative Language and Rhetorical Style; Critical Thinking and Clear Reasoning for Writers. Leads to: Evidence: Types, Quality and Use. Related: Building Arguments: Toulmin, Rogerian and Counter-Argument; Argumentative and Persuasive Essays.
 @objectives
@@ -81,6 +82,8 @@ Standard form:
 
 Setting it out shows that the argument depends on premise 2, a factual claim about the budget, which the letter asserts but does not prove. It also shows that the conclusion quietly includes a second claim ("fund school repairs instead") that the letter only implies.
 
+![The Akure letter drawn as a roof on three pillars. The roof: stop funding the stadium. The pillars: 1, schools lack toilets; 2, the budget cannot do both; 3, children's needs come first. Pillar 2 is drawn with a dashed outline because the letter gives no proof of it.](/courses/logic-reasoning-and-fallacies-in-argument/the-stadium-letter.svg "Take away any one support and see whether the roof still stands. (Illustrative example.)")
+
 ### Where conclusions hide
 Conclusions do not always come last. Writers often state the conclusion first and then give reasons ("We should cancel the trip. The bus is unsafe and half the students have not paid."). Sometimes it sits in the middle, or appears only in a question ("Can we really afford a new hall when the roof is leaking?"), which implies the conclusion that we cannot. A good habit is to ask of every persuasive passage: if the writer could keep only one sentence, which would it be? That sentence is usually the conclusion.
 ### Common mistakes
@@ -90,7 +93,19 @@ Conclusions do not always come last. Writers often state the conclusion first an
 - Evaluating an argument before setting it out clearly.
 
 ### Try it
-Find two short persuasive passages (letters to the editor, social-media posts, advertisements or sermon extracts). Decide whether each contains an argument. For each that does, write it in standard form, marking any sub-conclusions.
+**1. Spot it.** Which passage is an argument? (a) "The lights went out because the transformer failed." (b) "The transformer is twenty years old and has failed four times, so the street should replace it." (c) "The transformer stands beside the bakery."
+
+**2. Fix it.** Put this into standard form: "Of course we need a second midwife. One midwife cannot attend two births at once, and last month it happened three times."
+
+**3. Write it.** Write one thing you believe about your street, school or church. Under it, number two reasons. Read it as if a stranger had written it.
+
+:::answers Try first, then open the answers
+1. (b). It gives reasons for something that is not yet agreed. (a) explains something everybody already accepts, and (c) describes.
+2. One good answer: 1. One midwife cannot attend two births at once. 2. Last month two births came at once on three occasions. 3. Therefore, the clinic needs a second midwife. The conclusion stood *first* in the paragraph, and "of course" was not a reason.
+3. Ask of each reason: if this were false, would I change my mind? If the answer is no, it is not one of your real reasons. Look for the one that is.
+:::
+
+**For your project:** Write the question you will argue about in your project. Then find a published argument on it, of 400 to 1,000 words, and mark its conclusion.
 
 ### Key takeaways
 - An argument is a set of premises offered in support of a conclusion.
@@ -140,6 +155,8 @@ Same form: "All dogs have four legs. My table has four legs. So my table is a do
 
 The second argument shares the form but is obviously absurd, which shows the form is invalid.
 
+![Two pictures of circles. Left, valid: a small circle, choir, lies inside a large circle, members, and a dot marked Ngozi is inside the small one, so she must be inside the large one. Right, invalid: the same circles, but the dot marked Ngozi is in the large circle, outside the small one.](/courses/logic-reasoning-and-fallacies-in-argument/inside-the-circle.svg "He is in the big circle. Nobody has said that he is in the small one.")
+
 ### Why this matters for writers
 Writers who understand validity and soundness can:
 
@@ -159,7 +176,19 @@ The argument is invalid. Members might feel pressured for other reasons (frequen
 - Criticising an argument without saying whether the problem is the form or a premise.
 
 ### Try it
-Write three short deductive arguments: one valid and sound, one valid but unsound, and one invalid with true premises. Then write one strong inductive argument and explain what new evidence could weaken it.
+**1. Spot it.** Valid, invalid or neither? (a) "All the choir are members. Ngozi is in the choir. So she is a member." (b) "All the choir are members. Ngozi is a member. So she is in the choir." (c) "The bus has been late every Monday this term. So it will probably be late on Monday."
+
+**2. Fix it.** "All men who love their children buy them tablets. Sule has not bought one. So he does not love his children." Is the fault in the form or in a premise? Answer him.
+
+**3. Write it.** Write a valid argument with a false conclusion. (You will need at least one false premise.)
+
+:::answers Try first, then open the answers
+1. (a) valid. (b) invalid: she may be a member who does not sing. (c) neither, because it does not claim to be certain. It is inductive, and fairly strong.
+2. The form is valid: if A then B, not B, so not A. The first premise is false. One good answer: "There are many ways to love a child. Sule walks his to school every morning." If you had only said "That doesn't follow", you would have been wrong.
+3. One good answer: "All fish live in the desert. The tilapia is a fish. So the tilapia lives in the desert." The machinery works perfectly. It was fed with rubbish.
+:::
+
+**For your project:** Take the main argument of your published text. Write *deductive* or *inductive* beside it, and one sentence saying how you know.
 
 ### Key takeaways
 - Deductive arguments aim at certainty; inductive arguments aim at probability.
@@ -177,6 +206,8 @@ An argument with an unstated premise or conclusion is called an enthymeme. Arist
   Hidden premise: The most responsible student should be made class captain.
 - "Don't buy from that trader; he sold me fake palm oil."
   Hidden premise: A trader who has sold fake goods once is likely to do so again.
+
+![The argument Ada should be class captain, she is the most responsible, drawn as a block standing in water. Above the water line: She is the most responsible pupil, so make her captain. Below the line, larger: The most responsible pupil should be captain; responsibility matters more than being popular, or loud, or senior.](/courses/logic-reasoning-and-fallacies-in-argument/below-the-water.svg "What is written is only the part above the line.")
 
 ### Why hidden premises matter
 Hidden premises are often where arguments are weakest. Making them explicit can reveal:
@@ -225,7 +256,19 @@ The charitable version is stronger and identifies the real issue: transport acce
 - Criticising a weak version of an argument because it is easier.
 
 ### Try it
-Find three enthymemes in adverts, posts or conversations. For each, write the stated premise and conclusion, supply the most plausible hidden premise, and judge whether that hidden premise is true. Then write a charitable reconstruction of one argument you disagree with.
+**1. Spot it.** Supply the hidden premise: "You can trust this mechanic. He is an elder in my church."
+
+**2. Fix it.** "The old women do not want the new borehole because they hate progress." You know that the borehole is to be dug beside the graveyard. Reconstruct their argument charitably.
+
+**3. Write it.** Take a view that you strongly disagree with. Write its best argument in three numbered lines, so that someone who holds it would say, "Yes, that is it."
+
+:::answers Try first, then open the answers
+1. "An elder in my church will be an honest and skilled mechanic." Notice that it hides two claims, honest *and* skilled. Being an elder may support the first. It does nothing for the second.
+2. One good answer: 1. The borehole is to be dug beside the graveyard. 2. Water taken near graves may not be clean, and the place should be respected. 3. Therefore, it should be dug somewhere else. Now there is something to discuss, and it can be tested.
+3. The test is not whether you like it, but whether *they* would. Read it to one of them if you can. If they correct it, you have learned what the argument really is.
+:::
+
+**For your project:** Write down the hidden premises of your published text. Star the one that its readers are least likely to accept.
 
 ### Key takeaways
 - An enthymeme is an argument with an unstated premise or conclusion.
@@ -235,52 +278,52 @@ Find three enthymemes in adverts, posts or conversations. For each, write the st
 
 ### Quiz
 ? In logic, an argument is:
-- A heated quarrel
 * A set of premises offered in support of a conclusion
 - Any strong opinion
-- A story with a moral
+- A disagreement in which each side tries to defeat the other
+- A heated quarrel
 > Premises are offered as reasons for the conclusion.
-? Which word usually signals a conclusion?
-- Because
-- Since
-- Given that
-* Therefore
-> "Therefore" introduces what is being concluded.
-? "The match was cancelled because the pitch flooded" is best described as:
-* An explanation
-- A deductive argument
-- A fallacy
-- An enthymeme
-> It explains why something already accepted happened.
+? "We should cancel the trip. The bus is unsafe and half the class has not paid." The conclusion is:
+- The trip costs too much for most
+* We should cancel the trip
+- The bus is unsafe
+- Half the class has not paid
+> Conclusions often come first; the two sentences after it are reasons.
+? Which passage is an argument and not an explanation?
+- "The lamp went out because the oil was finished."
+- "The match was cancelled because the pitch flooded."
+- "She was late because the ferry broke down again."
+* "The well is shallow, so we should dig another."
+> It gives a reason for something not yet agreed.
 ? A valid deductive argument is one in which:
-- All premises are true
 - The conclusion is surprising
+- Its conclusion is one that nobody would reasonably deny
 * It is impossible for the premises to be true and the conclusion false
-- The argument uses indicator words
+- All premises are true
 > Validity concerns the link between premises and conclusion.
-? "All birds can fly. Ostriches are birds. So ostriches can fly" is:
-- Invalid and unsound
-- Sound
-* Valid but unsound
-- Inductive and cogent
-> The form is valid but the first premise is false.
+? "All birds can fly. Ostriches are birds. So ostriches can fly." What is wrong with it?
+- It is inductive, and so it cannot be certain
+- The form is invalid, though the premises are true
+* A premise is false, though the form is valid
+- The conclusion is true, but only by accident
+> The conclusion follows; the first premise is not true.
 ? An inductive argument that is strong and has true premises is called:
-* Cogent
-- Valid
 - Sound
 - Deductive
+- Valid
+* Cogent
 > Cogency is the inductive counterpart of soundness.
-? An argument with an unstated premise is called:
-- A syllogism
-- A paradox
-- A counterexample
-* An enthymeme
-> Aristotle saw it as typical of rhetoric.
+? "Do not buy from her; she sold me bad oil once." The hidden premise is:
+- Nobody in that market has ever sold good oil to me
+* Someone who has sold bad oil once will do so again
+- Buyers should always ask to see a receipt for oil
+- Oil should be tested before it is taken to market
+> This unstated step links the reason to the advice.
 ? The principle of charity asks you to:
-- Agree with every argument
 * Interpret an argument in its strongest reasonable form before criticising it
 - Avoid criticising arguments
-- Supply the most extreme missing premise
+- Agree with every argument
+- Agree with the other person wherever that is possible, so as to keep the peace
 > Charity is fairness, not agreement.
 
 # Deductive reasoning | Categorical syllogisms, conditional and disjunctive arguments, and deduction in writing.
@@ -327,6 +370,8 @@ The commonest error is the undistributed middle:
 
 "Wears a mask at night" is the middle term, but it is never distributed: neither premise says anything about all people who wear masks. The man could be a security guard on a cold night or someone protecting himself from dust. This error underlies many unfair accusations and stereotypes.
 
+![A large circle marked everyone who wears a mask at night. Inside it are several small circles: thieves, night guards in the cold, welders, people avoiding dust. A question mark stands beside a dot that is in the large circle but in none of the small ones.](/courses/logic-reasoning-and-fallacies-in-argument/who-wears-the-mask.svg "One big circle, and many kinds of people inside it.")
+
 ### Using diagrams
 Many students find Venn diagrams helpful: draw three overlapping circles for the three terms, shade areas that the premises say are empty, mark areas the premises say have members, and see whether the conclusion is shown. Even without drawing, imagining the categories as circles helps you see whether one is really inside another.
 
@@ -352,7 +397,19 @@ Modern logicians use more powerful systems than Aristotle's, but the syllogism r
 - Arguing about form when the real dispute is about a premise.
 
 ### Try it
-Write five syllogisms about everyday situations: three valid and two invalid. For each invalid one, identify which rule it breaks and write a counterexample of the same form.
+**1. Spot it.** Find the fault: "All fraudsters drive new cars. My neighbour drives a new car. So my neighbour is a fraudster."
+
+**2. Fix it.** "She is from that town, so she will be stingy." Write out the hidden universal premise in full. What happens to it when you see it on paper?
+
+**3. Write it.** Write a valid syllogism about your own school or workplace. Underline the middle term both times.
+
+:::answers Try first, then open the answers
+1. The middle term, "drives a new car", is never distributed. We have been told something about all fraudsters, and nothing about all drivers of new cars. Even if the first premise were true, the neighbour is still only one of many people in that big circle.
+2. "All people from that town are stingy." Hardly anybody would sign that sentence. The prejudice could live only as long as it stayed hidden.
+3. One good answer: "All **laboratory staff** have had the safety training. Mr Eze is **laboratory staff**. So Mr Eze has had the safety training." The middle term joins the two and then disappears. If it turns up in your conclusion, begin again.
+:::
+
+**For your project:** Look in your published text for every *all*, *no*, *every*, *never* and *always*. Put a question mark beside each one that the writer has not supported.
 
 ### Key takeaways
 - Categorical statements take four forms: all, no, some are, some are not.
@@ -389,6 +446,8 @@ Examples:
 
 These two errors are extremely common in everyday argument, gossip and accusation.
 
+![A table for If the borehole is broken, the tanks will be empty. It is broken, so they are empty: valid. They are not empty, so it is not broken: valid. They are empty, so it is broken: not valid, the pump fuel may be finished. It is not broken, so they are not empty: not valid, nobody may have pumped.](/courses/logic-reasoning-and-fallacies-in-argument/four-moves.svg "Two of the four moves are safe. The other two feel exactly as safe. (Illustrative example.)")
+
 ### Chains of conditionals
 Conditionals can be linked: "If A then B; if B then C; so if A then C." This is called a hypothetical syllogism and is valid. Long chains, however, can hide weak links. Each "if… then" must be checked. The slippery slope fallacy, studied in Module 4, often hides in such chains.
 
@@ -414,7 +473,19 @@ This is modus tollens, which is valid in form. The question is whether the condi
 - Overlooking weak links in a chain of conditionals.
 
 ### Try it
-Write one example of each of the four conditional forms (two valid, two invalid) about situations in your school, workplace or church. For each invalid example, describe a situation that shows why the conclusion does not follow.
+**1. Spot it.** Which are valid? "If the gate was left open, the goats will be out." (a) The goats are out, so the gate was left open. (b) The goats are not out, so the gate was not left open. (c) The gate was not left open, so the goats are not out.
+
+**2. Fix it.** "Either you come to the vigil or you do not care about the church." Escape between the horns, politely.
+
+**3. Write it.** Write an "if… then" sentence that is true. Then turn it round ("If B, then A") and find a case in which the new sentence is false.
+
+:::answers Try first, then open the answers
+1. Only (b). In (a) the goats may have jumped the wall. In (c) the wall is still there to be jumped. If you got this right by thinking about goats and not about letters, that is an excellent way to do it.
+2. One good answer: "I care a great deal, and I am on night duty on Fridays. May I take the early prayers on Saturday instead?" It shows a third possibility by being one.
+3. One good answer: "If it is a cow, it eats grass." Turned round: "If it eats grass, it is a cow." The goat disagrees. Most false accusations are a true sentence turned round.
+:::
+
+**For your project:** Find one conditional in your published text, stated or hidden. Write it out and ask: is B really impossible without A?
 
 ### Key takeaways
 - Modus ponens and modus tollens are valid conditional forms.
@@ -442,6 +513,8 @@ Two orders are common:
 
 In legal and policy writing, the classic pattern is: rule, facts, application, conclusion (often taught to law students as IRAC: issue, rule, application, conclusion). It is essentially a deductive argument in prose.
 
+![The Kaduna letter about school buses set out as marked text in four numbered parts: 1, the rule, vehicles carrying schoolchildren need a valid certificate; 2, the facts, two of three expired in January; 3, the application, the school is in breach; 4, the request, withdraw the buses until they are recertified.](/courses/logic-reasoning-and-fallacies-in-argument/rule-facts-application.svg "Four kinds of sentence, in an order that a busy reader can check. (Illustrative example.)")
+
 ### Using qualifiers honestly
 Pure deduction uses universal premises ("all", "no"). Real life seldom allows them. When your premise is "most" or "usually", your conclusion must be qualified ("probably", "in most cases"). Claiming certainty from a premise that is only generally true is a common logical overreach. Critical Thinking and Clear Reasoning for Writers discussed qualifying claims; here the point is that the strength of the conclusion must match the strength of the premises.
 
@@ -460,7 +533,19 @@ A parents' association in Kaduna writes to a school proprietor about unlicensed 
 - Using reductio ad absurdum when the consequence does not really follow.
 
 ### Try it
-Write a 250-word persuasive paragraph that uses deductive reasoning: state a principle, give the relevant facts, apply the principle and draw a conclusion. Then mark which premise a sceptical reader would most likely challenge, and add one sentence supporting it.
+**1. Spot it.** Which part of rule, facts, application and conclusion is missing? "The tenancy agreement allows entry only after 24 hours' notice. Please do not come in without notice again."
+
+**2. Fix it.** "Most of our volunteers are students. Bola is a volunteer. Therefore Bola is a student." Mend the conclusion so that it is honest.
+
+**3. Write it.** Write four sentences to a school about a broken promise or rule: rule, facts, application, request.
+
+:::answers Try first, then open the answers
+1. The facts and the application. When did he come in? How much notice did he give? Without them the letter sounds like a mood. "On Tuesday 3 March you entered at 2 p.m. without notice" would mend it.
+2. "Bola is probably a student." If the matter is important, ask Bola.
+3. One good answer: "The handbook says that marked scripts will be returned within two weeks. The mathematics scripts were written on 4 May, and today is 8 June. They are therefore three weeks late. May we have them by Friday, so that our children can correct their mistakes before the examination?" (Illustrative example.) There is no anger in it, and no way round it.
+:::
+
+**For your project:** Write one deductive step for your own argument: a principle, a fact, and what follows. Which of the two will your readers doubt? That one needs the evidence.
 
 ### Key takeaways
 - Make premises explicit so readers can see and assess your reasoning.
@@ -471,51 +556,51 @@ Write a 250-word persuasive paragraph that uses deductive reasoning: state a pri
 ### Quiz
 ? In logic, "Some members are teachers" means:
 * At least one member is a teacher
-- All members are teachers
-- Not all members are teachers
 - No members are teachers
+- All members are teachers
+- Most of the members, though not all of them, are teachers
 > "Some" means at least one; it does not imply "not all".
 ? In a categorical syllogism, the middle term:
+- Is the subject of the conclusion, and appears only once in the premises
 - Appears only in the conclusion
 - Is always negative
 * Appears in both premises but not the conclusion
-- Is the subject of the conclusion
 > It links the other two terms.
-? "All thieves wear masks at night; that man wears a mask at night; so he is a thief" commits:
-- Modus tollens
-* The undistributed middle
-- Denying the antecedent
-- Reductio ad absurdum
-> Neither premise distributes "wears a mask at night".
-? Which form is valid?
-- If A then B. B. So A.
-- If A then B. Not A. So not B.
-- A or B. A. So not B.
-* If A then B. Not B. So not A.
-> This is modus tollens.
-? "If the pastor is angry, he will be quiet. He is quiet. So he is angry" commits:
-- Modus ponens
-* Affirming the consequent
-- The undistributed middle
-- Disjunctive syllogism
-> Quietness may have other causes.
+? "All fraudsters drive new cars. Musa drives a new car. So Musa is a fraudster." This fails because:
+- It has two negative premises and one positive
+- It contains the word "all", which logic forbids
+* Nothing was said about all who drive new cars
+- New cars are far too expensive for most fraudsters
+> The middle term is never distributed.
+? "If the gate was open, the goats are out." Which conclusion is valid?
+- The goats are out, so somebody opened the gate
+* The goats are not out, so the gate was not open
+- The goats are out, so the gate was open
+- The gate was not open, so the goats are not out
+> Not B, therefore not A, is always valid.
+? "If he is angry, he is quiet. He is quiet. So he is angry." The best reply is:
+- "That is valid, but only if he is angry."
+- "Angry people are never quiet for long."
+- "You have used the word 'he' three times."
+* "He may be quiet for some other reason."
+> This affirms the consequent: the same effect may have several causes.
 ? A disjunctive syllogism is sound only if:
-- It uses the word "or" twice
+- Both of the options presented are unwelcome to the other side
 - Its conclusion is negative
-- It contains a conditional
 * The options presented are truly the only ones
+- It contains a conditional
 > Otherwise it becomes a false dilemma.
 ? Rule, facts, application and conclusion is essentially:
-* A deductive argument in prose
-- An inductive generalisation
 - A fallacy of relevance
+* A deductive argument in prose
+- A story told in four parts so that readers will remember it easily
 - A figure of speech
 > The rule is applied to the facts to reach a conclusion.
 ? Reductio ad absurdum works by:
-- Attacking the opponent's character
-- Ignoring the opponent's view
 * Assuming the opposing view and showing it leads to an absurd consequence
 - Repeating the conclusion
+- Ignoring the opponent's view
+- Repeating the opposing view in a mocking voice until nobody could still believe it
 > Jesus and Paul both used it.
 
 # Inductive reasoning | Generalisation, analogy and causal argument, and the best explanation.
@@ -543,6 +628,8 @@ Small samples can mislead. One bad experience with a mechanic does not show that
 
 ### Representativeness
 A representative sample includes the variety present in the population. A survey of church members' opinions taken only at the 7am service misses those who attend later. An online poll reaches only people with internet access who choose to respond. A sample chosen by convenience, or one in which people choose themselves, is often biased. The ten spies' conclusion may have been coloured by fear: they reported the most frightening sights.
+
+![A congregation of 100 drawn as small squares: 20 attend at 7 a.m., 50 at 9 a.m. and 30 at 11 a.m. The 20 are gold, the rest pale. Below: Asked, 18 of the 20 at 7 a.m. want an earlier service. Not asked: the other 80.](/courses/logic-reasoning-and-fallacies-in-argument/the-seven-oclock-survey.svg "The survey met only the gold group, and then spoke for everybody. (Illustrative example.)")
 
 ### Proportion and language
 Match the conclusion's strength to the evidence. "Some", "many", "most", "nearly all" and "all" make very different claims. If 31 of 40 traders agreed, "most traders surveyed" is fair; "the traders want a covered market" overstates; "every trader wants it" is false.
@@ -572,7 +659,19 @@ Generalisations about groups of people deserve special care. Claims about "Igbo 
 - Treating a single anecdote as proof.
 
 ### Try it
-Find two generalisations in news, social media or conversation. Apply the four questions to each. Rewrite each as a claim the evidence actually supports.
+**1. Spot it.** A radio programme asks listeners to phone in: 90 of 100 callers say that fuel is too dear. Which conclusion is fair? (a) 90 per cent of the state thinks so. (b) Most of those who phoned think so. (c) Everyone knows it.
+
+**2. Fix it.** "Northern traders always give good weight; I have bought from two." Rewrite it so that it is true and useful.
+
+**3. Write it.** You want to know how many families in your street boil their water. Write how you would choose twenty houses, in three sentences.
+
+:::answers Try first, then open the answers
+1. (b). People who are angry about fuel are the ones who pick up the phone. The other two claims speak for millions who were never asked.
+2. One good answer: "I have bought onions from two traders at the Mile 12 gate, and both gave good weight." It loses a tribe and gains an address, which is more useful to the reader and fairer to everyone.
+3. One good answer: "I would number the houses and take every fifth one. I would go in the evening, when people are home. If nobody answers, I would come back, and not simply go next door." The last sentence matters: the families who are never at home may live differently.
+:::
+
+**For your project:** Find a generalisation in your published text. Answer the four questions about it, one line each.
 
 ### Key takeaways
 - Inductive generalisation reasons from a sample to a population.
@@ -615,6 +714,8 @@ The nineteenth-century philosopher John Stuart Mill, in *A System of Logic*, des
 
 These methods suggest causes; they do not prove them with certainty, because hidden factors may be at work.
 
+![Two columns comparing two classrooms where pupils fainted and did not. Room A, pupils fainted: 50 pupils, noon lesson, same breakfast, no fan. Room B, no pupils fainted: 50 pupils, noon lesson, same breakfast, a fan. The last row is marked as the only difference.](/courses/logic-reasoning-and-fallacies-in-argument/the-method-of-difference.svg "Everything the same but one: look there first. (Illustrative example.)")
+
 ### Common causal errors
 | Error | Description | Example |
 |---|---|---|
@@ -643,7 +744,19 @@ When you write a causal claim, give readers the evidence that links cause and ef
 - Claiming certainty for causal conclusions that are only probable.
 
 ### Try it
-Write one argument by analogy and test it with the five questions. Then find a causal claim in the news or in conversation and analyse it for post hoc reasoning, correlation, reversed cause or single cause. Suggest how Mill's methods could test it.
+**1. Spot it.** Name the causal error. (a) "Since we painted the gate, sales have risen." (b) "Villages with more nurses report more illness, so nurses bring illness." (c) "She failed because of her phone, and nothing else."
+
+**2. Fix it.** "A church is like a hospital, so nobody who is well should come." Where does the analogy break?
+
+**3. Write it.** Your phone's battery now dies by noon. Write three possible causes, and one test for each.
+
+:::answers Try first, then open the answers
+1. (a) post hoc. (b) correlation taken for cause; where there are nurses, more illness is *found and written down*. (c) single cause.
+2. One good answer: "Both welcome people who are hurting, and nobody should be turned away from either. But a hospital discharges you when you are well. A church is also a family, a school and a workshop, and none of those send you home for being healthy."
+3. One good answer: an old battery (try another battery), an application running all day (switch it off for a day), a weak charger (use a neighbour's). Change one thing at a time. If you change all three on Monday, you will never know.
+:::
+
+**For your project:** Choose one causal claim in your own argument. Name its strongest rival cause, and say how you will rule it out or admit it.
 
 ### Key takeaways
 - Arguments by analogy are strengthened by many relevant similarities and few relevant differences.
@@ -697,6 +810,8 @@ Rival explanations: members joined the new church; the earlier service time is h
 
 Testing: the new church may explain some losses, but the drop is concentrated among young families and began exactly when the time changed and the children's church closed. The leadership explanation lacks specific evidence. The best explanation is that the earlier time and the closure of children's church together made attendance harder for young families. Testable prediction: attendance among families should recover now that children's church has reopened, and further if the time is reviewed.
 
+![A grid with four facts down the side and three explanations across the top for the Akure church. The new church opened nearby: explains one fact and part of another. The new time and the closed children's church: explains three of the four. Unhappiness with leaders: explains none. Ticks and gaps show the score.](/courses/logic-reasoning-and-fallacies-in-argument/which-explanation-fits.svg "The best explanation leaves the fewest facts standing outside. (Illustrative example.)")
+
 ### Midpoint review: share your work so far
 You are halfway to your final project, "An argument evaluation and a sound argument of your own". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post your main claim in one sentence, and your strongest section so far (200–400 words). Take out names and private details first.
 
@@ -715,7 +830,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Claiming certainty when abduction gives only probability.
 
 ### Try it
-Choose a puzzling event in your community, workplace or church. List the facts, at least three rival explanations, and score each against the criteria in the table. Write a 200-word paragraph arguing for the best explanation and stating what would confirm or weaken it.
+**1. Spot it.** The kitchen floor is wet in the morning. Which explanation is best, if the ceiling is dry, the tap is dripping, and the bucket under it is full? (a) It rained in. (b) The bucket overflowed. (c) Someone broke in to pour water.
+
+**2. Fix it.** "Nobody came to the youth meeting because young people have no interest in God." Give two rival explanations, and one fact that would help you to choose.
+
+**3. Write it.** Think of something at home that puzzled you and was later explained. Write the facts, two explanations, and what decided it.
+
+:::answers Try first, then open the answers
+1. (b). It uses only things we can already see, and it accounts for all of them. (a) fails on the dry ceiling. (c) could be true, but it needs a stranger with a very odd purpose.
+2. One good answer: It was the night before the WAEC mathematics paper; or the notice went out only that afternoon. One helpful fact: who came to the meeting before, and what they said about this one. Ask them before you preach at them.
+3. What decided it was probably a small fact that one explanation could not swallow. Such facts are worth more than ten that fit everything.
+:::
+
+**For your project:** Does your own argument explain something? Write the facts first, then at least two explanations, before you choose.
 
 ### Key takeaways
 - Abduction, or inference to the best explanation, reasons from facts to the explanation that best accounts for them.
@@ -724,52 +851,52 @@ Choose a puzzling event in your community, workplace or church. List the facts, 
 - State conclusions with appropriate confidence and name what would confirm or weaken them.
 
 ### Quiz
-? An inductive generalisation reasons from:
-- A rule to a case
-- A cause to an effect
-* A sample to a population
-- A definition to an example
-> It moves from cases observed to a broader claim.
-? Concluding that all mechanics in Ladipo are dishonest after one bad experience is:
-* A hasty generalisation
-- A representative sample
-- Modus ponens
-- An inference to the best explanation
-> The sample is far too small.
+? Of 40 traders asked, 31 would use a covered market. Which sentence is fair?
+- "The traders of this town want a covered market."
+- "Nobody could now object to a covered market."
+* "Most of the traders we asked would use it."
+- "Every trader would use it if it were built."
+> The claim stays with those who were asked.
+? "I met two rude nurses, so nurses are rude." What is wrong?
+* Two cases are far too few for "nurses"
+- The word "rude" has two different meanings
+- Nurses should not be judged by patients
+- It attacks a person and not an argument
+> This is a hasty generalisation.
 ? A survey taken only at the 7am service is likely to be:
-- Too large
 - Deductively valid
-- Perfectly reliable
 * Unrepresentative of the whole congregation
+- Too large
+- Large enough to stand for every member
 > It misses those who attend other services.
 ? An analogy is weakened mainly by:
-- Many relevant similarities
-* Relevant differences between the things compared
 - A modest conclusion
+- The fact that comparisons can never prove anything at all
 - Several supporting cases
+* Relevant differences between the things compared
 > Differences that bear on the conclusion undermine the analogy.
-? "The new pastor came, and attendance fell, so he drove people away" commits:
-* Post hoc reasoning
-- Reversed cause
-- Undistributed middle
-- Modus tollens
-> Sequence alone does not prove cause.
+? "Since we painted the gate, sales have risen." What should you ask first?
+- Was the gate really painted at all?
+- Why was the gate not painted sooner?
+* What else changed at the same time?
+- Who chose the colour of the paint?
+> One thing following another does not show that it was caused by it.
 ? Mill's method of difference looks for:
-- The factor common to all cases of an effect
-- A factor that varies with the effect
+- Whatever happened immediately before the effect in every one of the cases that have been studied
 * The single factor that differs between a case with the effect and a case without it
 - The most dramatic factor
+- A factor that varies with the effect
 > Difference isolates a likely cause.
-? Peter's reply in Acts 2:15 shows good abductive reasoning because he:
-- Ignored the rival explanation
-* Showed that the rival explanation did not fit the facts
-- Attacked the speakers' character
-- Refused to explain
-> He tested drunkenness against the time of day.
+? The floor is wet, the ceiling is dry, and a full bucket stands under a dripping tap. The best explanation is:
+* The bucket overflowed in the night
+- The floor was never really wet
+- Rain came in through the roof
+- Someone came in and poured water
+> It accounts for all the facts and adds nothing strange.
 ? Adding a special excuse to rescue an explanation from awkward facts makes it:
+- More plausible
 - Simpler
 - More testable
-- More plausible
 * Ad hoc
 > Ad hoc explanations are weaker.
 
@@ -821,6 +948,9 @@ Public argument in Nigeria, as in many countries, often turns quickly from issue
 
 ### How to test for relevance
 For any premise, ask: if this premise were true, would it make the conclusion more likely to be true? If a proposal's author is young, does that make the proposal's figures wrong? If many people believe something, does that make it true? If the answer is no, the premise is irrelevant to the conclusion, however strongly it is felt. Then look for the premises that would be relevant, and ask whether the arguer has supplied them.
+
+![Four premises on the left and one conclusion on the right: the refuse dump should be moved from the stream. Two premises have an arrow that reaches the conclusion: the clinic recorded typhoid downstream; rain washes refuse into the water. Two have an arrow that stops short: the speaker is young; he has lived here only five years.](/courses/logic-reasoning-and-fallacies-in-argument/does-it-touch-the-question.svg "If the first box were true, would the second be any more likely? (Illustrative example.)")
+
 ### Common mistakes
 - Treating every mention of a person's character or interests as fallacious.
 - Answering an ad hominem with another ad hominem.
@@ -828,7 +958,19 @@ For any premise, ask: if this premise were true, would it make the conclusion mo
 - Being distracted by red herrings instead of returning to the issue.
 
 ### Try it
-Collect three examples of fallacies of relevance from news, social media, adverts or conversation. Name each, explain why it is fallacious in context, and write a one-sentence reply that returns to the real issue without attacking anyone.
+**1. Spot it.** Is each one a fallacy? (a) "Do not appoint him as treasurer. He was convicted of fraud in 2019." (b) "Do not listen to his views on drainage. He was convicted of fraud in 2019." (c) "My cardiologist says I should walk every day."
+
+**2. Fix it.** "You are only saying that children should not hawk because you grew up rich." Answer without defending your childhood.
+
+**3. Write it.** Write one sentence that brings a wandering discussion back to its question without shaming anyone.
+
+:::answers Try first, then open the answers
+1. (a) is not a fallacy: honesty is exactly what a treasurer needs. (b) is an ad hominem: water runs downhill whoever says so. (c) is a sound appeal to authority: qualified, and in his own field.
+2. One good answer: "It may well be easier for me to say. So let us ask the children who hawk, and their teachers, how many school days they lost this term." You have granted what was fair and gone straight back to the evidence.
+3. One good answer: "That is worth its own meeting. May we finish the question of the generator first?" Notice that it promises something. A red herring that is only shut out will come back.
+:::
+
+**For your project:** Mark every place in your published text that speaks about a *person*. Beside each, write *relevant* or *not relevant*, and why.
 
 ### Key takeaways
 - Fallacies of relevance offer premises that do not bear on the conclusion.
@@ -867,6 +1009,8 @@ Note: "begging the question" is often used in everyday speech to mean "raising t
 ### Slippery slopes, real and fallacious
 Not every chain of consequences is fallacious. Some slopes are real: borrowing to pay interest on a loan can genuinely lead to deeper debt. The fallacy lies in asserting that extreme consequences will follow without showing that each step is likely. To test a slippery slope, examine each link: what is the evidence that step A leads to step B, and B to C?
 
+![A staircase going down with four steps. We allow drums, certain. Then we add guitars, 6 in 10. Then the hymns go, 6 in 10 of those. Then the church is a disco, 1 in 10 of those. Bars beside each step shrink: 100, 60, 36 and about 4 in every hundred.](/courses/logic-reasoning-and-fallacies-in-argument/how-sure-is-each-step.svg "Even steps that are each “likely” grow thin when they are multiplied. (Illustrative example.)")
+
 ### Answering false dilemmas
 Solomon faced two women each claiming a child and seemed to offer a terrible either/or: divide the child. But his proposal exposed the true mother (1 Kings 3:24–27). Good reasoners look for the third option. When someone says "Either A or B", ask: Are these really the only possibilities? Could both be partly true? Is there a C?
 
@@ -889,7 +1033,19 @@ Before accepting any argument, ask three short questions. What does this argumen
 - Selecting only the evidence that supports you.
 
 ### Try it
-Write one example of each of the following from a realistic Nigerian setting: begging the question, loaded question, false dilemma, slippery slope and cherry-picking. Then rewrite each as a fair argument or question.
+**1. Spot it.** Name the fallacy. (a) "Why do you always waste our time?" (b) "The book is true because the author says so in the book." (c) "Everyone must show a receipt, but you know me."
+
+**2. Fix it.** "If we let Emeka off the fine, next week nobody will pay, and by Christmas there will be no association." Which link is weakest? What would strengthen it?
+
+**3. Write it.** Write a headline with something presumed in it. Then rewrite it so that it presumes nothing.
+
+:::answers Try first, then open the answers
+1. (a) a loaded question: it takes *always* and *waste* for granted. (b) begging the question. (c) special pleading.
+2. The step from one excused fine to "nobody will pay" is the weakest. It would be stronger with a fact: "When we excused two members in March, eleven did not pay in April." (Illustrative example.) Then it is no longer a fallacy. It is a record.
+3. One good answer: "Why has the council abandoned the market?" and "Council has not repaired market roof since May fire". The second is a claim that anyone can check. The first can only make people angry.
+:::
+
+**For your project:** Look for a third option in your published text. If the writer offers only two, write down one that has been left out.
 
 ### Key takeaways
 - Fallacies of presumption build an unjustified assumption into the argument.
@@ -926,6 +1082,8 @@ Quoting selectively can make a source appear to say the opposite of what it mean
 | False precision | reporting figures more precisely than the data allow | "73.46% of residents support the plan" from a survey of 20 people |
 | Gambler's fallacy | believing past random results change future chances | "The last five raffle draws went to men, so a woman is due to win." |
 
+![Two bar charts of the same pass rates, 91 per cent and 92 per cent. In the first the scale starts at 90, and the second bar is twice as tall as the first. In the second the scale starts at 0, and the two bars look almost the same.](/courses/logic-reasoning-and-fallacies-in-argument/two-graphs-one-fact.svg "The same two figures. Only the bottom of the graph has moved. (Illustrative example.)")
+
 ### Questions to ask of any statistic
 1. Where does it come from, and who produced it?
 2. What is the sample, and how was it chosen?
@@ -955,7 +1113,19 @@ When a key word carries an argument, define it in one sentence and check that th
 - Trusting graphs and precise figures without checking how they were produced.
 
 ### Try it
-Find one example of equivocation or quoting out of context, and one misleading statistic, in adverts, news, social media or speeches. Explain the problem in each and rewrite the claim fairly.
+**1. Spot it.** What is wrong? (a) "Crime has doubled in our estate!" (from one stolen bicycle to two) (b) "Nothing is better than a mother's love. A dry biscuit is better than nothing. So a dry biscuit is better than a mother's love."
+
+**2. Fix it.** "Our average worker earns ₦400,000." Nine workers earn ₦100,000 and the director earns ₦3,100,000. Report it fairly.
+
+**3. Write it.** Find a sign, rule or notice near you that can be read in two ways. Write both readings, and then a version that can be read in only one.
+
+:::answers Try first, then open the answers
+1. (a) A tiny base. "Two bicycles were stolen this year, and one last year" is just as short. (b) Equivocation: *nothing* means "there is no thing" in the first sentence and "having no thing at all" in the second.
+2. The mean is correct: 9 × 100,000 + 3,100,000 = 4,000,000, divided by 10. And it describes nobody. One good answer: "Nine of our ten staff earn ₦100,000 a month." (Illustrative example.)
+3. One good answer: "Members who arrive late frequently will be fined." Either: people who are often late will be fined; or: people will often be fined for being late. Clear: "A member who is late three times in one month will pay a fine."
+:::
+
+**For your project:** Check every number in your own argument: what does it count, out of how many, and who counted?
 
 ### Key takeaways
 - Equivocation, amphiboly, accent, composition and division exploit ambiguity.
@@ -964,54 +1134,54 @@ Find one example of equivocation or quoting out of context, and one misleading s
 - Ask where a statistic comes from, what it is based on and what it actually shows.
 
 ### Quiz
-? "Don't listen to his budget proposal; he's a known drunkard" is:
-- Appeal to tradition
-* Abusive ad hominem
-- Equivocation
-- Modus tollens
-> It attacks the person instead of the proposal.
+? "Do not make him treasurer: he was convicted of fraud." Is this a fallacy?
+* No, because honesty matters for that office
+- Yes, because everybody deserves another chance
+- No, because convicted men are never truthful
+- Yes, because it is about a person's character
+> A person's character is relevant when it is the very question.
 ? "Everyone is investing in this scheme, so it must be safe" commits:
-- Appeal to pity
+- Appeal to authority, because investors understand money
 - Straw man
-- Composition
 * Appeal to popularity
+- Composition
 > Popularity does not prove safety.
-? Misrepresenting an opponent's view to attack it more easily is:
+? "So you want children to run wild?" asks someone when you suggest replacing caning. This is:
+- A post hoc
+- An enthymeme
+- A syllogism
 * A straw man
-- A red herring
-- Tu quoque
-- Amphiboly
-> The opponent's real argument is not addressed.
+> It misstates your view to make it easier to attack.
 ? "Have you stopped stealing from the offering?" is an example of:
-- Begging the question
 - Slippery slope
 * A loaded question
 - Cherry-picking
+- Begging the question
 > It presupposes an unproved accusation.
-? "Either we build the new hall this year or the church will die" is:
-- An appeal to authority
-- Division
-* A false dilemma
-- Modus ponens
-> Other options exist.
+? "Either we build the hall this year or the church will die." The best first reply is:
+* "Are those really the only two possibilities?"
+- "You are only saying that because you are a builder."
+- "Then the church will die, and it will be your fault."
+- "Everyone else in the meeting wants the new hall."
+> A false dilemma is answered by finding a third option.
 ? Repeatedly raising the standard of proof each time evidence is produced is called:
-* Moving the goalposts
-- Special pleading
 - No true Scotsman
+* Moving the goalposts
+- Asking a fair question about evidence that was not enough
 - Composition
 > The demand shifts to avoid accepting evidence.
 ? "Every player is excellent, so the team will be excellent" commits:
 - Division
 - Equivocation
-- Accent
 * Composition
+- Accent
 > A whole need not share the properties of its parts.
-? "Membership rose by 100%!" when it went from 3 to 6 members is misleading mainly because of:
-- A misleading graph
-* A missing or tiny base number
-- The gambler's fallacy
-- Amphiboly
-> Percentages need their base to be meaningful.
+? "Theft has doubled on our street!" says a post. Last year there was one theft; this year, two. What is missing?
+- The name of the thief
+- The writer's address
+- The street's history
+* The base number
+> Percentages and multiples mean little without the number they start from.
 
 # Applying logic | Evaluating arguments, answering fallacies charitably, and reasoning in faith.
 ## Evaluating an argument step by step | Acts 17:11; Proverbs 18:17
@@ -1033,6 +1203,8 @@ The method keeps two questions apart that are often confused:
 - **Are the premises true?** (evidence)
 
 An argument can fail on either. Many disagreements become clearer when people realise they agree on the reasoning but disagree on a premise, or the reverse.
+
+![A square divided into four. Across the top: does it follow, yes or no. Down the side: are the premises true, yes or no. Follows and true: accept it. Follows, not true: ask for evidence. True, does not follow: look for the missing step. Neither: begin again.](/courses/logic-reasoning-and-fallacies-in-argument/two-questions-four-answers.svg "An argument has to pass both tests. A true conclusion proves neither.")
 
 ### Evaluating complex arguments
 Long arguments, such as reports, essays and sermons, contain many smaller arguments. Map the main line of reasoning first: the main conclusion and the two to four main supporting points. Then evaluate each supporting point in turn. An argument with one weak supporting point may still be strong if the others carry the conclusion; an argument that rests entirely on one weak point collapses.
@@ -1059,6 +1231,33 @@ A letter to a state newspaper in Lokoja argues: "The state should ban okada (com
 6. Premises: "most road accidents" needs a source; the costs of a ban are ignored (suppressed evidence).
 7. Verdict: the argument raises a real concern but is not yet cogent. It would be stronger with local accident data, a fair comparison with Lagos, a plan for affected riders and passengers, and without the attack on opponents.
 
+### A whole argument: Lincoln thinks on paper
+Around 1854, seven years before he became President of the United States, Abraham Lincoln wrote this note. It seems to have been for himself. It is the whole of the fragment as it survives. (*Collected Works of Abraham Lincoln*, volume II, page 222; text from the US National Park Service.) People around him defended slavery with three reasons. He gives each one its turn.
+
+> If A. can prove, however conclusively, that he may, of right, enslave B. – why may not B. snatch the same argument, and prove equally, that he may enslave A?–
+>
+> You say A. is white, and B. is black. It is color, then; the lighter, having the right to enslave the darker? Take care. By this rule, you are to be slave to the first man you meet, with a fairer skin than your own.
+>
+> You do not mean color exactly?–You mean the whites are intellectually the superiors of the blacks, and, therefore have the right to enslave them? Take care again. By this rule, you are to be slave to the first man you meet, with an intellect superior to your own.
+>
+> But, say you, it is a question of interest; and, if you can make it your interest, you have the right to enslave another. Very well. And if he can make it his interest, he has the right to enslave you.
+
+Set out in standard form, his method is a reductio ad absurdum, used three times:
+
+| | The rule his opponent offers | What else the rule allows |
+|---|---|---|
+| 1 | The lighter may enslave the darker | You may be enslaved by the first man fairer than you |
+| 2 | The cleverer may enslave the less clever | You may be enslaved by the first man cleverer than you |
+| 3 | A man may enslave another if it is in his interest | You may be enslaved whenever it is in someone's interest |
+
+**What to learn from it:**
+
+1. **He finds the hidden premise and says it aloud.** Nobody had said, "The lighter has the right to enslave the darker." They had only said, "He is black." Lincoln writes the missing rule down, and it cannot stand the daylight.
+2. **He applies the rule to the person who made it.** A rule is not a rule if it stops working when it reaches you. Compare Matthew 7:12.
+3. **He lets the opponent correct himself.** "You do not mean color exactly?" That is charity. He offers a better version of the argument, and then answers that too.
+4. **He does not need to call anyone wicked.** The argument does it.
+5. **Notice what he does not do.** He never says here that his opponents' facts about intellect are false. They were false. But he shows that the conclusion would not follow *even if they were true*. That is the difference between attacking a premise and attacking the reasoning.
+
 ### Common mistakes
 - Evaluating before understanding the argument fully.
 - Mixing up the questions of reasoning and truth.
@@ -1066,7 +1265,19 @@ A letter to a state newspaper in Lokoja argues: "The state should ban okada (com
 - Applying rigorous evaluation to opponents' arguments but not to your own.
 
 ### Try it
-Choose an editorial, opinion column or long social-media post of 400–800 words. Apply the seven-step method in writing. Then write a 150-word summary of your verdict, including what would make the argument stronger.
+**1. Spot it.** Two people reject the same argument. Which has evaluated it? (a) "I have never trusted that newspaper." (b) "The conclusion follows, but the second premise needs a source, and I could not find one."
+
+**2. Fix it.** "The third paragraph is weak, so the whole report is worthless." What has gone wrong?
+
+**3. Write it.** Choose a short advert or post. Take it through steps 1 to 3 only: conclusion, premises, hidden premises.
+
+:::answers Try first, then open the answers
+1. (b). It keeps the two questions apart, whether it *follows* and whether it is *true*, and it says exactly where the trouble is. (a) is a genetic fallacy.
+2. It depends what the third paragraph was carrying. If it was one of four separate supports, the report may still stand on the other three. If everything rested on it, the verdict is right, but the reason must be given.
+3. Most people find that step 3 takes longest and shows most. "Used by over a million mothers" hides: *if a million mothers use it, it is good for my baby.*
+:::
+
+**For your project:** Take your published text through all seven steps in note form. Do not write the evaluation until all seven are on one page.
 
 ### Key takeaways
 - Evaluate arguments in seven steps: conclusion, premises, hidden premises, standard form, reasoning, premises, verdict.
@@ -1105,6 +1316,8 @@ Before calling something a fallacy, check whether the context makes it reasonabl
 3. **Explain** the problem in plain words, without jargon or blame.
 4. **Redirect** to the real issue or the evidence needed.
 
+![The Enugu reply about the youth constitution set as marked text, with four numbers: 1, acknowledge, none of us wants titles; 2, restate, supporting it means wanting power; 3, explain, several of us will not stand for office; 4, redirect, could we discuss the accounts on Sunday.](/courses/logic-reasoning-and-fallacies-in-argument/four-parts-one-reply.svg "The correction is only the third part. Two steps of fairness come before it. (Illustrative example.)")
+
 ### Examples of charitable replies
 | Faulty move | Charitable reply |
 |---|---|
@@ -1135,7 +1348,19 @@ Charity applies to yourself as well. When someone points out a fallacy in your o
 - Being so gentle that serious errors are not clearly corrected.
 
 ### Try it
-Choose three fallacious statements from earlier lessons or from your own collection. For each, write a charitable reply of 60–100 words using the four steps: acknowledge, restate, explain, redirect.
+**1. Spot it.** Which reply is most likely to be read to the end? (a) "Classic straw man. Look it up." (b) "I see why it sounded like that. What I am asking for is smaller: one open meeting a year." (c) "I expected better from you."
+
+**2. Fix it.** "He cheated in school, so his warning about the dam must be false." Name the mistake in the reply that says: "That's an ad hominem, so the dam *is* unsafe."
+
+**3. Write it.** Write a charitable reply of four sentences to: "People who sleep in church do not love God."
+
+:::answers Try first, then open the answers
+1. (b). It grants something, makes the claim clear, and gives the reader something to say yes to.
+2. The fallacy fallacy. His past does not make the warning false, and spotting the ad hominem does not make it true. Somebody must go and look at the dam.
+3. One good answer: "I know what you mean; it is discouraging to preach to closed eyes. You are saying that people who care would stay awake. Two of the men I see sleeping drive buses until midnight on Saturday. Could we ask them whether the evening service would suit them better?" Acknowledge, restate, explain, redirect.
+:::
+
+**For your project:** Write the first sentence of your charitable reply. Would the writer, reading it aloud to his family, go on to the second?
 
 ### Key takeaways
 - Naming fallacies is less persuasive than explaining the problem plainly.
@@ -1173,6 +1398,8 @@ Faulty reasoning damages Christian witness. Arguments that use straw men, false 
 8. **Qualify honestly.** Adjust wording to match your confidence.
 9. **Present clearly.** Use structure, signposts and plain language so readers can follow and assess your reasoning.
 
+![An indented argument map. Conclusion: close the footbridge until it is repaired. Reason 1: two of the five beams are rotten, supported by the carpenter's report. Reason 2: 200 pupils cross each day, supported by a count on three mornings. Reason 3: there is a safe way round, 11 minutes longer. Objection: the long way crosses a busy road. Answer: a warden at two times each day.](/courses/logic-reasoning-and-fallacies-in-argument/the-map-of-the-argument.svg "The finished argument below, before it became paragraphs. (Illustrative example.)")
+
 ### Logic and rhetoric together
 This department began with ethos, pathos and logos. Logic strengthens logos, but persuasion still needs credibility and fitting feeling. A logically sound argument delivered with contempt will fail; an emotionally powerful appeal with faulty logic should fail. The aim of the whole department is writing that is both true and persuasive: sound in reasoning, honest in appeal, and fitting for its readers. The next course, Evidence: Types, Quality and Use, develops the support every premise needs.
 
@@ -1187,6 +1414,38 @@ A Christian NGO in Jos wants to persuade a local government to fund a youth skil
 - Fallacy check: no claim that "all" unemployed youth will find work; no suggestion that opponents do not care about young people.
 - Qualification: "is likely to", "a pilot to test whether".
 
+### A finished argument, taken apart
+Here is a complete short argument of the kind you will build. Yours will be two or three times as long. (Illustrative example: the people, the place and the figures are invented.)
+
+> **Close the Bridge for Six Weeks**
+>
+> The town council should close the Oja Oba footbridge until it is repaired. I use it myself every day, and I do not say this lightly.
+>
+> Mr Salawu, the council's own carpenter, examined the bridge on 2 February. His report says that two of its five beams are rotten, and that they "may not carry a crowd". Pupils cross in crowds. On three mornings last week two teachers counted them: 188, 204 and 211.
+>
+> A public path that may fall while it is full of children should not stay open. I do not think that anyone on the council disagrees with that sentence. If so, only two questions are left. Is the report right? And is there another way to school?
+>
+> The report may be mistaken. Mr Salawu says that he could not reach one of the beams. But if we close the bridge and he is wrong, we shall have lost some time. If we leave it open and he is right, we cannot undo it.
+>
+> There is another way, by Station Road. I have walked it, and it takes eleven minutes longer.
+>
+> The strongest objection is that Station Road is busy, and that we should only be moving the danger. This is a fair point. It is why I ask the council for one more thing: a warden at the crossing, from 7.00 to 8.00 and from 1.30 to 2.30, until the bridge opens again. The parents' association has offered two people to share the work.
+>
+> The carpenter expects the repair to take six weeks. For six weeks, let us all be eleven minutes late.
+
+**How it is built:**
+
+1. **The conclusion is in the first sentence, and it is exact:** which bridge, and until when.
+2. **The facts have names on them.** Who examined it, when, and what he said. Three counts, not "hundreds".
+3. **One deductive step.** Rule: a path that may fall on children should be closed. Fact: this one may. Application: close it.
+4. **The hidden premise is written down** and offered to the readers for their agreement: "I do not think that anyone on the council disagrees with that sentence."
+5. **He attacks his own evidence.** One beam was not reached. Then he shows that the decision is the same even if the report is wrong.
+6. **The objection is the real one.** He does not answer "But I like the bridge." He answers the one that would have worried a careful parent, and changes his proposal because of it.
+7. **"May" stays "may".** Nowhere does he say that the bridge *will* fall.
+8. **The last line smiles, and includes the writer.** Logic has carried the reader all the way. A little ethos helps him over the last step.
+
+**Fallacy check:** he does not say that the council does not care about children (ad hominem), that the only choices are closure or death (false dilemma), or that last year's accident at another town's bridge proves anything about this one (false analogy). All three were in his first draft.
+
 ### Common mistakes
 - Treating logic as hostile to faith, or faith as an excuse for careless reasoning.
 - Claiming more certainty than the evidence allows.
@@ -1194,7 +1453,19 @@ A Christian NGO in Jos wants to persuade a local government to fund a youth skil
 - Forgetting ethos and pathos once the logic is sound.
 
 ### Try it
-Choose a position you hold on a question in your church, community or profession. Build an argument for it using the nine-step method. Write the final argument as a 400-word paragraph or short essay, then list the hidden premises and the objection you answered.
+**1. Spot it.** Which conclusion is as strong as its evidence, and no stronger? Evidence: in one school, 18 of 24 pupils who joined a reading club improved. (a) "Reading clubs work." (b) "Reading clubs may help; in one school, 18 of 24 members improved." (c) "Reading clubs guarantee success."
+
+**2. Fix it.** "God told me the building should be blue, so there is no need for a vote." Reply with respect and good reasoning.
+
+**3. Write it.** Write the strongest objection to your own argument in two sentences, as an intelligent opponent would write it.
+
+:::answers Try first, then open the answers
+1. (b). It says what was seen, where, and how many. We do not know how pupils who did *not* join got on, and so even "may" is earning its place.
+2. One good answer: "If the Lord has said it, he is able to say it to the rest of us as well. 'Let the prophets speak two or three, and let the other judge' (1 Corinthians 14:29). May we pray over it this week and hear one another on Sunday?" It takes him seriously and keeps the question open.
+3. If your objection was easy to answer, it was not the strongest. Ask someone who disagrees with you to write the sentence for you.
+:::
+
+**For your project:** Follow the nine steps for your own argument. Before you write any paragraph, have the standard form, the hidden premises, the objection and your answer on one page.
 
 ### Remember it
 ![Memory chart in rows and columns: Valid or not?. Columns: Second step, So, Valid?. If P, then Q, P, Q, Yes; If P, then Q, Not Q, Not P, Yes; If P, then Q, Q, P, No; If P, then Q, Not P, Not Q, No; P or Q, Not P, Q, Yes; All A are B, x is A, x is B, Yes; All A are B, x is B, x is A, No.](/courses/logic-reasoning-and-fallacies-in-argument/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -1207,52 +1478,52 @@ Choose a position you hold on a question in your church, community or profession
 
 ### Quiz
 ? The first step in evaluating an argument is to:
-* Identify the conclusion
-- Name the fallacies
 - Decide whether you agree
 - Count the premises
+- Name the fallacies
+* Identify the conclusion
 > You must know what is claimed before you test it.
 ? Which pair of questions should be kept separate in evaluation?
-- Is it long? Is it short?
-- Is the writer famous? Is the writer young?
 * Does the conclusion follow? Are the premises true?
 - Is it deductive? Is it printed?
+- Who wrote the argument? What do we already know about the writer?
+- Is it long? Is it short?
 > Arguments can fail on reasoning, on premises, or both.
 ? The "fallacy fallacy" is the error of:
-- Naming a fallacy correctly
-* Concluding that a claim is false because the argument for it is fallacious
-- Answering an argument charitably
 - Using Latin terms
+* Concluding that a claim is false because the argument for it is fallacious
+- Using the Latin name of a fallacy in a conversation with people who do not know it
+- Naming a fallacy correctly
 > A weak argument can still have a true conclusion.
-? An appeal to authority is reasonable when the authority is:
-- Famous in any field
-- A close friend
-- Wealthy
-* Qualified, relevant and representative of expert opinion
-> Relevant expertise makes testimony good evidence.
+? Which appeal to authority is reasonable?
+- A footballer on which medicine cures diabetes
+- An engineer on which candidate deserves a vote
+* A bridge engineer on whether a beam is safe
+- A famous singer on how the budget should be spent
+> The authority must be qualified in the matter under discussion.
 ? The four parts of a charitable reply are:
-- Attack, name, dismiss, conclude
-* Acknowledge, restate, explain, redirect
-- Ignore, repeat, insist, end
 - Quote, label, shame, close
+- Attack, defend, repeat the point more loudly, and conclude
+- Ignore, repeat, insist, end
+* Acknowledge, restate, explain, redirect
 > This approach clarifies and persuades without blame.
 ? Isaiah 44:14–20, on a man who burns half a tree and carves the rest into a god, is an example of:
-- A false dilemma
-- An appeal to popularity
-- Equivocation
 * Careful argument exposing the absurdity of idolatry
+- Equivocation
+- A false dilemma
+- Mockery, which has no place in a serious argument of any kind
 > Scripture uses reasoning to persuade.
 ? Which is a limit of logic?
-* It cannot supply all the premises an argument needs
 - It cannot test validity
+- It is of no use when people disagree about religion or politics
+* It cannot supply all the premises an argument needs
 - It is opposed to faith
-- It only applies to mathematics
 > Logic tests reasoning; premises come from evidence, values and revelation.
 ? When building an argument, a writer should state the conclusion:
-- As strongly as possible, whatever the evidence
-- Vaguely, to avoid criticism
-* As strongly as the evidence allows, and no stronger
 - Only at the very end, hidden
+* As strongly as the evidence allows, and no stronger
+- In the strongest words possible, so that nobody will be left in any doubt
+- Vaguely, to avoid criticism
 > Honest qualification matches the claim to the support.
 
 @assignment Capstone project: an argument evaluation and a sound argument of your own
@@ -1273,95 +1544,95 @@ All work must be your own; do not use AI tools to write the evaluation, reply or
 "The writer's central inference is that because two markets relocated in 2015 lost trade, the new relocation will also fail. This is an argument by analogy. It has one strong similarity, distance from bus routes, but the writer does not mention that the new site is beside the planned BRT terminal, a relevant difference that weakens the analogy considerably. The closing claim that 'only the council's friends will benefit' is a circumstantial ad hominem: it may be true that some officials have interests in the site, which is worth investigating, but that would not show the relocation is bad for traders." (Illustrative example.)
 
 @final
-? Which is the best definition of an argument in logic?
-- A disagreement between two people
-- A strong emotional appeal
-* Premises offered in support of a conclusion
-- A list of facts
-> Logic studies the support premises give conclusions.
-? A sound deductive argument is:
-* A valid argument with all premises true
-- Any argument with a true conclusion
-- Any valid argument
-- An inductive argument with strong evidence
-> Soundness requires both validity and true premises.
+? "The street should replace the transformer. It has failed four times." In standard form, the failures are:
+- The conclusion
+- A hidden premise
+* A premise
+- An objection
+> They are offered as the reason for replacing it.
+? Which argument is sound?
+- "It has rained every July; so it is certain to rain this July."
+- "All birds fly; ostriches are birds; so ostriches fly."
+- "Ada is African; all Nigerians are Africans; so Ada is Nigerian."
+* "Whales are mammals; mammals breathe air; so whales breathe air."
+> It is valid, and both premises are true.
 ? Which shows an argument is invalid?
-- A false premise
 - An unpopular conclusion
-- A long chain of reasoning
 * A counterexample of the same form with true premises and a false conclusion
+- A person of good reputation who has examined it and does not accept it
+- A false premise
 > Counterexamples expose invalid forms.
 ? "Ada should be class captain; she is the most responsible student" has the hidden premise:
-- Ada is the oldest student
 * The most responsible student should be class captain
+- Ada is the oldest student
+- Ada has been a responsible student at least since last year
 - Class captains must be girls
-- Responsibility cannot be measured
 > The stated reason needs this link to reach the conclusion.
-? "If A then B. B. So A" is called:
-* Affirming the consequent
-- Modus ponens
-- Modus tollens
-- Disjunctive syllogism
-> It is an invalid form.
+? "If the tank is empty, the pump failed" is drawn from "If the pump fails, the tank is empty." What has happened?
+- A sample has been taken for a population
+- Two options have been offered and not three
+- A word has been used in two senses
+* A true sentence has been turned round
+> "If A then B" does not mean "if B then A".
 ? A generalisation from a self-selected online poll is weak mainly because the sample is:
 - Too large
-- Deductively invalid
-* Unrepresentative
 - Too recent
+* Unrepresentative
+- Deductively invalid
 > People who choose to respond may differ from the population.
 ? Mill's method of agreement looks for:
-- The factor that differs between two cases
 * The factor common to several cases of an effect
+- Whichever factor the investigator already suspected of being the cause
 - The factor that varies with the effect
 - The most popular explanation
 > A shared factor may be the cause.
 ? Inference to the best explanation is always:
-- Deductive and certain
-- Based on one explanation only
-- A fallacy
+- Certain, once the first explanation is found to be possible
 * Comparative, weighing rival explanations
+- A fallacy
+- Deductive and certain
 > An explanation is "best" relative to its rivals.
-? "You can't tell me to save money; you are always borrowing" is:
-- Straw man
-* Tu quoque
-- Red herring
-- Appeal to tradition
-> Rejecting advice because the adviser does the same.
+? "You cannot tell me to save money; you are always borrowing." The honest reply is:
+* "I do borrow too much. Is the advice still good?"
+- "Only somebody as careless as you would say that."
+- "At least I do not borrow as often as you do."
+- "Then neither of us should ever talk about money."
+> Tu quoque: the critic's own fault does not show that the criticism is wrong.
 ? "If we allow drums, next we'll have nightclub music, then the church will become a disco" is likely a:
-- Valid modus ponens
-- Inference to the best explanation
 - Sound analogy
 * Slippery slope without evidence for each step
+- Valid chain of conditionals, since each step follows from the one before
+- Valid modus ponens
 > Each step needs evidence.
 ? "No real Christian would ever doubt," redefined when a doubting believer is named, is:
-* The no true Scotsman fallacy
 - Composition
+- An honest correction of a definition that had been put carelessly at first
 - Equivocation
-- Appeal to pity
+* The no true Scotsman fallacy
 > The group is redefined to exclude counterexamples.
 ? Using "prosperity" first for spiritual flourishing and then for financial wealth in one argument is:
-- Amphiboly
+- Modus tollens
 - Division
 * Equivocation
-- Modus tollens
+- Amphiboly
 > A key word changes meaning mid-argument.
-? A bar chart that starts its scale at 90% to exaggerate small differences is an example of:
-- False precision
-- The gambler's fallacy
-* A misleading graph
-- Begging the question
-> Truncated axes distort comparisons.
+? Two bars show 91% and 92%, and the second is twice as tall. What should you check?
+* Where the scale starts
+- Whether 92 is a round number
+- Who chose the colours
+- How wide the bars are
+> A shortened scale makes a small difference look large.
 ? When replying to a fallacious argument in writing, the best approach is to:
-* Acknowledge, restate fairly, explain the problem plainly and redirect to the issue
-- Name the fallacy in Latin and stop
-- Attack the writer's character
+- Name the fallacy in Latin, explain its history, and ask the writer to withdraw the whole argument
 - Ignore the argument
+- Attack the writer's character
+* Acknowledge, restate fairly, explain the problem plainly and redirect to the issue
 > Charitable replies clarify and persuade.
 ? Which statement about logic and faith fits this course?
 - Logic and faith are enemies
-- Faith excuses careless reasoning
-- Scripture contains no reasoning
 * Careful reasoning is part of loving God with the mind and serving readers honestly
+- Faith begins where reasoning stops, so the two should be kept quite separate
+- Scripture contains no reasoning
 > Scripture itself reasons, and honest reasoning is part of witness.
 
 @reading
