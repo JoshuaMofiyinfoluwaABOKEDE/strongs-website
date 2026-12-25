@@ -89,8 +89,8 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 63 | Exam Writing Skills: Comprehension, Short Answers and Legible Handwriting | exam-writing-skills-comprehension-short-answers-and-legible-handwriting | upgraded, waiting for review |
 | 64 | Expository Writing | expository-writing | upgraded, waiting for review |
 | 65 | Fact-Checking Your Own Writing | fact-checking-your-own-writing | upgraded, waiting for review |
-| 66 | Formal and Informal Letters | formal-and-informal-letters | to do |
-| 67 | Formatting Documents in Word and Google Docs | formatting-documents-in-word-and-google-docs | to do |
+| 66 | Formal and Informal Letters | formal-and-informal-letters | upgraded, waiting for review |
+| 67 | Formatting Documents in Word and Google Docs | formatting-documents-in-word-and-google-docs | upgraded, waiting for review |
 | 68 | Foundations Capstone: The Complete Writer | foundations-capstone-the-complete-writer | to do |
 | 69 | Giving and Receiving Feedback on Writing | giving-and-receiving-feedback-on-writing | to do |
 | 70 | Idioms, Phrasal Verbs and Collocations | idioms-phrasal-verbs-and-collocations | to do |

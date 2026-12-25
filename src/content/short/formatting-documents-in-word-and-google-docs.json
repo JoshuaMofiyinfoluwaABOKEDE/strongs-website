@@ -16,17 +16,17 @@
     {
      "title": "Page set-up and the power of styles",
      "scripture": "1 Corinthians 14:40",
-     "body": "Paul closes his teaching on orderly worship with a plain instruction: \"Let all things be done decently and in order\" (1 Corinthians 14:40). A well-formatted document applies that principle on the page. Its order helps readers find what they need, and it shows respect for their time. The two foundations of order in any word processor are page set-up and styles.\n\n### Choose the page before you type\nSet the page first, because later changes move every line and picture.\n| Setting | Common choice | Where to find it |\n| --- | --- | --- |\n| Paper size | A4 (210 × 297 mm) in Nigeria, Britain and most of the world; Letter in the United States | Word: Layout > Size. Google Docs: File > Page setup |\n| Orientation | Portrait for most documents; landscape for wide tables or certificates | Word: Layout > Orientation. Google Docs: File > Page setup |\n| Margins | 2.54 cm (1 inch) all round is a safe default; wider left margin if the document will be bound | Word: Layout > Margins. Google Docs: File > Page setup |\n| Line spacing | 1.15 or 1.5 for reports; double for some school and university submissions | Word: Home > Line and paragraph spacing. Google Docs: Format > Line & paragraph spacing |\n\nAlways check the instructions you have been given. A university, examination body or publisher may specify the font, size, spacing and margins, and their rules override any general advice.\n\n### Manual formatting versus styles\nThere are two ways to make a heading look like a heading.\n1. **Manual formatting:** select the text, make it bold, change the size to 14, change the colour. Repeat for every heading.\n2. **Styles:** select the text and apply \"Heading 1\". The word processor applies a stored set of formatting in one click.\n\nStyles are better for four reasons. They keep every heading identical. They let you change all headings at once by changing the style. They build the navigation pane (Word) or document outline (Google Docs), so you can jump around a long document. And they make the automatic table of contents possible.\n\nIn Word, styles are on the Home tab in the Styles gallery. In Google Docs, they are in the drop-down box on the toolbar that usually reads \"Normal text\".\n\n### The styles you need most\n| Style | Use it for |\n| --- | --- |\n| Normal (Word) or Normal text (Google Docs) | All body paragraphs |\n| Title | The document's title on the first page, once only |\n| Heading 1 | Main sections (Introduction, Findings, Recommendations) |\n| Heading 2 | Sub-sections within a main section |\n| Heading 3 | Occasional third level; avoid going deeper |\n\nUse the levels in order. A Heading 3 should sit under a Heading 2, not directly under a Heading 1.\n\n### Changing a style once for the whole document\nSuppose your organisation uses a particular font and dark blue headings.\n- **Word:** right-click the style in the gallery, choose Modify, change the font, size and colour, and click OK. Every paragraph in that style changes.\n- **Google Docs:** format one heading the way you want, select it, open the styles drop-down, point to the style name and choose \"Update 'Heading 1' to match\". To reuse your styles in other documents, choose Options > Save as my default styles.\n\n### Worked example: a youth fellowship report\nChinedu, secretary of an invented youth fellowship in Enugu, typed his annual report with every heading made bold and 14-point by hand. When the pastor asked for headings in dark green, Chinedu had to change 23 headings one by one, and missed three. (Illustrative example.)\n\n**Before:** headings typed as Normal text, made bold manually; no outline; inconsistent sizes.\n\n**After:** Chinedu selects each main heading and applies Heading 1, and each sub-heading Heading 2. He modifies Heading 1 once to dark green. All 23 headings change instantly, the navigation pane lists every section, and the report is ready for an automatic contents page.\n\n### Common mistakes\n- Pressing Enter several times to push text down a page instead of using a page break (Word: Ctrl + Enter; Google Docs: Insert > Break > Page break).\n- Using spaces or the Tab key repeatedly to centre or indent text.\n- Making a heading bold by hand, so it never appears in the outline.\n- Changing the page size or margins after the document is finished, which moves tables and pictures.\n- Mixing several fonts in one document without a reason.\n\n### Try it\nOpen a document of at least two pages that you wrote earlier. Set it to A4 with 2.54 cm margins and 1.15 line spacing. Apply Title once, Heading 1 to main sections and Heading 2 to sub-sections. Then change the Heading 1 style to a new colour and check that every main heading changes. Open the navigation pane (Word: View > Navigation Pane) or the document outline (Google Docs: View > Show outline) and confirm that all sections appear.\n\n### Key takeaways\n- Set paper size, orientation, margins and spacing before writing or pasting text.\n- Use styles, not manual formatting, for headings and body text.\n- Change a style once to update the whole document.\n- Correct styles build the outline and make an automatic contents page possible.\n- Follow any formatting instructions you have been given over general advice."
+     "body": "Paul closes his teaching on orderly worship with a plain instruction: \"Let all things be done decently and in order\" (1 Corinthians 14:40). A well-formatted document applies that principle on the page. Its order helps readers find what they need, and it shows respect for their time. The two foundations of order in any word processor are page set-up and styles.\n\n### Choose the page before you type\nSet the page first, because later changes move every line and picture.\n| Setting | Common choice | Where to find it |\n| --- | --- | --- |\n| Paper size | A4 (210 × 297 mm) in Nigeria, Britain and most of the world; Letter in the United States | Word: Layout > Size. Google Docs: File > Page setup |\n| Orientation | Portrait for most documents; landscape for wide tables or certificates | Word: Layout > Orientation. Google Docs: File > Page setup |\n| Margins | 2.54 cm (1 inch) all round is a safe default; wider left margin if the document will be bound | Word: Layout > Margins. Google Docs: File > Page setup |\n| Line spacing | 1.15 or 1.5 for reports; double for some school and university submissions | Word: Home > Line and paragraph spacing. Google Docs: Format > Line & paragraph spacing |\n\nAlways check the instructions you have been given. A university, examination body or publisher may specify the font, size, spacing and margins, and their rules override any general advice.\n\n### Manual formatting versus styles\nThere are two ways to make a heading look like a heading.\n1. **Manual formatting:** select the text, make it bold, change the size to 14, change the colour. Repeat for every heading.\n2. **Styles:** select the text and apply \"Heading 1\". The word processor applies a stored set of formatting in one click.\n\nStyles are better for four reasons. They keep every heading identical. They let you change all headings at once by changing the style. They build the navigation pane (Word) or document outline (Google Docs), so you can jump around a long document. And they make the automatic table of contents possible.\n\nIn Word, styles are on the Home tab in the Styles gallery. In Google Docs, they are in the drop-down box on the toolbar that usually reads \"Normal text\".\n\n### The styles you need most\n| Style | Use it for |\n| --- | --- |\n| Normal (Word) or Normal text (Google Docs) | All body paragraphs |\n| Title | The document's title on the first page, once only |\n| Heading 1 | Main sections (Introduction, Findings, Recommendations) |\n| Heading 2 | Sub-sections within a main section |\n| Heading 3 | Occasional third level; avoid going deeper |\n\nUse the levels in order. A Heading 3 should sit under a Heading 2, not directly under a Heading 1.\n\n![Two rows of 23 small bars. By hand: 20 are gold and three, in red, were missed. By style: all 23 are gold, and one arrow leads to them from a single box marked Heading 1.](/courses/formatting-documents-in-word-and-google-docs/one-change-or-twenty-three.svg \"Chinedu's 23 headings. By hand he missed three. With a style, he could not miss any. (Illustrative example.)\")\n\n### Changing a style once for the whole document\nSuppose your organisation uses a particular font and dark blue headings.\n- **Word:** right-click the style in the gallery, choose Modify, change the font, size and colour, and click OK. Every paragraph in that style changes.\n- **Google Docs:** format one heading the way you want, select it, open the styles drop-down, point to the style name and choose \"Update 'Heading 1' to match\". To reuse your styles in other documents, choose Options > Save as my default styles.\n\n### Worked example: a youth fellowship report\nChinedu, secretary of an invented youth fellowship in Enugu, typed his annual report with every heading made bold and 14-point by hand. When the pastor asked for headings in dark green, Chinedu had to change 23 headings one by one, and missed three. (Illustrative example.)\n\n**Before:** headings typed as Normal text, made bold manually; no outline; inconsistent sizes.\n\n**After:** Chinedu selects each main heading and applies Heading 1, and each sub-heading Heading 2. He modifies Heading 1 once to dark green. All 23 headings change instantly, the navigation pane lists every section, and the report is ready for an automatic contents page.\n\n### Common mistakes\n- Pressing Enter several times to push text down a page instead of using a page break (Word: Ctrl + Enter; Google Docs: Insert > Break > Page break).\n- Using spaces or the Tab key repeatedly to centre or indent text.\n- Making a heading bold by hand, so it never appears in the outline.\n- Changing the page size or margins after the document is finished, which moves tables and pictures.\n- Mixing several fonts in one document without a reason.\n\n### Try it\n**1. Spot it.** Which was done with a style? (a) The outline is empty, though the headings are bold. (b) The outline lists every section. (c) Two headings are 14 point and one is 13.\n\n**2. Fix it.** A student has pressed *bold* and *size 16* on forty headings. What is the quickest way to put it right?\n\n**3. Write it.** Open any document of yours. Look at the outline or navigation pane. What does it tell you?\n\n:::answers Try first, then open the answers\n1. (b). The outline can see only styles. To the computer, a big bold line is just a loud paragraph.\n2. Change Heading 1 to look the way she wants. Then click in each heading and press Heading 1. It is forty clicks, and it is the last time.\n3. If it is empty, you have been formatting by hand. Most of us have. It is ten minutes' work to mend, and after that the contents page is free.\n:::\n\n**For your project:** Choose your document. Set the page size, the margins and the spacing. Then put Title, Heading 1 and Heading 2 in their places, and touch nothing else today.\n\n### Key takeaways\n- Set paper size, orientation, margins and spacing before writing or pasting text.\n- Use styles, not manual formatting, for headings and body text.\n- Change a style once to update the whole document.\n- Correct styles build the outline and make an automatic contents page possible.\n- Follow any formatting instructions you have been given over general advice."
     },
     {
      "title": "Paragraphs, lists and consistent spacing",
      "scripture": "Habakkuk 2:2",
-     "body": "\"Write the vision, and make it plain upon tables, that he may run that readeth it\" (Habakkuk 2:2). A busy reader runs through a document; they do not crawl through it. Clear paragraphs and well-made lists let them take in your meaning at a glance. This lesson shows how to control paragraph spacing and how to build lists that stay neat when you edit them.\n\n### Space between paragraphs: one method only\nMany writers separate paragraphs by pressing Enter twice. This creates empty paragraphs that cause trouble: blank lines appear at the top of new pages, and spacing becomes uneven when text is moved. A better method is to set \"spacing after\" in the paragraph settings.\n- **Word:** Home > Paragraph settings (the small arrow in the corner of the Paragraph group) > Spacing After, for example 6 pt or 8 pt.\n- **Google Docs:** Format > Line & paragraph spacing > Add space after paragraph, or Custom spacing.\n\nSet this in the Normal style so every body paragraph follows it. Then press Enter only once between paragraphs.\n\n### Indents and alignment\n| Choice | When to use it |\n| --- | --- |\n| Left-aligned, no first-line indent, space after | Reports, letters, web-style documents |\n| First-line indent, no space after | Books, novels and some formal essays |\n| Justified (straight right edge) | Printed books and some newsletters; can leave uneven gaps between words in narrow columns |\n| Centred | Titles, short headings on cover pages, certificates; never for body paragraphs |\n\nUse the ruler or paragraph settings for indents. Never press the space bar to indent.\n\n### Bulleted and numbered lists\nUse the list buttons on the toolbar. They create a real list that keeps its alignment.\n- Use **bullets** when the order does not matter: items to bring to camp, members of a committee.\n- Use **numbers** when the order matters or when readers will refer to items: steps in a procedure, recommendations numbered for discussion.\n\nTo create a sub-list, press Tab at the start of a list item; press Shift + Tab to move it back up a level. To restart numbering at 1, right-click the number and choose Restart at 1 (Word) or Restart numbering (Google Docs).\n\n### Writing good list items\nFormatting cannot rescue badly written lists. Keep items parallel in grammar: all start with a verb, or all are nouns. Use a lead-in sentence that ends with a colon. In British style, short list items usually take no full stop, while full-sentence items take one each.\n\n### Worked example: a school notice\nAn invented secondary school in Abeokuta sent parents a notice for inter-house sports. (Illustrative example.)\n\n**Before:**\n\"Things to note: - Pupils should come by 7.30am. -Bring water bottle - house t-shirts are compulsory. - No pupil should leave the field without permission.\"\n\nThe dashes were typed by hand, the items were inconsistent, and one line wrapped badly when printed.\n\n**After:**\n\"Please note the following:\n1. Pupils should arrive by 7.30 a.m.\n2. Each pupil should bring a water bottle.\n3. House T-shirts must be worn.\n4. No pupil may leave the field without a teacher's permission.\"\n\nThe list is created with the numbering button, each item is a full parallel sentence, and spacing is set once in the style.\n\n### Line and page breaks that behave\nSometimes a heading lands alone at the bottom of a page, with its text on the next page. Word's Heading styles normally include \"Keep with next\", which prevents this; you can also set it in Paragraph settings > Line and Page Breaks. Google Docs offers similar options under Format > Line & paragraph spacing, including \"Keep with next\" and \"Keep lines together\" in recent versions. To start a new section on a fresh page, insert a page break rather than pressing Enter.\n\n### Common mistakes\n- Pressing Enter twice between every paragraph.\n- Typing hyphens or asterisks to make bullets instead of using the list button.\n- Mixing bullets and numbers for items of the same kind.\n- Writing list items in different grammatical forms.\n- Centring or justifying body text in a way that makes it hard to read.\n\n### Try it\nTake a notice or set of instructions of about 200 words from your church, school or workplace. Remove all empty paragraphs. Set the body style to 6 pt or 8 pt spacing after. Convert any hand-typed bullets into a proper list, decide whether bullets or numbers suit it, and rewrite the items so they are parallel. Print or preview the page and compare it with the original.\n\n### Key takeaways\n- Set space between paragraphs in the style; press Enter once.\n- Use the ruler or paragraph settings for indents, never spaces.\n- Use bullets when order does not matter and numbers when it does.\n- Keep list items parallel and introduce them with a colon.\n- Use page breaks and \"Keep with next\" to stop headings being stranded."
+     "body": "\"Write the vision, and make it plain upon tables, that he may run that readeth it\" (Habakkuk 2:2). A busy reader runs through a document; they do not crawl through it. Clear paragraphs and well-made lists let them take in your meaning at a glance. This lesson shows how to control paragraph spacing and how to build lists that stay neat when you edit them.\n\n### Space between paragraphs: one method only\nMany writers separate paragraphs by pressing Enter twice. This creates empty paragraphs that cause trouble: blank lines appear at the top of new pages, and spacing becomes uneven when text is moved. A better method is to set \"spacing after\" in the paragraph settings.\n- **Word:** Home > Paragraph settings (the small arrow in the corner of the Paragraph group) > Spacing After, for example 6 pt or 8 pt.\n- **Google Docs:** Format > Line & paragraph spacing > Add space after paragraph, or Custom spacing.\n\nSet this in the Normal style so every body paragraph follows it. Then press Enter only once between paragraphs.\n\n### Indents and alignment\n| Choice | When to use it |\n| --- | --- |\n| Left-aligned, no first-line indent, space after | Reports, letters, web-style documents |\n| First-line indent, no space after | Books, novels and some formal essays |\n| Justified (straight right edge) | Printed books and some newsletters; can leave uneven gaps between words in narrow columns |\n| Centred | Titles, short headings on cover pages, certificates; never for body paragraphs |\n\nUse the ruler or paragraph settings for indents. Never press the space bar to indent.\n\n### Bulleted and numbered lists\nUse the list buttons on the toolbar. They create a real list that keeps its alignment.\n- Use **bullets** when the order does not matter: items to bring to camp, members of a committee.\n- Use **numbers** when the order matters or when readers will refer to items: steps in a procedure, recommendations numbered for discussion.\n\nTo create a sub-list, press Tab at the start of a list item; press Shift + Tab to move it back up a level. To restart numbering at 1, right-click the number and choose Restart at 1 (Word) or Restart numbering (Google Docs).\n\n### Writing good list items\nFormatting cannot rescue badly written lists. Keep items parallel in grammar: all start with a verb, or all are nouns. Use a lead-in sentence that ends with a colon. In British style, short list items usually take no full stop, while full-sentence items take one each.\n\n### Worked example: a school notice\nAn invented secondary school in Abeokuta sent parents a notice for inter-house sports. (Illustrative example.)\n\n**Before:**\n\"Things to note: - Pupils should come by 7.30am. -Bring water bottle - house t-shirts are compulsory. - No pupil should leave the field without permission.\"\n\nThe dashes were typed by hand, the items were inconsistent, and one line wrapped badly when printed.\n\n**After:**\n\"Please note the following:\n1. Pupils should arrive by 7.30 a.m.\n2. Each pupil should bring a water bottle.\n3. House T-shirts must be worn.\n4. No pupil may leave the field without a teacher's permission.\"\n\nThe list is created with the numbering button, each item is a full parallel sentence, and spacing is set once in the style.\n\n![Two small pages with hidden marks. In the first, empty paragraph marks stand between the lines, dots show spaces used as an indent, and dashes were typed by hand. In the second, one mark ends each paragraph and the numbers are a real list.](/courses/formatting-documents-in-word-and-google-docs/hidden-marks.svg \"The same notice with its hidden marks showing. Every ¶ is a press of Enter.\")\n\n### Line and page breaks that behave\nSometimes a heading lands alone at the bottom of a page, with its text on the next page. Word's Heading styles normally include \"Keep with next\", which prevents this; you can also set it in Paragraph settings > Line and Page Breaks. Google Docs offers similar options under Format > Line & paragraph spacing, including \"Keep with next\" and \"Keep lines together\" in recent versions. To start a new section on a fresh page, insert a page break rather than pressing Enter.\n\n### Common mistakes\n- Pressing Enter twice between every paragraph.\n- Typing hyphens or asterisks to make bullets instead of using the list button.\n- Mixing bullets and numbers for items of the same kind.\n- Writing list items in different grammatical forms.\n- Centring or justifying body text in a way that makes it hard to read.\n\n### Try it\n**1. Spot it.** Bullets or numbers? (a) how to change a tyre; (b) what to bring to camp; (c) five recommendations that a board will discuss.\n\n**2. Fix it.** Make these parallel: \"Arrive early / water / You must not leave alone / Wearing of white\".\n\n**3. Write it.** Turn on the hidden marks (the ¶ button in Word; View, then Show non-printing characters, in Google Docs). What did you find?\n\n:::answers Try first, then open the answers\n1. (a) numbers, for the order matters; (b) bullets; (c) numbers, so that somebody can say, \"I object to number three.\"\n2. One good answer: \"Arrive early. Bring water. Leave only with an adult. Wear white.\" Four verbs, and they march.\n3. Rows of empty ¶ marks, most likely. Take them out, and set *space after* once in the style.\n:::\n\n**For your project:** Clear every empty paragraph from your document. Set the space in the Normal style, and make one real list.\n\n### Key takeaways\n- Set space between paragraphs in the style; press Enter once.\n- Use the ruler or paragraph settings for indents, never spaces.\n- Use bullets when order does not matter and numbers when it does.\n- Keep list items parallel and introduce them with a colon.\n- Use page breaks and \"Keep with next\" to stop headings being stranded."
     },
     {
      "title": "Tables, images and captions",
      "scripture": "Exodus 25:40",
-     "body": "When Moses built the tabernacle, he was told, \"look that thou make them after their pattern, which was shewed thee in the mount\" (Exodus 25:40). Tables and images in a document also need a pattern: a consistent way of being built, labelled and placed. Without one, they slide across pages, break in awkward places and confuse readers.\n\n### When to use a table\nUse a table when readers need to compare items across the same headings: fees by class, attendance by month, prices from three suppliers. Do not use a table merely to arrange text in columns or to lay out a whole page; screen readers and later editors struggle with tables used for layout.\n\n### Building a clean table\n1. Insert the table with the table tool (Word: Insert > Table; Google Docs: Insert > Table). Never draw columns with spaces or tabs.\n2. Put column headings in the first row and make that row repeat at the top of each page if the table is long (Word: Table Layout > Repeat Header Rows; Google Docs: Table properties > Pin header row, where available).\n3. Put units in the headings, not in every cell: \"Amount (₦)\", not \"₦\" before every figure.\n4. Align text to the left and numbers to the right so that figures line up by place value.\n5. Keep borders light. Thin lines or shaded header rows are usually enough.\n6. Check every total with a calculator.\n\n### Worked example: an NGO budget table\nAn invented health NGO in Kano prepared a budget for a training. (Illustrative example.)\n\n**Before:** the budget was typed in columns using the space bar. When the font changed, the columns collapsed, and one figure appeared under the wrong heading.\n\n**After:**\n| Item | Quantity | Unit cost (₦) | Total (₦) |\n| --- | ---: | ---: | ---: |\n| Training hall (per day) | 2 | 45,000 | 90,000 |\n| Lunch for participants | 60 | 2,500 | 150,000 |\n| Printed manuals | 60 | 1,800 | 108,000 |\n| **Total** | | | **348,000** |\n\nThe table was built with the table tool, units sit in the headings, numbers are right-aligned, and the total has been checked.\n\n### Inserting and placing images\nInsert pictures through the Insert menu rather than copying and pasting from a web page, which can bring unwanted formatting. Then decide how the picture sits with the text.\n| Option | Effect | Best for |\n| --- | --- | --- |\n| In line with text | The picture behaves like a large letter in its own paragraph | Most reports; the safest choice |\n| Square or wrap text | Text flows around the picture | Newsletters and flyers |\n| Behind or in front of text | Picture floats freely | Rarely; easy to lose |\n\nFor most documents, keep images in line with text, centred in their own paragraph. They will move with the surrounding text when you edit.\n\nCompress large photographs so the file stays small enough to email (Word: Picture Format > Compress Pictures). Use only images you have the right to use: your own photographs, images your organisation owns, or images whose licence allows reuse with credit.\n\n### Captions and alternative text\nEvery table and figure should have a caption that tells readers what it shows.\n- **Word:** right-click the table or picture and choose Insert Caption. Word numbers them automatically (Table 1, Figure 2) and can later build a list of figures.\n- **Google Docs:** type the caption in its own paragraph directly below the image, in a consistent style.\n\nBy convention, table captions often go above the table and figure captions below the figure; choose one pattern and keep it.\n\nAdd alternative text (alt text) to images: a short description for people who use screen readers. In Word, right-click the image and choose View Alt Text or Edit Alt Text; in Google Docs, right-click and choose Alt text. Describe what matters: \"Volunteers sorting relief materials in a church hall in Makurdi\", not \"image1.jpg\".\n\n### Midpoint review: share your work so far\nYou are halfway to your final project, \"A professionally formatted report\". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one passage of 100–200 words as it was, and the same passage after your changes. Take out names and private details first.\n\nThen reply to two classmates with these three questions:\n\n1. Is the meaning still the same? Point to anything that has shifted.\n2. Which change helped most, and why?\n3. What did the writer miss? Name the rule as well as the place.\n\nBe kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.\n\n### Common mistakes\n- Using spaces or tabs to fake a table.\n- Leaving out units or putting them in every cell.\n- Floating images that jump to another page when text is edited.\n- Pasting huge photographs that make the file too large to send.\n- Using pictures from the internet without permission.\n- Forgetting captions and alt text.\n\n### Try it\nCreate a table comparing three items your organisation buys regularly (for example, chairs, printer ink or generator fuel) with columns for item, quantity, unit cost and total. Right-align the numbers and check the totals. Insert one photograph you have taken, set it in line with text, add a caption and write alt text of no more than 20 words.\n\n### Key takeaways\n- Use tables for comparisons, never for page layout.\n- Build tables with the table tool, with headings, units and checked totals.\n- Keep images in line with text for most documents.\n- Give every table and figure a caption and every image alt text.\n- Use only images you have the right to use, and compress large photos."
+     "body": "When Moses built the tabernacle, he was told, \"look that thou make them after their pattern, which was shewed thee in the mount\" (Exodus 25:40). Tables and images in a document also need a pattern: a consistent way of being built, labelled and placed. Without one, they slide across pages, break in awkward places and confuse readers.\n\n### When to use a table\nUse a table when readers need to compare items across the same headings: fees by class, attendance by month, prices from three suppliers. Do not use a table merely to arrange text in columns or to lay out a whole page; screen readers and later editors struggle with tables used for layout.\n\n### Building a clean table\n1. Insert the table with the table tool (Word: Insert > Table; Google Docs: Insert > Table). Never draw columns with spaces or tabs.\n2. Put column headings in the first row and make that row repeat at the top of each page if the table is long (Word: Table Layout > Repeat Header Rows; Google Docs: Table properties > Pin header row, where available).\n3. Put units in the headings, not in every cell: \"Amount (₦)\", not \"₦\" before every figure.\n4. Align text to the left and numbers to the right so that figures line up by place value.\n5. Keep borders light. Thin lines or shaded header rows are usually enough.\n6. Check every total with a calculator.\n\n### Worked example: an NGO budget table\nAn invented health NGO in Kano prepared a budget for a training. (Illustrative example.)\n\n**Before:** the budget was typed in columns using the space bar. When the font changed, the columns collapsed, and one figure appeared under the wrong heading.\n\n**After:**\n| Item | Quantity | Unit cost (₦) | Total (₦) |\n| --- | ---: | ---: | ---: |\n| Training hall (per day) | 2 | 45,000 | 90,000 |\n| Lunch for participants | 60 | 2,500 | 150,000 |\n| Printed manuals | 60 | 1,800 | 108,000 |\n| **Total** | | | **348,000** |\n\nThe table was built with the table tool, units sit in the headings, numbers are right-aligned, and the total has been checked.\n\n![The same three totals twice: 90,000; 150,000; 8,500. Lined up at the left, the digits do not match. Lined up at the right, hundreds stand under hundreds, with a gold column through the thousands.](/courses/formatting-documents-in-word-and-google-docs/why-figures-stand-on-the-right.svg \"On the right, the eye can add. On the left, it has to read.\")\n\n### Inserting and placing images\nInsert pictures through the Insert menu rather than copying and pasting from a web page, which can bring unwanted formatting. Then decide how the picture sits with the text.\n| Option | Effect | Best for |\n| --- | --- | --- |\n| In line with text | The picture behaves like a large letter in its own paragraph | Most reports; the safest choice |\n| Square or wrap text | Text flows around the picture | Newsletters and flyers |\n| Behind or in front of text | Picture floats freely | Rarely; easy to lose |\n\nFor most documents, keep images in line with text, centred in their own paragraph. They will move with the surrounding text when you edit.\n\nCompress large photographs so the file stays small enough to email (Word: Picture Format > Compress Pictures). Use only images you have the right to use: your own photographs, images your organisation owns, or images whose licence allows reuse with credit.\n\n### Captions and alternative text\nEvery table and figure should have a caption that tells readers what it shows.\n- **Word:** right-click the table or picture and choose Insert Caption. Word numbers them automatically (Table 1, Figure 2) and can later build a list of figures.\n- **Google Docs:** type the caption in its own paragraph directly below the image, in a consistent style.\n\nBy convention, table captions often go above the table and figure captions below the figure; choose one pattern and keep it.\n\nAdd alternative text (alt text) to images: a short description for people who use screen readers. In Word, right-click the image and choose View Alt Text or Edit Alt Text; in Google Docs, right-click and choose Alt text. Describe what matters: \"Volunteers sorting relief materials in a church hall in Makurdi\", not \"image1.jpg\".\n\n### Midpoint review: share your work so far\nYou are halfway to your final project, \"A professionally formatted report\". It is still easy to change direction, so let someone see it now. In this course's **Forum**, post one passage of 100–200 words as it was, and the same passage after your changes. Take out names and private details first.\n\nThen reply to two classmates with these three questions:\n\n1. Is the meaning still the same? Point to anything that has shifted.\n2. Which change helped most, and why?\n3. What did the writer miss? Name the rule as well as the place.\n\nBe kind and exact. When comments come, revise once and keep both versions. If nobody has replied yet, ask one person you trust the same three questions.\n\n### A table that has lasted: Franklin's day\nWhen Benjamin Franklin was a young printer, he tried to put his life in order. One of the things that he wrote down was a plan for the twenty-four hours. He was a printer, and he knew that a plan must be *seen*. Here it is, set out as a modern table.\n\n| Hours | What he planned | The question for it |\n|---|---|---|\n| 5, 6, 7 | Rise, wash, and address *Powerful Goodness*. Contrive day's business, and take the resolution of the day; prosecute the present study, and breakfast. | What good shall I do this day? |\n| 8, 9, 10, 11 | Work. | |\n| 12, 1 | Read, or overlook my accounts, and dine. | |\n| 2, 3, 4, 5 | Work. | |\n| 6, 7, 8, 9 | Put things in their places. Supper. Music or diversion, or conversation. Examination of the day. | What good have I done to-day? |\n| 10, 11, 12, 1, 2, 3, 4 | Sleep. | |\n\n*Source: Benjamin Franklin, \"Autobiography\", public domain. In his book the hours stand at the right, joined by brackets. The words are his. \"Powerful Goodness\" is his name for God in this passage.*\n\n**Now read the same thing as a paragraph:** \"From five until seven I rise, wash, and address Powerful Goodness, contrive the day's business and take the resolution of the day, prosecute the present study and breakfast, and from eight until eleven I work, and from twelve until one I read…\" Nobody would pin that to a wall.\n\n**What the table does that the sentence cannot:**\n\n1. **It lets you enter anywhere.** What does he do at two o'clock? You found it in one second.\n2. **It shows size.** Seven rows of sleep, and eight hours of work.\n3. **It shows a pattern.** There is a question at the beginning, and another at the end. In a paragraph we might not have noticed that they are a pair.\n4. **It leaves blanks.** The empty boxes are not a fault. They tell us that work needs no question.\n\n**When *not* to use one.** He did not put his reasons into the table. They are in the pages around it, in sentences, where reasons belong.\n\n### Common mistakes\n- Using spaces or tabs to fake a table.\n- Leaving out units or putting them in every cell.\n- Floating images that jump to another page when text is edited.\n- Pasting huge photographs that make the file too large to send.\n- Using pictures from the internet without permission.\n- Forgetting captions and alt text.\n\n### Try it\n**1. Spot it.** Table or sentence? (a) fees for six classes over three terms; (b) why the fees went up; (c) one price.\n\n**2. Fix it.** A column says \"₦45,000 / ₦2,500 / ₦1,800\". Mend the heading and the cells.\n\n**3. Write it.** Write alt text for a picture on your wall, in under twenty words.\n\n:::answers Try first, then open the answers\n1. (a) a table: eighteen figures to compare. (b) a sentence or two. (c) a sentence: a table for one price is a very large frame for a very small picture.\n2. Put *Amount (₦)* in the heading, and only the figures below, lined up on the right.\n3. One good answer: \"My grandparents outside their first house in Gboko, she laughing, he looking at the camera.\" (Illustrative example.) *Photo of family* would have told a blind friend nothing.\n:::\n\n**For your project:** Build your table with the table tool. Check the total twice, with a calculator, and once with a friend.\n\n### Key takeaways\n- Use tables for comparisons, never for page layout.\n- Build tables with the table tool, with headings, units and checked totals.\n- Keep images in line with text for most documents.\n- Give every table and figure a caption and every image alt text.\n- Use only images you have the right to use, and compress large photos."
     }
    ],
    "quiz": [
@@ -34,89 +34,89 @@
      "q": "Which paper size is standard for documents in Nigeria?",
      "options": [
       "Letter",
-      "A4",
       "Legal",
+      "A4",
       "A3"
      ],
-     "answer": 1,
+     "answer": 2,
      "why": "A4 is the standard size in Nigeria and most of the world outside North America."
     },
     {
-     "q": "Why are styles better than formatting headings by hand?",
+     "q": "You change Heading 1 from black to green, and 23 headings turn green. What have you been using?",
      "options": [
-      "They make the text bolder",
-      "They stop spelling errors",
-      "They reduce the file size",
-      "They keep headings consistent and build the outline and contents page"
-     ],
-     "answer": 3,
-     "why": "Styles store formatting, update in one step and feed the navigation outline and contents page."
-    },
-    {
-     "q": "In Google Docs, where are paragraph styles usually found?",
-     "options": [
-      "In the toolbar drop-down that usually reads \"Normal text\"",
-      "Under Tools > Word count",
-      "Under Insert > Drawing",
-      "Under File > Version history"
+      "Styles",
+      "A template that somebody sent to you with green headings",
+      "The outline",
+      "Track Changes"
      ],
      "answer": 0,
-     "why": "The styles drop-down on the toolbar shows Normal text, Title and Heading levels."
+     "why": "Change the style, and everything in that style follows."
     },
     {
-     "q": "What is the best way to add space between paragraphs?",
+     "q": "You are in Google Docs and want to make a line into a heading. Where do you look first?",
      "options": [
-      "Press Enter twice",
-      "Press the space bar several times",
-      "Set spacing after in the paragraph style",
-      "Insert a table with one row"
+      "Under Tools, and then under Word count",
+      "The File menu",
+      "The box that says \"Normal text\"",
+      "The margin"
      ],
      "answer": 2,
-     "why": "Spacing set in the style is consistent and avoids empty paragraphs."
+     "why": "That drop-down box on the toolbar holds the styles."
     },
     {
-     "q": "When should you use a numbered list rather than bullets?",
+     "q": "A page begins with two blank lines, and nobody can say why. What probably happened?",
      "options": [
-      "When the order matters or readers will refer to items",
-      "When the items are short",
-      "When there are more than five items",
-      "When the list is in a table"
+      "The margins were set too wide at the start",
+      "Someone pressed Enter twice",
+      "The printer pulled the paper badly",
+      "A table was moved"
+     ],
+     "answer": 1,
+     "why": "Set the space after in the style, and use Enter once."
+    },
+    {
+     "q": "Which of these needs numbers and not bullets?",
+     "options": [
+      "How to give first aid for a burn",
+      "The six people who are on the welfare committee",
+      "Things to pack",
+      "Colours of the house T-shirts"
      ],
      "answer": 0,
-     "why": "Numbers suit steps and items that readers will cite."
+     "why": "The order matters."
     },
     {
      "q": "Where should units such as ₦ normally go in a table?",
      "options": [
       "In every cell beside each figure",
       "In a footnote only",
-      "In the column heading",
-      "Nowhere; readers will understand"
+      "Nowhere; readers will understand",
+      "In the column heading"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "Putting units in the heading keeps cells clean and clear."
     },
     {
      "q": "Which image layout option is safest for most reports?",
      "options": [
-      "Behind text",
+      "Behind the text, where the words can run across the picture",
+      "In line with text",
       "In front of text",
-      "Square wrap",
-      "In line with text"
+      "Square wrap"
      ],
-     "answer": 3,
+     "answer": 1,
      "why": "In-line images move with the text and do not jump around."
     },
     {
-     "q": "What is alt text for?",
+     "q": "Your picture has no alt text. Who loses most?",
      "options": [
-      "Making the image file smaller",
-      "Describing the image for people who use screen readers",
-      "Adding a copyright notice",
-      "Changing the picture's colour"
+      "A reader who has a small phone and a slow connection",
+      "The photographer",
+      "The printer",
+      "A reader who cannot see it"
      ],
-     "answer": 1,
-     "why": "Alt text gives a short description to readers who cannot see the image."
+     "answer": 3,
+     "why": "A screen reader speaks the alt text aloud."
     }
    ]
   },
@@ -127,30 +127,30 @@
     {
      "title": "Headers, footers, page numbers and contents pages",
      "scripture": "Psalm 119:105",
-     "body": "\"Thy word is a lamp unto my feet, and a light unto my path\" (Psalm 119:105). Readers of a long document also need light on their path: page numbers that tell them where they are, running headers that remind them which document they hold, and a contents page that shows the way ahead. These features are easy to add automatically and painful to add by hand.\n\n### Headers and footers\nA header sits at the top of every page and a footer at the bottom. Use them for information that should repeat: the document title, the organisation's name, a date or version, and the page number.\n- **Word:** Insert > Header or Footer, or double-click the top or bottom margin.\n- **Google Docs:** Insert > Headers & footers, or click in the top or bottom margin.\n\nKeep headers short and quiet: small, plain text that does not compete with the content. Many documents use a different first page with no header, because the title page already carries the name. Tick \"Different First Page\" (Word) or \"Different first page\" (Google Docs, in header options).\n\n### Page numbers\nInsert page numbers through the menu so they update themselves.\n- **Word:** Insert > Page Number, then choose position. Use Format Page Numbers to start at a different number.\n- **Google Docs:** Insert > Page numbers, then choose position and whether to number the first page.\n\nNever type page numbers by hand. They will be wrong the moment you add a paragraph.\n\n### Section breaks for different numbering\nSome documents need roman numerals for the front matter and ordinary numbers from the introduction onwards, or a landscape page in a portrait report. In Word, insert a section break (Layout > Breaks > Next Page), then unlink the header or footer of the new section (\"Link to Previous\") and format its numbers separately. Google Docs also supports section breaks (Insert > Break > Section break), though with fewer options. If your document needs complicated numbering, Word is usually the better tool.\n\n### An automatic table of contents\nIf you used heading styles, the contents page is almost free.\n1. Place the cursor where the contents should appear, usually after the title page.\n2. **Word:** References > Table of Contents, and choose an automatic style. **Google Docs:** Insert > Table of contents, and choose a version with page numbers or with links.\n3. After editing, update it. **Word:** click the table and choose Update Table > Update entire table. **Google Docs:** click the table and use the refresh button.\n\nThe contents page reads your Heading 1 and Heading 2 paragraphs. If a section is missing, its heading was not set in a heading style.\n\n### Worked example: a church annual report\nFunmilayo prepared an invented 18-page annual report for a church in Ibadan. She typed the contents page by hand, with dots and page numbers. After the treasurer added two pages of accounts, every number after page 9 was wrong, and nobody noticed until the report was printed. (Illustrative example.)\n\n**After:** Funmilayo applies heading styles, inserts page numbers in the footer with a different first page, and generates an automatic contents page. When the treasurer adds pages, she updates the table in one click. She adds a header reading \"Annual Report 2026\" in small grey text from page 2 onwards.\n\n### Footnotes and endnotes\nFor sources or brief explanations, use the footnote tool rather than typing small numbers. **Word:** References > Insert Footnote. **Google Docs:** Insert > Footnote. The numbering then updates automatically when notes are added or moved. Follow the referencing style your institution requires; the tool handles numbering, not citation rules.\n\n### Common mistakes\n- Typing page numbers or contents entries by hand.\n- Putting the title page number on the cover.\n- Forgetting to update the contents page before printing or exporting.\n- Using headers so large or colourful that they distract from the text.\n- Typing superscript numbers instead of using footnotes.\n\n### Try it\nTake a document of at least four pages that uses heading styles. Add a footer with page numbers, with no number on the first page. Add a small header with the document's title from page 2. Insert an automatic table of contents after the title page. Add one new heading in the middle of the document, then update the contents and check that it appears with the right page number.\n\n### Key takeaways\n- Use headers and footers for repeating information, kept short and plain.\n- Insert page numbers automatically and skip the number on a cover page.\n- Use section breaks when parts of a document need different numbering or orientation.\n- Heading styles make an automatic contents page possible; update it before sharing.\n- Use the footnote tool for notes so numbering stays correct."
+     "body": "\"Thy word is a lamp unto my feet, and a light unto my path\" (Psalm 119:105). Readers of a long document also need light on their path: page numbers that tell them where they are, running headers that remind them which document they hold, and a contents page that shows the way ahead. These features are easy to add automatically and painful to add by hand.\n\n### Headers and footers\nA header sits at the top of every page and a footer at the bottom. Use them for information that should repeat: the document title, the organisation's name, a date or version, and the page number.\n- **Word:** Insert > Header or Footer, or double-click the top or bottom margin.\n- **Google Docs:** Insert > Headers & footers, or click in the top or bottom margin.\n\nKeep headers short and quiet: small, plain text that does not compete with the content. Many documents use a different first page with no header, because the title page already carries the name. Tick \"Different First Page\" (Word) or \"Different first page\" (Google Docs, in header options).\n\n### Page numbers\nInsert page numbers through the menu so they update themselves.\n- **Word:** Insert > Page Number, then choose position. Use Format Page Numbers to start at a different number.\n- **Google Docs:** Insert > Page numbers, then choose position and whether to number the first page.\n\nNever type page numbers by hand. They will be wrong the moment you add a paragraph.\n\n### Section breaks for different numbering\nSome documents need roman numerals for the front matter and ordinary numbers from the introduction onwards, or a landscape page in a portrait report. In Word, insert a section break (Layout > Breaks > Next Page), then unlink the header or footer of the new section (\"Link to Previous\") and format its numbers separately. Google Docs also supports section breaks (Insert > Break > Section break), though with fewer options. If your document needs complicated numbering, Word is usually the better tool.\n\n### An automatic table of contents\nIf you used heading styles, the contents page is almost free.\n1. Place the cursor where the contents should appear, usually after the title page.\n2. **Word:** References > Table of Contents, and choose an automatic style. **Google Docs:** Insert > Table of contents, and choose a version with page numbers or with links.\n3. After editing, update it. **Word:** click the table and choose Update Table > Update entire table. **Google Docs:** click the table and use the refresh button.\n\nThe contents page reads your Heading 1 and Heading 2 paragraphs. If a section is missing, its heading was not set in a heading style.\n\n### Worked example: a church annual report\nFunmilayo prepared an invented 18-page annual report for a church in Ibadan. She typed the contents page by hand, with dots and page numbers. After the treasurer added two pages of accounts, every number after page 9 was wrong, and nobody noticed until the report was printed. (Illustrative example.)\n\n**After:** Funmilayo applies heading styles, inserts page numbers in the footer with a different first page, and generates an automatic contents page. When the treasurer adds pages, she updates the table in one click. She adds a header reading \"Annual Report 2026\" in small grey text from page 2 onwards.\n\n![Two contents pages. Typed by hand: Welcome 2, Choir 6, Accounts 10, Building 13, Thanks 16; the last two are struck out in red, because they are now on 15 and 18. Made from styles: 2, 6, 10, 15, 18.](/courses/formatting-documents-in-word-and-google-docs/typed-or-generated.svg \"Two pages were added after page 9. Only one of these contents pages noticed. (Illustrative example.)\")\n\n### Footnotes and endnotes\nFor sources or brief explanations, use the footnote tool rather than typing small numbers. **Word:** References > Insert Footnote. **Google Docs:** Insert > Footnote. The numbering then updates automatically when notes are added or moved. Follow the referencing style your institution requires; the tool handles numbering, not citation rules.\n\n### Common mistakes\n- Typing page numbers or contents entries by hand.\n- Putting the title page number on the cover.\n- Forgetting to update the contents page before printing or exporting.\n- Using headers so large or colourful that they distract from the text.\n- Typing superscript numbers instead of using footnotes.\n\n### Try it\n**1. Spot it.** *Finance* is missing from the automatic contents page. What is the most likely reason?\n\n**2. Fix it.** \"Page 1\" is printed in large type on the cover. What would you change?\n\n**3. Write it.** Write the header that you would put on a report of your own: six words at the most.\n\n:::answers Try first, then open the answers\n1. The word was made bold by hand, and never given Heading 1. The contents page did not forget it. Nobody told it.\n2. Tick *Different first page*, so that the cover is clean. The reader knows that it is the first page.\n3. One good answer: \"Ward 4 Clinic: Annual Report 2026\". If somebody drops the pages in the wind, that line and the numbers will put them back together.\n:::\n\n**For your project:** Add your page numbers, your header and an automatic contents page. Then add one new heading in the middle, and update.\n\n### Key takeaways\n- Use headers and footers for repeating information, kept short and plain.\n- Insert page numbers automatically and skip the number on a cover page.\n- Use section breaks when parts of a document need different numbering or orientation.\n- Heading styles make an automatic contents page possible; update it before sharing.\n- Use the footnote tool for notes so numbering stays correct."
     },
     {
      "title": "Templates, comments and tracked changes",
      "scripture": "Proverbs 27:17",
-     "body": "\"Iron sharpeneth iron; so a man sharpeneth the countenance of his friend\" (Proverbs 27:17). Most important documents are improved by other people's eyes. Word and Google Docs both offer tools that let colleagues suggest changes without destroying the original, and templates that save everyone from formatting the same document again and again.\n\n### Templates: format once, reuse often\nA template is a starting document with page set-up, styles, logo, header and footer already in place. Organisations use templates for letters, memos, reports and minutes so that every document looks the same.\n- **Word:** design the document, then File > Save As and choose \"Word Template (*.dotx)\". New documents based on it start with your settings.\n- **Google Docs:** use File > New > From template to open the template gallery. Organisations using Google Workspace may be able to submit templates for colleagues. Otherwise, keep a master copy and use File > Make a copy each time.\n\nA good template contains styles, the letterhead or logo, standard headers and footers, and placeholder text such as \"[Date]\" or \"[Recipient's name]\". It should not contain old content that someone might forget to delete.\n\n### Comments\nComments let reviewers ask questions or make remarks without changing the text.\n- **Word:** select text and choose Review > New Comment.\n- **Google Docs:** select text and click the comment icon, or use Insert > Comment.\n\nWrite comments that are specific and kind: \"Is this figure for 2025 or 2026?\" is more useful than \"Check this.\" Reply in the comment thread and resolve the comment when it has been dealt with, so the list stays manageable.\n\n### Tracked changes and Suggesting mode\nWhen you want to propose edits that the author can accept or reject, turn on change tracking.\n| Feature | Word | Google Docs |\n| --- | --- | --- |\n| Turn on | Review > Track Changes | Switch the editing mode (top right) from Editing to Suggesting |\n| How changes appear | Insertions underlined, deletions struck through, in colour | Suggested insertions and deletions in colour, with a comment-like card |\n| Accept or reject | Review > Accept or Reject, one by one or all | Tick or cross on each suggestion, or Tools > Review suggested edits |\n| Final check | Review > No Markup or Simple Markup to see a clean view | Preview accepted edits from the review panel |\n\nBefore sending a final version, make sure no tracked changes or comments remain. A document sent to a ministry or a client with old comments still in it can embarrass the organisation.\n\n### Version history and sharing\nGoogle Docs saves versions automatically (File > Version history). Word documents saved in OneDrive or SharePoint also keep versions; otherwise save numbered versions yourself, such as \"Report_v2_2026-03-14\". When sharing a Google Doc, choose the right access level: Viewer, Commenter or Editor. Give editing rights only to people who need them.\n\n### Worked example: a scholarship letter\nNgozi drafted an invented scholarship award letter for a foundation in Owerri. Her director turned on Track Changes and made eleven edits, including correcting the award amount and softening one sentence. He added two comments asking whether the start date had been confirmed. Ngozi accepted nine changes, rejected two with a short reply explaining why, confirmed the date, resolved the comments and saved a clean final version as a PDF. (Illustrative example.)\n\n### Accepting and rejecting changes well\nWhen a reviewer returns a document full of tracked changes, do not click \"Accept all\" without reading. Work through the changes one at a time from the start. Accept those that improve the document, reject those that do not, and reply to comments where you disagree, briefly explaining why. Before sending the final version, check that no tracked changes or comments remain: in Word, use Review, then the \"Next\" button until it reports none; in Google Docs, check that no suggestions or open comments are left. A final document that still shows a reviewer's private comments can embarrass both of you.\n\n### Common mistakes\n- Editing a colleague's draft directly without tracking, so they cannot see what changed.\n- Leaving comments or tracked changes in a document sent outside the organisation.\n- Sharing a Google Doc with \"Anyone with the link can edit\" when only viewing was needed.\n- Keeping old content in a template.\n- Writing vague or harsh comments.\n\n### Try it\nExchange a one-page document with a classmate or colleague. Turn on Track Changes or Suggesting mode and make at least five suggestions and two comments on each other's work. Then review the suggestions on your own document, accept or reject each one, reply to the comments and resolve them. Finally, check that no markup remains.\n\n### Key takeaways\n- Templates hold styles, letterheads and placeholders so documents look the same every time.\n- Use comments for questions and tracked changes or Suggesting mode for proposed edits.\n- Review every change and resolve every comment before finalising.\n- Use version history and clear file versions.\n- Share with the lowest access level that does the job."
+     "body": "\"Iron sharpeneth iron; so a man sharpeneth the countenance of his friend\" (Proverbs 27:17). Most important documents are improved by other people's eyes. Word and Google Docs both offer tools that let colleagues suggest changes without destroying the original, and templates that save everyone from formatting the same document again and again.\n\n### Templates: format once, reuse often\nA template is a starting document with page set-up, styles, logo, header and footer already in place. Organisations use templates for letters, memos, reports and minutes so that every document looks the same.\n- **Word:** design the document, then File > Save As and choose \"Word Template (*.dotx)\". New documents based on it start with your settings.\n- **Google Docs:** use File > New > From template to open the template gallery. Organisations using Google Workspace may be able to submit templates for colleagues. Otherwise, keep a master copy and use File > Make a copy each time.\n\nA good template contains styles, the letterhead or logo, standard headers and footers, and placeholder text such as \"[Date]\" or \"[Recipient's name]\". It should not contain old content that someone might forget to delete.\n\n### Comments\nComments let reviewers ask questions or make remarks without changing the text.\n- **Word:** select text and choose Review > New Comment.\n- **Google Docs:** select text and click the comment icon, or use Insert > Comment.\n\nWrite comments that are specific and kind: \"Is this figure for 2025 or 2026?\" is more useful than \"Check this.\" Reply in the comment thread and resolve the comment when it has been dealt with, so the list stays manageable.\n\n### Tracked changes and Suggesting mode\nWhen you want to propose edits that the author can accept or reject, turn on change tracking.\n| Feature | Word | Google Docs |\n| --- | --- | --- |\n| Turn on | Review > Track Changes | Switch the editing mode (top right) from Editing to Suggesting |\n| How changes appear | Insertions underlined, deletions struck through, in colour | Suggested insertions and deletions in colour, with a comment-like card |\n| Accept or reject | Review > Accept or Reject, one by one or all | Tick or cross on each suggestion, or Tools > Review suggested edits |\n| Final check | Review > No Markup or Simple Markup to see a clean view | Preview accepted edits from the review panel |\n\nBefore sending a final version, make sure no tracked changes or comments remain. A document sent to a ministry or a client with old comments still in it can embarrass the organisation.\n\n### Version history and sharing\nGoogle Docs saves versions automatically (File > Version history). Word documents saved in OneDrive or SharePoint also keep versions; otherwise save numbered versions yourself, such as \"Report_v2_2026-03-14\". When sharing a Google Doc, choose the right access level: Viewer, Commenter or Editor. Give editing rights only to people who need them.\n\n### Worked example: a scholarship letter\nNgozi drafted an invented scholarship award letter for a foundation in Owerri. Her director turned on Track Changes and made eleven edits, including correcting the award amount and softening one sentence. He added two comments asking whether the start date had been confirmed. Ngozi accepted nine changes, rejected two with a short reply explaining why, confirmed the date, resolved the comments and saved a clean final version as a PDF. (Illustrative example.)\n\n![A paragraph of a letter with deletions struck out in red and insertions underlined in gold. The amount is changed from 150,000 to 250,000. Two numbered comments stand below.](/courses/formatting-documents-in-word-and-google-docs/eleven-changes.svg \"A tracked page, as Ngozi received it. Nothing is lost: the old words and the new stand side by side. (Illustrative example.)\")\n\n### Accepting and rejecting changes well\nWhen a reviewer returns a document full of tracked changes, do not click \"Accept all\" without reading. Work through the changes one at a time from the start. Accept those that improve the document, reject those that do not, and reply to comments where you disagree, briefly explaining why. Before sending the final version, check that no tracked changes or comments remain: in Word, use Review, then the \"Next\" button until it reports none; in Google Docs, check that no suggestions or open comments are left. A final document that still shows a reviewer's private comments can embarrass both of you.\n\n### Common mistakes\n- Editing a colleague's draft directly without tracking, so they cannot see what changed.\n- Leaving comments or tracked changes in a document sent outside the organisation.\n- Sharing a Google Doc with \"Anyone with the link can edit\" when only viewing was needed.\n- Keeping old content in a template.\n- Writing vague or harsh comments.\n\n### Try it\n**1. Spot it.** Which comment will get an answer? (a) \"???\" (b) \"Is this the 2025 figure?\" (c) \"Not good.\"\n\n**2. Fix it.** A colleague has returned your report with forty changes. You are tired. *Accept all* is one click away. What could go wrong?\n\n**3. Write it.** Write one comment to a friend that points out a mistake and is still kind.\n\n:::answers Try first, then open the answers\n1. (b). It can be answered in one word.\n2. He may have mended a figure that was right, or changed a name. It will go out over *your* name. Read each one; forty changes take about ten minutes.\n3. One good answer: \"I got lost here. Is it the choir or the ushers who arrive at eight?\" It blames the reader's confusion, and not the writer's brain.\n:::\n\n**For your project:** Ask a friend for five suggestions and two comments. Reject at least one of them, and say why.\n\n### Key takeaways\n- Templates hold styles, letterheads and placeholders so documents look the same every time.\n- Use comments for questions and tracked changes or Suggesting mode for proposed edits.\n- Review every change and resolve every comment before finalising.\n- Use version history and clear file versions.\n- Share with the lowest access level that does the job."
     },
     {
      "title": "Checking, naming and exporting to PDF",
      "scripture": "Nehemiah 8:8",
-     "body": "When Ezra's helpers read the law to the people, \"they read in the book in the law of God distinctly, and gave the sense, and caused them to understand the reading\" (Nehemiah 8:8). The final step in formatting is the same: making sure the document can be read distinctly by every reader, on every device. That means checking it, naming it well and sending it in a format that will not break.\n\n### A final formatting check\nBefore you share any important document, check:\n1. Styles are used for all headings, and the outline shows every section.\n2. The contents page is updated and page numbers are correct.\n3. No empty paragraphs, stray spaces or double spaces remain (use Find to search for two spaces).\n4. Tables do not break awkwardly; header rows repeat on long tables.\n5. Images are in place, captioned and have alt text.\n6. No comments or tracked changes remain.\n7. Spelling and grammar have been checked, with the language set to English (United Kingdom) if you write in British English.\n8. Document properties (Word: File > Info) show the right title and author.\n\nPrint preview or the PDF itself is the best place to spot problems, because it shows exactly what readers will see.\n\n### Accessibility checks\nAccessible documents can be read by people using screen readers, magnifiers or phones. Word has a built-in checker (Review > Check Accessibility) that flags missing alt text, missing table headers and poor heading structure. Google Docs has no full equivalent, so check by hand: headings in styles, alt text on images, meaningful link text (\"Download the 2026 timetable\" rather than \"click here\") and good contrast between text and background. Avoid conveying meaning by colour alone.\n\n### Why PDF?\nA Word or Google Docs file can look different on another computer if fonts are missing, and recipients can change it by accident. A PDF keeps the layout fixed and opens on almost any device.\n- **Word:** File > Save As (or Export) and choose PDF. Choose \"Best for electronic distribution and accessibility\" where offered, and keep \"Create bookmarks using headings\" ticked.\n- **Google Docs:** File > Download > PDF Document (.pdf).\n\nSend an editable file only when the recipient needs to edit it, for example a publisher's manuscript or a document under joint review.\n\n### File names that help\nA good file name tells the reader what the file is, which version and when.\n| Weak name | Better name |\n| --- | --- |\n| Document1.docx | Youth-Camp-Budget-2027.pdf |\n| final final NEW.docx | Annual-Report-2026-v3.docx |\n| scan0001.pdf | Board-Minutes-2026-11-14.pdf |\n\nUse hyphens or underscores instead of spaces, put dates in year-month-day order so files sort correctly, and avoid symbols such as &, # and apostrophes.\n\n### Worked example: a grant application\nAn invented community health group in Jos had to upload a proposal to a donor portal with a 5 MB limit. The Word file was 19 MB because of uncompressed photographs, the contents page was out of date, and two old comments remained. The coordinator compressed the pictures, updated the contents, deleted the comments, ran the accessibility checker, added alt text to four images and exported a 3 MB PDF named \"Jos-Community-Health-Proposal-2027.pdf\". (Illustrative example.)\n\n### Checking the PDF itself\nAlways open the exported PDF before sending it. Exporting can move page breaks, change fonts that are not installed on another computer, or drop images. Check the first and last pages, every table and every image. Confirm that hyperlinks work by clicking two or three of them. If the document will be printed, print one copy and look at it on paper: margins that look fine on screen sometimes cut off text in print. A two-minute check of the PDF protects all the work that went into the document.\n\n### Common mistakes\n- Sending an editable file when a PDF was needed.\n- Exporting before updating the contents page.\n- Leaving the author's name as someone who left the organisation years ago.\n- Using file names like \"Final2\" that tell readers nothing.\n- Skipping the print preview.\n\n### Try it\nChoose a finished document of at least three pages. Run through the eight-point check above, then run Word's accessibility checker or check by hand in Google Docs. Fix what you find, export the document as a PDF with heading bookmarks, and give it a clear file name. Open the PDF on a phone and note anything that still looks wrong.\n\n### Remember it\n![Memory chart in pairs: Habits to swap. Columns: Stop, Do this instead. Pressing Enter for space, Set spacing in the style; Bold for headings, Use Heading 1, 2, 3; Spaces to line things up, Use tabs or a table; Typing page numbers, Insert them; Typing a contents page, Generate it; Sending the .docx to print, Export a PDF; final_final2, Name, date, version.](/courses/formatting-documents-in-word-and-google-docs/memory-chart.svg \"Copy this chart by hand, then cover it and draw it again tomorrow.\")\n\n### Key takeaways\n- Check styles, contents, spacing, tables, images, comments and spelling before sharing.\n- Make documents accessible with headings, alt text, clear link text and good contrast.\n- Send PDFs when layout matters and editing is not needed.\n- Name files clearly, with dates in year-month-day order.\n- Always look at the final PDF or print preview before sending."
+     "body": "When Ezra's helpers read the law to the people, \"they read in the book in the law of God distinctly, and gave the sense, and caused them to understand the reading\" (Nehemiah 8:8). The final step in formatting is the same: making sure the document can be read distinctly by every reader, on every device. That means checking it, naming it well and sending it in a format that will not break.\n\n### A final formatting check\nBefore you share any important document, check:\n1. Styles are used for all headings, and the outline shows every section.\n2. The contents page is updated and page numbers are correct.\n3. No empty paragraphs, stray spaces or double spaces remain (use Find to search for two spaces).\n4. Tables do not break awkwardly; header rows repeat on long tables.\n5. Images are in place, captioned and have alt text.\n6. No comments or tracked changes remain.\n7. Spelling and grammar have been checked, with the language set to English (United Kingdom) if you write in British English.\n8. Document properties (Word: File > Info) show the right title and author.\n\nPrint preview or the PDF itself is the best place to spot problems, because it shows exactly what readers will see.\n\n### Accessibility checks\nAccessible documents can be read by people using screen readers, magnifiers or phones. Word has a built-in checker (Review > Check Accessibility) that flags missing alt text, missing table headers and poor heading structure. Google Docs has no full equivalent, so check by hand: headings in styles, alt text on images, meaningful link text (\"Download the 2026 timetable\" rather than \"click here\") and good contrast between text and background. Avoid conveying meaning by colour alone.\n\n### Why PDF?\nA Word or Google Docs file can look different on another computer if fonts are missing, and recipients can change it by accident. A PDF keeps the layout fixed and opens on almost any device.\n- **Word:** File > Save As (or Export) and choose PDF. Choose \"Best for electronic distribution and accessibility\" where offered, and keep \"Create bookmarks using headings\" ticked.\n- **Google Docs:** File > Download > PDF Document (.pdf).\n\nSend an editable file only when the recipient needs to edit it, for example a publisher's manuscript or a document under joint review.\n\n### File names that help\nA good file name tells the reader what the file is, which version and when.\n| Weak name | Better name |\n| --- | --- |\n| Document1.docx | Youth-Camp-Budget-2027.pdf |\n| final final NEW.docx | Annual-Report-2026-v3.docx |\n| scan0001.pdf | Board-Minutes-2026-11-14.pdf |\n\nUse hyphens or underscores instead of spaces, put dates in year-month-day order so files sort correctly, and avoid symbols such as &, # and apostrophes.\n\n### Worked example: a grant application\nAn invented community health group in Jos had to upload a proposal to a donor portal with a 5 MB limit. The Word file was 19 MB because of uncompressed photographs, the contents page was out of date, and two old comments remained. The coordinator compressed the pictures, updated the contents, deleted the comments, ran the accessibility checker, added alt text to four images and exported a 3 MB PDF named \"Jos-Community-Health-Proposal-2027.pdf\". (Illustrative example.)\n\n![Bars of file size. The Word file: 19 MB, of which photographs 18 and words 1. After the pictures were compressed: 4 MB. The PDF: 3 MB, in gold. A red line at 5 MB marks the limit.](/courses/formatting-documents-in-word-and-google-docs/the-file-lost-weight.svg \"What made the Jos proposal too heavy to send. The limit was 5 MB. (Illustrative example.)\")\n\n### Checking the PDF itself\nAlways open the exported PDF before sending it. Exporting can move page breaks, change fonts that are not installed on another computer, or drop images. Check the first and last pages, every table and every image. Confirm that hyperlinks work by clicking two or three of them. If the document will be printed, print one copy and look at it on paper: margins that look fine on screen sometimes cut off text in print. A two-minute check of the PDF protects all the work that went into the document.\n\n### A finished page: before and after\nHere is one page of a report, twice. The words are the same. (Illustrative example: the association and the figures are invented.)\n\n**Before** (typed with Enter and the space bar):\n\n> OGBERE WATER COMMITTEE REPORT\n> INCOME\n> dues 120000 donation 45000 - total 165000\n> SPENDING pump 98,000\n> pipes N31000 labour 22000 total 151000\n> we have 14000 left. Things to do - buy lock - paint tank -meeting on 4 june\n\n**After:**\n\n> **Ogbere Water Committee: Report, January to May 2027**\n>\n> **1. Money**\n>\n> We received ₦165,000 and spent ₦151,000. We have ₦14,000 left.\n\n| Item | Received (₦) | Spent (₦) |\n|---|---:|---:|\n| Dues | 120,000 | |\n| Donation | 45,000 | |\n| Pump | | 98,000 |\n| Pipes | | 31,000 |\n| Labour | | 22,000 |\n| **Total** | **165,000** | **151,000** |\n\n> **2. What we will do next**\n>\n> 1. Buy a lock for the pump house.\n> 2. Paint the tank.\n> 3. Hold the next meeting on 4 June.\n\n**What was done, in order:**\n\n1. **The title** says what, and *when*. A report with no date is a puzzle for the next secretary.\n2. **Two Heading 1s**, numbered. A longer report would now make its own contents page.\n3. **The answer first**: three figures in one line, for the reader who will read only one.\n4. **A real table.** The naira sign stands in the headings, and the figures stand on the right. When they stood in a line, one could see that all was well: 98 + 31 + 22 = 151.\n5. **Numbers, not dashes**, because at the meeting somebody will say, \"Who will do number one?\"\n6. **Every item begins with a verb.**\n\n**How long did it take?** For somebody who knows styles, about six minutes. It will be read by sixty people. That is six seconds of your time for each of them, and they will each save more than that.\n\n### Common mistakes\n- Sending an editable file when a PDF was needed.\n- Exporting before updating the contents page.\n- Leaving the author's name as someone who left the organisation years ago.\n- Using file names like \"Final2\" that tell readers nothing.\n- Skipping the print preview.\n\n### Try it\n**1. Spot it.** Which name will you be able to find in two years? (a) \"Report NEW final.docx\"; (b) \"Water-Committee-Report-2027-05.pdf\"; (c) \"scan0007.pdf\".\n\n**2. Fix it.** You are sending a finished notice to eighty parents. Word file or PDF?\n\n**3. Write it.** Open the last PDF that you sent. Look at it on a phone. What would you change?\n\n:::answers Try first, then open the answers\n1. (b). It says who, what and when, and next year's will sort itself underneath.\n2. PDF. It will look the same on every phone, and nobody can change the date by accident. Send the Word file only to somebody who must edit it.\n3. Perhaps the table runs off the side, or the letters are too small. The phone is where most of your readers will be. Look there *before* you send.\n:::\n\n**For your project:** Do the eight checks. Export the PDF, name it well, and open it on a phone. Then write your reflection.\n\n### Remember it\n![Memory chart in pairs: Habits to swap. Columns: Stop, Do this instead. Pressing Enter for space, Set spacing in the style; Bold for headings, Use Heading 1, 2, 3; Spaces to line things up, Use tabs or a table; Typing page numbers, Insert them; Typing a contents page, Generate it; Sending the .docx to print, Export a PDF; final_final2, Name, date, version.](/courses/formatting-documents-in-word-and-google-docs/memory-chart.svg \"Copy this chart by hand, then cover it and draw it again tomorrow.\")\n\n### Key takeaways\n- Check styles, contents, spacing, tables, images, comments and spelling before sharing.\n- Make documents accessible with headings, alt text, clear link text and good contrast.\n- Send PDFs when layout matters and editing is not needed.\n- Name files clearly, with dates in year-month-day order.\n- Always look at the final PDF or print preview before sending."
     }
    ],
    "quiz": [
     {
-     "q": "Why should page numbers be inserted through the menu rather than typed?",
+     "q": "You typed \"7\" at the foot of page 7. Then you added a page at the beginning. What does page 8 now say?",
      "options": [
-      "Typed numbers print in the wrong colour",
-      "Typed numbers cannot be centred",
-      "Inserted numbers update automatically when pages change",
-      "The menu makes the numbers larger"
+      "8, since the computer keeps count of all the pages",
+      "7",
+      "Nothing",
+      "9"
      ],
-     "answer": 2,
-     "why": "Automatic page numbers stay correct as the document changes."
+     "answer": 1,
+     "why": "Typed numbers do not know that anything has moved."
     },
     {
      "q": "What must you do after adding a new section to a document with an automatic contents page?",
@@ -164,102 +164,102 @@
      "why": "The contents page must be refreshed to show new headings and page numbers."
     },
     {
-     "q": "Why does a heading not appear in the automatic contents page?",
+     "q": "\"Findings\" is large and bold, but the contents page leaves it out. Why?",
      "options": [
-      "The heading is too long",
-      "It was not formatted with a heading style",
-      "It contains a number",
-      "It is on an odd-numbered page"
+      "It is a short word, and short words are left out",
+      "It has no heading style",
+      "It comes after a table",
+      "It is in bold"
      ],
      "answer": 1,
-     "why": "The contents page is built from heading styles."
+     "why": "The contents page reads styles, and not size."
     },
     {
-     "q": "What does Suggesting mode in Google Docs do?",
+     "q": "A friend asks you to look at her essay in Google Docs. You want her to have the last word. Which mode?",
      "options": [
-      "Locks the document",
-      "Suggests synonyms for words",
-      "Translates the document",
-      "Shows proposed edits that the author can accept or reject"
+      "Editing, and then tell her afterwards what you changed",
+      "Viewing",
+      "Suggesting",
+      "Offline"
      ],
-     "answer": 3,
-     "why": "Suggesting mode works like Word's Track Changes."
+     "answer": 2,
+     "why": "She can accept or reject each suggestion."
     },
     {
      "q": "Before sending a final document outside your organisation, you should:",
      "options": [
+      "Remove all comments and tracked changes",
       "Leave the comments in so readers see the discussion",
       "Turn on Track Changes",
-      "Change the file to a template",
-      "Remove all comments and tracked changes"
+      "Change the file to a template"
      ],
-     "answer": 3,
+     "answer": 0,
      "why": "Old comments and markup can embarrass the sender."
     },
     {
      "q": "Which access level should you give someone who only needs to read a Google Doc?",
      "options": [
-      "Viewer",
       "Editor",
       "Owner",
+      "Viewer",
       "Commenter"
      ],
-     "answer": 0,
+     "answer": 2,
      "why": "Share with the lowest access level that does the job."
     },
     {
      "q": "Which file name is best?",
      "options": [
-      "final final NEW.docx",
+      "final final NEW really the last one.docx",
       "Document1.docx",
-      "Board-Minutes-2026-11-14.pdf",
-      "minutes & notes #2.docx"
+      "minutes & notes #2.docx",
+      "Board-Minutes-2026-11-14.pdf"
      ],
-     "answer": 2,
+     "answer": 3,
      "why": "It states the content and date clearly and avoids symbols."
     },
     {
-     "q": "Why is PDF often preferred for sharing finished documents?",
+     "q": "Your notice looks perfect in Word on your laptop, but not on your sister's. What should you have sent?",
      "options": [
-      "It always makes files smaller",
-      "It keeps the layout fixed and opens on almost any device",
-      "It allows readers to edit easily",
-      "It removes the need for proofreading"
+      "The same Word file, once again",
+      "A photograph of your screen",
+      "A longer notice",
+      "A PDF"
      ],
-     "answer": 1,
-     "why": "A PDF preserves the layout regardless of the reader's fonts or software."
+     "answer": 3,
+     "why": "A PDF keeps the layout fixed."
     }
    ]
   }
  ],
  "final": [
   {
-   "q": "Which should you set before typing or pasting text?",
+   "q": "You have forty pages to type. What do you do first?",
    "options": [
-    "The contents page",
-    "Page size, margins and spacing",
-    "Page numbers",
-    "Comments"
+    "Set the page size and margins",
+    "Put in the page numbers and the table of contents",
+    "Choose a picture for the cover",
+    "Type, and set the page at the end"
    ],
-   "answer": 1,
-   "why": "Changing page settings later moves text, tables and images."
+   "answer": 0,
+   "why": "A later change would move every line and picture."
   },
   {
-   "q": "What is the main advantage of modifying a style rather than formatting text by hand?",
+   "q": "The director wants all sub-headings smaller. There are sixty. What do you change?",
    "options": [
-    "It adds colour automatically",
-    "It prevents spelling errors",
-    "It creates a PDF",
-    "All text in that style changes at once"
+    "Each of the sixty, one after another, with care",
+    "Heading 2, once",
+    "The size of the paper",
+    "Nothing: it cannot be done"
    ],
-   "answer": 3,
-   "why": "One change to a style updates every paragraph that uses it."
+   "answer": 1,
+   "why": "Modify the style, and all sixty follow."
   },
   {
    "q": "Which heading order is correct?",
    "options": [
     "Heading 2 under Heading 1, and Heading 3 under Heading 2",
-    "Heading 3 directly under Heading 1",
+    "Heading 3 directly under Heading 1, whenever it looks better",
     "Heading 2 for the title",
     "Heading 1 for every paragraph"
    ],
@@ -271,32 +271,32 @@
    "options": [
     "Press Enter until the page changes",
     "Press the space bar",
-    "Insert a page break",
-    "Reduce the font size"
+    "Reduce the font size",
+    "Insert a page break"
    ],
-   "answer": 2,
+   "answer": 3,
    "why": "A page break keeps the new page in place even when text above changes."
   },
   {
    "q": "Which list items are parallel?",
    "options": [
-    "Arrive early; bring water; wear house T-shirts",
     "Arrive early; water bottle; you must wear house T-shirts",
     "Arriving early; bring water; T-shirts compulsory",
-    "Early arrival; bring water; wearing T-shirts"
+    "Early arrival; bring water; wearing T-shirts",
+    "Arrive early; bring water; wear house T-shirts"
    ],
-   "answer": 0,
+   "answer": 3,
    "why": "Each item starts with a verb in the same form."
   },
   {
    "q": "How should numbers be aligned in a table column?",
    "options": [
+    "Right",
     "Centred",
     "Left",
-    "Right",
     "Justified"
    ],
-   "answer": 2,
+   "answer": 0,
    "why": "Right alignment lines figures up by place value."
   },
   {
@@ -304,10 +304,10 @@
    "options": [
     "Comparing fees by class",
     "Showing a budget",
-    "Comparing suppliers' prices",
-    "Laying out a whole page of ordinary text"
+    "Laying out a whole page of ordinary text",
+    "Comparing the prices of three suppliers for the same five items"
    ],
-   "answer": 3,
+   "answer": 2,
    "why": "Tables used for layout confuse screen readers and editors."
   },
   {
@@ -315,86 +315,87 @@
    "options": [
     "image1.jpg",
     "Volunteers sorting relief materials in a church hall in Makurdi",
-    "Picture",
+    "Picture of some people who are doing something somewhere",
     "Click here"
    ],
    "answer": 1,
    "why": "Good alt text describes what the image shows."
   },
   {
-   "q": "Where should most documents' page numbers be left out?",
+   "q": "The cover of your report says \"1\" at the bottom. What would a careful editor say?",
    "options": [
-    "On the last page",
-    "On pages with tables",
-    "On the cover or title page",
-    "On even pages"
+    "Make the figure larger, to match the title",
+    "Write it in words",
+    "Put it at the top",
+    "Leave the number off the cover"
    ],
-   "answer": 2,
-   "why": "The cover usually carries no page number."
+   "answer": 3,
+   "why": "Use a different first page."
   },
   {
-   "q": "What does a section break allow in Word?",
+   "q": "One page of your report holds a very wide table. How can that page alone lie on its side?",
    "options": [
-    "Different headers, numbering or orientation in different parts",
-    "Faster typing",
-    "Automatic spelling correction",
-    "Sharing with other users"
-   ],
-   "answer": 0,
-   "why": "Section breaks let parts of a document be formatted differently."
-  },
-  {
-   "q": "What is a template?",
-   "options": [
-    "A finished report sent to a client",
-    "A starting document with styles, letterhead and layout ready for reuse",
-    "A type of PDF",
-    "A list of comments"
+    "With a smaller font for the whole of the report",
+    "With a section break",
+    "By turning the paper in the printer",
+    "It cannot"
    ],
    "answer": 1,
-   "why": "Templates save reformatting the same kind of document repeatedly."
+   "why": "A section can have its own orientation, header and numbering."
+  },
+  {
+   "q": "Your secretary makes every letter from last month's letter, and once left the wrong name in. What does she need?",
+   "options": [
+    "A faster computer with more memory in it",
+    "A template",
+    "A second secretary",
+    "A PDF"
+   ],
+   "answer": 1,
+   "why": "A template has the layout and no old words."
   },
   {
    "q": "Which comment is most helpful?",
    "options": [
-    "Check this.",
+    "Check this, please, when you have a moment, as I am not sure about it.",
     "Wrong.",
-    "???",
-    "Is this figure for 2025 or 2026?"
+    "Is this figure for 2025 or 2026?",
+    "???"
    ],
-   "answer": 3,
+   "answer": 2,
    "why": "Specific comments help the writer act quickly."
   },
   {
-   "q": "Which tool checks a Word document for missing alt text and poor heading structure?",
+   "q": "You want Word to tell you which pictures have no alt text. What do you run?",
    "options": [
+    "Spelling and Grammar, with the language set to English",
     "Word Count",
-    "Thesaurus",
-    "Track Changes",
-    "Check Accessibility"
+    "Check Accessibility",
+    "Track Changes"
    ],
-   "answer": 3,
-   "why": "Word's accessibility checker flags common problems."
+   "answer": 2,
+   "why": "It also finds missing table headers and poor heading order."
   },
   {
-   "q": "Why should dates in file names be written year-month-day?",
+   "q": "Files named \"14-11-2026\", \"02-12-2026\" and \"20-01-2026\" will not sort by date. How should January's be written?",
    "options": [
-    "Files then sort in date order",
-    "It looks more formal",
-    "It is shorter",
-    "It is required by law"
+    "2026-01-20",
+    "20-Jan-2026, with the month in letters",
+    "20.1.26",
+    "January 20"
    ],
    "answer": 0,
-   "why": "Year-month-day order sorts correctly in folders."
+   "why": "Year, month, day: then the names sort in order of time."
   }
  ],
+ "standard": "2",
  "title": "Formatting Documents in Word and Google Docs",
  "category": "foundations",
  "level": "Foundation",
  "effort": "2–3 hours a week",
  "hours": "4–5 hours",
  "summary": "Turn plain text into clean, professional documents in Microsoft Word and Google Docs: set up the page, use styles for headings and body text, format lists, tables and images, add headers, footers, page numbers and a contents page, work with comments and tracked changes, and export accessible PDFs.",
- "about": "Good writing can be spoiled by poor presentation. A strong report with headings typed in bold by hand, a contents page that does not match the page numbers, and a table that breaks across two pages looks careless, and readers notice before they read a word. This short course teaches the formatting skills that every writer, student, secretary and administrator needs in the two most widely used word processors, Microsoft Word and Google Docs. You will learn to set up the page; use styles rather than manual formatting; build headings, lists and tables that stay tidy when the text changes; place images with captions; add headers, footers, page numbers and an automatic contents page; use comments, tracked changes and Suggesting mode with colleagues; and check, name and export a document as a PDF that others can open and read easily. Examples come from Nigerian schools, churches, offices and NGOs. Menu names differ slightly between versions, so the course teaches what to look for as well as where to click.",
+ "about": "Good writing can be spoiled by poor presentation. A strong report with headings typed in bold by hand, a contents page that does not match the page numbers, and a table that breaks across two pages looks careless, and readers notice before they read a word. This short course teaches the formatting skills that every writer, student, secretary and administrator needs in the two most widely used word processors, Microsoft Word and Google Docs. You will learn to set up the page; use styles rather than manual formatting; build headings, lists and tables that stay tidy when the text changes; place images with captions; add headers, footers, page numbers and an automatic contents page; use comments, tracked changes and Suggesting mode with colleagues; and check, name and export a document as a PDF that others can open and read easily. Examples come from Nigerian schools, churches, offices and NGOs. Menu names differ slightly between versions, so the course teaches what to look for as well as where to click. Every lesson has a chart or a marked-up page, and three exercises with answers you open after trying. You will study Benjamin Franklin's plan for a day, a table that has kept its shape for more than two hundred years, and a finished report page shown before and after. Menus move from time to time, so if a name in this course is not where we say, look for it with the program's own search box.",
  "audience": "Students, secretaries and administrators, teachers, report writers, church and NGO communicators, writers preparing manuscripts, and anyone who produces documents for others.",
  "prerequisites": "None: open to everyone. Builds on: Mechanics and Style Conventions: Numbers, Capitals and Abbreviations. Leads to: Digital Tools and Workflows for Writers. Related: The Writing Process: Plan, Draft, Revise; Editing and Proofreading.",
  "outcomes": [
@@ -413,6 +414,7 @@
   "Google, Google Docs Editors Help (support pages on styles, suggesting and page set-up)",
   "Robert Bringhurst, The Elements of Typographic Style",
   "Matthew Butterick, Practical Typography",
-  "Plain English Campaign, How to write reports in plain English"
+  "Plain English Campaign, How to write reports in plain English",
+  "Benjamin Franklin, Autobiography (the plan of the day)"
  ]
 }

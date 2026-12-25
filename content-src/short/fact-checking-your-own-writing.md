@@ -494,7 +494,7 @@ She stopped before posting. Investigating the source, she found the message came
 - Stop before sharing or using claims that stir strong emotion.
 
 ## Nigerian and international official sources | Proverbs 11:1; Luke 2:1–3
-"A false balance is abomination to the LORD: but a just weight is his delight" (Proverbs 11:1). When "there went out a decree from Caesar Augustus, that all the world should be taxed", each went "to his own city" to be counted (Luke 2:1–3). Censuses, records and official figures are an ancient part of public life. Knowing where official information lives, and how to read it carefully, gives your writing a just weight.
+"A false balance is abomination to the LORD: but a just weight is his delight" (Proverbs 11:1). When "there went out a decree from Caesar Augustus, that all the world should be taxed", each went "into his own city" to be counted (Luke 2:1–3). Censuses, records and official figures are an ancient part of public life. Knowing where official information lives, and how to read it carefully, gives your writing a just weight.
 
 ### Key Nigerian sources
 | Subject | Where to look |
