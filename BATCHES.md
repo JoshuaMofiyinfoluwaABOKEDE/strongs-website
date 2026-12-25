@@ -98,9 +98,9 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 72 | Introduction to Writing: Becoming a Writer | introduction-to-writing-becoming-a-writer | upgraded, waiting for review |
 | 73 | Introduction to Writing Studies: Theory and Practice | introduction-to-writing-studies-theory-and-practice | upgraded, waiting for review |
 | 74 | Linguistics for Writers: Syntax, Semantics and Pragmatics | linguistics-for-writers-syntax-semantics-and-pragmatics | upgraded, waiting for review |
-| 75 | Mechanics and Style Conventions: Numbers, Capitals and Abbreviations | mechanics-and-style-conventions-numbers-capitals-and-abbreviations | to do |
-| 76 | Note-Taking for Writers | note-taking-for-writers | to do |
-| 77 | Openings and Closings | openings-and-closings | to do |
+| 75 | Mechanics and Style Conventions: Numbers, Capitals and Abbreviations | mechanics-and-style-conventions-numbers-capitals-and-abbreviations | upgraded, waiting for review |
+| 76 | Note-Taking for Writers | note-taking-for-writers | upgraded, waiting for review |
+| 77 | Openings and Closings | openings-and-closings | upgraded, waiting for review |
 | 78 | Outlining and Structuring Longer Pieces | outlining-and-structuring-longer-pieces | to do |
 | 79 | Paraphrasing Without Plagiarism | paraphrasing-without-plagiarism | to do |
 | 80 | Plain English and Concise Writing | plain-english-and-clear-writing | to do |
