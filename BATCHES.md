@@ -80,7 +80,7 @@ Done in every writing course on 22 December 2026: a memory chart, a midpoint rev
 | 54 | Confusing Words and Common Usage Errors | confusing-words-and-common-usage-errors | upgraded, waiting for review |
 | 55 | Copyright Basics for Every Writer | copyright-basics-for-every-writer | upgraded, waiting for review |
 | 56 | Critical Thinking and Clear Reasoning for Writers | critical-thinking-and-clear-reasoning-for-writers | upgraded, waiting for review |
-| 57 | Digital Tools and Workflows for Writers | digital-tools-and-workflows-for-writers | to do |
+| 57 | Digital Tools and Workflows for Writers | digital-tools-and-workflows-for-writers | upgraded, waiting for review |
 | 58 | English for Multilingual Writers: Essays and Longer Texts | english-for-multilingual-writers-essays-and-longer-texts | to do |
 | 59 | English for Multilingual Writers: Sentences and Paragraphs | english-for-multilingual-writers-sentences-and-paragraphs | to do |
 | 60 | English Grammar: Clauses, Voice and Mood | english-grammar-clauses-voice-and-mood | to do |

@@ -4,8 +4,9 @@
 @level Foundation
 @effort 2–3 hours a week
 @hours 12–15 hours
+@standard 2
 @summary Build a reliable digital workflow for writing: choose devices and apps that suit your budget, type faster and more accurately, use checkers and reference tools wisely, organise and back up your files, capture ideas and research, draft and revise on screen, collaborate online, submit work properly and keep writing when power or data fail.
-@about Every writer today works with digital tools, whether on a laptop in an office in Abuja, a shared computer in a school library, or a phone on a bus in Lagos. Yet many writers lose hours to lost files, scattered notes, slow typing, unread emails and documents that disappear when a phone is stolen or a laptop fails. This course teaches a practical, low-cost workflow that takes a piece of writing from first idea to delivered document. You will learn to choose devices and apps for your needs and budget; type faster with good habits, shortcuts and voice typing; use spell-checkers, dictionaries and grammar tools without handing over your judgement; organise files with clear folders and names; back up your work so a single failure cannot destroy it; capture ideas and research notes and manage sources; plan, draft and revise on screen; collaborate with others online; submit work by email and portal; and keep working when electricity or data are unreliable. The course is tool-neutral: it names common free and paid options but teaches the principles behind them.
+@about Every writer today works with digital tools, whether on a laptop in an office in Abuja, a shared computer in a school library, or a phone on a bus in Lagos. Yet many writers lose hours to lost files, scattered notes, slow typing, unread emails and documents that disappear when a phone is stolen or a laptop fails. This course teaches a practical, low-cost workflow that takes a piece of writing from first idea to delivered document. You will learn to choose devices and apps for your needs and budget; type faster with good habits, shortcuts and voice typing; use spell-checkers, dictionaries and grammar tools without handing over your judgement; organise files with clear folders and names; back up your work so a single failure cannot destroy it; capture ideas and research notes and manage sources; plan, draft and revise on screen; collaborate with others online; submit work by email and portal; and keep working when electricity or data are unreliable. The course is tool-neutral: it names common free and paid options but teaches the principles behind them. Every lesson has a chart, plan or marked-up example, and three exercises with answers you open after trying. You will study the story of Jeremiah's burnt scroll, the oldest lesson in keeping a second copy, and follow one writer's complete workflow for a week, file by file.
 @audience Students, new and growing writers, teachers, secretaries, church and NGO communicators, freelancers, and anyone whose writing work happens on a computer or phone.
 @prerequisites None: open to everyone. Builds on: Formatting Documents in Word and Google Docs. Leads to: Writing Responsibly with AI Tools. Related: The Writing Process: Plan, Draft, Revise; Note-Taking for Writers; Writing Habits, Productivity and Beating Writer's Block.
 @objectives
@@ -60,6 +61,8 @@ Aisha, an invented second-year student in Zaria, has an Android phone and access
 
 **Better set-up:** Aisha installs the free Google Docs app, signs in with her Google account and drafts there on her phone. She makes her documents available offline. At the computer room she opens the same document in a browser, formats it and exports a PDF. She no longer retypes anything, and her work is saved in two places.
 
+![Two paths. Before: types on her phone in notes; retypes it all at the computer room; formats; sends; the retyping box is red. After: types on her phone in one document; opens the same document at the computer room and formats it; sends. The red box has gone.](/courses/digital-tools-and-workflows-for-writers/the-road-of-one-essay.svg "Same student and same phone. Count the boxes in red. (Illustrative example.)")
+
 ### A starter toolkit by budget
 | Budget | Device | Writing app | Storage and backup |
 | --- | --- | --- | --- |
@@ -77,7 +80,19 @@ You do not need the most expensive tools to write well. Many published books wer
 - Assuming online tools will work without data.
 
 ### Try it
-List every device you can use for writing and every writing app you have tried. For each, note one strength and one limit. Then choose one main word processor and one capture tool (for quick notes), and write two sentences explaining why they suit your situation and budget.
+**1. Spot it.** Which will still help you when the network is down? (a) a document open in a browser, with no offline setting; (b) LibreOffice on a laptop; (c) a phone notes app that saves on the phone.
+
+**2. Fix it.** "I cannot write my book until I have a new laptop." What can be done this week with a phone?
+
+**3. Write it.** List the three things that you write most. Beside each, write the device that you *really* use, and one thing that annoys you about it.
+
+:::answers Try first, then open the answers
+1. (b) and (c). (a) may leave you looking at a blank page. Set up offline access before you need it.
+2. One good answer: an outline, one page a day in one app, and a second copy in the cloud. A book is four hundred small sittings, and most of them would fit on a phone.
+3. The annoyance is your shopping list. If a new device would not cure it, keep the money.
+:::
+
+**For your project:** Write the first line of your workflow: what you will write on, in which app, and in which format it must leave you.
 
 ### Key takeaways
 - The right tools are those that suit your work, budget and circumstances.
@@ -128,6 +143,8 @@ Voice typing produces a rough draft, not a finished one. Always edit afterwards.
 ### Worked example: drafting a sermon summary
 Emeka, an invented church media volunteer in Onitsha, had to type a 600-word summary of a Sunday message each week. Typing with two fingers took him almost two hours. He began dictating a rough version on his phone straight after service, using Gboard voice typing, and then edited it on the church laptop with shortcuts for moving and deleting words. The task now takes about 40 minutes, and he has started a typing course to speed up editing. (Illustrative example.)
 
+![Bars in minutes. Before: typing with two fingers 95, correcting 25, total 120. After: dictating 8, editing on the laptop 32, total 40. The time saved, 80 minutes, is shown as a dashed outline.](/courses/digital-tools-and-workflows-for-writers/two-hours-to-forty-minutes.svg "Where Emeka's two hours went. (Illustrative example.)")
+
 ### Typing on a phone
 Many Nigerian writers draft on phones. A few habits make this much more efficient: turn on the phone's text replacement feature so that short codes expand into phrases you type often (for example, "stg" for "STRONGS Open College"); use the cursor-control gesture on your keyboard app to move through text precisely; and draft in a proper writing app rather than in a chat window, where text is easily sent by mistake or lost. For long pieces, a small external keyboard connected to the phone can double your speed at little cost.
 
@@ -139,7 +156,19 @@ Many Nigerian writers draft on phones. A few habits make this much more efficien
 - Ignoring posture until pain begins.
 
 ### Try it
-Take a two-minute typing test from a free online typing tutor and record your speed and accuracy. Learn three shortcuts from the table and use them in your next writing session. Then dictate a 150-word paragraph using your phone or word processor, correct it, and note the three kinds of error the voice tool made most often.
+**1. Spot it.** Which shortcut would save you most today? (a) paste without formatting; (b) undo; (c) delete the previous word; (d) find.
+
+**2. Fix it.** She replaced every "man" with "person" in a report. Now it says "the personager signed the docupersont". What should she have ticked?
+
+**3. Write it.** Dictate the story of your morning for one minute. Count the errors. Which kind was the commonest?
+
+:::answers Try first, then open the answers
+1. There is no single answer, but most people have never used (a), and they spend an hour a month putting fonts right.
+2. *Match whole words*, and then looked at each one before she agreed to it. Undo will save her, if she sees it in time.
+3. Usually names. Say the difficult ones again slowly, or type a short code such as XX, and replace it at the end.
+:::
+
+**For your project:** Choose three shortcuts. Write them on a card, and use nothing else for those three jobs all week.
 
 ### Key takeaways
 - Touch typing is a learnable skill that saves time every day.
@@ -164,6 +193,8 @@ A spell-checker can only help if it knows which English you are using. In Word, 
 | Overlong sentences (some tools) | Context: they may "correct" correct sentences |
 
 Tools such as the built-in Word and Google Docs checkers, Grammarly and LanguageTool can be useful, but none of them understands your purpose. Treat every suggestion as a question, not a command.
+
+![Three short sentences from a clinic report with five numbered places. 1, form for from: no line, and wrong. 2, clinc: a line, and wrong. 3, Ikot Ansa: a line, and right. 4, 31 June: no line, and wrong. 5, Their for There: perhaps a line.](/courses/digital-tools-and-workflows-for-writers/what-got-the-red-line.svg "Five places. Which got the red line, and which deserved it? (Illustrative example.)")
 
 ### Adding words to your dictionary
 Add names and terms you use often, such as your organisation's name, local place names and Yoruba, Igbo or Hausa words, to your custom dictionary. Right-click a flagged word and choose Add to Dictionary. This stops endless red lines and makes real errors easier to see. Add only words you have checked are correct. If you add a misspelling by mistake, remove it from the custom dictionary in your word processor's settings, or the checker will keep accepting the error.
@@ -207,7 +238,19 @@ Using the same few references consistently is better than searching a different 
 - Relying on checkers instead of proofreading.
 
 ### Try it
-Set the proofing language of your main word processor to the English you write in. Take a 300-word piece you wrote and run the spelling and grammar check. For each suggestion, note whether you accepted or rejected it and why. Then use read-aloud and record any errors the checker missed.
+**1. Spot it.** Will the checker see it? (a) "teh"; (b) "I will meet you form six"; (c) "The meeting is on 31 June."
+
+**2. Fix it.** The tool wants to change "Ikot Ansa" for the ninth time today. What do you do, and what do you check first?
+
+**3. Write it.** Let your phone or computer read one page of yours aloud. Do not follow it on the screen. Write down every place where you winced.
+
+:::answers Try first, then open the answers
+1. Only (a). *Form* is a word, and June seems to have as many days as you like.
+2. Add it to the dictionary, after checking the spelling with somebody from Ikot Ansa. A misspelling that you have added will be approved for ever.
+3. A wince is worth more than a red line. The machine can hear nothing, but you can.
+:::
+
+**For your project:** Set the proofing language for your project. Then add five names that you have checked.
 
 ### Key takeaways
 - Set the proofing language before relying on any checker.
@@ -218,52 +261,52 @@ Set the proofing language of your main word processor to the English you write i
 
 ### Quiz
 ? Which device setup covers most writing needs at low cost?
-- Three phones
+- The newest tablet, without a keyboard
 * A phone plus a laptop or shared computer
-- A tablet with no keyboard
+- Three phones
 - A printer only
 > A phone for capture and a computer for longer work covers most needs.
 ? What is the first question to ask when choosing a word processor?
-- Which has the most colours
-- Which my friends use
 - Which costs the most
+- Which of them has the largest number of colours and fonts
 * Which file formats my readers expect
+- Which my friends use
 > The tool must produce the format your school, employer or client needs.
 ? What is touch typing?
-* Typing without looking at the keys, using all fingers
 - Typing on a touchscreen
-- Typing with two fingers quickly
+- Typing as fast as one can with two fingers, without making any errors
 - Dictating text
+* Typing without looking at the keys, using all fingers
 > Touch typing uses all fingers from the home row without looking.
 ? What does Ctrl + Z do in most word processors?
-- Saves the document
-- Deletes a word
 * Undoes the last action
+- Deletes a word
 - Opens find and replace
+- Saves the document
 > Ctrl + Z undoes; Ctrl + Y redoes.
 ? What is the main risk of find and replace?
-* It may change letters inside other words
-- It always deletes the document
 - It changes the font
+- It always deletes the whole of the document, unless a copy has been saved first
+* It may change letters inside other words
 - It only works once
 > Matching whole words and checking each change avoids errors.
 ? Voice typing is best treated as:
-- A finished draft ready to send
-- A replacement for editing
 * A fast way to produce a rough draft that needs editing
+- A replacement for editing
 - A way to check spelling
+- A finished draft, since the machine will already have corrected the errors
 > Dictated text always needs careful correction.
 ? Why should you set the proofing language to English (United Kingdom) when writing British English?
 - It changes the font
-- It makes the document smaller
-- It removes all errors
 * So the checker accepts British spellings and flags American ones
+- It makes the document smaller, so that it can be sent by email more easily and at less cost
+- It removes all errors
 > The checker follows the language variety you set.
 ? Which error is a spell-checker most likely to miss?
-- "teh" for "the"
-* "form" for "from"
 - "recieve" for "receive"
+- "teh" for "the"
 - "the the"
+* "form" for "from"
 > A real word in the wrong place passes the spell-checker.
 
 # Organising, protecting and capturing | Folders, backups, notes and sources.
@@ -282,6 +325,8 @@ Writing
 - 04 Archive (finished projects older than a year)
 
 Inside each project folder, keep the same sub-folders: Drafts, Sources, Images, Final. Numbers at the front of folder names keep them in the order you choose.
+
+![A tree of folders. Writing: 01 Admin; 02 Projects; 03 Reference; 04 Archive. Under Projects, 2027-01 Youth Camp Programme, with four sub-folders: Drafts, Sources, Images, Final. In Drafts, three files: v1, v2 and v3, with dates.](/courses/digital-tools-and-workflows-for-writers/one-tree-of-folders.svg "Everything has one place, and the same shape every time.")
 
 ### File names that work
 Use the same pattern every time:
@@ -324,7 +369,19 @@ Many writers end up with files named "Report final", "Report final 2" and "Repor
 - Leaving old projects mixed with current ones.
 
 ### Try it
-Create a main Writing folder with the four sub-folders above. Choose one current project, create its folder with Drafts, Sources, Images and Final sub-folders, and move every related file into it. Rename each file using the Project-Description-Version-Date pattern. Then search for the project name and check that everything appears.
+**1. Spot it.** Which will you find in two years? (a) "New doc (3).docx"; (b) "Clinic-Leaflet-v2-2027-05-11.docx"; (c) "FINAL use this one.docx"
+
+**2. Fix it.** "14-3-27 minutes", "2-4-27 minutes", "10-1-27 minutes". Rename them so that they sort themselves.
+
+**3. Write it.** Set a clock for fifteen minutes. Make the folders, and move only the files that you have used this month.
+
+:::answers Try first, then open the answers
+1. (b). It says what, which and when, and it does not shout.
+2. "2027-01-10-Minutes", "2027-03-14-Minutes", "2027-04-02-Minutes". Year, month, day: the computer now puts them in order without being asked.
+3. Leave the others in one folder called *Old, unsorted*. You will visit it twice, and then never again. That is quite all right.
+:::
+
+**For your project:** Make the project folder for your capstone, with its four sub-folders. Save the brief in it before anything else.
 
 ### Key takeaways
 - Keep one main writing folder with a folder for each project.
@@ -349,6 +406,8 @@ A practical low-cost version:
 1. Work on your laptop (copy 1).
 2. Sync your Writing folder to cloud storage (copy 2, off-site).
 3. Once a week, copy the Writing folder to an external drive or large flash drive kept separately (copy 3).
+
+![A house outline holds two boxes: 1, the laptop, where you work; 2, an external drive, copied every Friday and kept in another room. Outside the house, a third box in gold: 3, the cloud, always on. Beneath: a power surge reaches 1; a thief might take 1 and 2; a wrong deletion can reach 1 and 3.](/courses/digital-tools-and-workflows-for-writers/three-two-one.svg "One fire, one thief or one careless click should never reach all three.")
 
 ### Saving and version history
 Save often (Ctrl + S), and switch on AutoSave or AutoRecover in Word (File > Options > Save). Google Docs saves automatically while online. Learn how to restore older versions: File > Version history in Google Docs, and version history in OneDrive or Dropbox. Version history can rescue you when you delete a paragraph by mistake or a file is damaged.
@@ -379,6 +438,31 @@ Backups fail when they depend on memory. Set a fixed time each month, such as th
 
 Put the routine in your calendar with a reminder. It costs a few minutes; losing a year's work costs far more.
 
+### The oldest backup story: Jeremiah's scroll
+About six hundred years before Christ, Jeremiah dictated a book, and the scribe Baruch wrote it down with ink on a roll. There was one copy. It was read aloud to King Jehoiakim, on a cold day.
+
+> (20) And they went in to the king into the court, but they laid up the roll in the chamber of Elishama the scribe, and told all the words in the ears of the king. (21) So the king sent Jehudi to fetch the roll: and he took it out of Elishama the scribe’s chamber. And Jehudi read it in the ears of the king, and in the ears of all the princes which stood beside the king. (22) Now the king sat in the winterhouse in the ninth month: and there was a fire on the hearth burning before him. (23) And it came to pass, that when Jehudi had read three or four leaves, he cut it with the penknife, and cast it into the fire that was on the hearth, until all the roll was consumed in the fire that was on the hearth.
+
+Months of work were gone in the time that it takes to warm one's hands. Here is what happened next.
+
+> (27) Then the word of the LORD came to Jeremiah, after that the king had burned the roll, and the words which Baruch wrote at the mouth of Jeremiah, saying, (28) Take thee again another roll, and write in it all the former words that were in the first roll, which Jehoiakim the king of Judah hath burned. (29) And thou shalt say to Jehoiakim king of Judah, Thus saith the LORD; Thou hast burned this roll, saying, Why hast thou written therein, saying, The king of Babylon shall certainly come and destroy this land, and shall cause to cease from thence man and beast? (30) Therefore thus saith the LORD of Jehoiakim king of Judah; He shall have none to sit upon the throne of David: and his dead body shall be cast out in the day to the heat, and in the night to the frost. (31) And I will punish him and his seed and his servants for their iniquity; and I will bring upon them, and upon the inhabitants of Jerusalem, and upon the men of Judah, all the evil that I have pronounced against them; but they hearkened not. (32) Then took Jeremiah another roll, and gave it to Baruch the scribe, the son of Neriah; who wrote therein from the mouth of Jeremiah all the words of the book which Jehoiakim king of Judah had burned in the fire: and there were added besides unto them many like words.
+
+*Source: Jeremiah 36:20–23 and 27–32, King James Version.*
+
+**First, what the passage is about.** It is not about files. A king thought that if he burned the words of God, they would stop being true. They did not. The word outlived the king, his knife and his fire. That is why you can read it today, and it is the reason why Christians have copied the Scriptures with such care ever since.
+
+**Then, what a writer may learn from Baruch:**
+
+| In the story | At your desk |
+|---|---|
+| One roll, in the place where it could be reached | One copy is a hostage |
+| "Take thee again another roll" | When the work is lost, begin again, and soon, while it is still in the memory |
+| "Write in it all the former words" | The first job is to get back what was there |
+| "from the mouth of Jeremiah" | His *source* had survived. Keep your notes in a different place from your draft |
+| "there were added besides unto them many like words" | The second draft was fuller than the first |
+
+**The last line is a comfort to anybody who has lost a file.** What you write the second time is often better, because you now know what you think. It is not a reason to have only one copy. Baruch was an excellent scribe. We may be sure that he would have been glad of a flash drive.
+
 ### Common mistakes
 - Keeping important work in one place only.
 - Backing up "when I remember" rather than on a schedule.
@@ -387,7 +471,19 @@ Put the routine in your calendar with a reminder. It costs a few minutes; losing
 - Never testing whether backups can actually be restored.
 
 ### Try it
-Write down where every copy of your current writing lives. Count the copies and kinds of storage. Then set up a 3-2-1 routine: sync to a cloud service, choose a weekly day for an external copy and set a phone reminder for it. Turn on two-step verification for the account that holds your writing. Finally, restore one file from a backup to prove it works.
+**1. Spot it.** How many real copies? (a) A laptop, and the same folder synced to the cloud. (b) A laptop, the cloud, and a flash drive kept in the laptop's bag. (c) One flash drive.
+
+**2. Fix it.** A message says: "This is your email provider. Send us the six-figure code that you have just received." What do you do?
+
+**3. Write it.** Put your most important file in a second place now, before you read the next line.
+
+:::answers Try first, then open the answers
+1. (a) two, but a deletion may run from one to the other. (b) three, and one thief can take two of them. (c) one, and it is the size of a groundnut.
+2. Nothing, except to change your password. No honest company asks for that code. It is the key, and they are standing at your door.
+3. If you did it, you are ahead of most writers. If you read on instead, go back.
+:::
+
+**For your project:** Write your 3-2-1 plan in three lines, with a day of the week in it.
 
 ### Key takeaways
 - Work can be lost to theft, failure, surges, viruses and mistakes.
@@ -403,6 +499,8 @@ Write down where every copy of your current writing lives. Count the copies and 
 Choose one place where every new idea goes first: a notes app on your phone (such as Google Keep, Apple Notes, Microsoft OneNote or Samsung Notes) or a small notebook you always carry. What matters is that you always use the same place and review it regularly. Ideas scattered across WhatsApp chats, scraps of paper and three apps are as good as lost.
 
 Each week, move useful notes from your inbox into the right project folder or notes file, and delete the rest.
+
+![On the left, five places from which ideas come: a sermon, the market, a book, a voice note, a thought at two in the morning. Arrows lead from all five to one box, the inbox. From the inbox, on Friday, arrows lead to three: a project folder, the reference folder, and the bin.](/courses/digital-tools-and-workflows-for-writers/one-inbox.svg "Many doors in, one basket, and one visit a week. (Illustrative example.)")
 
 ### Notes that you can find again
 A good note has:
@@ -447,7 +545,19 @@ Be kind and exact. When comments come, revise once and keep both versions. If no
 - Collecting notes but never reviewing or filing them.
 
 ### Try it
-Choose one capture inbox and use it for a week. At the end of the week, file each note into a project or delete it. For a current project, create a sources list with at least five entries giving author, title, date, publisher or site, link and access date. If you write essays or reports, install Zotero or a similar tool and save three sources with it.
+**1. Spot it.** What does each note lack? (a) "60% of farmers!!!" (b) "Great idea about the bridge." (c) "Mr Audu, 4 May, at the mill: 'We stopped counting.'"
+
+**2. Fix it.** Your ideas are in four places. Choose one, and say what will happen to the other three.
+
+**3. Write it.** Take one photograph on your phone that is really a note. Give it a name, a date and one line of explanation.
+
+:::answers Try first, then open the answers
+1. (a) who said so, and when; (b) the idea; (c) nothing at all. In six months (c) will still speak.
+2. One good answer: "The notes app. On Fridays I move anything from WhatsApp and the notebook into it, and I cross it out where it was." (Illustrative example.)
+3. You may have to open ten before you find it. That is the point.
+:::
+
+**For your project:** Start your sources list with five entries. Do it as you go. Nobody has ever enjoyed doing it at the end.
 
 ### Key takeaways
 - Use one inbox for all new ideas and review it weekly.
@@ -458,51 +568,51 @@ Choose one capture inbox and use it for a week. At the end of the week, file eac
 
 ### Quiz
 ? Which file name follows good practice?
-- Article final final.docx
+- Programme & notes, new version #3 (FINAL).docx
 - new document (2).docx
 * YouthCamp-Programme-v3-2027-01-14.docx
-- Programme & notes #3.docx
+- Article final final.docx
 > It gives project, description, version and a sortable date.
-? Why is cloud sync not a full backup?
-* Deletions and damage can be copied to every device
-- It is always slower than email
-- It only works on phones
-- It cannot store Word files
-> Sync copies changes, including mistakes, everywhere.
-? What does the 3-2-1 principle recommend?
-- Three passwords, two phones, one laptop
-* Three copies, on two kinds of storage, with one kept off-site
-- Saving three times a day
-- Two copies on one flash drive
-> 3-2-1 spreads risk across copies, media and places.
+? You delete a chapter by mistake on your laptop, and the cloud copy is synced. What may happen?
+- A copy is sent to you by email
+- The laptop puts the chapter back by itself
+- The cloud refuses to accept the change
+* The chapter disappears from the cloud as well
+> Syncing copies damage too; a real backup is separate.
+? A writer keeps his files on a laptop, and on a flash drive in the laptop's bag. What is the weakness?
+- The two copies are of different kinds
+* One thief could take both copies
+- Two copies are more than anybody needs
+- A flash drive cannot hold documents
+> At least one copy should be kept somewhere else.
 ? What does two-step verification add to an account?
-- A second password typed twice
-- A backup copy of every file
-- Faster sign-in
 * A second check, usually your phone, as well as the password
+- A backup copy of every file
+- The same password, which has to be typed in twice
+- Faster sign-in
 > A thief then needs more than your password.
 ? What should you do with a flash drive used on a shared computer?
+* Scan it for viruses before opening files
+- Throw it away, and never use a flash drive again on any computer
 - Open its files immediately
 - Format your laptop
-- Never use flash drives again
-* Scan it for viruses before opening files
 > Shared computers often spread viruses through flash drives.
 ? Where should a new idea go first?
-* Into your single chosen capture inbox
-- Into whichever app is nearest
-- Into a WhatsApp chat with a friend
 - Into your memory
+- Into a WhatsApp chat with a friend who will keep it for you
+- Into whichever app is nearest
+* Into your single chosen capture inbox
 > One inbox makes ideas easy to find and review.
 ? What must a research note include besides the idea itself?
-- The weather that day
-- A picture
-* Its source and date
 - A hashtag
+* Its source and date
+- A picture
+- The weather that day
 > Without a source, a fact cannot be checked or cited.
 ? What is Zotero?
+- A service that keeps a copy of all your files in the cloud
 - A paid typing tutor
 * A free reference manager for saving sources and citations
-- A cloud backup service
 - A grammar checker
 > Zotero stores sources and inserts citations and reference lists.
 
@@ -539,6 +649,8 @@ Before planning, place the brief or question at the top of your document, highli
 ### Moving between outline and draft
 A digital outline is most useful when it becomes the skeleton of the draft. In Word, the Navigation Pane shows your heading structure; in Google Docs, the document outline does the same. Write your plan as headings, then draft under each one. As you write, you can drag headings in the navigation pane to reorder whole sections, with their text moving with them. This lets you test a new structure in seconds, instead of cutting and pasting paragraphs one by one.
 
+![Two outlines of a report side by side. Before: Background, What we did, What it cost, Who was helped. After: Who was helped has been moved to the top, with an arrow, and its three grey lines of text have moved with it. The rest are in the old order.](/courses/digital-tools-and-workflows-for-writers/drag-one-heading.svg "One heading is dragged, and all of its text goes with it. (Illustrative example.)")
+
 ### Common mistakes
 - Planning in a separate place and then retyping into the document.
 - Typing headings as bold Normal text, so the outline and navigation do not work.
@@ -547,7 +659,19 @@ A digital outline is most useful when it becomes the skeleton of the draft. In W
 - Planning long projects in a single enormous file that becomes slow and risky.
 
 ### Try it
-Choose a piece you need to write. Paste the brief at the top. Build an outline with at least four Heading 1 sections and two Heading 2 points under each. Open the navigation pane or outline, move one section to a new position, and write two sentences under each heading. If you have several pieces due this month, set up a simple planning spreadsheet with title, deadline and status columns.
+**1. Spot it.** The brief says: "Describe the project, *its costs* and *who will benefit*." Your headings are *Background*, *The Project*, *Our Vision*. What is missing?
+
+**2. Fix it.** You want the third section to come first. It is four pages long. How would you do it without cutting and pasting?
+
+**3. Write it.** Type six headings for something that you must write. Move them about three times. Which order surprised you?
+
+:::answers Try first, then open the answers
+1. *Costs* and *Who will benefit*. They are two of the three things that were asked for. Paste the brief at the top, and turn its words into your headings.
+2. With heading styles on, drag its heading in the navigation pane. The four pages will follow it like goats.
+3. If you did not have to retype anything, you could afford to try a bad order. That is how one finds a good one.
+:::
+
+**For your project:** Build the heading outline of your project from its brief. Show it to somebody who has not read the brief, and ask what they think you were asked for.
 
 ### Key takeaways
 - Heading styles turn your word processor into an outliner.
@@ -589,6 +713,8 @@ Ibrahim, an invented programme officer in Maiduguri, had a 2,000-word limit for 
 
 He saved the draft as v2, then checked word counts section by section. The background section had 780 words, far too many for its importance. He moved 300 words of background to a cuttings file, used Find to locate 27 uses of "very" and "really" and removed most of them, combined two repeated paragraphs, and listened to the report with read-aloud. The final version was 1,985 words, and he could still recover anything he had cut.
 
+![Bars for five sections, before and after. Summary, 200 to 180. Background, 780 to 480. Activities, 760 to 610. Results, 560 to 460. Finance, 340 to 255. The background bar is gold, since the biggest cut was made there.](/courses/digital-tools-and-workflows-for-writers/where-the-words-were.svg "From 2,640 words to 1,985, section by section. (Illustrative example.)")
+
 ### Comparing two versions
 Sometimes you need to see exactly what changed between two drafts, for example when a colleague edited without tracking changes. Word's "Compare" feature (under Review) produces a document showing every difference between two versions. In Google Docs, version history shows changes by date and person. Comparing versions protects you from accidental deletions and helps you understand an editor's decisions.
 
@@ -600,7 +726,19 @@ Sometimes you need to see exactly what changed between two drafts, for example w
 - Ignoring the word limit until the last minute.
 
 ### Try it
-Take a draft of at least 800 words. Save it as a new version. Check the word count of each section and cut the longest section by 15 per cent, putting removed text into a cuttings file. Use Find to locate one word you overuse and reduce it. Then export a PDF, read it on your phone, and record three errors you only noticed in the new view.
+**1. Spot it.** When should you save a new version: before a big cut, or after it?
+
+**2. Fix it.** You are in the middle of a good paragraph, and you cannot remember the name of the Commissioner. What do you type?
+
+**3. Write it.** Look at your word count, section by section. Which part is longest? Is it also the most important?
+
+:::answers Try first, then open the answers
+1. Before. Afterwards there is nothing left to save.
+2. "[CHECK]", and go on. If you open the browser, you will come back in forty minutes with the name of the Commissioner and the news from four countries.
+3. The longest is often the background. It is what we know best, and what the reader needs least.
+:::
+
+**For your project:** Save your draft as v2. Cut it by a tenth, into a file called *Cuttings*. Wait a day before you ask whether you miss any of it.
 
 ### Key takeaways
 - Remove distractions and mark facts to check later rather than searching mid-draft.
@@ -619,6 +757,8 @@ The worst way to collaborate is to email or WhatsApp a document back and forth, 
 3. Agree who is responsible for which section.
 4. Use comments for questions and Suggesting mode or Track Changes for edits, as taught in Formatting Documents in Word and Google Docs.
 5. Name one person as the final editor who resolves comments and approves the finished version.
+
+![Two halves. By attachment: a grid of twenty file boxes, five people by four rounds, with a red question mark. By shared link: one gold box, one document, with its history kept: four rounds, five people, one address.](/courses/digital-tools-and-workflows-for-writers/twenty-files-or-one.svg "Five people and four rounds of changes. Which file is the right one? (Illustrative example.)")
 
 ### Agreeing the ground rules
 | Agree on | Example |
@@ -666,7 +806,19 @@ Set sharing permissions to match the roles. This prevents well-meaning reviewers
 - Forgetting the attachment or attaching the wrong version.
 
 ### Try it
-Set up a shared document for a real or practice group task with at least two other people. Write a short ground-rules box at the top covering deadlines, who edits what, how to suggest changes and where to discuss. Complete the task using comments and suggestions only. Then write a professional email submitting the finished work, with a clear subject line and a PDF attached.
+**1. Spot it.** Four people each send a corrected copy of one report. How many versions are there now, and which is the right one?
+
+**2. Fix it.** "Everybody should just edit it as they see fit." Write three ground rules instead.
+
+**3. Write it.** Write a comment on somebody's paragraph that you would be glad to receive on your own.
+
+:::answers Try first, then open the answers
+1. Five, counting the original, and none of them is right. Somebody will now spend an evening on it, and it will be you.
+2. One good answer: "Write only in your own section. Elsewhere, *suggest*. Mrs Ojo decides, on Thursday." (Illustrative example.) A name, a place and a day.
+3. One good answer: "I was lost between the second and the third sentence. Is it the clinic or the school that closed?" (Illustrative example.)
+:::
+
+**For your project:** Share your draft with one person as *Commenter*. Tell them what you want to know, and by when.
 
 ### Key takeaways
 - Use one shared document instead of many attachments.
@@ -677,52 +829,52 @@ Set up a shared document for a real or practice group task with at least two oth
 
 ### Quiz
 ? How can a word processor work as an outliner?
-- By using bold text for every point
 * By typing points as heading styles and using the navigation pane or outline
-- By inserting a table
 - By using a larger font
+- By inserting a table
+- By putting every important point into bold type, and then counting the points at the end
 > Heading styles create an outline you can view and rearrange.
 ? Which tool suits planning a series of newsletter stories?
-- A single long email
-- A voice note
+- A single long email to everybody, with all the details in it
 - A PDF
 * A planning spreadsheet with title, deadline and status
+- A voice note
 > A spreadsheet keeps many pieces and deadlines in view.
 ? What is the benefit of pasting the brief at the top of a draft?
+- It increases the number of words, which many assignments require of their writers
 * It keeps you answering every part of the actual question
-- It increases the word count
-- It formats the document
 - It replaces the outline
+- It formats the document
 > Turning the brief's parts into headings prevents missed requirements.
 ? While drafting, what should you do when you need to check a fact?
-- Stop and search the internet immediately
+- Stop at once, and search the internet until you are quite sure about it
 - Guess and move on
-* Mark it, for example with [CHECK], and verify later
 - Delete the sentence
+* Mark it, for example with [CHECK], and verify later
 > Marking it keeps you drafting without losing the point.
 ? Why save a new version before a major revision?
-* So you can cut boldly and still recover earlier text
-- It makes the file smaller
 - It turns on spell-check
 - It is required by Word
+- It makes the file smaller, so that it opens more quickly on a phone
+* So you can cut boldly and still recover earlier text
 > An earlier version protects anything you remove.
 ? Which technique helps you proofread with fresh eyes?
-- Reading faster
-- Proofreading while drafting
 * Exporting a PDF and reading it on another device
+- Proofreading each sentence at the moment when you write it
 - Turning off the word count
+- Reading faster
 > A different view helps the eye see what it skipped.
-? What is the main problem with emailing a document back and forth between collaborators?
-- Email is too expensive
-- Documents cannot be attached
-- Attachments are always lost
-* Versions multiply and edits are lost
-> A single shared document keeps one current version.
+? Four people each send you a corrected copy of the same report. What should have been done?
+- Four attachments, each with a different name
+* One shared document, with suggestions switched on
+- One printed copy, posted from house to house
+- One message in the group, asking who has finished
+> With one document there is one current version.
 ? What are messaging apps best used for in collaborative writing?
+- Storing final versions
 - Drafting the whole document
 * Quick reminders and pointing people to the shared document
-- Storing final versions
-- Recording all decisions permanently
+- Making a permanent record of all of the decisions that have been taken by the group
 > Chats scroll away; drafts and decisions belong in the document.
 
 # Delivering work and building your workflow | Submitting, working offline and putting it all together.
@@ -756,6 +908,8 @@ Yours sincerely,
 Adaeze Okafor
 0803 000 0000" (Illustrative example.)
 
+![The covering email to Mrs Bello, its subject line naming the piece, with five numbered parts: what is attached; its length; the issue it is for and the date agreed; permission for the photographs; a name and a number.](/courses/digital-tools-and-workflows-for-writers/five-parts-of-a-delivery.svg "Everything that she needs, before she opens the file. (Illustrative example.)")
+
 ### Submitting through portals and online forms
 Many universities, employers and funders use online portals. Prepare everything before you begin: documents in the correct format and size, answers drafted in a word processor (so a crashed browser does not erase them), and any required numbers or references to hand. Note word or character limits for each box; character limits count spaces. Save drafts in the portal if it allows, submit well before the deadline, and screenshot or save the confirmation page or email.
 
@@ -775,7 +929,19 @@ Seun, an invented young writer in Akure, entered an essay competition. He emaile
 - Sharing links that the reader cannot open, or that anyone can edit.
 
 ### Try it
-Find the instructions for a real or practice submission (a job, competition, assignment or funding call). Turn them into a checklist covering format, file name, length, destination, deadline and extras. Prepare the file accordingly, write a covering email using the model above, and send it to yourself first to check the subject, message and attachment.
+**1. Spot it.** What will happen to this? "Subject: (none). Message: Pls find attached. File: essay.docx." The rules said PDF.
+
+**2. Fix it.** The deadline is "5 p.m., 30 June, London time". You are in Lagos. When will you send it?
+
+**3. Write it.** Open the last file that you sent to anybody, from your *sent* folder. Is it the version that you meant?
+
+:::answers Try first, then open the answers
+1. It will probably not be read. He has saved himself two minutes, and wasted a month.
+2. In June London and Lagos show the same time, and so it is 5 p.m. for you as well. In December London is an hour behind Lagos. But why would you be sending it at five? Send it on the 29th.
+3. About one time in ten it is not, and nobody will tell you. Make it a habit.
+:::
+
+**For your project:** Turn the instructions for your piece into a checklist. Ask somebody else to tick it.
 
 ### Key takeaways
 - Read submission instructions twice and turn them into a checklist.
@@ -819,6 +985,8 @@ Sort writing tasks by what they need:
 
 When the power goes, switch to tasks in the next column rather than stopping. Many writers do their best thinking and planning on paper.
 
+![A bar of twenty-four hours from midnight. Power is on from five to seven in the morning and from six to ten in the evening, six hours in all, in gold. Beneath: with power, type, format, charge, and send at nine; without it, plan on paper, read, interview, edit a printout; and sleep.](/courses/digital-tools-and-workflows-for-writers/one-day-six-hours-of-light.svg "Musa's day. The gold hours are for the jobs that need them. (Illustrative example.)")
+
 ### Shared and public computers
 If you use a school, office or cyber café computer:
 - Never save passwords in the browser, and always sign out of every account.
@@ -842,7 +1010,19 @@ When power or data fails completely, paper still works. Many writers keep a note
 - Stopping work entirely when power or data go.
 
 ### Try it
-Switch on offline access for your main writing tool and test it by turning off data and opening a document. Make a three-column list of your regular writing tasks under "power and data", "power only" and "neither". Then plan one week of work that uses each kind of time, and note how it compares with your usual week.
+**1. Spot it.** Power, data, both, or neither? (a) sending a PDF; (b) planning on paper; (c) formatting on a laptop; (d) asking an old man what the town was like.
+
+**2. Fix it.** There is light from six to nine in the evening. She spends the first hour choosing a font. Plan her three hours.
+
+**3. Write it.** Make a list called *When the light goes*, with four jobs on it. Put it where you can find it in the dark.
+
+:::answers Try first, then open the answers
+1. (a) both; (b) neither; (c) power; (d) neither, and it is the best of the four.
+2. One good answer: charge everything at once; type for two hours; sync, send and download in the last half-hour, when the draft is done. (Illustrative example.) Fonts can wait for a day of plenty.
+3. A good list has one job that you *enjoy*. Then you will not simply sit there and be angry with the power company.
+:::
+
+**For your project:** Add a line to your workflow for each stage: *and if there is no power?*
 
 ### Key takeaways
 - Set up offline access before you need it.
@@ -892,8 +1072,46 @@ Mrs Adeyemi, the invented secretary of a church in Osogbo, produces weekly bulle
 
 She wrote a one-page workflow: notices are collected into one notes file during the week; on Wednesday she copies the bulletin template, fills it in and shares it with the pastor in Suggesting mode; on Thursday she accepts changes, runs her checklist and exports a PDF named "Bulletin-2027-03-14.pdf"; on Friday she prints copies and posts the PDF to the church group; the folder syncs to cloud storage and is copied to a flash drive each month-end. A task that once took most of Thursday night now takes about two hours.
 
+![A week in six columns, Sunday to Friday. Sunday to Tuesday, notices are dropped into one notes file, a few minutes each day. Wednesday, forty minutes: copy the template, fill it in, share it. Thursday, forty-five minutes: accept changes, checklist, PDF. Friday, twenty-five minutes: print and post. A small gold square marks a copy saved on each working day.](/courses/digital-tools-and-workflows-for-writers/one-bulletin-one-week.svg "Two hours of work, spread over six days. (Illustrative example.)")
+
 ### Where AI tools fit
 Some writers now use artificial intelligence tools in parts of their workflow. These raise questions of accuracy, honesty, privacy and originality that deserve careful study, which is the subject of the next course, Writing Responsibly with AI Tools. Whatever tools you use, the writer remains responsible for every word.
+
+### A finished workflow, on one page
+Here is a whole workflow, and then what happened when it was tested. (Illustrative example: the writer, the files and the people are invented. Bitrus teaches at a school near Jos. He writes one article a month for a farming magazine, on a phone and an old laptop.)
+
+> **HOW I WRITE THE MONTHLY ARTICLE**
+>
+> 1. **Catch.** Everything goes into the notes app, with a name and a date. *No power: the small blue book.*\
+> 2. **Sort,** Friday, after school. Notes go to the project folder. The blue book is photographed.\
+> 3. **Folder.** *2027-05-Cassava*: Drafts, Sources, Images, Final. The editor's email is pasted at the top of the draft.\
+> 4. **Outline,** on paper. Then headings, on the laptop.\
+> 5. **Draft,** three evenings, six to eight. Phone in the kitchen. [CHECK] for anything that I am not sure of.\
+> 6. **Second copy.** Drafts folder syncs whenever there is data. Every Friday: flash drive, which lives at my sister's.\
+> 7. **Leave it** for two days.\
+> 8. **Revise.** Save as v2 first. Listen to it once. Search for [CHECK].\
+> 9. **One reader:** Mrs Dung, who grows cassava. One question only: "What is wrong?"\
+> 10. **Send,** two days early, from the list on the wall. Open it from the *sent* folder.
+
+**The folder in May:**
+
+> Drafts: *Cassava-v1-2027-05-08.docx · Cassava-v2-2027-05-14.docx · Cuttings.docx*\
+> Sources: *2027-05-04-Interview-Mr-Pam.m4a · 2027-05-06-Prices-market-board.jpg · Sources-list.docx*\
+> Final: *Danladi-Cassava-May-2027.pdf*
+
+**What happened on 16 May.** The laptop would not start. The draft had synced on Friday, and so v2 was safe, all but one paragraph, which he had typed on the Saturday evening when there was no data. The paragraph was gone. But the interview was in *Sources*, on his phone, and he listened to it again. He heard Mr Pam say something that he had missed. He finished the article on the phone, and it went in on the 26th, two days early.
+
+**Why it works:**
+
+1. **It has very few tools.** One notes app, one word processor, one folder, one flash drive.
+2. **Two of the ten steps are for *not* writing:** step 7, and the blue book.
+3. **The third copy is at his sister's.** A thief, a fire or a goat would have to visit two houses.
+4. **There is a line for bad days.** "No power: the small blue book." He has not planned for the life that he would like.
+5. **The file names tell the story by themselves.** You could work out his whole month from them.
+6. **Mrs Dung is asked only one question,** and she is the right person to answer it. She told him that nobody plants in that month.
+7. **"From the list on the wall."** At the end we are tired. A list is not.
+
+**What did he change afterwards?** One line in step 6. It now says, "Whenever there is data, *and before I close the laptop, a copy to the phone by cable*." A workflow is never finished. It is only better than it was in April.
 
 ### Common mistakes
 - Adding many new apps instead of using a few well.
@@ -903,7 +1121,19 @@ Some writers now use artificial intelligence tools in parts of their workflow. T
 - Copying someone else's workflow without adapting it.
 
 ### Try it
-Write your own one-page workflow using the ten stages above as a starting point. For each stage, name your tool and where the files live. Create one project folder template and one checklist you will reuse. Then follow your workflow for your next piece of writing and note one change to make.
+**1. Spot it.** Is this a workflow? "I write when I feel like it, on whatever is nearest, and send it when it seems finished."
+
+**2. Fix it.** A workflow has fourteen apps in it. It broke down in the second week. What would you take out?
+
+**3. Write it.** Explain your workflow aloud to somebody in one minute. Which step made you say, "Well, it depends"?
+
+:::answers Try first, then open the answers
+1. It is a description of most of us. It has no place, no second copy and no last check. Add one of the three each week.
+2. Anything whose job is done by something else. Three questions: *Where do I put it? Where do I write it? Where is the other copy?*
+3. That is the step to write down next. "It depends" at four in the afternoon becomes a panic at eleven at night.
+:::
+
+**For your project:** Write the whole of your workflow on one page. Use it for one real piece. Then cross out what you did not do.
 
 ### Remember it
 ![Memory chart: From idea to delivery. Capture: one inbox for every idea; File: one folder to each project; Outline: with heading styles; Draft: internet off; Back up: three copies, two kinds, one elsewhere; Revise: with changes tracked; Export: check the final PDF.](/courses/digital-tools-and-workflows-for-writers/memory-chart.svg "Copy this chart by hand, then cover it and draw it again tomorrow.")
@@ -917,52 +1147,52 @@ Write your own one-page workflow using the ten stages above as a starting point.
 
 ### Quiz
 ? What should you do before submitting any piece of work?
-- Send it immediately to beat the deadline
+- Send it at once, so as to be sure of being early
+- Ask a friend to submit it
 - Rename the file "final"
 * Read the instructions twice and turn them into a checklist
-- Ask a friend to submit it
 > Missing a single requirement can lead to rejection.
 ? Why should long answers for an online form be drafted in a word processor first?
-* A crashed browser or timeout cannot erase them
-- Portals do not accept typed text
-- It increases the character count
+- Portals do not accept any text that has been typed straight into the box
 - It changes the font
+* A crashed browser or timeout cannot erase them
+- It increases the character count
 > Drafting offline protects your work from portal failures.
 ? What should you do after submitting through a portal?
-- Delete your copy
 * Save the confirmation page or email
-- Submit again to be sure
+- Submit it again, in case the first one was lost
 - Change your password
+- Delete your copy
 > A saved confirmation proves the submission was made.
 ? When should you set up offline access for Google Docs?
-- After the network fails
-- Only on public computers
-- Never; it does not exist
+- Only when you are using a computer that belongs to somebody else
 * While you still have data, before you need it
+- Never; it does not exist
+- After the network fails
 > Offline access must be switched on in advance.
 ? During a power cut with no laptop battery, which task can continue?
+- Formatting the report on the laptop, before the battery is empty
 - Uploading a file
 - Video interviews
-- Formatting on the laptop
 * Planning on paper or editing a printout
 > Some writing tasks need neither power nor data.
 ? On a shared computer, you should:
+- Save your password in the browser, to be quicker next time
 * Sign out of every account and leave no files behind
-- Save your password in the browser for next time
-- Leave files on the desktop for later
 - Turn off the antivirus
+- Leave files on the desktop for later
 > Shared computers expose accounts and files to others.
-? What makes a good personal workflow?
-- Many apps for every task
-- Steps kept only in your head
-* Simple, repeatable, safe and written down
-- A different method for each project
-> A short written workflow is easy to follow when tired or rushed.
+? "Whenever there is data, the folder syncs; every Friday, a copy goes to my sister's house." What does this line give a workflow?
+- Company: another reader for the draft
+- Beauty: a clear and simple style
+* Safety: a second and a third copy
+- Speed: fewer steps in each week
+> It names what is copied, when, and to where.
 ? According to the course, who is responsible for writing produced with digital or AI tools?
-- The tool's maker
 * The writer
-- The reader
 - Nobody
+- The tool's maker
+- The reader
 > Tools assist, but the writer remains responsible for every word.
 
 @assignment Capstone project: a working digital workflow
@@ -983,85 +1213,85 @@ Show that you can set up and use a complete digital workflow for a real piece of
 @final
 ? Which is the most important factor in choosing a main word processor?
 - The colour of its icon
-* Whether it produces the formats your readers expect and suits your conditions
 - How many fonts it offers
-- Whether it is the newest app available
+- Whether it is the newest one that can be bought at the moment, and has good reviews
+* Whether it produces the formats your readers expect and suits your conditions
 > Tools must fit readers' requirements, budget and working conditions.
 ? Which shortcut deletes the whole previous word in most word processors?
-- Ctrl + S
-- Ctrl + B
-- Ctrl + P
 * Ctrl + Backspace
+- Ctrl + P
+- Ctrl + B
+- Ctrl + S, held down for a moment
 > Ctrl + Backspace removes a word at a time.
 ? A grammar tool suggests changing "practise" (verb) to "practice" in a British English document. What should you do?
-* Reject it after checking, because British English uses "practise" for the verb
-- Accept it; tools are always right
+- Accept it, because the tool has been built by people who know the rules of English well
 - Rewrite the sentence entirely
+* Reject it after checking, because British English uses "practise" for the verb
 - Delete the word
 > Treat suggestions as questions and keep the final decision.
 ? Which folder habit is best?
-- Saving everything to the desktop
 - One folder named "Stuff"
 * One main writing folder with a folder per project and the same sub-folders
-- Separate copies on every device with different names
+- A separate copy on every device, each with a name of its own, so that nothing is ever lost
+- Saving everything to the desktop
 > A consistent structure makes files easy to find.
 ? Why use version numbers instead of "final" in file names?
 * "Final" files are often edited again, causing confusion
-- Numbers make files smaller
-- Words are not allowed in file names
+- Words are not allowed in the names of files on many computers
 - Computers cannot read words
+- Numbers make files smaller
 > Version numbers show clearly which file is newest.
 ? Which scenario shows the 3-2-1 principle?
-- One laptop and one phone with the same synced folder
-- Three copies on the same flash drive
-* A laptop copy, a cloud copy and a weekly external-drive copy kept separately
 - One printed copy
+- One laptop and one phone, with the same folder synced from the one to the other all day long
+* A laptop copy, a cloud copy and a weekly external-drive copy kept separately
+- Three copies on the same flash drive
 > Three copies, two kinds of storage, one off-site.
 ? Which is a strong account-protection habit?
-- Using your birthday as every password
-- Sharing sign-in codes with trusted callers
 - Writing your password on your laptop
+- Giving a sign-in code only to a caller whom you trust
+- Using your birthday as every password
 * Unique passwords with two-step verification
 > Unique passwords and a second check protect your work.
 ? What should accompany every fact you save in your notes?
-- A colour code
-* Its source and the date
 - A photograph
+* Its source and the date
 - A word count
+- A colour, to show how important it is
 > Sources let you check and cite facts later.
 ? What is a mind map useful for?
+- Sending finished work through an online portal, piece by piece
 - Backing up files
 - Checking spelling
 * Visual planning that can be turned into a heading outline
-- Submitting work through a portal
 > Main branches become headings and smaller branches sub-points.
 ? Which revision technique helps you see the structure of a long document?
 * Reading only the headings in the navigation pane or outline
-- Changing the font colour
-- Reading the conclusion only
 - Turning on voice typing
+- Changing the font colour
+- Reading the conclusion first, and then the introduction
 > Headings alone show whether the order makes sense.
 ? What should a group agree before writing a shared document?
 - Nothing; they can sort it out later
 * Deadlines, who edits what, how to suggest changes and where to discuss
 - Who has the fastest internet
-- Which WhatsApp group to use for drafts
+- Which WhatsApp group should be used for sending drafts and discussing changes to them
 > Ground rules prevent lost edits and conflict.
 ? Which email subject line is best for submitting an article?
 - Hi
 - Document
-- Please see
 * Draft article for review: Women in Agriculture (due 14 March)
+- Please see the attached, and let me know what you think
 > A clear subject states what, which piece and when.
 ? What should you do with your writing tasks when power fails?
-- Stop until power returns
-- Use the last of your laptop battery for uploads
-- Ask someone else to write
 * Switch to tasks that need neither power nor data, such as planning on paper
+- Stop until power returns
+- Ask someone else to write
+- Use what is left in the laptop's battery for uploading large files
 > Sorting tasks by what they need keeps work moving.
 ? Why review your workflow every few months?
+- To replace all of the tools with newer ones, since they go out of date
 * To remove what does not help and add one improvement at a time
-- To change all your tools
 - Because workflows expire
 - To make it longer
 > A workflow should serve the writer and improve over time.
